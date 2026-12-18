@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00978",
+  "hash": "90436e21eb63",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00978.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,000. The bot automates only the match, so the annual saving is today's cost less the cost of the keying and exceptions that remain and the bot's annual fee.\n\n**$32,000.** This subtracts the $25,000 build cost from the annual saving: $57,000 - $25,000. The build cost is a one-time cost. It belongs in the payback period and the multi-year net benefit, not in each year's saving.\n\n**$57,000.** Today, 24,000 invoices at 9 minutes take 3,600 hours, or $162,000 at $45. With the bot, clerks still key every invoice (24,000 × 4 minutes = 1,600 hours) and work the 4,800 exceptions (4,800 × 5 minutes = 400 hours), 2,000 hours or $90,000. Adding the $15,000 annual cost gives $105,000, and $162,000 - $105,000 = $57,000.\n\n**$72,000.** This leaves out the bot's $15,000 annual cost: $162,000 - $90,000. A bot costs money to run every year, not only to build.\n\n**$129,000.** This assumes the bot removes the keying too, leaving only the 400 exception hours ($18,000) plus the $15,000 fee, or $33,000. The bot only matches, so the 1,600 hours of keying stay.\n\nThe invoice value of $11 million plays no part in the calculation.",
+      "followups": [
+        "What is the bot's 3-year net benefit?",
+        "How long does the bot take to pay back?",
+        "Why might an ERP capture module beat this bot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00978.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compare the costs and benefits of a process change. The annual saving is what the process costs today less what it would cost after the change, counting both the staff time that remains and the new option's own running costs. One-time costs are kept apart, for the payback period and the multi-year net benefit.\n\nAnnual cost is clerk hours times the hourly rate plus the option's fees. The key is to count only the work the option actually removes. An RPA bot that performs the match leaves the keying in place, so clerks still key every invoice and also work the invoices the bot cannot match.\n\nApplied to Kodiak:\n\n| Item | Hours | Annual cost |\n|---|---:|---:|\n| Today: 24,000 × 9 minutes | 3,600 | $162,000 |\n| Keying: 24,000 × 4 minutes | 1,600 | $72,000 |\n| Exceptions: 4,800 × 5 minutes | 400 | 18,000 |\n| Bot's annual cost | | 15,000 |\n| With the bot | 2,000 | $105,000 |\n\nThe saving is $57,000 a year, and the $25,000 build cost pays back in about 5.3 months. The lesson goes further than the arithmetic: a bot that leaves the keying in place does not remove the root cause, which capturing each invoice once in the ERP would.\n\nSee [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "followups": [
+        "How is the payback period computed?",
+        "Why does payback not decide between Polar's three options?",
+        "What qualitative factors favor configuring the ERP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00978.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute today's cost.** 24,000 invoices × (4 + 5) minutes = 216,000 minutes, or 3,600 hours. At $45, that is $162,000.\n2. **Find the keying that remains.** The bot only matches, so clerks still key every invoice: 24,000 × 4 minutes = 96,000 minutes, or 1,600 hours.\n3. **Find the exceptions.** 20% of 24,000 = 4,800 invoices fail the bot's match. 4,800 × 5 minutes = 24,000 minutes, or 400 hours.\n4. **Price the remaining hours.** 1,600 + 400 = 2,000 hours × $45 = $90,000.\n5. **Add the bot's running cost.** $90,000 + $15,000 = $105,000.\n6. **Compute the saving.** $162,000 - $105,000 = $57,000. Leave the $25,000 build cost out; it is one-time.\n\nThe annual saving is $57,000. On the exam, list which tasks the change removes and which it leaves before you multiply anything.",
+      "followups": [
+        "What would the saving be at a 90% match rate?",
+        "How would I compute the 3-year net benefit here?",
+        "Why does the invoice value not matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00978.mcq-explain-choices": 1,
+    "MCQ-ISC-00978.mcq-concept": 1,
+    "MCQ-ISC-00978.mcq-steps": 1
+  }
+}

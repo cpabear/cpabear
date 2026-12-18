@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00987",
+  "hash": "0819e65583f1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00987.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $15,000. AAA is a corporate account, but the AAA layer of a distribution is tax-free only to the extent of the shareholder's own stock basis, and any excess is capital gain.\n\n**$0; $25,000.** This treats Grizzly as an S corporation with no AE&P: tax-free up to Sam's $40,000 basis, then $25,000 of capital gain. With AE&P left from its C years, the distribution comes out of AAA first, then AE&P as a dividend, then remaining basis.\n\n**$10,000; $0.** This gets the dividend right but treats the whole $55,000 AAA layer as tax-free. AAA measures income already taxed to shareholders, and it stayed with Grizzly when Sam bought the stock for $25,000. Sam's basis after the year's income is only $40,000, so $15,000 of the AAA layer exceeds it.\n\n**$10,000; $15,000.** This is the answer. The year's income raises AAA to $55,000 and Sam's basis to $40,000. The first $55,000 is from AAA: $40,000 returns basis, and $15,000 is capital gain. The next $10,000 exhausts AE&P and is a dividend.\n\n**$10,000; $30,000.** This leaves the $15,000 of 2026 income out of Sam's basis, so the AAA layer exceeds his $25,000 cost by $30,000. Income increases stock basis before distributions are applied.\n\n| Layer | Amount | Treatment |\n|---|---:|---|\n| AAA, up to basis | $40,000 | Tax-free |\n| AAA, beyond basis | $15,000 | Capital gain |\n| AE&P | $10,000 | Dividend |\n| Total | $65,000 | |",
+      "followups": [
+        "Why didn't AAA reset when Sam bought the stock?",
+        "Does the dividend reduce Sam's stock basis?",
+        "Can Grizzly elect to distribute AE&P first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00987.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of cash distributions from an S corporation that still has accumulated E&P from its C years, and the difference between AAA and stock basis. AAA belongs to the corporation and tracks income taxed to shareholders during the S years. Stock basis belongs to each shareholder. Usually they move together, but a purchase of stock sets basis at the price paid while AAA stays where it was.\n\nThe rule: distributions come out of (1) AAA, tax-free to the extent of stock basis, with any excess capital gain; (2) AE&P, as a taxable dividend that does not reduce basis; (3) remaining stock basis, tax-free; and (4) any excess, as capital gain. AAA and stock basis both rise by the year's income before the year's distributions are applied.\n\nApplied to Sam: the $15,000 of income raises AAA from $40,000 to $55,000 and Sam's basis from his $25,000 cost to $40,000. The first $55,000 of the $65,000 distribution is from AAA, but Sam has only $40,000 of basis, so $15,000 is capital gain. The last $10,000 exhausts AE&P and is a dividend. Sam reports a $10,000 dividend and a $15,000 capital gain, and his basis ends at zero.\n\nSee [Cash Distributions](/tcp/entity-tax-compliance/s-corporations#cash-distributions).",
+      "followups": [
+        "What does AAA leave out that stock basis includes?",
+        "What if the distribution had been $80,000?",
+        "How would a property distribution change the layers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00987.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Update stock basis for the year's income.** $25,000 cost + $15,000 = $40,000.\n2. **Update AAA for the year's income.** $40,000 + $15,000 = $55,000.\n3. **Layer 1, AAA.** The first $55,000 of the $65,000 comes from AAA. Tax-free up to basis: $40,000. Excess: $55,000 - $40,000 = $15,000 of capital gain. Basis is now $0.\n4. **Layer 2, AE&P.** Remaining distribution: $65,000 - $55,000 = $10,000. AE&P is $10,000, so all of it is a dividend.\n5. **Layers 3 and 4.** Nothing remains: $65,000 - $55,000 - $10,000 = $0.\n\nThe answer is a $10,000 dividend and $15,000 of capital gain. On the exam, track AAA and stock basis in separate columns: AAA sets the layers, and basis decides whether the AAA layer is tax-free.",
+      "followups": [
+        "What if Sam had paid $60,000 for the stock?",
+        "How would tax-exempt income change the layers?",
+        "What is Grizzly's AAA at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00987.mcq-explain-choices": 1,
+    "MCQ-TCP-00987.mcq-concept": 1,
+    "MCQ-TCP-00987.mcq-steps": 1
+  }
+}

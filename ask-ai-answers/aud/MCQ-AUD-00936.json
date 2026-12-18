@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00936",
+  "hash": "06af05ddcc6e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a disclaimer for uncounted inventories. Issuer reports keep the heading Opinion on the Financial Statements whenever the auditor expresses an opinion. Only the disclaimer, which expresses none, renames the first section.\n\n**A qualified report for an inventory misstatement.** The issuer qualified report keeps the heading Opinion on the Financial Statements. Its changes are inside the section: \"except for the effects of...\" in the opinion sentence, and a paragraph after the opinion that explains and quantifies the departure.\n\n**A qualified report for a scope limitation.** This report also keeps the standard heading. Its marks are the \"if any\" wording in the opinion (\"except for the effects of the adjustments, if any, as might have been determined to be necessary\") and \"Except as discussed above\" at the start of the scope paragraph in Basis for Opinion.\n\n**An adverse report for an unconsolidated subsidiary.** The adverse issuer report keeps the heading too. Its opinion sentence says the statements \"do not present fairly,\" and a paragraph after it explains the failure to consolidate.\n\n**A disclaimer for uncounted inventories.** This is the answer. The first section becomes Disclaimer of Opinion on the Financial Statements, and Basis for Opinion becomes Basis for Disclaimer of Opinion. A heading that says \"Opinion\" would be wrong over a section that gives no opinion.",
+      "followups": [
+        "How do nonissuer headings change for each modification?",
+        "What does the issuer disclaimer's Basis section keep?",
+        "Where does an issuer qualified report explain its reason?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the layout differences between issuer and nonissuer modified reports: what happens to the section headings.\n\nIn plain English: the nonissuer report announces every modification in its headings. The issuer report keeps its standard headings and makes the changes inside the sections, except when there is no opinion at all.\n\n| Report | Nonissuer first heading | Issuer first heading |\n|---|---|---|\n| Unmodified or unqualified | Opinion | Opinion on the Financial Statements |\n| Qualified (misstatement or scope) | Qualified Opinion | Opinion on the Financial Statements |\n| Adverse | Adverse Opinion | Opinion on the Financial Statements |\n| Disclaimer | Disclaimer of Opinion | Disclaimer of Opinion on the Financial Statements |\n\nThe basis section follows the same pattern. In a nonissuer report it becomes Basis for Qualified Opinion, Basis for Adverse Opinion, or Basis for Disclaimer of Opinion. In an issuer report it stays Basis for Opinion except in a disclaimer, where it becomes Basis for Disclaimer of Opinion.\n\nSo among Bear's four issuer reports, the qualified reports (for a misstatement or a scope limitation) and the adverse report keep the standard heading and put the explanation in a paragraph after the opinion. Only the disclaimer for uncounted inventories changes the heading. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "followups": [
+        "Does a qualified issuer report change Basis for Opinion at all?",
+        "What does the issuer disclaimer leave out?",
+        "How can you tell the two issuer qualified reports apart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00936.mcq-explain-choices": 1,
+    "MCQ-AUD-00936.mcq-concept": 1,
+    "MCQ-AUD-00936.mcq-remember": 1
+  }
+}

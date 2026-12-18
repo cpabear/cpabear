@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00368",
+  "hash": "2e8ebe1a44fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A loss on a suit over a Year 1 accident that Cub settled in February, Year 2.\" The condition existed at year-end, and the settlement, reached before the statements are issued, is the best evidence of the loss.\n\n**A loss on a suit over a January, Year 2, accident that counsel expects Cub to lose.** The accident happened after December 31, Year 1, so no condition existed at the balance sheet date. However likely the loss, it belongs to Year 2. Cub discloses the suit if leaving it out would make the statements misleading, but it does not accrue it in Year 1.\n\n**A loss on a suit over a Year 1 accident that counsel considers reasonably possible.** The timing is right, but the likelihood is not. A loss that is reasonably possible but not probable is disclosed with an estimate or range, not accrued.\n\n**A loss on a suit over a Year 1 accident that Cub settled in February, Year 2.** This is the answer. The accident, and so the condition, existed at year-end. The settlement came before the March 10, Year 2, issuance date, so Cub uses it to measure the year-end loss and accrues the settlement amount.\n\n**The balance due on a noncancelable Year 1 contract for a ride to be delivered in Year 2.** This is an unexecuted commitment. Neither party has performed, so Cub records no liability and discloses the commitment if it is significant.\n\nWhat decides each suit is when the accident happened and how likely the loss was, not when the suit was filed or settled.",
+      "followups": [
+        "What if the Year 1 suit settled after March 10?",
+        "How is the January accident disclosed?",
+        "When does a purchase commitment become a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued (or, for an entity that is not an SEC filer, available to be issued). The rule for using that evidence depends on when the underlying event happened:\n\n| Underlying event | Evidence before issuance | Treatment |\n|---|---|---|\n| Before year-end | Settlement, estimate, or new facts | Used to decide whether to accrue and how much |\n| After year-end | Any | Never accrued in the year-end statements; disclosed if leaving it out would mislead |\n\nThe date that matters is when the event behind the claim occurred, not when the claim was filed, the notice arrived, or the case settled.\n\nApply that to Cub's items. The suit over the Year 1 accident that settled in February is a condition that existed at December 31, Year 1, and the February settlement measures it, so Cub accrues it. The suit over the January accident has no year-end condition behind it, however strong the plaintiff's case. The reasonably possible suit fails the likelihood test, so it is disclosed only. The ride contract is an unexecuted commitment, which is disclosed if significant but not recorded.\n\nOnly the settled Year 1 suit is accrued. See [Events After the Balance Sheet Date](/far/liabilities/contingencies-and-commitments#events-after-the-balance-sheet-date).",
+      "followups": [
+        "Does the settlement replace counsel's earlier year-end estimate?",
+        "What if the January suit were very large?",
+        "How does an SEC filer's window differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00368.mcq-explain-choices": 1,
+    "MCQ-FAR-00368.mcq-concept": 1,
+    "MCQ-FAR-00368.mcq-remember": 1
+  }
+}

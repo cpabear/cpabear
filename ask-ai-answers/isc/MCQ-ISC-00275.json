@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00275",
+  "hash": "3e282b4de43c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2. After `UPPER` and `TRIM`, Den Builders and Cub Consulting match employees, so only Honey Supply LLC and Salmon Logistics come through the left join with NULL employee columns.\n\n**0.** This is what an inner join with the same `WHERE` would return. An inner join keeps only matched rows, so EmployeeID is never NULL in its result. A left join keeps every vendor and fills in NULLs where no employee matches.\n\n**2.** This is the answer. Den Builders' `12 Oak St ` cleans to 12 OAK ST, which matches Morgan Lee's address, and Cub Consulting's 9 Pine Ave cleans to 9 PINE AVE, which matches Riley Diaz's 9 pine ave. Honey Supply LLC (400 Main St) and Salmon Logistics (77 River Rd) match no one, and `WHERE e.EmployeeID IS NULL` keeps them.\n\n**3.** This leaves Den Builders unmatched, as if its trailing space still mattered. `TRIM` removes spaces at both ends, so its address matches Morgan Lee's.\n\n**4.** This is the result with no cleaning. An exact comparison matches no one, so all four vendors would come back. `UPPER` and `TRIM` make two of them match.\n\nRead the result for what it is: the two vendors the address test clears. The two it leaves out, Den Builders and Cub Consulting, are the matches that need follow-up, since an employee could be billing the company through a fictitious vendor.",
+      "followups": [
+        "Would the cleaned query catch \"12 Oak Street\"?",
+        "What follow-up do Den Builders and Cub Consulting need?",
+        "How would an inner join list the matching pairs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the chapter's tools: string functions in a join condition, and a left join with `IS NULL` to find unmatched records.\n\nA left join keeps every vendor, matched to an employee where the condition holds, with NULLs where none does. `WHERE e.EmployeeID IS NULL` then keeps only the unmatched vendors. What counts as a match is set by the `ON` condition, and here both sides are cleaned with `UPPER(TRIM(...))`, so capitals and spaces at either end do not matter.\n\n| Vendor | Address after cleaning | Matching employee | Returned? |\n|---|---|---|---|\n| Honey Supply LLC | 400 MAIN ST | None | Yes |\n| Den Builders | 12 OAK ST | Morgan Lee | No |\n| Salmon Logistics | 77 RIVER RD | None | Yes |\n| Cub Consulting | 9 PINE AVE | Riley Diaz | No |\n\nSo the query returns 2 vendors. Without the cleaning, the exact comparison would match no one and return all 4, and a reviewer might conclude that no vendor shares an employee's address. That is why the chapter treats an exact text comparison on data entered by people as a completeness risk. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
+      "followups": [
+        "Why does matching addresses help detect fictitious vendors?",
+        "Could NOT EXISTS replace the left join here?",
+        "What does fuzzy matching add to an address test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00275.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Clean the vendor addresses.** `UPPER(TRIM(...))` gives 400 MAIN ST, 12 OAK ST (the trailing space is gone), 77 RIVER RD, and 9 PINE AVE.\n2. **Clean the employee addresses.** 12 OAK ST, 85 ELM ST, and 9 PINE AVE.\n3. **Match.** Den Builders matches Morgan Lee, and Cub Consulting matches Riley Diaz. Honey Supply LLC and Salmon Logistics match no one.\n4. **Apply the left join.** All four vendors are kept; the two unmatched vendors get NULL employee columns.\n5. **Apply `WHERE e.EmployeeID IS NULL`.** It keeps Honey Supply LLC and Salmon Logistics: 2 vendors.\n\nOn the exam, for a left join with an `IS NULL` test, count the left-table rows that find no match, after applying any cleaning in the `ON` condition.",
+      "followups": [
+        "What would the query return without UPPER?",
+        "What if Avery Kim lived at 400 Main St?",
+        "Would TRIM alone be enough for Den Builders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00275.mcq-explain-choices": 1,
+    "MCQ-ISC-00275.mcq-concept": 1,
+    "MCQ-ISC-00275.mcq-steps": 1
+  }
+}

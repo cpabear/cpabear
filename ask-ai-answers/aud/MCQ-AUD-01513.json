@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01513",
+  "hash": "345b1ca85a89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01513.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform procedures that give a high degree of certainty that the misstatement is not representative. The standards allow an anomaly only in extremely rare circumstances, and the auditor's own evidence, not management's explanation, must support it.\n\n**Perform procedures that give a high degree of certainty.** This is the answer. Before leaving the $7,500 out of the projection, the auditor performs additional audit procedures, such as examining every posting from the weekend of the upgrade and reviewing the interface logs for the year. It treats the duplicate as an anomaly only if those procedures give a high degree of certainty that it could not have happened elsewhere in the population.\n\n**Obtain the controller's explanation in writing.** Management's explanation alone is not enough, and a written representation is still management's explanation. Putting it on paper adds no corroboration.\n\n**Determine that the $7,500 is less than performance materiality.** Size has nothing to do with whether a misstatement is an anomaly. The question is whether it is representative of the population, and a small error can be systematic. Performance materiality of $90,000 is a fact the rule does not use.\n\n**Have Bear correct the $7,500.** Correction does not make a misstatement an anomaly. It only affects how an anomaly is treated afterward: an anomaly is left out of the projection, and if it is not corrected, it is added at its actual amount to the projected misstatement from the rest of the sample.",
+      "followups": [
+        "How is an uncorrected anomaly added to the estimate?",
+        "What if the extra procedures find another duplicate posting?",
+        "Why is the bar for an anomaly set so high?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01513.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a misstatement found in a sample may be treated as an anomaly. An anomaly is a one-time misstatement that could not have happened anywhere else in the population, such as an error from a single-day system failure that has since been fixed. Treating one as an anomaly keeps it out of the projection, which lowers the estimated misstatement, so the standards set a high bar.\n\nThe rule: the auditor may treat a misstatement as an anomaly only in extremely rare circumstances, and only after obtaining a high degree of certainty, through additional audit procedures, that it is not representative of the population. Management's explanation alone is not enough. An anomaly is left out of the projection but not ignored: if it is not corrected, the auditor adds it at its actual amount to the projected misstatement from the rest of the sample.\n\nApplied to Bear: the controller's account of an interface failure during one weekend's upgrade is a reasonable lead, but it is management's explanation. The auditor tests it, for example by examining every posting from that weekend and reviewing the interface logs for the year for other duplicates. Only if those procedures give a high degree of certainty that the duplicate is isolated may the auditor treat the $7,500 as an anomaly. Its size compared with performance materiality does not matter.\n\nThe chapter works a full example in [Anomalous Misstatements](/aud/audit-evidence-and-procedures/substantive-procedures#anomalous-misstatements).",
+      "followups": [
+        "How would the auditor compute the estimate with an anomaly?",
+        "Can a systematic error ever be treated as an anomaly?",
+        "What if Bear corrects the duplicate posting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01513.mcq-explain-choices": 1,
+    "MCQ-AUD-01513.mcq-concept": 1
+  }
+}

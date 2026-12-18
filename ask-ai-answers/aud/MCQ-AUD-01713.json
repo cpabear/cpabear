@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01713",
+  "hash": "307db2f11258",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01713.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to issue the report with the qualified opinion. The auditor must tell the audit committee about an expected modification before issuing the report, but the communication gives the committee notice and a chance to respond, not a veto.\n\n**Issue an unqualified opinion, as the audit committee asks.** This treats the communication as a request for approval. The opinion is the auditor's. The committee was told the reasons and the wording and could have provided further information, but it offered nothing new, and the loss is still unrecorded.\n\n**Issue an unqualified opinion with an emphasis paragraph on the loss.** This tries to settle the disagreement with a paragraph. An emphasis paragraph points readers to a matter that is properly presented in the statements. An unrecorded impairment loss is a misstatement, and a paragraph cannot cure it.\n\n**Disclaim an opinion because the audit committee disagrees.** This treats a disagreement as an evidence problem. A disclaimer is for an inability to obtain sufficient appropriate evidence whose possible effects are material and pervasive. The auditor has the evidence; the committee simply disagrees with the conclusion.\n\n**Issue the report with the qualified opinion.** This is the answer. The auditor met the communication requirement, and the matter was not resolved. The impairment loss remains a material but not pervasive misstatement, so the opinion is qualified.\n\nHad the committee directed management to record the loss, the misstatement would be gone, and the auditor could issue an unqualified opinion instead.",
+      "followups": [
+        "What must the auditor tell the audit committee in advance?",
+        "What if management records the impairment loss after the meeting?",
+        "Does the same communication rule apply to nonissuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01713.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the communication an auditor makes before issuing a modified opinion. The idea: a modified opinion should not take those who oversee financial reporting by surprise, but warning them is not the same as asking their permission.\n\nThe rule: under PCAOB AS 1301, an issuer's auditor tells the audit committee the reasons for an expected modification and the wording of the report. Under AU-C 705, a nonissuer's auditor likewise communicates with those charged with governance the circumstances that led to the expected modification and the proposed wording, before the report is issued. The communication gives notice of what the report will say and why, lets the auditor confirm the facts or the disagreement with management, and gives those charged with governance a chance to provide further information. It does not give them a veto. If the matter is resolved, for example because management corrects the misstatement, the modification may no longer be needed; if not, the auditor issues the modified report.\n\nApplied to Polar: the auditor told the audit committee the reasons and the proposed wording, as AS 1301 requires. The committee asked for an unqualified opinion but provided no new information, and management still has not recorded the impairment loss. The misstatement remains, so the auditor issues the qualified opinion.\n\nThe chapter's section [Communicating an Expected Modification](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#communicating-an-expected-modification) explains what the communication covers.",
+      "followups": [
+        "When must this communication happen?",
+        "What would change if the committee had new information?",
+        "Who decides the type of opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01713.mcq-explain-choices": 1,
+    "MCQ-AUD-01713.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00266",
+  "hash": "988685f5f74c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Every corporation that was a member during any part of the consolidated return year is severally liable for the group's entire tax for that year, so the IRS can collect all of it from any one of them.\n\n**$0.** This confuses agency with liability. Bear Co., as common parent, is the sole agent for the group: it files, deals with the IRS, and receives notices. Being the agent does not make Bear Co. the only one liable. Kodiak Realty was a member for all of 2026, so it is liable for the whole tax.\n\n**$12,000.** This is Kodiak Realty's share under the tax-sharing agreement: 10% × $120,000 = $12,000. An agreement among the members binds the members, not the IRS, and it cannot reduce any member's liability.\n\n**$18,000.** This divides the deficiency by income: 15% × $120,000 = $18,000. Several liability does not follow income. Each member is liable for the group's entire tax, however little of the income it produced.\n\n**$120,000.** This is the answer: the whole deficiency. Bear Co.'s few assets make the point practical, since the IRS can turn to Kodiak Realty for all of it.\n\nThe tax-sharing agreement still matters between the members. If Kodiak Realty pays more than its 10%, the agreement may give it a claim against Bear Co. for the excess, but that is a matter among the members, not with the IRS.",
+      "followups": [
+        "Is a member liable if it joined late in the year?",
+        "Why does several liability matter to a buyer of a subsidiary?",
+        "Does the IRS send the deficiency notice to Kodiak Realty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the several liability rule in a consolidated return.\n\nThe idea: the group pays tax as one taxpayer, so the IRS can look to every member for the whole bill. Each member gets the benefit of the others' losses, and in exchange each member stands behind the group's entire tax.\n\nThe rule: each corporation that was a member during any part of the consolidated return year is severally liable for the group's entire tax for that year. An agreement among the members cannot reduce that liability. The common parent's role as sole agent is a separate question: it handles the return and the IRS, but agency does not shift the liability to the parent alone.\n\n| Measure | Amount | Binds the IRS? |\n|---|---:|---|\n| Share under the tax-sharing agreement, 10% | $12,000 | No |\n| Share of consolidated taxable income, 15% | $18,000 | No |\n| Group's entire deficiency | $120,000 | Yes: the most it can collect from any member |\n\nKodiak Realty was a member for all of 2026, so the IRS can collect up to the full $120,000 from it. The agreement decides only how the members settle up among themselves afterward.\n\nThe chapter lists this among the costs of filing a consolidated return: every member is liable for the whole group's tax, which matters to a buyer of a subsidiary. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
+      "followups": [
+        "Can a tax-sharing agreement ever limit what the IRS collects?",
+        "What does the common parent do as the group's agent?",
+        "Is Bear Co. liable for the full $120,000 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tax at issue.** The deficiency on the group's 2026 consolidated return is $120,000.\n2. **Check whether Kodiak Realty was a member during the year.** It was a member for all of 2026. Membership for any part of the year is enough.\n3. **Apply several liability.** Each member is severally liable for the group's entire tax for the year, so Kodiak Realty is liable for all $120,000.\n4. **Set aside the tax-sharing agreement.** Its 10% share, 10% × $120,000 = $12,000, binds only the members.\n5. **Set aside the income share.** 15% × $120,000 = $18,000 is not a limit either, because liability does not follow income.\n6. **Set aside Bear Co.'s role.** As common parent, Bear Co. is the group's agent, but that does not make it the only member that is liable.\n\nThe most the IRS can collect from Kodiak Realty is $120,000.\n\nOn the exam, a percentage in a liability question is usually there to tempt a split. As far as the IRS is concerned, several liability means no split.",
+      "followups": [
+        "What is the tax-sharing agreement good for, then?",
+        "What other costs come with filing a consolidated return?",
+        "Who claims a refund for the group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00266.mcq-explain-choices": 1,
+    "MCQ-TCP-00266.mcq-concept": 1,
+    "MCQ-TCP-00266.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01191",
+  "hash": "04299db5e56e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01191.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $250,000. The liability is measured on its own, and a recovery becomes a separate asset only when it is probable. A recovery the insurer disputes, which counsel calls only reasonably possible, is not recognized.\n\n**$0; $250,000.** The loss is probable, and the range of $250,000 to $400,000 has no best estimate, so Polar accrues the $250,000 minimum. The insurer has denied coverage, and counsel considers a recovery only reasonably possible, so no receivable is recorded.\n\n**$0; $400,000.** This gets the receivable right but accrues the top of the range. With no amount in the range a better estimate than any other, Polar accrues the minimum and discloses a reasonably possible additional loss of up to $400,000 - $250,000 = $150,000.\n\n**$50,000; $250,000.** This records the deductible as a receivable. The deductible is the part of a covered loss that Polar would pay itself, so it could never be a receivable. And with coverage denied, no recovery is probable at all.\n\n**$200,000; $250,000.** This reports the liability correctly but recognizes the recovery Polar is seeking, the loss above the deductible. A recovery is an asset only when probable; a disputed recovery that is only reasonably possible stays off the balance sheet.\n\nIf the insurer later accepts coverage, the recovery becomes probable, and Polar recognizes a $200,000 receivable ($250,000 - $50,000) at that time, reported separately from the liability rather than netted against it.",
+      "followups": [
+        "How is a probable recovery shown in the income statement?",
+        "Can a recovery receivable ever exceed the loss recognized?",
+        "What if a supplier had agreed to indemnify Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01191.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how insurance and other recoveries are recognized. The idea: insurance can make a loss less painful, but it does not make the liability smaller. Polar still owes the plaintiff; any money from the insurer is a separate claim against a different party.\n\nThe rule:\n\n- The liability is measured on its own, at the best estimate or, with no best estimate, the minimum of the range.\n- A recovery is a separate **asset**, recognized only when it is **probable**, and only up to the loss recognized.\n- The liability and the receivable are reported **gross**. Offsetting needs amounts owed between the same two parties, which is almost never the case.\n- In the income statement, a recognized recovery may reduce the related loss.\n\nApplied to Polar: the loss is probable, and the range of $250,000 to $400,000 has no best estimate, so Polar reports a $250,000 litigation liability and discloses up to $150,000 more. The policy would cover the loss above the $50,000 deductible, but the insurer has denied coverage, and counsel considers a recovery only reasonably possible. A recovery that is not probable is not recognized, so the insurance receivable is $0, and the full $250,000 loss is in Year 1 income. Had the insurer accepted the claim, Polar would report the $250,000 liability and a separate $200,000 receivable, with a net loss of $50,000.\n\nThe chapter sets out these rules in [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "Why can't the receivable be netted against the liability?",
+        "What if counsel considered the recovery probable?",
+        "How does a policy limit affect the receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01191.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the liability alone.** Probable loss, range $250,000 to $400,000, no best estimate: accrue the minimum, $250,000.\n2. **Test the recovery's likelihood.** The insurer denied coverage, and counsel calls a recovery reasonably possible, not probable.\n3. **Apply the recognition rule.** A recovery is recognized only when probable, so the receivable is $0.\n4. **Check the presentation.** No netting: the liability stays at $250,000 whatever happens with the insurer.\n5. **Note what would change it.** If coverage is later accepted, the receivable would be $250,000 - $50,000 = $200,000, recognized then.\n\nThe answer is $0; $250,000. On the exam, measure the liability before you even read the insurance facts, then test the recovery separately against the word probable.",
+      "followups": [
+        "What would the net loss be if coverage were accepted?",
+        "Does a policy limit ever cap the receivable?",
+        "What would Polar disclose about the range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01191.mcq-explain-choices": 1,
+    "MCQ-FAR-01191.mcq-concept": 1,
+    "MCQ-FAR-01191.mcq-steps": 1
+  }
+}

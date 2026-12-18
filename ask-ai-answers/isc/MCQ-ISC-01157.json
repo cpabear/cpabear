@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01157",
+  "hash": "3d2889c1ba5c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the IT director reading each Kingfisher report within 30 days and documenting each deviation's effect. Monitoring under DC7 is something the service organization does to learn whether the vendor's controls work, and it is described like any other control: who, what, how, and when.\n\n**The IT director reads each report and documents each deviation's effect.** This is the answer. It names who performs the control (the IT director), what it covers (Kingfisher's SOC 2® report), how it works (reading the report and evaluating each deviation's effect on Bear Co.), and when (within 30 days of receipt). The service auditor can inspect the documentation and test the control.\n\n**Bear Co. obtains the report and keeps it on file.** Obtaining a report is not a control. A report in a file tells Bear Co. nothing until someone reads it, checks that it covers the services Bear Co. uses and enough of the period, evaluates the deviations, and follows up on them.\n\n**The contract requires Kingfisher to keep effective physical access controls.** A contract clause is Kingfisher's promise. Monitoring is how Bear Co. learns whether the promise is kept, so the clause is not monitoring.\n\n**The contract gives Bear Co. the right to audit Kingfisher.** A right that has never been used is still just a clause. If Bear Co. actually visited the data center and inspected its records, that audit could be a monitoring control; the right alone is not.\n\nThis matters more under the carve-out method, because the service auditor does not test Kingfisher's controls. Bear Co.'s monitoring controls are often the only controls over Kingfisher's work that the service auditor tests. The $250,000 fee does not affect the answer.",
+      "followups": [
+        "What should a review of a vendor's SOC report check?",
+        "How can Bear Co. monitor a vendor with no SOC report?",
+        "Why does monitoring matter more under the carve-out method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as monitoring a subservice organization.\n\nIf Bear Co. relies on Kingfisher's controls, it needs a way of finding out whether those controls actually work. That is monitoring. A promise from Kingfisher, or a report sitting in a drawer, finds nothing out.\n\nThe rule: under either method, DC7 asks the description to cover the service organization's own monitoring of each subservice organization. Monitoring is a set of controls like any other, so it is described the way DC5 asks: who performs it, what it covers, how it works, and when. The most common monitoring control is a review of the vendor's SOC report, but a review counts only if it checks that the report covers the services used and enough of the period, reads the opinion and any deviations, evaluates and follows up on the deviations, and confirms that the service organization performs the CUECs the report lists. A contract clause requiring the vendor to keep controls in place is not monitoring.\n\nApplied to Bear Co.: only the IT director's review describes something Bear Co. does, with a who, what, how, and when the service auditor can test. Obtaining and filing the report, a clause requiring Kingfisher to keep controls, and an unused right to audit are things Bear Co. has, not things it does. Under the carve-out method, the service auditor does not test Kingfisher's controls, so Bear Co.'s monitoring is often the only control over Kingfisher's work that the examination tests.\n\nSee [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
+      "followups": [
+        "Should Bear Co.'s review confirm it performs Kingfisher's CUECs?",
+        "Would quarterly site visits count as monitoring?",
+        "What if Kingfisher's report shows deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01157.mcq-explain-choices": 1,
+    "MCQ-ISC-01157.mcq-concept": 1
+  }
+}

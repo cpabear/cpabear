@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01069",
+  "hash": "ca06d1b55a01",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. AOCI rolls forward from its beginning balance by each item of OCI, net of tax, including reclassifications of items that have moved into net income.\n\n**$13,000.** This is the answer. Start with the $6,000 accumulated loss. Add the AFS holding loss of $20,000 × 75% = $15,000 and the $3,000 pension loss. Take out the reclassified loss of $8,000 × 75% = $6,000 and the $5,000 translation gain. $6,000 + $15,000 - $6,000 + $3,000 - $5,000 = $13,000.\n\n**$16,000.** This uses the two AFS items before tax: $6,000 + $20,000 - $8,000 + $3,000 - $5,000. AOCI holds every item net of tax, so the holding loss is $15,000 and the reclassification $6,000.\n\n**$19,000.** This leaves out the reclassification: $6,000 + $15,000 + $3,000 - $5,000. When the securities were sold, their loss left AOCI and entered net income, which shrinks the accumulated loss by $6,000.\n\n**$25,000.** This adds the reclassified loss to AOCI instead of removing it: $19,000 + $6,000. The loss was already in AOCI, recorded there as an unrealized loss before the sale; reclassifying it moves it out, so it is not counted twice in comprehensive income.\n\n| AOCI rollforward | Amount |\n|---|---:|\n| Beginning accumulated loss | ($6,000) |\n| AFS holding loss, net of tax | (15,000) |\n| Reclassification of realized loss, net of tax | 6,000 |\n| Pension actuarial loss, net of tax | (3,000) |\n| Translation gain, net of tax | 5,000 |\n| Ending accumulated loss | ($13,000) |\n\nNet income of $180,000 goes to the retained earnings column and plays no part.",
+      "followups": [
+        "How would a reclassified gain affect AOCI instead?",
+        "Where does the realized loss appear in net income?",
+        "Why are OCI items shown net of tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the AOCI column of the statement of changes in stockholders' equity.\n\nThe idea: some gains and losses skip net income and go to other comprehensive income instead, such as unrealized gains and losses on available-for-sale debt securities, foreign currency translation adjustments, and pension adjustments. AOCI is the running total of those items, a separate component of equity. When an item later enters net income, for example when AFS securities are sold, a reclassification adjustment takes it out of AOCI so that it is not counted twice.\n\nThe rule: the AOCI column summarizes the period's OCI by type, net of tax, and shows any reclassifications into net income. Reclassifying a gain lowers AOCI; reclassifying a loss raises it.\n\nApplied to Grizzly: start with an accumulated loss of $6,000. The holding loss adds $15,000 ($20,000 × 75%) and the pension loss $3,000. Reclassifying the realized loss removes $6,000 ($8,000 × 75%) from the accumulated loss, and the translation gain offsets $5,000 more. The ending accumulated other comprehensive loss is $13,000.\n\nSee [The AOCI Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-aoci-column).",
+      "followups": [
+        "How does the AOCI column tie to comprehensive income?",
+        "Why are unrealized gains on equity securities not in AOCI?",
+        "Does OCI ever flow into retained earnings directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the sign.** Treat the beginning accumulated loss as a negative: ($6,000).\n2. **Tax-effect the AFS items.** Holding loss: $20,000 × 75% = $15,000. Reclassification: $8,000 × 75% = $6,000.\n3. **Post the holding loss.** ($6,000) - $15,000 = ($21,000).\n4. **Post the reclassification.** A realized loss leaving AOCI is added back: ($21,000) + $6,000 = ($15,000).\n5. **Post the pension loss.** ($15,000) - $3,000 = ($18,000).\n6. **Post the translation gain.** ($18,000) + $5,000 = ($13,000).\n\nThe accumulated other comprehensive loss is $13,000. On the exam, put every item net of tax and remember that a reclassification has the opposite sign of the item it removes.",
+      "followups": [
+        "How would this change if the sold securities had a gain?",
+        "What is Grizzly's total OCI for Year 2?",
+        "Where does the $180,000 of net income go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01069.mcq-explain-choices": 1,
+    "MCQ-FAR-01069.mcq-concept": 1,
+    "MCQ-FAR-01069.mcq-steps": 1
+  }
+}

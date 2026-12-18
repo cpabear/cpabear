@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00740",
+  "hash": "f4d4f0756e91",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000: the $500,000 of undesignated resources plus the $300,000 quasi-endowment. Only donors create restrictions, so board-designated amounts stay without donor restrictions.\n\n**$500,000.** This treats the $300,000 quasi-endowment as restricted. The board created it from unrestricted gifts and can undo its own designation at any time, so it stays in net assets without donor restrictions.\n\n**$800,000.** This is the answer. $500,000 + $300,000 = $800,000.\n\n**$840,000.** This also adds the $40,000 gift that may be spent only in Year 3: $800,000 + $40,000. A donor's time restriction is a donor restriction, just as a purpose restriction is.\n\n**$880,000.** This also adds the $80,000 unspent part of the literacy gift: $800,000 + $80,000, as if starting to spend the gift released all of it. A purpose restriction is released only as the money is spent for the purpose, and only $130,000 - $80,000 = $50,000 has been spent so far.\n\nThe other items are net assets with donor restrictions: $1,000,000 + $80,000 + $40,000 = $1,120,000. Total net assets are $800,000 + $1,120,000 = $1,920,000.",
+      "followups": [
+        "How may Bruin show the quasi-endowment on its statement?",
+        "When will the $40,000 gift be released?",
+        "What do the notes say about restrictions and designations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two classes of net assets and the rule that sorts them: only donors create restrictions.\n\n| Class | What goes in it | Bruin's items |\n|---|---|---|\n| Without donor restrictions | Resources with no donor stipulations, including amounts the board designates | Undesignated, $500,000; quasi-endowment, $300,000 |\n| With donor restrictions | Purpose, time, and perpetual restrictions imposed by donors | Permanent endowment, $1,000,000; literacy gift, $80,000; Year 3 gift, $40,000 |\n\nA **board-designated** fund, such as a quasi-endowment, looks like an endowment, but the board created it from unrestricted gifts and can reverse its own decision at any time. So it stays without donor restrictions. Bruin may show it separately within that class or disclose it in the notes.\n\nDonor restrictions come in more than one form. A **purpose** restriction (the literacy program) lasts until the money is spent for that purpose. A **time** restriction (spend only in Year 3) lasts until the time arrives. A **perpetual** restriction (the endowment) requires the principal to be maintained permanently.\n\nNet assets without donor restrictions: $500,000 + $300,000 = $800,000. Net assets with donor restrictions: $1,000,000 + $80,000 + $40,000 = $1,120,000. See [Net Assets Without Donor Restrictions](/far/specialized-reporting/not-for-profit-accounting#net-assets-without-donor-restrictions).",
+      "followups": [
+        "Can the board undo the quasi-endowment later?",
+        "What liquidity information must Bruin disclose?",
+        "How does the literacy gift get released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00740.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each item: did a donor impose the limit?** Only donors create restrictions.\n2. **Undesignated resources, $500,000.** No restriction: without donor restrictions.\n3. **Quasi-endowment, $300,000.** The board created it and can undo it: without donor restrictions.\n4. **Permanent endowment, $1,000,000.** The donor requires permanent maintenance: with donor restrictions.\n5. **Unspent literacy gift, $80,000.** The donor's purpose is not yet met for this part: with donor restrictions.\n6. **Year 3 gift, $40,000.** A donor time restriction: with donor restrictions.\n7. **Add the unrestricted items.** $500,000 + $300,000 = $800,000.\n\nAs a check, total net assets are $800,000 + $1,000,000 + $80,000 + $40,000 = $1,920,000, equal to total assets, because Bruin has no liabilities.\n\nOn the exam, \"board\" and \"designated\" signal without donor restrictions, however permanent the fund sounds.",
+      "followups": [
+        "What if the endowment donor allowed spending of principal?",
+        "How much is net assets with donor restrictions?",
+        "What happens to the $40,000 when Year 3 begins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00740.mcq-explain-choices": 1,
+    "MCQ-FAR-00740.mcq-concept": 1,
+    "MCQ-FAR-00740.mcq-steps": 1
+  }
+}

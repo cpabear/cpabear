@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00880",
+  "hash": "251586896624",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00880.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that its appropriateness improves, because outside evidence is more reliable. The change is in the quality of the evidence, not its quantity.\n\n**Its appropriateness improves, because outside evidence is more reliable.** This is the answer. Appropriateness is the quality of evidence: its relevance and its reliability. Confirmations the auditor receives directly from customers come from independent outside parties, which makes them more reliable than statement copies printed by Panda's staff.\n\n**Its sufficiency increases, because confirmations provide more evidence.** Sufficiency is the quantity of evidence. The auditor tests the same 40 balances either way, so the quantity is unchanged.\n\n**Its relevance improves, because confirmations test a different assertion.** Both procedures address the existence of the same 40 balances. Relevance to that assertion does not change; the source of the evidence does, and that affects reliability.\n\n**It has no effect, because the auditor tests the same number of balances.** Evidence is judged on its quality as well as its quantity. A change in source changes reliability even when the count stays the same.\n\nPanda's $3 million of receivables and its 900 customers are there to distract. They would bear on how many balances to test, which this question holds constant.",
+      "followups": [
+        "What would make the confirmation evidence more sufficient?",
+        "Why are client-printed statements less reliable?",
+        "Would the size of receivables change how many to test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00880.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two dimensions of sufficient appropriate evidence, one of the general requirements of every audit (the second E in the chapter's SEJEC memory aid).\n\nEvery audit requires sufficient appropriate evidence, enough of it and of good enough quality to reduce audit risk to an acceptably low level:\n\n| Term | Meaning | Changed by |\n|---|---|---|\n| Sufficiency | Quantity: enough evidence | Testing more or fewer items |\n| Appropriateness | Quality: relevance and reliability | Changing the procedure or its source |\n\nRelevance asks whether the evidence bears on the assertion being tested. Reliability asks how far the evidence can be trusted, and its source is a large part of that: evidence the auditor obtains directly from independent outside parties is more reliable than documents the client produces.\n\nThe auditor had planned to examine customer statements printed by Panda's staff, documents the client produced. It switched to confirmations sent to customers and received directly from them, evidence from outside parties. The same 40 balances are tested, so sufficiency is unchanged, and both procedures address existence, so relevance is unchanged. Reliability rises, so the appropriateness of the evidence improves. See [General Requirements of Every Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#general-requirements-of-every-audit).",
+      "followups": [
+        "Can more evidence make up for poor quality?",
+        "What do the other SEJEC requirements cover?",
+        "How does evidence reduce audit risk to an acceptable level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00880.mcq-explain-choices": 1,
+    "MCQ-AUD-00880.mcq-concept": 1,
+    "MCQ-AUD-00880.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00079",
+  "hash": "1d1145c3537a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it costs jobs promptly and evens out monthly swings. A predetermined annual rate exists for exactly those two reasons.\n\n**It assigns each job the overhead the job actually caused.** No rate can do this. Overhead cannot be traced to jobs, so a predetermined rate charges an estimate: the rate times the job's direct labor hours. That is an allocation, not the overhead the job caused.\n\n**It makes applied overhead equal actual overhead for the year.** The rate is built from estimates of overhead and hours, so applied overhead rarely equals actual overhead. The difference is the over- or underapplied balance that Panda closes at year-end.\n\n**It leaves fixed factory costs out of the cost of each job.** The predetermined rate includes fixed factory costs such as rent and depreciation. Keeping them out of product cost is variable costing, a separate choice that has nothing to do with when the rate is set.\n\n**It costs jobs promptly and evens out monthly swings.** This is the answer. Actual overhead is not known until the year ends, and Panda needs job costs, and prices, before then. A monthly rate built from actual costs would also charge an identical fixture more in a winter month with a large heating bill, or in a slow month that spreads the same rent over fewer hours. One annual rate smooths both swings.",
+      "followups": [
+        "How is the predetermined overhead rate calculated?",
+        "Why use machine hours instead of labor hours as a base?",
+        "What happens when applied overhead differs from actual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why overhead is applied with a rate set at the start of the year, rather than with actual costs as they come in.\n\nOverhead has two timing problems. First, actual overhead for the year is not known until the year ends, but Panda needs to cost and price each fixture order as soon as it is done. Second, overhead does not arrive evenly. Heating bills peak in winter, and fixed costs such as rent stay the same while production rises and falls. A rate computed each month from that month's actual overhead and hours would swing with both: an identical job would cost more in January than in May, and more in a slow month than a busy one.\n\nThe predetermined overhead rate solves both problems. It is estimated total manufacturing overhead ÷ the estimated total allocation base, set once for the whole year, and each job is charged the rate times its actual use of the base, here direct labor hours.\n\nThe price of this convenience is that applied overhead rarely equals actual overhead, so Manufacturing Overhead holds a balance at year-end, closed as over- or underapplied overhead. The rate still includes fixed costs, and it still cannot show what a job actually caused. Its advantage is that it costs jobs promptly and evens out monthly swings. See [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate).",
+      "followups": [
+        "How does Panda close the year-end overhead balance?",
+        "What allocation base suits an automated plant?",
+        "Does the rate include both fixed and variable overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00079.mcq-explain-choices": 1,
+    "MCQ-BAR-00079.mcq-concept": 1,
+    "MCQ-BAR-00079.mcq-remember": 1
+  }
+}

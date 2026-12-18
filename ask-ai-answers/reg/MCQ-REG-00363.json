@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00363",
+  "hash": "76b86811b97a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,520. Abandonment is a disposition, so the machine gets half of its 2026 depreciation under the half-year convention, and the remaining basis is an ordinary loss. Basis at the start of 2026 is $50,000 - $35,600 = $14,400, 2026 depreciation is $50,000 × 11.52% × ½ = $2,880, and the loss is $14,400 - $2,880 = $11,520.\n\n**$0.** This allows no loss without a sale. An abandonment is a disposition too, and Grizzly deducts the basis left after the year's depreciation. Because an abandonment is not a sale or exchange, the loss is ordinary.\n\n**$8,640.** This takes a full year of 2026 depreciation, $50,000 × 11.52% = $5,760, leaving $14,400 - $5,760 = $8,640. In the year an asset under the half-year convention is disposed of, it gets only half a year.\n\n**$11,520.** This is the answer. Depreciation through 2025 was $50,000 × (20.00% + 32.00% + 19.20%) = $35,600. Half of the fourth-year amount, $2,880, comes off the remaining $14,400 first, and the rest is the loss.\n\n**$14,400.** This claims no 2026 depreciation and deducts the whole start-of-year basis as a loss. An asset abandoned during the year still gets depreciation for that year under its convention, which reduces the loss.",
+      "followups": [
+        "Why is the loss ordinary rather than capital?",
+        "What if the machine had only sat idle in 2026?",
+        "What evidence shows the machine was truly abandoned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an abandoned asset leaves the schedule. Abandonment, a permanent retirement by scrapping or junking an asset with nothing received in return, is a disposition, like a sale. So it follows the same two steps:\n\n1. **Depreciation for the year of abandonment, under the asset's convention.** Under the half-year convention, that is half of the year's full amount.\n2. **The remaining adjusted basis is deducted as a loss.** Because an abandonment is not a sale or exchange, the loss is ordinary.\n\nGrizzly placed the machine in service in 2023, so 2026 is its fourth recovery year:\n\n| Grizzly's machine | Amount |\n|---|---:|\n| Cost | $50,000 |\n| Depreciation through 2025: $50,000 × (20.00% + 32.00% + 19.20%) | (35,600) |\n| Basis at the start of 2026 | 14,400 |\n| 2026 depreciation: $50,000 × 11.52% × ½ | (2,880) |\n| Ordinary loss on abandonment | $11,520 |\n\nThe contrast is a temporarily idle asset, which stays in service and keeps getting a full year's depreciation. Grizzly junked this machine, so it comes off the schedule. See [Idle and Abandoned Assets](/reg/property-transactions/how-to-review-a-depreciation-schedule#idle-and-abandoned-assets).",
+      "followups": [
+        "What is the total 2026 deduction for the machine?",
+        "Would bonus depreciation in 2023 have changed the loss?",
+        "What if the machine had gone into service in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00363.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find depreciation through 2025.** Recovery years 1 to 3: $50,000 × (20.00% + 32.00% + 19.20%) = $50,000 × 71.20% = $35,600.\n2. **Find basis at the start of 2026.** $50,000 - $35,600 = $14,400.\n3. **Compute a full fourth-year amount.** $50,000 × 11.52% = $5,760.\n4. **Apply the half-year convention for the disposal.** $5,760 × ½ = $2,880.\n5. **Compute the loss.** $14,400 - $2,880 = $11,520, an ordinary loss because an abandonment is not a sale or exchange.\n\nThe answer is $11,520. On the exam, take the year's depreciation before the loss. The two always add up to the same $14,400, but a question that asks for the loss alone is testing whether you remember the year-of-disposal depreciation.",
+      "followups": [
+        "What is Grizzly's 2026 depreciation on the machine?",
+        "What if the machine had been junked in January?",
+        "How would the loss change if Grizzly got $3,000 for scrap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00363.mcq-explain-choices": 1,
+    "MCQ-REG-00363.mcq-concept": 1,
+    "MCQ-REG-00363.mcq-steps": 1
+  }
+}

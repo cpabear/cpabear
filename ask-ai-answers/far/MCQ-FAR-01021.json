@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01021",
+  "hash": "773d001e4443",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is gain on the sale of equity securities. In a multiple-step statement, the items below operating income are the usual other revenues, gains, expenses, and losses: interest, dividends, and gains and losses on investments. Gains and losses on property, plant, and equipment are not among them.\n\n**Freight-out.** Freight-out is a selling expense. Selling expenses are operating expenses, deducted from gross profit to arrive at operating income, so freight-out sits above operating income. The mistake is treating a delivery cost as if it were outside operations.\n\n**Gain on the sale of its old warehouse.** A warehouse is property, plant, and equipment. ASC 360 requires a gain or loss on its sale to be included in operating income whenever the statement presents that subtotal. The mistake is assuming every gain is nonoperating because the sale is peripheral.\n\n**Impairment loss on a machine held for use.** The same rule covers impairment losses on assets held for use: they are included in operating income when that subtotal is presented. The mistake is treating an unusual-looking loss as an other loss.\n\n**Gain on the sale of equity securities.** This is the answer. Kodiak is a manufacturer, not an investment company, so gains and losses on its investments are other gains and losses. They appear after operating income, with interest revenue, dividend revenue, and interest expense, and before income before income taxes.\n\n| Item | Where it goes |\n|---|---|\n| Freight-out | Selling expenses, above operating income |\n| Gain on sale of warehouse | Within operating income |\n| Impairment loss on asset held for use | Within operating income |\n| Gain on sale of equity securities | Other gains, below operating income |",
+      "followups": [
+        "Where does interest expense go in a multiple-step statement?",
+        "Does a single-step statement show operating income?",
+        "Is freight-out part of cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the layout of a multiple-step income statement, and in particular which items sit below operating income.\n\nThe idea: a multiple-step statement separates what the business does to earn its living from what it earns or spends on the side. It shows subtotals in a fixed order: sales, cost of goods sold, gross profit, operating expenses, operating income, then other revenues, gains, expenses, and losses, then income before income taxes, income tax expense, and income from continuing operations.\n\nThe rule has two parts. First, the usual items below operating income are interest, dividends, and gains and losses on investments. Second, not every gain or loss is nonoperating: a gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5).\n\nApplied to Kodiak, a manufacturer:\n\n- Freight-out is a selling expense, an operating expense above operating income.\n- The gain on the old warehouse and the impairment loss on the machine both stay within operating income under ASC 360.\n- The gain on equity securities is a gain on investments, so it goes below operating income with the other gains.\n\nSee [Single-Step and Multiple-Step Formats](/far/financial-statement-presentation/income-statement#single-step-and-multiple-step-formats).",
+      "followups": [
+        "Does net income differ between the two formats?",
+        "Where would a loss on a lawsuit go?",
+        "How is gross profit different from operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01021.mcq-explain-choices": 1,
+    "MCQ-FAR-01021.mcq-concept": 1,
+    "MCQ-FAR-01021.mcq-remember": 1
+  }
+}

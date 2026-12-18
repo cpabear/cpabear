@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00348",
+  "hash": "1389591ca181",
+  "answers": [
+    {
+      "id": "MCQ-REG-00348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. When business use of listed property falls to 50% or less, the taxpayer includes in income the depreciation claimed in earlier years minus what ADS straight-line would have allowed for those years at their actual business use. Jordan claimed $40,000 for 2025, and ADS would have allowed $50,000 × 80% × 10% = $4,000, so $40,000 - $4,000 = $36,000.\n\n**$32,000.** This compares the bonus depreciation with regular MACRS for 2025: $40,000 × 20% = $8,000, and $40,000 - $8,000 = $32,000. Excess depreciation is measured against ADS straight-line, not regular MACRS.\n\n**$36,000.** This is the answer. The 2025 business-use basis was $50,000 × 80% = $40,000, the first-year ADS rate is 10%, and the excess of the $40,000 claimed over the $4,000 ADS would have allowed is recaptured.\n\n**$38,000.** This figures 2025 ADS on the 2026 business-use percentage: $50,000 × 40% × 10% = $2,000, and $40,000 - $2,000 = $38,000. The comparison uses each earlier year's actual business use, 80% for 2025.\n\n**$40,000.** This recaptures all of the bonus depreciation. Only the excess over what ADS would have allowed comes back into income.\n\nThe regular MACRS rates, 20% and 32%, are there to distract: recapture never uses them. From 2026 on, the truck is on ADS, and its 2026 depreciation is $50,000 × 40% × 20% = $4,000.",
+      "followups": [
+        "Is the recaptured $36,000 ordinary income?",
+        "What happens to the truck's basis after recapture?",
+        "Why isn't the truck subject to the automobile caps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when listed property stops passing the more-than-50% business-use test after its first year.\n\nThe test is not passed once and forgotten. It applies in every year of the recovery period, and each year's business use comes from that year's log. When business use falls to 50% or less, two things happen:\n\n1. **Recapture.** The taxpayer includes in income the excess depreciation: the depreciation claimed in earlier years (including bonus depreciation and any Section 179 deduction) minus what ADS straight-line would have allowed for those years at their actual business use. The excess is ordinary income in the year business use drops, figured on Form 4797, Part IV, and added to the property's basis.\n2. **ADS from then on.** The property is depreciated under ADS straight-line, as if ADS had applied from the start, on each year's business-use percentage.\n\nFor Jordan's truck:\n\n| | Amount |\n|---|---:|\n| Claimed for 2025: 100% bonus on $50,000 × 80% | $40,000 |\n| ADS allowable for 2025: $40,000 × 10% | (4,000) |\n| Excess included in 2026 income | $36,000 |\n\nAt 7,000 pounds, the truck is listed property but not a passenger automobile, so no dollar cap enters the picture. For 2026, it uses ADS: $50,000 × 40% × 20% = $4,000. See [Business Use That Falls to 50% or Less](/reg/property-transactions/how-to-review-a-depreciation-schedule#business-use-that-falls-to-50-or-less).",
+      "followups": [
+        "Would a 2025 Section 179 deduction be recaptured too?",
+        "Where on the return is the recapture figured?",
+        "Why measure against ADS rather than regular MACRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what was claimed for 2025.** Business-use basis: $50,000 × 80% = $40,000. Jordan claimed 100% bonus depreciation on it: $40,000.\n2. **Find what ADS would have allowed for 2025.** Use 2025's own business use, 80%, and the first-year ADS rate, 10%: $50,000 × 80% × 10% = $4,000.\n3. **Compute the excess.** $40,000 - $4,000 = $36,000. This is ordinary income for 2026, figured on Form 4797, Part IV, and added to the truck's basis.\n4. **If asked, compute 2026 depreciation.** ADS at the second-year rate on 2026 business use: $50,000 × 40% × 20% = $4,000.\n\nThe answer is $36,000. On the exam, the stem gives both the ADS rates and the regular MACRS rates. Recapture uses only the ADS rates, each earlier year at its own business-use percentage.",
+      "followups": [
+        "What if Jordan had claimed regular MACRS in 2025 instead?",
+        "What if 2026 business use had been 55%?",
+        "Why is the recaptured amount added to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00348.mcq-explain-choices": 1,
+    "MCQ-REG-00348.mcq-concept": 1,
+    "MCQ-REG-00348.mcq-steps": 1
+  }
+}

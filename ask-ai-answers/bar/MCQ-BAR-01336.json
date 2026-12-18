@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01336",
+  "hash": "1d8b60705580",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $136,000. June's payments for merchandise cover 30% of June's purchases and 70% of May's, and each month's purchases are 50% of the next month's sales.\n\n**$123,000.** This bases each month's purchases on that month's own sales: June purchases of 50% × $260,000 = $130,000 and May purchases of 50% × $240,000 = $120,000. Then 30% × $130,000 + 70% × $120,000 = $39,000 + $84,000 = $123,000. Kodiak buys ahead, so a month's purchases are set by the next month's sales.\n\n**$136,000.** This is the answer. May's purchases are 50% × $260,000 = $130,000 and June's are 50% × $300,000 = $150,000. June pays 30% × $150,000 = $45,000 plus 70% × $130,000 = $91,000, a total of $136,000.\n\n**$144,000.** This reverses the payment pattern: 70% × $150,000 + 30% × $130,000 = $105,000 + $39,000 = $144,000. Only 30% of a month's purchases is paid in the month of purchase; the larger 70% share waits until the next month.\n\n**$150,000.** This is June's purchases in full, as if Kodiak paid for everything in the month it bought it. Under the stated terms, $105,000 of June's purchases is paid in July, and June also pays $91,000 for May's purchases.\n\nThe collection pattern, 60% in the month of sale, plays no part here. It drives cash receipts, not payments for merchandise.",
+      "followups": [
+        "What would Kodiak owe suppliers at the end of June?",
+        "How would June's cash collections be computed?",
+        "How does a payment lag differ from a collection lag?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how purchases and payment terms flow into the cash disbursements section of a cash budget.\n\nThe idea: a company buys merchandise before it sells it, and it may pay for it over more than one month. So two timing questions come up. When is the merchandise bought? And when is it paid for? The cash budget cares only about the second, but you cannot answer it without the first.\n\nThe rule, as in the chapter's Bear Co. example, is to work in two steps. First, compute each month's purchases from the purchasing policy; here, as for Bear Co., purchases equal 50% of the next month's sales. Second, apply the payment pattern: the share of this month's purchases paid now, plus the share of last month's purchases paid now. Bear Co. paid for all purchases in the month of purchase; Kodiak spreads them 30% and 70%, which adds a lag much like the collection lag on sales.\n\nApplied to Kodiak: May's purchases are 50% of June's sales, $130,000, and June's purchases are 50% of July's sales, $150,000. June pays 30% of June's purchases ($45,000) and 70% of May's ($91,000), for $136,000. The unpaid 70% of June's purchases, $105,000, is paid in July.\n\nSee [Worked Example: Bear Co. Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#worked-example-bear-co-cash-budget).",
+      "followups": [
+        "Why does uncollectible revenue never appear as a receipt?",
+        "What if Kodiak paid for all purchases in the month bought?",
+        "How do June's payments affect its ending cash balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01336.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find May's purchases.** 50% of June's sales: 50% × $260,000 = $130,000.\n2. **Find June's purchases.** 50% of July's sales: 50% × $300,000 = $150,000.\n3. **Pay the current month's share.** 30% of June's purchases: 30% × $150,000 = $45,000.\n4. **Pay the prior month's share.** 70% of May's purchases: 70% × $130,000 = $91,000.\n5. **Add them.** $45,000 + $91,000 = $136,000.\n\nKodiak should budget $136,000 of payments for merchandise in June. On the exam, write out each month's purchases first, then apply the payment pattern, and ignore the collection terms, which affect receipts.",
+      "followups": [
+        "What balance of accounts payable remains at June 30?",
+        "What if Kodiak paid 50% in the month of purchase?",
+        "What if purchases were 60% of next month's sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01336.mcq-explain-choices": 1,
+    "MCQ-BAR-01336.mcq-concept": 1,
+    "MCQ-BAR-01336.mcq-steps": 1
+  }
+}

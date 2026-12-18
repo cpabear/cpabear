@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01458",
+  "hash": "04b1e2f3dc50",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is translation; other comprehensive income. When a foreign subsidiary's functional currency is its local currency, the change in its dollar value on consolidation is translation exposure, and the translation adjustment goes to other comprehensive income, not net income.\n\n**Transaction; net income.** Transaction exposure arises when receivables and payables are denominated in a foreign currency and change in value before they are settled. The subsidiary buys, sells, and owes only in pesos, its own currency, so it has no foreign currency transactions. Its net assets lose dollar value only when Grizzly translates them into dollars.\n\n**Transaction; other comprehensive income.** The type of exposure is wrong for the same reason. Nothing here is waiting to be settled in a currency other than the subsidiary's own; the decline comes from translating its peso statements for consolidation.\n\n**Translation; net income.** The type of exposure is right, but the reporting is not. Under the current rate method, the translation adjustment bypasses the income statement and goes to other comprehensive income.\n\n**Translation; other comprehensive income.** This is the answer. Under ASC 830's current rate method, assets and liabilities are translated at the current rate, revenues and expenses at the rates when they occurred, and equity at historical rates. The weaker peso shrinks the dollar value of the subsidiary's net assets, and the resulting translation adjustment lowers Grizzly's equity through other comprehensive income.\n\n| Exposure | Source |\n|---|---|\n| Transaction | Foreign currency receivables and payables before settlement |\n| Translation | A foreign subsidiary's statements translated for consolidation |\n| Economic | Long-run effects on competitive position and cash flows |",
+      "followups": [
+        "Does translation exposure affect Grizzly's cash flows?",
+        "Could Grizzly also face economic exposure from the peso?",
+        "How would a stronger peso affect Grizzly's equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three ways exchange rates affect a business and, for translation exposure, where the effect is reported.\n\nIn plain English, a company is exposed to currency changes in three ways. It may have receivables or payables in a foreign currency that change in value before they are settled (transaction exposure). It may own a foreign subsidiary whose statements are worth more or fewer dollars when they are translated for consolidation (translation exposure). Or exchange rates may change its competitive position and long-run cash flows (economic exposure).\n\nThe rule for translation: when a foreign subsidiary's functional currency is its local currency, ASC 830 calls for the current rate method. Assets and liabilities are translated at the current (balance sheet) rate, revenues and expenses at the rates when they occurred, and equity at historical rates. The difference that results, the translation adjustment, goes to other comprehensive income, not net income.\n\nApplied to Grizzly: the Mexican subsidiary works entirely in pesos, its functional currency, so it has no transactions in a foreign currency of its own. When the peso weakens, its peso net assets translate into fewer dollars in Grizzly's consolidated statements. That is translation exposure, and the decline appears as a negative translation adjustment in other comprehensive income, which lowers equity without touching net income.\n\nSee [Currency Exchange Risk](/bar/business-analysis-prospective/economic-and-market-influences#currency-exchange-risk) and [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
+      "followups": [
+        "What kind of exposure does a euro receivable create?",
+        "How do I compute a year's translation adjustment?",
+        "Could a company face economic exposure with no foreign sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01458.mcq-explain-choices": 1,
+    "MCQ-BAR-01458.mcq-concept": 1
+  }
+}

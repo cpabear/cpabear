@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00464",
+  "hash": "d62186e28d04",
+  "answers": [
+    {
+      "id": "MCQ-REG-00464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,700. Felix's qualifying expenses are $5,000 of unreimbursed doctor and hospital bills, $2,400 of premiums, and $800 of prescriptions, $8,200 in all, and he deducts the part above 7.5% of AGI: $8,200 - $4,500 = $3,700.\n\n**$2,200.** This uses a floor of 10% of AGI, the floor for personal casualty losses: $8,200 - ($60,000 × 10%) = $8,200 - $6,000 = $2,200. The floor for medical expenses is 7.5% of AGI, $4,500.\n\n**$3,700.** This is the answer. Doctor and hospital bills count only to the extent not reimbursed: $7,000 - $2,000 = $5,000. Premiums paid with after-tax dollars and prescription drugs count in full: $5,000 + $2,400 + $800 = $8,200. The floor is $60,000 × 7.5% = $4,500, so Felix deducts $8,200 - $4,500 = $3,700.\n\n**$4,000.** This adds the $300 of over-the-counter pain relievers and vitamins: $8,500 - $4,500 = $4,000. Over-the-counter medicines other than insulin do not qualify.\n\n**$5,700.** This ignores the $2,000 reimbursement: $10,200 - $4,500 = $5,700. Only expenses the taxpayer bears himself are deductible.",
+      "followups": [
+        "What if the premiums were paid with pre-tax dollars?",
+        "Are medical expenses deducted when paid or when incurred?",
+        "Does insulin count even though it is over the counter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the itemized deduction for medical and dental expenses.\n\nIn plain English, only medical spending that is large relative to income is deductible: the floor screens out spending up to 7.5% of AGI. The rule is that a taxpayer may deduct unreimbursed medical and dental expenses paid for the taxpayer, spouse, and dependents, to the extent they exceed 7.5% of AGI, in the year paid.\n\nTwo screens come before the floor: the expense must qualify, and it must not be reimbursed.\n\n| Item | Amount | Counts? |\n|---|---:|---|\n| Doctor and hospital bills, less $2,000 reimbursed | $5,000 | Yes |\n| Health insurance premiums, paid with after-tax dollars | 2,400 | Yes |\n| Prescription drugs | 800 | Yes |\n| Over-the-counter pain relievers and vitamins | 300 | No |\n| Qualifying expenses | $8,200 | |\n\nThe floor is $60,000 × 7.5% = $4,500, so Felix deducts $8,200 - $4,500 = $3,700 on Schedule A. The premiums count only because he paid them with after-tax dollars, and the over-the-counter items fail because over-the-counter medicines other than insulin do not qualify. See [Medical and Dental Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses).",
+      "followups": [
+        "Does cosmetic surgery count as a medical expense?",
+        "Are long-term care insurance premiums deductible?",
+        "What if Felix took the standard deduction instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the reimbursement.** Doctor and hospital bills: $7,000 - $2,000 = $5,000.\n2. **Keep only qualifying expenses.** Add the premiums paid with after-tax dollars ($2,400) and the prescriptions ($800). Drop the over-the-counter pain relievers and vitamins ($300).\n3. **Total.** $5,000 + $2,400 + $800 = $8,200.\n4. **Compute the floor.** $60,000 × 7.5% = $4,500.\n5. **Subtract.** $8,200 - $4,500 = $3,700.\n\nThe answer is $3,700. On the exam, keep the floors apart: 7.5% of AGI is the medical floor, and 10% of AGI belongs to personal casualty losses.",
+      "followups": [
+        "What if Felix's AGI were $100,000?",
+        "What if insurance had reimbursed $5,000 instead?",
+        "Would a gym membership count toward the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00464.mcq-explain-choices": 1,
+    "MCQ-REG-00464.mcq-concept": 1,
+    "MCQ-REG-00464.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00633",
+  "hash": "eb1802dac483",
+  "answers": [
+    {
+      "id": "MCQ-REG-00633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $3,000. Code V identifies the part of box 1 that came from exercising nonqualified stock options; it is not an addition to box 1, so wages are $100,000. Because the $15,000 bargain element is taxed as wages, Tom's basis is $12,000 + $15,000 = $27,000, the shares' value at exercise, and his gain is $30,000 - $27,000 = $3,000.\n\n**$100,000; $3,000.** This is the answer. The gain is short-term, since Tom held the shares from February to October 2026.\n\n**$100,000; $18,000.** This fixes the wages but keeps the broker's $12,000 basis: $30,000 - $12,000. The $15,000 taxed as wages is part of Tom's basis, so a $12,000 basis taxes it again.\n\n**$115,000; $3,000.** This corrects the basis but adds the code V amount to box 1: $100,000 + $15,000. The bargain element is already in box 1; code V only identifies it.\n\n**$115,000; $18,000.** This is the draft's treatment, which taxes the $15,000 bargain element three times: twice in wages and again in the gain.\n\nTom reports the sale on Form 8949 with the broker's $12,000 basis, code B, and a $15,000 adjustment. Together the two corrections reduce gross income by ($115,000 + $18,000) - ($100,000 + $3,000) = $30,000.",
+      "followups": [
+        "What does code B on Form 8949 mean?",
+        "What if Tom had held the shares until March 2027?",
+        "Is the broker's $12,000 basis a mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter, one about Form W-2 and one about Form 1099-B, and both turn on the same $15,000.\n\n**Wages.** Line 1a is box 1 of Form W-2. Box 12 explains parts of box 1; it does not add to it. Code V marks the bargain element of a nonqualified stock option, which the employer has already included in box 1. Adding it again, as the draft did, counts it twice.\n\n**Basis.** When an employee exercises a nonqualified stock option, the bargain element (value at exercise minus the price paid) is compensation, so it becomes part of the basis of the shares. Basis equals the price paid plus that income, which is the shares' value at exercise. The broker's Form 1099-B shows only the $12,000 Tom paid, so a draft that copies it taxes the bargain element again.\n\n| Item | Draft | Corrected |\n|---|---:|---:|\n| Wages, line 1a | $115,000 | $100,000 |\n| Basis of the shares | 12,000 | 27,000 |\n| Short-term gain on the $30,000 sale | 18,000 | 3,000 |\n| Gross income from these items | $133,000 | $103,000 |\n\nThe holding period starts the day after the exercise, so a sale in October after a February exercise is short-term. The draft counted the $15,000 three times; the correction counts it once and reduces gross income by $30,000. See [Shares From Employee Stock Options](/reg/taxation-of-individuals/how-to-review-form-1040#shares-from-employee-stock-options).",
+      "followups": [
+        "When does the holding period for option shares start?",
+        "Which other box 12 codes are already in box 1?",
+        "What if Tom had sold the shares for $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00633.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Wages.** Box 1 is $100,000, and it already includes the $15,000 marked with code V. Line 1a: $100,000.\n2. **Bargain element.** $27,000 value at exercise - $12,000 paid = $15,000, the code V amount, already taxed as wages.\n3. **Basis.** $12,000 + $15,000 = $27,000.\n4. **Gain.** $30,000 - $27,000 = $3,000.\n5. **Holding period.** Exercised in February 2026 and sold in October 2026: short-term.\n6. **Answer in the order asked.** $100,000; $3,000.\n7. **Measure the correction.** Draft: $115,000 + $18,000 = $133,000. Corrected: $100,000 + $3,000 = $103,000. Gross income falls by $30,000.\n\nOn the exam, when one amount shows up on two forms, as the bargain element does here in box 12 of the Form W-2 and in the gap in the Form 1099-B basis, make sure it is counted exactly once.",
+      "followups": [
+        "How does Tom show the $15,000 on Form 8949?",
+        "What if the broker had reported a $27,000 basis?",
+        "What if Tom had sold the shares for $27,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00633.mcq-explain-choices": 1,
+    "MCQ-REG-00633.mcq-concept": 1,
+    "MCQ-REG-00633.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01421",
+  "hash": "7719b4fd4941",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 16.7%. Return on equity is net income divided by equity, and under an aggressive strategy net income depends on the interest on average short-term borrowing as well as on long-term debt.\n\n**8.8%.** This is return on assets: $1,500,000 ÷ $17,000,000 = 8.8%. The net income is right, but return on equity divides by the $9,000,000 of equity, not total assets.\n\n**15.2%.** This charges short-term interest on the $7,000,000 borrowed at the peak: $7,000,000 × 6% = $420,000. With $160,000 on long-term debt, net income would be ($2,400,000 - $580,000) × 75% = $1,365,000, and $1,365,000 ÷ $9,000,000 = 15.2%. Grizzly owes the peak amount for only part of the year. On average it owes $4,000,000, so short-term interest is $240,000.\n\n**16.7%.** This is the answer. Interest is $160,000 + $240,000 = $400,000, net income is ($2,400,000 - $400,000) × 75% = $1,500,000, and $1,500,000 ÷ $9,000,000 = 16.7%.\n\n**22.2%.** This divides income before tax, $2,000,000, by equity. Return on equity uses net income, so the 25% tax comes off first.\n\nThe seasonal low and peak show the shape of the borrowing. The $1,000,000 still owed at the low finances permanent current assets, the source of the aggressive strategy's refinancing risk, but it does not change the interest computed on annual averages.",
+      "followups": [
+        "How would ROE compare under the matching strategy?",
+        "What if short-term rates rose 2 percentage points?",
+        "Why does the aggressive strategy have the highest ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a working capital strategy flows through to return on equity, the way the chapter compares conservative, matching, and aggressive plans at Panda.\n\nThe idea: the three strategies keep the same sales and operating income but differ in how much they hold in current assets and how they finance them. Those choices change total assets and the mix of debt, and so they change interest, net income, and the returns. The aggressive plan holds the fewest current assets and uses the most short-term debt, which normally costs less than long-term debt.\n\nThe rule, using annual averages:\n\n- Net interest cost = long-term debt × its rate + average short-term borrowing × its rate, less anything earned on Treasury bills.\n- Net income = (EBIT - net interest cost) × (1 - tax rate).\n- Return on equity = net income ÷ equity; return on assets = net income ÷ total assets.\n\nApplied to Grizzly: interest is $2,000,000 × 8% + $4,000,000 × 6% = $160,000 + $240,000 = $400,000. Net income is ($2,400,000 - $400,000) × 75% = $1,500,000, so return on equity is $1,500,000 ÷ $9,000,000 = 16.7% and return on assets is 8.8%. The higher return comes with the risks the chapter lists, starting with the $1,000,000 Grizzly would still owe at its seasonal low.\n\nSee [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
+      "followups": [
+        "What risks come with the aggressive strategy's higher return?",
+        "How is net interest cost computed under the conservative strategy?",
+        "Why use average borrowing rather than peak borrowing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01421.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Long-term interest.** $2,000,000 × 8% = $160,000.\n2. **Short-term interest, on the average balance.** $4,000,000 × 6% = $240,000. The $1,000,000 low and $7,000,000 peak are not used.\n3. **Total interest.** $160,000 + $240,000 = $400,000.\n4. **Income before tax.** $2,400,000 - $400,000 = $2,000,000.\n5. **Net income.** $2,000,000 × (1 - 25%) = $1,500,000.\n6. **Return on equity.** $1,500,000 ÷ $9,000,000 = 16.7%.\n\nReturn on equity is 16.7%. On the exam, use average balances for a year's interest, and check the denominator: equity for ROE, total assets for ROA.",
+      "followups": [
+        "What would Grizzly's return on assets be?",
+        "How much would ROE fall if EBIT dropped $400,000?",
+        "What if Grizzly replaced the short-term debt with long-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01421.mcq-explain-choices": 1,
+    "MCQ-BAR-01421.mcq-concept": 1,
+    "MCQ-BAR-01421.mcq-steps": 1
+  }
+}

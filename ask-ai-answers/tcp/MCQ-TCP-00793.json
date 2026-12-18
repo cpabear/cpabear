@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00793",
+  "hash": "11c9c42035b5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the sale to his former wife, 6 months after their divorce. A transfer within 1 year after the marriage ends is incident to divorce, so §1041 applies and she takes Alex's adjusted basis.\n\n**To his brother, Blake, who holds it as an investment.** Siblings are related under §267, so Alex's loss is disallowed, but Blake's basis is his own cost, not Alex's basis. Blake can use the disallowed loss only to reduce a gain on a later sale.\n\n**To a corporation in which he owns 80% of the stock.** An individual who owns more than 50% of a corporation is related to it under §267, so Alex's loss is disallowed, but the corporation's basis is its cost.\n\n**To his former wife, 6 months after their divorce.** This is the answer. Section 1041 covers transfers to a spouse and to a former spouse incident to divorce, and a transfer within 1 year after the marriage ends always qualifies. Alex recognizes no loss, and his former wife takes his adjusted basis, even though the stock is worth less.\n\n**To his former wife, 3 years after their divorce.** The transfer is more than 1 year after the marriage ended, and the stem rules out any link to ending the marriage, so §1041 does not apply. A former spouse is not family under §267 either, so this is an ordinary sale: she takes a cost basis, and Alex deducts his loss.",
+      "followups": [
+        "What if the divorce decree required the 3-year sale?",
+        "Does §1041 apply if the former wife is a nonresident alien?",
+        "Can Blake use Alex's disallowed loss later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which rule sets the buyer's basis after a loss sale within the family: §267 or §1041.\n\nIn plain English, both rules keep the seller from deducting the loss, but they treat the buyer very differently. Under §267, the buyer is a purchaser who paid a price, so its basis is its cost. Under §1041, the buyer is treated as receiving a gift, so the seller's basis carries over and the loss survives in the buyer's hands.\n\n| Buyer | Rule | Alex's loss | Buyer's basis |\n|---|---|---|---|\n| Brother | §267 (sibling) | Disallowed | Cost |\n| Corporation 80% owned | §267 (more than 50%) | Disallowed | Cost |\n| Former wife, 6 months after the divorce | §1041 (incident to divorce) | Not recognized | Alex's adjusted basis |\n| Former wife, 3 years after, unrelated to the divorce | Neither | Deductible | Cost |\n\nA transfer to a former spouse is incident to divorce if it occurs within 1 year after the marriage ends or is related to ending it. Six months qualifies automatically. Three years does not, and the stem says the sale is not related to ending the marriage. A former spouse is not on the §267 family list, so that last sale is an ordinary sale.\n\nSo only the former wife who buys 6 months after the divorce takes Alex's basis. See [Sales Between Spouses](/tcp/property-transactions/related-party-transactions#sales-between-spouses).",
+      "followups": [
+        "What holding period does the former wife get?",
+        "How does §1041 basis differ from the usual gift rules?",
+        "What if Alex sold the stock to his former wife's sister?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00793.mcq-explain-choices": 1,
+    "MCQ-TCP-00793.mcq-concept": 1,
+    "MCQ-TCP-00793.mcq-remember": 1
+  }
+}

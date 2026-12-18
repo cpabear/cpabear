@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00417",
+  "hash": "5022ddf22b76",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9.30%. Grizzly pays $80,000 of interest and can use only $860,000: the $1,000,000 loan less the $80,000 deducted up front and the $60,000 of the compensating balance it does not already keep.\n\n**8.00%.** This is the stated rate. Deducting the interest up front and requiring a compensating balance both leave Grizzly with less than $1,000,000 to use, so the effective rate is higher.\n\n**8.70%.** This allows for the discount but not the compensating balance: $80,000 ÷ ($1,000,000 - $80,000) = $80,000 ÷ $920,000 = 8.70%. The bank requires $100,000 on deposit, and Grizzly keeps only $40,000 there already, so another $60,000 of the loan is tied up.\n\n**9.30%.** This is the answer. Interest: 8% × $1,000,000 = $80,000. Usable funds: $1,000,000 - $80,000 - $60,000 = $860,000. Rate: $80,000 ÷ $860,000 = 9.30%.\n\n**9.76%.** This treats the whole $100,000 compensating balance as tied up: $80,000 ÷ $820,000 = 9.76%, the same as 8% ÷ (1 - 0.08 - 0.10). That formula assumes Grizzly keeps no money at the bank. Its $40,000 operating balance counts toward the requirement, so only the $60,000 shortfall comes out of the loan.",
+      "followups": [
+        "What if Grizzly already kept $100,000 at the bank?",
+        "Why does deducting interest up front raise the rate?",
+        "How would a commitment fee fit into this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a discounted loan and a compensating balance combine, and how a balance the borrower already keeps lowers the cost.\n\nThe effective annual rate is the interest paid divided by the money the borrower can actually use. A discounted loan deducts the interest when the loan is made, so the borrower never receives it. A compensating balance must stay on deposit, so the borrower cannot spend it. But a balance the borrower would keep at the bank anyway for its own operating needs costs nothing extra; only the shortfall comes out of the loan.\n\n| Item | Amount |\n|---|---:|\n| Face amount of the loan | $1,000,000 |\n| Less interest deducted up front (8%) | (80,000) |\n| Less compensating balance not already held ($100,000 - $40,000) | (60,000) |\n| Usable funds | $860,000 |\n\nEffective rate = $80,000 ÷ $860,000 = 9.30%.\n\nThe shortcut 8% ÷ (1 - 0.08 - 0.10) = 9.76% works only when the borrower keeps nothing else at the bank. The chapter lists this among its common traps: applying the compensating balance formula when the balance is already held. The bank loan terms are set out in [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "followups": [
+        "What if interest were paid at maturity instead?",
+        "Why doesn't the existing balance cost anything extra?",
+        "Is the 9.76% formula ever the right one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest.** 8% × $1,000,000 = $80,000, deducted up front.\n2. **Required balance.** 10% × $1,000,000 = $100,000.\n3. **Shortfall.** Grizzly already keeps $40,000, so $100,000 - $40,000 = $60,000 of the loan must stay on deposit.\n4. **Usable funds.** $1,000,000 - $80,000 - $60,000 = $860,000.\n5. **Rate.** $80,000 ÷ $860,000 = 9.30%.\n\nThe answer is 9.30%.\n\nOn the exam, work in dollars rather than the formula whenever the borrower already keeps money at the bank; the formula assumes it keeps none.",
+      "followups": [
+        "What face amount gives Grizzly $1,000,000 to use?",
+        "What if the compensating balance were 15%?",
+        "Would a commitment fee on unused credit change the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00417.mcq-explain-choices": 1,
+    "MCQ-BAR-00417.mcq-concept": 1,
+    "MCQ-BAR-00417.mcq-steps": 1
+  }
+}

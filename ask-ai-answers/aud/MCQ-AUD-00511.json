@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00511",
+  "hash": "c4e8518a8ccc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. Only the two pricing errors are misstatements. They are $4,000 ÷ $400,000 = 1% of the sample, and 1% × $3,200,000 = $32,000. The $6,000 payment in transit is a timing difference, not a misstatement.\n\n**$4,000.** This is the misstatement found in the sample, before projection. The sample is only $400,000 of a $3,200,000 population, so the sample's misstatement rate must be applied to the whole population to estimate the total.\n\n**$32,000.** This is the answer. Each exception is evaluated before it is projected. The customer mailed the $6,000 on December 30, Year 2, and Bear received and recorded it on January 3, Year 3. At December 31, Bear did not have the cash, so the receivable was correctly stated, and the difference reverses correctly. The pricing errors are real misstatements, and projecting them gives $32,000, which already includes the $4,000 found in the sample.\n\n**$36,000.** This adds the $4,000 found in the sample to the $32,000 projection: $4,000 + $32,000 = $36,000. The projection is based on the whole population, which includes the sample items, so this counts the $4,000 twice.\n\n**$80,000.** This treats the $6,000 payment in transit as a misstatement: ($4,000 + $6,000) ÷ $400,000 = 2.5%, and 2.5% × $3,200,000 = $80,000. Bear had not received the cash at year-end, so its receivable was correctly recorded and there is nothing to project.\n\nThe auditor also asks why the prices were wrong. If the cause is systematic, it may measure the full amount rather than estimate it.",
+      "followups": [
+        "What if Bear had received the $6,000 on December 31?",
+        "How is the projected $32,000 used after this?",
+        "How would a systematic pricing error change the response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor evaluates exceptions in a test of details before projecting them.\n\nAn **exception** is a difference between what was recorded and what the evidence supports, but not every exception is a misstatement. For each one, the auditor determines:\n\n- its **cause**: a one-time error, a systematic problem, or possible fraud;\n- whether it is truly a **misstatement**, rather than, say, a timing difference that reverses correctly; and\n- its **amount**.\n\nOnly then are the misstatements **projected** to the population, and every misstatement is accumulated for evaluation.\n\nSorting Bear's three differences:\n\n| Difference | Misstatement? | Why |\n|---|---|---|\n| Two pricing errors, $4,000 | Yes | Bear billed the wrong prices, overstating receivables |\n| $6,000 payment mailed December 30, received January 3 | No | Bear did not have the cash at year-end, so the receivable was correct |\n\nUnder the ratio approach, the misstatement rate in the sample is applied to the population: $4,000 ÷ $400,000 = 1%, and 1% × $3,200,000 = $32,000. That projection covers the whole population, including the sample, so the $4,000 is not added again. The auditor also considers what caused the pricing errors, because a systematic cause would call for measuring the full amount, and what the errors say about Bear's controls. See [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details).",
+      "followups": [
+        "Why does the cause of each exception matter?",
+        "Why isn't the $4,000 added to the projection?",
+        "Could the pricing errors point to a control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each difference.** The two pricing errors overstate receivables: misstatements. The $6,000 payment was mailed December 30, Year 2, and received and recorded January 3, Year 3. Bear did not have the cash at year-end, so the receivable was correct: a timing difference.\n2. **Total the misstatements in the sample.** $4,000 from the pricing errors only.\n3. **Compute the sample's misstatement rate.** $4,000 ÷ $400,000 = 1%.\n4. **Project to the population.** 1% × $3,200,000 = $32,000.\n5. **Do not add the sample errors again.** The projection is for the whole population, which already includes the $4,000 found in the sample.\n\nThe projected misstatement is $32,000.\n\nOn the exam, clear out timing differences before computing any rate. A payment in transit at year-end, recorded when received, is the classic exception that is not a misstatement.",
+      "followups": [
+        "What if the sample had been $800,000 instead?",
+        "What if one pricing error were an anomaly?",
+        "When would a cash receipt difference be a real misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00511.mcq-explain-choices": 1,
+    "MCQ-AUD-00511.mcq-concept": 1,
+    "MCQ-AUD-00511.mcq-steps": 1
+  }
+}

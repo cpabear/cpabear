@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01797",
+  "hash": "e83509869f7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified on financial position and qualified on results of operations and cash flows. When the auditor cannot obtain sufficient evidence about opening balances, the problem reaches the statements that depend on them, not the year-end balance sheet.\n\n**Unmodified; unmodified.** This ignores the opening balance. Opening inventory flows into Year 2 cost of goods sold: beginning inventory plus purchases minus ending inventory. If January 1 inventory might be materially misstated, so might Year 2 cost of goods sold, net income, and the cash flow amounts that depend on them. Good year-end evidence does not cure that.\n\n**Unmodified; qualified.** This is the answer. The December 31, Year 2, balance sheet rests on the year-end count and other year-end evidence, so it is supported. The missing evidence about opening inventory affects Year 2 results and cash flows, and with a material but not pervasive possible effect, the opinion on them is qualified.\n\n**Qualified; qualified.** This spreads the scope limitation to the balance sheet. Every year-end balance, including inventory, is supported by sufficient appropriate evidence, so there is no reason to qualify the opinion on financial position.\n\n**Unmodified; adverse.** An adverse opinion responds to a material and pervasive misstatement that the auditor has found. Here the auditor has found no misstatement; it lacks evidence. An inability to obtain evidence leads to a qualified opinion or a disclaimer, and with a possible effect that is not pervasive, a qualified opinion.\n\nThe key is to trace where the opening balance goes: into this year's income and cash flows, not into this year's ending balance sheet.",
+      "followups": [
+        "When would the auditor disclaim an opinion on results of operations?",
+        "How could a predecessor's working papers have helped here?",
+        "What if opening inventory were known to be misstated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens in an initial audit when the auditor cannot obtain evidence about opening balances.\n\nIn plain English: this year's income depends on where the year started as much as where it ended. Cost of goods sold, for example, is beginning inventory plus purchases minus ending inventory. If the starting point cannot be verified, neither can the year's results, even when the year-end balance sheet is solid.\n\nThe rule: in a first-year audit, the auditor must obtain sufficient appropriate evidence that opening balances do not contain misstatements that materially affect the current period. The chapter sets out the effects on the report:\n\n| Opening balance situation | Effect on the current report |\n|---|---|\n| Opening balances are supported | No effect |\n| The auditor cannot obtain sufficient evidence about them | Qualified opinion or disclaimer on results of operations and cash flows; the ending balance sheet may still receive an unmodified opinion |\n| They contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |\n\nApplied to Grizzly: the firm was engaged in November, after the January 1 count; Grizzly had never been audited; and no alternative procedure works. That is the second row. The year-end balances are supported, so the opinion on financial position is unmodified. The possible effect on Year 2 results and cash flows is material but not pervasive, so the opinion on them is qualified.\n\nSee [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
+      "followups": [
+        "What evidence about opening balances do predecessor working papers give?",
+        "How does testing collections help with opening receivables?",
+        "What if the predecessor's opinion on Year 1 was qualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01797.mcq-explain-choices": 1,
+    "MCQ-AUD-01797.mcq-concept": 1
+  }
+}

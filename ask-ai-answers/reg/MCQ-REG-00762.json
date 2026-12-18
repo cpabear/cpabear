@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00762",
+  "hash": "3a3c9974846d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. A large corporation may base only its first installment on the prior year's tax. Every later installment must be 25% of the current year's tax, and what it saved on the first is added to the second: $100,000 + ($100,000 - $60,000) = $140,000.\n\n**$60,000.** This bases the second installment on the prior-year tax: 25% × $240,000 = $60,000. Kodiak had taxable income of more than $1 million in 2024, one of the three years before 2026, so it is a large corporation and may use the prior-year tax only for its first installment.\n\n**$100,000.** This is 25% of the current-year tax, 25% × $400,000, but it leaves out the catch-up. Kodiak paid only $60,000 with its first installment instead of $100,000, and the $40,000 it saved must be made up in the second.\n\n**$140,000.** This is the answer. The first installment can be $60,000. The second is the current-year amount, $100,000, plus the $40,000 shortfall from the first.\n\n**$200,000.** This is the total due by June 15, half of the $400,000 current-year tax. Kodiak already paid $60,000 with its first installment, so the second installment is $200,000 - $60,000 = $140,000.",
+      "followups": [
+        "What are Kodiak's third and fourth installments?",
+        "What if Kodiak had never earned $1 million?",
+        "When are a calendar-year corporation's installments due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the estimated tax rules for a large corporation.\n\nA corporation that expects to owe $500 or more must pay estimated tax in four installments, due April 15, June 15, September 15, and December 15 for a calendar-year corporation. Each installment must be at least 25% of the lesser of 100% of the current year's tax or 100% of the prior year's tax (if the prior year was a full 12-month year with a positive tax).\n\nA large corporation, one with taxable income of $1 million or more in any of the three preceding years, gets less room. It may use the prior-year amount only for its first installment. Its later installments must be based on the current year's tax, and the amount it saved on the first is added to the second.\n\n| Installment | Minimum | Paid to date |\n|---|---:|---:|\n| April 15: 25% × $240,000 (prior year) | $60,000 | $60,000 |\n| June 15: 25% × $400,000 + $40,000 catch-up | 140,000 | 200,000 |\n| September 15: 25% × $400,000 | 100,000 | 300,000 |\n| December 15: 25% × $400,000 | 100,000 | 400,000 |\n\nBy June 15, Kodiak has paid $200,000, half of its 2026 tax, exactly what two current-year installments would have been. The prior-year safe harbor only delays part of the first payment by two months. See [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments).",
+      "followups": [
+        "What makes a corporation a large corporation?",
+        "What if Kodiak's 2025 return covered only six months?",
+        "Does a corporation have a 90% safe harbor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00762.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check large corporation status.** Kodiak had taxable income of more than $1 million in 2024, one of the three years before 2026, so it is a large corporation.\n2. **Compute the first installment.** A large corporation may use the prior-year tax for the first installment only: 25% × $240,000 = $60,000.\n3. **Compute the current-year installment.** 25% × $400,000 = $100,000.\n4. **Find the shortfall on the first installment.** $100,000 - $60,000 = $40,000.\n5. **Add it to the second.** $100,000 + $40,000 = $140,000.\n\nCheck: $60,000 + $140,000 = $200,000, which is half of $400,000, so by June 15 Kodiak is where it would be on the current-year method.\n\nOn the exam, a \"large corporation\" question almost always turns on the catch-up in the second installment.",
+      "followups": [
+        "What if Kodiak's 2025 tax had been $500,000?",
+        "What if Kodiak's 2025 tax had been $0?",
+        "What if Kodiak's 2026 tax were $320,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00762.mcq-explain-choices": 1,
+    "MCQ-REG-00762.mcq-concept": 1,
+    "MCQ-REG-00762.mcq-steps": 1
+  }
+}

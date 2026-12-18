@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00359",
+  "hash": "5ecbe12b7bf9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. A loan from a partner is a recourse liability allocated entirely to the lending partner, so Sarah gets all of her own $60,000 loan plus her 40% share of the nonrecourse note.\n\n**$40,000.** This counts only Sarah's 40% share of the $100,000 nonrecourse note and leaves out her own loan. When a partner lends to the partnership, the partnership owes a liability to that partner, and it is part of the partner's outside basis like any other partnership debt.\n\n**$64,000.** This shares Sarah's loan by profit ratios: 40% × ($60,000 + $100,000) = $64,000. Sarah bears the whole risk of loss on the loan she made, since she is the one who goes unpaid if Grizzly cannot repay it, so all $60,000 of it is allocated to her.\n\n**$100,000.** This is the answer. Sarah's own loan: $60,000. Her share of the nonrecourse note by profit ratio: 40% × $100,000 = $40,000. Total: $60,000 + $40,000 = $100,000. The recourse bank loan goes to Jamie.\n\n**$120,000.** This also gives Sarah 40% of the $50,000 recourse bank loan: $100,000 + $20,000 = $120,000. A recourse liability goes to the partner who bears its economic risk of loss, and that is Jamie alone.\n\nThe 7% interest rate is there to distract. The interest Grizzly pays Sarah is income to her, but it does not change how the loan enters her basis.",
+      "followups": [
+        "How does Grizzly treat the interest it pays Sarah?",
+        "What happens to Sarah's basis when Grizzly repays her loan?",
+        "How much do these liabilities add to Jamie's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a loan from a partner to the partnership is shared among the partners for basis.\n\nA partner's outside basis includes a share of partnership liabilities, and the share follows the risk. Recourse debt goes to the partners who would bear the loss if the partnership could not pay; nonrecourse debt, which no partner would have to repay personally, is shared by profit ratios.\n\nA partner's own loan to the partnership fits the recourse pattern. If the partnership fails, the lending partner is the one who loses the money, so the loan is a recourse liability allocated entirely to the lender. It increases only the lender's outside basis.\n\n| Liability | Who bears the risk | Sarah's share |\n|---|---|---:|\n| Sarah's $60,000 loan | Sarah | $60,000 |\n| $50,000 recourse bank loan | Jamie | 0 |\n| $100,000 nonrecourse note | Shared by profit ratios | 40,000 |\n| Increase in Sarah's outside basis | | $100,000 |\n\nThe answer is $100,000. Sarah's own loan adds to her basis in full, while the recourse bank loan, whose risk Jamie bears, adds nothing for her. See [Partnership Liabilities and Partner Loans](/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans).",
+      "followups": [
+        "What if Sarah had contributed the $60,000 instead of lending it?",
+        "What if Jamie had made the $60,000 loan instead?",
+        "Why does recourse debt skip limited partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00359.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the liabilities.** Sarah's $60,000 loan, a $50,000 recourse bank loan, and a $100,000 nonrecourse note.\n2. **Allocate Sarah's loan.** She bears its risk of loss, so it is a recourse liability allocated entirely to her: $60,000.\n3. **Allocate the recourse bank loan.** Jamie alone bears its economic risk of loss: $0 to Sarah.\n4. **Allocate the nonrecourse note.** By profit ratios: 40% × $100,000 = $40,000 to Sarah.\n5. **Add Sarah's shares.** $60,000 + $0 + $40,000 = $100,000.\n6. **Set aside the interest.** The 7% rate affects Sarah's income, not her share of liabilities.\n\nAnswer: $100,000.\n\nFor each liability, ask who loses if the partnership cannot pay. That one question decides the recourse loan, the partner's loan, and the nonrecourse note.",
+      "followups": [
+        "What if Sarah's profit share were 30%?",
+        "What if the bank loan were nonrecourse?",
+        "What if Grizzly repaid $20,000 of Sarah's loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00359.mcq-explain-choices": 1,
+    "MCQ-TCP-00359.mcq-concept": 1,
+    "MCQ-TCP-00359.mcq-steps": 1
+  }
+}

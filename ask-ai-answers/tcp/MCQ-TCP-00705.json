@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00705",
+  "hash": "8eed76e7852b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. Under the installment method, each payment is part gain and part basis recovery, and the gain part is the gross profit percentage, which selling expenses reduce.\n\n**$39,000.** This is the answer. Gross profit is $300,000 - $90,000 - $15,000 = $195,000. With no mortgage, the contract price is the $300,000 selling price, so the gross profit percentage is $195,000 ÷ $300,000 = 65%. Casey recognizes 65% × $60,000 = $39,000 in 2027.\n\n**$42,000.** This leaves the $15,000 of selling expenses out of gross profit: ($300,000 - $90,000) ÷ $300,000 = 70%, and 70% × $60,000 = $42,000. Selling expenses reduce gross profit, so the percentage is 65%.\n\n**$60,000.** This treats the whole payment as gain. Each payment is partly a recovery of basis and selling expenses, so only the gross profit percentage of it is gain.\n\n**$195,000.** This recognizes the whole gain in the year of sale, as if Casey had elected out. The installment method applies automatically to a sale with at least one payment after the year of sale, and Casey did not elect out.\n\nThe interest above the applicable federal rate is there to distract. Interest on the note is ordinary income, reported separately as it is received, and does not enter the gross profit computation. Casey recognizes $39,000 again as each $60,000 installment arrives, $195,000 in all.",
+      "followups": [
+        "How is the interest on Casey's note taxed?",
+        "What if Casey elected out of the installment method?",
+        "What if the buyer had assumed a mortgage on the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basic installment method: how gain is matched to the cash as it arrives.\n\nIn plain English, when a buyer pays over several years, the seller would struggle to pay tax on the whole gain up front. The installment method spreads the gain over the payments: each dollar received carries the same share of gain, and the rest is a tax-free recovery of basis and selling costs.\n\nThe formulas:\n\n- Gross profit = selling price - adjusted basis - selling expenses\n- Contract price = selling price - mortgage assumed by the buyer + excess of mortgage over basis\n- Gross profit percentage = gross profit ÷ contract price\n- Gain recognized in a year = payments received × gross profit percentage\n\nThe method applies automatically when at least one payment comes after the year of sale, unless the seller elects out.\n\nCasey's sale:\n\n| Item | Amount |\n|---|---:|\n| Selling price | $300,000 |\n| Adjusted basis | (90,000) |\n| Selling expenses | (15,000) |\n| Gross profit | $195,000 |\n| Contract price (no mortgage) | $300,000 |\n| Gross profit percentage | 65% |\n| 2027 payment | $60,000 |\n| 2027 gain (65% × $60,000) | $39,000 |\n\nOver the five payments, Casey recognizes 5 × $39,000 = $195,000, exactly the gross profit. That is why the answer is $39,000. See [Basic Installment Sale](/tcp/property-transactions/gains-and-losses-on-asset-disposition#basic-installment-sale).",
+      "followups": [
+        "Why does the method use the contract price, not the selling price?",
+        "Can the installment method apply to a sale at a loss?",
+        "What happens if Casey sells the note to a bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00705.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit.** $300,000 - $90,000 - $15,000 = $195,000.\n2. **Compute the contract price.** No mortgage, so it equals the $300,000 selling price.\n3. **Compute the gross profit percentage.** $195,000 ÷ $300,000 = 65%.\n4. **Find the 2027 payments.** The $60,000 paid at closing. The note's installments begin in 2028.\n5. **Compute the 2027 gain.** 65% × $60,000 = $39,000.\n6. **Check the total.** Five payments of $60,000 × 65% = $195,000, the full gross profit.\n\nAnswer: $39,000.\n\nSubtract selling expenses in gross profit before you divide. Leaving them out is the most common way to land on a slightly too-high percentage.",
+      "followups": [
+        "What will Casey recognize in 2028?",
+        "What if the commissions had been $30,000?",
+        "Is Casey's gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00705.mcq-explain-choices": 1,
+    "MCQ-TCP-00705.mcq-concept": 1,
+    "MCQ-TCP-00705.mcq-steps": 1
+  }
+}

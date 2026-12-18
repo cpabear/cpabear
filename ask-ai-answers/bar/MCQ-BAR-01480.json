@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01480",
+  "hash": "fadd38405b48",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01480.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the employee benefits of the programmers coding the system. During the application development stage, ASC 350-40 capitalizes only three kinds of cost: external direct costs of materials and services, payroll and payroll-related costs of employees who work directly on the project, and capitalized interest.\n\n**Overhead allocated by headquarters.** General and administrative overhead is expensed, even when the company allocates it to a project that is in the application development stage. It is not a direct cost of building the software.\n\n**Consultants' fees for reengineering.** Paying an outsider does not by itself make a cost capitalizable. Reengineering the billing department's business processes changes how people work, not the software, and it is expensed even during the application development stage. Consultants' fees for coding or configuring the system would be capitalized.\n\n**Wages of staff converting old data by hand.** Data conversion is expensed. The one exception is the cost to develop or obtain software that lets the new system access or convert old data; manual conversion work by staff does not qualify.\n\n**Employee benefits of programmers coding the system.** This is the answer. Payroll-related costs, such as benefits, of employees who work directly on the project are capitalized along with their pay, to the extent of the time they spend on it.\n\nThe pattern: the stage tells you when capitalization is possible, and the cost type tells you whether a given cost qualifies. Overhead, reengineering, data conversion, and training fail the cost-type test even inside the application development stage.",
+      "followups": [
+        "Is interest on borrowings for the project capitalized?",
+        "What if a programmer spends half her time on other work?",
+        "Are later upgrades to the billing system capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01480.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which costs qualify for capitalization once an internal-use project is in the application development stage. Being in the right stage is necessary, but it is not enough: the cost must also be one of the qualifying kinds.\n\nThe rule in ASC 350-40 allows only three:\n\n1. External direct costs of materials and services, such as consultants' fees for coding and the cost of purchased software.\n2. Payroll and payroll-related costs of employees who work directly on the project, to the extent of the time they spend on it.\n3. Interest cost incurred during development, under the capitalized interest rules of ASC 835-20.\n\nEverything else is expensed even during application development: general and administrative overhead, reengineering business processes, data conversion (except software that lets the new system access or convert old data), and training.\n\nApplying it to Polar: the programmers coding the billing system work directly on the project, and their benefits are payroll-related costs, so they are capitalized. Headquarters overhead is general and administrative. The consultants are reengineering processes, not building software. The staff converting data by hand are doing data conversion. Those three are expensed.\n\nSee [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
+      "followups": [
+        "Why is training always expensed?",
+        "Is software that converts old data capitalized?",
+        "Does the coming ASU change this list of qualifying costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01480.mcq-explain-choices": 1,
+    "MCQ-BAR-01480.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00953",
+  "hash": "2b54013628a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00953.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear, Cub, and the technician.\" Cub is an independent contractor, but the work Bear hired it to do, a fireworks display, is inherently dangerous, so Bear may be held liable along with Cub and its negligent employee.\n\n**The technician, but not Cub or Bear.** The technician is liable for his own negligence, but he is Cub's employee, launching fireworks for Cub, so respondeat superior makes Cub liable too. This choice also misses the exception that reaches Bear.\n\n**Cub and its technician, but not Bear.** This applies the general rule that a principal is not liable for an independent contractor's torts. The rule has exceptions: inherently dangerous work, a principal who retains control over how the work is done, and duties the law makes nondelegable. A fireworks display is inherently dangerous.\n\n**Bear, Cub, and the technician.** This is the answer. The technician is liable for his negligence, Cub as his employer, and Bear because it hired Cub for inherently dangerous work.\n\n**Bear and Cub, but not the technician.** Vicarious liability adds defendants; it never releases the employee who committed the tort. The technician stays personally liable.\n\n| Defendant | Why liable |\n|---|---|\n| Technician | His own negligence |\n| Cub | Respondeat superior for its employee |\n| Bear | The inherently dangerous work exception |\n\nCub is clearly an independent contractor: Bear chose only the date, while Cub supplied its own equipment and crew, decided how to do the work, and was paid a flat fee. If the work were not inherently dangerous, Bear would not be liable.",
+      "followups": [
+        "What if Bear had directed how Cub launched the shells?",
+        "Which factors make a worker an employee rather than a contractor?",
+        "What is a nondelegable duty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00953.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between employees and independent contractors, and the exceptions to the rule that a principal is not liable for an independent contractor's torts. In plain English, a business that hires an outside firm generally is not responsible for the firm's carelessness, because it does not control how the firm works. But some work is so risky that the law will not let the hiring business shift the risk away by hiring someone else.\n\nThe rule: respondeat superior generally applies only to employees. The central test is control: an employer controls how an employee does the work, while a client controls only the result an independent contractor delivers. Tools, schedule, and method of payment also point one way or the other. A principal is generally not liable for an independent contractor's torts, except when the work is inherently dangerous, the principal retains control over how the work is done, or the law makes the duty nondelegable.\n\nApplied here: Cub brought its own equipment and crew, decided how and where to launch, and was paid a flat fee, while Bear chose only the date. Cub is an independent contractor. But a fireworks display is inherently dangerous, so Bear may be held liable for the guest's injury. Cub is liable for its technician under respondeat superior, and the technician for his own negligence.\n\nThe chapter's factor table and exceptions are in [Employees and Independent Contractors](/reg/business-law/agency#employees-and-independent-contractors).",
+      "followups": [
+        "Why does control matter so much in this test?",
+        "Would Bear be liable for an ordinary delivery company's accident?",
+        "What makes work inherently dangerous?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00953.mcq-explain-choices": 1,
+    "MCQ-REG-00953.mcq-concept": 1
+  }
+}

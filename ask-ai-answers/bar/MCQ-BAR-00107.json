@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00107",
+  "hash": "569afef27246",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is setting up the machines before each run. A setup happens once per batch, whether the batch has 50 units or 5,000, so its cost follows the number of batches. That makes it a batch-level activity.\n\n**Running the machines that shape each unit.** This is a unit-level activity. Every unit needs machine time, so the cost rises with the number of units made, not the number of runs: two batches of 1,000 units use as much machine time as one batch of 2,000.\n\n**Setting up the machines before each run.** This is the answer. A setup costs the same however many units the run makes, so the setup pool's cost depends on how many batches Grizzly runs.\n\n**Maintaining the design of each product line.** This is a product-sustaining activity. It supports a product line whatever its volume and however many runs it takes, so its cost follows the number of products, not the number of batches.\n\n**Insuring and heating the factory building.** This is a facility-level activity. It supports the plant as a whole, and no driver ties it to batches or products; many ABC systems leave such costs unallocated.",
+      "followups": [
+        "Why does a labor hour rate miscost setup-heavy products?",
+        "What driver fits a product engineering pool?",
+        "Should facility-level costs ever be allocated to products?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ABC's cost hierarchy: activities consume resources at different levels, and only some of them move with the number of units.\n\nThe chapter sorts activities into four levels:\n\n| Level | Happens once per | Examples |\n|---|---|---|\n| Unit-level | Unit | Machine power, a final inspection of each unit |\n| Batch-level | Batch, whatever its size | Setups, purchase orders, moving materials |\n| Product-sustaining | Product line, whatever its volume | Engineering design, keeping a parts list up to date |\n| Facility-level | The plant as a whole | Plant management, building depreciation |\n\nGrizzly wants a pool for costs that depend on the number of batches, so it is looking for a batch-level activity. Setting up the machines fits: a run of 50 units needs the same setup as a run of 5,000. Shaping each unit is unit-level, maintaining a design is product-sustaining, and insuring and heating the building is facility-level.\n\nThe hierarchy matters because a single rate based on volume treats every cost as if it were unit-level. Setups are where that goes most wrong. A product made in many small batches causes many setups but few labor or machine hours, so a volume-based rate undercharges it, and the products made in long runs carry the difference. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "followups": [
+        "Is a purchase order a batch-level activity too?",
+        "Why do many ABC systems leave facility costs unallocated?",
+        "How is the setup pool's activity rate computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00107.mcq-explain-choices": 1,
+    "MCQ-BAR-00107.mcq-concept": 1,
+    "MCQ-BAR-00107.mcq-remember": 1
+  }
+}

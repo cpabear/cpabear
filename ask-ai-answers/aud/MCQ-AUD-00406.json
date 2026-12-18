@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00406",
+  "hash": "4b9504f9cdb2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 14. AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, whatever the reason it was identified. Ursa's auditor identified 4 + 3 + 5 + 2 = 14 controls.\n\n**5.** This counts only the controls whose operating effectiveness the auditor plans to test, as if documentation followed reliance. Design and implementation are evaluated, and documented, for every identified control, relied on or not.\n\n**7.** This counts only the controls over significant risks and over journal entries: 4 + 3 = 7. AU-C 315 requires the auditor to identify those in every audit, but the documentation requirement is not limited to them. Once a control is identified, for any reason, its evaluation is documented.\n\n**12.** This counts 4 + 3 + 5 = 12 and leaves out the 2 controls the auditor identified on its own judgment. They are identified controls too, so the same requirement applies.\n\n**14.** This is the answer. The four groups make up the full list of identified controls: those that address significant risks, controls over journal entries, controls whose operating effectiveness the auditor plans to test, and others the auditor judges appropriate. The auditor evaluates the design of each, determines whether it has been implemented, and documents both, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.",
+      "followups": [
+        "Which controls must the auditor identify in every audit?",
+        "What should each control's documented conclusion include?",
+        "Does a fully substantive audit still evaluate these controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which controls the auditor must evaluate, and document, under AU-C 315.\n\nThe auditor does not evaluate every control the entity has. It identifies controls that address risks of material misstatement at the assertion level, and AU-C 315 names the groups:\n\n| Identified controls | When identified |\n|---|---|\n| Controls that address significant risks | Every audit |\n| Controls over journal entries | Every audit |\n| Controls whose operating effectiveness the auditor plans to test | When it plans to test them |\n| Other controls the auditor judges appropriate | On the auditor's judgment |\n\nFor every identified control, whatever group it came from, the auditor evaluates its design and determines whether it has been implemented, using procedures beyond inquiry. The documentation requirement follows the same list: AU-C 315 requires the auditor to document that evaluation and determination for each identified control, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.\n\nThe key point is that documentation does not depend on reliance. A control the auditor will never test for operating effectiveness still gets a documented conclusion on design and implementation, because that conclusion informs the risk assessment.\n\nAt Ursa Security, the auditor identified 4 + 3 + 5 + 2 = 14 controls, so it documents its evaluation of design and its determination of implementation for all 14. See [Documenting the Conclusion](/aud/internal-control/controls-in-business-processes#documenting-the-conclusion).",
+      "followups": [
+        "What procedures beyond inquiry confirm implementation?",
+        "Why is design evaluated before implementation?",
+        "What goes into a good documented conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00406.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read what is asked.** The question asks how many controls need a documented evaluation of design and determination of implementation, not how many the auditor will test or rely on.\n2. **Recall the rule.** AU-C 315 requires that documentation for each identified control.\n3. **List the identified controls by group.**\n   - Controls that address significant risks: 4\n   - Controls over journal entries: 3\n   - Controls whose operating effectiveness the auditor plans to test: 5\n   - Controls identified on the auditor's judgment: 2\n4. **Add them.** 4 + 3 + 5 + 2 = 14.\n5. **Check the distractors.** 5 counts only the controls to be tested; 7 counts only the two groups identified in every audit (4 + 3); 12 drops the judgment group (4 + 3 + 5). Each leaves out controls that were identified.\n\nThe auditor documents its evaluation for 14 controls.\n\nOn the exam, once a control is identified, for any reason, it gets an evaluation of design and implementation and the documentation that goes with it. Count every group.",
+      "followups": [
+        "What if one control fell into two groups?",
+        "What evidence supports a conclusion on implementation?",
+        "Which of these controls need tests of operation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00406.mcq-explain-choices": 1,
+    "MCQ-AUD-00406.mcq-concept": 1,
+    "MCQ-AUD-00406.mcq-steps": 1
+  }
+}

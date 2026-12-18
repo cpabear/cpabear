@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01881",
+  "hash": "d89b499e8c75",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to give negative assurance in a separate report or in an other-matter paragraph. AU-C 806 negative assurance is available after an unmodified or a qualified opinion, on covenants that relate to accounting matters subjected to audit procedures.\n\n**Give negative assurance in a separate report or other-matter paragraph.** This is right. Grizzly's opinion is qualified, not adverse or a disclaimer, and the net worth and current ratio covenants are measured from the audited statements. The audit found no noncompliance, so the auditor can state that nothing came to its attention that caused it to believe Grizzly failed to comply. The chapter names both places for that statement.\n\n**Decline, because negative assurance is available only after an unmodified opinion.** This overstates the condition. Only an adverse opinion or a disclaimer rules out negative assurance, because then the statements as a whole cannot support it. A qualified opinion for a missing pension disclosure leaves the audited amounts behind the covenants standing.\n\n**Give negative assurance, but only in an emphasis-of-matter paragraph.** This confuses the two kinds of added paragraphs. An emphasis-of-matter paragraph points to something already presented or disclosed in the statements. Compliance with a loan agreement is a different matter, so the negative assurance goes in an other-matter paragraph or a separate report.\n\n**Express an opinion that Grizzly complied with both covenants.** An AU-C 806 report gives only negative assurance, and it notes that the audit was not directed primarily toward obtaining knowledge of compliance. An opinion on compliance would require an examination under AT-C 315, with procedures aimed directly at compliance.\n\nWhichever form it takes, the report restricts its use to Grizzly's management, those charged with governance, and the lender.",
+      "followups": [
+        "What if the auditor had disclaimed an opinion instead?",
+        "Can the auditor comment on an insurance covenant?",
+        "What must the report say if a covenant was broken?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a financial statement auditor may give negative assurance on compliance, and where that assurance goes.\n\nThe idea: a lender often wants the auditor's comfort that the borrower met covenants measured from the financial statements. Because the auditor has already audited those amounts, it can say that nothing it saw suggests a breach, without a separate compliance engagement. That comfort is only as good as the audit behind it.\n\nThe rule under AU-C 806 has two conditions:\n\n- The auditor has issued an **unmodified or qualified opinion** on the financial statements. Negative assurance is not available after an adverse opinion or a disclaimer.\n- The covenants relate to **accounting matters** that were subjected to audit procedures.\n\nThe negative assurance goes in a separate report or in an other-matter paragraph of the auditor's report. The report says nothing came to the auditor's attention indicating noncompliance, notes that the audit was not directed primarily toward compliance, describes any noncompliance found, and restricts its use.\n\nApplied to Grizzly: the opinion is qualified because of an omitted pension disclosure, which meets the first condition. Net worth and the current ratio come straight from the audited balance sheet, which meets the second. Net worth of $8.4 million clears the $6 million minimum, and the audit found no breach of either covenant, so the auditor may give negative assurance in either form.\n\nSee [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
+      "followups": [
+        "Who may use an AU-C 806 report?",
+        "Why can't the auditor give an opinion on the covenants?",
+        "How does a covenant violation change the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01881.mcq-explain-choices": 1,
+    "MCQ-AUD-01881.mcq-concept": 1
+  }
+}

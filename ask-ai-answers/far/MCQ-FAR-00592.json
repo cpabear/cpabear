@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00592",
+  "hash": "ccbeba7f7352",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $134,400. Total income tax expense is current tax plus the change in the deferred tax balances: an increase in the liability adds to expense, and an increase in the asset reduces it.\n\n**$134,400.** This is the answer. Current tax is $600,000 × 21% = $126,000. The deferred tax liability ends the year at $150,000 × 21% = $31,500, up $31,500 - $21,000 = $10,500. The deferred tax asset ends at $30,000 × 21% = $6,300, up $6,300 - $4,200 = $2,100. Total expense is $126,000 + $10,500 - $2,100 = $134,400.\n\n**$136,500.** This adds the $10,500 increase in the deferred tax liability but leaves out the $2,100 increase in the deferred tax asset: $126,000 + $10,500. The larger asset is a deferred tax benefit that reduces expense.\n\n**$138,600.** This treats the increase in the deferred tax asset as an expense: $126,000 + $10,500 + $2,100. A larger deferred tax asset means more future deductions, which reduces tax expense.\n\n**$151,200.** This adds the year-end deferred tax balances instead of their changes: $126,000 + $31,500 - $6,300. The opening balances were recorded in earlier years, so only the change during Year 2 belongs in Year 2 expense.\n\n```journal\nDec 31, Year 2\nDr. Income tax expense[x] 134,400\nDr. Deferred tax asset[a] 2,100\nCr. Income taxes payable[l] 126,000\nCr. Deferred tax liability[l] 10,500\n```",
+      "followups": [
+        "How would these balances appear on the balance sheet?",
+        "What if the warranty liability had fallen to $10,000?",
+        "What is Polar's deferred tax expense for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the balance sheet approach to deferred tax expense.\n\nASC 740 does not compute deferred tax from the year's new differences directly. It computes the deferred tax balances that should exist at year-end, each cumulative temporary difference times the enacted rate for the years it reverses, and compares them with the opening balances. The change is deferred tax expense or benefit:\n\n$$\\text{Deferred tax expense} = \\Delta \\text{DTL} - \\Delta \\text{DTA}$$\n\nThen total income tax expense is current tax plus that change. Here are Polar's balances:\n\n| Balance | January 1 | December 31 | Change | Effect on expense |\n|---|--:|--:|--:|---|\n| DTL, depreciation ($150,000 × 21%) | $21,000 | $31,500 | +$10,500 | Adds $10,500 |\n| DTA, warranty ($30,000 × 21%) | 4,200 | 6,300 | +2,100 | Reduces by $2,100 |\n\nDeferred tax expense is $10,500 - $2,100 = $8,400. Current tax is $600,000 × 21% = $126,000, so total income tax expense is $126,000 + $8,400 = $134,400.\n\nThe approach keeps the balance sheet right first. A growing liability means more tax postponed to later years, which belongs in this year's expense; a growing asset means more tax paid early, which comes out of it. See [Computing Tax Expense](/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense).",
+      "followups": [
+        "Why compare balances instead of using the year's new differences?",
+        "How would a new enacted rate change this calculation?",
+        "What does a decrease in a deferred tax asset do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00592.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute current tax.** $600,000 × 21% = $126,000.\n2. **Measure the year-end deferred tax liability.** $150,000 × 21% = $31,500.\n3. **Find its change.** $31,500 - $21,000 = $10,500 increase, which adds to expense.\n4. **Measure the year-end deferred tax asset.** $30,000 × 21% = $6,300.\n5. **Find its change.** $6,300 - $4,200 = $2,100 increase, which reduces expense.\n6. **Total the expense.** $126,000 + $10,500 - $2,100 = $134,400.\n\nOn the exam, when the stem gives opening balances in dollars and closing figures as differences, convert the closing figures to balances at the rate first, then subtract. Using the closing balances themselves, or adding a growing asset, leads to the wrong choices.",
+      "followups": [
+        "What if the enacted rate for future years rose to 25%?",
+        "What is the entry for Polar's Year 2 provision?",
+        "What if the depreciation difference had shrunk to $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00592.mcq-explain-choices": 1,
+    "MCQ-FAR-00592.mcq-concept": 1,
+    "MCQ-FAR-00592.mcq-steps": 1
+  }
+}

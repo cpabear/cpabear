@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01392",
+  "hash": "1f35e74e4015",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate whether the sale's business rationale suggests fraudulent reporting. For significant transactions outside the normal course of business or otherwise unusual, that evaluation is one of the three procedures required in every audit to respond to management override.\n\n**Evaluate the business rationale.** This is the answer. A retailer selling a warehouse is outside its normal course of business, and every feature here is a warning: a newly formed buyer owned by the CEO's friend, a price 40% above an independent appraisal, financing of the entire price by Bear itself, a date three days before year-end, and a gain that lets Bear meet its earnings target. The auditor evaluates whether the rationale, or the lack of one, suggests the sale was entered into to engage in fraudulent financial reporting.\n\n**Confirm the terms with the buyer.** A confirmation would only show that the buyer agrees with the terms, and a friend of the CEO would. It says nothing about whether the sale has a business purpose.\n\n**Review the appraisal retrospectively.** The retrospective review looks back at how the prior year's significant estimates turned out, as part of reviewing management's estimates for bias. It is the wrong tool for a current-year transaction, and the appraisal is not one of Bear's estimates.\n\n**Document why override does not apply.** Management override is a fraud risk in every audit and cannot be rebutted. Unlike the revenue recognition presumption, there is no conclusion to document that it does not apply, least of all to a transaction like this.\n\nThe three override procedures are required whatever the auditor's assessment of other risks.",
+      "followups": [
+        "Which journal entries would the auditor select for testing?",
+        "What does a retrospective review of estimates involve?",
+        "How does the revenue presumption differ from the override risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedures the auditor must perform because of the risk of management override.\n\nThe idea: management can override controls that otherwise appear effective, in any entity. Because the risk is always there, the auditor never assesses it away; it always performs procedures aimed at the ways override shows up.\n\nThe rule: management override is a significant risk that cannot be rebutted. Whatever the assessment of other risks, the auditor must:\n\n1. Test the appropriateness of journal entries and other adjustments, focusing on the end of the period\n2. Review accounting estimates for bias, including a retrospective review of the prior year's significant estimates\n3. Evaluate the business rationale for significant transactions that are outside the normal course of business or otherwise unusual\n\nApplied to Bear: a retailer's sale of a warehouse is outside its normal course of business, and its features make it unusual: a newly formed buyer owned by a friend of the CEO, a price 40% above appraisal, the full price lent by Bear, a date of December 28, and a gain that let Bear meet its earnings target. The third procedure fits. The auditor evaluates whether the business rationale, or its absence, suggests that the sale was entered into to engage in fraudulent financial reporting.\n\nSee [Management Override: A Fraud Risk in Every Audit](/aud/audit-planning-and-risk-assessment/fraud-risk#management-override-a-fraud-risk-in-every-audit).",
+      "followups": [
+        "Why is the risk of management override never rebuttable?",
+        "Which characteristics make a journal entry worth testing?",
+        "What if the auditor finds no business rationale for the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01392.mcq-explain-choices": 1,
+    "MCQ-AUD-01392.mcq-concept": 1
+  }
+}

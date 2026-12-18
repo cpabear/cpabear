@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00673",
+  "hash": "e4730fe4698a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain evidence that market participants would make the adjustment. When management changes a price from an outside source, the adjustment is a significant assumption. The auditor asks why it was made, obtains evidence that market participants would price the security the same way, and watches for bias.\n\n**Accept the $46 price as management's judgment.** An adjustment does not support itself because management made it. It is a significant assumption, and the auditor needs evidence for it like any other.\n\n**Obtain evidence that market participants would make the adjustment.** This is the answer. Replacing a stale quote can be appropriate, but only if the new value reflects what market participants would assume. The auditor also notices the direction: the change raises the value by $46 - $40 = $6 a share, or 15%, which helps reported results, and adjustments that always move that way suggest bias.\n\n**Require Polar to record the $40 price.** An outside price is not automatically right, and a stale quote for a thinly traded security may not reflect fair value at December 31. The auditor evaluates the adjustment rather than rejecting it out of hand.\n\n**Ask the pricing service to confirm $46.** The service reported $40; the $46 is management's own estimate. The service cannot confirm an amount it did not produce, so this would not test the adjustment at all.",
+      "followups": [
+        "What evidence would show market participants agree with $46?",
+        "How does the auditor spot a pattern of biased adjustments?",
+        "What other adjustments to outside prices are common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does when management overrides an outside price. A price from a pricing service is evidence, but not the last word, and management sometimes adjusts it, for example by applying a discount for lack of marketability or by replacing a quote it considers stale.\n\nThe rule: an adjustment to an outside price is a significant assumption. So the auditor:\n\n- **Asks why it was made.** What made management decide the service's price was stale, and how did it arrive at its own figure?\n- **Obtains evidence that market participants would make it.** Fair value is the price market participants would use, so the adjustment must reflect what they would assume, not what management hopes.\n- **Watches the direction.** Adjustments that always move the value the way that helps reported results are a sign of bias.\n\nTwo extremes are wrong. Accepting the adjustment because management made it gives up on evidence, and forcing the outside price back in assumes an outside price cannot be stale. The auditor evaluates the adjustment on its merits.\n\nFor Polar, management raised the price from $40 to $46 a share, a 15% increase that improves reported results. The auditor asks why, obtains evidence that market participants would price the security at the adjusted amount, and stays alert to bias, since this adjustment moves the value upward. See [Pricing Services and Broker Quotes](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes).",
+      "followups": [
+        "When is a pricing service's price stale?",
+        "How does a thin market affect the evidence for fair value?",
+        "What if the evidence does not support $46?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00673.mcq-explain-choices": 1,
+    "MCQ-AUD-00673.mcq-concept": 1,
+    "MCQ-AUD-00673.mcq-remember": 1
+  }
+}

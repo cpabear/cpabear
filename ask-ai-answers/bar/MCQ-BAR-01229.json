@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01229",
+  "hash": "703798c6e02b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $88,000: the 80 laptops still on order at their estimated $1,100 each, 80 × $1,100 = $88,000.\n\n**$86,400.** This prices the 80 laptops still on order at the actual cost of the first shipment, $129,600 / 120 = $1,080 each, so 80 × $1,080 = $86,400. The open part of an order stays encumbered at its original estimate. The invoice price of the first shipment affects only the expenditure for the laptops received.\n\n**$88,000.** This is the answer. The order was encumbered at 200 × $1,100 = $220,000. When 120 laptops arrived, the county reversed the encumbrance for their estimated cost, 120 × $1,100 = $132,000, and recorded the $129,600 invoice as an expenditure. What remains is $220,000 - $132,000 = $88,000.\n\n**$90,400.** This reverses the encumbrance at the invoice amount: $220,000 - $129,600 = $90,400. The encumbrance is reversed at the estimated cost of the items received, $132,000, because that is the amount it was recorded at.\n\n**$220,000.** This keeps the whole order encumbered until it is complete. The encumbrance for each part of an order is reversed when that part arrives, so the 120 laptops received are no longer encumbered.",
+      "followups": [
+        "What entries record the 120 laptops received?",
+        "What if the county canceled the other 80 laptops?",
+        "How does the $2,400 saving affect the appropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partial delivery is handled: the encumbrance comes off for the estimated cost of the part received, and the rest stays open.\n\nThe idea: an encumbrance holds back part of the appropriation for an order. When some of the goods arrive, that part of the promise has been kept, so its hold comes off. The hold was placed at the estimate, so it comes off at the estimate. The goods actually received are recorded as an expenditure at what they cost. The goods still on order keep their hold, still at the estimate.\n\nThe rule: when only part of an order is received, reverse the encumbrance for the **estimated cost of the part received** and leave the rest open. The expenditure is the **actual invoice** for what arrived.\n\nFor Grizzly's 120 laptops:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 132,000\nCr. Encumbrances[bud] 132,000\n```\n\n```journal\nDr. Expenditures[xp] 129,600\nCr. Vouchers Payable[l] 129,600\n```\n\n| | Laptops | At $1,100 estimate |\n|---|--:|--:|\n| Encumbered | 200 | $220,000 |\n| Reversed on receipt | 120 | (132,000) |\n| Still encumbered | 80 | $88,000 |\n\nOutstanding encumbrances for the order are $88,000. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "followups": [
+        "Is the $88,000 a liability at year-end?",
+        "What if the last 80 laptops cost $1,150 each?",
+        "How is the open order reported if appropriations lapse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Encumber the whole order.** 200 × $1,100 = $220,000.\n2. **Reverse the part received at its estimate.** 120 × $1,100 = $132,000.\n3. **Record the expenditure at actual.** The invoices of $129,600 are the expenditure. This does not change the encumbrance.\n4. **Compute what remains encumbered.** $220,000 - $132,000 = $88,000.\n5. **Check it directly.** 80 laptops still on order × $1,100 = $88,000.\n\nThe answer is $88,000.\n\nOn the exam, the invoice amount in a partial-delivery question is there for the expenditure. For anything about encumbrances, use units × the estimated price.",
+      "followups": [
+        "What if 150 laptops had arrived instead?",
+        "How much of the appropriation does this order use so far?",
+        "What entry cancels the rest of the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01229.mcq-explain-choices": 1,
+    "MCQ-BAR-01229.mcq-concept": 1,
+    "MCQ-BAR-01229.mcq-steps": 1
+  }
+}

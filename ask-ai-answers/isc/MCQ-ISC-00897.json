@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00897",
+  "hash": "201b44b9d70c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is InvoiceLines. A fact belongs in the table whose rows match what the fact depends on, and this discount depends on both the invoice and the product.\n\n**InvoiceLines.** This is the answer. InvoiceLines is the junction table between Invoices and Products, with one row for each product on each invoice. It already holds the facts about each pairing, the quantity and the price charged, and the discount is another one. A different discount for each product on one invoice, and for one product on different invoices, each has its own row.\n\n**Invoices.** A field in Invoices holds one value per invoice, so every product on the invoice would get the same discount. Bear's discounts differ by product within one invoice.\n\n**Products.** A field in Products holds one value per product, the way ListPrice does, so a product would get the same discount on every invoice. Bear's discounts change from sale to sale.\n\n**Customers.** A field in Customers holds one value per customer, so everything a customer buys would carry the same discount, on every product and every invoice.\n\n| Table | One row for each | Discount could vary by |\n|---|---|---|\n| Customers | Customer | Customer only |\n| Invoices | Invoice | Invoice only |\n| Products | Product | Product only |\n| InvoiceLines | Product on an invoice | Invoice and product |",
+      "followups": [
+        "Why does a many-to-many relationship need a junction table?",
+        "Where does the foreign key go in a one-to-many relationship?",
+        "How is a one-to-one relationship built?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests many-to-many relationships and the junction table that resolves them.\n\nA relationship links two tables through a foreign key, and its cardinality says how many records on each side can be linked to one record on the other. An invoice includes many products, and a product appears on many invoices, so invoices and products have a many-to-many relationship. A field in Invoices listing several products would break the one-value rule, so the database uses a junction table, with one row for each pairing. Bear Co.'s junction table is InvoiceLines. It turns one many-to-many relationship into two one-to-many relationships, and it holds the facts about each pairing: the quantity and the price charged.\n\nThe rule that follows: a fact that depends on both sides of a many-to-many relationship goes in the junction table, because only there does each combination have its own row.\n\nApplied to Bear's discount: it can differ by product within one invoice and by invoice for one product, so it depends on the pairing. Put in Invoices, Products, or Customers, it could hold only one value per invoice, per product, or per customer. In InvoiceLines it sits beside the quantity and the price, one value for each product on each invoice.\n\nSee [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
+      "followups": [
+        "Why is the price charged kept apart from ListPrice?",
+        "What primary key does a junction table usually have?",
+        "How does crow's foot notation show a required link?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00897.mcq-explain-choices": 1,
+    "MCQ-ISC-00897.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00245",
+  "hash": "76a0bf80a745",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$600,000; $800,000.\" A branch is part of Bear Co., so its $200,000 loss reduces Bear Co.'s income right away. A foreign subsidiary is a separate corporation, so its loss stays inside it and Bear Co.'s income stays at $800,000.\n\n**$600,000; $600,000.** This gets the branch right but lets the subsidiary's loss reduce Bear Co.'s income too. A wholly owned foreign subsidiary is still a separate foreign corporation, and its losses do not flow up to its owner.\n\n**$600,000; $800,000.** This is the answer. As a branch, the operation is an unincorporated office of Bear Co., so its results go on Bear Co.'s return as they arise: $800,000 - $200,000 = $600,000. As a subsidiary, the loss stays in the subsidiary, and Bear Co. reports only its own $800,000.\n\n**$800,000; $600,000.** This reverses the two rules. It is the branch whose results flow into Bear Co.'s return, and the subsidiary whose results stay outside it.\n\n**$800,000; $800,000.** This keeps the branch's loss off Bear Co.'s return as well, as if the branch were a separate entity. A foreign branch is not a separate taxpayer. Its income, and its losses, are Bear Co.'s own, wherever the office is located.\n\nThe difference is one reason a new foreign operation that is expected to lose money at first is often started as a branch.",
+      "followups": [
+        "What happens to the subsidiary's $200,000 loss?",
+        "Why start a money-losing operation as a branch?",
+        "Can a branch claim a credit for foreign taxes it pays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basic decision a U.S. corporation makes when it goes abroad: a branch or a subsidiary.\n\nA **branch** is an unincorporated office of the U.S. corporation. It has no separate tax identity, so its income and losses are the U.S. corporation's own and go on its return as they arise. A **subsidiary** is a separate foreign corporation. Its earnings are not taxed to the U.S. parent as earned, except for Subpart F income and net CFC tested income, and its losses stay with it.\n\n| Feature | Foreign branch | Foreign subsidiary |\n|---|---|---|\n| Earnings | On the U.S. return as earned | Not taxed as earned, except Subpart F income and NCTI |\n| Losses | Reduce U.S. taxable income now | Stay in the subsidiary |\n| Foreign tax credit | Direct credit for taxes the branch pays | Deemed-paid credit only for taxes tied to inclusions |\n| Dividends to the parent | Not applicable | Foreign-source portion generally eligible for the 100% §245A DRD |\n\nApplied here, the branch's $200,000 loss cuts Bear Co.'s $800,000 to $600,000, while the subsidiary leaves Bear Co. at $800,000. Losses favor a branch; deferral and the §245A deduction can favor a subsidiary once the operation is profitable. See [A U.S. Corporation With Foreign Operations: Branch or Subsidiary](/tcp/entity-tax-compliance/c-corporations#a-us-corporation-with-foreign-operations-branch-or-subsidiary).",
+      "followups": [
+        "How is a profitable subsidiary's income taxed to Bear Co.?",
+        "What is the §245A deduction?",
+        "What is net CFC tested income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the branch.** A branch is part of Bear Co., not a separate taxpayer.\n2. **Branch result.** Its loss goes on Bear Co.'s return as it arises: $800,000 - $200,000 = $600,000.\n3. **Classify the subsidiary.** A foreign subsidiary is a separate foreign corporation, even when Bear Co. owns all of it.\n4. **Subsidiary result.** Its loss stays in the subsidiary, and with a loss it has no Subpart F income or NCTI for Bear Co. to include. Bear Co.'s taxable income stays at $800,000.\n5. **Order the pair.** The question asks for the branch first, then the subsidiary: $600,000; $800,000.\n\nAnswer: $600,000; $800,000.\n\nOn a two-part question, write the two results down in the order the question asks for them before you look at the choices. Here one choice is the exact reverse of the answer.",
+      "followups": [
+        "What if the Country Y operation had earned $200,000?",
+        "Does owning 100% of the subsidiary change the result?",
+        "Is the branch's $200,000 loss an NOL for Bear Co.?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00245.mcq-explain-choices": 1,
+    "MCQ-TCP-00245.mcq-concept": 1,
+    "MCQ-TCP-00245.mcq-steps": 1
+  }
+}

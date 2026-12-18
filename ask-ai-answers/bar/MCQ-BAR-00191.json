@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00191",
+  "hash": "db2dd84fd280",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00191.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is zero-based budgeting. The CFO wants every expense justified from zero each period, including those that have been in the budget for years. That is the defining feature of zero-based budgeting, and it is how the approach removes budgetary slack.\n\n**Activity-based budgeting.** This builds costs from expected activities and their cost drivers. It makes the budget more accurate where overhead is large, but it does not require managers to justify each expense anew.\n\n**Incremental budgeting.** This is the approach the CFO wants to replace. Starting from last year's amounts and adding a percentage is quick and easy, but it carries forward whatever slack and inefficiency those amounts already contain.\n\n**Rolling budgeting.** A rolling budget adds a new period as each period ends, so it always covers a full planning horizon. It is about the budget's time frame, not about how each expense is justified.\n\n**Zero-based budgeting.** This is the answer. Every expense starts at zero and must be justified as if it were a new request. That strips out the slack built up over the years, at the cost of much more time and effort to prepare.",
+      "followups": [
+        "What does zero-based budgeting cost in time and effort?",
+        "When is activity-based budgeting most useful?",
+        "Why does incremental budgeting carry forward slack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00191.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the budget approaches and the problem each one solves.\n\nIncremental budgeting starts from the prior budget and adjusts it, often by adding a percentage. It is quick, but anything padded or wasteful in last year's numbers rolls forward into the new budget. Over the years, managers can build up budgetary slack this way, which is the CFO's complaint.\n\nZero-based budgeting answers that problem directly. Every expense must be justified from zero each period, so nothing survives just because it was there last year.\n\n| Approach | Starting point | Advantage | Disadvantage |\n|---|---|---|---|\n| Incremental | Prior budget, adjusted | Quick and easy | Carries forward past inefficiencies |\n| Zero-based | Zero, every expense justified | Removes budgetary slack | Time-consuming |\n\nThe other two choices answer different questions. A rolling budget keeps a full planning horizon in view, and activity-based budgeting builds costs from expected activities and their cost drivers. The CFO's goal is to remove slack by making each manager justify every expense, including longstanding ones, so she is proposing zero-based budgeting. See [Budget Approaches](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budget-approaches).",
+      "followups": [
+        "What is budgetary slack, exactly?",
+        "How does a rolling budget update each period?",
+        "Which approach suits a company with large overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00191.mcq-explain-choices": 1,
+    "MCQ-BAR-00191.mcq-concept": 1,
+    "MCQ-BAR-00191.mcq-remember": 1
+  }
+}

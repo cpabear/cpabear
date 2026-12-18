@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01151",
+  "hash": "002a25b7b950",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,054,000. The water utility's revenue bonds are a proprietary long-term liability, so the enterprise fund reports them on the accrual basis at face plus the unamortized premium. The issuance costs are an expense, not part of the carrying amount.\n\n**$3,000,000.** This is the face amount. An enterprise fund reports its own long-term debt the way the government-wide statements do, at carrying amount: face plus unamortized premium, or less unamortized discount.\n\n**$3,018,000.** This nets the $40,000 of issuance costs against the $60,000 premium and amortizes the $20,000 difference over 10 years: $3,000,000 + $20,000 - $2,000. That resembles how a business reports debt net of its issuance costs under FASB. Under GASB, issuance costs other than prepaid insurance are expensed when incurred, so the full $40,000 is a Year 2 expense and the premium stays whole.\n\n**$3,054,000.** This is the answer. The premium is $3,000,000 × 2% = $60,000, amortized at $60,000 ÷ 10 = $6,000 a year. At December 31, Year 2: $3,000,000 + $60,000 - $6,000 = $3,054,000.\n\n**$3,060,000.** This leaves the premium unamortized: $3,000,000 + $60,000. One-tenth of it, $6,000, reduces interest expense and the carrying amount in Year 2.",
+      "followups": [
+        "Do these bonds appear in the government-wide statements too?",
+        "How would a governmental fund have reported this premium?",
+        "What interest expense effect does the premium have in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: where proprietary debt is reported, and how bonds are measured on the accrual basis.\n\n**Where.** Revenue bonds of an enterprise fund are a proprietary long-term liability. Unlike general long-term debt, they appear in the fund's own statement of net position as well as in the business-type activities column government-wide.\n\n**How.** An enterprise fund uses the same accrual accounting as the government-wide statements. The bonds are a liability, the premium is reported with them and amortized as a reduction of interest expense, and issuance costs other than prepaid insurance are expensed when incurred.\n\nThe water utility's Year 2 entries:\n\n```journal\nJan 1, Year 2\nDr. Cash[a] 3,060,000\nCr. Revenue Bonds Payable[l] 3,000,000\nCr. Premium on Bonds Payable[l] 60,000\n```\n\n```journal\nJan 1, Year 2\nDr. Bond Issuance Costs Expense[x] 40,000\nCr. Cash[a] 40,000\n```\n\nOver the year, $60,000 ÷ 10 = $6,000 of premium is amortized against interest expense:\n\n```journal\nDec 31, Year 2\nDr. Premium on Bonds Payable[l] 6,000\nCr. Interest Expense[x] 6,000\n```\n\nThe carrying amount is $3,000,000 + $60,000 - $6,000 = $3,054,000. See [General vs. Proprietary Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities).",
+      "followups": [
+        "What if the city had issued general obligation bonds for the utility?",
+        "How is prepaid bond insurance treated?",
+        "Would effective interest amortization give a different amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01151.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place the debt.** Revenue bonds of an enterprise fund are a proprietary long-term liability, reported in the water utility's own statement of net position on the accrual basis.\n2. **Find the premium.** At 102: $3,000,000 × 2% = $60,000.\n3. **Amortize it straight-line.** $60,000 ÷ 10 years = $6,000 for Year 2, a reduction of interest expense.\n4. **Find the carrying amount.** $3,000,000 + $60,000 - $6,000 = $3,054,000.\n5. **Keep the issuance costs out.** The $40,000 is a Year 2 expense; it does not reduce the premium or the carrying amount.\n\nThe answer is $3,054,000.\n\nOn the exam, an enterprise fund's debt follows the same accrual rules as government-wide debt. The rules that keep debt off the books apply only to governmental funds.",
+      "followups": [
+        "What would the carrying amount be at December 31, Year 3?",
+        "Where do the issuance costs appear in the enterprise fund?",
+        "Do these bonds count in the primary government's total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01151.mcq-explain-choices": 1,
+    "MCQ-BAR-01151.mcq-concept": 1,
+    "MCQ-BAR-01151.mcq-steps": 1
+  }
+}

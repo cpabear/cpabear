@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01341",
+  "hash": "c78fe9f429cb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the system provides reasonable assurance that its objectives are being achieved. A severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of that conclusion.\n\n**Reasonable assurance.** By the evaluation date, the firm had retrained the office's staff, added a review step that later inspections show is working, and performed the omitted procedures on the affected audits, which required no change to the opinions. The deficiency has been remediated and its effects corrected, so the managing partner can reach the first conclusion.\n\n**Except for matters related to the deficiency.** This is the conclusion for identified deficiencies that have a severe but not pervasive effect and are still open at the evaluation date. The deficiency was severe but not pervasive, so this would have been the answer had it not been fixed in time. Overlooking the remediation leads to this choice.\n\n**Does not provide reasonable assurance.** This conclusion is for deficiencies that are severe and pervasive. The deficiency was confined to one small office, so it was not pervasive, and it has been remediated anyway.\n\n**Deferred until next year's inspections.** The evaluation is made as of a point in time and reaches one of the three conclusions. Inspections already show the review step working, so there is nothing to wait for.\n\nThe 14 offices do not change the analysis. What matters is the deficiency's severity, its pervasiveness, and whether it was remediated, with its effects corrected, by the evaluation date.",
+      "followups": [
+        "What makes a deficiency pervasive rather than confined?",
+        "What must the firm do after a modified conclusion?",
+        "Who performs the annual evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conclusions the annual evaluation can reach under SQMS 1 and how remediation affects them.\n\n**The idea.** Once a year, the firm stands back and asks whether its system is doing its job. The answer works like an auditor's opinion: clean, clean except for something, or not clean. A problem that was found and fully fixed before the evaluation does not have to taint the answer.\n\n**The rule.** At least annually, the individual with ultimate responsibility and accountability for the system evaluates it as of a point in time and concludes, on behalf of the firm, one of three things:\n\n1. The system provides reasonable assurance that its objectives are being achieved.\n2. Except for matters related to identified deficiencies that have a severe but not pervasive effect, the system provides that reasonable assurance.\n3. The system does not provide reasonable assurance.\n\nA severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion. After the second or third, the firm must take prompt and appropriate action and communicate the conclusion to those affected.\n\n**Applied here.** The office's deficiency was severe but not pervasive. Before the evaluation date, the firm retrained staff, added a review step that works, and performed the omitted procedures. With the deficiency remediated and its effects corrected, the managing partner concludes that the system provides reasonable assurance.\n\nSee [The Annual Evaluation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-annual-evaluation).",
+      "followups": [
+        "What if the deficiency had affected several offices?",
+        "What must the firm do after an except-for conclusion?",
+        "How does this compare with a qualified audit opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01341.mcq-explain-choices": 1,
+    "MCQ-AUD-01341.mcq-concept": 1
+  }
+}

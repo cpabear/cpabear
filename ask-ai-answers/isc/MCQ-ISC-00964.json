@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00964",
+  "hash": "b1f80d4589c9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00964.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a BPMN diagram with a lane per role. The auditor needs two things in one model, the order of the steps and who performs each, and BPMN gives both: sequence flows show the order, and lanes show the role.\n\n**A level 0 data flow diagram.** A DFD shows what data each process reads and writes and where it is kept. It shows no sequence and no decisions, so it cannot show where the approval falls, and it names processes, not the roles that perform them. It is the right start for planning tests of data access, not for this.\n\n**A context diagram of the process.** A context diagram shows the whole process as one process, with the external entities around it. It marks what crosses the boundary and shows none of the internal steps the auditor needs.\n\n**A system flowchart of the payment program.** A system flowchart shows inputs, computer processing, files, and outputs in order, so it gives sequence. But it follows the data through the computer, not the people, so it does not place each step with the role that performs it.\n\n**A BPMN diagram with a lane per role.** This is the answer. Each activity sits in the lane of the role that performs it, and sequence flows connect the activities in order, so the approval appears at its place in the sequence and in the approver's lane. If \"Release payment\" sits in the same lane, the segregation of duties conflict shows at a glance.\n\nA flowchart drawn in department columns would also show who performs each step, but none of the other choices does. The payment volume does not affect the choice.",
+      "followups": [
+        "Which model shows what crosses the company's boundary?",
+        "When should an auditor start from a level 0 DFD?",
+        "What does a narrative add that no diagram shows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00964.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests choosing the notation that fits the question being asked. The idea: no single model shows everything, so a review picks the model built for each question, and often uses several.\n\nThe chapter's comparison sets out which notation answers which question:\n\n| Question | Best notation |\n|---|---|\n| Order of the steps, and where the decisions are | Flowchart or BPMN |\n| Who performs each step; incompatible duties separated | BPMN lanes, or a flowchart in department columns |\n| Documents created, and where they go | Document flowchart |\n| Data each process reads and writes, and where it is kept | DFD |\n| What crosses the boundary with outsiders | DFD context diagram, or BPMN message flows |\n\nApplied to Grizzly: the auditor wants the order of the steps, where the approval falls in that order, and which role performs each step, so she can see whether the approver also releases payments. That combines the first two rows, and a BPMN diagram with a lane for each role covers both: sequence flows give the order, and lanes place each activity with its role. A DFD has no sequence or roles, a context diagram has no internal steps, and a system flowchart follows the computer, not the people. A narrative would then fill in what no diagram shows, such as how an exception is resolved.\n\nSee [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
+      "followups": [
+        "Why is a context diagram too coarse for access testing?",
+        "What does a document flowchart show that BPMN does not?",
+        "How do BPMN lanes reveal segregation of duties problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00964.mcq-explain-choices": 1,
+    "MCQ-ISC-00964.mcq-concept": 1
+  }
+}

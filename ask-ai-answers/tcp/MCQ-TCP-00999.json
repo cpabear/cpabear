@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00999",
+  "hash": "e1f0c2adfb1c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00999.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Without a §754 election, a §743(b) adjustment is made only when the partnership has a substantial built-in loss, meaning its inside basis exceeds the FMV of its property by more than $250,000. Kodiak's built-in loss is $200,000, so there is no adjustment.\n\n**($200,000).** This is Kodiak's entire built-in loss, $900,000 - $700,000. Even when an adjustment is required, it covers only the buyer's share: the buyer's outside basis less the buyer's share of inside basis. And here none is required.\n\n**($50,000).** This is the adjustment Pat would have if one applied: his $175,000 outside basis less his 25% share of inside basis, $225,000. The computation is right, but the trigger is missing. With no election, the adjustment is mandatory only for a built-in loss of more than $250,000.\n\n**$0.** This is the answer. No §754 election is in effect, and $200,000 is not more than $250,000, so Kodiak has no substantial built-in loss. Pat's share of inside basis stays at $225,000, $50,000 more than he paid.\n\n**$50,000.** This takes the difference in the wrong direction. Pat paid less than his share of inside basis, so any adjustment would be a decrease, not an increase. In any case, no adjustment is made here.\n\nThe result is that Pat shares in $50,000 of loss that arose before he bought in. The mandatory rule exists to stop that, but only when the built-in loss is large. Kodiak could make a §754 election to adjust Pat's basis, but the election would then apply to every later transfer and distribution as well, until the IRS consents to revoke it.",
+      "followups": [
+        "What if Kodiak's built-in loss were $300,000?",
+        "How long does a §754 election stay in effect?",
+        "What is a substantial basis reduction on a distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00999.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests when a partnership adjusts inside basis for a buyer of an interest. The idea: a buyer's outside basis reflects the price paid, but the partnership's inside basis does not change when an interest changes hands. When the two differ, the buyer can be taxed on gain he paid for, or allowed a loss he did not suffer. A §743(b) adjustment fixes the buyer's share of inside basis.\n\nThe rule:\n\n- The adjustment applies if a **§754 election** is in effect. Once made, the election covers every later transfer and distribution until the IRS consents to revoke it.\n- Without an election, the adjustment is **mandatory** only when the partnership has a **substantial built-in loss** at the time of the transfer: inside basis exceeds the FMV of its property by more than $250,000.\n- The adjustment is the buyer's outside basis minus the buyer's share of inside basis, and it is for the buyer only.\n\nKodiak has no election. Its inside basis exceeds FMV by $900,000 - $700,000 = $200,000, not more than $250,000, so the mandatory rule does not apply, and Pat's adjustment is $0. He keeps a share of inside basis of 25% × $900,000 = $225,000 against a $175,000 outside basis.\n\nSee [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
+      "followups": [
+        "How would an adjustment be allocated among Kodiak's assets?",
+        "Can Kodiak revoke a §754 election once it is made?",
+        "Does the election affect Sam's loss on the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00999.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a §754 election.** None is in effect.\n2. **Measure the built-in loss.** $900,000 - $700,000 = $200,000.\n3. **Compare it with the threshold.** The adjustment is mandatory only if the built-in loss is more than $250,000, and $200,000 is not.\n4. **Conclude.** No adjustment: $0.\n5. **Note what an adjustment would have been.** $175,000 - 25% × $900,000 = $175,000 - $225,000 = ($50,000), but it does not apply.\n\nPat's §743(b) adjustment is $0. On the exam, ask whether an adjustment applies before computing one.",
+      "followups": [
+        "What would change if Kodiak had a §754 election?",
+        "How is Pat's outside basis figured here?",
+        "How would a positive adjustment help Pat later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00999.mcq-explain-choices": 2,
+    "MCQ-TCP-00999.mcq-concept": 2,
+    "MCQ-TCP-00999.mcq-steps": 2
+  }
+}

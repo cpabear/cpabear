@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01345",
+  "hash": "490bd8ea07c9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Method Y; too low. Mean absolute deviation measures accuracy, and the average error with its sign measures bias. A method can win on accuracy and still be biased.\n\nThe errors, actual minus forecast:\n\n| Quarter | Method X error | Method Y error |\n|---|--:|--:|\n| First | -$20,000 | +$10,000 |\n| Second | +$30,000 | +$10,000 |\n| Third | -$30,000 | +$10,000 |\n| Fourth | +$20,000 | +$10,000 |\n| MAD | $25,000 | $10,000 |\n| Average error | $0 | +$10,000 |\n\n**Method X; unbiased.** Method X is unbiased, since its errors average zero, but that is not accuracy. Its misses average $25,000, against $10,000 for Method Y. Judging accuracy by the signed average lets misses above and below cancel out.\n\n**Method Y; too high.** Method Y is the more accurate method, but the direction is reversed. Actual sales exceeded its forecast in every quarter, so the errors are positive and the forecasts ran too low, not too high.\n\n**Method Y; unbiased.** Method Y is the more accurate method, but its errors all lean the same way. An average error of +$10,000 is a bias, even though each miss is small. The chapter makes this point directly: a biased forecast can have a small MAD and still need correcting.\n\n**Method Y; too low.** This is the answer. Method Y has the lower MAD, $10,000, and its forecasts fell $10,000 short of actual sales every quarter, so it is biased low. The fix is to adjust its forecasts upward, not to switch to Method X.",
+      "followups": [
+        "How would MAPE compare the two methods?",
+        "What might cause forecasts to run consistently low?",
+        "Why can't the average signed error measure accuracy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two measures of forecast accuracy in the chapter, mean absolute deviation and bias, and the point that they answer different questions.\n\nThe idea: once actual results arrive, you can grade past forecasts. Two things matter. How big are the misses, typically? And do the misses lean one way? A forecast can be close but consistently low, or far off but balanced.\n\nThe rules: the forecast error is actual minus forecast. Mean absolute deviation (MAD) averages the errors without their signs; it measures accuracy, and the lower MAD wins when two methods are compared over the same periods. Bias is the average of the errors with their signs: near zero means unbiased, and a consistent lean points to a systematic problem. A biased forecast can have a small MAD and still need correcting.\n\nApplied to Bear: Method X misses by $20,000, $30,000, $30,000, and $20,000, a MAD of $25,000, but its misses alternate in sign and average zero, so it is unbiased. Method Y misses by $10,000 every quarter, a MAD of $10,000, so it is more accurate. All its errors are positive (actual above forecast), so its forecasts run $10,000 too low on average. The best course is to keep Method Y and correct its bias.\n\nSee [Measuring Forecast Accuracy](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy).",
+      "followups": [
+        "How is the mean absolute percentage error computed?",
+        "What could make sales managers' forecasts biased?",
+        "How would Bear correct Method Y's bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01345.mcq-explain-choices": 1,
+    "MCQ-BAR-01345.mcq-concept": 1
+  }
+}

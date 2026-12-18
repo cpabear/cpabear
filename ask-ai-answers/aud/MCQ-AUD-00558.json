@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00558",
+  "hash": "b270e2aa149e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is interval; convert both fields from text to a date data type. Calendar dates are ordered with equal gaps, so the days between two dates are meaningful, but there is no true zero. And a program can subtract dates only once they are stored as dates, not text.\n\n**Interval; convert both fields from text to a date data type.** This is the answer on both counts. Dates are the standard example of interval data, and converting data types is part of the transform stage of ETL. Once both fields are dates, the auditor can subtract them to find sales invoiced before the goods shipped.\n\n**Interval; standardize the text so every date reads the same way.** The scale is right, but the fix is not. The dates already share one month/day/year format, so standardizing them changes nothing. Consistent text is still text, and text cannot be subtracted.\n\n**Nominal; convert both fields from text to a date data type.** The fix is right, but the scale is not. Nominal data are labels with no order. Dates are ordered, with equal gaps between days, so they are not nominal, whatever data type the file happens to store them in.\n\n**Ratio; convert both fields from text to a date data type.** The fix is right, but dates have no true zero, so a ratio of two dates means nothing, though the difference between them does. That makes them interval data, not ratio.\n\nAfter the conversion, the auditor confirms that the prepared file still reconciles to the source totals, since cleaning can silently drop records, such as dates that fail to convert.",
+      "followups": [
+        "Is the number of days between the dates ratio data?",
+        "What other transformations happen in the ETL stage?",
+        "What would the auditor do with invoices dated before shipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines measurement scales with data preparation.\n\n**The scale.** Each scale adds a property: nominal data are labels, ordinal data add order, interval data add equal gaps, and ratio data add a true zero. Calendar dates are ordered with equal gaps, one day is always one day, so the difference between two dates is meaningful. But there is no true zero for dates, so ratios between them mean nothing. That makes them interval data, and the meaningful operation is exactly the one the auditor needs: differences, the days between two dates.\n\n**The data type.** How a field is stored is a separate question from what it measures. Grizzly's dates are stored as text, and an analysis tool cannot subtract text, however neatly it is formatted. Converting data types is one of the transform activities in ETL, along with removing duplicates, standardizing formats, handling blank fields, and joining tables. Standardizing is the fix for dates written in different ways; here every date already uses one format, so standardizing would change nothing.\n\n**Applied.** The auditor converts both fields from text to a date data type, computes the days between the shipment date and the invoice date for every invoice, and looks for sales billed before the goods shipped. Every transformation is documented, and the auditor confirms the prepared file still reconciles to the source totals.\n\nSo the dates are interval data, and both fields must be converted from text to a date data type. See [Measurement Scales](/aud/audit-evidence-and-procedures/audit-data-analytics#measurement-scales).",
+      "followups": [
+        "Why is temperature in Fahrenheit also interval data?",
+        "When would standardizing date formats be the right fix?",
+        "What does a true zero add to a scale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00558.mcq-explain-choices": 1,
+    "MCQ-AUD-00558.mcq-concept": 1,
+    "MCQ-AUD-00558.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01097",
+  "hash": "53586db82a06",
+  "answers": [
+    {
+      "id": "MCQ-REG-01097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $13,500. Gambling winnings are included in full, and starting in 2026 only 90% of gambling losses count toward the itemized deduction, which is limited to winnings.\n\n**$0; $0.** This nets the losses against the winnings and reports nothing. Winnings and losses are not netted in gross income: the winnings are income, and the losses are a separate itemized deduction.\n\n**$1,500; $0.** This reports only the $1,500 left after subtracting the deductible losses from the winnings. The winnings belong in gross income in full, and the losses are deducted separately, as an itemized deduction.\n\n**$15,000; $13,500.** This is the answer. All $15,000 of winnings is gross income. The deduction is 90% × $15,000 = $13,500, which does not exceed the $15,000 of winnings.\n\n**$15,000; $15,000.** This deducts all of the losses, the rule before 2026. Starting in 2026, only 90% of gambling losses count.\n\nThe new rule means a gambler who exactly breaks even still has taxable income: Kip's taxable income rises by $15,000 - $13,500 = $1,500. Because the losses are an itemized deduction, they help Kip only because he itemizes, and his $70,000 of other AGI does not affect the computation.",
+      "followups": [
+        "What if Kip took the standard deduction instead?",
+        "Are lottery winnings treated the same way?",
+        "How were gambling losses limited before 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests gambling winnings and losses. The idea is that winnings are income like any other, but losses are not netted against them in gross income; they are a separate, limited deduction.\n\nThe rules:\n\n- **Winnings** are included in gross income in full.\n- **Losses** are deductible only as an itemized deduction, so a taxpayer who takes the standard deduction gets no benefit from them.\n- The deduction is **limited to winnings**, and starting in 2026 **only 90% of losses count**.\n\nFor Kip, the $15,000 of winnings is gross income. His losses are also $15,000, but only 90% × $15,000 = $13,500 counts, and that is within his $15,000 of winnings, so he deducts $13,500 as an itemized deduction. Even though he broke even at the casino, he is left with $1,500 of taxable gambling income.\n\nHad Kip taken the standard deduction, he would have included the $15,000 and deducted nothing for the losses.\n\nSee [Other Common Inclusions](/reg/taxation-of-individuals/gross-income#other-common-inclusions).",
+      "followups": [
+        "Is a radio contest prize taxed the same way?",
+        "Do gambling losses reduce Kip's AGI?",
+        "What if Kip's winnings were $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Include the winnings.** All $15,000 goes into gross income.\n2. **Apply the 90% rule to the losses.** 90% × $15,000 = $13,500.\n3. **Apply the winnings limit.** $13,500 does not exceed the $15,000 of winnings, so all $13,500 is deductible.\n4. **Check where it goes.** Kip itemizes, so he deducts the $13,500 as an itemized deduction.\n5. **See the effect.** $15,000 - $13,500 = $1,500 of net taxable gambling income.\n\nThe answer is $15,000; $13,500. On the exam, never net gambling losses against winnings in gross income; handle them as a separate itemized deduction.",
+      "followups": [
+        "What if Kip's losses were $8,000?",
+        "Are gambling winnings ever excluded?",
+        "Where does the deduction appear on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01097.mcq-explain-choices": 1,
+    "MCQ-REG-01097.mcq-concept": 1,
+    "MCQ-REG-01097.mcq-steps": 1
+  }
+}

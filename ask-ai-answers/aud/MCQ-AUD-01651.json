@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01651",
+  "hash": "6d76d4c9b3e3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to also send a letter of audit inquiry to the outside law firm. When in-house counsel handles legal matters, the auditor sends in-house counsel a letter too, but that evidence does not replace direct communication with the outside lawyers defending a suit.\n\n**Accept the general counsel's letter.** The general counsel's response is useful, and the auditor seeks it because the general counsel oversees Grizzly's legal matters. But the general counsel is Grizzly's employee, and the patent suit is being defended by an outside firm. The auditor still needs that firm's own evaluation.\n\n**Rely on management's written representation.** Management's representations supplement the lawyer's response; they do not replace it. A representation adds management's word, not independent corroboration.\n\n**Meet with the outside firm without management's permission.** The attorney-client relationship belongs to Grizzly, so the auditor communicates with its lawyers through a letter that management prepares, and any meeting takes place with management's permission, usually with a member of management present. Going around management would ask the lawyer to break a client confidence.\n\n**Also send a letter to the outside law firm.** This is the answer. Grizzly's management prepares the letter, and the firm replies directly to the auditor. If the outside firm's evaluation of the patent suit differs from the general counsel's, the auditor may meet with the lawyer, with management's permission, to resolve the difference.",
+      "followups": [
+        "When would the auditor meet with Grizzly's outside lawyer?",
+        "What if Grizzly changed law firms during the year?",
+        "What if the outside firm refused to respond?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how evidence from in-house counsel fits with the letter to outside counsel.\n\nThe idea: the letter of audit inquiry exists to corroborate management's information about legal matters with someone outside management. In-house counsel knows the matters well but works for the entity, so its view cannot give the same independent check as the firm actually handling a case.\n\nThe rule: when in-house counsel is responsible for the entity's litigation, claims, and assessments, the auditor also sends in-house counsel a letter of inquiry similar to the one sent to outside lawyers. That evidence helps, but it does not replace direct communication with outside counsel. Management prepares the letter to outside counsel, and the lawyer replies directly to the auditor. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.\n\nApplied to Grizzly: the general counsel's detailed letter is good evidence about all of Grizzly's matters, but an outside firm is defending the material patent suit. So the auditor also obtains a response from that firm.\n\nSee [Limits on the Lawyer's Response](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response).",
+      "followups": [
+        "Which limits on a lawyer's response are acceptable?",
+        "Is a lawyer's resignation a reason for concern?",
+        "How should the auditor read the outside firm's evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01651.mcq-explain-choices": 1,
+    "MCQ-AUD-01651.mcq-concept": 1
+  }
+}

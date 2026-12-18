@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00148",
+  "hash": "4c345e2f63a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $415,000. Inventory measured using FIFO is carried at the lower of cost and net realizable value, so the obsolete finished goods are written down from their $50,000 cost to their $35,000 net realizable value.\n\n**$380,000.** This writes off the whole cost of the obsolete goods: $430,000 - $50,000. The goods are only partly obsolete. They can still be sold for a net realizable value of $35,000, so they are written down to that amount, not to zero.\n\n**$412,000.** This writes the goods down to their $32,000 replacement cost: $430,000 - ($50,000 - $32,000) = $412,000. Replacement cost is the starting point for \"market\" under the lower of cost or market rule, which applies only to inventory measured using LIFO or the retail inventory method. Grizzly uses FIFO, so replacement cost plays no part.\n\n**$415,000.** This is the answer. The components at cost total $90,000 + $130,000 + $210,000 = $430,000. The write-down is $50,000 - $35,000 = $15,000, so finished goods become $210,000 - $15,000 = $195,000 and total inventories $430,000 - $15,000 = $415,000.\n\n**$430,000.** This reports every component at cost. FIFO inventory cannot stay at a cost above what the goods will bring in, so the $15,000 loss in value must be recognized.\n\nThe $32,000 replacement cost is there to distract: under FIFO, only cost and net realizable value matter. The corrected note also discloses the $15,000 write-down to net realizable value, as the chapter's sample inventory note does.",
+      "followups": [
+        "Where is the inventory write-down recorded in the income statement?",
+        "When would replacement cost matter for inventory?",
+        "What else does the inventory note disclose under LIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the inventory note reports components when some goods have lost value.\n\nThe idea is simple: inventory should not sit on the balance sheet at more than the business expects to recover from it. When goods become obsolete or damaged, their carrying amount comes down to what they will bring in.\n\nThe rule depends on the cost flow method:\n\n| Cost flow method | Measurement rule |\n|---|---|\n| FIFO or weighted average | Lower of cost and net realizable value |\n| LIFO or retail inventory method | Lower of cost or market (replacement cost, within a ceiling and floor) |\n\nNet realizable value is the estimated selling price less the costs to complete and sell. Grizzly uses FIFO, so it compares cost with net realizable value and ignores replacement cost.\n\nFor the obsolete finished goods, cost is $50,000 and net realizable value is $35,000, so they are written down by $15,000. The chapter's sample note records such a write-down in cost of goods sold:\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 15,000\nCr. Finished goods inventory[a] 15,000\n```\n\nThe corrected note then shows raw materials of $90,000, work in process of $130,000, and finished goods of $195,000, for total inventories of $415,000, and it discloses the $15,000 write-down. The note's total must also tie to inventories on the balance sheet. See [Inventories](/far/financial-statement-presentation/notes-to-financial-statements#inventories).",
+      "followups": [
+        "How does the note's total tie to the balance sheet?",
+        "Must the corrected note mention the write-down?",
+        "Must the policies note mention lower of cost and NRV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00148.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the components at cost.** $90,000 + $130,000 + $210,000 = $430,000.\n2. **Find the measurement rule.** Grizzly uses FIFO, so inventory is carried at the lower of cost and net realizable value. Replacement cost applies only under LIFO or the retail inventory method, so set the $32,000 aside.\n3. **Compare cost with net realizable value for the impaired goods.** Cost is $50,000 and net realizable value is $35,000, so the lower amount is $35,000.\n4. **Compute the write-down.** $50,000 - $35,000 = $15,000.\n5. **Correct the finished goods line.** $210,000 - $15,000 = $195,000.\n6. **Total the corrected note.** $90,000 + $130,000 + $195,000 = $415,000. The note also discloses the $15,000 write-down.\n\nOn the exam, read the cost flow method before anything else in an inventory measurement question. It tells you whether replacement cost matters at all.",
+      "followups": [
+        "Would the answer change under weighted average cost?",
+        "How does the write-down affect gross profit?",
+        "What if net realizable value exceeded the $50,000 cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00148.mcq-explain-choices": 1,
+    "MCQ-FAR-00148.mcq-concept": 1,
+    "MCQ-FAR-00148.mcq-steps": 1
+  }
+}

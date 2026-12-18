@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01216",
+  "hash": "e053cfa1f076",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Ask Bear Co.'s management to correct the statement.\" The service auditor reads the other information for material inconsistencies and material misstatements of fact, and its first response to either is to ask management to correct it.\n\n**Ask Bear Co.'s management to correct the statement.** This is the answer. Honeycomb & Hollow has performed no procedures on the module, so the claim that it examined the module's controls and found them effective is a material misstatement of fact. It would lead users to believe the examination covered something it did not. The service auditor asks management to correct or remove it.\n\n**Qualify its opinion on the description.** The opinion does not cover the other information, so a problem there does not lead to a modified opinion, even if management refuses to fix it. The description itself is not misstated.\n\n**Extend its examination to the new module.** The module is a plan for next year and is outside the system described. The fix for a false statement about the service auditor's work is to correct the statement, not to widen the engagement.\n\n**Issue the report, since the opinion does not cover the section.** Reading the other information is not a formality. The service auditor cannot let a false claim about its own work go out with its report.\n\nIf management refuses, the service auditor takes other action instead of modifying the opinion: describing the matter in its own report, withholding the report until the statement is corrected or removed, or withdrawing from the engagement, usually after consulting legal counsel.",
+      "followups": [
+        "What if the statement contradicted the test results instead?",
+        "When might the service auditor withdraw from the engagement?",
+        "Why doesn't management's refusal modify the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the service auditor's responsibility for other information in a SOC report.\n\nThe idea: management may add a section of its own to the report, and users read it alongside the parts the opinion covers. The service auditor gives no opinion on that section, but it cannot let the section contradict the examination or misstate facts, because users would take the whole document as vouched for.\n\nThe rule: the service auditor reads the other information for material inconsistencies with the description or the test results, and for material misstatements of fact. If it finds one, it asks management to correct it. If management refuses, the opinion is not modified, because the opinion does not cover the other information. The service auditor takes other action instead: depending on the circumstances, it may describe the inconsistency in its own report, withhold the report until the information is corrected or removed, or withdraw from the engagement, usually after consulting legal counsel.\n\nApplied here: Bear Co.'s other information says that Honeycomb & Hollow examined and approved the controls over a module it never looked at. That is a material misstatement of fact, and it would mislead users about the scope of the examination. The first step is to ask Bear Co.'s management to correct or remove it; the later steps depend on whether management does.\n\nSee [When Other Information Is Inconsistent](/isc/soc-engagements/reporting-on-soc-engagements#when-other-information-is-inconsistent).",
+      "followups": [
+        "What kinds of information usually go in Section V?",
+        "How would the service auditor describe the matter in its report?",
+        "Does the service auditor test anything in Section V?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01216.mcq-explain-choices": 1,
+    "MCQ-ISC-01216.mcq-concept": 1
+  }
+}

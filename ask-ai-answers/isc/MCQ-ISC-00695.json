@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00695",
+  "hash": "df3d7f1bb18f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00695.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the minutes of board and IT steering committee meetings. Decisions to reorganize, to move the security function, or to replace key people are made and recorded by the board and its committees, not in a change log that tracks software and infrastructure.\n\n**The accounts payable vendor file and new contracts.** These reveal new providers, which bear on DC7: a vendor missing from the vendor list will often show up in what Kodiak pays. A reorganization or a new security manager does not appear there.\n\n**The schedule of service credits paid to customers.** Service credits reveal missed availability or performance commitments, which bear on DC4. They say nothing about how Kodiak is organized or who runs its security.\n\n**The minutes of board and IT steering committee meetings.** This is the answer. DC9's examples of significant changes include changes to IT and security personnel and to the organizational structure. Those decisions go through the board and its committees, so the minutes are where they are recorded. The service auditor reads them to set its own expectation of the DC9 disclosures.\n\n**The firewall configuration reports prepared each quarter.** Firewall reports show technical settings, whose changes belong in the change log Kodiak already keeps. They do not show changes in structure or personnel.\n\nThe 85 changes in the log do not matter to the answer. However many it lists, a log limited to software and infrastructure cannot show a reorganization.",
+      "followups": [
+        "What must the DC9 disclosure say about a reorganization?",
+        "What other kinds of changes does DC9 give as examples?",
+        "Why do change logs miss organizational changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00695.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the service auditor tests whether the DC9 disclosures of significant changes are complete.\n\nThe idea: the change log is management's own record of what changed, so a description built from it inherits its gaps. Change logs record what goes through change management, typically software and infrastructure. But DC9 is broader. Its examples of significant changes include changes to the services, to IT and security personnel, to processes, architecture, and applications, to laws that affect the system requirements, and to the organizational structure. A reorganization or a new head of security usually never touches a change ticket.\n\nThe rule: to test completeness, the service auditor reads records kept for other purposes, each of which points to particular disclosures.\n\n| Record | What it can reveal |\n|---|---|\n| Board, audit committee, and IT steering committee minutes | Decisions on platforms, providers, and reorganizations (DC7, DC9) |\n| Accounts payable vendor file and new contracts | Providers missing from the vendor list (DC7) |\n| Schedule of service credits | Missed commitments (DC4) |\n| Customer complaints and escalated tickets | Problems never logged as incidents (DC4) |\n\nKodiak's change log covers only software and infrastructure, and the question is about organizational structure and security personnel. Those decisions are made and recorded at the board and committee level, so the minutes are the record that best tells the service auditor whether such changes occurred. For each one, DC9 asks for the date and how the system differed before and after. See [Records That Reveal Incidents and Changes](/isc/soc-engagements/the-system-description#records-that-reveal-incidents-and-changes).",
+      "followups": [
+        "Does DC9 apply to a Type 1 description?",
+        "Which record reveals a missed availability commitment?",
+        "How does management's process affect missed changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00695.mcq-explain-choices": 1,
+    "MCQ-ISC-00695.mcq-concept": 1,
+    "MCQ-ISC-00695.mcq-remember": 1
+  }
+}

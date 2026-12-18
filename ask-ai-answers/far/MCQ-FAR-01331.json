@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01331",
+  "hash": "2c118b70376d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $753,750. In a later year of an upstream asset sale, the year's excess depreciation is eliminated, and the gain it realizes is added to the subsidiary's income and shared with the noncontrolling interest.\n\n**$723,750.** This eliminates the $40,000 gain again in Year 3: consolidated net income of $765,000, less 25% of $165,000. The gain was in Polar's Year 1 income and was eliminated then. In Year 3, only that year's $5,000 of excess depreciation affects income.\n\n**$750,000.** This makes no adjustment: $800,000 of combined income less 25% of $200,000. It misses that Bear's depreciation includes $5,000 a year on Polar's gain, which is eliminated and raises consolidated net income.\n\n**$753,750.** This is the answer. Consolidated net income is $600,000 + $200,000 + $5,000 = $805,000. Polar's adjusted net income is $205,000, so the noncontrolling interest takes $51,250, and Bear $753,750.\n\n**$755,000.** This adds the $5,000 to consolidated net income but gives all of it to Bear: $805,000 - 25% × $200,000. That treatment fits a downstream sale. Polar recorded the gain, so the part realized each year goes into Polar's adjusted income and is shared 75/25.\n\n| Item | Amount |\n|---|---:|\n| Bear's own operations | $600,000 |\n| Polar's net income | 200,000 |\n| Excess depreciation eliminated ($40,000 ÷ 8) | 5,000 |\n| Consolidated net income | $805,000 |\n| Noncontrolling interest (25% × $205,000) | (51,250) |\n| Net income attributable to Bear | $753,750 |",
+      "followups": [
+        "How would the split change if Bear had sold the equipment?",
+        "How much of the gain is still unrealized after Year 3?",
+        "What if Bear depreciated the equipment over 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an upstream sale of a depreciable asset affects the split of consolidated net income in the years after the sale.\n\nThe idea: when Polar sold the equipment to Bear at a gain, the group did not earn that gain. It earns it gradually as it uses the asset, because part of Bear's depreciation on its higher cost is depreciation of Polar's gain. Since Polar recorded the gain, the noncontrolling interest shares in both the elimination and the later realization.\n\nThe rule: each year, the worksheet eliminates the excess depreciation, which raises consolidated net income. For an upstream sale, the subsidiary's adjusted net income is reduced by the unrealized gain in the year of the sale and increased by that year's excess depreciation; in each later year, it is increased by that year's excess depreciation. The noncontrolling interest takes its percentage of the adjusted amount.\n\nApplied here: excess depreciation is $40,000 ÷ 8 = $5,000 a year. In Year 3, consolidated net income is $600,000 + $200,000 + $5,000 = $805,000. Polar's adjusted income is $205,000, the noncontrolling interest's share is $51,250, and Bear's is $753,750.\n\nSee [Upstream Sales of Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#upstream-sales-of-depreciable-assets).",
+      "followups": [
+        "How would Polar's adjusted income differ in Year 1?",
+        "What if the asset Polar sold were land instead?",
+        "Does Bear's use of the cost method change consolidated net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01331.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the excess depreciation.** $40,000 ÷ 8 = $5,000 a year.\n2. **Compute consolidated net income.** Bear's own $600,000 + Polar's $200,000 + $5,000 of excess depreciation eliminated = $805,000.\n3. **Adjust Polar's income.** Polar was the seller, so add the gain realized this year: $200,000 + $5,000 = $205,000. Do not subtract the gain again; that happened in Year 1.\n4. **Compute the noncontrolling interest's share.** 25% × $205,000 = $51,250.\n5. **Subtract.** $805,000 - $51,250 = $753,750.\n\nNet income attributable to Bear is $753,750. On the exam, note the year: only the year of the sale removes the gain, and every year adds back the excess depreciation.",
+      "followups": [
+        "What is the noncontrolling interest's share if the sale were downstream?",
+        "How much of the gain remains unrealized after Year 3?",
+        "What if Bear used the equity method instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01331.mcq-explain-choices": 1,
+    "MCQ-FAR-01331.mcq-concept": 1,
+    "MCQ-FAR-01331.mcq-steps": 1
+  }
+}

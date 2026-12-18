@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00596",
+  "hash": "56603cd0c192",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm that none occurred, and state that the control was not tested. The control operates only when a critical incident is declared, so with no critical incidents in Year 2 it had no occasion to operate, and its operating effectiveness cannot be tested.\n\n**Report a deviation, since the control never operated in the period.** A deviation is an instance in which a control did not operate as designed when it should have. With no critical incident, the control was never called on, so it did not fail. Not operating for lack of occasion is not the same as failing.\n\n**Conclude that the control operated effectively, since no notice was missed.** The absence of failures is not evidence that the control works. No notice was missed because no notice was due. Without an instance to test, there is no evidence of operation either way.\n\n**Test the control on the two critical incidents from Year 1.** The examination covers January 1 to December 31, Year 2. Incidents from Year 1 fall outside that period, so they cannot show how the control operated during it. Their presence in the stem is the distraction.\n\n**Confirm none occurred, and state that the control was not tested.** This is the answer. The auditor first makes sure the empty log is right, because an empty log may mean incidents went unrecognized or unrecorded; it does that by tracing qualifying SIEM alerts to the log. It then states in the description of tests and results that no critical incidents occurred and the control was therefore not tested. It also tests related controls that did operate, such as alert monitoring, the plan's annual review, and the tabletop exercise.",
+      "followups": [
+        "How does the auditor confirm the log is complete?",
+        "Which related controls can still be tested in Year 2?",
+        "What counts as a deviation in a Type 2 examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a service auditor does in a SOC 2 Type 2 examination when a control has no occasion to operate.\n\nA Type 2 examination tests whether controls operated effectively throughout a period. Some controls run on a schedule, such as daily alert monitoring. Others run only when something happens, such as a control requiring customer notice within 72 hours after a critical incident is declared. If nothing happens during the period, the event-driven control never runs, and there is nothing to trace.\n\nThe chapter's rule has three parts:\n\n| Possible conclusion | Right? | Why |\n|---|---|---|\n| A deviation | No | The control did not fail; it had no occasion to operate |\n| Effective operation | No | No failures is not the same as evidence of success |\n| Not tested, with the reason stated | Yes | The description of tests and results notes that no incidents occurred and the control was not tested |\n\nThe auditor still has work to do. It confirms that no incidents really occurred, because an empty log may mean incidents went unrecognized or unrecorded; it does that by starting from the source, such as the SIEM alerts that met the plan's incident criteria, and tracing them to the log. And it tests the related controls that did operate during the period, such as monitoring, the plan's annual review and approval, and the tabletop exercise.\n\nFor Bear, the Year 1 incidents are outside the Year 2 period and cannot stand in. So the auditor confirms the log, reports the control as not tested, and tests the related controls. See [When No Incident Occurred](/isc/confidentiality-privacy-and-incident-response/incident-response#when-no-incident-occurred).",
+      "followups": [
+        "What did the auditor do in the Kodiak Corp. example?",
+        "Why might an empty incident log be misleading?",
+        "Which CC7 criterion covers notifying customers of incidents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00596.mcq-explain-choices": 1,
+    "MCQ-ISC-00596.mcq-concept": 1,
+    "MCQ-ISC-00596.mcq-remember": 1
+  }
+}

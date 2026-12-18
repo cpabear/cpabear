@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00225",
+  "hash": "0219be665489",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The selling price per unit is the same at every volume.\" Above 9,000 units, Sun Bear must cut the price of every unit by 5%, so revenue no longer rises in a straight line with volume. CVP assumes it does, within the relevant range.\n\n**Fixed costs stay the same throughout the relevant range.** The plant can make up to 12,000 units with its current staff and equipment, so no step in fixed costs occurs at the volumes in question. The report says nothing about costs.\n\n**The sales mix of the company's products stays constant.** Sun Bear sells a single product, so it has no mix to change.\n\n**Units produced during the period equal units sold.** The report is about the price needed to sell more units, not about building up or drawing down inventory.\n\n**The selling price per unit is the same at every volume.** This is the answer. Once sales pass 9,000 units, the price drops on every unit, so the contribution margin per unit falls above that volume. Any target profit, margin of safety, or operating income computed there with the old price would be overstated and must be recomputed.\n\nThe 7,500-unit breakeven itself still holds, because it lies below 9,000 units, where the old price applies. Only results above 9,000 units are in question.",
+      "followups": [
+        "Does the price cut change Sun Bear's breakeven point?",
+        "What fact would break the fixed cost assumption here?",
+        "How should Sun Bear compute income at 11,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the linearity assumption behind cost-volume-profit analysis.\n\nThe idea: CVP draws revenue and total cost as straight lines. That works only if every unit sells for the same price and costs the same variable amount, whatever the volume. When a company has to cut its price to sell more, each unit no longer adds the same contribution margin, and the straight-line formulas stop describing what happens.\n\nThe rule: the chapter lists CVP's assumptions.\n\n- Revenue and costs are linear within the relevant range: the price does not fall to move more units, and variable cost per unit does not change with volume.\n- Costs split cleanly into fixed and variable, and fixed costs stay fixed.\n- The sales mix is constant.\n- Volume is the only cost driver.\n- Production equals sales.\n\nWhen a fact pattern breaks one, recompute rather than adjust the old answer.\n\nSun Bear's report breaks the first assumption on the revenue side: above 9,000 units, the price of every unit falls 5%, so contribution margin per unit drops. The fixed cost assumption still holds, because the plant can make 12,000 units without new staff or equipment, and a single product has no mix to shift. The 7,500-unit breakeven is safe because it lies below 9,000, but any result computed above 9,000 units with the old price would be overstated. See [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "followups": [
+        "Which assumption does a second shift break?",
+        "Why does a cut on every unit matter, not just extra units?",
+        "What does recomputing look like above 9,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00225.mcq-explain-choices": 1,
+    "MCQ-BAR-00225.mcq-concept": 1,
+    "MCQ-BAR-00225.mcq-remember": 1
+  }
+}

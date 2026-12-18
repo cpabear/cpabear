@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00689",
+  "hash": "bf6e0cc0b6ff",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00689.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Remeasure them, with the remeasurement gain or loss in net income.\" Compounded, inflation over the three years is 1.25 × 1.30 × 1.30 - 1 = 111%, so the economy is highly inflationary, and that overrides the indicators.\n\n**Translate them, with the translation adjustment in OCI.** This follows the indicators, which would be right if the economy were not highly inflationary. It comes from adding the rates: 25% + 30% + 30% = 85%, below 100%. But inflation compounds, and the compounded figure is 111%.\n\n**Remeasure them, with the remeasurement gain or loss in net income.** This is the answer. The statements of a foreign entity in a highly inflationary economy are remeasured with the temporal method as if the reporting currency, the dollar, were its functional currency, and the gain or loss goes to net income.\n\n**Remeasure them, with the remeasurement gain or loss in OCI.** The method is right, but the home is wrong. Remeasurement gains and losses go to net income; only translation adjustments go to OCI.\n\n**Restate them for general inflation, then translate at the current rate.** Restating for inflation before translating is the IFRS approach to hyperinflation. U.S. GAAP does not restate; it remeasures the statements into the reporting currency.",
+      "followups": [
+        "Is 100% a bright line for highly inflationary status?",
+        "What happens to assets already on the books at the switch?",
+        "Why does high inflation rule out the current rate method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00689.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the highly inflationary override and how to measure inflation for it.\n\nThe idea: when a currency loses value fast, translating at the current rate makes long-lived assets shrink in dollars just because the currency fell, the \"disappearing plant\" problem. So U.S. GAAP sets the indicators aside for a highly inflationary economy and remeasures the subsidiary as if the dollar were its functional currency. Nonmonetary assets then keep historical dollar amounts.\n\nThe rule: a highly inflationary economy has cumulative inflation of approximately 100% or more over a three-year period. Cumulative means compounded, because each year's inflation builds on the higher prices of the year before:\n\n| Approach | Calculation | Result |\n|---|---|--:|\n| Simple sum (wrong) | 25% + 30% + 30% | 85% |\n| Compounded (right) | 1.25 × 1.30 × 1.30 - 1 | 111% |\n\nAt 111%, the economy is highly inflationary. So Bear remeasures the subsidiary's Year 4 statements with the temporal method: monetary items at the current rate, nonmonetary items at historical rates, and the remeasurement gain or loss in net income. The 100% figure is a guide rather than a bright line, and the trend matters too, but 111% is past it, and the indicators no longer decide the method. See [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "followups": [
+        "What if inflation were 20%, 25%, and 40%?",
+        "What happens to the CTA when the switch happens?",
+        "Which items keep historical rates after the switch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00689.mcq-explain-choices": 1,
+    "MCQ-BAR-00689.mcq-concept": 1,
+    "MCQ-BAR-00689.mcq-remember": 1
+  }
+}

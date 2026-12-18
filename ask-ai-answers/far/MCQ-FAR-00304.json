@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00304",
+  "hash": "f5b7b39426db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. Under Kodiak's policy, all of the production costs are expensed the first time the advertising takes place, February 1, Year 2.\n\n**$0.** This expenses the production costs in Year 1, when they were paid. That is the other permitted policy, expensing as incurred. Kodiak's policy is to expense them when the advertising first runs, which is in Year 2.\n\n**$12,000.** This amortizes the costs over the three years the campaign is expected to raise sales: $36,000 ÷ 3. Advertising does not create an intangible asset, so its cost is never spread over the years it is expected to help.\n\n**$33,000.** This spreads the costs over the 12 months the ads run, 11 of which fall in Year 2: $36,000 × 11/12. Production costs are not spread over the run. Under Kodiak's policy, all of them are expensed when the advertising first appears.\n\n**$36,000.** This is the answer. Kodiak carries the $36,000 as a prepaid asset at December 31, Year 1, and expenses all of it on February 1, Year 2.\n\nThe expected three-year boost to sales is there to distract: it does not change when advertising is expensed.",
+      "followups": [
+        "Where does the $36,000 appear at December 31, Year 1?",
+        "Is any advertising ever capitalized as an asset?",
+        "Would the answer change for a television campaign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the costs of producing advertising are expensed.\n\nThe idea: advertising builds brands and customer relationships, but those are internally developed intangibles, which are never capitalized. So advertising does not create an asset, and the only question is when to expense it. For production costs, U.S. GAAP gives two choices, and neither spreads the cost.\n\nThe rules under ASC 720-35:\n\n| Cost | When expensed |\n|---|---|\n| Producing advertising (filming, designing) | As incurred, or the first time the advertising takes place, by the company's chosen policy |\n| Communicating advertising (airtime, magazine space) | When the advertising runs |\n\nUnder either production policy, the cost is not spread over the months the advertising runs or the years it is expected to raise sales. The company applies its policy consistently to similar advertising.\n\nApplied to Kodiak:\n\n- Kodiak expenses production costs the first time the advertising takes place.\n- The ads first appeared February 1, Year 2.\n- So the $36,000 paid in November, Year 1, is a prepaid asset at December 31, Year 1, and all of it is expensed in Year 2.\n\nHad Kodiak's policy been to expense as incurred, all $36,000 would have been Year 1 expense instead. See [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
+      "followups": [
+        "How would airtime paid in advance be treated?",
+        "What if the ads first appeared in December, Year 1?",
+        "Why doesn't advertising create a customer list asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00304.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the policy.** Kodiak expenses production costs the first time the advertising takes place.\n2. **Find the first run date.** The ads first appeared February 1, Year 2.\n3. **Place the cost.** At December 31, Year 1, the $36,000 is still a prepaid asset. On February 1, Year 2, all of it is expensed.\n4. **Ignore the spreading facts.** The 12-month run and the three-year sales boost do not spread production costs.\n\nYear 2 expense: $36,000.\n\nOn the exam, check the stated policy first, then find the first date the advertising appears. Production costs land in one year in full: never 11/12 of them, and never a third.",
+      "followups": [
+        "How would Kodiak record the November payment?",
+        "How are the magazine space costs expensed?",
+        "Can Kodiak switch policies for its next campaign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00304.mcq-explain-choices": 1,
+    "MCQ-FAR-00304.mcq-concept": 1,
+    "MCQ-FAR-00304.mcq-steps": 1
+  }
+}

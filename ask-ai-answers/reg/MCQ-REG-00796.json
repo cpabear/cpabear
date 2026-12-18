@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00796",
+  "hash": "56ef22a1eb44",
+  "answers": [
+    {
+      "id": "MCQ-REG-00796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $0. Derek's stock basis is zero, so the whole $40,000 price is gain, and losses suspended under the basis limit disappear when he sells all of his stock.\n\n**($10,000); $0.** This measures the gain from Derek's original $50,000 cost: $40,000 - $50,000 = ($10,000). Basis started at $50,000, but the losses that passed through over the years reduced it to zero. Those losses were deducted along the way, so the basis they used is gone.\n\n**$25,000; $0.** This adds the $15,000 of suspended losses back to basis, or nets them against the gain: $40,000 - $15,000 = $25,000. Suspended losses do not increase basis and do not reduce the gain on a sale.\n\n**$40,000; $0.** This is the answer. The gain is $40,000 - $0 = $40,000. The $15,000 of suspended losses was personal to Derek and could carry forward only while he owned stock in Kodiak. Selling all of it to Nora ends them: they do not pass to her, and he cannot deduct them.\n\n**$40,000; $15,000.** This frees the suspended losses on the sale, the way a fully taxable disposition frees suspended passive activity losses. Losses suspended for lack of basis follow a different rule: they are lost when the stock is sold.\n\nKodiak's lack of income or loss before the sale means nothing in 2027 adds basis that could absorb the suspended losses before the sale. Only a transfer to a spouse, or to a former spouse incident to a divorce, would have carried the losses to the new owner.",
+      "followups": [
+        "How could Derek have used the losses before selling?",
+        "What if Derek had given the stock to his spouse?",
+        "Do suspended losses survive if the S election ends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to losses suspended under the basis limit when a shareholder sells his stock.\n\nIn plain English: a suspended loss is a deduction waiting for basis. It carries forward indefinitely, but only while the shareholder still owns stock in the corporation, because only then can later income or contributions restore his basis. Once he sells or gives away all of his stock, there is no basis left to restore, and the loss is gone for good.\n\nThe rule:\n\n- Suspended losses are personal to the shareholder. They do not pass to a buyer or a donee.\n- They neither increase the seller's basis nor reduce the gain on the sale.\n- The one exception is a transfer to a spouse, or to a former spouse incident to a divorce, where the losses move with the stock.\n\nApplied to Derek: his stock and debt basis are zero, so selling for $40,000 produces a $40,000 gain. His $15,000 of suspended losses is lost, and Nora takes the stock without them.\n\n| Item | Result |\n|---|---:|\n| Amount realized | $40,000 |\n| Stock basis | 0 |\n| Gain | $40,000 |\n| Suspended losses deducted | 0 |\n\nDo not confuse this with the passive activity rules, under which a fully taxable disposition releases suspended passive losses. The basis limit has no such release. See [Suspended losses after a sale or termination](/reg/taxation-of-entities/s-corporation#suspended-losses-after-a-sale-or-termination).",
+      "followups": [
+        "What is the post-termination transition period?",
+        "Why do suspended losses not transfer to Nora?",
+        "Does Derek's zero debt basis matter on the stock sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00796.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Derek's stock basis.** He paid $50,000, but losses reduced his stock basis to zero. Kodiak has no 2027 income or loss before the sale to restore it. Basis: $0.\n2. **Compute the gain.** $40,000 - $0 = $40,000.\n3. **Check whether the sale frees the suspended losses.** Losses suspended under the basis limit carry forward only while the shareholder owns stock. Derek sold all of his stock to an unrelated buyer, so the $15,000 is lost.\n4. **Check the exception.** The losses would move with the stock only on a transfer to a spouse or to a former spouse incident to a divorce. Nora is unrelated, so the exception does not apply.\n5. **Answer in the order asked.** Gain first, then deductible suspended losses: $40,000; $0.\n\nOn the exam, remember that suspended losses can be used only while the shareholder still owns stock. Restoring basis has to come before a sale of all of it, never after.",
+      "followups": [
+        "What if Derek had given the stock to his son?",
+        "What if Derek had sold only half of his stock?",
+        "What if Derek had contributed $15,000 before selling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00796.mcq-explain-choices": 1,
+    "MCQ-REG-00796.mcq-concept": 1,
+    "MCQ-REG-00796.mcq-steps": 1
+  }
+}

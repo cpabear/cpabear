@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00959",
+  "hash": "a1e4f25b9ec2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is its program or function and whether management controlled it. GASB 103 requires the notes to disclose, for each unusual or infrequent item displayed in the statements, the program, function, or activity it relates to and whether it was within management's control.\n\n**A restatement table for its effect on net position.** A restatement table is the GASB 100 disclosure for changes in accounting principle and error corrections. The storm loss is a current-year event, reported in the Year 2 statement of activities, not a restatement of beginning balances.\n\n**Its program or function and whether management controlled it.** This is the answer. Grizzly discloses the program or function that operated the marina and that the storm was outside management's control.\n\n**Why it is both unusual in nature and infrequent in occurrence.** Being both was the test for extraordinary items, which GASB 103 eliminated. An item that is unusual or infrequent is displayed separately, and the notes need not show that it is both.\n\n**Its amount net of the related income tax effect.** This borrows the net-of-tax presentation from business reporting. Governments generally pay no income tax, and GASB 103 requires no such amount.",
+      "followups": [
+        "What categories did unusual or infrequent items replace?",
+        "What if the loss had been within management's control?",
+        "How would an insurance recovery on the marina be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the note disclosure GASB 103 attached to **unusual or infrequent items**.\n\nThe idea: GASB 103 replaced extraordinary and special items with one category, unusual or infrequent items, displayed separately in the statements. Because one category now covers a wider range of events, readers need context for each item: which part of the government it hit, and whether management controlled it.\n\nThe rule: for each unusual or infrequent item displayed in the statements, the notes disclose:\n\n- the program, function, or activity to which it relates, and\n- whether it was within management's control.\n\nAn item no longer has to be both unusual in nature and infrequent in occurrence, the old test for extraordinary items; one or the other is enough.\n\nApplied here: the uninsured storm loss on the county marina is displayed as an unusual or infrequent item. The notes name the program or function that operated the marina and state that the storm was outside management's control. Neither of the other disclosures in the choices applies: governments generally pay no income tax, and the loss is a Year 2 event, not a correction of earlier statements, so there is no restatement table. See [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
+      "followups": [
+        "What made an item extraordinary before GASB 103?",
+        "Is an error correction ever an unusual or infrequent item?",
+        "What other disclosures did GASB 103 change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00959.mcq-explain-choices": 1,
+    "MCQ-BAR-00959.mcq-concept": 1,
+    "MCQ-BAR-00959.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01431",
+  "hash": "4c1a51f2b58d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01431.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no further tests of the credit check are needed. An automated control performs the same way every time, so one test, combined with evidence that general IT controls kept its program unchanged and prevented bypass all year, supports reliance for the whole period.\n\n**No further tests of the credit check.** This is the answer. The April test showed that the control works as designed, and the general IT controls show that from January through December no one changed the program or could bypass it. Together they cover the year.\n\n**A second test at year-end.** A second test would be needed only if the auditor lacked evidence that the program stayed the same after April. Here the tests of the general IT controls provide that evidence, so a retest adds nothing. Treating every interim test as needing a year-end update leads here.\n\n**Tests of a sample of orders from each month.** Sampling through the year suits a manual control, whose performance can vary with the person, the day, and the workload. An automated control does not vary as long as its program is unchanged.\n\n**Management's representation that the program was unchanged.** A representation is not evidence that a control operated effectively. The auditor already has better evidence: its own tests of the general IT controls.\n\nThe 48,000 orders are an extra fact. Volume matters for manual controls, not for an automated control backed by effective general IT controls.",
+      "followups": [
+        "What if the credit check program changed in August?",
+        "How would weak general IT controls change this testing?",
+        "What if users could override the credit block?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01431.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a key difference between automated and manual controls: how much testing it takes to rely on them. The idea is that a computer does exactly what its program tells it, every time. If the program works once and does not change, it works every time.\n\nThe rule: because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if general IT controls show that the program was not changed and the control was not bypassed. If the general IT controls are weak, the auditor cannot simply rely on the automated control and must test it more extensively or get the evidence another way. Manual controls are different: they are subject to error, fatigue, and inconsistency, so one good instance says little about the rest.\n\nApplied to Kodiak: the auditor tested the credit check in April with an order over the limit and one under it, and both were handled as designed. Its tests of the general IT controls show no changes to the program and no way to bypass it from January through December. That combination covers the full year. The 48,000 orders change nothing, since the control treats each one the same way.\n\nSee [Automated and Manual Controls](/aud/internal-control/information-technology-controls#automated-and-manual-controls).",
+      "followups": [
+        "Which general IT controls matter most for automated controls?",
+        "How do manual controls depend on system reports?",
+        "When is a manual control better than an automated one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01431.mcq-explain-choices": 1,
+    "MCQ-AUD-01431.mcq-concept": 1
+  }
+}

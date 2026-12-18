@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01078",
+  "hash": "35f467d7f4d9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is That each approved request was set up in the system as approved. A trace can find only what lies in the direction it runs, and this one runs forward from approved requests.\n\n**That every treasury system account is backed by an approved request.** This is the conclusion a forward trace cannot reach. The CPA started from requests, so an account set up without any request could never be selected. To test this, the CPA would start from the system's list of active accounts and work back to a request for each.\n\n**That each approved request was set up in the system as approved.** This is what the trace shows. For each of 10 approved requests, the CPA found an account with exactly the approved access, so the procedure carried out what was approved in these instances.\n\n**That access is removed promptly when users leave Bear.** Removal is a separate procedure. The CPA would test it by starting from HR's list of departures and looking for each person's account.\n\n**That no user's access exceeds what his or her job requires.** The trace compares each account with what was approved, not with what the job needs. An approval could itself be too generous, and access added later outside the request process would never be selected.\n\n| Direction | Starts from | Can find |\n|---|---|---|\n| Forward | Approved requests, HR's departures | Events the procedure failed to handle |\n| Backward | The system's active accounts | Accounts with no approval or no current owner |",
+      "followups": [
+        "How would the CPA find accounts set up without a request?",
+        "Where should a trace of terminations start?",
+        "Does this walkthrough show the control operated all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the starting point of a trace decides what it can find.\n\nThe idea: a procedure has a beginning, the event that should set it off, and an end, the record it should produce. The CPA can follow an instance in either direction, and each direction can see only some problems.\n\nThe rule: to learn whether every event that should set off the procedure did, start from an independent record of those events and follow each one forward. To learn whether everything in the system is supported, start from the system and work back. Starting from the system finds what the forward direction cannot: accounts set up outside the normal process, accounts for contractors HR never knew about, and test or vendor accounts that no one owns.\n\nApplied to Bear: the CPA started from approved requests in the ticketing system and followed each to the treasury system. Every request led to an account with exactly the approved access, so in these instances the procedure did what was approved. But the trace could never select an account with no request behind it, so it says nothing about unauthorized accounts. To look for those, the CPA would pick accounts from the treasury system's list of active users and match each to an approved request and a current employee or contractor.\n\nSee [Choosing Where to Start a Trace](/isc/security/security-testing#choosing-where-to-start-a-trace).",
+      "followups": [
+        "Why can't IT's own tickets test whether every departure was handled?",
+        "What kinds of accounts does a backward trace usually turn up?",
+        "Which CC6 criterion covers accounts created without approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01078.mcq-explain-choices": 1,
+    "MCQ-ISC-01078.mcq-concept": 1
+  }
+}

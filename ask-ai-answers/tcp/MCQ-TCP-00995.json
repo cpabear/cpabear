@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00995",
+  "hash": "356121ca5222",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $77,000. Outside basis goes up for every item of income, taxable or tax-exempt, and for an increase in the partner's share of liabilities. It goes down for distributions and for every deduction and nondeductible expense.\n\n**$77,000.** This is the answer. The increases are the $25,000 share of ordinary income, $3,000 of tax-exempt interest, and the $15,000 increase in Jamie's share of liabilities, which is treated as a cash contribution: $60,000 + $43,000 = $103,000. The $20,000 distribution brings it to $83,000, and his $4,000 share of charitable contributions and $2,000 share of nondeductible penalties bring it to $77,000.\n\n**$79,000.** This leaves out the nondeductible penalties. They never reduce anyone's taxable income, but they are still Jamie's share of money the partnership spent, so they reduce his outside basis. The rule is the mirror image of tax-exempt interest, which increases basis though it is never taxed.\n\n**$81,000.** This leaves out the charitable contributions. A partnership does not deduct them in figuring ordinary income; it states them separately so each partner can claim a share. That share still reduces outside basis like any other deduction.\n\n**$101,000.** This adds the $24,000 guaranteed payment. A guaranteed payment is income to Jamie as if he were an outsider, and Grizzly deducted it before figuring the $25,000 share of ordinary income. Jamie received it in cash, so it neither increases nor decreases his basis.\n\n| Item | Effect on basis |\n|---|---|\n| Ordinary income | +$25,000 |\n| Tax-exempt interest | +$3,000 |\n| Increase in share of liabilities | +$15,000 |\n| Cash distribution | -$20,000 |\n| Charitable contributions | -$4,000 |\n| Nondeductible penalties | -$2,000 |\n| **Ending basis** | **$77,000** |",
+      "followups": [
+        "What if Jamie's share of liabilities had decreased instead?",
+        "How do I find my liability share on the K-1?",
+        "What happens when a loss is larger than my basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner keeps track of outside basis, the basis in the partnership interest itself. The idea is that outside basis measures the partner's after-tax investment. Anything that adds to that investment raises it, whether or not it was taxed, and anything that takes it back out lowers it.\n\nThe rule, from the chapter's table:\n\n- **Increases:** cash and property contributed, the distributive share of taxable income and gains, the share of tax-exempt income, and an increase in the share of partnership liabilities, treated as a cash contribution.\n- **Decreases:** cash and property distributed, the share of losses and deductions, the share of nondeductible expenses, and a decrease in the share of liabilities, treated as a cash distribution.\n\nApply the increases first, then distributions, then losses and deductions, and never go below zero.\n\nFor Jamie, the increases are $25,000 + $3,000 + $15,000 = $43,000, bringing basis to $103,000. The $20,000 distribution leaves $83,000, and the $4,000 of charitable contributions and $2,000 of nondeductible penalties leave $77,000. His basis is large enough that the ordering does not limit anything here. The guaranteed payment is the one item that does not count: Jamie reports it as income, Grizzly deducted it before figuring his share, and the cash simply passed to him.\n\nThe chapter's table is in [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "followups": [
+        "Why does tax-exempt income increase outside basis?",
+        "Can outside basis ever go below zero?",
+        "How does a property contribution change outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00995.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $60,000.\n2. **Add the increases.** Ordinary income of $25,000, tax-exempt interest of $3,000, and the $15,000 increase in Jamie's share of liabilities: $60,000 + $25,000 + $3,000 + $15,000 = $103,000.\n3. **Subtract distributions.** $103,000 - $20,000 = $83,000.\n4. **Subtract deductions and nondeductible expenses.** $83,000 - $4,000 - $2,000 = $77,000.\n5. **Set aside what does not count.** The $24,000 guaranteed payment is income to Jamie and was already deducted in figuring his share of ordinary income, so it does not enter the schedule.\n\nJamie's outside basis is $77,000. On the exam, list every K-1 item in two columns, increases and decreases, before adding anything up.",
+      "followups": [
+        "Where does a guaranteed payment appear on the K-1?",
+        "Would the order matter if Jamie had a large loss?",
+        "Is the guaranteed payment subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00995.mcq-explain-choices": 1,
+    "MCQ-TCP-00995.mcq-concept": 1,
+    "MCQ-TCP-00995.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00308",
+  "hash": "f1bf88a7d94a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The amount realized is $245,000 and the adjusted basis is $185,000.\n\n**($80,000).** This leaves out the $140,000 mortgage: $120,000 - $15,000 = $105,000, and $105,000 - $185,000 = an $80,000 loss. Debt that the buyer takes the property subject to is part of the amount realized, just like debt the buyer assumes.\n\n**$15,000.** This leaves the $45,000 of depreciation in basis: $200,000 + $30,000 = $230,000, and $245,000 - $230,000 = $15,000. Depreciation reduces adjusted basis, so the basis is $185,000, not $230,000.\n\n**$60,000.** This is the answer. Amount realized: $120,000 + $140,000 - $15,000 = $245,000. Adjusted basis: $200,000 + $30,000 - $45,000 = $185,000. Realized gain: $245,000 - $185,000 = $60,000.\n\n**$90,000.** This leaves the $30,000 deck out of basis: $200,000 - $45,000 = $155,000, and $245,000 - $155,000 = $90,000. A deck is an improvement, and improvements increase adjusted basis.\n\nEach wrong choice drops exactly one item: the mortgage from the amount realized, or the depreciation or the deck from the basis.",
+      "followups": [
+        "What if the buyer had formally assumed the mortgage instead?",
+        "Why does depreciation reduce Drew's basis?",
+        "What if Drew sold the house for less than $185,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the two halves of the gain formula:\n\nGain or loss = amount realized - adjusted basis\n\nEach half has its own adjustments, and the question tests both.\n\n**Amount realized** is everything the seller receives, less selling expenses. It includes any debt of the seller that the buyer assumes or takes the property subject to. Either way, the mortgage goes with the house as part of the price, so it counts the same as cash.\n\n**Adjusted basis** is the seller's cost, increased by improvements and reduced by depreciation. The deck is an improvement, so it adds to basis. The depreciation reduces basis, because Drew has already recovered that much of his cost through deductions.\n\n| Amount realized | | Adjusted basis | |\n|---|---:|---|---:|\n| Cash | $120,000 | Cost | $200,000 |\n| Mortgage taken subject to | 140,000 | Deck | 30,000 |\n| Selling expenses | (15,000) | Depreciation | (45,000) |\n| Total | $245,000 | Total | $185,000 |\n\nDrew's realized gain is $245,000 - $185,000 = $60,000. The question asks only for the realized gain; how it is taxed as the sale of rental property is a separate step. See [Computing Gain or Loss](/reg/property-transactions/gains-and-losses#computing-gain-or-loss).",
+      "followups": [
+        "What is the difference between realized and recognized gain?",
+        "Is Drew's gain on the rental house a capital gain?",
+        "What are examples of selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00308.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up what Drew receives.** $120,000 of cash + the $140,000 mortgage the buyer takes the house subject to = $260,000.\n2. **Subtract the selling expenses.** $260,000 - $15,000 = $245,000 amount realized.\n3. **Start basis at cost and add the improvement.** $200,000 + $30,000 deck = $230,000.\n4. **Subtract the depreciation.** $230,000 - $45,000 = $185,000 adjusted basis.\n5. **Compute the gain.** $245,000 - $185,000 = $60,000.\n\nWork the two halves separately and label each number as part of the amount realized or part of the basis. Each wrong choice here comes from dropping one item from one side.",
+      "followups": [
+        "What if Drew had claimed $60,000 of depreciation?",
+        "What if the buyer paid partly in stock instead of cash?",
+        "What if the deck had cost $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00308.mcq-explain-choices": 1,
+    "MCQ-REG-00308.mcq-concept": 1,
+    "MCQ-REG-00308.mcq-steps": 1
+  }
+}

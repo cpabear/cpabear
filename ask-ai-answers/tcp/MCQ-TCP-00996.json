@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00996",
+  "hash": "f59e6f5a4b90",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $128,000; $200,000. A §721 contribution is tax-free, the partnership takes a carryover basis in the property, and the contributing partner's outside basis is the property's basis less the liability the partnership takes over, plus the partner's own share of that liability.\n\n**$128,000; $200,000.** This is the answer. Polar's outside basis is $200,000 - $120,000 + 40% × $120,000 = $128,000. Its net relief of $72,000 is less than its $200,000 basis, so it recognizes no gain, and Kodiak takes the warehouse at Polar's $200,000 basis.\n\n**$128,000; $350,000.** This gets Polar's outside basis right but gives Kodiak the warehouse's FMV. A partnership's inside basis in contributed property is carryover basis from the partner, so the $150,000 of built-in gain stays in the property.\n\n**$200,000; $200,000.** This ignores the mortgage. Two things happen at once: Polar is relieved of the whole $120,000 debt, a deemed cash distribution, and picks up a 40% share of the same debt as a partnership liability, a deemed cash contribution. Only the net relief, $72,000, reduces Polar's basis.\n\n**$278,000; $350,000.** This starts from the warehouse's FMV, $350,000 - $120,000 + $48,000, as if Polar had sold the warehouse and taken a cost basis. Under §721, Polar recognizes no gain, so neither basis steps up to value.\n\nPolar's net liability relief would produce gain only if it exceeded Polar's $200,000 basis. The other partner gains basis too: Grizzly's $345,000 of cash plus its 60% share of the mortgage, $72,000, gives it an outside basis of $417,000.",
+      "followups": [
+        "What if Polar's basis in the warehouse were only $50,000?",
+        "Does Kodiak tack Polar's holding period for the warehouse?",
+        "How would a recourse mortgage be shared here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a contribution of mortgaged property under §721. The idea: contributing property for a partnership interest is not a taxable event, so the property's basis carries over to the partnership and into the partner's interest. Debt is the complication. When the partnership takes over a partner's mortgage, the partner is treated as receiving cash for the debt it no longer owes, and also as contributing cash for its share of the debt it now bears as a partner.\n\nThe rule:\n\n- **Partner's outside basis** = basis of property and cash contributed - liabilities the partnership assumes from the partner + the partner's share of all partnership liabilities.\n- **Partnership's inside basis** = carryover basis from the partner.\n- **Gain** arises only if the net liability relief exceeds the partner's basis.\n\nHere, Polar is relieved of $120,000 and picks up 40% of it, $48,000, for net relief of $72,000. That is less than its $200,000 basis, so there is no gain, and its outside basis is $200,000 - $72,000 = $128,000. Kodiak's basis in the warehouse is Polar's $200,000. The other partner benefits too: Grizzly's 60% share of the mortgage, $72,000, is treated as a cash contribution by Grizzly.\n\nSee [Contributions of Property (§721)](/tcp/entity-tax-compliance/partnerships#contributions-of-property-721).",
+      "followups": [
+        "What happens if net relief exceeds the partner's basis?",
+        "How is gain from excess liability relief treated?",
+        "Why is there no control requirement for partnerships?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00996.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the basis of what Polar contributed.** The warehouse's adjusted basis is $200,000.\n2. **Subtract the liability Kodiak takes over.** $200,000 - $120,000 = $80,000.\n3. **Add Polar's share of the same liability.** Nonrecourse debt is shared by profit ratios: 40% × $120,000 = $48,000. $80,000 + $48,000 = $128,000.\n4. **Check for gain.** Net relief is $120,000 - $48,000 = $72,000, less than the $200,000 basis, so there is no gain.\n5. **Find Kodiak's basis.** Carryover from Polar: $200,000. The FMV does not matter.\n\nThe answer is $128,000; $200,000. On the exam, net the liability relief against the liability share before comparing it with basis.",
+      "followups": [
+        "What is Grizzly's outside basis after its cash contribution?",
+        "Who is taxed on the built-in gain if Kodiak sells?",
+        "Would Polar's answer change with a 60% interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00996.mcq-explain-choices": 1,
+    "MCQ-TCP-00996.mcq-concept": 1,
+    "MCQ-TCP-00996.mcq-steps": 1
+  }
+}

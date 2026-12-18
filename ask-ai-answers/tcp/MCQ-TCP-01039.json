@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01039",
+  "hash": "2fdfb929c011",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Alex reports all $20,000 and Pat reports none. A grantor who can borrow trust income or corpus without adequate interest or security holds an administrative power under §675, so the trust is a grantor trust and all of its income is taxed to him.\n\n**Alex reports all $20,000, and Pat reports none.** This is the answer. The Code ignores a grantor trust for income tax purposes, so Alex reports the interest as if he owned the bonds himself. It does not matter that he has not borrowed anything: holding the power is enough. The $12,000 paid to Pat is treated as Alex's own transfer to her, not as a distribution that carries income out.\n\n**Pat reports $12,000, and Alex reports $8,000.** This taxes Alex only on what the trust keeps, as if the conduit rules applied with Alex standing in for the trust. In a grantor trust nothing is carried out to a beneficiary; every item belongs to the grantor.\n\n**Pat reports $12,000, and the trust reports $8,000.** These are the usual rules for a trust that is not a grantor trust: it deducts what it distributes and pays tax on what it keeps. They would apply only if Alex held none of the powers or interests listed in §§673-677.\n\n**The trust reports all $20,000, and Pat reports none.** A grantor trust pays no income tax. It reports its items to the grantor, through a Form 1041 that serves as an information return or through an optional reporting method, and the grantor pays the tax.\n\n| Interest taxed to | Grantor trust | Trust that is not a grantor trust |\n|---|---:|---:|\n| Alex | $20,000 | $0 |\n| Pat | $0 | $12,000 |\n| Trust | $0 | $8,000 |",
+      "followups": [
+        "Which other powers make a trust a grantor trust?",
+        "Does a 4% reversionary interest make a grantor trust?",
+        "How does a grantor trust report income to the grantor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests grantor trusts: when the grantor keeps enough control or benefit, the Code ignores the trust for income tax purposes.\n\nThe idea is that a grantor who can still reach the property, decide who enjoys it, or take it back has not really parted with it, so its income stays taxed to him. Under the rule, a trust is a grantor trust if the grantor holds any of the powers or interests in §§673-677: a reversionary interest worth more than 5% of the trust (§673), the power to control beneficial enjoyment (§674), certain administrative powers (§675), the power to revoke (§676), or income that may be paid to or accumulated for the grantor or the grantor's spouse (§677). All of a grantor trust's income, deductions, and credits are taxed to the grantor, not to the trust or the beneficiaries.\n\nAlex's power to borrow the trust's income and corpus without adequate interest or security is one of the §675 administrative powers, so the trust is a grantor trust even though he has never used it. He reports all $20,000 of interest. The $12,000 paid to Pat is his own transfer to her, so she reports nothing, and the trust pays no tax.\n\nThe chapter's section on [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts) lists each power with its Code section.",
+      "followups": [
+        "Is a revocable living trust a grantor trust?",
+        "What if income could be accumulated for Alex's wife?",
+        "Does a grantor trust still file Form 1041?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01039.mcq-explain-choices": 1,
+    "MCQ-TCP-01039.mcq-concept": 1
+  }
+}

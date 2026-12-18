@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01187",
+  "hash": "b514722db578",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,640,000. Property tax revenue belongs to the period for which it is levied, net of estimated uncollectible amounts, and in the general fund it must also be available, which for property taxes means collected within 60 days after year-end.\n\n**$5,400,000.** This counts only cash collected during fiscal Year 2. Under modified accrual, the $240,000 collected from July 1 through August 29, Year 2, within 60 days after year-end, is available and is also revenue of fiscal Year 2.\n\n**$5,640,000.** This is the answer: the net levy of $6,000,000 - $120,000 = $5,880,000, less the $240,000 that will be collected more than 60 days after year-end. Equivalently, $5,400,000 + $240,000 = $5,640,000.\n\n**$5,730,000.** This adds the $90,000 received in June for the fiscal Year 3 levy: $5,640,000 + $90,000. Property taxes collected before the period for which they are levied are a deferred inflow of resources on both bases.\n\n**$5,880,000.** This is the accrual-basis revenue, the full net levy, which the government-wide statements report. The general fund also applies the availability test, so the $240,000 to be collected later in fiscal Year 3 is a deferred inflow (unavailable revenue).",
+      "followups": [
+        "When does the last $240,000 become general fund revenue?",
+        "What entry moves it out of revenue at June 30?",
+        "Would the $90,000 be revenue government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests property tax revenue on the modified accrual basis, which layers the availability test on top of the accrual rule.\n\nThe accrual rule: property tax revenue belongs to the period for which the taxes are levied, net of estimated uncollectible amounts. The availability test: in a governmental fund, the taxes must also be collected during the year or soon enough afterward to pay the year's liabilities, which for property taxes generally means within 60 days after year-end.\n\n| Component | Amount | General fund |\n|---|--:|---|\n| Collected during fiscal Year 2 | $5,400,000 | Revenue |\n| Collected July 1 through August 29, Year 2 | 240,000 | Revenue |\n| Collected later in fiscal Year 3 | 240,000 | Deferred inflow (unavailable revenue) |\n| Estimated uncollectible: $6,000,000 × 2% | 120,000 | Allowance |\n| Received in June for the fiscal Year 3 levy | 90,000 | Deferred inflow |\n\nA shortcut for the general fund: levy, less estimated uncollectible, less the amount collected after the availability period: $6,000,000 - $120,000 - $240,000 = $5,640,000. The $90,000 belongs to another levy altogether and is deferred until fiscal Year 3 on both bases. See [Example](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example).",
+      "followups": [
+        "What would the government-wide statements report?",
+        "What entry recognizes the deferred $240,000 later?",
+        "What entry does the county record for the $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01187.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the allowance.** $6,000,000 × 2% = $120,000.\n2. **Compute the net levy.** $6,000,000 - $120,000 = $5,880,000, the accrual-basis revenue.\n3. **Remove the amount not available.** The $240,000 expected later in fiscal Year 3 is collected more than 60 days after year-end: $5,880,000 - $240,000 = $5,640,000.\n4. **Check against collections.** $5,400,000 during the year + $240,000 within 60 days = $5,640,000.\n5. **Exclude the next levy.** The $90,000 received for fiscal Year 3 is a deferred inflow.\n\nThe answer is $5,640,000.\n\nOn the exam, compute the general fund amount two ways, from the net levy down and from collections up. When both give the same total, you have not missed an item.",
+      "followups": [
+        "Where is the $120,000 allowance reported?",
+        "Why does the $90,000 not count in either view?",
+        "How would the government-wide entry for the levy look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01187.mcq-explain-choices": 1,
+    "MCQ-BAR-01187.mcq-concept": 1,
+    "MCQ-BAR-01187.mcq-steps": 1
+  }
+}

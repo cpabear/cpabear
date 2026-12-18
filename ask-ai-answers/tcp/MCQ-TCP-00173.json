@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00173",
+  "hash": "33202bd49459",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Alex's basis is $70,000 for figuring gain and $40,000 for figuring loss, and a $42,000 sale falls between them.\n\n**$0.** This is the answer. The gift is valued at the mean of the day's high and low: ($36 + $44) ÷ 2 = $40 a share, or $40,000, less than the grandmother's $70,000 basis. So Alex has two bases. For gain, $70,000: $42,000 is less, so there is no gain. For loss, $40,000: $42,000 is more, so there is no loss.\n\n**$1,000 loss.** This uses the $43 closing price as the FMV at the gift date: $42,000 - $43,000. Listed stock is valued at the mean of the day's high and low, $40 a share, so the basis for loss is $40,000.\n\n**$2,000 gain.** This uses the $40,000 FMV at the gift date to figure a gain: $42,000 - $40,000. The FMV basis applies only in figuring a loss. For gain, Alex uses his grandmother's $70,000 basis, which the sale price does not exceed.\n\n**$28,000 loss.** This uses the grandmother's $70,000 basis to figure a loss: $70,000 - $42,000. When gifted property is worth less than the donor's basis at the gift, the donee's basis for loss is the lower FMV at the date of the gift.\n\nThe $30,000 decline before the gift is lost for good. The grandmother could have deducted it by selling the stock herself and giving Alex the cash.",
+      "followups": [
+        "What if Alex had sold the shares for $35,000?",
+        "What if Alex had sold them for $75,000?",
+        "Why doesn't the closing price set the value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how listed stock is valued on the date of a gift, and the dual basis of gifted property worth less than the donor's basis.\n\n**Valuation.** Stock traded on an exchange is valued at the mean of the highest and lowest quoted selling prices on the gift date, not at the close: ($36 + $44) ÷ 2 = $40 a share, or $40,000 for 1,000 shares.\n\n**Dual basis.** When the FMV at the gift date is below the donor's basis, the donee has two bases, which keeps a donor from passing a built-in loss to someone else:\n\n| Purpose | Basis | Alex's figure |\n|---|---|---:|\n| Figuring gain | Donor's basis | $70,000 |\n| Figuring loss | FMV at the gift date, if lower | $40,000 |\n\nThe sale price decides which applies. Above $70,000, Alex has a gain; below $40,000, a loss; between the two, neither. His $42,000 sale is between them, so he recognizes no gain or loss.\n\nThe valuation rule matters to the answer: using the $43 close would put the loss basis at $43,000 and create a $1,000 loss. See [Giving Property With a Loss](/tcp/gift-taxation/#giving-property-with-a-loss).",
+      "followups": [
+        "What happens to the $30,000 decline before the gift?",
+        "Should the grandmother have sold the shares first?",
+        "How is the value set if the stock did not trade?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the shares at the gift date.** Mean of high and low: ($36 + $44) ÷ 2 = $40. 1,000 × $40 = $40,000.\n2. **Compare with the donor's basis.** $40,000 is less than $70,000, so the dual-basis rule applies.\n3. **Test for gain.** The basis for gain is $70,000. The $42,000 sale price is below it, so there is no gain.\n4. **Test for loss.** The basis for loss is $40,000. The $42,000 sale price is above it, so there is no loss.\n5. **Conclude.** The sale falls between the two bases: no gain or loss.\n\nAnswer: $0.\n\nOn the exam, a sale price between the donor's basis and the lower FMV always means no gain or loss. Find the FMV with the high-low mean first, since the lower edge of that range depends on it.",
+      "followups": [
+        "What if the grandmother had paid gift tax?",
+        "At what sale price would Alex have a loss?",
+        "What if the shares were worth $80,000 at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00173.mcq-explain-choices": 1,
+    "MCQ-TCP-00173.mcq-concept": 1,
+    "MCQ-TCP-00173.mcq-steps": 1
+  }
+}

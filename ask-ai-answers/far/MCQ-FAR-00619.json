@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00619",
+  "hash": "e0ccde7783ce",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00619.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Goodwill is the total fair value of Kodiak, the price plus the noncontrolling interest, less the fair value of its identifiable net assets, and a public business entity carries it without amortization.\n\n**$105,000.** This compares Grizzly's $560,000 price with only its 70% share of the identifiable net assets: $560,000 - (70% × $650,000) = $560,000 - $455,000 = $105,000. That leaves out the noncontrolling interest's share of goodwill. U.S. GAAP measures the noncontrolling interest at its $240,000 fair value, so goodwill is measured for all of Kodiak.\n\n**$120,000.** This amortizes the $150,000 of goodwill over 10 years and deducts two years: $150,000 - (2 × $15,000) = $120,000. Amortizing goodwill over 10 years or less is an alternative for private companies and not-for-profit entities. Grizzly is a public business entity, so it does not amortize goodwill.\n\n**$150,000.** This is the answer: ($560,000 + $240,000) - $650,000 = $150,000. The impairment tests found nothing in Year 1 or Year 2, so goodwill is still $150,000 at December 31, Year 2.\n\n**$300,000.** This measures goodwill against Kodiak's $500,000 book value: $800,000 - $500,000. Goodwill is the excess over fair value. The $150,000 by which the net assets' fair value exceeds their book value is assigned to the individual assets, not to goodwill.\n\nKodiak's $500,000 book value is there to distract; the goodwill formula never uses it.",
+      "followups": [
+        "How would IFRS's proportionate share option change goodwill here?",
+        "Where does goodwill appear in each year's elimination entry?",
+        "Why does the noncontrolling interest enter the goodwill formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00619.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill is measured on the acquisition date and what happens to it afterward.\n\nGoodwill is what an acquirer pays for that cannot be identified as a separate asset, such as an assembled workforce and expected synergies. Because it cannot be valued directly, it is measured as a residual:\n\nGoodwill = (consideration transferred + noncontrolling interest at fair value) - fair value of the identifiable net assets\n\nUnder U.S. GAAP the noncontrolling interest enters the formula at fair value, so goodwill covers all of Kodiak, not just Grizzly's 70%: ($560,000 + $240,000) - $650,000 = $150,000. Book value plays no part. The $150,000 by which the net assets' fair value exceeds their book value is assigned to Kodiak's individual assets.\n\nAfter the acquisition, goodwill is not amortized. It is tested for impairment at least annually at the reporting unit level. Private companies and not-for-profit entities may elect to amortize it straight-line over 10 years or less, but Grizzly is a public business entity, so that alternative is closed to it.\n\nWith no impairment in Year 1 or Year 2, goodwill stays at $150,000 at December 31, Year 2. The consolidation worksheet records it again each year as part of the investment elimination. See [Goodwill and Bargain Purchases](/far/special-topics-and-transactions/business-combinations#goodwill-and-bargain-purchases).",
+      "followups": [
+        "Why can't goodwill be measured against Kodiak's book value?",
+        "Can a company ever record internally generated goodwill?",
+        "What happens when the goodwill formula gives a negative number?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00619.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total fair value of Kodiak.** Consideration of $560,000 + noncontrolling interest at fair value of $240,000 = $800,000.\n2. **Subtract the fair value of the identifiable net assets.** $800,000 - $650,000 = $150,000 of goodwill at acquisition. Kodiak's $500,000 book value is not used.\n3. **Carry goodwill forward.** Grizzly is a public business entity, so it does not amortize goodwill. It tests it for impairment instead, and the Year 1 and Year 2 tests found none.\n4. **Report the balance.** Goodwill at December 31, Year 2, is $150,000.\n\nOn the exam, check what kind of entity the acquirer is before you carry goodwill forward. \"Public business entity\" rules out the 10-year amortization alternative.",
+      "followups": [
+        "What if Grizzly were a private company electing amortization?",
+        "How is the $150,000 excess over book value assigned?",
+        "What would the noncontrolling interest be under IFRS's option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00619.mcq-explain-choices": 1,
+    "MCQ-FAR-00619.mcq-concept": 1,
+    "MCQ-FAR-00619.mcq-steps": 1
+  }
+}

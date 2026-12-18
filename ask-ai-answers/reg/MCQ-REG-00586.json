@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00586",
+  "hash": "48d6b1aab69d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000. Victor must pay the lesser of 90% of his 2026 tax ($45,000) or 110% of his 2025 tax ($44,000), and the 110% figure applies because his 2025 AGI exceeded $150,000.\n\n**$36,000.** This applies the 90% figure to the prior year's tax: 90% × $40,000. The 90% safe harbor is based on the current year's tax. The prior-year safe harbor is 100% of last year's tax, or 110% for a high-income taxpayer.\n\n**$40,000.** This is 100% of the 2025 tax. Because Victor's 2025 AGI of $180,000 exceeded $150,000, the prior-year safe harbor rises to 110%.\n\n**$44,000.** This is the answer. Current-year safe harbor: 90% × $50,000 = $45,000. Prior-year safe harbor: 110% × $40,000 = $44,000. He needs to meet only the lesser, $44,000, or $11,000 by each due date.\n\n**$45,000.** This is 90% of the current year's tax. The prior-year safe harbor, $44,000, is lower, and Victor needs to meet only the lower one.\n\nPaying $44,000 on time avoids the penalty even though Victor will owe $50,000 - $44,000 = $6,000 more with his return.",
+      "followups": [
+        "What if Victor's 2025 AGI were $140,000?",
+        "What if Victor's 2026 tax were $45,000?",
+        "Is the underpayment penalty deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the safe harbors for the underpayment penalty.\n\nA taxpayer avoids the penalty by paying, through withholding and timely estimates, at least the lesser of:\n\n| Safe harbor | Requirement | Victor |\n|---|---|---:|\n| Current year | 90% of this year's tax | 90% × $50,000 = $45,000 |\n| Prior year | 100% of last year's tax | Replaced by the 110% rule |\n| Prior year, high income | 110% of last year's tax if last year's AGI exceeded $150,000 ($75,000 MFS) | 110% × $40,000 = $44,000 |\n\nThe prior-year harbor gives the taxpayer a target known in advance, since last year's tax is already on a filed return; a high-income taxpayer just has to add 10% to it. It requires a prior-year return for a full 12-month year, which Victor has.\n\nVictor's lesser amount is $44,000, paid as $11,000 by each of the four due dates. The rest of his tax, $6,000, is due with the return, with no penalty. See [When the Penalty Applies](/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies).",
+      "followups": [
+        "What if Victor had no tax liability for 2025?",
+        "What if the tax due after payments were under $1,000?",
+        "How is the penalty rate set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00586.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Current-year safe harbor.** 90% × $50,000 = $45,000.\n2. **Prior-year safe harbor.** His 2025 return covered a full year. His 2025 AGI of $180,000 exceeds $150,000, so use 110%: 110% × $40,000 = $44,000.\n3. **Take the lesser.** $44,000 is less than $45,000.\n4. **Spread it over the installments.** $44,000 ÷ 4 = $11,000 by each due date.\n5. **Answer.** $44,000. The remaining $50,000 - $44,000 = $6,000 is paid with the 2026 return, with no penalty.\n\nOn the exam, check the prior year's AGI before using 100%. Above $150,000 ($75,000 for married filing separately), the prior-year figure is 110%.",
+      "followups": [
+        "What if Victor paid it all in the fourth quarter?",
+        "Would wage withholding from a part-time job help?",
+        "What if Victor filed married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00586.mcq-explain-choices": 1,
+    "MCQ-REG-00586.mcq-concept": 1,
+    "MCQ-REG-00586.mcq-steps": 1
+  }
+}

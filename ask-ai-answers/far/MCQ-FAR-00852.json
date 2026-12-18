@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00852",
+  "hash": "1fd61a0f84cc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.00 times. Fixed asset turnover is net sales divided by average net fixed assets. Net PP&E was $2,000,000 - $800,000 = $1,200,000 at January 1 and $2,400,000 - $1,000,000 = $1,400,000 at December 31, an average of $1,300,000, so turnover is $3,900,000 ÷ $1,300,000 = 3.00 times.\n\n**1.77 times.** This uses average PP&E at cost: ($2,000,000 + $2,400,000) ÷ 2 = $2,200,000, and $3,900,000 ÷ $2,200,000 = 1.77. The ratio uses net fixed assets, after accumulated depreciation.\n\n**2.79 times.** This uses ending net PP&E: $3,900,000 ÷ $1,400,000 = 2.79. Sales are earned over the whole year, so they are compared with the average net fixed assets used during it.\n\n**3.00 times.** This is the answer.\n\n**3.25 times.** This uses beginning net PP&E: $3,900,000 ÷ $1,200,000 = 3.25. The assets added during the year also helped produce sales, so the ratio uses the average of the beginning and ending balances.\n\nThe $2,600,000 of average total assets is there to distract. It belongs in total asset turnover, $3,900,000 ÷ $2,600,000 = 1.50 times, which measures how efficiently Panda uses all of its assets, not just its plant.",
+      "followups": [
+        "Why use net PP&E instead of cost?",
+        "What does a low fixed asset turnover suggest?",
+        "How does fixed asset turnover differ from total asset turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Fixed asset turnover measures how many dollars of sales a company produces from each dollar invested in property, plant, and equipment. It is an activity ratio, and the chapter notes it is especially useful for capital-intensive businesses such as manufacturers and utilities, where plant is the main investment.\n\nFixed asset turnover = net sales ÷ average net fixed assets\n\nTwo parts of the denominator matter:\n\n- **Net, not cost.** Fixed assets are measured after accumulated depreciation, at their carrying amount on the balance sheet.\n- **Average, not one date.** Sales are a flow earned over the whole year, so they are compared with the average of the beginning and ending balances, the plant actually in use during the year.\n\nFor Panda:\n\n| | January 1 | December 31 |\n|---|---:|---:|\n| PP&E at cost | $2,000,000 | $2,400,000 |\n| Accumulated depreciation | (800,000) | (1,000,000) |\n| Net PP&E | $1,200,000 | $1,400,000 |\n\nAverage net PP&E is ($1,200,000 + $1,400,000) ÷ 2 = $1,300,000, so turnover is $3,900,000 ÷ $1,300,000 = 3.00 times. A higher number means more sales from the same plant; a low one may indicate over-investment or unused capacity. Total asset turnover, by contrast, divides by all assets: $3,900,000 ÷ $2,600,000 = 1.50 times. See [Fixed Asset Turnover](/far/specialized-reporting/financial-ratio-analysis#fixed-asset-turnover).",
+      "followups": [
+        "Does DuPont analysis use fixed or total asset turnover?",
+        "Which industries rely most on fixed asset turnover?",
+        "Why is a higher fixed asset turnover better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00852.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute beginning net PP&E.** $2,000,000 - $800,000 = $1,200,000.\n2. **Compute ending net PP&E.** $2,400,000 - $1,000,000 = $1,400,000.\n3. **Average them.** ($1,200,000 + $1,400,000) ÷ 2 = $1,300,000.\n4. **Divide net sales by the average.** $3,900,000 ÷ $1,300,000 = 3.00 times.\n5. **Set aside the total assets.** Average total assets of $2,600,000 belong in total asset turnover, $3,900,000 ÷ $2,600,000 = 1.50 times. Fixed asset turnover is higher because net PP&E is only part of total assets.\n\nOn the exam, when PP&E at cost and accumulated depreciation are given separately, net each date first, then average the net amounts.",
+      "followups": [
+        "What would Panda's total asset turnover be?",
+        "What if accumulated depreciation ended at $1,200,000?",
+        "How does a higher turnover affect return on assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00852.mcq-explain-choices": 1,
+    "MCQ-FAR-00852.mcq-concept": 1,
+    "MCQ-FAR-00852.mcq-steps": 1
+  }
+}

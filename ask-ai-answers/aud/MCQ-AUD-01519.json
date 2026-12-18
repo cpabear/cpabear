@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01519",
+  "hash": "788fa3fd1ee9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.0 times. Inventory turnover is cost of goods sold divided by average inventory, so both the numerator and the denominator have to be the right ones.\n\n**4.5 times.** This divides cost of goods sold by year-end inventory alone: $5,400,000 ÷ $1,200,000 = 4.5. Turnover measures how many times the inventory held during the year was sold, so it uses the average of the beginning and ending balances.\n\n**6.0 times.** This is the answer. Average inventory is ($600,000 + $1,200,000) ÷ 2 = $900,000, and $5,400,000 ÷ $900,000 = 6.0 times.\n\n**8.0 times.** This divides sales by average inventory: $7,200,000 ÷ $900,000 = 8.0. Inventory is carried at cost, so the ratio compares it with cost of goods sold. Using sales mixes selling prices with costs and overstates turnover.\n\n**9.0 times.** This divides cost of goods sold by beginning inventory alone: $5,400,000 ÷ $600,000 = 9.0. Like the 4.5 figure, it uses one balance instead of the average.\n\nThe result matters for what the auditor does next. Turnover fell from 10.0 times to 6.0 times while products, suppliers, and sales volume stayed the same. Inventory grew much faster than cost of goods sold, the pattern that obsolete goods not written down, or quantities overstated in the count, would produce. The auditor plans more work on the valuation and existence of inventory.",
+      "followups": [
+        "What would a rise in inventory turnover suggest?",
+        "How does days' sales in receivables point to misstatements?",
+        "Which assertions does a fall in turnover point to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses inventory turnover in ratio analysis, and the ratio itself.\n\nThe idea: ratio analysis pays off when the auditor knows which way a misstatement would push a ratio. Obsolete goods that should have been written down, or quantities overstated in the count, swell inventory without adding to cost of goods sold. So turnover falls.\n\nThe rule: inventory turnover is cost of goods sold divided by average inventory. A fall, with no change in the business, points the auditor toward the valuation and existence of inventory.\n\nApplied to Grizzly:\n\n- Average inventory is ($600,000 + $1,200,000) ÷ 2 = $900,000.\n- Turnover is $5,400,000 ÷ $900,000 = 6.0 times.\n- In Year 1 it was 10.0 times.\n\nGrizzly's products, suppliers, and sales volume did not change, so nothing in the business explains why inventory doubled. That makes the fall a signal: the auditor treats the valuation and existence of inventory as higher-risk areas and plans more work there. Sales of $7,200,000 do not enter the ratio, since inventory is carried at cost.\n\nThese planning ratios use high-level data, so they point the auditor toward risks rather than prove a misstatement. See [Ratios That Point to Misstatements](/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements).",
+      "followups": [
+        "Why does turnover use cost of goods sold rather than sales?",
+        "Which assertions does rising days' sales in receivables point to?",
+        "How does a falling gross margin guide planning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01519.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the formula.** Inventory turnover = cost of goods sold ÷ average inventory.\n2. **Find average inventory.** ($600,000 + $1,200,000) ÷ 2 = $900,000.\n3. **Divide.** $5,400,000 ÷ $900,000 = 6.0 times.\n4. **Set aside what the ratio does not use.** Sales of $7,200,000 belong in other ratios, such as gross margin, not in turnover.\n5. **Read the change.** Turnover fell from 10.0 times in Year 1 to 6.0 times, with no change in products, suppliers, or volume. That points to the valuation and existence of inventory.\n\nTurnover is 6.0 times. On the exam, write the formula first, check that the numerator and the inventory are both at cost, and make sure the denominator is an average.",
+      "followups": [
+        "How would the answer change using year-end inventory only?",
+        "What does days' sales in receivables measure?",
+        "How does gross margin help in planning analytics?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01519.mcq-explain-choices": 1,
+    "MCQ-AUD-01519.mcq-concept": 1,
+    "MCQ-AUD-01519.mcq-steps": 1
+  }
+}

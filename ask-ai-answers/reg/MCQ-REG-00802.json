@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00802",
+  "hash": "4c699a24c897",
+  "answers": [
+    {
+      "id": "MCQ-REG-00802.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $15,000. The $70,000 distribution runs through all four layers: $20,000 from AAA, $10,000 from E&P as a dividend, $25,000 as a return of the remaining basis, and $15,000 as capital gain.\n\n**$10,000; $15,000.** This is the answer. The first $20,000 comes from AAA, tax free, and reduces Derek's basis from $45,000 to $25,000. The next $10,000 comes from accumulated E&P and is a dividend that does not reduce basis. The next $25,000 recovers the rest of his basis tax free. The last $70,000 - $20,000 - $10,000 - $25,000 = $15,000 is capital gain.\n\n**$10,000; $25,000.** This reduces stock basis by the dividend as well: $25,000 - $10,000 = $15,000 of basis left against the remaining $40,000 of the distribution, so $40,000 - $15,000 = $25,000 of gain. A distribution out of accumulated E&P is taxed as a dividend and does not reduce basis, so $25,000 of basis remains for the return-of-capital layer.\n\n**$25,000; $0.** This treats the amount by which the distribution exceeds basis as a dividend: $70,000 - $45,000 = $25,000. The dividend layer is limited to accumulated E&P, $10,000, and an amount beyond basis is capital gain, not a dividend.\n\n**$50,000; $0.** This treats everything beyond AAA as a dividend: $70,000 - $20,000 = $50,000. Only $10,000 of accumulated E&P is available, so the dividend layer stops there, and the rest goes to basis and then capital gain.\n\nDerek's stock basis ends at zero.",
+      "followups": [
+        "What if Kodiak had no accumulated E&P?",
+        "What if the distribution had been $50,000?",
+        "Why does the dividend not reduce Derek's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00802.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full ordering of a distribution from an S corporation that still has accumulated E&P from its C corporation years. Each layer reflects how the money was taxed before:\n\n| Order | Source | Why | Treatment |\n|---|---|---|---|\n| 1st | AAA | S income already taxed to the shareholder | Tax free to the extent of stock basis; reduces basis |\n| 2nd | Accumulated E&P | C income never taxed to shareholders | Dividend; does not reduce basis |\n| 3rd | Remaining stock basis | Return of the shareholder's investment | Tax free; reduces basis |\n| 4th | Excess | More than the investment | Capital gain |\n\nApply the layers to Derek's $70,000:\n\n| Layer | Amount | Derek's basis after |\n|---|---:|---:|\n| AAA | $20,000 | $25,000 |\n| E&P (dividend) | 10,000 | 25,000 |\n| Return of basis | 25,000 | 0 |\n| Capital gain | 15,000 | 0 |\n| Total | $70,000 | |\n\nSo Derek has $10,000 of dividend income and $15,000 of capital gain.\n\nThe common slip is to let the dividend layer reduce basis. A dividend is taxed as income when received, so reducing basis for it too would tax the same dollars twice. Keep basis untouched through the E&P layer. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "followups": [
+        "How is AAA increased before a year-end distribution?",
+        "Does tax-exempt interest go into AAA?",
+        "What would Derek's basis be after a $40,000 distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00802.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the AAA layer.** $20,000 of the $70,000 is tax free and reduces basis: $45,000 - $20,000 = $25,000. Remaining distribution: $50,000.\n2. **Take the E&P layer.** $10,000 is a dividend. Basis stays at $25,000. Remaining distribution: $40,000.\n3. **Take the basis layer.** $25,000 is a tax-free return of capital, which brings basis to zero. Remaining distribution: $15,000.\n4. **Take the excess.** $15,000 is capital gain.\n5. **Check the total.** $20,000 + $10,000 + $25,000 + $15,000 = $70,000.\n6. **Answer in the order asked.** Dividend income first, then capital gain: $10,000; $15,000.\n\nOn the exam, track two running balances side by side, the distribution left to apply and stock basis, and touch basis only in the AAA and return-of-capital layers.",
+      "followups": [
+        "What if E&P had been $30,000?",
+        "What if Derek's basis had been $60,000?",
+        "What is Kodiak's AAA after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00802.mcq-explain-choices": 1,
+    "MCQ-REG-00802.mcq-concept": 1,
+    "MCQ-REG-00802.mcq-steps": 1
+  }
+}

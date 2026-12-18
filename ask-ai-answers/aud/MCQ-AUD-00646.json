@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00646",
+  "hash": "045ae980acdc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00646.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,080,000. Mean-per-unit estimation multiplies the mean audited value per sample item by the number of items in the population: $104,000 ÷ 200 = $520, and $520 × 4,000 = $2,080,000.\n\n**$2,000,000.** This uses the sample's mean recorded value, $100,000 ÷ 200 = $500, times 4,000 items. Mean-per-unit estimates the population's audited value, so it averages the audited values. The recorded values are what the auditor is testing.\n\n**$2,059,200.** This is ratio estimation: the sample's ratio of audited to recorded value, $104,000 ÷ $100,000 = 1.04, applied to the $1,980,000 recorded total. Ratio estimation relies on the recorded values, and the auditor has found Cub's detailed records unreliable.\n\n**$2,060,000.** This is difference estimation: the average difference of ($104,000 - $100,000) ÷ 200 = $20 per item, times 4,000 items, is $80,000, added to the $1,980,000 recorded total. It also relies on the unreliable recorded values.\n\n**$2,080,000.** This is the answer. Mean-per-unit needs only the audited values and the number of items, which is why it suits a population whose records cannot be trusted.\n\nThe sample's $100,000 recorded total and the population's $1,980,000 recorded total are in the stem to distract. Neither enters the estimate; the recorded $1,980,000 comes back only when the auditor compares it with the confidence interval around the estimate.",
+      "followups": [
+        "Why does mean-per-unit usually need the largest sample?",
+        "How would the auditor judge whether $1,980,000 is acceptable?",
+        "When would ratio estimation be the better method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00646.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests mean-per-unit estimation, the classical variables method that ignores recorded values. The idea is simple: find the average audited value of the items sampled, and assume the population's items average the same.\n\nEstimated population value = Mean audited value per item × Number of items in population\n\nBecause it uses only audited values, mean-per-unit works even when the client's detailed records are unreliable. That is its reason for being. The price is efficiency: since it ignores recorded values, it usually needs the largest sample of the three classical methods.\n\n| Method | Uses each item's recorded value? | Usable when records are unreliable? |\n|---|---|---|\n| Mean-per-unit | No | Yes |\n| Ratio estimation | Yes | No |\n| Difference estimation | Yes | No |\n\nFor Cub Entertainment, the auditor has found the detailed inventory records unreliable, which rules out ratio and difference estimation and points to mean-per-unit. The mean audited value is $104,000 ÷ 200 = $520, and $520 × 4,000 items = $2,080,000. The recorded totals of the sample and the population play no part in the estimate. See [Mean-Per-Unit Estimation](/aud/audit-sampling/sampling-for-substantive-tests#mean-per-unit-estimation).",
+      "followups": [
+        "What determines how precise a mean-per-unit estimate is?",
+        "How would stratifying Cub's inventory change the sample?",
+        "How is the estimate used to accept or reject $1,980,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00646.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method from the facts.** Cub's records are unreliable, so the auditor uses mean-per-unit, which does not rely on recorded values.\n2. **Find the mean audited value per item.** $104,000 ÷ 200 = $520. Use the audited total, not the recorded one; the recorded mean would be $100,000 ÷ 200 = $500, which leads to the $2,000,000 trap.\n3. **Project to the population.** $520 × 4,000 items = $2,080,000.\n4. **Set aside the recorded amounts.** The sample's $100,000 and the population's $1,980,000 are not part of the estimate.\n\nThe estimated value of the inventory is $2,080,000.\n\nOn the exam, the method named in the stem tells you which numbers to use. Mean-per-unit uses audited values and item counts; ratio estimation uses audited and recorded dollars; difference estimation uses the average difference per item and the item count.",
+      "followups": [
+        "What if Cub's records had been reliable?",
+        "How does precision turn this estimate into an interval?",
+        "Would a larger sample change the point estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00646.mcq-explain-choices": 1,
+    "MCQ-AUD-00646.mcq-concept": 1,
+    "MCQ-AUD-00646.mcq-steps": 1
+  }
+}

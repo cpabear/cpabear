@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00100",
+  "hash": "85a674ddb34a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000; $5,000. Polar nets the two First Bank accounts, and reports the Second Bank overdraft as a current liability.\n\n**$37,000; $0.** This nets every overdraft against cash: $50,000 - $8,000 - $5,000. An overdraft can be offset only against another account at the same bank, where a legal right of offset exists. Polar has no positive balance at Second Bank, so the $5,000 it owes that bank cannot reduce cash held at First Bank.\n\n**$42,000; $5,000.** This is the answer. The First Bank payroll overdraft is offset against the First Bank checking balance: $50,000 - $8,000 = $42,000 of cash. The $5,000 Second Bank overdraft, with nothing at that bank to offset it, is in effect a short-term loan from that bank, so it is a current liability rather than negative cash.\n\n**$45,000; $8,000.** This offsets the wrong overdraft. It nets the Second Bank overdraft against the First Bank checking balance, $50,000 - $5,000, and reports the First Bank overdraft as the liability. The offset is allowed only between accounts at the same bank, so it is the First Bank overdraft that is netted.\n\n**$50,000; $13,000.** This reports both overdrafts as liabilities, $8,000 + $5,000. Polar has a legal right to offset accounts at the same bank, so the First Bank overdraft reduces the First Bank balance instead.",
+      "followups": [
+        "What if Polar had no right to offset at First Bank?",
+        "Why is an overdraft treated like a short-term loan?",
+        "Does the same rule apply to receivables and payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how bank overdrafts are reported, which applies the general rule against offsetting assets and liabilities.\n\nAn overdraft is money the company owes its bank, so on its own it is a liability, in effect a short-term loan, not negative cash. Assets and liabilities are normally reported gross, so an overdraft is reported as a current liability unless a right of setoff lets it be netted against cash.\n\nThat right exists between accounts at the **same bank**: the bank owes Polar the positive balance, Polar owes the bank the overdraft, and Polar has a legal right to offset them. It never exists between accounts at different banks, because Second Bank owes Polar nothing.\n\n| Bank | Accounts | Net | Reported as |\n|---|---|---:|---|\n| First Bank | $50,000 checking, $8,000 overdraft | $42,000 | Cash |\n| Second Bank | $5,000 overdraft, nothing to offset | (5,000) | Current liability |\n\nSo Polar reports $42,000 of cash and a $5,000 current liability for the bank overdraft. Checking that an overdraft is shown as a current liability rather than negative cash is one of the classification errors the chapter suggests looking for in a balance sheet simulation. See [Format and Disclosures](/far/financial-statement-presentation/balance-sheet#format-and-disclosures).",
+      "followups": [
+        "What are the four conditions for a right of setoff?",
+        "How would netting every overdraft change the current ratio?",
+        "What other classification errors should I check in a simulation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Group the accounts by bank.** Offsetting is allowed only within one bank.\n2. **Net First Bank.** $50,000 checking - $8,000 payroll overdraft = $42,000. The net is positive, so it is reported as cash.\n3. **Look at Second Bank.** Its only account is overdrawn by $5,000, and Polar has no positive balance there to offset it.\n4. **Report the Second Bank overdraft as a liability.** It is in effect a short-term loan from the bank, so it is a $5,000 current liability, not a reduction of cash.\n5. **Answer in the order asked.** Cash first, then the overdraft liability: $42,000; $5,000.\n\nOn the exam, net within each bank, never across banks.",
+      "followups": [
+        "What if First Bank's net balance were negative?",
+        "What if Polar also had $3,000 at Second Bank?",
+        "Is a bank overdraft ever a noncurrent liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00100.mcq-explain-choices": 1,
+    "MCQ-FAR-00100.mcq-concept": 1,
+    "MCQ-FAR-00100.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00940",
+  "hash": "53c1b1cf57fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00940.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $682,000; $7,000. In a periodic system the count sets ending inventory, so cost of goods sold already includes any goods that went missing. The gross profit method sizes that shrinkage, but it does not replace the count.\n\n**$675,000; $7,000.** This reports the gross profit method's estimate, 75% × $900,000 = $675,000, as cost of goods sold. The estimate is a test. The annual financial statements use the count, and the goods that went missing are a real cost of the year.\n\n**$682,000; $0.** This gets cost of goods sold right but assumes a periodic system has no shrinkage because it records none. The well-controlled count is $7,000 below the estimate, and those missing goods are already inside cost of goods sold.\n\n**$682,000; $7,000.** This is the answer. Goods available for sale are $120,000 + $680,000 = $800,000, and cost of goods sold is $800,000 - $118,000 = $682,000. The estimated ending inventory is $800,000 - $675,000 = $125,000, which is $7,000 more than the count.\n\n**$689,000; $7,000.** This adds the shrinkage on top of cost of goods sold: $682,000 + $7,000. Because the count sets ending inventory, the $7,000 is already part of the $682,000. Adding it again counts it twice.\n\nGrizzly investigates the $7,000, which could also come from a count or cutoff error, but it records no separate entry for it.",
+      "followups": [
+        "Why not record the $7,000 as a separate loss?",
+        "How should Grizzly investigate the $7,000 gap?",
+        "What if Grizzly's gross profit rate had changed this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00940.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas about a periodic inventory system: cost of goods sold is a residual, and the gross profit method is a test of the count, not a substitute for it.\n\n**Cost of goods sold is a residual.** With no perpetual records, the count sets ending inventory, and cost of goods sold is goods available for sale less the count. Anything the count does not find, including goods lost or stolen, falls into cost of goods sold automatically. Shrinkage is never recorded on its own; it is already inside the total.\n\n**The gross profit method sizes the shrinkage.** Estimated cost of goods sold is net sales × (1 - the gross profit rate), and estimated ending inventory is goods available for sale less that amount. An estimate well above the count points to shrinkage, or to a count or cutoff error, to investigate.\n\n| | Per count | Gross profit estimate |\n|---|---:|---:|\n| Goods available for sale | $800,000 | $800,000 |\n| Cost of goods sold | 682,000 | 675,000 |\n| Ending inventory | 118,000 | 125,000 |\n\nGrizzly's steady 25% rate makes the estimate reliable, and the count was well controlled, so the $7,000 gap is the likely shrinkage. It is reported, as part of the $682,000 of cost of goods sold, not added to it. See [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
+      "followups": [
+        "Could the $7,000 gap come from a cutoff error instead?",
+        "How does a perpetual system isolate shrinkage differently?",
+        "Is the gross profit rate based on sales or cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00940.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find goods available for sale.** $120,000 + $680,000 = $800,000.\n2. **Compute cost of goods sold from the count.** $800,000 - $118,000 = $682,000. This is the amount Grizzly reports.\n3. **Estimate cost of goods sold.** The cost ratio is 1 - 25% = 75%, so $900,000 × 75% = $675,000.\n4. **Estimate ending inventory.** $800,000 - $675,000 = $125,000.\n5. **Compare the estimate with the count.** $125,000 - $118,000 = $7,000 of suggested shrinkage.\n6. **Answer in the order asked.** The question says \"respectively,\" so cost of goods sold comes first: $682,000; $7,000.\n\nOn the exam, keep the two figures apart: the count drives the financial statements, and the estimate only tells you how much of cost of goods sold may be missing goods.",
+      "followups": [
+        "What gross profit does Grizzly report for Year 2?",
+        "What if the count had been $125,000?",
+        "Why does the count win over the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00940.mcq-explain-choices": 1,
+    "MCQ-FAR-00940.mcq-concept": 1,
+    "MCQ-FAR-00940.mcq-steps": 1
+  }
+}

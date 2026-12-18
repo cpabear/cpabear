@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01371",
+  "hash": "95dd66185940",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 60.0%; 70.0%. Precision and recall both start from the 42 members the model flagged who did cancel, but they divide by different totals.\n\n**60.0%; 70.0%.** Precision is the share of flagged members who actually canceled: 42 ÷ 70 = 60%. Recall is the share of members who canceled that the model caught: 42 ÷ 60 = 70%.\n\n**60.0%; 94.3%.** Precision is right, but 94.3% is accuracy, the share of all 800 predictions that were right: (42 + 712) ÷ 800. Recall ignores the 740 members who renewed and asks only how many of the 60 who canceled were flagged.\n\n**70.0%; 60.0%.** This swaps the two. Precision looks across the flagged row: of 70 flags, 42 were right. Recall looks down the canceled column: of 60 cancellations, 42 were caught.\n\n**97.5%; 70.0%.** Recall is right, but 97.5% is 712 ÷ 730, the share of members not flagged who renewed. That measures how reliable a clean result is, not how reliable a flag is. Precision is computed from the flagged row.\n\n| Measure | Formula | Result |\n|---|---|---:|\n| Precision | 42 ÷ 70 | 60.0% |\n| Recall | 42 ÷ 60 | 70.0% |\n| Accuracy | (42 + 712) ÷ 800 | 94.3% |\n| Accuracy of predicting no cancellations | 740 ÷ 800 | 92.5% |\n\nAccuracy flatters the model because most members renew: predicting that no one cancels is right 92.5% of the time and catches no one.",
+      "followups": [
+        "How would a lower cutoff change precision and recall?",
+        "When should a company favor recall over precision?",
+        "Why is accuracy misleading when the event is rare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to judge a classification model from its results table.\n\nThe idea: a classification model predicts a category, here whether each member will cancel. It can be right in two ways and wrong in two ways, and a single accuracy figure hides which mistakes it makes. When the event is rare, accuracy is especially misleading, because predicting that it never happens is right most of the time.\n\nThe rules:\n\n- **Accuracy** is correct predictions divided by all predictions.\n- **Precision** is flagged cases that were real divided by all flagged cases. It says how often a flag is right.\n- **Recall** is flagged cases that were real divided by all real cases. It says how many of the real cases the model catches.\n\nFor Moon Bear, 42 of the 70 flagged members canceled, so precision is 60%, and the model caught 42 of the 60 who canceled, so recall is 70%. Accuracy is 94.3%, but a rule that predicts no cancellations scores 92.5% and catches no one, so accuracy says little. Precision and recall say what the model is worth: if Moon Bear contacts the 70 flagged members, 60% of the contacts reach members truly at risk, and the contacts reach 7 of every 10 members who would cancel.\n\nSee [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
+      "followups": [
+        "How do I choose a cutoff for flagging members?",
+        "What does a false negative cost Moon Bear here?",
+        "Could a model with lower accuracy be the better one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the true positives.** Flagged and canceled: 42.\n2. **Find the total flagged.** 42 + 28 = 70.\n3. **Compute precision.** 42 ÷ 70 = 60.0%.\n4. **Find the total who canceled.** 42 + 18 = 60.\n5. **Compute recall.** 42 ÷ 60 = 70.0%.\n6. **Order the answer.** The question asks for precision, then recall: 60.0%; 70.0%.\n\nOn the exam, precision divides by the row of flags and recall by the column of actual cases. Write both denominators down before dividing.",
+      "followups": [
+        "What is the model's accuracy?",
+        "How many members who canceled did the model miss?",
+        "What would precision be if 35 flagged members canceled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01371.mcq-explain-choices": 1,
+    "MCQ-BAR-01371.mcq-concept": 1,
+    "MCQ-BAR-01371.mcq-steps": 1
+  }
+}

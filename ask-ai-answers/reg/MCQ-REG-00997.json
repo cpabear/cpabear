@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00997",
+  "hash": "796933b70111",
+  "answers": [
+    {
+      "id": "MCQ-REG-00997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one partner giving the others notice that she is withdrawing. Under RUPA, dissociation (a partner leaving) and dissolution (the partnership ending) are different things, and in a partnership at will a partner's notice of withdrawal is the event among these that dissolves it.\n\n**A partner dies.** Death dissociates the partner, but under RUPA dissociation does not automatically end the partnership. Kodiak can buy out her interest from the estate and continue with three partners. The estate's request to be paid is a request for that buyout, not a cause of dissolution.\n\n**A partner files for bankruptcy.** Bankruptcy also dissociates the partner and has the same result: the partner is out, but the partnership can buy out the interest and continue. The mistake in both of these choices is treating any partner's departure as the end of the partnership.\n\n**A partner gives notice of withdrawal.** This is the answer. In a partnership at will, one with no agreed term or undertaking, a partner's notice of withdrawal dissolves the partnership, and winding up begins: the partners finish existing business, sell assets, pay creditors, and distribute what is left.\n\n**A partner sells her transferable interest.** The buyer receives the right to the partner's distributions but does not become a partner without the consent of all the partners. The selling partner remains a partner, and the partnership goes on. The mistake is treating a transfer of economic rights as a departure.",
+      "followups": [
+        "Can the partners agree to dissolve Kodiak at any time?",
+        "How are assets distributed once Kodiak winds up?",
+        "Is a withdrawing partner still liable for existing debts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between dissociation and dissolution under RUPA. Dissociation is a partner leaving. Dissolution is the partnership itself beginning to end. RUPA keeps the two apart so that a business does not have to shut down every time one owner leaves.\n\nThe rules:\n\n- A partner **dissociates** by withdrawing, dying, being expelled, or going bankrupt. Dissociation does not automatically end the partnership; often the partnership buys out the departing partner's interest and continues.\n- The partnership **dissolves** when, for example, a partner of an **at-will** partnership gives notice of withdrawal, the partnership's term or purpose ends, all partners agree, the business becomes illegal, or a court orders it.\n- Dissolution starts **winding up**: finishing existing business, selling assets, paying creditors (including partners who lent money), and paying the partners their capital accounts.\n\nKodiak has no agreed term or undertaking, so it is a partnership at will. A partner's notice that she is withdrawing is the one event among the choices that dissolves it. A partner's death or bankruptcy dissociates that partner, but Kodiak can buy out the interest and keep going. A sale of a transferable interest does not make the buyer a partner; it only redirects the seller's distributions.\n\nThe chapter's [Dissociation and Dissolution](/reg/business-law/business-structures#dissociation-and-dissolution) section lists the events and walks through winding up.",
+      "followups": [
+        "What does a partnership pay first in winding up?",
+        "How are losses on the sale of assets shared?",
+        "What if a partner's capital account ends in a deficit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00997.mcq-explain-choices": 1,
+    "MCQ-REG-00997.mcq-concept": 1
+  }
+}

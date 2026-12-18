@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01135",
+  "hash": "4b0e91f5a317",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. Boot is anything received that does not qualify for deferral, and liabilities are netted, so Bear's net boot is its net liability relief plus the forklift.\n\n**$15,000.** This counts the forklift but forgets that relief from a liability is boot received. When Grizzly takes over Bear's $120,000 mortgage, Bear is in the same position as if it had received $120,000 of cash and paid off the loan. Only the $40,000 note Bear takes on offsets it.\n\n**$95,000.** This is the answer. Bear is relieved of $120,000 of debt and assumes $40,000, for $80,000 of net liability relief. The forklift is personal property, not like kind to a building, so its $15,000 value is boot too: $80,000 + $15,000 = $95,000.\n\n**$135,000.** This adds the full $120,000 of mortgage relief to the forklift without netting. Liabilities the taxpayer assumes offset liabilities it is relieved of, so only the $80,000 difference is boot.\n\n**$155,000.** This gets the netting right but treats the $60,000 of land under the warehouse as boot. Land is real property, and any U.S. real property held for business or investment is like kind to any other, so the land and the warehouse together are the like-kind property Bear receives.\n\n| Item | Treatment for Bear | Amount |\n|---|---|--:|\n| Bear's mortgage assumed by Grizzly | Boot received | $120,000 |\n| Note Bear assumes | Offsets the liability relief | ($40,000) |\n| Forklift | Boot received (personal property) | $15,000 |\n| Warehouse and land | Like-kind property, not boot | $0 |\n| **Net boot received** | | **$95,000** |\n\nBear's realized gain is $340,000, so it recognizes the full $95,000.",
+      "followups": [
+        "What if Bear paid cash instead of assuming the note?",
+        "What basis does Bear take in the forklift?",
+        "How does Bear compute its basis in the warehouse and land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as boot in a like-kind exchange. The idea is simple: §1031 defers gain only to the extent the taxpayer stays invested in like-kind real property. Whatever else the taxpayer walks away with, whether cash, other property, or freedom from a debt, is boot, and it triggers gain.\n\nThe chapter's rules:\n\n- **Cash or other property received** is boot received. Personal property, such as equipment, is never like kind to real property.\n- **A liability of the taxpayer that the other party assumes** is boot received, because it is as good as cash used to pay off the debt.\n- **A liability of the other party that the taxpayer assumes**, and cash the taxpayer pays, are boot given.\n- **Liabilities are netted.** Liabilities relieved are offset by liabilities assumed and cash paid, and only net liability relief counts as boot received.\n\nBear receives a warehouse and the land under it, both real property and so like kind to its office building. The forklift is personal property, so it is $15,000 of boot. Bear is relieved of a $120,000 mortgage and assumes a $40,000 note, so its net liability relief is $80,000. Net boot received is $80,000 + $15,000 = $95,000, and because Bear's $340,000 realized gain is larger, Bear recognizes $95,000.\n\nThe chapter's [Boot](/tcp/property-transactions/nontaxable-disposition-of-assets#boot) section has the full table of how each item is treated.",
+      "followups": [
+        "Does giving boot ever trigger gain for the taxpayer?",
+        "When does Bear's holding period for the forklift begin?",
+        "What if Grizzly's note were larger than Bear's mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the property received.** The warehouse and land are real property, like kind to the office building. The forklift is personal property, so it is boot: $15,000.\n2. **Net the liabilities.** Bear is relieved of $120,000 and assumes $40,000: $120,000 - $40,000 = $80,000 of net liability relief, which is boot received.\n3. **Add up net boot.** $80,000 + $15,000 = $95,000.\n4. **Compare with realized gain.** The amount realized is $485,000 + $60,000 + $15,000 + $120,000 - $40,000 = $640,000, and the realized gain is $640,000 - $300,000 = $340,000. Bear recognizes the lesser, $95,000.\n\nThe answer is $95,000. On the exam, list every item that moves in the exchange and label it like kind, boot received, or boot given before you compute anything.",
+      "followups": [
+        "What is Bear's basis in the warehouse and land together?",
+        "What if Bear also paid $10,000 of cash?",
+        "How much of the realized gain does Bear defer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01135.mcq-explain-choices": 1,
+    "MCQ-TCP-01135.mcq-concept": 1,
+    "MCQ-TCP-01135.mcq-steps": 1
+  }
+}

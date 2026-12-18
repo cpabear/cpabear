@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01300",
+  "hash": "b67aa4068c9d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. In a year when income exceeds losses and deductions, AAA is adjusted for the year's items first, and distributions then reduce it to zero but not below.\n\n**($3,000).** This lets the distributions push AAA negative: $60,000 - $63,000. Distributions can reduce AAA only to zero. The other $3,000 of distributions reduces the shareholders' stock basis but not AAA.\n\n**$0.** This is the answer. Before distributions, AAA is $20,000 + $45,000 + $3,000 - $6,000 - $2,000 = $60,000. The $63,000 of distributions reduces it to zero and stops there.\n\n**$1,000.** This adds the $4,000 of tax-exempt interest, giving $64,000 before distributions and $1,000 after. Tax-exempt income increases stock basis and goes to the other adjustments account, not AAA.\n\n**$40,000.** This applies the distributions first: $20,000 - $63,000 stops at zero, and then the net increase of $40,000 is added. Distributions come first only in a year when losses and deductions exceed income. Bear's income exceeds them, so the $40,000 net increase comes first.\n\n| Item | AAA |\n|---|---:|\n| Beginning balance | $20,000 |\n| Ordinary business income | +$45,000 |\n| Interest income | +$3,000 |\n| Charitable contributions | -$6,000 |\n| Nondeductible penalties | -$2,000 |\n| Before distributions | $60,000 |\n| Distributions, limited to the balance | -$60,000 |\n| Ending balance | $0 |",
+      "followups": [
+        "What happens to the $3,000 of distributions above AAA?",
+        "How would AAA change if the year had a net loss?",
+        "Where does tax-exempt interest go on Schedule M-2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Schedule M-2 rolls forward the accumulated adjustments account (AAA), and the floor that distributions cannot break.\n\nAAA tracks the S corporation's income that has been taxed to the shareholders but not yet distributed. The rules:\n\n- It starts at last year's ending balance.\n- It increases by ordinary business income and separately stated income, except tax-exempt income, which goes to the other adjustments account.\n- It decreases by losses and deductions, including separately stated ones such as charitable contributions, and by nondeductible expenses other than those related to tax-exempt income.\n- Distributions come last and can reduce AAA to zero but not below it. In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.\n\nBear's year has a net increase: $45,000 + $3,000 - $6,000 - $2,000 = $40,000. So AAA is $20,000 + $40,000 = $60,000 before distributions. The $63,000 of distributions takes it to zero and no further, so ending AAA is $0. The $4,000 of tax-exempt interest goes to the other adjustments account. A reviewer ties the year's income and deductions on Schedule M-2 to Schedule K.\n\nSee [Schedule M-2 and the accumulated adjustments account](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account).",
+      "followups": [
+        "What if Bear had a net loss for the year?",
+        "Do expenses related to tax-exempt income reduce AAA?",
+        "Why does AAA matter for a former C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning AAA.** $20,000.\n2. **Net the year's items, leaving out tax-exempt income.** $45,000 + $3,000 - $6,000 - $2,000 = $40,000 net increase.\n3. **Pick the order.** A net increase means the year's items come before distributions.\n4. **Apply the year's items.** $20,000 + $40,000 = $60,000.\n5. **Apply distributions, stopping at zero.** $63,000 exceeds $60,000, so AAA falls to $0, not ($3,000).\n6. **Answer.** Ending AAA is $0.\n\nExam habit: decide first whether the year is a net increase or a net decrease, because that sets when distributions come in.",
+      "followups": [
+        "What would ending AAA be with $50,000 of distributions?",
+        "How does the tax-exempt interest affect stock basis?",
+        "What if the year's deductions had exceeded its income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01300.mcq-explain-choices": 1,
+    "MCQ-REG-01300.mcq-concept": 1,
+    "MCQ-REG-01300.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00308",
+  "hash": "2078fe1af90a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the process moved to a new ERP system and lost two experienced supervisors. COSO has management vary the scope and frequency of separate evaluations with the risk involved and the rate of change in the business. A new system and new people in key roles both raise the risk that controls stop working.\n\n**Supervisors review and clear exception reports every day.** That is an effective ongoing evaluation, and the more effective an entity's ongoing evaluations are, the less often it needs separate ones. This is a reason to evaluate less often, not more.\n\n**The process moved to a new ERP system and lost two experienced supervisors.** This is the answer. A system conversion can break controls that worked in the old system, and losing experienced supervisors weakens the day-to-day oversight that would catch problems. Both call for separate evaluations that come sooner and go deeper.\n\n**The process has had no control deficiencies in the past five years.** A clean history lowers the risk, which supports less frequent separate evaluations. A history of problems would point the other way.\n\n**The process's volume and procedures have not changed for several years.** A stable process changes slowly, so its controls need an outside look less often.\n\nThe chapter's Panda Records example makes the same point: internal audit tests the stable royalty process every three years, but tests payroll twice in the year it moves to a new system.",
+      "followups": [
+        "Why do effective ongoing evaluations reduce separate ones?",
+        "What is a baseline understanding in monitoring?",
+        "Should internal audit check whether its recommended fixes were made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how management decides how often and how deeply to perform separate evaluations.\n\nCOSO leaves the mix of ongoing and separate evaluations to management's judgment, but it says what should drive the choice. Ongoing evaluations, built into routine operations, give timely information and catch problems as they arise. Separate evaluations, by people outside the process, give a fresh and objective look. Two rules follow:\n\n- The more effective the ongoing evaluations, the less often separate evaluations are needed.\n- The scope and frequency of separate evaluations vary with the risk involved and the rate of change in the business.\n\n| Points toward fewer, lighter separate evaluations | Points toward more frequent, deeper ones |\n|---|---|\n| Strong day-to-day monitoring, such as daily exception review | A new system |\n| A clean history | New people in key roles, or a reorganization |\n| A stable process | A history of problems |\n\nEvaluations also need a starting point: management first establishes a baseline understanding of how the system is designed, against which later evaluations measure it.\n\nBear Co.'s four facts sort neatly. Daily exception review, five clean years, and stable volume and procedures all lower the risk. The process that moved to a new ERP system and lost two experienced supervisors has both a new system and new people in key roles, so internal audit should evaluate it more often and in more depth. See [Adjusting Monitoring to Risk](/aud/internal-control/coso-framework#adjusting-monitoring-to-risk).",
+      "followups": [
+        "Who decides the mix of ongoing and separate evaluations?",
+        "What does Principle 17 require after a deficiency is reported?",
+        "How did Panda Records adjust its testing after the payroll move?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00308.mcq-explain-choices": 1,
+    "MCQ-AUD-00308.mcq-concept": 1,
+    "MCQ-AUD-00308.mcq-remember": 1
+  }
+}

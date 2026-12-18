@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00587",
+  "hash": "627d0807c399",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00587.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. The project came in a business combination, so it was capitalized at fair value as an indefinite-lived intangible. It was not amortized while under way, the cost to finish it was expensed, and it became finite-lived only on December 31, Year 1, the last day of the year.\n\n**$0.** This applies the asset acquisition rule and expenses the project because it has no alternative future use. That rule applies only to in-process R&D bought outside a business combination. In-process R&D acquired in a business combination is capitalized whether or not it has an alternative future use.\n\n**$600,000.** This amortizes the project from the acquisition date: $750,000 ÷ 5 = $150,000 for Year 1, leaving $600,000. In-process R&D is not amortized while the project is under way. Amortization begins when the project is completed, and it was completed on December 31, so Year 1 has none.\n\n**$750,000.** This is the answer: the $750,000 acquisition-date fair value, with no amortization yet. Amortization of $750,000 ÷ 5 = $150,000 a year begins in Year 2.\n\n**$950,000.** This adds the $200,000 spent to complete the project: $750,000 + $200,000 = $950,000. Costs incurred after the acquisition to continue or complete the project are R&D expense as incurred. The asset is only what Panda acquired.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 2?",
+        "What if the project had been completed on July 1, Year 1?",
+        "How is the $200,000 reported in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00587.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the life cycle of in-process R&D acquired in a business combination.\n\nThe idea: a business combination brings in every identifiable asset of the acquired company at fair value, including an unfinished research project, whether or not it could be used elsewhere. While the project is under way, its life is unknown, so it is not amortized. Once it is finished, the resulting technology has a useful life, and amortization begins.\n\nThe rule, stage by stage:\n\n| Stage | Treatment |\n|---|---|\n| At acquisition | Intangible asset at fair value, indefinite-lived, whether or not it has an alternative future use |\n| While under way | Not amortized; tested for impairment at least annually; the buyer's costs to continue or complete it are R&D expense |\n| On completion | Finite-lived; amortized over its useful life |\n| On abandonment | Carrying amount written off |\n\nFor Panda:\n\n- At acquisition, January 1, Year 1: $750,000 asset, even with no alternative future use.\n- During Year 1: the $200,000 spent to finish is R&D expense; no amortization.\n- On completion, December 31, Year 1: the asset becomes finite-lived, still at $750,000, and amortization of $750,000 ÷ 5 = $150,000 a year starts in Year 2.\n\nSo the carrying amount at December 31, Year 1, is $750,000. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
+      "followups": [
+        "Why isn't in-process R&D amortized before completion?",
+        "What if Panda had bought only the project, not the company?",
+        "What entry records Year 2 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00587.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the acquisition.** The project came in a business combination, so it is capitalized at its $750,000 fair value. Its lack of an alternative future use does not matter.\n2. **Treat it as indefinite-lived while under way.** No amortization during Year 1.\n3. **Expense the completion costs.** The $200,000 Panda spent to finish the project is R&D expense, not part of the asset.\n4. **Start amortization at completion.** The project was completed on December 31, Year 1, so amortization of $750,000 ÷ 5 = $150,000 a year starts in Year 2. Year 1 has none.\n5. **Carrying amount at December 31, Year 1.** $750,000.\n\nThe answer is $750,000.\n\nOn the exam, watch for a completion date on the last day of the year. It turns the asset finite-lived without leaving any time to amortize it in that year.",
+      "followups": [
+        "What if the technology had a 10-year useful life?",
+        "What would Panda report if it abandoned the project instead?",
+        "How much R&D expense does Panda report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00587.mcq-explain-choices": 1,
+    "MCQ-BAR-00587.mcq-concept": 1,
+    "MCQ-BAR-00587.mcq-steps": 1
+  }
+}

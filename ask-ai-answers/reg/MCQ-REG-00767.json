@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00767",
+  "hash": "ea5d90cf7fb8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00767.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $97,500; $7,500. Taxable income before the DRD is $400,000 - $460,000 + $150,000 = $90,000. Grizzly owns 25% of Salmon, so the DRD is 65% × $150,000 = $97,500. That is more than the $90,000 of taxable income, so the full DRD creates an NOL, and the taxable income limit does not apply.\n\n**$45,000; $0.** This uses the 50% rate and then the 50% limit: 50% × $90,000 = $45,000. The 50% rate is for ownership of less than 20%. Grizzly owns 25%, so its rate is 65%.\n\n**$58,500; $0.** This applies the taxable income limit: 65% × $90,000 = $58,500. The limit does not apply when the full DRD creates or increases an NOL, and the full $97,500 would turn $90,000 of income into a $7,500 loss.\n\n**$90,000; $0.** This caps the DRD at taxable income so that it cannot create a loss. There is no such cap. When the full DRD creates an NOL, it is allowed in full, even though it exceeds taxable income.\n\n**$97,500; $7,500.** This is the answer. Grizzly deducts the full $97,500, and $90,000 - $97,500 = a $7,500 NOL, which carries forward indefinitely.",
+      "followups": [
+        "What if Grizzly's operating expenses were $400,000?",
+        "Can Grizzly carry the $7,500 NOL back?",
+        "How will the $7,500 NOL be limited when used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00767.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to the DRD's taxable income limit.\n\nThe 50% and 65% DRDs are normally limited to that percentage of taxable income computed without the DRD, the NOL deduction, and any capital loss carryback. But the limit does not apply if taking the full DRD creates or increases a net operating loss. The result is an odd-looking pattern: a corporation with a little income gets a smaller DRD than one whose full DRD pushes it into a loss.\n\nThe test has two steps:\n\n1. Compute the full DRD and subtract it from taxable income before the DRD.\n2. If the result is negative (an NOL is created or increased), deduct the full DRD. If it is positive, apply the limit.\n\n| Step | Grizzly |\n|---|---:|\n| Taxable income before the DRD: $400,000 - $460,000 + $150,000 | $90,000 |\n| Full DRD: 65% × $150,000 | 97,500 |\n| Taxable income after the full DRD | (7,500) |\n| Limit that would otherwise apply: 65% × $90,000 | 58,500 |\n\nThe full DRD creates a $7,500 NOL, so the limit is ignored. Grizzly deducts $97,500 and has a $7,500 NOL, which carries forward indefinitely. See [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction).",
+      "followups": [
+        "What if the full DRD left $1,000 of income?",
+        "What if taxable income before the DRD were $100,000?",
+        "Does the 100% DRD ever face the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00767.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income before the DRD.** $400,000 - $460,000 + $150,000 = $90,000.\n2. **Pick the rate.** Grizzly owns 25% of Salmon, in the 20%-to-less-than-80% range: 65%.\n3. **Compute the full DRD.** 65% × $150,000 = $97,500.\n4. **Run the NOL test.** $90,000 - $97,500 = -$7,500. The full DRD creates an NOL.\n5. **Skip the limit.** Because an NOL results, the 65% × $90,000 = $58,500 limit does not apply. The DRD is $97,500.\n6. **State the NOL.** $7,500, carried forward indefinitely.\n\nThe answer, in the order asked, is $97,500; $7,500.\n\nOn the exam, always run the NOL test before applying the DRD limit. A small change in income can swing the answer between the limited and the full DRD.",
+      "followups": [
+        "What if Grizzly owned 15% of Salmon?",
+        "What if Salmon's dividend were $100,000?",
+        "What if Grizzly had $5,000 of charitable contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00767.mcq-explain-choices": 1,
+    "MCQ-REG-00767.mcq-concept": 1,
+    "MCQ-REG-00767.mcq-steps": 1
+  }
+}

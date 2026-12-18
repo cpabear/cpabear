@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00051",
+  "hash": "48d0fc723ba9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,000. The estimated tax rules count the AMT, so the current-year test is 90% of $70,000, and that is less than 110% of the 2026 tax.\n\n**$52,200.** This takes 90% of the regular tax alone: 90% × $58,000 = $52,200. Morgan's 2027 tax also includes $70,000 - $58,000 = $12,000 of AMT from the ISO exercise, and the estimated tax rules cover it.\n\n**$54,000.** This applies 90% to the 2026 tax: 90% × $60,000 = $54,000. The 90% test uses the current year's tax; the prior-year test uses 100% or 110% of last year's.\n\n**$60,000.** This uses 100% of the 2026 tax. Morgan's 2026 AGI of $220,000 exceeded $150,000, so the prior-year test is 110% × $60,000 = $66,000, which is more than 90% of the 2027 tax.\n\n**$63,000.** This is the answer. Morgan's 2027 tax is the larger tentative minimum tax, $70,000: $58,000 of regular tax plus $12,000 of AMT. 90% × $70,000 = $63,000, less than $66,000, so the required annual payment is $63,000, or $63,000 ÷ 4 = $15,750 a quarter.",
+      "followups": [
+        "What if Morgan's 2026 AGI had been $140,000?",
+        "Does self-employment tax count in the required payment too?",
+        "Could December withholding cover Morgan's shortfall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"tax\" means in the estimated tax rules: it includes the AMT.\n\nThe idea: the required annual payment keeps a taxpayer paying the year's tax as income is earned, and the AMT is part of that tax. So a year with a large AMT, such as one with an incentive stock option exercise whose shares are still held at year end, needs larger payments. The chapter's introduction flags this link: an ISO exercise can create AMT that the estimated payments must cover.\n\nThe rule: the required annual payment is the lesser of 90% of the current year's tax, including any AMT, or 100% of the prior year's tax (110% if prior-year AGI exceeded $150,000).\n\n| Morgan | Amount |\n|---|---:|\n| 2027 regular tax | $58,000 |\n| AMT: $70,000 tentative minimum tax - $58,000 | 12,000 |\n| 2027 total tax | $70,000 |\n| 90% of 2027 tax | $63,000 |\n| 110% of 2026 tax of $60,000 (2026 AGI $220,000) | $66,000 |\n| Required annual payment, the lesser | $63,000 |\n\nMorgan pays it in four installments of $15,750. A client who exercises ISOs early in the year should size the estimates with the AMT in mind, rather than discovering it when the return is prepared. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "followups": [
+        "When are Morgan's four 2027 installments due?",
+        "How does the underpayment penalty work?",
+        "Would the annualized method help with a December exercise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00051.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the 2027 total tax.** The tentative minimum tax of $70,000 exceeds the $58,000 regular tax, so AMT is $70,000 - $58,000 = $12,000 and total tax is $70,000.\n2. **Compute 90% of the current year's tax.** 90% × $70,000 = $63,000.\n3. **Pick the prior-year percentage.** 2026 AGI of $220,000 exceeded $150,000: 110%.\n4. **Compute the prior-year amount.** 110% × $60,000 = $66,000.\n5. **Take the lesser.** $63,000.\n6. **Split into installments.** $63,000 ÷ 4 = $15,750 a quarter.\n\nAnswer: $63,000.\n\nWhen a stem gives a tentative minimum tax, the year's total tax is the larger of the two, and the 90% test applies to that total.",
+      "followups": [
+        "What if the tentative minimum tax were $64,000?",
+        "What if Morgan had $40,000 of withholding?",
+        "How much would Morgan owe with the 2027 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00051.mcq-explain-choices": 1,
+    "MCQ-TCP-00051.mcq-concept": 1,
+    "MCQ-TCP-00051.mcq-steps": 1
+  }
+}

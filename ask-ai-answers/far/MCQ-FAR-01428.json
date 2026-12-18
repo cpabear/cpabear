@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01428",
+  "hash": "553ceba31f4e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Yes; no. ASC 260 requires a reconciliation of the numerators and denominators of basic and diluted EPS, and it lets an entity present EPS for discontinued operations either on the face of the income statement or in the notes.\n\n**Yes; yes.** The reconciliation is right, but the face of the income statement is required only for EPS on income from continuing operations and net income. The per-share amount for discontinued operations may go on the face or in the notes.\n\n**Yes; no.** This is the answer. Grizzly must reconcile its basic and diluted computations, and it may choose where to show EPS for its discontinued operations.\n\n**No; yes.** This reverses both requirements. The reconciliation is required, and discontinued operations is the line whose per-share amount may go either on the face or in the notes.\n\n**No; no.** This gets the discontinued operations rule right but drops the reconciliation, which is a required disclosure. It lets readers trace how the potentially dilutive securities move EPS from basic to diluted.\n\n| Item | Required? | Where |\n|---|---|---|\n| Basic and diluted EPS, continuing operations and net income | Yes | Face of the income statement |\n| EPS for discontinued operations | Yes | Face or notes |\n| Reconciliation of numerators and denominators | Yes | Notes |\n| Antidilutive securities excluded | Yes, a description | Notes |",
+      "followups": [
+        "What must Grizzly disclose about antidilutive options?",
+        "Must a simple capital structure present diluted EPS?",
+        "Which lines must show EPS on the income statement itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the EPS disclosure requirements of ASC 260.\n\nThe idea: EPS on the face of the income statement gives readers the headline numbers, and the notes explain how they were built. The face is reserved for the lines that matter most, continuing operations and net income, and the notes let readers trace basic EPS to diluted EPS and judge dilution that could come later.\n\nThe rule: ASC 260 requires:\n\n- Basic and diluted EPS on the face of the income statement for income from continuing operations and net income.\n- EPS for discontinued operations, on the face of the income statement or in the notes.\n- A reconciliation of the numerators and denominators of basic and diluted EPS.\n- A description of potentially dilutive securities excluded from diluted EPS because they were antidilutive.\n\nApplied to Grizzly: its stock options give it a complex capital structure, so it presents basic and diluted EPS with equal prominence and reconciles the two computations. That answers the first part: yes. Its loss from discontinued operations needs per-share amounts, but they may go in the notes, so presenting them on the face is not required. That answers the second part: no.\n\nSee [EPS Disclosure Requirements](/far/specialized-reporting/public-company-reporting#eps-disclosure-requirements).",
+      "followups": [
+        "What does a company with a simple capital structure report?",
+        "What goes into the EPS reconciliation?",
+        "How should Grizzly describe excluded antidilutive options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01428.mcq-explain-choices": 1,
+    "MCQ-FAR-01428.mcq-concept": 1,
+    "MCQ-FAR-01428.mcq-remember": 1
+  }
+}

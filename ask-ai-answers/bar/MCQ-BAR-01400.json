@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01400",
+  "hash": "21288142256d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01400.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($10,000). In a make-or-buy decision, compare the supplier's price with the costs Grizzly would avoid by not making the part; fixed costs that continue and sunk costs are irrelevant.\n\n**($40,000).** This compares the $24 price with only the $20 of variable cost ($10 + $6 + $4): $4 × 10,000 = $40,000. But the supervisor's $3 salary would also go away if Grizzly bought the valve. Fixed costs that are avoidable are relevant.\n\n**($10,000).** This is the answer. Buying avoids $23 per unit, the $20 of variable cost plus the $3 salary, and costs $24 per unit. Operating income falls by $1 × 10,000 = $10,000 a year.\n\n**$20,000.** This treats the $30,000 spent on tooling as a saving from buying: -$10,000 + $30,000 = $20,000. The tooling was paid for last year. It is a sunk cost, the same whatever Grizzly decides, so it cannot favor either choice.\n\n**$50,000.** This compares the $24 price with the full $29 cost to make: $5 × 10,000 = $50,000. The $6 of allocated plant cost continues whether Grizzly makes or buys the valve, so buying does not save it.\n\n| Cost | Relevant? | Why |\n|---|---|---|\n| Materials, labor, variable overhead ($20 a unit) | Yes | Avoided by buying |\n| Supervisor's salary ($3 a unit) | Yes | Avoided by buying |\n| Allocated plant cost ($6 a unit) | No | Continues either way |\n| Tooling ($30,000) | No | Already spent |",
+      "followups": [
+        "What is the highest price Grizzly could pay the supplier?",
+        "How would renting out the freed space change the answer?",
+        "What qualitative factors should Grizzly weigh before buying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01400.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests relevant costs in a make-or-buy decision. The idea is simple: only costs and revenues that differ between the alternatives matter. If a cost will be the same whether Grizzly makes the valve or buys it, it cannot help choose between them.\n\nThe rules:\n\n- Variable production costs are relevant, because buying avoids them.\n- Fixed costs are relevant only if buying would avoid them, such as a supervisor who would be let go.\n- Allocated fixed costs that continue either way, and sunk costs already paid, are irrelevant.\n- An opportunity cost, such as rent from freed space, is relevant when it exists.\n\nApplied to Grizzly: making the valve costs $23 per unit that Grizzly could avoid, $20 of variable cost and the $3 salary. The $6 of allocated plant cost continues, and the $30,000 of tooling is sunk. The freed space has no other use, so there is no opportunity cost. Buying at $24 costs $1 more than the $23 it saves, so operating income would fall by $1 × 10,000 = $10,000 a year. On the numbers, Grizzly should keep making the valve.\n\nQualitative factors still matter before a final decision: the supplier's quality and reliability, and whether outsourcing would expose proprietary processes.\n\nThe chapter's section on [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace) works a similar example.",
+      "followups": [
+        "How is a system replacement decision analyzed?",
+        "Is old equipment's book value relevant to replacement?",
+        "When does an opportunity cost favor buying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01400.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the variable costs.** $10 + $6 + $4 = $20 per unit, all avoidable.\n2. **Add avoidable fixed costs.** The supervisor's $3 salary: $20 + $3 = $23 per unit.\n3. **Exclude irrelevant costs.** The $6 of allocated plant cost continues, the $30,000 of tooling is sunk, and the space has no other use.\n4. **Compare per unit.** Buying costs $24, $1 more than the $23 avoided.\n5. **Scale to the year.** $1 × 10,000 = $10,000.\n6. **State the direction.** Buying lowers operating income, so the effect is ($10,000).\n\nThe answer is ($10,000). On the exam, sort every cost into avoidable or not before doing any arithmetic, and cross out anything already spent.",
+      "followups": [
+        "What if the supplier's price fell to $22?",
+        "What if the freed space could be rented for $15,000?",
+        "Would the answer change at 20,000 valves a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01400.mcq-explain-choices": 1,
+    "MCQ-BAR-01400.mcq-concept": 1,
+    "MCQ-BAR-01400.mcq-steps": 1
+  }
+}

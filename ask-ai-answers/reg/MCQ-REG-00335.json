@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00335",
+  "hash": "5109c1185d70",
+  "answers": [
+    {
+      "id": "MCQ-REG-00335.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000: $40,000 for the equipment under the half-year convention and $5,000 for the building under the mid-month convention. The building went into service in November, but 27.5- and 39-year real property is left out of the 40% test, so it cannot push the equipment into the mid-quarter convention.\n\n**$45,000.** This is the answer. The only property in the 40% test is the $200,000 of equipment, all placed in service in May, so none of it went into service in the fourth quarter and the half-year convention applies: $200,000 × 20% = $40,000. The building's full-year depreciation is $1,560,000 ÷ 39 = $40,000, and the mid-month convention gives half of November plus December, 1.5 months: $40,000 × 1.5/12 = $5,000. The total is $40,000 + $5,000 = $45,000.\n\n**$46,667.** This gives the building all of November and December: $40,000 × 2/12 = $6,667, plus $40,000 for the equipment. Under the mid-month convention, a building placed in service in November is treated as placed in service in the middle of November, so it gets only half of that month.\n\n**$55,000.** This applies the mid-quarter convention to the equipment, $200,000 × 25% = $50,000, because the building made up most of the year's basis and went into service in the fourth quarter. The 40% test leaves out 27.5- and 39-year real property, so the building does not count.\n\n**$60,000.** This applies the half-year convention to the building, $40,000 × 6/12 = $20,000, on top of the equipment's $40,000. Real property uses the mid-month convention, never the half-year convention.",
+      "followups": [
+        "What if the equipment had gone into service in November?",
+        "Would a parking lot placed in November count in the test?",
+        "What if the building were an apartment complex?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00335.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which property counts in the mid-quarter convention's 40% test, and how each kind of property is depreciated in its first year.\n\nMACRS uses different first-year conventions for buildings and for everything else:\n\n| Property | Convention |\n|---|---|\n| 27.5- and 39-year real property | Mid-month: treated as placed in service in the middle of its month |\n| All other property (equipment, furniture, vehicles, land improvements) | Half-year by default; mid-quarter for all of it if more than 40% of the year's basis in it went into service in the fourth quarter |\n\nThe key point is that the 40% test looks only at the property in the second row. Buildings have their own mid-month convention, so they are left out of the test entirely, however large or late they are.\n\nFor Panda, the building's $1,560,000 is far larger than the equipment and went into service in November, but it does not count. The only property in the test is the $200,000 of equipment, placed in service in May, so none of it went into service in the fourth quarter, and the half-year convention applies: $200,000 × 20% = $40,000. The building is depreciated straight-line under the mid-month convention: $1,560,000 ÷ 39 = $40,000 a year, and $40,000 × 1.5/12 = $5,000 for half of November and all of December. The total is $45,000. See [Mid-Quarter Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention).",
+      "followups": [
+        "How does Section 179 affect the 40% test?",
+        "How many months does a second-quarter asset get?",
+        "Which recovery periods use straight-line depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00335.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the property.** The equipment is 5-year property. The building is 39-year nonresidential real property.\n2. **Run the 40% test on the equipment only.** Real property of 27.5 and 39 years is left out. The equipment went into service in May, so the fourth-quarter share is 0%.\n3. **Equipment: half-year convention.** Bonus is elected out and there is no Section 179 election, so $200,000 × 20% = $40,000.\n4. **Building: full-year straight-line.** $1,560,000 ÷ 39 = $40,000.\n5. **Building: count the months.** Placed in service in November, so half of November plus December: 1.5 months.\n6. **Building: prorate.** $40,000 × 1.5/12 = $5,000.\n7. **Add.** $40,000 + $5,000 = $45,000.\n\nThe answer is $45,000. The 25% mid-quarter rate in the stem is a distractor; with the building out of the test, it is never used. On the exam, when a building and equipment go into service in the same year, take the building out before running the 40% test, then compute the two separately.",
+      "followups": [
+        "What if Panda also bought $150,000 of equipment in December?",
+        "What would the building's 2027 depreciation be?",
+        "What if Panda had not elected out of bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00335.mcq-explain-choices": 2,
+    "MCQ-REG-00335.mcq-concept": 2,
+    "MCQ-REG-00335.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00878",
+  "hash": "efe5774014f0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 13.0. The price-to-earnings ratio is market price per share ÷ EPS, and basic EPS needs two adjustments here: subtract the preferred dividends from net income, and divide by the weighted average number of shares.\n\n- Weighted average shares = 180,000 + 40,000 × 6/12 = 200,000.\n- Basic EPS = ($860,000 - $60,000) ÷ 200,000 = $4.00.\n- P/E = $52 ÷ $4.00 = 13.0.\n\n**12.1.** This uses EPS of $860,000 ÷ 200,000 = $4.30, without subtracting the preferred dividends: $52 ÷ $4.30. EPS measures the earnings available to common stockholders, so the $60,000 comes off first.\n\n**13.0.** This is the answer.\n\n**14.3.** This computes EPS with the 220,000 shares outstanding at year-end: $800,000 ÷ 220,000 = $3.64, and $52 ÷ $3.64 = 14.3. Basic EPS uses the weighted average, and the 40,000 new shares were outstanding for only half the year.\n\n**16.7.** This also subtracts the common dividends, $0.80 × 220,000 = $176,000: ($800,000 - $176,000) ÷ 200,000 = $3.12, and $52 ÷ $3.12 = 16.7. Only preferred dividends reduce the earnings available to common stockholders; common dividends are a distribution of those earnings.\n\nThe December common dividend is there to tempt the 16.7 mistake. It reduces retained earnings, not EPS or the P/E ratio.",
+      "followups": [
+        "What does a P/E of 13.0 tell investors?",
+        "Why are only preferred dividends subtracted for EPS?",
+        "What would Grizzly's dividend payout ratio be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The price-to-earnings ratio shows how much investors pay for each dollar of a company's earnings. A high P/E usually signals that the market expects strong growth.\n\nP/E = market price per common share ÷ earnings per share\n\nThe work is in the denominator. Basic EPS is (net income - preferred dividends) ÷ weighted average common shares outstanding, and each part has a trap:\n\n- **Numerator:** subtract preferred dividends, because that income belongs to the preferred stockholders. Do not subtract common dividends; they are a distribution of the common stockholders' own earnings.\n- **Denominator:** use the weighted average number of shares, not the year-end count. Shares issued during the year count only for the part of the year they were outstanding.\n\nFor Grizzly:\n\n| Step | Calculation | Result |\n|---|---|---:|\n| Weighted average shares | 180,000 + 40,000 × 6/12 | 200,000 |\n| Earnings available to common | $860,000 - $60,000 | $800,000 |\n| Basic EPS | $800,000 ÷ 200,000 | $4.00 |\n| P/E ratio | $52 ÷ $4.00 | 13.0 |\n\nInvestors are paying $13 for each $1 of Grizzly's annual earnings. The common dividend of $0.80 a share feeds the payout ratio ($0.80 ÷ $4.00 = 20%) and the dividend yield, not the P/E. See [Price-to-Earnings (P/E) Ratio](/far/specialized-reporting/financial-ratio-analysis#price-to-earnings-pe-ratio).",
+      "followups": [
+        "Why does a high P/E suggest growth expectations?",
+        "How do I weight shares issued during the year?",
+        "What would Grizzly's dividend yield be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00878.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Weight the shares.** 180,000 shares were outstanding all year, and 40,000 issued July 1 were outstanding 6 of 12 months: 180,000 + 40,000 × 6/12 = 200,000.\n2. **Find earnings available to common.** $860,000 - $60,000 of preferred dividends = $800,000. The common dividends are not subtracted.\n3. **Compute basic EPS.** $800,000 ÷ 200,000 = $4.00.\n4. **Divide the price by EPS.** $52 ÷ $4.00 = 13.0.\n\nOn the exam, build EPS before you touch the price. Check the stem for preferred dividends and for shares issued during the year; the wrong choices here come from skipping one of those adjustments or from subtracting the common dividends.",
+      "followups": [
+        "What if the new shares were issued October 1?",
+        "What would basic EPS be with no preferred stock?",
+        "What stock price would give a P/E of 15.0?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00878.mcq-explain-choices": 1,
+    "MCQ-FAR-00878.mcq-concept": 1,
+    "MCQ-FAR-00878.mcq-steps": 1
+  }
+}

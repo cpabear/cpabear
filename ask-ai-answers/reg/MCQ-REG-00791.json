@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00791",
+  "hash": "2d2d9f314d95",
+  "answers": [
+    {
+      "id": "MCQ-REG-00791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $50,000. Only Lee's direct loan gives him basis in Grizzly, while his 50% share of Polar Partners' $100,000 liability increases his outside basis in the partnership.\n\n**$0; $50,000.** This gets the partnership right but gives Lee no basis for the $20,000 he lent Grizzly himself. A shareholder's own loan to the S corporation is exactly what creates debt basis, because Grizzly owes that money to Lee.\n\n**$20,000; $0.** This applies the S corporation rule to the partnership, as if a partner needed to lend money or guarantee a loan to get basis for it. A partner's share of partnership liabilities is treated as a contribution of money and increases outside basis, whether or not he guarantees the debt. Lee's share is 50% × $100,000 = $50,000.\n\n**$20,000; $50,000.** This is the answer. In Grizzly, Lee's $20,000 loan creates debt basis, and the $100,000 bank loan he guaranteed adds nothing. In Polar Partners, his 50% share of the $100,000 recourse loan adds $50,000 to his outside basis, even though he signed nothing.\n\n**$120,000; $50,000.** This gives Lee basis for the $100,000 bank loan he guaranteed: $100,000 + $20,000. Debt an S corporation owes to a bank never creates shareholder basis, even with a guarantee. Grizzly owes the bank, not Lee, so Lee has no investment to recover unless he actually pays on the guarantee.\n\nThe question pairs the two entities on purpose: the same person, a bank loan to each entity, and opposite results.",
+      "followups": [
+        "What if Lee had to pay the bank $30,000?",
+        "Why does a partner get basis for partnership debt?",
+        "What if Lee borrowed personally and lent Grizzly the cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the most tested distinctions in REG: how entity debt affects an owner's basis in an S corporation compared with a partnership.\n\n**S corporation.** A shareholder gets debt basis only from loans the shareholder makes directly to the corporation. Debt the corporation owes a bank or any other third party never creates basis for a shareholder, even if he guarantees it. The guarantee is only a promise to pay if the corporation does not; until the shareholder pays, the corporation owes him nothing.\n\n**Partnership.** A partner's share of partnership liabilities is treated as a contribution of money, so it increases outside basis, whether or not the partner guarantees the debt.\n\n| Loan | Effect on Lee's basis |\n|---|---|\n| Bank loan to Grizzly, guaranteed by Lee | None |\n| Lee's own loan to Grizzly | +$20,000 debt basis |\n| Bank loan to Polar Partners, recourse, unguaranteed | +$50,000 outside basis (50% of $100,000) |\n\nSo Lee's basis in Grizzly rises by $20,000, and his outside basis in Polar Partners by $50,000.\n\nThe difference matters because basis limits the losses each owner can deduct. A partner's share of entity debt gives room for losses; a shareholder must put his own money at risk to the corporation, by contributing capital or lending it. See [Debt basis](/reg/taxation-of-entities/s-corporation#debt-basis).",
+      "followups": [
+        "How does debt basis absorb losses after stock basis?",
+        "Does Lee's note to Grizzly need to be in writing?",
+        "What happens when Grizzly repays Lee's loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00791.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the loans by entity.** Two involve Grizzly, an S corporation; one involves Polar Partners, a partnership.\n2. **Test the guaranteed bank loan to Grizzly.** Grizzly owes the bank, not Lee. A guarantee creates no shareholder basis: $0.\n3. **Test Lee's own loan to Grizzly.** Grizzly owes Lee directly, so it creates debt basis: $20,000.\n4. **Total the Grizzly basis.** $0 + $20,000 = $20,000.\n5. **Test the partnership loan.** A partner's share of partnership liabilities increases outside basis, guaranteed or not. Lee shares liabilities 50%: 50% × $100,000 = $50,000.\n6. **Answer in the order asked.** Grizzly first, then Polar Partners: $20,000; $50,000.\n\nOn the exam, for any entity debt ask, \"To whom does the entity owe this money?\" For an S corporation, only \"the shareholder\" earns basis. For a partnership, the partner's share counts regardless.",
+      "followups": [
+        "What if Lee's loan to Grizzly were $50,000?",
+        "What if Polar Partners' loan were $60,000?",
+        "Would a loan from Lee's brother give Lee basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00791.mcq-explain-choices": 1,
+    "MCQ-REG-00791.mcq-concept": 1,
+    "MCQ-REG-00791.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00655",
+  "hash": "516c2612c538",
+  "answers": [
+    {
+      "id": "MCQ-REG-00655.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000: all $36,000 of the advance rent, plus the $1,000 of the support payment that Polar's financial statements recognize in 2026. Advance rent is taxed when received. An advance payment for services can be deferred under the deferral method, but only for the part the financial statements have not yet recognized, and only to the next tax year.\n\n**$7,000.** This follows the books for both receipts: $36,000 × 2/12 = $6,000 of rent for November and December, plus $1,000 for the support contract. Advance rent never qualifies for the deferral method. It is taxed when received, whatever the books do.\n\n**$36,000.** This taxes the rent correctly but defers the whole support payment to 2027. The deferral method defers only what the financial statements have not recognized. They recognize $12,000 × 1/12 = $1,000 for December, so that $1,000 is taxed in 2026.\n\n**$37,000.** This is the answer: $36,000 of rent plus $1,000 of the support payment. The other $12,000 - $1,000 = $11,000 of the support payment is included in 2027.\n\n**$48,000.** This includes both receipts in full, $36,000 + $12,000. That is the full inclusion method for the support contract, which would be right had Polar not chosen the deferral method. Because it did, $11,000 of the support payment waits until 2027.\n\nOnly the rent creates a book-tax difference: the books defer $36,000 - $6,000 = $30,000 that the return taxes now, a temporary difference that reverses in 2027. The support contract creates none, since the books and the return both recognize $1,000 in 2026 and $11,000 in 2027.",
+      "followups": [
+        "What if the support contract ran for two years?",
+        "Does the rent difference create a deferred tax asset?",
+        "What is the full inclusion method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00655.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when an accrual-method corporation is taxed on money it receives before it earns it.\n\nThe books recognize revenue as it is earned, while the tax law generally taxes a prepayment when the cash arrives. The Code gives one limited break, for advance payments for goods and services, and none for rent.\n\n| Receipt | Tax rule | Polar's 2026 inclusion |\n|---|---|---:|\n| Advance rent | Taxable when received | $36,000 |\n| Advance payment for services, deferral method | The amount the financial statements recognize in the year received; all the rest in the next tax year | 1,000 |\n| Total | | $37,000 |\n\nUnder the deferral method, the year-of-receipt inclusion follows the financial statements, and the rest cannot wait more than one year, even if the books spread it longer. Polar's support contract began December 1, so its statements recognize $12,000 × 1/12 = $1,000 in 2026, and the other $11,000 is taxed in 2027, the same year the books recognize it. The rent gets no deferral at all: Polar includes the whole $36,000 in 2026, though the books recognize only $6,000.\n\nThe $30,000 gap on the rent is a temporary difference: taxable income is higher than book income in 2026 and lower in 2027, when the books recognize the rest. The one-year support contract creates no difference, because tax and books match in both years. See [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
+      "followups": [
+        "How does the deferral method treat advance payments for goods?",
+        "Where does the rent difference go on Schedule M-1?",
+        "What other items make taxable income higher than book income now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00655.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each receipt.** The $36,000 is advance rent. The $12,000 is an advance payment for services, which Polar may defer under the deferral method it uses.\n2. **Rent: include it all.** Advance rent is taxed when received, with no deferral: $36,000 in 2026.\n3. **Support contract: find what the books recognize in 2026.** The contract runs 12 months from December 1, so 1 month falls in 2026: $12,000 × 1/12 = $1,000.\n4. **Defer the rest one year.** The remaining $12,000 - $1,000 = $11,000 is included in 2027.\n5. **Add the 2026 amounts.** $36,000 + $1,000 = $37,000.\n\nThe answer is $37,000. On the exam, sort the receipts before you compute: advance rent is taxed when received under either method, and only advance payments for goods and services can use the deferral method, for no more than one year.",
+      "followups": [
+        "What would Polar's books report as 2026 revenue?",
+        "What if the support payment arrived on October 1?",
+        "What if the rent covered only two months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00655.mcq-explain-choices": 2,
+    "MCQ-REG-00655.mcq-concept": 2,
+    "MCQ-REG-00655.mcq-steps": 2
+  }
+}

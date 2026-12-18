@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01624",
+  "hash": "e8bab3580b9e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is paying a fictitious vendor the clerk created. The people who process invoices and payments should not also control which vendors exist, because whoever can do both can invent a vendor and pay it.\n\n**Same vendor invoice a second time.** Duplicate payments of a valid invoice are prevented by a different control: when the treasurer signs or releases the payment, the invoice and its supporting documents are canceled (stamped or perforated \"paid\"), so they cannot support a second payment. The clerk's access to the vendor master file has nothing to do with it. The mistake is matching the weakness to the wrong control.\n\n**Goods ordered but never received.** The three-way match covers this risk. The receiving report shows what actually arrived, and payment is limited to it. Nothing in the facts says the match is broken.\n\n**Fictitious vendor the clerk created.** This is the answer. Adding a vendor, or changing a vendor's address or bank account, should require approval, and the people who process invoices and payments should not be able to make those changes themselves. Grizzly's clerk can add vendors with no one else's approval and also prepares the payment vouchers, so the clerk could set up a vendor that does not exist and send payments to it. The treasurer reviews the voucher package, but the vendor looks approved because it is in the master file.\n\n**Price higher than the purchase order allowed.** The three-way match compares the invoice price with the price the purchase order authorized. Control over the vendor master file does not weaken that comparison.\n\n| Risk | Control that addresses it |\n|---|---|\n| Duplicate payment | Canceling documents when the payment is signed |\n| Goods not received | Three-way match (receiving report) |\n| Fictitious vendor | Approval of vendor master file changes, kept away from those who process payments |\n| Unauthorized price | Three-way match (purchase order) |",
+      "followups": [
+        "How could data analytics detect a fictitious vendor?",
+        "Why does the treasurer cancel the supporting documents?",
+        "What documents make up the three-way match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests segregation of duties in the expenditure cycle, specifically control over the vendor master file. The vendor master file is the list of vendors the company may pay. If the same person can add a name to that list and also prepare the payments, nothing stops that person from inventing a vendor and paying it.\n\nThe rule: the basic control design separates the people who authorize purchases, receive the goods, record the liability, and pay the bill. Adding a vendor to the vendor master file, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves. That way no one in the cycle can set up a fictitious vendor and pay it. Other controls cover other risks: the three-way match covers goods not received and unauthorized prices, and canceling documents at payment covers duplicate payments.\n\nAt Grizzly, the accounts payable clerk matches documents, prepares vouchers, and can add or change vendors without anyone's approval. The prenumbered purchase orders and the treasurer's review are real controls, but they do not close this gap: a vendor the clerk created appears in the master file as if it had been approved. The risk this weakness most directly creates is payment to a fictitious vendor. An auditor worried about it could compare the vendor master file with the employee master file, looking for shared addresses or bank accounts.\n\nSee [Controls in the Expenditure Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle) for the full division of duties.",
+      "followups": [
+        "What does the receiving department do in this cycle?",
+        "Why should the treasurer be separate from accounts payable?",
+        "How does canceling documents prevent duplicate payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01624.mcq-explain-choices": 1,
+    "MCQ-AUD-01624.mcq-concept": 1
+  }
+}

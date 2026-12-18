@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01108",
+  "hash": "2158868ec7b1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $492 gain. Discounting a note sells it to the bank for its maturity value less the bank's discount, and the gain or loss compares those proceeds with the note's carrying amount, including accrued interest.\n\n**$492 gain.** This is the answer. The maturity value is $60,000 + $60,000 × 12% × 6/12 = $63,600. The bank's discount for the four months left is $63,600 × 9% × 4/12 = $1,908, so the proceeds are $61,692. Against a carrying amount of $60,000 + $1,200 of accrued interest = $61,200, Bear gains $492.\n\n**$600 gain.** This computes the bank's discount on the $60,000 face amount: $60,000 × 9% × 4/12 = $1,800, for proceeds of $61,800. The bank discounts what it will collect at maturity, $63,600, so its discount is $1,908.\n\n**$1,692 gain.** This compares the $61,692 of proceeds with the $60,000 face amount alone. Bear accrued $1,200 of interest before the transfer, and it gives up that receivable along with the note.\n\n**$1,908 loss.** This treats the bank's discount as the loss. But the maturity value Bear gives up also carries $2,400 of interest for the four months after the transfer, which more than covers the $1,908 discount.\n\nA gain arises here because the bank's 9% rate is lower than the note's 12% rate.\n\n```journal\nOct 1, Year 2\nDr. Cash[a] 61,692\n    Cr. Notes receivable[a] 60,000\n    Cr. Interest receivable[a] 1,200\n    Cr. Gain on sale of note receivable[g] 492\n```",
+      "followups": [
+        "What if the bank had recourse against Bear?",
+        "What if the transfer did not qualify as a sale?",
+        "How would a 15% bank rate change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests discounting a note receivable at a bank.\n\nThe idea: Bear wants cash now rather than at maturity in January. The bank buys the note, collects the full maturity value from the customer later, and charges for waiting by keeping a discount. Whether Bear gains or loses depends on how the bank's charge compares with the interest Bear has not yet earned.\n\nThe rule: work it in four steps.\n\n1. Maturity value: face value plus interest to maturity.\n2. Bank discount: maturity value × bank discount rate × time remaining.\n3. Proceeds: maturity value less the bank discount.\n4. Gain or loss: proceeds compared with the carrying amount, face value plus interest accrued to date.\n\nIf the transfer qualifies as a sale, the note comes off the books; with recourse, a recourse liability at fair value increases the loss.\n\nApplied to Bear: maturity value $63,600; discount $63,600 × 9% × 4/12 = $1,908; proceeds $61,692. The carrying amount is $60,000 plus two months of interest, $1,200, or $61,200. Proceeds exceed it by $492, a gain, because the bank charges 9% while the note earns 12%.\n\nSee [Discounting a Note at a Bank](/far/assets/cash-and-receivables#discounting-a-note-at-a-bank).",
+      "followups": [
+        "How does recourse change the gain or loss?",
+        "What is recorded if the transfer is a borrowing?",
+        "Why is the discount based on the maturity value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01108.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Maturity value.** $60,000 × 12% × 6/12 = $3,600 of interest, so $60,000 + $3,600 = $63,600.\n2. **Bank discount.** August 1 to October 1 is two months, so four months remain: $63,600 × 9% × 4/12 = $1,908.\n3. **Proceeds.** $63,600 - $1,908 = $61,692.\n4. **Carrying amount.** Face plus two months of accrued interest: $60,000 + $60,000 × 12% × 2/12 = $61,200.\n5. **Gain or loss.** $61,692 - $61,200 = $492 gain.\n6. **Answer.** A $492 gain.\n\nExam habit: always compare proceeds with face plus accrued interest, and base the bank's discount on the maturity value for the time remaining.",
+      "followups": [
+        "What if Bear had not accrued the interest first?",
+        "How would a $300 recourse liability change the answer?",
+        "What if the bank rate were 18%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01108.mcq-explain-choices": 1,
+    "MCQ-FAR-01108.mcq-concept": 1,
+    "MCQ-FAR-01108.mcq-steps": 1
+  }
+}

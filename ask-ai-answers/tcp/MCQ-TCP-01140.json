@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01140",
+  "hash": "200d6ee29cab",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April 16, 2026. In a reverse exchange, the taxpayer must identify in writing the property it will give up within 45 days after the exchange accommodation titleholder acquires the replacement property, and 45 days after March 2 is April 16.\n\n**March 9, 2026.** This is 5 business days after the titleholder's purchase on Monday, March 2, which is the deadline for signing the written agreement between Polar and the titleholder. Polar signed on March 4, so it met that deadline, but identifying the warehouse is a separate step with a longer window.\n\n**April 16, 2026.** This is the answer. Count 45 days from March 2: 29 days remain in March after March 2, and 16 days in April bring the total to 45.\n\n**April 18, 2026.** This counts the 45 days from the March 4 agreement instead of the March 2 purchase. In a reverse exchange, every deadline runs from the day the titleholder acquires the parked property.\n\n**August 29, 2026.** This is 180 days after March 2, the deadline for finishing the exchange: by then the warehouse must be sold and the titleholder must transfer the building to Polar. It is not the identification deadline.\n\n| Step | Deadline | Date here |\n|---|---|---|\n| Sign the written agreement | 5 business days | March 9, 2026 |\n| Identify the property to give up | 45 days | April 16, 2026 |\n| Sell the warehouse and transfer the building | 180 days | August 29, 2026 |\n\nAll three run from March 2, the day the titleholder bought the building.",
+      "followups": [
+        "Who can serve as the exchange accommodation titleholder?",
+        "Why can't Polar just buy the building itself?",
+        "What if the warehouse sells after August 29?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deadlines in a reverse exchange. The idea: sometimes the replacement property has to be bought before the taxpayer has sold the property it plans to give up. If the taxpayer buys it directly, it has made a purchase and a separate taxable sale, not an exchange. A reverse exchange avoids that by having an independent party hold title to the new property for a while.\n\nThe rule, from the IRS safe harbor the chapter describes: an exchange accommodation titleholder acquires the replacement property and parks it under a written agreement with the taxpayer, signed within 5 business days after the purchase. The deadlines mirror those of a deferred exchange, but they run from the day the titleholder acquires the property:\n\n- **45 days:** identify in writing the property the taxpayer will give up.\n- **180 days:** sell the relinquished property and have the titleholder transfer the parked property to the taxpayer.\n\nThe titleholder acquired the building on March 2, 2026, so Polar's 45 days end on April 16, 2026. The March 4 agreement date does not move the clock; it only has to fall within 5 business days, by March 9. The 180-day deadline, August 29, governs the end of the exchange, not the identification.\n\nThe chapter's [Reverse Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#reverse-exchanges) section explains how the parked property reaches the taxpayer.",
+      "followups": [
+        "How is gain computed once the reverse exchange is done?",
+        "Can Polar lend the titleholder the purchase price?",
+        "How do these deadlines compare with a deferred exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01140.mcq-explain-choices": 1,
+    "MCQ-TCP-01140.mcq-concept": 1
+  }
+}

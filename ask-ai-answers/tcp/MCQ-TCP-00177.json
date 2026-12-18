@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00177",
+  "hash": "2285c50dcaf1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000; $0. The tax-free part of a conversion is figured pro rata across all of Riley's traditional IRAs, and a conversion never bears the 10% additional tax.\n\n**$6,000; $0.** This finds the right ratio and then applies it backward. Riley's basis is $20,000 of a $100,000 total, 20%, so 20% of the conversion, $6,000, is tax-free and the other 80%, $24,000, is income. $6,000 is the tax-free part, not the taxable part.\n\n**$10,000; $0.** This traces the basis to the IRA that was converted, so only its $10,000 of earnings is taxed. The pro rata rule does not allow tracing: basis is spread over the year-end value of all of Riley's traditional, SEP, and SIMPLE IRAs plus what was converted during the year, and that includes the $70,000 pretax rollover IRA.\n\n**$24,000; $0.** This is the answer. The total is the $70,000 rollover IRA at year-end plus the $30,000 converted, $100,000. Basis of $20,000 ÷ $100,000 = 20%, so $30,000 × 20% = $6,000 is tax-free and $30,000 - $6,000 = $24,000 is ordinary income. A conversion is not subject to the additional tax.\n\n**$24,000; $2,400.** This gets the income right but charges 10% on it, treating the conversion like an early withdrawal. A conversion does not bear the 10% additional tax, even before 59½. (Withdrawing converted money within its own five-year period is another matter.)\n\nThe $14,000 of basis not used this year stays with the rollover IRA and is tracked on Form 8606.",
+      "followups": [
+        "What is a backdoor Roth, and why does this catch it?",
+        "What if Riley withdraws the converted money next year?",
+        "Can Riley undo the conversion if the market falls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the pro rata rule for a Roth conversion, the catch the chapter warns about in a \"backdoor Roth.\"\n\nIn plain English, a traditional IRA can hold both after-tax basis (from nondeductible contributions) and pretax money. When some of it is converted, the owner cannot choose to convert just the basis. The law treats every dollar leaving a traditional IRA as carrying the same mix of basis and pretax money as all of the owner's IRAs taken together.\n\nThe rules:\n\n1. The amount converted is ordinary income, except the part that returns nondeductible basis.\n2. That part is figured pro rata, not by tracing. Basis is spread over the combined value of all traditional, SEP, and SIMPLE IRAs at the end of the year, plus what was converted or distributed during the year.\n3. A conversion never bears the 10% additional tax.\n\n| Step | Amount |\n|---|---:|\n| Rollover IRA, year-end value | $70,000 |\n| Plus amount converted | 30,000 |\n| Total | $100,000 |\n| Basis | $20,000 |\n| Basis share | 20% |\n| Tax-free part of the conversion ($30,000 × 20%) | $6,000 |\n| Taxable part ($30,000 - $6,000) | $24,000 |\n\nThe separate $70,000 account is the point of the question. Riley's basis happens to sit in the IRA he converted, but that does not matter: the rollover IRA dilutes it to 20%. So $24,000 is income, no additional tax applies, and the answer is $24,000; $0. See [Roth Conversions](/tcp/personal-financial-planning/#roth-conversions).",
+      "followups": [
+        "Who is allowed to make a Roth conversion?",
+        "Does each conversion start its own five-year period?",
+        "How is Riley's remaining $14,000 of basis used later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00177.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every traditional IRA.** The $30,000 IRA (converted) and the $70,000 pretax rollover IRA. Both count.\n2. **Build the denominator.** Year-end value of the IRAs still held plus the amount converted: $70,000 + $30,000 = $100,000.\n3. **Find the basis.** $20,000 of nondeductible contributions.\n4. **Compute the basis share.** $20,000 ÷ $100,000 = 20%.\n5. **Split the conversion.** Tax-free: $30,000 × 20% = $6,000. Taxable: $30,000 - $6,000 = $24,000.\n6. **Check for the additional tax.** A conversion never bears the 10% additional tax, so it is $0, even though Riley is 50.\n7. **Note the carryforward.** $20,000 - $6,000 = $14,000 of basis stays with the rollover IRA.\n\nAnswer: $24,000; $0.\n\nWhen a conversion question mentions any other IRA, that account belongs in the denominator. Use its year-end value, not its value on the day of the conversion.",
+      "followups": [
+        "What if the rollover IRA were worth $10,000 at year-end?",
+        "Why is the rollover IRA's year-end value used?",
+        "When would the converted money bear the additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00177.mcq-explain-choices": 1,
+    "MCQ-TCP-00177.mcq-concept": 1,
+    "MCQ-TCP-00177.mcq-steps": 1
+  }
+}

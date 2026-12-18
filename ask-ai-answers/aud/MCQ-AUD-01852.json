@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01852",
+  "hash": "61092dcb2484",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the wording that says \"the financial statements are not in accordance with\" GAAP, an adverse conclusion. A known departure that management will not correct modifies the review conclusion, and when its effect is both material and pervasive, the conclusion is adverse.\n\n**\"Except for the effect of the matter described...\"** This is a qualified conclusion, the wording in the chapter's sample for Polar's inventory, which left out overhead. It fits a departure that is material but not pervasive. Failing to consolidate an 80%-owned subsidiary affects many amounts at once, and Birch & Burrow judged the effect pervasive, so \"except for\" understates the problem.\n\n**\"Due to the significance of the matter described..., the financial statements are not in accordance with...\"** This is the answer. An adverse conclusion follows a basis section that describes the departure, and it states that the statements are not in accordance with GAAP.\n\n**\"...we do not express a conclusion...\"** That is a disclaimer, and a review has none. A disclaimer answers a lack of evidence, and when a review cannot be completed, no review report is issued at all. Here the review is complete; the problem is a known misstatement, which calls for a modified conclusion.\n\n**\"...however, we draw attention to the matter...\"** Drawing attention to a matter while keeping an unmodified conclusion is what an emphasis-of-matter paragraph does, for example for adequately disclosed going concern doubt. It cannot stand in for a modified conclusion when the statements depart from GAAP.\n\n| Departure | Review conclusion |\n|---|---|\n| Material, not pervasive | Qualified (\"except for\") |\n| Material and pervasive | Adverse (\"not in accordance with\") |\n\nThe $6,000,000 price and the bank's deadline do not change the answer.",
+      "followups": [
+        "What heading comes before an adverse conclusion?",
+        "Why can't a review report disclaim a conclusion?",
+        "How would a compilation report handle this departure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a review report changes when the financial statements contain a known departure from GAAP that management will not correct.\n\nThe idea: a review conclusion says the accountant is \"not aware of any material modifications.\" When the accountant is aware of one and management will not make it, that sentence would be false, so the conclusion must change. How much it changes depends on how far the departure reaches.\n\nThe rule: the review report follows the same pattern as a modified audit opinion. A departure that is material but not pervasive leads to a qualified conclusion: a Basis for Qualified Conclusion section describes it, and the conclusion adds \"except for the effect of the matter described.\" A departure that is both material and pervasive leads to an adverse conclusion, which states that the financial statements are not in accordance with GAAP. A review has no disclaimer; if the accountant cannot complete the review, no report is issued.\n\nApplied to Polar: reporting an 80%-owned subsidiary at cost instead of consolidating it is a departure from GAAP, management will not fix it, and Birch & Burrow judged its effect material and pervasive. The report therefore describes the departure in a basis section and concludes that the statements are not in accordance with GAAP.\n\nThe chapter's sample qualified conclusion and its note on adverse conclusions are in [Qualified Conclusion](/aud/attestation-and-review-engagements/sample-accountant-reports#qualified-conclusion).",
+      "followups": [
+        "What if Birch & Burrow judged the effect not pervasive?",
+        "What if management refused to sign the representation letter?",
+        "Does an adverse conclusion still describe the review's scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01852.mcq-explain-choices": 1,
+    "MCQ-AUD-01852.mcq-concept": 1
+  }
+}

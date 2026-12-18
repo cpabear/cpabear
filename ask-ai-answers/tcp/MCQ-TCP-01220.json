@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01220",
+  "hash": "fcd3a73da5a9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $86,590; $0. A term loan that is not a gift loan is recast once, on the day it is made: the lender is treated as transferring the excess of the amount loaned over the present value of the payments, discounted at the AFR for the loan's term.\n\n**$17,318; $17,318.** This spreads the $86,590 discount evenly over 5 years ($86,590 ÷ 5). The discount is spread over the term, but on Panda's side, as interest income that accrues at a constant yield. Reese's dividend is the whole discount, received on January 1, 2027.\n\n**$20,000; $20,000.** This treats the loan like a demand loan, with a year's forgone interest each year: $400,000 × 5%. Demand loans are recast year by year, but a term loan that is not a gift loan is recast up front, in present value terms.\n\n**$71,229; $0.** The timing is right, but the rate is wrong. Discounting at the 4% short-term AFR gives $400,000 × 0.821927 = $328,771 and an excess of $71,229. The short-term rate covers terms of 3 years or less; a 5-year loan takes the mid-term AFR.\n\n**$86,590; $0.** This is the answer. The present value of the $400,000 payment at 5% is $400,000 × 0.783526 = $313,410, and $400,000 - $313,410 = $86,590. Panda has ample E&P, so all of it is a dividend to Reese on the loan date, and nothing more is transferred in 2028.\n\nThe same $86,590 is original issue discount. Panda reports it as interest income as it accrues over the 5 years, each year's amount being 5% of the growing balance, and Reese is treated as paying that interest, deductible only if it qualifies.",
+      "followups": [
+        "How much interest income does Panda report for 2027?",
+        "Can Reese deduct the interest she is treated as paying?",
+        "What if the loan were a demand loan instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §7872 treats a below-market term loan from a corporation to a shareholder, which works differently from a demand loan.\n\nThe idea: when a loan has a fixed repayment date, the whole benefit of the low rate can be measured on day one. An interest-free promise to repay $400,000 in 5 years is worth less than $400,000 today, and the difference is the value the corporation handed its shareholder.\n\nThe rule: for a term loan that is not a gift loan, the lender is treated as transferring, on the date of the loan, the excess of the amount loaned over the present value of the required payments, discounted at the AFR for the loan's term. On a loan to a shareholder, that excess is a dividend (to the extent of E&P) in the year the loan is made. The same excess is original issue discount, which the lender reports as interest income as it accrues over the term at a constant yield, and which the borrower is treated as paying.\n\nApplied here:\n\n- The term is 5 years, more than 3 but not more than 9, so the mid-term AFR of 5% applies.\n- Present value: $400,000 × 0.783526 = $313,410.\n- Excess: $400,000 - $313,410 = $86,590, a dividend to Reese for 2027.\n- For 2028 and later, Reese has no further dividend; Panda keeps reporting interest income as the discount accrues.\n\nSee [Term Loans to Shareholders](/tcp/property-transactions/related-party-transactions#term-loans-to-shareholders) for a worked example that traces the interest year by year.",
+      "followups": [
+        "How is a gift term loan taxed differently?",
+        "What happens to the interest Reese is treated as paying?",
+        "Why does the interest income grow each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** A $400,000 interest-free loan to a 75% shareholder with a fixed due date: a term loan that is not a gift loan.\n2. **Find the term.** January 1, 2027, to December 31, 2031: 5 years.\n3. **Pick the AFR.** More than 3 years, up to 9: mid-term, 5%.\n4. **Discount the payment.** $400,000 × 0.783526 = $313,410.\n5. **Compute the excess.** $400,000 - $313,410 = $86,590.\n6. **Time the dividend.** The whole excess is transferred on the loan date, so Reese reports an $86,590 dividend for 2027 and none from the loan for 2028.\n\nThe answer is $86,590; $0. On the exam, decide demand or term first: demand loans are recast each year, term loans all at once.",
+      "followups": [
+        "What would Panda's 2028 interest income be?",
+        "What if the loan were due in 3 years?",
+        "Does Panda deduct the deemed dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01220.mcq-explain-choices": 1,
+    "MCQ-TCP-01220.mcq-concept": 1,
+    "MCQ-TCP-01220.mcq-steps": 1
+  }
+}

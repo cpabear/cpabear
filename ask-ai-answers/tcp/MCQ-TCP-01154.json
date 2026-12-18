@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01154",
+  "hash": "0e14748d3ffd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,700; 28%. An NFT held for investment is a capital asset whose basis is its dollar cost plus fees, and one that represents a collectible, such as a work of art, can be taxed at the 28% collectibles rate.\n\n**$7,700; 20%.** The gain is right, but the rate treats the NFT like stock or another ordinary investment, whose long-term gain is taxed at 0%, 15%, or 20%. This NFT certifies ownership of an original painting, a work of art, so it represents a collectible, and long-term gain on a collectible is taxed at up to 28%.\n\n**$7,700; 28%.** This is the answer. Basis is $12,000 + $300 = $12,300, so the gain is $20,000 - $12,300 = $7,700. Casey held the NFT from February 2025 to June 2027, more than one year, so the gain is long-term, and as collectibles gain it is taxed at a maximum of 28%. Casey's 35% ordinary rate is higher, so the 28% cap is the rate that applies.\n\n**$7,700; 35%.** This treats the gain as ordinary income taxed at Casey's regular rate. A digital asset held for investment is a capital asset, not an ordinary asset, so the gain is a long-term capital gain.\n\n**$8,000; 28%.** The rate is right, but this leaves the $300 transaction fee out of basis: $20,000 - $12,000 = $8,000. A digital asset's basis is its cost in dollars plus fees.\n\nThe NFT's $15,000 value at the end of 2026 plays no part. A digital asset held for investment is not marked to market; its gain is measured only when it is sold, exchanged, or used to buy something.",
+      "followups": [
+        "What if Casey had held the NFT only ten months?",
+        "Would trading the NFT for ether also be taxable?",
+        "How is basis tracked across separate wallets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how digital assets fit into the three kinds of property, and the special rate for a collectible.\n\nThe idea: cryptocurrency, stablecoins, and NFTs are property, not currency. Held for investment, they are capital assets, taxed like other investments when sold, with one twist. Some NFTs stand for something else, and when that something is a collectible, such as artwork, the gain can be taxed at the 28% collectibles rate instead of the usual 0%, 15%, or 20%.\n\nThe rules:\n\n- Basis is the cost in dollars plus fees.\n- A holding period of more than one year makes the gain long-term.\n- Selling the asset, trading it for another digital asset, or using it to buy goods is a taxable disposition.\n- An NFT that represents a collectible can be taxed at up to 28%.\n\nApplied to Casey: basis is $12,000 + $300 = $12,300, and the sale for $20,000 gives a gain of $7,700. The holding period runs from February 2025 to June 2027, so the gain is long-term. The NFT certifies ownership of an original painting, a work of art, so the gain is collectibles gain, taxed at a maximum of 28%. Casey's 35% ordinary rate is higher than that, so 28% applies. The value at the end of 2026 is irrelevant, because gain is recognized only on the sale.\n\nSee [Three Kinds of Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#three-kinds-of-property) for the digital asset rules, including Form 1099-DA reporting and basis tracked by wallet.",
+      "followups": [
+        "What if Casey used the NFT to buy a car?",
+        "When did brokers start reporting on Form 1099-DA?",
+        "What if Casey had received the NFT for services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis.** Cost in dollars plus fees: $12,000 + $300 = $12,300.\n2. **Compute the gain.** Amount realized less basis: $20,000 - $12,300 = $7,700. Ignore the $15,000 year-end value; gain is measured only on the sale.\n3. **Check the holding period.** February 2025 to June 2027 is more than one year, so the gain is long-term capital gain.\n4. **Pick the rate.** The NFT represents a work of art, a collectible, so the gain is taxed at up to 28%, not at 0%, 15%, or 20%. Casey's 35% ordinary rate is above 28%, so the cap applies.\n\nThe answer is $7,700; 28%. On the exam, ask what an NFT represents before you choose a capital gain rate.",
+      "followups": [
+        "What rate applies if Casey's ordinary rate is 24%?",
+        "How would a loss on the NFT be treated?",
+        "Does the 28% rate apply to bitcoin gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01154.mcq-explain-choices": 1,
+    "MCQ-TCP-01154.mcq-concept": 1,
+    "MCQ-TCP-01154.mcq-steps": 1
+  }
+}

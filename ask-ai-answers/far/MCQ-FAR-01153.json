@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01153",
+  "hash": "e86e5945406a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $138,000; $0. A purchase of assets that is not a business is recorded at cost, the cost includes direct costs such as legal fees, and it is allocated by relative fair value, so no goodwill ever arises.\n\n**$120,000; $30,000.** This treats the deal as a business combination: the patent at its fair value, the $6,000 of legal fees expensed as transaction costs, and the $30,000 by which the $270,000 price exceeds the $240,000 total fair value recorded as goodwill. Goodwill arises only in a business combination, and this purchase is not one.\n\n**$120,000; $36,000.** This keeps the patent at fair value and puts the whole $36,000 excess of total cost over fair value, legal fees included, in goodwill. In an asset acquisition, the excess is not a separate asset; it is spread over the assets in proportion to their fair values.\n\n**$135,000; $0.** This gets the method right but allocates only the $270,000 price: 50% × $270,000 = $135,000. The $6,000 of legal fees is a direct cost of the acquisition, so it belongs in the total cost being allocated.\n\n**$138,000; $0.** This is the answer. Total cost is $270,000 + $6,000 = $276,000. The patent's fair value is $120,000 of the $240,000 total, or 50%, so the patent is recorded at $138,000, and no goodwill is recognized.\n\n| Asset | Fair value | Share | Cost assigned |\n|---|---:|---:|---:|\n| Patent | $120,000 | 50% | $138,000 |\n| Customer list | $80,000 | 33.3% | $92,000 |\n| Equipment | $40,000 | 16.7% | $46,000 |\n| Total | $240,000 | 100% | $276,000 |\n\nThe seller's $25,000 carrying amount plays no part in Grizzly's accounting.",
+      "followups": [
+        "What if Grizzly paid less than the total fair value?",
+        "How would a business combination treat the legal fees?",
+        "Is the patent amortized from its cost or its fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting for an asset acquisition: buying several assets together, for one price, in a deal that is not the purchase of a business.\n\nThe idea is that Grizzly bought a basket of assets, and what it paid is the cost of the basket. There is no business, so there is nothing for goodwill to represent. The cost simply has to be split among the assets in a sensible way, and their fair values provide the key.\n\nThe rule has two parts. First, the assets are recorded at cost, which includes the direct costs of the acquisition, such as legal fees, and that total is allocated to the assets in proportion to their relative fair values. Second, an asset acquisition never creates goodwill or a gain: if the cost is above or below the assets' total fair value, the allocation spreads the difference over them. A business combination works differently: the identifiable assets go on the books at fair value, transaction costs are expensed, and any excess of the price is goodwill.\n\nFor Grizzly, total cost is $270,000 + $6,000 = $276,000, which is $36,000 more than the $240,000 total fair value. The patent is half of the total fair value, so it takes half of the cost, $138,000, including its share of the excess. Goodwill is $0.\n\nThe chapter explains this under [Intangibles Bought with Other Assets](/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
+      "followups": [
+        "Why does an asset acquisition never create goodwill?",
+        "How is the customer list's cost amortized?",
+        "Which costs count as direct costs of the acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the deal.** It is a purchase of assets, not a business combination, so record the assets at cost, with no goodwill.\n2. **Find total cost.** $270,000 price + $6,000 legal fees = $276,000.\n3. **Total the fair values.** $120,000 + $80,000 + $40,000 = $240,000.\n4. **Find the patent's share.** $120,000 ÷ $240,000 = 50%.\n5. **Allocate.** 50% × $276,000 = $138,000 to the patent. As a check, the customer list gets $92,000 and the equipment $46,000, and $138,000 + $92,000 + $46,000 = $276,000.\n6. **Goodwill.** None: an asset acquisition never creates goodwill.\n\nThe answer is $138,000; $0. On the exam, decide first whether the deal is a business, because that one fact changes every number.",
+      "followups": [
+        "What entry records Grizzly's purchase?",
+        "How would the patent be recorded in a business combination?",
+        "When does amortization of the patent begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01153.mcq-explain-choices": 1,
+    "MCQ-FAR-01153.mcq-concept": 1,
+    "MCQ-FAR-01153.mcq-steps": 1
+  }
+}

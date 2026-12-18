@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00883",
+  "hash": "9451640ed58b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00883.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is at the end of Year 8, as the schedule calls for. A legal hold suspends scheduled destruction only while it lasts; once it is released, the records go back to the normal retention schedule.\n\n**In Year 5, as soon as the hold is released.** This treats the release of the hold as a signal to destroy. Releasing a hold only ends the suspension. The schedule still keeps the records until seven years after the contract ended, and that date has not come in Year 5.\n\n**At the end of Year 8, as the schedule calls for.** This is the answer. The contract ended on December 31, Year 1, so the seven-year retention period runs to the end of Year 8. The hold ran from Year 3 to Year 5, entirely before that date, so it never delayed the scheduled destruction. Bear should destroy the records securely at the end of Year 8 and document the destruction.\n\n**In Year 12, seven years after the hold is released.** This treats the hold as starting a new retention period. A hold does not restart the clock; it only suspends destruction while litigation is pending or reasonably anticipated.\n\n**Never, because the records were once under a hold.** A released hold leaves no lasting duty to keep the records. Keeping them forever would also mean keeping data the schedule says is no longer needed.\n\nThe hold would have mattered had it still been in place at the end of Year 8. Then the records would have been kept past their destruction date until the hold was released, as in the chapter's example of the vendor lawsuit.",
+      "followups": [
+        "When must a legal hold start?",
+        "Who issues a legal hold notice?",
+        "What happens if data under a hold is destroyed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00883.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a legal hold interacts with a retention schedule.\n\nA retention schedule says when each class of data is destroyed, so that records are kept as long as they are needed and no longer. A legal hold is the exception: when litigation, a government investigation, or an audit is pending or reasonably anticipated, the company must preserve the relevant data whatever the schedule says. The legal function issues a hold notice naming the data and the people who hold it, and scheduled deletion of that data is suspended until the hold is released. Destroying data under a hold can bring court sanctions, even if the destruction followed the normal schedule.\n\nThe rule for timing follows: the hold suspends destruction while it lasts, and nothing more. It does not start a new retention period, and releasing it does not call for destruction. After release, the schedule applies again.\n\nApplied to Bear: the schedule keeps purchasing records seven years after the contract ends. The contract with Polar ended on December 31, Year 1, so the records are due for destruction at the end of Year 8. The hold ran from Year 3 to Year 5 and was released before that date, so it does not change anything. Bear destroys the records at the end of Year 8, securely and with documentation. If the suit had still been pending at the end of Year 8, the records would have stayed until the hold was released.\n\nSee [Archives, Backups, and Legal Holds](/isc/data-management#archives-backups-and-legal-holds).",
+      "followups": [
+        "What if the suit had been settled in Year 10?",
+        "Could backups serve as Bear's archive of these records?",
+        "What controls apply at disposition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00883.mcq-explain-choices": 1,
+    "MCQ-ISC-00883.mcq-concept": 1
+  }
+}

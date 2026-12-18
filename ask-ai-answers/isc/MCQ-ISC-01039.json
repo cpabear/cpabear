@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01039",
+  "hash": "96d1a7b71af7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is race condition. The program checked the user's rights and then, a moment later, acted on the file, and the user changed the file in between.\n\n**Buffer overflow.** A buffer overflow sends more data than a memory buffer can hold, overwriting adjacent memory. The report was an ordinary size and nothing spilled anywhere. The attack worked because of when the user acted, not how much he sent.\n\n**Race condition.** This is the answer. A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The program checked that the user could write to a file in his own folder, which he could. In the instant before it opened the file, he swapped it for a shortcut to the permissions file. The program, running with administrator rights, wrote where the shortcut pointed.\n\n**Covert channel.** A covert channel moves information through a path not meant for communication, such as timing patterns, typically to get data out unnoticed. The user was not moving data out; he was giving himself rights.\n\n**Replay attack.** A replay attack captures valid authentication data or a message and resends it later. The user resent nothing. He made one ordinary request and changed the file between the program's two steps.\n\nThe chapter's gift card example shows a race condition giving away money; this one gives away access, and its impact is privilege escalation. In both cases the weakness is in the program's logic, not its input, so input validation finds nothing. The fix is to make the check and the action one indivisible step, so nothing can change in between.",
+      "followups": [
+        "How did the gift card race condition cost Panda money?",
+        "Why can't input validation stop a race condition?",
+        "How does locking a record prevent a race condition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests race conditions, and in particular that the flaw can give away access, not just money.\n\nThe idea: many programs check something and then act on what they found. Between the check and the action there is a gap, however short. If something can change during that gap, what the program checked is no longer what it acts on. An attacker who can time a change into the gap wins the race.\n\nThe rule: a race condition exploits the gap between when a system checks a condition and when it acts on it, called a time-of-check to time-of-use flaw. Its typical impacts are unauthorized transactions and privilege escalation. Because every request is well formed, input validation finds nothing wrong. The fix is to make the check and the action one indivisible step, for example by locking a record so that a second request must wait.\n\nApplied to Grizzly: the reporting program runs with administrator rights. It checked that the user could write to a file in his own folder, then opened the file a moment later. In that moment the user replaced the file with a shortcut to the permissions file, so the program, with its administrator rights, wrote his report there and granted him administrator rights. The chapter describes this variant too: a program checks a user's rights to a file, and the attacker swaps the file before the program opens it.\n\nSee [Race Conditions in Practice](/isc/security/threats-and-attacks#race-conditions-in-practice).",
+      "followups": [
+        "What does a time-of-check to time-of-use flaw mean?",
+        "Can a reconciliation detect a race condition loss?",
+        "Which attack stage gains administrator rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01039.mcq-explain-choices": 1,
+    "MCQ-ISC-01039.mcq-concept": 1
+  }
+}

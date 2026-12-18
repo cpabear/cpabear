@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01141",
+  "hash": "efa98b53b2ca",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Add inspection of evidence for weeks sampled across the year.\" Inquiry alone is never enough to test operating effectiveness, and a signed statement from the person who performs the control is still inquiry.\n\n**Accept it, since the signed statement corroborates the inquiry.** Putting the engineer's account in writing does not change what it is: her own description of what she did. Corroboration has to come from inspection, observation, or reperformance, such as reviewing evidence that the weekly reviews took place.\n\n**Accept it, since the engineer has a six-year record.** Experience may make the control more likely to work, but it is not evidence that the control operated in Year 2. A Type 2 opinion covers the current period, and evidence from earlier years does not reduce current testing.\n\n**Add inspection of evidence for weeks sampled across the year.** This is the answer. Inspecting evidence of the review, such as sign-offs on the weekly change reports, for weeks drawn from the whole of Year 2 shows how the control was applied, how consistently, and by whom, across the period.\n\n**Inspect review evidence for a single week.** One instance can be enough only for an automated control, and only if the general IT controls over changes to it operated effectively all period. A weekly review performed by a person can slip in any week, so it needs a sample sized from how often the control operates and how many deviations the service auditor can tolerate.",
+      "followups": [
+        "How large a sample does a weekly control need?",
+        "What if the review were replaced midyear?",
+        "Can prior years' test results reduce this year's testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the core requirements for testing operating effectiveness in a Type 2 engagement.\n\nThe idea: a Type 2 opinion says controls operated as designed throughout the period. Asking the person who performs a control whether she performed it gives a story, not proof. The service auditor needs evidence that the control actually ran, week after week.\n\nThe rule: inquiry alone is never enough. The service auditor combines inquiry with inspection, observation, or reperformance to learn how the control was applied, how consistently, and by whom or by what means. Testing covers the whole period, and evidence from prior years' examinations does not reduce it. The number of items tested depends mainly on how often the control operates and how many deviations the service auditor can tolerate. An automated control can often be tested with a single instance if the general IT controls over changes to it operated effectively all period, but that shortcut does not apply to a manual control.\n\nApplied here: the engineer's explanation and her signed statement are both inquiry, and her six-year record is about the past. The appropriate plan keeps the inquiry and adds inspection of evidence of the weekly reviews for a sample of weeks drawn from across Year 2.\n\nSee [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness) in the chapter.",
+      "followups": [
+        "What happens when a sampled week shows no review?",
+        "How are deviations reported in the description of tests?",
+        "Why can an automated control be tested once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01141.mcq-explain-choices": 1,
+    "MCQ-ISC-01141.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00306",
+  "hash": "1abe67d35d42",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bitcoin bought on a crypto exchange as an investment.\" Only a crypto asset that meets all six conditions of ASC 350-60 is measured at fair value through net income, and bitcoin is the only holding here that meets them all.\n\n**A non-fungible token that represents a piece of digital art.** An NFT is unique by design, so it fails the condition that the asset be fungible. It follows the general intangible asset guidance and is carried at cost less impairment.\n\n**Tokens created and issued by one of Bear's related parties.** A crypto asset created or issued by the reporting entity or its related parties fails the sixth condition, so it is outside the fair value guidance.\n\n**Tokens that each entitle the holder to redeem one ounce of gold.** These give the holder an enforceable right to an underlying asset, the gold. That fails the second condition, so they are outside the fair value guidance too.\n\n**Bitcoin bought on a crypto exchange as an investment.** This is the answer. Bitcoin is an intangible asset, gives no claim on underlying goods or assets, resides on a blockchain, is secured through cryptography, is fungible, and was not created by Bear or a related party. Bear remeasures it to fair value each period, with the changes in net income.",
+      "followups": [
+        "How does Bear record a year-end increase in bitcoin's value?",
+        "Where are crypto assets presented on the balance sheet?",
+        "Why is a crypto asset an intangible asset at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which crypto assets fall under ASC 350-60's fair value measurement.\n\nThe idea: a crypto asset is not cash, a financial instrument, or tangible property, so it is an intangible asset. Under the general intangible guidance it would be carried at cost less impairment. ASC 350-60, added by ASU 2023-08, instead measures a crypto asset at **fair value**, with changes in **net income**, but only when it meets **all six** conditions:\n\n1. It meets the definition of an intangible asset.\n2. It does not give the holder enforceable rights to underlying goods, services, or other assets.\n3. It is created or resides on a blockchain or similar distributed ledger.\n4. It is secured through cryptography.\n5. It is fungible.\n6. It is not created or issued by the reporting entity or its related parties.\n\nApplied to Bear's holdings:\n\n| Holding | Condition failed | Fair value through net income? |\n|---|---|---|\n| NFT of digital art | Fungible (5) | No: cost less impairment |\n| Tokens issued by a related party | Not issued by the entity or related parties (6) | No |\n| Gold-redeemable tokens | No enforceable rights to underlying assets (2) | No |\n| Bitcoin bought on an exchange | None | Yes |\n\nBitcoin is the only one that passes all six. See [Crypto Assets](/far/assets/intangible-assets#crypto-assets).",
+      "followups": [
+        "How are fair value gains presented in the income statement?",
+        "What if Bear's bitcoin fell in value at year-end?",
+        "Can an NFT ever qualify for fair value measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00306.mcq-explain-choices": 1,
+    "MCQ-FAR-00306.mcq-concept": 1,
+    "MCQ-FAR-00306.mcq-remember": 1
+  }
+}

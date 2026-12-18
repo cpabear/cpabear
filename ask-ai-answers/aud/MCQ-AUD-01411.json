@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01411",
+  "hash": "4727d4b2944a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Management tracks whether the deficiency is corrected on a timely basis.\" Under Principle 17, monitoring does not end when a deficiency is reported; management follows up until it is fixed.\n\n**Management tracks whether the deficiency is corrected.** Principle 17 asks for deficiencies to be evaluated and communicated in a timely manner to those responsible for corrective action, and management then tracks whether they are corrected. Internal audit has done the first part. The next step is confirming that the IT manager's fix is made on time, because former employees with live access remain a risk until it is.\n\n**Nothing more, because reporting completes monitoring.** This stops halfway. A deficiency that is reported but never fixed leaves the risk in place, so tracking corrective action is part of monitoring too.\n\n**The audit committee removes the access.** The board, often through its audit committee, oversees internal control but does not run it. Removing a user's access is an operating task for management, and the CFO has already assigned it to the IT manager. The audit committee's role is to oversee that the fix happens.\n\n**The external auditor confirms the fix.** The external auditor is not part of Grizzly's system of internal control and does not perform its monitoring. Knowing about the deficiency does not make the auditor responsible for following up on it.\n\nA known problem also raises the risk in that area, so internal audit might test the access controls again sooner than its usual cycle.",
+      "followups": [
+        "Who should receive reports of control deficiencies?",
+        "What is a baseline understanding in monitoring?",
+        "How often should internal audit test a stable process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second monitoring principle, Principle 17, and in particular that monitoring continues after a deficiency is reported.\n\nThe idea in plain English: finding a problem does little good if nobody fixes it. Monitoring closes the loop: it finds deficiencies, tells the people who can correct them, and then checks that they did.\n\nThe rule: monitoring activities determine whether each of the five components, and the principles within them, is present and functioning. Principle 16 calls for ongoing and separate evaluations. Principle 17 calls for evaluating and communicating deficiencies in a timely manner to those responsible for corrective action, including senior management and the board, and management tracks whether the deficiencies it has communicated are corrected on a timely basis.\n\nApplied to Grizzly: internal audit's evaluation found the deficiency, and its report to the CFO and the audit committee communicated it. The CFO assigned the fix. What remains is tracking: confirming that employees who leave now lose their access promptly. Until that is confirmed, the risk that a former employee gets into the accounting system is still there. The audit committee oversees this follow-up, and the external auditor, who is outside the system, plays no part in it.\n\nThe chapter explains how monitoring follows up on deficiencies and adjusts to risk in [Adjusting Monitoring to Risk](/aud/internal-control/coso-framework#adjusting-monitoring-to-risk).",
+      "followups": [
+        "What is the difference between ongoing and separate evaluations?",
+        "When should separate evaluations come sooner and go deeper?",
+        "Who decides the mix of ongoing and separate evaluations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01411.mcq-explain-choices": 1,
+    "MCQ-AUD-01411.mcq-concept": 1
+  }
+}

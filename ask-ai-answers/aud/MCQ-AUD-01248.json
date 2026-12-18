@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01248",
+  "hash": "b3ce566be81d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Our audit was not directed primarily toward compliance.\" An AU-C 806 report notes that the audit was not directed primarily toward obtaining knowledge of compliance, because compliance is incidental to the financial statement audit.\n\n**Our audit was not directed primarily toward compliance.** This is the answer. The report is a by-product of the financial statement audit, and this statement tells the lender what kind of comfort it is getting: what the audit showed along the way, not the results of procedures aimed at the covenants.\n\n**In our opinion, Bear complied in all material respects with the covenants.** An opinion on compliance comes from an examination under AT-C 315, where compliance is the principal objective. AU-C 806 gives only negative assurance: nothing came to the auditor's attention that caused it to believe Bear failed to comply.\n\n**We performed separate procedures directed at each covenant.** In an AU-C 806 report, compliance is incidental. The auditor relies on the evidence from the financial statement audit and plans no separate compliance procedures, so the report could not say this.\n\n**This report is intended for general use by any interested party.** An AU-C 806 report includes an alert restricting its use to management, those charged with governance, and the other parties to the agreement, here Bear's lender.",
+      "followups": [
+        "What does the negative assurance sentence say?",
+        "Can the assurance appear in the auditor's report instead?",
+        "What if the audit had found a covenant violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an AU-C 806 report says. A lender often wants comfort that the borrower complied with covenants measured from the financial statements, and AU-C 806 lets the auditor give it as a by-product of the audit, in a separate report or in an other-matter paragraph of the auditor's report. Because compliance is incidental, the report's wording shows the limits of that comfort.\n\nThe report:\n\n- States that **nothing came to the auditor's attention** that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters\n- Notes that the **audit was not directed primarily toward obtaining knowledge of compliance**\n- **Describes any noncompliance** found\n- Includes an **alert restricting its use** to management, those charged with governance, and the other parties to the agreement or the regulator\n\nIt is available only after an unmodified or qualified opinion, and only for terms that relate to accounting matters subjected to audit procedures.\n\n| Wording in the choices | Fits AU-C 806? |\n|---|---|\n| The audit was not directed primarily toward compliance | Yes |\n| An opinion that Bear complied in all material respects | No: that comes from an AT-C 315 examination |\n| Separate procedures directed at each covenant | No: compliance is incidental |\n| General use by any interested party | No: use is restricted |\n\nSo the report includes the statement that the audit was not directed primarily toward compliance. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
+      "followups": [
+        "Which covenants can the report cover?",
+        "Is the report available after a qualified opinion?",
+        "What if Bear's lender wanted an opinion on compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01248.mcq-explain-choices": 1,
+    "MCQ-AUD-01248.mcq-concept": 1,
+    "MCQ-AUD-01248.mcq-remember": 1
+  }
+}

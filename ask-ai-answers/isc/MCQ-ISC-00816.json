@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00816",
+  "hash": "42a7349a4909",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to list the exceptions in the results, with an unmodified opinion. Two rules work together: every deviation is reported in the results, and a deviation modifies the opinion only if the criterion was not met.\n\n**Omit the exceptions, since the criterion was met.** Meeting the criterion decides the opinion, not what goes in the results. Every deviation is reported, with the number of items tested and the number and nature of the deviations, even when the service auditor concludes the criterion was met. Users are entitled to see the exceptions and judge them for themselves.\n\n**Describe the exceptions only in management's other information section.** The other information section holds management's information, which the opinion does not cover. The exceptions are the service auditor's findings from its own tests, so they belong in its results. Management may add its response in other information, but that does not move the exceptions there.\n\n**List the exceptions and qualify the opinion for CC8.1.** A deviation does not automatically modify the opinion. The question is whether, considering all the evidence, including other controls that address the same criterion, CC8.1 was still met. The separate weekly review of all deployments, tested without exceptions, caught both changes and confirmed they were authorized, so the service auditor concluded the criterion was met. There is nothing to qualify.\n\n**List the exceptions in the results, with an unmodified opinion.** This is the answer. The results might read: \"Exception noted: For 2 of the 40 changes sampled, the change was deployed without the required second approval.\" The opinion stays unmodified because the weekly review means CC8.1 was met. A Type 2 report often contains exceptions alongside an unmodified opinion.",
+      "followups": [
+        "What if the weekly review had missed one change?",
+        "Can the results explain the cause of each exception?",
+        "Where could management describe its response to the exceptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter: how exceptions are reported, and when they modify the opinion.\n\nThe idea: the results column and the opinion do different jobs. The results are a factual record of what each test found. The opinion is the service auditor's conclusion about whether the criteria were met, considering everything. A deviation always belongs in the first, but it reaches the second only if it means a criterion was not met.\n\n| Question | Rule | Polar's case |\n|---|---|---|\n| Does the deviation go in the results? | Always: number of items tested and number and nature of the deviations | Yes: 2 of 40 changes deployed without the second approval |\n| Does it modify the opinion? | Only if, considering all the evidence, including other controls addressing the same criterion, the criterion was not met | No: the weekly review caught both changes and they were authorized |\n\nThe second row is where the chapter's point about other controls matters. Criteria are usually addressed by more than one control. Here a preventive control, the second approval before deployment, failed twice, but a detective control, the weekly review of all deployments, worked and was tested without exceptions. Together they still met CC8.1.\n\nSo Polar's report lists the two exceptions in the results and carries an unmodified opinion. That combination is common: a Type 2 report often contains exceptions alongside an unmodified opinion. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "followups": [
+        "What if 12 of the 40 changes lacked approval?",
+        "Why was the weekly review tested too?",
+        "How would a qualified opinion for CC8.1 be worded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00816.mcq-explain-choices": 1,
+    "MCQ-ISC-00816.mcq-concept": 1,
+    "MCQ-ISC-00816.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01219",
+  "hash": "600c9da2ea9d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an add-back of $6,000, a permanent difference. Starting in 2026, a corporation deducts contributions only to the extent they exceed 1% of its modified taxable income, and an amount below that floor is lost unless contributions also exceed the 10% cap.\n\n**$0; no difference.** This is the rule before 2026. Bear's $40,000 is under its 10% cap of $60,000, so under the old rule it would all be deductible and match the books. The 1% floor, new for 2026, makes the first $6,000 nondeductible.\n\n**$4,500; permanent.** This computes the floor on net income per books, 1% × $450,000. Both the floor and the cap are percentages of taxable income before the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback, here $600,000. The floor is $6,000.\n\n**$6,000; permanent.** This is the answer. Bear deducts $40,000 - $6,000 = $34,000, well within the $60,000 cap. The books expensed all $40,000, so Bear adds back $6,000. Because Bear's contributions did not exceed the 10% cap, the $6,000 does not carry forward. It is never deductible, so it never reverses.\n\n**$6,000; temporary.** The amount is right, but the classification is not. Contributions over the 10% cap carry forward 5 years, a temporary difference, and an amount below the 1% floor carries forward only from a year in which contributions also exceeded the cap. Bear's did not, so the $6,000 is lost.\n\n| Step | Amount |\n|---|---:|\n| Contributions expensed on the books | $40,000 |\n| 1% floor (1% × $600,000) | 6,000 |\n| 10% cap (10% × $600,000) | 60,000 |\n| Deduction ($40,000 - $6,000) | 34,000 |\n| Schedule M-1 add-back | 6,000 |",
+      "followups": [
+        "Which amount is the base for the 1% floor?",
+        "How long do contributions over the 10% cap carry forward?",
+        "Does a permanent difference create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the corporate charitable contribution limits that start in 2026 and the book-tax differences they create.\n\nThe books expense contributions when made. The return limits them. A corporation's contributions are deductible only to the extent they exceed 1% of its taxable income figured before the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback, and do not exceed 10% of that same amount. Only the slice between 1% and 10% is deductible.\n\nWhat happens to the disallowed amount decides the kind of difference:\n\n- Contributions over the 10% cap carry forward 5 years, a **temporary** difference.\n- Contributions below the 1% floor carry forward only from a year in which contributions also exceeded the cap. Otherwise they are lost, a **permanent** difference.\n\nFor Bear, modified taxable income is $600,000, so the floor is $6,000 and the cap is $60,000. Its $40,000 of contributions is above the floor and below the cap, so it deducts $40,000 - $6,000 = $34,000. The books deducted $40,000, so Bear adds back $6,000 on Schedule M-1. The contributions did not exceed the cap, so the $6,000 never carries forward and never reverses: it is permanent.\n\nThe chapter's section on [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences) explains when the floor creates a permanent difference.",
+      "followups": [
+        "Which carryforward rules make a contribution difference temporary?",
+        "Is the 1% floor computed on book income or taxable income?",
+        "Why is the dividends-received deduction left out of the base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01219.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** Taxable income before the charitable deduction, the DRD, and carrybacks is $600,000. Do not use net income per books.\n2. **Compute the floor.** 1% × $600,000 = $6,000.\n3. **Compute the cap.** 10% × $600,000 = $60,000.\n4. **Compute the deduction.** $40,000 is under the cap, so the deduction is $40,000 - $6,000 = $34,000.\n5. **Compute the add-back.** Book expense of $40,000 - tax deduction of $34,000 = $6,000.\n6. **Classify it.** Contributions did not exceed the cap, so the $6,000 below the floor does not carry forward. It is permanent.\n\nThe answer is $6,000; permanent. On the exam, compute the floor and the cap from modified taxable income first, then ask whether any disallowed amount carries forward.",
+      "followups": [
+        "Which deductions are left out of modified taxable income?",
+        "Is a contribution carryforward a temporary difference?",
+        "How do the charitable limits interact with the DRD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01219.mcq-explain-choices": 1,
+    "MCQ-REG-01219.mcq-concept": 1,
+    "MCQ-REG-01219.mcq-steps": 1
+  }
+}

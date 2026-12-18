@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00302",
+  "hash": "b647c0307d90",
+  "answers": [
+    {
+      "id": "MCQ-REG-00302.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Logan qualifies for the $250,000 exclusion, but gain equal to the depreciation he claimed after May 6, 1997, cannot be excluded.\n\n**$0.** This excludes the whole $150,000 gain because it is under $250,000. The exclusion never covers gain equal to depreciation claimed after May 6, 1997, so $20,000 stays taxable even though the total gain fits within the limit.\n\n**$15,000.** This allocates 10% of the gain to the office as business property: 10% × $150,000 = $15,000. When the office is a room inside the house, the gain is not split between business and personal use; only the depreciation is taxed.\n\n**$20,000.** This is the answer. Gain equal to the $20,000 of depreciation is taxed, as unrecaptured §1250 gain at up to 25%. The other $150,000 - $20,000 = $130,000 falls within the $250,000 exclusion.\n\n**$150,000.** This denies the exclusion because part of the home was used in a business. Logan owned the home and used it as his principal residence from 2020 until the sale in 2026, more than 2 of the 5 years before the sale, so he meets both tests for the whole home.\n\nThe 10% share of floor space is there to tempt an allocation. The only number about the office that matters here is the $20,000 of depreciation.",
+      "followups": [
+        "What rate applies to the $20,000 Logan must recognize?",
+        "Why isn't the gain split by floor space?",
+        "Would renting the home out before selling change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00302.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a home office affects the exclusion for selling a principal residence. The exclusion is meant for gain from living in a home, and the chapter has two rules that keep it from sheltering gain that does not come from that. The one here is depreciation: Logan has already deducted $20,000 of depreciation against his consulting income, so the gain that matches it is not excluded.\n\nThe rule has two parts:\n\n- **Depreciation is taxed.** Gain equal to any depreciation claimed on the home after May 6, 1997, such as for a home office or a period of rental use, cannot be excluded. It is taxed as unrecaptured §1250 gain at up to 25%, even when the rest of the gain is excluded.\n- **No split for an office inside the home.** When the office was a room in the house, the gain is not divided between the office and the rest of the home. Only the depreciation is taxed.\n\nLogan owned the home and lived in it from 2020 until the 2026 sale, so he meets the 2-of-5-year ownership and use tests. His $150,000 gain divides this way:\n\n| Part of the gain | Amount | Treatment |\n|---|---:|---|\n| Equal to depreciation claimed | $20,000 | Taxed, at up to 25% |\n| The rest | 130,000 | Excluded |\n\nThe $130,000 is well within his $250,000 limit, so Logan recognizes $20,000. See [Depreciation and Nonqualified Use](/reg/property-transactions/gains-and-losses#depreciation-and-nonqualified-use).",
+      "followups": [
+        "What is unrecaptured §1250 gain?",
+        "Does depreciation claimed before May 1997 count too?",
+        "What if Logan's gain had been $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00302.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for the exclusion.** Logan owned the home and used it as his principal residence from 2020 until the 2026 sale, more than 2 of the 5 years before the sale. As a single filer, he may exclude up to $250,000.\n2. **Set aside the depreciation.** The $20,000 of depreciation claimed from 2021 through 2025, after May 6, 1997, cannot be excluded.\n3. **Decide whether to split the gain.** The office was a bedroom inside the house, so there is no allocation by floor space.\n4. **Apply the exclusion to the rest.** $150,000 - $20,000 = $130,000, which is under $250,000, so all of it is excluded.\n5. **Recognized gain.** $20,000, taxed as unrecaptured §1250 gain at up to 25%.\n\nWhen a home sale question mentions depreciation, set that amount aside as taxable before you apply the exclusion to anything.",
+      "followups": [
+        "What if Logan had claimed no depreciation on the office?",
+        "Is the $20,000 a long-term or short-term gain?",
+        "What if Logan were married and filed jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00302.mcq-explain-choices": 1,
+    "MCQ-REG-00302.mcq-concept": 1,
+    "MCQ-REG-00302.mcq-steps": 1
+  }
+}

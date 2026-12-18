@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00791",
+  "hash": "e5c6be80bcc6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inquire about the reasons the former law firm resigned. A lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter, so a resignation is a signal the auditor considers following up.\n\n**Inquire about the reasons the former firm resigned.** This is the answer. If the firm left over such a disagreement, that would point to a litigation matter that is misstated or left out of Polar's statements. Asking why is how the auditor finds out.\n\n**Send the letter only to the new firm.** The new firm knows only what it has handled since November. The former firm handled the cases for most of the year, and the reason it left may matter more than anything the new firm can report.\n\n**Treat the resignation as a scope limitation.** A resignation is not a refusal to provide information. It is a signal to investigate, not a limit on the evidence the auditor can obtain.\n\n**Rely on management's representation that the change was routine.** Management's explanation is what the auditor needs to corroborate. Representations supplement other evidence; they do not replace the auditor's own inquiry.",
+      "followups": [
+        "Why might a lawyer be required to resign?",
+        "Should the former firm also get an inquiry letter?",
+        "When may the auditor meet with the lawyer directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a change of lawyers can signal.\n\nIn plain English, a law firm that handled a client's cases for years and then resigned may have had a reason that matters to the audit. A lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. So when the auditor learns that the entity has changed law firms or that its lawyer has resigned, it considers asking why.\n\nThe resignation fits with the chapter's other rules about the lawyer's response:\n\n- **It is not a scope limitation.** Nothing has been refused, and the auditor can still seek evidence.\n- **Management's explanation does not settle it.** Representations supplement other evidence; they do not replace the auditor's inquiry.\n- **The new firm cannot cover the whole year.** It knows only what it has handled since it took over.\n\nPolar's former firm handled its product liability litigation for years and resigned in November, Year 1. If it left because Polar ignored its advice on how to account for or disclose the cases, those cases may be misstated or missing from the statements. So the auditor most likely inquires about the reasons the former firm resigned. See [Limits on the Lawyer's Response](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response).",
+      "followups": [
+        "What if the inquiry reveals a disagreement over disclosure?",
+        "Does the auditor also write to in-house counsel?",
+        "Why isn't the new firm's response enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00791.mcq-explain-choices": 1,
+    "MCQ-AUD-00791.mcq-concept": 1,
+    "MCQ-AUD-00791.mcq-remember": 1
+  }
+}

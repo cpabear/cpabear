@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01197",
+  "hash": "dbc3a67b251f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $18,000. A guarantor records a guarantee fee as a liability for its stand-ready obligation and releases it to income as it is released from risk, here evenly over five years.\n\n**$0; $0.** This recognizes the whole $30,000 fee as income when Polar received it in Year 1, leaving nothing for later years. The fee pays for a promise that runs five years, so it is a liability first and is earned over the term.\n\n**$0; $30,000.** This keeps the whole fee as a liability until the guarantee ends, as if Polar earned nothing until it was released from the whole obligation. Polar is released from risk as time passes, so it reduces the liability systematically, $6,000 a year.\n\n**$6,000; $18,000.** Each year, $30,000 ÷ 5 = $6,000 moves from the liability to guarantee fee income. By December 31, Year 2, two years have passed, so the liability is $30,000 - $12,000 = $18,000, and Year 2 income is $6,000.\n\n**$6,000; $24,000.** This gets Year 2 income right but reduces the liability for Year 2 only. Polar also released $6,000 in Year 1, so the balance at the end of Year 2 is $18,000, not $24,000.\n\nDefault being remote does not change the entries: the stand-ready obligation is recognized at inception however unlikely payment is. Polar also discloses the $600,000 maximum potential amount of future payments.",
+      "followups": [
+        "What else does Polar disclose about the guarantee?",
+        "What if Cub were Polar's subsidiary?",
+        "How is the chance of actually paying accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guarantor accounts for a guarantee issued for a fee.\n\nThe idea: a guarantee creates two obligations at once. The guarantor must stand ready to pay for the whole term, and it must actually pay if the borrower defaults. The default may be remote, but the stand-ready obligation is real from the first day, and the fee is what the guarantor charges for it.\n\nThe rule (ASC 460):\n\n- At inception, the guarantor recognizes a liability for the **fair value** of its stand-ready obligation, even when payment is remote. A fee from a standalone, arm's-length transaction with an unrelated party is used as that fair value.\n- The liability is reduced, with a credit to income, as the guarantor is released from risk, usually by systematic amortization over the term.\n- The guarantor discloses the guarantee, including the maximum potential amount of future payments, even when payment is remote.\n\nApplied to Polar: the $30,000 arm's-length fee is the fair value, so Polar records it as a guarantee liability on January 1, Year 1. Straight-line over five years releases $6,000 a year to guarantee fee income. At December 31, Year 2, two years have passed, so the liability is $18,000, and Year 2 income is $6,000:\n\n```journal\nDec 31, Year 2\nDr. Guarantee liability[l] 6,000\n    Cr. Guarantee fee income[r] 6,000\n```\n\nThe chapter explains guarantees in [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
+      "followups": [
+        "What if Polar received no fee for the guarantee?",
+        "Which guarantees are disclosed but not recognized?",
+        "What if Cub's default became probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01197.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the fee as a liability.** The $30,000 arm's-length fee is the fair value of the stand-ready obligation.\n2. **Find the yearly release.** $30,000 ÷ 5 years = $6,000 a year.\n3. **Count the time passed.** January 1, Year 1, to December 31, Year 2: two years.\n4. **Compute the liability.** $30,000 - (2 × $6,000) = $18,000.\n5. **Compute Year 2 income.** One year's release: $6,000.\n\nThe answer is $6,000; $18,000. On the exam, write the inception date beside the term and count the months to the balance sheet date before dividing; partial years are where guarantee questions trip candidates.",
+      "followups": [
+        "What if the guarantee began on April 1, Year 1?",
+        "What maximum payment does Polar disclose?",
+        "Does collateral reduce the disclosed maximum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01197.mcq-explain-choices": 1,
+    "MCQ-FAR-01197.mcq-concept": 1,
+    "MCQ-FAR-01197.mcq-steps": 1
+  }
+}

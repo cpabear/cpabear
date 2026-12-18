@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01703",
+  "hash": "52cfe3a361e1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is before management's responsibilities for the going concern section, and after the auditor's responsibilities for the Other Information section. AU-C 700 places some sections that apply only in certain audits right after Basis for Opinion, and others after the auditor's responsibilities.\n\n**Before management's responsibilities; after the auditor's responsibilities.** This is the answer. The going concern section follows Basis for Opinion, in the same group as key audit matters and emphasis-of-matter paragraphs when they apply. The Other Information section comes after Auditor's Responsibilities for the Audit of the Financial Statements, just before the firm's signature.\n\n**Before management's responsibilities; before management's responsibilities.** This groups the two sections together because both appear only when they apply. But the optional sections fall into two groups. The Other Information section belongs to the later group, with the sections on supplementary information and other reporting responsibilities.\n\n**After the auditor's responsibilities; after the auditor's responsibilities.** This makes the opposite mistake and sends the going concern section to the end. The going concern section belongs to the early group, right after Basis for Opinion.\n\n**After the auditor's responsibilities; before management's responsibilities.** This reverses the two. The going concern section is early, and the Other Information section is late.\n\n| Order | Section in Panda's report |\n|---|---|\n| 1 | Opinion |\n| 2 | Basis for Opinion |\n| 3 | Going concern section |\n| 4 | Responsibilities of Management for the Financial Statements |\n| 5 | Auditor's Responsibilities for the Audit of the Financial Statements |\n| 6 | Other Information |\n| 7 | Signature, city and state, and date |",
+      "followups": [
+        "Where would key audit matters appear in Panda's report?",
+        "Where does a supplementary information paragraph go?",
+        "What does the Responsibilities of Management section say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of the sections in a nonissuer's report. The idea is that AU-C 700 fixes the order, so a reader who knows the standard report can find each part, and spot anything added, at a glance.\n\nThe rule, in order:\n\n1. Opinion\n2. Basis for Opinion\n3. Sections that appear only when they apply: going concern, key audit matters (if the auditor is engaged to report them), and emphasis-of-matter and other-matter paragraphs\n4. Responsibilities of Management for the Financial Statements\n5. Auditor's Responsibilities for the Audit of the Financial Statements\n6. Sections that follow when they apply: other-matter sections on supplementary information and required supplementary information, the Other Information section, and other reporting responsibilities\n7. The firm's signature, the city and state, and the date\n\nSo optional sections come in two groups. The going concern section is in the early group, right after Basis for Opinion. The Other Information section, which appears when the entity issues an annual report containing the financial statements, is in the late group.\n\nApplied to Panda: substantial doubt exists and is adequately disclosed, so the report includes a going concern section after Basis for Opinion and before the responsibilities sections. Panda's annual report contains the audited statements, so the report also includes an Other Information section after the auditor's responsibilities. Panda did not engage the auditor to report key audit matters, so there is no KAM section.\n\nThe chapter's section [The Nonissuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-nonissuer-report) lists every section in order.",
+      "followups": [
+        "When does a nonissuer report include key audit matters?",
+        "How does the issuer report's structure differ?",
+        "What does the Basis for Opinion section state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01703.mcq-explain-choices": 1,
+    "MCQ-AUD-01703.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00808",
+  "hash": "99f1244614f5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00808.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $447,000. Accrual equity is modified cash basis equity plus the assets that basis leaves out, less the liabilities it leaves out, all at their year-end balances: $410,000 + $65,000 + $9,000 - $22,000 - $15,000 = $447,000.\n\n**$402,000.** This uses the $20,000 increase in receivables instead of the $65,000 balance: $410,000 + $20,000 + $9,000 - $22,000 - $15,000. Changes convert a year's income; equity is converted with year-end balances, because accrual equity carries every past adjustment forward.\n\n**$429,000.** This subtracts the prepaid rent as if it were a liability: $410,000 + $65,000 - $9,000 - $22,000 - $15,000. Prepaid rent is an asset, so it increases accrual equity.\n\n**$438,000.** This leaves out the prepaid rent: $410,000 + $65,000 - $22,000 - $15,000. On the accrual basis, rent paid for a later period is an asset, not an expense of Year 2.\n\n**$447,000.** This is the answer: add receivables of $65,000 and prepaid rent of $9,000, and subtract accrued salaries of $22,000 and customer deposits of $15,000.\n\nThe customer deposits are unearned revenue, a liability until Bear ships the orders, so they reduce equity. The $20,000 change in receivables is there to distract: it would help convert Year 2 income, not year-end equity.",
+      "followups": [
+        "Why are customer deposits a liability?",
+        "Would equipment need an adjustment if already capitalized?",
+        "How would I convert Bear's Year 2 income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00808.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting equity from the modified cash basis to the accrual basis. The key point is that equity converts with **ending balances, not changes**.\n\nHere is why. Each year's income conversion uses that year's changes in the balances. Equity is the sum of every past year's income, less distributions, so the changes of all past years add up to the balances at today's date. At any year-end, accrual equity exceeds modified cash basis equity by exactly the assets the basis leaves out, less the liabilities it leaves out.\n\nThe rule: accrual equity = modified cash basis equity + year-end receivables and prepaids - year-end accrued liabilities and unearned revenue.\n\n| Item Bear's basis does not record | Type | Effect on equity |\n|---|---|---:|\n| Accounts receivable | Asset | +$65,000 |\n| Prepaid rent | Asset | +$9,000 |\n| Accrued salaries payable | Liability | -$22,000 |\n| Customer deposits for orders not shipped | Liability (unearned revenue) | -$15,000 |\n\n$410,000 + $65,000 + $9,000 - $22,000 - $15,000 = $447,000.\n\nThe chapter's Kodiak Partners example checks the idea both ways: beginning accrual capital of $26,000 plus accrual income of $92,500 equals the $118,500 found from ending balances. See [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity).",
+      "followups": [
+        "How do I check accrual equity using beginning capital?",
+        "Why don't changes work for converting equity?",
+        "What if Bear's basis did not record inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00808.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with modified cash basis equity.** $410,000 at December 31, Year 2.\n2. **Add the assets the basis leaves out, at year-end balances.** Receivables of $65,000 and prepaid rent of $9,000: $410,000 + $65,000 + $9,000 = $484,000.\n3. **Subtract the liabilities it leaves out.** Accrued salaries of $22,000 and customer deposits of $15,000, which are unearned revenue: $484,000 - $22,000 - $15,000 = $447,000.\n4. **Ignore the change in receivables.** The $20,000 increase would convert Year 2 income, not equity. Equity uses balances because accrual equity carries every past year's adjustment forward, not just this year's.\n\nOn the exam, check what the question asks for. Income uses the changes in balances; equity uses the balances at the date.",
+      "followups": [
+        "What if prepaid rent were $0 at year-end?",
+        "How does the $20,000 receivable change affect Year 2 income?",
+        "What if Bear also owed $5,000 of accrued interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00808.mcq-explain-choices": 1,
+    "MCQ-FAR-00808.mcq-concept": 1,
+    "MCQ-FAR-00808.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00347",
+  "hash": "5457009d96e7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Dana, whose loan to her corporation was partly repaid.\" Form 7203 must be attached in four situations, and Dana's repayment is the only one of them among these shareholders.\n\n**Dana, whose loan to her corporation was partly repaid.** This is the answer. A shareholder who receives a repayment of a loan made to the corporation must attach Form 7203. If earlier losses reduced the loan's debt basis, part of the repayment is gain, so the form's Part II must show the debt basis that decides it.\n\n**Kim, whose K-1 shows ordinary income and no distributions.** Income alone does not require the form. Kim claimed no loss, received no distribution, disposed of no stock, and received no loan repayment. She still has to track her basis, because each year's form starts from the last one's ending balances.\n\n**Pat, who guaranteed a bank loan to her corporation.** A guarantee creates no basis and no filing requirement. Pat would attach the form only if she claimed a loss, received a nondividend distribution or a loan repayment, or disposed of stock. If she later pays on the guarantee, the payment creates debt basis.\n\n**Sam, whose K-1 shows interest income and tax-exempt interest.** Income items, taxable or tax-exempt, increase basis but do not by themselves require the form.\n\nThe four triggers all involve using basis or taking something out of the corporation: a loss, a nondividend distribution, a disposition, or a loan repayment. Income only adds to basis, so it triggers nothing.",
+      "followups": [
+        "Would Kim need the form for a loss carried from 2025?",
+        "What does Part II of Form 7203 show?",
+        "Why doesn't Form 1120-S track shareholder basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a shareholder must attach Form 7203, the stock and debt basis schedule, to the return.\n\nBasis is the shareholder's to track, not the corporation's: Form 1120-S reports each shareholder's share of the items, but the K-1 shows no basis figure. The shareholder must attach Form 7203 for any year in which he or she:\n\n1. claims a deduction for a share of the corporation's loss, including one carried from an earlier year because of the basis limit;\n2. receives a distribution that is not reported as a dividend;\n3. disposes of any of the stock, whether or not there is a gain; or\n4. receives a repayment of a loan made to the corporation.\n\nEach is a case where basis decides the tax: how much loss is allowed, whether a distribution is tax-free, the gain on a sale, or the gain on a repayment.\n\n| Shareholder | Event | Attach? |\n|---|---|---|\n| Dana | Loan partly repaid | Yes |\n| Kim | Ordinary income only | No |\n| Pat | Guaranteed a bank loan | No |\n| Sam | Taxable and tax-exempt interest | No |\n\nDana's repayment is the only trigger. Part II of the form shows her debt basis, which decides how much of the repayment, if any, is gain. The other three update their basis records but attach nothing for 2026. See [Who Must Attach Form 7203](/tcp/entity-tax-compliance/s-corporations#who-must-attach-form-7203).",
+      "followups": [
+        "Does selling stock at a loss require the form?",
+        "Why does a reviewer ask for every earlier Form 7203?",
+        "What does Part III of the form split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00347.mcq-explain-choices": 1,
+    "MCQ-TCP-00347.mcq-concept": 1,
+    "MCQ-TCP-00347.mcq-remember": 1
+  }
+}

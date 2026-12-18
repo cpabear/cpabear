@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00794",
+  "hash": "0efe11464403",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sales of finished goods to Cub at Bear's normal selling prices. Transactions eliminated in preparing consolidated statements need not be disclosed in those statements, and Bear's sales to its wholly owned subsidiary are eliminated.\n\n**Purchases from Polar, a 30% equity method investee.** An equity method investee is a related party, and its transactions with Bear are not eliminated in consolidation. Material purchases from Polar are disclosed.\n\n**A two-year, interest-free loan to the chief operating officer.** The exception for compensation arrangements, expense allowances, and similar items covers ordinary items such as salaries and travel reimbursements. A loan to an officer at no interest is not one of them, and its terms are far from market, so it is disclosed.\n\n**Rent paid on a warehouse owned by the CEO.** The CEO is part of management, so the lease is a related party transaction, and the rent is disclosed whatever its terms.\n\n**Sales of finished goods to Cub.** This is the answer. Consolidation eliminates the sales, so they never reach the consolidated income statement, and the consolidated statements need not disclose them. The normal selling prices are beside the point: the exemption turns on elimination, not on the terms.",
+      "followups": [
+        "Why aren't transactions with Polar eliminated too?",
+        "Are officers' salaries ever disclosed as related party items?",
+        "What must Bear disclose about the COO's loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two exceptions to related party disclosure under ASC 850.\n\nThe general rule is that material related party transactions are disclosed. Two kinds are exempt:\n\n1. **Transactions eliminated in preparing consolidated or combined statements.** Sales between a parent and its subsidiaries never reach the consolidated statements, so there is nothing there to disclose.\n2. **Compensation arrangements, expense allowances, and similar items in the ordinary course of business,** such as officers' salaries and travel reimbursements.\n\nApplied to Bear's four transactions:\n\n| Transaction | Eliminated, or ordinary compensation? | Disclosed? |\n|---|---|---|\n| Purchases from Polar, a 30% equity method investee | No: investee transactions are not eliminated | Yes |\n| Interest-free loan to the COO | No: a loan is not ordinary compensation | Yes |\n| Rent paid on the CEO's warehouse | No | Yes |\n| Sales to Cub, a wholly owned subsidiary | Yes: eliminated in consolidation | No |\n\nThe equity method investee is the one to watch. It is a related party, but because it is not consolidated, its transactions with Bear stay in the statements and are disclosed.\n\nSo the sales to Cub are exempt from disclosure in Bear's consolidated statements. See [Disclosure Exceptions and Control Relationships](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#disclosure-exceptions-and-control-relationships).",
+      "followups": [
+        "When is a relationship disclosed even without transactions?",
+        "What must an issuer's auditor understand about executive pay?",
+        "Would the COO's loan need disclosure at a market rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00794.mcq-explain-choices": 1,
+    "MCQ-AUD-00794.mcq-concept": 1,
+    "MCQ-AUD-00794.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00885",
+  "hash": "56c7ee1e6ae5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. Only a short list of items goes to other comprehensive income. Here that is the $4,000 unrealized holding gain on available-for-sale debt securities and the $3,000 foreign currency translation gain: $4,000 + $3,000 = $7,000.\n\n**$4,000.** This includes the gain on the available-for-sale debt securities but leaves out the translation adjustment. Translation gains and losses from consolidating a foreign subsidiary are reported in OCI until the subsidiary is sold or liquidated.\n\n**$5,500.** This subtracts the $1,500 loss on the listed equity securities: $4,000 + $3,000 - $1,500. Changes in the fair value of equity securities with readily determinable fair values are reported in net income, not OCI, and a 2% stake in listed shares is such an investment.\n\n**$7,000.** This is the answer: the $4,000 AFS gain and the $3,000 translation gain, the two items on the OCI list.\n\n**$9,000.** This adds the $2,000 gain on the tow truck: $7,000 + $2,000. A realized gain on selling equipment is reported in net income, like any other gain on a sale of property.\n\nThe question sets the equity securities loss beside the debt securities gain because they look alike: both are unrealized holding gains and losses on securities. Only the debt securities classified as available for sale send theirs to OCI.",
+      "followups": [
+        "What happens to the AFS gain when the securities are sold?",
+        "Where does accumulated OCI appear on the balance sheet?",
+        "What other items commonly go to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which gains and losses bypass net income and go to other comprehensive income instead.\n\nMost gains and losses, realized or not, go straight to net income. GAAP sends only a few to **other comprehensive income** (OCI), which is added to net income to give comprehensive income and builds up in an equity account, **accumulated other comprehensive income** (AOCI), rather than in retained earnings. Most are changes in value that have not been realized and may reverse. The ones a FAR candidate meets most often:\n\n- unrealized holding gains and losses on available-for-sale debt securities;\n- foreign currency translation adjustments from consolidating a foreign subsidiary;\n- pension and other postretirement benefit gains and losses, and prior service cost, not yet recognized in benefit cost; and\n- gains and losses on derivatives designated as cash flow hedges, until the hedged transaction affects earnings.\n\nSorting Grizzly's items:\n\n| Item | Reported in | Amount in OCI |\n|---|---|---:|\n| Unrealized gain, AFS debt securities | OCI | $4,000 |\n| Unrealized loss, listed equity securities | Net income | - |\n| Gain on sale of tow truck | Net income | - |\n| Foreign currency translation gain | OCI | 3,000 |\n| Other comprehensive income | | $7,000 |\n\nThe listed equity securities are the trap: equity securities with readily determinable fair values report their changes in net income, even though the loss is unrealized. See [Other Comprehensive Income](/far/accounting-basics/types-of-accounts#other-comprehensive-income).",
+      "followups": [
+        "How is a reclassification adjustment made?",
+        "What happens to the translation gain if the subsidiary is sold?",
+        "Do gains on trading debt securities go to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00885.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item into net income or OCI.**\n   - Unrealized gain on available-for-sale debt securities, $4,000: OCI.\n   - Unrealized loss on listed equity securities, $1,500: net income, because equity securities with readily determinable fair values report their changes there.\n   - Gain on the sale of a tow truck, $2,000: net income, as a realized gain on equipment.\n   - Foreign currency translation gain, $3,000: OCI.\n2. **Add the OCI items.** $4,000 + $3,000 = $7,000.\n3. **Answer.** Other comprehensive income for Year 2 is $7,000.\n\nOn the exam, know the short list of OCI items: AFS debt securities, translation adjustments, pension items, and cash flow hedges. Anything not on the list, including unrealized gains and losses on equity securities and on trading debt securities, goes to net income.",
+      "followups": [
+        "What is Grizzly's comprehensive income made of?",
+        "What if the AFS securities had lost $4,000 instead?",
+        "How does the AFS gain reach the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00885.mcq-explain-choices": 1,
+    "MCQ-FAR-00885.mcq-concept": 1,
+    "MCQ-FAR-00885.mcq-steps": 1
+  }
+}

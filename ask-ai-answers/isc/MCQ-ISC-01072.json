@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01072",
+  "hash": "629d31a26dda",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the firewall change that opened the payment servers to the internet while outsiders probe them. On Kingfisher's scheme, critical needs two things at once: a key control that is missing or wholly ineffective, and a risk that is immediate.\n\n**Firewall change, outsiders probing.** The firewall in front of the payment servers now lets all internet traffic through, so as a control it does nothing: it is wholly ineffective. The probing shows the threat is not hypothetical; it is happening. Both conditions for critical are met.\n\n**Documentation listing retired servers.** Out-of-date documentation for servers that no longer exist creates no real exposure. It is a minor improvement, which the scheme rates low.\n\n**Access reviews a week late.** Managers do the reviews, but 3 of 25 were late. The control works, only not every time, which is the scheme's description of medium.\n\n**Customer portal flaw.** A flaw that could, if exploited, let a user read other customers' data is a significant weakness that could lead to serious harm. That is the definition of high. It falls short of critical because nothing shows that the risk is immediate: no one is known to be exploiting it.\n\n| Finding | Scheme's test | Rating |\n|---|---|---|\n| Firewall open, probing under way | Key control wholly ineffective, risk immediate | Critical |\n| Portal flaw | Significant weakness, harmful if exploited | High |\n| Late access reviews | Control works only partly | Medium |\n| Stale documentation | Minor improvement | Low |",
+      "followups": [
+        "How does likelihood and impact scoring fit with this scheme?",
+        "Why does each rating carry a remediation deadline?",
+        "Who decides how to respond to a critical finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a security assessment report rates the severity of its findings.\n\nThe idea: a report lists many findings, and management needs to know which to fix first. The risk rating tells it. Organizations rate severity with their own scales, and the report applies the entity's scale.\n\nThe rule: a typical scheme rates a finding\n\n- **critical** when a key control is missing or wholly ineffective and the risk is immediate,\n- **high** when a significant weakness could lead to serious harm if exploited,\n- **medium** when a control works only partly, and\n- **low** for minor improvements.\n\nEach rating usually carries an expected remediation timeline, here from 7 days for a critical finding to 180 days for a low one.\n\nApplied to Kingfisher: what separates critical from high is the combination of a control that has failed completely and a risk that is happening now. The firewall change left the payment servers open to all internet traffic, and outsiders are already probing them, so both tests are met. The portal flaw is serious, but nothing shows anyone exploiting it, so it is high. Late access reviews show a control that works only partly, and stale documentation is a minor improvement.\n\nEach finding in the report also carries its condition, criteria, cause, effect, and recommendation.\n\nSee [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "followups": [
+        "What are the five elements every finding should include?",
+        "What goes in the report's executive summary?",
+        "Can the same weakness rate differently on two systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01072.mcq-explain-choices": 1,
+    "MCQ-ISC-01072.mcq-concept": 1
+  }
+}

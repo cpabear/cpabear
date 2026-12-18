@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01209",
+  "hash": "4ae8784070f9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $51,000; $46,000. A revision of a warranty estimate is a change in accounting estimate: it adjusts warranty expense in the period of the change, and earlier years are not restated.\n\n**$21,000; $16,000.** This compares the $6,000 still expected on Year 1 sales with the whole $45,000 beginning balance and cuts the liability by $39,000. But $30,000 of claims on Year 1 sales were paid during Year 2, so only $15,000 of the liability remained for them. The decrease is $15,000 - $6,000 = $9,000.\n\n**$51,000; $46,000.** This is the answer. The Year 2 accrual is 8,000 × 5% × $150 = $60,000, and the $9,000 decrease for Year 1 sales reduces Year 2 expense: $60,000 - $9,000 = $51,000. The liability is $45,000 + $60,000 - $9,000 - $50,000 = $46,000.\n\n**$60,000; $46,000.** The liability is right, but the $9,000 decrease is taken back to Year 1, as if correcting an error. The original accrual was the best estimate the information then allowed, so the revision goes into Year 2 warranty expense.\n\n**$60,000; $55,000.** This ignores the new claims data and leaves $15,000 for Year 1 sales on the books when only $6,000 is expected. The liability must be adjusted, and the adjustment flows through Year 2 expense.\n\n| Warranty liability | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $45,000 |\n| Accruals for warranties issued | 60,000 |\n| Change in estimate for preexisting warranties | (9,000) |\n| Claims paid | (50,000) |\n| Balance, December 31, Year 2 | $46,000 |",
+      "followups": [
+        "What if claims data showed $20,000 still needed instead?",
+        "How does the warranty note present the $9,000 decrease?",
+        "Why isn't Year 1 restated for the new estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a warranty accrual is revised. The accrual at the sale is an estimate, and claims experience soon shows whether it was right. When claims on earlier sales will need more or less than the liability still on the books, the company adjusts the liability to the new estimate.\n\nThe rule: the adjustment is a change in accounting estimate. It goes into warranty expense in the period of the change, and earlier statements are not restated, because the original accrual was the best estimate available then. The warranty rollforward in the notes shows it on its own line, as a change in estimate for preexisting warranties, separate from accruals for warranties issued in the period.\n\nApplied to Grizzly:\n\n- Accrual for Year 2 sales: 8,000 × 5% × $150 = $60,000.\n- Liability left for Year 1 sales: $45,000 - $30,000 paid = $15,000. Only $6,000 is now expected, so the liability falls by $9,000.\n- Year 2 warranty expense: $60,000 - $9,000 = $51,000.\n- Ending liability: $6,000 for Year 1 sales plus $60,000 - $20,000 = $40,000 for Year 2 sales, or $46,000.\n\nA decrease works exactly like the chapter's increase example, in the other direction.\n\nSee [Changes in Warranty Estimates](/far/liabilities/commitments-and-warranties#changes-in-warranty-estimates).",
+      "followups": [
+        "How would an increase in the estimate be recorded?",
+        "What lines appear in the warranty liability rollforward?",
+        "What journal entry records the $9,000 decrease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the accrual for Year 2 sales.** 8,000 × 5% × $150 = $60,000.\n2. **Find what is left for Year 1 sales.** $45,000 - $30,000 paid on Year 1 sales = $15,000.\n3. **Compare with the new estimate.** Only $6,000 is expected, so decrease the liability by $15,000 - $6,000 = $9,000.\n4. **Compute Year 2 expense.** $60,000 - $9,000 = $51,000. The change in estimate goes into the current year.\n5. **Roll the liability forward.** $45,000 + $60,000 - $9,000 - $50,000 = $46,000.\n6. **Check it.** $6,000 for Year 1 sales + ($60,000 - $20,000) for Year 2 sales = $46,000.\n\nThe answer is $51,000; $46,000. On the exam, compare a new estimate with what is left after claims paid, never with the beginning balance.",
+      "followups": [
+        "What if $25,000 were still expected on Year 1 sales?",
+        "How is the change shown in the warranty note?",
+        "Why are Year 2 claims on Year 1 sales not expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01209.mcq-explain-choices": 1,
+    "MCQ-FAR-01209.mcq-concept": 1,
+    "MCQ-FAR-01209.mcq-steps": 1
+  }
+}

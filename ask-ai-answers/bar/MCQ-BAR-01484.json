@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01484",
+  "hash": "5d9c02f0b779",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0 of license revenue and $60,000 of amortization. When a company decides to license internal-use software only after development is complete, the net proceeds reduce the software's carrying amount, and no revenue is recognized until the carrying amount reaches zero.\n\n**$0; $52,500.** This correctly reports no revenue but applies the gross $150,000 against the carrying amount, leaving $210,000 to amortize at $52,500 a year. The direct incremental costs of marketing, here the $12,000 commission and the $18,000 installation, are deducted first, so only $120,000 reduces the carrying amount.\n\n**$0; $60,000.** This is the answer. Net proceeds are $150,000 - $12,000 - $18,000 = $120,000. They reduce the carrying amount from $360,000 to $240,000, which is still above zero, so no revenue is recognized. Grizzly amortizes the $240,000 over the 4 remaining years: $60,000.\n\n**$120,000; $90,000.** This reports the net proceeds as revenue and keeps amortizing the full $360,000 over 4 years. That is how a company would treat software developed to be sold. Grizzly built the system for its own use and decided to license it only later, so the proceeds go against the carrying amount instead.\n\n**$150,000; $90,000.** This reports the full license fee as revenue, with the commission and installation as separate expenses, and keeps amortizing the full $360,000. Like the previous choice, it ignores the rule that net proceeds first reduce the carrying amount to zero.\n\nOnce net proceeds and amortization have brought the carrying amount to zero, later license proceeds are recognized as revenue as they are earned.",
+      "followups": [
+        "What if the license fee had been $450,000?",
+        "When would Grizzly start recognizing license revenue?",
+        "What if Grizzly had planned to market it during development?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a company decides to sell software it built for itself. The idea: the software's cost was capitalized as an internal asset, so the first money from licensing it is treated as recovering that cost, not as profit.\n\nTwo rules matter:\n\n- **Timing of the plan.** If a substantive plan to market the software exists or is being developed while it is being built, the project falls under ASC 985-20 from the start. If the decision to market comes only after development is complete, the software stays internal-use software under ASC 350-40.\n- **Profit limit.** For software that stays internal-use, proceeds from licensing it, net of direct incremental costs of marketing (commissions, software reproduction, warranty and service obligations, installation), are applied against its carrying amount. No profit is recognized until net proceeds and amortization have reduced the carrying amount to zero. After that, proceeds are revenue as earned.\n\nGrizzly had no plan to market the system while building it, so ASC 350-40 applies. Net proceeds of $150,000 - $12,000 - $18,000 = $120,000 reduce the $360,000 carrying amount to $240,000. No revenue is recognized, and Grizzly amortizes the $240,000 over the 4 remaining years, $60,000 for Year 4.\n\nSee [Marketing Software Built for Internal Use](/bar/technical-accounting-assets-and-revenue/internally-developed-software#marketing-software-built-for-internal-use).",
+      "followups": [
+        "Which costs count as direct incremental costs of marketing?",
+        "What journal entry records Grizzly's license proceeds?",
+        "Why is the profit deferred instead of recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01484.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the model.** Grizzly decided to market the system after development, so it stays internal-use software and the profit limit applies.\n2. **Compute net proceeds.** $150,000 - $12,000 commission - $18,000 installation = $120,000.\n3. **Apply them to the carrying amount.** $360,000 - $120,000 = $240,000. The carrying amount is still above zero, so license revenue is $0.\n4. **Amortize what remains.** $240,000 ÷ 4 remaining years = $60,000 for Year 4.\n\nGrizzly reports $0 of license revenue and $60,000 of amortization. On the exam, net the marketing costs out first, then ask whether the net proceeds exceed the carrying amount; only the excess is revenue.",
+      "followups": [
+        "What if net proceeds had exceeded the carrying amount?",
+        "How would a second license in Year 5 be treated?",
+        "Would licensing on December 31 change Year 4 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01484.mcq-explain-choices": 1,
+    "MCQ-BAR-01484.mcq-concept": 1,
+    "MCQ-BAR-01484.mcq-steps": 1
+  }
+}

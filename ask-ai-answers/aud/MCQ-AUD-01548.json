@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01548",
+  "hash": "7847ef52201a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the function reports to the audit committee and has no operating duties. AU-C 610 evaluates three separate conditions, and only this fact goes to objectivity: where the function sits in the organization and what it is responsible for.\n\n**CIA designation and yearly training.** This is evidence of competence, the second condition. Certifications and training tell the auditor whether the staff can do the work well, not whether the function is free to report what it finds.\n\n**Reports to the audit committee, no operating duties.** This is the answer. A function that reports to the audit committee rather than to the managers whose areas it reviews, and that runs no operations of its own, has organizational status and policies that support objectivity.\n\n**Documented audit programs and review.** This is evidence of a systematic and disciplined approach, including quality control, the third condition. A well-run function can still lack objectivity if it reports to the people it audits.\n\n**Years of industry experience.** Experience is part of competence, along with education, certifications, and training. It says nothing about the function's place in the organization.\n\n| Fact | Condition it supports |\n|---|---|\n| Reports to the audit committee, no operating duties | Objectivity |\n| CIA designation, training, experience | Competence |\n| Documented programs, supervision, review | Systematic and disciplined approach |\n\nAll three conditions must be met before the external auditor can use the function's work, so strength in one does not make up for a shortfall in another.",
+      "followups": [
+        "What if the function reported to the CFO instead?",
+        "Can the auditor use the work if competence is weak?",
+        "How does objectivity affect how much work is used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three conditions the external auditor evaluates before using the internal audit function's work, and which facts go with each.\n\nThe idea is simple: internal audit's work is useful evidence only if the people doing it are free to report what they find, know what they are doing, and work in an organized, reviewed way. AU-C 610 turns that into three conditions:\n\n1. **Objectivity**: whether the function's organizational status and policies support it, for example by reporting to the audit committee and having no operating responsibilities.\n2. **Competence**: the internal auditors' education, certifications (such as the CIA), experience, and training.\n3. **A systematic and disciplined approach**, including quality control: documented audit programs, supervision, and review.\n\nIf any one of them fails, the external auditor cannot use the function's work at all.\n\nApplied to Polar, the facts sort neatly. Reporting to the audit committee and having no operating duties describe the function's status and policies, so they are evidence of objectivity. The CIA designation, training, and industry experience describe the people, so they go to competence. Documented programs and review describe how the function works, so they go to the systematic and disciplined approach. The size of the staff and the number of reports are background.\n\nSee [Evaluating the Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function).",
+      "followups": [
+        "Does a CIA designation by itself prove competence?",
+        "What if internal auditors prepare account reconciliations?",
+        "How does direct assistance differ from using the function's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01548.mcq-explain-choices": 1,
+    "MCQ-AUD-01548.mcq-concept": 1
+  }
+}

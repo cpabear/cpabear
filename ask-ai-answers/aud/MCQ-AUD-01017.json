@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01017",
+  "hash": "52e0a4881fde",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that each report is dated the same date and refers to the other report. When the auditor issues separate reports in an integrated audit, they bear the same date, and each includes a paragraph referring to the other.\n\n**The ICFR report may be dated later than the report on the statements.** The two audits are performed together and end together, so AS 2201 requires both reports to bear the same date, whether the auditor issues one combined report or two separate ones.\n\n**The report on the statements must be qualified because of the weakness.** A material weakness does not by itself modify the financial statement opinion. The auditor responds with more substantive testing, and here those procedures support an unmodified opinion, as the stem says.\n\n**Each report is dated the same date and refers to the other report.** This is the answer. The report on Grizzly's financial statements includes a paragraph referring to the report on ICFR, and the report on ICFR refers to the report on the financial statements, so a reader of either one knows the other exists.\n\n**The ICFR report must not mention the opinion on the financial statements.** This is the reverse of the rule. With an adverse ICFR opinion, the separate ICFR report states whether the material weakness affected the opinion on the statements. Typically it says the weakness was considered in determining the nature, timing, and extent of the tests applied in the financial statement audit and does not affect the report on the financial statements.",
+      "followups": [
+        "What does a combined report look like?",
+        "Why must both reports carry the same date?",
+        "What if the weakness had led to a qualified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the form of the auditor's reporting in an integrated audit: one combined report or two separate ones, and the rules that tie separate reports together.\n\nThe idea is that the two opinions come from one engagement, so the reports should read as a matched pair. A reader holding one of them should know about the other, and both should speak as of the same point in the auditor's work.\n\nThe rules:\n\n- The auditor may issue a **combined report** with both opinions or **separate reports**.\n- Either way, the reports are **dated the same date**, because the two audits are performed together and end together.\n- **Separate reports refer to each other.** The report on the financial statements includes a paragraph referring to the report on ICFR, and the report on ICFR refers to the report on the financial statements.\n- **With an adverse ICFR opinion,** the separate ICFR report also states whether the material weakness affected the opinion on the financial statements, typically that it was considered in determining the nature, timing, and extent of the tests and does not affect that report.\n\nGrizzly's auditor issues separate reports with an adverse ICFR opinion and an unmodified opinion on the statements, a common combination. Both reports carry the same date, each refers to the other, and the ICFR report explains that the weakness did not affect the financial statement opinion. See [Combined or Separate Reports](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#combined-or-separate-reports).",
+      "followups": [
+        "Does a combined report carry one date for both opinions?",
+        "How did the weakness affect the financial statement audit?",
+        "Does the ICFR report describe the material weakness itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01017.mcq-explain-choices": 1,
+    "MCQ-AUD-01017.mcq-concept": 1,
+    "MCQ-AUD-01017.mcq-remember": 1
+  }
+}

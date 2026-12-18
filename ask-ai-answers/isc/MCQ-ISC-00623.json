@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00623",
+  "hash": "29971c0d2653",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the system description and the controls it states. In a SOC engagement, materiality relates to the subject matter being reported on, not to any set of financial statements.\n\n**The financial statements of Bear Co.'s largest user entity.** The report serves all 640 of Bear Co.'s user entities and their auditors, so materiality is not set by reference to any one user entity's financial statements, however large. The $90 million of wages shows how much the payroll service matters to that employer; it is not a base for materiality.\n\n**The system description and the controls it states.** This is the answer. In a SOC 1® engagement, materiality relates to the fair presentation of the description and the suitability of design and operating effectiveness of the controls that achieve the control objectives. The service auditor asks whether a misstatement or omission in the description, or a deficiency or deviation in the controls, would influence the decisions of the report's users.\n\n**The combined financial statements of all 640 user entities.** No set of financial statements is the subject matter. Adding up the user entities' statements would produce a very large number, but it would not show whether the description or the controls could mislead users.\n\n**Bear Co.'s own financial statements and its payroll revenue.** Bear Co.'s financial statements are the subject of its own audit, not of the SOC 1® examination, which reports on the system Bear Co. uses to serve user entities.\n\nSome quantitative factors do apply in SOC 1®, such as tolerable rates of deviation and the volume and dollar value of the transactions affected, but qualitative factors carry great weight.",
+      "followups": [
+        "What qualitative factors apply in a SOC 1® engagement?",
+        "How does SOC 2® materiality differ from SOC 1® materiality?",
+        "Can one deviation be material with no dollar amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what materiality relates to in a SOC engagement.\n\nIn a financial statement audit, materiality is judged against the financial statements. A SOC engagement reports on something else: management's system description and the controls in it. So materiality is judged against that subject matter. The service auditor asks whether a misstatement or omission in the description, or a control deficiency or deviation, would matter to the decisions of the report's users.\n\nFor a SOC 1® engagement, the chapter sets it out this way:\n\n| Aspect | SOC 1® |\n|---|---|\n| What is evaluated | Fair presentation of the description, and the design and operation of controls to achieve the control objectives |\n| Whose decisions | User entities and user auditors assessing ICFR |\n| Qualitative factors | The nature of the control objective, the importance of the transactions processed to user entities' financial reporting, whether a deviation was intentional |\n| Quantitative factors | Tolerable rates of deviation; the volume and dollar value of transactions affected |\n\nBecause much of the subject matter cannot be measured in dollars, qualitative factors carry great weight.\n\nBear Co. processes payroll for 640 employers, and the largest pays $90 million in wages a year. Those facts show that the payroll service matters a great deal to its users, which bears on the qualitative judgment. They do not supply a materiality base, because no financial statements, whether the largest employer's, all 640 combined, or Bear Co.'s own, are the subject matter. The service auditor considers materiality with respect to the system description and the controls it states. See [Materiality](/isc/soc-engagements/planning-and-performing-soc-engagements#materiality).",
+      "followups": [
+        "Whose decisions does SOC 1® materiality consider?",
+        "Why do qualitative factors carry so much weight here?",
+        "Does intent matter in judging a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00623.mcq-explain-choices": 1,
+    "MCQ-ISC-00623.mcq-concept": 1,
+    "MCQ-ISC-00623.mcq-remember": 1
+  }
+}

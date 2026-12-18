@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01823",
+  "hash": "3127d96b0534",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statement that the income tax basis is a basis of accounting other than GAAP. The Basis of Accounting paragraph is an emphasis-of-matter paragraph that tells readers the statements are not GAAP statements.\n\n**Intended solely for specified parties.** This is the wording of a restricted-use alert. The alert goes in an other-matter paragraph, usually headed Restriction on Use, and is required only for contractual-basis statements and regulatory-basis statements not intended for general use. Honey Entertainment's statements are on the tax basis, so its report has no alert at all.\n\n**The income tax basis is not GAAP.** This is the answer. The paragraph refers to Note 1, states that the statements are prepared in accordance with the income tax basis, and states that this is a basis of accounting other than GAAP.\n\n**Tax-basis income exceeds GAAP income by a stated amount.** The statements describe how the tax basis differs from GAAP, but the effects of the differences need not be quantified, and the report does not quantify them either.\n\n**The opinion is modified.** The opposite is true. As an emphasis-of-matter paragraph, the section states that the opinion is not modified with respect to this matter. Preparing statements on an acceptable special-purpose framework is not a departure, so the opinion stays unmodified.\n\nA typical paragraph reads along these lines:\n\n> We draw attention to Note 1 of the financial statements, which describes the basis of accounting. The financial statements are prepared on the income tax basis of accounting, which is a basis of accounting other than accounting principles generally accepted in the United States of America. Our opinion is not modified with respect to this matter.",
+      "followups": [
+        "How does the opinion paragraph refer to the tax basis?",
+        "Does every regulatory-basis report include this paragraph?",
+        "How should Honey Entertainment title its tax-basis statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a report on special-purpose statements adds to the usual audit report. The idea: readers might assume audited statements follow GAAP, so the report itself tells them otherwise.\n\nThe rule: the report follows the usual form, adjusted in a few ways:\n\n- The opinion says the statements are presented fairly in accordance with the special-purpose framework, such as \"the income tax basis of accounting described in Note 1,\" not GAAP.\n- When management had a choice of frameworks, its responsibilities include determining that the framework is acceptable.\n- For a regulatory or contractual basis, the report describes the purpose of the statements.\n- An emphasis-of-matter paragraph, usually headed Basis of Accounting, states that the statements are prepared in accordance with the framework, refers to the note describing it, and states that it is a basis of accounting other than GAAP. Regulatory-basis statements for general use are the exception.\n\nFor Honey Entertainment, the Basis of Accounting section refers to Note 1 and states that the income tax basis is a basis of accounting other than GAAP. Because it is an emphasis-of-matter paragraph, it also states that the opinion is not modified with respect to the matter. It does not quantify differences from GAAP, and restricted-use wording belongs to a different paragraph that a tax-basis report does not need.\n\nThe chapter's section on [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes) shows the opinion wording for Honey Entertainment's tax-basis statements.",
+      "followups": [
+        "When does the report describe the statements' purpose?",
+        "Is the Basis of Accounting paragraph ever left out?",
+        "What does management's responsibilities section add here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01823.mcq-explain-choices": 1,
+    "MCQ-AUD-01823.mcq-concept": 1
+  }
+}

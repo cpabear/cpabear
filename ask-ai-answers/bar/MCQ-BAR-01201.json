@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01201",
+  "hash": "7ece6d823419",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is health premiums the state pays to an insurer for its employees. On-behalf payments for fringe benefits are revenue of the employer government, with equal expenditures when it is not legally responsible for them, so they appear in the general fund.\n\n**Land a developer donated to the county for a new park.** The land is not a current financial resource, so the general fund reports no revenue for it. The county records the land at acquisition value and recognizes the same amount as revenue only in the government-wide statements.\n\n**A state grant it forwards to school districts with no other role.** A government that only transmits a grant, with no administrative or direct financial involvement, is a cash conduit. It reports the money in a custodial fund, not as revenue.\n\n**An advance on a cost-reimbursement grant before costs are incurred.** The reimbursement requirement is an eligibility requirement, and it is not met until the county incurs allowable costs. Until then the advance is a liability (unearned revenue).\n\n**Health premiums the state pays to an insurer for its employees.** This is the answer. The county reports revenue equal to the premiums the insurer received and those receivable at year-end for the current year and, if it is not legally responsible for them, equal expenditures. Its fund balance does not change, but its statements show the full cost of its workforce.",
+      "followups": [
+        "How is the donated land reported government-wide?",
+        "What would make the county more than a cash conduit?",
+        "When does the grant advance become revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests four ways money or property can reach a government, and which of them produce general fund revenue.\n\nGeneral fund revenue needs two things: the transaction must meet its accrual criteria, and the resources must be current financial resources that are available. Each choice passes or fails for a different reason:\n\n| Item | Rule | General fund |\n|---|---|---|\n| Donated land | Not a current financial resource | No revenue; government-wide revenue at acquisition value |\n| Grant forwarded as a cash conduit | No administrative or direct financial involvement | Custodial fund; not revenue |\n| Advance before allowable costs | Reimbursement requirement unmet | Liability (unearned revenue) |\n| State-paid health premiums | On-behalf payments | Revenue, with equal expenditures |\n\nOn-behalf payments can seem the least likely, since the county never receives the cash. GASB 24 still has the employer government recognize them: revenue equal to the amounts the third party received and the amounts receivable at year-end for the current year, and, when the government is not legally responsible for them, an equal amount of expenditures. The two offset, so fund balance is unchanged, but the statements show the full cost of the workforce. That is why the health premiums are the general fund revenue. See [Pass-Through Grants and On-Behalf Payments](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#pass-through-grants-and-on-behalf-payments).",
+      "followups": [
+        "What if the county were legally responsible for the premiums?",
+        "Would on-behalf pension contributions be treated the same way?",
+        "How would the donated land affect net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01201.mcq-explain-choices": 1,
+    "MCQ-BAR-01201.mcq-concept": 1,
+    "MCQ-BAR-01201.mcq-remember": 1
+  }
+}

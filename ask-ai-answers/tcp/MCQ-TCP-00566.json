@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00566",
+  "hash": "ef127c55dc00",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. State A uses a single sales factor, so its share is 20% wherever the plant goes, and its tax is 8% × 20% × $3,000,000 = $48,000 under both plans. State B's three-factor share is (20% + 0% + 0%) ÷ 3 = 6.67% with the plant in State A, a tax of $12,000, and (20% + 50% + 50%) ÷ 3 = 40% with the plant in State B, a tax of 6% × 40% × $3,000,000 = $72,000. Combined tax is $60,000 against $120,000, a $60,000 difference.\n\n**$0.** This treats State B like State A, where the plant's location does not matter. State B's formula counts property and payroll, so putting the plant there raises its share from 6.67% to 40%.\n\n**$24,000.** This compares State B's tax with the plant there, $72,000, with State A's tax, $48,000. The question compares combined tax under the two plans, and State A's $48,000 is the same in both, so it cancels out.\n\n**$60,000.** This is the answer: $120,000 - $60,000. The rest of the property and payroll is in State C, which has no income tax.\n\n**$72,000.** This is State B's whole tax with the plant there. Even with the plant in State A, State B taxes its 6.67% share, $12,000, so the increase is $72,000 - $12,000 = $60,000.",
+      "followups": [
+        "Why doesn't State A's tax change with the plant?",
+        "What if State B used a single sales factor?",
+        "Does State C's lack of an income tax matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how apportionment formulas drive where a multistate corporation should put its property and people.\n\nIn plain English, in a single sales factor state, a corporation's share depends only on where its customers are, so building a plant there adds nothing to the share. In a three-factor state, property and payroll count too, so a new plant pulls more income into that state. The cheaper home for a plant is often the single sales factor state, even at a higher rate.\n\nThe rules:\n\n- **Single sales factor:** a state's share is its sales factor.\n- **Equally weighted three-factor formula:** a state's share is (sales + property + payroll) ÷ 3.\n\n| Plant in | State A share | State A tax (8%) | State B share | State B tax (6%) | Combined |\n|---|---:|---:|---:|---:|---:|\n| State A | 20% | $48,000 | 6.67% | $12,000 | $60,000 |\n| State B | 20% | 48,000 | 40% | 72,000 | 120,000 |\n\nBuilding in State B costs $120,000 - $60,000 = $60,000 more a year, even though State B's rate is lower. That is the planning point: locate people and property with each state's formula in mind. See [Apportionment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment).",
+      "followups": [
+        "How does nexus planning fit with choosing a plant site?",
+        "Why is State B's share 6.67% without the plant?",
+        "What other strategies lower a corporation's state income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **State A, either plan.** Single sales factor: 20%. Tax: 8% × 20% × $3,000,000 = $48,000.\n2. **State B, plant in State A.** (20% + 0% + 0%) ÷ 3 = 6.67%. Tax: 6% × $3,000,000 × 20% ÷ 3 = $12,000.\n3. **State B, plant in State B.** (20% + 50% + 50%) ÷ 3 = 40%. Tax: 6% × 40% × $3,000,000 = $72,000.\n4. **Combined tax, plant in State A.** $48,000 + $12,000 = $60,000.\n5. **Combined tax, plant in State B.** $48,000 + $72,000 = $120,000.\n6. **Difference.** $120,000 - $60,000 = $60,000.\n\nAnswer: $60,000 more a year with the plant in State B.\n\nIn a \"combined tax\" question, compute every state's tax under both plans. A state whose tax does not change still belongs in both totals, and a state that taxes the corporation under both plans must be counted in both.",
+      "followups": [
+        "What if State B taxed income at 10%?",
+        "What if the plant held all of Bear's property and payroll?",
+        "How are Bear's sales of goods sourced to each state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00566.mcq-explain-choices": 1,
+    "MCQ-TCP-00566.mcq-concept": 1,
+    "MCQ-TCP-00566.mcq-steps": 1
+  }
+}

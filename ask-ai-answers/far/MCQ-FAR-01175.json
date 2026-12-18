@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01175",
+  "hash": "1cc7a8ef70c3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $700,000. Sales tax is collected in trust for the government: it is never revenue to the seller, and it is a liability from the moment of collection until it is remitted.\n\n**$6,000; $700,000.** This is the answer. The receipts are 106% of sales, so sales are $742,000 ÷ 1.06 = $700,000. The tax collected is $42,000, and after the $36,000 remitted, Bear still owes $6,000.\n\n**$6,000; $742,000.** The liability is right, but revenue includes the tax. Bear collected $42,000 of the receipts for the state, so reporting it as revenue overstates sales. The tax comes out of the sales account.\n\n**$8,520; $697,480.** This computes the tax as 6% of the total receipts: $742,000 × 6% = $44,520, leaving revenue of $697,480 and a liability of $44,520 - $36,000 = $8,520. The receipts already include the tax, so the tax is 6/106 of them, not 6%.\n\n**$42,000; $700,000.** Revenue is right, but the liability ignores the $36,000 already remitted. Once Bear pays the state, that part of the tax is no longer owed.\n\nA quick check: revenue plus all the tax collected must equal the receipts, and $700,000 + $42,000 = $742,000. The $455,000 cost of goods sold enters neither amount.",
+      "followups": [
+        "What entry records one cash sale with sales tax?",
+        "How would Bear correct the books if tax was credited to sales?",
+        "Is sales taxes payable always a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller accounts for sales tax. The seller is only a collector: the customer owes the tax to the state, and the seller holds it until it passes it on. So the tax is never part of the seller's revenue.\n\nThe rule: sales taxes collected from customers are held in trust for the government and recorded as a liability from the moment of collection. The liability is reduced when the tax is remitted. When the receipts include the tax, sales are found by dividing the receipts by one plus the tax rate.\n\nHere, Bear's $742,000 of receipts include 6% tax, so sales are $742,000 ÷ 1.06 = $700,000, the sales revenue Bear reports. The tax collected is $742,000 - $700,000 = $42,000. Bear remitted $36,000 during Year 1, so $42,000 - $36,000 = $6,000 is still held for the state and is sales taxes payable at December 31, Year 1. In summary form, the year's collections are recorded as:\n\n```journal\nDr. Cash[a] 742,000\n    Cr. Sales revenue[r] 700,000\n    Cr. Sales taxes payable[l] 42,000\n```\n\nEach remittance debits sales taxes payable and credits cash.\n\nThe chapter's section on [Sales Taxes](/far/liabilities/current-liabilities-and-contingencies#sales-taxes) shows the entry for a single sale.",
+      "followups": [
+        "Why is the sales tax not an expense for Bear?",
+        "What if Bear had recorded every receipt as sales revenue?",
+        "What entry records the $36,000 remittance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01175.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the tax out of the receipts.** Receipts are 106% of sales: $742,000 ÷ 1.06 = $700,000 of sales revenue.\n2. **Find the tax collected.** $742,000 - $700,000 = $42,000.\n3. **Subtract the tax remitted.** $42,000 - $36,000 = $6,000 still owed to the state.\n4. **Set aside what does not matter.** Cost of goods sold affects gross profit, not sales revenue or the tax.\n5. **Check.** $700,000 + $42,000 = $742,000, the total receipts.\n\nBear reports $6,000 of sales taxes payable and $700,000 of sales revenue. Exam habit: when receipts include the tax, divide by one plus the rate; never multiply the receipts by the rate.",
+      "followups": [
+        "What if the receipts did not include the tax?",
+        "How would a 7% tax rate change the answer?",
+        "When does Bear remove the liability from its books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01175.mcq-explain-choices": 1,
+    "MCQ-FAR-01175.mcq-concept": 1,
+    "MCQ-FAR-01175.mcq-steps": 1
+  }
+}

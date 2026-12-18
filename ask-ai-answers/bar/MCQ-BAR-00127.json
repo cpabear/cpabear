@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00127",
+  "hash": "dbff67ceb9e7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000 favorable. The flexible budget variance compares actual costs with what the 12,000 units actually made should have cost, not with the budget for 10,000 units.\n\n**$10,000 favorable.** This is the answer. The flexible budget for 12,000 units is 12,000 × $20 + $50,000 = $290,000. Actual costs were $280,000, or $10,000 less, so the variance is favorable.\n\n**$20,000 favorable.** This flexes the fixed costs too, raising them to $50,000 × 12,000/10,000 = $60,000 and the budget to $300,000. Fixed costs stay at the budgeted $50,000 whatever the volume, so the flexible budget is $290,000.\n\n**$30,000 unfavorable.** This is the static budget variance in the plant manager's report: $280,000 against the $250,000 budgeted for 10,000 units (10,000 × $20 + $50,000). It charges the plant for the cost of 2,000 extra units that strong demand called for.\n\n**$40,000 unfavorable.** This is the gap between the flexible budget and the static budget, $290,000 - $250,000, the variable cost of the 2,000 extra units (2,000 × $20). It is a volume effect, not a measure of how well the plant controlled costs.\n\nThe report's \"$30,000 over budget\" is there to tempt: the figure is right, but the static budget is the wrong benchmark for judging cost control.",
+      "followups": [
+        "Why don't fixed costs change in the flexible budget?",
+        "Is the $40,000 volume effect favorable or unfavorable?",
+        "What does the sales volume variance measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the choice of benchmark, the first step in every variance. A plant that makes more units than planned will spend more than planned, and that is not overspending. To judge cost control, the budget has to be restated for the volume actually achieved.\n\nA **static budget** is set for the volume planned at the start of the period. A **flexible budget** uses the same budgeted cost behavior, a variable cost per unit and fixed costs in total, but for the actual volume. Together they split the gap in two:\n\n| Comparison | Cub's amounts | What it shows |\n|---|---|---|\n| Actual - flexible budget | $280,000 - $290,000 = $10,000 F | Flexible budget variance: cost control |\n| Flexible budget - static budget | $290,000 - $250,000 = $40,000 U | Cost of the 2,000 extra units |\n| Actual - static budget | $280,000 - $250,000 = $30,000 U | Static budget variance: both mixed |\n\nThe plant manager's report blends a favorable $10,000 with $40,000 of cost that the extra volume should have caused. Judged against what 12,000 units should cost, the plant spent less than it should have, so the flexible budget variance is $10,000 favorable. See [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
+      "followups": [
+        "Who answers for the $40,000 volume effect?",
+        "How would revenue fit into this comparison?",
+        "What if the plant had made only 8,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the benchmark.** A flexible budget variance compares actual costs with the budget restated for actual output, 12,000 units.\n2. **Flex the variable costs.** 12,000 × $20 = $240,000.\n3. **Keep fixed costs at the budget.** $50,000, whatever the volume.\n4. **Total the flexible budget.** $240,000 + $50,000 = $290,000.\n5. **Compare with actual.** $280,000 - $290,000 = -$10,000. Costs below the flexible budget raise operating income, so the variance is favorable.\n6. **Check against the report.** The static budget is 10,000 × $20 + $50,000 = $250,000, so the $30,000 unfavorable static variance is the $10,000 favorable flexible budget variance plus $40,000 of cost from the extra volume.\n\nThe answer is $10,000 favorable.\n\nOn the exam, when a stem quotes a manager's \"over budget\" figure, ask which budget. The static budget is rarely the right benchmark for a question about cost control.",
+      "followups": [
+        "What would actual costs need to be for zero variance?",
+        "Which standard cost variances would explain the $10,000?",
+        "What if fixed costs had come in at $55,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00127.mcq-explain-choices": 1,
+    "MCQ-BAR-00127.mcq-concept": 1,
+    "MCQ-BAR-00127.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01416",
+  "hash": "7daf6c634c75",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01416.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the vice president documented the reason and told the CFO. What separates intervention from override is the purpose, and open handling, with the reason documented and the right people told, is what reveals a legitimate purpose.\n\n**Documented the reason and told the CFO.** This is the answer. Legitimate intervention is done in the open: the reason is written down, the action is approved by someone with the authority to approve it, and the people who should know are told. An emergency shipment of medical supplies is a nonstandard transaction the routine credit control was not built for, and handling it openly marks it as intervention.\n\n**Hospital paid in full within 30 days.** A good outcome does not reveal why the departure was made. A departure for an illegitimate purpose can also turn out well. The question is the purpose, shown by how the departure was handled, not by how the sale ended.\n\n**Shipment in the last week of the reporting period.** Timing near the end of a period is a common feature of override, which is often aimed at a reported result. It points toward override, not away from it.\n\n**Helped sales reach the quarterly target.** Making results look better than they are is the illegitimate purpose that defines override. If this were the reason for the departure, it would be override.\n\n| Intervention | Override |\n|---|---|\n| Legitimate purpose | Personal gain or a better-looking result |\n| Reason documented | Little or no explanation |\n| Approved by someone with authority | Usually concealed |\n| People who should know are told | Often near the end of a period |",
+      "followups": [
+        "Why is management intervention sometimes necessary?",
+        "How would concealing the shipment change the answer?",
+        "What purposes make a departure override under COSO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01416.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COSO's distinction between management override and management intervention.\n\nThe idea: not every departure from a prescribed control is a problem. Routine controls are built for routine transactions, and a nonrecurring or nonstandard transaction might be handled badly if the system were left to process it alone. Managers sometimes need to step in. The question is why they stepped in.\n\nThe rule: management override is the overruling of prescribed policies or procedures for an illegitimate purpose, such as personal gain or making the entity's financial condition or compliance status look better than it is. Management intervention is a departure from prescribed policies or procedures for a legitimate purpose. The purpose separates them, and the handling usually reveals it. Intervention is done in the open: the reason is documented, the action is approved by someone with the authority to approve it, and the people who should know are told. Override is usually concealed, comes with little or no explanation, often falls near the end of a period, and is aimed at a reported result or a personal benefit.\n\nApplied to Panda: shipping medical supplies to a hospital in an emergency, before its credit is approved, is the kind of nonstandard transaction that can call for intervention. A documented reason reported to the CFO is open handling, the clearest sign of a legitimate purpose. Timing near the end of a period or a link to a sales target would point the other way, and prompt payment says nothing about the purpose.\n\nSee [Override Versus Management Intervention](/aud/internal-control/limitations-of-controls-and-management-override#override-versus-management-intervention).",
+      "followups": [
+        "How does override differ from a control deficiency?",
+        "Why is override presumed to be a risk on every audit?",
+        "How do journal entries reveal override at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01416.mcq-explain-choices": 1,
+    "MCQ-AUD-01416.mcq-concept": 1
+  }
+}

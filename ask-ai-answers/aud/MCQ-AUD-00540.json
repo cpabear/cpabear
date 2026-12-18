@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00540",
+  "hash": "6dbd5c44a847",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the data's completeness and accuracy. Polar's team has finished the first two of the AICPA's five steps, planning the ADA and accessing and preparing the data, so the third step comes next: consider the relevance and reliability of the data before relying on them.\n\n**Run the matching query on the prepared tables.** Performing the ADA is the fourth step. Running it now would build results on data no one has validated, and results built on unreliable data are not good audit evidence.\n\n**Test the data's completeness and accuracy.** This is the answer. The team asks whether the data are complete and accurate and whether they could have been altered, for example by agreeing record counts and totals in the tables to Polar's system. Both earlier steps could have changed the population: an extraction can miss records or periods, and transforming the data can drop records or introduce errors.\n\n**Investigate the sales the query flags as notable.** Investigating notable items is part of the fifth step, evaluating the results and concluding. No query has run yet, so nothing has been flagged.\n\n**Decide which assertion the analysis will address.** That belongs to the first step, planning. The team finished it when it defined the objective, the population, the technique, and what will count as a notable item.",
+      "followups": [
+        "How would the team check the extracted tables are complete?",
+        "What makes the planning step so important for an ADA?",
+        "What happens in the final step after the query runs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the AICPA's process for performing an audit data analytic. The idea is that an ADA is only as good as what goes into it, so the process puts a checkpoint on the data between getting them and using them.\n\nThe five steps:\n\n| Step | What the team does |\n|---|---|\n| 1. Plan the ADA | Define the objective, the population, the technique, and what will count as a notable item |\n| 2. Access and prepare the data | Request or extract the data and transform it into a usable form |\n| 3. Consider relevance and reliability | Validate the data: are they complete and accurate, and could they have been altered? |\n| 4. Perform the ADA | Run the analysis |\n| 5. Evaluate the results and conclude | Investigate notable items and decide whether the objective was met |\n\nStep 3 exists because steps 1 and 2 do not guarantee good data. Polar's IT staff extracted the tables, and the team then transformed them; either stage can lose records or introduce errors. Results built on unreliable data are not good audit evidence, however clever the query.\n\nPolar's team has planned (step 1) and has extracted and prepared the sales and shipping tables (step 2). Running the query is step 4, and investigating flagged sales is step 5. So the next thing to do is step 3: test the data's completeness and accuracy, for example by agreeing record counts and totals to Polar's system. See [The ADA Process](/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process).",
+      "followups": [
+        "What does a good data extraction request include?",
+        "Why is a plan without a clear objective a problem?",
+        "Could the transformation step have dropped records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00540.mcq-explain-choices": 1,
+    "MCQ-AUD-00540.mcq-concept": 1,
+    "MCQ-AUD-00540.mcq-remember": 1
+  }
+}

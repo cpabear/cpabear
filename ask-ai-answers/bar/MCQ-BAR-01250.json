@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01250",
+  "hash": "2dc425166d4c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5.00. Restating a LIFO company on a FIFO basis changes both parts of inventory turnover: each inventory balance rises by the LIFO reserve, and cost of goods sold falls by the year's increase in the reserve.\n\n**5.00.** This is the answer. FIFO inventory is $350,000 + $150,000 = $500,000 at the start of the year and $450,000 + $250,000 = $700,000 at the end, an average of $600,000. FIFO cost of goods sold is $3,100,000 - $100,000 = $3,000,000, and $3,000,000 ÷ $600,000 = 5.00.\n\n**5.17.** This restates the inventory but leaves cost of goods sold at the LIFO $3,100,000. The reserve grew $100,000 during the year because LIFO charged $100,000 more cost to cost of goods sold than FIFO would have, so that amount comes out of cost of goods sold too.\n\n**5.33.** This adds the $100,000 increase to cost of goods sold, giving $3,200,000. The direction is backward: when the reserve grows, LIFO cost of goods sold is the higher one, so FIFO cost of goods sold is lower.\n\n**7.75.** This is the turnover as reported, $3,100,000 ÷ the LIFO average inventory of $400,000. It looks faster only because LIFO leaves old, low costs in inventory and charges new, high costs to cost of goods sold. Set beside a FIFO competitor's, it would credit Grizzly with an efficiency that comes from its accounting method.\n\n| Item | LIFO, as reported | FIFO basis |\n|---|---:|---:|\n| Beginning inventory | $350,000 | $500,000 |\n| Ending inventory | 450,000 | 700,000 |\n| Average inventory | 400,000 | 600,000 |\n| Cost of goods sold | 3,100,000 | 3,000,000 |\n| Inventory turnover | 7.75 | 5.00 |",
+      "followups": [
+        "What would Grizzly's gross margin be on a FIFO basis?",
+        "How does LIFO affect the current ratio?",
+        "What if the LIFO reserve had decreased during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compare a LIFO company with a FIFO company. When prices rise, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. A LIFO company therefore reports higher cost of goods sold and lower inventory than an identical FIFO company, so its inventory turnover looks faster even though nothing about its operations differs.\n\nThe fix uses the LIFO reserve, which the company discloses: the excess of inventory at FIFO (or current cost) over inventory at LIFO. The rules are:\n\n- FIFO inventory = LIFO inventory + the LIFO reserve, at each date.\n- FIFO cost of goods sold = LIFO cost of goods sold - the year's increase in the reserve (or + a decrease).\n\nFor Grizzly, FIFO inventory is $500,000 at the start of the year and $700,000 at the end, an average of $600,000. The reserve grew $100,000, so FIFO cost of goods sold is $3,100,000 - $100,000 = $3,000,000. On a FIFO basis Grizzly turns its inventory 5.00 times, not the 7.75 it reports. Only the restated figure can be compared fairly with a FIFO competitor's.\n\nThe chapter works the same restatement in [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
+      "followups": [
+        "Why does only the year's change in the reserve affect COGS?",
+        "How does restating to FIFO change pretax income?",
+        "How would the current ratio change on a FIFO basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01250.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Restate beginning inventory.** $350,000 + $150,000 = $500,000.\n2. **Restate ending inventory.** $450,000 + $250,000 = $700,000.\n3. **Average them.** ($500,000 + $700,000) ÷ 2 = $600,000.\n4. **Find the change in the reserve.** $250,000 - $150,000 = $100,000 increase.\n5. **Restate cost of goods sold.** $3,100,000 - $100,000 = $3,000,000.\n6. **Compute turnover.** $3,000,000 ÷ $600,000 = 5.00.\n\nThe answer is 5.00. On the exam, restate both the numerator and the denominator, and use only the year's change in the reserve for cost of goods sold.",
+      "followups": [
+        "What are Grizzly's days in inventory on a FIFO basis?",
+        "What was Grizzly's gross profit on a FIFO basis?",
+        "What if the reserve had fallen by $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01250.mcq-explain-choices": 1,
+    "MCQ-BAR-01250.mcq-concept": 1,
+    "MCQ-BAR-01250.mcq-steps": 1
+  }
+}

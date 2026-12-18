@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00035",
+  "hash": "0f122af173de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inform Bear that the firm will use a third-party service provider. Using a provider with access to confidential client information takes two steps under the Confidential Client Information Rule: inform the client, and protect the information with a confidentiality contract or the client's specific consent. The firm has done the second; the first remains.\n\n**Obtain Bear's specific consent to each disclosure of its data.** Specific consent is the alternative when there is no confidentiality contract. The firm has a contract requiring the provider to keep client information confidential and is reasonably assured the provider has procedures to do so, so consent is not required.\n\n**Nothing more, because the contract fully protects Bear's data.** The contract satisfies the protection step, but it does not tell Bear anything. The member should still inform the client before using a third-party service provider that will have access to its confidential information.\n\n**Have Bear sign the confidentiality contract with the provider.** The confidentiality contract is between the firm and the provider. Bear does not need to be a party to it.\n\n**Inform Bear that it will use a third-party service provider.** This is the answer. Bear has not yet been told, and informing the client is required before the provider gets access to Bear's sales records.\n\nThe difference between informing and consenting is the point of the question: informing tells the client what will happen, while consent is permission, needed only when there is no contract.",
+      "followups": [
+        "What must the contract with the provider require?",
+        "Would an AI tool provider be treated the same way?",
+        "What if the firm had no contract with the provider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-part requirement for third-party service providers under the Confidential Client Information Rule. Firms often send client data to outside providers, such as data analytics services and AI tools, and the Code handles them with its existing confidentiality rule.\n\nBefore a provider receives confidential client information, the member should:\n\n| Step | What it requires | Bear's case |\n|---|---|---|\n| 1. Inform | Tell the client that a third-party service provider will have access to its confidential information | Not done yet |\n| 2. Protect | Either a contract requiring the provider to keep the information confidential, with reasonable assurance that it has procedures to do so, or the client's specific consent | Done, through the contract |\n\nThe two steps do different jobs. Informing is notice to the client, not a request for permission. Protection keeps the information confidential, and the member may meet it with a contract or with consent.\n\nFor Bear, the firm has the contract and the reasonable assurance, so it does not need Bear's specific consent, and Bear need not sign the contract. But Bear has not been told about the provider, so the remaining step is to inform Bear that the firm will use a third-party service provider. See [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
+      "followups": [
+        "Is a free public AI chatbot a third-party provider?",
+        "Does the firm still have to check the provider's results?",
+        "Which exceptions allow disclosure without the client's consent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00035.mcq-explain-choices": 1,
+    "MCQ-AUD-00035.mcq-concept": 1,
+    "MCQ-AUD-00035.mcq-remember": 1
+  }
+}

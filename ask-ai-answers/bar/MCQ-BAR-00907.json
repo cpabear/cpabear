@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00907",
+  "hash": "f8dd595c4fbb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00907.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,350,000. The statement of cash flows includes all cash, restricted or not, plus investments with an original maturity of three months or less when bought: $2,200,000 + $600,000 + $400,000 + $150,000 = $3,350,000.\n\n**$2,600,000.** This counts the unrestricted cash and the Treasury bill ($2,200,000 + $400,000) but leaves out the $600,000 held by the bond trustee and the $150,000 of customer deposits. The statement includes cash and cash equivalents whether or not their use is restricted, so the totals trace to the statement of net position, where restricted cash may sit on its own line.\n\n**$2,950,000.** This treats the Treasury bill as an investment: $3,350,000 - $400,000 = $2,950,000. It was bought November 15, Year 2, and matures January 31, Year 3, about two and a half months later. An original maturity of three months or less makes it a cash equivalent.\n\n**$3,350,000.** This is the answer: unrestricted cash $2,200,000, the trustee's debt service reserve $600,000, the Treasury bill $400,000, and the customer deposits $150,000.\n\n**$3,600,000.** This adds the $250,000 certificate of deposit: $3,350,000 + $250,000 = $3,600,000. The CD matures about two months after year-end, but that is not the test. Maturity is measured from the date the fund acquired it, March 1, Year 2, and its original maturity was about a year, so it is an investment, not a cash equivalent.",
+      "followups": [
+        "Is moving cash into the trustee's reserve a cash flow?",
+        "What if the Treasury bill were bought October 1?",
+        "Where is buying the certificate of deposit reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00907.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as **cash and cash equivalents** in a proprietary fund's statement of cash flows.\n\nThe idea: the statement explains the change in one total, so the total must be defined consistently. Cash equivalents are investments so close to cash that holding them is like holding cash: short, liquid, and with almost no risk of their value changing as interest rates move.\n\nThe rule, from GASB 9: cash equivalents are short-term, highly liquid investments readily convertible to known amounts of cash and so near maturity that interest rate changes pose an insignificant risk to their value. Generally, only investments with an **original maturity of three months or less** qualify, measured from the date the fund acquired them. The statement includes cash and cash equivalents **whether or not their use is restricted**.\n\n| Item | Amount | Included? |\n|---|--:|---|\n| Cash in bank, unrestricted | $2,200,000 | Yes |\n| Cash held by the bond trustee | 600,000 | Yes: restricted cash still counts |\n| Treasury bill, about 2.5 months when bought | 400,000 | Yes: original maturity under 3 months |\n| Certificate of deposit, about 1 year when bought | 250,000 | No: an investment |\n| Customer security deposits | 150,000 | Yes: restricted cash still counts |\n| Cash and cash equivalents | $3,350,000 | |\n\nSee [Cash and Cash Equivalents](/bar/governmental-financial-statements/proprietary-funds-financial-statements#cash-and-cash-equivalents).",
+      "followups": [
+        "Why is restricted cash included in the cash flow totals?",
+        "Could a three-year Treasury note ever be a cash equivalent?",
+        "Do customer deposits count even when held separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00907.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Include all cash, restricted or not.** Unrestricted cash $2,200,000, the trustee's reserve $600,000, and the customer deposits $150,000: $2,950,000.\n2. **Test the Treasury bill.** Bought November 15, Year 2, maturing January 31, Year 3: about two and a half months from purchase. Original maturity is three months or less, so it is a cash equivalent: $400,000.\n3. **Test the certificate of deposit.** Bought March 1, Year 2, maturing February 28, Year 3: about a year from purchase. It is an investment, even though it now matures within two months.\n4. **Add the qualifying items.** $2,950,000 + $400,000 = $3,350,000.\n\nThe answer is $3,350,000.\n\nOn the exam, measure maturity from the purchase date, never from the balance sheet date. The CD is the classic trap: close to maturity at year-end, but long when bought.",
+      "followups": [
+        "What if the CD had been bought December 15, Year 2?",
+        "Why does the cutoff use three months?",
+        "How does ending cash tie to the statement of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00907.mcq-explain-choices": 1,
+    "MCQ-BAR-00907.mcq-concept": 1,
+    "MCQ-BAR-00907.mcq-steps": 1
+  }
+}

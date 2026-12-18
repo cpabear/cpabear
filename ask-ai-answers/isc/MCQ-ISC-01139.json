@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01139",
+  "hash": "08929be2759b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reports go to the director who oversees the supervisors.\" A separate communication line is a fail-safe for when the normal channel fails, so it must bypass the chain of command its reports may concern.\n\n**Reports go to the director who oversees the supervisors.** This is the answer. Bear Co.'s normal channel runs through the shift supervisors, and the director sits above them in the same chain of command. A report about a supervisor, or about the director, could stop there. A separate line should reach someone outside that chain, such as the audit committee or the chief compliance officer.\n\n**An outside provider takes reports by phone and by web form.** Routing reports through an outside hotline provider helps keep them out of the hands of the people they may concern. It strengthens the line.\n\n**Staff may report anonymously or confidentially.** Anonymous or confidential reporting is what lets people use the line without fear of retaliation. It is part of what makes a separate line work.\n\n**The handbook and staff training both describe the hotline.** People must know the line exists to use it, so describing it in the handbook and training strengthens it.\n\nThe 210 staff and the $9,000 annual cost do not bear on whether the line is truly separate.",
+      "followups": [
+        "How does the service auditor test a whistleblower hotline?",
+        "Which criteria include separate communication lines?",
+        "Should customers also have a separate line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a separate communication line work.\n\nThe idea: ordinary reporting channels can fail exactly when they matter most. An employee who sees a supervisor bypass a control may not report it to that supervisor. A separate line, such as a whistleblower hotline, is a fail-safe that still works when the normal channel is the problem.\n\nThe rule: the points of focus for the communication criteria (CC2.2 for personnel and CC2.3 for external parties) include separate communication lines that let people report anonymously or confidentially when normal channels are inoperative or ineffective. A separate line works only if:\n\n- Reports reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, directly or through an outside hotline provider.\n- People inside and outside the organization know the line exists.\n- They trust that using it will not bring retaliation.\n\nApplied here: Bear Co.'s normal channel runs through shift supervisors. A hotline that delivers reports to the director over those supervisors stays inside the same chain of command, so a concern about a supervisor or the director may never leave it. The outside provider, anonymous reporting, and publicity in the handbook and training all help the line work.\n\nSee [Separate Communication Lines](/isc/soc-engagements/planning-and-performing-soc-engagements#separate-communication-lines) in the chapter.",
+      "followups": [
+        "What would the service auditor inspect to understand the hotline?",
+        "Who should receive hotline reports at Bear Co.?",
+        "How do external users learn about a separate line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01139.mcq-explain-choices": 1,
+    "MCQ-ISC-01139.mcq-concept": 1
+  }
+}

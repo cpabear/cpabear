@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00300",
+  "hash": "d1559a388c67",
+  "answers": [
+    {
+      "id": "MCQ-REG-00300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,750. Taylor fails the 2-year ownership and use tests, but a sale because of a change in place of employment qualifies her for a partial exclusion, scaled by her 15 months in the home.\n\n**$0.** This gives Taylor the full $250,000 exclusion, which requires owning the home and using it as a principal residence for 2 of the 5 years before the sale. She lived there only 15 months, so she gets only a partial exclusion, $156,250, which is less than her $200,000 gain.\n\n**$43,750.** This is the answer. Gain: $500,000 - $300,000 = $200,000. Partial exclusion: $250,000 × 15/24 = $156,250. Recognized gain: $200,000 - $156,250 = $43,750, a long-term capital gain because she owned the home for more than a year.\n\n**$75,000.** This applies the 15/24 fraction to the gain instead of to the $250,000 maximum: $200,000 × 15/24 = $125,000 excluded, and $200,000 - $125,000 = $75,000. The fraction scales the maximum exclusion, not the gain.\n\n**$200,000.** This allows no exclusion because Taylor failed the 2-year tests. A taxpayer who sells because of a change in place of employment, health, or unforeseen circumstances may claim a partial exclusion, and an employer's transfer to an office 400 miles away is a change in place of employment.",
+      "followups": [
+        "What if Taylor had sold just to buy a bigger house?",
+        "What would a married couple filing jointly exclude here?",
+        "Could Taylor deduct a loss if the home had fallen in value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The full exclusion for selling a principal residence, up to $250,000 for a single filer, requires owning the home and using it as a principal residence for at least 2 of the 5 years before the sale. A taxpayer who has to sell sooner because of a **change in place of employment, health, or unforeseen circumstances** is not shut out. She gets a share of the maximum exclusion for the time she did qualify:\n\n$$\\text{Partial Exclusion} = \\text{Maximum Exclusion} \\times \\frac{\\text{Months of Qualifying Ownership and Use}}{24}$$\n\nThe key word is maximum. The fraction scales the $250,000 cap, and the reduced cap then shelters as much of the gain as it can.\n\nFor Taylor:\n\n- Gain: $500,000 - $300,000 = $200,000\n- Partial exclusion: $250,000 × 15/24 = $156,250\n- Recognized gain: $200,000 - $156,250 = $43,750\n\nHer employer's transfer is a change in place of employment, so she qualifies. Had her gain been $150,000 instead, the $156,250 partial exclusion would have covered all of it. The $43,750 she recognizes is a long-term capital gain, since she owned the home for more than a year. See [Sale of a Principal Residence (§121)](/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121).",
+      "followups": [
+        "Do the 2 years of ownership and use need to overlap?",
+        "Would a move for health reasons also qualify?",
+        "How often can Taylor use the home sale exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the realized gain.** $500,000 - $300,000 = $200,000, with no selling costs to subtract.\n2. **Test for the full exclusion.** Taylor owned and used the home for 15 months, short of the 24 months required. No full exclusion.\n3. **Look for a qualifying reason.** Her employer transferred her to an office 400 miles away: a change in place of employment. A partial exclusion is allowed.\n4. **Compute the partial exclusion.** $250,000 × 15/24 = $156,250.\n5. **Subtract it from the gain.** $200,000 - $156,250 = $43,750 recognized.\n\nPut the fraction on the maximum exclusion, then compare the result with the gain. When the scaled exclusion is larger than the gain, nothing is taxed.",
+      "followups": [
+        "What if Taylor had lived there 20 months instead?",
+        "Is Taylor's $43,750 gain short-term or long-term?",
+        "What if Taylor had paid $10,000 of selling costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00300.mcq-explain-choices": 1,
+    "MCQ-REG-00300.mcq-concept": 1,
+    "MCQ-REG-00300.mcq-steps": 1
+  }
+}

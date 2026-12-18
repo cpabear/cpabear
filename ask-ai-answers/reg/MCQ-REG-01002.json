@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01002",
+  "hash": "ef0a6da1d742",
+  "answers": [
+    {
+      "id": "MCQ-REG-01002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the number of shares Polar is authorized to issue. Under the RMBCA, the articles of incorporation must state four things: the corporate name, the number of authorized shares, the registered office and registered agent, and the name and address of each incorporator. Lee's draft has all of them but the shares.\n\n**The bylaws.** Bylaws govern a corporation's internal procedures, but they are a separate document, not part of the articles. The board adopts them after the articles are filed and the corporation exists.\n\n**The names of the officers.** Officers run the business day to day as agents of the corporation, and the board elects them after formation. The articles do not name them. The mistake is confusing the formation document with the steps that follow it.\n\n**The names and addresses of the first shareholders.** The RMBCA asks for the incorporators' names and addresses, not the shareholders'. Lee's draft already gives his own name and address as incorporator.\n\n**The number of authorized shares.** This is the answer. It is one of the four required items, and it is the only one missing from Lee's draft.\n\nThe draft also includes two items that are allowed but not required: a statement of purpose and the names of the first directors. Including them does no harm, but they do not take the place of the authorized shares.\n\n| Item | Required by the RMBCA? | In Lee's draft? |\n|---|---|---|\n| Corporate name | Yes | Yes |\n| Number of authorized shares | Yes | No |\n| Registered office and agent | Yes | Yes |\n| Each incorporator's name and address | Yes | Yes |\n| Purpose and first directors | No | Yes |",
+      "followups": [
+        "When does Polar legally come into existence?",
+        "Is Lee liable on contracts he signs before filing?",
+        "Who adopts Polar's bylaws, and when?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a corporation is formed. The idea is that a corporation exists only because the state accepts a filing that tells the public the basics: what the corporation is called, how much stock it can issue, where it can be served with legal papers, and who formed it.\n\nThe rule under the RMBCA: one or more **incorporators** file **articles of incorporation** with the state, and the articles must state:\n\n- The corporate name, including \"Corporation,\" \"Incorporated,\" \"Company,\" \"Limited,\" or an abbreviation\n- The number of shares the corporation is authorized to issue\n- The registered office and registered agent\n- The name and address of each incorporator\n\nThe corporation exists once the articles are filed. The board then adopts **bylaws** and elects **officers**, so neither belongs in the articles.\n\nLee's draft gives the name, the registered office and agent, and his own name and address as incorporator. It adds a purpose and the first directors, which are optional. The one required item missing is the number of authorized shares, so Lee must add it before filing.\n\nIf Lee signs contracts for Polar before the articles are filed, he acts as a promoter and is personally liable on them unless the other party agrees to a novation. See [Formation](/reg/business-law/business-structures#formation).",
+      "followups": [
+        "What happens if Polar later adopts Lee's pre-incorporation lease?",
+        "Does an LLC file articles of incorporation too?",
+        "Who elects Polar's officers after it is formed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01002.mcq-explain-choices": 1,
+    "MCQ-REG-01002.mcq-concept": 1
+  }
+}

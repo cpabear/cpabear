@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01644",
+  "hash": "d7250e518744",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01644.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. A contribution is receivable at year-end when it is due under a legal or contractual requirement or a formal commitment, and a consistent pattern of paying after year-end under an established funding policy is evidence of a formal commitment.\n\n**$0.** This treats a board resolution as the only evidence of a formal commitment. Kodiak's board approved nothing in Year 2, but a resolution is only one kind of evidence. A consistent pattern of paying contributions after year-end, under an established funding policy that attributes them to the year just ended, is another, and Kodiak has paid each year's contribution the following March for eight years.\n\n**$500,000.** This is the answer. The pattern and the funding policy make the Year 2 contribution a formal commitment at December 31, Year 2, so the plan reports it as a receivable and includes it in its Year 2 employer contributions, even though the cash arrives in March.\n\n**$680,000.** This adds the $180,000 excess of Kodiak's accrued pension cost over its contributions. Pension cost under ASC 715 measures the sponsor's expense, not an amount it has committed to pay into the plan, so it does not support a receivable by itself.\n\n**$700,000.** This adds the $200,000 that management plans to recommend in February. A plan to recommend a contribution is not a commitment: at year-end no one had approved it, Kodiak had no pattern of paying it, and nothing required it.\n\n| Item | Formal commitment at year-end? | Receivable |\n|---|---|---|\n| Year 2 contribution under the March payment pattern | Yes | $500,000 |\n| Management's planned recommendation | No | $0 |\n| Excess accrued pension cost | No | $0 |",
+      "followups": [
+        "What else counts as evidence of a formal commitment?",
+        "Would a Year 2 tax deduction support a receivable?",
+        "How does the receivable affect Year 2 employer contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01644.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a plan reports an employer contribution receivable.\n\nThe idea: plan statements are prepared on the accrual basis, so a contribution owed to the plan at year-end is an asset even though the cash arrives later. Participant contributions withheld from pay are easy. Employer contributions take judgment, because the plan needs evidence that the employer is actually bound to pay, not just expected to.\n\nThe rule: a contribution is receivable when it is due at the reporting date under a legal or contractual requirement or a formal commitment by the employer. Evidence of a formal commitment includes any of these:\n\n- A board resolution approving a specified contribution.\n- A consistent pattern of paying contributions after year-end, under an established funding policy, that are attributed to the year just ended.\n- A deduction of the contribution for federal income tax purposes for a period ending on or before the reporting date.\n- The employer's recognition of a contribution payable to the plan at the reporting date.\n\nThe sponsor's accrued pension cost under ASC 715 is not enough by itself.\n\nApplied here: Kodiak has paid each year's contribution the following March for eight years under its funding policy, so the $500,000 for Year 2 is a receivable at December 31, Year 2, without any board resolution. The $200,000 that management only plans to recommend and the $180,000 of excess accrued pension cost are not.\n\nThe chapter lists the evidence in [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
+      "followups": [
+        "Are participant contributions withheld in December receivables?",
+        "What if the board approved the contribution in January?",
+        "Why isn't accrued pension cost enough by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01644.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each item and ask one question.** Was the contribution due at December 31, Year 2, under a legal or contractual requirement or a formal commitment?\n2. **Test the $500,000.** Kodiak has paid each year's contribution the following March for eight years, under an established funding policy that attributes it to the prior year. That pattern is evidence of a formal commitment: include $500,000.\n3. **Test the $200,000.** Management only plans to recommend it in February. Nothing was approved or required at year-end: exclude it.\n4. **Test the $180,000.** Excess accrued pension cost measures Kodiak's expense under ASC 715, not a commitment to pay: exclude it.\n5. **Add the receivables.** $500,000 + $0 + $0 = $500,000.\n\nThe plan reports employer contributions receivable of $500,000. On the exam, do not stop at a missing board resolution: check every kind of evidence of a formal commitment before concluding there is no receivable.",
+      "followups": [
+        "Would a two-year payment pattern be enough?",
+        "Where does the $500,000 appear in the statement of changes?",
+        "What if Kodiak recorded a contribution payable at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01644.mcq-explain-choices": 1,
+    "MCQ-BAR-01644.mcq-concept": 1,
+    "MCQ-BAR-01644.mcq-steps": 1
+  }
+}

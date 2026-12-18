@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01219",
+  "hash": "8708c99eea6e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $6,000. On a below-market loan to an employee, the forgone interest is deemed compensation to the employee and deemed interest paid back to the employer, and the employee deducts the deemed interest only if it qualifies under the usual rules.\n\n**$0; $0.** This nets the two deemed transfers so that nothing reaches Quinn's return. For Bear, they do offset: its compensation deduction equals its interest income. For Quinn, they are two separate items: $6,000 of compensation income, and a $6,000 interest payment whose deductibility depends on how she used the loan. Her result can come out even, but only through a qualifying deduction.\n\n**$6,000; $0.** This treats the deemed interest as nondeductible personal interest. That is the result when an employee spends the money on personal items, such as a car or personal debts. Quinn used the money to buy bonds, so the interest is investment interest.\n\n**$6,000; $6,000.** This is the answer. The forgone interest is $120,000 × 5% = $6,000. Quinn reports it as compensation and deducts it as investment interest, an itemized deduction allowed up to her net investment income. Her $9,000 of bond interest covers the $6,000.\n\n**$7,200; $7,200.** This uses the 6% mid-term AFR: $120,000 × 6%. A demand loan has no fixed term and always uses the short-term AFR.\n\nBear's taxable income does not change, and here neither does Quinn's: $6,000 of compensation, less a $6,000 investment interest deduction.",
+      "followups": [
+        "What if Quinn owned 60% of Bear's stock?",
+        "Would a $9,000 loan to Quinn be recast?",
+        "What if Quinn used the money to buy a personal car?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §7872 treats a below-market loan to an employee, and why the employer and the employee can come out differently.\n\nThe idea: an interest-free loan from an employer is a fringe benefit, worth the interest the employee would otherwise pay. Section 7872 makes it explicit by treating the employer as paying the forgone interest to the employee as compensation and the employee as paying it back as interest.\n\nThe rule:\n\n- **The employer** deducts the deemed compensation and reports the deemed interest as income, so the two cancel and its taxable income does not change.\n- **The employee** reports the deemed compensation but deducts the deemed interest only if it qualifies under the usual rules, for example as investment interest or home mortgage interest. Personal interest is not deductible.\n\nApplied here: the forgone interest on the $120,000 demand loan is $120,000 × 5% = $6,000 at the short-term AFR. Quinn reports $6,000 of compensation. She used the money to buy bonds, so the $6,000 of deemed interest is investment interest, deductible as an itemized deduction up to her net investment income. Her $9,000 of bond interest is more than enough, so she deducts all $6,000. Bear and Quinn both end up where they started, but Quinn gets there only because the loan financed investments.\n\nContrast the chapter's example, where Logan spends the loan on personal debts: his taxable income rises by the full forgone interest. See [Loans to Employees](/tcp/property-transactions/related-party-transactions#loans-to-employees).",
+      "followups": [
+        "Does the de minimis exception cover small employee loans?",
+        "What if Bear lent the money to a shareholder instead?",
+        "How would a term loan to Quinn be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01219.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** Quinn is an employee who owns no stock, so it is a compensation-related loan. At $120,000 it is over the $10,000 de minimis limit.\n2. **Pick the rate.** A demand loan uses the short-term AFR: 5%.\n3. **Compute forgone interest.** $120,000 × 5% = $6,000.\n4. **Quinn's income.** The $6,000 is deemed compensation, taxable to her.\n5. **Classify the deemed interest.** She used the loan to buy bonds, so the $6,000 she is deemed to pay back is investment interest.\n6. **Apply the limit.** Investment interest is deductible up to net investment income. $6,000 is less than $9,000, so she deducts all $6,000 as an itemized deduction.\n\nThe answer is $6,000; $6,000. On the exam, trace what the borrower did with the money before deciding whether the deemed interest is deductible.",
+      "followups": [
+        "What does Bear report on its own return?",
+        "What if Quinn spent the money on personal debts?",
+        "What if the loan were $10,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01219.mcq-explain-choices": 1,
+    "MCQ-TCP-01219.mcq-concept": 1,
+    "MCQ-TCP-01219.mcq-steps": 1
+  }
+}

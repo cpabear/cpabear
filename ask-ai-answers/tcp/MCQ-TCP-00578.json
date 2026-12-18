@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00578",
+  "hash": "4edbcee8c58e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00578.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $102,900. Without an election to close the books, Grizzly splits its 2027 income between the two short years by days, and the corporation pays tax only on the C short year's share.\n\n**$50,400.** This taxes the S short year's share: $730,000 × 120/365 = $240,000, and $240,000 × 21% = $50,400. That income belongs to the S period. It passes through to the shareholders on Form 1120-S, and Grizzly pays no tax on it.\n\n**$69,300.** This taxes the $330,000 Grizzly actually earned from May 1 on ($730,000 - $400,000) at 21%. Using actual results requires all shareholders to consent to close the books on the termination date, or a sale of 50% or more of the stock during the year, which forces it. The shareholders did not consent, and only 5% of the stock changed hands, so income is allocated per day.\n\n**$102,900.** This is the answer. The C short year gets $730,000 × 245/365 = $490,000, which Grizzly reports on Form 1120 and pays 21% on: $490,000 × 21% = $102,900. The C short year's income is annualized to figure the tax, but at a flat 21% rate that gives the same amount.\n\n**$153,300.** This taxes the whole year's $730,000 at 21%, as if Grizzly were a C corporation from January 1. An election that ends because the corporation stops qualifying, here because a nonresident alien became a shareholder, ends the day the event occurs. The first 120 days stay an S period.\n\nThe $400,000 earned before May 1 is there to distract: the per-day method does not use it. It would matter only if the books were closed.",
+      "followups": [
+        "What if 60% of the stock had been sold?",
+        "When can Grizzly elect S status again?",
+        "How do the shareholders report the S short year's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00578.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a year's income when an S election ends partway through it.\n\nIn plain English, the year is cut in two. The days before the termination are an **S short year**, whose income passes through to the shareholders, and the days from the termination on are a **C short year**, whose income the corporation pays tax on. The work is deciding how much income falls on each side.\n\nThe rules:\n\n1. An election that ends because the corporation stops qualifying, such as stock passing to an ineligible shareholder, ends **the day the event occurs**.\n2. Income is allocated between the short years **per day**, unless all shareholders consent to close the books on the termination date.\n3. If 50% or more of the stock is sold or exchanged during the year, the books **must** be closed.\n4. The corporation files Form 1120-S for the S period and Form 1120 for the C period, and it generally cannot re-elect S status for 5 years without IRS consent.\n\n| Grizzly's 2027 | S short year | C short year |\n|---|---|---|\n| Period | January 1 to April 30 | May 1 to December 31 |\n| Days | 120 | 245 |\n| Income allocated per day | $240,000 | $490,000 |\n| Who is taxed | The shareholders | Grizzly, at 21% |\n\nA 5% sale to a nonresident alien ends the election on May 1 but does not force a closing, and the shareholders did not elect one, so the per-day split applies. Grizzly's tax is $490,000 × 21% = $102,900. Closing the books would have put only the $330,000 earned after April 30 in the C short year, but it would also have moved $160,000 more onto the shareholders' returns, so whether to elect it depends on their rates. See [What Termination Means](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-termination-means).",
+      "followups": [
+        "Who has to consent to close the books?",
+        "When can an inadvertent termination be forgiven?",
+        "Why is the C short year's income annualized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00578.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** The sale to a nonresident alien, an ineligible shareholder, ends the election on May 1, 2027, the day it occurs. The S short year runs January 1 through April 30 (120 days), and the C short year May 1 through December 31 (245 days): 120 + 245 = 365.\n2. **Choose the allocation method.** The shareholders did not elect to close the books, and only 5% of the stock was sold, below the 50% that would force a closing. Income is allocated per day.\n3. **Allocate the year's income.** C short year: $730,000 × 245/365 = $490,000. S short year: $730,000 × 120/365 = $240,000, which passes through to the shareholders.\n4. **Compute the corporate tax.** $490,000 × 21% = $102,900. Annualizing gives the same result at a flat rate: $490,000 × 365/245 = $730,000, $730,000 × 21% = $153,300, and $153,300 × 245/365 = $102,900.\n5. **Set aside the $400,000.** The income actually earned before May 1 matters only when the books are closed.\n\nAnswer: $102,900.\n\nBefore you use actual results for either short year, check two facts: whether all the shareholders consented, and whether 50% or more of the stock changed hands.",
+      "followups": [
+        "How much tax would closing the books have saved Grizzly?",
+        "Does a voluntary revocation also split the year?",
+        "Which return reports the S short year's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00578.mcq-explain-choices": 2,
+    "MCQ-TCP-00578.mcq-concept": 2,
+    "MCQ-TCP-00578.mcq-steps": 2
+  }
+}

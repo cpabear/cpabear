@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01026",
+  "hash": "cdcce43b341c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,000. A purchased asset's basis is its cost: the full purchase price, including debt the buyer assumes, plus what the buyer pays to acquire the asset and get it ready for use.\n\n**$28,000.** This adds the $20,000 of cash to the $8,000 of sales tax, freight, and installation but leaves out the $30,000 loan Panda assumed. Debt the buyer assumes or takes the property subject to is part of the purchase price, just as if Panda had borrowed the money and paid the seller in cash.\n\n**$50,000.** This is the purchase price alone. It forgets the costs of acquiring the machine and getting it ready for use: sales tax, freight, and installation are all added to basis.\n\n**$54,000.** This adds the freight and installation but treats the $4,000 of sales tax as a separate deduction. Sales tax paid to buy business property is part of the property's cost and is recovered through depreciation.\n\n**$58,000.** This is the answer: $50,000 + $4,000 + $1,500 + $2,500.\n\nTwo facts in the question do not change the answer. The $1,200 of routine maintenance after the machine is in service only keeps it running, so it is deducted as a repair. The seller's $36,000 adjusted basis matters to the seller's gain, not to the buyer's cost.\n\n| Item | Amount | In basis? |\n|---|---:|---|\n| Cash paid | $20,000 | Yes |\n| Loan assumed | 30,000 | Yes |\n| Sales tax | 4,000 | Yes |\n| Freight | 1,500 | Yes |\n| Installation | 2,500 | Yes |\n| Routine maintenance | 1,200 | No |",
+      "followups": [
+        "How does depreciation change the machine's basis over time?",
+        "Would legal or recording fees change the answer?",
+        "How would Section 179 expensing affect this basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **cost basis** of purchased property. Basis is the taxpayer's investment in an asset for tax purposes, and for property bought, that investment is everything paid to acquire the asset and get it ready for use. It is the starting point for depreciation and, later, for gain or loss on a sale.\n\nThe rule: cost includes\n\n- the purchase price, including any debt the buyer assumes or takes the property subject to,\n- sales tax,\n- freight and installation, and\n- legal fees, recording fees, and transfer taxes connected with the purchase.\n\nCosts after the asset is in service that only keep it in its ordinary operating condition, such as routine maintenance, are deducted instead.\n\nApplied to Panda: the price is $20,000 of cash plus the $30,000 loan it assumed, $50,000. The debt counts because Panda took it on as part of what it paid for the machine. Add $4,000 of sales tax, $1,500 of freight, and $2,500 of installation, and the cost basis is $58,000. The $1,200 of maintenance is a deductible repair, and the seller's basis has nothing to do with what Panda paid.\n\nFrom here, depreciation and other recoveries reduce the $58,000 over time, as [Adjusted Basis](/reg/property-transactions/determination-of-basis#adjusted-basis) shows. The full list of what goes into cost is in [Cost Basis](/reg/property-transactions/determination-of-basis#cost-basis).",
+      "followups": [
+        "Are legal fees for the purchase part of basis?",
+        "How is cost split between land and a building?",
+        "What makes a later cost an improvement instead of a repair?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01026.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the purchase price.** Cash plus the debt assumed: $20,000 + $30,000 = $50,000.\n2. **Add the costs to acquire the machine and get it ready.** Sales tax, freight, and installation: $4,000 + $1,500 + $2,500 = $8,000.\n3. **Total the cost.** $50,000 + $8,000 = $58,000.\n4. **Set aside what does not belong.** The $1,200 of routine maintenance is a deductible repair, and the seller's $36,000 basis does not affect the buyer.\n\nPanda's cost basis is $58,000. On the exam, list every payment and ask of each: was it paid to acquire the asset or get it ready for use, or to keep it running afterward?",
+      "followups": [
+        "What if Panda had paid the full $50,000 in cash?",
+        "When does the machine's holding period begin?",
+        "Is routine maintenance ever added to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01026.mcq-explain-choices": 1,
+    "MCQ-REG-01026.mcq-concept": 1,
+    "MCQ-REG-01026.mcq-steps": 1
+  }
+}

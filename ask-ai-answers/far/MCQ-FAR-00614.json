@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00614",
+  "hash": "6234f001a816",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00614.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Adopting the equity method after its stake in an investee rose to 25%.\" It is the only item in the list that is none of the three kinds of change that reach back into prior periods.\n\n**Switching from FIFO to the weighted-average method for all of its inventory.** A change between inventory methods, other than a change to LIFO, is a change in accounting principle. Bear restates the periods presented and adjusts the opening retained earnings of the earliest one for the cumulative effect.\n\n**Presenting consolidated statements in place of individual statements.** This is a change in reporting entity. All periods presented are restated as if the new group had always been reported.\n\n**Correcting depreciation that it omitted from its Year 1 statements.** An error in previously issued statements is corrected by restatement, with a prior period adjustment to retained earnings, net of tax.\n\n**Adopting the equity method after its stake in an investee rose to 25%.** This is the answer. Gaining significant influence by buying more of the investee changes Bear's investment, not the entity being reported on. Nothing earlier was wrong, and no principle was swapped for another, so Bear applies the equity method prospectively, from the date the investment qualifies.",
+      "followups": [
+        "What else is applied prospectively besides this?",
+        "Why isn't an acquisition a change in reporting entity?",
+        "Would a change to LIFO also be prospective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00614.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which accounting changes are applied retrospectively and which prospectively, and how to recognize an event that is not a retrospective change at all.\n\nThree kinds of change reach back:\n\n| Change | Treatment | Why |\n|---|---|---|\n| Change in principle | Retrospective | Make all periods comparable |\n| Change in reporting entity | Retrospective | Show the new entity for all periods |\n| Error correction | Restatement | The earlier statements were wrong |\n\nChanges in estimate, including a change in depreciation method, go forward only.\n\nAn increase in ownership that brings an investee under the equity method fits none of the three. The reporting entity is still Bear. Bear did not swap one acceptable principle for another; it responded to a new fact, a larger stake that gives it significant influence. And nothing earlier was wrong, because the old method fit the old stake. So the equity method applies prospectively, from the date the investment qualifies. The chapter places it beside the business combination as an event that changes what a company reports without being a change in reporting entity. See [Changes in Reporting Entity](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-reporting-entity).",
+      "followups": [
+        "How is a change in reporting entity restated?",
+        "Why does a change in principle require restatement?",
+        "What if Bear had used the wrong method by mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00614.mcq-explain-choices": 1,
+    "MCQ-FAR-00614.mcq-concept": 1,
+    "MCQ-FAR-00614.mcq-remember": 1
+  }
+}

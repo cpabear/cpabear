@@ -1,0 +1,92 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // The static Docusaurus build, served by Cloudflare Workers, plus a small
+  // API for Ask AI (worker/index.ts): sign-in, chat, and feedback.
+  // Workers Builds runs `npm run build`, then `npx wrangler deploy` for pushes
+  // to main (production) and `npx wrangler preview` for every other branch.
+  "name": "cpabear",
+  "compatibility_date": "2026-10-19",
+  "main": "./worker/index.ts",
+  "assets": {
+    "directory": "./build",
+    "binding": "ASSETS",
+    // Unknown URLs get Docusaurus's 404.html with a 404 status.
+    "not_found_handling": "404-page",
+    // Only the API runs Worker code. Pages, redirects, and search files are
+    // served straight from the static assets.
+    "run_worker_first": ["/api/*"]
+  },
+  // Production is served at cpabear.com. www.cpabear.com is attached too, so
+  // it keeps its DNS record and certificate, but a Redirect Rule in the
+  // cpabear.com zone sends it to cpabear.com, with the path and query, before
+  // the Worker runs. This requires the cpabear.com zone to be active on
+  // Cloudflare.
+  "routes": [
+    { "pattern": "cpabear.com", "custom_domain": true },
+    { "pattern": "www.cpabear.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  // Sign-in accounts, chat messages, ratings, and daily question counts.
+  // The schema is the SQL in migrations/ (see "Ask AI" in AGENTS.md).
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cpabear-db",
+      "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // The Claude model that answers Ask AI questions.
+    "AI_MODEL": "claude-haiku-5-5",
+    // Questions a reader on the free plan may ask per day (UTC).
+    "AI_DAILY_LIMIT": "10",
+    // Hosts that sign-in accepts as the site's own address.
+    "AUTH_HOSTS": "cpabear.com",
+    // The production site, which finishes Google and GitHub sign-ins
+    // started on previews, once OAUTH_PROXY_SECRET is set (worker/auth.ts).
+    "OAUTH_PROXY_URL": "https://cpabear.com",
+    // The sender of verification and password reset emails, on the domain
+    // onboarded to Cloudflare Email Service.
+    "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"
+  },
+  // Verification and password reset emails, through Cloudflare Email
+  // Service (worker/email.ts). The domain is onboarded in the dashboard:
+  // Compute, Email Service, Email Sending.
+  "send_email": [{ "name": "EMAIL" }],
+  // Secrets are set with `npx wrangler secret put <NAME>`, and for local
+  // development in .dev.vars: ANTHROPIC_API_KEY, BETTER_AUTH_SECRET,
+  // GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GITHUB_CLIENT_ID,
+  // GITHUB_CLIENT_SECRET, ADMIN_EMAILS, the comma-separated emails of the
+  // book's admins, who have no daily limit (see "Ask AI" in AGENTS.md), and
+  // OAUTH_PROXY_SECRET, which lets previews sign in through production. They
+  // are not listed as required, so the book still deploys without them; Ask
+  // AI then says it is not available.
+  // Pull request previews get their own workers.dev URLs, which Cloudflare
+  // marks noindex. Previews do not inherit bindings or vars, so they are
+  // repeated here. Previews share production's database: accounts, chats,
+  // and daily counts are the same in both. Their secrets are set with
+  // `npx wrangler preview base-config secret put <NAME>`: the same Google and
+  // GitHub keys as production, and the same OAUTH_PROXY_SECRET.
+  "preview_urls": true,
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "cpabear-db",
+        "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
+        "migrations_dir": "migrations"
+      }
+    ],
+    "send_email": [{ "name": "EMAIL" }],
+    "vars": {
+      "AI_MODEL": "claude-haiku-5-5",
+      "AI_DAILY_LIMIT": "10",
+      // A preview's host is <preview>-<worker>.<account>.workers.dev, and `*`
+      // matches one label, so the pattern needs two.
+      "AUTH_HOSTS": "*.*.workers.dev",
+      "OAUTH_PROXY_URL": "https://cpabear.com",
+      "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"
+    }
+  }
+}

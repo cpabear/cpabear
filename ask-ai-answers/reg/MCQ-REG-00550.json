@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00550",
+  "hash": "f79d643c8b0c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. NOLs from tax years beginning before 2018 are used first and are not subject to the 80% limit, so Bo deducts the full $20,000 from 2016. The 2023 NOL is limited to 80% of the taxable income left after that deduction: 80% × ($60,000 - $20,000) = $32,000. His NOL deduction is $20,000 + $32,000 = $52,000.\n\n**$52,000.** This is the answer: the full pre-2018 NOL plus 80% of the remaining taxable income.\n\n**$56,000.** This applies the 80% to the NOL carryforwards: 80% × ($20,000 + $50,000) = $56,000. The limit is a percentage of taxable income, not of the NOLs.\n\n**$60,000.** This deducts the NOLs up to all of taxable income, which is the rule only for NOLs from tax years beginning before 2018. The 2023 NOL is subject to the 80% limit.\n\n**$68,000.** This applies the 80% limit to the full $60,000 of taxable income without first subtracting the 2016 NOL: $20,000 + 80% × $60,000 = $68,000. The 2016 NOL absorbs $20,000 of income first, so the 80% applies only to the $40,000 left.\n\nAfter the deduction, Bo has $60,000 - $52,000 = $8,000 of taxable income, and $50,000 - $32,000 = $18,000 of the 2023 NOL carries forward to 2027.",
+      "followups": [
+        "What if both NOLs had arisen after 2017?",
+        "What if Bo's taxable income were only $15,000?",
+        "Could Bo carry the 2023 NOL back to 2021?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an individual with NOLs from both before and after 2018 uses them in one year.\n\nNOLs that arose in tax years beginning after 2017 generally cannot be carried back, carry forward indefinitely, and can offset no more than 80% of taxable income computed before the NOL deduction. NOLs from tax years beginning before 2018 are not subject to the 80% limit and are used first.\n\nSo the deduction is built in two layers:\n\n| NOL | Rule | Deduction |\n|---|---|---:|\n| 2016 (before 2018) | Used first, no 80% limit | $20,000 |\n| 2023 (after 2017) | 80% × ($60,000 - $20,000) | 32,000 |\n| Total | | $52,000 |\n\nThe older NOL goes first and takes $20,000 of the $60,000 in full. The 80% limit for the 2023 NOL then applies only to the $40,000 of taxable income left, allowing $32,000. Bo deducts $52,000, keeps $8,000 of taxable income, and carries the other $18,000 of the 2023 NOL to 2027, where it will again be limited to 80% of that year's taxable income. See [Net Operating Losses for Individuals](/reg/taxation-of-individuals/loss-limitations#net-operating-losses-for-individuals).",
+      "followups": [
+        "What if Bo's 2016 NOL had been $70,000?",
+        "Can a farming loss be carried back?",
+        "What happens to the 2023 NOL's remaining $18,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the NOLs by age.** 2016 is a tax year beginning before 2018: no 80% limit, used first. 2023 is after 2017: subject to the 80% limit.\n2. **Deduct the 2016 NOL.** All $20,000, since $60,000 of taxable income covers it.\n3. **Find the taxable income left.** $60,000 - $20,000 = $40,000.\n4. **Apply the 80% limit to the 2023 NOL.** 80% × $40,000 = $32,000, less than the $50,000 available.\n5. **Add the layers.** $20,000 + $32,000 = $52,000.\n6. **Track what carries forward.** $50,000 - $32,000 = $18,000 of the 2023 NOL goes to 2027, and taxable income after the deduction is $8,000.\n\nThe answer is $52,000.\n\nOn the exam, the order matters: the old NOL comes off taxable income before the 80% is figured. Getting the order backward produces the $68,000 choice.",
+      "followups": [
+        "What if Bo's taxable income were $100,000?",
+        "What if Bo's 2016 NOL were only $5,000?",
+        "How would an excess business loss feed into Bo's NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00550.mcq-explain-choices": 1,
+    "MCQ-REG-00550.mcq-concept": 1,
+    "MCQ-REG-00550.mcq-steps": 1
+  }
+}

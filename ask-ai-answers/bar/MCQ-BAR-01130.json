@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01130",
+  "hash": "adcc1cac93a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,948. Under the effective interest method, each year's interest expense is the carrying amount at the start of the year times the 4% market rate, and by Year 2 the carrying amount has already fallen.\n\n**$83,778.** This amortizes the premium straight-line. The premium is $2,162,218 - $2,000,000 = $162,218, or $16,222 a year over 10 years, so expense would be $100,000 - $16,222 = $83,778 every year. Polar uses the effective interest method, under which expense follows the carrying amount instead of staying level.\n\n**$85,948.** This is the answer. Year 1 expense is $2,162,218 × 4% = $86,489, so Year 1 amortization is $100,000 - $86,489 = $13,511, and the carrying amount at January 1, Year 2, is $2,162,218 - $13,511 = $2,148,707. Year 2 expense is $2,148,707 × 4% = $85,948.\n\n**$86,489.** This applies 4% to the issue price, which gives Year 1's expense. The question asks for Year 2. Year 1's $13,511 of amortization has reduced the carrying amount by then, so Year 2's expense is $541 smaller.\n\n**$100,000.** This is the cash interest, $2,000,000 × 5%, with no amortization at all. Government-wide, the premium is amortized as a reduction of interest expense. The debt service fund is the one that reports $100,000, as an interest expenditure when it is due.",
+      "followups": [
+        "What is Year 2's premium amortization?",
+        "What is the carrying amount at the end of Year 2?",
+        "Why does the amortization grow each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective interest method, the amortization method GASB requires.\n\nThe idea: the bonds cost Polar the market rate, 4%, on whatever it really owes, which is the carrying amount. The bonds pay cash at the stated rate, 5% of face. Because the cash is more than the true cost, the difference reduces the premium each year, the carrying amount falls toward face, and next year's 4% applies to a smaller number.\n\nThe rule: interest expense for a period is the carrying amount at the start of the period times the market rate at issuance. Cash paid is face times the stated rate. Amortization is the difference. With a premium, expense is less than the cash paid, and the amortization grows a little each period.\n\n| Year | Carrying amount, Jan 1 | Interest expense (4%) | Cash interest (5% of face) | Premium amortization | Carrying amount, Dec 31 |\n|---|--:|--:|--:|--:|--:|\n| 1 | $2,162,218 | $86,489 | $100,000 | $13,511 | $2,148,707 |\n| 2 | 2,148,707 | 85,948 | 100,000 | 14,052 | 2,134,655 |\n\nYear 2's government-wide entry:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 85,948\nDr. Premium on Bonds Payable[l] 14,052\nCr. Cash[a] 100,000\n```\n\nSo the answer is $85,948. See [The Effective Interest Method](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#the-effective-interest-method).",
+      "followups": [
+        "When may Polar use straight-line amortization instead?",
+        "How would a discount change the pattern of amortization?",
+        "What does the debt service fund record each December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01130.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash interest.** $2,000,000 × 5% = $100,000 each December 31.\n2. **Year 1 interest expense.** Carrying amount at issuance times the market rate: $2,162,218 × 4% = $86,489.\n3. **Year 1 amortization.** $100,000 - $86,489 = $13,511.\n4. **Roll the carrying amount forward.** $2,162,218 - $13,511 = $2,148,707 at January 1, Year 2.\n5. **Year 2 interest expense.** $2,148,707 × 4% = $85,948. That is $86,489 - $85,948 = $541 less than Year 1, because the carrying amount is falling toward face.\n\nThe answer is $85,948.\n\nOn the exam, apply the market rate to the carrying amount and the stated rate to face. When the question asks about Year 2 or later, roll the carrying amount forward a year at a time before computing expense.",
+      "followups": [
+        "What would straight-line interest expense be each year?",
+        "How much premium is left unamortized after Year 2?",
+        "What carrying amount do the bonds reach at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01130.mcq-explain-choices": 1,
+    "MCQ-BAR-01130.mcq-concept": 1,
+    "MCQ-BAR-01130.mcq-steps": 1
+  }
+}

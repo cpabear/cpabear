@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01000",
+  "hash": "e971f816bf01",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; $9,000. Under accrual accounting, a prepayment is an asset when made and becomes an expense as the benefit is used, here as the months of coverage pass.\n\n**$0; $12,000.** This leaves the whole $12,000 as prepaid insurance at year-end. But the coverage for October, November, and December was used up in Year 1, so $3,000 must move from the asset to expense with a year-end adjusting entry.\n\n**$3,000; $9,000.** This is the answer. The policy costs $12,000 / 12 = $1,000 a month. Three months expired in Year 1, so expense is $3,000, and the nine months still to come, $9,000, remain an asset on the December 31, Year 1, balance sheet.\n\n**$9,000; $3,000.** This swaps the two amounts, expensing the nine months of coverage that belong to Year 2 and leaving only three months as the asset. The expired part, not the remaining part, is the expense.\n\n**$12,000; $0.** This is the cash basis: it expenses the payment in the period Polar makes it. Accrual accounting recognizes an expense when the benefit is used, not when cash changes hands, so the coverage for Year 2 is still an asset at year-end.\n\nThe $5,000 deductible matters only if Polar files a claim, so it changes neither amount. The cash side is a separate question: the Year 1 statement of cash flows shows the full $12,000 as an operating outflow when Polar pays it.",
+      "followups": [
+        "How would the Year 2 income statement report this policy?",
+        "Why is the insurance payment an operating cash outflow?",
+        "How would the insurer report the $12,000 it collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one transaction reaches different statements at different times.\n\nThe idea: paying cash in advance does not create an expense right away. Polar has bought something with a future benefit, a year of coverage, so it records an asset. The expense comes later, month by month, as the coverage is used.\n\nThe rule: under accrual accounting, an entity recognizes events when they occur, not when cash changes hands. For each transaction, ask what the journal entry is and which statements change right now. A prepayment changes the balance sheet and the statement of cash flows immediately; the income statement changes only as the benefit is consumed.\n\nApplied to Polar:\n\n- On October 1, Year 1, cash falls $12,000 and prepaid insurance rises $12,000. The Year 1 statement of cash flows shows a $12,000 operating outflow.\n- By December 31, Year 1, three months have expired at $1,000 a month, so Polar records the expense:\n\n```journal\nDec 31, Year 1\nDr. Insurance expense[x] 3,000\n    Cr. Prepaid insurance[a] 3,000\n```\n\n- The Year 1 income statement reports $3,000 of insurance expense, and the balance sheet reports $9,000 of prepaid insurance for January through September, Year 2.\n\nThis is the mirror image of the chapter's example of Sloth Security collecting cash in advance: the payer records a prepaid asset, and the receiver records unearned revenue. See [The Financial Statements Work Together](/far/introduction-and-conceptual-framework/introduction#the-financial-statements-work-together).",
+      "followups": [
+        "How would the Year 2 statements show the remaining coverage?",
+        "What if Polar paid for two years of coverage?",
+        "Why is expensing every cash payment a common mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01000.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly cost.** $12,000 / 12 months = $1,000 a month.\n2. **Count the months used in Year 1.** Coverage began October 1, Year 1, so October, November, and December expired by December 31: 3 months.\n3. **Compute the expense.** 3 × $1,000 = $3,000 of insurance expense in the Year 1 income statement.\n4. **Compute the asset left.** $12,000 - $3,000 = $9,000 of prepaid insurance, the nine months of coverage for Year 2, in the December 31, Year 1, balance sheet.\n5. **Set aside the extra fact.** The $5,000 deductible matters only for a claim, so it affects neither amount.\n\nThe answer is $3,000; $9,000. Exam habit: for any prepayment, count the months used by the balance sheet date; that part is expense, and the rest stays an asset.",
+      "followups": [
+        "What adjusting entry does Polar record at December 31?",
+        "How much insurance expense will Polar report in Year 2?",
+        "What amount appears in the Year 1 statement of cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01000.mcq-explain-choices": 1,
+    "MCQ-FAR-01000.mcq-concept": 1,
+    "MCQ-FAR-01000.mcq-steps": 1
+  }
+}

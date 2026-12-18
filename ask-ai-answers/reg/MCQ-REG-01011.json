@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01011",
+  "hash": "4043e499297c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly owes $34 a carton, because the modification was made in good faith. Under the UCC, a good-faith agreement to modify a sales contract needs no new consideration.\n\n**Only $30, no new consideration.** This applies the common law rule that a promise to pay more for the same performance is unenforceable without something new in return. The UCC drops that requirement for good-faith modifications of contracts for the sale of goods.\n\n**$34, modification made in good faith.** This is the answer. A shortage of adhesive raised Panda's costs, a legitimate commercial reason to ask for more, so the modification was made in good faith. Because the modified contract is for $500 or more, it must also satisfy the Statute of Frauds, and Grizzly's signed email does.\n\n**Only $30, Panda never signed.** The Statute of Frauds needs a writing signed by the party against whom enforcement is sought. Panda is enforcing the higher price against Grizzly, and Grizzly signed the email, so Panda's signature is not needed.\n\n**$34 only if performance became impracticable.** This mixes up two rules. Commercial impracticability would excuse Panda from performing at all, and a cost increase alone rarely qualifies. A modification needs no such excuse, only good faith.",
+      "followups": [
+        "What does good faith mean under the UCC?",
+        "What if the modified contract were for less than $500?",
+        "Could Panda have refused to deliver at the old price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests modifications of sales contracts, where the UCC departs from the common law.\n\n**The idea.** At common law, a promise to pay more for something the other party was already bound to do is unenforceable, because the promisor gets nothing new. Business conditions change, though, and the UCC lets parties adjust a deal fairly without inventing new consideration.\n\n**The rule.** A good-faith agreement to modify a contract for the sale of goods needs no new consideration. Good faith means honesty in fact and the observance of reasonable commercial standards of fair dealing, so a real change in costs supports a modification. If the contract as modified is for $500 or more, it must also satisfy the Statute of Frauds: a writing signed by the party against whom enforcement is sought.\n\n**Applied here.** The adhesive shortage sharply raised Panda's costs, and Panda asked for a higher price because of it, so the modification was made in good faith. Grizzly agreed in an email signed by its purchasing manager, which satisfies the Statute of Frauds against Grizzly. Panda gave nothing new, but the UCC does not require it. Grizzly owes $34 a carton for the remaining lots.\n\nSee [Modifications](/reg/business-law/sales-article-of-the-ucc#modifications), and [Merchants](/reg/business-law/sales-article-of-the-ucc#merchants) for the definition of good faith.",
+      "followups": [
+        "Would a cost increase let Panda stop performing altogether?",
+        "Which writing satisfies the Statute of Frauds here?",
+        "How does the common law treat this price increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01011.mcq-explain-choices": 1,
+    "MCQ-REG-01011.mcq-concept": 1
+  }
+}

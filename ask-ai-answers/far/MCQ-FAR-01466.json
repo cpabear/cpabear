@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01466",
+  "hash": "617f37d03515",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,500. Two checks on Panda's list are not outstanding: a certified check, which the bank has already deducted, and a stale check that Panda voided, which the bank will never pay.\n\n**$47,300.** This keeps both on the list: $58,000 + $3,900 - $14,600. The certified check is subtracted a second time, and the voided check is subtracted though it will never clear.\n\n**$48,000.** This removes the voided check but still subtracts the certified check: $58,000 + $3,900 - $13,900. When the bank certified the $2,500 check on December 27, it deducted the amount from Panda's account at once, so the balance per bank already reflects it.\n\n**$49,800.** This removes the certified check but leaves the voided check on the list: $58,000 + $3,900 - $12,100. Once Panda voids the $700 check, it comes off the list, and the books take the cash back, so both sides rise by $700.\n\n**$50,500.** This is the answer. Outstanding checks are $14,600 - $2,500 - $700 = $11,400, and the adjusted balance per bank is $58,000 + $3,900 - $11,400 = $50,500.\n\nVoiding the stale check does not cancel the debt. Panda still owes the former employee's wages, so it reinstates the liability:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 700\n    Cr. Wages payable[l] 700\n```",
+      "followups": [
+        "What if Panda never finds the former employee?",
+        "How is a certified check recorded in the books?",
+        "Why can't Panda credit income for the voided check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two kinds of checks on the outstanding list that need a second look.\n\nA **certified check** is one the bank has guaranteed. When Panda asks its bank to certify a check, the bank deducts the amount from Panda's account at once and holds it to pay the check. The balance per bank already reflects the payment, even if the payee has not cashed it, so a certified check is never outstanding; listing it subtracts it twice.\n\nA **stale check** has been outstanding for a long time, often six months or more. Banks are not required to pay checks more than six months old, and many companies void them. Voiding takes the check off the outstanding list and puts the cash back on the books, but it does not cancel the debt: the void reinstates the liability, never income. If the payee cannot be found, state unclaimed property laws require the amount to be remitted to the state after a dormancy period.\n\nFor Panda:\n\n- Listed outstanding checks: $14,600\n- Less the certified check: $2,500\n- Less the voided stale check: $700\n- Outstanding checks: $11,400\n\nThe adjusted balance per bank is $58,000 + $3,900 - $11,400 = $50,500. On the books, the void debits cash $700 and credits wages payable, so the book side rises by $700 too and reaches the same $50,500.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "followups": [
+        "What entry records a later remittance to the state?",
+        "Is a certified check recorded when issued or when cashed?",
+        "How long before a check is considered stale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the listed outstanding checks.** $14,600.\n2. **Remove the certified check.** The bank deducted it when it certified it: $14,600 - $2,500 = $12,100.\n3. **Remove the voided check.** It will never be paid: $12,100 - $700 = $11,400.\n4. **Compute the adjusted balance per bank.** $58,000 + $3,900 - $11,400 = $50,500.\n5. **Check the book side.** The void adds $700 back to the books (debit cash, credit wages payable), so they reach the same figure.\n\nCash is $50,500. On the exam, test every check on the list: has the bank already taken it, or will it never take it?",
+      "followups": [
+        "How would the answer change without the void?",
+        "What entry settles the reinstated wages payable?",
+        "How does the void affect the book side of the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01466.mcq-explain-choices": 1,
+    "MCQ-FAR-01466.mcq-concept": 1,
+    "MCQ-FAR-01466.mcq-steps": 1
+  }
+}

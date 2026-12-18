@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01353",
+  "hash": "8ce74dbb1990",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a rapid shift in consumer demand toward electric vehicles. Of the four external factors, it is the one that cuts the future cash flows of Bear's specialized production lines, and that is what drives the risk of impairment.\n\n**New tax rules on depreciation.** Tax depreciation affects Bear's tax return and the deferred taxes that arise from differences between book and tax amounts. It does not change the cash the equipment will generate, so it says nothing about whether the carrying amount in the financial statements can be recovered. The mistake is linking \"depreciation\" to \"equipment\" without asking which risk is at stake.\n\n**A shortage of truck drivers.** This is a supply chain factor. Delayed shipments raise questions about when goods reach customers and whether revenue lands in the right period. It is a short-term disruption, not a lasting fall in the demand the production lines depend on.\n\n**A shift toward electric vehicles.** Bear's lines make parts used only in gasoline engines and have about 15 years of remaining life. As buyers move to electric vehicles, demand for those parts falls, and so does the cash the lines can earn. That is an indicator that their carrying amount may not be recoverable, so the auditor assesses a higher risk that the equipment is impaired.\n\n**A new lease accounting standard.** A change in the financial reporting framework bears on how leases are recognized and disclosed. Bear's production equipment is owned, so the standard does not affect whether it is impaired.\n\nThe pattern matches the chapter's oil and gas example: a fall in the demand or price for the only thing an asset can produce points first to impairment.",
+      "followups": [
+        "What other external factors could raise impairment risk for Bear?",
+        "How does falling demand affect inventory valuation?",
+        "Is the shift to electric vehicles an internal or external factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor links external factors to specific risks of material misstatement.\n\n**The idea.** Conditions outside the entity can change what its assets are worth and how its numbers should be reported. The auditor learns about them not as general background but to ask a pointed question: which accounts could be misstated because of this?\n\n**The rule.** The auditor considers the external factors that could affect the entity's operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. Each tends to point to particular risks. Falling demand for a product, for example, raises questions about inventory write-downs and about whether long-lived assets are impaired.\n\n**Applied here.** All four developments are external, so the question is which one bears on impairment. Bear's production lines are built for gasoline-engine parts and have 15 years of life left. A shift in demand toward electric vehicles is an industry and technology factor that cuts the cash those lines will generate, which is an indicator of impairment. The tax rules point to deferred taxes, the driver shortage to revenue cutoff, and the lease standard to lease accounting.\n\nSee [External Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors) and the supply and demand discussion in [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "followups": [
+        "Which external factors does the blueprint list?",
+        "How would rising interest rates affect Bear's risks?",
+        "What internal factors should the auditor learn about Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01353.mcq-explain-choices": 1,
+    "MCQ-AUD-01353.mcq-concept": 1
+  }
+}

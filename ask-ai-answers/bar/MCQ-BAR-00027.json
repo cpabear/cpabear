@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00027",
+  "hash": "79f68d8acf01",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; no effect.\" Paying $40,000 of accounts payable lowers current assets (cash) and current liabilities by the same $40,000. Working capital, a difference, does not change. The current ratio, a quotient, does, and because Cub's starts below 1.0, it falls.\n\n**Decrease; decrease.** The current ratio is right, but working capital does not change. Before: $160,000 - $200,000 = negative $40,000. After: $120,000 - $160,000 = negative $40,000.\n\n**Decrease; no effect.** This is the answer. The current ratio goes from $160,000 ÷ $200,000 = 0.80 to $120,000 ÷ $160,000 = 0.75. Working capital stays at negative $40,000.\n\n**Increase; no effect.** This applies the result for a ratio above 1.0. A company with a current ratio of 1.60 ($240,000 ÷ $150,000) that pays $50,000 of payables would see it rise to $190,000 ÷ $100,000 = 1.90. Below 1.0, the same kind of payment lowers the ratio.\n\n**No effect; no effect.** Working capital is right, but equal changes on both sides move a ratio unless it is exactly 1.0, and Cub's is 0.80.",
+      "followups": [
+        "What if Cub's current ratio had started at 1.60?",
+        "What is window dressing, and when does it backfire?",
+        "What does negative working capital say about Cub?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a transaction that changes current assets and current liabilities by the same amount moves the current ratio but not working capital.\n\nThe idea: working capital is a difference, current assets minus current liabilities, so equal changes on both sides cancel. The current ratio is a quotient, and a quotient responds to proportions. Taking the same amount from the top and the bottom pushes the ratio away from 1.0: a ratio above 1.0 rises, and one below 1.0 falls. Only a ratio of exactly 1.0 stays put.\n\nThe rule: a transaction that changes current assets and current liabilities by the same amount leaves working capital unchanged but moves the current ratio, unless the ratio is exactly 1.0.\n\n| | Polar Inc. (above 1.0) | Cub (below 1.0) |\n|---|---:|---:|\n| Before | $240,000 ÷ $150,000 = 1.60 | $160,000 ÷ $200,000 = 0.80 |\n| Pays payables of | $50,000 | $40,000 |\n| After | $190,000 ÷ $100,000 = 1.90 | $120,000 ÷ $160,000 = 0.75 |\n| Working capital | $90,000, unchanged | Negative $40,000, unchanged |\n\nThe same kind of payment helps Polar's ratio and hurts Cub's. So for Cub the answer is \"Decrease; no effect.\"\n\nThis matters for window dressing. A company with a ratio above 1.0 can flatter it by paying down payables just before the balance sheet date. For a company already below 1.0, the same move makes the ratio look worse. See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "followups": [
+        "Why does a ratio of exactly 1.0 stay the same?",
+        "How does window dressing flatter a current ratio?",
+        "Would borrowing short-term cash raise Cub's current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00027.mcq-explain-choices": 1,
+    "MCQ-BAR-00027.mcq-concept": 1,
+    "MCQ-BAR-00027.mcq-remember": 1
+  }
+}

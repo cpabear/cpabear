@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00038",
+  "hash": "ed24c4f37654",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that every order will cross a new interface to the ERP system. The order management system keeps its own database, so each order is entered in one database and sent to another, and that connection is a new control point.\n\n**Panda will no longer need edit checks on incoming orders.** Orders still need edit checks wherever they are entered. Moving order entry into another vendor's system does not remove the need, and edit checks on data arriving through an interface are one of the usual interface controls.\n\n**Every order will cross a new interface to the ERP system.** This is the answer. Under the suite, a sales order was written to the same database that billing and the general ledger use. Now each order must travel from one system to the other, where it can be lost, duplicated, or altered. That calls for interface controls: record counts and control totals compared on both sides, an error queue someone reviews, and a reconciliation of orders sent with orders billed. Panda must also decide which system holds the authoritative customer and product records.\n\n**The remaining ERP modules will stop sharing a single database.** The modules that stay, such as billing and the general ledger, still share their database. What changes is that order entry moves outside it.\n\n**The new system will make the ERP general ledger unnecessary.** The general ledger stays in the ERP system, and the stem says the new system sends it orders for billing and posting. Nothing replaces the ledger.\n\nThe stronger online pricing tools explain why Panda chose the system, but they have nothing to do with the control consideration.",
+      "followups": [
+        "What does a reconciliation of orders sent and billed catch?",
+        "Which system should hold the authoritative product records?",
+        "Why do integrated suites have fewer interfaces?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade-off between an integrated suite and a best-of-breed approach.\n\nAn integrated suite runs its modules on one shared database. Data is entered once and there are few interfaces to control, but a module may do less than a specialized product would. A best-of-breed approach picks the strongest application for each function. Each one keeps its own database, so the same customer or product may be held in several places, and every connection between applications is another interface that must deliver data complete and accurate.\n\n| | Integrated suite | Best-of-breed |\n|---|---|---|\n| Databases | One, shared | One per application |\n| Interfaces | Few | One for every connection |\n| Master data | One copy | Several copies that can drift apart |\n| Features | Broad, sometimes thinner | Specialized, often stronger |\n\nThe chapter's rule is that moving from a suite toward best-of-breed systems adds interface controls (counts and totals compared on both sides, error queues, reconciliations) and requires deciding which system holds the authoritative copy of each master record.\n\nPanda is making exactly that move for one function. The order management system will keep its own database and send each order to the ERP system for billing and posting, so every order crosses a connection that did not exist before. The rest of the suite still shares its database, and the general ledger stays where it is. That is why the most direct control consideration is the new interface. See [Integrated Suites and Best-of-Breed Systems](/isc/information-systems/enterprise-and-accounting-information-systems#integrated-suites-and-best-of-breed-systems).",
+      "followups": [
+        "How did Kodiak handle employee records across two systems?",
+        "Why might copies of master data drift apart?",
+        "Can a company mix a suite with specialized systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00038.mcq-explain-choices": 1,
+    "MCQ-ISC-00038.mcq-concept": 1,
+    "MCQ-ISC-00038.mcq-remember": 1
+  }
+}

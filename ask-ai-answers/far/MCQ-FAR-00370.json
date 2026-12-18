@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00370",
+  "hash": "020d7dc63c01",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $150,000. Polar accrued the minimum of the range in Year 1, and the settlement after the statements were issued is a change in estimate in Year 2.\n\n**$0; $450,000.** This waits for the settlement to record any loss. At December 31, Year 1, the loss was probable and the $300,000 minimum of the range was a reasonable estimate, so it had to be accrued then.\n\n**$300,000; $150,000.** This is the answer. With no best estimate in the $300,000 to $800,000 range, Polar accrued the $300,000 minimum in Year 1. The July settlement came after the March 1, Year 2, issuance date, so it does not adjust Year 1. The difference, $450,000 - $300,000 = $150,000, is a Year 2 loss.\n\n**$300,000; $450,000.** This counts $300,000 of the loss twice. The settlement first uses up the $300,000 liability already accrued, so only the excess is a Year 2 expense.\n\n**$450,000; $0.** This restates Year 1 with hindsight. The settlement came after the Year 1 statements were issued, so it is new information. The $300,000 accrual was the best estimate available then, not an error, so Year 1 stands.\n\nThat the cash was paid in August, not July, does not matter for either year's loss.",
+      "followups": [
+        "What if the suit settled before March 1, Year 2?",
+        "What if the settlement had been $250,000?",
+        "When would Polar have to restate Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The window for using new evidence closes when the statements are issued (or available to be issued). After that, the earlier statements are not reopened for a settlement that differs from the accrual.\n\nThe reason is that the accrual was the best estimate the information then allowed. Later evidence does not make it wrong; it changes the estimate. A **change in accounting estimate** is recognized in income in the period of the change, here the period of the settlement. Restatement is reserved for an **error**, such as an accrual that ignored information available when the statements were prepared.\n\nPolar's timeline:\n\n| Date | Event | Loss recognized |\n|---|---|---|\n| December 31, Year 1 | Probable, $300,000 to $800,000, no best estimate | $300,000 (minimum) |\n| March 1, Year 2 | Year 1 statements issued | Window closes |\n| July, Year 2 | Settled for $450,000 | $150,000 more |\n\nThe settlement and payment in Year 2 together come to:\n\n```journal\nYear 2\nDr. Litigation liability[l] 300,000\nDr. Litigation loss[lo] 150,000\nCr. Cash[a] 450,000\n```\n\nHad the suit settled before March 1, the settlement would have been evidence of the year-end loss, and Polar would have accrued $450,000 in Year 1. See [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
+      "followups": [
+        "How is a change in estimate different from an error?",
+        "What happens if the settlement is below the accrual?",
+        "What would make the $300,000 accrual an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00370.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 1 accrual.** At December 31, Year 1, the loss was probable with a $300,000 to $800,000 range and no best estimate, so Polar accrued the minimum. Year 1 loss: $300,000.\n2. **Check whether the settlement falls in the Year 1 window.** The statements were issued March 1, Year 2. The settlement came in July, Year 2, after that, so Year 1 is not adjusted.\n3. **Compute the Year 2 loss.** The settlement first uses the $300,000 liability already recorded: $450,000 - $300,000 = $150,000.\n4. **Ignore the payment date.** Paying in August rather than July changes when cash leaves, not which year bears the loss.\n5. **Answer in the order asked.** Year 1, then Year 2: $300,000; $150,000.\n\nOn the exam, check the total: $300,000 + $150,000 = $450,000, the settlement amount. The two years together should never recognize more than the final loss.",
+      "followups": [
+        "What if counsel had named $500,000 as the best estimate?",
+        "What if Polar paid the settlement in Year 3?",
+        "What entry records the July settlement before payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00370.mcq-explain-choices": 1,
+    "MCQ-FAR-00370.mcq-concept": 1,
+    "MCQ-FAR-00370.mcq-steps": 1
+  }
+}

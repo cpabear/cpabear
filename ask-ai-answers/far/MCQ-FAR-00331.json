@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00331",
+  "hash": "369526bd7c2b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,600: federal income tax withheld of $28,000, employee FICA withheld of $200,000 × 7.65% = $15,300, and Kodiak's matching employer FICA of $15,300.\n\n**$30,600.** This counts only the employee and employer FICA, $15,300 + $15,300. The $28,000 of income tax withheld is also owed to the government until Kodiak remits it. Kodiak collected it from employees' pay and holds it as an agent.\n\n**$43,300.** This leaves out the employee FICA withheld: $28,000 + $15,300. Kodiak collected $15,300 of FICA from employees and owes it to the government along with its own matching $15,300.\n\n**$58,600.** This is the answer: $28,000 + $15,300 + $15,300. The net wages were paid on December 31, so no wages payable remain, but every tax and withholding is still owed.\n\n**$63,800.** This adds FUTA and SUTA at 2.6% of the payroll: $200,000 × (0.6% + 2.0%) = $5,200. Every employee had already earned more than the FUTA and SUTA wage bases for Year 1, so no unemployment tax is owed on December wages.\n\nOf the $58,600, only the employer's $15,300 of FICA is payroll tax expense. The withholdings are part of the $200,000 of wages already expensed.",
+      "followups": [
+        "What is Kodiak's payroll tax expense for December?",
+        "What entries record this payroll?",
+        "How much net pay did employees receive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of payroll liabilities and which taxes apply late in the year.\n\n**Employee withholdings** are part of the employee's gross pay. The employer deducts them and remits them as an agent: federal and state income tax, employee FICA, and similar items. They are liabilities but not additional expense.\n\n**Employer payroll taxes** are the employer's own cost on top of gross pay: matching FICA, FUTA, and SUTA. They are both an expense and a liability until paid.\n\n**Wage bases.** FUTA applies only to the first $7,000 of each employee's annual wages, and each state sets its own SUTA base, so late in the year most employers owe little or no unemployment tax. Social Security has a much higher base, and Medicare has none.\n\nKodiak's December payroll:\n\n```journal\nDec 31, Year 1\nDr. Wages expense[x] 200,000\nCr. Federal income taxes withheld[l] 28,000\nCr. FICA taxes payable[l] 15,300\nCr. Cash[a] 156,700\n```\n\n```journal\nDec 31, Year 1\nDr. Payroll tax expense[x] 15,300\nCr. FICA taxes payable[l] 15,300\n```\n\nNo FUTA or SUTA line appears, because every employee had passed those bases. The liabilities are $28,000 + $15,300 + $15,300 = $58,600. See [Payroll Taxes and Deductions](/far/liabilities/current-liabilities-and-contingencies#payroll-taxes-and-deductions).",
+      "followups": [
+        "Why is employee FICA not Kodiak's expense?",
+        "What if one employee had not reached the FUTA base?",
+        "When does Social Security tax stop for an employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00331.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Income tax withheld.** Given: $28,000, owed to the government until remitted.\n2. **Employee FICA withheld.** $200,000 × 7.65% = $15,300.\n3. **Employer FICA.** Kodiak matches: $200,000 × 7.65% = $15,300.\n4. **Unemployment taxes.** Every employee had passed the FUTA and SUTA wage bases, so $0.\n5. **Wages payable.** Net wages were paid December 31, so $0.\n6. **Add the liabilities.** $28,000 + $15,300 + $15,300 = $58,600.\n\nThe answer is $58,600. On the exam, list the withholdings and the employer taxes separately. Both are liabilities until remitted, but only the employer's taxes are payroll tax expense.",
+      "followups": [
+        "What if Kodiak hadn't paid the net wages yet?",
+        "What if some employees passed the Social Security base?",
+        "Would state income tax withheld be added too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00331.mcq-explain-choices": 1,
+    "MCQ-FAR-00331.mcq-concept": 1,
+    "MCQ-FAR-00331.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01274",
+  "hash": "fd9f467d30be",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda alone sets the prices customers pay. The test is whether Panda controls the equipment before it reaches the customer, and discretion to set the price is one of the indicators of that control.\n\n**Sets the prices.** This is the answer. A party that sets the price is acting on its own account, as a seller does, which points to Panda controlling the equipment and being the principal. A principal reports the full price as revenue.\n\n**Collects the full price.** Who handles the cash says nothing about who controls the goods. Agents often collect the whole amount and remit the supplier's share.\n\n**Fixed 12% of each sale.** A fixed percentage of every sale it arranges is a commission, the typical pay of an agent. It points the other way.\n\n**Supplier handles returns and repairs.** The party that deals with returns and repairs is usually the one primarily responsible for fulfilling the promise to the customer. If that is the supplier, the indicator points to Panda being an agent.\n\n| Fact | Points to |\n|---|---|\n| Primarily responsible for fulfillment | Principal |\n| Bears inventory risk | Principal |\n| Discretion to set the price | Principal |\n| Earns a fixed commission | Agent |\n\nThe supplier's shipping directly to customers does not by itself decide the question; what matters is whether Panda controls the equipment first.",
+      "followups": [
+        "How would Panda report revenue if it is an agent?",
+        "Does inventory risk matter when goods ship directly from the supplier?",
+        "Can a seller be principal for some products, agent for others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the principal versus agent decision. When a third party is involved in providing goods to a customer, the seller must decide whether it is selling the goods itself or arranging for someone else to sell them.\n\nThe rule: the entity is a principal if it controls the specified good or service before it is transferred to the customer, and it reports the full consideration as revenue (gross). It is an agent if it only arranges for another party to provide the good or service, and it reports only its fee or commission (net). The indicators of control are that the entity is primarily responsible for fulfilling the promise, bears inventory risk, and has discretion to set the price.\n\nOf the four facts about Panda, only one is an indicator of control: Panda alone sets the prices customers pay. Collecting the cash is not an indicator at all, a fixed 12% of each sale looks like a commission, and a supplier that handles returns and repairs is the one primarily responsible for fulfillment, pointing to Panda as an agent. So the pricing discretion is the fact that best supports Panda being the principal.\n\nSee [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
+      "followups": [
+        "How does an agent record a sale it arranges?",
+        "What does inventory risk mean for an online seller?",
+        "How did the chapter treat Cub's ticket marketplace?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01274.mcq-explain-choices": 1,
+    "MCQ-FAR-01274.mcq-concept": 1,
+    "MCQ-FAR-01274.mcq-remember": 1
+  }
+}

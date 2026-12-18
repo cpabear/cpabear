@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00999",
+  "hash": "a3b48056ea9d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00999.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A limited partner's liability is limited to the capital contribution, and Eli's $50,000 is already in the partnership and lost with it. Because he did not participate in control, nothing more can be collected from him.\n\n**$0.** This is the answer. Eli paid all he promised and took no part in management, so his personal assets are beyond the bank's reach. His loss is the $50,000 he put in.\n\n**$40,000.** This allocates the $80,000 shortfall among the partners in proportion to their contributions: Eli's $50,000 is half of the $100,000 total, so half of $80,000 is $40,000. A ratio like that may govern how partners share losses among themselves, but it says nothing about what a creditor can collect from a limited partner, which is nothing beyond his contribution.\n\n**$50,000.** This misreads \"liability limited to the capital contribution\" as a duty to pay an extra amount equal to the contribution. The contribution is the amount at risk, and it has already been paid into Kodiak and lost. The bank does not get it a second time.\n\n**$80,000.** This is the whole shortfall, $200,000 - $120,000. It is what the bank can collect from Dana, the general partner, who has unlimited personal liability. Treating Eli the same way confuses the two kinds of partner.\n\n| Partner | Role | Personal liability for the $80,000 |\n|---|---|---|\n| Dana | General partner | Unlimited |\n| Eli | Limited partner | None beyond his $50,000 contribution |\n| Fay | Limited partner | None beyond her $30,000 contribution |",
+      "followups": [
+        "What could make Eli personally liable for Kodiak's debts?",
+        "Does Fay's withdrawal dissolve Kodiak Partners LP?",
+        "How would Kodiak's loss be shared among its partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00999.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the liability split that defines a limited partnership. An LP brings together a general partner, who runs the business and stands behind its debts, and limited partners, who invest but do not manage. In return for staying out of management, limited partners risk only what they put in.\n\nThe rules:\n\n- An LP exists only after it files a certificate of limited partnership with the state.\n- A **general partner** manages the business and has **unlimited personal liability**.\n- A **limited partner** has no management role and cannot bind the LP; the limited partner's liability is **limited to the capital contribution**.\n- Under RULPA, a limited partner who **participates in control** can lose that protection toward third parties who reasonably believed the limited partner was a general partner.\n\nApplied to Kodiak: the LP's assets bring $120,000 against a $200,000 debt, leaving $80,000 unpaid. Dana, the general partner, is personally liable for the $80,000. Eli paid his full $50,000 and never took part in management, so his liability ends with that contribution, which is already part of the LP's assets. The bank can collect nothing from Eli personally, and the same is true of Fay. Eli's $400,000 of personal assets does not change the answer.\n\nThe chapter's [Limited Partnership](/reg/business-law/business-structures#limited-partnership) section has the comparison table and the list of activities that are not participating in control.",
+      "followups": [
+        "Would advising Dana on strategy make Eli liable?",
+        "Can Eli work for Kodiak as an employee safely?",
+        "How is an LLC member's liability different from Eli's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00999.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shortfall.** The debt is $200,000 and the assets bring $120,000: $200,000 - $120,000 = $80,000 unpaid.\n2. **Identify Eli's role.** He is a limited partner who has paid his full $50,000.\n3. **Check for participation in control.** He took no part in management, so he keeps limited liability.\n4. **Apply the limit.** A limited partner's liability is limited to the capital contribution. Eli's $50,000 is already in Kodiak's assets, so his additional exposure is $50,000 - $50,000 = $0.\n5. **Place the shortfall.** Dana, the general partner, is personally liable for the $80,000.\n\nThe bank can collect $0 from Eli. On the exam, sort each partner into general or limited before doing any arithmetic, and remember that a paid-in contribution is the whole of a limited partner's risk.",
+      "followups": [
+        "What if Eli had signed Kodiak's supplier contracts himself?",
+        "Can the bank collect the full $80,000 from Dana?",
+        "Does Fay's position differ from Eli's here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00999.mcq-explain-choices": 1,
+    "MCQ-REG-00999.mcq-concept": 1,
+    "MCQ-REG-00999.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00550",
+  "hash": "355d1865d78c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $159,708. Kodiak does not know the lessor's implicit rate and has not elected the risk-free rate, so it discounts at its 8% incremental borrowing rate.\n\n**$159,708.** This is the answer. Payments come at the end of each year, so the ordinary annuity factor at 8% applies: $40,000 × 3.992710 = $159,708.\n\n**$168,495.** This uses the lessor's 6% implicit rate: $40,000 × 4.212364. A lessee uses the implicit rate only when it is readily determinable, and Kodiak does not know it.\n\n**$172,485.** This uses the 8% annuity due factor: $40,000 × 4.312127. The rate is right, but that factor assumes payments at the start of each year, and Kodiak pays at the end.\n\n**$178,073.** This uses the 4% risk-free rate: $40,000 × 4.451822. A lessee that is not a public business entity may use a risk-free rate only if it elects to, by class of underlying asset, and Kodiak has not.\n\nThe 4% and 6% columns of the table are there to distract. The rate decision picks the column, and the timing of the payments picks the row.",
+      "followups": [
+        "What if Kodiak were a public business entity?",
+        "Does the discount rate change an operating lease's yearly cost?",
+        "How would electing the risk-free rate change Kodiak's liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which discount rate a lessee uses to measure the lease liability. The choice matters: a lower rate gives a larger present value and a larger liability.\n\nThe rule has a fixed order:\n\n1. Use the rate **implicit in the lease** if it is readily determinable.\n2. Otherwise, use the lessee's **incremental borrowing rate**.\n3. A lessee that is not a public business entity may elect, by class of underlying asset, to use a **risk-free rate** instead.\n\nKodiak's facts walk down the list. The lessor's 6% implicit rate exists, but Kodiak does not know it, so it is not readily determinable to Kodiak. Kodiak is not a public business entity, so it could have elected the 4% risk-free rate, but it has not. That leaves the 8% incremental borrowing rate.\n\nWith the rate settled, the timing of the payments picks the factor. Payments at the end of each year are an ordinary annuity: $40,000 × 3.992710 = $159,708. Had Kodiak elected the risk-free rate, the liability would have been $40,000 × 4.451822 = $178,073, larger because the rate is lower.\n\nThat is why the lease liability is $159,708. See [Discount Rate](/far/special-topics-and-transactions/lease-accounting#discount-rate).",
+      "followups": [
+        "Can Kodiak elect the risk-free rate for just one lease?",
+        "What if Kodiak paid at the start of each year?",
+        "Can a public business entity ever use a risk-free rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Is the implicit rate readily determinable?** No. The lessor's 6% rate is not known to Kodiak, so Kodiak cannot use it.\n2. **Has Kodiak elected a risk-free rate?** Only a lessee that is not a public business entity may, and Kodiak has not.\n3. **Use the incremental borrowing rate.** 8%.\n4. **Pick the factor.** Payments are at the end of each year: the ordinary annuity factor at 8% for five periods, 3.992710.\n5. **Discount.** $40,000 × 3.992710 = $159,708.\n\nThe lease liability is $159,708.\n\nOn the exam, when a question gives factors at several rates, settle the rate and the payment timing before looking at the numbers. Each wrong cell in the table usually matches a choice.",
+      "followups": [
+        "What is Kodiak's Year 1 interest on this liability?",
+        "How would the ROU asset compare with this liability?",
+        "Why does a lower rate produce a larger liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00550.mcq-explain-choices": 1,
+    "MCQ-FAR-00550.mcq-concept": 1,
+    "MCQ-FAR-00550.mcq-steps": 1
+  }
+}

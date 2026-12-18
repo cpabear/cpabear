@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00459",
+  "hash": "795ad2008a50",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $195,000. Fully participating cumulative preferred stock first receives its arrears and its current dividend, the common stock receives the same 6% on its par, and what is left is shared in proportion to par.\n\n**$120,000.** This pays only the $60,000 of arrears and the $60,000 current dividend, the result for nonparticipating stock. Fully participating stock also shares in what remains after the common stock receives its matching 6%.\n\n**$138,750.** This shares the $300,000 remainder by number of shares: $300,000 × 20,000 / 320,000 = $18,750, plus $120,000. Participation is in proportion to par value. The preferred's par is 20,000 × $50 = $1,000,000, which is 25% of the $4,000,000 total, so it receives 25% of the remainder.\n\n**$150,000.** This leaves out the Year 1 arrears, so $600,000 - $60,000 - $180,000 = $360,000 is left to share, and the preferred receives $60,000 + 25% × $360,000 = $150,000. The stock is cumulative, so its $60,000 of arrears is paid before anything else is allocated.\n\n**$195,000.** This is the answer:\n\n| Allocation | Preferred | Common |\n|---|---:|---:|\n| Year 1 arrears (6% × $1,000,000) | $60,000 | $0 |\n| Year 2 dividend at 6% | 60,000 | 0 |\n| Matching 6% on common par (6% × $3,000,000) | 0 | 180,000 |\n| Remaining $300,000, 25% and 75% | 75,000 | 225,000 |\n| **Total** | **$195,000** | **$405,000** |\n\nThe $18 market price of the common stock is there to distract. Dividend preferences and participation are based on par, not market value.",
+      "followups": [
+        "How would a noncumulative feature change the preferred's share?",
+        "What does partially participating preferred stock receive?",
+        "Why is the remainder shared by par instead of shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests fully participating preferred stock. Ordinary preferred stock is capped at its stated dividend, however large the total dividend. Participating preferred stock also shares in dividends beyond that rate, so its holders benefit when the company pays out generously.\n\nThe rule for **fully participating** preferred stock works in layers:\n\n1. The preferred receives its stated dividend, including any arrears if it is cumulative.\n2. The common receives the same rate on its own par value.\n3. Whatever is left is shared between the classes in proportion to their total par values.\n\nNonparticipating preferred stops after the first layer. A partially participating issue shares the same way, but only up to a stated maximum rate.\n\nFor Polar, the preferred's par is 20,000 × $50 = $1,000,000 and the common's 300,000 × $10 = $3,000,000, so the shares of the remainder are 25% and 75%.\n\n- Layer 1: arrears for Year 1, $60,000, and the Year 2 dividend, $60,000.\n- Layer 2: the matching 6% on common, 6% × $3,000,000 = $180,000.\n- Layer 3: $600,000 - $300,000 = $300,000 left, so the preferred receives 25% × $300,000 = $75,000.\n\nThe preferred receives $60,000 + $60,000 + $75,000 = $195,000. The arrears are paid before the current year's layers, because cumulative stock collects them first. See [Participating Preferred Stock](/far/equity/stockholders-equity#participating-preferred-stock).",
+      "followups": [
+        "What would nonparticipating preferred receive here?",
+        "Why does common get a matching dividend first?",
+        "What rate does each class end up earning on par?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00459.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each class's total par.** Preferred: 20,000 × $50 = $1,000,000. Common: 300,000 × $10 = $3,000,000. Total: $4,000,000, so the preferred's share is 25%.\n2. **Pay the arrears.** The preferred is cumulative and Year 1 was skipped: 6% × $1,000,000 = $60,000.\n3. **Pay the current preferred dividend.** 6% × $1,000,000 = $60,000.\n4. **Give common the matching rate.** 6% × $3,000,000 = $180,000.\n5. **Find the remainder.** $600,000 - $60,000 - $60,000 - $180,000 = $300,000.\n6. **Share it by par.** Preferred: 25% × $300,000 = $75,000. Common: 75% × $300,000 = $225,000.\n7. **Total the preferred.** $60,000 + $60,000 + $75,000 = $195,000.\n\nCheck: the common receives $180,000 + $225,000 = $405,000, and $195,000 + $405,000 = $600,000.\n\nThe preferred stockholders receive $195,000. On the exam, base every layer on total par: the rate times each class's par for the stated and matching dividends, and the ratio of the pars for the remainder. Share counts and market prices are never used.",
+      "followups": [
+        "What if the total declared were only $250,000?",
+        "How much does common receive per share here?",
+        "Would the arrears be disclosed if no dividend were declared?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00459.mcq-explain-choices": 1,
+    "MCQ-FAR-00459.mcq-concept": 1,
+    "MCQ-FAR-00459.mcq-steps": 1
+  }
+}

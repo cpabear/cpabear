@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00147",
+  "hash": "90bad0a4e15c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000 U. The three-way spending variance is actual overhead minus the flexible budget for actual hours.\n\n**$3,000 U.** This is the answer. The flexible budget for 7,600 actual machine hours is $120,000 + 7,600 × $5 = $158,000, and actual overhead of $161,000 exceeds it by $3,000.\n\n**$5,000 U.** This is the two-way budget variance, which uses the flexible budget for the 7,200 standard hours allowed: $120,000 + 7,200 × $5 = $156,000. The three-way spending variance uses actual hours, which moves the $2,000 efficiency variance out of it.\n\n**$9,000 U.** This compares actual overhead with overhead applied on actual hours. The fixed rate is $120,000 ÷ 8,000 = $15, so the combined rate is $20, and 7,600 × $20 = $152,000. The spending variance holds fixed overhead at its $120,000 budget rather than applying it per hour.\n\n**$17,000 U.** This is the total underapplied overhead, $161,000 less 7,200 × $20 = $144,000 applied. It also includes the efficiency and volume variances.\n\nThe full three-way split is spending $3,000 U, efficiency (7,600 - 7,200) × $5 = $2,000 U, and volume $120,000 - 7,200 × $15 = $12,000 U, which total the $17,000 underapplied.",
+      "followups": [
+        "Why does the spending variance use actual hours?",
+        "What is the production volume variance here?",
+        "Why isn't fixed overhead flexed in the budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three-way overhead analysis and the benchmark each variance uses.\n\nThree-way analysis splits underapplied overhead into three steps, each from one benchmark to the next:\n\n| Benchmark | Computation | Amount |\n|---|---|---:|\n| Actual overhead | Given | $161,000 |\n| Flexible budget for actual hours | $120,000 + 7,600 × $5 | $158,000 |\n| Flexible budget for standard hours allowed | $120,000 + 7,200 × $5 | $156,000 |\n| Applied | 7,200 × $20 | $144,000 |\n\n- **Spending** (actual to the budget for actual hours): $3,000 U. It combines variable and fixed spending.\n- **Efficiency** (actual hours to standard hours, at the variable rate): $2,000 U.\n- **Volume** (budget for standard hours to applied): $12,000 U.\n\nFixed overhead stays at its $120,000 budget in both flexible budgets; only variable overhead flexes with hours. Two-way analysis merges the first two steps into a $5,000 U budget variance, and every version ends with the same $12,000 volume variance and the same $17,000 underapplied. See [Two-Way, Three-Way, and Four-Way Analysis](/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis).",
+      "followups": [
+        "Which variances does two-way analysis combine?",
+        "Why is there no fixed overhead efficiency variance?",
+        "How is the $15 fixed overhead rate found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rates.** Fixed: $120,000 ÷ 8,000 = $15 per machine hour. Variable: $5. Combined: $20.\n2. **Flexible budget for actual hours.** $120,000 + 7,600 × $5 = $120,000 + $38,000 = $158,000.\n3. **Spending variance.** $161,000 - $158,000 = $3,000. Actual is higher, so unfavorable.\n4. **Check the other two.** Efficiency: (7,600 - 7,200) × $5 = $2,000 U. Volume: $120,000 - 7,200 × $15 = $120,000 - $108,000 = $12,000 U.\n5. **Check the total.** Applied: 7,200 × $20 = $144,000, and $161,000 - $144,000 = $17,000 = $3,000 + $2,000 + $12,000.\n\nThe answer is $3,000 U.\n\nOn the exam, \"spending\" points to actual hours and \"budget\" to standard hours. Holding fixed overhead at its budget in both keeps a per-hour fixed charge from slipping in.",
+      "followups": [
+        "What is the two-way budget variance here?",
+        "What if the plant had run 7,200 machine hours?",
+        "Why is the volume variance unfavorable here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00147.mcq-explain-choices": 1,
+    "MCQ-BAR-00147.mcq-concept": 1,
+    "MCQ-BAR-00147.mcq-steps": 1
+  }
+}

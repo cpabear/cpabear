@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00343",
+  "hash": "4c593f976264",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is buying materials from European suppliers, payable in euros. A natural hedge comes from the company's own operations: euro costs that shrink in dollars when the euro falls, just as the euro revenue does.\n\n**Buying materials from European suppliers, payable in euros.** This is the answer. Kodiak's euro inflows and euro outflows would move together. If the euro falls, its €10,000,000 of sales brings in fewer dollars, but its euro purchases cost fewer dollars too, so part of the loss is offset. Matching revenues and expenses in the same currency is what makes a hedge natural.\n\n**Entering into forward contracts with its bank to sell euros.** A forward contract would reduce the exposure by locking in an exchange rate. But it is a derivative with a counterparty, not a hedge built from Kodiak's own operations.\n\n**Buying options that give it the right to sell euros at a set rate.** An option protects against a fall in the euro while keeping the upside, for a premium. It also reduces the exposure, but it is a derivative, not a natural hedge.\n\n**Requiring its European customers to pay in U.S. dollars.** This does not hedge the currency risk; it moves it to the customers, who may buy less as a result. Kodiak would have no euro inflows left to offset.",
+      "followups": [
+        "Why is invoicing in dollars not a hedge?",
+        "Can assets and liabilities form a natural hedge too?",
+        "When would a forward contract be the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a hedge \"natural.\" A natural hedge matches revenues and expenses, or assets and liabilities, in the same foreign currency so that their changes in value offset. It uses the business itself, not a financial contract.\n\nThe idea: Kodiak's risk comes from having euro revenue but dollar costs. When the euro falls, its revenue shrinks in dollars and nothing on the cost side moves to soften the blow. If some of its costs were in euros, they would shrink too.\n\n| Setup | When the euro falls |\n|---|---|\n| Euro revenue, dollar costs | Revenue shrinks in dollars and costs do not, so the whole drop hits profit |\n| Euro revenue, some euro costs | Revenue and costs both shrink in dollars, so part of the drop is offset |\n\nThe chapter lists three currency strategies: forward contracts, currency options, and natural hedges. All three can reduce Kodiak's exposure, but only the natural hedge is built from operations; forwards and options are derivatives with a counterparty. Invoicing customers in dollars is not a hedge at all, since it shifts the risk to the customers.\n\nOf the four choices, only buying materials from European suppliers, payable in euros, creates euro outflows to set against Kodiak's euro inflows. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
+      "followups": [
+        "How does a currency option protect against a falling euro?",
+        "Could borrowing in euros create a natural hedge?",
+        "What does a forward contract lock in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00343.mcq-explain-choices": 1,
+    "MCQ-BAR-00343.mcq-concept": 1,
+    "MCQ-BAR-00343.mcq-remember": 1
+  }
+}

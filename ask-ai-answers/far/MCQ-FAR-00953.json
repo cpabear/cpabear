@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00953",
+  "hash": "86cd06b3dfd0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00953.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reclassify the invoice to accounts payable.\" One $3,000 invoice explains both differences. The payables system posted it to Bruin Freight's account in the subledger, where it belongs, but sent the ledger side to accrued liabilities because of the clerk's coding. So the accounts payable control account is $3,000 short of the subledger, and accrued liabilities is $3,000 over its schedule ($52,000 against $49,000). In both reconciliations, the ledger is the record that is wrong.\n\n**Make no entry, since both accounts are current liabilities.** Total current liabilities are right, but accounts payable and accrued liabilities are separate lines on the balance sheet, and each account must agree with its own support. Leaving the error would leave both reconciliations out by $3,000.\n\n**Reclassify the invoice to accounts payable.** This is the answer. The invoice is an amount owed to a vendor, so it is a payable. One entry moves it and clears both differences:\n\n```journal\nDec 31, Year 2\nDr. Accrued liabilities[l] 3,000\nCr. Accounts payable[l] 3,000\n```\n\n**Add the invoice to the accrued liabilities schedule.** This makes the schedule agree with the ledger by making both wrong. An invoiced amount owed to a vendor is a payable, not an accrual, and the accounts payable control account would still be $3,000 short of the subledger.\n\n**Delete the invoice from the payables subledger.** The subledger is right: Grizzly owes Bruin Freight $3,000. Deleting the invoice would make the payables records agree by making both wrong, take the debt out of Bruin's account, and still leave accrued liabilities $3,000 over its schedule.",
+      "followups": [
+        "What belongs on the accrued liabilities schedule?",
+        "How would this invoice show on Bruin's vendor statement?",
+        "What if the clerk had coded it to an expense account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00953.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas: each liability account must agree with its own support, and the fix goes to whichever record is wrong.\n\n**Accounts payable and accrued liabilities are different things.** Accounts payable are invoiced amounts owed to vendors, supported by the payables subledger, which lists each vendor's open invoices. Accrued liabilities are obligations recorded before an invoice or due date, such as accrued wages, accrued interest, and goods received but not invoiced, supported by a schedule. They are separate lines on the balance sheet, so getting the total right is not enough.\n\n**Correct the record that is wrong.** Here the two reconciliations point at the same item:\n\n| Account | Ledger compared with its support | Difference |\n|---|---|---:|\n| Accounts payable | Control account below the subledger | $3,000 |\n| Accrued liabilities | $52,000 against a $49,000 schedule | $3,000 |\n\nThe Bruin Freight invoice is a vendor invoice, so the subledger, which carries it, is right, and the schedule, which leaves it out, is right too. The ledger coded it to the wrong account. A reclassification, debiting accrued liabilities and crediting accounts payable for $3,000, fixes both at once.\n\nThe chapter's exercise has the same error with a $4,000 Bruin Freight invoice, which the staff wrongly left alone because it was \"still a current liability.\" See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "Why does the balance sheet split payables from accruals?",
+        "How is the payables subledger reconciled to the ledger?",
+        "What if the invoice were missing from the subledger too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00953.mcq-explain-choices": 1,
+    "MCQ-FAR-00953.mcq-concept": 1,
+    "MCQ-FAR-00953.mcq-remember": 1
+  }
+}

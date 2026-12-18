@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00602",
+  "hash": "c7c1d9aba496",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2; 1. Bear notifies the supervisory authority of the spreadsheet and passport breaches, which are likely to result in a risk, and tells only the passport customers, whose breach is likely to result in a high risk.\n\n**1; 1.** This notifies the authority only of the high-risk passport breach, as if the authority and the customers had the same threshold. They do not. The authority must be told of every breach except one unlikely to result in a risk, so the misdirected spreadsheet, likely to result in a risk, is reported too.\n\n**2; 1.** This is the answer. Authority: the spreadsheet and the passport breaches, 2. Customers: only the passport breach, 1, because only it is likely to result in a high risk. The encrypted USB drive, unlikely to result in a risk, is documented but not reported to anyone.\n\n**2; 2.** This tells the customers whenever the authority is told. But individuals are told only when the risk to them is high, which applies to the passport breach alone. The spreadsheet's risk is \"likely, but not high,\" so its 600 customers need not be told.\n\n**3; 1.** This notifies the authority of every breach, including the encrypted USB drive. A breach unlikely to result in a risk to individuals need only be documented, and Bear's assessment put the USB drive there.\n\nBear documents all three breaches, whatever their risk. The numbers of people affected (600 and 9,000) feed into Bear's risk assessments, but the answer turns on the risk levels the stem gives, not on a head count.",
+      "followups": [
+        "How long does Bear have to notify the authority?",
+        "What must Bear record for the USB drive?",
+        "Could an exception spare Bear from telling the passport customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GDPR's three tiers of duty after a personal data breach, which turn on the risk to individuals.\n\nEvery personal data breach must be documented. Beyond that, the GDPR scales the duties to the risk:\n\n| Risk to individuals | Document | Notify the supervisory authority | Tell the individuals |\n|---|---|---|---|\n| Unlikely to result in a risk | Yes | No | No |\n| Likely to result in a risk | Yes | Yes, within 72 hours of becoming aware | No |\n| Likely to result in a high risk | Yes | Yes, within 72 hours of becoming aware | Yes, without undue delay, unless an exception applies |\n\nOne exception to telling individuals is data that was unintelligible to anyone not authorized to see it, such as encrypted data.\n\nThe tiers are cumulative: a high-risk breach triggers every duty above it. And the thresholds differ, so the authority count and the individual count usually differ too.\n\nPlace Bear's three breaches. The encrypted USB drive, with the key held only in Bear's key management system, is unlikely to result in a risk: documented only. The spreadsheet of 600 names and work emails sent to the wrong partner is likely to result in a risk, but not a high one: the authority is told, the customers are not. The 9,000 copied passport numbers are likely to result in a high risk: the authority is told and the customers are told. That is 2 notices to the authority and 1 to customers. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "followups": [
+        "Why is the encrypted USB drive only documented?",
+        "How does HIPAA's 500-person threshold compare?",
+        "Can Bear notify the authority in phases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each breach by Bear's risk assessment.** USB drive: unlikely to result in a risk. Spreadsheet: likely to result in a risk, not high. Passports: likely to result in a high risk.\n2. **Count the notices to the authority.** The authority is told of every breach except one unlikely to result in a risk. That excludes the USB drive and includes the spreadsheet and the passports: 2.\n3. **Count the notices to the customers.** Individuals are told only when the risk is high. Only the passport breach qualifies: 1.\n4. **Check for an exception on the passport breach.** The exception for data unintelligible to unauthorized people does not apply: the attacker copied the passport numbers, and nothing says they were encrypted.\n5. **Note the documentation duty.** All 3 breaches are documented, but documentation is not notice.\n\nThe answer is 2; 1.\n\nOn the exam, answer the two halves of a \"respectively\" question separately, because the GDPR uses a different threshold for each audience.",
+      "followups": [
+        "What if the spreadsheet held passport numbers too?",
+        "When must the passport customers be told?",
+        "What goes into the notice to the authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00602.mcq-explain-choices": 1,
+    "MCQ-ISC-00602.mcq-concept": 1,
+    "MCQ-ISC-00602.mcq-steps": 1
+  }
+}

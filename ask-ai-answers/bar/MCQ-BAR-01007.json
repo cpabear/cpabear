@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01007",
+  "hash": "d99c356d13d6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 70.0%. Plan fiduciary net position is the total pension liability less the net pension liability, $60,000,000 - $18,000,000 = $42,000,000, and $42,000,000 ÷ $60,000,000 = 70.0%.\n\n**30.0%.** This divides the net pension liability by the total pension liability: $18,000,000 ÷ $60,000,000. That is the unfunded share. The ratio in the schedule puts plan fiduciary net position, the funded part, over the total pension liability.\n\n**70.0%.** This is the answer. The question gives the net pension liability rather than plan assets, so first back into plan fiduciary net position, then divide it by the total pension liability.\n\n**90.0%.** This is the net pension liability as a percentage of covered payroll, $18,000,000 ÷ $20,000,000, the other ratio in the schedule. Covered payroll plays no part in the funded ratio.\n\n**142.9%.** This inverts the ratio: $60,000,000 ÷ $42,000,000. Plan fiduciary net position goes on top, and the total pension liability below.",
+      "followups": [
+        "What does a funded ratio above 100% mean?",
+        "Why does the schedule relate the liability to covered payroll?",
+        "Does a cost-sharing employer report the same funded ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ratios at the bottom of the schedule of changes in the net pension liability.\n\nThe idea: a net pension liability in dollars says little on its own. An $18,000,000 shortfall is small for a huge plan and large for a small one. The schedule adds two ratios to give it scale:\n\n| Ratio | Formula | What it shows |\n|---|---|---|\n| Plan fiduciary net position as a percentage of the total pension liability | Plan fiduciary net position ÷ total pension liability | How much of the promised benefits the plan's assets cover |\n| Net pension liability as a percentage of covered payroll | Net pension liability ÷ covered payroll | How large the shortfall is compared with the payroll that contributions are based on |\n\nBecause net pension liability = total pension liability - plan fiduciary net position, any two of the three amounts give the third.\n\nFor Bear City, plan fiduciary net position is $60,000,000 - $18,000,000 = $42,000,000, and the first ratio is $42,000,000 ÷ $60,000,000 = 70.0%. The second is $18,000,000 ÷ $20,000,000 = 90.0%. The question asks for the first, so the answer is 70.0%. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
+      "followups": [
+        "Why did the funded ratio fall in the chapter's example?",
+        "Can the funded ratio fall while plan assets grow?",
+        "What does covered payroll mean in these schedules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01007.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the ratio asked for.** Plan fiduciary net position as a percentage of the total pension liability: plan fiduciary net position on top, the total pension liability below.\n2. **Back into plan fiduciary net position.** Net pension liability = total pension liability - plan fiduciary net position, so plan fiduciary net position = $60,000,000 - $18,000,000 = $42,000,000.\n3. **Divide.** $42,000,000 ÷ $60,000,000 = 70.0%.\n4. **Set aside covered payroll.** The $20,000,000 is used only in the other ratio: $18,000,000 ÷ $20,000,000 = 90.0%.\n\nThe answer is 70.0%.\n\nOn the exam, use a quick check: the funded ratio plus the net pension liability's share of the total pension liability always equals 100% (70.0% + 30.0%). A choice that adds to 100% with the right answer is the unfunded share.",
+      "followups": [
+        "What if the net pension liability were $24,000,000?",
+        "Which schedule shows contributions as a percentage of payroll?",
+        "How is plan fiduciary net position rolled forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01007.mcq-explain-choices": 1,
+    "MCQ-BAR-01007.mcq-concept": 1,
+    "MCQ-BAR-01007.mcq-steps": 1
+  }
+}

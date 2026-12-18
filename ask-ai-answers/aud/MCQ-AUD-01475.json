@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01475",
+  "hash": "334a02d198dd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is from the administrator's report, which includes the subservice organization's controls in its tests. Under the inclusive method, one report covers both organizations.\n\n**The subservice organization's own SOC 1 report.** This is the usual source under the carve-out method, where the subservice organization's controls are excluded from the description and the testing. The administrator used the inclusive method, so those controls are already in its report. The mistake is mixing up the two methods.\n\n**Complementary subservice organization controls.** These are identified under the carve-out method, and they are assumptions: the controls the service organization assumes the subservice organization performs. A list of assumed controls is not evidence that anyone tested them or that they worked.\n\n**The administrator's report.** This is the answer. Under the inclusive method, the subservice organization's relevant controls are included in the description and in the service auditor's testing. The report covers Honey's full year, so, subject to the usual steps (evaluating the service auditor, checking relevance, reviewing the tests and results, and considering complementary user entity controls), Honey's auditor can use it as evidence about the claims processing controls.\n\n**Procedures at the subservice organization.** Performing procedures there is a fallback when no report covers the controls, for example under the carve-out method when the subservice organization has no report of its own. Here the inclusive report already covers them.\n\n| Method | Subservice controls in the report? | Where the user auditor gets evidence |\n|---|---|---|\n| Inclusive | Yes, described and tested | The service organization's report |\n| Carve-out | No, only its services are described | Another source, such as the subservice organization's own SOC 1 report |",
+      "followups": [
+        "What does a carve-out report list about the subservice organization?",
+        "When must Honey's auditor look beyond the administrator's report?",
+        "Does Honey's auditor still evaluate the service auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a SOC report handles a subservice organization. In plain English: when the provider itself outsources part of the work, its report either brings the other company's controls in or leaves them out, and that choice tells the user auditor where to look for evidence.\n\n**The rule.** A service organization may outsource part of its work to a subservice organization, such as a data center or a claims processor. Its report handles the subservice organization in one of two ways. Under the inclusive method, the subservice organization's relevant controls are included in the description and in the service auditor's testing, so the report covers both organizations. Under the carve-out method, the subservice organization's services are described but its controls are excluded from the description and testing, and the description identifies complementary subservice organization controls. The user auditor may then need evidence about those controls from another source, such as the subservice organization's own SOC 1 report.\n\n**Applied here.** The benefits administrator relies on a subservice organization for claims processing, which is significant to Honey. Because the administrator's report uses the inclusive method and covers Honey's full year, the subservice organization's relevant controls were described and tested in it. Honey's auditor obtains its evidence from that report and needs no separate report or procedures at the subservice organization.\n\nSee [Subservice Organizations](/aud/internal-control/soc-reports#subservice-organizations).",
+      "followups": [
+        "What if the administrator had used the carve-out method?",
+        "Must Honey's auditor still test complementary user entity controls?",
+        "Who identifies subservice organizations in the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01475.mcq-explain-choices": 1,
+    "MCQ-AUD-01475.mcq-concept": 1
+  }
+}

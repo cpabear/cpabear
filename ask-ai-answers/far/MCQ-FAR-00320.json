@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00320",
+  "hash": "f2a78f2e6911",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is disclosing the program's key terms and the $400,000 outstanding at year-end. The guidance on supplier finance programs, ASC 405-50, leaves the recognition and presentation of the obligation alone and only adds disclosures.\n\n**Disclosing the program's key terms and the $400,000 outstanding at year-end.** This is the answer. Bear discloses the program's key terms, the amount outstanding at period-end and the balance sheet line where it appears, and an annual rollforward of that amount.\n\n**Reclassifying the $400,000 from accounts payable to short-term bank borrowings.** This treats the program as if Bear had borrowed from the bank. ASC 405-50 does not change how the buyer presents the obligation. It requires disclosing where the amount appears, not moving it.\n\n**Recording the $400,000 at the discounted amount the bank paid the suppliers.** The discount is a cost the suppliers bear in exchange for being paid early. Bear still pays the bank the full invoice amount on the original due date, so its obligation is $400,000.\n\n**Removing the $400,000 from accounts payable, since the bank has already paid the suppliers.** The bank's payment settled the suppliers' claims, not Bear's debt. Bear now owes the full $400,000 to the bank, on the same due dates, so the obligation stays on its balance sheet.",
+      "followups": [
+        "What goes into the rollforward Bear discloses?",
+        "What is reverse factoring?",
+        "Does the program change when Bear pays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a buyer accounts for a supplier finance program, sometimes called reverse factoring.\n\nIn plain English: a bank steps in between Bear and its suppliers. The bank pays the suppliers early, at a discount the suppliers accept, and Bear pays the bank the full invoice on the original due date, 60 days after purchase. For Bear, nothing about the debt changes except whom it pays. The amount is the same and the due date is the same.\n\nThe rule: ASC 405-50 does not change how the buyer recognizes or presents the obligation. It requires disclosure of:\n\n- The program's key terms.\n- The amount outstanding at period-end and where it appears on the balance sheet.\n- An annual rollforward of that amount.\n\n| Question | Answer for Bear |\n|---|---|\n| Does the liability remain? | Yes, Bear owes the bank $400,000 |\n| At what amount? | The full invoice amount, $400,000 |\n| Does it move to bank borrowings? | No change in presentation |\n| What is new? | Disclosures |\n\nSo the requirement is disclosing the program's key terms and the $400,000 outstanding at year-end. The disclosures matter because a reader would otherwise not know that part of accounts payable depends on a bank's program. See [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable).",
+      "followups": [
+        "Who bears the discount in a supplier finance program?",
+        "Why disclose where the amount appears on the balance sheet?",
+        "How is this different from Bear borrowing from the bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00320.mcq-explain-choices": 1,
+    "MCQ-FAR-00320.mcq-concept": 1,
+    "MCQ-FAR-00320.mcq-remember": 1
+  }
+}

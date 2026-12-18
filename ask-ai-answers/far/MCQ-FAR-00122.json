@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00122",
+  "hash": "2ffd35f91f0f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00122.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. Start with interest expense, take out the noncash discount amortization, and adjust for the change in interest payable: $50,000 - $4,000 - ($9,000 - $6,000) = $43,000.\n\n**$43,000.** This is the answer. The $4,000 of discount amortization increased interest expense without any payment, and interest payable rose by $3,000, so that much of the year's expense was still owed at year-end. Neither used cash. The capitalized interest needs no adjustment: it is already out of the $50,000, and because Grizzly paid all $5,000 of it in cash during the year, none of the amortization or the change in interest payable belongs to it.\n\n**$46,000.** This ignores the $3,000 increase in interest payable: $50,000 - $4,000. Part of the year's interest expense was still unpaid at December 31, Year 2, so less cash was paid than was expensed.\n\n**$47,000.** This ignores the discount amortization: $50,000 - $3,000. Amortizing a bond discount moves part of the discount into interest expense each period, raising the expense with no payment, so the $4,000 is removed.\n\n**$48,000.** This is all the cash Grizzly paid for interest, including the $5,000 of capitalized interest: $43,000 + $5,000. The disclosure is net of amounts capitalized. Cash paid for interest that was capitalized into the warehouse is part of the warehouse's cost, an investing outflow, so it stays out.\n\nGrizzly discloses the $43,000 because under the indirect method, interest paid is buried in net income and appears nowhere else in the statement.",
+      "followups": [
+        "What if the bonds had been issued at a premium?",
+        "Why is capitalized interest an investing outflow?",
+        "What if interest payable had decreased during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00122.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the supplemental disclosure of cash paid for interest. The indirect method starts from net income, so the interest paid is buried inside it. An entity using the indirect method must therefore disclose cash paid for interest, net of amounts capitalized, along with income taxes paid.\n\nTo get from interest expense to cash paid, remove what is in the expense but did not use cash:\n\n- **Bond discount amortization** raises interest expense without a payment, so subtract it. Premium amortization works the other way and is added.\n- **An increase in interest payable** is expense not yet paid, so subtract it. A decrease is added.\n- **Capitalized interest** is left out of the disclosure, because the cash paid for it is part of the asset's cost, an investing outflow.\n\nIn summary, Grizzly's interest entries for the year come to:\n\n```journal\nDr. Interest expense[x] 50,000\nCr. Discount on bonds payable[cl] 4,000\nCr. Interest payable[l] 3,000\nCr. Cash[a] 43,000\n```\n\n```journal\nDr. Warehouse under construction[a] 5,000\nCr. Cash[a] 5,000\n```\n\nOf the $50,000 of expense, $4,000 reduced the discount and $3,000 added to what Grizzly owes, so only $43,000 left in cash. The stem says the $5,000 capitalized was all paid in cash during the year, which is why the amortization and the change in interest payable belong entirely to the expensed interest. That $5,000 never reached interest expense and stays out of the disclosure. See [Supplemental Disclosures](/far/financial-statement-presentation/statement-of-cash-flows#supplemental-disclosures).",
+      "followups": [
+        "Where is interest paid reported under the direct method?",
+        "What else must an indirect method entity disclose?",
+        "How is cash paid for income taxes computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00122.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with interest expense.** $50,000. It is already after the $5,000 was capitalized into the warehouse, and that $5,000 was all paid in cash, so the capitalized interest is out of the figure, as the disclosure requires, and the adjustments below all belong to the expensed interest.\n2. **Remove the noncash amortization.** Discount amortization raised the expense without a payment: $50,000 - $4,000 = $46,000.\n3. **Adjust for interest payable.** It rose from $6,000 to $9,000, an increase of $3,000 that was expensed but not paid: $46,000 - $3,000 = $43,000.\n\nCash paid for interest, net of amounts capitalized, is $43,000. All the cash paid for interest was $43,000 + $5,000 = $48,000, but the $5,000 capitalized is part of the warehouse's cost, an investing outflow.\n\nOn the exam, watch the signs: subtract discount amortization and add premium amortization; subtract an increase in interest payable and add a decrease.",
+      "followups": [
+        "What if interest payable had fallen from $9,000 to $6,000?",
+        "Is interest paid an operating outflow under U.S. GAAP?",
+        "How would $4,000 of premium amortization change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00122.mcq-explain-choices": 2,
+    "MCQ-FAR-00122.mcq-concept": 2,
+    "MCQ-FAR-00122.mcq-steps": 2
+  }
+}

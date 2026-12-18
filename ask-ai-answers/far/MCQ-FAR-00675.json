@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00675",
+  "hash": "6a981bfd1bce",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00675.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. Polar is an SEC filer, so it evaluates events through the March 1 filing date, and the February 25 settlement is evidence about an obligation that existed at year-end.\n\n**$0.** This treats the whole lawsuit as a Year 2 matter, as if Polar had no obligation until it settled on February 25. But the customer's injury happened in November, Year 1, so the obligation existed at the balance sheet date, which is why Polar had accrued $90,000. The settlement is evidence of the amount of that obligation, so it raises the liability rather than removing it. Even ignoring the settlement would not reach $0: the $90,000 accrual would stay.\n\n**$50,000.** This is the adjustment Polar records, $140,000 - $90,000, not the liability it reports. After the adjustment, the balance sheet shows the full settlement amount.\n\n**$90,000.** This ends the evaluation period on February 20, when the board approved the statements. That is how an entity that is not an SEC filer would find its available-to-be-issued date. An SEC filer evaluates through the date its statements are issued, here March 1, so the February 25 settlement falls inside the window.\n\n**$140,000.** This is the answer. The settlement is a recognized subsequent event, so Polar raises its $90,000 accrual by $50,000 and reports a $140,000 liability at December 31, Year 1.",
+      "followups": [
+        "What if Polar were not an SEC filer?",
+        "What if the injury had occurred in January, Year 2?",
+        "Must Polar disclose the date it evaluated events through?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00675.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas: which date ends the evaluation period, and whether an event inside the window adjusts the statements.\n\n**The window.** An SEC filer evaluates subsequent events through the date its statements are issued, which for Polar is the March 1, Year 2, filing of its Form 10-K. Board approval on February 20 does not close the window for an SEC filer. It matters only for an entity that is not an SEC filer, whose window closes when the statements are available to be issued.\n\n**The type of event.** A recognized (Type I) subsequent event gives more evidence about a condition that existed at the balance sheet date. The statements are adjusted, because the event improves an estimate that belongs in them. The customer's injury happened in November, Year 1, so the obligation existed at December 31, Year 1, and the settlement tells Polar its amount.\n\nSo the February 25 settlement is inside the window and is Type I. Polar raises its accrual by $140,000 - $90,000 = $50,000 and reports a $140,000 liability:\n\n```journal\nDec 31, Year 1\nDr. Loss from litigation[lo] 50,000\nCr. Estimated liability[l] 50,000\n```\n\nSee [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "followups": [
+        "What if the settlement had come on March 5, Year 2?",
+        "Does it matter when the customer filed the lawsuit?",
+        "How would a lawsuit over a January accident be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00675.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the end of the evaluation period.** Polar is an SEC filer, so the window runs through the date the statements are issued: March 1, Year 2. The February 20 board approval is not the cutoff.\n2. **Check whether the event falls in the window.** The settlement came on February 25, Year 2, before March 1, so it is a subsequent event of these statements.\n3. **Classify it.** The injury happened in November, Year 1, so the obligation existed at year-end. The settlement is a recognized (Type I) event.\n4. **Compute the adjustment.** $140,000 - $90,000 = $50,000 more litigation loss and liability.\n5. **Report the liability.** $90,000 + $50,000 = $140,000 at December 31, Year 1.\n\nOn the exam, check whether the entity is an SEC filer before anything else. It decides which date in the stem ends the window.",
+      "followups": [
+        "What if Polar had filed its 10-K on February 22?",
+        "How much litigation loss does Polar report for Year 1?",
+        "What if the settlement had been less than $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00675.mcq-explain-choices": 2,
+    "MCQ-FAR-00675.mcq-concept": 2,
+    "MCQ-FAR-00675.mcq-steps": 2
+  }
+}

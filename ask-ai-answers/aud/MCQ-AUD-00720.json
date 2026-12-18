@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00720",
+  "hash": "94192b09c069",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $560,000. The depreciable base for the equipment held all year excludes the fully depreciated equipment: ($5,400,000 - $400,000) ÷ 10 = $500,000. The July 1 purchase adds six months: $1,200,000 ÷ 10 × 6/12 = $60,000. Together, $500,000 + $60,000 = $560,000.\n\n**$500,000.** This depreciates the $5,000,000 of equipment that is not yet fully depreciated but leaves out the July 1 purchase, which was in service for six months and adds $60,000.\n\n**$560,000.** This is the answer, computed above.\n\n**$600,000.** This depreciates the whole $5,400,000 beginning balance, $540,000, and adds the $60,000 for the July 1 purchase. The $400,000 of fully depreciated equipment is still in use and still in the cost balance, but it generates no more expense.\n\n**$620,000.** This takes a full year on the July 1 purchase, $1,200,000 ÷ 10 = $120,000, instead of six months: $500,000 + $120,000. Polar takes depreciation only for the months an asset is in service.\n\nPolar's recorded $610,000 is there to distract. It is not part of the expectation; it is what the expectation is compared with. The $610,000 - $560,000 = $50,000 difference goes to the auditor's threshold, and if it is larger, the auditor investigates, starting with whether Polar depreciated fully depreciated equipment or took a full year on the additions.",
+      "followups": [
+        "Would a disposal during the year change the expectation?",
+        "How does recalculation for a sample add to this?",
+        "Why do fully depreciated assets stay in the cost balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests depreciation analytics: building an expectation of a whole asset class's depreciation expense and comparing it with what the client recorded. Instead of recalculating every asset, the auditor predicts the expense from the class's balances and the entity's policy.\n\nTwo adjustments make the expectation precise:\n\n- **Fully depreciated assets still in use** stay in the cost balance but no longer generate depreciation, so the auditor removes them from the base.\n- **Assets added or disposed of during the year** are depreciated only for the part of the year they were in service, under the entity's policy, often by month.\n\nThe auditor then compares the expectation with the recorded expense and investigates any difference larger than the threshold set for the procedure. A recorded amount well above the expectation can mean the client is still depreciating fully depreciated assets, or took a full year on assets bought during the year.\n\nFor Polar:\n\n| Part of the base | Computation | Expense |\n|---|---|---:|\n| Equipment held all year, less fully depreciated | ($5,400,000 - $400,000) ÷ 10 | $500,000 |\n| July 1 purchase, six months | $1,200,000 ÷ 10 × 6/12 | $60,000 |\n| Expectation | | $560,000 |\n\nPolar recorded $610,000, which is $50,000 above the expectation. Whether that calls for investigation depends on the threshold set for the procedure. See [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
+      "followups": [
+        "What does an implied depreciation rate tell the auditor?",
+        "How would a mid-year disposal change the expectation?",
+        "What could explain a recorded amount above the expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the depreciable base for equipment held all year.** Remove the fully depreciated equipment: $5,400,000 - $400,000 = $5,000,000.\n2. **Depreciate it for a full year.** $5,000,000 ÷ 10 = $500,000.\n3. **Add the July 1 purchase for six months.** $1,200,000 ÷ 10 × 6/12 = $60,000.\n4. **Total the expectation.** $500,000 + $60,000 = $560,000.\n5. **Compare with the recorded amount.** Polar recorded $610,000, $50,000 more. The auditor checks that difference against its threshold and investigates if it is larger.\n\nThe auditor should expect $560,000 of depreciation expense.\n\nOn the exam, do not use the recorded amount as an input. It is what the expectation is tested against.",
+      "followups": [
+        "What if the purchase had gone into service October 1?",
+        "When would the auditor recalculate asset by asset instead?",
+        "How are methods and lives checked for consistency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00720.mcq-explain-choices": 1,
+    "MCQ-AUD-00720.mcq-concept": 1,
+    "MCQ-AUD-00720.mcq-steps": 1
+  }
+}

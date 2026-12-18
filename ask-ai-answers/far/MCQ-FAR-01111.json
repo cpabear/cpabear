@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01111",
+  "hash": "20427d699fe5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. Fixed production overhead belongs in inventory, but when production is abnormally high, the rate per unit is based on actual production so that inventory is not carried above actual cost.\n\n**$160,000.** This is variable costing: 4,000 units × $40 of materials, labor, and variable overhead. It leaves out fixed manufacturing overhead, which GAAP's absorption costing requires in the cost of inventory.\n\n**$240,000.** This is the answer. Variable costs are $1,000,000 ÷ 25,000 = $40 a unit, and fixed overhead is $500,000 ÷ 25,000 = $20 a unit, for $60 a unit. The 4,000 units on hand cost 4,000 × $60 = $240,000.\n\n**$256,000.** This also spreads the $100,000 of selling and administrative expenses over the units produced, adding $4 a unit (4,000 × $64). Those are period costs, expensed as incurred; they do not bring the goods to a saleable condition or location.\n\n**$260,000.** This uses the normal-capacity rate of $500,000 ÷ 20,000 = $25 a unit (4,000 × $65). Applied to 25,000 units, that rate would absorb $625,000 of fixed overhead, $125,000 more than Panda incurred. The normal-capacity rate holds when production is normal or abnormally low; when it is abnormally high, the rate falls to actual production.\n\n| Production level | Fixed overhead rate based on |\n|---|---|\n| Normal or abnormally low | Normal capacity, with any unallocated overhead expensed |\n| Abnormally high | Actual production |",
+      "followups": [
+        "What if Panda had produced only 15,000 units?",
+        "How is unallocated fixed overhead reported?",
+        "Is abnormal spoilage ever included in inventory cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fixed production overhead is assigned to inventory when production departs from normal.\n\nThe idea is that inventory should carry its actual cost of production, and no more. Fixed overhead, such as plant rent and depreciation, is the same whatever the output, so its cost per unit depends on how many units it is spread over. GAAP uses the plant's normal capacity as the yardstick. If output is abnormally low, the rate stays at the normal-capacity rate, and the overhead left unallocated is expensed, so the units do not soak up the cost of idle capacity. If output is abnormally high, the rate is lowered to actual production, so the units do not absorb more fixed overhead than was actually incurred.\n\nPanda's normal capacity is 20,000 units, but it produced 25,000. The normal-capacity rate of $25 would assign $625,000 to production, more than the $500,000 incurred. So the rate drops to $500,000 ÷ 25,000 = $20. With $40 of variable cost, each unit costs $60, and the 4,000 units left at year-end are inventory of $240,000. Selling and administrative expenses never enter inventory.\n\nThe chapter explains this under [What Counts as Inventory](/far/assets/inventory#what-counts-as-inventory).",
+      "followups": [
+        "Why is the cost of idle capacity expensed instead of capitalized?",
+        "What costs besides overhead go into inventory?",
+        "How does variable costing differ from absorption costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01111.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units on hand.** 25,000 produced - 21,000 sold = 4,000 units, with no beginning inventory.\n2. **Compute the variable cost per unit.** ($450,000 + $350,000 + $200,000) ÷ 25,000 = $1,000,000 ÷ 25,000 = $40.\n3. **Choose the fixed overhead base.** Production of 25,000 units is abnormally high against normal capacity of 20,000, so use actual production. The normal-capacity rate would absorb 25,000 × $25 = $625,000, more than the $500,000 incurred.\n4. **Compute the fixed overhead rate.** $500,000 ÷ 25,000 = $20 a unit.\n5. **Add up the unit cost.** $40 + $20 = $60.\n6. **Price the units on hand.** 4,000 × $60 = $240,000. The $100,000 of selling and administrative expenses is a period cost and stays out.\n\nInventory is $240,000. On the exam, compare actual production with normal capacity before you compute any fixed overhead rate.",
+      "followups": [
+        "What would Panda's Year 2 cost of goods sold be?",
+        "What if normal capacity had been 25,000 units?",
+        "Is freight-in part of a manufacturer's inventory cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01111.mcq-explain-choices": 1,
+    "MCQ-FAR-01111.mcq-concept": 1,
+    "MCQ-FAR-01111.mcq-steps": 1
+  }
+}

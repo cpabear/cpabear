@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00401",
+  "hash": "9f7e9232cc05",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a trust receipt loan. Floor planning is built for dealers in costly goods identified one by one, such as boats with hull serial numbers, with the loan on each item repaid when it sells.\n\n**A trust receipt loan.** This is the answer. Kodiak holds each financed boat in trust for the lender and repays that boat's loan from the proceeds when it sells. The serial numbers let the lender check its collateral item by item.\n\n**A blanket inventory lien.** A blanket (floating) lien gives the lender a claim on all of the borrower's inventory, which the borrower may sell freely, without identifying items. It suits many low-cost items and gives the lender the least protection, too little for costly boats tracked one by one.\n\n**A warehouse receipt loan.** Under a warehouse receipt, a third party holds the goods and releases them only with the lender's approval. Boats on a showroom floor must be on hand to show and sell, so this does not fit. It suits staple goods such as grain, lumber, and metals.\n\n**Factoring with recourse.** Factoring sells receivables, not inventory. Kodiak's receivables are small because most buyers pay cash or arrange their own loans, and that fact is in the stem to rule this choice out.",
+      "followups": [
+        "Why do lenders advance less against inventory than receivables?",
+        "When would a field warehouse make sense?",
+        "How is the effective rate on an inventory loan computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three ways to borrow against inventory and the goods each suits.\n\nInventory can secure a loan, as receivables can. The arrangements differ in how much control the lender has over the goods, and that control should fit the goods: the more valuable and identifiable each item is, the more closely the lender can track it.\n\n| Arrangement | How it works | Typical use |\n|---|---|---|\n| Blanket (floating) lien | A claim on all inventory; the borrower sells freely | Many low-cost items; the least protection for the lender |\n| Trust receipt (floor planning) | Specific serial-numbered items held in trust; the loan on each is repaid when it sells | Costly, identifiable goods: cars, boats, appliances |\n| Warehouse receipt | A third party holds the goods and releases them only with the lender's approval | Staple goods such as grain, lumber, and metals; the most protection for the lender |\n\nKodiak's boats are costly, each identified by a hull serial number, must sit on the showroom floor to be sold, and are repaid one by one as they sell. That is floor planning, a trust receipt loan. A warehouse arrangement would keep the boats off the floor, and a blanket lien would give the lender too little control over goods this valuable. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
+      "followups": [
+        "What is a field warehouse?",
+        "Why might a lender insist on a warehouse arrangement?",
+        "How do warehouse fees affect the effective rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00401.mcq-explain-choices": 1,
+    "MCQ-BAR-00401.mcq-concept": 1,
+    "MCQ-BAR-00401.mcq-remember": 1
+  }
+}

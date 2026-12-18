@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00531",
+  "hash": "0fa24da042a7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,500. A married individual who files separately and lived apart from his or her spouse for the entire year gets half of everything: an allowance of up to $12,500, reduced by 50% of modified AGI over $50,000. Cole's allowance is $12,500 - 50% × ($62,000 - $50,000) = $12,500 - $6,000 = $6,500, which is less than the $15,000 loss, so he deducts $6,500.\n\n**$0.** This applies the rule for a spouse filing separately who lived with the other spouse at any time during the year, who gets no allowance at all. Cole and Bree lived apart all year, so Cole gets the reduced allowance.\n\n**$6,500.** This is the answer: the $12,500 allowance less the $6,000 phase-out.\n\n**$12,500.** This takes the separate filer's full allowance with no phase-out, as if the phase-out began at $100,000, where Cole's $62,000 would be under the threshold. For a separate filer it begins at $50,000.\n\n**$15,000.** This uses the $25,000 allowance and the $100,000 threshold that apply to other filers. With Cole's $62,000 under $100,000, a full $25,000 would cover the whole $15,000 loss. A married individual filing separately gets half of each amount.\n\nBree's $40,000 of modified AGI is there to distract. Because they file separately, only Cole's own modified AGI enters his computation. The $15,000 - $6,500 = $8,500 he cannot deduct is suspended.",
+      "followups": [
+        "What if Cole and Bree had filed a joint return?",
+        "At what modified AGI does Cole's allowance disappear?",
+        "What if Cole had lived with Bree in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the $25,000 rental allowance works for married taxpayers. The allowance belongs to the return, not to each spouse, so a married couple cannot double it by filing separately.\n\n| Filing situation | Maximum allowance | Phase-out begins | Gone at |\n|---|---:|---:|---:|\n| Joint return (combined modified AGI) | $25,000 | $100,000 | $150,000 |\n| Separate return, lived apart all year | $12,500 | $50,000 | $75,000 |\n\nIn each case the allowance shrinks by 50% of modified AGI over the threshold, and these amounts are fixed by statute. A spouse who files separately and lived with the other spouse at any time during the year gets no allowance at all. A spouse who lived apart for the entire year gets half of everything.\n\nCole and Bree lived apart for all of 2026 and file separately, so Cole uses the second row with his own modified AGI only: $12,500 - 50% × ($62,000 - $50,000) = $6,500. His $15,000 loss is larger, so he deducts $6,500 and suspends $8,500. Bree's income plays no part in his return. He still needs the usual conditions for the allowance, which he meets by actively participating in managing the condominium he owns. See [The Rental Allowance for Married Taxpayers](/reg/taxation-of-individuals/loss-limitations#the-rental-allowance-for-married-taxpayers).",
+      "followups": [
+        "Does Cole need to own at least 10% of the condominium?",
+        "How does a joint return measure modified AGI?",
+        "What happens to Cole's suspended $8,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00531.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right set of numbers.** Cole is married, files separately, and lived apart from Bree all year, so his allowance is up to $12,500, phased out above $50,000 of modified AGI. Had they lived together at any time, he would get nothing.\n2. **Use Cole's own modified AGI.** $62,000. Bree's $40,000 does not enter a separate return.\n3. **Find the excess.** $62,000 - $50,000 = $12,000.\n4. **Reduce the allowance.** 50% × $12,000 = $6,000, so $12,500 - $6,000 = $6,500.\n5. **Compare with the loss.** The $15,000 loss exceeds $6,500, so Cole deducts $6,500.\n6. **Suspend the rest.** $15,000 - $6,500 = $8,500 carries forward.\n\nThe answer is $6,500.\n\nOn the exam, \"lived apart for all of\" the year is the phrase that unlocks the half-size allowance. Without it, a separate filer gets no allowance at all.",
+      "followups": [
+        "What if Cole's modified AGI were $80,000?",
+        "Would Bree get her own $12,500 allowance?",
+        "What does active participation require of Cole?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00531.mcq-explain-choices": 1,
+    "MCQ-REG-00531.mcq-concept": 1,
+    "MCQ-REG-00531.mcq-steps": 1
+  }
+}

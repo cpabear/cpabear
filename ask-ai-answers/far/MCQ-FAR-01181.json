@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01181",
+  "hash": "540b728bb4c2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,154. Accretion on an exit cost liability unwinds the discount: it is the liability's carrying amount times the credit-adjusted risk-free rate used when the liability was first measured.\n\n**$5,154.** This is the answer. After the Year 2 payment, three payments of $25,000 remain, so the carrying amount at the start of Year 3 is $25,000 × 2.577097 = $64,427. Accretion at the original 8% is $64,427 × 8% = $5,154.\n\n**$6,000.** This takes 8% of the $75,000 of undiscounted payments that remain. The liability is carried at present value, $64,427, and accretion is the growth of that present value, not a percentage of the cash still to be paid.\n\n**$6,443.** This applies Bear's current 10% rate to the $64,427 carrying amount. Under ASC 420, accretion and any revision of the estimated cash flows both use the credit-adjusted risk-free rate from the liability's first measurement, so the change in Bear's rate is ignored.\n\n**$6,624.** This repeats Year 2's accretion, 8% of the original $82,803 liability ($25,000 × 3.312127). The $25,000 Year 2 payment, net of that accretion, reduced the liability to $64,427, so Year 3 accretion is smaller.\n\nThe pattern to remember: accretion falls each year as payments shrink the liability, and the rate never changes from the one used at the cease-use date.",
+      "followups": [
+        "What if the remaining payments were revised upward in Year 3?",
+        "Why is accretion not capitalized as interest?",
+        "How is the liability first measured at the cease-use date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an exit cost liability changes after it is first recognized. A liability measured at present value is smaller than the cash that will be paid. As the payment dates approach, the discount unwinds and the liability grows toward the payments; that growth is accretion expense.\n\nThe rule, under ASC 420: the liability changes for two reasons. The passage of time increases it through accretion expense, which is not interest cost and is never capitalized. A revision of the estimated cash flows is remeasured using the credit-adjusted risk-free rate used when the liability was first measured, whether the estimate rises or falls. Both use the original rate, so a later change in the company's rate affects neither. This differs from an asset retirement obligation, where an increase in the estimate is discounted at the current rate.\n\nApplied to Bear: the liability started at $25,000 × 3.312127 = $82,803 at 8%. Year 2 accretion of $6,624 and the $25,000 payment brought it to $64,427, the present value of the three payments left ($25,000 × 2.577097). Year 3 accretion is $64,427 × 8% = $5,154. The rise in Bear's rate to 10% changes nothing, because the original rate governs.\n\nThe chapter's section on [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities) works a similar contract at 6%.",
+      "followups": [
+        "How would a $5,000 increase in each payment be measured?",
+        "Where is a remeasurement reported in the income statement?",
+        "How does this compare with revising an asset retirement obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01181.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount at the start of Year 3.** Three payments of $25,000 remain, discounted at the original 8%: $25,000 × 2.577097 = $64,427.\n2. **Check by rolling forward.** The original liability is $25,000 × 3.312127 = $82,803; add Year 2 accretion of $82,803 × 8% = $6,624 and subtract the $25,000 payment: $64,427.\n3. **Pick the rate.** Use the original 8%, not the current 10%.\n4. **Compute Year 3 accretion.** $64,427 × 8% = $5,154.\n\nAccretion expense for Year 3 is $5,154. Exam habit: discount the remaining payments at the original rate to get the carrying amount directly, then apply that same rate.",
+      "followups": [
+        "What is the liability at the end of Year 3?",
+        "What if Bear's rate had fallen to 6% instead?",
+        "What entry records the Year 3 accretion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01181.mcq-explain-choices": 1,
+    "MCQ-FAR-01181.mcq-concept": 1,
+    "MCQ-FAR-01181.mcq-steps": 1
+  }
+}

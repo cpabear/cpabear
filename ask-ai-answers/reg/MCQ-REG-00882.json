@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00882",
+  "hash": "d36a5697404f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00882.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $576,000. Modified income is $1,500,000 + $60,000 - $30,000 = $1,530,000. Removing the $90,000 of nonbusiness dividends leaves $1,440,000 of business income, and 40% × $1,440,000 = $576,000. The dividends go to State B, Grizzly's commercial domicile.\n\n**$576,000.** This is the answer. The state income taxes are added back, the U.S. Treasury interest is subtracted, the nonbusiness dividends are removed before apportionment, and nothing is allocated to State A.\n\n**$588,000.** This skips the subtraction for U.S. Treasury interest: 40% × ($1,500,000 + $60,000 - $90,000) = 40% × $1,470,000 = $588,000. States cannot tax interest on U.S. obligations, so it is subtracted.\n\n**$612,000.** This apportions the nonbusiness dividends along with the business income: 40% × $1,530,000 = $612,000. Nonbusiness income is removed before apportionment and allocated to a single state.\n\n**$666,000.** This removes the dividends from the apportionment base but then allocates them to State A: $576,000 + $90,000 = $666,000. Nonbusiness dividends go to the commercial domicile, which is State B.\n\nThe order of the steps matters. Make the state modifications first, then remove nonbusiness income, apportion what is left, and add only the nonbusiness income allocated to the state.",
+      "followups": [
+        "What would State B's taxable income include?",
+        "Does every state make these same modifications?",
+        "What if the dividends were business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00882.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the state modifications to federal taxable income with UDITPA's split between business and nonbusiness income.\n\nIn plain English, a state starts from the federal number, fixes the places where its rules differ, then pulls out income that belongs entirely to one state before dividing the rest by formula. The chapter's five steps:\n\n1. Start with federal taxable income.\n2. Make the state's modifications: add back state income taxes deducted federally, add back interest on other states' bonds, and subtract interest on U.S. obligations.\n3. Remove nonbusiness income to leave apportionable business income.\n4. Apportion the business income using the state's formula.\n5. Add nonbusiness income allocated to the state.\n\n| Step | Grizzly | Running total |\n|---|---:|---:|\n| Federal taxable income | | $1,500,000 |\n| Add back state income taxes | +$60,000 | 1,560,000 |\n| Subtract U.S. Treasury interest | (30,000) | 1,530,000 |\n| Remove nonbusiness dividends | (90,000) | 1,440,000 |\n| Apportion at 40% | | 576,000 |\n| Add nonbusiness income allocated to State A | 0 | $576,000 |\n\nThe dividends are nonbusiness income allocated to the commercial domicile, State B, so State A adds none of them. Grizzly's State A taxable income is $576,000. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "followups": [
+        "Where would nonbusiness rent from real property go?",
+        "Would interest on other states' bonds change the result?",
+        "How would State A's formula produce 40%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00882.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with federal taxable income.** $1,500,000.\n2. **Add back state income taxes.** $1,500,000 + $60,000 = $1,560,000.\n3. **Subtract U.S. Treasury interest.** $1,560,000 - $30,000 = $1,530,000.\n4. **Remove nonbusiness income.** The $90,000 of dividends is nonbusiness: $1,530,000 - $90,000 = $1,440,000 of business income.\n5. **Apportion.** 40% × $1,440,000 = $576,000.\n6. **Add nonbusiness income allocated to State A.** The dividends go to the commercial domicile, State B, so add $0.\n\nThe answer is $576,000.\n\nOn the exam, check the commercial domicile before step 6. Here it is State B, not the state you are computing, so the dividends leave the computation for good.",
+      "followups": [
+        "What if Grizzly were domiciled in State A?",
+        "What if the Treasury interest were $50,000?",
+        "What if State A's percentage were 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00882.mcq-explain-choices": 1,
+    "MCQ-REG-00882.mcq-concept": 1,
+    "MCQ-REG-00882.mcq-steps": 1
+  }
+}

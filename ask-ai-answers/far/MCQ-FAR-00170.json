@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00170",
+  "hash": "5407657f7993",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. The table of recurring fair value measurements lists only items carried at fair value in the balance sheet, by level. Of Polar's three assets, only the available-for-sale debt securities are both measured at fair value and valued with Level 2 inputs.\n\n**$200,000.** This is the answer. The AFS debt securities are measured at fair value, $200,000, using Level 2 inputs, so they fill the Level 2 column of the table.\n\n**$350,000.** This adds the listed equity securities: $200,000 + $150,000. They are in the table, but their unadjusted quoted prices in an active market are Level 1 inputs, so they appear in the Level 1 column.\n\n**$490,000.** This adds the held-to-maturity securities' fair value: $200,000 + $290,000. Their fair value is a Level 2 measurement, but they are carried at amortized cost, not measured at fair value. As a public business entity, Polar discloses their $290,000 fair value separately, in the disclosure for instruments not measured at fair value, not in the recurring table.\n\n**$500,000.** This adds the held-to-maturity securities at their $300,000 amortized cost: $200,000 + $300,000. Amortized cost is not a fair value measurement at all, so it has no place in a table organized by fair value level.\n\nThe held-to-maturity securities are the trap: they have a Level 2 fair value, which tempts candidates to add them to the Level 2 column. The level matters only once an item belongs in the table, and only items measured at fair value do.",
+      "followups": [
+        "Where does Polar disclose the HTM securities' fair value?",
+        "Would a private company disclose the $290,000 at all?",
+        "What would the Level 1 column total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two fair value disclosures from the chapter: the hierarchy table for items measured at fair value, and the separate fair value disclosure for instruments carried at amortized cost.\n\n**The recurring table.** For assets and liabilities measured at fair value on a recurring basis, ASC 820 requires disclosure of where each measurement falls in the hierarchy: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs), or Level 3 (unobservable inputs). Only items carried at fair value in the balance sheet belong here.\n\n**The separate disclosure.** For financial instruments carried at amortized cost, such as held-to-maturity debt securities, ASC 825 requires a public business entity to disclose fair value, with its level, separately from that table. The instrument stays at amortized cost on the balance sheet.\n\nPolar's three assets sort like this:\n\n| Asset | In the recurring table? | Column | Amount |\n|---|---|---|---:|\n| Listed equity securities | Yes | Level 1 | $150,000 |\n| AFS debt securities | Yes | Level 2 | $200,000 |\n| Held-to-maturity debt securities | No, disclosed separately | (Level 2, $290,000 fair value) | |\n\nThe Level 2 column of the recurring table holds only the AFS debt securities, $200,000. The held-to-maturity securities stay at their $300,000 amortized cost, and their $290,000 fair value appears in the separate disclosure. See [Fair Value Disclosed for Instruments at Amortized Cost](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-disclosed-for-instruments-at-amortized-cost).",
+      "followups": [
+        "Would Level 3 items need extra disclosure here?",
+        "Are bonds payable included in the separate disclosure?",
+        "Does the $10,000 gap on the HTM securities hit earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00170.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the items measured at fair value.** The listed equity securities and the AFS debt securities are measured at fair value in the balance sheet. The held-to-maturity securities are at amortized cost, so they are not in the table.\n2. **Sort the table items by level.** Listed equity securities: Level 1, $150,000. AFS debt securities: Level 2, $200,000.\n3. **Total the Level 2 column.** $200,000.\n4. **Place the held-to-maturity securities.** Their $290,000 fair value, a Level 2 measurement, is disclosed separately for instruments not measured at fair value, because Polar is a public business entity.\n\nThe answer is $200,000.\n\nOn the exam, ask two questions in order: is the item measured at fair value in the balance sheet, and only then, what level is it? An item that fails the first question never reaches the table.",
+      "followups": [
+        "What if the HTM securities were reclassified as AFS?",
+        "What would the total of the recurring table be?",
+        "What if the equity securities were valued from similar stocks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00170.mcq-explain-choices": 1,
+    "MCQ-FAR-00170.mcq-concept": 1,
+    "MCQ-FAR-00170.mcq-steps": 1
+  }
+}

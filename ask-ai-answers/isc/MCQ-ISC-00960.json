@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00960",
+  "hash": "1053a3857dfe",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00960.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a physical DFD of the current process. A walkthrough observes how the process is carried out today, and a physical DFD is the model that records exactly that: the people, documents, media, and files, workarounds included.\n\n**A physical DFD of the current process.** This is the answer. Its processes are named for the people, departments, or programs that perform them, and its flows and stores name the actual documents, media, and files, such as an invoice PDF arriving by email or a spreadsheet kept on the side. The auditor can set each observation beside it and see where practice and documentation differ.\n\n**A logical DFD of accounts payable.** A logical DFD shows what the process must do, such as \"Record invoice\" writing to \"Open payables,\" with nothing about who does the work or with what technology. That makes it the right start for a redesign, but it gives the auditor nothing to compare her observations of people, files, and workarounds against.\n\n**A context diagram of accounts payable.** A context diagram shows the whole process as one process, numbered 0, with the external entities around it. It marks the boundary but shows no internal steps, people, or files, so it is far too coarse for a walkthrough.\n\n**A physical DFD of the planned new process.** This is physical, but it describes how the redesigned process will be performed, not how the process runs today. The walkthrough observes the current process.\n\n| Model | Shows | Best use |\n|---|---|---|\n| Current physical DFD | How the process runs today, by whom, with what | Compare with a walkthrough |\n| Logical DFD | What the process must do | Start a redesign |\n| New physical DFD | How the redesigned process will run | Carry out the redesign |",
+      "followups": [
+        "How do analysts turn a physical DFD into a logical one?",
+        "Why does a side spreadsheet have no place on a logical DFD?",
+        "How would a physical DFD label the invoice-matching process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00960.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between logical and physical DFDs and when each is used. The idea: a process can be described by what it does or by how it is done today, and each description serves a different job.\n\nA **logical DFD** shows what the process does. Each process is named for its business activity (\"Record invoice,\" \"Match invoice\") and each data store for the data it holds (\"Open payables\"), with nothing about who does the work or with what technology. A **physical DFD** shows how the process is carried out now: processes named for the people, departments, or programs that perform them (\"AP clerk,\" \"ERP match program\"), and flows and stores named for the actual documents, media, and files (\"Invoice PDF by email,\" \"Invoice spreadsheet\").\n\nThe rule for choosing: a physical DFD records the current implementation, workarounds included, so it is the one to compare with what a walkthrough observes. A logical DFD states what must happen without assuming today's people, forms, or systems, so it is the one to start from when redesigning. Analysts often draw the current physical DFD, strip it down to the logical one, improve the logical design, and then decide how each process will be performed, which gives the new physical DFD.\n\nApplied to Panda: the auditor will observe how invoices arrive, who handles them, and which files are used, including workarounds. Only the current physical DFD describes those things, so it is her point of comparison. The logical DFD and the new physical DFD serve the redesign, and the context diagram is too coarse.\n\nSee [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).",
+      "followups": [
+        "Which DFD should a redesign team start from?",
+        "Why do analysts strip a physical DFD to a logical one?",
+        "How would a workaround show on a physical DFD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00960.mcq-explain-choices": 1,
+    "MCQ-ISC-00960.mcq-concept": 1
+  }
+}

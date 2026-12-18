@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00643",
+  "hash": "a643d26462ee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00643.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000. In evaluating a PPS sample, a misstatement in an item at least as large as the interval is used as found, and a misstatement in a smaller item is projected as its tainting percentage times the interval.\n\n**$7,000.** This is the misstatement actually found: $4,000 + $2,000 + $1,000. In PPS, an item smaller than the interval stands for the whole interval it was drawn from, so its misstatement has to be projected, not just added.\n\n**$14,500.** This projects Customer A too: $4,000 ÷ $64,000 = 6.25%, and 6.25% × $40,000 = $2,500, plus $10,000 for B and $2,000 for C. A's $64,000 balance is larger than the $40,000 interval, so every dollar of it was effectively tested, and its $4,000 is used as found.\n\n**$16,000.** This is the answer. Customer A: $4,000, as found. Customer B: $2,000 ÷ $8,000 = 25% tainting, and 25% × $40,000 = $10,000. Customer C: $1,000 ÷ $20,000 = 5%, and 5% × $40,000 = $2,000. Total: $4,000 + $10,000 + $2,000 = $16,000.\n\n**$136,000.** This adds basic precision, 3.00 × $40,000 = $120,000, to the $16,000 projection. Basic precision is part of the allowance for sampling risk that goes into the upper misstatement limit, not part of the projected misstatement.\n\nCustomer B shows why tainting matters: its $2,000 error projects to $10,000, more than twice A's $4,000, because 25% of an $8,000 balance stands for 25% of a $40,000 interval. The reliability factor and the $120,000 tolerable misstatement are not needed for the projection; they come in when the auditor computes the upper misstatement limit.",
+      "followups": [
+        "What is the upper misstatement limit for this sample?",
+        "Why does Customer A get no incremental allowance?",
+        "Why can't the auditor accept the balance here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00643.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how misstatements found in a PPS sample are projected to the population. Because PPS selects dollars, each sampled item stands for the interval of dollars it was drawn from, unless the item is so large that all of its dollars were effectively tested.\n\nThe rule turns on comparing each item with the sampling interval:\n\n| Item's recorded amount | Projected misstatement |\n|---|---|\n| At least the interval | The misstatement as found |\n| Less than the interval | Tainting % (misstatement ÷ recorded amount) × interval |\n\nFor Kodiak Partners, with a $40,000 interval:\n\n| Customer | Recorded | Misstatement | Tainting | Projected |\n|---|---:|---:|---|---:|\n| A | $64,000 | $4,000 | Not used (item exceeds interval) | $4,000 |\n| B | $8,000 | $2,000 | 25% | $10,000 |\n| C | $20,000 | $1,000 | 5% | $2,000 |\n| Total | | $7,000 | | $16,000 |\n\nThe $16,000 is the auditor's best estimate of misstatement in the population, but it is only a point estimate. To get the upper misstatement limit, the auditor adds basic precision (3.00 × $40,000 = $120,000) and an incremental allowance. Basic precision alone already equals the $120,000 tolerable misstatement, so the limit will exceed it, and the auditor cannot accept the balance as recorded without further work. See [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
+      "followups": [
+        "How is the incremental allowance computed for B and C?",
+        "Why is tainting measured against the recorded amount?",
+        "What can the auditor do when the limit exceeds tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00643.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare each item with the $40,000 interval.** A ($64,000) is larger; B ($8,000) and C ($20,000) are smaller.\n2. **Use A's misstatement as found.** $64,000 - $60,000 = $4,000.\n3. **Compute B's tainting and projection.** $8,000 - $6,000 = $2,000; $2,000 ÷ $8,000 = 25%; 25% × $40,000 = $10,000.\n4. **Compute C's tainting and projection.** $20,000 - $19,000 = $1,000; $1,000 ÷ $20,000 = 5%; 5% × $40,000 = $2,000.\n5. **Add them.** $4,000 + $10,000 + $2,000 = $16,000.\n6. **Set aside what the projection does not use.** The 3.00 reliability factor and the $120,000 tolerable misstatement come in only when the auditor computes the upper misstatement limit.\n\nThe total projected misstatement is $16,000.\n\nOn the exam, check whether the question asks for projected misstatement or the upper misstatement limit. Projected misstatement stops at step 5; the limit adds basic precision and the incremental allowance.",
+      "followups": [
+        "What if Customer A's balance were $30,000 instead?",
+        "What would B project to with a $50,000 interval?",
+        "Why is the interval used rather than the sample size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00643.mcq-explain-choices": 1,
+    "MCQ-AUD-00643.mcq-concept": 1,
+    "MCQ-AUD-00643.mcq-steps": 1
+  }
+}

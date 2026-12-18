@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01791",
+  "hash": "c61b8c55944b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is bonds payable that mature over the next ten years. Fund balance and net position use different measurement focuses, and only net position includes long-term liabilities.\n\n**Bonds payable that mature over the next ten years.** This is the answer. Governmental funds measure current financial resources on the modified accrual basis, so they report no capital assets or long-term liabilities. The government-wide statements measure economic resources on the accrual basis, so the bonds are a liability of governmental activities and reduce net position. They never touch governmental fund balances.\n\n**Supplies inventory under the consumption method.** Under the consumption method, the general fund reports the inventory as an asset with an equal amount of nonspendable fund balance. The government-wide statements report it too, within unrestricted net position, because only its form, not an outside party, limits it.\n\n**Unspent state grant cash restricted to road repairs.** Cash is a current financial resource, so it is in both measures: restricted fund balance in the general fund and restricted net position in the government-wide statements.\n\n**Amounts the board committed to parks by ordinance.** Committed amounts are part of fund balance. Net position has no committed component, so in the government-wide statements they are part of unrestricted net position, but they are still in both measures.\n\n| Item | In fund balance? | In net position? |\n|---|---|---|\n| Long-term bonds payable | No | Yes |\n| Supplies inventory | Yes (nonspendable) | Yes (unrestricted) |\n| Restricted grant cash | Yes (restricted) | Yes (restricted) |\n| Committed amounts | Yes (committed) | Yes (unrestricted) |",
+      "followups": [
+        "How is permanent fund principal reported in net position?",
+        "Are capital assets also left out of fund balance?",
+        "Why is committed fund balance unrestricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fund balance differs from net position. The idea: they answer different questions. Fund balance asks what current financial resources a governmental fund has available; net position asks what the government as a whole owns and owes over the long term.\n\nThe rule:\n\n| | Fund balance | Net position |\n|---|---|---|\n| Measurement focus and basis | Current financial resources, modified accrual | Economic resources, accrual |\n| Capital assets and long-term liabilities | Excluded | Included |\n| Components | Nonspendable, restricted, committed, assigned, unassigned | Net investment in capital assets, restricted, unrestricted |\n\nCommitted and assigned fund balance become unrestricted net position, because a constraint the government imposes on itself is not a restriction. Inventory and prepaid items are unrestricted too, while permanent fund principal is restricted net position, reported as nonexpendable.\n\nApplied to Polar County: the bonds payable are a long-term liability, so they appear only in the government-wide statements and reduce the net position of governmental activities. The inventory, the grant cash, and the committed amounts are in both measures, under different labels.\n\nThe chapter compares the two in [Fund Balance vs. Net Position](/bar/governmental-transactions-and-items/fund-balances-and-components#fund-balance-vs-net-position).",
+      "followups": [
+        "Which net position component includes capital assets?",
+        "Is nonspendable fund balance always unrestricted net position?",
+        "How does assigned fund balance appear in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01791.mcq-explain-choices": 1,
+    "MCQ-BAR-01791.mcq-concept": 1
+  }
+}

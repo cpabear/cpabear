@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00627",
+  "hash": "7bea6b45abf6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00627.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500; $0. The $2,500 that paid his wife's dental bills is excluded, because an HSA pays a spouse's qualified medical expenses tax free. The $3,500 used for the roof is income, but Ted is 67, so it bears no additional tax.\n\n**$0; $0.** This is the draft's treatment, as if every HSA distribution after 65 were tax free. At 65 the additional tax ends, but a distribution not used for qualified medical expenses is still income.\n\n**$3,500; $0.** This is the answer: $6,000 - $2,500 = $3,500 of income, with no additional tax.\n\n**$3,500; $700.** This applies the 20% additional tax: 20% × $3,500. It does not apply once the account holder is 65 or older.\n\n**$6,000; $0.** This treats the wife's dental bills as nonqualified. HSA distributions are excluded when they pay the medical expenses of the account holder's spouse or dependents, not just the account holder's own.\n\nThe correction adds $3,500 of income on Schedule 1 and no additional tax.",
+      "followups": [
+        "Does Ted's age affect the $2,500 at all?",
+        "Where does the $3,500 go on the return?",
+        "What if the roof money had paid Ted's own bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00627.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes for an HSA once the account holder reaches 65, and what does not.\n\nAn HSA distribution is excluded to the extent it pays qualified medical expenses of the account holder, his or her spouse, or dependents. The rest is income, and it also bears a 20% additional tax unless the account holder is 65 or older, disabled, or has died.\n\nSo turning 65 removes only the additional tax:\n\n| Account holder | Distribution for qualified medical expenses | Distribution for anything else |\n|---|---|---|\n| Under 65, not disabled | Excluded | Income, plus the 20% additional tax |\n| 65 or older | Excluded | Income, with no additional tax |\n\nTed is 67. His $6,000 splits into $2,500 for his wife's dental bills, a spouse's qualified medical expenses, which are excluded, and $3,500 for the roof, which is income on Schedule 1. Because he is 65 or older, there is no additional tax. The draft's mistake was to treat age 65 as making the whole account tax free. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
+      "followups": [
+        "What if Ted were disabled at 60?",
+        "Whose expenses can Ted's HSA pay tax free?",
+        "Does the HSA exception age match the IRA's 59½?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00627.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the Form 1099-SA total.** $6,000.\n2. **Match the receipts.** $2,500 paid Ted's wife's dental bills, a spouse's qualified medical expenses: excluded.\n3. **Find the nonqualified part.** $6,000 - $2,500 = $3,500 for the roof: included in gross income.\n4. **Test the additional tax.** Ted is 67, so the 20% additional tax does not apply.\n5. **Answer in the order asked.** $3,500; $0.\n\nForm 8889 shows the split, and the $3,500 goes on Schedule 1.\n\nOn the exam, treat age 65 as a half-exception for HSAs: it removes the 20% additional tax, not the income tax.",
+      "followups": [
+        "What if only $1,000 had paid the dental bills?",
+        "What if Ted were 63?",
+        "Is the $3,500 subject to the 10% IRA additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00627.mcq-explain-choices": 1,
+    "MCQ-REG-00627.mcq-concept": 1,
+    "MCQ-REG-00627.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01585",
+  "hash": "784ef14da132",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $850,000. In a highly inflationary economy, ASC 830 overrides the indicators: the subsidiary's statements are remeasured as if the dollar were its functional currency, so the building, a nonmonetary asset, keeps the rate from when it was bought.\n\n**$170,000.** This translates the net building, LCU 17,000,000, at the $0.01 current rate, the current rate method that the indicators alone would call for. Cumulative inflation of 150% over three years makes the economy highly inflationary, so the statements are remeasured instead. The $170,000 is the \"disappearing plant\" that remeasurement exists to prevent.\n\n**$340,000.** This uses the Year 3 average rate of $0.02. The average rate is for revenues and most expenses, never for a fixed asset on the balance sheet.\n\n**$850,000.** This is the answer. Depreciation is LCU 20,000,000 ÷ 20 = LCU 1,000,000 a year, so after three years the net carrying amount is LCU 17,000,000. At the $0.05 historical rate, that is $850,000: the building's $1,000,000 dollar cost less three years of depreciation at $50,000 a year.\n\n**$1,000,000.** This is the building's dollar cost, LCU 20,000,000 × $0.05, with no depreciation. Accumulated depreciation follows the building, so three years of it, LCU 3,000,000, are deducted at the same historical rate.",
+      "followups": [
+        "How is cumulative inflation over three years computed?",
+        "What happens to the CTA when an economy becomes highly inflationary?",
+        "What rate applies to the building's depreciation expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the highly inflationary economy override in ASC 830.\n\nThe idea: translation at the current rate works only when the functional currency holds its value. In a country with very high inflation, the local currency loses value fast, and translating a building at the current rate would shrink its dollar amount because of the currency alone. Remeasurement keeps the building at its historical dollar cost.\n\nThe rule: an economy is highly inflationary when cumulative inflation over a three-year period is approximately 100% or more, with the annual rates compounded. The statements of a foreign entity in such an economy are remeasured as if the reporting currency were its functional currency, using the temporal method, whatever the indicators say, and the remeasurement gain or loss goes to net income.\n\nApplied here: cumulative inflation of 150% makes the economy highly inflationary, so the indicators that point to the LCU are overridden. The building is nonmonetary and keeps its $0.05 historical rate. Its net carrying amount after three years is LCU 20,000,000 - LCU 3,000,000 = LCU 17,000,000, and LCU 17,000,000 × $0.05 = $850,000. At the current rate it would be only $170,000, the \"disappearing plant\" problem.\n\nSee [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "followups": [
+        "Is the 100% threshold a bright line?",
+        "What happens when the economy stops being highly inflationary?",
+        "Where does the remeasurement gain or loss go here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01585.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the economy.** Cumulative three-year inflation is 150%, above about 100%, so the economy is highly inflationary.\n2. **Pick the method.** The indicators are overridden: remeasure as if the dollar were the functional currency, under the temporal method.\n3. **Classify the building.** It is nonmonetary, so it keeps the rate from when it was bought, $0.05.\n4. **Compute the net carrying amount in LCU.** Depreciation: LCU 20,000,000 ÷ 20 = LCU 1,000,000 a year. After three years: LCU 20,000,000 - LCU 3,000,000 = LCU 17,000,000.\n5. **Remeasure.** LCU 17,000,000 × $0.05 = $850,000.\n\nThe building is reported at $850,000. Exam habit: check for high inflation before weighing the indicators, because the override wins.",
+      "followups": [
+        "What is the Year 3 depreciation expense in dollars?",
+        "How would a cash balance be remeasured here?",
+        "Would the answer change if inflation compounded to only 60%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01585.mcq-explain-choices": 1,
+    "MCQ-BAR-01585.mcq-concept": 1,
+    "MCQ-BAR-01585.mcq-steps": 1
+  }
+}

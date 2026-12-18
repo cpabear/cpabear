@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00768",
+  "hash": "6e80a4ccd9a0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000: straight-line lease income of $230,000 for Years 1 and 2, less the $210,000 of payments received.\n\n**$0.** This recognizes lease income as the payments are received. In an operating lease, lease income is straight-line, $460,000 ÷ 4 = $115,000 a year, so in the early years income runs ahead of the rising payments, and the difference builds a receivable.\n\n**$5,000.** This is only the Year 2 difference, $115,000 - $110,000. The receivable is cumulative, so it also carries forward the $15,000 difference from Year 1.\n\n**$15,000.** This is only the Year 1 difference, $115,000 - $100,000. Year 2 lease income also exceeded the Year 2 payment, by $5,000, adding to the balance.\n\n**$20,000.** This is the answer. Through Year 2, Kodiak has recognized 2 × $115,000 = $230,000 of lease income and received $100,000 + $110,000 = $210,000, so the receivable is $230,000 - $210,000 = $20,000.\n\nThe $8,000 commission and the $50,000 of depreciation are there to distract. The commission is deferred and expensed over the term, and depreciation is a separate expense; neither touches the deferred rent receivable.",
+      "followups": [
+        "What is the receivable at the end of Year 3?",
+        "What net income does Kodiak report from the lease in Year 1?",
+        "What if collection of the payments were not probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what straight-line lease income does to an operating lessor's balance sheet when the payments rise.\n\nThe idea: Panda pays for four years of use with payments that climb each year, but each year's use of the warehouse is worth the same. So Kodiak recognizes the same income every year. In the early years, that income is more than the cash it collects, and the gap is rent Kodiak has earned but not yet received. In the later years, the larger payments collect it.\n\nThe rule: in an operating lease, the lessor recognizes lease income on a straight-line basis over the lease term, even if the payments are uneven. The cumulative difference between income recognized and payments received is a deferred rent receivable (or, if payments run ahead, a liability).\n\n| Year | Payment | Lease income | Change in receivable | Ending receivable |\n|---|--:|--:|--:|--:|\n| 1 | $100,000 | $115,000 | $15,000 | $15,000 |\n| 2 | 110,000 | 115,000 | 5,000 | 20,000 |\n| 3 | 120,000 | 115,000 | (5,000) | 15,000 |\n| 4 | 130,000 | 115,000 | (15,000) | 0 |\n\nThe Year 2 entry:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 110,000\nDr. Deferred Rent Receivable[a] 5,000\nCr. Lease Income[r] 115,000\n```\n\nAt December 31, Year 2, the receivable is $20,000. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "followups": [
+        "What if the payments declined each year instead?",
+        "How is the $8,000 commission expensed each year?",
+        "Why doesn't Kodiak derecognize the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00768.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the payments.** $100,000 + $110,000 + $120,000 + $130,000 = $460,000.\n2. **Compute straight-line income.** $460,000 ÷ 4 = $115,000 a year.\n3. **Income through Year 2.** 2 × $115,000 = $230,000.\n4. **Cash through Year 2.** $100,000 + $110,000 = $210,000.\n5. **Compute the receivable.** $230,000 - $210,000 = $20,000.\n\nThe answer is $20,000.\n\nOn the exam, a deferred rent balance is always cumulative: income recognized to date less cash received to date, not one year's difference.",
+      "followups": [
+        "What lease income does Kodiak report in Year 3?",
+        "What would the balance be after Year 4?",
+        "What if Panda paid $115,000 every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00768.mcq-explain-choices": 1,
+    "MCQ-BAR-00768.mcq-concept": 1,
+    "MCQ-BAR-00768.mcq-steps": 1
+  }
+}

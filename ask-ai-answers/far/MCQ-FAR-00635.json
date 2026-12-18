@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00635",
+  "hash": "b43a9ebaafd4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A subsidiary in legal reorganization under the control of a bankruptcy court.\" Owning more than 50% of the voting stock only presumes control. Bear leaves a majority-owned subsidiary out of its consolidated statements only when control does not actually rest with Bear.\n\n**A subsidiary in legal reorganization under the control of a bankruptcy court.** This is the answer. While the subsidiary is in legal reorganization, the court, not the majority owner, directs its affairs. The presumption of control fails, so Bear does not consolidate it.\n\n**A finance subsidiary whose business is unlike Bear's manufacturing business.** This treats a different line of business as a reason to exclude. It is not one: Bear still controls the finance subsidiary, and a parent consolidates every entity it controls, whatever that entity does.\n\n**A subsidiary that Bear has formally committed to sell within the next year.** A plan to sell does not end control. Until the sale closes, Bear still controls the subsidiary, so it is consolidated, with its assets and liabilities presented as held for sale.\n\n**A subsidiary whose recent losses have made its noncontrolling interest negative.** Losses change the amounts, not who is in control. They are attributed to the noncontrolling interest even when they drive its balance below zero, and the subsidiary is consolidated as usual.\n\nThe three wrong choices describe a subsidiary's business, its future, and its results. None of them takes control away from Bear. The only exceptions the chapter names are a subsidiary in legal reorganization or bankruptcy and one under foreign exchange restrictions, controls, or other government-imposed uncertainties so severe that they cast significant doubt on the parent's ability to control it.",
+      "followups": [
+        "What about a subsidiary under strict foreign exchange controls?",
+        "Does a large noncontrolling interest ever prevent consolidation?",
+        "Can a parent consolidate without owning a majority of voting stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Consolidated statements present a parent and the entities it controls as one economic entity, so the question to ask about any subsidiary is simple: does the parent control it?\n\nUnder the voting interest model, control is presumed when the parent owns more than 50% of the outstanding voting stock. The presumption usually holds, and it is not overcome by anything about the subsidiary itself. A subsidiary whose business differs from the parent's, one with a large or negative noncontrolling interest, and one the parent plans to sell are all still consolidated.\n\nThe presumption fails only when control does not rest with the majority owner:\n\n- The subsidiary is in legal reorganization or bankruptcy.\n- It operates under foreign exchange restrictions, controls, or other government-imposed uncertainties so severe that they cast significant doubt on the parent's ability to control it.\n\nIn both cases someone else, a court or a foreign government, effectively holds the power that ownership would normally give Bear. A subsidiary in legal reorganization under the control of a bankruptcy court is the textbook case, so it is the one Bear leaves out. The other three are controlled by Bear and are consolidated in full, with 100% of their assets, liabilities, revenues, and expenses. See [When Consolidation Is Required](/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required).",
+      "followups": [
+        "What method applies to a 30% voting interest?",
+        "Why does a negative noncontrolling interest not matter?",
+        "What is the variable interest entity model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00635.mcq-explain-choices": 1,
+    "MCQ-FAR-00635.mcq-concept": 1,
+    "MCQ-FAR-00635.mcq-remember": 1
+  }
+}

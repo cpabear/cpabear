@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00500",
+  "hash": "5012bd6141fc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00500.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000. Pat bought the stock after July 4, 2025, so the expanded §1202 rules apply, and she held it at least 4 years but less than 5, which gives a 75% exclusion of her $8,000,000 gain.\n\n**$0.** This applies the rule for stock acquired on or before July 4, 2025, which allows an exclusion only after the stock is held more than 5 years. Pat bought her stock on September 1, 2025, after that date, so the new partial exclusions apply before the five-year mark.\n\n**$4,000,000.** This is the 50% exclusion: 50% × $8,000,000 = $4,000,000. Fifty percent is the tier for stock held at least 3 years. Pat held hers from September 1, 2025, to March 1, 2030, four and a half years, which reaches the 75% tier.\n\n**$6,000,000.** This is the answer. Her gain is $9,000,000 - $1,000,000 = $8,000,000, and 75% × $8,000,000 = $6,000,000 is excluded. The other $2,000,000 is taxable.\n\n**$8,000,000.** This is the 100% exclusion, which requires holding the stock at least 5 years, until September 1, 2030. Pat sold six months short of that.\n\nThe per-company limit on excludable gain is in the stem only to take it off the table: the gain is well under it, so it does not cut the exclusion.",
+      "followups": [
+        "What if Pat had waited until September 2030?",
+        "Could stock of an S corporation qualify?",
+        "What if Pat got the stock for property, not cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00500.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the expanded §1202 exclusion, one of the OBBBA changes that move the choice of entity toward a C corporation.\n\nThe idea: Congress lets a noncorporate investor exclude part or all of the gain on stock of a qualified small business, to reward investment in new companies. Before OBBBA, stock had to be held more than 5 years before any of the gain could be excluded. For qualified small business stock acquired after July 4, 2025, the exclusion now builds up in steps:\n\n| Holding period | Gain excluded |\n|---|---:|\n| Less than 3 years | 0% |\n| At least 3 years | 50% |\n| At least 4 years | 75% |\n| At least 5 years | 100% |\n\nThe per-company cap on excludable gain and the gross assets limit are also higher. Only stock issued by a C corporation qualifies, which is why founders expecting a large sale may accept the second tax on dividends to get the exclusion.\n\nPat acquired her Panda Industries stock on September 1, 2025, after the cutoff, and sold it on March 1, 2030. Her fourth anniversary was September 1, 2029, and her fifth would have been September 1, 2030, so she falls in the 75% tier. Her gain is $9,000,000 - $1,000,000 = $8,000,000, and she excludes 75% × $8,000,000 = $6,000,000. Had Panda been an S corporation or a partnership, none of the gain could be excluded. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
+      "followups": [
+        "Why does only C corporation stock qualify for §1202?",
+        "Can an LLC that incorporates later issue qualifying stock?",
+        "Why would founders accept a second tax for this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00500.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check the acquisition date.** September 1, 2025, is after July 4, 2025, so the partial exclusions of 50%, 75%, and 100% apply.\n2. **Measure the holding period.** From September 1, 2025: 3 years ends September 1, 2028; 4 years ends September 1, 2029; 5 years would end September 1, 2030. A March 1, 2030, sale is past 4 years but short of 5.\n3. **Pick the tier.** At least 4 years but less than 5: 75%.\n4. **Compute the gain.** $9,000,000 - $1,000,000 = $8,000,000.\n5. **Apply the exclusion.** 75% × $8,000,000 = $6,000,000 excluded; $8,000,000 - $6,000,000 = $2,000,000 taxable.\n6. **Check the cap.** The stem says the gain is well under the per-company limit, so nothing more is cut.\n\nAnswer: $6,000,000.\n\nOn the exam, count anniversaries from the purchase date rather than subtracting years in your head. A sale a few months before an anniversary drops to the lower tier.",
+      "followups": [
+        "What if Pat sold on August 1, 2028?",
+        "Is the 75% exclusion figured on gain or sale price?",
+        "What if Pat's stock had been bought in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00500.mcq-explain-choices": 2,
+    "MCQ-TCP-00500.mcq-concept": 2,
+    "MCQ-TCP-00500.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01281",
+  "hash": "de2327d9b4f1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is finance lease, because the payments are worth 95% of fair value. A lease is a finance lease if it meets any one of the five criteria, and here the present value of the payments, discounted correctly as an annuity due, passes the 90% test.\n\n**Operating lease, 88% of fair value.** This discounts the payments with the ordinary annuity factor: $22,000 × 3.992710 = $87,840, or 88% of $100,000. But Bear pays each January 1, starting at commencement, so the payments are an annuity due. The wrong factor understates the present value and flips the result.\n\n**Operating lease, term 62.5% of the economic life.** Five years is 62.5% of the eight-year remaining economic life, short of the 75% commonly used, so the economic life test is not met. But failing one criterion settles nothing: meeting any single criterion makes a lease a finance lease.\n\n**Finance lease, purchase option.** The purchase option criterion requires an option Bear is reasonably certain to exercise. An option to buy at fair value at the end of the lease gives Bear no economic reason to exercise it, so it does not count.\n\n**Finance lease, 95% of fair value.** This is the answer: $22,000 × 4.312127 = $94,867, which is 94.9% of the $100,000 fair value, above the 90% threshold.\n\n| Criterion | Bear's facts | Met? |\n|---|---|---|\n| Ownership transfer | Title stays with the lessor | No |\n| Written purchase option | Option at fair value | No |\n| Ninety percent | $94,867 is 94.9% of fair value | Yes |\n| Economic life | 5 of 8 years, 62.5% | No |\n| Specialized asset | Standard model | No |",
+      "followups": [
+        "How would a residual value guarantee change the 90% test?",
+        "What if the purchase price were far below expected fair value?",
+        "When is the economic life test skipped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests lease classification. Classification asks whether the lessee has, in substance, bought the asset. If it has, the lease is a finance lease; if not, an operating lease. Both put a right-of-use asset and a lease liability on the balance sheet, but they report the cost differently.\n\nThe rule: a lessee classifies a lease as a finance lease if it meets any one of the five OWNES criteria:\n\n- Ownership transfers to the lessee by the end of the lease.\n- A purchase option exists that the lessee is reasonably certain to exercise.\n- The present value of the lease payments, plus any residual value the lessee guarantees, is at least 90% of fair value.\n- The lease term is at least 75% of the remaining economic life.\n- The asset is so specialized that it has no alternative use to the lessor.\n\nMeeting none makes it an operating lease.\n\nApplied to Bear: title stays with the lessor, the fair value purchase option gives no reason to expect exercise, the term is 62.5% of the economic life, and the machine is a standard model. The 90% test decides it. Payments are due at the start of each year, so the present value uses the annuity due factor: $22,000 × 4.312127 = $94,867, or 94.9% of the $100,000 fair value. One criterion is met, so the lease is a finance lease.\n\nThe chapter's table is in [Classification: Finance vs. Operating Lease (OWNES)](/far/special-topics-and-transactions/lease-accounting#classification-finance-vs-operating-lease-ownes).",
+      "followups": [
+        "Are 90% and 75% exact rules or common thresholds?",
+        "How would Bear's expense differ under an operating lease?",
+        "Which discount rate does a lessee use in the 90% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01281.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember **OWNES**: Ownership, Written purchase option, Ninety percent, Economic life, Specialized asset. Each asks whether the lessee has effectively bought the asset, and **one yes is enough** for a finance lease.\n\nThe trap in this question is the timing behind the Ninety percent test. Match the factor to when the payments come:\n\n| Payments due | Factor |\n|---|---|\n| End of each period | Ordinary annuity |\n| Start of each period, the first at commencement | Annuity due |\n\nBear pays each January 1, starting at commencement, so the annuity due factor gives $94,867, 94.9% of fair value. The ordinary factor gives only 88% and would wrongly point to an operating lease.",
+      "followups": [
+        "What does the written purchase option criterion require?",
+        "Does a fair value purchase option ever count?",
+        "What if Bear also guaranteed a residual value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01281.mcq-explain-choices": 1,
+    "MCQ-FAR-01281.mcq-concept": 1,
+    "MCQ-FAR-01281.mcq-remember": 1
+  }
+}

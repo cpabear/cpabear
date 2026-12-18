@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01670",
+  "hash": "d194c5ed83f4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01670.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to act to prevent reliance, such as by notifying users. After release, when management will neither revise the statements nor inform users, the auditor gives notice first, and if that fails, it acts to prevent reliance on its report.\n\n**Do nothing more.** Notice is the first of two steps. The auditor told management and the board that it would seek to prevent future reliance on its report, and they did nothing, so the auditor must now follow through.\n\n**Perform audit procedures on Year 2.** After the report date, the auditor has no obligation to perform procedures on the statements, and work on Year 2 would not touch the problem. The problem is that users still rely on a Year 1 report that the $1,500,000 overstatement of revenue would have changed.\n\n**Act to prevent reliance, such as by notifying users.** This is the answer. When management and those charged with governance still do not act after notice, the auditor takes appropriate action to seek to prevent reliance on its report. That may include notifying regulators and known users, such as the bank, usually after consulting legal counsel.\n\n**Issue a new report with an adverse opinion.** A new report is issued on revised statements, with a paragraph that refers to the note on the revision and to the earlier report. Polar has not revised anything, so there are no new statements to report on, and the response is to prevent reliance on the report already released.",
+      "followups": [
+        "What does the new report say if management does revise?",
+        "Why does the auditor usually consult legal counsel first?",
+        "Must the auditor keep searching for facts after release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01670.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's response to a subsequently discovered fact after the report has been released, when management will not act.\n\nThe idea: once a report is out, people are relying on it. If the auditor learns that it rests on wrong statements, it cannot simply take the report back, so it works through management first, and only if management fails does it act on its own.\n\nThe rule, in order:\n\n1. Discuss the matter with management and those charged with governance, determine whether the statements need revision, and if so ask how management intends to address it.\n2. If management revises, audit the revision and issue a new report with an emphasis-of-matter or other-matter paragraph that refers to the note on the revision and to the earlier report.\n3. If management neither revises the statements nor informs the people relying on them, notify management and those charged with governance that the auditor will seek to prevent future reliance on its report.\n4. If they still do not act, take appropriate action to prevent reliance, which may include notifying regulators and other known users, usually after consulting legal counsel.\n\nApplied to Polar: the bill-and-hold sales overstated revenue by $1,500,000, a fact that existed at the report date and would have changed the report. Management refused to revise or to tell the bank, the auditor gave notice under step 3, and nothing happened. The auditor is at step 4.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "followups": [
+        "What if Polar's management agrees to restate?",
+        "Would a fire after release require any action?",
+        "How does an omitted procedure differ from a discovered fact?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01670.mcq-explain-choices": 1,
+    "MCQ-AUD-01670.mcq-concept": 1
+  }
+}

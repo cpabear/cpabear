@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00590",
+  "hash": "befc661bdcee",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. Jordan can deduct losses up to his $25,000 stock basis plus $40,000 of debt basis from the back-to-back loan. The bank loan he guaranteed gives him no basis, because Polar owes the bank, not Jordan.\n\n**$25,000.** This allows only stock basis, as if the back-to-back loan were just another guarantee. Jordan borrowed from his bank on his own note and lent the money to Polar for Polar's note to him, so Polar owes Jordan directly. That gives him $40,000 of debt basis.\n\n**$65,000.** This is the answer. Stock basis of $25,000 + debt basis of $40,000 = $65,000. The loss reduces stock basis to zero first, then debt basis to zero. The other $120,000 - $65,000 = $55,000 is suspended and carries forward until Jordan has basis again.\n\n**$85,000.** This is $25,000 + $60,000: it counts the guaranteed loan as debt basis but not the back-to-back loan, which reverses the two rules. A guarantee creates no debt basis until the shareholder actually pays the bank.\n\n**$120,000.** This counts both loans, $25,000 + $40,000 + $60,000 = $125,000 of basis, enough for the whole loss. The $60,000 guarantee does not count, because Jordan has paid nothing under it.\n\nThe question sets aside the at-risk and passive activity rules, so basis is the only limit tested. If Jordan later pays the bank under the guarantee, the payment will create debt basis and free more of the suspended loss.",
+      "followups": [
+        "What if Jordan pays $20,000 under the guarantee next year?",
+        "Why must Jordan be personally liable on the bank loan?",
+        "What happens to the $55,000 that is not deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where an S corporation shareholder gets debt basis, the second layer of basis that lets losses be deducted after stock basis runs out.\n\nIn plain English, a shareholder can deduct the corporation's losses only to the extent of his own investment in it: what he put in as stock, and what the corporation owes him personally. Debt the corporation owes someone else, such as a bank, does not count, even if the shareholder stands behind it, because the shareholder has not yet put up any money.\n\nThe rules:\n\n| Arrangement | Debt basis? |\n|---|---|\n| Shareholder lends directly to the corporation | Yes |\n| Back-to-back loan: shareholder borrows personally and lends to the corporation | Yes, because the corporation owes the shareholder |\n| Shareholder guarantees the corporation's bank loan | No, unless and until the shareholder pays |\n\nA back-to-back loan must have substance: the shareholder must be personally liable to the bank, and the corporation must owe the shareholder. Having the bank lend to the corporation with the shareholder's guarantee does not create debt basis, however the paperwork describes it.\n\nJordan's back-to-back loan meets both tests, so it gives him $40,000 of debt basis. The $60,000 bank loan to Polar is only guaranteed. His loss limit is $25,000 + $40,000 = $65,000. See [Loans and Debt Basis](/tcp/entity-tax-planning/tax-planning-for-s-corporations#loans-and-debt-basis).",
+      "followups": [
+        "Why doesn't S corporation bank debt add to basis?",
+        "How does a partnership partner's basis treat entity debt?",
+        "Does repaying the back-to-back loan create gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with stock basis.** $25,000.\n2. **Test the back-to-back loan.** Jordan is personally liable to his bank, and Polar owes Jordan on its note: debt basis of $40,000.\n3. **Test the guaranteed loan.** Polar owes the bank, and Jordan has paid nothing: no debt basis.\n4. **Total the basis.** $25,000 + $40,000 = $65,000.\n5. **Compare with the loss.** The $120,000 loss exceeds $65,000, so Jordan deducts $65,000.\n6. **Carry the rest forward.** $120,000 - $65,000 = $55,000 is suspended until he has basis again.\n\nAnswer: $65,000.\n\nAsk one question of every loan: does the corporation owe the shareholder? If not, it adds nothing to basis.",
+      "followups": [
+        "What if Polar had already repaid $10,000 of Jordan's loan?",
+        "Which basis does the loss reduce first?",
+        "What if Jordan's stock basis were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00590.mcq-explain-choices": 1,
+    "MCQ-TCP-00590.mcq-concept": 1,
+    "MCQ-TCP-00590.mcq-steps": 1
+  }
+}

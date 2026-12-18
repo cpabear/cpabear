@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00747",
+  "hash": "85cd8ac74756",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No revenue, and its $350,000 cost in the notes.\" Charity care is never recognized as revenue, because the hospital never expected to collect for it. The notes disclose the charity care policy and the amount of care provided, measured at the hospital's cost.\n\n**Revenue of $600,000 and bad debt expense of $600,000.** Bad debt expense arises when a patient who was expected to pay later cannot, because the patient's ability to pay declined after the service. Charity care patients were never expected to pay, so there is no revenue to write off.\n\n**Revenue of $600,000 less a $600,000 price concession.** Implicit price concessions apply to patients from whom some payment is expected. Charity care is not part of revenue at all, not even as a gross amount offset by a concession.\n\n**No revenue, and its $600,000 of charges in the notes.** This gets the revenue right but measures the disclosure at standard charges. The notes measure charity care at the hospital's cost of providing it, not at the price it would have billed.\n\n**No revenue, and its $350,000 cost in the notes.** This is the answer. Bear Valley records no revenue or receivable for the charity care and discloses its policy and the $350,000 cost of the care it provided.",
+      "followups": [
+        "How do implicit price concessions differ from charity care?",
+        "When does a hospital record bad debt expense?",
+        "Why are standard charges not used to measure charity care?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP hospital reports charity care.\n\nThe idea: charity care is service given to patients who qualify under the hospital's policy and are not expected to pay. Since the hospital never expected to be paid, there is no amount it expects to be entitled to, so there is no revenue to report, not even a gross amount that is later reduced.\n\nUnder ASC 606, patient service revenue is the amount the hospital expects to be entitled to. Three reductions from standard charges are easy to confuse:\n\n| Item | Expected to pay at the time of service? | Reported as |\n|---|---|---|\n| Charity care | No | Never revenue; disclosed at cost |\n| Implicit price concession | Only in part | A reduction of the transaction price |\n| Bad debt | Yes, but ability to pay declined later | Bad debt expense |\n\nThe disclosure uses the hospital's cost, which shows the resources it actually spent on the care, rather than the prices it would have billed.\n\nFor Bear Valley: no revenue, no receivable, and a note disclosing its charity care policy and the $350,000 cost of the care provided. The $600,000 of standard charges is not the measure. See [Industry Notes: Colleges and Health Care](/far/specialized-reporting/not-for-profit-accounting#industry-notes-colleges-and-health-care).",
+      "followups": [
+        "How is net patient service revenue computed?",
+        "What makes a price concession implicit?",
+        "Is charity care ever shown in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00747.mcq-explain-choices": 1,
+    "MCQ-FAR-00747.mcq-concept": 1,
+    "MCQ-FAR-00747.mcq-remember": 1
+  }
+}

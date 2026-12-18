@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00260",
+  "hash": "aa5bbb82a27e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. Compare the models by total cost: every flagged invoice is investigated at $250, and every fraud that is not flagged costs $4,000. Model B costs less, so it is the model to choose.\n\n**$33,500.** This charges the $250 only for Model B's 140 - 38 = 102 false alarms: 102 × $250 + 2 × $4,000 = $25,500 + $8,000 = $33,500. Every flagged invoice must be investigated, including the 38 that prove fraudulent, so all 140 flags cost $250.\n\n**$35,000.** This is the cost of investigating Model B's 140 flags, 140 × $250 = $35,000, but it leaves out the 2 frauds Model B misses, which cost 2 × $4,000 = $8,000.\n\n**$43,000.** This is the answer. Model B: 140 × $250 + (40 - 38) × $4,000 = $35,000 + $8,000 = $43,000. Model A: 60 × $250 + (40 - 30) × $4,000 = $15,000 + $40,000 = $55,000. Model B is $12,000 cheaper.\n\n**$55,000.** This is the cost of Model A, the more accurate model. Model A misses 10 frauds at $4,000 each, so its total cost is higher despite its fewer flags.\n\nModel A's higher accuracy is there to distract. It is right 98.0% of the time against Model B's 94.8%, but a missed fraud costs 16 times as much as an investigation, so Model B's higher recall makes it cheaper.",
+      "followups": [
+        "What are the precision and recall of each model?",
+        "At what cost per missed fraud would Model A be cheaper?",
+        "Why isn't the more accurate model the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to choose a classification model, or a cutoff, by the total cost of its errors rather than by accuracy.\n\nThe idea: a model can be wrong in two ways. A **false positive** flags an invoice that turns out to be fine, which wastes an investigation. A **false negative** misses a fraud, which costs the fraud itself. Accuracy counts the two errors as equal, but Polar's are not: a missed fraud costs $4,000, an investigation $250.\n\nThe rule from the chapter: total cost = cases flagged × cost of acting on a flag + false negatives × cost of a miss.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Invoices flagged | 60 | 140 |\n| Frauds caught, of 40 | 30 | 38 |\n| Frauds missed | 10 | 2 |\n| Investigations at $250 | $15,000 | $35,000 |\n| Missed fraud at $4,000 | 40,000 | 8,000 |\n| Total cost | $55,000 | $43,000 |\n| Accuracy | 98.0% | 94.8% |\n| Precision | 50% | 27% |\n| Recall | 75% | 95% |\n\nModel A wins on accuracy and precision, yet costs $12,000 more, because it misses 10 frauds. Model B flags more invoices, but each extra investigation is cheap next to a missed fraud, so its higher recall pays. Polar should choose Model B, at a total yearly cost of $43,000. See [Choosing a Cutoff: The Cost of Each Error](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
+      "followups": [
+        "Why does accuracy favor the costlier model here?",
+        "How does the chapter's Bear Co. cutoff example compare?",
+        "What if an investigation cost $1,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00260.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count each model's misses.** 40 invoices were fraudulent. Model A caught 30, so it missed 40 - 30 = 10. Model B caught 38, so it missed 40 - 38 = 2.\n2. **Cost Model A.** Investigations: 60 × $250 = $15,000. Missed fraud: 10 × $4,000 = $40,000. Total: $55,000.\n3. **Cost Model B.** Investigations: 140 × $250 = $35,000. Missed fraud: 2 × $4,000 = $8,000. Total: $43,000.\n4. **Choose the cheaper model.** Model B, by $55,000 - $43,000 = $12,000.\n5. **Report its cost.** The question asks for the total under the model Polar should choose: $43,000.\n\nThe answer is $43,000.\n\nOn the exam, charge the investigation cost on every flag, right or wrong, and the miss cost only on the frauds not flagged. Set the accuracy figure aside: it weighs both errors the same.",
+      "followups": [
+        "What if a missed fraud cost only $2,000?",
+        "Why charge $250 on the flags that prove fraudulent?",
+        "How would a third, lower cutoff be judged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00260.mcq-explain-choices": 1,
+    "MCQ-BAR-00260.mcq-concept": 1,
+    "MCQ-BAR-00260.mcq-steps": 1
+  }
+}

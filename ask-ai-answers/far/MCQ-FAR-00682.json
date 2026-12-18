@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00682",
+  "hash": "82374a6bc6bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00682.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. A cash dividend becomes a liability when the board declares it, and only the December 10 dividend was declared by year-end.\n\n**$0.** This waits for the record date or the payment date, both in Year 2. A cash dividend is a liability from its declaration date, so the December 10 dividend is owed at December 31, Year 1.\n\n**$50,000.** This is the answer: 100,000 shares × $0.50 = $50,000, declared on December 10, Year 1.\n\n**$70,000.** This adds the $20,000 of preferred dividends in arrears. Dividends in arrears on cumulative preferred stock are not a liability until the board declares them, so Panda discloses them in the notes instead.\n\n**$125,000.** This also accrues the January 20 dividend: $50,000 + (100,000 × $0.75) = $50,000 + $75,000. That dividend was declared after the balance sheet date, so Panda had no obligation at year-end. It is a nonrecognized subsequent event, disclosed if material.",
+      "followups": [
+        "Does the January dividend change Year 1 EPS?",
+        "When would the preferred arrears become a liability?",
+        "How is a stock dividend declared after year-end treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00682.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a dividend becomes a liability, and what that means for dividends near year-end.\n\nThe date that matters is the **declaration date**. Once the board declares a cash dividend, the company owes it, so it is a liability from that day, whatever the record and payment dates. That one test sorts all three amounts:\n\n| Item | Declared by December 31, Year 1? | Year 1 balance sheet |\n|---|---|---|\n| $0.50 common dividend, declared December 10 | Yes | Dividends payable, $50,000 |\n| $0.75 common dividend, declared January 20 | No | Disclosed, $75,000 |\n| Preferred dividends in arrears | Never declared | Disclosed, $20,000 |\n\nA dividend declared after year-end is a nonrecognized subsequent event, even when it is declared before the statements are issued and paid out of the past year's earnings: at year-end there was no obligation. Unlike a stock dividend, a cash dividend does not change the number of shares, so it does not restate EPS either.\n\nPanda reports 100,000 × $0.50 = $50,000 of dividends payable. See [Cash Dividends Declared After Year-End](/far/special-topics-and-transactions/subsequent-events#cash-dividends-declared-after-year-end).",
+      "followups": [
+        "Why doesn't the record date create the liability?",
+        "What entry records the December 10 declaration?",
+        "Why are dividends in arrears disclosed rather than accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00682.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each dividend with its declaration date.** Common $0.50, declared December 10, Year 1. Common $0.75, declared January 20, Year 2. Preferred arrears, never declared.\n2. **Keep only those declared by December 31, Year 1.** The December 10 dividend qualifies; its record and payment dates in Year 2 do not matter.\n3. **Compute the liability.** 100,000 × $0.50 = $50,000.\n4. **Set aside the rest.** The January dividend, 100,000 × $0.75 = $75,000, is a nonrecognized subsequent event, disclosed if material. The $20,000 of arrears is disclosed, not accrued.\n\nOn the exam, find the declaration date of every dividend in the stem. It is the only date that decides whether a liability exists at year-end.",
+      "followups": [
+        "What entry does Panda make on January 15, Year 2?",
+        "What if the second dividend had been declared on December 28?",
+        "How should Panda disclose the January 20 dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00682.mcq-explain-choices": 1,
+    "MCQ-FAR-00682.mcq-concept": 1,
+    "MCQ-FAR-00682.mcq-steps": 1
+  }
+}

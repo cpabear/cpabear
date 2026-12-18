@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00647",
+  "hash": "1b39d7bd08ca",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,850,000. Ratio estimation applies the sample's ratio of audited to recorded value to the population's recorded total: $194,000 ÷ $200,000 = 0.97, and 0.97 × $5,000,000 = $4,850,000.\n\n**$4,850,000.** This is the answer. The sample's audited values are 97% of its recorded values, so the estimate is 97% of the $5,000,000 recorded total. The estimated overstatement is $5,000,000 - $4,850,000 = $150,000, or 3% of the recorded dollars.\n\n**$4,880,000.** This is difference estimation: the average misstatement of $6,000 ÷ 100 = $60 per account, times 2,000 accounts, is $120,000, subtracted from $5,000,000. Ratio estimation projects in proportion to recorded dollars, not per account.\n\n**$4,994,000.** This subtracts only the $6,000 found in the sample from the recorded total. The $6,000 came from $200,000 of a $5,000,000 population, so it must be projected to the whole.\n\n**$5,150,000.** This adds the projected $150,000 instead of subtracting it. The sample's audited values are below its recorded values, so the receivables are overstated, and the estimate falls below the recorded total.\n\nThe 2,000 accounts and the 100 accounts sampled would matter for mean-per-unit or difference estimation; ratio estimation does not use them.",
+      "followups": [
+        "When are misstatements proportional to item size?",
+        "What would the auditor compare the $4,850,000 with?",
+        "Why does ratio estimation need several misstatements in the sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ratio estimation. The idea: if the items sampled are audited, on average, at 97 cents per recorded dollar, the whole population probably is too. So the auditor measures the sample's ratio of audited to recorded value and applies it to the population's recorded total.\n\nEstimated population value = (Total audited value in sample ÷ Total recorded value in sample) × Total recorded value of population\n\nRatio estimation works best when misstatements are proportional to the size of the items, so that larger balances tend to carry larger errors. Like difference estimation, it needs the recorded value of each item and a reasonable number of misstatements in the sample to produce a reliable estimate. Because it uses the recorded values, it usually needs a smaller sample than mean-per-unit.\n\nFor Panda Industries, the sample ratio is $194,000 ÷ $200,000 = 0.97. Applied to the $5,000,000 recorded total, the estimated audited value is $4,850,000, an estimated overstatement of $150,000. The number of accounts plays no part: ratio estimation scales by dollars. Difference estimation would instead scale the $60 average error per account by 2,000 accounts and reach $4,880,000, which is why the method matters.",
+      "followups": [
+        "How do difference estimation's assumptions differ from ratio's?",
+        "Would ratio estimation work with unreliable records?",
+        "How does stratification help a ratio estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00647.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the sample ratio.** $194,000 ÷ $200,000 = 0.97.\n2. **Apply it to the population's recorded total.** 0.97 × $5,000,000 = $4,850,000.\n3. **Check the direction.** Audited values in the sample are below recorded values, so the estimate must be below $5,000,000. The estimated overstatement is $5,000,000 - $4,850,000 = $150,000.\n4. **Ignore the counts.** Ratio estimation does not use the 2,000 accounts or the 100 sampled; those would matter for mean-per-unit or difference estimation.\n\nThe estimated audited value of the receivables is $4,850,000.\n\nOn the exam, a fast cross-check: the sample's misstatement rate, $6,000 ÷ $200,000 = 3%, times the $5,000,000 recorded total gives $150,000 of overstatement, the same answer. The same rate approach projects a nonstatistical sample.",
+      "followups": [
+        "What if the sample's audited total were $206,000?",
+        "When should the auditor choose ratio over difference estimation?",
+        "Does the rate approach work for nonstatistical samples too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00647.mcq-explain-choices": 1,
+    "MCQ-AUD-00647.mcq-concept": 1,
+    "MCQ-AUD-00647.mcq-steps": 1
+  }
+}

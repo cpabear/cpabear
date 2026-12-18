@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00317",
+  "hash": "7914969fc4d9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Under 200% declining balance, the rate of 2/7 applies each year to the basis not yet recovered. Polar recovered $245,000 × 2/7 × 1/2 = $35,000 in 2025, so its 2026 deduction is ($245,000 - $35,000) × 2/7 = $60,000.\n\n**$30,000.** This applies the half-year convention a second time: $210,000 × 2/7 × 1/2. The convention affects only the first year (and the year of disposition). In 2026 the equipment is in service all year, so it gets a full year.\n\n**$35,000.** This is straight-line, $245,000 ÷ 7, which happens to equal the first year's declining balance deduction. Seven-year property stays on 200% declining balance until straight-line gives more. Straight-line over the 6.5 years left would give only $210,000 ÷ 6.5, about $32,300, so declining balance continues in 2026.\n\n**$45,000.** This uses the 150% declining balance rate: $210,000 × 1.5/7. The 150% method is for 15- and 20-year property. Seven-year property uses 200%.\n\n**$60,000.** This is the answer: $210,000 × 2/7 = $60,000. It matches the IRS table's second-year rate for 7-year property, 24.49% of $245,000, apart from rounding.\n\nThe $120,000 parcel of land is there to distract. Land is never depreciable.",
+      "followups": [
+        "How does the IRS table give the same $60,000?",
+        "How many tax years does 7-year property take to recover?",
+        "What would the 2027 deduction be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how declining balance depreciation works after the first year. The idea is a fixed rate applied to a shrinking balance: each year's deduction takes a share of whatever cost is left, so the deductions start large and get smaller.\n\nThe rules:\n\n- **Rate.** 200% declining balance for 7-year property is 2 ÷ 7 a year.\n- **Base.** The rate applies to the basis not yet recovered at the start of each year, not to the original cost.\n- **Convention.** The half-year convention cuts only the first year (and the year of disposition). Every year in between gets a full year at the rate.\n- **Switch.** MACRS moves to straight-line over the remaining recovery period once that gives a larger deduction.\n\nFor Polar's equipment:\n\n| Year | Computation | Depreciation |\n|---|---|---:|\n| 2025 | $245,000 × 2/7 × 1/2 | $35,000 |\n| 2026 | ($245,000 - $35,000) × 2/7 | 60,000 |\n\nStraight-line in 2026 would spread the $210,000 left over the 6.5 years remaining, about $32,300, which is less than $60,000, so declining balance continues. The 2026 deduction is $60,000. See [Depreciation After the First Year](/reg/property-transactions/cost-recovery-depreciation-and-amortization#depreciation-after-the-first-year).",
+      "followups": [
+        "Why does 7-year property take eight tax years?",
+        "How do the IRS table rates build in the decline?",
+        "What basis do the table rates apply to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00317.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method and rate.** The equipment is 7-year property, so it uses 200% declining balance: 2 ÷ 7 a year.\n2. **Compute the first year.** The half-year convention applied in 2025: $245,000 × 2/7 × 1/2 = $35,000.\n3. **Find the basis not yet recovered.** $245,000 - $35,000 = $210,000 at the start of 2026.\n4. **Compute the second year at a full year.** The convention does not apply again: $210,000 × 2/7 = $60,000.\n5. **Check the switch to straight-line.** $210,000 spread over the 6.5 years left is $210,000 ÷ 6.5, about $32,300. That is less than $60,000, so declining balance continues.\n6. **Leave out the land.** The $120,000 parcel is never depreciable.\n\nThe answer is $60,000. On the exam, check it against the table if one is given: 24.49% × $245,000 is about $60,000.",
+      "followups": [
+        "What if the equipment were 5-year property instead?",
+        "What if Polar had claimed bonus depreciation in 2025?",
+        "How would a Section 179 election change the 2026 deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00317.mcq-explain-choices": 1,
+    "MCQ-REG-00317.mcq-concept": 1,
+    "MCQ-REG-00317.mcq-steps": 1
+  }
+}

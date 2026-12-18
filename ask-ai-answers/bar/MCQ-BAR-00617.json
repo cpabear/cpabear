@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00617",
+  "hash": "e18030807cc8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00617.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. In a business combination achieved in stages, goodwill uses the fair values of all three pieces of Cub's equity: the $720,000 Bear pays for 60%, the $230,000 NCI, and Bear's old 20% remeasured to its $230,000 fair value. $720,000 + $230,000 + $230,000 - $1,000,000 = $180,000.\n\n**$120,000.** This includes the previously held interest at its $170,000 carrying amount: $720,000 + $230,000 + $170,000 - $1,000,000. On the date it obtains control, Bear remeasures the old interest to fair value, recognizing a $230,000 - $170,000 = $60,000 gain, and uses the fair value.\n\n**$150,000.** This measures the NCI at its 20% share of the identifiable net assets, $200,000: $720,000 + $200,000 + $230,000 - $1,000,000. IFRS permits that method; U.S. GAAP requires fair value, $230,000.\n\n**$180,000.** This is the answer.\n\n**$190,000.** This values the NCI at the price Bear paid per share: $720,000 ÷ 60% × 20% = $240,000, and $720,000 + $240,000 + $230,000 - $1,000,000 = $190,000. Bear's price includes a premium for control that the noncontrolling shares do not carry.",
+      "followups": [
+        "Where does the $60,000 remeasurement gain go?",
+        "What if the old 20% were worth less than $170,000?",
+        "What happens to OCI tied to the old interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00617.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a business combination achieved in stages, or step acquisition.\n\nThe idea: Bear held 20% of Cub as an equity method investment before it bought control. Gaining control changes what Bear holds from an investment into a business, so the old interest is treated as if Bear sold it at fair value and bought it back. That is why it enters goodwill at fair value, not at its carrying amount.\n\nThe rule: on the date control is obtained, the acquirer remeasures its previously held interest to fair value and recognizes the difference from its carrying amount as a gain or loss in earnings. Goodwill then uses all three pieces at fair value: the consideration transferred, the NCI, and the previously held interest.\n\n| | Amount |\n|---|---:|\n| Cash paid for 60% | $720,000 |\n| Noncontrolling interest, 20%, at fair value | 230,000 |\n| Previously held 20%, at fair value | 230,000 |\n| Total | $1,180,000 |\n| Less: identifiable net assets | (1,000,000) |\n| Goodwill | $180,000 |\n\nThe remeasurement comes first:\n\n```journal\nJul 1, Year 2\nDr. Investment in Cub Entertainment[a] 60,000\nCr. Gain on previously held interest[g] 60,000\n```\n\nIn consolidation, the remeasured $230,000 investment is eliminated along with the other pieces. See [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
+      "followups": [
+        "What entry records the consolidation on July 1?",
+        "How would IFRS measure the NCI here?",
+        "What if Bear had bought the other 80% at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00617.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure the old interest.** $230,000 fair value - $170,000 carrying amount = $60,000 gain in earnings.\n2. **Measure the NCI at fair value.** $230,000, not 20% of the net assets and not Bear's per-share price.\n3. **Add the three pieces.** $720,000 + $230,000 + $230,000 = $1,180,000.\n4. **Subtract the identifiable net assets.** $1,180,000 - $1,000,000 = $180,000.\n\nThe answer is $180,000.\n\nOn the exam, check that the ownership pieces add to 100% (60% + 20% + 20%). If they do, each piece should be at fair value.",
+      "followups": [
+        "How much of the goodwill belongs to the NCI?",
+        "What if the net assets were worth $1,200,000?",
+        "Is the $60,000 gain part of goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00617.mcq-explain-choices": 1,
+    "MCQ-BAR-00617.mcq-concept": 1,
+    "MCQ-BAR-00617.mcq-steps": 1
+  }
+}

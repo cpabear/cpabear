@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01565",
+  "hash": "826013de55f5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. When a subsidiary issues shares to outsiders and the parent keeps control, the NCI is adjusted to its new percentage of the larger net assets, and the difference from the cash received goes to the parent's additional paid-in capital.\n\n**$0.** This credits all $300,000 of the cash to the noncontrolling interest, as if the new owners' stake were simply the cash they paid. The NCI is adjusted to its new 40% share of Polar's $1,900,000 of net assets, $760,000, an increase of $360,000. The cash covers only $300,000 of that, so Bear's APIC absorbs the other $60,000.\n\n**$60,000.** This is the answer. Bear's share of Polar was 75% × $1,600,000 = $1,200,000. After the issue it is 60% × $1,900,000 = $1,140,000. The $60,000 decrease is a debit to APIC.\n\n**$100,000.** This charges Bear with the whole shortfall: 20,000 shares × ($20 carrying amount per share - $15 price) = $100,000. Bear owns 60% of Polar after the issue, so it bears only 60% of the shortfall, $60,000; the other shareholders bear the rest.\n\n**$240,000.** This compares Bear's 60% of the net assets before the issue, 60% × $1,600,000 = $960,000, with its $1,200,000 share. It forgets that the $300,000 of cash adds to Polar's net assets, which become $1,900,000.\n\n```journal\nDr. Cash[a] 300,000\nDr. Additional Paid-In Capital[e] 60,000\nCr. Noncontrolling Interest[e] 360,000\n```",
+      "followups": [
+        "What if Polar had issued the shares for $25 each?",
+        "Why is no loss recognized on the dilution?",
+        "What if the issue had cost Bear control of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a subsidiary, rather than the parent, changes the parent's ownership by issuing new shares.\n\nThe idea: Bear did not buy or sell anything, but its percentage of Polar fell because new owners came in. If they paid less per share than the existing shares carry, the old owners, Bear included, are diluted: each old share now carries less. As long as Bear keeps control, this is a transaction among the group's owners, so its effect goes to equity, not income.\n\nThe rule: the subsidiary's net assets grow by the cash it receives, the NCI is adjusted to its new percentage of those net assets, and the difference between the cash and the change in the NCI goes to the parent's additional paid-in capital. No gain or loss is recognized. A price above the carrying amount per share increases the parent's APIC; a price below it decreases APIC.\n\nApplied to Polar: Bear's stake falls from 75% to 60,000 / 100,000 = 60%, and net assets become $1,900,000. The NCI goes from $400,000 to 40% × $1,900,000 = $760,000, up $360,000, while the cash is only $300,000. Bear's share drops from $1,200,000 to $1,140,000, so APIC is debited $60,000. The new shares sold for $15, below their $20 carrying amount, which is why APIC decreases.\n\nSee [Shares Issued by the Subsidiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#shares-issued-by-the-subsidiary).",
+      "followups": [
+        "How does this compare with Bear selling Polar shares itself?",
+        "How is the larger NCI presented in Bear's balance sheet?",
+        "Does goodwill change when Polar issues new shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01565.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear's percentage before and after.** Before: 60,000 / 80,000 = 75%. After: 60,000 / (80,000 + 20,000) = 60%.\n2. **Find Polar's net assets after the issue.** $1,600,000 + $300,000 = $1,900,000.\n3. **Compute Bear's share before.** 75% × $1,600,000 = $1,200,000.\n4. **Compute Bear's share after.** 60% × $1,900,000 = $1,140,000.\n5. **Take the difference.** $1,200,000 - $1,140,000 = a $60,000 decrease, debited to APIC.\n6. **Cross-check with the NCI.** 40% × $1,900,000 = $760,000; $760,000 - $400,000 = a $360,000 increase; $360,000 - $300,000 of cash = $60,000.\n\nBear debits APIC for $60,000. On the exam, compare the price per share with the carrying amount per share, $15 against $20, to know at once whether APIC goes up or down.",
+      "followups": [
+        "How is the carrying amount per share computed here?",
+        "What would the NCI be after a $25 issue price?",
+        "Does the issue create a gain for Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01565.mcq-explain-choices": 1,
+    "MCQ-BAR-01565.mcq-concept": 1,
+    "MCQ-BAR-01565.mcq-steps": 1
+  }
+}

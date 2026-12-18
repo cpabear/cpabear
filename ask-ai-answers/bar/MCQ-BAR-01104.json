@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01104",
+  "hash": "50b615ee87a0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $500,000. The General Fund reports the police cars as a capital outlay expenditure, and the government-wide statements capitalize both purchases: the cars in governmental activities and the pump in business-type activities.\n\n**$0; $500,000.** The government-wide figure is right, but this capitalizes the police cars in the General Fund. A governmental fund focuses on current financial resources, so it reports the purchase of a capital asset as an expenditure, not an asset.\n\n**$300,000; $300,000.** The expenditure is right, but this leaves the pump out of the government-wide statements. The statement of net position reports business-type activities beside governmental activities, and the water utility's capital assets are part of business-type activities.\n\n**$300,000; $500,000.** This is the answer. Only the General Fund is a governmental fund, so capital outlay expenditures are $300,000. Government-wide, capital assets increase by $300,000 + $200,000 = $500,000.\n\n**$500,000; $500,000.** This treats the pump as a governmental fund expenditure. The water utility is an enterprise fund, a proprietary fund, which reports its capital assets and depreciates them as a business would. The pump is an asset in the enterprise fund, never a governmental fund expenditure.\n\nThe cars' five-year useful life is there to distract: it matters only for depreciation, not for the amounts added at purchase.",
+      "followups": [
+        "How is the pump recorded in the enterprise fund itself?",
+        "How do the police cars get into the government-wide statements?",
+        "What would depreciation on the police cars be government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where capital assets are reported, which depends on the measurement focus of each set of statements.\n\nThe idea: statements that measure economic resources (government-wide, proprietary funds, fiduciary funds) report capital assets and depreciate them. Governmental funds measure current financial resources, and a fire truck or police car is not a resource they can spend, so they report its purchase as an expenditure.\n\n| Reporting level | Capital assets? | Depreciation? |\n|---|---|---|\n| Government-wide statements | Yes | Yes |\n| Proprietary fund statements | Yes | Yes |\n| Governmental fund statements | No | No |\n\nApplied to Bear City:\n\n| Purchase | Fund statements | Government-wide statements |\n|---|---|---|\n| Police cars, $300,000 (General Fund) | Capital outlay expenditure | Capital asset of governmental activities |\n| Pump, $200,000 (enterprise fund) | Capital asset of the enterprise fund | Capital asset of business-type activities |\n\nThe General Fund's entry is an expenditure:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 300,000\nCr. Cash[a] 300,000\n```\n\nThe cars reach the government-wide statements through the conversion adjustments, while the pump is already an asset in its fund. Capital outlay expenditures are $300,000, and government-wide capital assets grow by $500,000. See [Where Capital Assets Are Reported](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#where-capital-assets-are-reported).",
+      "followups": [
+        "Do fiduciary funds report capital assets too?",
+        "What does the capitalization threshold decide here?",
+        "Why don't governmental funds report capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each fund.** The General Fund is a governmental fund. The water utility's enterprise fund is a proprietary fund.\n2. **Find capital outlay expenditures in governmental funds.** Only the police cars: $300,000. The pump is an asset of the enterprise fund, not an expenditure.\n3. **Find additions to capital assets government-wide.** Both purchases exceed the $5,000 threshold and are capitalized: $300,000 in governmental activities + $200,000 in business-type activities = $500,000.\n4. **Set aside the useful life.** It affects depreciation only.\n\nThe answer is $300,000; $500,000.\n\nOn the exam, \"governmental funds\" means current financial resources: a capital asset bought there is an expenditure. \"Government-wide\" covers both governmental and business-type activities.",
+      "followups": [
+        "What if the pump had been bought by the General Fund?",
+        "What entry records the police cars government-wide?",
+        "How would a $4,000 purchase be treated in each statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01104.mcq-explain-choices": 1,
+    "MCQ-BAR-01104.mcq-concept": 1,
+    "MCQ-BAR-01104.mcq-steps": 1
+  }
+}

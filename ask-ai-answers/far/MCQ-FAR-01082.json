@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01082",
+  "hash": "24f5d8cec34e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the disclosure is required, because losing any customer is always considered reasonably possible. For customers, ASC 275 settles the likelihood test in advance, so the only question is whether the loss could cause a severe impact.\n\n**Not required, because management judges the loss remote.** Management's view does not control here. ASC 275 says it is always considered at least reasonably possible that any customer will be lost in the near term, so a 20-year relationship does not take the concentration out of the disclosure.\n\n**Required, because losing any customer is always reasonably possible.** This is the answer. The concentration exists at year-end (40% of output to one retailer), losing the retailer would cause a severe impact, and the likelihood condition is met by rule. All three conditions for disclosing a concentration are satisfied.\n\n**Not required, because Polar is not a public business entity.** ASC 275 applies to every entity that prepares GAAP statements. The mistake comes from segment reporting, where disclosures about major customers apply to public entities; that is a different standard.\n\n**Required only for the receivable, as credit risk.** Concentrations of credit risk on financial instruments are a separate disclosure under ASC 825. Polar's exposure is broader: it depends on the retailer for 40% of its sales volume, which is the concentration ASC 275 requires Polar to describe.\n\nThe same rule covers operations located outside the home country: their near-term disruption is always considered at least reasonably possible.",
+      "followups": [
+        "What must Polar disclose about a unionized workforce?",
+        "How would a single foreign plant be disclosed?",
+        "What other concentrations does ASC 275 cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the concentration rules in ASC 275 and the special likelihood rule for customers. The idea: a company that depends heavily on one customer, supplier, region, or union contract could be hurt badly and quickly, and readers should know where that exposure lies.\n\nThe rule: an entity discloses a concentration that exists at the balance sheet date, makes it vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that the events that could cause the impact will occur in the near term. ASC 275 settles the third test for two situations: it is always considered at least reasonably possible that any customer, grantor, or contributor will be lost in the near term, and that operations located outside the home country will be disrupted in the near term. So for a large customer, the only question is whether its loss could cause a severe impact. The rules apply to all entities, public or not.\n\nApplied to Polar: 40% of its output goes to one retailer, a concentration at year-end, and losing the retailer would have a severe impact. Management's view that the loss is remote does not matter, because the rule deems it reasonably possible. Polar discloses the concentration.\n\nSee [Labor and Foreign Operations Concentrations](/far/financial-statement-presentation/notes-to-financial-statements#labor-and-foreign-operations-concentrations) and [Risks and Uncertainties (ASC 275)](/far/financial-statement-presentation/notes-to-financial-statements#risks-and-uncertainties-asc-275).",
+      "followups": [
+        "Is a sole supplier of a key part a concentration?",
+        "What percentages does a union concentration disclosure give?",
+        "What does the use-of-estimates disclosure say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01082.mcq-explain-choices": 1,
+    "MCQ-FAR-01082.mcq-concept": 1,
+    "MCQ-FAR-01082.mcq-remember": 1
+  }
+}

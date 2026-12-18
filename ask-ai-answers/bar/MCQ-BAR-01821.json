@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01821",
+  "hash": "76631252b8b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $150,000. The borrowing fund reports an interfund loan as a liability: due to other funds when it is short-term, and advances from other funds when it is long-term. A transfer is not a liability at all.\n\n**$0; $650,000.** This reports both loans as amounts due to other funds. The general fund's loan is not repaid until Year 5 and later, so it is a long-term interfund loan, which is called an advance. Only the water utility's loan, due in May, Year 3, is a current amount due.\n\n**$500,000; $150,000.** This is the answer. The general fund's $500,000 is an advance from other funds, and the water utility's $150,000 is due to other funds.\n\n**$650,000; $0.** This reports both loans as advances. An advance is a long-term interfund loan only. A loan repayable within a few months is a current liability, due to other funds.\n\n**$800,000; $150,000.** This adds the $300,000 operating subsidy to the advance. The subsidy came with no requirement for repayment, so it is a transfer, not a loan. Under GASB 103 the transit fund reports it as a noncapital subsidy, below operating income.\n\nThe $40,000 for bus passes is neither a loan nor a transfer: it is an interfund service at standard fares, so it is operating revenue of the transit fund.\n\n| Item | Kind | Transit fund reports |\n|---|---|---|\n| General fund loan, due Year 5 and later | Interfund loan, long-term | Advances from other funds, $500,000 |\n| Water utility loan, due May, Year 3 | Interfund loan, short-term | Due to other funds, $150,000 |\n| Operating subsidy | Transfer | Noncapital subsidy |\n| Bus passes | Interfund service | Operating revenue |",
+      "followups": [
+        "How does the general fund record the advance?",
+        "What happens to the entries when the loan is repaid?",
+        "What if part of the advance will never be repaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a fund reports money it borrows from another fund. The idea: an interfund loan is a receivable in one fund and a payable in another. It brings in cash, but it is not income, because it must be paid back.\n\nThe rule: interfund loans are amounts provided with a requirement for repayment. They are reported as due from and due to other funds, and a long-term interfund loan is called an advance (advances to and from other funds). They are never revenue, expenditures, or subsidies. When the loan is repaid, both funds' entries reverse. A flow with no repayment required is a transfer instead.\n\nApplied to the transit fund: the general fund's $500,000 is repayable beginning in Year 5, so it is long-term, an advance from other funds. The water utility's $150,000 is due in May, Year 3, so it is due to other funds. The operating subsidy is a transfer, reported as a noncapital subsidy, and the bus passes are an interfund service, reported as operating revenue.\n\nThe transit fund's entry for the water utility's loan mirrors the chapter's example:\n\n```journal\nDr. Cash[a] 150,000\nCr. Due to Water Utility Fund[l] 150,000\n```\n\nThe chapter's section on [Interfund Loans](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-loans) shows both funds' entries.",
+      "followups": [
+        "Does an advance affect the lending fund's fund balance?",
+        "Where do advances appear on a governmental funds balance sheet?",
+        "How are these loans shown in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01821.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by kind.** Ask whether repayment is required. The general fund's $500,000 and the water utility's $150,000 must be repaid, so both are interfund loans. The $300,000 subsidy needs no repayment, so it is a transfer. The $40,000 buys bus passes, so it is an interfund service.\n2. **Drop what is not a liability.** The subsidy is a noncapital subsidy and the bus passes are operating revenue. Neither is owed back.\n3. **Split the loans by term.** The general fund's loan is repayable in Year 5 and later, more than a year after December 31, Year 2, so it is an advance from other funds: $500,000. The water utility's loan is due in May, Year 3, so it is due to other funds: $150,000.\n4. **Check the total.** Interfund liabilities are $500,000 + $150,000 = $650,000, the two loans and nothing else.\n\nThe answer is $500,000; $150,000. On the exam, ask \"must it be repaid?\" before \"when?\": the first question separates loans from transfers, and the second separates advances from amounts due.",
+      "followups": [
+        "Would the water utility report a receivable from the transit fund?",
+        "How would this loan between enterprise funds appear government-wide?",
+        "What if the advance were repayable in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01821.mcq-explain-choices": 1,
+    "MCQ-BAR-01821.mcq-concept": 1,
+    "MCQ-BAR-01821.mcq-steps": 1
+  }
+}

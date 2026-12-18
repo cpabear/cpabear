@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00840",
+  "hash": "b9560855df2c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00840.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is naming one system the authoritative source of customer records. When two systems each hold a copy of the same master data, the copies stay in agreement only if one is designated the source and its changes flow to the other.\n\n**Naming one system the authoritative source.** This is the answer. Polar's problem is that customers change addresses on the web store while staff change them in the ERP system, so each copy picks up changes the other never sees. With one authoritative copy, every change is made there and sent to the other system automatically, and the two cannot drift apart. The chapter's Kodiak example does the same with employee records.\n\n**Comparing daily counts of web orders.** Polar already does this. Order counts show that orders crossed the interface complete, which is an interface control over transactions. They say nothing about whether a customer's address matches in both systems.\n\n**Running edit checks on each web order.** Edit checks test the fields of each order as it arrives. An order can pass every edit check and still ship to an outdated address.\n\n**Letting staff in each system correct the records.** Independent updates in both systems are the cause of the differences. More of them would make the drift worse, not better.\n\nThe control lesson of best-of-breed systems has two parts: interface controls for the transactions that cross between systems, and a decision about which system owns each master record. Polar has the first but not the second.",
+      "followups": [
+        "What does an integrated suite trade away?",
+        "Why does best-of-breed add interface controls?",
+        "Is a mix of suite and specialized systems common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00840.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the control effects of choosing best-of-breed applications over an integrated suite. An integrated suite's modules share one database, so data is entered once and there are few interfaces. A best-of-breed approach picks the strongest application for each function, but each keeps its own database. The same customer, product, or employee may then be held in several places, and every connection between applications is an interface.\n\nThe chapter draws two control consequences. First, the interfaces need controls: counts and totals compared on both sides, error queues, and reconciliations. Second, the company must decide which system holds the authoritative copy of each master record, so the copies do not drift apart.\n\nPolar has the first: web orders cross to the ERP system with record counts compared daily. It lacks the second. Customers edit addresses on the web store and staff edit them in the ERP system, so the copies now disagree for about 8% of customers. The fix is to name one system as the source of customer records and send its changes to the other, as Kodiak does when it names its human resources module the source of employee data for a separate payroll system.\n\nSee [Integrated Suites and Best-of-Breed Systems](/isc/information-systems/enterprise-and-accounting-information-systems#integrated-suites-and-best-of-breed-systems).",
+      "followups": [
+        "Why do integrated suites need fewer interface controls?",
+        "What risks come with a new interface to the ERP system?",
+        "Why would a company choose best-of-breed systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00840.mcq-explain-choices": 1,
+    "MCQ-ISC-00840.mcq-concept": 1
+  }
+}

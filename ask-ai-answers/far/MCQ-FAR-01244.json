@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01244",
+  "hash": "d43bf6005b92",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. A small stock dividend, under 20% to 25% of the shares outstanding, is recorded at the fair value of the new shares. Par goes to common stock dividend distributable and the excess to APIC, and the share count is based on shares outstanding, not shares issued.\n\n**$0.** This records the dividend at par only, the treatment for a large stock dividend. A 10% dividend is small enough not to move the market price, so it is recorded at fair value.\n\n**$350,000.** This is the answer. Grizzly has 100,000 shares outstanding (120,000 - 20,000), so it distributes 10,000 shares. Each is recorded at $40: $5 of par and $35 of APIC, so APIC is credited 10,000 × $35.\n\n**$400,000.** This credits the full fair value, 10,000 × $40, to APIC. The $50,000 par of the new shares (10,000 × $5) goes to common stock dividend distributable, and only the excess goes to APIC.\n\n**$420,000.** This bases the dividend on all 120,000 issued shares: 12,000 × $35. The 20,000 treasury shares are not outstanding and receive no dividends.\n\n```journal\nDr. Retained Earnings[e] 400,000\n    Cr. Common Stock Dividend Distributable[e] 50,000\n    Cr. APIC (Common)[e] 350,000\n```\n\nThe $15 original issue price plays no part.",
+      "followups": [
+        "How would a 30% stock dividend be recorded instead?",
+        "Where is common stock dividend distributable reported?",
+        "Does the stock dividend change total stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a small stock dividend is measured. A stock dividend hands stockholders more shares but no assets; each stockholder's percentage ownership stays the same. The accounting moves an amount from retained earnings to contributed capital, and the size of the dividend decides how much moves.\n\nThe rule: a **small stock dividend** (less than 20% to 25% of the shares outstanding) is recorded at the **fair value** of the shares distributed, on the theory that it is too small to affect the market price. Retained earnings is debited for fair value, common stock dividend distributable is credited for par, and APIC for the excess. A large stock dividend is recorded at par only. Either way, the number of new shares is computed on the shares **outstanding**, because treasury shares receive no dividends.\n\nApplied to Grizzly: 120,000 issued less 20,000 in treasury leaves 100,000 outstanding, so a 10% dividend distributes 10,000 shares. At the $40 market price, retained earnings is debited $400,000, common stock dividend distributable credited $50,000 (10,000 × $5), and APIC credited $350,000 (10,000 × $35).\n\nThe chapter compares small and large stock dividends in [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
+      "followups": [
+        "Why is a large stock dividend recorded at par?",
+        "How does a stock split differ from a stock dividend?",
+        "What entry is made when the shares are distributed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find shares outstanding.** 120,000 issued - 20,000 treasury = 100,000.\n2. **Compute the new shares.** 100,000 × 10% = 10,000.\n3. **Classify the dividend.** 10% is under 20% to 25%, so it is small and recorded at fair value.\n4. **Measure the dividend.** 10,000 × $40 = $400,000 debit to retained earnings.\n5. **Split the credit.** Par: 10,000 × $5 = $50,000 to common stock dividend distributable. APIC: $400,000 - $50,000 = $350,000.\n\nAPIC is credited $350,000. On the exam, size the dividend first, then count shares on the outstanding base before multiplying by any price.",
+      "followups": [
+        "What would retained earnings be debited for a 30% dividend?",
+        "How would the answer change with no treasury shares?",
+        "When does the distributable account become common stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01244.mcq-explain-choices": 1,
+    "MCQ-FAR-01244.mcq-concept": 1,
+    "MCQ-FAR-01244.mcq-steps": 1
+  }
+}

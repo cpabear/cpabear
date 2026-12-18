@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00822",
+  "hash": "e30c90307955",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00822.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is only the flood described in Note 14, through March 19. Dual dating keeps the original date for the report as a whole and gives the later date only to the revised matter, so the auditor's added responsibility after March 5 covers that matter alone.\n\n**None, because the original report date ends the auditor's responsibility.** The later date in a dual-dated report means something. The auditor performed procedures on Note 14 through March 19 and put that date on it, so it is responsible for the flood disclosure through March 19.\n\n**Only the flood described in Note 14, through March 19.** This is the answer. The report reads \"March 5, Year 2, except for Note 14, as to which the date is March 19, Year 2.\" For Note 14, the auditor's work reaches March 19. For every other event, its responsibility still ends on March 5, and it did not extend its other subsequent events procedures.\n\n**All subsequent events through March 19.** That is the effect of a single later date: redating the entire report March 19. The auditor would then have to extend all its subsequent events procedures to March 19. Dual dating is chosen precisely to avoid that.\n\n**All subsequent events through the date the report is released.** The release date, March 24, is when the auditor gave Bear permission to use the report. It does not extend the auditor's responsibility, which runs to the report date or dates.\n\nThe flood on March 16 arose after year-end, so it is a nonrecognized subsequent event, which is why Bear disclosed it in a note rather than adjusting its Year 1 statements.",
+      "followups": [
+        "What if the auditor had redated the whole report?",
+        "What written representations does dual dating need?",
+        "Why is dual dating usually preferred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00822.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how dual dating limits the auditor's responsibility after the original report date.\n\nWhen a matter comes to the auditor's attention after the report date but before release, and management revises the statements for it, the auditor performs procedures on the revision and dates the report in one of two ways (AU-C 560; AS 3110 for issuers):\n\n| Approach | How the report is dated | Responsibility after the original date |\n|---|---|---|\n| Dual dating | Original date, plus a later date for the specific matter | Only that matter, through the later date |\n| Single later date | The later date for the entire report | All subsequent events through the later date |\n\nThe date on a report tells readers how far the auditor's work reaches. With dual dating, the auditor's work after the original date is limited to the revised matter, so its responsibility is too. With a single later date, the auditor must extend all its subsequent events procedures to the new date. That is why dual dating is usually preferred.\n\nBear's report reads \"March 5, Year 2, except for Note 14, as to which the date is March 19, Year 2.\" So after March 5, the auditor is responsible only for the flood in Note 14, through March 19. The March 24 release date plays no part. The flood itself arose after year-end, a nonrecognized event that Bear discloses rather than records. See [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
+      "followups": [
+        "What procedures does a single later date require?",
+        "Is dual dating used for issuers too?",
+        "Why does the release date not extend responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00822.mcq-explain-choices": 1,
+    "MCQ-AUD-00822.mcq-concept": 1,
+    "MCQ-AUD-00822.mcq-remember": 1
+  }
+}

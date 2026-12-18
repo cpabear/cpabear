@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01577",
+  "hash": "c6a431dd0c50",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,100 expense; $30,000 gain. A loan documented as a hedge of a net investment sends its exchange gains and losses to OCI with the translation adjustment, but its interest is still an expense in net income.\n\n**$0; $8,100 loss.** This puts the interest in OCI along with the exchange gain: $30,000 - $38,100 = an $8,100 loss. The hedge designation moves only the loan's exchange gains and losses into OCI. Interest is a cost of borrowing and stays in net income.\n\n**$8,100 expense; $0.** This is the result without the designation. An undesignated loan is an ordinary foreign currency transaction, so its $30,000 exchange gain would go to net income and offset part of the $38,100 of interest. Bear documented the hedge when it began, so the gain goes to OCI instead.\n\n**$38,100 expense; $30,000 loss.** The interest is right, but the exchange effect has the wrong sign. The pound fell from $1.30 to $1.24, so Bear needs fewer dollars to repay the £500,000 it owes. A liability that shrinks in dollars is a gain, and that gain offsets the translation loss on Grizzly's net assets.\n\n**$38,100 expense; $30,000 gain.** This is the answer. Interest of $38,100 is an expense in net income. The loan's dollar amount fell by £500,000 × ($1.30 - $1.24) = $30,000, a gain that goes to OCI and offsets part of Grizzly's $45,000 translation loss, leaving a net $15,000 loss in OCI from Grizzly and the loan together.",
+      "followups": [
+        "What journal entry records the $30,000 hedge gain?",
+        "When is the hedge gain released into net income?",
+        "Could a forward contract serve as this hedge instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a hedge of a net investment in a foreign operation is accounted for.\n\nThe idea in plain English: Bear's investment in Grizzly is exposed to the pound. If the pound falls, Grizzly's net assets are worth fewer dollars. Bear can offset that by owing pounds: when the pound falls, the loan also shrinks in dollars, so the loss on the investment is matched by a gain on the debt.\n\nThe rule: a derivative, or a nonderivative financial instrument such as a loan payable in the subsidiary's functional currency, can be designated as a hedge of the net investment. The designation needs formal documentation when the hedge begins. Once designated, the instrument's exchange gains and losses go to OCI alongside the translation adjustment, accumulate in the CTA, and are released into net income with it when the subsidiary is sold or liquidated. Without the designation, they go to net income. Either way, the interest on the loan is an expense in net income.\n\nApplied here: the pound fell $0.06 while the £500,000 loan was outstanding, so the loan's exchange gain is $30,000, which goes to OCI. Grizzly's $45,000 translation loss is partly offset, leaving a net $15,000 loss in OCI. The $38,100 of interest is an expense in net income.\n\nSee [Hedging a Net Investment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#hedging-a-net-investment).",
+      "followups": [
+        "What happens to the hedge gain if Bear sells Grizzly?",
+        "Why does Bear need to document the hedge at inception?",
+        "What if the pound had strengthened during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate interest from the exchange effect.** Interest is a borrowing cost; the exchange effect is what the hedge covers.\n2. **Put the interest in net income.** The payments cost $38,100, an expense.\n3. **Measure the loan's exchange effect from the borrowing date.** The loan was outstanding from January 1: £500,000 × ($1.30 - $1.24) = $30,000.\n4. **Decide the sign.** The pound weakened, so the liability shrank in dollars: a $30,000 gain.\n5. **Send the gain to OCI.** The loan is documented as a hedge of the net investment, so its gain joins the translation adjustment in OCI.\n\nThe answer is $38,100 expense; $30,000 gain. On the exam, check whether the hedge was documented before deciding where the exchange effect goes.",
+      "followups": [
+        "What is Bear's net Year 2 OCI from Grizzly?",
+        "Why isn't the average rate used for the loan?",
+        "How would the answer change without the hedge documentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01577.mcq-explain-choices": 1,
+    "MCQ-BAR-01577.mcq-concept": 1,
+    "MCQ-BAR-01577.mcq-steps": 1
+  }
+}

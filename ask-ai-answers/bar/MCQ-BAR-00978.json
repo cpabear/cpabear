@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00978",
+  "hash": "01d92fce6299",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00978.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Both are RSI, to which the auditor applies limited procedures.\" MD&A and the general fund budgetary comparison schedule are both required supplementary information: GASB requires them, but they sit outside the basic financial statements.\n\n**Both are RSI, to which the auditor applies limited procedures.** This is the answer. For both, the auditor inquires of management, compares the information with the basic statements and with what the audit found, and expresses no opinion.\n\n**Both are presented immediately before the basic financial statements.** Only MD&A is. It is the only RSI presented before the basic financial statements; the budgetary comparison schedule follows the notes with the other RSI.\n\n**Both are part of the basic financial statements covered by the opinion.** Neither is. MD&A is RSI, and under GASB 103 budgetary comparisons are always RSI too. The option to present a budgetary comparison as a basic financial statement is gone.\n\n**Both explain significant variances between budget and actual results.** GASB 103 moved the explanation of significant budget variances out of MD&A and into the notes to RSI, next to the budgetary comparison schedule. MD&A no longer discusses them.",
+      "followups": [
+        "What other schedules are RSI after the notes?",
+        "What happens to the opinion if either is omitted?",
+        "Which funds need a budgetary comparison schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00978.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what MD&A and the budgetary comparison schedule share, and how they differ, under GASB 103.\n\nThe idea: both are pieces of information GASB requires alongside the basic financial statements without making them part of those statements. That shared status, required supplementary information, decides how the auditor treats them. But they sit in different places in the report and carry different content.\n\nThe rule: RSI is required by GASB but is not part of the basic financial statements. The auditor applies limited procedures to it and expresses no opinion. MD&A is the only RSI presented before the basic financial statements; the other RSI, including budgetary comparisons, follows the notes. GASB 103 moved budget variance explanations to the notes to RSI.\n\n| Feature | MD&A | Budgetary comparison schedule |\n|---|---|---|\n| Classification | RSI | RSI |\n| Auditor's work | Limited procedures, no opinion | Limited procedures, no opinion |\n| Placement | Before the basic financial statements | After the notes |\n| Budget variance explanations | None | Explained in the notes to RSI |\n\nOnly the first two rows are the same for both, and the second row is the answer. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
+      "followups": [
+        "Why is MD&A placed before the statements?",
+        "What topics moved out of MD&A under GASB 103?",
+        "What does \"limited procedures\" involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00978.mcq-explain-choices": 1,
+    "MCQ-BAR-00978.mcq-concept": 1,
+    "MCQ-BAR-00978.mcq-remember": 1
+  }
+}

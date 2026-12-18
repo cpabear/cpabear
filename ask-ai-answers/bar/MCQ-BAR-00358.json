@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00358",
+  "hash": "62bea0877f05",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Under the matching strategy, only the seasonal build-up above Grizzly's permanent current assets is financed short term. Permanent current assets are the level the business never drops below, the first quarter's $5,000,000, so the third-quarter seasonal amount is $8,000,000 - $5,000,000 = $3,000,000.\n\n**$1,625,000.** This treats the average level of current assets as permanent: ($5,000,000 + $6,500,000 + $8,000,000 + $6,000,000) ÷ 4 = $6,375,000, and $8,000,000 - $6,375,000 = $1,625,000. Permanent current assets are the floor, not the average. Using the average would leave $6,375,000 - $5,000,000 = $1,375,000 of the seasonal build-up financed with long-term funds.\n\n**$3,000,000.** This is the answer. The $5,000,000 floor is a lasting need, financed with long-term debt and equity along with the fixed assets. The $3,000,000 above it is borrowed short term and repaid as the season's inventory is sold and the receivables are collected, falling to zero by the first quarter.\n\n**$5,000,000.** This is the permanent current assets, the part of current assets that matching finances with long-term funds, not short-term borrowing.\n\n**$8,000,000.** This finances all current assets short term because they are labeled current. The matching principle looks at how long a need lasts, not at its balance sheet label. The $5,000,000 floor never goes away, so it is financed long term.\n\nThe $9,000,000 of fixed assets is there to distract. Matching finances it with long-term funds, so it does not change the short-term borrowing.",
+      "followups": [
+        "How much would Grizzly borrow short term in the fourth quarter?",
+        "What would the conservative strategy borrow short term at the peak?",
+        "Why is a seasonal loan called self-liquidating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching (hedging) principle: finance each asset with money of similar maturity.\n\nThe idea: a need that lasts should be financed with money that lasts, and a need that goes away on its own should be financed with money that is repaid when it does. Current assets hold both kinds of need:\n\n- **Permanent current assets** are the level the business never drops below. Even in its slowest quarter, Grizzly holds $5,000,000. That need never goes away, so matching finances it, along with the $9,000,000 of fixed assets, with long-term debt and equity.\n- **Temporary (seasonal) current assets** are the build-up above that floor before the busy season. They turn back into cash as the season's inventory is sold and collected, so matching finances them with short-term borrowing, a self-liquidating loan.\n\n| Quarter | Current assets | Permanent | Seasonal, borrowed short term |\n|---|---:|---:|---:|\n| First | $5,000,000 | $5,000,000 | $0 |\n| Second | 6,500,000 | 5,000,000 | 1,500,000 |\n| Third | 8,000,000 | 5,000,000 | 3,000,000 |\n| Fourth | 6,000,000 | 5,000,000 | 1,000,000 |\n\nThe short-term borrowing peaks at $3,000,000 in the third quarter and falls to zero in the first, so it is fully repaid each year. That is why the answer is $3,000,000. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "followups": [
+        "What is Grizzly's average short-term borrowing over the year?",
+        "How would the aggressive strategy change this borrowing?",
+        "Why not finance permanent current assets with a bank line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00358.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find permanent current assets.** They are the lowest level in the year: the first quarter's $5,000,000.\n2. **Find the third-quarter seasonal amount.** $8,000,000 - $5,000,000 = $3,000,000.\n3. **Apply matching.** Seasonal assets are financed with short-term borrowing; permanent current assets and fixed assets with long-term debt and equity.\n4. **Set aside the fixed assets.** The $9,000,000 is financed long term, so it does not change the answer.\n\nThe answer is $3,000,000.\n\nAs a check, the first-quarter borrowing is $5,000,000 - $5,000,000 = $0, so the loan is repaid every year, as a matching strategy expects. On the exam, permanent means the minimum, not the average or the year-end balance.",
+      "followups": [
+        "What if the first quarter's current assets were $5,500,000?",
+        "How much long-term financing does matching require here?",
+        "Is short-term borrowing ever zero under the aggressive strategy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00358.mcq-explain-choices": 1,
+    "MCQ-BAR-00358.mcq-concept": 1,
+    "MCQ-BAR-00358.mcq-steps": 1
+  }
+}

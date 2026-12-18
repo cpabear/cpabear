@@ -1,0 +1,386 @@
+---
+uid: isc-sql-queries-practice
+chapter: isc-sql-queries
+title: SQL Queries Practice Set
+sidebar_label: SQL Queries
+description: Practice questions on SQL queries for the ISC section of the CPA exam, grouped by the sections of the SQL Queries chapter.
+---
+
+These questions practice the [SQL Queries](/isc/data-management/sql-queries) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it. Questions that use Bear Co.'s sample tables refer to the Customers and Invoices rows in [The Sample Database](/isc/data-management/sql-queries#the-sample-database).
+
+## The Basic Shape {/* #the-basic-shape */}
+
+These questions test [The Basic Shape](/isc/data-management/sql-queries#the-basic-shape).
+
+<MultipleChoice id="MCQ-ISC-00928">
+
+An analyst gives an auditor this query, which the analyst describes as the total of Bear Co.'s open invoices of \$9,500 or more. Using the sample Invoices table, what total does the query return?
+
+```sql
+SELECT SUM(Amount) AS OpenTotal
+FROM Invoices
+WHERE Amount >= 9500   -- AND Status = 'Open'
+```
+
+- \$93,000
+  > This applies the status test, as the alias OpenTotal suggests. The status test follows two hyphens, so it is a comment that the database ignores, and paid invoice 5001 and disputed invoice 5004 stay in the total.
+- \$105,000
+  > This leaves out invoice 5004, whose \$9,500 equals the threshold. `>=` keeps amounts equal to 9500 as well as those above it.
+- [o] \$114,500
+  > Only `Amount >= 9500` runs, because everything after the two hyphens is a comment. Five invoices qualify: \$12,000 + \$45,000 + \$18,000 + \$9,500 + \$30,000.
+- \$131,500
+  > This totals all eight invoices, as if the whole `WHERE` line were a comment. A comment starts at the two hyphens, so the amount test written before them still filters the rows.
+
+Text after two hyphens is a comment that the database ignores, and an alias such as OpenTotal only names the computed column; neither one filters anything. The query keeps every invoice of \$9,500 or more, whatever its status: 5001 (\$12,000, Paid), 5002 (\$45,000), 5003 (\$18,000), 5004 (\$9,500, Disputed), and 5005 (\$30,000), for \$114,500. The data set is not what its label says: it includes \$21,500 of paid and disputed invoices. A reviewer reads the clauses the database runs, not the comments and names around them.
+
+</MultipleChoice>
+
+## The Order a Query Runs In {/* #the-order-a-query-runs-in */}
+
+These questions test [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).
+
+<MultipleChoice id="MCQ-ISC-00929">
+
+A reviewer examines this query against Bear Co.'s sample Invoices table:
+
+```sql
+SELECT CustomerID, SUM(Amount) AS Total
+FROM Invoices
+WHERE Status <> 'Paid'
+GROUP BY CustomerID
+HAVING SUM(Amount) > 10000
+ORDER BY Total DESC
+```
+
+In what order does the database process the query's `WHERE`, `HAVING`, `SELECT`, and `ORDER BY` clauses?
+
+- [o] `WHERE`, `HAVING`, `SELECT`, `ORDER BY`
+  > Rows are filtered first, then the groups formed from them, then the output columns are computed, and the result is sorted last.
+- `SELECT`, `WHERE`, `HAVING`, `ORDER BY`
+  > This is the order the clauses are written in. The database processes `SELECT` near the end, after the rows and groups have been filtered.
+- `WHERE`, `SELECT`, `HAVING`, `ORDER BY`
+  > This computes the output columns before the groups are filtered. `HAVING` runs right after `GROUP BY`, and `SELECT` follows it.
+- `HAVING`, `WHERE`, `SELECT`, `ORDER BY`
+  > This filters groups before rows. Groups are formed only from the rows `WHERE` keeps, so `WHERE` must run first.
+
+The processing order is `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, and `ORDER BY`. Here `WHERE` drops paid invoice 5001, `GROUP BY` forms one group per customer, `HAVING` keeps the groups whose totals exceed \$10,000, `SELECT` computes the output columns and names the total, and `ORDER BY` sorts on that name. The order explains why a total can be tested in `HAVING` but not in `WHERE`, and why `ORDER BY` can use the alias Total. For completeness, the clauses that run first, through `HAVING`, are the ones that lose rows, so they deserve the closest reading.
+
+</MultipleChoice>
+
+## Comparison and Logical Operators {/* #comparison-and-logical-operators */}
+
+These questions test [Comparison and Logical Operators](/isc/data-management/sql-queries#comparison-and-logical-operators).
+
+<MultipleChoice id="MCQ-ISC-00930">
+
+An analyst wants Bear Co.'s open or disputed invoices of more than \$10,000 and writes:
+
+```sql
+SELECT InvoiceID, Status, Amount
+FROM Invoices
+WHERE Amount > 10000 AND Status = 'Open' OR Status = 'Disputed'
+```
+
+Which change makes the query return only the invoices the analyst wants?
+
+- [o] Put parentheses around the two status tests
+  > `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` applies the amount test to both statuses, which returns invoices 5002, 5003, and 5005.
+- Put parentheses around the amount test and the Open test
+  > `AND` is already evaluated before `OR`, so these parentheses only write out how SQL reads the condition now. Disputed invoice 5004, at \$9,500, still comes back.
+- Change the `OR` to `AND`
+  > No invoice can be both open and disputed, so the condition would be false for every row, and the query would return nothing.
+- Move the Disputed test to the start of the condition
+  > Where a test is written does not change which operator is applied first. `AND` still binds the amount test to the Open test alone.
+
+`AND` is evaluated before `OR`, so SQL reads the condition as `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'`. Every disputed invoice comes back whatever its amount, so the result holds invoices 5002, 5003, and 5005 plus disputed invoice 5004, whose \$9,500 is below the threshold. Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
+
+</MultipleChoice>
+
+## Excluding Several Values {/* #excluding-several-values */}
+
+These questions test [Excluding Several Values](/isc/data-management/sql-queries#excluding-several-values).
+
+<MultipleChoice id="MCQ-ISC-00931">
+
+Another team is testing Bear Co.'s open invoices of more than \$10,000. An auditor wants every other invoice in the sample Invoices table, none of which has a NULL status or amount. Which `WHERE` clause returns them?
+
+- `WHERE Status <> 'Open' AND Amount <= 10000`
+  > This keeps only invoices that are both not open and \$10,000 or less, which is invoice 5004 alone. An invoice that fails either of the other team's tests belongs here, so the negated tests are joined with `OR`.
+- `WHERE NOT Status = 'Open' AND Amount > 10000`
+  > `NOT` applies only to the test right after it, so this keeps the invoices that are not open and are over \$10,000: paid invoice 5001 alone.
+- `WHERE NOT (Status = 'Open' OR Amount > 10000)`
+  > This leaves out every open invoice and every invoice over \$10,000, which keeps only invoice 5004. The invoices to exclude meet both tests, so the tests inside the parentheses must be joined with `AND`.
+- [o] `WHERE Status <> 'Open' OR Amount <= 10000`
+  > An invoice belongs in the population if it fails either of the other team's tests, by not being open or by being \$10,000 or less. That keeps invoices 5001, 5004, 5006, 5007, and 5008.
+
+The invoices to leave out meet both tests: `Status = 'Open' AND Amount > 10000`. Everything else is `NOT (Status = 'Open' AND Amount > 10000)`, and by De Morgan's law that means `Status <> 'Open' OR Amount <= 10000`: negating two tests joined by `AND` gives the negated tests joined by `OR`, just as `NOT (A OR B)` gives `NOT A AND NOT B`. The result is invoices 5001 (paid), 5004 (disputed), and open invoices 5006, 5007, and 5008, each \$10,000 or less. Together with the other team's invoices 5002, 5003, and 5005, that covers all eight invoices once, a quick check that the two populations neither overlap nor leave a gap.
+
+</MultipleChoice>
+
+## IN, BETWEEN, and LIKE {/* #in-between-and-like */}
+
+These questions test [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).
+
+<MultipleChoice id="MCQ-ISC-00932">
+
+Panda Industries stores account codes as text. Its Accounts table holds these rows:
+
+| AccountCode | AccountName |
+|---|---|
+| 400 | Sales |
+| 4000 | Product sales |
+| 4010 | Service revenue |
+| 410 | Sales returns |
+| 4100 | Sales discounts |
+| 40 | Revenue |
+| 5400 | Freight out |
+
+How many rows does this query return?
+
+```sql
+SELECT AccountCode, AccountName
+FROM Accounts
+WHERE AccountCode LIKE '4_0%'
+```
+
+- 2
+  > This treats `%` as exactly one character, so only four-character codes could match. `%` stands for any number of characters, including none, so 400 and 410 match too.
+- [o] 4
+  > A matching code starts with 4, has any one character next, then a 0, then anything or nothing: 400, 4000, 410, and 4100.
+- 5
+  > This also counts 5400, as if the pattern could match anywhere in the code. With no `%` in front, the code must begin with 4.
+- 6
+  > This treats `_` like `%`, as any number of characters, which would add 4010 and 40. `_` stands for exactly one character, so the 0 must be the third character.
+
+`LIKE '4_0%'` reads left to right: the first character must be 4, `_` takes exactly one character of any kind, the third character must be 0, and `%` accepts whatever follows, including nothing. 400, 4000, 410, and 4100 fit. 4010 fails because its third character is 1, 40 fails because it has no third character, and 5400 fails because it starts with 5. A pattern test relies on the coding convention behind it, so a reviewer should confirm that the accounts the procedure needs all follow the convention before treating the result as complete.
+
+</MultipleChoice>
+
+## Missing Values: NULL {/* #missing-values-null */}
+
+These questions test [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).
+
+<MultipleChoice id="MCQ-ISC-00933">
+
+For a credit review, an analyst wants the customers in Bear Co.'s sample Customers table that have no credit limit on file or a limit of \$30,000 or less, and runs:
+
+```sql
+SELECT CustomerName
+FROM Customers
+WHERE CreditLimit = NULL OR CreditLimit <= 30000
+```
+
+How many rows does the query return?
+
+- 0
+  > This assumes the unknown `= NULL` test makes the whole condition unknown for every customer. A condition joined by `OR` is true when either part is true, so Panda Industries and Kodiak Partners pass on the second test.
+- 1
+  > This keeps only Kodiak Partners, as if `<=` meant less than. Panda Industries' limit of exactly \$30,000 meets `<= 30000`.
+- [o] 2
+  > `= NULL` is never true, so only the second test returns rows: Panda Industries (\$30,000) and Kodiak Partners (\$20,000).
+- 3
+  > This treats `= NULL` as if it were `IS NULL`, which would add Sun Bear Sporting. A comparison with NULL, even `= NULL`, is unknown, so the first test finds no one.
+
+Any comparison with NULL, including `= NULL`, is unknown rather than true, so the first test returns no rows, not even Sun Bear Sporting, whose limit is missing. The second test is true for Panda Industries (\$30,000) and Kodiak Partners (\$20,000), so for them the whole condition is true. Polar Inc. and Grizzly Inc. fail it, and Sun Bear Sporting's row is unknown on both tests, so `WHERE` drops it. The query returns 2 rows and misses the one customer the review most needs to see. Writing the first test as `CreditLimit IS NULL` returns all 3.
+
+</MultipleChoice>
+
+## NULL in Calculations and COALESCE {/* #null-in-calculations-and-coalesce */}
+
+These questions test [NULL in Calculations and COALESCE](/isc/data-management/sql-queries#null-in-calculations-and-coalesce).
+
+<MultipleChoice id="MCQ-ISC-00934">
+
+Kodiak Corp. totals the freight on its year-end shipments. Its Shipments table holds the carrier's actual cost once the bill arrives and an estimate before then. Shipment 3 has neither.
+
+| ShipmentID | ActualCost | EstimatedCost |
+|---:|---:|---:|
+| 1 | 1200 | 1000 |
+| 2 | NULL | 800 |
+| 3 | NULL | NULL |
+| 4 | 500 | 600 |
+
+What does this query return?
+
+```sql
+SELECT SUM(COALESCE(ActualCost, EstimatedCost)) AS Freight
+FROM Shipments
+```
+
+- NULL
+  > This assumes shipment 3, with neither cost, makes the total NULL. Its `COALESCE` result is NULL, but `SUM` ignores NULLs and adds the other three rows.
+- \$1,700
+  > This adds only the actual costs, \$1,200 + \$500, as `SUM(ActualCost)` would. `COALESCE` falls back to the estimate for shipment 2.
+- \$2,400
+  > This takes the estimate wherever there is one, \$1,000 + \$800 + \$600. `COALESCE` returns the first of its arguments that is not NULL, so the actual cost comes first when it exists.
+- [o] \$2,500
+  > `COALESCE` gives \$1,200 for shipment 1, \$800 for shipment 2, NULL for shipment 3, and \$500 for shipment 4, and `SUM` skips the NULL.
+
+`COALESCE` returns the first of its arguments that is not NULL. Shipments 1 and 4 have actual costs, \$1,200 and \$500; shipment 2 has only an estimate, \$800; shipment 3 has neither, so `COALESCE` returns NULL for it. `SUM` ignores the NULL: \$1,200 + \$800 + \$500 = \$2,500. The total looks complete but leaves out shipment 3 without any error. Adding 0 as a third argument would not fix that, since it would only count the shipment at zero; a reviewer should list the rows where both costs are NULL and find out what shipment 3 cost.
+
+</MultipleChoice>
+
+## COUNT, SUM, AVG, MIN, and MAX {/* #count-sum-avg-min-and-max */}
+
+These questions test [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).
+
+<MultipleChoice id="MCQ-ISC-00935">
+
+Grizzly Inc.'s PurchaseOrders table holds these rows. A NULL amount means the order has not been priced yet, and order 304 is a no-charge replacement.
+
+| POID | Amount |
+|---:|---:|
+| 301 | 1800 |
+| 302 | NULL |
+| 303 | 650 |
+| 304 | 0 |
+| 305 | 2400 |
+| 306 | NULL |
+
+```sql
+SELECT COUNT(Amount) AS Priced, MIN(Amount) AS Smallest
+FROM PurchaseOrders
+```
+
+What does the query return for Priced and Smallest, respectively?
+
+- 3; \$650
+  > This treats order 304's zero as missing. A zero is a known amount, so `COUNT(Amount)` counts it and `MIN` returns it.
+- [o] 4; \$0
+  > `COUNT(Amount)` counts the four rows that have an amount, the zero included, and `MIN` ignores the NULLs and returns the smallest value present, \$0.
+- 6; \$0
+  > The smallest value is right, but this counts every row, as `COUNT(*)` would. `COUNT(Amount)` skips the two NULLs.
+- 6; NULL
+  > This treats NULL as a value that is counted and sorts lowest. Every aggregate function except `COUNT(*)` ignores NULLs.
+
+Aggregate functions other than `COUNT(*)` ignore NULLs. `COUNT(Amount)` counts the rows where Amount has a value: 301, 303, 304, and 305, or 4. `MIN(Amount)` looks at the same four values, \$1,800, \$650, \$0, and \$2,400, and returns \$0. A zero is a known amount; a NULL is unknown. `COUNT(*)` would return 6, and the gap of 2 is the number of orders not yet priced, which a reviewer should follow up rather than read the minimum as the whole picture.
+
+</MultipleChoice>
+
+## Aggregates Over No Rows {/* #aggregates-over-no-rows */}
+
+These questions test [Aggregates Over No Rows](/isc/data-management/sql-queries#aggregates-over-no-rows).
+
+<MultipleChoice id="MCQ-ISC-00936">
+
+An analyst wants the total of each customer's open invoices in Bear Co.'s sample Invoices table, but types the status wrong:
+
+```sql
+SELECT CustomerID, SUM(Amount) AS Total
+FROM Invoices
+WHERE Status = 'Opened'
+GROUP BY CustomerID
+```
+
+What does the query return?
+
+- One row with a NULL total
+  > That is the result of a query with aggregate functions and no `GROUP BY`. With `GROUP BY`, no rows means no groups.
+- One row for each customer, with NULL totals
+  > Groups are formed from the rows `WHERE` keeps, not from every customer in the table. No invoice has the status Opened, so no customer has a group.
+- An error, because no invoice has the status Opened
+  > A filter that matches nothing is not an error. The database runs the query and returns an empty result.
+- [o] No rows at all
+  > `WHERE` keeps no invoices, so `GROUP BY` has nothing to group, and the result is empty.
+
+No invoice has the status Opened, so `WHERE` keeps no rows. With `GROUP BY`, each result row is a group, and no rows form no groups, so the query returns nothing at all, not even a row of zeros or NULLs. Without the `GROUP BY` and the CustomerID column, the same filter would return one row with a NULL total. Either way, an empty result can look like a clean one. Before concluding that no customer has open invoices, run `SELECT DISTINCT Status FROM Invoices` and confirm that the filter matches a value the column actually holds.
+
+</MultipleChoice>
+
+## GROUP BY and HAVING {/* #group-by-and-having */}
+
+These questions test [GROUP BY and HAVING](/isc/data-management/sql-queries#group-by-and-having).
+
+<MultipleChoice id="MCQ-ISC-00937">
+
+Using Bear Co.'s sample Invoices table, which customers does this query return?
+
+```sql
+SELECT CustomerID, SUM(Amount) AS Total
+FROM Invoices
+WHERE Amount < 20000
+GROUP BY CustomerID
+HAVING SUM(Amount) > 10000
+```
+
+- Customer 101 only
+  > This treats `HAVING` as a test of each invoice's amount, which keeps only invoices 5001 and 5003. `HAVING` tests each group's total, and customer 103's two invoices total \$15,500.
+- Customer 103 only
+  > This applies the `WHERE` test to customer totals, keeping only totals under \$20,000. `WHERE` tests each invoice, so customer 101's invoices of \$12,000 and \$18,000 both pass and total \$30,000.
+- [o] Customers 101 and 103
+  > `WHERE` drops the two invoices of \$20,000 or more, grouping gives 101 \$30,000, 103 \$15,500, 104 \$7,000, and 199 \$4,000, and `HAVING` keeps the totals over \$10,000.
+- Customers 101, 102, and 103
+  > This totals all eight invoices, as if there were no `WHERE` clause. `WHERE` removes invoices 5002 and 5005 before grouping, so customer 102 has no rows left and no group.
+
+`WHERE` filters rows; `HAVING` filters totals. `WHERE Amount < 20000` removes invoices 5002 (\$45,000) and 5005 (\$30,000), both Grizzly Inc.'s. The six remaining invoices group into customer 101 (\$12,000 + \$18,000 = \$30,000), 103 (\$9,500 + \$6,000 = \$15,500), 104 (\$7,000), and 199 (\$4,000), and `HAVING SUM(Amount) > 10000` keeps 101 and 103. Customer 102, with the largest balance in the table, is missing from the result because the row filter removed every one of its invoices: a `WHERE` on individual amounts changes which customers can reach the totals.
+
+</MultipleChoice>
+
+## NULLs in Groups {/* #nulls-in-groups */}
+
+These questions test [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).
+
+<MultipleChoice id="MCQ-ISC-00938">
+
+Panda Industries' Sales table holds these rows. Two sales were saved with no region.
+
+| SaleID | Region | Amount |
+|---:|---|---:|
+| 1 | East | 4000 |
+| 2 | West | 2500 |
+| 3 | NULL | 1800 |
+| 4 | West | 3000 |
+| 5 | NULL | 700 |
+| 6 | South | 1200 |
+
+```sql
+SELECT Region, COUNT(*) AS Sales, SUM(Amount) AS Total
+FROM Sales
+WHERE Region <> 'East'
+GROUP BY Region
+```
+
+What do the amounts in the result's Total column add up to?
+
+- \$4,000
+  > This is the East sale alone, as if `<>` meant equal. `<>` means not equal, so the query keeps the sales outside the East region.
+- [o] \$6,700
+  > `WHERE` keeps only the sales whose region is known to differ from East: West, \$5,500, and South, \$1,200. The two sales with no region are dropped before grouping.
+- \$9,200
+  > This keeps the two sales with no region as a NULL group of \$2,500, as `GROUP BY` alone would. `WHERE` runs first, and a comparison with NULL is unknown, so those rows never reach the grouping.
+- \$13,200
+  > This assumes a grouped summary always adds up to the whole table. `WHERE` removes rows before grouping, so the East sale and the two sales with no region are in no group.
+
+`WHERE` runs before `GROUP BY`. For the two sales with no region, `Region <> 'East'` is unknown, not true, so `WHERE` drops them, and the NULL group that `GROUP BY` would otherwise form never appears. The result has two rows, South (1 sale, \$1,200) and West (2 sales, \$2,500 + \$3,000 = \$5,500), which add up to \$6,700. The table's sales outside East total \$9,200, so \$2,500 of sales has dropped out with no sign in the result. `WHERE Region <> 'East' OR Region IS NULL` would keep them, as a NULL group.
+
+</MultipleChoice>
+
+## Grouping into Categories with CASE {/* #grouping-into-categories-with-case */}
+
+These questions test [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).
+
+<MultipleChoice id="MCQ-ISC-00939">
+
+An analyst wants the number of invoices and the open amount for Polar Inc. (customer 101) and Panda Industries (customer 103) from Bear Co.'s sample Invoices table, in one pass:
+
+```sql
+SELECT COUNT(*) AS Invoices,
+       SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END) AS OpenAmount
+FROM Invoices
+WHERE CustomerID IN (101, 103)
+```
+
+What does the query return for Invoices and OpenAmount, respectively?
+
+- 2; \$24,000
+  > The open amount is right, but this counts only the open invoices, as if the `CASE` filtered rows. `CASE` computes a value for each row and removes none, so `COUNT(*)` counts all four.
+- [o] 4; \$24,000
+  > `WHERE` keeps four invoices. The `CASE` turns each open invoice into its amount and each other invoice into 0, so the sum is \$18,000 + \$6,000.
+- 4; \$33,500
+  > This counts disputed invoice 5004 as open. A disputed invoice is unpaid, but the `CASE` tests for the exact value Open, so its \$9,500 becomes 0.
+- 6; \$99,000
+  > This reads `IN (101, 103)` as a range, which would add customer 102's two invoices. `IN` matches only the values listed.
+
+`WHERE CustomerID IN (101, 103)` keeps invoices 5001 (Paid, \$12,000), 5003 (Open, \$18,000), 5004 (Disputed, \$9,500), and 5008 (Open, \$6,000), so `COUNT(*)` returns 4. The `CASE` gives each open invoice its amount and every other invoice 0, so `SUM` adds \$18,000 + \$0 + \$0 + \$6,000 = \$24,000. Unlike `WHERE`, `CASE` removes no rows, which is why one query can count every invoice and total only the open ones. A second column, `SUM(CASE WHEN Status = 'Open' THEN 0 ELSE Amount END)`, would show the other \$21,500 beside it, and the two would reconcile to the \$45,500 total.
+
+</MultipleChoice>

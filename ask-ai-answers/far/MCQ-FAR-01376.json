@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01376",
+  "hash": "83d2e9ad6273",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000. Contributed nonfinancial assets, or gifts in kind, are measured at fair value and presented as a separate line item, apart from contributions of cash and other financial assets.\n\n**$25,000.** This counts the canned food but leaves out the warehouse. The rent-free use of facilities is a contributed nonfinancial asset too, recognized at its fair rental value, and it belongs on the same line as the food.\n\n**$30,000.** This measures the food at the donor's $18,000 cost and adds the $12,000 warehouse use. Contributed materials are recognized at fair value, $25,000, whatever the donor paid.\n\n**$37,000.** This is the answer: the canned food at its $25,000 fair value plus the warehouse's $12,000 fair rental value.\n\n**$77,000.** This also counts the $40,000 of stock. Shares of stock are financial assets, like cash, so they are reported with contributions of cash and other financial assets, not with gifts in kind.\n\n| Contribution | Kind | Line |\n|---|---|---|\n| Cash, $100,000 | Financial asset | Cash and other financial assets |\n| Stock, $40,000 | Financial asset | Cash and other financial assets |\n| Canned food, $25,000 | Nonfinancial asset | Contributed nonfinancial assets |\n| Warehouse use, $12,000 | Nonfinancial asset | Contributed nonfinancial assets |\n\nThe notes then disaggregate the $37,000 by category: food and the use of facilities.",
+      "followups": [
+        "How is the warehouse rent assigned to functions?",
+        "What entry records food given out the same year?",
+        "Would donated equipment also go on this line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP measures and presents gifts in kind.\n\n**The idea.** Readers want to see how much support came as money and how much came as goods and the use of things. So gifts of nonfinancial items are measured at what they are worth and shown on their own line.\n\n**The rule.** Significant contributed materials are recognized at fair value, as an asset (or an expense, if used at once) and as contribution revenue. The use of facilities is recognized at its fair rental value. Contributed nonfinancial assets are presented as a separate line item in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.\n\n**Applied here.** The canned food is a nonfinancial asset, recognized at its $25,000 fair value, not the donor's $18,000 cost. The free use of the warehouse is a nonfinancial asset too, at its $12,000 fair rental value. Cash and stock are financial assets and go on the other contributions line. The gifts in kind line is $25,000 + $12,000 = $37,000.\n\nSee [Contributed Materials and Supplies](/far/specialized-reporting/not-for-profit-accounting#contributed-materials-and-supplies).",
+      "followups": [
+        "How is the warehouse's fair rental value determined?",
+        "Does the owner's depreciation measure the warehouse gift?",
+        "How are donated supplies used immediately recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01376.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort financial from nonfinancial.** Cash and stock are financial assets. Canned food and the use of the warehouse are nonfinancial.\n2. **Measure the food at fair value.** $25,000 (ignore the donor's $18,000 cost).\n3. **Measure the warehouse use at fair rental value.** $12,000.\n4. **Add the gifts in kind.** $25,000 + $12,000 = $37,000.\n5. **Place the rest.** Cash $100,000 + stock $40,000 = $140,000 goes on the line for cash and other financial assets.\n\nThe gifts in kind line is $37,000. On the exam, ask of each gift whether it is cash or a financial instrument; stock is, while food and space are not.",
+      "followups": [
+        "What is Bruin's total contribution revenue?",
+        "How is the rent expense split among functions?",
+        "What if Bruin gave out all the food during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01376.mcq-explain-choices": 1,
+    "MCQ-FAR-01376.mcq-concept": 1,
+    "MCQ-FAR-01376.mcq-steps": 1
+  }
+}

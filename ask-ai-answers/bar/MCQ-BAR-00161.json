@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00161",
+  "hash": "8530fc63b7fb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,000 F; $30,000 U. The sales price variance applies the price change to the units actually sold, and the sales volume variance prices the change in units at the budgeted contribution margin.\n\n**$33,000 F; $30,000 U.** This is the answer. Price: ($83 - $80) × 11,000 = $33,000 F. Volume: (11,000 - 12,000) × ($80 - $50) = -1,000 × $30 = $30,000 U.\n\n**$33,000 F; $32,000 U.** The price variance is right, but the volume variance uses the actual contribution margin, $83 - $51 = $32. That would let the price increase and the cost increase leak into the volume variance. It holds both at budget and uses the budgeted $30.\n\n**$33,000 F; $80,000 U.** This prices the 1,000 lost tents at the budgeted selling price of $80, which is the revenue version of the volume variance. The question asks for it in contribution margin.\n\n**$36,000 F; $30,000 U.** This applies the $3 price increase to the 12,000 tents budgeted. The price variance uses the quantity actually sold, 11,000, since only those tents earned the higher price.\n\nThe $51 actual variable cost enters neither variance. It produces a separate variable cost variance of 11,000 × $1 = $11,000 U. With the price and volume variances, it explains the whole change in contribution margin: $360,000 budgeted + $33,000 - $30,000 - $11,000 = $352,000 actual (11,000 × $32).",
+      "followups": [
+        "When would a question ask for volume in revenue terms?",
+        "Did the price increase pay off once volume is counted?",
+        "Who usually answers for sales price and volume variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first split of a sales shortfall: how much came from the price charged and how much from the number of units sold.\n\nEach variance changes one thing and holds the rest at budget:\n\n- **Sales price variance** = (Actual price - Budgeted price) × Actual quantity sold. It uses the actual quantity because the new price was earned only on the units actually sold.\n- **Sales volume variance** = (Actual quantity - Budgeted quantity) × Budgeted CM per unit. It uses the budgeted contribution margin so that it shows the effect of the extra or lost units on profit, with the price and cost changes kept out.\n\nFor sales variances, a positive result is favorable.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Sales price | ($83 - $80) × 11,000 | $33,000 F |\n| Sales volume | (11,000 - 12,000) × $30 | $30,000 U |\n| Variable cost | ($51 - $50) × 11,000 | $11,000 U |\n| Change in contribution margin | $352,000 - $360,000 | $8,000 U |\n\nThe variable cost line is not one of the variances asked for, but it shows how the pieces fit: the three together explain the whole change in contribution margin. Moon Bear's higher price added $33,000, and the 1,000 tents it did not sell cost $30,000 of budgeted margin, so the answer is $33,000 F; $30,000 U. See [Sales Variances: Price, Volume, Mix, and Quantity](/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity).",
+      "followups": [
+        "How does the volume variance split with two products?",
+        "What is the volume variance measured in revenue?",
+        "Why not measure the volume variance at the actual $32 margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00161.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the budgeted contribution margin per tent.** $80 - $50 = $30.\n2. **Compute the sales price variance.** ($83 - $80) × 11,000 tents sold = $33,000. The price was above budget, so it is favorable.\n3. **Compute the sales volume variance.** (11,000 - 12,000) × $30 = -$30,000. Moon Bear sold fewer tents than budgeted, so it is unfavorable.\n4. **Pair them in the order asked.** $33,000 F; $30,000 U.\n\nThe answer is $33,000 F; $30,000 U.\n\nOn the exam, keep each variance's inputs straight: the price variance multiplies by actual units, and the volume variance multiplies by the budgeted margin. The actual cost and actual margin ($51 and $32 here) belong to neither.",
+      "followups": [
+        "What was Moon Bear's actual contribution margin in total?",
+        "How does the $1 rise in variable cost show up?",
+        "What is the static budget variance in contribution margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00161.mcq-explain-choices": 1,
+    "MCQ-BAR-00161.mcq-concept": 1,
+    "MCQ-BAR-00161.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00151",
+  "hash": "91c29c072204",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,160 unfavorable. The setup hours allowed come from the batches the output should have needed at the budgeted batch size, not from the batches Kodiak actually ran.\n\n**$360 unfavorable.** This allows 3 hours for each of the 40 batches actually run, 120 hours: (126 - 120) × $60 = $360. Running more, smaller batches than planned is itself a source of extra setup hours, so the hours allowed must come from the 12,000 ÷ 400 = 30 batches the output should have needed.\n\n**$2,034 unfavorable.** This is the total setup cost variance: $7,434 actual less the $5,400 flexible budget (90 hours × $60). It includes a $126 favorable spending variance.\n\n**$2,124 unfavorable.** This prices the 36 extra setup hours at the actual rate, $7,434 ÷ 126 = $59: 36 × $59 = $2,124. The efficiency variance uses the budgeted $60 rate, so the rate difference stays in the spending variance.\n\n**$2,160 unfavorable.** This is the answer. The 12,000 units allow 30 batches × 3 hours = 90 setup hours. Kodiak used 126, so (126 - 90) × $60 = $2,160 unfavorable.\n\nOf the 36 extra hours, 30 came from running 10 extra batches (10 × 3 hours), and only 6 from setups that took longer than standard.",
+      "followups": [
+        "What is Kodiak's setup spending variance?",
+        "Why do smaller batches count against efficiency?",
+        "Who usually decides the batch size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a flexible budget is built for a batch-level cost, such as setups.\n\nSetup costs do not move with units or labor hours; they move with the number of batches. So an activity-based flexible budget starts from batches:\n\n1. Actual output ÷ budgeted batch size = the batches the output should have needed.\n2. Those batches × setup hours per batch = the setup hours allowed.\n\nThe variances then mirror the variable overhead variances:\n\n- **Setup efficiency variance** = (actual setup hours - setup hours allowed) × budgeted rate.\n- **Setup spending variance** = actual setup cost - (actual setup hours × budgeted rate).\n\nFor Kodiak:\n\n| Step | Computation | Result |\n|---|---|---:|\n| Batches allowed | 12,000 ÷ 400 | 30 |\n| Setup hours allowed | 30 × 3 | 90 |\n| Efficiency variance | (126 - 90) × $60 | $2,160 U |\n| Spending variance | $7,434 - 126 × $60 | $126 F |\n\nCounting the 40 batches actually run would hide the main problem: the 10 extra, smaller batches account for 30 of the 36 extra hours. Before asking whether the setup crew worked well, a manager should ask why production ran smaller batches, which is usually a scheduling decision. See [Variances for Batch-Level Costs](/bar/business-analysis-historical/variance-analysis#variances-for-batch-level-costs).",
+      "followups": [
+        "How much of the variance came from slow setups?",
+        "What would the flexible budget be for 40 batches?",
+        "Why is setup cost a batch-level cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00151.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Batches allowed.** 12,000 units ÷ 400 per batch = 30 batches.\n2. **Setup hours allowed.** 30 × 3 = 90 hours.\n3. **Extra hours.** 126 actual - 90 allowed = 36 hours.\n4. **Efficiency variance.** 36 × $60 budgeted rate = $2,160. More hours than allowed, so unfavorable.\n5. **Check with the spending variance.** Actual rate: $7,434 ÷ 126 = $59. Spending: $7,434 - 126 × $60 = $7,434 - $7,560 = -$126, or $126 favorable. $2,160 U less $126 F = $2,034 U, the total against the $5,400 flexible budget.\n\nThe answer is $2,160 unfavorable.\n\nOn the exam, set the hours allowed by dividing output by the budgeted batch size; never count the batches actually run.",
+      "followups": [
+        "What if Kodiak had run 30 batches of 400?",
+        "What if setups had cost $62 an hour?",
+        "How is this like the variable overhead variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00151.mcq-explain-choices": 1,
+    "MCQ-BAR-00151.mcq-concept": 1,
+    "MCQ-BAR-00151.mcq-steps": 1
+  }
+}

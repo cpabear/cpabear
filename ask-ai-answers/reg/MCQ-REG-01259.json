@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01259",
+  "hash": "01bf304853c1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01259.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is paying liquidation proceeds by capital accounts. An S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds.\n\n**Naming Ava as the only manager.** Members' management rights may differ. Differences in voting or management rights alone do not create a second class of stock, so Ava can stay the only manager.\n\n**Letting only Ava and Ben vote on a sale.** The same rule covers voting rights. One class of stock requires identical rights to distributions and liquidation proceeds, not identical votes, so this provision can stay.\n\n**Paying liquidation proceeds by capital accounts.** This is the answer. The members' capital accounts differ from their ownership percentages, so on liquidation a member could receive more or less than his or her ownership share. Different rights to liquidation proceeds can create a second class of stock, which would keep the LLC from qualifying. An LLC planning an S election usually amends its agreement first so that distributions and liquidation proceeds follow ownership.\n\n**Giving the members 50%, 30%, and 20% interests.** Members may own different percentages. One class of stock means each unit of interest carries the same rights, so Ava receiving 50% of every distribution and Cal 20% is consistent with it.\n\nThe other requirements are met: all three members are U.S. citizens, so they are eligible shareholders, and the LLC is domestic with far fewer than 100 members.",
+      "followups": [
+        "What if one member were a nonresident alien?",
+        "Would a preferred return for Ava cause the same problem?",
+        "What happens if an ineligible member joins after the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01259.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one-class-of-stock requirement, one of the two features that most often keep an LLC from electing S status.\n\nThe idea: operating agreements written for partnership taxation often split the economics in flexible ways, such as a preferred return, special allocations, or liquidation by capital accounts. An S corporation cannot do that. Its owners share distributions and liquidation proceeds strictly by ownership.\n\nThe rule: an LLC can elect S status only if it could qualify as an S corporation. Each member is treated as a shareholder, and an S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. Provisions that give some members different economic rights can create a second class of stock. Differences in voting or management rights alone are allowed.\n\nApplied here: Den Partners' members are U.S. citizens, so they are eligible shareholders. Ava's role as manager and the limited vote on a sale are differences in control, which are allowed, and different ownership percentages are fine because each unit of interest carries the same rights. The liquidation provision is the problem: it pays by capital accounts, which differ from ownership, so the members should amend it to follow ownership before filing Form 2553.\n\nSee [LLCs that cannot elect S status](/reg/taxation-of-entities/limited-liability-company#llcs-that-cannot-elect-s-status).",
+      "followups": [
+        "Which members can an LLC have and still elect S status?",
+        "Do special allocations also create a second class of stock?",
+        "How is the LLC taxed if it later loses S status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01259.mcq-explain-choices": 1,
+    "MCQ-REG-01259.mcq-concept": 1
+  }
+}

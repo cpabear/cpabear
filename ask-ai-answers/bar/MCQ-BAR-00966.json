@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00966",
+  "hash": "6b2722ff90fe",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00966.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Combining statements for nonmajor funds.\" They are supplementary information, presented after the RSI at the end of the financial section. The other three items are all required supplementary information.\n\n**Management's discussion and analysis.** MD&A is RSI. It is the only RSI that comes before the basic financial statements.\n\n**The general fund budgetary comparison schedule.** Under GASB 103, budgetary comparison schedules for the general fund and major special revenue funds are always RSI, presented after the notes. The option to present them as a basic financial statement is gone.\n\n**Combining statements for nonmajor funds.** This is the answer. The governmental fund statements show the nonmajor funds together in one column, and combining statements break that column into the individual funds. That detail is supplementary information, not RSI. The auditor may report on it in relation to the basic statements as a whole.\n\n**The schedule of employer pension contributions.** The 10-year pension schedules are RSI, presented after the notes with the other required schedules, such as the budgetary comparisons and the OPEB schedules.",
+      "followups": [
+        "How does the auditor's work on combining statements differ from RSI?",
+        "Where does the letter of transmittal fit in the report?",
+        "What other schedules count as RSI after the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00966.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the layout of the financial section of the annual comprehensive financial report, and the difference between required supplementary information and supplementary information.\n\nThe idea: GASB requires certain information to accompany the basic financial statements without making it part of them. That is RSI, and it brackets the statements: MD&A before them, and the required schedules after the notes. Anything presented after that, such as the combining statements, is supplementary information.\n\n| Position in the financial section | Item | Classification |\n|---|---|---|\n| Start | Independent auditor's report | Auditor's report |\n| Before the basic statements | MD&A | RSI |\n| Middle | Government-wide statements, fund statements, notes | Basic financial statements |\n| After the notes | Budgetary comparisons, pension and OPEB schedules, modified approach information | RSI |\n| After the RSI | Combining statements for nonmajor funds | Supplementary information |\n\nThe difference also shows in the audit. The auditor applies limited procedures to RSI and expresses no opinion, while supplementary information such as combining statements may be reported on in relation to the basic statements as a whole.\n\nOf Panda City's four items, only the combining statements fall in the last row. That is why the answer is combining statements for nonmajor funds. See [Where MD&A Fits in the ACFR](/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr).",
+      "followups": [
+        "What are the three sections of the ACFR?",
+        "Is the statistical section RSI or supplementary information?",
+        "Why does MD&A come before the basic statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00966.mcq-explain-choices": 1,
+    "MCQ-BAR-00966.mcq-concept": 1,
+    "MCQ-BAR-00966.mcq-remember": 1
+  }
+}

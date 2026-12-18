@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01825",
+  "hash": "ecde359bd603",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($350,000). In a proprietary fund, interfund services are operating revenue of the seller, while transfers in go below operating income under GASB 103: as noncapital subsidies, or with the other nonoperating revenues when they are restricted for capital assets.\n\n**($400,000).** This leaves out the $50,000 of rentals billed to the general fund. Renting the hall to the city at standard rates is an interfund service provided and used, so it is operating revenue of the convention center, like a rental to any outside organizer. Operating revenues are $1,550,000, not $1,500,000.\n\n**($350,000).** This is the answer: $1,500,000 + $50,000 = $1,550,000 of operating revenues, less $1,900,000 of operating expenses.\n\n**$50,000.** This counts the $400,000 operating subsidy as operating revenue. The general fund gave it with nothing in return and no repayment required, so it is a transfer. Under GASB 103, a transfer not restricted for capital assets is a noncapital subsidy, reported right after operating income, not within it. The $50,000 is the next GASB 103 subtotal, operating income (loss) and noncapital subsidies, not operating income itself.\n\n**$650,000.** This counts both transfers as operating revenue. Neither is: the operating subsidy is a noncapital subsidy, and the $600,000 restricted to renovating the exhibit hall is reported with the other nonoperating revenues.\n\n| Line | Amount |\n|---|--:|\n| Operating revenues | $1,550,000 |\n| Operating expenses | (1,900,000) |\n| Operating income (loss) | (350,000) |\n| Noncapital subsidies: transfer in | 400,000 |\n| Other nonoperating revenues: transfer in for the renovation | 600,000 |",
+      "followups": [
+        "How does the general fund record these two transfers?",
+        "Why is the renovation transfer not a noncapital subsidy?",
+        "How are these transfers shown in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where transfers go in a proprietary fund's operating statement. The idea: operating income measures how the fund's own business did. Resources the general fund hands over with nothing in return say nothing about that, so they stay out of operating income. Rentals to the city at normal prices, though, are real business.\n\nThe rule: in governmental funds, transfers in and out are other financing sources and uses. In a proprietary fund, under GASB 103, transfers are noncapital subsidies, or, if restricted for capital assets, other nonoperating revenues. Both come after operating income. Interfund services provided and used, by contrast, are revenue of the seller, so a rental to the general fund at standard rates is operating revenue.\n\nApplied to the convention center:\n\n- Operating revenues: $1,500,000 from outside organizers + $50,000 from the general fund = $1,550,000.\n- Operating expenses: $1,900,000.\n- Operating loss: $1,550,000 - $1,900,000 = ($350,000).\n- The $400,000 operating subsidy follows as a noncapital subsidy, and the $600,000 for the renovation is reported with the other nonoperating revenues.\n\nThe chapter's section on [Interfund Transfers](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-transfers) gives the fund entries and the GASB 103 classification.",
+      "followups": [
+        "How does the general fund record the transfer out?",
+        "Would a loan from the general fund affect operating income?",
+        "What if the subsidy were restricted to buying equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01825.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find operating revenues.** Rentals to outsiders, $1,500,000, plus rentals billed to the general fund at standard rates, an interfund service, $50,000: $1,550,000.\n2. **Subtract operating expenses.** $1,550,000 - $1,900,000 = ($350,000).\n3. **Place the operating subsidy.** The $400,000 is a transfer not restricted for capital assets, so it is a noncapital subsidy, below operating income.\n4. **Place the renovation transfer.** The $600,000 is restricted for a capital asset, so it goes with the other nonoperating revenues, also below operating income.\n\nThe answer is an operating loss of ($350,000). On the exam, sort every inflow from another fund first: services at standard rates are operating revenue, and transfers never are.",
+      "followups": [
+        "How does the general fund report the rentals it paid?",
+        "Is the operating subsidy eliminated government-wide?",
+        "What if the general fund's money had to be repaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01825.mcq-explain-choices": 1,
+    "MCQ-BAR-01825.mcq-concept": 1,
+    "MCQ-BAR-01825.mcq-steps": 1
+  }
+}

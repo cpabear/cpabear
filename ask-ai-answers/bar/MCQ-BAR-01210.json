@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01210",
+  "hash": "7aa25608841a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $750,000. Polar takes part in running the program, so the grant is its own revenue and the payments to the organizations are its own expenditures, along with its matching payments.\n\n**$0; $150,000.** This treats Polar as a cash conduit and reports only its own matching money. A cash conduit merely transmits the grantor's money, with no administrative or direct financial involvement. Polar selects the organizations and monitors their compliance, which is administrative involvement, and it pays a required match, which is direct financial involvement.\n\n**$600,000; $150,000.** The revenue is right, but this treats the $600,000 passed to the organizations as their spending rather than Polar's. Payments to subrecipients are the recipient government's expenditures for the program.\n\n**$600,000; $600,000.** This reports the grant as revenue and the pass-through as expenditures but leaves out the $150,000 match. The county paid the match from its own general fund for the same program, so it is an expenditure too: $600,000 + $150,000 = $750,000.\n\n**$600,000; $750,000.** This is the answer. Revenue is the $600,000 federal grant. Expenditures are the $600,000 passed through plus the $150,000 match. The match is not grant revenue: it is the county's own money, so it adds to expenditures but not to revenue.",
+      "followups": [
+        "What would make Polar a cash conduit instead?",
+        "Would monitoring alone, without a match, be enough?",
+        "Is the match reported as a transfer out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government reports a grant it must pass on to others, under GASB 24.\n\nThe idea: if the government in the middle takes part in running the program, the program is partly its own, so the money is its own revenue and its own spending. If it only hands the money on, it is acting as a custodian.\n\nThe rule: a cash pass-through grant is **revenue and expenditures** of the recipient government, in a governmental fund, whenever the recipient has either kind of involvement:\n\n| Involvement | Examples | Polar |\n|---|---|---|\n| Administrative | Monitoring subrecipients, choosing which subrecipients or projects qualify, discretion over allocation | Selects the organizations and monitors compliance |\n| Direct financial | Paying part of the program's costs (a match), being liable for disallowed costs | Pays a $150,000 local match |\n\nThe exception is a **cash conduit**, which merely transmits the grantor's money with no involvement of either kind. It reports the grant as additions and deductions of a custodial fund.\n\nPolar has both kinds of involvement, so it reports the $600,000 grant as revenue and its payments to the organizations as expenditures. Its own $150,000 match is a program expenditure too, but it was paid from the general fund's own resources, not from the grant, so it adds no revenue. Revenue is $600,000 and expenditures are $600,000 + $150,000 = $750,000. See [Pass-Through Grants](/bar/governmental-transactions-and-items/expenditures-and-expenses#pass-through-grants).",
+      "followups": [
+        "How would a proprietary fund report a pass-through grant?",
+        "Are payments to nonprofit subrecipients intergovernmental expenditures?",
+        "Does liability for disallowed costs alone count as involvement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01210.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether Polar is a cash conduit.** Selecting the organizations and monitoring them is administrative involvement; paying a match is direct financial involvement. Either one is enough, so Polar is not a conduit.\n2. **Find the revenue.** The federal grant received: $600,000. The match is the county's own money and is not revenue.\n3. **Find the expenditures.** Grant money paid to the organizations, all of it by year-end: $600,000. The county's match: $150,000. Total: $600,000 + $150,000 = $750,000.\n\nThe answer is $600,000; $750,000.\n\nOn the exam, look for a verb showing the government's own role in the program: selects, monitors, decides, matches, or is liable. Any one of them makes the grant revenue and expenditures of a governmental fund.",
+      "followups": [
+        "What if state law fixed each organization's award?",
+        "How does a cash conduit report the money instead?",
+        "What journal entries record the grant and the payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01210.mcq-explain-choices": 1,
+    "MCQ-BAR-01210.mcq-concept": 1,
+    "MCQ-BAR-01210.mcq-steps": 1
+  }
+}

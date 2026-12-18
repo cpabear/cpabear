@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01728",
+  "hash": "f76c25152780",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01728.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes; no. A nonissuer report includes key audit matters when the auditor is engaged to communicate them, unless the opinion is adverse or disclaimed, in which case AU-C 705 prohibits them unless law or regulation requires them.\n\n**Yes; yes.** The first half is right, but Polar's engagement terms cannot override AU-C 705. A report that expresses an adverse opinion may not include key audit matters unless law or regulation requires them, and none does here.\n\n**Yes; no.** This is the answer. A qualified opinion, whether for a misstatement or a scope limitation, keeps the Key Audit Matters section that Polar engaged the firm to provide. The adverse report drops it.\n\n**No; yes.** This reverses the rule. Key audit matters may accompany a qualified opinion but are prohibited with an adverse opinion. A candidate who remembers that some modified opinions rule out key audit matters, but not which ones, can end up here.\n\n**No; no.** The second half is right, but a qualified opinion does not bar key audit matters. Only an adverse opinion and a disclaimer do.\n\n| Nonissuer report | Key audit matters, if engaged |\n|---|---|\n| Unmodified | Yes |\n| Qualified (misstatement) | Yes |\n| Qualified (scope limitation) | Yes |\n| Adverse | Not permitted |\n| Disclaimer | Not permitted |\n\nIssuer reports follow the same pattern for critical audit matters: required for most issuers with an unqualified or qualified opinion, and not required with an adverse opinion or a disclaimer.",
+      "followups": [
+        "Does an issuer adverse report include critical audit matters?",
+        "Which reports open with \"We were engaged to audit\"?",
+        "Can a nonissuer disclaimer include an Other Information section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01728.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where key audit matters may appear in a nonissuer report, one of the rows in the chapter's comparison of the five reports. The idea: key audit matters tell users which areas of the audit required the most attention. They are optional for nonissuers, and they drop out when the opinion is adverse or disclaimed.\n\nThe rule: a nonissuer report includes a Key Audit Matters section only if the auditor is engaged to communicate key audit matters. When it is engaged, the section may appear in an unmodified report and in either kind of qualified report. AU-C 705 prohibits key audit matters in a report that expresses an adverse opinion or disclaims an opinion, unless law or regulation requires them. The issuer report follows a parallel pattern: critical audit matters are required for most issuers with an unqualified or qualified opinion, and the requirements do not apply to an adverse opinion or a disclaimer.\n\nApplied to Polar: it engaged the firm to communicate key audit matters, and no law requires them. A qualified opinion for a scope limitation keeps the section. An adverse opinion removes it, whatever the engagement terms say. The answer is yes; no.\n\nSee [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "followups": [
+        "Must a qualified issuer report include critical audit matters?",
+        "Which reports drop the statement that evidence was sufficient?",
+        "Are modified issuer reports common in Form 10-K filings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01728.mcq-explain-choices": 1,
+    "MCQ-AUD-01728.mcq-concept": 1
+  }
+}

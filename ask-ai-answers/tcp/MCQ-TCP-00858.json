@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00858",
+  "hash": "9102bf8a47c8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,250. A gift is made at the moment the regulations fix for the way it is given, the same rules apply to a donor-advised fund, and since 2026 the total is reduced by 0.5% of AGI.\n\n**$8,250.** This deducts the Bear Co. shares at their $4,000 basis: $5,000 + $4,000 - $750. Basis is the limit only for property held one year or less. Jesse held the shares four years, so they are deductible at their $12,000 value.\n\n**$11,250.** This leaves out the $5,000 check, treating it as given when it cleared in January: $12,000 - $750. A check counts when mailed, as long as it clears in due course, so the December 31 mailing makes it a 2026 gift.\n\n**$16,250.** This is the answer: the $5,000 check plus the $12,000 of shares, which reached the fund's account in December, less the $750 floor.\n\n**$17,000.** This adds the two gifts but leaves out the 0.5% floor. Starting in 2026, itemized charitable gifts count only above 0.5% of the contribution base, generally AGI: 0.5% × $150,000 = $750.\n\nTwo items are correctly left out of every choice. The fund's $1,500 grant to the church is not deductible: Jesse's deduction came when Jesse contributed to the fund. And the $2,000 promissory note is not a gift until it is paid, in February 2027.\n\n| Transfer | 2026 deduction |\n|---|---:|\n| Check mailed December 31 | $5,000 |\n| Shares received December 18 | $12,000 |\n| Grant from the fund | $0 |\n| Promissory note | $0 |\n| Less 0.5% floor | ($750) |\n| Total | $16,250 |",
+      "followups": [
+        "What if the shares had reached the fund in January?",
+        "Does a credit card gift count when charged?",
+        "What AGI limit applies to stock given to a fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a year-end gift is made, and what counts as a gift.\n\nA charitable gift is deductible in the year it is made, and the regulations fix that moment by how the gift is given. A check counts when it is mailed or delivered, as long as it clears in due course. A credit card gift counts when charged. A pledge, or a note the donor gives the charity, is not a gift until it is paid. Shares held by a broker are given when they reach the charity's account, not when the donor sends the instruction. The same rules apply to a donor-advised fund, and the fund's later grants to charities are not deductible, since the donor already deducted the contribution. Starting in 2026, itemized gifts also count only above 0.5% of AGI.\n\nApplied to Jesse: the $5,000 check was mailed on December 31 and cleared in due course, so it is a 2026 gift. The Bear Co. shares reached the fund on December 18, so they are a 2026 gift too, at their $12,000 value, since Jesse held them more than a year. The fund's grant is not Jesse's gift, and the note waits until it is paid in 2027. Gifts of $17,000, less the $750 floor, leave $16,250.\n\nSee [When a Year-End Gift Is Made](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#when-a-year-end-gift-is-made).",
+      "followups": [
+        "Why should share transfers start early in December?",
+        "Can a donor-advised fund pay Jesse's pledge?",
+        "How does the 0.5% floor make bunching more attractive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00858.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the transfers by year.** Check mailed December 31: 2026. Shares received December 18: 2026. Note paid February 2027: 2027.\n2. **Drop what is not Jesse's gift.** The fund's $1,500 grant is not deductible by Jesse.\n3. **Value the shares.** Held four years, so fair market value: $12,000.\n4. **Total the 2026 gifts.** $5,000 + $12,000 = $17,000.\n5. **Compute the floor.** 0.5% × $150,000 = $750.\n6. **Subtract.** $17,000 - $750 = $16,250.\n\nJesse deducts $16,250 for 2026. On the exam, date each gift by how it was made, then value it, then apply the floor.",
+      "followups": [
+        "What if Jesse took the standard deduction?",
+        "What if the shares had been held only five months?",
+        "When will the promissory note be deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00858.mcq-explain-choices": 1,
+    "MCQ-TCP-00858.mcq-concept": 1,
+    "MCQ-TCP-00858.mcq-steps": 1
+  }
+}

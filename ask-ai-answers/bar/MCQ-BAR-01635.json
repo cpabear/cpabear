@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01635",
+  "hash": "40811fade954",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,550,000. A segment is reportable if it meets any one of the three 10% tests, and \"at least 10%\" includes a segment that lands exactly on the threshold.\n\nThe thresholds: revenue 10% × $6,000,000 = $600,000; profit or loss 10% × the greater of profits ($750,000) or losses ($350,000) = $75,000; assets 10% × $9,000,000 = $900,000.\n\n**$4,500,000.** This counts only Tents and Packs, the two segments that meet all three tests: $3,200,000 + $1,300,000. A segment needs to meet only one test, so Stoves and Lights are reportable too.\n\n**$5,000,000.** This leaves out Stoves because it lost money. The profit or loss test uses the absolute amount, and Stoves' $350,000 loss is well above the $75,000 threshold. Tents, Packs, and Lights alone give $3,200,000 + $1,300,000 + $500,000.\n\n**$5,050,000.** This leaves out Lights, whose assets are exactly $900,000, as if a segment had to exceed 10%. The test asks whether assets are at least 10% of combined assets, so exactly 10% qualifies. Tents, Packs, and Stoves alone give $5,050,000.\n\n**$5,550,000.** This is the answer: Tents, Packs, Stoves, and Lights, or $3,200,000 + $1,300,000 + $550,000 + $500,000.\n\n| Segment | Revenue test | Profit or loss test | Assets test | Reportable? |\n|---|---|---|---|---|\n| Tents | Yes | Yes | Yes | Yes |\n| Packs | Yes | Yes | Yes | Yes |\n| Stoves | No | Yes ($350,000 loss) | No | Yes |\n| Lights | No | No | Yes (exactly $900,000) | Yes |\n| Maps | No | No | No | No |\n\nThe 75% test is met: $5,550,000 is 92.5% of $6,000,000.",
+      "followups": [
+        "Would Maps pass if the test used net profit?",
+        "Where would Maps appear in the segment note?",
+        "What if the reportable segments had only 70% of revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the three 10% tests work together to identify reportable segments, as in the chapter's worked example. Each test catches a segment that is significant in a different way: by sales, by the size of its result, or by the resources tied up in it.\n\nThe rule: an operating segment is reportable if it meets **any one** of these tests:\n\n- **Revenue:** its revenue, including intersegment sales, is at least 10% of combined segment revenue.\n- **Profit or loss:** the absolute amount of its profit or loss is at least 10% of the greater of combined profits or combined losses.\n- **Assets:** its assets are at least 10% of combined segment assets.\n\nThen the reportable segments' external revenue must total at least 75% of consolidated revenue.\n\nGrizzly's thresholds are $600,000 of revenue, $75,000 of profit or loss (10% of combined profits of $750,000, which exceed combined losses of $350,000), and $900,000 of assets. Tents and Packs pass everything. Stoves fails revenue and assets but passes the profit or loss test on its $350,000 loss. Lights fails revenue and profit, but its assets are exactly $900,000, which is \"at least 10%.\" Maps passes nothing. The reportable segments' revenue is $5,550,000, 92.5% of the total, so no other segment must be added.\n\nSee [Example: Bear Co.'s Five Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments).",
+      "followups": [
+        "Could Grizzly choose to report Maps separately?",
+        "Why is net segment profit never the base?",
+        "Do the tests change if a segment sells internally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01635.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the revenue threshold.** Combined revenue is $3,200,000 + $1,300,000 + $550,000 + $500,000 + $450,000 = $6,000,000; 10% is $600,000.\n2. **Set the profit or loss threshold.** Profits: $500,000 + $180,000 + $20,000 + $50,000 = $750,000. Losses: $350,000. The greater is $750,000; 10% is $75,000.\n3. **Set the assets threshold.** Combined assets are $5,000,000 + $1,600,000 + $800,000 + $900,000 + $700,000 = $9,000,000; 10% is $900,000.\n4. **Test each segment.** Tents and Packs pass all three. Stoves passes on its $350,000 loss. Lights passes on assets of exactly $900,000. Maps passes none.\n5. **Add the reportable segments' revenue.** $3,200,000 + $1,300,000 + $550,000 + $500,000 = $5,550,000.\n6. **Check 75%.** $5,550,000 ÷ $6,000,000 = 92.5%, so no segment is added.\n\nThe answer is $5,550,000. On the exam, build a small grid of segments against tests and mark each cell; one \"yes\" in a row is enough.",
+      "followups": [
+        "What if Lights' assets were $899,000?",
+        "How would intersegment sales change the revenue test?",
+        "Does the 75% test use external revenue only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01635.mcq-explain-choices": 1,
+    "MCQ-BAR-01635.mcq-concept": 1,
+    "MCQ-BAR-01635.mcq-steps": 1
+  }
+}

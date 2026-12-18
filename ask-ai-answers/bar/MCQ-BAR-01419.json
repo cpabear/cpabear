@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01419",
+  "hash": "130259567148",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Under the matching strategy, only seasonal current assets, the amount above the level the business never drops below, are financed with short-term borrowing, and the average comes from all four quarters.\n\n**$1,500,000.** This is the answer. The permanent level is the first quarter's $6,000,000. The seasonal amounts are $0, $1,200,000, $3,600,000, and $1,200,000, which total $6,000,000 and average $6,000,000 ÷ 4 = $1,500,000.\n\n**$2,000,000.** This divides the $6,000,000 total by three, the number of quarters with any borrowing. The first quarter, when the line is repaid to zero, is part of the year too, so the average divides by four.\n\n**$3,600,000.** This is the borrowing at the third-quarter peak. It is the most Kodiak borrows at any point, not the average over the year.\n\n**$7,500,000.** This is the average of total current assets, ($6,000,000 + $7,200,000 + $9,600,000 + $7,200,000) ÷ 4. It treats every current asset as a short-term need. Under matching, the $6,000,000 of permanent current assets is a lasting need financed with long-term debt and equity.\n\n| Quarter | Current assets | Permanent | Seasonal (borrowed) |\n|---|---:|---:|---:|\n| First | $6,000,000 | $6,000,000 | $0 |\n| Second | $7,200,000 | $6,000,000 | $1,200,000 |\n| Third | $9,600,000 | $6,000,000 | $3,600,000 |\n| Fourth | $7,200,000 | $6,000,000 | $1,200,000 |\n| Average | $7,500,000 | $6,000,000 | $1,500,000 |\n\nThe $12,000,000 of fixed assets is financed long term too and does not enter the short-term borrowing.",
+      "followups": [
+        "How would a conservative strategy finance Kodiak's seasonal peak?",
+        "What makes a seasonal loan self-liquidating?",
+        "Why are permanent current assets financed with long-term funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split between permanent and temporary current assets, and how the matching (hedging) principle finances each.\n\nThe idea: some current assets never go away. Even in its slowest quarter, Kodiak holds $6,000,000 of inventory and receivables. That level is a lasting need, like a building. The build-up above it before the busy season is temporary, because it turns back into cash once the season's goods are sold and collected.\n\nThe rule: the matching principle finances each asset with money of similar maturity. Fixed assets and permanent current assets are financed with long-term debt and equity. Seasonal current assets are financed with short-term borrowing that is repaid as the season's inventory is sold and collected, a self-liquidating loan that falls to zero each year.\n\nApplied here: permanent current assets are the lowest quarter's level, $6,000,000. The seasonal amounts, and so the short-term borrowing, are $0, $1,200,000, $3,600,000, and $1,200,000. Averaged over all four quarters, borrowing is $6,000,000 ÷ 4 = $1,500,000. The peak, $3,600,000, is what the bank line must be able to cover; the average is the balance Kodiak pays interest on over the year.\n\nThe chapter's Panda example works the same way, with seasonal assets of $0, $2,000,000, $4,000,000, and $2,000,000 averaging $2,000,000. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "followups": [
+        "How is the investment decision different from the financing decision?",
+        "What would an aggressive strategy do differently here?",
+        "Why not finance permanent current assets with short-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the permanent level.** The lowest quarter is $6,000,000, the level Kodiak never drops below.\n2. **Find each quarter's seasonal amount.** $6,000,000 - $6,000,000 = $0; $7,200,000 - $6,000,000 = $1,200,000; $9,600,000 - $6,000,000 = $3,600,000; $7,200,000 - $6,000,000 = $1,200,000.\n3. **Apply the matching strategy.** Short-term borrowing equals the seasonal amount each quarter. The permanent $6,000,000 and the $12,000,000 of fixed assets are financed long term.\n4. **Average over four quarters.** ($0 + $1,200,000 + $3,600,000 + $1,200,000) ÷ 4 = $6,000,000 ÷ 4 = $1,500,000.\n\nAverage short-term borrowing is $1,500,000. On the exam, count the zero quarter when you average: a self-liquidating line spends part of the year fully repaid.",
+      "followups": [
+        "What is Kodiak's peak short-term borrowing?",
+        "How much interest would the line cost at 6%?",
+        "What if the first quarter's current assets were $6,600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01419.mcq-explain-choices": 1,
+    "MCQ-BAR-01419.mcq-concept": 1,
+    "MCQ-BAR-01419.mcq-steps": 1
+  }
+}

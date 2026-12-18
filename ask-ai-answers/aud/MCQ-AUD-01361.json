@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01361",
+  "hash": "d7a61ae3a764",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the estimate rests on supportable assumptions. Panda's policy is appropriate, consistent, and well disclosed, but the 1% rate behind its warranty estimate comes from claims history that no longer fits the redesigned product.\n\n**Whether the policy is appropriate under the framework.** Accruing warranty costs as a percentage of sales is acceptable under U.S. GAAP, so the method is fine. The problem is not the policy but the number plugged into it.\n\n**Whether the policy is applied consistently between periods.** Panda has used the same method every year, so consistency is met. Consistency does not make an outdated assumption supportable; applying a stale rate the same way each year just repeats the problem.\n\n**Whether the estimate rests on supportable assumptions.** This is the answer. The 1% rate was set five years ago from the claims history at the time. After the design change, claims on Year 2 sales are running near 3%. The assumption no longer has support, so the warranty liability is likely understated.\n\n**Whether the policy is disclosed adequately.** The notes describe the policy clearly, so disclosure is not the problem.\n\n| Consideration | Panda's warranty policy |\n|---|---|\n| Appropriateness | Met: a percentage-of-sales accrual is acceptable |\n| Consistency | Met: same method every year |\n| Disclosure | Met: clearly described |\n| Estimates | Not met: the 1% rate is out of date |",
+      "followups": [
+        "What if Panda used a policy U.S. GAAP does not allow?",
+        "How should the auditor view a change in accounting policy?",
+        "Which financial reporting frameworks can an entity use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's understanding of the entity's accounting policies and, within it, whether significant estimates rest on supportable assumptions.\n\n**The idea.** A good accounting method can still give a wrong answer if its inputs are wrong. The auditor looks at both: is the policy itself acceptable, and are the assumptions behind the estimates still sensible?\n\n**The rule.** The auditor understands the applicable financial reporting framework and how the entity selects and applies its accounting policies. It considers four things: whether the policies are appropriate for the entity's transactions and consistent with the framework, whether they are applied consistently from period to period, whether they are adequately disclosed, and whether significant estimates are based on supportable assumptions.\n\n**Applied here.** Panda accrues warranty costs at a percentage of sales, an acceptable policy, applied the same way every year and clearly disclosed. The weak point is the rate. Panda set 1% five years ago, but since the Year 2 design change, claims on Year 2 sales are running near 3%. That assumption is no longer supportable, so the warranty liability is likely understated, even though the policy passes the other three tests.\n\nSee [Accounting Policies and the Financial Reporting Framework](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#accounting-policies-and-the-financial-reporting-framework).",
+      "followups": [
+        "What makes an accounting policy inappropriate?",
+        "What is a special-purpose framework?",
+        "Why does consistency not cure an unsupported assumption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01361.mcq-explain-choices": 1,
+    "MCQ-AUD-01361.mcq-concept": 1
+  }
+}

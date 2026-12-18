@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01335",
+  "hash": "e8438aebebd9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000. The selling and administrative budget follows the units sold, from the sales budget, and includes every expense, fixed and variable, depreciation included.\n\n**$75,000.** This counts only the variable expenses: commissions of $45,000 and shipping of $30,000. It leaves out the $40,000 of fixed selling and administrative expense, which belongs in the budget even though it does not change with volume.\n\n**$107,000.** This leaves out the $8,000 of depreciation: $75,000 + $32,000. That is the right figure for the cash budget, which shows only cash payments, but the question asks for the expense budget. Depreciation is an expense even though no cash leaves the bank.\n\n**$115,000.** This is the answer. Commissions are 15,000 × $60 × 5% = $45,000, shipping is 15,000 × $2 = $30,000, and fixed expenses are $40,000: $45,000 + $30,000 + $40,000 = $115,000.\n\n**$122,500.** This bases the variable expenses on the 16,500 units to be produced: commissions of 16,500 × $60 × 5% = $49,500 and shipping of 16,500 × $2 = $33,000, plus $40,000. Commissions and shipping arise when units are sold, not when they are made. The 1,500 extra units go into inventory and cost nothing to sell until they sell.\n\n| Item | Driver | Amount |\n|---|---|--:|\n| Commissions | Sales revenue | $45,000 |\n| Shipping | Units sold | $30,000 |\n| Fixed expenses | None | $40,000 |\n| Total | | $115,000 |",
+      "followups": [
+        "How much would the cash budget show for these expenses?",
+        "Which budgets are built from the production budget?",
+        "Why separate fixed and variable costs in this budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the selling and administrative budget fits in the master budget, and what drives it.\n\nIn plain English: selling costs happen when you sell, not when you make. The master budget starts with the sales budget. The production budget branches off it to plan output, and the direct materials, direct labor, and overhead budgets follow production. The selling and administrative budget branches off the sales budget directly, because commissions, shipping, and similar costs follow units sold.\n\nThe rule: budget variable selling expenses from the sales budget's units and dollars, add the fixed selling and administrative expenses, and keep the two apart so a flexible budget can be prepared later. The expense budget includes noncash items such as depreciation. The cash budget, which draws on it, leaves them out.\n\nApplied to Cub: sales are 15,000 units at $60, or $900,000. Commissions are 5% of $900,000 = $45,000, and shipping is 15,000 × $2 = $30,000. Fixed expenses add $40,000, for a total of $115,000. The 16,500 units Cub plans to produce matter to the production, materials, and labor budgets, not to this one. In the cash budget, the $8,000 of depreciation comes out, leaving $107,000 of payments.\n\nSee [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "How does the production budget use desired ending inventory?",
+        "What does the direct labor budget multiply together?",
+        "Why is depreciation left out of the cash budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01335.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the driver.** Selling expenses follow units sold, from the sales budget: 15,000 units, not the 16,500 to be produced.\n2. **Compute sales revenue.** 15,000 × $60 = $900,000.\n3. **Compute commissions.** $900,000 × 5% = $45,000.\n4. **Compute shipping.** 15,000 × $2 = $30,000.\n5. **Add fixed expenses.** Fixed selling and administrative expenses are $40,000, including the $8,000 of depreciation, which stays in an expense budget.\n6. **Total.** $45,000 + $30,000 + $40,000 = $115,000.\n\nCub should budget $115,000. On the exam, check whether the question asks for an expense or a cash payment: only the cash budget drops depreciation.",
+      "followups": [
+        "What would the cash payments for these expenses be?",
+        "What if commissions were paid the month after the sale?",
+        "How would a flexible budget treat these expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01335.mcq-explain-choices": 1,
+    "MCQ-BAR-01335.mcq-concept": 1,
+    "MCQ-BAR-01335.mcq-steps": 1
+  }
+}

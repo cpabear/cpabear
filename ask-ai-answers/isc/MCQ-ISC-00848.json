@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00848",
+  "hash": "fb121781e4e0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A cold site with space, power, and cooling only.\" A recovery arrangement must first meet the recovery time objective, and among those that do, the cheapest is the best fit.\n\n**A second data center that mirrors the system.** Mirroring keeps an exact, real-time copy and gives near-instant failover. It would meet a 30-day objective many times over, but Panda would pay for a second facility and continuous copying. The mistake is choosing the fastest option instead of the cheapest one that is fast enough.\n\n**A hot site.** A hot site has current systems and data, ready to take over in minutes to hours, and it is the most expensive kind of site. It meets the objective, but Panda would pay for speed the fixed asset system does not need.\n\n**A warm site.** A warm site has hardware and connections in place, and systems and data are loaded when needed, which takes hours to days. That also meets 30 days, at moderate cost, but a cheaper site meets it too.\n\n**A cold site.** A cold site offers only space, power, and cooling. Equipment must be delivered and installed, which takes days to weeks, so it fits within 30 days, and it has the lowest cost of the four.\n\n| Arrangement | Time to resume | Cost |\n|---|---|---|\n| Mirrored second data center | Near-instant | A second facility, always running |\n| Hot site | Minutes to hours | Highest of the sites |\n| Warm site | Hours to days | Moderate |\n| Cold site | Days to weeks | Lowest |\n\nThe 45-day maximum tolerable downtime and the month-end use do not change the choice. The RTO is the target the site must meet, and all four meet it; only the cost separates them.",
+      "followups": [
+        "What if the recovery time objective were 8 hours?",
+        "How does cloud-based recovery compare with a hot site?",
+        "Why is the RTO set shorter than the maximum tolerable downtime?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A recovery site is where processing resumes if the primary site is lost. The choice is a trade-off: the faster a site can take over, the more it costs to keep ready.\n\nThe rule: the site must meet the recovery time objective (RTO) set in the business impact analysis, and the best choice is the lowest-cost site that does. The chapter compares them:\n\n- **Hot site:** fully equipped with current systems and data; resumes in minutes to hours; highest cost.\n- **Warm site:** hardware and connections in place, with systems and data loaded at the time; hours to days; moderate cost.\n- **Cold site:** space, power, and cooling only, with equipment delivered and installed; days to weeks; lowest cost.\n- **Cloud-based recovery:** systems replicated to a cloud provider and started on demand; minutes to hours; you pay mainly for storage until it is used.\n\nApplied to Panda: the fixed asset system has an RTO of 30 days, so even a cold site, which takes days to weeks, can bring it back in time. Every faster option also meets the RTO but costs more, buying speed the business does not need. The 45-day maximum tolerable downtime is the outer limit; the shorter RTO is the target. The chapter gives the flip side: a system that must be back within 4 hours cannot rely on a cold site.\n\nSee [Alternate Processing Sites](/isc/information-systems/availability#alternate-processing-sites).",
+      "followups": [
+        "Which site fits a recovery time objective of two days?",
+        "What does a warm site already have in place?",
+        "Should Panda still test its cold site arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00848.mcq-explain-choices": 1,
+    "MCQ-ISC-00848.mcq-concept": 1
+  }
+}

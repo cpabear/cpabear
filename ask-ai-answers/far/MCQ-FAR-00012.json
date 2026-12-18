@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00012",
+  "hash": "4f64f8232653",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,132,000. Equity changes through comprehensive income (net income plus OCI) and through transactions with owners (stock issued and dividends).\n\n**$1,132,000.** This is the answer: $900,000 + $240,000 - $18,000 + $60,000 - $50,000.\n\n**$1,150,000.** This leaves out the $18,000 unrealized loss. It bypasses net income, but as OCI it reduces AOCI, and so total equity.\n\n**$1,157,000.** This adds the $25,000 gain on the equipment again: $1,132,000 + $25,000. The gain is already included in net income.\n\n**$1,168,000.** This adds the unrealized loss as if it were a gain: $900,000 + $240,000 + $18,000 + $60,000 - $50,000. A loss on AFS debt securities reduces OCI and therefore equity.\n\nThe pieces fit together like this:\n\n| Item | Equity account | Effect |\n|---|---|---|\n| Net income | Retained earnings | +$240,000 |\n| Unrealized loss on AFS debt securities | AOCI | -$18,000 |\n| Stock issued | Contributed capital | +$60,000 |\n| Dividends declared and paid | Retained earnings | -$50,000 |\n\nThe total change is $232,000, so equity goes from $900,000 to $1,132,000.",
+      "followups": [
+        "What is Bear's comprehensive income for Year 2?",
+        "Did paying the dividend change equity again?",
+        "How would this look in the statement of changes in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how total stockholders' equity changes. There are only two kinds of change:\n\n- **Comprehensive income**, the changes from nonowner sources: net income, which goes to retained earnings, plus other comprehensive income, which goes to AOCI.\n- **Transactions with owners**: investments by owners, such as stock issued, and distributions to owners, such as dividends.\n\nFor Bear:\n\n- Comprehensive income: $240,000 - $18,000 = $222,000.\n- Transactions with owners: $60,000 for the stock issued, less $50,000 of dividends.\n- Ending equity: $900,000 + $222,000 + $60,000 - $50,000 = $1,132,000.\n\nThe distractors test the edges of each group. The $25,000 gain is already in net income, so it is not added again. The unrealized loss stays out of net income but still reduces equity through AOCI. And the stock issuance changes equity even though it is not comprehensive income.\n\nThe statement of changes in stockholders' equity lays this out column by column. See [A Short Illustration](/far/introduction-and-conceptual-framework/introduction#a-short-illustration) for the same split between comprehensive income and transactions with owners.",
+      "followups": [
+        "How is comprehensive income different from the change in equity?",
+        "Where would a treasury stock purchase fit?",
+        "How does the AOCI balance change here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00012.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning equity.** $900,000.\n2. **Add net income.** +$240,000. The $25,000 equipment gain is already included, so do not add it again.\n3. **Add OCI.** The unrealized loss on AFS debt securities, net of tax, is OCI: -$18,000.\n4. **Add investments by owners.** Stock issued for cash: +$60,000.\n5. **Subtract distributions to owners.** Dividends declared and paid: -$50,000.\n6. **Total it.** $900,000 + $240,000 - $18,000 + $60,000 - $50,000 = $1,132,000.\n\nA structure that works for any question like this: beginning equity + comprehensive income + investments by owners - distributions to owners = ending equity.",
+      "followups": [
+        "How would a treasury stock purchase change the total?",
+        "What if the AFS securities had a gain instead?",
+        "What is Bear's comprehensive income for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00012.mcq-explain-choices": 1,
+    "MCQ-FAR-00012.mcq-concept": 1,
+    "MCQ-FAR-00012.mcq-steps": 1
+  }
+}

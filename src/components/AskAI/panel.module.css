@@ -1,0 +1,1256 @@
+/* The Ask AI panel: the same page as the book, not a card. It sits on the
+   page background, with the spotlight's bar along its left edge on desktop
+   (Spotlight.tsx) in place of a border, and Inter throughout, with the
+   reader's messages and the answers at 16px. Fills are kept for
+   the few things a reader acts on (the message box, the reader's own
+   messages, and chips), and are soft grays with no borders. Answer text
+   follows the reader's text size. */
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  font-family: var(--ifm-font-family-base);
+  color: var(--ifm-font-color-base);
+}
+
+/* Desktop: along the right edge, from the navbar down. custom.css hides the
+   sidebar and the table of contents and leaves room for it. */
+.aside {
+  position: fixed;
+  top: var(--ask-ai-top, var(--ifm-navbar-height));
+  right: 0;
+  bottom: 0;
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  width: var(--ask-ai-width);
+  background: var(--cpab-page-background);
+}
+
+.aside[hidden] {
+  display: none;
+}
+
+/* The handle along the panel's left edge that drags it wider or narrower
+   (width.ts). It straddles the spotlight's bar, and shows on hover as a
+   soft gray line around the bar, darker while it is dragged. */
+.resizer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -5px;
+  z-index: 1;
+  width: 10px;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3px;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--ifm-color-emphasis-300);
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.resizer:hover::after {
+  opacity: 1;
+  transition-delay: 150ms;
+}
+
+.resizer[data-dragging]::after {
+  background: var(--ifm-color-emphasis-500);
+  opacity: 1;
+  transition-delay: 0s;
+}
+
+.resizer:focus-visible {
+  outline: none;
+}
+
+.resizer:focus-visible::after {
+  background: var(--ifm-color-primary);
+  opacity: 1;
+}
+
+/* Header: the name and its info button on the left, New chat and the
+   panel toggle (which closes it) on the right. */
+.header {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 0.75rem 0.5rem 1.25rem;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-family: var(--ifm-font-family-base);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+/* The logo bear's hat (static/img/ask-ai/hat.webp), in neutral grays,
+   about as tall as the name's letters with their ascenders and
+   descenders. */
+.titleHat {
+  width: 1.125rem;
+  height: auto;
+}
+
+/* The info button after the name: a smaller round button than the ones on
+   the right, with a smaller icon, so it reads as a note on the name. */
+.header .info {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.header .info svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+.header .info[data-popup-open] {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+/* Above the phone sheet (.backdrop and .viewport below). */
+.infoPositioner {
+  z-index: calc(var(--ifm-z-index-fixed) + 20);
+}
+
+/* The info popover: the account menu's surface, holding one short note. */
+.infoPopup {
+  max-width: 15rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  outline: none;
+  transform-origin: var(--transform-origin);
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+[data-theme="dark"] .infoPopup {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+}
+
+.infoPopup[data-starting-style],
+.infoPopup[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infoPopup {
+    transition: none;
+  }
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.iconButton {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.iconButton svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* New chat's pen sits a little smaller than the toggle beside it, whose
+   icon is the navbar toggle's size. */
+.header .newChat svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.header .toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+.iconButton:disabled {
+  color: var(--ifm-color-emphasis-400);
+  cursor: default;
+}
+
+.iconButton:focus-visible,
+.textButton:focus-visible,
+.suggestion:focus-visible,
+.reason:focus-visible,
+.feedbackClose:focus-visible,
+.feedbackSend:focus-visible,
+.chipRemove:focus-visible,
+.undo:focus-visible,
+.providerButton:focus-visible,
+.primaryButton:focus-visible,
+.send:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* A rated answer keeps its thumb in the text color, filled. */
+.rated {
+  color: var(--ifm-font-color-base);
+}
+
+.rated svg {
+  fill: currentColor;
+  fill-opacity: 0.15;
+}
+
+/* The scrolling part: the intro or the messages. */
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.25rem 1.25rem 1rem;
+}
+
+.center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  text-align: center;
+}
+
+.quiet {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.error {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: var(--cpab-wrong);
+}
+
+/* "Thinking" and "Loading", with three dots that fade in turn. */
+.thinking::after {
+  content: "...";
+  display: inline-block;
+  width: 1.2em;
+  margin-left: 0.1em;
+  text-align: left;
+  animation: dots 1.4s steps(4, end) infinite;
+  clip-path: inset(0 100% 0 0);
+}
+
+@keyframes dots {
+  to {
+    clip-path: inset(0 -0.2em 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thinking::after {
+    animation: none;
+    clip-path: none;
+  }
+}
+
+.lead {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* Before the first question: the lead, any suggested questions, and a
+   polar bear with a crystal ball, centered in the space left below them. */
+.intro {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding-top: 0.25rem;
+}
+
+.introArt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+  pointer-events: none;
+}
+
+/* The image is 194 by 256 pixels, twice the size it shows at. */
+.introArt img {
+  width: auto;
+  height: 8rem;
+}
+
+/* Suggested questions: text buttons in the link color, one per line, that
+   take a soft gray on hover. */
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin: 0 0 0 -0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.composer .suggestions {
+  margin: 0 0 0.5rem -0.6rem;
+}
+
+/* The question a list of presets is about, when it is not the one the
+   chat was on: its label, quiet, over the list. */
+.suggestionsFor {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.suggestionsFor svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+/* Under the latest answer: what to ask next. */
+.followUps {
+  margin-top: -0.25rem;
+}
+
+/* Each suggested question follows lucide's arrow-right, as on a practice
+   question. */
+.suggestion {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+/* No fill on hover: the question slides 3px to the right and its text
+   moves a quarter of the way to the body text color. */
+.suggestion:hover:not(:disabled):not([data-used]) {
+  color: color-mix(in srgb, var(--ifm-color-primary) 75%, var(--ifm-font-color-base));
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .suggestion:hover:not(:disabled):not([data-used]) {
+    transform: none;
+  }
+}
+
+.suggestion:disabled {
+  color: var(--ifm-color-emphasis-500);
+  cursor: default;
+}
+
+/* One already asked in this chat: gray, and not clickable. */
+.suggestion[data-used] {
+  color: var(--ifm-color-emphasis-600);
+  font-weight: 400;
+}
+
+.suggestionIcon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  margin-top: 0.2em;
+}
+
+/* Messages */
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-top: 0.25rem;
+}
+
+/* The reader's own message: right-aligned on a soft gray, with what it
+   carried (a question, a passage) just above it. */
+.userTurn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+  margin-left: 2.5rem;
+}
+
+.userText {
+  padding: 0.5rem 0.85rem;
+  border-radius: 14px;
+  background: var(--ifm-color-emphasis-100);
+  font-size: calc(1rem * var(--cpab-text-scale, 1));
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+[data-theme="dark"] .userText {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.attachmentLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.attachmentLabel svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.sentQuote {
+  margin: 0;
+  padding: 0 0 0 0.6rem;
+  border-left: 2px solid var(--ifm-color-emphasis-300);
+  font-family: var(--cpab-font-body);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-700);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+/* An answer is in Inter, like the rest of the panel, at 16px, scaled with
+   the reader's text size. */
+.answerTurn {
+  min-width: 0;
+}
+
+.answer {
+  font-family: var(--ifm-font-family-base);
+  font-size: calc(1rem * var(--cpab-text-scale, 1));
+  line-height: 1.6;
+  letter-spacing: var(--ifm-letter-spacing-base);
+  overflow-wrap: break-word;
+}
+
+.answer > :first-child {
+  margin-top: 0;
+}
+
+.answer > :last-child {
+  margin-bottom: 0;
+}
+
+.answer p,
+.answer ul,
+.answer ol {
+  margin: 0 0 0.85em;
+}
+
+.answer li + li {
+  margin-top: 0.25em;
+}
+
+/* In an answer that explains each choice, each choice's paragraph hangs
+   from a mark like the practice question's: a solid green circle with a
+   check for the right answer, a red one with an x for the others. The bold
+   label that names the choice takes the deeper right or wrong text color.
+   Drawn as SVG rather than emoji, so it looks the same on every system. */
+.answer .choiceItem {
+  position: relative;
+  padding-left: 1.625em;
+}
+
+.choiceMark {
+  position: absolute;
+  left: 0;
+  top: 0.2375em; /* centered on the first line: (1.6em - 1.125em) / 2 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.125em;
+  height: 1.125em;
+  border-radius: 50%;
+}
+
+.choiceMark svg {
+  width: 0.6875em;
+  height: 0.6875em;
+}
+
+.choiceItem[data-mark="right"] .choiceMark {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.choiceItem[data-mark="wrong"] .choiceMark {
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.choiceItem[data-mark="right"] > strong:first-of-type {
+  color: var(--cpab-right);
+}
+
+.choiceItem[data-mark="wrong"] > strong:first-of-type {
+  color: var(--cpab-wrong);
+}
+
+.answer h1,
+.answer h2,
+.answer h3,
+.answer h4 {
+  margin: 1.2em 0 0.4em;
+  font-family: var(--ifm-font-family-base);
+  font-size: 1em;
+  font-weight: 600;
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+.answer a {
+  color: var(--ifm-color-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--cpab-link-underline);
+  text-underline-offset: 0.15em;
+}
+
+.answer a:hover {
+  text-decoration-color: currentColor;
+}
+
+.answer code {
+  font-size: 0.85em;
+}
+
+.answer blockquote {
+  margin: 0 0 0.85em;
+  padding: 0 0 0 0.8em;
+  border-left: 2px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-800);
+}
+
+.answer :global(.katex-display) {
+  margin: 0.6em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Tables follow the chapter's rules: 1px lines in the text color between
+   rows and columns, no fills, no outer side rules. Wide ones scroll. */
+.tableWrap {
+  margin: 0 0 0.85em;
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  display: table;
+  width: auto;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableWrap tr {
+  border: none;
+  border-top: 1px solid var(--ifm-font-color-base);
+  background: none;
+}
+
+.tableWrap thead tr {
+  border-top: none;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 0.35em 0.6em;
+  border: none;
+  border-left: 1px solid var(--ifm-font-color-base);
+  background: none;
+  vertical-align: top;
+}
+
+.tableWrap th:first-child,
+.tableWrap td:first-child {
+  border-left: none;
+}
+
+.tableWrap th {
+  font-family: var(--ifm-font-family-base);
+  font-weight: 600;
+  vertical-align: bottom;
+}
+
+/* Journals and statements use the book's components; plain code and a
+   half-written journal show as plain text. */
+.bookBlock {
+  margin: 0 0 0.85em;
+  overflow-x: auto;
+}
+
+.bookBlock > * {
+  margin-bottom: 0;
+}
+
+/* The panel is narrower than a chapter, so a journal's amount columns shrink
+   toward their numbers, as they do on phones, and account names keep whole
+   words. */
+.bookBlock > div {
+  --journal-amount-width: 5em;
+}
+
+.plainBlock {
+  margin: 0 0 0.85em;
+  padding: 0.6em 0.8em;
+  border-radius: 8px;
+  background: var(--ifm-color-emphasis-100);
+  font-size: 0.8em;
+  white-space: pre-wrap;
+}
+
+/* Under an answer: copy, thumbs up, thumbs down. */
+.actions {
+  display: flex;
+  gap: 0.1rem;
+  margin: 0.4rem 0 0 -0.45rem;
+}
+
+.actions .iconButton {
+  width: 1.85rem;
+  height: 1.85rem;
+}
+
+.actions .iconButton svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Thumbs down asks what was wrong, in a few quiet lines under the answer:
+   the reasons as text that fills in the text color once picked, and the
+   comment as one underlined line with Send beside it. Nothing here has the
+   gray fill of the message box, so it never reads as a second one. */
+.feedback {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+}
+
+.feedbackHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+}
+
+.feedbackPrompt {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.feedbackClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  cursor: pointer;
+}
+
+.feedbackClose:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.feedbackClose svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.reasons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.25rem;
+  margin: 0 0 0.6rem -0.55rem;
+}
+
+.reason {
+  padding: 0.25rem 0.55rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.reason:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.reason[aria-pressed="true"] {
+  background: var(--ifm-font-color-base);
+  color: var(--cpab-page-background);
+}
+
+.commentRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  transition: border-color var(--ifm-transition-fast);
+}
+
+.commentRow:focus-within {
+  border-bottom-color: var(--cpab-link-accent);
+}
+
+.feedbackComment {
+  flex: 1;
+  min-width: 0;
+  padding: 0.35rem 0;
+  border: none;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.8125rem;
+}
+
+.feedbackComment:focus {
+  outline: none;
+}
+
+.feedbackComment::placeholder {
+  color: var(--ifm-color-emphasis-600);
+}
+
+.feedbackSend {
+  flex: none;
+  padding: 0.35rem 0;
+  border: none;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.feedbackSend:disabled {
+  color: var(--ifm-color-emphasis-500);
+  cursor: default;
+}
+
+.feedbackSend:hover:not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.textButton {
+  padding: 0.2rem 0.45rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  font: inherit;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.textButton:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+}
+
+.primaryButton {
+  padding: 0.35rem 0.9rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  background: var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-600);
+  cursor: default;
+}
+
+/* The bottom: a notice, suggestions, attachments, the message box, and a
+   line about questions left. */
+.composer {
+  flex: none;
+  padding: 0.5rem 1.25rem 0.75rem;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--cpab-warning);
+}
+
+.attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.chip,
+.reading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.2rem 0.3rem 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: var(--ifm-color-emphasis-100);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+[data-theme="dark"] .chip {
+  background: var(--ifm-color-emphasis-200);
+}
+
+/* Where the reader is: quiet, with no fill, since it is not something to
+   remove. */
+.reading {
+  padding-left: 0;
+  background: none;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.chip svg,
+.reading svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.chipText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chip .chipText {
+  max-width: 14rem;
+}
+
+.chipRemove {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+}
+
+/* After the reader takes the context away: a quiet line with Undo. */
+.contextOff {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.undo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.4rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.undo:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.undo svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.chipRemove:hover {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+.chipRemove svg {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+/* The message box: one line with a 1px rule under it, like the feedback
+   comment, which turns to the text color while the box has focus, and a
+   round send button at its right end. */
+.inputBox {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.4rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-400);
+}
+
+.inputBox:focus-within {
+  border-bottom-color: var(--ifm-font-color-base);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: 1.9rem;
+  max-height: 12rem;
+  padding: 0.35rem 0;
+  border: none;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+  resize: none;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--ifm-color-emphasis-600);
+}
+
+.send {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.send svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  stroke-width: 2.4;
+}
+
+.send:disabled {
+  background: var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-100);
+  cursor: default;
+}
+
+.stop {
+  background: var(--ifm-font-color-base);
+}
+
+.stop svg {
+  width: 0.75rem;
+  height: 0.75rem;
+  fill: currentColor;
+}
+
+/* The day's count under the message box, for a reader with a daily
+   limit. */
+.footnote {
+  margin: 0.4rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Not signed in: in place of the message box, a line on why to sign in
+   and the two ways to, side by side. */
+.guestLead {
+  margin: 0 0 0.6rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.guestButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Sign in: filled in the text color, like the launcher, beside the quieter
+   "Create an account". */
+.signInButton {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--ifm-color-content);
+  color: var(--cpab-page-background);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity var(--ifm-transition-fast);
+}
+
+.signInButton:hover {
+  opacity: 0.88;
+}
+
+.signInButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.providerButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+[data-theme="dark"] .providerButton {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.providerButton:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-200);
+}
+
+[data-theme="dark"] .providerButton:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-300);
+}
+
+.providerButton:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.providerButton svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* Phones: a bottom sheet, as the reader settings use. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  min-height: 100dvh;
+  background: #000000;
+  opacity: calc(0.3 * (1 - var(--drawer-swipe-progress)));
+  transition: opacity 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  z-index: calc(var(--ifm-z-index-fixed) + 10);
+}
+
+[data-theme="dark"] .backdrop {
+  opacity: calc(0.6 * (1 - var(--drawer-swipe-progress)));
+}
+
+.backdrop[data-starting-style],
+.backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.backdrop[data-swiping] {
+  transition-duration: 0ms;
+}
+
+.viewport {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 11);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet {
+  --bleed: 3rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: calc(88dvh + var(--bleed));
+  margin-bottom: calc(-1 * var(--bleed));
+  padding: 0.5rem 0 calc(env(safe-area-inset-bottom, 0px) + var(--bleed));
+  border-radius: 1rem 1rem 0 0;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  box-shadow: 0 -4px 24px rgb(0 0 0 / 12%);
+  outline: 0;
+  transform: translateY(var(--drawer-swipe-movement-y));
+  transition: transform 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  will-change: transform;
+}
+
+[data-theme="dark"] .sheet {
+  background: var(--cpab-page-background);
+}
+
+.sheet[data-starting-style],
+.sheet[data-ending-style] {
+  transform: translateY(calc(100% - var(--bleed) + 2px));
+}
+
+.sheet[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+}
+
+.handle {
+  flex: none;
+  width: 2.5rem;
+  height: 0.3rem;
+  margin: 0 auto 0.25rem;
+  border-radius: 0.15rem;
+  background: var(--ifm-color-emphasis-300);
+}
+
+.sheetContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 40rem;
+  min-height: 0;
+  margin: 0 auto;
+}
+
+.sheet .header {
+  padding: 0.25rem 0.75rem 0.25rem 1.25rem;
+}
+
+/* Bigger text on phones keeps the browser from zooming into the box. */
+.sheet .input {
+  font-size: 1rem;
+}
+
+/* Over each list of suggested questions: a small heading in sentence case,
+   quiet, that says what they are. */
+.suggestionsHeading {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.suggestionsHeading svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+}

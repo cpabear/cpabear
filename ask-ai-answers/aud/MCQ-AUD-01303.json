@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01303",
+  "hash": "df26b34aa954",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to provide written representations confirming its responsibilities. Along with acknowledging its responsibilities before the audit, management agrees to confirm them in writing at the end.\n\n**Correct every misstatement.** Management is responsible for fair presentation, but it does not promise in advance to record every adjustment the auditor proposes. At the end of the audit, management represents in writing that any misstatements left uncorrected are immaterial. Treating this as a precondition confuses the end-of-audit evaluation with the acceptance decision.\n\n**Accept the firm's planned materiality.** Materiality is the auditor's own judgment. Management does not approve it, and it has nothing to do with the preconditions, which concern the framework and management's own responsibilities.\n\n**Provide written representations.** This is the answer. The preconditions are an acceptable framework and management's acknowledgment of three responsibilities: preparing and fairly presenting the statements, internal control relevant to their preparation, and giving the auditor access to information and people. Management also agrees to provide written representations at the end of the audit confirming those responsibilities. Kodiak's general partner has given the three acknowledgments, so this agreement completes the picture.\n\n**Let the firm design its internal control.** Designing, implementing, and maintaining internal control is one of the responsibilities the general partner has just acknowledged as management's. An agreement to hand it to the auditor would contradict that acknowledgment rather than complete it.\n\n| Precondition | Kodiak |\n|---|---|\n| Acceptable framework | U.S. GAAP |\n| Responsibility for the statements | Acknowledged |\n| Responsibility for internal control | Acknowledged |\n| Access to information and people | Acknowledged |\n| Written representations at the end | Agreed |",
+      "followups": [
+        "What if the general partner refused the internal control acknowledgment?",
+        "Can the firm accept if law requires the audit?",
+        "When would a scope limitation make the firm decline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what management agrees to before an audit begins. An audit rests on a premise: management, not the auditor, is responsible for the financial statements and the controls behind them, and it will let the auditor see what it needs. If management will not accept that premise at the start, the auditor has nothing to build on.\n\nThe rule: before accepting, the auditor establishes two preconditions. First, the financial reporting framework must be acceptable. Second, management must acknowledge and understand its responsibilities:\n\n- for preparing and fairly presenting the financial statements in accordance with the framework;\n- for designing, implementing, and maintaining internal control relevant to preparing statements free from material misstatement; and\n- for giving the auditor access to all relevant information, any additional information requested, and unrestricted access to people within the entity.\n\nManagement also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept unless law or regulation requires it.\n\nApplied to Kodiak: U.S. GAAP is acceptable, and the general partner has acknowledged all three responsibilities. What remains is the agreement to confirm them in writing when the audit ends. Correcting every proposed adjustment, approving materiality, and handing internal control to the auditor are not part of the preconditions.\n\nThe chapter covers this in [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "followups": [
+        "What does the auditor do if a precondition is missing?",
+        "Does the bank's request change whether the firm can accept?",
+        "Where are management's responsibilities written down for the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01303.mcq-explain-choices": 1,
+    "MCQ-AUD-01303.mcq-concept": 1
+  }
+}

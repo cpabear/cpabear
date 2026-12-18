@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00064",
+  "hash": "a0981e660d18",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is preparing the personal tax return of one of Grizzly's directors. PCAOB Rule 3523 bars tax services to people in financial reporting oversight roles at an issuer audit client, but people who hold that role only because they sit on the board of directors are an exception.\n\n**Preparing the personal tax return of the controller's spouse.** The controller is in a financial reporting oversight role, and Rule 3523 bars tax services to that person and to his or her immediate family, which includes a spouse. Serving the spouse is no different from serving the controller.\n\n**Preparing the personal tax return of one of Grizzly's directors.** This is the answer. Grizzly's directors have no role at the company other than serving on the board, so they are in a financial reporting oversight role only because of their board seat, which is the exception to Rule 3523. The firm may prepare the return.\n\n**Planning a listed transaction that the IRS has identified as tax avoidance.** Under Rule 3522, a firm that markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction is not independent. A listed transaction is an aggressive tax position transaction by definition, whatever the audit committee approves.\n\n**Preparing Grizzly's research credit claim for a fee based on the tax saved.** A fee based on the tax saved is a contingent fee, and the PCAOB's and SEC's rules bar contingent fees from an audit client. The research credit work itself could be a permitted tax service; the fee arrangement is what impairs independence.\n\nThe audit committee's willingness to preapprove anything the rules allow means preapproval is not the issue. The question is which service the rules allow at all.",
+      "followups": [
+        "What if the director were also Grizzly's CFO?",
+        "Could the firm prepare the controller's return if hired recently?",
+        "When is a tax transaction aggressive under Rule 3522?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the PCAOB's limits on tax services for issuer audit clients.\n\nThe starting point: tax services are not among the services SOX prohibits, so an issuer's auditor may provide them with audit committee preapproval. But the PCAOB restricts them in three ways:\n\n| Rule | What it restricts |\n|---|---|\n| Rule 3522 | Marketing, planning, or opining in favor of a confidential transaction or an aggressive tax position transaction, including any listed transaction |\n| Rule 3523 | Tax services to a person in a financial reporting oversight role, or that person's immediate family, with an exception for people in the role only because they serve on the board |\n| Rule 3524 | Requires a written description of the service and fee structure, a discussion with the audit committee, and documentation before preapproval |\n\nSeparately, the PCAOB's and SEC's bans on contingent fees from audit clients apply to tax work too.\n\nThe idea behind Rule 3523 is that the people who shape the financial statements should not be getting personal tax help from the firm that audits those statements. Directors are excepted when the board seat is their only role.\n\nApplying the rules:\n\n- The controller's spouse: immediate family of a person in an oversight role, barred by Rule 3523.\n- A listed transaction: an aggressive tax position transaction, barred by Rule 3522.\n- A research credit claim for a fee based on the tax saved: a contingent fee, barred.\n- A director whose only role is the board seat: the Rule 3523 exception.\n\nSo the director's personal return is the service the firm may provide. See [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services).",
+      "followups": [
+        "What counts as an aggressive tax position transaction?",
+        "Are contingent fees banned for nonissuer attest clients too?",
+        "What other exception does Rule 3523 have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00064.mcq-explain-choices": 1,
+    "MCQ-AUD-00064.mcq-concept": 1,
+    "MCQ-AUD-00064.mcq-remember": 1
+  }
+}

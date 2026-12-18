@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00912",
+  "hash": "b044f7df7e83",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00912.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,587. For a self-employed owner, the SEP's 25% of compensation works out to 20% of net self-employment earnings after the deduction for half of self-employment tax.\n\n**$18,587.** This is the answer: ($100,000 - $7,065) × 20% = $92,935 × 20%. It equals 25% of the compensation left after the contribution: 25% × ($92,935 - $18,587) = 25% × $74,348 = $18,587.\n\n**$20,000.** This uses the right 20% rate but on the full $100,000 net profit. The base must first be reduced by the $7,065 deduction for half of self-employment tax.\n\n**$23,234.** This reduces the base correctly but applies the 25% rate used for an employee's wages. For a self-employed owner, the contribution itself is subtracted in figuring compensation, so the rate on the base before the contribution works out to 25% ÷ 125% = 20%.\n\n**$25,000.** This makes both mistakes: 25% of the full $100,000. It treats net profit as if it were an employee's wages.\n\n| Base | Rate | Result |\n|---|---|---:|\n| $92,935 (after half of SE tax) | 20% | $18,587 |\n| $100,000 | 20% | $20,000 |\n| $92,935 | 25% | $23,234 |\n| $100,000 | 25% | $25,000 |\n\nLee's age plays no part in the computation.",
+      "followups": [
+        "What if Lee had one employee earning $40,000?",
+        "Can Lee skip the SEP contribution in a lean year?",
+        "How would a SIMPLE IRA work for Lee instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00912.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the SEP contribution limit for a self-employed owner.\n\nThe idea: a SEP is an employer-funded plan built on IRAs. The employer, here Lee's own business, decides each year whether to contribute and how much, within a percentage of compensation. For a self-employed person, compensation has to be built from net profit, and that is where the 20% comes from.\n\nThe rule: an employer may contribute up to 25% of each eligible employee's compensation, within an indexed dollar limit, and must use the same percentage for every eligible employee, the owner included. For a self-employed owner, compensation is net self-employment earnings after the deduction for half of self-employment tax and after the contribution itself. Because the contribution reduces its own base, the 25% works out to 20% of net earnings after the half-SE-tax deduction.\n\nApplied to Lee: $100,000 - $7,065 = $92,935, and 20% of $92,935 is $18,587. The dollar limit is well above that, so $18,587 is Lee's maximum for 2026. Contributions are discretionary, so Lee can contribute less, or nothing, in a lean year, and every contribution is fully vested at once.\n\nThe chapter covers SEPs in [SEP and SIMPLE IRAs](/tcp/personal-financial-planning#sep-and-simple-iras).",
+      "followups": [
+        "What if Lee hires an employee next year?",
+        "Who bears the investment risk in a SEP?",
+        "How does a SIMPLE IRA's employer contribution differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00912.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net profit.** $100,000.\n2. **Subtract the deduction for half of self-employment tax.** $100,000 - $7,065 = $92,935.\n3. **Apply the self-employed rate.** 25% of compensation works out to 20% of this base: 20% × $92,935 = $18,587.\n4. **Check the dollar limit.** The question says it is well above this amount, so it does not bind.\n5. **Verify.** $92,935 - $18,587 = $74,348, and 25% × $74,348 = $18,587.\n\nThe answer is $18,587. On the exam, subtract half of self-employment tax first, then use 20% for a self-employed owner and 25% for employees' wages.",
+      "followups": [
+        "What would Lee contribute for an employee earning $50,000?",
+        "What if Lee's net profit were $150,000?",
+        "Must Lee use the same percentage for employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00912.mcq-explain-choices": 1,
+    "MCQ-TCP-00912.mcq-concept": 1,
+    "MCQ-TCP-00912.mcq-steps": 1
+  }
+}

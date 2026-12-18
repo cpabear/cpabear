@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00857",
+  "hash": "aba3d3244533",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00857.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Medical expenses are deductible only above 7.5% of AGI each year, so a client below the floor should gather elective care into the year that can clear it.\n\n**$0.** This uses a 10% floor, $12,000, which neither year exceeds whichever month the work is done. The floor is 7.5% of AGI: 7.5% × $120,000 = $9,000.\n\n**$3,000.** This is the answer. Done in December, the work brings 2026 to $3,000 + $5,000 = $8,000, still under the $9,000 floor, and 2027's $7,000 is also under it, so nothing is deductible. Done in January, it brings 2027 to $7,000 + $5,000 = $12,000, and $12,000 - $9,000 = $3,000 is deductible.\n\n**$5,000.** This deducts the whole dental bill in 2027. The floor applies to the year's total, and 2027's other $7,000 of costs uses up only part of it, so just the $3,000 above $9,000 is deductible.\n\n**$6,000.** This measures both years' costs, $15,000, against a single $9,000 floor. Each year stands alone: the floor applies separately to each year's AGI and costs.\n\n| Plan | 2026 costs | 2027 costs | Deductible |\n|---|---:|---:|---:|\n| Dental work in December | $8,000 | $7,000 | $0 |\n| Dental work in January | $3,000 | $12,000 | $3,000 |\n\nThe general lesson: a client who has passed the floor should pay elective costs before December 31; a client far below it may do better to push them into January and a bigger year.",
+      "followups": [
+        "What if they had already paid $9,000 in 2026?",
+        "Does a December credit card charge count in 2026?",
+        "Can prepaying for next year's care help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00857.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bunching medical expenses around the 7.5% floor.\n\nMedical expenses are deductible only by a client who itemizes, and only to the extent they exceed 7.5% of AGI. The floor works like the standard deduction: a client whose costs sit near it every year deducts little or nothing, while a client who gathers elective care into one year deducts everything above the floor in that year. So year-end planning starts with what has already been paid. A client who has passed the floor should schedule elective care and pay bills before December 31. A client far below it may do better to push those costs into January, when other expenses will help clear the floor.\n\nTatum and Blair have AGI of $120,000 in both years, so their floor is $9,000 each year. They have paid only $3,000 in 2026, but they expect $7,000 for surgery in 2027. Adding the $5,000 of dental work to 2026 gives $8,000, still short of the floor, so it is wasted. Adding it to 2027 gives $12,000, and $3,000 is deductible. Waiting until January is the better plan by $3,000 of deductions.\n\nSee [Bunching Medical Expenses](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#bunching-medical-expenses).",
+      "followups": [
+        "When is a medical expense paid by check deductible?",
+        "Are costs paid from an HSA deductible?",
+        "How does the floor resemble the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00857.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the floor.** 7.5% × $120,000 = $9,000 for each year.\n2. **December plan, 2026.** $3,000 + $5,000 = $8,000, below $9,000: $0 deductible.\n3. **December plan, 2027.** $7,000, below $9,000: $0 deductible.\n4. **January plan, 2026.** $3,000, below $9,000: $0 deductible.\n5. **January plan, 2027.** $7,000 + $5,000 = $12,000; $12,000 - $9,000 = $3,000 deductible.\n6. **Compare totals.** $3,000 - $0 = $3,000.\n\nDoing the work in January adds $3,000 of deductions. On the exam, test each year against its own floor, for each timing option, before comparing.",
+      "followups": [
+        "What if their 2027 AGI rose to $150,000?",
+        "What if the dental work cost $8,000?",
+        "Does a check mailed December 31 count in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00857.mcq-explain-choices": 1,
+    "MCQ-TCP-00857.mcq-concept": 1,
+    "MCQ-TCP-00857.mcq-steps": 1
+  }
+}

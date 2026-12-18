@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01022",
+  "hash": "8dfca3c04662",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Monitor, Evaluate and Assess (MEA). COBIT separates governance from management, and the team does management's monitoring: it works for the CIO and checks performance, internal control, and compliance.\n\n**Evaluate, Direct and Monitor (EDM).** EDM is the governance domain, usually the board's job. The board's quarterly review of results against its own direction is EDM monitoring. The trap is that the team's work also involves monitoring, but the team reports to the CIO, which makes it part of management.\n\n**Align, Plan and Organize (APO).** APO is where management plans and organizes I&T, such as its strategy, architecture, and budgets, in line with the board's direction. Setting targets would be planning; measuring results against them is monitoring.\n\n**Deliver, Service and Support (DSS).** DSS covers delivering and operating I&T services: running operations, handling service requests and incidents, and keeping continuity plans current. The team does not run any service. It checks how services and controls are performing.\n\n**Monitor, Evaluate and Assess (MEA).** This is the answer. MEA is management's monitoring domain. Measuring performance against targets, assessing whether internal controls work, and checking compliance with external requirements all belong here. The chapter's example objective MEA03, Managed Compliance With External Requirements, matches the team's privacy work.\n\n| Domain | Who | What |\n|---|---|---|\n| EDM | Governance (board) | Evaluate, direct, and monitor |\n| APO | Management | Plan |\n| BAI | Management | Build |\n| DSS | Management | Run |\n| MEA | Management | Monitor |",
+      "followups": [
+        "How many governance and management objectives does COBIT have?",
+        "What kind of work falls in the BAI domain?",
+        "Why does COBIT separate governance from management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how COBIT 2019 sorts its objectives into five domains, and in particular how to tell governance's monitoring from management's.\n\nThe idea: COBIT starts from the point that governance and management are different activities. Governance, usually the board's job, evaluates stakeholder needs, directs the enterprise by setting priorities, and monitors performance. Management plans, builds, runs, and monitors activities in line with that direction.\n\nThe rule: COBIT's 40 governance and management objectives fall into five domains on that basis. Evaluate, Direct and Monitor (EDM) holds governance. The four management domains follow the cycle: Align, Plan and Organize (APO) to plan; Build, Acquire and Implement (BAI) to build; Deliver, Service and Support (DSS) to run; and Monitor, Evaluate and Assess (MEA) to monitor.\n\nApplied to Bear: two groups monitor. The board reviews results against the direction it set, which is governance monitoring, in EDM. The CIO's team measures IT's performance against targets, evaluates internal controls, and checks compliance with privacy requirements, and it reports to the CIO, so its monitoring is management's, in MEA. The way to tell them apart is to ask who does the work and for whom: the board monitoring against its own direction is EDM, and management checking its own performance and compliance is MEA.\n\nSee [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
+      "followups": [
+        "Which domain covers acquiring and implementing a new system?",
+        "What does the board do in the EDM domain?",
+        "Which domain handles service desk and incident work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01022.mcq-explain-choices": 1,
+    "MCQ-ISC-01022.mcq-concept": 1
+  }
+}

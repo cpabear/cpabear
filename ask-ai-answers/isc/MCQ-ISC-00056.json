@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00056",
+  "hash": "0e483bc56974",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is switching on the ERP system's own matching feature. Kodiak already owns the system, the documents, and the feature, so turning it on, configured and tested under change management, adds no new system, vendor, or bot.\n\n**Building a software bot to perform the invoice matching.** Invoice matching is a good RPA task, so a bot would work. But it must be built, given its own credentials, maintained when the systems it reads change, and monitored, all to do what the ERP system can already do.\n\n**Outsourcing accounts payable to a service organization.** Outsourcing brings fees, a SOC report to obtain and evaluate, and complementary user entity controls for Kodiak to perform. Kodiak would also keep responsibility for the process.\n\n**Replacing the ERP system with one that matches invoices.** Replacement is the most expensive option. It brings conversion risk, and it would buy a feature Kodiak already owns.\n\n**Switching on the ERP system's own matching feature.** This is the answer. The ERP system already holds the purchase orders and receiving reports, and it includes an automatic three-way match that was never switched on. Turning it on replaces most of the manual matching of 1,500 invoices a month, and the clerks would then work only the invoices that do not match. Like any system change, the configuration should be approved and tested under change management before it goes live.\n\nThe chapter's point is that often the cheapest improvement is none of the three named options, but removing a step that adds nothing or turning on features the ERP system already has.",
+      "followups": [
+        "What controls would a bot need if Kodiak built one?",
+        "What would Kodiak still own if it outsourced payables?",
+        "What other ERP features might be sitting unused?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compare ways of improving an AIS by cost and by the controls each brings with it.\n\nThe blueprint names three ways to improve how an AIS performs, and the chapter adds a fourth that is often the cheapest. Each has costs beyond its price tag:\n\n| Option | What it brings | Extra burden |\n|---|---|---|\n| RPA bot | Fast, consistent, logged matching | Building, credentials, maintenance when systems change, monitoring |\n| Outsourcing | Lower cost, specialized skills | Fees, a SOC report to evaluate, complementary user entity controls; responsibility stays with Kodiak |\n| Replacing the system | Better integration and automated controls | Highest cost, conversion risk |\n| Turning on an existing feature | Automation Kodiak already owns | Configuration and testing under change management |\n\nThe chapter's point is that often the cheapest improvement is none of the three named options: it is removing a step that adds nothing, or turning on features the ERP system already has, such as automatic matching and workflow approval.\n\nKodiak's clerks match 1,500 invoices a month by hand, yet the ERP system already holds the purchase orders and receiving reports and includes an automatic three-way match that was never switched on. Configuring and testing that feature, approved through change management, replaces most of the manual matching with no new system, vendor, or bot. That is why switching on the ERP system's own matching feature is likely the least costly improvement. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
+      "followups": [
+        "When would a bot make more sense than this?",
+        "Why does the new configuration need change management?",
+        "What work is left for the clerks afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00056.mcq-explain-choices": 1,
+    "MCQ-ISC-00056.mcq-concept": 1,
+    "MCQ-ISC-00056.mcq-remember": 1
+  }
+}

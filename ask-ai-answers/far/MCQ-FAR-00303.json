@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00303",
+  "hash": "f2d4bf445a54",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. The training and the pre-opening rent are start-up costs, expensed as incurred for financial reporting. The conveyor equipment is capitalized.\n\n**$0.** This defers the training and rent as an asset, the way the tax return amortizes them over 15 years. For financial reporting, start-up costs are expensed as incurred, so the tax treatment is there to distract.\n\n**$25,000.** This expenses the rent but capitalizes the $40,000 of training as a cost of getting the center ready. Training prepares people, not an asset. It is a start-up cost, expensed as incurred.\n\n**$65,000.** This is the answer. Training of $40,000 + rent before the opening of $25,000 = $65,000, both start-up costs expensed in Year 2.\n\n**$365,000.** This treats the $300,000 of conveyor equipment as a start-up cost too. Buying long-lived assets is not a start-up activity, even for a new facility. The equipment is property, plant, and equipment, capitalized and depreciated once it is placed in service.",
+      "followups": [
+        "Are organization costs treated the same way?",
+        "When does depreciation on the conveyor equipment start?",
+        "Is rent after the opening a start-up cost too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the treatment of start-up costs under ASC 720.\n\nThe idea: getting ready to open a new facility costs money that seems to pay off later, so it is tempting to capitalize it and match it against future revenue. U.S. GAAP does not allow that. Start-up costs, such as training new employees and paying rent before the opening, are expensed as incurred. Tax law lets part of them be amortized, but the tax return does not decide the financial reporting.\n\nThe line to draw is between start-up activities and buying assets:\n\n| Cost | What it is | Treatment |\n|---|---|---|\n| Conveyor equipment, $300,000 | A long-lived asset | Capitalize as PP&E, depreciate once in service |\n| Training new employees, $40,000 | Start-up cost | Expense as incurred |\n| Rent before the opening, $25,000 | Start-up cost | Expense as incurred |\n\nSo Kodiak's Year 2 expense is $40,000 + $25,000 = $65,000. The equipment is not a start-up cost just because it was bought for a new facility, and the stem says to ignore depreciation, so it adds nothing to Year 2 expense. See [Costs That Are Always Expensed](/far/assets/intangible-assets#costs-that-are-always-expensed).",
+      "followups": [
+        "Are R&D costs treated like start-up costs?",
+        "What if Kodiak bought equipment for an R&D lab?",
+        "Why doesn't the tax treatment matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost.** The conveyor equipment is a long-lived asset. The training and the pre-opening rent are start-up costs.\n2. **Capitalize the equipment.** $300,000 goes to property, plant, and equipment. The stem says to ignore depreciation, so it adds no Year 2 expense.\n3. **Expense the start-up costs.** Training $40,000 + rent $25,000 = $65,000.\n4. **Set aside the tax treatment.** The 15-year amortization on the tax return does not change financial reporting.\n\nYear 2 expense is $65,000.\n\nOn the exam, a sentence about how tax law treats a cost is usually there to pull you away from the GAAP answer. Start-up costs are expensed on the books.",
+      "followups": [
+        "What if the training took place after the opening?",
+        "How would Kodiak record these costs?",
+        "What other costs does the chapter say are always expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00303.mcq-explain-choices": 1,
+    "MCQ-FAR-00303.mcq-concept": 1,
+    "MCQ-FAR-00303.mcq-steps": 1
+  }
+}

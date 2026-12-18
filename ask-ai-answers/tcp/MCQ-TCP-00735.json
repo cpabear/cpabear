@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00735",
+  "hash": "be738a1af740",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00735.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $0. A mixed-use asset is two assets, and the personal part's loss can never offset the business part's gain.\n\n**$0; $0.** This is the draft's single line: $20,000 price - ($50,000 - $30,000) basis = $0. It nets a $6,000 business gain against a $6,000 personal loss. The business gain is taxable, and the personal loss cannot offset it.\n\n**$6,000; $0.** This is the answer. The business part's amount realized is 80% × $20,000 = $16,000, and its adjusted basis is 80% × $50,000 - $30,000 = $10,000, so its gain is $6,000. That gain is less than the $30,000 of depreciation, so all of it is §1245 ordinary income. The personal part has an amount realized of $4,000 against a basis of 20% × $50,000 = $10,000, a $6,000 loss that is not deductible.\n\n**$6,000; $6,000.** This splits both parts correctly but deducts the personal part's loss. A loss on property held for personal use is never deductible.\n\n**$10,000; $0.** This assigns the whole $20,000 price to the business part: $20,000 - $10,000. The price is split by the 80% business use, just as the cost is.",
+      "followups": [
+        "Why is the personal part a capital asset?",
+        "What if Harper had used the truck 100% for business?",
+        "How is the depreciation split between the two parts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00735.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer handles property used partly for business and partly for personal purposes.\n\nAn asset used both ways is treated as two assets. The business part has its own basis, depreciation, and recapture. The personal part is personal-use property, a capital asset whose gain is capital gain and whose loss is never deductible. So the review splits both the price and the original cost by the business-use percentage, and takes the depreciation only from the business part.\n\n| Harper's truck | Business (80%) | Personal (20%) |\n|---|---:|---:|\n| Amount realized | $16,000 | $4,000 |\n| Cost | 40,000 | 10,000 |\n| Depreciation | (30,000) | 0 |\n| Adjusted basis | 10,000 | 10,000 |\n| Gain (loss) | $6,000 | ($6,000) |\n| Result | §1245 ordinary income | Not deductible |\n\nA draft that reports the sale on one line either hides a taxable business gain behind a nondeductible personal loss, as here, or deducts the personal part's loss outright. Harper reports a $6,000 gain on the business part and deducts nothing on the personal part, so the answer is $6,000; $0. See [Mixed-Use and Converted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#mixed-use-and-converted-property).",
+      "followups": [
+        "How does converted rental property differ from mixed use?",
+        "What if the business use had been 60%?",
+        "Why can't the personal loss offset the business gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00735.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the price.** Business: 80% × $20,000 = $16,000. Personal: 20% × $20,000 = $4,000.\n2. **Split the cost.** Business: 80% × $50,000 = $40,000. Personal: 20% × $50,000 = $10,000.\n3. **Take depreciation from the business part only.** Business basis: $40,000 - $30,000 = $10,000. Personal basis stays $10,000.\n4. **Compute the business result.** $16,000 - $10,000 = $6,000 of gain. It is less than the $30,000 of depreciation, so all of it is §1245 ordinary income.\n5. **Compute the personal result.** $4,000 - $10,000 = a $6,000 loss on personal-use property, which is not deductible.\n6. **Answer in the order asked.** $6,000; $0.\n\nWhen a question gives a business-use percentage, split both the price and the cost before computing anything. A one-line computation is the usual trap.",
+      "followups": [
+        "Where does the business part's gain go on Form 4797?",
+        "What if the personal part had shown a gain instead?",
+        "What if Harper had sold the truck for $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00735.mcq-explain-choices": 1,
+    "MCQ-TCP-00735.mcq-concept": 1,
+    "MCQ-TCP-00735.mcq-steps": 1
+  }
+}

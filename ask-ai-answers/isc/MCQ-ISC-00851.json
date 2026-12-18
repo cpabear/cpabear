@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00851",
+  "hash": "2abba4d84382",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6 disks. Surviving any two disk failures takes RAID 6, which gives up two disks' worth of space to parity, so usable space is (disks - 2) × 3 TB.\n\n**4 disks.** Four 3 TB disks give 12 TB only if all the space holds data, which is RAID 0: striping with no redundant copy. RAID 0 survives no failures, so one bad disk loses the database. The mistake is ignoring the protection requirement.\n\n**5 disks.** As RAID 5, five disks hold (5 - 1) × 3 TB = 12 TB. But RAID 5 keeps a single set of parity and survives only one failure; a second failure before the rebuild finishes loses the data. The mistake is allowing one disk's worth of parity instead of two.\n\n**6 disks.** As RAID 6, six disks hold (6 - 2) × 3 TB = 12 TB, and two sets of parity let the array rebuild any two failed disks. Five disks would give only (5 - 2) × 3 TB = 9 TB under RAID 6, so six is the fewest.\n\n**8 disks.** As RAID 10, mirrored pairs striped together, eight disks give 8 × 3 TB ÷ 2 = 12 TB. RAID 10 survives one failure in each mirrored pair, but if both disks of the same pair fail, data is lost. So it does not survive any two failures, and it uses more disks besides.\n\n| Level | Disks for 12 TB | Failures it survives |\n|---|---|---|\n| RAID 0 | 4 | None |\n| RAID 5 | 5 | Any one |\n| RAID 6 | 6 | Any two |\n| RAID 10 | 8 | One in each pair |\n\nThe $400 price per disk does not change the count.",
+      "followups": [
+        "What happens to a RAID 5 array during a rebuild?",
+        "Why is RAID not a substitute for backups?",
+        "How much space would six disks give as RAID 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "RAID spreads data across several disks so that one disk failing does not stop the system or lose data. The levels trade protection against usable space: the more failures an array can survive, the more space it gives up.\n\nThe rule, from the chapter:\n\n- **RAID 0:** striping with no redundancy; survives no failures; gives up no space.\n- **RAID 1:** mirroring; survives the loss of one disk of the pair; gives up half.\n- **RAID 5:** striping with parity; survives any one failure; gives up one disk's worth.\n- **RAID 6:** striping with two sets of parity; survives any two failures; gives up two disks' worth.\n- **RAID 10:** mirrored pairs striped together; survives one failure in each pair; gives up half.\n\nApplied to Bear: \"any two disks\" rules out RAID 0 and RAID 5, and also RAID 10, which loses data if both disks of one pair fail. That leaves RAID 6, where usable space is (disks - 2) × disk size. To hold 12 TB with 3 TB disks, Bear needs 12 ÷ 3 = 4 disks' worth of data plus 2 disks' worth of parity, or 6 disks.\n\nTwo cautions from the chapter still apply. A RAID 5 array has no protection left while a failed disk is rebuilt, one reason large arrays use RAID 6. And RAID is a form of mirroring, so a deleted table or an encrypted file is deleted or encrypted on every disk at once: Bear still needs backups.\n\nSee [Redundant Disks: RAID](/isc/information-systems/availability#redundant-disks-raid).",
+      "followups": [
+        "Which RAID level gives the most usable space?",
+        "How does RAID 10 differ from RAID 1?",
+        "Why do large arrays often use RAID 6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00851.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the protection requirement.** Surviving any two failed disks takes two sets of parity: RAID 6. RAID 5 survives only one, and RAID 10 can lose data if both disks of one pair fail.\n2. **Write the capacity formula.** RAID 6 usable space = (number of disks - 2) × disk size.\n3. **Solve for the disks.** 12 TB ÷ 3 TB = 4 disks' worth of data. Add 2 disks' worth of parity: 4 + 2 = 6 disks.\n4. **Check the answer.** (6 - 2) × 3 TB = 12 TB, which meets the requirement. Five disks would give (5 - 2) × 3 TB = 9 TB, too little.\n5. **Ignore the price.** The $400 per disk does not affect the count.\n\nBear needs 6 disks. On the exam, pick the RAID level from the failures the array must survive first, then do the arithmetic.",
+      "followups": [
+        "How many disks would RAID 5 need for 15 TB?",
+        "Can a RAID 6 array survive three failures?",
+        "Does RAID 6 protect against a deleted table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00851.mcq-explain-choices": 1,
+    "MCQ-ISC-00851.mcq-concept": 1,
+    "MCQ-ISC-00851.mcq-steps": 1
+  }
+}

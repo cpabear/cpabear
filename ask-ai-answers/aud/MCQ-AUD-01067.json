@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01067",
+  "hash": "25b1dea0fe4e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a review is substantially less in scope than an audit. When the prior period was reviewed and the review report is not reissued, the audit report's other-matter paragraph states the level of service, the date of the review report, any material modifications noted in it, and that a review is substantially less in scope than an audit and does not result in an opinion.\n\n**That a review is substantially less in scope than an audit.** This is the answer. The statement tells readers that the Year 1 column did not get the same level of work as Year 2, so they should not read the audit opinion as covering it.\n\n**That the accountant did not provide any assurance on Year 1.** That is the wording for a prior period that was compiled. A review provides limited assurance, so the paragraph instead describes the review as substantially less in scope than an audit.\n\n**That the auditor's opinion covers both Year 1 and Year 2.** Only Year 2 was audited, so the opinion covers only Year 2. That the same firm reviewed Year 1 does not extend the audit opinion to it. The other-matter paragraph describes the service performed on Year 1 instead.\n\n**That a review provides reasonable assurance on Year 1.** A review provides limited assurance, not reasonable assurance. Reasonable assurance comes only from an audit.",
+      "followups": [
+        "What would the paragraph say if Year 1 were compiled?",
+        "Would a modified review report change the paragraph?",
+        "What if the review report on Year 1 were reissued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an audit report says about a prior period that was reviewed or compiled rather than audited.\n\nComparative statements invite readers to treat both columns alike. When only the current period was audited, the report has to tell them that the prior column got a lesser service, so they do not read the audit opinion as covering it. The current audit report therefore includes an other-matter paragraph stating:\n\n- the level of service performed in the prior period,\n- the date of that report,\n- any material modifications noted in it, and\n- what that service means:\n\n| Prior-period service | What the paragraph adds |\n|---|---|\n| Review | A review is substantially less in scope than an audit and does not result in an opinion |\n| Compilation | The accountant did not provide any assurance |\n\nThe auditor's opinion covers only the current period.\n\nFor Panda, Honeycomb & Hollow reviewed Year 1 under the SSARSs, issued a review report with no modifications, and has now audited Year 2. The review report is not reissued, so the Year 2 audit report's other-matter paragraph says Year 1 was reviewed, gives the date of the review report, and states that a review is substantially less in scope than an audit and does not result in an opinion. The opinion itself covers only Year 2. See [The Prior Period Was Not Audited](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-prior-period-was-not-audited).",
+      "followups": [
+        "What evidence does the auditor need about opening balances here?",
+        "What kind of assurance does a review provide?",
+        "Does it matter that the same firm did the review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01067.mcq-explain-choices": 1,
+    "MCQ-AUD-01067.mcq-concept": 1,
+    "MCQ-AUD-01067.mcq-remember": 1
+  }
+}

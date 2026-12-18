@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01140",
+  "hash": "c2310012515a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $30,000. A trading security is carried at fair value with every change in net income, and it has no allowance for credit losses, because fair value already reflects the issuer's credit.\n\n**$0; $30,000.** This is the answer. The bonds fell from $300,000 to $270,000. For a trading security, the whole $30,000, the credit part and the interest rate part alike, is one unrealized holding loss in net income, and there is no credit loss expense.\n\n**$18,000; $0.** This is the available-for-sale treatment: the $18,000 credit portion goes to net income through an allowance, and the other $12,000 goes to OCI. Trading securities do not split the decline, and none of it goes to OCI.\n\n**$18,000; $12,000.** This splits the decline as for an available-for-sale security and then puts both parts in net income. The total reaching net income, $30,000, is right, but the label is wrong: a trading security records no allowance, so nothing is reported as credit loss expense.\n\n**$30,000; $0.** This treats the whole decline as a credit loss, as if the bonds had been impaired. Only $18,000 relates to credit, and even that is not a separate credit loss for a trading security. The decline is an unrealized holding loss.\n\n| Category | Credit loss | Rest of the decline |\n|---|---|---|\n| Trading | No allowance; all in the holding loss | Net income |\n| Available-for-sale | Allowance, through net income | OCI |\n| Held-to-maturity | Allowance for lifetime expected losses | Not recognized |\n\nThe $15,000 of interest is interest income and plays no part in either amount.",
+      "followups": [
+        "What if Grizzly had classified the bonds as available-for-sale?",
+        "How would held-to-maturity bonds report this decline?",
+        "Where does the interest go for trading bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how trading securities handle credit losses. The idea: a trading security is bought to profit from short-term price changes, so its fair value is the whole story. The market price already reflects any doubts about the issuer's credit, and every change in that price is reported in net income at once.\n\nThe rule: trading securities are reported at fair value, and unrealized gains and losses go to net income. Credit losses are not separately recognized, because they are already in fair value. The allowance for credit losses belongs to available-for-sale securities (credit portion to net income, the rest to OCI) and held-to-maturity securities (lifetime expected credit losses).\n\nApplied to Grizzly: the bonds fell from their $300,000 cost to a $270,000 fair value. Grizzly's analysis says $18,000 of that is credit and $12,000 is interest rates, but for trading bonds the split does not matter. Grizzly records the whole $30,000 as an unrealized holding loss in net income, with no credit loss expense and no allowance:\n\n```journal\nDec 31, Year 1\nDr. Unrealized holding loss (net income)[lo] 30,000\n    Cr. Investment in trading securities[a] 30,000\n```\n\nThe table in [Debt Securities](/far/assets/investments#debt-securities) compares the three categories row by row, including credit losses.",
+      "followups": [
+        "Why does an available-for-sale bond need an allowance?",
+        "Can a trading security later recover its loss?",
+        "Is the interest received part of the holding loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the category.** The bonds are trading, so they are measured at fair value, with every change in net income, and they have no allowance for credit losses.\n2. **Measure the decline.** $300,000 cost - $270,000 fair value = $30,000.\n3. **Check the credit split.** The $18,000 credit portion would matter for available-for-sale or held-to-maturity bonds. For trading bonds, it is not reported separately, so credit loss expense is $0.\n4. **Report the decline.** The whole $30,000 is an unrealized holding loss in Year 1 net income.\n5. **Set aside the extra fact.** The $15,000 of interest is interest income, not part of either amount.\n\nThe answer is $0; $30,000. On the exam, find the category first: it tells you whether a credit split matters at all.",
+      "followups": [
+        "What would the answer be for available-for-sale bonds?",
+        "What if Grizzly intended to sell the bonds soon?",
+        "How are trading bonds classified on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01140.mcq-explain-choices": 1,
+    "MCQ-FAR-01140.mcq-concept": 1,
+    "MCQ-FAR-01140.mcq-steps": 1
+  }
+}

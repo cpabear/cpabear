@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00582",
+  "hash": "272213027b35",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to follow up and perform alternative procedures on the two invoices. A response that confirms only part of the information is an incomplete response. The auditor follows it up with the respondent and performs alternative procedures for the unconfirmed portion.\n\n**Propose an adjustment.** An unconfirmed amount is not a misstatement. No one has reported that the two invoices are wrong; the evidence about them is simply missing.\n\n**Accept the reply because most of the balance was confirmed.** The customer confirmed $60,000 of the $95,000. Confirming part of the balance gives no evidence about the rest, so the two unconfirmed invoices, $95,000 - $60,000 = $35,000, need evidence of their own.\n\n**Treat the whole $95,000 as a nonresponse.** The reply is good evidence for the three invoices it confirmed. Setting it aside throws that evidence away; only the unconfirmed portion needs more work.\n\n**Follow up and perform alternative procedures on the two invoices.** This is the answer. The auditor asks the customer about the two blank invoices and performs alternative procedures for them, such as examining cash received after year-end for those invoices, or the related shipping documents and customer orders.",
+      "followups": [
+        "Why might a customer leave invoices blank on a reply?",
+        "What if the customer says it disputes the two invoices?",
+        "Which alternative procedure is strongest for the $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor handles an incomplete confirmation response.\n\nA reply can confirm the information, report a difference, or confirm only part of what it was asked. Each calls for a different response, and the part-way reply sits between a full confirmation and a nonresponse.\n\n| Reply | What it means | Auditor's response |\n|---|---|---|\n| Agrees in full | Evidence for the whole balance | Rely on it, if the reply is reliable |\n| Reports a difference (an exception) | A lead that may or may not be a misstatement | Investigate the cause |\n| Confirms only part (an incomplete response) | Evidence for the confirmed part only | Follow up; alternative procedures for the rest |\n| No reply (a nonresponse) | No evidence from the customer | Follow up; alternative procedures for the whole balance |\n\nThe key idea is that a reply's evidence counts item by item. Confirmed invoices are supported; blank ones are neither supported nor shown to be wrong.\n\nApplied to Kodiak: the customer confirmed three invoices totaling $60,000 and left two, totaling $35,000, blank. The $60,000 is supported by the reply. For the $35,000, the auditor follows up with the customer and performs alternative procedures, such as examining cash received after year-end for those two invoices, or the related shipping documents and customer orders. Proposing an adjustment would treat missing evidence as an error, and accepting or discarding the whole reply would ignore how it splits. See [Incomplete Responses](/aud/audit-evidence-and-procedures/external-confirmations#incomplete-responses).",
+      "followups": [
+        "How does an incomplete response differ from an exception?",
+        "What if the follow-up shows the invoices were never owed?",
+        "Could blank invoices point to a fictitious sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00582.mcq-explain-choices": 1,
+    "MCQ-AUD-00582.mcq-concept": 1,
+    "MCQ-AUD-00582.mcq-remember": 1
+  }
+}

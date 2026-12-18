@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00324",
+  "hash": "423e76986340",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. CTI before the DRD is $20,000, and the full 65% DRD of $65,000 would turn it into a $45,000 loss. Because the full DRD creates a consolidated NOL, the taxable income limit does not apply, and the group deducts the full $65,000.\n\n**$0.** This applies the taxable income limit: 65% × $20,000 = $13,000, leaving CTI of $20,000 - $13,000 = $7,000 and no NOL. The limit does not apply when the full DRD would create or increase a consolidated NOL, and here it would.\n\n**$30,000.** This uses the 50% DRD: $20,000 - 50% × $100,000 = ($30,000). Bear Co. owns 25% of Polar, and a corporation owned 20% or more gets the 65% DRD.\n\n**$45,000.** This is the answer. CTI before the DRD: $200,000 + $100,000 - $280,000 = $20,000. Full DRD: 65% × $100,000 = $65,000. $20,000 - $65,000 = ($45,000), a CNOL, so the limit is ignored and the CNOL is $45,000.\n\n**$80,000.** This leaves out the Polar dividend, $200,000 - $280,000 = ($80,000), as if it were excluded like a dividend from a member. Polar is only 25% owned and outside the group, so its dividend is included in income and gets the DRD.\n\nThe DRD is a consolidated item, so both the limit and the NOL exception are tested on the group's totals, not on Bear Co.'s own income.",
+      "followups": [
+        "What if Cub Supply's loss were $230,000?",
+        "How would the CNOL be used in later years?",
+        "What if Bear Co. owned 85% of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to the DRD's taxable income limit, applied to a group's totals.\n\nIn plain English, the DRD is normally capped at a share of taxable income. But if the full DRD would push the group into a loss, the cap is lifted, and the full deduction is allowed even though it creates an NOL. The test is a sharp edge: a group just above the line has its DRD cut, and a group that crosses it gets the whole deduction.\n\nThe rules:\n\n1. The DRD is a consolidated item, computed on group totals.\n2. For a payer owned 20% or more, the DRD is 65% of the dividend, limited to 65% of CTI before the DRD.\n3. The limit does not apply if the full DRD would create or increase a consolidated NOL.\n\n| Group figures | Amount |\n|---|---:|\n| Bear Co.'s ordinary income | $200,000 |\n| Polar dividend | 100,000 |\n| Cub Supply's loss | (280,000) |\n| CTI before the DRD | $20,000 |\n| Full DRD: 65% × $100,000 | (65,000) |\n| Consolidated NOL | ($45,000) |\n\nBecause subtracting the full $65,000 creates a loss, the 65% × $20,000 limit is ignored. The group deducts $65,000 and has a $45,000 CNOL. The chapter's worked case notes the same exception: the limit does not apply if the full DRD would create or increase a consolidated NOL. See [2026: The Consolidation Worksheet](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
+      "followups": [
+        "What if CTI before the DRD were $90,000?",
+        "Does the exception apply to the 50% DRD too?",
+        "How does Cub Supply's loss affect Bear Co.'s stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00324.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute CTI before the DRD.** $200,000 + $100,000 - $280,000 = $20,000.\n2. **Find the rate.** Polar is 25% owned: 65%.\n3. **Compute the full DRD.** 65% × $100,000 = $65,000.\n4. **Test the NOL exception.** $20,000 - $65,000 = ($45,000). The full DRD creates a loss, so the taxable income limit does not apply.\n5. **Deduct the full DRD.** CTI = ($45,000), a consolidated NOL of $45,000.\n\nAnswer: $45,000.\n\nRun the NOL test before you compute the limit. If you compute 65% × CTI first, it is easy to stop there and land on a positive CTI.",
+      "followups": [
+        "What CTI results if Cub Supply lost only $200,000?",
+        "What if the Polar dividend were $40,000?",
+        "Can the CNOL be carried back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00324.mcq-explain-choices": 1,
+    "MCQ-TCP-00324.mcq-concept": 1,
+    "MCQ-TCP-00324.mcq-steps": 1
+  }
+}

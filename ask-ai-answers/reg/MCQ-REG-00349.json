@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00349",
+  "hash": "661987cb4669",
+  "answers": [
+    {
+      "id": "MCQ-REG-00349.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,400. Business use fell to 45% in 2026, so from 2026 on the SUV is depreciated under ADS straight-line, as if ADS had applied from the start, at the second-year rate on the 2026 business-use basis: $60,000 × 45% × 20% = $5,400.\n\n**$2,700.** This uses the right method and the right percentage but the wrong year's rate: $60,000 × 45% × 10%. The switch to ADS does not restart the recovery period. The SUV is treated as if it had been on ADS since March 2025, so 2026 is its second year and takes the second-year rate of 20%.\n\n**$5,400.** This is the answer. Listed property must stay above 50% business use in every year of its recovery period, and the 2026 log shows 45%. The president owns 60% of Bear, more than 5%, so his personal miles cannot be counted as business use, and 45% stands. The business-use basis is $60,000 × 45% = $27,000, and $27,000 × 20% = $5,400. The SUV's gross vehicle weight rating is over 6,000 pounds, so it is not a passenger automobile and no dollar cap applies.\n\n**$8,640.** This uses the right 45% but keeps regular MACRS at the second-year rate: $60,000 × 45% × 32%. Once business use of listed property is 50% or less, accelerated MACRS is no longer allowed; only ADS straight-line is.\n\n**$14,400.** This is the draft's figure: regular MACRS on the 75% carried forward from 2025, $60,000 × 75% × 32%. The more-than-50% test uses each year's own log, and 45% both shrinks the basis and ends MACRS.\n\nThe drop has a second effect that the question does not ask about. Bear recaptures the excess of the $9,000 it claimed for 2025 over the $60,000 × 75% × 10% = $4,500 ADS would have allowed. That $4,500 is ordinary income in 2026 and is added to the vehicle's basis; it is not part of the depreciation deduction.",
+      "followups": [
+        "Where does Bear report the $4,500 of recapture?",
+        "What if 2026 business use had been 55%?",
+        "Why does no dollar cap limit this SUV's depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00349.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when listed property, such as a vehicle, falls to 50% or less business use after its first year.\n\nThe idea is that accelerated depreciation for listed property is a reward for mostly business use, and the reward has to be earned every year. The more-than-50% test is not passed once and forgotten. Each year's schedule needs that year's business-use percentage from that year's log, which is exactly what tax software tends to miss when it carries last year's figure forward.\n\nWhen business use drops to 50% or less, two things happen:\n\n1. **Recapture.** The taxpayer includes in ordinary income the depreciation claimed in earlier years, minus what ADS straight-line would have allowed for those years at their actual business use. The excess is added to the property's basis.\n2. **ADS from now on.** From the year of the drop, the property is depreciated under ADS straight-line, as if ADS had applied from the start, on each year's business-use percentage.\n\n| Year | Business use | Depreciation Bear takes | ADS for that year |\n|---|---|---:|---:|\n| 2025 | 75% | $9,000 of MACRS | $60,000 × 75% × 10% = $4,500 |\n| 2026 | 45% | ADS only, $5,400 | $60,000 × 45% × 20% = $5,400 |\n\nSo Bear recaptures $9,000 - $4,500 = $4,500 in 2026, and its 2026 deduction is $5,400: the second-year ADS rate, because the SUV is treated as if it had been on ADS since 2025. See [Business Use That Falls to 50% or Less](/reg/property-transactions/how-to-review-a-depreciation-schedule#business-use-that-falls-to-50-or-less).",
+      "followups": [
+        "Does recapture include bonus depreciation claimed in earlier years?",
+        "Why can't the president's personal miles count as business use?",
+        "Can the vehicle return to MACRS if business use recovers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00349.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Take business use from this year's log.** The 2026 log shows 45%. The president owns 60% of Bear, more than 5%, so his personal miles cannot be counted as business use. Use 45%, not the 75% the draft carried forward.\n2. **Apply the more-than-50% test.** 45% is 50% or less, so regular MACRS ends. From 2026 on, the SUV is depreciated under ADS straight-line.\n3. **Find the recovery year.** The SUV was placed in service in March 2025 under the half-year convention, and ADS is applied as if it had been used from the start. 2026 is the second year, so the ADS rate is 20%.\n4. **Find the business-use basis.** $60,000 × 45% = $27,000. The gross vehicle weight rating is over 6,000 pounds, so the SUV is not a passenger automobile, and no dollar cap applies.\n5. **Compute the deduction.** $27,000 × 20% = $5,400.\n6. **Note the recapture separately.** 2025's $9,000 of MACRS less the $60,000 × 75% × 10% = $4,500 ADS would have allowed gives $4,500 of ordinary income for 2026, added to basis. It is not part of the $5,400.\n\nOn the exam, when a draft carries last year's business-use percentage forward, check the current log before anything else. One number can change the basis, the method, and the year's income all at once.",
+      "followups": [
+        "How would Form 4562, Part V, show the 45%?",
+        "What would 2027 depreciation be at 45% business use?",
+        "What if business use had been 45% in 2025 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00349.mcq-explain-choices": 2,
+    "MCQ-REG-00349.mcq-concept": 2,
+    "MCQ-REG-00349.mcq-steps": 2
+  }
+}

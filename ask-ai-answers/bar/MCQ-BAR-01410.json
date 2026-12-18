@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01410",
+  "hash": "45898998cefb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the pay plan that rewards executives for short-term profits. Governance risks concern how a company is directed and overseen: board independence, executive pay, anti-corruption policies, and lobbying transparency.\n\n**A pay plan that rewards executives for short-term profits.** This is the answer. Pay that rewards only short-term results can push managers toward decisions that hurt the company later. It is a question of how the company is run and overseen, and its potential impacts are governance impacts: shareholder activism, regulatory sanctions, or a loss of investor confidence.\n\n**Proposed carbon taxes on the fuel its delivery fleet burns.** This is an environmental risk. The tax exists because of carbon emissions, and regulatory costs are a typical impact of environmental risks. That a government imposes the tax does not make it a governance risk.\n\n**Weak controls over the personal data of its customers.** This is a social risk. Data privacy sits with labor practices and community relations because it concerns how the company treats people. The word \"controls\" can make it sound like governance, but the risk is to customers' privacy, with impacts such as litigation and reputational damage.\n\n**Unsafe working conditions at an overseas supplier.** This is a social risk. Labor practices are social whether they occur in Polar's own plants or in its supply chain.\n\n| Category | Examples |\n|---|---|\n| Environmental | Carbon emissions, water scarcity, waste, physical climate risks |\n| Social | Labor practices, data privacy, community relations, workforce diversity |\n| Governance | Board independence, executive pay, anti-corruption policies, lobbying transparency |",
+      "followups": [
+        "Which COSO component would assess the pay plan risk?",
+        "What response could Polar choose for the carbon tax risk?",
+        "Are the SEC climate disclosure rules tested as requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how ESG risks are classified, and why COSO treats them like every other risk.\n\nThe idea: COSO and the WBCSD issued guidance applying enterprise risk management to environmental, social, and governance (ESG) risks. Its message is that ESG risks belong in the same ERM process as any other risk, not in a separate silo. To bring them in, the entity first has to recognize what kind of risk each one is.\n\nThe rule, using the chapter's categories:\n\n- **Environmental:** risks tied to the natural world, such as carbon emissions, water scarcity, waste, and physical climate risks such as floods.\n- **Social:** risks tied to how the company treats people, such as labor practices, data privacy, community relations, and workforce diversity.\n- **Governance:** risks tied to how the company is directed and overseen, such as board independence, executive pay, anti-corruption policies, and lobbying transparency.\n\nApplied to Polar's four risks: carbon taxes stem from emissions, so they are environmental. Weak protection of customers' personal data is a data privacy risk, and unsafe conditions at a supplier are a labor practice risk, so both are social. A pay plan that rewards executives for short-term profits concerns how the company's leaders are paid and overseen, so it is governance.\n\nOnce classified, each risk moves through the five components like any other: the board oversees it, management builds it into strategy, the risk team assesses it and chooses a response, and progress is reviewed and reported. See [ESG Risk Management](/bar/business-analysis-prospective/risk-management#esg-risk-management).",
+      "followups": [
+        "How does the Performance component handle ESG risks?",
+        "What are typical impacts of a governance risk?",
+        "Why does the exam avoid specific ESG reporting rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01410.mcq-explain-choices": 1,
+    "MCQ-BAR-01410.mcq-concept": 1
+  }
+}

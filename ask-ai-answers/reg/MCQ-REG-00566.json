@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00566",
+  "hash": "a8d464fd2df1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00566.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,550. Because the child is a U.S. child whom the state has determined to have special needs, Sam and Kay get the full $17,670 credit in 2026, the year the adoption becomes final, whatever they actually spent. The first $5,120 is refundable, and the other $17,670 - $5,120 = $12,550 is nonrefundable. The nonrefundable part reduces their $6,000 tax to zero, and $12,550 - $6,000 = $6,550 carries forward.\n\n**$0.** This limits the credit to the $4,000 of expenses actually paid, all of which would fall within the $5,120 refundable part, leaving nothing to carry forward. That is the rule for a child without special needs. For a special-needs child, the full credit is allowed regardless of expenses, so the $4,000 does not set the credit here.\n\n**$6,550.** This is the answer. The refundable $5,120 is paid out whether or not the couple owes tax, so none of it carries forward. Only the $12,550 nonrefundable part is applied against the $6,000 tax, and the $6,550 left over carries forward for up to 5 years.\n\n**$11,670.** This applies the whole $17,670 against the tax: $17,670 - $6,000 = $11,670. The credit is split first, and the refundable $5,120 is treated like a tax payment in 2026, so it never carries forward.\n\n**$12,550.** This is the whole nonrefundable part, carried forward without first being used against the 2026 tax. The nonrefundable part reduces the $6,000 tax to zero, and only what is left carries forward.\n\nSo the couple owes no 2026 tax, the refundable $5,120 comes back to them in full, and $6,550 carries to 2027.",
+      "followups": [
+        "What if the child did not have special needs?",
+        "What if the child came from another country?",
+        "When do adoption expenses paid in earlier years count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00566.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two features of the adoption credit: the special-needs rule and the split between its refundable and nonrefundable parts.\n\n**The amount.** Normally the credit covers qualified adoption expenses up to an indexed maximum per child, $17,670 for 2026. For a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs, the full credit is allowed in the year the adoption becomes final, whatever the actual expenses. So Sam and Kay's credit is $17,670, not $4,000.\n\n**The split.** Starting in 2025, part of the credit is refundable ($5,120 for 2026). The rest is nonrefundable and carries forward up to 5 years. The credit is split first, and the two parts are handled differently:\n\n| Part | Amount | Treatment |\n|---|---:|---|\n| Refundable | $5,120 | Paid out like a tax payment, whether or not tax is owed |\n| Nonrefundable | $12,550 | Reduces tax to zero; any excess carries forward |\n\nNonrefundable credits come off the tax first, and refundable credits are then treated as payments against what remains. The $12,550 nonrefundable part wipes out the $6,000 tax and leaves $12,550 - $6,000 = $6,550 unused. The $5,120 refundable part is then applied against a tax of zero, so all of it comes back to the couple. Only the nonrefundable part can carry forward, so $6,550 carries to 2027. See [Adoption Credit](/reg/taxation-of-individuals/tax-computation-and-credits#adoption-credit).",
+      "followups": [
+        "Does the $17,670 limit apply per year or per child?",
+        "What counts as special needs for this credit?",
+        "How does the AOTC split its refundable part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00566.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the credit.** The child is a U.S. child whom the state has determined to have special needs, and the adoption became final in 2026. The credit is the full $17,670, not the $4,000 actually spent.\n2. **Split off the refundable part.** Up to $5,120 is refundable, so $5,120.\n3. **Find the nonrefundable part.** $17,670 - $5,120 = $12,550.\n4. **Apply the nonrefundable part to the tax.** It can reduce the $6,000 tax to zero but no further: $12,550 - $6,000 = $6,550 unused.\n5. **Apply the refundable part.** The $5,120 is treated like a tax payment against a tax of zero, so it is refunded in full. None of it carries forward.\n6. **Find the carryforward.** The unused $6,550 of the nonrefundable part carries forward to 2027, and it can carry forward for up to 5 years.\n\nThe answer is $6,550.\n\nOn the exam, split a partly refundable credit before you apply it. Only the nonrefundable part is limited by the tax and carried forward.",
+      "followups": [
+        "What if their tax before credits had been $15,000?",
+        "What if the adoption became final in 2027 instead?",
+        "Does the $4,000 of expenses matter at all here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00566.mcq-explain-choices": 2,
+    "MCQ-REG-00566.mcq-concept": 2,
+    "MCQ-REG-00566.mcq-steps": 2
+  }
+}

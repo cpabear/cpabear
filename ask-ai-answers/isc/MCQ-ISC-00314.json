@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00314",
+  "hash": "114a696977e1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control failed at least once, and its frequency needs testing. A walkthrough that finds a deviation already proves one failure; the next question is how often it happens.\n\n**The control operated all year apart from this one order.** One traced order says nothing about the rest of the year. A walkthrough cannot show how a control operated throughout a period, in either direction: it cannot prove the control worked all year, and it cannot prove this was the only failure.\n\n**The control was never put in place at all, so this is a control gap.** Nothing suggests the approval step is missing from the process. The narrative requires it, and the buyer skipped it because the manager was traveling. Skipping a well-designed control is a deviation, a failure in operation, not a gap in design.\n\n**The control failed at least once, and its frequency needs testing.** This is the answer. The $32,000 order exceeded the $25,000 threshold and went out without the manager's approval, so the control failed on this order. To learn how often, the auditor selects orders over $25,000 from across the whole period and checks each for the manager's approval.\n\n**The deviation is isolated, because the buyer gave a reason for it.** A reason explains a deviation; it does not show it was rare. The manager may travel often, and other buyers may skip the approval too. Only testing over the period can say whether the deviation is isolated.\n\nThe cause still matters for the fix. If the manager's travel regularly stalls approvals, a delegate with approval authority in the system would solve the problem without leaving orders unapproved.",
+      "followups": [
+        "What if the walkthrough had found the order approved?",
+        "Could process mining count the unapproved orders instead?",
+        "Would a system block on unapproved orders change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a walkthrough can and cannot prove.\n\nIn plain English, a walkthrough traces one transaction down each path. That shows how the process works and whether a control has been implemented. It cannot show that the control operated throughout a period: one order says nothing about the others. Proving that takes testing a sample of transactions over the period, or testing an automated control along with the IT general controls that keep it from changing.\n\nThere is an asymmetry, though. A walkthrough that finds the control working proves only that it exists. A walkthrough that finds a deviation proves the control failed at least once. Either way, the walkthrough cannot say how often the control worked or failed.\n\n| Walkthrough result | What it proves | What it cannot prove |\n|---|---|---|\n| Control performed | The control has been implemented | That it operated all year |\n| Deviation found | The control failed at least once | How often it fails |\n\nApplied to Grizzly Inc., the traced $32,000 order went out without the approval required over $25,000. That is a deviation, since the approval step is part of the designed process and was skipped. It proves at least one failure. The buyer's reason, the manager's travel, explains the failure but does not show it was isolated. So the auditor's next step is to select orders over $25,000 from the whole period and check each for approval, and to look at whether travel regularly stalls approvals. See [What a Walkthrough Does Not Show](/isc/data-management/reconciling-and-improving-processes#what-a-walkthrough-does-not-show).",
+      "followups": [
+        "How would a delegate approver fix the travel problem?",
+        "Why does the cause of a deviation matter?",
+        "Is a deviation found in a walkthrough always reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00314.mcq-explain-choices": 1,
+    "MCQ-ISC-00314.mcq-concept": 1,
+    "MCQ-ISC-00314.mcq-remember": 1
+  }
+}

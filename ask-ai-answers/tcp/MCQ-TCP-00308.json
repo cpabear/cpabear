@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00308",
+  "hash": "10e0f4d26da8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. Kodiak Realty takes $12,000 into account under the matching rule for Cub Supply's 2027 extra depreciation, and the remaining $36,000 is accelerated immediately before Cub Supply leaves the group.\n\n**$12,000.** This is only the 2027 matching amount, equal to Cub Supply's extra depreciation of $60,000 ÷ 5 = $12,000. It treats the sale of Cub Supply's stock as if nothing happened to the rest of the gain. Once Cub Supply leaves, its future depreciation can no longer be matched, so the remaining deferred gain is taken into account now.\n\n**$36,000.** This is only the accelerated amount: $60,000 - 2 × $12,000 = $36,000. Cub Supply depreciated the equipment for all of 2027 while still a member, so Kodiak Realty also takes in $12,000 under the matching rule for that year.\n\n**$48,000.** This is the answer. Kodiak Realty's gain is $150,000 - $90,000 = $60,000. It took $12,000 into account in 2026 and takes another $12,000 in 2027 under the matching rule. The rest, $60,000 - $24,000 = $36,000, is accelerated immediately before Cub Supply leaves. The 2027 total is $12,000 + $36,000 = $48,000.\n\n**$60,000.** This is the whole gain, as if all of it waited until 2027. Kodiak Realty already took $12,000 into account in 2026, matching that year's extra depreciation.\n\nCub Supply still holding the equipment is the point of the question: the equipment has not left the group, but its owner has, and that ends the matching rule.",
+      "followups": [
+        "Would the answer change if Cub Supply left midyear?",
+        "What if Kodiak Realty were the member sold instead?",
+        "How does the accelerated gain affect Bear Co.'s stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **acceleration rule**, and how it works alongside the matching rule in the year a member leaves.\n\nIn plain English, the matching rule needs both members in the group to work: it brings in the seller's gain as the buyer depreciates the property. If the buyer is sold to an outsider, its later depreciation is no longer on the group's return, so there is nothing left to match. Rather than let the deferred gain escape, the regulations take all of it into account right before the buyer leaves.\n\nThe rules from the chapter:\n\n1. **Matching rule.** For depreciable property, S takes in its gain each year in an amount equal to B's extra depreciation.\n2. **Acceleration rule.** When the matching rule can no longer work, because S or B is leaving the group or the property leaves in a way that will never produce a matching item, S's remaining deferred item is taken into account immediately before the event.\n\n| Year | Matching | Acceleration | Kodiak Realty's total |\n|---|---:|---:|---:|\n| 2026 | $12,000 | | $12,000 |\n| 2027 | $12,000 | $36,000 | $48,000 |\n| Total | | | $60,000 |\n\nCub Supply was a member for all of 2027, so its 2027 extra depreciation is matched first, and only then is the rest accelerated. See [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule).",
+      "followups": [
+        "Does acceleration apply when the seller leaves the group?",
+        "What if Cub Supply had sold the equipment to an outsider?",
+        "Which return reports the accelerated gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00308.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the intercompany gain.** $150,000 - $90,000 = $60,000.\n2. **Compute the yearly matching amount.** Cub Supply's extra depreciation on the $60,000 excess: $60,000 ÷ 5 = $12,000.\n3. **Take in 2026's amount.** $12,000, leaving $48,000 deferred.\n4. **Take in 2027's matching amount.** Cub Supply is a member through the end of 2027: $12,000, leaving $36,000 deferred.\n5. **Accelerate the rest.** Cub Supply leaves the group at the end of 2027, so the remaining $36,000 is taken into account immediately before it leaves.\n6. **Add the 2027 amounts.** $12,000 + $36,000 = $48,000.\n\nAnswer: $48,000.\n\nNote what the question asks for: the total for one year. Subtract what earlier years already took in, but keep the current year's matching amount on top of the accelerated balance.",
+      "followups": [
+        "What if the stock were sold on January 1, 2027?",
+        "What if the excess were depreciated over 10 years?",
+        "What if Bear Co. sold only 10% of Cub Supply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00308.mcq-explain-choices": 1,
+    "MCQ-TCP-00308.mcq-concept": 1,
+    "MCQ-TCP-00308.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01667",
+  "hash": "1288b6fcc7aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inquire about the matters discussed at the March 4 meeting. The auditor reads the minutes of meetings held after year-end and, for a meeting whose minutes are not yet available, asks what was discussed.\n\n**Delay dating the report until April.** The report is dated no earlier than the date the auditor has sufficient appropriate evidence, and an inquiry about the meeting provides that evidence. Waiting for April would push out the report date, and with it the whole subsequent events period, for no reason the standard requires.\n\n**Skip the meeting.** A board meeting on March 4 falls inside the period the auditor must cover, December 31, Year 1, through March 9, Year 2. Boards take up acquisitions, financings, and lawsuits, exactly the events the search is designed to find, so the meeting cannot be ignored just because its minutes are not signed.\n\n**Read the December, Year 1, minutes instead.** Minutes of meetings before year-end tell the auditor about the year under audit, not about events after it. Subsequent events procedures look at meetings held after the balance sheet date.\n\n**Inquire about the matters discussed at the March 4 meeting.** This is the answer. AU-C 560 lists reading the minutes of meetings of the owners, management, and those charged with governance held after the balance sheet date, and inquiring about matters discussed at meetings for which minutes are not yet available.\n\nManagement's representation letter, dated March 9, includes a representation that all subsequent events requiring adjustment or disclosure have been reflected, but it supports the inquiry rather than replacing it.",
+      "followups": [
+        "What else does the auditor ask management about subsequent events?",
+        "Why is the legal letter dated close to the report date?",
+        "Is a sales cutoff test a subsequent events procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedures the auditor performs to identify subsequent events, and how they must cover the whole period up to the report date.\n\nThe idea: the auditor searches for events between the balance sheet date and the report date that could require adjustment or disclosure. Board meetings are a natural place to look, because boards approve acquisitions, borrowings, settlements, and other events that matter. But the search must reach all the way to the report date, and the last meeting before it often has no approved minutes yet.\n\nThe rule: under AU-C 560, the procedures include understanding management's procedures for identifying subsequent events; inquiring of management and, when appropriate, those charged with governance; reading the minutes of meetings of the owners, management, and those charged with governance held after the balance sheet date, and asking about matters discussed at meetings for which minutes are not yet available; and reading the latest interim financial statements. The legal letter and management's written representations are timed to support the same period.\n\nApplied to Panda: the auditor has read the signed January and February minutes. The March 4 minutes will not be approved until April, after the March 9 report date. The auditor neither waits nor skips the meeting: it asks management and, when appropriate, the board what was discussed on March 4.\n\nSee [Procedures to Identify Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events).",
+      "followups": [
+        "What representation about subsequent events does management give?",
+        "Is reading interim statements a subsequent events procedure?",
+        "What if the minutes show an acquisition approved in February?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01667.mcq-explain-choices": 1,
+    "MCQ-AUD-01667.mcq-concept": 1
+  }
+}

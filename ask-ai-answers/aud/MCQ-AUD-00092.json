@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00092",
+  "hash": "4dd5df5a169b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is analytical procedures comparing expenses with the prior year. A review of financial statements under AR-C 90 consists mainly of inquiry and analytical procedures, so comparing current amounts with the prior year and asking about unexpected differences is the core of the work.\n\n**Analytical procedures comparing expenses with the prior year.** This is the answer. The firm compares Grizzly's amounts with the prior year and with its expectations, asks management about differences it did not expect, and obtains written representations. That is how a review reaches limited assurance.\n\n**Confirmation of receivable balances with Grizzly's major customers.** Confirmation is an audit procedure. It tests the accounting records by obtaining evidence from outside parties, and a review does not require the accountant to test the records.\n\n**Tests of the operating effectiveness of controls over sales.** In a review the accountant is not required even to obtain an understanding of internal control, so testing whether controls operate effectively is well beyond the engagement.\n\n**Observation of Grizzly's year-end physical inventory count.** Observing inventory is an audit procedure that tests the existence of a balance. A review does not involve testing the accounting records.\n\nThe lender's willingness to accept reviewed statements explains why the engagement is a review; it does not change what a review involves.",
+      "followups": [
+        "What does a review report conclude?",
+        "Does a review include written representations from management?",
+        "Must the accountant assess fraud risk in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a review of financial statements is made of. A review gives limited assurance, less than an audit, and it gets there with less evidence of a different kind.\n\nUnder AR-C 90, a review consists mainly of:\n\n- **Inquiry:** asking management about the statements, the accounting, and anything unusual.\n- **Analytical procedures:** comparing amounts with the prior year and with expectations, and following up on unexpected differences.\n- **Written representations** from management.\n\nWhat a review leaves out is just as testable. The accountant is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records. That rules out the procedures that gather outside or physical evidence, such as confirmations and inventory observation, and the tests of controls that come only after understanding them.\n\nThe result is a conclusion, not an opinion: the accountant is not aware of any material modifications that should be made.\n\nFor Grizzly, the firm is independent, as a review requires, and its work centers on asking and comparing. Of the four choices, only the analytical comparison of expenses with the prior year is a review procedure. See [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "followups": [
+        "How does a compilation differ from a review in procedures?",
+        "Why is independence required for a review?",
+        "Which review standard applies to an auditor's interim review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00092.mcq-explain-choices": 1,
+    "MCQ-AUD-00092.mcq-concept": 1,
+    "MCQ-AUD-00092.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00828",
+  "hash": "0bbe2f3bb6b5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Basic and diluted EPS, for continuing operations and net income.\" Panda's stock options make its capital structure complex, and a public entity reports EPS on the face of the income statement for both income from continuing operations and net income.\n\n**Basic and diluted EPS, for continuing operations and net income.** This is the answer. Options with an exercise price below the average market price are potentially dilutive securities, so Panda has a complex capital structure and presents basic and diluted EPS with equal prominence. Both appear for income from continuing operations and for net income.\n\n**Basic EPS only, for income from continuing operations and net income.** The lines are right, but basic EPS alone is for a simple capital structure, one with only common stock and nonconvertible preferred stock. Panda's options are potentially dilutive, which makes its structure complex.\n\n**Basic and diluted EPS, for net income only.** The measures are right, but this drops the continuing operations line. Public entities report EPS on the face of the income statement for income from continuing operations as well as net income. Only the per-share amount for the discontinued operation itself may go either on the face or in the notes.\n\n**Diluted EPS only, for income from continuing operations and net income.** Diluted EPS does not replace basic EPS. With a complex capital structure, the two are presented side by side with equal prominence.\n\nThe nonconvertible preferred stock is there to distract: it cannot become common stock, so it does not make the capital structure complex.",
+      "followups": [
+        "What if Panda had convertible bonds instead of options?",
+        "Where may the discontinued operations per-share amount appear?",
+        "Does nonconvertible preferred stock ever affect EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which EPS figures a public company presents, and where.\n\n**Simple versus complex.** EPS depends on whether any securities could become common stock and dilute existing holders:\n\n| Structure | What it has | EPS reported |\n|---|---|---|\n| Simple | No potentially dilutive securities, for example only common and nonconvertible preferred stock | Basic EPS only |\n| Complex | Potentially dilutive securities: options, warrants, convertibles, contingent shares | Basic and diluted EPS, with equal prominence |\n\nBasic EPS measures performance on the shares actually outstanding. Diluted EPS shows what EPS would have been if every dilutive security had become common stock.\n\n**Which lines.** Under ASC 260, a public entity reports EPS on the face of the income statement for **income from continuing operations** and for **net income**. When it reports a discontinued operation, the per-share amount for that line may go on the face of the income statement or in the notes.\n\n**Applied to Panda.** Its nonconvertible preferred stock cannot become common stock, but its options can, and with an exercise price below the average market price they are in the money. So the structure is complex, and Panda presents basic and diluted EPS, with equal prominence, for both continuing operations and net income. See [Earnings Per Share (EPS)](/far/specialized-reporting/public-company-reporting#earnings-per-share-eps).",
+      "followups": [
+        "How does the treasury stock method count Panda's options?",
+        "What other EPS disclosures does ASC 260 require?",
+        "Can diluted EPS ever equal basic EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00828.mcq-explain-choices": 1,
+    "MCQ-FAR-00828.mcq-concept": 1,
+    "MCQ-FAR-00828.mcq-remember": 1
+  }
+}

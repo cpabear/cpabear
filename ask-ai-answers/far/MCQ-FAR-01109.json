@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01109",
+  "hash": "54274c5957f1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,800. When goods with an established cash price are sold for a non-interest-bearing note, the cash price is the revenue, and the rate that discounts the note to that price drives interest income under the effective interest method.\n\n**$8,000.** This is Year 1's interest, $80,000 × 10%. By the start of Year 2 the carrying amount has grown to $88,000, so Year 2's interest is higher.\n\n**$8,800.** This is the answer. The note starts at $80,000, earns $8,000 in Year 1 to reach $88,000, and earns $88,000 × 10% = $8,800 in Year 2, which brings it to the $96,800 face amount at maturity.\n\n**$9,680.** This applies 10% to the $96,800 face amount. The face amount already includes both years' interest, so the rate is applied to the carrying amount, not the face.\n\n**$10,371.** This values the note at the 12% market rate instead: $96,800 × 0.797194 = $77,168, which grows to about $86,428 after Year 1, and 12% of that is about $10,371. Discounting at the market rate is the method for goods with no established cash price. Panda regularly sells the equipment for $80,000, which is better evidence of what the sale was worth.\n\n| Year | Carrying amount at start | Interest at 10% | Carrying amount at end |\n|---|---:|---:|---:|\n| 1 | $80,000 | $8,000 | $88,000 |\n| 2 | $88,000 | $8,800 | $96,800 |",
+      "followups": [
+        "What sales revenue does Panda record for the equipment?",
+        "How is the unamortized discount shown on the balance sheet?",
+        "How do I find the implicit rate myself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests using the cash price, rather than the market rate, to value a note received in a sale.\n\nThe idea: when a customer pays with a non-interest-bearing note, part of the face amount is really interest for waiting. Panda has to separate the sale from the loan. If the goods have a cash price, that price shows what the customer would have paid without financing, so it is the sale, and everything above it is interest.\n\nThe rule: a note received for goods is recorded at the fair value of the goods or the market value of the note, whichever is more clearly determinable. An established cash selling price is the better evidence, so it becomes the revenue, and the note's implicit rate, the rate that discounts its payments to that price, drives interest income under the effective interest method. Discounting at the market rate is used when the goods have no established cash price. The unamortized discount is deducted directly from the note's face amount.\n\nApplied to Panda: revenue is $80,000, and the $16,800 discount is interest at the implicit 10% rate ($80,000 × 1.10 × 1.10 = $96,800). Year 1 interest is $8,000, raising the carrying amount to $88,000, and Year 2 interest is $88,000 × 10% = $8,800. The 12% market rate and its factor are not used.\n\nSee [Using the Cash Price to Value a Note](/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note).",
+      "followups": [
+        "When would Panda use the 12% market rate?",
+        "What is the note's carrying amount at the end of Year 1?",
+        "Is the discount ever reported as a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01109.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the valuation basis.** The equipment has an established cash price, so the note is recorded at $80,000 and the 12% market rate is not used.\n2. **Find the discount.** $96,800 - $80,000 = $16,800, all of it interest.\n3. **Year 1 interest.** $80,000 × 10% = $8,000; the carrying amount becomes $80,000 + $8,000 = $88,000.\n4. **Year 2 interest.** $88,000 × 10% = $8,800; the carrying amount becomes $96,800, the face amount, as a check.\n5. **Answer.** Interest income for Year 2 is $8,800.\n\nExam habit: when the stem gives both a cash price and a market rate, use the cash price, and check that the carrying amount reaches face at maturity.",
+      "followups": [
+        "What if the equipment had no established cash price?",
+        "How much interest income does Panda report in Year 1?",
+        "How does the balance sheet show the note after Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01109.mcq-explain-choices": 1,
+    "MCQ-FAR-01109.mcq-concept": 1,
+    "MCQ-FAR-01109.mcq-steps": 1
+  }
+}

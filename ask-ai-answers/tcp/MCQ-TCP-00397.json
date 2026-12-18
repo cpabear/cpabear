@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00397",
+  "hash": "b5f347ba3901",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. The year's net increase restores debt basis to $35,000 immediately before the repayment. That is 70% of the $50,000 face, so 30% of every dollar repaid is gain.\n\n**$0.** This treats the repayment as tax-free because the $30,000 repaid is less than the $35,000 of restored debt basis. Debt basis is not used up dollar for dollar. While it is below the note's face, each dollar repaid carries a proportionate share of gain.\n\n**$3,600.** This restores debt basis by the full $24,000 of income, to $44,000: $30,000 × ($50,000 - $44,000) / $50,000 = $3,600. Only the net increase restores debt basis, and the net increase is the income less the year's decreases, including the $9,000 distribution.\n\n**$9,000.** This is the answer. The net increase is $24,000 - $9,000 = $15,000, which restores debt basis from $20,000 to $35,000. Of the $30,000 repaid, $30,000 × $35,000 / $50,000 = $21,000 is a tax-free recovery of basis, and $30,000 - $21,000 = $9,000 is gain, capital gain because the loan is evidenced by a written note.\n\n**$18,000.** This uses the $20,000 debt basis from the start of the year: $30,000 × $20,000 / $50,000 = $12,000 of basis and $18,000 of gain. A net increase in the year of a repayment restores debt basis immediately before the repayment.\n\nThe rest of the income, $24,000 - $15,000 = $9,000, goes to stock basis, so the $9,000 distribution is tax-free and stock basis ends at zero. Jordan's debt basis in the $20,000 still owed is $35,000 - $21,000 = $14,000.",
+      "followups": [
+        "What if the loan were an open account advance?",
+        "What if Bear Co. repaid the whole note?",
+        "Why does the distribution reduce the net increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a net increase restores S corporation debt basis and how a repayment of a note with reduced basis produces gain.\n\nWhen losses have reduced a shareholder's debt basis, later income rebuilds it, but only the **net increase** counts: the amount by which the year's income items exceed all of the year's decreases, including distributions. A net increase restores debt basis first, up to the note's face, before it increases stock basis.\n\nIf the corporation repays a loan whose basis is still below face, part of each dollar repaid is gain. The tax-free part is the repayment times debt basis over the note's balance. The gain is capital if the loan is evidenced by a written note, ordinary if it is an open account advance.\n\n| Jordan's note | Amount |\n|---|---:|\n| Debt basis at start of 2026 | $20,000 |\n| Net increase ($24,000 - $9,000) | 15,000 |\n| Debt basis before the repayment | $35,000 |\n| Ratio to the $50,000 face | 70% |\n| Basis recovered on $30,000 repaid | $21,000 |\n| Gain | $9,000 |\n\nThe net increase is less than the $30,000 needed to restore the note fully, so all of it goes to debt basis. The other $9,000 of income goes to stock basis and covers the distribution.\n\nSo the repayment returns 70% of each dollar tax-free and taxes 30%: $9,000 of capital gain. See [S Corporation Debt Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis).",
+      "followups": [
+        "What counts among the year's decreases for a net increase?",
+        "How is the remaining $14,000 of debt basis used?",
+        "What if the net increase exceeded the reduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00397.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net increase.** Income $24,000 less the $9,000 distribution = $15,000. There are no other decreases.\n2. **Restore debt basis first.** $20,000 + $15,000 = $35,000, below the $50,000 face, so all of the net increase goes to debt basis.\n3. **Give the rest of the income to stock basis.** $24,000 - $15,000 = $9,000. The $9,000 distribution reduces it to zero, with no gain.\n4. **Find the basis ratio.** $35,000 / $50,000 = 70%.\n5. **Split the repayment.** $30,000 × 70% = $21,000 is a tax-free recovery of basis.\n6. **Compute the gain.** $30,000 - $21,000 = $9,000. The loan is on a written note, so it is capital gain.\n7. **Update debt basis.** $35,000 - $21,000 = $14,000 on the $20,000 still owed.\n\nAnswer: $9,000.\n\nOn a repayment question, work out the year's net increase and restore debt basis before you compute the ratio. In the year of a repayment, the restoration counts immediately before the repayment.",
+      "followups": [
+        "What if Bear Co. had distributed nothing in 2026?",
+        "How much gain if Bear Co. repaid only $10,000?",
+        "What happens to the $14,000 basis on later repayments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00397.mcq-explain-choices": 1,
+    "MCQ-TCP-00397.mcq-concept": 1,
+    "MCQ-TCP-00397.mcq-steps": 1
+  }
+}

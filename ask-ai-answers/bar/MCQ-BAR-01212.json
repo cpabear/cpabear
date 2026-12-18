@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01212",
+  "hash": "7bb48fa831c2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $970,000; $1,235,000. The general fund measures each item on the modified accrual basis, and governmental activities measure the same items on the accrual basis.\n\n**$955,000; $1,235,000.** The expense is right, but the expenditure charges only the $65,000 of supplies used, as the consumption method would: $65,000 + $90,000 + $800,000 = $955,000. Bear uses the purchase method, so the whole $80,000 bought is an expenditure.\n\n**$970,000; $985,000.** The expenditure is right, but the expense uses the $800,000 contribution as the pension cost: $65,000 + $120,000 + $800,000 = $985,000. Government-wide, pension expense is measured under GASB 68, here $1,050,000.\n\n**$970,000; $1,205,000.** The expenditure is right, but the expense uses only the $90,000 of leave used and paid: $65,000 + $90,000 + $1,050,000 = $1,205,000. Under accrual, compensated absences expense is the full $120,000 employees earned during the year.\n\n**$970,000; $1,235,000.** This is the answer. Expenditures: supplies bought $80,000 + leave paid $90,000 + pension contribution $800,000 = $970,000. Expenses: supplies used $65,000 + leave earned $120,000 + pension expense $1,050,000 = $1,235,000.\n\nEach wrong choice gets two of the three items right on one side and uses the other basis's measure for the third.",
+      "followups": [
+        "Why does the fund report only the $90,000 of leave?",
+        "What if the general fund used the consumption method?",
+        "How is the $15,000 of supplies on hand reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between expenditures and expenses: the same three items, measured two ways.\n\n**Expenditures** (governmental funds) measure the use of current financial resources on the modified accrual basis. **Expenses** (government-wide statements) measure the cost of economic resources used up on the accrual basis. Where an item is paid for at a different time from when it is used up, the two diverge.\n\n| Item | General fund expenditure | Governmental activities expense |\n|---|--:|--:|\n| Supplies | $80,000: everything bought (purchase method) | $65,000: what was used |\n| Vacation leave | $90,000: only what matured and was paid | $120,000: everything earned |\n| Pension | $800,000: the contribution paid | $1,050,000: GASB 68 pension expense |\n| Total | $970,000 | $1,235,000 |\n\nEach row follows a rule from the chapter. Under the purchase method, supplies are expenditures when bought, while accrual always expenses supplies as used. A governmental fund recognizes compensated absences only as they mature, while accrual expenses leave as employees earn it. And a fund's pension expenditure is the amount paid plus any change in matured, unpaid contributions, while government-wide pension expense is measured under GASB 68.\n\nSo the fund reports $970,000 and governmental activities report $1,235,000. See [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
+      "followups": [
+        "Why can pension expense differ so much from the contribution?",
+        "Which items are the same on both bases?",
+        "How are these differences shown in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Supplies, fund.** Purchase method: everything bought, $80,000.\n2. **Leave, fund.** Only what matured and was paid: $90,000.\n3. **Pension, fund.** The required contribution, paid in full, with nothing due and unpaid: $800,000.\n4. **Total expenditures.** $80,000 + $90,000 + $800,000 = $970,000.\n5. **Supplies, government-wide.** What was used: $65,000.\n6. **Leave, government-wide.** Everything earned, all of it expected to be used: $120,000.\n7. **Pension, government-wide.** GASB 68 pension expense: $1,050,000.\n8. **Total expenses.** $65,000 + $120,000 + $1,050,000 = $1,235,000.\n\nThe answer is $970,000; $1,235,000.\n\nOn the exam, work one column at a time. Mixing a measure from one basis into the other column is exactly how each wrong choice is built.",
+      "followups": [
+        "What if $10,000 of contributions were due and unpaid?",
+        "What would the consumption method give for expenditures?",
+        "What journal entry records the leave government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01212.mcq-explain-choices": 1,
+    "MCQ-BAR-01212.mcq-concept": 1,
+    "MCQ-BAR-01212.mcq-steps": 1
+  }
+}

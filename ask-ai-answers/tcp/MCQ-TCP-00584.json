@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00584",
+  "hash": "2e3dbea99c5d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00584.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $90,000. Dana is the only transferor, and she owns 70 of 130 shares afterward, about 54%, short of the 80% control §351 requires. The exchange is taxable, so she recognizes her gain and Grizzly takes an FMV basis in the land.\n\n**$0; $50,000.** This applies §351 because Dana owns a majority after the transfer. Control for §351 means at least 80% of the voting stock and 80% of each other class, held by the transferors immediately afterward. Dana's 70 ÷ 130 ≈ 54% falls well short, even though she already owned stock.\n\n**$0; $90,000.** This defers Dana's gain but gives Grizzly an FMV basis, mixing the two treatments. Grizzly's basis is FMV only because the exchange is taxable. Had §351 applied, Dana would recognize nothing and Grizzly would take her $50,000 basis.\n\n**$40,000; $50,000.** This taxes Dana's gain but gives Grizzly a carryover basis. When §351 does not apply, Grizzly acquires the land in exchange for its stock and takes a cost basis equal to the land's $90,000 FMV.\n\n**$40,000; $90,000.** This is the answer. Dana's gain is the $90,000 value of the 30 shares less her $50,000 basis in the land, or $40,000, and her new shares take a $90,000 basis. Grizzly takes a $90,000 basis in the land.\n\nThe land is not subject to a liability, so nothing else changes the computation. Had Kim contributed property of more than relatively small value at the same time, the two transferors would have held 100% of the stock, and Dana's gain would have been deferred.",
+      "followups": [
+        "What if Kim had contributed property at the same time?",
+        "What if Dana had owned 80 of the 100 shares?",
+        "Could Dana deduct a loss if the land had declined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00584.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §351's control requirement when a shareholder contributes property to a corporation that already exists.\n\nIn plain English, §351 lets owners move property into their corporation tax-free, but only if the people transferring property control it afterward. The test is applied to each exchange, not just at formation. A minority shareholder who contributes property alone is not in control, so the exchange is an ordinary taxable swap of land for stock.\n\nThe rule: the shareholders who transfer property in the exchange, counted together, must own at least **80%** of the voting stock and 80% of each other class immediately afterward. If they do not:\n\n- The shareholder recognizes gain or loss equal to the FMV of the stock received less the basis of the property.\n- The new shares take an FMV basis.\n- The corporation takes an FMV basis in the property.\n\n| | §351 applies | §351 does not apply |\n|---|---:|---:|\n| Dana's gain | $0 | $40,000 |\n| Grizzly's basis in the land | $50,000 | $90,000 |\n| Dana's basis in the new shares | $50,000 | $90,000 |\n\nDana ends with 40 + 30 = 70 of 130 shares, about 54%, and Kim transferred nothing, so the right column applies. In an S corporation, that choice also decides who is taxed on the built-in gain: the taxable exchange taxes it to Dana now, while a tax-free one would have left it in Grizzly, to be shared by both shareholders on a sale. See [Contributions After Formation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributions-after-formation).",
+      "followups": [
+        "Why doesn't Dana's prior ownership count toward control?",
+        "When would a small contribution by Kim not count?",
+        "Who bears the gain if §351 had applied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00584.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transferors.** Only Dana transfers property. Kim transfers nothing.\n2. **Count Dana's shares afterward.** 40 + 30 = 70 shares.\n3. **Count total shares afterward.** 100 + 30 = 130 shares.\n4. **Test control.** 70 ÷ 130 ≈ 53.8%, below 80%. §351 does not apply.\n5. **Compute Dana's gain.** FMV of the 30 shares, equal to the land's $90,000 value, less basis $50,000 = $40,000.\n6. **Find Grizzly's basis in the land.** A taxable exchange gives a cost basis equal to FMV: $90,000.\n\nAnswer: $40,000; $90,000.\n\nCount shares after the new issue, and count only the transferors. A majority is not control; §351 needs 80%.",
+      "followups": [
+        "What would Dana's basis in her new shares be?",
+        "What if Dana had received 300 new shares?",
+        "Does any of Dana's gain pass through to Kim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00584.mcq-explain-choices": 1,
+    "MCQ-TCP-00584.mcq-concept": 1,
+    "MCQ-TCP-00584.mcq-steps": 1
+  }
+}

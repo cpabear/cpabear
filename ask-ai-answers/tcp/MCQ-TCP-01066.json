@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01066",
+  "hash": "e00b95e2b05c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,802. A C corporation's profit is taxed twice when it is paid out: once at 21% in the corporation and again at 23.8% in the owner's hands as dividends. This year, only the half that is paid out bears the second tax.\n\n**$18,802.** This is only Riley's dividend tax: 23.8% × $79,000. It leaves out the $42,000 of corporate tax, the first level of tax and part of the total cost of the structure.\n\n**$42,000.** This is only the corporate tax, 21% × $200,000. That would be the whole current cost if the corporation kept all of its profit, but here it pays out $79,000, which bears a second tax.\n\n**$59,200.** This is the pass-through result: 37% × ($200,000 - $40,000 QBI deduction). It answers a different question. A C corporation's owner gets no QBI deduction on dividends, and the profit is taxed at the entity level first.\n\n**$60,802.** This is the answer. The corporate tax is $42,000, leaving $158,000. Half, $79,000, is paid out, and Riley pays 23.8% on it, $18,802. The total is $42,000 + $18,802 = $60,802.\n\n| Structure | Entity tax | Owner's tax | Total |\n|---|---|---|---|\n| C corporation, half paid out | $42,000 | $18,802 | $60,802 |\n| C corporation, all paid out | $42,000 | $37,604 | $79,604 |\n| C corporation, all kept | $42,000 | None for now | $42,000 |\n| S corporation or partnership | None | $59,200 | $59,200 |\n\nPaying out even half of the profit makes the C corporation slightly more expensive than a pass-through. Its advantage comes only from keeping most of the profit inside for a long time.",
+      "followups": [
+        "How much would Riley save as a pass-through with full payout?",
+        "When does keeping profits risk the accumulated earnings tax?",
+        "How does a specified service business change this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annual tax comparison at the heart of choosing an entity: the total tax on the same profit under a C corporation and under a pass-through.\n\nThe idea: a C corporation is a separate taxpayer. It pays tax on its profit, and its owners pay tax again when the profit comes out as dividends. A pass-through, an S corporation or a partnership, pays no entity-level income tax. Its profit is taxed once, to the owners, who may also get the 20% QBI deduction.\n\nThe rule for the schedule:\n\n- **C corporation:** 21% on the profit, plus 23.8% (20% plus the 3.8% net investment income tax) on whatever is paid out as dividends. Profit kept in the corporation bears no second tax until it is distributed or the stock is sold.\n- **Pass-through:** the owner's rate on the profit after the QBI deduction.\n\nApplied to Riley: the corporation pays 21% × $200,000 = $42,000. It pays out half of the $158,000 left, $79,000, which bears 23.8%, or $18,802. The total is $60,802. As a pass-through, he would pay 37% × $160,000 = $59,200. The C corporation comes out ahead only when it keeps more of its profit for longer, and earnings kept beyond the reasonable needs of the business can draw the 20% accumulated earnings tax.\n\nSee [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
+      "followups": [
+        "What if the corporation kept all of its profit?",
+        "Why does a C corporation's owner get no QBI deduction?",
+        "How do payroll taxes change the comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01066.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Corporate tax.** 21% × $200,000 = $42,000.\n2. **After-tax profit.** $200,000 - $42,000 = $158,000.\n3. **Dividends paid.** Half of $158,000 = $79,000.\n4. **Riley's dividend tax.** 23.8% × $79,000 = $18,802.\n5. **Total current tax.** $42,000 + $18,802 = $60,802.\n6. **Check against the pass-through.** 37% × ($200,000 - 20% × $200,000) = 37% × $160,000 = $59,200, so the C corporation costs $1,602 more a year.\n\nThe answer is $60,802. On the exam, compute the corporate tax first, then tax only the part actually paid out as dividends.",
+      "followups": [
+        "How would the answer change in the 35% bracket?",
+        "What is the total tax if everything is paid out?",
+        "What does Riley owe when the kept profit is distributed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01066.mcq-explain-choices": 1,
+    "MCQ-TCP-01066.mcq-concept": 1,
+    "MCQ-TCP-01066.mcq-steps": 1
+  }
+}

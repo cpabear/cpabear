@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00704",
+  "hash": "20e9c68ed14c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00704.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A five-year note receivable it accepted from a customer.\" The fair value option is available for most recognized financial assets and financial liabilities, with a short list of exclusions, mostly items whose measurement other standards already set. The note receivable is on no exclusion list.\n\n**Its 80% investment in Panda Industries, which it must consolidate.** An investment in a subsidiary (or a variable interest entity) that the entity must consolidate is excluded. Consolidation, not fair value, governs how Bear reports Panda.\n\n**Its obligation under its defined benefit pension plan.** Pension and other postretirement benefit obligations, and other deferred compensation, are excluded. Their measurement is set by the standards on retirement benefits.\n\n**Its liability under a five-year finance lease of equipment.** Financial assets and financial liabilities recognized under leases are excluded, because the lease standard governs them.\n\n**A five-year note receivable it accepted from a customer.** This is the answer. A note receivable is a recognized financial asset, and no exclusion applies. Bear may elect the option when it first recognizes the note, and it then reports changes in the note's fair value in earnings. The election is irrevocable.",
+      "followups": [
+        "When must Bear decide whether to elect the option?",
+        "Could Bear elect it for an equity method investment?",
+        "Can Bear elect the option for some notes but not others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00704.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which items are eligible for the fair value option.\n\nThe option lets an entity measure a financial asset or financial liability at fair value, with changes in fair value reported in earnings. It is elected instrument by instrument, at specified events such as initial recognition, and it is irrevocable.\n\n**Eligible:** most recognized financial assets and financial liabilities, including investments in debt securities, loans and notes receivable, bonds and notes payable, and investments that would otherwise be accounted for by the equity method. Firm commitments that involve only financial instruments qualify too.\n\n**Excluded,** mostly because other standards already set how these items are measured:\n\n- An investment in a subsidiary (or variable interest entity) that the entity must consolidate\n- Pension and other postretirement benefit obligations and other deferred compensation\n- Financial assets and financial liabilities recognized under leases\n- Deposit liabilities of banks and similar institutions\n- Financial instruments the issuer classifies, in whole or in part, as equity\n\nThree of Bear's items are on the excluded list: the consolidated subsidiary, the pension obligation, and the finance lease liability. The customer note is an ordinary recognized financial asset, so Bear may elect the option for it. See [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
+      "followups": [
+        "Can an issuer elect the option for its preferred stock?",
+        "Why are lease liabilities excluded from the option?",
+        "Is a firm commitment ever eligible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00704.mcq-explain-choices": 1,
+    "MCQ-FAR-00704.mcq-concept": 1,
+    "MCQ-FAR-00704.mcq-remember": 1
+  }
+}

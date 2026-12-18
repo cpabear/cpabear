@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00704",
+  "hash": "896b4d456cb7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00704.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Under §1045, Jordan recognizes gain only to the extent the amount realized exceeds the cost of the replacement QSBS, which is the $200,000 of proceeds he did not reinvest.\n\n**$200,000.** This is the answer. Jordan's gain is $1,000,000 - $400,000 = $600,000. He held the Bear stock more than 6 months and bought replacement QSBS within 60 days, so he recognizes gain only to the extent the $1,000,000 amount realized exceeds the $800,000 cost of the Polar stock: $1,000,000 - $800,000 = $200,000.\n\n**$300,000.** This applies the 50% §1202 exclusion: $600,000 × 50% = $300,000. Even for stock acquired after July 4, 2025, the first exclusion step requires at least 3 years, and Jordan held the Bear stock only about 14 months, so §1202 excludes nothing on this sale.\n\n**$400,000.** This is the gain Jordan defers, $600,000 - $200,000 = $400,000, not the gain he recognizes. Gain is recognized only to the extent the amount realized exceeds the cost of the replacement stock.\n\n**$600,000.** This recognizes the whole gain, as if no election had been made. The §1045 election defers gain to the extent Jordan reinvests in other QSBS within 60 days.\n\nThe deferred $400,000 reduces Jordan's basis in the Polar stock to $800,000 - $400,000 = $400,000, so the gain is postponed, not forgiven. The Polar stock's holding period includes the Bear stock's, so the clock toward the §1202 exclusion keeps running.",
+      "followups": [
+        "What if Jordan reinvested the full $1,000,000?",
+        "When could Jordan first claim a §1202 exclusion on Polar?",
+        "What if he had held the Bear stock only 4 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00704.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests §1045, the rollover that lets an investor defer gain on QSBS sold before the §1202 exclusion is available.\n\nIn plain English, §1202 rewards patience, so an investor who sells early gets no exclusion. Section 1045 offers a second path: put the proceeds into another qualified small business, and the gain waits. It is a deferral, not an exclusion, because the gain not taxed now reduces the basis of the new stock.\n\nThe rules:\n\n1. A **noncorporate** taxpayer who has held QSBS **more than 6 months** may elect §1045.\n2. Gain is recognized only to the extent the **amount realized exceeds the cost of replacement QSBS** bought within **60 days** of the sale.\n3. The gain not recognized **reduces the basis** of the replacement stock.\n4. The replacement stock's **holding period includes** the old stock's.\n\nJordan's numbers:\n\n| Item | Amount |\n|---|---:|\n| Amount realized | $1,000,000 |\n| Basis | (400,000) |\n| Gain | $600,000 |\n| Amount realized minus replacement cost ($1,000,000 - $800,000) | $200,000 recognized |\n| Deferred gain ($600,000 - $200,000) | $400,000 |\n| Basis in Polar stock ($800,000 - $400,000) | $400,000 |\n\nThat is why the answer is $200,000. See [Rolling Over QSBS Gain (§1045)](/tcp/property-transactions/gains-and-losses-on-asset-disposition#rolling-over-qsbs-gain-1045).",
+      "followups": [
+        "Why does the deferred gain reduce the Polar stock's basis?",
+        "Is the $200,000 recognized gain short-term or long-term?",
+        "How is §1045 different from a §1202 exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00704.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain.** $1,000,000 - $400,000 = $600,000.\n2. **Check §1202.** Held about 14 months, less than the 3 years the newer schedule requires for any exclusion: nothing excluded.\n3. **Check §1045 eligibility.** Held more than 6 months, replacement QSBS bought within 60 days, election made: eligible.\n4. **Compute the recognized gain.** Amount realized $1,000,000 - replacement cost $800,000 = $200,000. It cannot exceed the $600,000 gain, and it does not.\n5. **Compute the deferred gain.** $600,000 - $200,000 = $400,000.\n6. **Set the replacement basis.** $800,000 - $400,000 = $400,000.\n\nAnswer: $200,000.\n\nUnder §1045, the recognized gain is the cash not reinvested, limited to the gain. Subtract the replacement cost from the amount realized, not from the gain.",
+      "followups": [
+        "What if Jordan reinvested only $300,000?",
+        "What if Jordan bought the Polar stock 90 days later?",
+        "Can a C corporation make the §1045 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00704.mcq-explain-choices": 2,
+    "MCQ-TCP-00704.mcq-concept": 2,
+    "MCQ-TCP-00704.mcq-steps": 2
+  }
+}

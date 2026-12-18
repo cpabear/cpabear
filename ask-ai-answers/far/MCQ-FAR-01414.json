@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01414",
+  "hash": "9fd1b81e38dd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $426,000. The tax timing rules on advance rent and lawsuit losses create differences in Year 2 that reverse in Year 3, and in Year 3 both reversals lower income tax basis income below GAAP income.\n\n**$426,000.** This is the answer. GAAP's $500,000 includes $44,000 of rent that the income tax basis already reported in Year 2, so it comes out. The $30,000 settlement was charged to Year 2 under GAAP but is deductible on the income tax basis only when paid, in Year 3, so it is deducted: $500,000 - $44,000 - $30,000 = $426,000.\n\n**$456,000.** This removes the rent but leaves out the lawsuit loss, as if the income tax basis had followed GAAP's Year 2 accrual. Tax law allows the deduction only when the liability is fixed and paid, so the loss belongs to Year 3.\n\n**$470,000.** This deducts the settlement but keeps the $44,000 of rent. Advance rent is taxable when received, so the income tax basis reported all $48,000 in Year 2, and none of it is revenue again in Year 3.\n\n**$574,000.** This adds both amounts, which is the Year 2 direction. In Year 2 the income tax basis runs above GAAP: it reports the advance rent early and the lawsuit loss late. In Year 3 those same items reverse.\n\n| Item | GAAP Year 2 | GAAP Year 3 | Tax basis Year 2 | Tax basis Year 3 |\n|---|---:|---:|---:|---:|\n| Rent revenue | $4,000 | $44,000 | $48,000 | $0 |\n| Lawsuit loss | $30,000 | $0 | $0 | $30,000 |\n\nThe $410,000 of Year 2 GAAP income does not enter the Year 3 computation.",
+      "followups": [
+        "What would Bear report on the income tax basis for Year 2?",
+        "What if Bear paid the settlement in Year 4?",
+        "How would GAAP report the unearned rent at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two timing differences between GAAP and the income tax basis, and how they reverse.\n\nThe idea: income tax basis statements follow the tax return, and tax law recognizes some items on a cash-like schedule even for accrual-method filers. Rent received in advance is taxed when received. An estimated loss, such as a lawsuit loss, is deducted only when the liability is fixed and paid. The two run in opposite directions: advance rent arrives early on the tax basis, and lawsuit losses arrive late.\n\nThe rules:\n\n- Advance rent: income tax basis revenue in the year the cash comes in, with no unearned rent liability. GAAP defers it until earned.\n- Lawsuit losses: income tax basis expense in the year the settlement or judgment is paid, at the amount paid. GAAP accrues the loss when it is probable and can be reasonably estimated.\n\nApplied to Bear: in Year 2, the tax basis reports the whole $48,000 of rent and no lawsuit loss, so it runs $74,000 above GAAP. In Year 3 the differences reverse. GAAP earns $44,000 of rent the tax basis already reported, and the tax basis deducts the $30,000 GAAP already accrued: $500,000 - $44,000 - $30,000 = $426,000.\n\nSee [Advance Rent and Lawsuit Losses](/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses) for the chapter's example of the same reversal.",
+      "followups": [
+        "Does the cash method change how advance rent is treated?",
+        "How would GAAP measure the loss if settled before issuance?",
+        "Why are there no deferred taxes for these differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01414.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with GAAP pretax income for Year 3.** $500,000.\n2. **Remove rent the tax basis already reported.** The tenant's $48,000 was all income tax basis revenue in Year 2, when received. GAAP's Year 3 income includes $44,000 of it (11 months × $48,000 ÷ 12 = $44,000): $500,000 - $44,000 = $456,000.\n3. **Deduct the lawsuit settlement.** GAAP charged the $30,000 to Year 2; the income tax basis deducts it when paid in Year 3: $456,000 - $30,000 = $426,000.\n4. **Ignore Year 2 GAAP income.** The $410,000 belongs to Year 2.\n\nThe answer is $426,000. On the exam, put each difference in a small grid by year and basis: whatever one basis reports early, the other reports later.",
+      "followups": [
+        "What is Bear's Year 2 income tax basis amount?",
+        "What if the lawsuit were paid in Year 4 instead?",
+        "How would GAAP report the advance rent at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01414.mcq-explain-choices": 1,
+    "MCQ-FAR-01414.mcq-concept": 1,
+    "MCQ-FAR-01414.mcq-steps": 1
+  }
+}

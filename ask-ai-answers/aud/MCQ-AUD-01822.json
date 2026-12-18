@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01822",
+  "hash": "9581a234c820",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01822.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the purpose of the statements and their intended users. Before accepting an AU-C 800 engagement, the auditor understands the purpose for which the statements are prepared, the intended users, and the steps management took to determine that the framework is acceptable in the circumstances.\n\n**The purpose and intended users.** This is the answer. Knowing why the statements are prepared and who will read them lets the auditor judge whether the cash basis is acceptable in the circumstances: here, owners and a bank who receive statements of cash received and paid.\n\n**The effect of each difference from GAAP.** The summary of significant accounting policies must describe the framework and how it differs from GAAP, but the effects of the differences do not need to be quantified. The auditor does not need those amounts at acceptance either.\n\n**Management's interpretations of the loan agreement.** An understanding of management's significant interpretations of a contract is required when the statements are on a contractual basis. Sloth Bear's statements are on the cash basis, and the loan agreement sets no accounting rules, so there is nothing of that kind to interpret. The agreement only explains why audited statements are needed.\n\n**Regulator approval of the cash basis.** No outside body approves a special-purpose framework. When management has a choice of frameworks, it is responsible for choosing an acceptable one, and the engagement letter describes that responsibility. The auditor considers the steps management took, not a regulator's sign-off.\n\nAll three acceptance matters, the purpose, the intended users, and management's steps, point to one question: is this framework acceptable for these statements and these readers?",
+      "followups": [
+        "What must the engagement letter say about the framework?",
+        "How should Sloth Bear title its cash-basis statements?",
+        "What does the auditor evaluate in forming the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01822.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does at acceptance when the statements will be on a special-purpose framework. The idea: a non-GAAP framework is acceptable only if it fits the reason for the statements and the people who will read them, so the auditor finds those out first.\n\nThe rule: before accepting the engagement, the auditor obtains an understanding of:\n\n1. the purpose for which the financial statements are prepared;\n2. the intended users; and\n3. the steps management took to determine that the framework is acceptable in the circumstances.\n\nWhen management has a choice of frameworks, it is responsible for choosing an acceptable one, and the engagement letter describes that responsibility. For a contractual basis only, the auditor also understands any significant interpretations of the contract that management made. The audit itself is then performed under GAAS.\n\nFor Sloth Bear, the auditor learns that the statements are for the owners and for the bank under its loan agreement, and how management concluded that the cash basis is acceptable for them. The loan agreement sets no accounting rules, so the basis is the cash basis, not a contractual one, and there are no contract interpretations to understand. Nothing requires quantifying the differences from GAAP or obtaining a regulator's approval.\n\nThe chapter's section on [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit) covers these steps and what the auditor evaluates afterward.",
+      "followups": [
+        "What if Sloth Bear's loan agreement set accounting rules?",
+        "Why do suitable titles matter for cash-basis statements?",
+        "Must cash-basis statements include informative disclosures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01822.mcq-explain-choices": 1,
+    "MCQ-AUD-01822.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00327",
+  "hash": "dedd00cd61f7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $156,686. Discounted at the after-tax cost of debt, the after-tax loan payments have a present value equal to the $200,000 borrowed. From that, subtract the present value of the depreciation tax savings: depreciation of $200,000 ÷ 4 = $50,000 a year saves $12,500 of tax a year, worth $12,500 × 3.465106 = $43,314 at 6%. $200,000 - $43,314 = $156,686.\n\n**$43,314.** This is the present value of the depreciation tax savings alone. Those savings are a benefit of owning the equipment. They reduce the cost of buying; they are not the cost itself.\n\n**$150,000.** This subtracts four years of tax savings without discounting them: $200,000 - 4 × $12,500. The savings arrive over four years, so each must be discounted, and they are worth only $43,314 today.\n\n**$156,686.** This is the answer: the $200,000 borrowed, less the $43,314 present value of the tax savings, both at 6%.\n\n**$158,598.** This discounts the tax savings at the 8% pretax loan rate: $12,500 × 3.312127 = $41,402, and $200,000 - $41,402 = $158,598. The comparison is with borrowing, and interest is deductible, so borrowing really costs 8% × (1 - 25%) = 6%. The after-tax cash flows are discounted at that after-tax rate.\n\nKodiak would lease only if the after-tax lease payments, discounted at the same 6%, are worth less than $156,686.",
+      "followups": [
+        "Why does the loan's present value equal $200,000?",
+        "Who keeps the equipment's residual value if Kodiak buys?",
+        "What lease payment would make Kodiak indifferent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure the cost of **buying** in a lease-or-buy decision.\n\nThe idea: Kodiak can get the equipment two ways, and the fair comparison puts both on the same footing: the present value of after-tax cost, discounted at the after-tax cost of debt. Leasing is a substitute for borrowing, so that is the rate that matches.\n\nBuying with a loan has two parts:\n\n- **The loan.** Kodiak borrows $200,000 and repays it with interest. The interest is deductible, so the after-tax payments, discounted at the after-tax borrowing rate, 8% × (1 - 25%) = 6%, have a present value of exactly the $200,000 borrowed. That is why the loan schedule never needs to be built.\n- **The depreciation tax shield.** Owning the equipment gives Kodiak depreciation deductions that a lessee would not have: $200,000 ÷ 4 = $50,000 a year, saving $50,000 × 25% = $12,500 of tax a year.\n\n| Piece | Computation | Present value at 6% |\n|---|---|---:|\n| Loan, after tax | Equals the amount borrowed | $200,000 |\n| Less: depreciation tax savings | $12,500 × 3.465106 | (43,314) |\n| PV of after-tax cost of buying | | $156,686 |\n\nKodiak compares this with the present value of the after-tax lease payments, at the same 6%, and picks the lower cost, before qualitative factors such as maintenance and the risk of obsolescence. See [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions).",
+      "followups": [
+        "How is the after-tax cost of leasing computed?",
+        "What if the equipment had a salvage value?",
+        "Why is the after-tax cost of debt the right rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00327.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Value the loan.** At 6%, the after-tax loan payments are worth the $200,000 borrowed.\n3. **Find the annual tax shield.** Depreciation $200,000 ÷ 4 = $50,000; tax saved $50,000 × 25% = $12,500.\n4. **Discount the tax shield.** $12,500 × 3.465106 = $43,314.\n5. **Net them.** $200,000 - $43,314 = $156,686.\n\nThe answer is $156,686.\n\nOn the exam, use the factor at the after-tax rate for every cash flow in a lease-or-buy question. The pretax factor is in the stem to catch anyone who forgets the tax on interest.",
+      "followups": [
+        "What would a $55,000 annual lease payment cost after tax?",
+        "How would accelerated depreciation lower the cost of buying?",
+        "Who bears obsolescence risk if Kodiak buys?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00327.mcq-explain-choices": 1,
+    "MCQ-BAR-00327.mcq-concept": 1,
+    "MCQ-BAR-00327.mcq-steps": 1
+  }
+}

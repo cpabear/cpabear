@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00171",
+  "hash": "e24249939a6d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $608,000. The estate tax is computed on the taxable estate plus adjusted taxable gifts, with the unified credit for the year of death.\n\n**$0.** This tests the $8,000,000 taxable estate alone against the exclusion. The estate tax base adds the $9,000,000 of lifetime taxable gifts as adjusted taxable gifts, and those gifts already used much of the credit.\n\n**$608,000.** This is the answer. The tax base is $8,000,000 + $9,000,000 = $17,000,000. It exceeds the 2027 basic exclusion amount of $15,480,000 by $1,520,000, and 40% of that is $608,000. Formally, the tentative tax on $17,000,000 is $345,800 + 40% × $16,000,000 = $6,745,800. No gift tax was paid, so none is subtracted, and the 2027 credit of $6,137,800 leaves $608,000.\n\n**$800,000.** This uses the 2026 basic exclusion amount, from the year of the gifts: ($17,000,000 - $15,000,000) × 40%. The credit at death is based on the basic exclusion amount for the year of death, $15,480,000.\n\n**$3,200,000.** This taxes the whole $8,000,000 taxable estate at 40%, as if the gifts had used up the entire exclusion. The gifts used only $9,000,000 of it, so $15,480,000 - $9,000,000 = $6,480,000 is still available at death.\n\nThe gifts did not escape the system; they used part of the same exclusion that shelters the estate.",
+      "followups": [
+        "What if Riley had paid gift tax on the 2026 gifts?",
+        "Why aren't the gifts included in the gross estate?",
+        "Are adjusted taxable gifts valued at death or when given?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how lifetime gifts and the estate tax fit together in the **unified transfer tax system**. Gift tax and estate tax share one rate schedule and one unified credit, the tax on the basic exclusion amount, so a person can make taxable gifts and bequests, combined, up to the exclusion before owing any tax.\n\nAt death:\n\n1. Start with the taxable estate.\n2. Add **adjusted taxable gifts**, the taxable gifts made after 1976, at their value on the date of the gift.\n3. Compute the tentative tax on the total.\n4. Subtract gift tax already paid on those gifts.\n5. Subtract the unified credit for the year of death.\n\n| Step | Amount |\n|---|---:|\n| Taxable estate | $8,000,000 |\n| Adjusted taxable gifts | 9,000,000 |\n| Estate tax base | $17,000,000 |\n| Tentative tax ($345,800 + 40% × $16,000,000) | $6,745,800 |\n| Gift tax paid | (0) |\n| 2027 unified credit | (6,137,800) |\n| Estate tax | $608,000 |\n\nAdding the gifts back makes the gifts and the estate share one exclusion: the $9,000,000 the gifts used is not available again at death, which leaves $6,480,000 for an $8,000,000 estate. See [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
+      "followups": [
+        "What if the gifted property had grown to $12,000,000?",
+        "What is the quick way to get $608,000 here?",
+        "Could Riley's unused exclusion have passed to a spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00171.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add adjusted taxable gifts to the taxable estate.** $8,000,000 + $9,000,000 = $17,000,000.\n2. **Use the exclusion for the year of death.** For 2027, $15,480,000.\n3. **Find the excess.** $17,000,000 - $15,480,000 = $1,520,000.\n4. **Apply 40%.** Cumulative transfers are well above $1,000,000: $1,520,000 × 40% = $608,000.\n5. **Check with the formal method.** Tentative tax $345,800 + 40% × $16,000,000 = $6,745,800. Less gift tax paid, $0. Less the 2027 credit, $6,137,800. Estate tax $608,000.\n\nAnswer: $608,000.\n\nTwo traps sit in estate tax questions with lifetime gifts: forgetting to add the gifts back, and using the exclusion for the year of the gift instead of the year of death.",
+      "followups": [
+        "What if Riley had died in 2026 instead?",
+        "How much exclusion did Riley's gifts leave unused?",
+        "What if the taxable estate were $6,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00171.mcq-explain-choices": 1,
+    "MCQ-TCP-00171.mcq-concept": 1,
+    "MCQ-TCP-00171.mcq-steps": 1
+  }
+}

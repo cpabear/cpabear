@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00530",
+  "hash": "62f21a3732ba",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC2, communication and information. A security awareness training program is part of how the entity communicates information internally to support internal control: it explains policies to personnel and models the behavior expected of them.\n\n**CC2, communication and information.** This is the answer. CC2 covers quality information, internal communication (including how personnel learn their responsibilities and how to report problems), and external communication. A training program that tells people about threats, explains the entity's policies, and shows them what is expected is internal communication.\n\n**CC5, control activities and policies.** CC5 covers selecting control activities and deploying them through policies and procedures. Training tells personnel about those policies, which is a matter of communication, not the policies themselves.\n\n**CC6, logical and physical access.** CC6 covers access controls. The training may teach people about passwords and badges, but the program itself is a way of communicating with personnel, not an access control.\n\n**CC7, system operations and incident response.** CC7 covers detecting vulnerabilities and anomalies and responding to incidents. Teaching employees to report suspicious email supports detection, but the program is a means of internal communication.\n\nThe stem gives the clue in its own words: Grizzly \"explains its security policies to personnel and models the behavior it expects.\" Explaining and modeling are communicating.",
+      "followups": [
+        "Which series would cover the policies the training explains?",
+        "How would the auditor test the program under CC2?",
+        "Which series covers board oversight and competence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a security awareness training program fits among the common criteria.\n\nThe idea: a training program touches many security topics: passwords, badges, phishing, incident reporting. It is tempting to file it under whatever topic it teaches. But the criteria classify a control by what it does, and what a training program does is tell people things. It is a channel for communicating security knowledge and expected behavior to personnel.\n\nThe rule: in SOC 2 terms, a security awareness training program is part of how the entity communicates information to support internal control. CC2, communication and information, covers quality information, internal communication, including how to report problems, and external communication.\n\n| Series | What it covers | Why the program does or does not belong |\n|---|---|---|\n| CC2 | Communication and information | The program communicates security knowledge and expected behavior internally |\n| CC5 | Control activities and policies | Covers the policies themselves; the program tells people about them |\n| CC6 | Logical and physical access | Covers access controls; the program only teaches about them |\n| CC7 | System operations | Covers detecting and responding; the program only prepares people to report |\n\nGrizzly's program explains its security policies to personnel and models the behavior it expects. Those are acts of internal communication, so the program falls primarily under CC2. See [Security Awareness Training Programs](/isc/security/security-testing#security-awareness-training-programs).",
+      "followups": [
+        "Do CC1 through CC5 come from COSO's principles?",
+        "What elements make an awareness program effective?",
+        "How would a CPA evaluate whether the program works?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00530.mcq-explain-choices": 1,
+    "MCQ-ISC-00530.mcq-concept": 1,
+    "MCQ-ISC-00530.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00354",
+  "hash": "2e03d5c66b1d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. For two weeks, real sales lived on paper forms waiting to be keyed in. Forms get lost, misfiled, or never entered, so some sales may never reach the books, and recorded revenue may be understated.\n\n**Classification.** Once the paper forms are entered, the sales post to the revenue accounts like any other sale. Nothing about the outage makes it likely that sales land in the wrong account, so misclassification is not the main risk.\n\n**Completeness.** This is the answer. Cyber incidents can disrupt operations, and disruption affects the completeness of recorded transactions. Bear kept shipping goods and writing sales on paper, and any form that never made it into the restored system is a real sale missing from revenue. The auditor tests the completeness of billings for the outage period, for example by matching shipping records with invoices.\n\n**Cutoff.** Cutoff asks whether transactions are recorded in the right period. The attack happened in November and the system was restored in early December, well before the December 31 year-end, so sales entered late still land in the right year. That detail in the stem is there to rule cutoff out. Had the outage run past year-end, cutoff would be a real concern.\n\n**Occurrence.** Occurrence asks whether recorded sales really happened. The attack did not create fictitious sales; the sales on the paper forms are real goods shipped to real customers. The risk runs the other way: real sales that never get recorded.\n\nThe auditor would also evaluate how Bear accounted for and disclosed the incident's costs, any customer claims, and any insurance recoveries.",
+      "followups": [
+        "How would matching shipping records to invoices test completeness?",
+        "What if the outage had run past December 31?",
+        "Could a cyberattack ever create an occurrence risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cyber incident can affect the financial statements, and which assertion a disruption puts at risk.\n\nCyber incidents such as data breaches, ransomware, and unauthorized access can affect the statements directly:\n\n- Financial data can be lost or corrupted.\n- Unauthorized transactions can be processed.\n- Operations can be disrupted, affecting the **completeness** of recorded transactions.\n- The entity may face losses, contingent liabilities, and disclosure obligations.\n\nEach effect points to a different risk, so the auditor reads the facts to see which one happened. At Bear, the ransomware attack locked the billing system, and the business carried on by hand: sales staff took orders, shipped goods, and recorded each sale on paper, to be entered after the system came back. That is a disruption, and the weak point is the handoff from paper to system. Any form that is lost or never keyed in is a real sale that never reaches revenue.\n\nSo the auditor's response is aimed at completeness. It asks how transactions were recorded while the system was down and how the data was restored, then tests the completeness of billings for the outage period. The direction of the test matters: the auditor starts from evidence that a sale happened, such as shipping records, and traces it forward to an invoice, which can reveal a sale that never got billed.\n\nThe auditor also evaluates the accounting and disclosure for the incident's costs, customer claims, and insurance recoveries. See [Cybersecurity](/aud/internal-control/information-technology-controls#cybersecurity).",
+      "followups": [
+        "What would the auditor ask about how data was restored?",
+        "What does the auditor consider about an entity's cybersecurity?",
+        "Which controls protect financial systems from cyberattacks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00354.mcq-explain-choices": 1,
+    "MCQ-AUD-00354.mcq-concept": 1,
+    "MCQ-AUD-00354.mcq-remember": 1
+  }
+}

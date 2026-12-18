@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01065",
+  "hash": "6f4cc01e44ac",
+  "answers": [
+    {
+      "id": "MCQ-REG-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep it as land and note why in the workpapers. A diagnostic asks the reviewer to check an input, and when the source documents show the input is right, the reviewer documents that and leaves it alone.\n\n**Keep it as land and note why.** The closing statement, deed, and survey all show a vacant lot with no buildings, paving, or other improvements. That is land, which is never depreciable, so the schedule's treatment is correct. The reviewer writes a workpaper note recording what was checked and why the item stands.\n\n**Recode as 15-year land improvements.** Paving, curbs, fences, and similar improvements are 15-year property, which is why software flags land for a second look. But Kodiak has not paved anything yet. The paving planned for 2027 will be its own addition when it is placed in service; it does not change what Kodiak bought in 2026.\n\n**Recode as 39-year nonresidential real property.** The 39-year class is for buildings and their structural components. There is no building on the lot, and the land under a building is not depreciable anyway.\n\n**Suppress the message.** Suppressing a message makes it go away without resolving it, and it leaves no record of why the item is right. The chapter's method is to trace every message to its source, correct the input if it is wrong, and document it if it is right.",
+      "followups": [
+        "How should paving added in 2027 be depreciated?",
+        "What does a 39-year asset with a half-year convention signal?",
+        "Which errors does tax software fail to flag?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer works a software message, including the case where the flagged item turns out to be right.\n\nThe idea: tax software raises diagnostics on inputs that often turn out to be wrong. An addition classed as land is one of them, because land improvements such as paving and fencing are depreciable 15-year property and are easy to misclassify as land. A diagnostic is a prompt to check, not a finding that something is wrong.\n\nThe rule: work every message the same way. Find the asset and amount, trace them to the source document, and apply the rule. Then either correct the input that caused the problem (the date, class, business-use percentage, or election) and rerun the schedule, or, if the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed deduction or suppress a message to make it go away.\n\nApplied here: the closing statement, deed, and survey show a vacant lot with no improvements. Land is the right class, so the reviewer leaves the input alone and documents the evidence. When Kodiak paves the lot in 2027, that cost will be a new addition, classed as 15-year land improvements.\n\nSee [Validation Checks and Diagnostics](/reg/property-transactions/how-to-review-a-depreciation-schedule#validation-checks-and-diagnostics).",
+      "followups": [
+        "What does a missing placed-in-service date cause?",
+        "Why should Section 179 be fixed last?",
+        "What if the lot already had a paved parking area?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01065.mcq-explain-choices": 1,
+    "MCQ-REG-01065.mcq-concept": 1
+  }
+}

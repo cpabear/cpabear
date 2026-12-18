@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00038",
+  "hash": "ae5829aef8d1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Morgan's required annual payment is $44,000 under the prior-year safe harbor, and December withholding counts as if it had been paid evenly through the year.\n\n**$24,000.** This is the answer. The required annual payment is the lesser of 90% × $60,000 = $54,000 or 110% × $40,000 = $44,000, using 110% because Morgan's 2026 AGI exceeded $150,000. The planned withholding covers $20,000, so Morgan needs $44,000 - $20,000 = $24,000 more. Treated as paid evenly, the $44,000 total puts $11,000 in each quarter, exactly the required installment.\n\n**$34,000.** This aims at 90% of the 2027 tax: $54,000 - $20,000 = $34,000. The required annual payment is the lesser of that and the prior-year amount, $44,000.\n\n**$40,000.** This aims at 100% of the 2027 tax, the corporate safe harbor: $60,000 - $20,000 = $40,000. An individual pays the lesser of 90% of the current year's tax or, at Morgan's income, 110% of the prior year's.\n\n**$44,000.** This finds the right required annual payment but ignores the $20,000 already being withheld, which counts toward it.\n\nThe December timing works only because it is withholding. A $24,000 estimated payment on January 15, 2028, would count toward the fourth installment alone and leave the first three short.",
+      "followups": [
+        "What if Morgan's 2027 tax were only $45,000?",
+        "When is each 2027 installment due?",
+        "Could the annualized method lower Morgan's early installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the required annual payment for individuals and the timing rule that makes withholding special.\n\nThe idea: the underpayment penalty works like interest on each late quarterly installment. A taxpayer avoids it by paying the required annual payment through withholding and estimates, a quarter of it by each due date.\n\nThe rules:\n\n- No penalty applies if the tax due after withholding is less than $1,000.\n- Otherwise, the required annual payment is the lesser of 90% of the current year's tax or 100% of the prior year's tax (110% if prior-year AGI exceeded $150,000).\n- Each installment is 25% of it, due April 15, June 15, September 15, and January 15 of the next year.\n- Withholding is treated as paid evenly through the year, whenever it was actually withheld. Estimated payments count when made.\n\n| Morgan's 2027 | Amount |\n|---|---:|\n| 90% of 2027 tax of $60,000 | $54,000 |\n| 110% of 2026 tax of $40,000 | 44,000 |\n| Required annual payment, the lesser | $44,000 |\n| Withholding already planned | (20,000) |\n| Still needed | $24,000 |\n\nBecause withholding counts as paid evenly, $24,000 more in December brings each quarter to $44,000 ÷ 4 = $11,000 and cures the first three installments after the fact. Morgan will still owe $60,000 - $44,000 = $16,000 with the return, without a penalty. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "followups": [
+        "What if Morgan's 2026 AGI had been $140,000?",
+        "Is the safe harbor lost if Morgan skipped the 2026 return?",
+        "How does the underpayment penalty work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00038.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute 90% of the current year's tax.** 90% × $60,000 = $54,000.\n2. **Compute the prior-year safe harbor.** 2026 AGI of $200,000 exceeded $150,000, so use 110%: 110% × $40,000 = $44,000.\n3. **Take the lesser.** Required annual payment: $44,000.\n4. **Subtract what is already coming.** $44,000 - $20,000 = $24,000.\n5. **Check the timing.** Withholding is treated as paid evenly, so the full $44,000 counts as $11,000 a quarter, matching each required installment of 25% × $44,000 = $11,000.\n\nAnswer: $24,000 of additional December withholding.\n\nWhen a question asks how to fix underpaid quarters late in the year, think withholding, not an estimated payment.",
+      "followups": [
+        "How much will Morgan owe with the 2027 return?",
+        "Does the $1,000 rule help Morgan avoid the penalty?",
+        "What if Morgan had no withholding at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00038.mcq-explain-choices": 1,
+    "MCQ-TCP-00038.mcq-concept": 1,
+    "MCQ-TCP-00038.mcq-steps": 1
+  }
+}

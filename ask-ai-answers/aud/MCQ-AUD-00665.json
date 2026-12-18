@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00665",
+  "hash": "841552df4448",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Transfer 3. Kiting overstates year-end cash by recording a transfer's receipt before year-end and its disbursement after year-end, so the same cash sits in both accounts on the December 31 books. The test turns on the dates the two sides were recorded in the books; the bank clearing dates are ordinary float.\n\n**Transfer 1.** Both sides were recorded in the books on December 28, so the books count the cash once. The check did not clear the paying bank until January 2, but that is normal float: the paying account's reconciliation lists it as an outstanding check.\n\n**Transfer 2.** The disbursement was recorded on December 31 but the receipt not until January 2, so at year-end the cash is in neither account on the books. That is a cutoff error that understates cash, the opposite of what kiting does. The auditor would ask Panda to correct it, but it is not kiting.\n\n**Transfer 3.** This is the answer. The receipt was recorded on December 31 but the matching disbursement not until January 3, so the same cash is counted in both accounts at year-end.\n\n**Transfer 4.** Both sides were recorded on January 2, after year-end, so the transfer has no effect on December 31 cash.\n\nTo read a schedule like this quickly, compare the two \"recorded in books\" columns first and leave the clearing columns aside: a receipt in December with a disbursement in January is the kiting pattern.",
+      "followups": [
+        "How would Panda correct Transfer 2's cutoff error?",
+        "Can kiting also conceal a shortage in one account?",
+        "Why are the clearing dates not the warning sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Kiting exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. Near year-end, an employee writes a check on one account and deposits it in another. If the receipt is recorded before year-end and the disbursement after, the same cash appears in both accounts on the balance sheet, and cash is overstated. Kiting can also conceal a shortage in one account.\n\nThe auditor's main tool is a bank transfer schedule: every transfer between the client's accounts in the days around year-end, with the dates each side was recorded in the books and cleared each bank. The book dates tell the auditor what year-end cash includes:\n\n| Book dates of the two sides | Effect on December 31 cash |\n|---|---|\n| Both in December, or both in January | None |\n| Receipt in December, disbursement in January | Overstated: counted in both accounts (kiting) |\n| Disbursement in December, receipt in January | Understated: in neither account (a cutoff error) |\n\nClearing dates that differ from book dates are ordinary reconciling items, the outstanding checks and deposits in transit on each account's reconciliation.\n\nIn Panda's schedule, Transfer 1 has both sides in December and Transfer 4 both in January. Transfer 2 has the disbursement in December and the receipt in January, which understates cash. Transfer 3 records the receipt on December 31 and the disbursement on January 3, so it is the one that indicates kiting. See [Kiting](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting).",
+      "followups": [
+        "What dates does a bank transfer schedule list?",
+        "How does the float make kiting possible?",
+        "What should the auditor do about Transfer 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00665.mcq-explain-choices": 1,
+    "MCQ-AUD-00665.mcq-concept": 1,
+    "MCQ-AUD-00665.mcq-remember": 1
+  }
+}

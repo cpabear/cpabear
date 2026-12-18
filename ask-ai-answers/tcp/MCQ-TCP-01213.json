@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01213",
+  "hash": "386e41379387",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. Each parcel is tested on its own: Drew's disallowed loss on a parcel can reduce only Grizzly's gain on that parcel, and it can never create or increase a loss.\n\n**($3,000).** This adds West's $5,000 disallowed loss to Grizzly's own $8,000 loss on that parcel, giving $10,000 - $13,000. A disallowed loss can reduce a gain, but when the buyer sells at a loss it provides no benefit.\n\n**$0.** This pools the three parcels: total realized gain of $25,000 + $12,000 - $8,000 = $29,000, less total disallowed losses of $15,000 + $30,000 + $5,000 = $50,000, stopped at zero. Each disallowed loss is tied to the parcel it arose on, so South's unused $18,000 cannot shelter North's gain, and West's loss is not netted away.\n\n**$2,000.** This is the answer. North: $25,000 gain less $15,000 = $10,000. South: $12,000 gain less up to $30,000 = $0. West: Grizzly's own $8,000 loss. Net: $10,000 - $8,000 = $2,000.\n\n**$10,000.** This gets North and South right but disallows Grizzly's own loss on West, as if property bought from a related party could never produce a loss. Grizzly sold to an unrelated buyer, so its own loss, measured from its $35,000 cost, is recognized.\n\n| Parcel | Realized | Drew's disallowed loss | Recognized |\n|---|---:|---:|---:|\n| North | $25,000 | $15,000 | $10,000 |\n| South | $12,000 | $30,000 | $0 |\n| West | ($8,000) | $5,000 | ($8,000) |\n| **Net** | | | **$2,000** |",
+      "followups": [
+        "What happens to South's unused $18,000 of disallowed loss?",
+        "What if Grizzly sold West for $38,000 instead?",
+        "What if Drew owned only 40% of Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a buyer that bought property from a related party later sells it to an outsider. The seller's loss was disallowed, but the buyer holds it like a coupon: it can reduce a gain on that property, but never create or increase a loss.\n\nThe rule gives three outcomes, decided property by property:\n\n| Buyer's later sale | Result |\n|---|---|\n| Gain larger than the disallowed loss | Recognize the gain minus the disallowed loss |\n| Gain equal to or smaller than the disallowed loss | No gain and no loss; the unused part is gone |\n| Loss | Recognize only the buyer's own loss |\n\nGrizzly's three parcels land in one outcome each. North's $25,000 realized gain is larger than Drew's $15,000 disallowed loss, so Grizzly recognizes $10,000. South's $12,000 gain is smaller than the $30,000 disallowed loss, so Grizzly recognizes nothing, and $18,000 of Drew's loss is gone for good. West sells at an $8,000 loss measured from Grizzly's $35,000 cost, so Grizzly recognizes that loss, and Drew's $5,000 does nothing. Net: $10,000 - $8,000 = $2,000.\n\nThe chapter's example sells one parcel three ways, in [Three Possible Outcomes on a Later Sale](/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale).",
+      "followups": [
+        "Why can't the disallowed loss increase Grizzly's loss?",
+        "What if Grizzly gave the North parcel away instead?",
+        "Does the rule apply to equipment as well as land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01213.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **North.** Realized gain: $70,000 - $45,000 = $25,000. Disallowed loss: $60,000 - $45,000 = $15,000. Recognized: $25,000 - $15,000 = $10,000.\n2. **South.** Realized gain: $62,000 - $50,000 = $12,000. Disallowed loss: $80,000 - $50,000 = $30,000, more than the gain, so Grizzly recognizes $0, and $18,000 is lost.\n3. **West.** Realized: $27,000 - $35,000 = ($8,000), a loss. Drew's disallowed loss of $40,000 - $35,000 = $5,000 cannot increase it, so Grizzly recognizes ($8,000).\n4. **Net the results.** $10,000 + $0 - $8,000 = $2,000.\n\nThe answer is $2,000. On the exam, work each property in its own row, and never pool disallowed losses across properties.",
+      "followups": [
+        "What if South sold for $85,000 instead?",
+        "When did Grizzly's holding period for each parcel begin?",
+        "What would Drew have deducted had Grizzly been unrelated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01213.mcq-explain-choices": 1,
+    "MCQ-TCP-01213.mcq-concept": 1,
+    "MCQ-TCP-01213.mcq-steps": 1
+  }
+}

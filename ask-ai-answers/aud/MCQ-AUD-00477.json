@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00477",
+  "hash": "229fd8ce32a3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As less reliable, and seek other evidence, such as an independent expectation.\" When the auditor cannot understand or test the logic of a \"black box,\" its output is less reliable, however good the inputs. The auditor then obtains evidence another way.\n\n**As reliable, because the data fed into the tool were tested and found reliable.** Reliable inputs are necessary but not enough. Technology-generated information is only as reliable as its inputs, its logic, and the controls over it. The auditor has tested the inputs but cannot see or test what the tool does with them, so the output is still less reliable.\n\n**As reliable, because the tool was developed by an outside software vendor.** The vendor wrote the software, but the estimate is Panda's, produced by Panda's use of the tool on Panda's data. It is management-produced information, not evidence from an independent source, and the vendor's refusal to disclose the model makes it harder, not easier, to rely on.\n\n**As less reliable, and seek other evidence, such as an independent expectation.** This is the answer. The auditor can build its own expectation of obsolete inventory from the item-level sales and inventory data it has already tested, then compare it with the tool's estimate. Involving a specialist may also help with complex models.\n\n**As unusable, and disclaim an opinion, because the inventory cannot be audited.** Opacity limits reliance on the tool, not the audit. The auditor can still develop its own expectation or test the reserve directly, so a scope limitation does not follow.\n\nThe tested inputs are the useful part of the stem: they cannot rescue the tool's output, but they give the auditor a sound base for its own expectation.",
+      "followups": [
+        "How would the auditor build its own obsolescence expectation?",
+        "When should the auditor involve a data scientist?",
+        "What if the vendor later explained the model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor treats **information generated using technology**, here a machine learning tool whose logic cannot be seen.\n\nThe idea in plain English: output from an AI tool looks authoritative, but it is only as reliable as three things: the data that went in, what the tool does with the data, and the controls over the tool. If any one of those cannot be checked, the output cannot be trusted at face value. The chapter names opacity directly: if the auditor cannot understand or test the logic, a \"black box,\" the output is less reliable.\n\nThe typical procedures are:\n\n1. Understand the technology.\n2. Validate the inputs.\n3. Test the processing: recalculate or reperform where possible.\n4. Assess controls over the tool.\n5. Compare outputs with independent expectations or other sources.\n6. Involve specialists for complex models.\n\nFor Panda, step 2 is done: the item-level sales and inventory data are complete and accurate. Steps 1 and 3 are blocked: the vendor will not disclose the model, and the auditor cannot recalculate or reperform its output. So the tool's estimate is less reliable, and the auditor leans on step 5, comparing the estimate with its own expectation of obsolete inventory built from the tested data.\n\nNone of this is a scope limitation. Opacity limits reliance on the tool, not the audit. See [Information Generated Using Technology and AI](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#information-generated-using-technology-and-ai).",
+      "followups": [
+        "Which controls over an AI tool should the auditor assess?",
+        "Could management adjust the model's settings to bias it?",
+        "Why check a model's output against known outcomes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00477.mcq-explain-choices": 1,
+    "MCQ-AUD-00477.mcq-concept": 1,
+    "MCQ-AUD-00477.mcq-remember": 1
+  }
+}

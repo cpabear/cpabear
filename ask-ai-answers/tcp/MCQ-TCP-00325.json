@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00325",
+  "hash": "1dae982b92ad",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. A subsidiary's taxable loss reduces the parent's basis in its stock only to the extent the group uses it. The group used $200,000 of Kodiak Realty's $300,000 loss against the other members' income, so Bear Co.'s basis falls to $500,000 - $200,000 = $300,000.\n\n**$200,000.** This reduces the basis by Kodiak Realty's whole $300,000 loss: $500,000 - $300,000. But $100,000 of the loss was not used in 2026; it is a CNOL carryover attributed to Kodiak Realty. That part reduces basis later, in the year the group uses it.\n\n**$300,000.** This is the answer. The other members' $200,000 of income absorbed $200,000 of the loss, and that is the amount that reduces basis in 2026. Kodiak Realty has no other items, no allocated tax, and no dividends, so there are no other adjustments.\n\n**$400,000.** This reduces the basis by the $100,000 CNOL, $500,000 - $100,000, which gets the rule backwards. The basis falls by the part of the loss the group used, $200,000, not by the part still carried forward.\n\n**$500,000.** This makes no adjustment for the loss, as if basis moved only for income and distributions. A subsidiary's loss that the group uses reduces the parent's basis in the year it is used; otherwise the group could deduct the loss once on its return and again as a loss on the stock.",
+      "followups": [
+        "When does the $100,000 CNOL reduce Bear Co.'s basis?",
+        "What if the other members had $400,000 of income?",
+        "What if Kodiak Realty's losses exceeded Bear Co.'s basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a subsidiary's loss reduces the parent's basis in its stock.\n\nIn plain English, basis falls for a subsidiary's loss because the group has taken the tax benefit of it. A loss the group has not used yet has given no benefit, so it does not reduce basis yet. The timing follows the benefit: basis falls in the year the loss actually reduces the group's taxable income.\n\nThe rule from the chapter's investment adjustment table: basis decreases for the subsidiary's taxable loss, **to the extent the group uses it**.\n\n| Kodiak Realty's 2026 loss | Amount | Reduces basis in 2026? |\n|---|---:|---|\n| Absorbed by the other members' income | $200,000 | Yes |\n| Left as a CNOL attributed to Kodiak Realty | 100,000 | No, not until the group uses it |\n| Total loss | $300,000 | |\n\nBear Co.'s basis falls from $500,000 to $300,000. If the group uses the $100,000 CNOL in a later year, Bear Co. reduces its basis by that amount then. This keeps basis in step with the losses that have actually reduced the group's tax, so a later sale of the stock neither doubles a deduction nor loses one. See [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "How does a loss create an excess loss account?",
+        "Do Kodiak Realty's tax-exempt items adjust basis too?",
+        "What happens to the CNOL if Kodiak Realty leaves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $500,000.\n2. **Measure how much of the loss the group used.** The other members' $200,000 of income absorbed $200,000 of Kodiak Realty's $300,000 loss.\n3. **Confirm the rest is carried over.** $300,000 - $200,000 = $100,000 CNOL, attributed to Kodiak Realty. It does not reduce basis this year.\n4. **Check for other adjustments.** No other items, no allocated tax, no dividends.\n5. **Compute ending basis.** $500,000 - $200,000 = $300,000.\n\nAnswer: $300,000.\n\nWhen a subsidiary's loss produces a CNOL, split the loss into the part absorbed and the part carried over before touching basis. Only the absorbed part moves basis this year.",
+      "followups": [
+        "What if the other members had a loss too?",
+        "What if Kodiak Realty also paid a $50,000 dividend?",
+        "What if Bear Co. sold the stock at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00325.mcq-explain-choices": 1,
+    "MCQ-TCP-00325.mcq-concept": 1,
+    "MCQ-TCP-00325.mcq-steps": 1
+  }
+}

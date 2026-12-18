@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00668",
+  "hash": "bfd8defdb1d8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$0; $14,000 loss.\" Bear documented the pound loan as a hedge of its net investment in Polar, so the loan's exchange gain goes to OCI alongside the translation adjustment instead of to net income.\n\nThe loan's gain: the pound fell from $1.30 to $1.24 while the loan was outstanding, so Bear owes £600,000 × $0.06 = $36,000 fewer dollars.\n\n**$0; $14,000 loss.** This is the answer. Net income is not affected, since interest and taxes are ignored. OCI is the $50,000 translation loss less the $36,000 hedge gain: $50,000 - $36,000 = a $14,000 loss.\n\n**$0; $32,000 loss.** This measures the loan's gain from the average rate: £600,000 × ($1.27 - $1.24) = $18,000, and $50,000 - $18,000 = $32,000. The loan is a monetary liability outstanding since January 1, so its gain runs from the $1.30 rate when Bear borrowed. The average rate is for income items, not for a balance owed all year.\n\n**$0; $86,000 loss.** This treats the loan's exchange effect as a loss: $50,000 + $36,000 = $86,000. A weaker pound means Bear needs fewer dollars to repay the pounds it owes, which is a gain, and that gain offsets the translation loss.\n\n**$36,000 gain; $50,000 loss.** This is the result without the hedge designation, when the loan is an ordinary foreign currency transaction and its gain goes to net income. Because Bear documented the loan as a hedge of its net investment, the gain goes to OCI with the translation adjustment.\n\nPolar's net assets exceed £600,000 all year, so the whole loan hedges part of Bear's investment.",
+      "followups": [
+        "What entry records the loan's $36,000 gain?",
+        "When does the hedge gain move into net income?",
+        "Could a forward contract serve as the hedge instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a hedge of a net investment in a foreign operation.\n\nThe idea: Bear's investment in Polar is exposed to the pound through all of Polar's net assets. If the pound falls, those net assets are worth fewer dollars. Bear can protect itself the way it would protect a pound receivable: by owing pounds. A fall in the pound then shrinks both Polar's net assets and the loan in dollars, so the loss on one is offset by a gain on the other.\n\nThe rule: ASC 815 lets the parent designate a derivative, such as a forward contract to sell the currency, or a nonderivative financial instrument, such as a loan payable in the subsidiary's functional currency, as a hedge of its net investment. The designation needs formal documentation when the hedge begins. Once designated, the instrument's exchange gains and losses go to OCI with the translation adjustment, accumulate in the CTA, and are released with it when the subsidiary is sold or liquidated. Without the designation, they go to net income. Either way, interest on the loan is an expense in net income.\n\n| Year 3 | Polar's net assets | Bear's pound loan |\n|---|---|---|\n| Effect of the pound's fall | $50,000 translation loss | £600,000 × $0.06 = $36,000 gain |\n| Reported in | OCI | OCI, as a designated hedge |\n\n```journal\nDec 31, Year 3\nDr. Loan Payable[l] 36,000\nCr. OCI: Translation Adjustment[oci] 36,000\n```\n\nOCI from Polar is a net $14,000 loss, and net income is unaffected. See [Hedging a Net Investment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#hedging-a-net-investment).",
+      "followups": [
+        "What if Bear never documented the hedge designation?",
+        "Where does the interest on the pound loan go?",
+        "How is the hedge gain treated when Polar is sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00668.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loan's rate change.** It was outstanding from January 1, at $1.30, to December 31, at $1.24: a $0.06 fall.\n2. **Compute the loan's exchange effect.** £600,000 × $0.06 = $36,000. The liability shrinks in dollars, so it is a gain.\n3. **Decide where it goes.** Bear documented the loan as a hedge of its net investment, so the gain goes to OCI.\n4. **Compute OCI.** The $50,000 translation loss less the $36,000 hedge gain: $50,000 - $36,000 = a $14,000 loss.\n5. **Compute net income from these items.** Interest and taxes are ignored, and nothing else reaches net income: $0.\n\nThe answer is \"$0; $14,000 loss.\"\n\nOn the exam, measure a monetary item held all year from the rate when it arose to the year-end rate. The average rate given in the stem is a decoy here.",
+      "followups": [
+        "How does this hedge gain change Polar's CTA balance?",
+        "How would the answer change without the designation?",
+        "Why does a weaker pound create a gain on the loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00668.mcq-explain-choices": 1,
+    "MCQ-BAR-00668.mcq-concept": 1,
+    "MCQ-BAR-00668.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00847",
+  "hash": "5bd2c0a62073",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,800,000. Unrestricted net position is the residual: total net position less net investment in capital assets and restricted net position. Total net position is $61,000,000 - $37,200,000 = $23,800,000, so unrestricted is $23,800,000 - $20,000,000 - $1,000,000 = $2,800,000.\n\n**$2,800,000.** This is the answer. Net investment in capital assets is $50,000,000 - $30,000,000 = $20,000,000, since all the bond proceeds were spent on capital assets. Restricted net position is the $1,000,000 debt service reserve, with no liabilities payable from it.\n\n**$3,800,000.** This leaves the debt service reserve in unrestricted: $23,800,000 - $20,000,000. A reserve that a bond indenture requires is constrained by creditors, so it is restricted.\n\n**$8,800,000.** This leaves out the $6,000,000 net pension liability, as the governmental funds would: $2,800,000 + $6,000,000. Government-wide, it is a long-term liability, and since it is neither capital-related debt nor payable from restricted assets, it reduces unrestricted net position.\n\n**$9,500,000.** This subtracts the compensated absences and the net pension liability in computing net investment in capital assets: $50,000,000 - $30,000,000 - $700,000 - $6,000,000 = $13,300,000, leaving $23,800,000 - $13,300,000 - $1,000,000 = $9,500,000. Only debt used to acquire capital assets belongs in that component.",
+      "followups": [
+        "Why is the debt service reserve restricted?",
+        "Which liabilities reduce unrestricted net position?",
+        "Where does the net pension liability appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how net position splits into its three components, and why unrestricted is computed last.\n\nThe idea: net position is one total, assets less liabilities (Bear County has no deferred items). The three components divide that total by how free the government is to use it. Net investment in capital assets and restricted net position each have a definition; unrestricted is whatever is left.\n\n| Component | Definition | Bear County |\n|---|---|---|\n| Net investment in capital assets | Capital assets, net, less the debt used to acquire them | $50,000,000 - $30,000,000 = $20,000,000 |\n| Restricted | Restricted assets less related liabilities | $1,000,000 |\n| Unrestricted | The residual | $2,800,000 |\n| Total net position | Assets less liabilities | $23,800,000 |\n\nTotal net position is assets of $9,000,000 + $2,000,000 + $50,000,000 = $61,000,000, less liabilities of $500,000 + $30,000,000 + $700,000 + $6,000,000 = $37,200,000.\n\nLiabilities that are neither capital-related debt nor payable from restricted assets, here the accounts payable, compensated absences, and net pension liability, all land in unrestricted net position. That is why a large pension liability can leave a government with little unrestricted net position, as it does Bear County. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position).",
+      "followups": [
+        "How do deferred outflows affect these components?",
+        "Would a board designation make cash restricted?",
+        "How does total net position tie to the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00847.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the assets.** $9,000,000 + $2,000,000 + $50,000,000 = $61,000,000.\n2. **Total the liabilities.** $500,000 + $30,000,000 + $700,000 + $6,000,000 = $37,200,000.\n3. **Find total net position.** $61,000,000 - $37,200,000 = $23,800,000.\n4. **Compute net investment in capital assets.** All the bond proceeds were spent on capital assets: $50,000,000 - $30,000,000 = $20,000,000.\n5. **Compute restricted net position.** The debt service reserve, $1,000,000, with no liabilities payable from it.\n6. **Back into unrestricted.** $23,800,000 - $20,000,000 - $1,000,000 = $2,800,000.\n\nThe answer is $2,800,000.\n\nOn the exam, do not build unrestricted net position up from individual assets. Compute the total and the two defined components, then take the residual.",
+      "followups": [
+        "What if $5,000,000 of bond proceeds were unspent?",
+        "What if interest were payable from the reserve?",
+        "Where do compensated absences go on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00847.mcq-explain-choices": 1,
+    "MCQ-BAR-00847.mcq-concept": 1,
+    "MCQ-BAR-00847.mcq-steps": 1
+  }
+}

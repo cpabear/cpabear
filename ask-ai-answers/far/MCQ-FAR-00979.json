@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00979",
+  "hash": "63b441600228",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Other comprehensive income for the year is the new holding gains less the reclassification of the gain realized on the sale, net of tax: ($12,000 - $10,000) × (1 - 25%) = $1,500.\n\n**$1,500.** This is the answer. The $12,000 of holding gains that arose in Year 2 go into OCI, and the $10,000 gain that moved into net income on the sale comes out, leaving $2,000 before tax. After the 25% tax, $2,000 × 75% = $1,500.\n\n**$2,000.** This stops before tax. Items of other comprehensive income are reported net of tax, so the $2,000 is reduced by $500 of tax to $1,500.\n\n**$9,000.** This reports the holding gains net of tax, $12,000 × 75% = $9,000, and leaves out the reclassification adjustment. The $10,000 gain had built up in AOCI and is now in Year 2's net income. Without taking $10,000 × 75% = $7,500 back out of OCI, the same gain would count twice in comprehensive income.\n\n**$16,500.** This is the ending balance of accumulated other comprehensive income, $15,000 + $1,500. Other comprehensive income is the change for the year; AOCI is the running balance in equity.\n\nThe $15,000 beginning balance of AOCI is there to distract. It does not enter the year's OCI at all; it only tells you where the balance ends.",
+      "followups": [
+        "Why is the reclassification taken out net of tax?",
+        "Where does the $10,000 realized gain appear in net income?",
+        "What if the securities had a holding loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reclassification adjustment, the line that keeps a gain from being counted twice in comprehensive income.\n\nWhile Bear holds available-for-sale debt securities, their unrealized gains and losses go to other comprehensive income, net of tax, and build up in accumulated other comprehensive income (AOCI) in equity. When Bear sells some of them, the gain is realized and reported in net income. But that gain was already counted in comprehensive income, through OCI, in the periods it built up. So in the year of the sale, Bear takes it back out of OCI. That reversal is the reclassification adjustment.\n\nBear's Year 2 OCI, as its statement of comprehensive income shows it:\n\n| Line | Before tax | Tax at 25% | Net of tax |\n|---|---:|---:|---:|\n| Holding gains arising during the year | $12,000 | $3,000 | $9,000 |\n| Less reclassification of gain realized in net income | (10,000) | (2,500) | (7,500) |\n| Other comprehensive income | $2,000 | $500 | $1,500 |\n\nThe rule, then, is that OCI is the year's change, net of tax: new holding gains less the gains reclassified into net income. Here that is $1,500. The $15,000 beginning AOCI is a balance, not part of the year's change; adding $1,500 to it gives the $16,500 of AOCI on Bear's December 31, Year 2, balance sheet. See [Statements of Comprehensive Income](/far/financial-statement-presentation/sample-financial-statements#statements-of-comprehensive-income).",
+      "followups": [
+        "How does the reclassification affect total comprehensive income?",
+        "Where does the $500 of tax on OCI go?",
+        "Why are AFS debt gains kept out of net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00979.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the holding gains that arose in Year 2.** $12,000 before tax.\n2. **Subtract the reclassification adjustment.** The $10,000 gain realized on the sale was already in AOCI and is now in net income, so it comes out of OCI: $12,000 - $10,000 = $2,000.\n3. **Apply the tax.** OCI is reported net of tax: $2,000 × (1 - 25%) = $1,500. Line by line, $9,000 of holding gains net of $3,000 tax, less $7,500 reclassified net of $2,500 tax, gives the same $1,500.\n4. **Leave the beginning AOCI out.** The $15,000 is the balance at January 1. OCI is the year's change, so it is not added.\n5. **Answer.** Other comprehensive income for Year 2 is $1,500, and AOCI ends the year at $15,000 + $1,500 = $16,500.\n\nOn the exam, check whether a question asks for OCI (the year's change) or AOCI (the balance sheet amount). Both are offered here.",
+      "followups": [
+        "What is comprehensive income if net income is $591,000?",
+        "What if Bear had sold the securities at a loss?",
+        "How is the tax on the holding gains recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00979.mcq-explain-choices": 1,
+    "MCQ-FAR-00979.mcq-concept": 1,
+    "MCQ-FAR-00979.mcq-steps": 1
+  }
+}

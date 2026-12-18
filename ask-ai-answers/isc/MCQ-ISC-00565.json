@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00565",
+  "hash": "d87c0aceb07b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is considering context, such as who is sending the data and to whom. The two emails carry the same content from the same laptop on the same day; the only difference is the recipient, and weighing the recipient is the context step.\n\n**Inspecting content for patterns such as Social Security numbers.** Content inspection finds the same 300 Social Security numbers in both emails. Since it returns the same result for both, it cannot explain why one went through and the other was blocked.\n\n**Considering context, such as who is sending the data and to whom.** This is the answer. DLP weighs who is sending, to whom, and where. An approved payroll provider is an expected destination for payroll data, so the first email is allowed; a personal webmail account is not, so the second is blocked. Context lets DLP stop leaks without blocking transfers the business relies on.\n\n**Enforcing policy by blocking, quarantining, or encrypting messages.** Enforcement carries out the decision. The block on the second email is enforcement, but the decision to allow one email and block the other came from weighing the context. The question asks what accounts for the different treatment, not how it was carried out.\n\n**Classifying the spreadsheet as restricted when it is first created.** The spreadsheet has one classification, whichever email carries it. Classification tells DLP what to look for, not where the data may go.\n\nThe details \"same laptop\" and \"same day\" are there to rule out the device and the timing, leaving the recipient as the only thing that differs.",
+      "followups": [
+        "What are the three DLP steps, in order?",
+        "Which DLP type would inspect these emails?",
+        "How should DLP rules relate to data classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a DLP tool decides what to do with sensitive data.\n\n**Data loss prevention (DLP)** detects and stops sensitive data from leaving the organization without authorization. It works in three steps:\n\n1. **Inspect content.** Look for patterns such as card numbers, Social Security numbers, or document labels.\n2. **Consider context.** Weigh who is sending, to whom, and where.\n3. **Enforce policy.** Block, quarantine, encrypt, or alert.\n\nContent alone would make DLP blunt: every message carrying Social Security numbers would be treated the same, so legitimate payroll transfers would be blocked along with leaks. Context is what lets the tool tell a business process from a leak.\n\nIn Bear's case, step 1 gives the same result for both emails: 300 Social Security numbers. Step 3 differs, one email allowed and one blocked, but it only carries out a decision. The decision itself comes from step 2. The payroll provider is an approved, expected destination for payroll data; a personal webmail account is not. Because the content, the laptop, and the day were the same, the recipient is the only thing that could account for the difference, and weighing the recipient is considering context. See [Data Loss Prevention (DLP)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp).",
+      "followups": [
+        "What does endpoint DLP add to network DLP?",
+        "How did Illini Security's DLP rule catch its leak?",
+        "Why is DLP only as good as its rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00565.mcq-explain-choices": 1,
+    "MCQ-ISC-00565.mcq-concept": 1,
+    "MCQ-ISC-00565.mcq-remember": 1
+  }
+}

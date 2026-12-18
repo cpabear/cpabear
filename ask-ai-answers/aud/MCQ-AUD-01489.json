@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01489",
+  "hash": "d6ae81262e0e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01489.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Test Grizzly's controls over the data or test the data for modification.\" Bank data that the company downloads and hands over is external information that reached the auditor through the company, and under the amended PCAOB AS 1105 the auditor deals directly with the chance that the company changed it.\n\n**Use the data as external evidence.** This treats the data as if they came straight from the bank. They started with the bank, but they then sat on Grizzly's shared drive, where treasury staff can open and edit them. Information that passes through the company's hands is a middle case, not external evidence.\n\n**Obtain a written representation.** A representation from the company whose handling of the data is in question adds management's word, not evidence. It cannot show whether anyone edited the files.\n\n**Test controls or test the data for modification.** This is the answer. Having understood where the data came from and how Grizzly received, maintained, and processed them, the auditor either tests Grizzly's controls over the data or tests the data to determine whether Grizzly modified them, for example by comparing a selection of deposits with the same records obtained directly from the bank.\n\n**Evaluate the bank's controls.** This looks at the wrong point in the chain. The bank is an independent source, and the risk the standard addresses is modification after Grizzly received the data. The bank's controls say nothing about edits made on Grizzly's drive.\n\nThe 4,300 deposits and the purpose of the test do not change the requirement.",
+      "followups": [
+        "What if no one at Grizzly could edit the files?",
+        "How would I compare the files with data from the bank?",
+        "Why does a bank confirmation need less testing than this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01489.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the source of data affects how much testing it needs, and in particular the middle case: external information that reaches the auditor through the company.\n\nIn plain English, information produced by parties independent of the entity is generally more reliable than information management produces, because management does not control it. But that advantage holds only if the information reaches the auditor intact. A price file or bank data that the company downloads and passes along could have been altered on the way.\n\nThe rule: PCAOB amendments to AS 1105 specify the auditor's responsibilities for this information. The auditor first understands where the information came from and how the company received, maintained, and processed it. Then the auditor either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.\n\nApplied to Grizzly: the bank produced the transaction data, but Grizzly downloaded the files and keeps them on a shared drive that treasury staff can edit. The auditor has done the first step, understanding the source and Grizzly's handling. The next step is to test Grizzly's controls over the files or to compare the files with data obtained directly from the bank. Treating the files as bank evidence, or accepting a representation, skips the question of modification.\n\nSee [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources) for how internal and external sources compare.",
+      "followups": [
+        "Why is internal data generally less reliable than external data?",
+        "How would a downloaded price file raise the same issue?",
+        "What procedures does internal data usually need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01489.mcq-explain-choices": 1,
+    "MCQ-AUD-01489.mcq-concept": 1
+  }
+}

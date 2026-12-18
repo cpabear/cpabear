@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01205",
+  "hash": "92baed3d427c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report the failure directly to the state funding agency. When management fails to take timely and appropriate steps on fraud that is likely to have a material effect and involves government funding, and the entity still does not act after the auditor tells those charged with governance, GAGAS requires the auditor to report that failure directly to the funding agency.\n\n**Nothing more, since it no longer audits the foundation.** GAGAS makes this duty outlast the engagement. It applies even when the auditor resigns or is dismissed before the audit is complete, so the dismissal does not end it.\n\n**Repeat its communication to the board, this time in writing.** The firm has already told those charged with governance, and months have passed with no response. Telling the board again would repeat a step that has already failed; GAGAS now requires a report outside the entity.\n\n**Report the fraud to the GAO, which issues the Yellow Book.** The GAO issues the standards, but it is not the party GAGAS names. The report goes to the agency that provided the funding, here the state agency that made the grant.\n\n**Report the failure directly to the state funding agency.** This is the answer. Each condition is met: the $250,000 of personal expenses charged to the grant is a fraud likely to have a material effect, it involves funding from a government agency, management took no action, the firm reported that failure to the board, and the entity still did not act as soon as practicable.\n\nThat Polar Foundation is a nonprofit rather than a government does not matter. The duty attaches to government funding received directly or indirectly, and to the GAGAS audit.",
+      "followups": [
+        "What is the other situation requiring direct outside reporting?",
+        "What if management claimed it had already told the agency?",
+        "Does the grant have to be federal for this duty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a GAGAS auditor must go outside the audited entity. Normally an auditor's duty of confidentiality keeps findings within the client. Because public money is at stake, GAGAS adds two situations in which the auditor must report identified or suspected fraud or noncompliance directly to outside parties:\n\n| Situation | First step | If the entity still does not act |\n|---|---|---|\n| Management fails to meet a legal or regulatory requirement to report the matter to specified outside parties | Tell those charged with governance about the failure | Report directly to the parties the law or regulation specifies |\n| Management fails to take timely and appropriate steps on fraud or noncompliance that is likely to have a material effect and involves funding received directly or indirectly from a government agency | Report management's failure to those charged with governance | Report the failure directly to the funding agency |\n\nTwo further rules close the gaps. The duties outlast the engagement: they apply even if the auditor resigns or is dismissed before the audit is complete. And when management says it has already reported a matter, the auditor obtains evidence, such as a confirmation from the outside party, or reports directly.\n\nPolar Foundation's case is the second situation. The $250,000 fraud is likely material and involves a state grant, management did nothing, the firm told the board, and months passed with no response. The firm's dismissal does not end its duty, so it reports the failure directly to the state funding agency. See [Reporting Findings Directly to Outside Parties](/aud/attestation-and-review-engagements/governmental-auditing#reporting-findings-directly-to-outside-parties).",
+      "followups": [
+        "How soon must the entity act before the auditor reports?",
+        "Who counts as those charged with governance at a nonprofit?",
+        "Does immaterial fraud trigger an outside report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01205.mcq-explain-choices": 1,
+    "MCQ-AUD-01205.mcq-concept": 1,
+    "MCQ-AUD-01205.mcq-remember": 1
+  }
+}

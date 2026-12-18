@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00500",
+  "hash": "02334af53b74",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $216,000. Year 1 amortization was the greater of $1,000,000 × ($500,000 ÷ $1,250,000) = $400,000 and $1,000,000 ÷ 4 = $250,000, leaving $600,000. At December 31, Year 1, net realizable value is $500,000 - $140,000 = $360,000, so Polar writes off $240,000, and $360,000 becomes the new cost basis. In Year 2, the revenue-based amount is $360,000 × ($300,000 ÷ $500,000) = $216,000, more than the straight-line $360,000 ÷ 3 = $120,000.\n\n**$120,000.** This is the straight-line amount alone, $360,000 ÷ 3. Amortization is the greater of that and the revenue-based amount, and $216,000 is higher.\n\n**$144,000.** This uses the original estimate, under which $1,250,000 - $500,000 = $750,000 of revenue was still expected at the start of Year 2: $360,000 × ($300,000 ÷ $750,000) = $360,000 × 40% = $144,000. The ratio uses the latest estimate, $500,000.\n\n**$216,000.** This is the answer: the written-down cost basis times 60%, the share of the latest estimate earned in Year 2.\n\n**$300,000.** This writes the cost down only to the $500,000 of expected revenue and applies the ratio to that: $500,000 × 60% = $300,000. Net realizable value also deducts the $140,000 of future costs of completing and disposing of the product, so the basis is $360,000.",
+      "followups": [
+        "What entry records the Year 1 write-down?",
+        "Is the $240,000 write-off ever reversed?",
+        "What remains to amortize after Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the two ASC 985-20 rules that apply after general release: amortization at the greater of two amounts, and the net realizable value test at each balance sheet date. A write-down changes the base that later amortization works from.\n\n**Amortization.** Each year, the greater of the revenue-based amount (unamortized cost × current revenue ÷ current and expected future revenue, under the latest estimate) and the straight-line amount (unamortized cost ÷ remaining life, including the current year).\n\n**NRV test.** At each balance sheet date, any unamortized cost above net realizable value (future gross revenue less the future costs of completing and disposing of the product, including support) is written off. The reduced amount is the new cost basis and is not written back up.\n\n| | Amount |\n|---|--:|\n| Capitalized cost | $1,000,000 |\n| Year 1 amortization, the greater of $400,000 and $250,000 | (400,000) |\n| Unamortized cost, December 31, Year 1 | $600,000 |\n| Write-off to NRV of $500,000 - $140,000 = $360,000 | (240,000) |\n| New cost basis | $360,000 |\n| Year 2 revenue-based amount, $360,000 × $300,000 ÷ $500,000 | $216,000 |\n| Year 2 straight-line amount, $360,000 ÷ 3 | $120,000 |\n| Year 2 amortization (greater) | $216,000 |\n\nThe Year 2 denominator is $300,000 + $200,000 = $500,000, the estimate made at the end of Year 1, which held. See [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
+      "followups": [
+        "What if NRV had been above $600,000?",
+        "How do internal-use software impairments differ from this?",
+        "Why does the ratio use the latest revenue estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00500.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 amortization.** Revenue-based: $1,000,000 × ($500,000 ÷ $1,250,000) = $400,000. Straight-line: $1,000,000 ÷ 4 = $250,000. The greater is $400,000.\n2. **Unamortized cost at December 31, Year 1.** $1,000,000 - $400,000 = $600,000.\n3. **NRV test.** $500,000 of expected revenue - $140,000 of future costs = $360,000. The cost exceeds it by $600,000 - $360,000 = $240,000, which is written off. The new cost basis is $360,000.\n4. **Year 2 ratio.** $300,000 ÷ ($300,000 + $200,000) = 60%.\n5. **Year 2 revenue-based amount.** $360,000 × 60% = $216,000.\n6. **Year 2 straight-line amount.** $360,000 ÷ 3 remaining years = $120,000.\n7. **Take the greater.** $216,000.\n\nThe answer is $216,000.\n\nOn the exam, run the NRV test at each balance sheet date before you compute the next year's amortization, because a write-down resets the base.",
+      "followups": [
+        "What entry records Year 2 amortization?",
+        "What if future costs had been only $40,000?",
+        "Where is the write-down reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00500.mcq-explain-choices": 1,
+    "MCQ-BAR-00500.mcq-concept": 1,
+    "MCQ-BAR-00500.mcq-steps": 1
+  }
+}

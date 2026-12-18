@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01332",
+  "hash": "494a24caa034",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is governance and leadership. That component covers the firm's culture and its leaders' responsibility for quality, and a policy from the top that puts quality ahead of growth in strategic decisions is exactly that.\n\n**Relevant ethical requirements.** This component covers independence and the other ethical requirements that apply to the firm and its personnel. A statement of priorities can sound like ethics, but this policy is about how leaders weigh quality against growth in the firm's strategic decisions, which is a matter of culture and leadership.\n\n**Information and communication.** The firm will need to tell its people about the policy, and that communication falls under this component. But the question asks about the policy itself and the committee's commitment to model it. Mistaking the delivery of a message for its substance leads to this choice.\n\n**Resources.** This component covers the human, technological, and intellectual resources the firm uses, including those obtained from service providers. Decisions about which service lines to grow may affect resources later, but the priority that guides those decisions is set by leadership.\n\n**Governance and leadership.** This component calls for a culture that recognizes quality as essential, with leaders who are responsible and accountable for quality. An executive committee that puts quality ahead of growth and commits to showing that priority in its own decisions addresses it directly.\n\nThe 8% revenue growth is a distractor: the component depends on what the policy does, not on how the firm is performing.",
+      "followups": [
+        "Which two components are processes rather than areas?",
+        "What does the resources component include?",
+        "Who holds ultimate responsibility for the firm's system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the eight components of a firm's system of quality management under SQMS 1, and in particular how to tell governance and leadership apart from the components around it.\n\n**The idea.** Every system rests on the firm's culture. If leaders treat quality as something to trade away for growth, policies elsewhere in the system will not hold. Governance and leadership is the component that addresses that foundation.\n\n**The rule.** SQMS 1 has eight components. Two are processes that run through everything else: the firm's risk assessment process and the monitoring and remediation process. The other six are areas in which the firm sets quality objectives: governance and leadership; relevant ethical requirements; acceptance and continuance of client relationships and specific engagements; engagement performance; resources; and information and communication. Governance and leadership covers a culture that recognizes quality as essential, with leaders who are responsible and accountable for it.\n\n**Applied here.** Honeycomb & Hollow's executive committee sets a priority for its strategic decisions, quality ahead of growth, and its members commit to showing that priority in their own decisions. That is leadership shaping culture and taking accountability for quality. Telling staff about the policy would fall under information and communication, and the people and tools it might affect fall under resources, but the policy itself is governance and leadership.\n\nSee [Eight Components](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#eight-components).",
+      "followups": [
+        "Which component covers testing a new audit software tool?",
+        "Where does accepting a new client fit among the components?",
+        "What does the engagement performance component cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01332.mcq-explain-choices": 1,
+    "MCQ-AUD-01332.mcq-concept": 1
+  }
+}

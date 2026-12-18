@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01080",
+  "hash": "a56b42887c31",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. For each finding, measure from the scan that first reported it to the evidence of a fix, a clean rescan, and compare the result with the deadline for its severity: 15 days for critical, 30 days for high.\n\n**2.** This accepts the closed ticket for finding 3 as the fix, which would make it 19 days, within 30. But a rescan on July 6 still reported the finding, so the ticket was closed too early. The clean rescan came on July 20, 49 days after the finding was first reported. Applying the 30-day high-risk deadline to the critical finding 1 also leads to 2.\n\n**3.** This is the answer. Findings 1, 3, and 6 missed their deadlines; findings 2, 4, and 5 did not.\n\n**4.** This counts finding 4, whose risk the CISO accepted in writing. A formal acceptance made before the deadline is an outcome the policy allows, so it is not a deviation. The acceptance came on day 10, inside the 15 days.\n\n**5.** This applies the 15-day critical deadline to every finding, which makes the high-risk findings 2 (25 days) and 5 (20 days) late. High-risk findings have 30 days.\n\n| Finding | Severity | Days | Deadline | Deviation? |\n|---|---|---|---|---|\n| 1 | Critical | 18 | 15 | Yes |\n| 2 | High | 25 | 30 | No |\n| 3 | High | 49 | 30 | Yes |\n| 4 | Critical | Accepted on day 10 | 15 | No |\n| 5 | High | 20 | 30 | No |\n| 6 | High | 51, still open | 30 | Yes |",
+      "followups": [
+        "What if the CISO had accepted finding 6's risk in January?",
+        "Would a critical finding open 9 days at year-end count?",
+        "Are these deviations or design deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a CPA tests remediation deadlines from an entity's scan records.\n\nThe idea: a policy that sets deadlines for fixing scan findings is a control, and the CPA checks whether it operated by timing each finding from its first report to its fix.\n\nThe rule: for each finding, measure the time from the scan that first reported it to the evidence that it was fixed, and compare it with the deadline for its severity. Three details decide most cases:\n\n1. **The evidence of a fix is a clean rescan**, not a closed ticket. If scans still report a finding after its ticket closed, the clock keeps running.\n2. **A finding still open at the end of the period** is a deviation if it is already past its deadline, and not one if its deadline has not yet arrived.\n3. **A formal risk acceptance made before the deadline** is not a deviation, because the policy allows it. An acceptance signed after the deadline does not cure the late finding.\n\nApplied to Panda: finding 1 is critical and took 18 days, past 15. Finding 3's ticket closed early, and the real fix came after 49 days. Finding 6 had been open 51 days at year-end, past 30. Findings 2 and 5 are high and were fixed within 30 days, and finding 4's risk was accepted on day 10. That makes three deviations.\n\nSee [Testing Remediation Deadlines](/isc/security/security-testing#testing-remediation-deadlines).",
+      "followups": [
+        "Why isn't a closed ticket enough evidence of a fix?",
+        "What if finding 4's acceptance had come on day 20?",
+        "How does the auditor evaluate the three deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the deadlines.** Critical: 15 days. High: 30 days. A written risk acceptance before the deadline also satisfies the policy.\n2. **Finding 1 (critical).** February 2 to February 20 = 18 days. 18 > 15: deviation.\n3. **Finding 2 (high).** April 5 to April 30 = 25 days. 25 ≤ 30: no deviation.\n4. **Finding 3 (high).** Ignore the June 20 ticket, since the July 6 rescan still reports the finding. June 1 to July 20 = 29 days left in June + 20 days in July = 49 days. 49 > 30: deviation.\n5. **Finding 4 (critical).** Accepted on August 20, 10 days after August 10. 10 ≤ 15: no deviation.\n6. **Finding 5 (high).** October 1 to October 21 = 20 days. 20 ≤ 30: no deviation.\n7. **Finding 6 (high).** November 10 to December 31 = 20 + 31 = 51 days, still open. 51 > 30: deviation.\n8. **Count.** Findings 1, 3, and 6: 3 deviations.\n\nThe answer is 3. On the exam, write each finding's days next to its own deadline before you count.",
+      "followups": [
+        "What if finding 6 were critical instead of high?",
+        "How is an acceptance signed after the deadline treated?",
+        "What if finding 5 had a closed ticket but no rescan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01080.mcq-explain-choices": 1,
+    "MCQ-ISC-01080.mcq-concept": 1,
+    "MCQ-ISC-01080.mcq-steps": 1
+  }
+}

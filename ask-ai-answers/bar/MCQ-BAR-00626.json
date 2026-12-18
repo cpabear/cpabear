@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00626",
+  "hash": "5bee96aa4cd2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,120,000. Shares issued as consideration are measured at their fair value on the acquisition date: 50,000 × $24 = $1,200,000. Par of 50,000 × $1 = $50,000 goes to common stock and the remaining $1,150,000 to additional paid-in capital. The $30,000 to register and issue the shares reduces APIC: $1,150,000 - $30,000 = $1,120,000.\n\n**$1,120,000.** This is the answer.\n\n**$1,150,000.** This expenses the $30,000 of registration and issuance costs along with the legal and advisory fees. Costs to issue shares are the one kind of deal cost, along with debt issue costs, that is not expensed; they reduce APIC.\n\n**$1,170,000.** This credits the whole $1,200,000 fair value, less the $30,000, to APIC, leaving nothing for common stock. The $50,000 par value is credited to common stock.\n\n**$1,220,000.** This values the shares at the $26 announcement-date price: 50,000 × ($26 - $1) = $1,250,000, less $30,000. Shares issued are measured on the acquisition date, August 1, at $24.\n\nThe $45,000 of legal and advisory fees is expensed and never touches equity.",
+      "followups": [
+        "What is the consideration transferred in this deal?",
+        "How would costs to issue debt be treated?",
+        "What if the share price on August 1 were $28?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an acquirer records shares issued as consideration, and where the two kinds of deal costs go.\n\n**Measuring the shares.** The consideration is measured on the acquisition date, the date control passes, so the shares are worth 50,000 × $24 = $1,200,000. The announcement-date price is not used.\n\n**Splitting the credit.** Par value goes to common stock; the rest goes to additional paid-in capital.\n\n**Deal costs.** Transaction costs are never part of the consideration, and most are expensed. Costs to issue shares are an exception: they reduce APIC. (Costs to issue debt are the other exception: they reduce the carrying amount of the debt.)\n\n| Cost | Treatment |\n|---|---|\n| $45,000 legal and advisory fees | Expensed |\n| $30,000 to register and issue the shares | Reduces APIC |\n\n```journal\nAug 1, Year 1\nDr. Investment in Sun Bear Sporting[a] 1,200,000\nCr. Common stock[e] 50,000\nCr. Additional paid-in capital[e] 1,150,000\n```\n\n```journal\nAug 1, Year 1\nDr. Additional paid-in capital[e] 30,000\nDr. Acquisition expense[x] 45,000\nCr. Cash[a] 75,000\n```\n\nNet APIC is $1,150,000 - $30,000 = $1,120,000. See [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "followups": [
+        "Do the issuance costs change goodwill?",
+        "Why is the announcement-date price ignored?",
+        "How would an earn-out in shares be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00626.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the shares on the acquisition date.** 50,000 × $24 = $1,200,000.\n2. **Credit par to common stock.** 50,000 × $1 = $50,000.\n3. **Credit the rest to APIC.** $1,200,000 - $50,000 = $1,150,000.\n4. **Deduct the issuance costs from APIC.** $1,150,000 - $30,000 = $1,120,000.\n5. **Expense the deal fees.** The $45,000 of legal and advisory fees does not affect APIC.\n\nThe answer is $1,120,000.\n\nOn the exam, sort deal costs by what they pay for: issuing shares reduces APIC, issuing debt reduces the debt's carrying amount, and everything else is expensed.",
+      "followups": [
+        "What is the total credit to equity, net of costs?",
+        "What if Grizzly paid $60,000 to register the shares?",
+        "How much expense does Grizzly record on August 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00626.mcq-explain-choices": 1,
+    "MCQ-BAR-00626.mcq-concept": 1,
+    "MCQ-BAR-00626.mcq-steps": 1
+  }
+}

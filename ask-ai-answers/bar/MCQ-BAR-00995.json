@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00995",
+  "hash": "5e27f537312a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"RSI schedules based on the program structure of its budget.\" When perspective differences keep a government from presenting comparisons for the general fund and each major special revenue fund, it presents its budgetary comparison schedules as RSI based on the fund, organization, or program structure of its legally adopted budget.\n\n**No schedule, with a note that the budget is not adopted by fund.** A perspective difference does not remove the requirement. The comparison still has to be presented, using the structure of the budget that was legally adopted.\n\n**General fund schedules with budget amounts allocated by estimate.** Estimated allocations are not the legally adopted budget. A comparison with them could not show whether the city complied with its budget, which is the schedule's first purpose.\n\n**RSI schedules based on the program structure of its budget.** This is the answer. Bear City's council adopts the budget by program, so the schedules compare the original and final program budgets with actual program amounts on the budgetary basis, with both variance columns, as RSI.\n\n**Program-based schedules presented among the basic statements.** The structure is right, but the location is not. Under GASB 103, budgetary comparison schedules are presented only as RSI, never as basic financial statements.",
+      "followups": [
+        "What makes a budget difference a perspective difference?",
+        "Do the program schedules still need both variance columns?",
+        "Is a reconciliation to GAAP still required here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a government does when its budget does not follow its fund structure.\n\nThe idea: a budgetary comparison tests compliance with the budget the legislative body actually adopted. If the council adopts the budget by program, and programs cut across the general fund and special revenue funds, there is no general fund budget to compare with. Inventing one by allocation would test compliance with a budget nobody voted on. So the comparison follows the budget's own shape.\n\nThe rule: when perspective differences are so large that a government cannot present comparisons for the general fund and each major special revenue fund, it presents its budgetary comparison schedules as RSI based on the fund, organization, or program structure it uses for its legally adopted budget. Everything else about the schedule stays the same.\n\n| Feature | Usual case | Bear City, budget adopted by program |\n|---|---|---|\n| Structure | General fund and each major special revenue fund | Each program in the adopted budget |\n| Location | RSI | RSI |\n| Columns | Original, final, actual on the budgetary basis, two variances | The same |\n\nThat is why the answer is RSI schedules based on the program structure of its budget. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
+      "followups": [
+        "How does a perspective difference differ from an entity difference?",
+        "Is a program-based schedule covered by the audit opinion?",
+        "What other kinds of budget-to-GAAP differences are there?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00995.mcq-explain-choices": 1,
+    "MCQ-BAR-00995.mcq-concept": 1,
+    "MCQ-BAR-00995.mcq-remember": 1
+  }
+}

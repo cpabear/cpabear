@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00658",
+  "hash": "6e0b61ee1ea0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00658.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,000. The stratum tested in full contributes its $8,000 as found, and each sampled stratum is projected at its own rate: $40,000 for stratum 2 and $60,000 for stratum 3.\n\n**$13,400.** This is only the misstatement actually found: $8,000 + $4,800 + $600. The two sampled strata covered $480,000 of $4,000,000 and $20,000 of $2,000,000, so their misstatements must be projected to the strata they were drawn from.\n\n**$72,800.** This pools the two sampled strata into one rate: $5,400 ÷ $500,000 = 1.08%, times $6,000,000 = $64,800, plus $8,000. Each stratum is projected at its own rate, and here the small balances err at 3%, three times the middle stratum's 1%. Pooling lets the much larger middle-stratum sample dilute the small balances' rate.\n\n**$100,000.** This projects the two sampled strata correctly, $40,000 + $60,000, but leaves out the $8,000 found in stratum 1. Misstatements in items tested in full are added as found.\n\n**$108,000.** This is the answer. Stratum 2: $4,800 ÷ $480,000 = 1%, and 1% × $4,000,000 = $40,000. Stratum 3: $600 ÷ $20,000 = 3%, and 3% × $2,000,000 = $60,000. Total: $8,000 + $40,000 + $60,000 = $108,000.",
+      "followups": [
+        "Why does stratum 3 project so much from only $600?",
+        "Why isn't stratum 1's $8,000 projected too?",
+        "What does the auditor compare the $108,000 with?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00658.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: stratification and projecting misstatements from a nonstatistical sample.\n\n**Stratification** divides a population into groups of similar items, usually by size, and samples each group separately. The strata stay separate through evaluation too: each sampled stratum's misstatements are projected to that stratum, at that stratum's own rate, because strata can have very different error rates.\n\n**Projection** by the ratio approach applies a sample's misstatement rate to the dollars it was drawn from. Items tested in full are not sampled, so their misstatements are added as found.\n\n| Stratum | Treatment | Computation | Misstatement |\n|---|---|---|---:|\n| 1 | Tested in full | As found | $8,000 |\n| 2 | Sampled | $4,800 ÷ $480,000 = 1%; 1% × $4,000,000 | $40,000 |\n| 3 | Sampled | $600 ÷ $20,000 = 3%; 3% × $2,000,000 | $60,000 |\n| Total | | | $108,000 |\n\nStratum 3 shows why the rates stay apart. Its $600 is the smallest amount found, yet it projects to the largest share, because the small balances erred at three times the middle stratum's rate and only 1% of their dollars were examined. Pooling the two samples would have hidden that and given $72,800.\n\nSo the total projected misstatement is $108,000, which the auditor compares with tolerable misstatement. See [Stratification](/aud/audit-sampling/sampling-for-substantive-tests#stratification).",
+      "followups": [
+        "Can each stratum use a different sampling approach?",
+        "Does stratification remove sampling risk from strata 2 and 3?",
+        "How does PPS give weight to large accounts without strata?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00658.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take stratum 1 as found.** Every account in it was tested, so its $8,000 is not projected.\n2. **Find stratum 2's rate.** $4,800 ÷ $480,000 = 1%.\n3. **Project stratum 2.** 1% × $4,000,000 = $40,000.\n4. **Find stratum 3's rate.** $600 ÷ $20,000 = 3%.\n5. **Project stratum 3.** 3% × $2,000,000 = $60,000.\n6. **Add the three parts.** $8,000 + $40,000 + $60,000 = $108,000.\n\nThe total projected misstatement for receivables is $108,000.\n\nOn the exam, work a stratified table one row at a time. Compute a rate for each sampled stratum, never one rate for all of them, and add the stratum tested in full as found. A pooled rate here, $5,400 ÷ $500,000 = 1.08%, would let the large middle-stratum sample dilute the small balances' 3% and give only $72,800.",
+      "followups": [
+        "What if stratum 3 had shown no misstatements?",
+        "When would pooling the strata give the same answer?",
+        "What if $108,000 exceeds tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00658.mcq-explain-choices": 1,
+    "MCQ-AUD-00658.mcq-concept": 1,
+    "MCQ-AUD-00658.mcq-steps": 1
+  }
+}

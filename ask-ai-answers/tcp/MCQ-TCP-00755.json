@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00755",
+  "hash": "ace7548253cd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00755.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Under §751, the part of a partnership interest's gain that comes from the partnership's hot assets is ordinary income, and only the rest is capital gain.\n\n**$50,000.** This is the answer. Finley's gain is $150,000 - $60,000 = $90,000; Kodiak has no liabilities to add to the amount realized. Her $32,000 share of the §1245 recapture counts as an unrealized receivable, and her $8,000 share of the inventory gain comes from inventory, so both are hot asset income. That $40,000 is ordinary income on Form 4797, Part II, and $90,000 - $40,000 = $50,000 is long-term capital gain on Form 8949.\n\n**$58,000.** This makes the recapture ordinary but not the inventory gain: $90,000 - $32,000. Inventory is a hot asset too, so Finley's share of its gain is ordinary.\n\n**$82,000.** This makes the inventory gain ordinary but not the recapture: $90,000 - $8,000. Unrealized receivables include the §1245 recapture the partnership would have if it sold its depreciable property at FMV.\n\n**$90,000.** This is the draft's figure, which treats the whole gain as capital because a partnership interest is a capital asset. Section 751 carves out the hot asset part.",
+      "followups": [
+        "What if Kodiak had $40,000 of liabilities?",
+        "Would the answer change for S corporation stock?",
+        "Who supplies the §751 figures to Finley?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00755.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the look-through rule for selling a partnership interest.\n\nA partnership interest is a capital asset, but selling it is, in substance, selling a share of the partnership's assets. Section 751 keeps the hot asset part of that from becoming capital gain. It carves out the part of the price attributable to the partnership's hot assets, its unrealized receivables and inventory, and makes it ordinary income.\n\nUnrealized receivables are more than uncollected bills: they include the §1245 recapture the partnership would have if it sold its depreciable property at FMV. The selling partner's ordinary income is her share of the ordinary income the partnership would recognize on those assets in a sale of everything at FMV.\n\n| Finley's sale | Amount |\n|---|---:|\n| Amount realized (no partnership liabilities) | $150,000 |\n| Outside basis | (60,000) |\n| Total gain | $90,000 |\n| Ordinary: share of §1245 recapture | (32,000) |\n| Ordinary: share of inventory gain | (8,000) |\n| Long-term capital gain | $50,000 |\n\nThe partnership supplies the figures. The $40,000 ordinary part goes on Form 4797, Part II, and only the $50,000 capital part goes on Form 8949. S corporation stock is the contrast: it has no such look-through.\n\nThe answer is $50,000. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
+      "followups": [
+        "Are a cash-method partnership's receivables hot assets too?",
+        "What if Kodiak's assets had no built-in gain?",
+        "Why is §1245 recapture treated as a receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00755.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $150,000 of cash. Kodiak has no liabilities, so nothing is added.\n2. **Compute the total gain.** $150,000 - $60,000 outside basis = $90,000.\n3. **Find Finley's share of hot asset income.** §1245 recapture, an unrealized receivable, $32,000 + inventory gain $8,000 = $40,000.\n4. **Make that part ordinary.** $40,000 of ordinary income, on Form 4797, Part II.\n5. **The rest is capital.** $90,000 - $40,000 = $50,000, long-term because she held the interest seven years, on Form 8949.\n\nAnswer: $50,000.\n\nOn the exam, list every hot asset share the partnership reports, recapture included, before subtracting from the total gain.",
+      "followups": [
+        "What if Finley's outside basis had been $120,000?",
+        "Where does the $40,000 of ordinary income go?",
+        "What if Kodiak held no inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00755.mcq-explain-choices": 2,
+    "MCQ-TCP-00755.mcq-concept": 2,
+    "MCQ-TCP-00755.mcq-steps": 2
+  }
+}

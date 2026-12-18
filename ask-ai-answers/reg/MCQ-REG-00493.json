@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00493",
+  "hash": "17c0da12255f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00493.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Ray is married filing separately and his wife itemizes, so he cannot use the standard deduction, neither the basic amount nor the additional amount for age. The senior deduction requires married taxpayers to file jointly. That leaves his $5,000 of itemized deductions.\n\n**$5,000.** This is the answer. An MFS filer whose spouse itemizes must itemize too, even when the standard deduction would be larger.\n\n**$11,000.** This adds the $6,000 senior deduction: $5,000 + $6,000 = $11,000. Ray is 67, but for 2025 through 2028 married taxpayers must file jointly to claim it, so on a separate return he gets none.\n\n**$16,100.** This takes the basic standard deduction for an MFS filer. A married taxpayer filing separately whose spouse itemizes cannot use the standard deduction at all.\n\n**$17,750.** This takes the standard deduction plus the additional amount for age: $16,100 + $1,650 = $17,750. The additional standard deduction is part of the standard deduction, so Ray loses it along with the basic amount.\n\nRay's $60,000 of AGI and MAGI is there to distract. It would matter for the senior deduction's phase-out only if he could claim the deduction at all.",
+      "followups": [
+        "What if Ray's wife took the standard deduction?",
+        "Who else cannot use the standard deduction?",
+        "What would change if Ray and his wife filed jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00493.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who loses the standard deduction, and what goes with it.\n\nAfter AGI, a taxpayer normally subtracts the **larger** of the standard deduction or itemized deductions, plus any deductions allowed with or without itemizing. Some taxpayers do not get the choice: an MFS filer whose spouse itemizes cannot use the standard deduction, and neither can a nonresident alien or a taxpayer filing a short-year return because of a change in accounting period. A married couple filing separately therefore cannot split the two methods, one spouse itemizing and the other taking the standard deduction.\n\n| Deduction | Available to Ray? | Why |\n|---|---|---|\n| Basic standard deduction ($16,100 MFS) | No | His wife itemizes |\n| Additional standard deduction for age ($1,650) | No | It is part of the standard deduction |\n| Senior deduction ($6,000) | No | Married taxpayers must file jointly |\n| Itemized deductions | Yes | $5,000 |\n\nThe senior deduction is the one candidates expect to survive, because it is allowed whether or not the taxpayer itemizes. That is true, but it has its own filing rule: a married taxpayer must file jointly, so Ray's separate return rules it out. His total deductions from AGI are $5,000. See [Standard Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction).",
+      "followups": [
+        "Which other 2025-2028 deductions require a joint return?",
+        "Can a dependent claim the full standard deduction?",
+        "Would being blind as well give Ray anything more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00493.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the standard deduction.** Ray files MFS and his wife itemizes, so his standard deduction is zero.\n2. **Check the additional amount for age.** It is part of the standard deduction, so it is lost as well.\n3. **Check the senior deduction.** Married taxpayers must file jointly to claim it, so Ray gets none, although he is 67.\n4. **Check the other deductions from AGI.** The stem rules out QBI, tips, overtime, and car loan interest.\n5. **Total.** Itemized deductions of $5,000.\n\nThe answer is $5,000. On the exam, read \"married filing separately\" as a warning: it closes off the standard deduction when the spouse itemizes, and it bars the senior, tips, overtime, and student loan interest deductions outright.",
+      "followups": [
+        "What is Ray's taxable income for 2026?",
+        "What if Ray's itemized deductions were $20,000?",
+        "Could Ray deduct student loan interest on this return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00493.mcq-explain-choices": 1,
+    "MCQ-REG-00493.mcq-concept": 1,
+    "MCQ-REG-00493.mcq-steps": 1
+  }
+}

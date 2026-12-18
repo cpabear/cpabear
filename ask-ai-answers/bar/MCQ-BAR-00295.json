@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00295",
+  "hash": "f15a52603cbb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.00. The waiver lasts only nine months, not more than one year from the balance sheet date, so the whole callable loan is current. The remaining $2,000,000 joins current liabilities: $3,000,000 ÷ ($1,000,000 + $2,000,000) = $3,000,000 ÷ $3,000,000 = 1.00.\n\n**0.80.** This leaves the $600,000 of inventory out of current assets: ($3,000,000 - $600,000) ÷ $3,000,000 = $2,400,000 ÷ $3,000,000. That is the quick ratio. The current ratio includes inventory.\n\n**0.88.** This adds the full $2,400,000 loan to current liabilities that already include its $400,000 current portion: $3,000,000 ÷ ($1,000,000 + $2,400,000) = $3,000,000 ÷ $3,400,000. That counts the $400,000 twice.\n\n**1.00.** This is the answer.\n\n**3.00.** This keeps the $2,000,000 noncurrent because of the waiver: $3,000,000 ÷ $1,000,000. A waiver keeps callable debt noncurrent only if it lasts more than one year from the balance sheet date, and nine months falls short.",
+      "followups": [
+        "What if the waiver had lasted 15 months?",
+        "What is Moon Bear's working capital after reclassification?",
+        "Could a grace period have kept the loan noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the classification rule for callable debt with the current ratio.\n\nA liability is current if the creditor can demand payment within a year. A covenant violation that makes a loan callable gives the lender that right over the whole balance, whatever the original repayment schedule says.\n\nThe rule: if a covenant violation at the balance sheet date makes long-term debt callable, the debt is current unless, before the statements are issued, the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or a grace period will probably cure the violation.\n\nMoon Bear's waiver lasts nine months, which is not more than one year, so the exception does not apply:\n\n| | Without the reclassification | As reported |\n|---|--:|--:|\n| Current assets | $3,000,000 | $3,000,000 |\n| Current liabilities | $1,000,000 | $1,000,000 + $2,000,000 = $3,000,000 |\n| Current ratio | 3.00 | 1.00 |\n\nOnly $2,000,000 moves, because the $400,000 current portion is already in the $1,000,000. The current ratio falls from 3.00 to 1.00, which shows how sharply a covenant breach can cut a borrower's reported liquidity. A waiver of more than one year would have kept the ratio at 3.00. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "followups": [
+        "Why does the original repayment schedule not matter here?",
+        "What else can a lender do after a technical default?",
+        "How could Moon Bear have avoided the breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the waiver.** Nine months from December 31, Year 1, is not more than one year, so the lender can still demand repayment within the year. The whole loan is current.\n2. **Find the amount to reclassify.** The loan is $2,400,000, and $400,000 is already in current liabilities, so $2,000,000 moves.\n3. **Compute current liabilities.** $1,000,000 + $2,000,000 = $3,000,000.\n4. **Keep current assets as they are.** $3,000,000, including the $600,000 of inventory.\n5. **Compute the ratio.** $3,000,000 ÷ $3,000,000 = 1.00.\n\nThe answer is 1.00.\n\nOn the exam, when a breached loan is reclassified, add only the part not already current. The current portion is counted once.",
+      "followups": [
+        "What would the quick ratio be after reclassification?",
+        "What if the waiver were obtained after issuance?",
+        "Why is the $400,000 not added again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00295.mcq-explain-choices": 1,
+    "MCQ-BAR-00295.mcq-concept": 1,
+    "MCQ-BAR-00295.mcq-steps": 1
+  }
+}

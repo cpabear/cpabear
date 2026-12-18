@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01710",
+  "hash": "59106c2b2c04",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01710.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the auditor is not barred from accepting the engagement as an audit. AU-C 210's rule against accepting covers only a limitation that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole.\n\n**It must decline, because the limitation was imposed before acceptance.** This reads the rule as covering every limitation known before acceptance. Timing alone does not trigger it. The limitation must also be one that would force a disclaimer, and this one would lead to a qualified opinion.\n\n**It may accept only if law or regulation requires Bear to have an audit.** This applies the exception without the rule. The law-or-regulation exception lets an auditor accept a limited audit that would otherwise be barred. Since a limitation expected to lead to a qualified opinion is never barred, the exception is not needed.\n\n**It may accept, but it must plan to disclaim an opinion.** This misjudges the possible effects. Receivables are material but only 6% of total assets, so the possible effects are material but not pervasive, and the expected opinion is qualified, not a disclaimer.\n\n**It is not barred from accepting the engagement as an audit.** This is the answer. The limitation would lead to a qualified opinion, which is outside the rule. The auditor may still decline for its own reasons; the point is that AU-C 210 does not forbid acceptance.\n\nIf the auditor accepts and the limitation stays, it follows the usual steps: it asks management to remove the limitation, tells those charged with governance, tries alternative procedures, and qualifies the opinion if those fail.",
+      "followups": [
+        "What if the limitation would have forced a disclaimer?",
+        "What steps follow a limitation imposed after acceptance?",
+        "When may the auditor withdraw from the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01710.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how a scope limitation known before acceptance is handled. The idea: an auditor should not start an audit that it already knows cannot end in an opinion. A limitation that would still allow an opinion, even a qualified one, does not raise that problem.\n\nThe rule, from AU-C 210: if management or those charged with governance impose a limitation in the terms of a proposed audit engagement, and the auditor believes it will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the engagement as an audit, unless law or regulation requires it to. The rule covers only limitations that would force a disclaimer. A limitation that appears after acceptance follows the usual steps: ask management to remove it, tell those charged with governance, try alternative procedures, and then qualify, disclaim, or, where practicable, withdraw.\n\nApplied to Bear: the chief financial officer forbids confirming receivables before the engagement is accepted. Receivables are material but make up only 6% of total assets, so the auditor expects a qualified opinion, not a disclaimer. The rule against acceptance does not apply, and whether to accept is the auditor's own decision. That no law requires the audit matters only for limitations that would force a disclaimer.\n\nThe chapter's section [Limitations Known Before Acceptance](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#limitations-known-before-acceptance) explains the rule and its limits.",
+      "followups": [
+        "Why can't the auditor accept an audit headed for a disclaimer?",
+        "What happens when a limitation arises during the audit?",
+        "When are a limitation's possible effects pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01710.mcq-explain-choices": 2,
+    "MCQ-AUD-01710.mcq-concept": 2
+  }
+}

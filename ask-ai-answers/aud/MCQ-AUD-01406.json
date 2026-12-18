@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01406",
+  "hash": "d8be83073280",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Avoid.\" Panda is leaving the market whose sales through agents create the bribery risk, and exiting the activity that gives rise to a risk is avoidance.\n\n**Accept.** Accepting a risk means taking no action, because the risk is tolerable or any response would cost more than it is worth, like living with small differences in petty cash. Panda judged the risk likely and severe, the opposite of tolerable, and it acted.\n\n**Avoid.** Avoiding a risk means exiting the activity that gives rise to it, such as discontinuing a product line or leaving a market. Panda stops selling in the country, so the agents' sales, and the risk of their bribes, end.\n\n**Reduce.** Reducing a risk means acting to lower its likelihood or impact, usually through control activities, while the activity continues. Panda looked at controls and concluded that none it could afford would bring the risk to an acceptable level, so it did not choose this response.\n\n**Share.** Sharing transfers part of a risk to another party, through insurance, outsourcing, or hedging. Panda has not moved the risk to anyone else; it has removed the activity altogether.\n\n| Response | What management does | Panda's choice? |\n|---|---|---|\n| Accept | Takes no action | No |\n| Avoid | Exits the activity | Yes |\n| Reduce | Lowers likelihood or impact | No |\n| Share | Transfers part of the risk | No |\n\nThe 6% of revenue tells you what avoidance costs Panda, but it does not change the type of response.",
+      "followups": [
+        "When would accepting a risk be the right response?",
+        "Can management combine two responses for one risk?",
+        "How does the reduce response connect to control activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two steps that follow identifying a risk: analyzing it and choosing a response.\n\nThe idea in plain English: not every risk deserves the same treatment. Management sizes each risk up, then decides whether to live with it, walk away from it, shrink it, or hand part of it to someone else.\n\nThe rule: under Principle 7, management analyzes each risk it identifies by estimating how likely it is and how large its impact would be. A risk that is unlikely and small may deserve no action; one that is likely and large calls for a strong response. COSO groups the responses into four kinds:\n\n- **Accept:** take no action, because the risk is tolerable or a response would cost more than it is worth.\n- **Avoid:** exit the activity that gives rise to the risk.\n- **Reduce:** lower the likelihood or impact, usually through control activities.\n- **Share:** transfer part of the risk to another party, as with insurance, outsourcing, or hedging.\n\nApplied to Panda: the bribery risk is both likely and severe, so doing nothing is not an option. Management could not find affordable controls that would bring it to an acceptable level, so it stops selling in the country, ending the activity that creates the risk. That is avoidance.\n\nThe chapter's table of responses, with examples, is in [Analyzing Risks and Choosing a Response](/aud/internal-control/coso-framework#analyzing-risks-and-choosing-a-response).",
+      "followups": [
+        "What type of response is buying a fidelity bond?",
+        "Why might a company accept small petty cash differences?",
+        "How does likelihood and impact analysis set priorities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01406.mcq-explain-choices": 1,
+    "MCQ-AUD-01406.mcq-concept": 1
+  }
+}

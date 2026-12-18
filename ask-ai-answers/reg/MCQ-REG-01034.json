@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01034",
+  "hash": "8bf0c342dc62",
+  "answers": [
+    {
+      "id": "MCQ-REG-01034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,200. A wash sale's disallowed loss is added to the basis of the replacement shares, and the 61-day window includes the 30 days before the sale as well as the 30 days after.\n\n**$1,200.** This subtracts the $4,000 disallowed loss from the $5,200 cost of the new shares. The adjustment goes the other way: the loss is added to basis, so that it is recovered when the replacement shares are sold.\n\n**$5,200.** This is the new shares' cost alone, treating the purchase as outside the wash sale rule because it came before the sale. The rule reaches substantially identical stock bought within 30 days before or after a sale at a loss, and Taylor bought 15 days before.\n\n**$9,000.** This carries over the $9,000 basis of the shares sold, as if the new shares simply stepped into the old ones' place. The replacement shares start from their own cost, $5,200, and the disallowed loss is added to it.\n\n**$9,200.** This is the answer: $5,200 + $4,000.\n\nThe holding period of the shares sold, which began in 2022, also tacks on to the replacement shares. If Taylor later sold them for $6,000, for example, she would have a long-term loss of $9,200 - $6,000 = $3,200.",
+      "followups": [
+        "What if Taylor had bought the new shares 40 days earlier?",
+        "What if she replaced only 50 of the shares?",
+        "Does the wash sale rule apply to a sale at a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis of **stock acquired in a wash sale**. The idea: a taxpayer should not be able to sell stock at a loss, deduct the loss, and still hold the same investment. So the loss is disallowed when substantially identical stock is bought within 30 days before or after the sale. But the loss is only postponed, not destroyed: it moves into the basis of the replacement shares.\n\nThe rule:\n\n- A wash sale occurs when stock is sold at a loss and substantially identical stock is bought within 30 days **before or after** the sale, a 61-day window.\n- The disallowed loss is **added** to the basis of the replacement shares: their cost plus the disallowed loss.\n- The holding period of the shares sold **tacks on** to the replacement shares.\n\nApplied to Taylor: she sold her 2022 shares for $5,000, a $4,000 loss on her $9,000 basis. Fifteen days earlier, she had bought 100 identical shares for $5,200. A purchase before the sale counts as much as one after, so the loss is disallowed. Her basis in the November 20 shares is $5,200 + $4,000 = $9,200, and her holding period for them reaches back to 2022. When she sells them, the deferred $4,000 reduces her gain or adds to her loss.\n\nSee [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "followups": [
+        "What if her IRA had bought the replacement shares?",
+        "Can the wash sale window cross into a new year?",
+        "How is a partial replacement handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01034.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss.** $5,000 - $9,000 = ($4,000).\n2. **Check the window.** The new shares were bought on November 20, 15 days before the December 5 sale, inside the 30 days before. It is a wash sale.\n3. **Disallow the loss.** None of the $4,000 is deductible in 2026.\n4. **Adjust the basis.** $5,200 + $4,000 = $9,200.\n5. **Tack on the holding period.** The new shares' holding period runs from the 2022 purchase.\n\nThe basis is $9,200. On the exam, look for identical purchases on both sides of a loss sale, 30 days each way.",
+      "followups": [
+        "What gain results if Taylor sells the new shares for $10,000?",
+        "Is the deferred loss long-term when she later sells?",
+        "What if she bought the new shares on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01034.mcq-explain-choices": 1,
+    "MCQ-REG-01034.mcq-concept": 1,
+    "MCQ-REG-01034.mcq-steps": 1
+  }
+}

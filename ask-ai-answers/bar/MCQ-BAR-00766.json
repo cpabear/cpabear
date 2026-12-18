@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00766",
+  "hash": "6358595a0ae2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,069: 8% of the whole net investment, the lease receivable of $132,485 plus the unguaranteed residual asset of $18,376, or $150,861.\n\n**$8,535.** This spreads total interest evenly. Total cash expected is $160,000 of payments plus the $25,000 residual, $185,000, so total interest is $185,000 - $150,861 = $34,139, and $34,139 ÷ 4 = $8,535. Interest income follows the effective interest method, so it is highest in Year 1.\n\n**$8,869.** This subtracts the first payment before computing interest: ($150,861 - $40,000) × 8% = $8,869. That treats the payment as made at commencement. Panda pays at the end of each year, so Year 1 interest accrues on the full net investment.\n\n**$10,599.** This earns interest only on the lease receivable: $40,000 × 3.312127 = $132,485, and $132,485 × 8% = $10,599. The unguaranteed residual asset, $25,000 × 0.735030 = $18,376, is part of the net investment too, and it earns interest as it grows toward the $25,000 Kodiak expects to get back.\n\n**$12,069.** This is the answer: $150,861 × 8% = $12,069.\n\nThe $120,000 cost is there to distract. It affected only the selling profit at commencement.",
+      "followups": [
+        "How much of the Year 1 payment reduces the net investment?",
+        "What is the residual asset worth at the end of Year 4?",
+        "What if Panda guaranteed the $25,000 residual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how interest income works when a sales-type lease includes an unguaranteed residual.\n\nThe idea: Kodiak's net investment is two claims, one on Panda's payments and one on the machine that comes back. Both are measured at present value, so both grow with the passage of time. The lease receivable grows by interest and shrinks by each payment; the residual asset just grows, until it reaches the $25,000 Kodiak expects to recover.\n\nThe rule: the net investment in a sales-type lease is the lease receivable plus the unguaranteed residual asset, and the lessor earns interest income on the whole net investment with the effective interest method.\n\n| Part | Calculation | Amount |\n|---|---|--:|\n| Lease receivable | $40,000 × 3.312127 | $132,485 |\n| Unguaranteed residual asset | $25,000 × 0.735030 | 18,376 |\n| Net investment | | $150,861 |\n| Year 1 interest at 8% | $150,861 × 8% | $12,069 |\n\nThe Year 1 entry:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 40,000\nCr. Interest Income[r] 12,069\nCr. Net Investment in Lease[a] 27,931\n```\n\nOver the four years, the residual's share of interest is what carries it from $18,376 to $25,000. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "followups": [
+        "What happens to the residual asset when the machine returns?",
+        "Would a guaranteed residual earn interest the same way?",
+        "What is Year 2 interest income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00766.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the lease receivable.** $40,000 × 3.312127 = $132,485.\n2. **Compute the unguaranteed residual asset.** $25,000 × 0.735030 = $18,376.\n3. **Add for the net investment.** $132,485 + $18,376 = $150,861.\n4. **Check the payment timing.** Payments are at year-end, so nothing reduces the balance before Year 1 interest accrues.\n5. **Compute Year 1 interest.** $150,861 × 8% = $12,069.\n\nThe answer is $12,069.\n\nOn the exam, earn interest on the whole net investment. A residual left out of the base is the most common slip in these questions.",
+      "followups": [
+        "What is the net investment at the end of Year 1?",
+        "How would payments in advance change Year 1 interest?",
+        "Why is cost of goods sold reduced by the residual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00766.mcq-explain-choices": 1,
+    "MCQ-BAR-00766.mcq-concept": 1,
+    "MCQ-BAR-00766.mcq-steps": 1
+  }
+}

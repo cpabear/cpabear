@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00680",
+  "hash": "3f9e17b07962",
+  "answers": [
+    {
+      "id": "MCQ-REG-00680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $164,000. Adjusted taxable income (ATI) is $300,000 - $20,000 + $200,000 = $480,000, and the limit is business interest income plus 30% of ATI: $20,000 + (30% × $480,000) = $20,000 + $144,000 = $164,000.\n\n**$104,000.** This computes ATI after depreciation: 30% × ($300,000 - $20,000) + $20,000 = $84,000 + $20,000. That was the rule for 2022 through 2024. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion, so the $200,000 is added back.\n\n**$144,000.** This is 30% of ATI alone. The limit also allows interest expense up to the business's own business interest income, so the $20,000 is added on top.\n\n**$164,000.** This is the answer: $20,000 + $144,000.\n\n**$250,000.** This deducts all of the interest, as if the small business exemption applied. Grizzly Freight's average annual gross receipts of $40 million exceed the $32 million threshold for 2026, so §163(j) applies.\n\nThe other $250,000 - $164,000 = $86,000 of interest expense is not lost: it carries forward indefinitely.",
+      "followups": [
+        "What if average gross receipts were $30 million?",
+        "How is the $86,000 carryforward used later?",
+        "Why is business interest income removed from ATI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the business interest expense limitation of §163(j).\n\nThe idea: a business may deduct interest expense up to the interest income it earns, plus 30% of a measure of its operating earnings. Interest beyond that is not lost but waits for a later year.\n\n$$\n\\text{Limit} = \\text{Business interest income} + 30\\% \\times \\text{ATI}\n$$\n\nATI starts with taxable income figured before business interest expense, removes business interest income (which the formula counts separately), and, for tax years beginning after 2024, adds back depreciation, amortization, and depletion, a measure much like EBITDA. Disallowed interest carries forward indefinitely, and for a sole proprietorship the limit applies at the owner level.\n\nMost sole proprietorships never reach this computation. A business whose average annual gross receipts for the prior three years do not exceed $32 million for 2026 is exempt. Grizzly Freight's $40 million puts it over.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before business interest expense | $300,000 |\n| Less: business interest income | (20,000) |\n| Add: depreciation | 200,000 |\n| ATI | $480,000 |\n| 30% of ATI | 144,000 |\n| Add: business interest income | 20,000 |\n| Deductible business interest | $164,000 |\n\nSee [Business Interest Expense Limitation](/reg/taxation-of-entities/sole-proprietorship#business-interest-expense-limitation).",
+      "followups": [
+        "What was ATI before 2025?",
+        "What threshold applies for 2027?",
+        "Is the limit figured for the business or the owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00680.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the exemption.** Average gross receipts of $40 million exceed the $32 million threshold for 2026, so §163(j) applies.\n2. **Start ATI.** Taxable income before business interest expense: $300,000.\n3. **Remove business interest income.** $300,000 - $20,000 = $280,000.\n4. **Add back depreciation.** For tax years beginning after 2024: $280,000 + $200,000 = $480,000.\n5. **Take 30% of ATI.** 30% × $480,000 = $144,000.\n6. **Add business interest income.** $144,000 + $20,000 = $164,000.\n7. **Compare with the expense.** $250,000 exceeds the limit, so Derek deducts $164,000 and carries $86,000 forward.\n\nOn the exam, check the year: the depreciation add-back applies for tax years beginning after 2024, so a 2026 question adds it back.",
+      "followups": [
+        "What if the interest expense were only $150,000?",
+        "What if Grizzly Freight had no business interest income?",
+        "What if depreciation were $100,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00680.mcq-explain-choices": 1,
+    "MCQ-REG-00680.mcq-concept": 1,
+    "MCQ-REG-00680.mcq-steps": 1
+  }
+}

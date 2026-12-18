@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00058",
+  "hash": "3c1df692d50f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a parallel test. It is the only test that brings the system up at the recovery site with current data while production keeps running.\n\n**A tabletop exercise.** The team walks through a scenario in a meeting. That checks whether people know the plan and their roles, but no system is started anywhere, so it gives no evidence that the recovery site can run order processing.\n\n**A simulation.** A simulation goes a step further, rehearsing the response to a staged scenario, but it still stops short of processing current data at the recovery site. Management wants proof that the technology works, not just the people.\n\n**A parallel test.** This is the answer. The recovery site is brought up with current data and runs alongside production, so Bear sees the site actually process orders while customer orders keep flowing through the production system.\n\n**A full interruption test.** This is the most realistic test, because it actually switches processing to the recovery site. But switching over stops production processing, and if the switch fails, Bear has a real outage. Management has ruled out any interruption to orders, so this test goes too far.\n\nThe four tests run from least to most realistic, and also from least to most disruptive. Bear needs the point on that scale where real evidence begins but disruption has not.",
+      "followups": [
+        "What risk does a full interruption test carry?",
+        "What else should a plan review check besides testing?",
+        "Does the disaster recovery plan sit inside the continuity plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four ways to test a disaster recovery plan, and how they trade realism against disruption.\n\nThe idea: a plan that has never been tested gives false comfort, and exam scenarios often feature a well-written plan that fails the first time it is used. But testing has a cost. The more realistic the test, the more it risks disturbing the business the plan protects.\n\n| Test | What happens | What it shows | Stops production? |\n|---|---|---|---|\n| Tabletop exercise | Walk through a scenario in a meeting | People know the plan | No |\n| Simulation | Rehearse the response to a staged scenario | People know the plan, under staged conditions | No |\n| Parallel test | Bring up the recovery site with current data while production keeps running | The technology works | No |\n| Full interruption test | Actually switch processing to the recovery site | The organization can run on the recovery site alone | Yes |\n\nBear has two goals. It wants evidence that the recovery site can run the order processing system with current data, which rules out the tabletop exercise and the simulation, since neither processes current data at the site. And it wants orders to keep flowing through production, which rules out the full interruption test.\n\nThe parallel test is the only one that meets both: the recovery site runs on current data, and production carries on beside it. See [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).",
+      "followups": [
+        "Why does an untested plan give false comfort?",
+        "What should a recovery plan say about communication?",
+        "When is a full interruption test worth its risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00058.mcq-explain-choices": 1,
+    "MCQ-ISC-00058.mcq-concept": 1,
+    "MCQ-ISC-00058.mcq-remember": 1
+  }
+}

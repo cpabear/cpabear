@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00743",
+  "hash": "ad9d533245d3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,535. The promise was recorded at its present value in Year 1, and the Year 2 accretion of the discount, $90,703 × 5%, is reported as contribution revenue.\n\n**$0.** This reports the accretion of the discount as interest income rather than contribution revenue. For a promise to give, the accretion is additional contribution revenue, so Year 2 does have contribution revenue from this promise.\n\n**$4,535.** This is the answer. Bruin recorded the promise at $100,000 × 0.907029 = $90,703 on December 31, Year 1, two periods before payment. During Year 2 the discount accretes at 5% of that carrying amount: $90,703 × 5% = $4,535. As a check, the carrying amount at the end of Year 2 is $100,000 × 0.952381 = $95,238, and $95,238 - $90,703 = $4,535.\n\n**$4,762.** This applies 5% to the carrying amount at the end of Year 2: $95,238 × 5% = $4,762. That is the accretion for Year 3. Year 2's accretion is based on the $90,703 carried at the start of Year 2.\n\n**$5,000.** This applies 5% to the $100,000 face amount. Accretion is based on the present value carried for the promise, which starts below face.\n\nThe Year 1 revenue of $90,703 was with donor restrictions, because the cash is due in a later period and the promise carries an implied time restriction.",
+      "followups": [
+        "What contribution revenue does Bruin report in Year 3?",
+        "Why is accretion contribution revenue, not interest?",
+        "What entry records the Year 2 accretion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP measures a pledge due in more than one year and what happens to the discount over time.\n\nThe idea: $100,000 to be received two years from now is worth less than $100,000 today. So an unconditional pledge due in more than one year is recorded at the present value of the expected cash flows. As the due date approaches, the receivable grows toward face value, and that growth is reported each year.\n\nThe rule: the discount is accreted, and the accretion is reported as additional **contribution revenue**, not interest income. Bruin lent nothing, so there is no interest. The whole $100,000 is a gift; part of it is recognized when promised and the rest as time passes.\n\n| Period | Computation | Contribution revenue | Receivable at period end |\n|---|---|---:|---:|\n| Year 1 | $100,000 × 0.907029 | $90,703 | $90,703 |\n| Year 2 | $90,703 × 5% | 4,535 | 95,238 |\n| Year 3 | $95,238 × 5% | 4,762 | 100,000 |\n\nBecause the cash is due in a later period, the promise carries an implied time restriction, and the Year 1 revenue is with donor restrictions. Year 2's contribution revenue from the promise is $4,535. See [Unconditional Promises to Give (Pledges)](/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges).",
+      "followups": [
+        "Are pledges due within one year discounted too?",
+        "When is the time restriction on this pledge released?",
+        "What if Bruin expected to collect only 90%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00743.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the periods.** The promise was made December 31, Year 1, and the cash is due December 31, Year 3: two periods.\n2. **Find the initial present value.** $100,000 × 0.907029 = $90,703. This was Year 1 contribution revenue.\n3. **Compute Year 2 accretion.** Apply the rate to the carrying amount at the start of Year 2: $90,703 × 5% = $4,535.\n4. **Check with the one-period factor.** At the end of Year 2, one period remains: $100,000 × 0.952381 = $95,238, and $95,238 - $90,703 = $4,535.\n5. **Classify the accretion.** It is additional contribution revenue, not interest income.\n\nYear 2 contribution revenue from this promise is $4,535.\n\nOn the exam, the second present value factor often gives you a check, or a trap. Accretion for a year is based on the balance at the start of that year.",
+      "followups": [
+        "How would a 6% discount rate change the answer?",
+        "What if the promise were due in three years instead?",
+        "How is the accretion classified between net asset classes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00743.mcq-explain-choices": 1,
+    "MCQ-FAR-00743.mcq-concept": 1,
+    "MCQ-FAR-00743.mcq-steps": 1
+  }
+}

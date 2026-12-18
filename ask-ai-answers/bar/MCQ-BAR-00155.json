@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00155",
+  "hash": "7de133f41f22",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500 unfavorable. When variable overhead is applied on labor hours, both efficiency variances count the same extra hours, each priced at its own standard rate.\n\n**$500 unfavorable.** This nets the rate variance against the efficiency variance first: ($3,600 - $2,400) ÷ $24 = 50 hours, and 50 × $10 = $500. The rate variance reflects the wage paid per hour, not the number of hours, so it does not drive overhead.\n\n**$1,500 unfavorable.** This is the answer. The labor efficiency variance shows $3,600 ÷ $24 = 150 extra hours. Overhead applied on labor hours charges those hours at $10 each: 150 × $10 = $1,500 unfavorable.\n\n**$3,000 unfavorable.** This charges each extra hour with $20 of overhead, the overhead for a whole bed (2 hours × $10): 150 × $20. The overhead rate is $10 per labor hour, and the extra hours are already counted in hours, not beds.\n\n**$3,600 unfavorable.** This copies the dollar amount of the labor efficiency variance. The two variances count the same 150 hours but price them at different rates, $24 for labor and $10 for overhead.\n\nThe $2,400 favorable rate variance is there to distract. A cheaper hour still drives a full hour of overhead.",
+      "followups": [
+        "What does the $2,400 favorable rate variance tell me?",
+        "What would the overhead spending variance need?",
+        "What if overhead were applied on machine hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the link between labor efficiency and variable overhead efficiency.\n\nWhen variable overhead is applied on direct labor hours, the standard assumes each labor hour drives a set amount of overhead. So any hour worked beyond the standard brings overhead with it, and both efficiency variances measure the same extra hours:\n\n- **Labor efficiency variance** = (AH - SH allowed) × standard wage rate.\n- **Variable overhead efficiency variance** = (AH - SH allowed) × standard variable overhead rate.\n\nOnly the price per hour differs. That makes the conversion simple: divide the labor variance by the wage rate to get hours, then multiply by the overhead rate.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Extra hours | $3,600 ÷ $24 | 150 hours |\n| Variable overhead efficiency | 150 × $10 | $1,500 U |\n\nThe labor rate variance plays no part. It measures paying a different wage per hour, and overhead does not depend on what the crews were paid, only on how long they worked. Despite its name, the overhead efficiency variance says nothing about how efficiently overhead itself was used; it is the overhead the extra hours are assumed to drive. See [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "followups": [
+        "What does the overhead spending variance capture instead?",
+        "Why doesn't the rate variance affect overhead?",
+        "Why isn't the 2-hour standard per bed needed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00155.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the labor efficiency variance to hours.** $3,600 ÷ $24 standard wage = 150 hours. It is unfavorable, so these are hours beyond the standard.\n2. **Set aside the rate variance.** It measures the wage per hour, not the number of hours.\n3. **Price the extra hours at the overhead rate.** 150 × $10 = $1,500.\n4. **Label it.** More hours than standard means unfavorable.\n\nThe answer is $1,500 unfavorable.\n\nOn the exam, when labor and variable overhead share a base, the two efficiency variances stand in the ratio of their rates: $1,500 ÷ $3,600 = $10 ÷ $24.",
+      "followups": [
+        "What if overhead were applied at $12 per labor hour?",
+        "What if the labor efficiency variance were favorable?",
+        "What is the total labor variance for August?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00155.mcq-explain-choices": 1,
+    "MCQ-BAR-00155.mcq-concept": 1,
+    "MCQ-BAR-00155.mcq-steps": 1
+  }
+}

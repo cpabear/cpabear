@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00799",
+  "hash": "f3162ad636c9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is August 1, 2027. The estate's distribution replaces one shareholder with three, taking Bear from 99 shareholders to 101, and an election ends on the date of the disqualifying event, when the C corporation year begins.\n\n**January 1, 2027.** This reaches back to the start of the year, as a valid revocation filed by the 15th day of the 3rd month does. Nothing here is a revocation. A failure of an eligibility requirement ends the election on the day it occurs, not at the start of the year.\n\n**March 1, 2027.** This treats Jamie's death, or her estate as a shareholder, as disqualifying. An estate is an eligible shareholder and counts as one, so it simply takes Jamie's place, and Bear still has 99 shareholders.\n\n**July 31, 2027.** This is the last day of Bear's S short year, not the first day of its C year. The S year ends the day before the disqualifying event, and the C year begins on the date of the event itself.\n\n**August 1, 2027.** This is the answer. On that date the estate distributes Jamie's shares to three friends, none related to another or already a shareholder, so the count rises from 99 to 99 - 1 + 3 = 101. That breaks the 100-shareholder limit, and the election terminates that day.\n\nBear's 2027 splits into an S short year (January 1 through July 31) and a C short year (August 1 through December 31), and it generally cannot elect S status again for five years without IRS consent.",
+      "followups": [
+        "What if two of the friends were sisters?",
+        "Could the IRS waive this as an inadvertent termination?",
+        "How is Bear's 2027 income split between the short years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S election ends when the corporation stops meeting an eligibility requirement, and how to count shareholders as stock changes hands.\n\n**Ceasing to be eligible.** A corporation must meet every eligibility requirement every day: eligible shareholders only, no more than 100 of them, and one class of stock. If it fails any one, the election ends on the **date of the disqualifying event**. The S year ends the day before, and a C corporation year begins that day. No filing or vote is involved, unlike a revocation.\n\n**Counting shareholders.** An estate is an eligible shareholder that counts as one. Unrelated individuals count one each. Members of one family would count as one, but the stem rules that out.\n\n| Date | Event | Shareholders | Eligible? |\n|---|---|---:|---|\n| January 1 | Starting position | 99 | Yes |\n| March 1 | Jamie dies; her estate takes her shares | 99 | Yes |\n| August 1 | Estate distributes to three unrelated friends | 101 | No |\n\nJamie's death changes nothing, because the estate steps into her place. The August 1 distribution turns one shareholder into three, so the count passes 100, and the election ends that day. Bear's C corporation year begins August 1, 2027. See [2. Ceasing to be eligible](/reg/taxation-of-entities/s-corporation#2-ceasing-to-be-eligible).",
+      "followups": [
+        "What if one friend were a nonresident alien?",
+        "How long must Bear wait to elect S status again?",
+        "Does a disqualifying event let shareholders close the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00799.mcq-explain-choices": 1,
+    "MCQ-REG-00799.mcq-concept": 1,
+    "MCQ-REG-00799.mcq-remember": 1
+  }
+}

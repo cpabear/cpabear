@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01254",
+  "hash": "7d99ff0f4803",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes, if the firm discloses the commission to Ursa.\" The commission ban reaches only attest clients of certain kinds; for every other client, a commission is allowed as long as the member discloses it.\n\n**No, because the firm prepares Ursa's tax returns.** This borrows a rule from the wrong place. Tax returns matter under the Contingent Fees Rule, which bans contingent fees for preparing an original or amended tax return or a refund claim for any client. The commission rule turns on attest services, and tax preparation is not one of them.\n\n**Yes, if the firm discloses the commission.** This is the answer. Ursa receives no audit, review, compilation, or examination from the firm, so the prohibition does not apply. The rule's one condition for a permitted commission is disclosure to the client.\n\n**Yes, and the firm need not tell Ursa.** This gets the permission right but drops the condition. Every commission the rule allows must be disclosed to the client, so the firm has to tell Ursa about the $3,000.\n\n**No, because a member may never accept a commission.** This overstates the rule. Commissions are prohibited only for clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure.\n\nThe software's $30,000 price is a distractor: the size of the purchase does not change the analysis.\n\n| Client | Commission | Contingent fee |\n|---|---|---|\n| Audit, review, or similar attest client | Prohibited | Prohibited |\n| Other client, such as tax only | Allowed if disclosed | Allowed, except for tax returns and refund claims |",
+      "followups": [
+        "What if the firm also reviewed Ursa's financial statements?",
+        "How is a referral fee different from a commission?",
+        "Could the firm charge Ursa a fee based on its tax refund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Commissions and Referral Fees Rule, and in particular which clients its ban covers.\n\nThe idea: an auditor who earns money when a client buys someone else's product has a stake in the client's purchases, which sits badly with judging that client's financial statements objectively. So the Code bans commissions where independence matters and elsewhere requires only openness.\n\nThe rule: a member may not accept a commission involving a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The ban covers the engagement and the period its financial statements cover. For any other client, a commission is permitted, but the member must disclose it to the client.\n\nApplied here: the firm only prepares Ursa's income tax returns. Ursa is not an attest client of any of the listed kinds, so the $3,000 commission from the software vendor is permitted once the firm tells Ursa about it. The tax work does not trigger the ban. Tax returns matter only under the Contingent Fees Rule, which bars contingent fees for preparing original or amended returns and refund claims for every client.\n\nThe chapter's table of the Part 1 rules, and the paragraph after it on how the fee rules turn on the kind of client, are in [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
+      "followups": [
+        "When does a compilation client fall under the commission ban?",
+        "Why are contingent fees on tax returns banned for everyone?",
+        "Does the ban cover the period the statements cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01254.mcq-explain-choices": 1,
+    "MCQ-AUD-01254.mcq-concept": 1
+  }
+}

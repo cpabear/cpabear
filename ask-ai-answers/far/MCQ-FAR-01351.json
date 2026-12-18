@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01351",
+  "hash": "0bb783350731",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. The February bankruptcy was recognized in the original statements, and reissued statements do not recognize events after the original statements were available to be issued unless GAAP or a regulator requires it.\n\n**$40,000.** This keeps Kodiak's year-end estimate and ignores the February bankruptcy. The customer's difficulties existed at year-end, and the bankruptcy came before March 1, Year 2, so it was a recognized subsequent event in the original statements. The reissued statements start from those statements, adjustment included.\n\n**$60,000.** This uses the trustee's 30% recovery as the allowance: $200,000 × 30% = $60,000. That is the amount Kodiak expects to collect. The allowance covers the part it does not expect to collect: $200,000 × 70% = $140,000.\n\n**$100,000.** This updates the allowance for the trustee's July estimate: $200,000 × 50% = $100,000. The July news came after the original statements were available to be issued, and no GAAP or regulatory requirement calls for adjusting the reissued statements, so they do not reflect it.\n\n**$140,000.** This is the answer. The February bankruptcy set the allowance at $200,000 × (100% - 30%) = $140,000 in the original statements, and the reissued statements keep that amount.\n\n| Event | Date | Inside the original window? | Effect on the reissued balance sheet |\n|---|---|---|---|\n| Bankruptcy, 30% recovery | February 10, Year 2 | Yes, before March 1 | Recognized: allowance $140,000 |\n| Recovery estimate raised to 50% | July, Year 2 | No | Not recognized |",
+      "followups": [
+        "When does Kodiak record the better July estimate?",
+        "What dates must Kodiak disclose if it revised these statements?",
+        "What if a regulator required the July update?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reissued financial statements. Statements are sometimes issued again after their first release, for example in an offering document. By then more has happened, and it is tempting to update the old statements with the new facts.\n\nThe rule from ASC 855: in reissued statements, an entity does not recognize events that occurred between the original issuance date (or available-to-be-issued date) and the reissuance date, unless GAAP or regulatory requirements call for the adjustment. Events inside the original window keep the treatment they had in the original statements.\n\nApplied to Kodiak, the March 1, Year 2, available-to-be-issued date divides the events:\n\n- **February 10, Year 2:** the customer, whose difficulties began in Year 1, filed for bankruptcy with an expected 30% recovery. This was a recognized subsequent event in the original statements, and the allowance rose from $40,000 to $200,000 × 70% = $140,000.\n- **July, Year 2:** the trustee raised the expected recovery to 50%. This came after March 1, so the reissued statements in October do not recognize it, and Kodiak reflects the change in Year 2.\n\nThe reissued balance sheet reports a $140,000 allowance. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements) for the rule and the related disclosures.",
+      "followups": [
+        "Are corrected statements a kind of reissued statements?",
+        "What if the bankruptcy had come after March 1?",
+        "What dates would revised statements disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01351.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark the original window.** Kodiak is not an SEC filer, so its original evaluation period ended on March 1, Year 2, when the statements were available to be issued.\n2. **Treat the February bankruptcy.** It came before March 1 and confirmed a Year 1 condition, so it was recognized: $200,000 × (100% - 30%) = $140,000 allowance.\n3. **Treat the July estimate.** It came after March 1. Reissued statements do not recognize it, since no GAAP or regulatory requirement calls for it.\n4. **Report the reissued amount.** The allowance stays at $140,000.\n\nThe answer is $140,000. Exam habit: for reissued statements, ask whether each event fell inside the original window, not the reissuance window.",
+      "followups": [
+        "In which period does the July change appear?",
+        "What if Kodiak were an SEC filer?",
+        "What if the bankruptcy had been filed on March 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01351.mcq-explain-choices": 1,
+    "MCQ-FAR-01351.mcq-concept": 1,
+    "MCQ-FAR-01351.mcq-steps": 1
+  }
+}

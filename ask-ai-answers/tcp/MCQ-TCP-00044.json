@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00044",
+  "hash": "9ea03cc469c0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,500. Appreciated property given to a private nonoperating foundation is generally deductible only at basis, but publicly traded stock qualifies for an FMV exception that land does not.\n\n**$37,500.** This deducts both assets at basis: $15,000 + $25,000 - $2,500. The Polar Inc. stock trades on a national exchange, so it is qualified appreciated stock, deductible at FMV even when given to a private foundation.\n\n**$62,500.** This reverses the rules, deducting the stock at its $15,000 basis and the land at its $50,000 value: $15,000 + $50,000 - $2,500. The exception for qualified appreciated stock reaches only stock with readily available market quotations, never land.\n\n**$67,500.** This is the answer. The stock at $45,000 FMV plus the land at $25,000 basis is $70,000, within the 20% of AGI limit for capital gain property given to a private foundation (20% × $500,000 = $100,000). The 0.5% floor, 0.5% × $500,000 = $2,500, leaves $70,000 - $2,500 = $67,500.\n\n**$92,500.** This deducts both assets at FMV, the rule for public charities: $45,000 + $50,000 - $2,500. For a private nonoperating foundation, appreciated long-term property other than qualified appreciated stock is deductible only at basis.\n\nThe stem's note that Taylor's taxable income is well below the 37% bracket is there to rule out the 2/37 limit.",
+      "followups": [
+        "What if Taylor gave the land to a public charity instead?",
+        "What if Polar Inc. were a closely held company?",
+        "What if Taylor's family had given foundations over 10% of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how gifts to a private nonoperating foundation are deducted, and the exception for qualified appreciated stock.\n\nThe idea: many wealthy clients give through a family foundation, and the law treats those gifts less favorably than gifts to a public charity in two ways. The AGI limits are lower, 30% for cash and 20% for capital gain property. And appreciated long-term property is generally deductible only at basis, so the appreciation is never deducted.\n\nThe exception is **qualified appreciated stock**: long-term capital gain stock with market quotations readily available on an established securities market. It keeps the FMV deduction, as long as the donor and family have not given private foundations more than 10% of the company's stock. Land, closely held stock, and art get no such exception.\n\n| Taylor's gifts | Qualified appreciated stock? | Deduction |\n|---|---|---:|\n| Polar Inc. stock, exchange-traded, held 6 years | Yes, at FMV | $45,000 |\n| Land, held 10 years | No, at basis | 25,000 |\n| Total, within the 20% limit of $100,000 | | $70,000 |\n| 0.5% floor: 0.5% × $500,000 | | (2,500) |\n| Deduction | | $67,500 |\n\nThe planning rule follows: fund a family foundation with publicly traded stock, and give other appreciated property, such as this land, to public charities, where it is deductible at FMV. See [Gifts to Private Foundations](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations).",
+      "followups": [
+        "What AGI limit applies to cash given to the foundation?",
+        "How long can an excess foundation gift carry forward?",
+        "Does art given to a foundation get the stock exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the donee.** A private nonoperating foundation: appreciated long-term property is deductible at basis, except qualified appreciated stock.\n2. **Measure the stock.** Traded on a national exchange and held 6 years: qualified appreciated stock, at FMV, $45,000.\n3. **Measure the land.** Not stock, so no exception: basis, $25,000.\n4. **Total.** $45,000 + $25,000 = $70,000.\n5. **Check the 20% limit.** 20% × $500,000 = $100,000, and $70,000 is within it.\n6. **Apply the 0.5% floor.** 0.5% × $500,000 = $2,500, and $70,000 - $2,500 = $67,500.\n\nAnswer: $67,500.\n\nWhen the donee is a private foundation, sort the assets into publicly traded stock and everything else before you measure anything.",
+      "followups": [
+        "What if the Polar Inc. stock had been held 8 months?",
+        "What if the land were worth less than its basis?",
+        "How would a $70,000 cash gift be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00044.mcq-explain-choices": 1,
+    "MCQ-TCP-00044.mcq-concept": 1,
+    "MCQ-TCP-00044.mcq-steps": 1
+  }
+}

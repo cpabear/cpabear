@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00510",
+  "hash": "4ab1c9550a3e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000; $0. A capital interest received for services is ordinary income at its value, and a profits interest that meets the safe harbor is not taxed when received.\n\n**$0; $0.** This treats both interests as tax-free, as if §721 covered them. A partnership interest received for services is not a contribution of property, so §721 does not apply. Only the profits interest escapes tax on receipt; Kim's capital interest is ordinary income.\n\n**$0; $15,000.** This reverses the two rules. Kim's capital interest is the one taxed at its value, and Riley's profits interest, which meets the safe harbor, is not taxed on receipt even though an appraiser put a value on it.\n\n**$48,000; $0.** This is the answer. The partnership's capital is $120,000 + $120,000 = $240,000. If Grizzly liquidated right after formation, Kim's 20% capital interest would receive 20% × $240,000 = $48,000, so she has $48,000 of ordinary income. Riley's interest would receive nothing in that liquidation, and it meets the safe harbor, so he reports nothing now and is taxed on his share of profits as they are earned.\n\n**$48,000; $15,000.** Kim's amount is right, but Riley's is not. A profits interest that meets the safe harbor is not taxed on receipt, whatever an appraisal says it is worth.\n\nThe $15,000 appraisal is there to distract: the safe harbor makes the profits interest's value irrelevant when it is received.",
+      "followups": [
+        "How will Riley be taxed on future profits?",
+        "What if Kim's interest were 10% of capital?",
+        "Does a corporation treat stock for services the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner is taxed on an interest received for services rather than property.\n\nSection 721 makes contributions of property tax-free. Services are not property, so an interest received for them is compensation, and the question is what that interest is worth. The test is a hypothetical liquidation: what would the partner receive if the partnership sold its assets at value and liquidated right after the interest was granted?\n\n| Kind of interest | Immediate liquidation would pay | Tax on receipt |\n|---|---|---|\n| Capital interest | A share of existing capital | Ordinary income equal to that share's FMV |\n| Profits interest | Nothing; it shares only in future profits and appreciation | Generally none, if it meets the safe harbor |\n\nGrizzly starts with $240,000 of capital from Alex and Dana. Kim's 20% interest in capital and profits would receive 20% × $240,000 = $48,000 in an immediate liquidation, so she has $48,000 of ordinary income. Riley's 10% interest is in future profits only, so it would receive nothing, and because it meets the safe harbor, he reports nothing now. He is taxed on his share of Grizzly's profits as they are earned. In a corporation, stock received for services is ordinary income at its FMV, with no profits interest exception. See [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
+      "followups": [
+        "Why isn't a services partner covered by §721?",
+        "What if Riley's interest included a share of capital?",
+        "Do service shares count toward §351 control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each interest.** Kim's is a capital interest (20% of capital and profits). Riley's is a profits interest (10% of future profits only) that meets the safe harbor.\n2. **Find the capital at formation.** $120,000 + $120,000 = $240,000.\n3. **Value Kim's interest by an immediate liquidation.** 20% × $240,000 = $48,000 of ordinary income.\n4. **Apply the safe harbor to Riley.** A profits interest would receive nothing in an immediate liquidation and is not taxed on receipt: $0.\n5. **Set aside the appraisal.** The $15,000 value does not change the safe harbor result.\n\nAnswer: $48,000; $0.\n\nOn the exam, the words \"interest in future profits only\" are the signal for the profits interest rule. \"Capital and profits\" means the partner shares in existing capital and is taxed on it now.",
+      "followups": [
+        "Why is a profits interest worth nothing in liquidation?",
+        "What if Alex had contributed $180,000 instead?",
+        "Why does the $15,000 appraisal not matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00510.mcq-explain-choices": 1,
+    "MCQ-TCP-00510.mcq-concept": 1,
+    "MCQ-TCP-00510.mcq-steps": 1
+  }
+}

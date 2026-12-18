@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00843",
+  "hash": "e4cd60e26b0a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,780. Under the annualized income installment method, each installment is a cumulative percentage of the tax on annualized income through that period (22.5%, 45%, 67.5%, then 90%), less the installments already required, and the taxpayer pays the lesser of that amount or the regular installment.\n\n**$2,700.** This annualizes the income through May with a factor of 2: $30,000 × 2 = $60,000, tax of $12,000, 45% of it $5,400, less $2,700 leaves $2,700. A factor of 2 fits 6 months. The second period covers 5 months, January through May, so the factor is 2.4.\n\n**$3,240.** This takes 22.5% of the second period's annualized tax: 22.5% × $14,400 = $3,240. The percentages are cumulative. The second installment is 45% of the annualized tax, less the $2,700 already required.\n\n**$3,780.** This is the answer. Annualized income is $30,000 × 2.4 = $72,000, the tax is $14,400, and 45% × $14,400 = $6,480. Subtract the $2,700 first installment to get $3,780. That is less than the regular June installment, so it is what Blake must pay.\n\n**$6,480.** This takes 45% of the annualized tax but stops before subtracting the first installment. The 45% covers the first two installments together, so the $2,700 already required comes off.\n\n| Installment | Months | Factor | Percentage |\n|---|---|---|---|\n| April 15 | 3 | 4 | 22.5% |\n| June 15 | 5 | 2.4 | 45% |\n| September 15 | 8 | 1.5 | 67.5% |\n| January 15 | 12 | 1 | 90% |",
+      "followups": [
+        "What is the regular June installment after the April shortfall?",
+        "How would the standard deduction change the computation?",
+        "When does the annualized method stop helping Blake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annualized income installment method, which lets a taxpayer whose income arrives late in the year pay smaller early installments.\n\nThe idea: the regular installments are 25% of the required annual payment each, as if income came in evenly. When most income arrives late, that rule front-loads the tax. The annualized method bases each installment on the income actually earned before its due date.\n\nThe rule (Form 2210, Schedule AI): for each installment, annualize the income for the months before the due date, 3, 5, 8, and 12 months, with factors of 4, 2.4, 1.5, and 1. Figure the tax on the annualized income, multiply by 22.5%, 45%, 67.5%, and 90%, and subtract the installments already required. Each required installment is the lesser of that amount or the regular installment, and any shortfall is added to the next regular installment.\n\nFor Blake: the first period's annualized tax is 20% × $60,000 = $12,000, so the first installment is 22.5% × $12,000 = $2,700. Through May, annualized income is $30,000 × 2.4 = $72,000, the tax is $14,400, and 45% of it is $6,480. Less the $2,700 already required, the June installment is $3,780, well below the $21,300 regular installment (the $12,000 plus the $9,300 not required in April).\n\nSee [The Annualized Income Installment Method](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#the-annualized-income-installment-method).",
+      "followups": [
+        "What happens to the amounts not required in June?",
+        "Does the annualized tax include self-employment tax?",
+        "How does the standard deduction enter the annualization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00843.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Figure the first installment.** Annualize January to March: $15,000 × 4 = $60,000. Tax: 20% × $60,000 = $12,000. Installment: 22.5% × $12,000 = $2,700, less than the $12,000 regular installment, so $2,700 is required.\n2. **Annualize through May.** Five months, factor 2.4: $30,000 × 2.4 = $72,000.\n3. **Figure the tax on it.** 20% × $72,000 = $14,400.\n4. **Apply the cumulative percentage.** 45% × $14,400 = $6,480.\n5. **Subtract the installment already required.** $6,480 - $2,700 = $3,780.\n6. **Compare with the regular installment.** $12,000 + ($12,000 - $2,700) = $21,300. The lesser is $3,780.\n\nBlake's June 15 installment is $3,780. On the exam, write out the month counts, factors, and percentages before computing.",
+      "followups": [
+        "What would Blake's September installment be?",
+        "What if Blake took the standard deduction?",
+        "Why does the method help only while income lags?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00843.mcq-explain-choices": 1,
+    "MCQ-TCP-00843.mcq-concept": 1,
+    "MCQ-TCP-00843.mcq-steps": 1
+  }
+}

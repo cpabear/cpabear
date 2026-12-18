@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00051",
+  "hash": "df4319866981",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a check digit in the customer account numbers. A check digit is computed by formula from the other digits, so transposing two digits almost always produces a number that fails the formula and is rejected at entry.\n\n**A validity check against the customer master file.** A validity check confirms only that a number exists in the file. The transposed number belonged to another customer, so it was in the master file and passed.\n\n**A completeness check on the required fields.** Every required field was filled in. The account number was wrong, not missing.\n\n**A batch total of the dollar amounts deposited.** The amount was keyed correctly, so a dollar total would agree. It checks how much was received, not which account received it.\n\n**A check digit in the customer account numbers.** This is the answer. The check digit is built into every account number when the number is assigned. When the clerk keys a number, the system recomputes the check digit from the other digits and compares it with the one keyed. Rearranged digits no longer satisfy the formula, so the entry is rejected before the payment lands in the wrong account.\n\nThe 4,000 active customers and the same-day deposits are there to distract. Neither changes which control catches a transposed number: what matters is that the wrong number happened to be another customer's valid one.",
+      "followups": [
+        "Would a hash total of account numbers catch this?",
+        "Where else are check digits commonly used?",
+        "Which process applies payments to customer accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a check digit and a validity check, two input controls on identification numbers that catch different errors.\n\nA **validity check** compares an entry with a list of valid values: the customer ID must exist in the customer master file. It answers \"Is this a real number?\"\n\nA **check digit** is an extra digit computed by formula from the other digits of an identification number, assigned when the number is created. At entry, the system recomputes it from the digits keyed and compares. It answers \"Was this number typed correctly?\" The chapter's example is validating the last digit of a bank routing number.\n\n| Control | Question it answers | Bear's transposed number |\n|---|---|---|\n| Validity check | Does this number exist in the master file? | Yes, it is another customer's, so it passes |\n| Check digit | Do the digits satisfy the formula? | Almost always no, so it is rejected |\n\nBear's clerk keys account numbers from remittance advices in the cash collections process, where applying each payment to the right customer is the whole point. A transposed number that happens to belong to another customer passes the validity check, and the completeness check and the dollar total test other things entirely. A check digit catches the transposition itself, because the rearranged digits no longer satisfy the formula. That is why it is the control most likely to have caught the error at entry. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "followups": [
+        "What kind of typo would a validity check catch?",
+        "Is a check digit an input or a processing control?",
+        "Can a check digit catch a wrong payment amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00051.mcq-explain-choices": 1,
+    "MCQ-ISC-00051.mcq-concept": 1,
+    "MCQ-ISC-00051.mcq-remember": 1
+  }
+}

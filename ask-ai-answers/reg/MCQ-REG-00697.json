@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00697",
+  "hash": "938aaf1ece93",
+  "answers": [
+    {
+      "id": "MCQ-REG-00697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000: $300,000 of revenue less $120,000 of wages, $30,000 of rent, and the deductible half of the meals, $5,000.\n\n**$128,000.** This deducts every item in full: $300,000 - $120,000 - $30,000 - $10,000 - $6,000 - $2,000 - $4,000. Four of those amounts are not deductible by the partnership or the partners: the fine, the hockey tickets, the life insurance premiums, and half of the meals.\n\n**$140,000.** This deducts all $10,000 of meals: $300,000 - $120,000 - $30,000 - $10,000. Only 50% of the cost of business meals is deductible. The other $5,000 is a nondeductible expense.\n\n**$142,000.** This deducts half of the hockey tickets as if they were meals: $145,000 - $3,000. Entertainment is not deductible at all, even for clients and even when business is discussed. The 50% rule is for meals only.\n\n**$145,000.** This is the answer. $300,000 - $120,000 - $30,000 - ($10,000 × 50%) = $145,000. The other $5,000 of meals, the $6,000 of tickets, the $2,000 fine paid to the state, and the $4,000 of premiums on life insurance with Bruin as beneficiary are nondeductible expenses: $5,000 + $6,000 + $2,000 + $4,000 = $17,000. Bruin reports them on Schedule K and the K-1s, where they reduce each partner's outside basis but are never deducted.",
+      "followups": [
+        "Why do nondeductible expenses reduce a partner's basis?",
+        "Are political contributions and lobbying costs deductible?",
+        "Where does the $17,000 appear on the partners' K-1s?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests nondeductible expenses: costs a partnership pays that no one can deduct.\n\nIn plain English, these costs are real spending, so they shrink the partners' investment, but the Code denies a deduction for them. They are kept out of ordinary business income, and they are not separately stated as deductions either, since no partner could deduct them. The partnership reports them on Schedule K and each K-1 as nondeductible expenses, and each partner reduces outside basis by his or her share. The usual ones are government fines and penalties, half of business meals, entertainment, political contributions and lobbying, and premiums on life insurance on a partner or employee when the partnership is the beneficiary.\n\nBruin's expenses sort like this:\n\n| Item | Paid | Deductible |\n|---|---:|---:|\n| Employee wages | $120,000 | $120,000 |\n| Office rent | 30,000 | 30,000 |\n| Business meals with clients | 10,000 | 5,000 |\n| Hockey tickets for clients | 6,000 | 0 |\n| Fine paid to the state | 2,000 | 0 |\n| Life insurance on a partner, Bruin the beneficiary | 4,000 | 0 |\n| Total | $172,000 | $155,000 |\n\nOrdinary business income is $300,000 - $155,000 = $145,000. The $17,000 that is not deductible still reduces each partner's basis. That is why the answer is $145,000. See [Nondeductible expenses](/reg/taxation-of-entities/general-partnership#nondeductible-expenses).",
+      "followups": [
+        "How do nondeductible items differ from separately stated items?",
+        "Does BASE subtract nondeductible expenses from basis?",
+        "Which items do draft Forms 1065 most often get wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00697.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with revenue.** $300,000.\n2. **Deduct the fully deductible expenses.** Wages of $120,000 and rent of $30,000: $300,000 - $150,000 = $150,000.\n3. **Deduct half of the meals.** $10,000 × 50% = $5,000, so $150,000 - $5,000 = $145,000.\n4. **Leave out the nondeductible items.** The $6,000 of hockey tickets is entertainment, the $2,000 fine was paid to the state for breaking a law, and the $4,000 of premiums is for life insurance with Bruin as beneficiary. None of them is deductible, and neither is the other $5,000 of meals.\n5. **Report the nondeductible total separately.** $5,000 + $6,000 + $2,000 + $4,000 = $17,000 goes on Schedule K and the K-1s, where it reduces the partners' bases.\n6. **Answer.** Ordinary business income is $145,000.\n\nOn the exam, meals and entertainment are not a pair. Meals are 50% deductible; entertainment is not deductible at all, even with clients.",
+      "followups": [
+        "What if Bruin had $14,000 of business meals?",
+        "How much basis does a 25% partner lose from these?",
+        "Would a penalty paid to the IRS be nondeductible too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00697.mcq-explain-choices": 1,
+    "MCQ-REG-00697.mcq-concept": 1,
+    "MCQ-REG-00697.mcq-steps": 1
+  }
+}

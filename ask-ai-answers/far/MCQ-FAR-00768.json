@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00768",
+  "hash": "66146663b025",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. The note starts from financial assets, $1,100,000, and subtracts what donors or the board have put out of reach and what will not become cash within a year.\n\n**$440,000.** This is the answer. Financial assets are cash, receivables, pledges, and investments: $180,000 + $40,000 + $60,000 + $500,000 + $320,000 = $1,100,000. Subtract the perpetual endowment ($500,000), the pledge due in Year 3 ($60,000), and the board's quasi-endowment ($100,000): $1,100,000 - $500,000 - $60,000 - $100,000 = $440,000.\n\n**$455,000.** This adds the $15,000 of prepaid expenses. They are not financial assets: they will be used up, not turned into cash, so they never enter the note.\n\n**$500,000.** This keeps the $60,000 pledge due in Year 3. Bruin will not collect it within one year of the balance sheet date, so it cannot meet cash needs in that period, whatever class of net assets it belongs to.\n\n**$540,000.** This keeps the $100,000 of board-designated investments. The designation leaves them in net assets without donor restrictions, but it is an internal limit on spending, so the note subtracts them and may explain in its qualitative part that the board could undo the designation.\n\nLand, buildings, and equipment are not financial assets either, so the $900,000 never enters the note. And because no endowment return has been appropriated for spending in Year 2, nothing from the endowment is available.",
+      "followups": [
+        "Why does the note subtract a board designation?",
+        "What if the board had appropriated endowment return for Year 2?",
+        "What goes in the qualitative part of the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the quantitative part of the liquidity and availability note that every NFP discloses.\n\nIn plain English, the note answers: \"Of the money and near-money the NFP holds, how much can it actually spend on ordinary operations in the next year?\" It starts with what can become cash and then takes out what is spoken for or too slow.\n\nThe rule, in two steps:\n\n1. **Start with financial assets**, not total assets: cash, receivables, pledges, and investments. Prepaid expenses and property never enter.\n2. **Subtract what is not available for general expenditures within one year:** assets that donors or the board have put out of reach, and assets that will not turn into cash within the year, whatever their class. A board designation is subtracted even though it stays in net assets without donor restrictions, because it is an internal limit.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Financial assets | $1,100,000 |\n| Less: perpetual endowment | (500,000) |\n| Less: pledge due in Year 3 | (60,000) |\n| Less: board's quasi-endowment | (100,000) |\n| Available for general expenditures within one year | $440,000 |\n\nThe qualitative part of the note then explains how Bruin manages its liquidity, including that the board could release the quasi-endowment by a vote. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "followups": [
+        "Why does the note start from financial assets?",
+        "How did Grizzly reach its $1,194,000 available?",
+        "How much does Grizzly aim to keep available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00768.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the financial assets.** Cash $180,000, accounts receivable $40,000, the pledge $60,000, endowment investments $500,000, and other investments $320,000. Leave out prepaid expenses and property.\n2. **Total them.** $180,000 + $40,000 + $60,000 + $500,000 + $320,000 = $1,100,000.\n3. **Subtract the donor's endowment.** It is held in perpetuity, and no return has been appropriated for Year 2: -$500,000.\n4. **Subtract what will not be collected within a year.** The pledge is due in Year 3: -$60,000. The receivables, due within 30 days, stay in.\n5. **Subtract the board's designation.** The quasi-endowment is an internal limit: -$100,000.\n6. **Finish.** $1,100,000 - $500,000 - $60,000 - $100,000 = $440,000.\n\nFinancial assets available for general expenditures within one year are $440,000.\n\nOn the exam, build the note in two passes: first decide what is a financial asset, then decide what is out of reach for a year.",
+      "followups": [
+        "What if the pledge were due in Year 2?",
+        "Would a line of credit change the total?",
+        "Does the endowment's cash belong among financial assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00768.mcq-explain-choices": 1,
+    "MCQ-FAR-00768.mcq-concept": 1,
+    "MCQ-FAR-00768.mcq-steps": 1
+  }
+}

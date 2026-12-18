@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01613",
+  "hash": "6bf5de6900c2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Ownership of goods in transit follows the shipping terms, so the auditor adds only goods that Bear owned at year-end and left out of the count.\n\n**$0.** This accepts the count as complete because it reflects what was in the warehouse. But a count shows location, not ownership. The supplier shipped the $18,000 of goods FOB shipping point on December 29, so they were Bear's from then on, even though they arrived on January 3.\n\n**$18,000.** This is the answer. Only the FOB shipping point purchase belonged to Bear and was missing from the count. The auditor proposes adding the goods to inventory and recording the purchase and payable in Year 1 as well.\n\n**$27,000.** This adds the $9,000 shipment to the customer because Bear recorded that sale in January. Under FOB shipping point, title passed to the customer on December 30, so the goods were properly left out of inventory. The error is elsewhere: Year 1 revenue and receivables are understated.\n\n**$30,000.** This adds the $12,000 purchase because Bear recorded its payable in December. Under FOB destination, the supplier owned those goods until they arrived on January 2, so they were properly excluded. The error is the payable: recording it in December overstates accounts payable and purchases.\n\n| Shipment | Owner at Dec. 31 | Inventory | Partner error |\n|---|---|---|---|\n| Purchase, FOB shipping point | Bear | Add $18,000 | Payable understated |\n| Purchase, FOB destination | Supplier | Correct | Payable overstated |\n| Sale, FOB shipping point | Customer | Correct | Revenue understated |",
+      "followups": [
+        "What entries fix the FOB destination payable?",
+        "How does the auditor find cutoff errors like these?",
+        "How does each error affect Year 1 gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cutoff: whether transactions near year-end, and the goods they move, land in the right period.\n\nThe idea: the count tells the auditor what was in the building, but the balance sheet reports what the company owned. Goods in transit on the balance sheet date belong to whoever has title under the shipping terms, and the records must treat the goods and the related payable or sale consistently.\n\nThe rule: goods in transit at year-end belong to the buyer if they were shipped FOB shipping point, and remain the seller's until delivery if shipped FOB destination. Goods received before year-end belong in inventory with the payable recorded; goods shipped to customers FOB shipping point before year-end leave inventory and go to cost of sales. An inventory cutoff error always has a partner in payables or in revenue and receivables.\n\nApplied to Bear: the $18,000 bought FOB shipping point was Bear's on December 31, so it is added, with its purchase and payable moved into Year 1. The $12,000 bought FOB destination was still the supplier's, so it stays out of inventory, and its December payable is the error. The $9,000 sold FOB shipping point was the customer's, so it stays out too, and the January sale is the error.\n\nSee [Cutoff and Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership).",
+      "followups": [
+        "Why record the last receiving report at the count?",
+        "What if the sale had been FOB destination?",
+        "Where are payables cutoff procedures covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01613.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask who owned each shipment on December 31.** Use the terms and the shipping date, not the arrival date or the recording date.\n2. **FOB shipping point purchase, shipped December 29.** Title passed to Bear on shipment. Owned but not counted: add $18,000.\n3. **FOB destination purchase, arriving January 2.** Title stays with the supplier until arrival. Not owned and not counted: no change. Its December payable is a separate error.\n4. **FOB shipping point sale, shipped December 30.** Title passed to the customer on shipment. Not owned and not counted: no change. Its January sale is a separate error.\n5. **Total the adjustments.** $18,000 + $0 + $0 = $18,000.\n\nThe auditor proposes adding $18,000. On the exam, ask one question of each shipment, who held title on the balance sheet date, then check the partner account separately.",
+      "followups": [
+        "What happens to the $9,000 sale's revenue?",
+        "Does adding the $18,000 change Year 1 cost of sales?",
+        "What if the supplier had shipped on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01613.mcq-explain-choices": 1,
+    "MCQ-AUD-01613.mcq-concept": 1,
+    "MCQ-AUD-01613.mcq-steps": 1
+  }
+}

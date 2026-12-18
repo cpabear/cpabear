@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00110",
+  "hash": "8d8741ae9376",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $134.00. Under ABC, Deluxe is charged at each pool's own rate: 60 setups × $600, 150 moves × $60, and 1,200 machine hours × $20, or $69,000 of overhead, $69 a stove. Its cost adds $40 of direct materials and $25 of direct labor.\n\n**$69.00.** This is the overhead per stove under ABC, $69,000 ÷ 1,000. The product cost also includes the $65 of direct materials and direct labor.\n\n**$99.50.** This spreads the $690,000 of total overhead evenly over all 20,000 stoves, $34.50 each, and adds the $65. Allocating by units ignores how many setups and moves each product needs.\n\n**$111.00.** This uses the plantwide rate: $690,000 ÷ 18,000 machine hours ≈ $38.33 an hour, so Deluxe's 1,200 hours receive $46,000, or $46 a stove, and $46 + $65 = $111. That is Moon Bear's current system, not ABC.\n\n**$134.00.** This is the answer. The rates are $240,000 ÷ 400 = $600 per setup, $90,000 ÷ 1,500 = $60 per move, and $360,000 ÷ 18,000 = $20 per machine hour. Deluxe's overhead is $36,000 + $9,000 + $24,000 = $69,000, or $69 a stove, and its cost is $40 + $25 + $69 = $134.\n\nThe 19,000 Standard stoves enter only the even spread behind $99.50; Deluxe's ABC cost depends on its own use of each driver.",
+      "followups": [
+        "How much overhead does ABC shift onto Deluxe?",
+        "Why does the machine hour rate undercost Deluxe?",
+        "Should Moon Bear revisit the Deluxe price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how activity-based costing builds a product's cost, and why it often raises the cost of a low-volume product.\n\nThe idea: a plantwide rate per machine hour charges every overhead cost as if machine hours caused it. Setups and material moves are not caused by machine hours; they depend on how many batches and moves a product needs. ABC gives each activity its own rate and charges each product for the activities it actually uses.\n\nThe rule: activity rate = activity cost pool ÷ total driver volume, and a product's overhead is its use of each driver times that driver's rate.\n\n| Pool | Rate | Deluxe uses | Overhead |\n|---|---|---:|---:|\n| Setups | $240,000 ÷ 400 = $600 | 60 | $36,000 |\n| Material handling | $90,000 ÷ 1,500 = $60 | 150 | 9,000 |\n| Machining | $360,000 ÷ 18,000 = $20 | 1,200 | 24,000 |\n| Total | | | $69,000 |\n\nPer stove, that is $69 of overhead, and with $40 of materials and $25 of labor, a Deluxe stove costs $134.\n\nThe plantwide rate would charge Deluxe only $46 a stove. Deluxe is a low-volume product that needs 15% of the setups (60 ÷ 400) and 10% of the moves (150 ÷ 1,500) but only about 7% of the machine hours (1,200 ÷ 18,000), so a machine hour rate undercosts it. See [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
+      "followups": [
+        "How much overhead does ABC assign to Standard in total?",
+        "Why aren't materials and labor run through activity pools?",
+        "When does ABC give the same answer as one rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00110.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each activity rate.** Setups: $240,000 ÷ 400 = $600. Material handling: $90,000 ÷ 1,500 = $60. Machining: $360,000 ÷ 18,000 = $20.\n2. **Apply the rates to Deluxe's drivers.** 60 × $600 = $36,000; 150 × $60 = $9,000; 1,200 × $20 = $24,000.\n3. **Total the overhead.** $36,000 + $9,000 + $24,000 = $69,000.\n4. **Convert to a per-stove amount.** $69,000 ÷ 1,000 stoves = $69.\n5. **Add the direct costs.** $40 + $25 + $69 = $134.\n\nThe answer is $134.00.\n\nOn the exam, finish the job: a question that asks for a product's cost wants the direct materials and direct labor too, not just the overhead per unit.",
+      "followups": [
+        "What would Deluxe cost under the plantwide rate?",
+        "What if Deluxe needed only 30 setups?",
+        "What share of machining does Deluxe use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00110.mcq-explain-choices": 1,
+    "MCQ-BAR-00110.mcq-concept": 1,
+    "MCQ-BAR-00110.mcq-steps": 1
+  }
+}

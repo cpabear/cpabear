@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01874",
+  "hash": "c09a904ef3d0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified compliance opinion on a high-risk Type B program last year. The low-risk auditee conditions on modified compliance opinions, material weaknesses over compliance, and questioned costs look only at Type A programs.\n\n**Likely questioned costs of 6% in a Type A program.** No Type A program may have had known or likely questioned costs above 5% of its expenditures in either of the two preceding periods. Six percent exceeds the limit, so this entity is not low risk.\n\n**A material weakness reported under GAGAS two years ago.** The conditions must be met in each of the two preceding audit periods, not only the most recent one. A material weakness in internal control reported under GAGAS in the earlier period still bars low-risk status.\n\n**A qualified compliance opinion on a high-risk Type B program.** This is the answer. The condition is that no Type A program had a modified compliance opinion. A Type B program audited as a major program because it was high risk is outside that condition, so its qualified opinion does not by itself bar low-risk status.\n\n**A material weakness over compliance for a Type A program two years ago.** No Type A program may have had a material weakness in internal control over compliance in either preceding period. Two years ago is the earlier of the two periods, so it still counts.\n\nLow-risk status matters because it lowers the required coverage of major programs from 40% to 20% of total federal awards expended.",
+      "followups": [
+        "What other conditions must a low-risk auditee meet?",
+        "Does a significant deficiency under GAGAS bar low-risk status?",
+        "How does a late submission affect low-risk status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions for a low-risk auditee.\n\nThe idea: an auditee with a clean recent record earns a lighter single audit. Its major programs need to cover only 20% of total federal awards expended instead of 40%. The clean record has to hold for two years, and it looks at the entity as a whole and at its large programs.\n\nThe rule: an auditee is low risk if, for each of the two preceding audit periods, single audits were performed annually and submitted on time; the opinions on the financial statements and the in-relation-to opinion on the SEFA were unmodified; no material weaknesses in internal control were reported under GAGAS; the auditor did not report substantial doubt about going concern; and no Type A program had a material weakness in internal control over compliance, a modified compliance opinion, or known or likely questioned costs above 5% of its expenditures.\n\nApplied here: the program-level conditions name Type A programs, so a qualified compliance opinion on a Type B program, even one audited as a major program because it was high risk, does not disqualify the entity. Questioned costs of 6% in a Type A program, a material weakness reported under GAGAS, and a material weakness over compliance in a Type A program each break a condition, and a breach in either of the two preceding periods is enough.\n\nSee [Low-Risk Auditees](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#low-risk-auditees).",
+      "followups": [
+        "How is a low-risk Type A program defined?",
+        "Does going concern doubt two years ago still matter?",
+        "Which coverage percentage applies to a low-risk auditee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01874.mcq-explain-choices": 1,
+    "MCQ-AUD-01874.mcq-concept": 1
+  }
+}

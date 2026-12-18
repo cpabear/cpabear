@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00169",
+  "hash": "656b8f7c02a5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is fixed overhead spending, from postponing scheduled maintenance. Favorable is an arithmetic label: it means actual cost was below the standard or budget, not that the business is better off.\n\n**Materials price, from a supplier's price cut on the same grade.** Paying less for the same grade of material is a real saving. Quality and usage do not change, so no hidden cost follows. The warning version would be a favorable price variance from switching to lower-grade material.\n\n**Labor efficiency, from a new fixture, with defect rates unchanged.** Faster work with no rise in defects is a genuine improvement. The warning version would be a favorable efficiency variance from rushing, followed by returns and warranty claims; the unchanged defect rate rules that out.\n\n**Variable overhead spending, from a lower negotiated power rate.** Paying less for the same electricity is a real saving that lowers the cost of every hour the plant runs.\n\n**Fixed overhead spending, from postponing scheduled maintenance.** This is the answer. Deferring maintenance saves money this month, but it raises the risk of breakdowns and larger repair bills later. The cost has not gone away; it has moved to a later period, usually at a higher price, so the favorable variance hides a future cost.\n\nThe test across all four is the same: did the manager pay less or use less for the same thing, with quality intact, or just push the cost into the future?",
+      "followups": [
+        "When is a favorable materials price variance a warning sign?",
+        "How can a favorable volume variance be bad news?",
+        "Should a large favorable variance be investigated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the idea that a favorable variance is not always good news.\n\nA variance is labeled favorable whenever actual cost is below standard or budget. That label is arithmetic, not a verdict. A cost can fall because the business found a real saving, or because a manager postponed a cost, cut quality, or traded this month's number for a larger cost later. The chapter lists the common warning signs:\n\n- A favorable materials price variance from lower-grade material, or from buying far ahead of need.\n- A favorable fixed overhead spending variance from deferring maintenance or cutting training.\n- A favorable production volume variance from making more than customers want.\n- A favorable labor efficiency variance from rushing work, followed by returns and warranty claims.\n- A favorable sales price variance paired with a larger unfavorable sales volume variance.\n\nGrizzly's report holds three real savings and one deferral. The supplier's price cut on the same grade, the faster fixture with defects unchanged, and the lower power rate each pay less for the same thing or use less of it with quality intact. Postponed maintenance only moves the cost to a later month, usually a larger one. That is why the fixed overhead spending variance from postponing maintenance is the one most likely to signal a problem.",
+      "followups": [
+        "How does deferred maintenance show up in later variances?",
+        "Why can overproduction create a favorable variance?",
+        "Can a favorable labor efficiency variance hide quality problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00169.mcq-explain-choices": 1,
+    "MCQ-BAR-00169.mcq-concept": 1,
+    "MCQ-BAR-00169.mcq-remember": 1
+  }
+}

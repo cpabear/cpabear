@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00746",
+  "hash": "1e6455de09ad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00746.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,000: straight-line lease income of $40,000, less $16,000 of depreciation and $1,000 of the commission.\n\n**$19,000.** This expenses the whole $5,000 commission in Year 1: $40,000 - $16,000 - $5,000. In an operating lease, initial direct costs are deferred and expensed over the lease term, $5,000 ÷ 5 = $1,000 a year.\n\n**$23,000.** This is the answer. Total payments are 4 × $50,000 = $200,000, spread over the five-year term: $40,000 a year, even in the rent-free Year 1. Depreciation is $480,000 ÷ 30 = $16,000, and the commission is $1,000 a year. $40,000 - $16,000 - $1,000 = $23,000.\n\n**$33,000.** This spreads the payments over only the four years in which Sloth pays, $50,000 a year: $50,000 - $16,000 - $1,000. Lease income is recognized straight-line over the whole five-year lease term, including the rent-free year.\n\n**$39,000.** This leaves out depreciation: $40,000 - $1,000. In an operating lease, Polar keeps the building on its balance sheet and keeps depreciating it, $16,000 a year.\n\nPolar receives no cash in Year 1, so it records the $40,000 of lease income against a receivable for the accrued rent, which the later $50,000 payments collect.",
+      "followups": [
+        "What receivable does Polar report at the end of Year 1?",
+        "How does the commission appear on Polar's balance sheet?",
+        "What if collection of the payments were not probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00746.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an operating lessor measures income from a lease with uneven payments and an initial direct cost.\n\nThe idea: in an operating lease, the lessor has not given up the asset in substance. It is renting the building out, so it reports rent as earned, evenly over time, and the costs of owning and leasing it alongside.\n\nThe rules:\n\n- The lessor keeps the asset on its balance sheet and keeps depreciating it.\n- Lease income is recognized on a straight-line basis over the lease term, even if the payments are uneven, such as a rent-free first year.\n- Initial direct costs, such as a leasing commission, are deferred and expensed over the lease term.\n\n| Year 1 item | Calculation | Amount |\n|---|---|--:|\n| Lease income | (4 × $50,000) ÷ 5 | $40,000 |\n| Depreciation | $480,000 ÷ 30 | (16,000) |\n| Commission | $5,000 ÷ 5 | (1,000) |\n| Net effect | | $23,000 |\n\nThe Year 1 lease income, with no cash received:\n\n```journal\nDec 31, Year 1\nDr. Deferred Rent Receivable[a] 40,000\nCr. Lease Income[r] 40,000\n```\n\nThe rent-free year earns income like any other, because Sloth has the building for all five years and the $200,000 pays for all five. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "followups": [
+        "How does the receivable reverse in Years 2 through 5?",
+        "What entry records the commission when it is paid?",
+        "Would a sales-type lease treat the commission differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00746.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fixed payments.** Sloth pays $50,000 for each of Years 2 through 5: 4 × $50,000 = $200,000.\n2. **Spread them over the lease term.** $200,000 ÷ 5 years = $40,000 of lease income in Year 1.\n3. **Compute depreciation.** $480,000 ÷ 30 = $16,000.\n4. **Amortize the commission.** $5,000 ÷ 5 = $1,000.\n5. **Net them.** $40,000 - $16,000 - $1,000 = $23,000.\n\nThe answer is $23,000.\n\nOn the exam, divide total rent by the number of years in the lease term, not the number of years with payments. Free months and rising rents both get flattened.",
+      "followups": [
+        "What would Year 2's net amount be?",
+        "What if the building had a salvage value?",
+        "What if Sloth paid $40,000 every year instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00746.mcq-explain-choices": 1,
+    "MCQ-BAR-00746.mcq-concept": 1,
+    "MCQ-BAR-00746.mcq-steps": 1
+  }
+}

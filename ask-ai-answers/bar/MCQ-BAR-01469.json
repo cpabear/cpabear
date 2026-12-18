@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01469",
+  "hash": "3c8666b7043c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200,000. A public business entity amortizes neither goodwill nor other indefinite-lived intangibles, so the total is goodwill plus the broadcast license.\n\nFirst, goodwill: the identifiable net assets are $1,500,000 + $2,800,000 + $700,000 + $900,000 - $2,200,000 = $3,700,000, so goodwill is $6,000,000 - $3,700,000 = $2,300,000.\n\n**$900,000.** This counts only the broadcast license. Goodwill is an intangible asset too, and a public business entity never amortizes it; it is tested for impairment at least annually.\n\n**$2,300,000.** This counts only goodwill and treats the license as finite-lived because it has a legal term. A license that regulators renew routinely at little cost without material changes, and that Polar plans to keep renewing, has no foreseeable limit on its life, so it is indefinite-lived.\n\n**$3,200,000.** This is the answer: $2,300,000 of goodwill plus the $900,000 license.\n\n**$3,900,000.** This also counts the $700,000 of customer relationships. They are expected to last 5 years, so they are finite-lived and amortized over that period, like the customer relationships in the chapter's Cub Entertainment example.\n\n| Asset | Life | Amortized? |\n|---|---|---|\n| Goodwill, $2,300,000 | Indefinite | No |\n| Broadcast license, $900,000 | Indefinite | No |\n| Customer relationships, $700,000 | 5 years | Yes |",
+      "followups": [
+        "What entry would Polar record for this acquisition?",
+        "What if the price were below $3,700,000?",
+        "Could a private company amortize this goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a business combination sorts the acquired intangibles into those that are amortized and those that are not.\n\nEvery identifiable asset and liability of the acquiree is recorded at fair value, and goodwill takes the rest of the price. After that, each intangible follows its own life. Assets with a foreseeable end are amortized over it; assets with no foreseeable end, goodwill included, are carried unamortized and tested for impairment.\n\nThe rules:\n\n- Goodwill = price paid - fair value of the identifiable net assets, for a 100% purchase.\n- An intangible is indefinite-lived when nothing limits the period it will contribute to cash flows. Renewals the entity expects to make at little cost and without material changes count toward that period.\n- A public business entity does not amortize goodwill or other indefinite-lived intangibles; it tests them for impairment at least annually.\n\nApplied to Polar: the identifiable net assets total $3,700,000, so goodwill is $2,300,000. The broadcast license is renewed routinely at little cost, and Polar plans to keep renewing it, so it is indefinite-lived. The customer relationships last 5 years and are amortized. The amount Polar will not amortize is $2,300,000 + $900,000 = $3,200,000.\n\nThe chapter's [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment) works through the same kind of acquisition with its full journal entry.",
+      "followups": [
+        "How much amortization do the customer relationships produce each year?",
+        "What if regulators stopped renewing the license routinely?",
+        "Is the license tested with goodwill or on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01469.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the identifiable assets.** $1,500,000 + $2,800,000 + $700,000 + $900,000 = $5,900,000.\n2. **Subtract the liabilities.** $5,900,000 - $2,200,000 = $3,700,000 of identifiable net assets.\n3. **Compute goodwill.** $6,000,000 - $3,700,000 = $2,300,000.\n4. **Sort the intangibles by life.** Goodwill: indefinite. Broadcast license: renewed routinely at little cost, indefinite. Customer relationships: 5 years, finite.\n5. **Add the ones not amortized.** $2,300,000 + $900,000 = $3,200,000.\n\nThe answer is $3,200,000. On the exam, remember that goodwill counts as an intangible asset when a question asks which intangibles are not amortized.",
+      "followups": [
+        "What would Year 1 amortization expense be for these assets?",
+        "How would a bargain purchase change step 3?",
+        "Where does the license go in the journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01469.mcq-explain-choices": 1,
+    "MCQ-BAR-01469.mcq-concept": 1,
+    "MCQ-BAR-01469.mcq-steps": 1
+  }
+}

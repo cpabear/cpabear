@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00271",
+  "hash": "e063f6d60519",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an accountant who misreads a contract and recognizes revenue before control has passed. Intent is what distinguishes fraud from error, and misreading a contract is unintentional.\n\n**A clerk records fictitious invoices from a vendor he secretly controls and keeps the payments.** This is deliberate theft of Kodiak's cash: misappropriation of assets, hidden by false records.\n\n**An accountant misreads a contract and recognizes revenue before control has passed.** This is the answer. The misstatement is real, and premature recognition is one of the ways revenue fraud is committed, but here no one meant it. Without intent, it is an error, however large.\n\n**The CFO delays recording a known loss so that Kodiak meets a loan covenant.** Deliberately delaying a known loss to meet a covenant is an intentional misstatement designed to deceive users: fraudulent financial reporting.\n\n**The controller omits a guarantee from the notes to avoid alarming lenders.** Intentionally omitting significant information from the notes is fraudulent financial reporting, even though no amount in the statements changes.\n\nThe auditor's responsibility covers all four: reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error. What differs is how hard each is to find, since a fraud is concealed and an error is not.",
+      "followups": [
+        "Does the auditor decide whether fraud legally occurred?",
+        "Why is fraud harder to detect than error?",
+        "Can an omitted disclosure alone be fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between fraud and error, and the two types of fraud.\n\nFraud is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving the use of deception that results in a misstatement. Intent is what distinguishes it from error. The same misstatement can be either one: an accountant who misreads a contract and recognizes revenue too early makes an error, while a CFO who knowingly books revenue early commits fraud.\n\nFraud itself comes in two types:\n\n| Type | What it is | Kodiak's examples |\n|---|---|---|\n| Fraudulent financial reporting | An intentional misstatement or omission designed to deceive users | The CFO delaying a known loss; the controller omitting a guarantee |\n| Misappropriation of assets | Theft or misuse of the entity's assets, often hidden by false records | The clerk paying a vendor he secretly controls |\n\nAn omission counts. Intentionally leaving significant information out of the notes is fraudulent financial reporting even when no amount changes.\n\nThe auditor's responsibility covers both fraud and error: reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error. The auditor does not make legal determinations of whether fraud occurred.\n\nThe accountant who misreads a contract had no intent to deceive, so that misstatement results from error rather than fraud. See [What Fraud Is](/aud/audit-planning-and-risk-assessment/fraud-risk#what-fraud-is).",
+      "followups": [
+        "Why is management fraud harder to detect?",
+        "What if the accountant had understood the contract?",
+        "Is reasonable assurance the same for fraud and error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00271.mcq-explain-choices": 1,
+    "MCQ-AUD-00271.mcq-concept": 1,
+    "MCQ-AUD-00271.mcq-remember": 1
+  }
+}

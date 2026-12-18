@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01152",
+  "hash": "d27b7f0406cd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a written, signed engagement letter. Every SSARS engagement, from preparation to review, requires an engagement letter or other suitable written agreement signed by the accountant and by management or those charged with governance.\n\n**A report issued by the accountant.** A preparation engagement has no report; a statement on each page that no assurance is provided takes its place. Only compilations and reviews end in a report.\n\n**A management representation letter.** Only a review requires a representation letter. A preparation or a compilation does not.\n\n**The accountant's independence from Bear.** Only a review requires independence. A preparation needs none, and a compilation needs none as long as the report discloses a lack of independence. Bear's CPA happens to be independent, but that is a fact about this CPA, not a requirement of all three engagements.\n\n**A written, signed engagement letter.** This is the answer. Whichever rung of the ladder Bear chooses, the terms are agreed in writing and signed by both sides.\n\nThe bank's request for a copy is there to distract. Who will receive the statements does not change what each engagement requires.",
+      "followups": [
+        "What does each step up the ladder add?",
+        "Which section sets general principles for every SSARS engagement?",
+        "What replaces a report in a preparation engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the three SSARS engagements have in common, and what each adds. The SSARSs govern accounting and review services for nonissuers, and they form a ladder:\n\n| Engagement | Standard | Report | Assurance | Independence | Representation letter |\n|---|---|---|---|---|---|\n| Preparation | AR-C 70 | None; each page states that no assurance is provided | None | Not required | Not required |\n| Compilation | AR-C 80 | Compilation report | None | Not required, but a lack of it is disclosed | Not required |\n| Review | AR-C 90 | Review report | Limited | Required | Required |\n\nEach step up adds something: a compilation adds a report, and a review adds independence, procedures, limited assurance, and a management representation letter. Under all three sits the same foundation, a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance. All three also follow AR-C 60, the general principles section.\n\nBear has not chosen its engagement yet, so the only item it is sure to need is the one common to every rung: a written, signed engagement letter. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
+      "followups": [
+        "What did SSARS 26 change in AR-C 60?",
+        "Why does a review need a representation letter?",
+        "Can a CPA who is not independent compile Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01152.mcq-explain-choices": 1,
+    "MCQ-AUD-01152.mcq-concept": 1,
+    "MCQ-AUD-01152.mcq-remember": 1
+  }
+}

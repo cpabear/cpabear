@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00314",
+  "hash": "b02f75b5003e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000; $240,000. Polar collected 2,000 × $360 = $720,000 and earns it evenly over three years, $240,000 a year. At December 31, Year 1, $480,000 is still unearned: the Year 2 issues are current, and the Year 3 issues are noncurrent.\n\n**$0; $0.** This treats the whole $720,000 as revenue when the cash came in. Polar earns subscription revenue only as it delivers the issues, so the cash for issues not yet delivered is a liability.\n\n**$0; $480,000.** This gets the total unearned amount right but classifies all of it as noncurrent because the subscriptions run three years. Classification depends on when each part will be settled. Polar will settle $240,000 of it in Year 2 by delivering that year's issues, within one year of the balance sheet date, so that part is current.\n\n**$240,000; $240,000.** This is the answer. Year 1 revenue is $240,000. Of the $480,000 left, $240,000 will be earned in Year 2 (current) and $240,000 in Year 3 (noncurrent).\n\n**$480,000; $0.** This treats all unearned revenue as current. The $240,000 for Year 3 issues will not be earned until more than a year after December 31, Year 1, so it is noncurrent.\n\nThe operating cycle is shorter than one year, so the one-year test decides the split.",
+      "followups": [
+        "What if the operating cycle were longer than one year?",
+        "What entry records the Year 1 revenue?",
+        "How would a refundable deposit be classified instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas together: cash received before performing is a liability, and a liability is split between current and noncurrent by when it will be settled.\n\n**Customer advances are liabilities.** When Polar collects for issues it has not delivered, it owes the subscribers those issues or their money back. The advance is unearned revenue (a contract liability) and moves to revenue as Polar delivers.\n\n**The classification rule.** A liability is current to the extent the company expects to settle it within one year of the balance sheet date or the operating cycle, whichever is longer. Unearned revenue is settled by performing, so the part Polar will earn in the next 12 months is current, and the rest is noncurrent.\n\nApplied to Polar:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 720,000\nCr. Unearned subscription revenue[l] 720,000\n```\n\n```journal\nDec 31, Year 1\nDr. Unearned subscription revenue[l] 240,000\nCr. Subscription revenue[r] 240,000\n```\n\nThat leaves $480,000 unearned. The Year 2 issues, $240,000, will be delivered within a year, so they are current. The Year 3 issues, $240,000, are noncurrent. So the answer is $240,000; $240,000. The chapter's Cub Entertainment example splits a two-year pass the same way. See [Customer Advances and Refundable Deposits](/far/liabilities/current-liabilities-and-contingencies#customer-advances-and-refundable-deposits).",
+      "followups": [
+        "How much unearned revenue remains at the end of Year 2?",
+        "Why isn't the full subscription a current liability?",
+        "How does a forfeited deposit leave the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00314.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash collected.** 2,000 subscriptions × $360 = $720,000.\n2. **Find the revenue per year.** The subscriptions cover three years of monthly issues: $720,000 ÷ 3 = $240,000 a year.\n3. **Find Year 1 revenue.** Polar delivered all of Year 1's issues: $240,000.\n4. **Find the unearned balance.** $720,000 - $240,000 = $480,000 at December 31, Year 1.\n5. **Split it by when it will be earned.** The operating cycle is shorter than one year, so use one year. Year 2 issues, $240,000, will be delivered within a year: current. Year 3 issues, $240,000: noncurrent.\n6. **Answer in the order asked.** Current first, then noncurrent: $240,000; $240,000.\n\nOn the exam, when a question says \"respectively,\" write down the two items in the order named before you look at the choices.",
+      "followups": [
+        "What if the subscriptions started on July 1, Year 1?",
+        "What is the current portion at December 31, Year 2?",
+        "How is a two-year pass sold in September split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00314.mcq-explain-choices": 1,
+    "MCQ-FAR-00314.mcq-concept": 1,
+    "MCQ-FAR-00314.mcq-steps": 1
+  }
+}

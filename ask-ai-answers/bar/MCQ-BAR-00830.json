@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00830",
+  "hash": "5356c480acfd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in one column backed by combining statements. Under GASB 103, each major discretely presented component unit gets its own column or, if that would make the statements hard to read, the statements show a single component units column, and combining statements present each major unit.\n\n**Combined with the governmental activities column.** Discretely presented component units, such as Grizzly County's library district and housing authority, are legally separate entities. They are reported apart from the primary government, to the right of its total column. Folding them into governmental activities would present them as part of the county itself.\n\n**Added into the total primary government column.** That column adds only governmental and business-type activities. Component units sit in their own columns beside it. A total column for the whole reporting entity, primary government plus component units, may be added, but it is optional and separate.\n\n**In condensed financial statements in the notes.** This was once an option for major component unit information. GASB 103 removed it, so it is no longer permitted.\n\n**In one column backed by combining statements.** This is the answer. GASB 103 allows one column for the component units when separate columns for each major unit would reduce the statements' readability. The combining statements then present the library district and the housing authority individually, after the fund financial statements.",
+      "followups": [
+        "Is a total column for the reporting entity required?",
+        "Where do the combining statements appear?",
+        "What makes a component unit discretely presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where discretely presented component units go in the government-wide statements, a rule GASB 103 changed.\n\nThe idea: a discretely presented component unit is a legally separate entity, such as a library district or a housing authority, that is reported with the government but is not part of the primary government. Readers need to see it, but apart, so its amounts are never mixed into the primary government's columns.\n\nThe columns run left to right:\n\n| Column | What it holds |\n|---|---|\n| Governmental activities | General, special revenue, debt service, capital projects, and permanent funds, plus most internal service funds |\n| Business-type activities | Enterprise funds |\n| Total primary government | The two columns added together (required) |\n| Component units | Each major one in its own column, or one column backed by combining statements |\n| Total reporting entity | Optional |\n\nUnder GASB 103, each major component unit gets its own column unless that would make the statements hard to read. Then the statements show a single component units column, and combining statements after the fund financial statements present each major unit. The older option of condensed statements in the notes is gone.\n\nGrizzly County has two major component units. It may show them in two columns or, as the answer says, in one column supported by combining statements. See [Activities Reported](/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported).",
+      "followups": [
+        "How do component units differ from fiduciary activities?",
+        "Which column holds the internal service funds?",
+        "What else did GASB 103 change in these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00830.mcq-explain-choices": 1,
+    "MCQ-BAR-00830.mcq-concept": 1,
+    "MCQ-BAR-00830.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00424",
+  "hash": "affb9b48bf9e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $93,660. Under the effective interest method, interest expense each year is the carrying amount at the start of the year times the market rate, so Year 2 expense needs the carrying amount at the end of Year 1.\n\n**$93,660.** This is the answer. Year 1 expense is $924,184 × 10% = $92,418. Cash interest is $1,000,000 × 8% = $80,000, so $92,418 - $80,000 = $12,418 of discount is amortized, and the carrying amount rises to $936,602. Year 2 expense is $936,602 × 10% = $93,660.\n\n**$95,026.** This applies 10% to the carrying amount at the end of Year 2: $936,602 + $13,660 = $950,262, and $950,262 × 10% = $95,026. That is Year 3's expense. Interest for a year accrues on the balance outstanding during it, which is the carrying amount at the start of the year.\n\n**$95,163.** This is straight-line amortization: the $1,000,000 - $924,184 = $75,816 discount spread over five years is $15,163 a year, plus $80,000 of cash interest. Straight-line is allowed only when the results are not materially different from the effective interest method, and Polar uses the effective interest method.\n\n**$100,000.** This applies the 10% market rate to the $1,000,000 face amount. The rate is applied to the carrying amount, which stays below face while a discount remains.\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 93,660\nCr. Discount on bonds payable[cl] 13,660\nCr. Cash[a] 80,000\n```",
+      "followups": [
+        "What is the carrying amount at December 31, Year 2?",
+        "Why does interest expense rise each year on a discount bond?",
+        "When is straight-line amortization acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective interest method of amortizing a bond discount. A bond sold at a discount costs its issuer more than its coupon: Polar receives $924,184 but repays $1,000,000, and the $75,816 difference is extra interest. The effective interest method spreads it so that each year's expense is a constant rate, the 10% market rate at issuance, on what Polar owes at the time.\n\nThe rule:\n\n- Interest expense = carrying amount at the start of the period × market rate\n- Amortization = interest expense - cash interest paid\n- New carrying amount = old carrying amount + amortization of the discount\n\nFor Polar:\n\n| Year | Beginning carrying amount | Interest expense (10%) | Cash paid (8%) | Discount amortized | Ending carrying amount |\n|---|--:|--:|--:|--:|--:|\n| 1 | $924,184 | $92,418 | $80,000 | $12,418 | $936,602 |\n| 2 | 936,602 | 93,660 | 80,000 | 13,660 | 950,262 |\n\nBecause the carrying amount of a discount bond rises toward face each year, interest expense rises too. For a premium bond the pattern reverses. GAAP requires this method; straight-line is allowed only if its results are not materially different.\n\nThat is why Year 2 interest expense is $93,660. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "followups": [
+        "How would a premium bond's schedule look different?",
+        "What is Year 3 interest expense on these bonds?",
+        "What is the carrying amount at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00424.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash interest.** $1,000,000 × 8% = $80,000 a year, the stated rate on face.\n2. **Compute Year 1 interest expense.** $924,184 × 10% = $92,418.\n3. **Compute Year 1 amortization.** $92,418 - $80,000 = $12,418.\n4. **Update the carrying amount.** $924,184 + $12,418 = $936,602 at December 31, Year 1.\n5. **Compute Year 2 interest expense.** $936,602 × 10% = $93,660.\n6. **Sanity check.** Year 2 expense should be a little higher than Year 1's $92,418, because a discount bond's carrying amount rises. It is.\n\nPolar's Year 2 interest expense is $93,660.\n\nOn the exam, multiply the market rate by the carrying amount at the start of the period, never by face, and roll the carrying amount forward one period at a time.",
+      "followups": [
+        "How much discount is amortized in Year 2?",
+        "What would Year 2 expense be under straight-line?",
+        "Where is the unamortized discount reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00424.mcq-explain-choices": 1,
+    "MCQ-FAR-00424.mcq-concept": 1,
+    "MCQ-FAR-00424.mcq-steps": 1
+  }
+}

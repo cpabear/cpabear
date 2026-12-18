@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01181",
+  "hash": "424a319ec9e8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. A provider of a government-mandated or voluntary nonexchange transaction recognizes expense when all eligibility requirements are met, the same point at which the recipient recognizes revenue. Only the unrestricted aid met them all in fiscal Year 2.\n\n**$1,000,000.** This is the answer. The unrestricted aid met all eligibility requirements, so it is the state's grant expense and, on the other side, Bear City's revenue.\n\n**$1,400,000.** This adds the $400,000 that may be used only in fiscal Year 3. Until that time requirement is met, the state reports a deferred outflow of resources, the mirror of Bear City's deferred inflow.\n\n**$1,600,000.** This adds the $600,000 advance on the cost-reimbursement grant. Bear City has incurred no allowable costs, so the reimbursement requirement is unmet. The state reports the payment as an advance, an asset, and the city reports a liability.\n\n**$2,000,000.** This expenses every payment when it is made: $1,000,000 + $400,000 + $600,000. A provider applies the same eligibility requirements as the recipient and recognizes expense only when all of them are met.",
+      "followups": [
+        "When does the state expense the $400,000?",
+        "How does Bear City record the $600,000 advance?",
+        "What if Bear City had incurred $250,000 of costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the provider of a nonexchange grant recognizes expense, and what it records when it pays early.\n\nThe provider and the recipient look at the same eligibility requirements from opposite sides. When all of them are met, the recipient has revenue and the provider has expense, at the same time. When cash moves before that point, what each records depends on why recognition is waiting:\n\n| Payment | What is missing | State (provider) records | Bear City (recipient) records |\n|---|---|---|---|\n| Unrestricted aid, $1,000,000 | Nothing | Grant expense | Revenue |\n| Aid for fiscal Year 3 only, $400,000 | Time only | Deferred outflow of resources | Deferred inflow of resources |\n| Advance on a cost-reimbursement grant, $600,000 | Allowable costs | Asset (advance) | Liability (unearned revenue) |\n\nDeferred outflows and inflows are used only when the passage of time is all that is missing. When another requirement is unmet, such as incurring allowable costs, the payment is an advance: an asset for the payer and a liability for the payee.\n\nSo the state's fiscal Year 2 grant expense is the $1,000,000 of unrestricted aid. The $400,000 becomes expense in fiscal Year 3, and the $600,000 as Bear City incurs allowable costs. See [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
+      "followups": [
+        "Why is the advance an asset rather than a deferred outflow?",
+        "How does Bear City report the $400,000 at year-end?",
+        "Does the state record a liability for grants not yet paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01181.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the recipient's test to the provider.** The state recognizes grant expense only when all eligibility requirements are met.\n2. **Unrestricted aid.** All requirements are met: $1,000,000 of expense.\n3. **Aid for fiscal Year 3 only.** The time requirement is unmet: a $400,000 deferred outflow of resources, not expense.\n4. **Advance on the cost-reimbursement grant.** No allowable costs have been incurred, so the reimbursement requirement is unmet: a $600,000 advance, an asset, not expense.\n5. **Total the expense.** $1,000,000.\n\nThe answer is $1,000,000.\n\nOn the exam, check whose statements the question asks about. A provider question mirrors the recipient's: a deferred outflow for a deferred inflow, and an advance (an asset) for unearned revenue (a liability).",
+      "followups": [
+        "What journal entry records the state's $600,000 advance?",
+        "What is Bear City's grant revenue for fiscal Year 2?",
+        "When will the state expense the advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01181.mcq-explain-choices": 1,
+    "MCQ-BAR-01181.mcq-concept": 1,
+    "MCQ-BAR-01181.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00650",
+  "hash": "4b7825615e34",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $840,000. Cash paid for an acquisition is an investing outflow, reported net of the subsidiary's cash acquired: $900,000 - $60,000 = $840,000.\n\n**$840,000.** This is the answer. Bear paid $900,000, but Polar's $60,000 of cash came into the group with the acquisition, because the consolidated balance sheet now includes all of Polar's cash. The group's net cash spent to obtain control was $840,000.\n\n**$858,000.** This deducts only 70% of Polar's cash: $900,000 - 70% × $60,000 = $900,000 - $42,000. Consolidation includes 100% of a controlled subsidiary's assets, so all $60,000 of Polar's cash is in the group's cash and all of it is netted against the price.\n\n**$900,000.** This reports the gross price paid. The statement of cash flows explains the change in the group's cash, and the group's cash fell by only $840,000, because Polar's $60,000 joined it.\n\n**$920,000.** This adds the $20,000 of legal fees. Acquisition-related costs are expensed, not part of the price, so the cash paid for them is an operating outflow, not part of the investing outflow.\n\nThe $360,000 fair value of the noncontrolling interest is there to distract. It enters the measurement of goodwill and the noncontrolling interest in equity, but no cash changes hands for it.",
+      "followups": [
+        "Where do the $20,000 of legal fees appear?",
+        "Are Polar's cash flows before July 1 included?",
+        "How is the noncontrolling interest presented in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The consolidated statement of cash flows explains the change in the group's cash. When Bear buys control of Polar, two things happen to that cash at once: $900,000 goes out to Polar's former owners, and Polar's own $60,000 comes into the group, because from now on it is reported in the consolidated balance sheet.\n\nThe rule: cash paid to obtain control of a subsidiary is an **investing** outflow, reported **net of the subsidiary's cash acquired**. Only the subsidiary's post-acquisition cash flows are included from then on, and intercompany cash flows are eliminated.\n\nApplied here:\n\n| Item | Amount |\n|---|---:|\n| Cash paid for 70% of Polar | $900,000 |\n| Less: Polar's cash at July 1, Year 1 | (60,000) |\n| Investing outflow for the acquisition | $840,000 |\n\nThe other facts go elsewhere. The $20,000 of legal fees is an acquisition-related cost, expensed, so its payment is an operating outflow. The $360,000 fair value of the noncontrolling interest affects goodwill and equity, but it involves no cash, so it is not in the statement of cash flows at all.\n\nThis is different from buying more shares of a subsidiary Bear already controls. Paying cash to obtain control is investing; buying shares from the noncontrolling shareholders after that is a transaction between owners, a financing activity. See [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
+      "followups": [
+        "Why is the full $60,000 deducted when Bear owns 70%?",
+        "How are dividends paid to noncontrolling shareholders classified?",
+        "Are cash flows between Bear and Polar reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00650.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the cash paid for the shares.** $900,000.\n2. **Subtract the subsidiary's cash acquired.** All of Polar's $60,000 joins the group's cash, whatever Bear's percentage: $900,000 - $60,000 = $840,000.\n3. **Leave out the legal fees.** The $20,000 is expensed, so its payment is an operating outflow.\n4. **Leave out the noncontrolling interest's fair value.** The $360,000 involves no cash.\n\nThe investing cash outflow for the acquisition is $840,000.\n\nOn the exam, list each fact in an acquisition question under the statement it belongs to: the price net of cash acquired in investing, transaction costs in operating, and noncash measurements like the noncontrolling interest's fair value nowhere in the statement.",
+      "followups": [
+        "How would later purchases of Polar shares be classified?",
+        "What if Polar had held $100,000 of cash instead?",
+        "Where does consolidated operating cash flow start under the indirect method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00650.mcq-explain-choices": 1,
+    "MCQ-FAR-00650.mcq-concept": 1,
+    "MCQ-FAR-00650.mcq-steps": 1
+  }
+}

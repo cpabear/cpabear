@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01154",
+  "hash": "d449faf5e3e0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the AICPA consulting standards. SSARS 27 clarifies that AR-C 70, the SSARS section on preparation engagements, does not apply to financial statements prepared as part of a consulting engagement performed under the consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement.\n\n**The AICPA consulting standards.** This is the answer. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product of testing it. The whole engagement, statements included, is a consulting service under CS 100.\n\n**The SSARS preparation requirements.** AR-C 70 would apply if preparing the statements were the engagement's primary objective, whatever the engagement is called. Here the primary objective is the model.\n\n**The SSARS compilation requirements.** AR-C 80 applies when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.\n\n**The SSAEs, the attestation standards.** The attestation standards apply when a practitioner examines, reviews, or performs agreed-upon procedures on a subject matter. Building a forecasting model for management is a consulting service, not an attestation engagement.\n\nThe managers' use of the statements to run the business is there to distract. Who uses the statements does not change why the CPA was hired.",
+      "followups": [
+        "What if Grizzly hired the CPA mainly for monthly statements?",
+        "When does SSARS 27 take effect?",
+        "Would statements under AR-C 70 need a no-assurance legend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a preparation engagement ends and a consulting engagement begins. Accountants who provide advisory services often produce financial statements along the way, and the question is whether those statements bring in the SSARS rules for preparation engagements, with the no-assurance statement on each page.\n\nSSARS 27, issued in April 2025, answers with a primary-objective test:\n\n| Primary objective of the engagement | Standards for the statements |\n|---|---|\n| Something else, such as building a cash flow model, under the consulting standards (CS 100) | The consulting standards; AR-C 70 does not apply |\n| Preparing the financial statements | AR-C 70, whatever the engagement is called |\n\nSSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.\n\nGrizzly hired the CPA under the consulting standards to build a model that forecasts its cash flows. The monthly statements were prepared to test the model, and preparing them is not the engagement's primary objective. That Grizzly's managers also use the statements does not change the objective. So the AICPA consulting standards govern the CPA's work, including the monthly statements. See [Statements Prepared During a Consulting Engagement (SSARS 27)](/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27).",
+      "followups": [
+        "What does a preparation engagement require on each page?",
+        "Does calling the work consulting always avoid AR-C 70?",
+        "Could the monthly statements ever need a compilation report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01154.mcq-explain-choices": 1,
+    "MCQ-AUD-01154.mcq-concept": 1,
+    "MCQ-AUD-01154.mcq-remember": 1
+  }
+}

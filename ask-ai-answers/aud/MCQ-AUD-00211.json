@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00211",
+  "hash": "6e476f5cb1ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the controls are suitably designed and implemented. A walkthrough follows one transaction from initiation to the general ledger, using the entity's own documents and systems, to confirm the auditor's understanding of the process and to evaluate the design and implementation of the controls along the way.\n\n**Whether the sales controls operated effectively throughout the year.** A single transaction shows how a control worked once. Evidence that a control operated effectively throughout the period requires tests of controls over a sample of transactions or periods.\n\n**Whether the controls are suitably designed and implemented.** This is the answer. By following the credit sale step by step and asking the employees about the controls they perform, the auditor sees whether each control, as designed, could prevent or detect a misstatement, and that it is actually in place and in use. The walkthrough also confirms that the auditor's understanding of how sales flow through the process matches reality.\n\n**Whether the sales recorded during the year actually occurred.** Occurrence of recorded sales is tested with substantive procedures, such as vouching a sample of recorded sales to shipping documents. One transaction says little about the whole class.\n\n**Whether the year-end receivables are stated at the right amount.** Valuation of receivables is addressed with substantive procedures, such as reviewing the aging and subsequent collections, not by following one sale through the process.\n\nEvery wrong choice asks for evidence about the whole year or the whole balance. A walkthrough of a single sale cannot carry that weight; it shows how the process and its controls work.",
+      "followups": [
+        "How does a walkthrough help reuse last year's understanding?",
+        "How does the auditor document a business process?",
+        "What else can evaluate design and implementation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a walkthrough is for. The auditor learns how each significant class of transactions is initiated, authorized, recorded, processed, corrected, and reported, and documents that flow with flowcharts, process diagrams, or narratives. A walkthrough checks that understanding against reality: it follows a single transaction, such as one sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems.\n\nIt serves two purposes:\n\n1. **Confirm the understanding** of how the transactions flow.\n2. **Evaluate the design and implementation** of the controls along the way.\n\nWhat a walkthrough does not do is provide evidence about the whole period or the whole balance:\n\n| Evidence needed | How it is obtained |\n|---|---|\n| Design and implementation of controls | Walkthrough (observation, inspection, inquiry along one transaction) |\n| Operating effectiveness throughout the year | Tests of controls over a sample of transactions or periods |\n| Occurrence of recorded sales; valuation of receivables | Substantive procedures |\n\nEvaluating design and implementation is required on every audit. Testing operating effectiveness is a separate step that needs evidence across the period.\n\nBear's auditor follows one credit sale through shipping, billing, and posting, asks employees about their controls, and uses Bear's own documents and systems. That is a walkthrough, and it primarily provides evidence that the controls are suitably designed and implemented. See [Business Processes and Walkthroughs](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-processes-and-walkthroughs).",
+      "followups": [
+        "Why does a walkthrough use the entity's own documents?",
+        "Does a walkthrough follow the sale into the statements?",
+        "Can a walkthrough rely on inquiry alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00211.mcq-explain-choices": 1,
+    "MCQ-AUD-00211.mcq-concept": 1,
+    "MCQ-AUD-00211.mcq-remember": 1
+  }
+}

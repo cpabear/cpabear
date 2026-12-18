@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01711",
+  "hash": "e9ec761009c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the evidence obtained is sufficient and appropriate for the opinion. An adverse opinion is an opinion, and it rests on evidence the auditor did obtain, so the report keeps that statement. Only a disclaimer drops it.\n\n**That the auditor was engaged to audit Cub's statements.** This is disclaimer wording. A disclaimer says the auditor was engaged to audit the statements, rather than that it audited them, because the audit could not be completed. Cub's auditor completed the audit, so the report says it audited the statements.\n\n**That the auditor does not express an opinion.** This is also a disclaimer. An adverse opinion does express an opinion: that the financial statements do not present fairly.\n\n**That the evidence obtained is sufficient and appropriate for its opinion.** This is the answer. The auditor obtained sufficient appropriate evidence about the subsidiary; the problem is what the statements say. The Basis for Adverse Opinion section states that the evidence is sufficient and appropriate to provide a basis for the adverse opinion.\n\n**That the statements present fairly except for the subsidiary's effects.** This is qualified opinion wording, for a misstatement that is material but not pervasive. Cub's misstatement is pervasive, so the opinion says the statements do not present fairly.\n\n| Modification | Opinion heading | Key language | Evidence statement |\n|---|---|---|---|\n| Qualified | Qualified Opinion | \"except for... present fairly\" | Kept |\n| Adverse | Adverse Opinion | \"do not present fairly\" | Kept |\n| Disclaimer | Disclaimer of Opinion | \"engaged to audit... do not express an opinion\" | Omitted |",
+      "followups": [
+        "How does a disclaimer change the auditor's responsibilities section?",
+        "What must the Basis for Adverse Opinion section describe?",
+        "Are key audit matters reported with an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how each modified opinion changes the report. The idea: the report's wording mirrors the problem. A misstatement problem still yields an opinion, because the auditor has the evidence to say the statements are wrong. An evidence problem may yield no opinion at all.\n\nThe rule: each modification changes the opinion section's heading and wording and adds a basis section that explains the reason.\n\n- **Qualified:** \"Qualified Opinion,\" with \"except for the effects of the matter described..., the financial statements present fairly,\" and a Basis for Qualified Opinion section.\n- **Adverse:** \"Adverse Opinion,\" stating that the financial statements do not present fairly, and a Basis for Adverse Opinion section.\n- **Disclaimer:** \"Disclaimer of Opinion,\" stating that the auditor was engaged to audit the statements and does not express an opinion, and a Basis for Disclaimer of Opinion section.\n\nA disclaimer changes more: it says \"engaged to audit\" rather than \"audited,\" omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section. Key audit matters are not reported.\n\nApplied to Cub: the failure to consolidate a controlled subsidiary is a material and pervasive misstatement, and the auditor has the evidence for that conclusion. The report says the auditor audited the statements, states that they do not present fairly, and keeps the statement that the evidence is sufficient and appropriate, now as the basis for the adverse opinion.\n\nThe chapter's section [How the Report Changes](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes) compares the three reports.",
+      "followups": [
+        "Why does a disclaimer omit the evidence statement?",
+        "What heading does a qualified opinion's basis section take?",
+        "Do PCAOB reports change the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01711.mcq-explain-choices": 1,
+    "MCQ-AUD-01711.mcq-concept": 1
+  }
+}

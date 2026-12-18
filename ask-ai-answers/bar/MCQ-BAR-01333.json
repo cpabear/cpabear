@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01333",
+  "hash": "94f6bbc80554",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Enriching. Enriching adds outside data, such as an index or a benchmark, to the company's own records so a model can use it.\n\n**Cleaning.** Cleaning removes duplicate records, corrects errors, and standardizes formats inside the company's own data. The analyst already removed the duplicates before this step. Adding housing starts and the CPI does not fix anything in Polar's records; it adds new information to them.\n\n**Scrubbing.** Scrubbing validates each record against business rules, such as \"a quantity cannot be negative\", and resolves the anomalies it finds. The analyst finished that check earlier, and appending an index tests nothing against a rule.\n\n**Structuring.** Structuring organizes data into a consistent, analyzable format, such as converting free-text dates to one date format. The analyst did that when she converted the records. This step adds new fields rather than reformatting existing ones.\n\n**Enriching.** This is the answer. Housing starts and the CPI come from outside the company, and the analyst attaches them to each month's sales record so the forecasting model can measure how sales move with construction activity and inflation. The chapter's own example of enriching is appending CPI data for inflation-adjusted projections.\n\n| Step | What it does | In this question |\n|---|---|---|\n| Collecting | Gathers data | Exporting five years of sales |\n| Cleaning | Removes duplicates and errors | Removing the duplicate records |\n| Scrubbing | Tests records against business rules | Checking each record against the rules |\n| Structuring | Puts data in one consistent format | Converting the records |\n| Enriching | Adds external data | Adding housing starts and the CPI |",
+      "followups": [
+        "What is the difference between cleaning and scrubbing?",
+        "Is a customer email structured or unstructured data?",
+        "Why does bad data hurt variance analysis later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the steps that turn raw data into something a budget can rely on. A budget is only as good as its data: garbage in, garbage out.\n\nThe chapter lists five steps:\n\n1. **Collecting:** gathering data from internal and external sources.\n2. **Cleaning:** removing duplicates, correcting errors, and standardizing formats.\n3. **Scrubbing:** validating data against business rules and resolving anomalies.\n4. **Structuring:** organizing data into a consistent, analyzable format.\n5. **Enriching:** adding external benchmarks or indices to internal data.\n\nThe middle three steps work on the company's own records, making them accurate and consistent. Enriching is different in kind: it brings in information from outside the company. That outside data is often what makes a forecast useful, because sales and costs move with the economy. A building products business sells more when construction picks up, and its costs rise with inflation.\n\nApplied to Polar: the analyst has already collected the sales history, removed duplicates (cleaning), checked the records against business rules (scrubbing), and put them in one format (structuring). Attaching government housing starts and the CPI to each month's record is enriching. The model can then estimate how sales respond to each, and the same indices can later help test whether the forecast is reasonable.\n\nSee [Data Transformation for Budgeting](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#data-transformation-for-budgeting).",
+      "followups": [
+        "How could housing starts test Polar's sales forecast?",
+        "What makes data structured rather than unstructured?",
+        "What happens if duplicate invoices reach the budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01333.mcq-explain-choices": 1,
+    "MCQ-BAR-01333.mcq-concept": 1
+  }
+}

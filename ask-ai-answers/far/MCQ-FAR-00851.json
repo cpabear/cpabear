@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00851",
+  "hash": "43612e516b0a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 56.0 days. The cash conversion cycle is days in inventory plus DSO minus DPO, and both inventory and payables are measured against cost of goods sold per day, $1,095,000 ÷ 365 = $3,000.\n\n- Days in inventory: average inventory is ($140,000 + $160,000) ÷ 2 = $150,000, and $150,000 ÷ $3,000 = 50.0 days.\n- DPO: ending payables of $90,000 ÷ $3,000 = 30.0 days.\n- Cycle: 50.0 + 36.0 - 30.0 = 56.0 days.\n\n**51.0 days.** This divides inventory and payables by net sales per day, $1,460,000 ÷ 365 = $4,000: $150,000 ÷ $4,000 = 37.5 days in inventory and $90,000 ÷ $4,000 = 22.5 days of payables, so 37.5 + 36.0 - 22.5 = 51.0. Inventory and payables are carried at cost, so they are compared with cost of goods sold, not sales.\n\n**56.0 days.** This is the answer.\n\n**59.3 days.** This uses ending inventory: $160,000 ÷ $3,000 = 53.3 days, and 53.3 + 36.0 - 30.0 = 59.3. Days in inventory comes from inventory turnover, which compares cost of goods sold with the average inventory held during the year, $150,000.\n\n**86.0 days.** This adds days in inventory and DSO, 50.0 + 36.0, which is the operating cycle. The cash conversion cycle also subtracts DPO, because Kodiak does not pay for its inventory until its suppliers' terms run out.\n\nNet sales are not needed at all here, since DSO is given. And DPO, as the chapter presents it, uses the ending payables balance, so no beginning payables are needed either.",
+      "followups": [
+        "Why does DPO use ending payables instead of average?",
+        "What would shorten Kodiak's cash conversion cycle?",
+        "Is a longer cash conversion cycle better or worse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The cash conversion cycle counts the days a company's cash is tied up between paying its suppliers for inventory and collecting from its customers. It combines three activity measures:\n\n- **Days in inventory:** how long goods sit before they are sold.\n- **Days sales outstanding:** how long customers take to pay after a sale.\n- **Days payables outstanding:** how long the company takes to pay its suppliers. During that time the suppliers, not the company, are financing the inventory, so these days are subtracted.\n\nCCC = days in inventory + DSO - DPO\n\nInventory and payables are both carried at cost, so each is measured against cost of goods sold per day, not sales per day. Days in inventory uses average inventory (365 ÷ inventory turnover is the same as average inventory ÷ COGS per day), while DPO, as the chapter presents it, uses ending accounts payable.\n\nFor Kodiak, COGS per day is $1,095,000 ÷ 365 = $3,000:\n\n| Component | Calculation | Days |\n|---|---|---:|\n| Days in inventory | $150,000 ÷ $3,000 | 50.0 |\n| Plus DSO | Given | 36.0 |\n| Less DPO | $90,000 ÷ $3,000 | 30.0 |\n| Cash conversion cycle | 50.0 + 36.0 - 30.0 | 56.0 |\n\nA shorter cycle is better, because the company turns its investment in inventory back into cash sooner. See [Cash Conversion Cycle (CCC)](/far/specialized-reporting/financial-ratio-analysis#cash-conversion-cycle-ccc).",
+      "followups": [
+        "How is the operating cycle different from the cash conversion cycle?",
+        "Why is DPO subtracted rather than added?",
+        "What if Kodiak paid its suppliers in 45 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00851.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cost of goods sold per day.** $1,095,000 ÷ 365 = $3,000.\n2. **Compute days in inventory.** Average inventory is ($140,000 + $160,000) ÷ 2 = $150,000, and $150,000 ÷ $3,000 = 50.0 days. (Equivalently, inventory turnover is $1,095,000 ÷ $150,000 = 7.3 times, and 365 ÷ 7.3 = 50.0 days.)\n3. **Take DSO as given.** 36.0 days.\n4. **Compute DPO.** Ending payables ÷ COGS per day: $90,000 ÷ $3,000 = 30.0 days.\n5. **Combine.** 50.0 + 36.0 - 30.0 = 56.0 days.\n\nOn the exam, compute COGS per day once and use it for both inventory and payables. Sales per day belongs only in DSO, which this question has already given, so the $1,460,000 of net sales goes unused.",
+      "followups": [
+        "What would Kodiak's operating cycle be?",
+        "How would a 10-day faster DSO change the answer?",
+        "Why use average inventory but ending payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00851.mcq-explain-choices": 1,
+    "MCQ-FAR-00851.mcq-concept": 1,
+    "MCQ-FAR-00851.mcq-steps": 1
+  }
+}

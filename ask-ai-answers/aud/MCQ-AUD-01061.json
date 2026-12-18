@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01061",
+  "hash": "eb2b87ac4e11",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No, because the change was applied retrospectively to all periods.\" For a change in principle applied retrospectively to all periods presented, the emphasis-of-matter paragraph is needed only in the report for the year of the change.\n\n**Yes, because Year 2, the year of the change, is still presented.** The paragraph carries into later reports only for a change that is not applied retrospectively, and only until every period presented uses the new principle. Panda's retrospective change put every period on weighted-average cost at once, and Year 2 and Year 3 both use it, so presenting Year 2 again does not bring the paragraph back.\n\n**No, because the change was applied retrospectively to all periods.** This is the answer. The Year 2 report carried the paragraph. By Year 3, nothing in the periods presented is on a different basis, so nothing affects comparability.\n\n**Yes, but as an other-matter paragraph rather than an emphasis-of-matter one.** A change in accounting principle is disclosed in the financial statements, so any paragraph about it would be an emphasis-of-matter paragraph, which points to a matter in the statements. Here none is needed at all.\n\n**No, because consistency paragraphs apply only to audits of issuers.** The conclusion is right, but the reason is wrong. Consistency matters are reported for both kinds of entity: nonissuers through an emphasis-of-matter paragraph under AU-C 708, and issuers through an explanatory paragraph under AS 2820.",
+      "followups": [
+        "What if Panda had changed its depreciation method instead?",
+        "Does the Year 3 note still need to disclose the change?",
+        "How would an issuer's report handle the Year 2 change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long the consistency paragraph stays in the auditor's reports.\n\nThe purpose of the paragraph is to warn readers that the periods they are comparing were not prepared on the same basis, or have been changed since they were first issued. Once every period presented is on the same basis, there is nothing left to warn about. So how long the paragraph stays depends on how the change was applied:\n\n| How the change was applied | How long the paragraph stays |\n|---|---|\n| Retrospectively to all periods presented | Only in the report for the year of the change |\n| Not retrospectively (such as a change in depreciation method) | In later reports too, until every period presented uses the new principle |\n\nPanda changed from FIFO to weighted-average cost in Year 2 and applied the change retrospectively, so the prior periods presented were adjusted as if weighted-average cost had always been used. The Year 2 report included the emphasis-of-matter paragraph. The Year 3 statements present Year 2 and Year 3, both on weighted-average cost, so comparability is not affected, and the Year 3 report omits the paragraph.\n\nThe two distractors that say \"Yes\" misread when the paragraph carries forward, and the one that says only issuers get consistency paragraphs is wrong about scope: nonissuers report them under AU-C 708 and issuers under AS 2820. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "followups": [
+        "Why does a prospective change keep the paragraph longer?",
+        "What does the emphasis paragraph's example language say?",
+        "What would make the opinion on the change modified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01061.mcq-explain-choices": 1,
+    "MCQ-AUD-01061.mcq-concept": 1,
+    "MCQ-AUD-01061.mcq-remember": 1
+  }
+}

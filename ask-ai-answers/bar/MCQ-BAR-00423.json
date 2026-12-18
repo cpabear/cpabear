@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00423",
+  "hash": "7f15f0a4f5d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is falls; rises. New manufacturers increase supply, and with demand unchanged, the market moves down along the demand curve to a lower price and a larger quantity.\n\n**Falls; falls.** This is the pattern of a decrease in demand. The stem rules that out: buyers' incomes, tastes, and the prices of related goods do not change, so nothing has shifted the demand curve. The number of sellers is a supply factor.\n\n**Falls; rises.** This is the answer. More sellers mean more jackets offered at every price, so supply increases. At the old price there would now be more jackets than buyers want, so the price falls, and at the lower price buyers purchase more jackets.\n\n**Rises; falls.** This is the pattern of a decrease in supply, such as a rise in the cost of insulation. Adding sellers moves supply the other way.\n\n**Rises; rises.** This is the pattern of an increase in demand, as when a forecast of a cold winter makes more buyers want jackets. The new manufacturers change the sellers' side of the market, not the buyers'.\n\nThe stem lists the demand factors that held steady so that only one curve moves. Once it is clear which curve shifted and in which direction, the chapter's one-shift table gives both answers.",
+      "followups": [
+        "What if buyers' incomes had also risen?",
+        "Why doesn't a lower price shift the demand curve?",
+        "Which other factors shift the supply curve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what shifts the supply curve and how a shift moves the equilibrium.\n\nThe idea: a change in a product's own price moves buyers and sellers along their curves. A change in anything else shifts a whole curve. If the change affects how much sellers will offer at each price, supply shifts; if it affects how much buyers want at each price, demand shifts.\n\nThe chapter's lists:\n\n- **Demand shifts with** buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers.\n- **Supply shifts with** input costs, technology, the number of sellers, and taxes or subsidies.\n\nAnd the effect of one shift at a time:\n\n| Change | Equilibrium price | Equilibrium quantity |\n|---|---|---|\n| Demand increases | Rises | Rises |\n| Demand decreases | Falls | Falls |\n| Supply increases | Falls | Rises |\n| Supply decreases | Rises | Falls |\n\nSeveral new manufacturers raise the number of sellers, so supply increases: at every price, more jackets are offered. The stem holds every demand factor constant, so demand stays where it was. An increase in supply with demand unchanged lowers the price and raises the quantity, which is why the answer is falls; rises. See [Shifts in Supply and Demand](/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand).",
+      "followups": [
+        "How would a new technology for insulation affect this market?",
+        "What is the difference between supply and quantity supplied?",
+        "What if a tax on jackets were imposed instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00423.mcq-explain-choices": 1,
+    "MCQ-BAR-00423.mcq-concept": 1,
+    "MCQ-BAR-00423.mcq-remember": 1
+  }
+}

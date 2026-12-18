@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00833",
+  "hash": "cd330098f2d2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is December 31, Year 2. Grizzly is an issuer, and AS 2415 uses a reasonable period not to exceed one year beyond the date of the financial statements being audited: December 31, Year 1, plus one year.\n\n**February 28, Year 2.** This is the report date, the day the auditor stops gathering evidence. The look-ahead period is about the future: the auditor uses evidence up to the report date to judge whether trouble is probable within a period that reaches up to a year ahead.\n\n**December 31, Year 2.** This is the answer. Under PCAOB standards, the period is measured from the balance sheet date, December 31, Year 1, and cannot exceed one year beyond it.\n\n**February 28, Year 3.** This counts one year from the report date. Neither the PCAOB nor the AICPA measures the look-ahead period from the date of the auditor's report.\n\n**March 10, Year 3.** This is one year after the statements are issued, the period ASC 205-40 sets for management and that AU-C 570 applies for a nonissuer's auditor. It is not the auditor's period here, because Grizzly is an issuer. Grizzly's management still uses this GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate, which is why the date is a tempting choice.",
+      "followups": [
+        "Can the AS 2415 period be shorter than a year?",
+        "What would the period be if Grizzly were a nonissuer?",
+        "Does Grizzly's management use the AS 2415 period too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the look-ahead period, where the AICPA and the PCAOB start counting from different dates.\n\nSubstantial doubt is about whether the entity will be unable to meet its obligations as they become due within a set future period. Which period depends on the standards and the framework:\n\n| Framework or standard | Look-ahead period | With Grizzly's dates |\n|---|---|---|\n| Nonissuer under U.S. GAAP (AU-C 570, applying ASC 205-40) | One year after the date the statements are issued (or available to be issued) | March 10, Year 3 |\n| Issuer (AS 2415) | A reasonable period, not to exceed one year beyond the balance sheet date | December 31, Year 2, at most |\n| Governmental entity (GASB) | Twelve months beyond the financial statement date, plus information already known about conditions shortly after | Not applicable |\n\nNo standard counts from the auditor's report date. The report date matters for a different reason: it is the last date of evidence the auditor uses.\n\nOne wrinkle for issuers: management of an issuer still applies the GAAP period, one year after issuance, in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate. But the auditor's own look-ahead under AS 2415 stops at one year beyond the balance sheet date.\n\nGrizzly's balance sheet date is December 31, Year 1, so its auditor looks ahead through December 31, Year 2, at most. See [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
+      "followups": [
+        "How does the look-ahead period affect management's plans?",
+        "How does a government's look-ahead period work?",
+        "What does the auditor do if management's period is too short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00833.mcq-explain-choices": 1,
+    "MCQ-AUD-00833.mcq-concept": 1,
+    "MCQ-AUD-00833.mcq-remember": 1
+  }
+}

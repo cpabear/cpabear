@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00883",
+  "hash": "853f0da15c71",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00883.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $610,000. Net sales are gross sales less the contra-revenue accounts, which have debit balances: $640,000 - $22,000 - $8,000 = $610,000.\n\n**$595,000.** This also subtracts the $15,000 of freight-out: $610,000 - $15,000. Delivering goods to customers is a selling expense. It does not reduce the price the customer agreed to pay, so it is reported among expenses, not netted against sales.\n\n**$610,000.** This is the answer: gross sales of $640,000, less $22,000 of returns and allowances and $8,000 of sales discounts, the two contra-revenue accounts.\n\n**$615,000.** This adds the $5,000 gain on the sale of equipment: $610,000 + $5,000. Selling equipment is peripheral to Polar's business, so the gain is reported apart from sales, net, not as revenue.\n\n**$618,000.** This subtracts returns and allowances but not sales discounts: $640,000 - $22,000. A discount for early payment also reduces what Polar receives for its goods, so it is a contra-revenue account too.\n\nCost of goods sold of $390,000 is there to distract. It is an expense, subtracted from net sales to reach gross profit, and plays no part in net sales itself.",
+      "followups": [
+        "What would Polar's gross profit be?",
+        "Why are sales discounts a contra-revenue account?",
+        "How is a sales allowance recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00883.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contra-revenue accounts and what separates them from expenses.\n\nPolar keeps the full amount it billed in Sales Revenue and records reductions of that price in separate accounts with debit balances. That way the records show both the gross billing and how much of it customers took back. These **contra-revenue** accounts are:\n\n- **Sales returns and allowances,** for goods customers send back and price reductions they accept for damaged or wrong goods.\n- **Sales discounts,** for reductions customers earn by paying early.\n\nThe income statement reports **net sales**, gross sales less both:\n\n| Line | Amount |\n|---|---:|\n| Sales revenue | $640,000 |\n| Less sales returns and allowances | (22,000) |\n| Less sales discounts | (8,000) |\n| Net sales | $610,000 |\n\nThe test for a contra-revenue account is whether the item reduces the price the customer pays. Freight-out does not: it is a cost Polar bears to deliver the goods, so it is a selling expense, like sales commissions. Cost of goods sold is an expense too. And the gain on equipment is not revenue at all, because selling equipment is peripheral to Polar's business. So net sales are $610,000. See [Contra-Revenue Accounts](/far/accounting-basics/types-of-accounts#contra-revenue-accounts).",
+      "followups": [
+        "Where does freight-out appear on the income statement?",
+        "How is sales returns and allowances closed at year-end?",
+        "Why keep returns separate from sales revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00883.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross sales.** Sales revenue is $640,000.\n2. **Find the contra-revenue accounts.** Sales returns and allowances ($22,000) and sales discounts ($8,000) reduce the price customers pay, so both reduce sales.\n3. **Subtract them.** $640,000 - $22,000 - $8,000 = $610,000.\n4. **Set aside the rest.** Freight-out is a selling expense, cost of goods sold is an expense, and the gain on equipment is reported apart from sales.\n5. **Answer.** Net sales are $610,000.\n\nOn the exam, ask of each item whether it lowers what the customer pays. If it does, it is contra-revenue; if it is a cost the seller bears to make the sale, it is an expense.",
+      "followups": [
+        "How does Bear's $482,000 net sales example work?",
+        "What if customers returned another $5,000 of goods?",
+        "Is a sales commission ever a contra-revenue account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00883.mcq-explain-choices": 1,
+    "MCQ-FAR-00883.mcq-concept": 1,
+    "MCQ-FAR-00883.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00783",
+  "hash": "6851a95fe5de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00783.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"We believe that the plaintiff's case against Grizzly is without merit.\" To accept that a loss is remote, the auditor needs wording that says so clearly, and an opinion that the plaintiff's case is without merit does.\n\n**\"Grizzly will be able to assert meritorious defenses.\"** Meritorious defenses are defenses substantial enough not to be dismissed out of hand. The phrase says Grizzly has a real defense, not that it will win, so it does not support remote.\n\n**\"Grizzly has a substantial chance of prevailing.\"** A substantial chance of prevailing admits more uncertainty than an opinion that Grizzly will prevail. A chance of winning leaves a chance of losing.\n\n**\"This action can be settled for less than the damages claimed.\"** This speaks to the amount of a settlement, not the likelihood of a loss. If anything, it suggests that Grizzly may pay something.\n\n**\"The plaintiff's case against Grizzly is without merit.\"** This is the answer. It is a clear evaluation that an unfavorable outcome is remote, so it supports management's plan of no accrual and no disclosure for that suit.\n\nFor the other three suits, the auditor asks the lawyer to clarify the evaluation, in a follow-up letter or in a meeting that includes management, and documents the result. It does not accept management's conclusion of remote until the evidence supports it.",
+      "followups": [
+        "What other wording clearly supports a remote evaluation?",
+        "What if the lawyer never gives a clear evaluation?",
+        "Does unclear wording make the response a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00783.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor reads a lawyer's evaluation of a lawsuit.\n\nLawyers choose their words carefully, and not every comment in a response is an evaluation the auditor can use. To accept that a loss is remote, the auditor needs wording that says so clearly.\n\n| Wording | Supports remote? | Why |\n|---|---|---|\n| \"This action will not result in any liability to the company\" | Yes | A clear evaluation |\n| \"The plaintiff's case is without merit\" | Yes | A clear evaluation |\n| \"Will be able to assert meritorious defenses\" | No | Defenses strong enough not to be dismissed out of hand, not a prediction of winning |\n| \"A substantial chance of prevailing\" or \"a reasonable opportunity to succeed\" | No | More uncertainty than an opinion that the company will prevail |\n| \"Can be settled for less than the damages claimed\" | No | Speaks to the amount, not the likelihood of loss |\n\nWhen wording is unclear, the auditor asks the lawyer to clarify and documents the result. If the evaluation stays unclear, the matter is an inherent uncertainty: the auditor evaluates whether it is adequately disclosed, rather than treating it as remote and leaving it out.\n\nGrizzly's management wants no accrual or disclosure for all four suits, but only the suit described as without merit has wording that supports remote. See [Reading the Lawyer's Evaluation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation).",
+      "followups": [
+        "What happens to the three suits with unclear wording?",
+        "Who attends a meeting to clarify the lawyer's evaluation?",
+        "How would a remote suit differ from a reasonably possible one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00783.mcq-explain-choices": 1,
+    "MCQ-AUD-00783.mcq-concept": 1,
+    "MCQ-AUD-00783.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00231",
+  "hash": "5d18618d00ad",
+  "answers": [
+    {
+      "id": "MCQ-REG-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Bear's signed email is a writing sufficient against Bear, and it makes the contract enforceable up to the quantity it states: 600 bins × $10 = $6,000.\n\n**$0.** This applies the Statute of Frauds against the wrong party. The writing must be signed by the party against whom enforcement is sought. Polar is enforcing against Bear, and Bear's purchasing manager signed the email, so Polar's own lack of a signature does not matter.\n\n**$4,000.** This uses only the performance exception: 400 bins received and accepted × $10 = $4,000. That exception is real, but it is not the only thing Polar has. Bear's signed email is a writing, and it supports enforcement up to 600 bins.\n\n**$6,000.** This is the answer. The deal is for $500 or more, so it needs a writing signed by Bear. Bear's email shows that a contract was made and states a quantity of 600, and a writing makes the contract enforceable only up to the quantity it states: 600 × $10 = $6,000. The 400 bins Bear already accepted fall within that amount.\n\n**$10,000.** This enforces the full oral deal: 1,000 × $10. The writing's quantity is the limit. Bear's email says 600 bins, not 1,000, and nothing else in the facts reaches the other 400 bins of the oral agreement.",
+      "followups": [
+        "What if Bear's email had stated no quantity at all?",
+        "Could Bear enforce the contract against Polar?",
+        "What if Polar had sent the confirmation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Statute of Frauds for sales of goods, and especially the role of the quantity term.\n\nA contract for the sale of goods for $500 or more is enforceable only if there is a writing that shows a contract was made, signed by the party against whom enforcement is sought. The writing can be informal and can leave out most terms, but it must state the quantity, and the contract is enforceable only up to that quantity.\n\nWithout a sufficient writing, a contract can still be enforced under one of four exceptions, remembered as SWAP: specially manufactured goods, a written confirmation between merchants, an admission in court, or performance. Performance reaches only the goods received and accepted, or paid for.\n\nHere the oral deal was 1,000 bins at $10, or $10,000, so the statute applies. Polar wants to enforce against Bear, so it needs Bear's signature, not its own. Two routes are open:\n\n| Route | Quantity it supports | Amount |\n|---|---|---|\n| Bear's signed email | 600 bins | 600 × $10 = $6,000 |\n| Performance: bins received and accepted | 400 bins | 400 × $10 = $4,000 |\n\nThe 400 accepted bins are part of the 600 the email covers, so they add nothing on top. Nothing supports the last 400 bins of the oral deal. The largest amount Polar can enforce is $6,000. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "followups": [
+        "What are the four SWAP exceptions?",
+        "Does an email count as a signed writing?",
+        "What if Bear admitted the full deal in court?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the Statute of Frauds applies.** The oral deal is 1,000 × $10 = $10,000, which is $500 or more, so it needs a writing.\n2. **Find the party to be charged.** Polar is enforcing against Bear, so the writing must be signed by Bear. Bear's purchasing manager signed the email; Polar's signature is not needed.\n3. **Read the quantity in the writing.** The email confirms 600 bins. The contract is enforceable only up to that quantity.\n4. **Check the exceptions for anything more.** Performance covers the 400 bins Bear received and accepted, but those are already within the 600. No exception reaches the rest of the oral deal.\n5. **Compute.** 600 × $10 = $6,000.\n\nOn the exam, look past the oral deal to the quantity in the signed writing. The writing enforces only up to that number, and each exception reaches only the goods it covers, so the part of the oral deal outside both cannot be enforced.",
+      "followups": [
+        "What if the email had confirmed all 1,000 bins?",
+        "What if Bear had accepted 700 bins before refusing?",
+        "Does the $500 threshold use the total contract price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00231.mcq-explain-choices": 1,
+    "MCQ-REG-00231.mcq-concept": 1,
+    "MCQ-REG-00231.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01331",
+  "hash": "5ff25db6b5d0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Combined reporting combines the unitary group's income and apportions it with factors that include every member, with intercompany sales left out of both.\n\n**$100,000.** This applies the group's 25% sales factor to Bear Manufacturing's separate income of $400,000. Under combined reporting, the percentage is applied to the group's combined income, $2,400,000, not to one member's income.\n\n**$360,000.** This leaves Bear Manufacturing's $8,000,000 of sales to Bear Retail in the denominator: $3,000,000 ÷ $20,000,000 = 15%, and 15% × $2,400,000 = $360,000. The group is treated as one business, and a business does not make sales to itself, so intercompany sales come out of the factors just as they come out of income.\n\n**$400,000.** This is separate entity reporting: Bear Manufacturing's own income, which is low because of the prices Bear Retail pays it. State M requires combined reporting for a unitary business, which is what keeps the group from shifting income to State N this way.\n\n**$600,000.** This is the answer. The group's sales to outside customers are $3,000,000 + $9,000,000 = $12,000,000. State M's share is $3,000,000 ÷ $12,000,000 = 25%, and 25% × $2,400,000 = $600,000.",
+      "followups": [
+        "What makes two companies a unitary business?",
+        "Which member reports the income apportioned to State M?",
+        "How can the reporting method change a group's total state tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests combined reporting for a unitary group.\n\nThe idea: related companies can set prices between themselves so that most of the profit lands in an affiliate in a low-tax or no-tax state. Combined reporting looks through those prices by treating the group as one business and dividing its total income among the states.\n\nThe rule: in a state that requires combined reporting, you identify the unitary group, the commonly owned entities whose operations are integrated, interdependent, or contribute to one another. You combine their income, eliminating intercompany transactions. You apportion the combined income to the state using factors that include every member. Each member with nexus then reports its share. Other states use separate entity reporting, in which each corporation files on its own.\n\nApplied to Bear: the two subsidiaries form a unitary business, so State M combines them. Their combined income, with intercompany sales eliminated, is $2,400,000. Treated as one business, the group's sales are only Bear Retail's sales to customers, $12,000,000, of which $3,000,000 are at its State M stores, a 25% single sales factor. State M's share is 25% × $2,400,000 = $600,000, instead of the $400,000 Bear Manufacturing would report on its own.\n\nSee [Combined Reporting](/reg/taxation-of-entities/state-and-local-taxation#combined-reporting).",
+      "followups": [
+        "Why can't the group simply shift its profit to State N?",
+        "Would a 10%-owned supplier be part of the unitary group?",
+        "How does separate entity reporting work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01331.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm combined reporting applies.** The subsidiaries are commonly owned and form a unitary business, and State M requires combined reporting.\n2. **Use combined income.** $2,400,000, after eliminating intercompany sales.\n3. **Build the group's sales factor without intercompany sales.** Leave out the $8,000,000 Bear Manufacturing sold to Bear Retail. Outside sales are $3,000,000 + $9,000,000 = $12,000,000.\n4. **Compute State M's factor.** $3,000,000 ÷ $12,000,000 = 25%.\n5. **Apportion.** 25% × $2,400,000 = $600,000.\n\nThe group's income apportioned to State M is $600,000. On the exam, eliminate intercompany sales from the factors as well as from income, and set each member's separate income aside.",
+      "followups": [
+        "What would State M tax under separate entity reporting?",
+        "What would the factor be with intercompany sales included?",
+        "How would an equally weighted formula change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01331.mcq-explain-choices": 1,
+    "MCQ-REG-01331.mcq-concept": 1,
+    "MCQ-REG-01331.mcq-steps": 1
+  }
+}

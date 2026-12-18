@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00199",
+  "hash": "320665f731c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,400,000. The price rises from $50 to $55, a 10% increase. With a price elasticity of 2.0, units sold fall 2.0 × 10% = 20%, from 100,000 to 80,000, and revenue is 80,000 × $55 = $4,400,000.\n\n**$4,000,000.** This applies the 20% drop in units to the old price: 80,000 × $50 = $4,000,000. The forecast is for next year, at the new price of $55, so the lower volume must be multiplied by the new price.\n\n**$4,400,000.** This is the answer: 80,000 units × $55 = $4,400,000. That is 12% below this year's revenue of 100,000 × $50 = $5,000,000, not 10% above it.\n\n**$5,225,000.** This divides the price change by the elasticity: 10% ÷ 2.0 = 5% fewer units, so 95,000 × $55 = $5,225,000. Elasticity is the percentage change in quantity divided by the percentage change in price, so the quantity change is the price change times the elasticity, not the price change divided by it.\n\n**$5,500,000.** This is management's forecast: 100,000 × $55 = $5,500,000, assuming no loss of volume. With an elasticity above 1, demand is elastic, so a price increase cuts units sold by a larger percentage than the price rose, and revenue falls.\n\nThe variable cost of $30 per unit is there to distract. It would matter for profit, but the question asks only for revenue.\n\nFor the audit, the result is the point: management's going concern forecast assumes revenue rises to $5,500,000, while the industry's elasticity points to $4,400,000. The assumption is not plausible for a product with elastic demand, and the auditor should challenge it.",
+      "followups": [
+        "What would revenue be if elasticity were 0.5?",
+        "How does this finding affect the going concern evaluation?",
+        "Why does revenue fall when demand is elastic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests price elasticity of demand and how the auditor uses it to judge a forecast. Elasticity measures how strongly the quantity buyers want responds to a change in price:\n\n$$\\text{Price elasticity of demand} = \\frac{\\%\\ \\text{change in quantity demanded}}{\\%\\ \\text{change in price}}$$\n\nDemand is **elastic** when the absolute value is greater than 1: buyers respond strongly, so the percentage drop in units is bigger than the percentage rise in price, and revenue falls. Demand is **inelastic** when the value is less than 1: units fall by a smaller percentage than the price rises, so revenue tends to rise.\n\nRearranged, the formula gives what the auditor needs: the percentage change in quantity equals the elasticity times the percentage change in price.\n\nAt Bear, the price rises from $50 to $55, or 10%. With an elasticity of 2.0, units fall 20%, from 100,000 to 80,000. Expected revenue is 80,000 × $55 = $4,400,000, compared with $5,000,000 this year. The chapter's own example has the same numbers in percentage terms: a 10% price increase with a 20% drop in units leaves revenue at 1.10 × 0.80 = 0.88 of its old level, a 12% fall.\n\nManagement's forecast assumes higher prices with no loss of volume, $5,500,000 of revenue. For a product with elasticity of 2.0, that is not plausible, and an auditor evaluating a going concern forecast should challenge it. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "followups": [
+        "What rule does the exam use for maximizing profit?",
+        "How does falling demand affect inventory valuation?",
+        "What is income elasticity of demand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00199.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the percentage change in price.** ($55 - $50) ÷ $50 = 10% increase.\n2. **Find the percentage change in quantity.** Elasticity = % change in quantity ÷ % change in price, so % change in quantity = elasticity × % change in price = 2.0 × 10% = 20%. Because price went up, quantity goes down: a 20% drop.\n3. **Find the new unit volume.** 100,000 × (1 - 20%) = 80,000 units.\n4. **Compute expected revenue at the new price.** 80,000 × $55 = $4,400,000.\n5. **Compare with the forecast.** Management assumed 100,000 × $55 = $5,500,000. The elasticity points to $4,400,000, which is $5,500,000 - $4,400,000 = $1,100,000 less, and below this year's $5,000,000.\n6. **Ignore what the question does not need.** The $30 variable cost affects profit, not revenue.\n\nThe auditor should expect $4,400,000.\n\nOn the exam, multiply the price change by the elasticity to get the quantity change; dividing is the most common slip. Then apply the new volume to the new price.",
+      "followups": [
+        "Would the variable cost matter for a profit forecast?",
+        "What if the price rose to $60 instead?",
+        "How would a recession change this forecast further?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00199.mcq-explain-choices": 1,
+    "MCQ-AUD-00199.mcq-concept": 1,
+    "MCQ-AUD-00199.mcq-steps": 1
+  }
+}

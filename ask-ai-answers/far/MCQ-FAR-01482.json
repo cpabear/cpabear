@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01482",
+  "hash": "185424bbb4f2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $314,800. A disposal removes the accumulated depreciation the asset carried on the date it left, including the current year's depreciation through the month of sale, not just its January 1 balance.\n\nThe machine's accumulated depreciation at April 30 is $24,000 + $3,600 × 4/12 = $25,200. The rollforward is $260,000 + $58,000 + $22,000 - $25,200 = $314,800.\n\n**$292,800.** This leaves out the impairment. Grizzly records impairment losses in accumulated depreciation, so the $22,000 loss on the press raises that balance.\n\n**$304,000.** This removes the machine's $36,000 cost from accumulated depreciation. Cost comes out of the cost rollforward; this rollforward removes only the accumulated depreciation that went with the machine, $25,200.\n\n**$314,800.** This is the answer. Each line traces to a source: the depreciation schedule, the impairment analysis, and the bill of sale with the machine's history in the register.\n\n**$316,000.** This removes only the machine's $24,000 January 1 balance. The $58,000 of depreciation includes $1,200 on the machine for January through April, so removing only $24,000 leaves $1,200 behind for a machine Grizzly no longer owns. It is the same error the chapter finds in Grizzly's mixer disposal.\n\n| Accumulated depreciation | Amount |\n|---|---:|\n| Balance, January 1 | $260,000 |\n| Add: depreciation | 58,000 |\n| Add: impairment | 22,000 |\n| Less: machine sold | (25,200) |\n| Balance, December 31 | $314,800 |\n\nThe $9,000 sale price matters only for the loss: book value is $36,000 - $25,200 = $10,800, so the loss is $1,800.",
+      "followups": [
+        "What entry records the sale of the machine?",
+        "How would the wrong disposal entry change the loss?",
+        "What does the cost rollforward show for the same year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the disposal line in an accumulated depreciation rollforward.\n\nThe idea: accumulated depreciation grows each month as depreciation is recorded, so an asset's balance on the day it is sold is larger than its balance at the start of the year. A disposal has to take out everything that was built up for that asset, or the leftover sits in the account for an asset the company no longer owns.\n\nThe rule: the accumulated depreciation rollforward is the beginning balance, plus depreciation, plus impairment (when, like Grizzly, the company records impairment there), less the accumulated depreciation on disposals, equals the ending balance. Under a policy that depreciates through the month of sale, the disposal line includes the current year's depreciation to the sale date. Each line comes from its own source, never solved for.\n\nApplied here: the machine had $24,000 at January 1 and four more months at $300 a month, $1,200, before the April 30 sale, so it carries $25,200 out. The $58,000 of depreciation already includes that $1,200. The $22,000 impairment on the press goes into accumulated depreciation under Grizzly's policy. The ending balance is $314,800.\n\nThe chapter's corrected schedules, where the mixer and the forklift remove $55,000 together, are in [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
+      "followups": [
+        "How is the loss on the machine computed?",
+        "Why does Grizzly record impairment in accumulated depreciation?",
+        "What if the machine had been scrapped instead of sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01482.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with January 1.** $260,000.\n2. **Add the year's depreciation.** $58,000, which already includes the machine's months before the sale.\n3. **Add the impairment.** Grizzly records it in accumulated depreciation: +$22,000.\n4. **Find the machine's balance at the sale date.** $24,000 + $3,600 × 4/12 = $24,000 + $1,200 = $25,200.\n5. **Subtract the disposal.** $260,000 + $58,000 + $22,000 - $25,200 = $314,800.\n\nAccumulated depreciation is $314,800. On the exam, bring a sold asset's accumulated depreciation up to the sale date before removing it.",
+      "followups": [
+        "What loss does Grizzly report on the machine?",
+        "What if the machine had been sold on June 30?",
+        "How does the impairment change next year's depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01482.mcq-explain-choices": 1,
+    "MCQ-FAR-01482.mcq-concept": 1,
+    "MCQ-FAR-01482.mcq-steps": 1
+  }
+}

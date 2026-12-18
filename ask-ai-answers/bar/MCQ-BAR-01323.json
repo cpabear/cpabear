@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01323",
+  "hash": "70836df075b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000 favorable. Measured in revenue, the sales volume variance is the change in units times the budgeted price.\n\n**$33,600 favorable.** This is the sales volume variance measured in contribution margin: 1,200 × ($70 - $42) = $33,600. It is the more common version, because it shows the effect on profit, but the question asks for revenue, which uses the budgeted price.\n\n**$51,600 favorable.** This is the total change in revenue: actual 16,200 × $68 = $1,101,600, against budgeted 15,000 × $70 = $1,050,000. It mixes two effects, the extra units and the lower price. The price effect, ($68 - $70) × 16,200 = $32,400 unfavorable, belongs in the sales price variance.\n\n**$81,600 favorable.** This prices the 1,200 extra backpacks at the actual $68. The volume variance holds price at budget, so that the $2 cut is counted once, in the price variance, on all 16,200 backpacks.\n\n**$84,000 favorable.** This is the answer: (16,200 - 15,000) × $70.\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| Sales price variance | ($68 - $70) × 16,200 | $32,400 U |\n| Sales volume variance (revenue) | (16,200 - 15,000) × $70 | $84,000 F |\n| Change in revenue | | $51,600 F |",
+      "followups": [
+        "What was Black Bear's sales price variance?",
+        "Did the price cut raise contribution margin overall?",
+        "When should I use the contribution margin version?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the sales volume variance and the two ways it can be measured.\n\nThe idea: when sales differ from budget, the volume variance answers one question, what selling a different number of units did, while holding price at budget. Holding price at budget keeps the price effect in the sales price variance, so nothing is counted twice.\n\nThe rules:\n\n- **Sales volume variance** = (actual quantity - budgeted quantity) × budgeted CM per unit, usually, because that shows the effect on profit.\n- Some questions ask for it **in revenue terms** instead, multiplying by the budgeted price.\n- **Sales price variance** = (actual price - budgeted price) × actual quantity, in either case.\n\nApplied to Black Bear: it sold 1,200 more backpacks than the 15,000 budgeted. In revenue, that is 1,200 × $70 = $84,000 favorable. The $2 price cut on all 16,200 backpacks is a $32,400 unfavorable price variance, and the two explain the $51,600 rise in revenue. In contribution margin, the volume variance would be 1,200 × $28 = $33,600 favorable. Both are correct measures; the requirement decides which one the question wants, so read it before computing.\n\nSee [Sales Variances: Price, Volume, Mix, and Quantity](/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity).",
+      "followups": [
+        "How does the volume variance split for several products?",
+        "Why is the price variance based on actual units?",
+        "Was the price cut worth it for Black Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01323.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the requirement.** It asks for the volume variance in revenue, so use the budgeted price, not contribution margin.\n2. **Find the change in units.** 16,200 - 15,000 = 1,200 more backpacks.\n3. **Multiply by the budgeted price.** 1,200 × $70 = $84,000.\n4. **Label it.** More units than budgeted, so it is favorable.\n5. **Check against revenue.** Price variance: ($68 - $70) × 16,200 = $32,400 U. Revenue change: $1,101,600 - $1,050,000 = $51,600 F, which equals $84,000 F - $32,400 U.\n\nThe answer is $84,000 favorable. On the exam, underline whether the question says revenue or contribution margin before you compute.",
+      "followups": [
+        "What is the volume variance in contribution margin?",
+        "What if Black Bear had sold 14,000 backpacks instead?",
+        "What was the net effect on contribution margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01323.mcq-explain-choices": 1,
+    "MCQ-BAR-01323.mcq-concept": 1,
+    "MCQ-BAR-01323.mcq-steps": 1
+  }
+}

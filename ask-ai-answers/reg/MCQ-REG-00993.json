@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00993",
+  "hash": "c232492d4ba3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00993.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honey violated the accounting provisions only. The kickback went to an employee of a privately owned company, who is not a foreign official, but Honey is an issuer and recorded the payment falsely.\n\n**Accounting provisions only.** This is the answer. Issuers must keep books and records that accurately and fairly reflect their transactions in reasonable detail. Recording a kickback paid to win an order as a marketing expense misstates what the payment was.\n\n**Anti-bribery provisions only.** The anti-bribery provisions reach payments to foreign officials, and the purchasing manager of a privately owned company with no government owners is not one. This choice also misses the accounting violation, which applies to Honey because it is an issuer.\n\n**Both provisions.** The accounting violation is right, but the anti-bribery provisions do not reach this payment. A foreign official is an officer or employee of a foreign government, of one of its departments, agencies, or instrumentalities, or of a public international organization. A private construction company is none of these.\n\n**Neither provision.** The manager is not an official, so the anti-bribery provisions do not apply, but that does not excuse the false entry. The accounting provisions apply to every issuer, whatever the payment was for.\n\n| Question | Answer for Honey |\n|---|---|\n| Was the payee a foreign official? | No, a private company's employee |\n| Is Honey an issuer? | Yes, its stock is registered with the SEC |\n| Was the payment recorded accurately? | No, a kickback recorded as marketing |\n\nThe kickback may still violate other laws, but under the FCPA only the false recording is a violation.",
+      "followups": [
+        "What if the construction company were owned by the government?",
+        "Would a privately held company violate the FCPA here?",
+        "Is an employee of the World Bank a foreign official?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00993.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a foreign official under the FCPA, and how the accounting provisions can apply even when the anti-bribery provisions do not.\n\nThe idea: the anti-bribery provisions are about corrupting governments, so they reach only payments to people who act for a government. The accounting provisions are about honest books, so they reach every issuer's records, whatever the payment was.\n\nThe rule: a foreign official is any officer or employee of a foreign government or of any department, agency, or instrumentality of one, or of a public international organization such as the World Bank, and anyone acting in an official capacity for any of them. Rank does not matter, and a company that a foreign government owns or controls and that performs a function the government treats as its own is an instrumentality. An employee of a privately owned foreign company is not a foreign official. Separately, issuers must keep books and records that accurately and fairly reflect their transactions and maintain a system of internal accounting controls.\n\nApplied to Honey: the construction company is privately owned with no government owners, so its purchasing manager is not a foreign official, and the $30,000 kickback falls outside the anti-bribery provisions. But Honey's stock is registered with the SEC, so it is an issuer, and recording a kickback as a marketing expense violates the books and records provisions.\n\nSee [Who Is a Foreign Official](/reg/business-law/government-regulation-of-business#who-is-a-foreign-official) and [Accounting Provisions](/reg/business-law/government-regulation-of-business#accounting-provisions).",
+      "followups": [
+        "What makes a state-owned company an instrumentality?",
+        "Do the accounting provisions apply to issuers with no foreign business?",
+        "Is a low-ranking clerk a foreign official?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00993.mcq-explain-choices": 1,
+    "MCQ-REG-00993.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00596",
+  "hash": "82145fa7367e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $262,200. The full $300,000 gain passes through to Riley, and the $37,800 built-in gains tax Kodiak pays passes through as a loss, for a net of $300,000 - $37,800 = $262,200.\n\n**$120,000.** This passes through only the $120,000 of appreciation after conversion ($500,000 - $380,000), as if the built-in gain stayed with the corporation. The built-in gains tax is a corporate-level tax on top of the pass-through, not a substitute for it. The whole gain passes through, and the tax passes through as a loss.\n\n**$142,200.** This is the $180,000 built-in gain less the $37,800 tax. It leaves out the $120,000 of appreciation after conversion, which also passes through to Riley: that part is simply not subject to the corporate tax.\n\n**$262,200.** This is the answer. The gain is $500,000 - $200,000 = $300,000. The recognized built-in gain is the lesser of that or the land's $180,000 built-in gain at conversion ($380,000 - $200,000), so Kodiak pays 21% × $180,000 = $37,800. Riley reports the $300,000 gain and a $37,800 loss of the same character, a net $262,200.\n\n**$300,000.** This leaves out the tax. The built-in gains tax Kodiak pays passes through to the shareholders as a loss, reducing the gain they report.\n\nThe result shows the cost of the tax: the $180,000 of built-in gain is taxed twice, once at 21% by Kodiak and again, net of that tax, by Riley. The $120,000 of appreciation after conversion is taxed only once.",
+      "followups": [
+        "Why is the built-in gain taxed twice?",
+        "What character does the $37,800 loss have?",
+        "How does the tax affect Riley's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the shareholders when an S corporation pays the built-in gains tax.\n\nIn plain English, the built-in gains tax does not change the basic pass-through. An S corporation's gain still flows through to its shareholders in full. The tax is an extra layer at the corporate level on the part of the gain that built up during the C years, and because the corporation's cash pays it, the shareholders get a deduction for it: the tax passes through as a loss.\n\nThe rules:\n\n1. Recognized built-in gain is the lesser of the gain on the sale or the asset's built-in gain at conversion.\n2. The corporation pays 21% on it (subject to the NUBIG and taxable income limits, which do not bind here).\n3. The **full** gain passes through to the shareholders, reduced by the built-in gains tax, which passes through as a loss of the same character as the gain.\n\n| Riley's 2026 items | Amount |\n|---|---:|\n| Gain on the land ($500,000 - $200,000) | $300,000 |\n| Built-in gains tax as a loss (21% × $180,000) | (37,800) |\n| Net gain reported | $262,200 |\n\nOnly $180,000 of the gain ($380,000 - $200,000) bears the corporate tax; the $120,000 that arose after January 1, 2024, does not. So the built-in part is taxed twice, at 21% by Kodiak and then, net of that tax, by Riley, while the later appreciation is taxed only once. Waiting until the recognition period ends, after 2028, would avoid the corporate layer. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "followups": [
+        "Would a C year NOL reduce the tax here?",
+        "What if Kodiak had sold the land in 2029?",
+        "How would selling a built-in loss asset in 2026 help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain on the sale.** $500,000 - $200,000 = $300,000.\n2. **Compute the built-in gain at conversion.** $380,000 - $200,000 = $180,000.\n3. **Find the recognized built-in gain.** The lesser of $300,000 or $180,000: $180,000. NUBIG and taxable income do not limit it.\n4. **Compute the tax.** 21% × $180,000 = $37,800.\n5. **Pass the gain through.** Riley, the sole shareholder, reports the full $300,000.\n6. **Pass the tax through as a loss.** Riley reports a $37,800 loss.\n7. **Net the two.** $300,000 - $37,800 = $262,200.\n\nAnswer: $262,200.\n\nKeep the corporate and shareholder levels apart: the tax is figured on the built-in gain only, but the shareholder reports the whole gain, less the tax.",
+      "followups": [
+        "What if the land's FMV at conversion were $250,000?",
+        "What if Riley owned only 60% of Kodiak?",
+        "What if Kodiak's taxable income were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00596.mcq-explain-choices": 1,
+    "MCQ-TCP-00596.mcq-concept": 1,
+    "MCQ-TCP-00596.mcq-steps": 1
+  }
+}

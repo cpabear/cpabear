@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01218",
+  "hash": "7b2b8056aa5b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an addition of $6,000. Expense for incentive stock options is never deductible when employees meet the holding periods, but a disqualifying disposition gives the corporation a deduction equal to the ordinary income the employee recognizes.\n\n**Add $20,000.** This adds back the 2026 book expense correctly but stops there. The employee who sold the shares in October, months after exercising in February, made a disqualifying disposition and recognized $14,000 of ordinary income. Polar deducts that $14,000 in 2026, a deduction on the return that is not on the books, so it is subtracted.\n\n**Add $11,000.** This takes the deduction as the $9,000 of book expense recorded for that employee's options in 2024 and 2025: $20,000 - $9,000. The deduction is measured by the employee's ordinary income, $14,000, not by the book expense. The $9,000 was a permanent difference added back in earlier years, and it stays that way.\n\n**Add $6,000.** This is the answer. Polar adds back the $20,000 of 2026 expense for the new options, a permanent difference, and subtracts the $14,000 deduction from the disqualifying disposition: $20,000 - $14,000 = $6,000.\n\n**Subtract $14,000.** This takes the deduction for the disqualifying disposition but treats the $20,000 of 2026 book expense as deductible. Polar expects its other employees, including the holders of the new options, to meet the holding periods, so that expense will never produce a deduction and must be added back.",
+      "followups": [
+        "What if these had been nonqualified stock options instead?",
+        "Why is nonqualified option expense a temporary difference?",
+        "How would Schedule M-3 report the incentive stock option expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how stock-based pay creates book-tax differences, and how incentive stock options differ from nonqualified ones.\n\nOn the books, a corporation expenses the grant-date fair value of its options over the vesting period, whatever kind they are. For tax, the kind matters. An incentive stock option gives the corporation no deduction as long as the employee holds the shares for the required periods, so its book expense is a permanent difference: added back on Schedule M-1 and never reversed. A nonqualified option produces a deduction when exercised, so its expense is a temporary difference.\n\nIncentive stock options have one exception. If the employee sells the shares early, in a disqualifying disposition, the employee recognizes ordinary income, and the corporation deducts that same amount.\n\nPolar has both situations in 2026. The options granted in 2026 produce $20,000 of book expense that Polar expects never to deduct, so it adds back $20,000. The employee who exercised in February and sold in October made a disqualifying disposition and recognized $14,000 of ordinary income, which Polar deducts on its return with no matching book expense this year, so it subtracts $14,000. The net adjustment is an addition of $6,000. The $9,000 of book expense for that employee's options was added back in 2024 and 2025 and plays no part now.\n\nThe chapter's section on [Stock Options](/reg/taxation-of-entities/book-tax-differences#stock-options) compares the two kinds of options with an example.",
+      "followups": [
+        "What M-1 adjustment applies when nonqualified options are exercised?",
+        "Why doesn't the nonqualified option deduction equal the book expense?",
+        "Does incentive stock option expense create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01218.mcq-explain-choices": 1,
+    "MCQ-REG-01218.mcq-concept": 1
+  }
+}

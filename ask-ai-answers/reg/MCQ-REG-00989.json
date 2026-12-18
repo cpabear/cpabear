@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00989",
+  "hash": "ff0b7349b72f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00989.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 51. Applicable large employer status for 2026 depends on the average of Kodiak's 12 monthly totals for 2025, each month's full-time employees plus full-time equivalents.\n\n**50.** This divides the part-time hours by 130 instead of 120: 3,120 ÷ 130 = 24 equivalents, a July through December total of 62, and an average of (6 × 38 + 6 × 62) ÷ 12 = 50. The 130 hours is the monthly test for who is a full-time employee. Full-time equivalents come from dividing the other employees' hours by 120.\n\n**51.** This is the answer. The part-time employees worked 40 × 78 = 3,120 hours a month, or 3,120 ÷ 120 = 26 equivalents. Each month from July through December totals 38 + 26 = 64, and each month from January through June totals 38. The average is (6 × 38 + 6 × 64) ÷ 12 = 612 ÷ 12 = 51.\n\n**58.** This counts each part-time employee as a full-time employee, so the later months total 38 + 40 = 78, and the average is (6 × 38 + 6 × 78) ÷ 12 = 58. Part-time employees count only through their pooled hours.\n\n**64.** This is the total for a single month from July through December. The test averages all 12 months, and the six months without part-time employees pull the average down.\n\nBecause 51 is at least 50, Kodiak is an applicable large employer for 2026. It must then offer coverage to its full-time employees or risk a §4980H payment, but it need not offer coverage to its part-time employees.",
+      "followups": [
+        "What if each part-time employee worked 125 hours a month?",
+        "Does Kodiak have to offer part-time employees coverage?",
+        "What if the part-time workers were independent contractors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00989.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an employer counts its workforce to decide whether it is an applicable large employer (ALE) under the employer mandate.\n\nThe idea: the mandate applies only to employers with 50 or more full-time employees, but a business could otherwise avoid it by splitting full-time jobs into part-time ones. So the count adds full-time equivalents built from part-time hours, and it looks at the whole prior year rather than one snapshot.\n\nThe rule: status for a year depends on the prior calendar year. For each month of that year:\n\n1. Count the full-time employees, those with at least 130 hours of service in the month.\n2. Add the full-time equivalents: the total hours of all other employees for the month, counting no more than 120 hours for any one employee, divided by 120.\n\nThen average the 12 monthly totals. An average of 50 or more makes the employer an ALE for the current year.\n\nApplied to Kodiak's 2025: January through June had 38 full-time employees and no others, a total of 38. July through December added 40 part-time employees at 78 hours, or 3,120 hours, which is 26 equivalents, for a total of 64. The average is (6 × 38 + 6 × 64) ÷ 12 = 51, so Kodiak is an ALE for 2026.\n\nSee [Counting Full-Time Equivalents](/reg/business-law/government-regulation-of-business#counting-full-time-equivalents).",
+      "followups": [
+        "Does Kodiak's 2026 workforce matter for 2026 status?",
+        "Is an employee with 130 hours a month full-time?",
+        "What happens once Kodiak is an ALE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00989.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the prior year.** Status for 2026 depends on Kodiak's 2025 workforce.\n2. **Total January through June.** 38 full-time employees and no part-time hours: 38 a month.\n3. **Convert the part-time hours.** July through December: 40 × 78 = 3,120 hours a month. No one exceeds the 120-hour limit, so 3,120 ÷ 120 = 26 equivalents.\n4. **Total July through December.** 38 + 26 = 64 a month.\n5. **Average all 12 months.** (6 × 38 + 6 × 64) ÷ 12 = (228 + 384) ÷ 12 = 612 ÷ 12 = 51.\n6. **Compare to 50.** 51 is at least 50, so Kodiak is an applicable large employer for 2026.\n\nThe answer is 51. On the exam, divide part-time hours by 120, not 130, and average across all 12 months.",
+      "followups": [
+        "What if the part-time employees had worked all year?",
+        "How many full-time equivalents do 2,400 hours make?",
+        "Would Kodiak be an ALE with 36 full-time employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00989.mcq-explain-choices": 1,
+    "MCQ-REG-00989.mcq-concept": 1,
+    "MCQ-REG-00989.mcq-steps": 1
+  }
+}

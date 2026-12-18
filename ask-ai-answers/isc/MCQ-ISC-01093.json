@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01093",
+  "hash": "8b19e0b07b24",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that notices are likely owed, since the key went with the drive. Encryption removes the duty to notify only when the data stays unreadable to an outsider, and data whose key was stolen with it does not.\n\n**No notices, since the drive used full-disk encryption.** This stops halfway. The laws that apply, like most state breach laws, exempt encrypted personal information unless the key was acquired as well. The recovery key was in the laptop case, so the thief has both the encrypted drive and the means to open it.\n\n**Notices are likely owed, since the key went with the drive.** This is the answer. With the key taken, the data is treated as if it were unencrypted. Polar should expect to notify the 15,000 customers and to pay for credit monitoring and a call center, costs that grow with each person affected, on top of the investigation it would owe in any case.\n\n**No notices, unless the thief is shown to have opened the files.** The exemption turns on whether the key was kept safe, not on proof that the thief used it. Polar will rarely be able to show what a thief did with a laptop, and the exemption does not wait for that.\n\n**No notices, once Polar rotates the drive's encryption key.** Rotating a key protects data Polar still holds, by re-encrypting it under a new key. The stolen drive stays encrypted under the old key, and the thief holds that key on a printed card. Nothing Polar does now changes what is on the drive.\n\nThe lesson is the one the chapter draws: encryption saves breach costs only when the key is kept apart from the data.",
+      "followups": [
+        "How does HIPAA treat encrypted health information?",
+        "What breach costs remain even when data was encrypted?",
+        "What are the main categories of breach costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how encryption changes what a data breach costs, and the condition that makes it work.\n\nIn plain English, breach notification laws exist to warn people whose data an outsider can read. If a thief steals data that is properly encrypted, with no way to decrypt it, the people are not exposed, so most laws do not require telling them. But encryption is only as good as the secrecy of the key. Hand the thief the key, and the encryption might as well not be there.\n\nThe rule from the chapter: notification duties generally attach to data an outsider can read. HIPAA requires notice only for unsecured health information, the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key, and most state laws exempt encrypted personal information unless the key was taken too. With the key kept elsewhere, an organization still investigates and documents the loss, but it may owe no notices and avoids the notification, credit monitoring, and call center costs.\n\nApplied to Polar: the drive was encrypted, but the recovery key was on a card in the laptop case, and the thief took both. The exemption fails, the data is treated as readable, and Polar likely owes notices to 15,000 customers, with the credit monitoring, call center, and possible regulatory and reputational costs that follow.\n\nSee [Financial and Operational Implications of a Data Breach](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach).",
+      "followups": [
+        "Which breach costs grow with the number of people affected?",
+        "What is the GDPR's maximum fine for serious infringements?",
+        "How should Polar have stored the recovery key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01093.mcq-explain-choices": 1,
+    "MCQ-ISC-01093.mcq-concept": 1
+  }
+}

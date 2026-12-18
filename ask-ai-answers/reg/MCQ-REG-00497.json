@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00497",
+  "hash": "e65e2728ef32",
+  "answers": [
+    {
+      "id": "MCQ-REG-00497.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,200: the $15,000 of mortgage interest plus $1,200 of the mortgage insurance premiums. Starting in 2026, the premiums are again treated as qualified residence interest, but they shrink by 10% for each $1,000 of AGI over $100,000, and the credit card interest is not deductible at all.\n\n**$15,000.** This leaves out the mortgage insurance premiums, as the rule for 2022 through 2025 did. Starting in 2026, the premiums are again treated as qualified residence interest, so part of them counts.\n\n**$16,200.** This is the answer. The mortgage is acquisition debt on their main home, well under the $750,000 limit, so all $15,000 is deductible. AGI of $104,000 is $4,000 over $100,000, which cuts the premiums by 4 × 10% = 40%: $2,000 × 60% = $1,200. The total is $15,000 + $1,200 = $16,200.\n\n**$17,000.** This deducts all $2,000 of premiums: $15,000 + $2,000. The premium deduction phases out with AGI, and David and Elena's AGI is above $100,000.\n\n**$17,700.** This adds the $1,500 of credit card interest to the right total: $16,200 + $1,500 = $17,700. Credit card finance charges are personal interest, which is not deductible.\n\nThe $750,000 limit matters only to confirm that none of the mortgage interest has to be prorated.",
+      "followups": [
+        "What is the premium phase-out for married filing separately?",
+        "What if their AGI had been $110,000?",
+        "When is interest on a home equity loan deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00497.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which kinds of interest an individual may itemize, and the 2026 rule for mortgage insurance premiums.\n\nWhether interest is deductible depends on what the borrowed money paid for. Interest on debt that bought the home is deductible; interest on consumer spending is not.\n\n| Interest | Treatment |\n|---|---|\n| Qualified residence interest on acquisition debt | Deductible on up to $750,000 of debt ($375,000 MFS) |\n| Mortgage insurance premiums, starting in 2026 | Treated as qualified residence interest, reduced by 10% for each $1,000 of AGI over $100,000 ($500 and $50,000 MFS) |\n| Personal interest, such as credit card charges | Not deductible |\n\nApplying it to David and Elena:\n\n- **Mortgage interest.** The loan bought their main home and is well under $750,000, so all $15,000 counts.\n- **Premiums.** AGI of $104,000 is $4,000 over $100,000, a 40% reduction, so $2,000 × 60% = $1,200 counts. Under the rule for 2022 through 2025, none of it would have.\n- **Credit card interest.** It is personal interest, so the $1,500 is out.\n\nTheir deduction is $15,000 + $1,200 = $16,200. See [Qualified Residence Interest](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest).",
+      "followups": [
+        "What happens when acquisition debt exceeds $750,000?",
+        "Are points on a home mortgage deductible right away?",
+        "Does a second home count as a qualified residence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00497.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each payment by what the debt paid for.** The mortgage bought their main home, so it is acquisition debt. The premiums insure that same loan. The credit card interest is personal interest.\n2. **Mortgage interest.** The debt is well under the $750,000 limit, so no proration is needed: $15,000.\n3. **Find how far AGI is over the threshold.** They file jointly, so the threshold is $100,000: $104,000 - $100,000 = $4,000.\n4. **Reduce the premiums.** 10% for each $1,000: 4 × 10% = 40%. $2,000 × 40% = $800 of reduction, leaving $2,000 - $800 = $1,200.\n5. **Drop the personal interest.** The $1,500 of credit card interest is not deductible.\n6. **Add.** $15,000 + $1,200 = $16,200.\n\nOn the exam, watch the year. A 2026 question treats mortgage insurance premiums as interest again, subject to the AGI phase-out, while the rule for 2022 through 2025 left them out.",
+      "followups": [
+        "What if their AGI were $112,000?",
+        "What if the premiums were on a vacation home loan?",
+        "Is investment interest treated like personal interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00497.mcq-explain-choices": 2,
+    "MCQ-REG-00497.mcq-concept": 2,
+    "MCQ-REG-00497.mcq-steps": 2
+  }
+}

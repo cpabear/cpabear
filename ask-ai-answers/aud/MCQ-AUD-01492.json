@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01492",
+  "hash": "75f3eb9cd54e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The extract is complete and accurate in total, not record by record.\" Agreeing control totals shows that the extraction did not drop or add records, but it does not test any individual record.\n\n**Each purchase's vendor, date, and amount is accurate.** This claims too much. Totals can agree while individual records are wrong: a changed vendor number or date leaves both the dollar total and the record count the same, and two amount errors can offset. Accuracy at the record level needs further tests, such as agreeing selected records to source documents or comparing hash totals.\n\n**Complete and accurate in total, not record by record.** This is the answer. The dollar total agrees with purchases in the general ledger and the record count agrees with the accounting system's report, so nothing was dropped or added in extraction. That is evidence about the extract as a whole, not about each of the 22,600 transactions.\n\n**The general ledger includes every purchase.** The reconciliation compares the extract with Polar's own ledger and system. A purchase that was never recorded is missing from all three, and every total would still agree. Completeness of the ledger itself needs other tests, such as cross-referencing to an independent source.\n\n**Each purchase is supported by a genuine vendor invoice.** A fabricated purchase entered into the system would appear in both the ledger and the extract, and the totals would agree. Authenticity is tested by agreeing records to legitimate support.\n\nThe 8% increase in purchases is a fact for an analytic, not for the reconciliation, and plays no part in the conclusion.",
+      "followups": [
+        "What should I do if the record counts did not agree?",
+        "How does a hash total add to these two checks?",
+        "Why compare record counts if the dollar totals agree?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what reconciling an extract to control totals proves, and what it does not.\n\nIn plain English, when the auditor pulls data out of a client's system, the first worry is that the pull itself lost or added records. Comparing the extract's totals with the system's totals answers that worry. It does not answer whether each record is right, or whether the system itself is complete.\n\nThe rule: reconciling an extract to control totals in the source system shows that the extraction did not drop or add records. The auditor compares the extract's dollar total with the general ledger or trial balance and its record count with the source system's count, and investigates any difference, however small. When both agree, that is evidence the extract is complete and accurate in total, though not yet at the level of individual records.\n\nApplied to Polar: the extract's $61.3 million total agrees with purchases in the general ledger, and its 22,600 records agree with the accounting system's count. So the extraction is complete and accurate in total. Record-level accuracy still needs testing, for example by agreeing records to source documents, and a hash total would catch a changed field that leaves both totals the same. Purchases missing from both the system and the ledger would not show up at all.\n\nSee [Reconciling to Control Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals) for the payroll example that makes the same point.",
+      "followups": [
+        "Which finer tests check completeness beyond control totals?",
+        "Why investigate even a small record count difference?",
+        "Can missing records net to zero in the dollar total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01492.mcq-explain-choices": 1,
+    "MCQ-AUD-01492.mcq-concept": 1
+  }
+}

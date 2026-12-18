@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01423",
+  "hash": "3c39c735fa69",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. The aggressive plan's advantage is its interest saving, and a lost sale costs the company its contribution margin, so the break-even loss of sales is the pretax saving divided by the contribution margin ratio.\n\n**$200,000.** This counts only the rate saving: $2,000,000 × (8% - 6%) = $40,000, and $40,000 ÷ 20% = $200,000. Holding $1,000,000 less in current assets also lets Sun Bear carry $1,000,000 less long-term debt, saving $80,000 more.\n\n**$450,000.** This divides the after-tax saving, $120,000 × 75% = $90,000, by the pretax contribution margin of 20%. That mixes bases. Compare both before tax ($120,000 ÷ 20%) or both after tax ($90,000 ÷ 15%), and the answer is $600,000 either way.\n\n**$600,000.** This is the answer. The saving is $80,000 + $40,000 = $120,000 before tax. Each dollar of lost sales costs 20 cents of contribution margin, so $120,000 ÷ 20% = $600,000 of lost sales would erase it.\n\n**$800,000.** This grosses up the saving for tax, $120,000 ÷ 75% = $160,000, and then divides by 20%. The interest saving and the lost contribution margin are both taxed at 25%, so the tax cancels and no gross-up is needed.\n\nThe $600,000 is only 2% of Sun Bear's $30,000,000 of sales, which shows how thin the aggressive plan's advantage can be once stockouts are counted.",
+      "followups": [
+        "What other risks come with the aggressive strategy?",
+        "What if the contribution margin were 30% instead?",
+        "How would an inverted yield curve change the saving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the operating risk in the working capital trade-off: an aggressive plan's interest saving can be wiped out by the sales its lean current assets lose.\n\nThe idea: the chapter's comparison of strategies assumes the same sales under each. But lean cash and thin safety stock mean more stockouts. Each lost sale takes away its contribution margin, the part of the price left after variable costs. If enough sales are lost, the contribution margin given up exceeds the interest saved.\n\nThe rule: break-even lost sales = interest saving ÷ contribution margin ratio, both before tax. The interest saving against matching has two parts: holding fewer current assets needs less long-term debt, and financing part of the permanent current assets short term replaces a long-term rate with a lower short-term rate.\n\nApplied to Sun Bear: holding $1,000,000 less saves $1,000,000 × 8% = $80,000, and financing $2,000,000 at 6% instead of 8% saves $40,000, a total of $120,000 before tax. At a 20% contribution margin, losing $120,000 ÷ 20% = $600,000 of sales, 2% of the total, would erase it. The chapter's Panda example gives the same kind of result: a $220,000 pretax advantage is erased by losing $1,100,000 of sales, about 3%.\n\nSee [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "followups": [
+        "What is refinancing risk in the aggressive strategy?",
+        "How much does the aggressive plan lose if rates rise?",
+        "Why does the comparison assume the same sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Saving from holding less.** $1,000,000 × 8% = $80,000 of long-term interest.\n2. **Saving from cheaper financing.** $2,000,000 × (8% - 6%) = $40,000.\n3. **Total pretax advantage.** $80,000 + $40,000 = $120,000.\n4. **Contribution margin lost per dollar of sales.** 20 cents.\n5. **Break-even lost sales.** $120,000 ÷ 20% = $600,000.\n6. **Check after tax.** Saving: $120,000 × 75% = $90,000. Lost margin: $600,000 × 20% × 75% = $90,000. They match.\n\nLosing $600,000 of sales would erase the advantage. On the exam, keep both sides before tax or both after tax, never one of each.",
+      "followups": [
+        "What share of Sun Bear's sales is $600,000?",
+        "What if the aggressive plan saved $150,000 instead?",
+        "Which risks does the matching strategy avoid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01423.mcq-explain-choices": 1,
+    "MCQ-BAR-01423.mcq-concept": 1,
+    "MCQ-BAR-01423.mcq-steps": 1
+  }
+}

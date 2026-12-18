@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00784",
+  "hash": "c982905a46a1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. The 75% test compares the reportable segments' external revenue with consolidated revenue, and Bear falls short: 75% × $7,000,000 = $5,250,000, against $5,000,000 of external revenue.\n\n**$0.** This counts intersegment revenue. The three reportable segments' total revenue is $3,000,000 + $1,800,000 + $900,000 = $5,700,000, which is more than $5,250,000. But intersegment sales count in the 10% revenue test, not in the 75% test.\n\n**$75,000.** This includes intersegment revenue on both sides: 75% × ($7,000,000 + $700,000) = $5,775,000, compared with $5,700,000, a gap of $75,000. The test uses external revenue only, against consolidated revenue, which already excludes intersegment sales.\n\n**$250,000.** This is the answer. External revenue of Retail, Wholesale, and Online is $2,600,000 + $1,500,000 + $900,000 = $5,000,000. The test requires 75% × $7,000,000 = $5,250,000, so $5,250,000 - $5,000,000 = $250,000 more is needed.\n\n**$775,000.** This takes 75% of $7,700,000, a base that wrongly adds the $700,000 of intersegment revenue to consolidated revenue: $5,775,000 - $5,000,000 = $775,000. Consolidated revenue, $7,000,000, already excludes intersegment sales.\n\nBear closes the gap by treating more of its four other segments as reportable, even though they fail every 10% test, until their external revenue adds at least $250,000.",
+      "followups": [
+        "What happens to segments that still are not reportable?",
+        "Does Retail's intersegment revenue count in any test?",
+        "Must an added segment meet a 10% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 75% test, the check that follows the 10% tests.\n\nThe idea: the 10% tests pick out the large segments one at a time. But a company with many mid-sized segments could end up with reportable segments that cover only a small part of its business. The 75% test makes sure the segments reported separately represent most of what the company sells to the outside world.\n\nThe rule: the external revenue of the reportable segments must total at least 75% of consolidated revenue. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test, until it reaches 75%. Segments still not reportable go into \"all other.\"\n\nThe two revenue tests treat intersegment sales differently:\n\n| | 10% revenue test | 75% test |\n|---|---|---|\n| Compares | One segment's revenue | All reportable segments' revenue |\n| Intersegment sales | Included | Excluded |\n| Base | Combined revenue of all operating segments | Consolidated revenue |\n\nConsolidated revenue excludes intersegment sales because they are eliminated in consolidation, so the 75% test uses external revenue on both sides. Bear's reportable segments have $5,000,000 of external revenue against a required 75% × $7,000,000 = $5,250,000. That is why Bear must bring in $250,000 more. See [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
+      "followups": [
+        "How many reportable segments is too many?",
+        "What base does the profit or loss test use?",
+        "How is all other shown in the reconciliations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00784.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the reportable segments.** The three that meet a 10% test: Retail, Wholesale, and Online.\n2. **Add their external revenue only.** $2,600,000 + $1,500,000 + $900,000 = $5,000,000. Leave out the $400,000 and $300,000 of intersegment revenue.\n3. **Compute the 75% requirement.** 75% × $7,000,000 consolidated revenue = $5,250,000.\n4. **Check the base.** Consolidated revenue equals all external revenue: $2,600,000 + $1,500,000 + $900,000 + $2,000,000 = $7,000,000. Intersegment sales are already out of it, so nothing is added back.\n5. **Find the shortfall.** $5,250,000 - $5,000,000 = $250,000.\n\nThe answer is $250,000. Bear must treat enough of its four other segments as reportable to add at least that much external revenue.\n\nOn the exam, cross out the intersegment column before running the 75% test. It belongs to the 10% revenue test only.",
+      "followups": [
+        "What if Online's external revenue had been $1,200,000?",
+        "Does the profit or loss test have a 75% check?",
+        "How would intersegment revenue change Retail's 10% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00784.mcq-explain-choices": 1,
+    "MCQ-BAR-00784.mcq-concept": 1,
+    "MCQ-BAR-00784.mcq-steps": 1
+  }
+}

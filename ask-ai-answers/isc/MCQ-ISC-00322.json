@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00322",
+  "hash": "2d7ea913fc52",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $296,000. The module's main benefit is the early-payment discounts it makes possible, $108,000 a year, not the clerk time.\n\n**($28,000).** This counts only clerk time and the fee, as the chapter's first comparison of options does. The clerk time saved is 200 × $40 = $8,000, less the $9,000 fee, a net cost of $1,000 a year. Three years of that, 3 × $1,000 = $3,000, plus the $25,000 setup cost is a $28,000 loss. It leaves out the discounts, which are the reason the faster approval matters.\n\n**$272,000.** This counts the discounts but leaves out the $8,000 a year of clerk time the module saves: $108,000 - $9,000 = $99,000 a year, and 3 × $99,000 - $25,000 = $272,000.\n\n**$296,000.** This is the answer. Discounts are $600,000 × 12 × 75% × 2% = $108,000 a year. Clerk time adds 200 × $40 = $8,000. Less the $9,000 fee, the net annual benefit is $107,000. Three years is 3 × $107,000 = $321,000, and less the $25,000 setup cost, $296,000.\n\n**$404,000.** This assumes every invoice is paid within the discount period: $600,000 × 12 × 2% = $144,000 a year. Only 75% will be, so the discounts are $108,000. With $144,000, the annual benefit would be $143,000, and 3 × $143,000 - $25,000 = $404,000.\n\nThe 18 days Grizzly now takes to approve invoices explains why it earns no discounts today: under 2/10, net 30, the discount requires payment within 10 days.",
+      "followups": [
+        "What does 2/10, net 30 mean exactly?",
+        "Why count saved clerk hours only if the cost goes away?",
+        "What other benefits beyond clerk time could the module bring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the benefits of a process change beyond clerk time, above all early-payment discounts.\n\nThe idea: a faster, better-controlled process often brings measurable benefits that a comparison of clerk hours and fees misses. The largest is often early-payment discounts. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so a process that takes two or three weeks to approve an invoice loses the discount. Other benefits include duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work.\n\nThe rule: count a benefit only if it follows from the change and can be estimated reasonably, and count it for every option that produces it. Saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.\n\nFor Grizzly Inc.:\n\n| Item | Annual amount |\n|---|---:|\n| Discounts: $600,000 × 12 × 75% × 2% | $108,000 |\n| Clerk time: 200 hours × $40 | 8,000 |\n| Module fee | (9,000) |\n| Net annual benefit | $107,000 |\n\nThree years of $107,000 is $321,000, and less the $25,000 setup cost, the 3-year net benefit is $296,000. Counted on clerk time alone, the module would look like a loss of $28,000. The discounts follow directly from the change, since the 18-day approval is what stops Grizzly from paying within 10 days, so they belong in the comparison. See [Benefits Beyond Clerk Time](/isc/data-management/reconciling-and-improving-processes#benefits-beyond-clerk-time).",
+      "followups": [
+        "Should the discounts count if only some approvals speed up?",
+        "How would avoided duplicate payments be estimated?",
+        "Would other options that speed approval earn the discounts too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00322.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Annual purchases on discount terms.** $600,000 × 12 = $7,200,000.\n2. **Purchases paid within 10 days.** 75% × $7,200,000 = $5,400,000.\n3. **Discounts earned.** 2% × $5,400,000 = $108,000 a year.\n4. **Clerk time saved.** 200 hours × $40 = $8,000 a year.\n5. **Net annual benefit.** $108,000 + $8,000 - $9,000 fee = $107,000.\n6. **Three years.** 3 × $107,000 = $321,000.\n7. **3-year net benefit.** $321,000 - $25,000 setup cost = $296,000.\n\nDo not skip the 75%: only the invoices actually paid within 10 days earn the discount. On the exam, list every benefit and every recurring cost in one column before multiplying by the years, so none is dropped.",
+      "followups": [
+        "What if 90% of invoices were paid within 10 days?",
+        "How long would the module take to pay back?",
+        "Why does the 18-day approval time matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00322.mcq-explain-choices": 1,
+    "MCQ-ISC-00322.mcq-concept": 1,
+    "MCQ-ISC-00322.mcq-steps": 1
+  }
+}

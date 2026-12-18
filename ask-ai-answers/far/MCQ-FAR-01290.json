@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01290",
+  "hash": "67dc66856492",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $109,915. The maturity analysis lists the undiscounted payments still to come and subtracts the interest included in them, the imputed interest, to reach the lease liability on the balance sheet.\n\n**$20,405.** This is only Year 2's interest: $340,085 × 6%. The reconciling amount covers the interest in all nine remaining payments, not just the next one.\n\n**$81,996.** This reconciles the $450,000 to the liability at commencement: $450,000 - $368,004. The analysis at December 31, Year 1, reconciles to the liability reported on that date, $340,085, after the first payment and a year of interest.\n\n**$109,915.** This is the answer. Nine payments of $50,000 remain, $450,000 undiscounted. The liability of $340,085 is their present value, so the difference, $450,000 - $340,085 = $109,915, is the interest the schedule will recognize in Years 2 through 10.\n\n**$159,915.** This counts all 10 payments, $500,000. The Year 1 payment was made on December 31, Year 1, so it is no longer owed and is not in the analysis.\n\nThe analysis would read:\n\n| Finance lease payments due | Amount |\n|---|--:|\n| Year 2 | $50,000 |\n| Year 3 | 50,000 |\n| Year 4 | 50,000 |\n| Year 5 | 50,000 |\n| Year 6 | 50,000 |\n| Thereafter | 200,000 |\n| Total undiscounted payments | 450,000 |\n| Less imputed interest | (109,915) |\n| Lease liability | $340,085 |",
+      "followups": [
+        "Are operating lease payments shown in the same analysis?",
+        "What does \"thereafter\" cover in this analysis?",
+        "What other lease disclosures are required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the maturity analysis of lease liabilities. The balance sheet shows a lease liability at present value, which hides how much cash the lessee will actually pay and when. The maturity analysis shows that cash, then ties it back to the balance sheet.\n\nThe rule: the lessee lists its undiscounted lease payments for each of the next five years and a total for the years after that, with finance leases and operating leases shown separately. It then reconciles the undiscounted total to the lease liability it reports by subtracting the interest included in the remaining payments, often labeled imputed interest.\n\nApplied to Grizzly: after the Year 1 payment, nine payments of $50,000 remain. The analysis shows $50,000 for each of Years 2 through 6 and $200,000 for Years 7 through 10, a total of $450,000. The lease liability is $340,085, so imputed interest is $450,000 - $340,085 = $109,915. That is the interest the amortization schedule will record over the rest of the lease. The commencement liability does not enter the computation.\n\nThe chapter's example is in [The Maturity Analysis](/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis).",
+      "followups": [
+        "What else must a lessee disclose about its leases?",
+        "How would imputed interest change by the end of Year 2?",
+        "Is the analysis shown lease by lease or in total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the payments left.** There were 10 payments, and one was made on December 31, Year 1, so 9 remain.\n2. **Total them undiscounted.** 9 × $50,000 = $450,000.\n3. **Take the liability at the reporting date.** Use $340,085, not the $368,004 at commencement.\n4. **Subtract.** $450,000 - $340,085 = $109,915.\n5. **Check that it makes sense.** Year 2's interest alone is $340,085 × 6% = $20,405, and interest falls each year as the balance shrinks, so about $110,000 over nine years is reasonable.\n\nImputed interest is $109,915. On the exam, reconcile the undiscounted payments to the liability at the reporting date; the difference is all the interest still to come.",
+      "followups": [
+        "How would the Year 2 maturity analysis look?",
+        "What would imputed interest be after Year 2's payment?",
+        "How are operating leases shown in the maturity analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01290.mcq-explain-choices": 1,
+    "MCQ-FAR-01290.mcq-concept": 1,
+    "MCQ-FAR-01290.mcq-steps": 1
+  }
+}

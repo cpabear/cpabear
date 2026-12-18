@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00626",
+  "hash": "b9edd63f2ad5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800; $360. The $3,200 Rosa spent on medical care for herself and her dependent son is excluded. The $1,800 spent on the vacation is included in gross income and, because she is 50 and not disabled, bears a 20% additional tax: 20% × $1,800 = $360.\n\n**$0; $0.** This is the draft's treatment. HSA distributions are excluded only to the extent they pay qualified medical expenses, and the $1,800 spent on the vacation did not.\n\n**$1,800; $0.** This includes the right amount but misses the additional tax. A distribution not used for qualified medical expenses bears a 20% additional tax unless the account holder is 65 or older, disabled, or has died. None of those applies to Rosa.\n\n**$1,800; $180.** This applies the 10% rate for early distributions from an IRA: 10% × $1,800. The additional tax on a nonmedical HSA distribution is 20%.\n\n**$1,800; $360.** This is the answer.\n\nForm 8889 sorts the $5,000: $5,000 - $1,800 = $3,200 excluded, $1,800 included on Schedule 1, and the $360 additional tax on Schedule 2. Medical bills for a dependent count just like the account holder's own.",
+      "followups": [
+        "What changes once Rosa turns 65?",
+        "Could Rosa also deduct the $3,200 of medical bills?",
+        "What if the $1,800 had paid her spouse's medical bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an HSA distribution is taxed. Form 1099-SA reports the total distributed from an HSA without saying what it paid for, so the taxpayer sorts it on Form 8889:\n\n| Part of the distribution | Treatment |\n|---|---|\n| Used for qualified medical expenses of the account holder, spouse, or dependents | Excluded |\n| Used for anything else | Included in gross income on Schedule 1, plus a 20% additional tax unless the account holder is 65 or older, disabled, or has died |\n\nThe reviewer's job is to match the receipts to the distribution.\n\nRosa's $5,000 splits into $3,200 that paid medical bills for her and her dependent son, which is excluded, and $1,800 that paid for a vacation, which is income. She is 50 and not disabled, so no exception to the additional tax applies, and she owes 20% × $1,800 = $360, reported on Schedule 2.\n\nThe 20% rate is the HSA's own. It is twice the 10% additional tax on early distributions from an IRA, which is why $180 is a tempting wrong answer. Once Rosa turns 65, a nonmedical distribution will still be income, but without the additional tax. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
+      "followups": [
+        "Whose medical bills can an HSA pay tax free?",
+        "What if Rosa were disabled?",
+        "How are HSA contributions Rosa makes deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00626.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the Form 1099-SA total.** $5,000.\n2. **Match the receipts.** $3,200 of medical bills for Rosa and her dependent son: qualified, so excluded.\n3. **Find the nonqualified part.** $5,000 - $3,200 = $1,800, spent on a vacation: included in gross income.\n4. **Test the exceptions to the additional tax.** Rosa is 50 (under 65), not disabled, and living. None applies.\n5. **Compute the additional tax.** 20% × $1,800 = $360.\n6. **Answer in the order asked.** $1,800; $360.\n\nOn the exam, keep the two penalty rates apart: 20% for a nonmedical HSA distribution and 10% for an early IRA or plan distribution. The HSA's age exception is 65, not 59½.",
+      "followups": [
+        "What if Rosa had spent $2,500 on the vacation?",
+        "Where is the $360 additional tax reported?",
+        "What if Rosa were 66?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00626.mcq-explain-choices": 1,
+    "MCQ-REG-00626.mcq-concept": 1,
+    "MCQ-REG-00626.mcq-steps": 1
+  }
+}

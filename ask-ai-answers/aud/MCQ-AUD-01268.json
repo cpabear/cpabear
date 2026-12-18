@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01268",
+  "hash": "3f2a60989825",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Only if Panda gives its specific consent.\" The NOCLAR interpretations tell a member how to respond to suspected noncompliance, but they do not override the Confidential Client Information Rule. With no law or regulation requiring or permitting the report, disclosure to an outside authority needs the client's consent.\n\n**Yes, it must, because Panda's board took no action.** The interpretations call for disclosure to an appropriate authority when law or regulation requires it. Here no law does, and the board's inaction does not create a duty to report. It is a reason for the firm to decide what further action, if any, to take.\n\n**Yes, because the NOCLAR interpretations override confidentiality.** This is the most common misreading. The interpretations leave the Confidential Client Information Rule in place, so disclosure outside the client still needs a legal basis or the client's specific consent.\n\n**Only if Panda gives its specific consent.** This is the answer. The firm has completed the first two steps: it obtained an understanding and raised the matter with management and the board. Without a legal basis, the only route to reporting the matter is Panda's specific consent.\n\n**Yes, once the firm has withdrawn from the engagement.** Withdrawal is one possible further action, and the firm may well consider it here. But ending the engagement does not release the firm from its duty of confidentiality, so it does not make the disclosure permissible.\n\nThe sequence to remember is understand, discuss and communicate, then decide on further action, with confidentiality in force throughout.",
+      "followups": [
+        "Should the firm consider withdrawing from the Panda audit?",
+        "What if the violation were clearly inconsequential?",
+        "When did the NOCLAR interpretations take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the NOCLAR interpretations of the Integrity and Objectivity Rule and how they fit with the confidentiality rule.\n\nThe idea: a member who finds that a client may be breaking the law cannot simply look away, because integrity requires a response. But the profession also depends on clients trusting their accountants with confidential information, so the response works inside the client first and goes outside only on a legal basis or with the client's consent.\n\nThe rule: a member in public practice who becomes aware of actual or suspected noncompliance with laws and regulations while providing professional services, other than clearly inconsequential matters, should:\n\n1. obtain an understanding of the matter;\n2. discuss it with the appropriate level of management and communicate it, as appropriate, to those charged with governance; and\n3. decide whether further action is needed, such as disclosing the matter to an appropriate authority when law or regulation requires it, or withdrawing from the engagement.\n\nThe interpretations do not override the Confidential Client Information Rule, so disclosure outside the client still requires a legal basis or the client's consent.\n\nApplied to Panda: the waste discharges are not clearly inconsequential. The firm understood the matter and took it to management and the board, which did nothing. No law requires or permits a report, so the firm may tell the environmental agency only if Panda gives its specific consent. Its other options, such as withdrawing, remain open, but none of them lifts the duty of confidentiality.\n\nThe NOCLAR steps and the rules on conflicts of interest are in [Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations).",
+      "followups": [
+        "What is the first step under NOCLAR?",
+        "When may a member disclose information without client consent?",
+        "How does a member handle a conflict of interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01268.mcq-explain-choices": 1,
+    "MCQ-AUD-01268.mcq-concept": 1
+  }
+}

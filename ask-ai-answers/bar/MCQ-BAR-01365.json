@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01365",
+  "hash": "46bcba7480e1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The expected value of perfect information is the expected value of deciding after learning the outcome, less the expected value of the best decision without it.\n\n**$0.** This reasons that Polar would not launch without the study, so the study cannot change anything. It can: with the study, Polar launches in the 25% of cases where the product will succeed. Without it, Polar gives up that upside to avoid the larger expected loss.\n\n**$150,000.** Without the study, launching has an expected NPV of 0.25 × $600,000 + 0.75 × (-$300,000) = -$75,000, so Polar's best choice is not to launch, worth $0. With the study, Polar launches only on success: 0.25 × $600,000 = $150,000. The study is worth $150,000 - $0 = $150,000.\n\n**$225,000.** This is the expected loss the study avoids, 0.75 × $300,000. That shortcut gives the value of information only when the company would launch without it, as in the chapter's Bear Co. example. Here Polar would not launch blind, so it avoids that loss anyway; this figure compares the study with launching blind (-$75,000) rather than with not launching ($0).\n\n**$600,000.** This is the NPV of a success without weighting it by its 25% probability. The study does not make success more likely; it only tells Polar in advance which outcome is coming.\n\n| Decision | Expected NPV |\n|---|---:|\n| Launch without the study | -$75,000 |\n| Do not launch | $0 |\n| Decide after the study | $150,000 |\n\nPolar should pay no more than $150,000, and because real studies are imperfect, any actual study is worth less.",
+      "followups": [
+        "What if the study were only 80% reliable?",
+        "How do I solve a decision tree backward?",
+        "When does EVPI equal the expected loss avoided?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests decision trees and the expected value of perfect information (EVPI).\n\nThe idea: information is valuable only when it could change the decision. A study that reveals the outcome in advance lets Polar pick the best action for each outcome instead of one action for both.\n\nThe rule: solve the tree backward. At each uncertain point, take the expected value of the outcomes; at each decision, take the branch with the highest expected value. The EVPI is the expected value of deciding after learning the outcome, less the expected value of deciding now. It is the most a company should pay for a perfectly reliable forecast, and a ceiling on what any real forecast is worth.\n\nFor Polar, launching now has an expected NPV of $150,000 - $225,000 = -$75,000, worse than not launching, so the best decision now is not to launch, worth $0. With perfect information, Polar launches only when the product will succeed: 0.25 × $600,000 = $150,000. The EVPI is $150,000 - $0 = $150,000.\n\nIn the chapter's Bear Co. example, Bear would launch without information, so the EVPI equals the expected loss it avoids. Here the information's value comes from the other side: it lets Polar capture the success it would otherwise pass up.\n\nSee [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
+      "followups": [
+        "What if Polar's chance of success were 40%?",
+        "How would a $50,000 study change the expected NPV?",
+        "Why is EVPI a ceiling on any forecast's value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value launching without the study.** 0.25 × $600,000 + 0.75 × (-$300,000) = $150,000 - $225,000 = -$75,000.\n2. **Choose the best action without the study.** Not launching gives $0, better than -$75,000, so the value of deciding now is $0.\n3. **Value deciding with perfect information.** Launch on success, skip on failure: 0.25 × $600,000 + 0.75 × $0 = $150,000.\n4. **Subtract.** EVPI = $150,000 - $0 = $150,000.\n\nPolar should pay no more than $150,000. On the exam, always compare with the best decision without information, not automatically with launching.",
+      "followups": [
+        "What would Polar's expected NPV be with a $40,000 study?",
+        "How does EVPI change if failure lost only $100,000?",
+        "Why compare with not launching instead of launching?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01365.mcq-explain-choices": 1,
+    "MCQ-BAR-01365.mcq-concept": 1,
+    "MCQ-BAR-01365.mcq-steps": 1
+  }
+}

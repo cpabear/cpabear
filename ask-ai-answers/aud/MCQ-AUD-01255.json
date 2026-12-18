@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01255",
+  "hash": "aa138e8fcef2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The Year 2 tax return the firm prepared.\" A member may hold back records it prepared, or supporting records, only until the fees due for that specific work are paid. Client-provided records are never held back.\n\n**The original vendor invoices.** These are client-provided records. They must be returned whether or not Kodiak owes anything, as soon as practicable and, absent extenuating circumstances, no later than 45 days after the March 1 request.\n\n**The general ledger the firm prepared.** The ledger is a client record the firm was engaged to prepare, so it could be held for unpaid fees, but only for fees for that work. The $18,000 bookkeeping fee has been paid. The $5,000 still owed is for the tax return, a different piece of work, so it does not let the firm keep the ledger.\n\n**The Year 2 tax return.** This is the answer. The return is a client record the firm was engaged to prepare, and the $5,000 fee for preparing it is unpaid, so the firm may require payment before providing it.\n\n**The adjusting entries.** These are supporting records: entries not in Kodiak's books that were needed to complete the ledger. Supporting records follow the same condition as member-prepared records, and these came from the bookkeeping engagement, which Kodiak has paid for.\n\nThe mistake to avoid is treating the unpaid $5,000 as a claim on everything the firm holds. The interpretation ties each record to the fee for the work that produced it.",
+      "followups": [
+        "Must the firm hand over its audit working papers?",
+        "Can the firm charge Kodiak for copying the records?",
+        "Does the 45-day limit apply to member-prepared records too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the records requests interpretation of the Acts Discreditable Rule: what a member must hand over when a client asks for its records, and what it may hold for unpaid fees.\n\nThe idea: a client's records belong to the client, and an accountant may not hold them hostage to collect a bill. But an accountant who did work and was not paid for it need not hand over the product of that work for free.\n\nThe rule sorts records into four kinds:\n\n- **Client-provided records:** returned even if fees are unpaid.\n- **Client records prepared by the member:** provided, but the member may first require payment of the fees due for that work.\n- **Supporting records:** treated the same way as member-prepared records.\n- **Working papers:** the member's property, not provided.\n\nThe member responds as soon as practicable and, absent extenuating circumstances, within 45 days, and may charge a reasonable fee for retrieving and copying the records.\n\nApplied to Kodiak: the invoices go back regardless. The ledger and the adjusting entries come from the bookkeeping work, whose $18,000 fee was paid, so they go back too. Only the tax return is tied to an unpaid fee, the $5,000, so it is the one record the firm may hold until Kodiak pays.\n\nThe chapter's table and the Panda Records example are in [Client Records Requests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests).",
+      "followups": [
+        "Can the firm charge Kodiak a fee for retrieving records?",
+        "Why is withholding client records an act discreditable?",
+        "What makes an adjusting entry a supporting record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01255.mcq-explain-choices": 1,
+    "MCQ-AUD-01255.mcq-concept": 1
+  }
+}

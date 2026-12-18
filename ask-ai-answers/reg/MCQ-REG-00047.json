@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00047",
+  "hash": "9f8d125ea456",
+  "answers": [
+    {
+      "id": "MCQ-REG-00047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,700. Every payment Ava received for her services is gross income, whether or not anyone filed an information return: $1,800 + $6,000 + $900 = $8,700.\n\n**$6,000.** This reports only the Polar Co. payment, the one that came with a Form 1099-NEC. Information returns help the IRS match income against returns, but they do not decide what is taxable. A return that matches the forms can still leave out income.\n\n**$6,900.** This adds the $900 from the payment app but leaves out Bear Co.'s $1,800. Bear did not have to file a Form 1099-NEC because the payment was under the $2,000 threshold, but that rule only tells Bear whether to file a form. The $1,800 is still pay for Ava's work.\n\n**$7,800.** This includes the Bear Co. and Polar Co. payments but leaves out the $900 received through the payment app. The app files a Form 1099-K only for a payee with more than $20,000 of payments and more than 200 transactions, so it filed nothing for Ava. Falling under that threshold changes the paperwork, not the tax.\n\n**$8,700.** This is the answer. All three payments are income for services, and Ava reports the total. Because no information return shows two of them, her own records must capture the $1,800 and the $900.\n\nThe reporting thresholds in the stem are there to tempt you into treating \"no form\" as \"no income.\" They matter to the payers, not to Ava's gross income.",
+      "followups": [
+        "What is the Form 1099-NEC threshold for 2027?",
+        "How does the IRS choose returns to audit?",
+        "What if the app had issued a Form 1099-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between what is taxable and what gets reported to the IRS by someone else.\n\nIn plain English, an information return is a report of a payment that the payer files with the IRS. The IRS uses these reports in **information matching**: its systems compare W-2s, 1099s, and K-1s with filed returns to find income that is missing. But the forms are a checking tool. Gross income includes all pay for services, whether or not a form exists.\n\nThe thresholds decide only who has to file a form:\n\n| Payer | Files an information return when | Effect on taxability |\n|---|---|---|\n| A business paying for services | Payments to the payee are at least $2,000 in 2026 (Form 1099-NEC) | None |\n| A payment platform | The payee has more than $20,000 of payments and more than 200 transactions (Form 1099-K) | None |\n\nIncome below these thresholds is still taxable, so the taxpayer's own records have to capture it. That matters more now that OBBBA has cut the number of forms: the Form 1099-NEC threshold rose from $600 to $2,000.\n\nAva received $1,800 from Bear Co. (under the $2,000 threshold, no form), $6,000 from Polar Co. (a Form 1099-NEC), and $900 through an app (under the Form 1099-K threshold, no form). All three are pay for her design work, so she reports $8,700. See [How Returns Are Selected](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#how-returns-are-selected).",
+      "followups": [
+        "What is DIF scoring, and how does it select returns?",
+        "Why does the IRS examine some returns at random?",
+        "Can a return be selected because a partner is audited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00047.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every payment for Ava's work.** Bear Co. paid $1,800, Polar Co. paid $6,000, and clients paid $900 through a payment app.\n2. **Ask whether each is income for services.** All three are payments for her graphic design work, so all three are gross income.\n3. **Set the information returns aside.** Only Polar's payment came with a Form 1099-NEC. Bear's $1,800 was under the $2,000 Form 1099-NEC threshold, and the app's $900 was under the Form 1099-K threshold. Those thresholds decide whether a payer files a form, not whether the income is taxable.\n4. **Add the payments.** $1,800 + $6,000 + $900 = $8,700.\n\nThe answer is $8,700.\n\nOn the exam, when a question mentions which payments were or were not reported on a Form 1099, treat that as a distractor unless the question asks about the payer's filing duty. Income is income, form or no form.",
+      "followups": [
+        "Who has to file a Form 1099-K for app payments?",
+        "What if Bear had paid Ava $2,500 instead?",
+        "What records should Ava keep for unreported payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00047.mcq-explain-choices": 1,
+    "MCQ-REG-00047.mcq-concept": 1,
+    "MCQ-REG-00047.mcq-steps": 1
+  }
+}

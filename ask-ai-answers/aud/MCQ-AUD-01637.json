@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01637",
+  "hash": "cebb3db8583d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01637.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,540. At year-end Bear owes three payroll amounts: wages employees earned but have not been paid, the employer's payroll taxes on those wages, and taxes it withheld from employees but has not yet remitted.\n\n**$38,000.** This is the accrued wages alone: $95,000 × 2/5 = $38,000 for the two working days of the first Year 2 payroll that fell in Year 1. It stops there and misses the two related liabilities.\n\n**$41,040.** This adds the employer's payroll taxes on the accrued wages, $38,000 × 8% = $3,040, but leaves out the $14,500 withheld from December paychecks. Bear held that money on December 31 and owed it to the taxing authorities until it remitted it on January 7.\n\n**$52,500.** This adds the $14,500 of unremitted withholdings to the $38,000 of wages but leaves out the employer's own payroll taxes on those wages. The related payroll taxes are liabilities too.\n\n**$55,540.** This is the answer: $38,000 + $3,040 + $14,500.\n\n| Liability | Computation | Amount |\n|---|---|---|\n| Accrued wages | $95,000 × 2/5 | $38,000 |\n| Employer payroll taxes | $38,000 × 8% | $3,040 |\n| Withholdings not yet remitted | Given | $14,500 |\n| Total | | $55,540 |\n\nLast year's $51,000 accrual is the comparison the auditor makes after recalculating. It is not part of the computation.",
+      "followups": [
+        "Why base the accrual on the first payroll of Year 2?",
+        "What if Bear had recorded no accrual at all?",
+        "How does the auditor test the withheld amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01637.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the payroll liabilities at year-end and how the auditor recalculates them.\n\nThe idea: pay periods rarely end on December 31, so employees have usually worked days they have not been paid for yet. Those wages are owed at year-end. So are two related amounts: the employer's own payroll taxes on those wages, and taxes withheld from paychecks but not yet sent to the government. All three are easy to overlook, because they recur every year and are settled within days.\n\nThe rule: the auditor recalculates accrued wages from the first payroll after year-end, as its gross pay times the fraction of the period's working days that fell on or before the balance sheet date. It agrees the gross pay to the payroll register, checks the working days against the calendar, and compares the accrual with the prior year's. The related payroll taxes, and any amounts withheld from employees but not yet remitted, are liabilities too, and the auditor tests them the same way.\n\nApplied to Bear: two of the five days of the first Year 2 payroll fell in Year 1, so accrued wages are $95,000 × 2/5 = $38,000. Employer payroll taxes on them are $38,000 × 8% = $3,040. The $14,500 withheld in December was still owed on December 31. The total is $38,000 + $3,040 + $14,500 = $55,540.\n\nSee [Accrued Payroll](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#accrued-payroll).",
+      "followups": [
+        "How would the auditor check the two working days?",
+        "What does comparing with last year's accrual tell the auditor?",
+        "Which accounts are misstated if Bear records no accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01637.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 1 share of the first Year 2 payroll.** Two of five working days fell in Year 1: $95,000 × 2/5 = $38,000 of accrued wages.\n2. **Add the employer's payroll taxes on those wages.** $38,000 × 8% = $3,040.\n3. **Add the withholdings not yet remitted.** Bear held $14,500 at December 31 and paid it over on January 7, Year 2, so it was a liability at year-end.\n4. **Total the liabilities.** $38,000 + $3,040 + $14,500 = $55,540.\n5. **Use last year as a check, not an input.** The prior year's $51,000 accrual is a reasonableness comparison.\n\nThe answer is $55,540. On the exam, list every payroll liability (wages, employer taxes, withholdings) before adding.",
+      "followups": [
+        "What if three of the five days fell in Year 1?",
+        "Should employer taxes be accrued on the full $95,000?",
+        "What entry records these year-end payroll liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01637.mcq-explain-choices": 1,
+    "MCQ-AUD-01637.mcq-concept": 1,
+    "MCQ-AUD-01637.mcq-steps": 1
+  }
+}

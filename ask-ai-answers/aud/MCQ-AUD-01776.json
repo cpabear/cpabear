@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01776",
+  "hash": "a43f56c4c52f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $313,000. For an issuer, AS 1301 has the auditor communicate corrected misstatements, other than clearly trivial ones, that might not have been detected except through the auditing procedures, whether or not they are material.\n\n**$265,000.** This counts only the material inventory costing error. That is the AU-C 260 rule for nonissuers, which asks for material corrected misstatements that the audit brought to management's attention. AS 1301 goes further and includes immaterial ones too, such as the $48,000 cutoff error.\n\n**$313,000.** This is the answer. The cutoff error and the inventory costing error are both above the $10,000 clearly trivial threshold and were found only through the audit: $48,000 + $265,000 = $313,000.\n\n**$320,000.** This adds the $7,000 payroll accrual. That misstatement is below the clearly trivial threshold, so it is not accumulated and is not part of the communication.\n\n**$403,000.** This adds the $90,000 prepaid expense error. Polar's own monthly reconciliation caught and corrected that error before fieldwork, so it is not a misstatement that might have gone undetected except through the audit. It shows a control working, not a gap in Polar's process.\n\nTwo facts in the question do not enter the total. The $250,000 materiality matters only under the nonissuer rule; under AS 1301 the cutoff is clearly trivial. The $35,000 utilities accrual is uncorrected, so it belongs on the schedule of uncorrected misstatements that the auditor gives the audit committee, with a request that it be corrected, not in this total.",
+      "followups": [
+        "How would the answer change if Polar were a nonissuer?",
+        "Why do corrected misstatements matter to the audit committee?",
+        "What must the communication of uncorrected misstatements include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which corrected misstatements an issuer's auditor communicates to the audit committee.\n\nThe idea: a misstatement that management corrected no longer affects the statements, but the fact that only the auditor found it says something about the company's own financial reporting process. The audit committee oversees that process, so it should know.\n\nThe rule: AU-C 260, for nonissuers, asks only for material corrected misstatements that the audit brought to management's attention, and only when someone charged with governance does not also manage the entity. AS 1301, for issuers, goes further. The auditor communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the auditing procedures, material or not, and discusses what it implies about the financial reporting process. Separately, the auditor gives the committee the schedule of uncorrected misstatements presented to management.\n\nApplied here:\n\n- The $7,000 payroll accrual is clearly trivial, so it is out.\n- The $48,000 cutoff error and the $265,000 inventory error were found only through the audit, so they are in: $48,000 + $265,000 = $313,000.\n- The $90,000 prepaid expense error was caught by Polar's own reconciliation, so it is out.\n- The $35,000 utilities accrual is uncorrected and goes on the schedule of uncorrected misstatements instead.\n\nSee [Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#uncorrected-misstatements).",
+      "followups": [
+        "Is the clearly trivial threshold the same as materiality?",
+        "What does the auditor ask when misstatements remain uncorrected?",
+        "Do prior-period uncorrected misstatements affect the communication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01776.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Polar is an issuer, so AS 1301 applies: communicate corrected misstatements, other than clearly trivial ones, that might not have been detected except through the audit. Materiality is not the cutoff.\n2. **Keep only corrected misstatements.** The $35,000 utilities accrual was not corrected, so it is not part of this total.\n3. **Drop what the company found itself.** Polar's reconciliation caught the $90,000 prepaid expense error, so it drops out.\n4. **Drop clearly trivial items.** The $7,000 payroll accrual is below the $10,000 threshold, so it drops out.\n5. **Add what remains.** $48,000 + $265,000 = $313,000.\n\nThe answer is $313,000. On the exam, check first whether the entity is an issuer, because the nonissuer rule would leave only the material $265,000.",
+      "followups": [
+        "How would a nonissuer's auditor handle the $48,000 cutoff error?",
+        "Where does the $35,000 utilities accrual get communicated?",
+        "Does the committee also receive the schedule of uncorrected misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01776.mcq-explain-choices": 1,
+    "MCQ-AUD-01776.mcq-concept": 1,
+    "MCQ-AUD-01776.mcq-steps": 1
+  }
+}

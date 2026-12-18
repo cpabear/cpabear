@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00497",
+  "hash": "3e5185daa8a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00497.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a tested working model that matches the product design. Panda does not prepare a detailed program design, so technological feasibility is established when a working model has been completed, tested, and confirmed to be consistent with the product design. Capitalization starts then and runs until general release.\n\n**Management commits to funding the game's development.** This is when capitalization starts for internal-use software under ASC 350-40, once the preliminary project stage is complete. A game sold to consumers follows ASC 985-20, where a funding commitment shows only that the company intends to build the product, not that it can.\n\n**Coding of the game's main features begins.** Coding done to establish technological feasibility is research and development expense. Starting to code does not show that the product can be built to its design; that is what the working model proves.\n\n**The finished game becomes available for general release.** This is the other milestone: general release is when capitalization stops and amortization begins, not when capitalization starts.\n\n**A tested working model matches the product design.** This is the answer. For a company without a detailed program design, it is the event that establishes technological feasibility, and costs from then until general release are capitalized.",
+      "followups": [
+        "What if Panda used a detailed program design?",
+        "Why do many companies capitalize little under ASC 985-20?",
+        "Which costs after feasibility are capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00497.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the milestone that starts capitalization for software to be sold. Until a company has shown the product can actually be built to its design, its spending is research: the outcome is uncertain, so the costs are research and development expense. Technological feasibility marks the point where that uncertainty is resolved.\n\nThe rule under ASC 985-20: technological feasibility is established when the company has completed either:\n\n- a detailed program design, or\n- if it does not use one, a working model that has been tested and confirmed to be consistent with the product design.\n\nCosts are capitalized from that point until the product is available for general release, when amortization begins.\n\n| Event | Role for software to be sold |\n|---|---|\n| Funding commitment | None; it starts capitalization only for internal-use software |\n| Coding begins | None; coding before feasibility is R&D |\n| Tested working model, with no detailed program design | Capitalization starts |\n| General release | Capitalization stops; amortization starts |\n\nPanda prepares no detailed program design, so its working model, once tested against the product design, is the milestone. In practice the working model often comes close to release, so little is capitalized. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "followups": [
+        "How are costs after general release treated?",
+        "How is the capitalized game cost amortized?",
+        "Does buying a finished component skip the milestone test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00497.mcq-explain-choices": 1,
+    "MCQ-BAR-00497.mcq-concept": 1,
+    "MCQ-BAR-00497.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00009",
+  "hash": "3fd697a7162e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00009.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. Jamie's sale is a qualifying disposition, so ordinary income is the lesser of the actual gain or the discount measured at the grant date, and the rest of the gain is long-term capital gain.\n\n**$0.** This treats a qualifying ESPP sale like a qualifying ISO sale, with all of the gain capital. A qualifying ESPP disposition still produces ordinary income for the discount the plan built in.\n\n**$6,000.** This is the discount at purchase, ($40 - $34) × 1,000 = $6,000. That measure applies in a disqualifying disposition. Jamie held the shares more than 2 years after the July 1, 2025, grant and more than 1 year after the December 31, 2025, purchase, so the discount is measured at the grant date.\n\n**$7,500.** This is the answer. The grant-date discount is the grant-date value minus the price figured as if Jamie had bought that day: $50 - (85% × $50) = $50 - $42.50 = $7.50 per share, or $7,500. The actual gain is ($45 - $34) × 1,000 = $11,000. The lesser, $7,500, is ordinary income.\n\n**$11,000.** This treats the entire gain over the $34 price as ordinary income. Only the lesser of the gain or the grant-date discount is ordinary. The other $11,000 - $7,500 = $3,500 is long-term capital gain.\n\nJamie's basis becomes $34,000 + $7,500 = $41,500, and Grizzly gets no deduction. Note that the grant-date discount uses 85% of the $50 grant-date value, even though the $34 Jamie actually paid was 85% of the lower $40 value on the purchase date.",
+      "followups": [
+        "What if Jamie had sold for $40 per share instead?",
+        "What if Jamie had sold on June 1, 2027?",
+        "Why does Grizzly get no deduction here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00009.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a qualifying sale of ESPP stock is taxed.\n\nThe idea: a §423 plan lets employees buy stock at up to a 15% discount. As with an ISO, nothing is taxed at grant or at purchase. Unlike a qualifying ISO sale, though, a qualifying ESPP sale does not make the whole gain capital. The discount the plan built in is still ordinary income, measured at the grant date and capped by the actual gain.\n\nThe rules for a sale more than 2 years after the grant date and more than 1 year after the purchase:\n\n- Ordinary income is the lesser of (1) the actual gain over the price paid or (2) the grant-date discount: the grant-date value minus the price figured as if the purchase had been made that day.\n- The rest of the gain is long-term capital gain. The employer gets no deduction.\n\n| Jamie's sale | Per share | 1,000 shares |\n|---|---:|---:|\n| Actual gain, $45 - $34 | $11.00 | $11,000 |\n| Grant-date discount, $50 - (85% × $50) | $7.50 | $7,500 |\n| Ordinary income, the lesser | $7.50 | $7,500 |\n| Long-term capital gain, the rest | $3.50 | $3,500 |\n\nJamie sold on August 1, 2027, after July 1, 2027 (2 years after the grant) and after December 31, 2026 (1 year after the purchase), so the sale qualifies. That is why the answer is $7,500. See [Employee Stock Purchase Plans (ESPPs)](/tcp/individual-compliance-and-tax-planning/#employee-stock-purchase-plans-espps).",
+      "followups": [
+        "How does a disqualifying ESPP sale measure ordinary income?",
+        "Does an ESPP purchase create an AMT adjustment?",
+        "What if the stock had been $35 on the grant date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00009.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check the holding periods.** The grant date, the first day of the offering period, is July 1, 2025, so the 2-year test is met after July 1, 2027. The purchase is December 31, 2025, so the 1-year test is met after December 31, 2026. The August 1, 2027, sale passes both: qualifying.\n2. **Actual gain.** ($45 - $34) × 1,000 = $11,000.\n3. **Grant-date discount.** Price as if bought at grant: 85% × $50 = $42.50. Discount: ($50 - $42.50) × 1,000 = $7,500.\n4. **Ordinary income: the lesser.** $7,500.\n5. **Capital gain.** $11,000 - $7,500 = $3,500 long-term, on a basis of $34,000 + $7,500 = $41,500.\n\nAnswer: $7,500.\n\nIn a qualifying ESPP sale, measure the discount from the grant-date value, even when the price paid was based on the purchase-date value.",
+      "followups": [
+        "What if the shares had sold for $30 each?",
+        "What if the offering period had begun on January 1, 2026?",
+        "How is Jamie's $3,500 capital gain taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00009.mcq-explain-choices": 2,
+    "MCQ-TCP-00009.mcq-concept": 2,
+    "MCQ-TCP-00009.mcq-steps": 2
+  }
+}

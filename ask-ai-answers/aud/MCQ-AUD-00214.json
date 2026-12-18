@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00214",
+  "hash": "fa026fae6c82",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12,000 units. A firm maximizes profit by producing up to the point where marginal revenue equals marginal cost, and at 12,000 units both are $28.\n\n**8,000 units.** This is where marginal revenue exceeds marginal cost by the most: $40 - $26 = $14 on the last unit. A big gap means each unit is still adding a lot of profit, which is a reason to keep producing, not to stop. Every unit up to 12,000 adds more revenue than cost, so stopping at 8,000 leaves profit unearned.\n\n**10,000 units.** This is where marginal cost is lowest, $22. But the lowest cost per additional unit is not the goal. Marginal revenue of $34 still exceeds marginal cost of $22, so producing more adds profit.\n\n**12,000 units.** This is the answer. Marginal revenue and marginal cost are both $28. Below this level, each additional unit adds more revenue than cost; beyond it, each adds more cost than revenue.\n\n**14,000 units.** This is management's budget, and it maximizes total revenue: marginal revenue of $0 means one more unit adds nothing to revenue, so revenue has peaked. But marginal cost there is $36, so the units between 12,000 and 14,000 cost more to make than they bring in, and they reduce profit.\n\nThe $200,000 of fixed costs is there to distract. Fixed costs do not change with output, so they do not affect where marginal revenue meets marginal cost.\n\nFor the audit, the point is that management's budget aims at revenue, not profit, and would overproduce. A going concern forecast built on that budget deserves a challenge.",
+      "followups": [
+        "How would overproduction affect Bear's inventory valuation?",
+        "How would a recession change Bear's production forecast?",
+        "Which economic indicators could test Bear's demand forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the profit-maximization rule, one of the basic economic ideas the blueprint expects candidates to connect to audit risk.\n\n**The idea.** Each additional unit brings in some extra revenue (marginal revenue) and costs something extra to make (marginal cost). As long as the extra revenue is bigger than the extra cost, the unit adds to profit, so the firm should make it. Once the extra cost is bigger, the unit subtracts from profit.\n\n**The rule.** A firm maximizes profit by producing up to the point where marginal revenue equals marginal cost. Production beyond that point adds more cost than revenue.\n\n**Applied to Bear.**\n\n| Units | Marginal revenue | Marginal cost | Last unit's effect on profit |\n|---:|---:|---:|---|\n| 8,000 | $40 | $26 | Adds $14 |\n| 10,000 | $34 | $22 | Adds $12 |\n| 12,000 | $28 | $28 | Breaks even: the stopping point |\n| 14,000 | $0 | $36 | Loses $36 |\n\nProfit peaks at 12,000 units. Management budgeted 14,000 because total revenue is highest there, but revenue is not profit: the units past 12,000 cost more than they earn.\n\nFixed costs of $200,000 are the same at every level of output, so they do not move the stopping point. They lower profit by the same amount at every level, but they do not change where it peaks.\n\nFor the auditor, the rule is a check on management's forecasts. Management's plan to maximize revenue would overproduce, and the auditor should question a going concern forecast built on it. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "followups": [
+        "How does price elasticity connect to marginal revenue?",
+        "What other economic concepts does the blueprint test?",
+        "What does falling demand mean for prices and quantities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall the rule.** Profit is maximized where marginal revenue (MR) equals marginal cost (MC).\n2. **Compare MR and MC at each level.**\n   - 8,000 units: $40 vs. $26. MR is higher by $14, so keep producing.\n   - 10,000 units: $34 vs. $22. MR is higher by $12, so keep producing.\n   - 12,000 units: $28 vs. $28. They are equal.\n   - 14,000 units: $0 vs. $36. MC is higher by $36, so these units lose money.\n3. **Find the crossover.** MR exceeds MC up to 12,000 units and falls below it after, so profit peaks at 12,000.\n4. **Check management's choice.** 14,000 units maximizes total revenue (MR has fallen to $0), not profit. The units from 12,000 to 14,000 each cost more than they bring in.\n5. **Set aside the fixed costs.** The $200,000 does not change with output, so it does not affect the profit-maximizing level.\n\nBear maximizes profit at 12,000 units.\n\nOn the exam, do not pick the level with the biggest gap between MR and MC or the lowest MC. A positive gap means keep going; the answer is where the gap closes.",
+      "followups": [
+        "What if marginal cost were $30 at 12,000 units?",
+        "How does the auditor use this in a going concern review?",
+        "Would higher fixed costs change Bear's best output level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00214.mcq-explain-choices": 1,
+    "MCQ-AUD-00214.mcq-concept": 1,
+    "MCQ-AUD-00214.mcq-steps": 1
+  }
+}

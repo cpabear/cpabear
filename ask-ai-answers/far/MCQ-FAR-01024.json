@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01024",
+  "hash": "e525ab02904e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the disposal is a strategic shift with a major effect on Bear. A disposal of a component is reported as a discontinued operation only when it represents a strategic shift that has, or will have, a major effect on the entity's operations and financial results.\n\n**Strategic shift with a major effect.** This is the answer. Bear's division already meets the component test, since its operations and cash flows can be clearly distinguished from the rest of Bear. What remains is whether disposing of it changes Bear's strategy in a way that matters, such as leaving a major line of business or a major geographical area.\n\n**Sold before the end of the period.** A completed sale is not required. A component qualifies when it has been disposed of, by sale or otherwise, or when it is classified as held for sale at the end of the period. The mistake is overlooking the held-for-sale route.\n\n**One of Bear's reportable segments.** A component needs only operations and cash flows that can be clearly distinguished from the rest of the entity. It need not be a reportable segment. The mistake is adding a size test the rule does not have.\n\n**Expected gain on the sale.** The outcome of the sale does not matter. Many components held for sale are written down to fair value less costs to sell, and that impairment loss is reported in discontinued operations too. The mistake is confusing how the results are measured with whether the disposal qualifies.\n\nClosing one store in a chain of hundreds is a useful contrast: the store may be clearly distinguishable, but closing it is usually not a strategic shift.",
+      "followups": [
+        "Is selling a major equity method investment a discontinued operation?",
+        "What if the criteria are met after year-end?",
+        "How is a component held for sale measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a disposal qualifies as a discontinued operation.\n\nThe idea: discontinued operations are pulled out of continuing operations so readers can see what the business that remains earns. That only makes sense when the disposal really changes the business, not when a company trims a store or sells a building.\n\nThe rule has three parts:\n\n1. **Component.** The disposal involves a component of the entity: operations and cash flows that can be clearly distinguished from the rest of the entity.\n2. **Disposed of or held for sale.** The component has been disposed of, by sale or otherwise, or is classified as held for sale under the same criteria that apply to long-lived assets.\n3. **Strategic shift.** The disposal represents a strategic shift that has, or will have, a major effect on the entity's operations and financial results, such as disposing of a major line of business, a major geographical area, or a major equity method investment.\n\nApplied to Bear: the frozen foods division is a component, and Bear plans to dispose of it, so it can qualify through a sale or a held-for-sale classification. Among the choices, the strategic shift is the requirement. A completed sale, reportable-segment status, and a gain on the sale are not required.\n\nSee [What Qualifies](/far/financial-statement-presentation/income-statement#what-qualifies).",
+      "followups": [
+        "Is closing a few stores ever a strategic shift?",
+        "How are discontinued operations presented on the income statement?",
+        "Are prior years reclassified when a component is discontinued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01024.mcq-explain-choices": 1,
+    "MCQ-FAR-01024.mcq-concept": 1,
+    "MCQ-FAR-01024.mcq-remember": 1
+  }
+}

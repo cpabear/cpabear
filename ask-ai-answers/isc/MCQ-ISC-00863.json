@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00863",
+  "hash": "9e63f5808bc3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00863.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is system testing. Testing widens in scope as a system moves toward production, and running the complete system against its written specifications is the system level.\n\n**Integration testing.** Integration testing confirms that components work correctly when combined, such as one module passing data to another. The QA team has already confirmed that, so integration testing is behind it. The team is now testing the system as a whole.\n\n**System testing.** This is what the QA team is doing. System testing checks the entire system against its specifications, and the team is running a month of transactions from order entry to cash receipt and comparing the results, including processing times, with the written specifications.\n\n**User acceptance testing.** Acceptance testing confirms that the system meets users' business needs, usually as the last step before deployment, and it is performed by the users or the business owner rather than by QA. That describes the later review by Panda's sales and billing staff, not the QA team's current work.\n\n**Regression testing.** Regression testing reruns earlier tests after a change to confirm that the change did not break something that used to work. Panda is testing a new system as a whole for the first time, not rechecking old features after a change.\n\n| Level | Scope | Usual owner |\n|---|---|---|\n| Unit | One component | Developers |\n| Integration | Components together | QA team |\n| System | Entire system, against specifications | QA team |\n| Acceptance | Business requirements | Users or business owner |",
+      "followups": [
+        "When is regression testing usually run?",
+        "Why should users rather than IT sign off acceptance?",
+        "What does a test library store?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00863.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the levels of testing and how to tell them apart.\n\nThe idea: a change, or a new system, is tested in widening circles. First each piece is checked alone, then the pieces together, then the whole system, and finally the people who asked for it confirm that it does what they need. Each level catches problems the one before cannot: a module can work alone and still pass the wrong figure to the next, and a system can meet its specifications and still not meet users' needs.\n\nThe chapter's levels:\n\n- **Unit testing:** one component or module, run by developers.\n- **Integration testing:** components working together, run by the QA team.\n- **System testing:** the entire system, against its specifications, run by the QA team.\n- **Acceptance testing:** the business requirements, run by the users or business owner, usually the last step before deployment.\n\nRegression testing sits beside that ladder: it reruns earlier tests after a change to confirm that nothing that used to work is broken.\n\nApplied to Panda: unit testing and integration testing are done. The QA team is now processing a month of transactions through the complete system and comparing the results with the written specifications. That is the whole system against its specifications, so it is system testing. The sales and billing staff's later review will be acceptance testing.\n\nSee [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
+      "followups": [
+        "Can regression testing be run at any testing level?",
+        "Who should write the acceptance criteria?",
+        "How is integration testing different from system testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00863.mcq-explain-choices": 1,
+    "MCQ-ISC-00863.mcq-concept": 1
+  }
+}

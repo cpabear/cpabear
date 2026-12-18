@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00381",
+  "hash": "fc32806b5610",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,250,000. Rearranging CCC = DIO + DSO - DPO gives DIO = CCC - DSO + DPO = 70 - 40 + 35 = 65 days. Inventory is carried at cost, so a day of DIO is worth a day of cost of goods sold: $18,250,000 ÷ 365 = $50,000. Average inventory is 65 × $50,000 = $3,250,000.\n\n**$1,500,000.** This finds DIO as 70 - 40 = 30 days, leaving out the payables, and 30 × $50,000 = $1,500,000. The 70-day cycle already has the 35 days of payables taken off, so they must be added back to find DIO.\n\n**$3,250,000.** This is the answer: 65 days × $50,000.\n\n**$3,750,000.** This rearranges the formula with the signs reversed: 70 + 40 - 35 = 75 days, and 75 × $50,000 = $3,750,000. DSO is added in the cycle, so it is subtracted to find DIO, and DPO, which is subtracted in the cycle, is added.\n\n**$4,550,000.** This gets the 65 days right but converts them at sales per day: $25,550,000 ÷ 365 = $70,000, and 65 × $70,000 = $4,550,000. Sales per day is the measure for receivables, which are carried at selling price, not for inventory.\n\nThe 7% bank line rate is there to distract; nothing in the question is valued in interest.",
+      "followups": [
+        "What is Grizzly's average accounts receivable?",
+        "What is Grizzly's operating cycle?",
+        "What are Grizzly's average payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cash conversion cycle worked backward, and which daily amount each days figure uses.\n\nThe idea: the cycle ties three figures together, so the cycle and two of the figures give the third.\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nRearranged for inventory:\n\n$$\\text{DIO} = \\text{CCC} - \\text{DSO} + \\text{DPO} = 70 - 40 + 35 = 65 \\text{ days}$$\n\nA days figure is a balance divided by a daily amount, so the balance is the days times the daily amount. The daily amount depends on how the balance is carried:\n\n| Balance | Carried at | Daily amount | Days | Balance |\n|---|---|---:|---:|---:|\n| Receivables | Selling price | $70,000 of sales | 40 | $2,800,000 |\n| Inventory | Cost | $50,000 of cost of goods sold | 65 | $3,250,000 |\n| Payables | Cost | $50,000 of cost of goods sold | 35 | $1,750,000 |\n\nSales per day are $25,550,000 ÷ 365 = $70,000, and cost of goods sold per day is $18,250,000 ÷ 365 = $50,000.\n\nOn a timeline, Grizzly pays suppliers on day 35, sells the goods on day 65, and collects on day 65 + 40 = 105, so its own money is out from day 35 to day 105: the 70-day cycle. That is why the answer is $3,250,000. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "followups": [
+        "How much cash does Grizzly's cycle tie up in dollars?",
+        "What would cutting inventory to 55 days free?",
+        "How does the cash cycle differ from the operating cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00381.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rearrange the formula for DIO.** CCC = DIO + DSO - DPO, so DIO = CCC - DSO + DPO.\n2. **Fill in the days.** DIO = 70 - 40 + 35 = 65 days.\n3. **Find cost of goods sold per day.** $18,250,000 ÷ 365 = $50,000.\n4. **Convert days to inventory.** 65 × $50,000 = $3,250,000.\n\nThe answer is $3,250,000.\n\nCheck by rebuilding the cycle: 65 + 40 - 35 = 70 days, which matches. Sales per day ($25,550,000 ÷ 365 = $70,000) would be needed only for receivables, and the 7% bank rate is not needed at all. On the exam, rearrange with care: a term added in the cycle is subtracted when solving for another, and a term subtracted is added.",
+      "followups": [
+        "What would DIO be if DPO were 45 days?",
+        "How much inventory would a 60-day DIO mean?",
+        "How would 10 more days of payables change the cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00381.mcq-explain-choices": 1,
+    "MCQ-BAR-00381.mcq-concept": 1,
+    "MCQ-BAR-00381.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00411",
+  "hash": "9536081c64df",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. The distribution is tax-free under §731 because outside basis covers it, but Pat's amount at risk, which leaves out the seller's nonrecourse note, falls $15,000 below zero, and §465(e) takes that much back.\n\n**$0.** This tests the distribution only against outside basis: $46,000 + $4,000 - $25,000 = $25,000, so no §731 gain. The amount at risk is a separate account. It does not include Pat's $40,000 share of the seller note, and it is tested on its own at year-end.\n\n**$15,000.** This is the answer. Amount at risk: $6,000 + $4,000 of rental income - $25,000 distribution = -$15,000. The recapture is the deficit, limited to the losses deducted in earlier years less any recaptured before: $30,000 - $0 = $30,000, which is more than enough. Pat includes $15,000 in gross income, and his amount at risk returns to zero.\n\n**$19,000.** This leaves out the $4,000 of rental income: $6,000 - $25,000 = -$19,000. Income from the activity increases the amount at risk before the year-end test.\n\n**$30,000.** This recaptures all of the losses deducted in earlier years. The $30,000 is only the ceiling on the recapture. The amount included is the deficit in the amount at risk, $15,000.\n\nThe recapture is a matter of timing. The $15,000 is treated as a deduction from Panda in 2027, where it must clear the at-risk limit again.",
+      "followups": [
+        "What if Pat had deducted only $10,000 in earlier years?",
+        "How does Pat use the $15,000 deduction in 2027?",
+        "Why doesn't the seller note count as at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests at-risk recapture, which applies when the amount at risk goes below zero.\n\nBasis can never go below zero, but the amount at risk can. The two part ways when cash comes out of an activity financed with debt that counts for basis but not at risk, such as a seller's nonrecourse note. A distribution reduces both. Basis may still cover it, but the amount at risk can fall below zero. The owner has then deducted losses with money that is no longer at risk, and §465(e) takes the deductions back.\n\nThe rule:\n\n1. If the amount at risk is less than zero at the end of a year, the owner includes the deficit in gross income.\n2. The inclusion is limited to the losses from the activity deducted in earlier years, less any amounts recaptured before.\n3. The amount included restores the amount at risk to zero and is treated as a deduction from the same activity in the next year.\n\n| Pat's 2026 | Outside basis | Amount at risk |\n|---|---:|---:|\n| Beginning | $46,000 | $6,000 |\n| Net rental income | 4,000 | 4,000 |\n| Distribution | (25,000) | (25,000) |\n| Year-end | $25,000 | ($15,000) |\n\nOutside basis stays positive, so §731 produces no gain. The amount at risk is $15,000 below zero, and the $30,000 of earlier losses covers it, so Pat includes $15,000. See [When the Amount at Risk Goes Negative](/tcp/entity-tax-compliance/how-to-review-basis-schedules#when-the-amount-at-risk-goes-negative).",
+      "followups": [
+        "What if $20,000 had been recaptured in earlier years?",
+        "What if the distribution had exceeded outside basis too?",
+        "Which form tracks Pat's amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test outside basis.** $46,000 + $4,000 - $25,000 = $25,000. The distribution does not exceed basis, so no §731 gain.\n2. **Roll forward the amount at risk.** $6,000 + $4,000 - $25,000 = -$15,000. The seller note is not at risk, so it is not in this figure.\n3. **Find the ceiling.** Losses deducted in earlier years, $30,000, less amounts recaptured before, $0 = $30,000.\n4. **Compute the recapture.** The lesser of the $15,000 deficit and the $30,000 ceiling: $15,000.\n5. **Reset the amount at risk.** -$15,000 + $15,000 = $0.\n6. **Carry the deduction.** The $15,000 becomes a deduction from Panda in 2027, subject to the at-risk limit again.\n\nAnswer: $15,000.\n\nOn the exam, when a stem gives both outside basis and an amount at risk, run them as two separate columns. A distribution can be tax-free in one and trigger income in the other.",
+      "followups": [
+        "What if the distribution were $40,000?",
+        "What if Panda had a $4,000 loss instead?",
+        "What is Pat's amount at risk at the start of 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00411.mcq-explain-choices": 1,
+    "MCQ-TCP-00411.mcq-concept": 1,
+    "MCQ-TCP-00411.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00225",
+  "hash": "986e82839205",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Industries, the new client whose prior audits found many misstatements. The more undetected misstatement the auditor expects, the bigger the cushion it leaves below overall materiality, so the lower it sets performance materiality.\n\n**Bear Co.: few misstatements, effective controls.** Little misstatement is expected, so the auditor needs only a small cushion. That supports performance materiality at the high end of the range, near 75%, not the low end.\n\n**Polar Inc.: overall materiality based on revenue.** The benchmark determines overall materiality. It says nothing about how much undetected misstatement to expect, and that is what the gap between overall and performance materiality is for.\n\n**Grizzly Inc.: statistical sampling.** Statistical sampling measures sampling risk in a particular test. It does not change how much room the auditor needs, across the whole audit, for misstatements that go undetected.\n\n**Panda Industries: new client, many prior misstatements.** This is the answer. Two of the chapter's reasons to set performance materiality lower apply at once: prior audits found many misstatements, and in a first-year audit the auditor's understanding of the entity is limited. Both raise the chance that uncorrected and undetected misstatements, in total, could exceed overall materiality, so Honeycomb leaves a larger cushion, near 50%.",
+      "followups": [
+        "Why does a first-year audit call for a bigger cushion?",
+        "Can performance materiality differ from account to account?",
+        "How does tolerable misstatement relate to performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why performance materiality sits below overall materiality, and what moves it. If every procedure were designed to catch only misstatements as large as overall materiality, several smaller ones could each slip through and add up to a material total. So performance materiality is set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality.\n\nThe gap between the two amounts is a cushion for what the audit misses. In the chapter's example, Grizzly's overall materiality is $500,000, and performance materiality of $350,000 (70%) leaves a $150,000 cushion.\n\nThe cushion should grow with the misstatement the auditor expects. Performance materiality is set lower when:\n\n- Prior audits found many misstatements\n- More misstatements are expected this year\n- The auditor's understanding of the entity is limited, as in a first-year audit\n\nPanda meets the first and third at once, so Honeycomb would set performance materiality at the low end of its range. Bear Co. is the opposite case and supports the high end. Polar's benchmark and Grizzly's sampling method are not on the list: one sets overall materiality, and the other measures risk within a single test.\n\nSo Panda Industries is the client most likely to get performance materiality near 50%. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
+      "followups": [
+        "Which amount evaluates the uncorrected misstatements at the end?",
+        "What does the $150,000 cushion protect against?",
+        "Do effective controls let the auditor raise performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00225.mcq-explain-choices": 1,
+    "MCQ-AUD-00225.mcq-concept": 1,
+    "MCQ-AUD-00225.mcq-remember": 1
+  }
+}

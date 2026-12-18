@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00422",
+  "hash": "cf0e8749c22b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700; $6,000. The airdropped tokens are $700 of ordinary income, and the exchange produces a $10,000 - $4,000 = $6,000 capital gain, using the aunt's basis, which carries over to Ines.\n\n**$0; $6,000.** This gets the gain right but defers the airdrop until the tokens are sold. Tokens received in a hard-fork airdrop are ordinary income at their fair market value when Ines gains control of them.\n\n**$700; $0.** This treats exchanging one digital asset for another as tax free. An exchange of digital assets is a taxable disposition, and a like-kind exchange is not available, because §1031 applies only to real property.\n\n**$700; $1,000.** This uses the units' $9,000 value at the date of the gift as Ines's basis: $10,000 - $9,000 = $1,000. A gift recipient generally takes the donor's basis. The value at the gift replaces it only when the property was worth less than the donor's basis when given and is later sold at a loss, and these units were worth more.\n\n**$700; $6,000.** This is the answer. Ordinary income of $700, and a gain of $10,000 - $4,000 = $6,000, long-term because the aunt's holding period, from 2021, tacks on.",
+      "followups": [
+        "What if the units had been worth $3,000 at the gift?",
+        "What is Ines's basis in the new token?",
+        "Are staking rewards taxed like a hard-fork airdrop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules: gifts carry over the donor's basis, digital assets are property, and some receipts of digital assets are ordinary income.\n\n**Gift basis.** Ines takes the aunt's $4,000 basis, and the aunt's holding period tacks on. The fair market value at the date of the gift replaces the donor's basis only when the property was worth less than that basis at the gift and is later sold at a loss. These units were worth $9,000, more than $4,000, so the general rule applies.\n\n**Disposition.** Because a digital asset is property, exchanging it for a different token is a taxable disposition, like selling stock. The amount realized is the $10,000 value of the token received. §1031 does not help, since it applies only to real property.\n\n**Ordinary income on receipt.** Tokens from a hard-fork airdrop are ordinary income at their fair market value when Ines gains control of them, and that value becomes her basis in them.\n\n| Item | Ordinary income | Capital gain |\n|---|---:|---:|\n| Exchange: $10,000 - $4,000 carryover basis | | $6,000 (long-term) |\n| Hard-fork airdrop | $700 | |\n| Total | $700 | $6,000 |\n\nHer basis in the new token is $10,000, and in the airdropped tokens $700. See [Digital Assets](/reg/taxation-of-individuals/gross-income#digital-assets).",
+      "followups": [
+        "What if Ines had inherited the units instead?",
+        "Can a gain on an NFT be taxed at 28%?",
+        "How does Ines report the exchange on her return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Ines's basis in the gifted units.** The value at the gift ($9,000) was above the aunt's basis ($4,000), so the general rule applies: a carryover basis of $4,000.\n2. **Find the holding period.** The aunt's holding period, from 2021, tacks on, so the units are long-term.\n3. **Compute the gain on the exchange.** Amount realized $10,000 - basis $4,000 = $6,000 of long-term capital gain.\n4. **Airdrop.** Ordinary income at fair market value when she gains control: $700. Her basis in those tokens is $700.\n5. **Answer in the order asked.** Ordinary income first, then capital gain: $700; $6,000.\n\nOn the exam, a gift question gives two values on purpose. Use the value at the gift only when it is below the donor's basis and the sale is at a loss.",
+      "followups": [
+        "What if Ines later sells the airdropped tokens for $1,000?",
+        "What if the new token had been worth only $3,000?",
+        "When would the $9,000 value become Ines's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00422.mcq-explain-choices": 1,
+    "MCQ-REG-00422.mcq-concept": 1,
+    "MCQ-REG-00422.mcq-steps": 1
+  }
+}

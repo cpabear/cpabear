@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01029",
+  "hash": "9629f2676877",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01029.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is script kiddie. Threat actors are told apart by their motivation and their sophistication, and the student shows the marks of the least sophisticated kind: little skill, a ready-made tool, and a wish to show off.\n\n**Hacktivist.** Hacktivists attack to promote a political or social cause, and defacing a website is a common way to do it, which is what makes this choice tempting. But the student promoted no cause. He put up a picture of himself and posted the result to impress his friends. The mistake is judging the actor by the attack instead of by the motive.\n\n**Script kiddie.** This is the answer. Script kiddies are inexperienced attackers who use ready-made tools, and they are driven by curiosity or bragging rights. The student had little technical skill, downloaded the tool from a forum, and posted a screenshot for his friends.\n\n**Organized crime.** Criminal groups attack for money, through fraud, extortion, or data theft, with moderate to high sophistication. The student acted alone, took no data, and asked for no money.\n\n**Advanced persistent threat.** APTs are highly skilled groups, often state-sponsored, that gain access and stay hidden for long periods to gather intelligence and steal intellectual property. The student did the opposite of staying hidden: he showed off the attack the same day.\n\n| Actor | Motivation | Sophistication |\n|---|---|---|\n| Script kiddie | Curiosity, bragging rights | Low |\n| Hacktivist | Ideology | Low to moderate |\n| Organized crime | Money | Moderate to high |\n| APT | Long-term intelligence gathering, IP theft | Very high |\n\nUnder the blueprint's two-way classification, the student is also external and not nation-state sponsored.",
+      "followups": [
+        "How is a gray-hat hacker different from a script kiddie?",
+        "Which threat actors are usually nation-state sponsored?",
+        "Why are insiders hard to detect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01029.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell threat actors apart. A threat agent, or threat actor, is anyone who could harm an organization's information systems, and the chapter sorts the common ones by why they attack and how skilled they are.\n\nThe rule of thumb is to read the motive and the skill level in the facts:\n\n- **Script kiddies:** inexperienced, using ready-made tools, for curiosity or bragging rights. Low sophistication.\n- **Hacktivists:** promoting a political or social cause.\n- **Organized crime:** money, through fraud, extortion, or data theft.\n- **Competitors:** trade secrets and competitive advantage.\n- **Insiders:** employees or contractors acting for money or revenge, or through simple negligence.\n- **Nation-state actors and APTs:** espionage and long-term theft of intellectual property, with very high sophistication.\n\nSeparately, the blueprint classifies every threat agent two ways: internal or external, and nation-state sponsored or not.\n\nApplied to Kodiak: the student had little skill, used a tool someone else built, and wanted his friends to see what he had done. There was no cause, no money, and no long stay inside. That profile is a script kiddie. He has no relationship with Kodiak and no government behind him, so he is also external and not nation-state sponsored. Low sophistication does not mean no harm: a defaced home page still damages Kodiak's reputation.\n\nThe chapter's table of threat actors is in [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "followups": [
+        "What makes an advanced persistent threat so dangerous?",
+        "Is a careless employee a threat agent?",
+        "What separates a white-hat hacker from a black-hat hacker?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01029.mcq-explain-choices": 1,
+    "MCQ-ISC-01029.mcq-concept": 1
+  }
+}

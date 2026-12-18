@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00491",
+  "hash": "85894336866f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $78,000. Polar receives the bonus, $30,000, plus 40% of the net income left after it, $48,000.\n\n**$48,000.** This is only Polar's 40% share of the $120,000 left after the bonus. Polar also receives the $30,000 bonus itself.\n\n**$60,000.** This divides all $150,000 of net income 60:40 and ignores the bonus: 40% × $150,000 = $60,000. The agreement gives Polar the bonus first and divides only the rest.\n\n**$78,000.** This is the answer. A bonus of 25% of net income after the bonus satisfies B = 25% × ($150,000 - B), so B = $150,000 × 0.25 ÷ 1.25 = $30,000. The remaining $120,000 is divided 60:40, giving Polar $48,000, for a total of $30,000 + $48,000 = $78,000.\n\n**$82,500.** This computes the bonus as 25% of net income before the bonus: 25% × $150,000 = $37,500. Polar then gets 40% × ($150,000 - $37,500) = $45,000, for $82,500. But $37,500 is one-third of the $112,500 left after it, not 25%. The agreement measures the bonus after the bonus, so it must equal 25% of what remains once it is deducted.\n\nThe withdrawals, $50,000 by Bear and $70,000 by Polar, are there to distract. They are drawings, which do not affect net income or its division.",
+      "followups": [
+        "What is Bear's share of Kodiak's net income?",
+        "How is a bonus measured before the bonus computed?",
+        "Is Polar's bonus an expense of Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a bonus to a managing partner measured on net income after the bonus.\n\nAn agreement may reward the partner who runs the business with a bonus equal to a percentage of net income. The percentage can apply to net income before the bonus or after it, and the two give different amounts:\n\n| Bonus measured on | Formula | Kodiak's bonus |\n|---|---|---:|\n| Net income before the bonus | 25% × $150,000 | $37,500 |\n| Net income after the bonus | $150,000 × 0.25 ÷ 1.25 | $30,000 |\n\nThe \"after\" version must satisfy B = 25% × (Net income - B). Solving gives B = Net income × 0.25 ÷ 1.25. Check: $30,000 is 25% of the $120,000 left after it.\n\nLike a salary allowance, the bonus is a step in dividing net income, not an expense, and the rest of net income is divided by the agreement's other terms. Here, the $120,000 is split 60:40: Bear $72,000 and Polar $48,000. Polar's total is the bonus plus its share of the rest, $30,000 + $48,000 = $78,000. See [Bonuses and Interest on Average Capital](/far/equity/partnerships#bonuses-and-interest-on-average-capital).",
+      "followups": [
+        "What if the bonus were 20% of net income after the bonus?",
+        "Do Polar's drawings reduce its share of net income?",
+        "Why does the after-bonus formula divide by 1.25?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00491.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read how the bonus is measured.** 25% of net income after the bonus.\n2. **Set up the equation.** B = 25% × ($150,000 - B).\n3. **Solve it.** B + 0.25B = $37,500, so 1.25B = $37,500 and B = $30,000. Shortcut: $150,000 × 0.25 ÷ 1.25 = $30,000.\n4. **Check the bonus.** $150,000 - $30,000 = $120,000, and 25% × $120,000 = $30,000.\n5. **Divide the rest 60:40.** Bear 60% × $120,000 = $72,000. Polar 40% × $120,000 = $48,000.\n6. **Add Polar's bonus.** $30,000 + $48,000 = $78,000.\n7. **Leave out the drawings.** The $50,000 and $70,000 withdrawals do not affect the division.\n\nCheck: $30,000 + $72,000 + $48,000 = $150,000, which is net income.\n\nOn the exam, \"after the bonus\" means divide by 1 plus the rate; \"before the bonus\" means multiply net income by the rate.",
+      "followups": [
+        "What if net income were $100,000?",
+        "How much did Polar's capital change during Year 2?",
+        "Does the bonus appear on Kodiak's income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00491.mcq-explain-choices": 1,
+    "MCQ-FAR-00491.mcq-concept": 1,
+    "MCQ-FAR-00491.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01334",
+  "hash": "a265f010a24f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Year 6 audit. Under AS 1220, a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so a former engagement partner sits out two years.\n\n**The Year 4 audit.** This treats leaving the engagement team as enough. The two audits before Year 4 are Year 2 and Year 3, and the partner led Year 3, so the partner is not eligible. Reviewing judgments the partner made, or that grew out of them, is the threat to objectivity the cooling-off period guards against.\n\n**The Year 5 audit.** This applies a one-year cooling-off period, counting only the audit immediately before. The two audits before Year 5 are Year 3 and Year 4. The partner led Year 3, so the partner is still not eligible.\n\n**The Year 6 audit.** The two audits before Year 6 are Year 4 and Year 5. Another partner led both, so the two-year cooling-off period has passed, and the partner, who meets every other requirement, may serve.\n\n**The Year 9 audit.** This borrows a five-year period from the SEC's partner rotation rules, which apply to lead and concurring partners who have served five years in the role. The partner here led a single audit, so the rule that applies is AS 1220's two-year cooling-off period.\n\n| Audit under review | Two audits before it | Partner led one? | Eligible? |\n|---|---|---|---|\n| Year 4 | Years 2 and 3 | Yes | No |\n| Year 5 | Years 3 and 4 | Yes | No |\n| Year 6 | Years 4 and 5 | No | Yes |",
+      "followups": [
+        "What if Grizzly were a nonissuer?",
+        "Can the reviewer come from outside the firm?",
+        "What is a concurring partner under the SEC's rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cooling-off period for a former engagement partner who is considered as the engagement quality reviewer on an issuer audit.\n\n**The idea.** An engagement quality reviewer is supposed to look at the team's significant judgments with fresh eyes. A partner who recently led the engagement would be reviewing his or her own decisions, or decisions that grew out of them, which threatens objectivity. A waiting period puts distance between the two roles.\n\n**The rule.** The reviewer must have the competence, capability, time, and authority to perform the review and must be objective and independent. For issuer audits, AS 1220 sets a fixed cooling-off period: a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer. In effect, the partner sits out two years. SQMS 2, for nonissuers, sets no fixed period; it requires the firm's policies to address the threat to objectivity, which a firm may do with a cooling-off period of its own.\n\n**Applied here.** Grizzly is an issuer, so AS 1220 applies. The partner led only the Year 3 audit. Year 3 is one of the two audits before Year 4 and one of the two before Year 5, so the partner cannot review either. The two audits before Year 6 are Years 4 and 5, which another partner led, so Year 6 is the first audit the partner may review. The partner's move to another office does not shorten the period.\n\nSee [Who Can Serve](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve).",
+      "followups": [
+        "How would SQMS 2 treat this partner on a nonissuer audit?",
+        "What qualities must any engagement quality reviewer have?",
+        "How long does a concurring partner serve before rotating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01334.mcq-explain-choices": 1,
+    "MCQ-AUD-01334.mcq-concept": 1
+  }
+}

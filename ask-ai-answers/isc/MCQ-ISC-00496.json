@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00496",
+  "hash": "15e2633fef4c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00496.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is microsegmentation. Panda wants a separate security policy around each of its 40 workloads, so that a compromised container cannot reach its neighbors even on the same virtual network, and that fine-grained, per-workload boundary is what microsegmentation draws.\n\n**Air gap.** An air gap isolates a system physically from every other network. Panda's cloud workloads have to talk to each other and to customers, so they cannot be air-gapped.\n\n**DMZ (demilitarized zone).** A DMZ is a perimeter network for public-facing services, between the internet and the internal network. It separates the outside from the inside. It does not separate each workload from the others sitting beside it.\n\n**Microsegmentation.** This is the answer. Microsegmentation draws fine-grained boundaries around individual workloads, giving each virtual machine or container its own security policy, and it is common in cloud environments. An attacker who takes control of one container meets a boundary at the next one.\n\n**VLANs.** VLANs separate traffic into logical groups on the same physical network, such as accounting on one VLAN and guest Wi-Fi on another. But workloads in the same VLAN can still reach one another, which is exactly the lateral movement Panda wants to prevent.\n\nThe phrase \"including those on the same virtual network\" in the stem is the key: it rules out every technique that draws its lines around groups rather than around each workload.",
+      "followups": [
+        "How does microsegmentation support a zero trust design?",
+        "What would Panda still need a DMZ for?",
+        "Is microsegmentation a preventive control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00496.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests network segmentation, and how fine the zones can be drawn.\n\nSegmentation divides a network into smaller zones, each with its own access rules. If an attacker gets into one zone, segmentation keeps them from moving freely to the others, which is called lateral movement. The techniques differ mainly in the size of the zone:\n\n| Technique | Size of the zone | Example |\n|---|---|---|\n| Air gap | One system or network, cut off entirely | Highly sensitive industrial control systems |\n| DMZ | Public-facing services at the perimeter | Web servers in the DMZ, databases inside |\n| VLANs | Logical groups of systems | Accounting on one VLAN, guest Wi-Fi on another |\n| Microsegmentation | Each individual workload | Each virtual machine or container with its own policy |\n\nWithin a zone, systems can generally reach each other. So the finer the zones, the less an attacker gains from taking over any one system. Microsegmentation takes this to its limit: every workload is its own zone, which is why it is common in cloud environments, where workloads are many, small, and share virtual networks.\n\nPanda runs 40 virtual machines and containers in a public cloud and wants each to have its own security policy, so that one compromised container cannot reach the others, even on the same virtual network. A VLAN or a DMZ would still leave neighbors in the same zone able to talk, and an air gap would cut the workloads off from each other and from customers. Only microsegmentation meets the goal. See [Segmentation and Isolation](/isc/security/mitigation#segmentation-and-isolation).",
+      "followups": [
+        "Which zero trust idea does segmentation serve?",
+        "Why does segmentation limit lateral movement?",
+        "How did Kingfisher's segmentation stop factory malware?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00496.mcq-explain-choices": 1,
+    "MCQ-ISC-00496.mcq-concept": 1,
+    "MCQ-ISC-00496.mcq-remember": 1
+  }
+}

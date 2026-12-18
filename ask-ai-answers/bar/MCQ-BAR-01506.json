@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01506",
+  "hash": "9c6c8e778673",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,150,000. A drug formula is functional IP, so the fixed fee is recognized when Kodiak can first use the formula, and the sales-based royalty is recognized as Kodiak's sales occur.\n\n**$350,000.** This spreads the $1,000,000 fee over five years, $200,000 a year, and adds the $150,000 royalty. Spreading the fee fits symbolic IP, such as a brand name or logo, whose value comes from the licensor's ongoing activities. A drug formula has standalone functionality, and Panda has no further obligations, so the license is a right to use the formula as it exists on January 1, Year 1.\n\n**$1,000,000.** This recognizes the fixed fee at the right time but leaves out the royalty. The royalty exception does not defer royalties until cash arrives or the term ends: royalty revenue is recognized at the later of the customer's sale and the satisfaction of the related performance obligation. Panda satisfied its obligation on January 1, so the royalty is recognized as Kodiak sells: 5% × $3,000,000 = $150,000.\n\n**$1,150,000.** The $1,000,000 fee is recognized on January 1, Year 1, when Kodiak can first use the formula, and the $150,000 royalty on Year 1 sales is recognized as those sales occur.\n\n**$1,500,000.** This treats the royalty as ordinary variable consideration, estimates five years of royalties (5% × $10,000,000 = $500,000), and recognizes them with the fee at the start of the license. Sales-based and usage-based royalties on a license are an exception to the variable consideration rules: the licensor does not estimate them at inception, however predictable they are.\n\n| Piece | Rule | Year 1 |\n|---|---|---:|\n| Fixed fee | Functional IP: point in time | $1,000,000 |\n| Royalty | As Kodiak's sales occur | 150,000 |\n| Total | | $1,150,000 |",
+      "followups": [
+        "How would Year 1 revenue change for a brand license?",
+        "When is functional IP recognized over time?",
+        "What if Kodiak could first use the formula in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two license rules: the timing of a fixed fee for functional IP, and the royalty exception.\n\nThe idea: a license either lets the customer use IP that already works on its own, or gives the customer access to IP whose value the licensor keeps supporting. In the first case the licensor has done its job once the customer can start using the IP. Royalties, meanwhile, depend on the customer's future sales, which the licensor does not record until they happen.\n\nThe rule: functional IP, such as software, a drug formula, or a completed film, has standalone functionality, so a license to it is a right to use the IP as it exists when granted, recognized at the point in time the customer can first use it. Symbolic IP, such as a brand, is a right to access, recognized over time. A sales-based or usage-based royalty is not estimated at inception; the licensor recognizes it at the later of the customer's sale or usage and the satisfaction of the performance obligation the royalty relates to.\n\nApplied to Panda: the formula is functional IP, Kodiak can use it from January 1, Year 1, and Panda has no further obligations, so the $1,000,000 fee is revenue on that date. The obligation is satisfied, so the royalty follows Kodiak's sales: 5% × $3,000,000 = $150,000. Year 1 revenue is $1,150,000. The $10,000,000 forecast of total sales is not used, because royalties are not estimated in advance.\n\nSee [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "How is a license that is not distinct recognized?",
+        "When can a license renewal fee be recognized?",
+        "What if Panda also promised updates to the formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01506.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the IP.** A drug formula has standalone functionality, so it is functional IP: a right to use, recognized at a point in time.\n2. **Time the fixed fee.** Kodiak can first use the formula on January 1, Year 1, so the $1,000,000 is Year 1 revenue.\n3. **Apply the royalty exception.** Royalties are recognized at the later of the sale and the satisfaction of the obligation. The obligation was satisfied on January 1, so follow the sales.\n4. **Compute the Year 1 royalty.** 5% × $3,000,000 = $150,000.\n5. **Add them.** $1,000,000 + $150,000 = $1,150,000.\n\nYear 1 revenue is $1,150,000. On the exam, set aside any sales forecast in a royalty question: only sales that have occurred produce royalty revenue.",
+      "followups": [
+        "What would Year 2 revenue be if sales were $2,000,000?",
+        "How would a brand license change the fixed fee's timing?",
+        "Does the royalty rule apply to symbolic IP too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01506.mcq-explain-choices": 1,
+    "MCQ-BAR-01506.mcq-concept": 1,
+    "MCQ-BAR-01506.mcq-steps": 1
+  }
+}

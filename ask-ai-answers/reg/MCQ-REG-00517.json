@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00517",
+  "hash": "95e83f89dd6f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. A limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Lia's net earnings from self-employment are the $24,000 she was paid for designing the website.\n\n**$0.** This treats everything a limited partner receives as exempt from SE tax. The exclusion covers the distributive share, not pay for work. Guaranteed payments for services are self-employment income for every partner, limited partners included.\n\n**$24,000.** This is the answer. Lia earned the payment by performing services, so it is self-employment income, and she also reports it as ordinary income on Schedule E. Her $36,000 distributive share is a return on the cash she invested, so it is income but not self-employment income.\n\n**$36,000.** This counts the distributive share instead of the guaranteed payment, reversing the rule. For a limited partner who takes no part in running the business, the distributive share is the part excluded, and the guaranteed payment for services is the part included.\n\n**$60,000.** This applies the general partner's rule, adding the distributive share to the guaranteed payment: $36,000 + $24,000. A general partner's share of ordinary business income is self-employment income; a limited partner's is not, unless the partner plays a significant role in running the business. Lia takes no part in running it.\n\nThe $3,000 of interest is investment income, excluded for any partner, and the $10,000 of distributions is not income at all; both are there to distract.",
+      "followups": [
+        "What if Lia helped run the business day to day?",
+        "How does Kodiak treat the $24,000 it paid Lia?",
+        "Is Lia's share of Kodiak's income passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the self-employment rule for limited partners. The idea: a limited partner is usually a passive investor, and investment returns are not self-employment income. But pay for work is self-employment income no matter who receives it.\n\nThe rule for a limited partner (§1402(a)(13)): only guaranteed payments for services are self-employment income, unless the partner plays a significant role in running the business. Compare a general partner:\n\n| Item | General partner | Limited partner |\n|---|---|---|\n| Distributive share of ordinary business income | SE income | Not SE income |\n| Guaranteed payments for services | SE income | SE income |\n| Interest, dividends, and gains on property | Not SE income | Not SE income |\n| Distributions | Not income | Not income |\n\nLia invested cash and takes no part in running Kodiak, so she stays in the limited partner column. Designing the website was a service she actually performed, and Kodiak paid her a $24,000 guaranteed payment for it. That payment is her only self-employment income. Her $36,000 share is still ordinary income on Schedule E, just not subject to SE tax. Schedule SE then applies the 92.35% factor to the $24,000. See [Self-Employment Tax by Entity](/reg/taxation-of-individuals/pass-through-entity-reporting#self-employment-tax-by-entity).",
+      "followups": [
+        "How are S corporation shareholders treated for SE tax?",
+        "In which year does Lia report the guaranteed payment?",
+        "Where does Lia report the $3,000 of interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00517.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of partner.** Lia is a limited partner who invested cash and takes no part in running the business.\n2. **Apply the limited partner rule.** Only guaranteed payments for services are self-employment income.\n3. **Include the guaranteed payment.** The $24,000 was paid for services she actually rendered, designing the website: $24,000.\n4. **Exclude the distributive share.** The $36,000 of ordinary business income is income, but not self-employment income for a limited partner.\n5. **Exclude the rest.** The $3,000 of interest is investment income, and the $10,000 of distributions is not income.\n6. **Total.** $24,000.\n\nThe answer is $24,000. Schedule SE would then compute $24,000 × 92.35% = $22,164.\n\nOn the exam, check the partner's type before anything else. The same K-1 gives $60,000 for a general partner and $24,000 for a limited partner here.",
+      "followups": [
+        "What if Lia's K-1 showed an ordinary loss instead?",
+        "What if the guaranteed payment were for the use of capital?",
+        "Does Lia's $36,000 share count as QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00517.mcq-explain-choices": 1,
+    "MCQ-REG-00517.mcq-concept": 1,
+    "MCQ-REG-00517.mcq-steps": 1
+  }
+}

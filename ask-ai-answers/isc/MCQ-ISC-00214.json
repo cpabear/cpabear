@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00214",
+  "hash": "40b7b81d0a08",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that vendor bank accounts are kept in two numbered fields. The schema declares BankAccount1 and BankAccount2, a repeating group that breaks first normal form, so the flaw is visible without looking at a single row.\n\n**Vendor bank accounts are kept in two numbered fields.** This is the answer. The `CREATE TABLE Vendors` statement itself lists the two columns. A third account has nowhere to go, every test on bank accounts must read both columns, and there is nowhere to record when an account was added and who approved it.\n\n**PO 7004 is issued to vendor 260, which does not exist.** The schema declares `REFERENCES Vendors` on PurchaseOrders.VendorID, so on paper this cannot happen. Only the data shows that enforcement was off and an orphan was saved; a question to the administrator could reveal that enforcement was off, but not that PO 7004 exists.\n\n**Buyer 31 appears on purchase orders under two names.** The schema shows that BuyerName is stored on each order, a 3NF design flaw that allows inconsistent names. But that it has happened, \"Dana Cole\" on POs 7001 and 7003 and \"D. Cole\" on PO 7004, appears only in the rows.\n\n**Vendors 230 and 240 share one taxpayer number.** Comparing the schema with the dictionary shows that TaxID is declared neither `UNIQUE` nor `NOT NULL`, although the dictionary calls it a required alternate key. But only the rows show that Tundra Supply and Tundra Supply Inc. actually share TIN 36-5550001.\n\nThe principle: the schema and the dictionary show what the database allows; only the data shows what has happened. Two of the wrong choices rest on design flaws the documents do reveal, but each is worded as something that has happened, which only the rows can show.",
+      "followups": [
+        "Which of the six problems needs the data to detect?",
+        "Why does the checklist gather both documents and data?",
+        "How should the bank account fields be redesigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between what a database's documents can show and what only its data can show.\n\nThe idea: the schema and the data dictionary describe the rules: which fields exist, which keys and constraints are declared, and what the business intends. They show what the database allows. The rows show what has actually happened. A design flaw is visible in the documents; its consequences are visible only in the data.\n\nThe rule, from the chapter's solution: from the documents alone, the auditor could have found five of Polar's six problems as design flaws. Only the unenforced foreign key needs the data, or a question to the administrator, because the schema declares it correctly.\n\n| Problem | Visible in the documents? | Evidence in the rows |\n|---|---|---|\n| No primary key on PurchaseOrders | Yes | PO 7003 appears twice |\n| Foreign key to Vendors not enforced | No | PO 7004 to vendor 260 |\n| No `CHECK` on Quantity | Yes | A line of -300 boxes |\n| BankAccount1 and BankAccount2 | Yes | Vendor 230 has two accounts |\n| BuyerName stored on each PO | Yes | Buyer 31 under two names |\n| TaxID neither `UNIQUE` nor `NOT NULL` | Yes | Vendors 230 and 240 share a TIN |\n\nOf the four choices, only \"vendor bank accounts are kept in two numbered fields\" is a statement about the design itself. The others state events: an order to a missing vendor, a buyer under two names, two vendors with one TIN. Those need rows. That is why the checklist's first step gathers both the documents and read access to the data. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "followups": [
+        "Why can't the schema reveal that enforcement was off?",
+        "What fix does the chapter give for the bank account fields?",
+        "What did the schema show about PurchaseOrders' key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00214.mcq-explain-choices": 1,
+    "MCQ-ISC-00214.mcq-concept": 1,
+    "MCQ-ISC-00214.mcq-remember": 1
+  }
+}

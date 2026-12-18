@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01011",
+  "hash": "61315e1d52f4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000; $6,000. Revenue comes from an entity's central activities and is reported gross; a gain comes from other activities and is reported net of the carrying amount given up.\n\n**$800,000; $6,000.** This is the answer. Selling merchandise is what Bear does, so the $800,000 of sales is revenue. Selling a used delivery truck is not, so it produces a gain of $18,000 - $12,000 = $6,000.\n\n**$800,000; $18,000.** This gets revenue right but reports the gain at the truck's sale proceeds. A gain is the increase in equity, which is the proceeds less the $12,000 carrying amount given up.\n\n**$806,000; $0.** This folds the $6,000 gain into revenue. The difference between revenue and a gain is the nature of the activity, and for a retailer, selling a truck is not part of its central operations, so the profit on it is a gain.\n\n**$818,000; $0.** This treats the truck as if it were merchandise and reports the full $18,000 of proceeds as revenue. Revenue comes from the activities that make up Bear's central operations, and selling a used delivery truck is not one of them.\n\nTwo facts are noise. The $480,000 cost of the merchandise sold is an expense and does not change the revenue figure, and the truck's $40,000 original cost is already reflected in its $12,000 carrying amount.",
+      "followups": [
+        "What phrases did Chapter 4 drop from the revenue definition?",
+        "How is a loss different from an expense?",
+        "Would the truck sale be revenue for a truck dealer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The income statement separates what a business earns from carrying on its business from what it picks up on the side. Both increase equity, but they come from different kinds of activity, and they are reported differently.\n\nThe rule: revenues are inflows or other enhancements of assets (or settlements of liabilities) from delivering or producing goods, rendering services, or carrying out other activities. Gains are increases in equity from transactions and other events, except those that result from revenues or investments by owners. The current definitions describe gains by what they are not, but the Codification's revenue definition in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds: the difference between revenue and a gain is the nature of the activity, not its effect on net assets. Revenue is reported gross, with related costs shown as expenses; a gain is reported net.\n\nApplied here: Bear is a retailer, so its $800,000 of merchandise sales is revenue, with the $480,000 cost shown separately as cost of goods sold. The delivery truck was used in the business, not held for sale to customers, so selling it produces a gain equal to the proceeds less the carrying amount: $18,000 - $12,000 = $6,000.\n\nSee [Income Statement Elements](/far/introduction-and-conceptual-framework/conceptual-framework#income-statement-elements).",
+      "followups": [
+        "Are gains and losses part of net income?",
+        "What if Bear had sold the truck at a loss?",
+        "How do the income statement elements change equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01011.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each inflow by activity.** Selling merchandise is Bear's central operation; selling a delivery truck is not.\n2. **Revenue.** Report merchandise sales gross: $800,000. The $480,000 cost is an expense and does not reduce revenue.\n3. **Gain.** Report the truck sale net: $18,000 proceeds - $12,000 carrying amount = $6,000.\n4. **Skip the noise.** The truck's $40,000 original cost is already reflected in its carrying amount.\n\nThe answer is $800,000; $6,000. Exam habit: ask whether the item sold is what the company is in business to sell; if it is not, net the proceeds against the carrying amount.",
+      "followups": [
+        "How would Bear record the truck sale?",
+        "What if the truck's carrying amount were $20,000?",
+        "Why is revenue reported gross but a gain net?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01011.mcq-explain-choices": 1,
+    "MCQ-FAR-01011.mcq-concept": 1,
+    "MCQ-FAR-01011.mcq-steps": 1
+  }
+}

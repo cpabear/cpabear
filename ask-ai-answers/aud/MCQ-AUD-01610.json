@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01610",
+  "hash": "43e8b7ba2513",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming quantities and condition with the processor. When material inventory is held by a third party, the auditor obtains evidence of its existence and condition by confirmation, by inspection or other procedures, or both.\n\n**Vouching unit costs to production cost records.** This tests valuation, the cost at which the assemblies are carried. It says nothing about whether they are still at the processor or whether they are damaged.\n\n**Examining Grizzly's shipping documents.** These show that the assemblies left Grizzly's plant at some point during the year. They do not show what the processor still held on December 31, or the goods' condition. Some may have been returned, scrapped, or lost since they were shipped.\n\n**Obtaining a written representation.** Management's representations support other evidence but never replace procedures the auditor can perform. Here the auditor can go straight to the party holding the goods.\n\n**Confirming quantities and condition with the processor.** This is the answer. The auditor sends the request directly to the processor, which reports what it holds for Grizzly and in what condition. That is evidence from an independent source, and because the processor is reputable and unrelated to Grizzly, the confirmation is strong evidence.\n\nIf the processor were related to Grizzly, or the goods made up a large part of Grizzly's total assets, the auditor would usually add procedures beyond the confirmation, such as attending a count at the processor or reviewing a SOC 1 report on its controls.",
+      "followups": [
+        "When would a confirmation alone not be enough?",
+        "What if the warehouse receipts were pledged to a bank?",
+        "How are goods held on consignment for others treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor gets evidence about inventory that sits outside the entity's own facilities.\n\nThe idea: the auditor normally checks existence and condition by attending the count. Goods at a public warehouse, a processor, or a consignee are not in that count, so the auditor needs another source, and the best one is usually the party holding the goods.\n\nThe rule: when inventory held by others is material, the auditor obtains evidence about its existence and condition by one or both of these:\n\n- Requesting confirmation from the third party of the quantities and condition of the goods held for the entity.\n- Performing inspection or other procedures, such as attending the third party's count, reviewing a SOC 1 report or another auditor's report on its controls, or examining warehouse receipts.\n\nConfirmation is strongest when the custodian is independent and reputable. If the custodian is related to the entity, or the goods are a large part of total assets, the auditor usually adds procedures.\n\nApplied to Grizzly: the processor holds $900,000 of its assemblies, a material amount, and is reputable and unrelated to Grizzly. A confirmation of quantities and condition is direct evidence from an independent source. Grizzly still owns the goods, so they stay in its inventory while they are being coated.\n\nSee [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
+      "followups": [
+        "How does a SOC 1 report help with warehouse inventory?",
+        "Do goods shipped out on consignment stay in inventory?",
+        "What if the processor were owned by Grizzly's CEO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01610.mcq-explain-choices": 1,
+    "MCQ-AUD-01610.mcq-concept": 1
+  }
+}

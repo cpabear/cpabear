@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00356",
+  "hash": "ff87ec07a286",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $175,000. The mortgage moves both partners' bases: Alex's net relief from it is a deemed cash distribution, and Blake's new share of it is a deemed cash contribution.\n\n**$0; $100,000.** This ignores the mortgage on both sides. Alex is relieved of the $150,000 mortgage and picks up only a $75,000 share of it, so his net relief is $75,000, more than his $50,000 basis in the land. Blake picks up the other $75,000 share, which adds to his basis.\n\n**$0; $175,000.** This gets Blake right but treats Alex's contribution as tax-free simply because §721 applies. Section 721 protects the contribution itself, but when the net liability relief exceeds the contributing partner's basis, the excess is gain.\n\n**$25,000; $100,000.** This gets Alex's gain right but leaves Blake's basis at his cash. Once Kodiak assumes the mortgage, it is a partnership liability, and Blake's $75,000 share of it is treated as cash he contributed.\n\n**$25,000; $175,000.** This is the answer. Alex: $50,000 basis - $150,000 mortgage assumed + $75,000 share = -$25,000. Basis cannot go below zero, so the $25,000 shortfall is gain and his outside basis is zero. Blake: $100,000 cash + $75,000 share of the mortgage = $175,000.\n\nThe land's $250,000 FMV is there to distract. Gain on a contribution comes from liability relief exceeding basis, not from the property's appreciation, and Kodiak takes the land at Alex's $50,000 carryover basis.",
+      "followups": [
+        "What if Alex bore all the risk on the mortgage?",
+        "Is Alex's $25,000 gain capital or ordinary?",
+        "What is Kodiak's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how liabilities change basis when a partner contributes mortgaged property.\n\nContributing property to a partnership is generally tax-free under §721, and the partner's outside basis starts at the basis of what he contributed. Debt complicates it. Partnership liabilities are treated as cash: when the partnership takes a debt off a partner's hands, that is a cash distribution to him, and when a partner picks up a share of a partnership debt, that is a cash contribution by him. With mortgaged property both happen at once, so only the net relief counts.\n\nThe rule for the contributing partner:\n\n$$\\text{Outside basis} = \\text{Basis contributed} - \\text{Liabilities assumed} + \\text{Share of partnership liabilities}$$\n\nIf that comes out below zero, the shortfall is gain (treated as gain from selling a partnership interest) and basis is zero. The other partners' shares of the contributed debt increase their bases.\n\n| | Alex | Blake |\n|---|---:|---:|\n| Contributed | $50,000 | $100,000 |\n| Mortgage assumed by Kodiak | (150,000) | 0 |\n| Share of the mortgage (50% each) | 75,000 | 75,000 |\n| Result | ($25,000) | $175,000 |\n\nAlex's result is negative, so he recognizes $25,000 of gain and his basis is zero. Blake's basis is $175,000. That gives $25,000; $175,000. See [Contributions of Property (§721)](/tcp/entity-tax-compliance/partnerships#contributions-of-property-721).",
+      "followups": [
+        "How would a nonrecourse mortgage be shared here?",
+        "Does a corporate formation treat liabilities the same way?",
+        "Does Kodiak tack Alex's holding period in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00356.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Alex's share of the mortgage.** The partners bear its risk of loss equally: 50% × $150,000 = $75,000.\n2. **Find Alex's net relief.** He is relieved of the whole $150,000 and takes on $75,000: $150,000 - $75,000 = $75,000, a deemed cash distribution.\n3. **Compare it with Alex's basis.** His basis in the land is $50,000. $75,000 - $50,000 = $25,000 of excess relief, which is gain.\n4. **Set Alex's outside basis.** $50,000 - $75,000 would be negative, so his basis is zero after recognizing the $25,000 gain.\n5. **Find Blake's share of the mortgage.** The other 50%: $75,000, a deemed cash contribution.\n6. **Compute Blake's outside basis.** $100,000 cash + $75,000 = $175,000.\n7. **Answer in the order asked.** Alex's gain, then Blake's basis: $25,000; $175,000.\n\nAnswer: $25,000; $175,000.\n\nOn a contribution of mortgaged property, work both partners' shares of the debt before you look at the choices. The distractors each drop one side of it.",
+      "followups": [
+        "What if the mortgage were only $80,000?",
+        "What if Alex's basis in the land were $100,000?",
+        "Does Blake recognize any gain on his cash contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00356.mcq-explain-choices": 1,
+    "MCQ-TCP-00356.mcq-concept": 1,
+    "MCQ-TCP-00356.mcq-steps": 1
+  }
+}

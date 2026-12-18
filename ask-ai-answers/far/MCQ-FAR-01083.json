@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01083",
+  "hash": "004aa80ef58d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the principal conditions and the plans that alleviated the doubt. When management's plans alleviate substantial doubt, the notes leave out the statement that substantial doubt exists, but they still describe the conditions, management's evaluation of their significance, and the plans.\n\n**The principal conditions and the plans.** This is the answer. The board approved the refinancing before the statements were issued, the agreement is binding, the lender can fund it, and management judges it probable that the plan will be implemented and will mitigate the conditions. That alleviates the doubt, so the disclosure takes its lighter form.\n\n**A statement that substantial doubt exists.** That statement is required only when management's plans do not alleviate the doubt, as when a plan is unapproved or unlikely to work. Here the plan meets both probability tests.\n\n**No going concern disclosure.** Once conditions raise substantial doubt, disclosure is required whether or not the plans alleviate it. Alleviating the doubt changes what the notes say, not whether they say anything.\n\n**Only the refinancing, as a nonrecognized subsequent event.** The new financing arose after year-end and may also be disclosed as a subsequent event, but that does not replace the going concern disclosure. Readers need to know that the loan raised substantial doubt and how management resolved it.\n\n| Result of the evaluation | Notes disclose |\n|---|---|\n| Plans alleviate the doubt | Conditions, management's evaluation, plans |\n| Plans do not alleviate the doubt | The same, plus a statement of substantial doubt |",
+      "followups": [
+        "Through what date must Grizzly evaluate going concern?",
+        "What if the board had not yet approved the refinancing?",
+        "When would Grizzly use the liquidation basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how management's plans change the going concern disclosure. The idea: a company that faces a serious cash shortfall may have a credible fix. If the fix is solid, readers still learn about the problem and the fix, but the notes do not carry the stark warning of substantial doubt.\n\nThe rule, under ASC 205-40: management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued. If they do, management considers its plans. A plan counts only if it is probable that it will be effectively implemented within the year and probable that it will mitigate the conditions; generally it must be approved before the statements are issued. If the plans alleviate the doubt, the notes disclose the principal conditions, management's evaluation of their significance, and the plans. If not, the notes add a statement that substantial doubt exists.\n\nApplied to Grizzly: the $5,000,000 loan due July 31, Year 3, falls within one year of the March 10, Year 3, issuance date and raised substantial doubt. The refinancing was approved and signed before issuance, the lender can fund it, and management judges it probable on both counts. So Grizzly discloses the conditions, its evaluation, and the refinancing plan, with no statement of substantial doubt.\n\nSee [Going Concern](/far/financial-statement-presentation/notes-to-financial-statements#going-concern).",
+      "followups": [
+        "Does the evaluation consider events after the balance sheet date?",
+        "Are interim periods evaluated for going concern too?",
+        "What basis of accounting does Grizzly use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01083.mcq-explain-choices": 1,
+    "MCQ-FAR-01083.mcq-concept": 1,
+    "MCQ-FAR-01083.mcq-remember": 1
+  }
+}

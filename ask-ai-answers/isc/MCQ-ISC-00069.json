@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00069",
+  "hash": "c9341f671ebc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 95.00%. Each cycle is 950 hours up and 50 hours down, so the server is available 950 ÷ (950 + 50) = 95.00% of the time.\n\n**5.00%.** This is the share of time the server is down: 50 ÷ 1,000 = 5.00%. Availability is the share of time it is up, the other 95.00%.\n\n**90.00%.** This subtracts the repair time from the running time as well as adding it to the cycle: (950 - 50) ÷ 1,000 = 90.00%. The 950 hours between failures are all running time, and nothing comes off them.\n\n**94.74%.** This uses the SLA formula with the MTBF as the agreed service time: (950 - 50) ÷ 950 = 94.74%. The 50 repair hours are not part of the 950 running hours. Each cycle lasts 950 + 50 = 1,000 hours, and that is the denominator.\n\n**95.00%.** This is the answer. Availability from reliability measures is MTBF ÷ (MTBF + MTTR) = 950 ÷ 1,000 = 95.00%.\n\nThe detail that most repair time is spent waiting for parts does not change the computation. It points to the fix: keeping spare parts on hand would cut the MTTR, and cutting it to 10 hours would raise availability to 950 ÷ 960, about 98.96%.",
+      "followups": [
+        "Why is cutting MTTR often cheaper than raising MTBF?",
+        "How does this differ from availability under an SLA?",
+        "What would doubling the MTBF do here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second way to state availability: from mean time between failures (MTBF) and mean time to repair (MTTR).\n\nThe idea: over a long period, a system alternates between running and being repaired. It runs, on average, for the MTBF, then is down, on average, for the MTTR, then runs again. Each cycle lasts MTBF + MTTR, and the system is up for the MTBF part of it:\n\n$$\\text{Availability} = \\frac{\\text{MTBF}}{\\text{MTBF} + \\text{MTTR}}$$\n\nThe MTBF is the average time a system runs between failures (higher is better), and the MTTR is the average time to restore it after a failure (lower is better).\n\nFor Polar's payroll server, a cycle is 950 hours of running plus 50 hours of repair, or 1,000 hours. It is up 950 of every 1,000 hours: 950 ÷ 1,000 = 95.00%.\n\nThis is not the SLA formula. The SLA formula subtracts downtime from an agreed service time. Here the MTBF is already pure running time, so the repair hours are added to it, not taken out of it. That difference is what separates 95.00% from 94.74% and 90.00%.\n\nThe formula also shows the two levers: fewer failures raise the MTBF, and faster repairs lower the MTTR. Polar's repairs are slow mostly because of waiting for parts, so spare parts on hand would be the cheap fix. See [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).",
+      "followups": [
+        "What raises the MTBF in practice?",
+        "What lowers the MTTR besides spare parts?",
+        "When should I use the SLA formula instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the two averages.** MTBF = 950 hours of running between failures. MTTR = 50 hours per repair.\n2. **Build one cycle.** Each cycle is a run followed by a repair: 950 + 50 = 1,000 hours.\n3. **Take the share of time up.** The server runs for 950 of those hours: 950 ÷ 1,000 = 0.95.\n4. **State it as a percentage.** 95.00%.\n5. **Check it against the share of time down.** 50 ÷ 1,000 = 5.00%, and 95.00% + 5.00% = 100%.\n\nWaiting for parts explains why the MTTR is long; it does not change the arithmetic.\n\nOn the exam, when the stem gives MTBF and MTTR, add them for the denominator. Subtracting the repair time from the MTBF is the SLA formula's habit, and it leads to a wrong choice here.",
+      "followups": [
+        "What if the MTTR fell to 10 hours?",
+        "What MTBF would give 99% with a 50-hour MTTR?",
+        "How would an SLA measure the same server's month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00069.mcq-explain-choices": 1,
+    "MCQ-ISC-00069.mcq-concept": 1,
+    "MCQ-ISC-00069.mcq-steps": 1
+  }
+}

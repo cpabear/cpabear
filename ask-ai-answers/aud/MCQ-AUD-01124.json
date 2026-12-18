@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01124",
+  "hash": "311992732820",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is qualified, for a departure from the income tax basis. Kodiak's statements are judged against their own framework, and the $250,000 of receivables departs from it.\n\n**Unmodified, since the receivables are what GAAP requires.** Tax-basis statements are judged against the income tax basis, not GAAP. Kodiak files on the cash method, which records no receivables, so following GAAP for this item is a departure from the framework Note 1 describes.\n\n**Qualified, for a departure from the income tax basis.** This is the answer. Kodiak's tax return uses the cash method, so its income tax basis records revenue when cash is collected. The $250,000 of receivables, and the related revenue, overstate the statements under that basis. Management declines to remove them, and the misstatement is material but not pervasive, so under AU-C 705 the auditor expresses a qualified opinion: except for the effects of the matter, the statements are presented fairly in accordance with the income tax basis of accounting described in Note 1.\n\n**Adverse, for a departure from the income tax basis.** This names the right departure but the wrong severity. An adverse opinion requires a misstatement that is both material and pervasive, and this one is material but not pervasive.\n\n**Qualified, because the income tax basis is not GAAP.** The income tax basis is an acceptable framework. Its differences from GAAP are described in the note and in the Basis of Accounting paragraph, which do not modify the opinion. The qualification comes from the receivables, not from the framework.\n\nThe report still includes its Basis of Accounting paragraph alongside the qualified opinion.",
+      "followups": [
+        "What if Kodiak used the accrual method on its return?",
+        "How would the qualified opinion be worded?",
+        "When would this departure call for an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the yardstick for a modified opinion on special-purpose statements.\n\nThe opinion is modified for the same reasons as in any audit, under AU-C 705, but the yardstick is the special-purpose framework. Two ideas work together:\n\n- **Differences from GAAP are not misstatements.** Tax-basis statements that follow the return are right, however much they differ from GAAP.\n- **Differences from the framework are misstatements.** Tax-basis statements that follow GAAP where the return does something else are wrong.\n\nThe severity then follows the usual grid:\n\n| Misstatement measured against the framework | Opinion |\n|---|---|\n| Material, not pervasive | Qualified |\n| Material and pervasive | Adverse |\n\nA qualified opinion still names the framework: except for the effects of the matter described, the statements are presented fairly in accordance with the income tax basis of accounting described in Note 1.\n\nKodiak files its partnership return on the cash method, so its income tax basis records revenue when collected and has no receivables. Recording $250,000 of receivables and revenue, as GAAP would, overstates the statements under their own framework. The amount is material but not pervasive, and management will not remove it, so the opinion is qualified on the income tax basis. See [Modified Opinions on Special-Purpose Statements](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#modified-opinions-on-special-purpose-statements).",
+      "followups": [
+        "Is MACRS depreciation ever a misstatement in tax-basis statements?",
+        "Does the Basis of Accounting paragraph modify the opinion?",
+        "What if management agreed to remove the receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01124.mcq-explain-choices": 1,
+    "MCQ-AUD-01124.mcq-concept": 1,
+    "MCQ-AUD-01124.mcq-remember": 1
+  }
+}

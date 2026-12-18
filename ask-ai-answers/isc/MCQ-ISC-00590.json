@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00590",
+  "hash": "b3c823c83f11",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is post-incident activity. A lessons-learned review, the incident report, and updates to detection rules after an incident closes are exactly what that phase consists of.\n\n**Preparation.** Preparation readies the organization before an incident occurs: writing the plan, assigning roles, acquiring tools, training, running tabletop exercises, and arranging outside specialists and insurance. Illini's activities come out of a specific incident that has just closed, so they are learning from it, not general readiness.\n\n**Detection and analysis.** The new SIEM correlation rule will improve detection next time, which makes this choice tempting. But writing the rule is not detecting or analyzing a live incident; it is a lesson drawn from one that is over. Updating detection rules is listed among post-incident activities.\n\n**Containment, eradication, and recovery.** That phase limits the damage, removes the threat, and restores operations. Those steps ended when the incident closed, two weeks before the meeting.\n\n**Post-incident activity.** This is the answer. Its objective is to learn and improve, and its key activities are holding a lessons-learned review, writing the incident report, fixing control gaps, and updating the plan and detection rules. Illini did three of those.\n\nThe phases loop, so these improvements will make Illini better prepared for the next incident and better able to detect it. But the activities themselves belong to the phase in which they happen.",
+      "followups": [
+        "How does NIST Revision 3 treat lessons learned?",
+        "What does the containment phase include besides isolation?",
+        "Why do the four phases loop back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four phases of incident response in NIST SP 800-61 Revision 2.\n\nThe model describes the life of a response, from before an incident to after it:\n\n| Phase | Objective | Key activities |\n|---|---|---|\n| 1. Preparation | Be ready before an incident occurs | Write the plan, assign roles, acquire tools, train, run tabletop exercises, arrange outside specialists and insurance |\n| 2. Detection and analysis | Recognize and confirm an incident | Monitor alerts, analyze logs, correlate events, determine scope and severity |\n| 3. Containment, eradication, and recovery | Limit the damage, remove the threat, restore operations | Isolate systems, preserve evidence, remove malware, close the vulnerability, restore from clean backups |\n| 4. Post-incident activity | Learn and improve | Lessons-learned review, incident report, fix control gaps, update the plan and detection rules |\n\nIn practice the phases loop: findings during containment often send the team back to analysis, and post-incident improvements feed the next round of preparation and detection.\n\nTo classify an activity, ask when it happens and what it is for. Illini's meeting comes two weeks after the phishing incident closed, and its purpose is to learn from it: discussing what went wrong (a lessons-learned review), writing the incident report, and adding a SIEM correlation rule that would have flagged the attacker sooner (updating detection rules). Each of those appears in the post-incident row. The new rule will help future detection, but writing it is a post-incident improvement, not detection of a live incident. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "followups": [
+        "Which CSF 2.0 function covers post-incident activity in Revision 3?",
+        "Which phase includes preserving evidence?",
+        "What does the chapter's Illini Entertainment example show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00590.mcq-explain-choices": 1,
+    "MCQ-ISC-00590.mcq-concept": 1,
+    "MCQ-ISC-00590.mcq-remember": 1
+  }
+}

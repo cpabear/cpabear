@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00939",
+  "hash": "4bd8a4342474",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the note describing the county's pension plan. The basic financial statements have three parts: the government-wide statements, the fund statements, and the notes. Everything else in the annual report sits outside them.\n\n**The budgetary comparison schedule for the general fund.** Under GASB 103, budgetary comparisons are always RSI. The option to present one as a basic financial statement was removed, so the schedule is required but not part of the basic statements.\n\n**The combining statements for nonmajor governmental funds.** Combining statements are supplementary information, presented after the RSI. They are not part of the basic financial statements.\n\n**The schedule of changes in the net pension liability.** The 10-year pension schedules are RSI, presented after the notes. RSI is required by GASB, but it sits outside the basic statements and receives only limited audit procedures.\n\n**The note describing the county's pension plan.** This is the answer. The notes are part of the basic financial statements, so they are covered by the auditor's opinion just as the statements are.\n\nThe pension note and the pension schedule describe the same plan, which is what makes this question tricky: the answer depends on where the information sits, not on what it is about.",
+      "followups": [
+        "Where does MD&A fit in the annual report?",
+        "What audit work does RSI receive?",
+        "Which pension disclosures go in the note itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the **basic financial statements** include, and what sits around them in the annual comprehensive financial report.\n\nThe idea: the basic statements are the core that the auditor's opinion covers. GASB requires more information than that, but it places some of it outside the core, where it receives less audit work. The notes are inside the core: they explain the totals, so GASB treats them as part of the statements.\n\n| Item | Category |\n|---|---|\n| Government-wide statements, fund statements, and notes | Basic financial statements |\n| MD&A, before the basic statements | RSI |\n| Budgetary comparison, pension and OPEB, and modified approach schedules, after the notes | RSI |\n| Combining statements for nonmajor funds, after the RSI | Supplementary information |\n\nThe rule: the basic financial statements are the government-wide statements, the fund financial statements, and the notes. RSI is required by GASB but sits outside them and receives only limited audit procedures. Under GASB 103, budgetary comparisons are always RSI.\n\nApplied here: of the four items, only the pension note is part of the basic statements. The schedule of changes in the net pension liability covers the same plan but is RSI. See [Where the Notes Fit](/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit).",
+      "followups": [
+        "What order do the notes usually follow?",
+        "What's the difference between RSI and supplementary information?",
+        "Where do the modified approach schedules go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00939.mcq-explain-choices": 1,
+    "MCQ-BAR-00939.mcq-concept": 1,
+    "MCQ-BAR-00939.mcq-remember": 1
+  }
+}

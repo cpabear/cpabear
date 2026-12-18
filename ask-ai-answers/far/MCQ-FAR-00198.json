@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00198",
+  "hash": "3f0b47a7c036",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000: the adjusted checking balance of $50,500, the $500 of petty cash, and the $25,000 Treasury bill. The question combines two rules: cash is the reconciled balance, and cash equivalents are tested by original maturity.\n\n**$76,000.** This is the answer. The adjusted checking balance is $54,000 + $6,000 - $9,500 = $50,500. The Treasury bill was bought December 1 with less than three months to its February 28 maturity, so it is a cash equivalent. $50,500 + $500 + $25,000 = $76,000.\n\n**$79,500.** This uses the $54,000 balance per bank: $54,000 + $500 + $25,000 = $79,500. The bank has not yet recorded the deposits in transit or paid the outstanding checks, so its balance is not Panda's true cash. The balance sheet reports the adjusted balance, $50,500.\n\n**$85,500.** This adds the deposits in transit but does not subtract the outstanding checks: $54,000 + $6,000 + $500 + $25,000 = $85,500. Panda recorded those checks when it wrote them, so its true balance is already lower, even though the bank has not paid them yet.\n\n**$106,000.** This includes the $30,000 certificate of deposit: $76,000 + $30,000 = $106,000. Panda bought it November 1 with six months to its April 30 maturity, so it is a short-term investment. That only four months remain at year-end does not matter; the test uses the maturity when Panda bought it.",
+      "followups": [
+        "Why is the reconciled balance the one reported?",
+        "What if the Treasury bill were bought November 1?",
+        "Where does Panda report the certificate of deposit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: the bank reconciliation, which gives the cash balance reported, and the original maturity test for cash equivalents.\n\n**Cash is the true, adjusted balance.** The bank statement and the ledger rarely agree, because each side knows about items the other has not recorded. The reconciliation brings them to the same adjusted balance, which is what the balance sheet reports. On the bank side, deposits in transit are added and outstanding checks subtracted, because Panda recorded both and the bank has not caught up.\n\n**Cash equivalents are tested at purchase.** A short-term, highly liquid investment is a cash equivalent if its **original maturity**, measured from the date Panda bought it, is three months or less. Panda's policy includes every investment that qualifies.\n\n| Item | Rule | Amount included |\n|---|---|---:|\n| Checking: $54,000 + $6,000 - $9,500 | Adjusted bank balance | $50,500 |\n| Petty cash, replenished December 31 | Currency on hand | 500 |\n| Treasury bill, bought December 1, due February 28 | Under three months at purchase | 25,000 |\n| Certificate of deposit, bought November 1, due April 30 | Six months at purchase | 0 |\n| **Cash and cash equivalents** | | **$76,000** |\n\nThe certificate is a short-term investment even though only four months remain at year-end. See [Cash and Cash Equivalents](/far/assets/cash-and-receivables#cash-and-cash-equivalents).",
+      "followups": [
+        "Why was the petty cash replenished at year-end?",
+        "What reconciling items would need journal entries?",
+        "Could Panda's policy exclude the Treasury bill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Reconcile the checking account.** Balance per bank $54,000, plus deposits in transit $6,000, less outstanding checks $9,500: $54,000 + $6,000 - $9,500 = $50,500.\n2. **Add petty cash.** The fund was replenished December 31, so it holds $500 of currency: $50,500 + $500 = $51,000.\n3. **Test the Treasury bill.** Bought December 1, maturing February 28: under three months at purchase. Include it: $51,000 + $25,000 = $76,000.\n4. **Test the certificate of deposit.** Bought November 1, maturing April 30: six months at purchase. Leave it out as a short-term investment.\n5. **Answer.** Cash and cash equivalents are $76,000.\n\nOn the exam, never report the bank statement balance as cash. Start from whichever balance is given and reconcile to the adjusted figure first.",
+      "followups": [
+        "What if the bank had charged a $50 service fee?",
+        "How is the certificate classified at year-end?",
+        "What would the ledger balance need to show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00198.mcq-explain-choices": 1,
+    "MCQ-FAR-00198.mcq-concept": 1,
+    "MCQ-FAR-00198.mcq-steps": 1
+  }
+}

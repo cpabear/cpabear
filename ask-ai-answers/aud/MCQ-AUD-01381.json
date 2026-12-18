@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01381",
+  "hash": "8b316e41a02d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to reevaluate whether the conclusion that each item is not significant still holds. The stand-back requirement makes the auditor look again at material items it did not identify as significant, to guard against an overlooked risk.\n\n**Test the controls over each item.** The stand-back is an evaluation of a conclusion, not a test. Controls are tested when the auditor plans to rely on them or when substantive procedures alone cannot provide enough evidence, and the stand-back requires neither.\n\n**Reevaluate whether each is still not significant.** After identifying the significant classes of transactions, account balances, and disclosures, the auditor stands back and looks at the material items that were not identified as significant. For each one, it evaluates whether that conclusion is still appropriate. Here that means prepaid expenses and the lease disclosure.\n\n**Reclassify each item as significant.** Being material does not make an item significant. An item is significant only when at least one of its assertions is a relevant assertion, one with an identified risk of material misstatement. Prepaid expenses of $900,000 exceed materiality of $400,000, but that alone identifies no risk.\n\n**Drop the items from further work.** The stand-back does not end the auditor's work on these items. Separately, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.\n\n| Item | Material? | Significant? | Still required |\n|---|---|---|---|\n| Prepaid expenses | Yes | Not so far | Stand-back evaluation and substantive procedures |\n| Lease disclosure | Yes | Not so far | Stand-back evaluation and substantive procedures |",
+      "followups": [
+        "What makes an account or disclosure significant?",
+        "What if the stand-back shows prepaid expenses are significant?",
+        "How much substantive work does a low-risk material account need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the stand-back requirement.\n\nIn plain English, after deciding which accounts and disclosures matter most, the auditor takes a second look at the material ones it set aside. A risk missed in planning would otherwise get only light attention for the rest of the audit.\n\nThe rule: after identifying the significant classes of transactions, account balances, and disclosures, the auditor stands back and looks at the material items that were not identified as significant, and for each one evaluates whether that conclusion is still appropriate. Separately, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.\n\nTwo definitions keep this straight. A risk of material misstatement is identified when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with such a risk is a relevant assertion, and an item with at least one relevant assertion is significant. Size alone does not make an item significant.\n\nApplied to Polar: prepaid expenses of $900,000 and the lease disclosure are material, with materiality at $400,000, but no relevant assertion was identified for either. The stand-back asks whether that conclusion still holds for each. If it does, the items stay not significant, and the auditor still performs substantive procedures on both because they are material.\n\nSee [The Stand-Back Requirement](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement) for the requirement in full.",
+      "followups": [
+        "What is a relevant assertion?",
+        "Can risk assessment work alone support a material balance?",
+        "What if the stand-back uncovers an overlooked risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01381.mcq-explain-choices": 1,
+    "MCQ-AUD-01381.mcq-concept": 1
+  }
+}

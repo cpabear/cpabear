@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01096",
+  "hash": "c3fcd6074c37",
+  "answers": [
+    {
+      "id": "MCQ-REG-01096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. Alimony under an instrument executed before 2019 and prizes are gross income, while debt discharged in a Title 11 bankruptcy case is excluded.\n\n**$25,000.** This excludes the $18,000 of alimony, applying the rule for instruments executed after 2018. Lou's decree was executed in 2017, so the alimony is income to him.\n\n**$43,000.** This is the answer: $18,000 of alimony plus the car at its $25,000 fair market value.\n\n**$46,000.** This values the car at its $28,000 sticker price. A prize is taxable at fair market value, the price the car would actually bring, which is $25,000.\n\n**$83,000.** This adds the $40,000 of canceled credit card debt. Canceled debt is usually income, but a discharge in a Title 11 bankruptcy case is excluded in full. Lou instead reduces tax attributes, such as NOLs and the basis of his property.\n\n| Item | Included |\n|---|---:|\n| Alimony, 2017 decree | $18,000 |\n| Car at fair market value | $25,000 |\n| Debt discharged in bankruptcy | $0 |\n| Total | $43,000 |",
+      "followups": [
+        "What if Lou's decree had been executed in 2019?",
+        "How does the insolvency exclusion differ from bankruptcy?",
+        "Could Lou give the car to charity to avoid tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests three of the common inclusions and one exclusion, each with its own rule.\n\n- **Alimony** is income to the recipient only under a divorce or separation instrument executed before 2019. Under a later instrument it is not income.\n- **Prizes and awards** are taxable at fair market value, the price the item would actually bring, not a list or sticker price.\n- **Discharge of indebtedness** is generally income equal to the amount forgiven, because the borrower's wealth goes up. The main exclusions are a discharge in a Title 11 bankruptcy case (excluded in full), insolvency (to the extent of the insolvency), and certain farm, business real property, and principal residence debt. A taxpayer who excludes canceled debt reduces tax attributes instead.\n\nFor Lou, the 2017 decree means the $18,000 of alimony is income. The car is income at its $25,000 fair market value. The $40,000 of credit card debt was canceled in his bankruptcy case, so it is excluded, whatever his assets and liabilities. Gross income is $18,000 + $25,000 = $43,000.\n\nSee [Other Common Inclusions](/reg/taxation-of-individuals/gross-income#other-common-inclusions).",
+      "followups": [
+        "Which tax attributes does Lou reduce after bankruptcy?",
+        "Is unemployment compensation taxable too?",
+        "Are punitive damages ever excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01096.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date the divorce instrument.** Lou's decree was executed in 2017. Alimony under an instrument executed before 2019 is income to the recipient: include $18,000.\n2. **Value the prize.** A prize is taxable at fair market value, $25,000, not the $28,000 sticker price: include $25,000.\n3. **Test the canceled debt.** It was discharged in a Title 11 bankruptcy case, which excludes it in full: include $0.\n4. **Add.** $18,000 + $25,000 + $0 = $43,000.\n\nThe answer is $43,000. On the exam, check the date of any divorce instrument before anything else, because it decides whether alimony is income at all.",
+      "followups": [
+        "What if Lou had won $25,000 in cash instead?",
+        "What if the debt were canceled outside bankruptcy?",
+        "Would damages for a broken leg be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01096.mcq-explain-choices": 1,
+    "MCQ-REG-01096.mcq-concept": 1,
+    "MCQ-REG-01096.mcq-steps": 1
+  }
+}

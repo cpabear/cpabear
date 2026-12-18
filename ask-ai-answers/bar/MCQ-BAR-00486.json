@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00486",
+  "hash": "b891ea066fc6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. The warehouse system fails the recoverability test and is written down to fair value, a $70,000 loss, and the abandoned human resources project is written off, $250,000: $70,000 + $250,000 = $320,000.\n\n**$70,000.** This keeps the abandoned project's $250,000 on the books. When completion of software under development is no longer probable, its capitalized costs are written off, because uncompleted software is presumed to have no fair value.\n\n**$300,000.** This measures the warehouse system's loss against its undiscounted cash flows, $200,000 - $150,000 = $50,000, then adds the $250,000. Undiscounted cash flows only decide whether an asset is impaired; the loss is carrying amount less fair value, $200,000 - $130,000 = $70,000.\n\n**$320,000.** This is the answer: $70,000 for the warehouse system plus $250,000 for the abandoned project. The customer relationship system passes the recoverability test, so it has no loss.\n\n**$440,000.** This also writes the customer relationship system down to fair value, $600,000 - $480,000 = $120,000. Its $650,000 of undiscounted cash flows exceeds its $600,000 carrying amount, so it is recoverable, and no loss is recognized even though its fair value is lower.",
+      "followups": [
+        "Can Bear reverse the warehouse loss if values recover?",
+        "How is the warehouse system amortized after the write-down?",
+        "What entry records the abandoned project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways internal-use software loses value: impairment of software in service, and abandonment of software still being built.\n\n**Software in service** is a finite-lived asset, tested under the ASC 360 model for long-lived assets held and used when events suggest its carrying amount may not be recoverable. The test has two steps:\n\n1. **Recoverability.** If the carrying amount exceeds the undiscounted future cash flows, the asset is impaired.\n2. **Measurement.** The loss is carrying amount minus fair value.\n\n**Software under development** whose completion is no longer probable is written off, because uncompleted software is presumed to have no fair value.\n\n| Software | Carrying amount vs. undiscounted cash flows | Loss |\n|---|---|--:|\n| Customer relationship | $600,000 below $650,000: recoverable | $0 |\n| Warehouse | $200,000 above $150,000: impaired | $200,000 - $130,000 = $70,000 |\n| Human resources | Completion no longer probable: written off | $250,000 |\n| Total | | $320,000 |\n\nThe customer relationship system's fair value, $480,000, is below its carrying amount, but that does not matter: an asset that passes the recoverability test has no loss. The $130,000 becomes the warehouse system's new cost basis, and the loss is never reversed. See [Impairment and Abandonment](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-and-abandonment).",
+      "followups": [
+        "How is the goodwill impairment test different from this?",
+        "What events would trigger the impairment test?",
+        "Does software for sale use this same test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the customer relationship system.** Carrying amount $600,000 vs. undiscounted cash flows $650,000. The cash flows recover the carrying amount, so there is no loss, even though fair value is $480,000.\n2. **Test the warehouse system.** Carrying amount $200,000 vs. undiscounted cash flows $150,000. It fails recoverability.\n3. **Measure the warehouse loss.** $200,000 - fair value $130,000 = $70,000.\n4. **Write off the abandoned project.** Completion is no longer probable, and uncompleted software is presumed to have no fair value: $250,000.\n5. **Add.** $70,000 + $250,000 = $320,000.\n\nThe answer is $320,000.\n\nOn the exam, use undiscounted cash flows only as the gate and fair value only for the size of the loss. Measuring the loss with cash flows gives $300,000, and skipping the gate gives $440,000.",
+      "followups": [
+        "What journal entries record the two losses?",
+        "What is the warehouse system's new cost basis?",
+        "Where are these losses reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00486.mcq-explain-choices": 1,
+    "MCQ-BAR-00486.mcq-concept": 1,
+    "MCQ-BAR-00486.mcq-steps": 1
+  }
+}

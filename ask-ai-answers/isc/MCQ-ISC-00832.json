@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00832",
+  "hash": "4aa9a338f0a2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00832.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Management accounting. An ERP system's modules share one database, but each supports its own business functions, and cost centers, profit centers, and product costing belong to management accounting.\n\n**Production planning.** This module holds the bills of materials, production schedules, and capacity plans that Panda's engineers maintain. It is the tempting choice because the work concerns products, but production planning supplies quantities and schedules. It does not set standard costs or measure departments and product lines.\n\n**Management accounting.** This is the answer. Setting a standard cost for each product is product costing, tracking each factory department's spending is cost center accounting, and comparing product-line margins is profit center accounting. All three sit in the management accounting module.\n\n**Financial accounting.** This module covers the general ledger, accounts payable, accounts receivable, fixed assets, and financial reporting. It records the company's transactions and produces its financial statements, not the internal view of what each product or department costs and earns.\n\n**Sales and distribution.** This module covers sales orders, pricing, shipping, billing, and customer records. Its sales data feeds the product-line margins, but it does not cost products or track cost centers.\n\n| Module | What it handles |\n|---|---|\n| Management accounting | Cost centers, profit centers, product costing |\n| Production planning | Bills of materials, scheduling, capacity planning |\n| Financial accounting | General ledger, payables, receivables, fixed assets, reporting |\n| Sales and distribution | Orders, pricing, shipping, billing, customer records |",
+      "followups": [
+        "What does the treasury module of an ERP system handle?",
+        "Why does integration make one module's weakness spread?",
+        "Which module handles requisitions and receiving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00832.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what each module of an ERP system does. An ERP system runs an organization's core processes from one shared database, so every module reads and writes the same records. The modules still divide the work by business function, and the exam expects you to know which function sits where.\n\nThe chapter lists seven modules:\n\n- **Financial accounting:** general ledger, payables, receivables, fixed assets, financial reporting.\n- **Management accounting:** cost centers, profit centers, product costing.\n- **Human resources:** payroll, benefits, time tracking.\n- **Procurement:** requisitions, purchase orders, vendor management, receiving.\n- **Sales and distribution:** sales orders, pricing, shipping, billing, customer records.\n- **Production planning:** bills of materials, production scheduling, capacity planning.\n- **Treasury:** cash management, bank reconciliation, investments.\n\nPanda's cost accountant sets standard product costs (product costing), tracks factory departments as cost centers, and compares product lines as profit centers. All three are management accounting. The bills of materials the engineers keep belong to production planning, and the sales behind each margin come from sales and distribution. Because the modules are integrated, management accounting draws on those records without anyone re-keying them.\n\nThe module table is in [Enterprise Resource Planning (ERP) Systems](/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems).",
+      "followups": [
+        "How does one sales order update several modules?",
+        "What happens when a sales clerk overrides a price?",
+        "Which module handles bank reconciliations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00832.mcq-explain-choices": 1,
+    "MCQ-ISC-00832.mcq-concept": 1
+  }
+}

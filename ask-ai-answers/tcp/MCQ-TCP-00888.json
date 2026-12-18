@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00888",
+  "hash": "3c1d21e5c745",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00888.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. When an activity stops being passive, its current-year results are nonpassive, but losses suspended while it was passive keep their passive character. They can offset the activity's own income and other passive income, but not wages.\n\n**$5,000.** This treats the 2026 loss as passive too, because the activity was passive before. Rowan works 700 hours in 2026, more than 500, so the activity is nonpassive this year and its $12,000 loss offsets wages. Only the suspended losses stay passive, and $5,000 of them offset the partnership income.\n\n**$12,000.** This deducts the 2026 loss but leaves the $30,000 of suspended losses idle. They keep their passive character, so they can offset the $5,000 of passive income from Rowan's limited partnership.\n\n**$17,000.** This is the answer: the $12,000 nonpassive loss for 2026 plus $5,000 of suspended losses against the passive income from the partnership. The other $25,000 stays suspended.\n\n**$42,000.** This treats the suspended losses as nonpassive now that Rowan materially participates: $12,000 + $30,000. Under §469(f), suspended losses from a former passive activity offset the activity's own income for the year, and Polar Outfitters has none, and then other passive income. What is left cannot offset wages.\n\nThe $25,000 left will be used as Polar Outfitters earns income in later years, against other passive income, or when Rowan sells the interest in a fully taxable disposition.",
+      "followups": [
+        "What if Polar Outfitters had $20,000 of income in 2026?",
+        "Which material participation test do Rowan's 700 hours meet?",
+        "What happens to the $25,000 if Rowan sells?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00888.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to suspended losses when a passive activity becomes nonpassive.\n\nThe idea: once an owner starts working in a business, its new results are nonpassive. But the losses piled up while the owner was only an investor do not change character. They were passive losses, and they stay passive, with one extra outlet: the activity's own income.\n\nThe rule, §469(f): a suspended loss from a former passive activity can offset that activity's income for the current year, even though the income is now nonpassive. Any suspended loss left keeps its passive character: it offsets passive income from other activities, and the rest stays suspended until the activity produces more income or is sold in a fully taxable disposition. It cannot offset wages, portfolio income, or other nonpassive income.\n\nApplied to Rowan: with 700 hours, Rowan materially participates in 2026, so Polar Outfitters' $12,000 loss for the year is nonpassive and offsets wages. The activity has no income for the year, so the $30,000 of old losses has only one outlet: the $5,000 of passive income from the limited partnership. Rowan deducts $12,000 + $5,000 = $17,000, and $25,000 stays suspended.\n\nSee [When an Activity Stops Being Passive](/tcp/passive-activity-and-at-risk-loss-limitations#when-an-activity-stops-being-passive).",
+      "followups": [
+        "How fast will Rowan use the remaining $25,000?",
+        "Does becoming a real estate professional work the same way?",
+        "Can the old losses offset Rowan's dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00888.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify 2026.** Rowan works 700 hours, more than 500, so Polar Outfitters is nonpassive for 2026, and its $12,000 loss offsets wages.\n2. **Check the activity's own income.** Polar Outfitters has a loss, not income, so the $30,000 of suspended losses has nothing to offset there.\n3. **Use other passive income.** The suspended losses keep their passive character and offset the $5,000 from the limited partnership.\n4. **Total the deduction.** $12,000 + $5,000 = $17,000.\n5. **Carry the rest.** $30,000 - $5,000 = $25,000 stays suspended.\n\nThe answer is $17,000. On the exam, keep the current year and the old suspended losses in separate columns.",
+      "followups": [
+        "What if the partnership income were $40,000?",
+        "Would the answer change if Rowan worked only 400 hours?",
+        "What if Polar Outfitters earned $8,000 in 2026 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00888.mcq-explain-choices": 1,
+    "MCQ-TCP-00888.mcq-concept": 1,
+    "MCQ-TCP-00888.mcq-steps": 1
+  }
+}

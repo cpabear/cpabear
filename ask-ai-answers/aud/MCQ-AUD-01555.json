@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01555",
+  "hash": "9b6c11e8f5b5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01555.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by responding to the assessed risks of material misstatement for the group. SAS 149 made group audit scoping risk-based: the group auditor decides what work to perform, and where, based on the assessed risks of material misstatement of the group financial statements.\n\n**Identify significant components by size and audit each in full.** This describes the earlier AU-C 600, which built the audit around significant components. SAS 149 removed that concept.\n\n**Respond to the assessed risks for the group.** This is the answer. The work at each subsidiary follows from where the risks of material misstatement of the group financial statements lie.\n\n**Let each component auditor set its own work.** Under SAS 149, component auditors are members of the engagement team, subject to the group engagement partner's direction, supervision, and review. The group auditor tells them what work is required.\n\n**Audit every subsidiary in full.** No rule requires a full audit of every component. That approach ignores risk, which is what drives the scope under SAS 149.\n\nThe number of subsidiaries and countries matters only through the risks they create for the group. Risk also shapes materiality: misstatements that are small in each component can add up, which is why component performance materiality is set lower than group performance materiality.",
+      "followups": [
+        "How is component performance materiality set under SAS 149?",
+        "What must component auditors report back to the group auditor?",
+        "When does SAS 149 take effect for group audits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01555.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how SAS 149 changed the way a group auditor decides where to do work.\n\nThe idea: a group's financial statements combine many components, such as subsidiaries, divisions, and branches. Under the earlier AU-C 600, the group auditor built the audit around components it identified as significant. SAS 149, which revised AU-C 600, replaced that with risk-based scoping.\n\nThe rule: the group auditor decides what work to perform, and where, based on the assessed risks of material misstatement of the group financial statements. The other key ideas fit around it:\n\n- Component auditors who perform work for the group audit are on the engagement team, under the group engagement partner's direction, supervision, and review.\n- Component performance materiality is set lower than group performance materiality to address aggregation risk.\n- Communication runs both ways: the group auditor says what work is required, and component auditors report back their findings.\n\nApplied to Cub: with 14 subsidiaries in six countries, the group engagement partner does not start by sorting subsidiaries by size or by auditing all of them in full. It assesses the risks of material misstatement of Cub's group statements and directs work where those risks lie, telling the component auditors what to do.\n\nSee [Key Ideas in SAS 149](/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149).",
+      "followups": [
+        "What is aggregation risk in a group audit?",
+        "What does the group auditor share with component auditors?",
+        "How does making reference fit with risk-based scoping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01555.mcq-explain-choices": 2,
+    "MCQ-AUD-01555.mcq-concept": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01273",
+  "hash": "33131b1b2614",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Capitalized contract costs are impaired by the amount their carrying amount exceeds the remaining consideration less the costs still to be incurred to provide the related services.\n\n**$0.** This compares the $50,000 asset only with the $200,000 of remaining consideration. The test subtracts the $170,000 of costs, not yet expensed, that Bear must incur to earn that consideration. Only $30,000 is left to recover the asset.\n\n**$20,000.** This is the answer. The amount available to recover the asset is $200,000 - $170,000 = $30,000, and the $50,000 carrying amount exceeds it by $20,000.\n\n**$30,000.** This is the amount the asset can still recover, not the loss. The loss is the part of the carrying amount that the net remaining consideration cannot cover.\n\n**$50,000.** This writes off the entire asset, as if any shortfall wiped it out. The net remaining consideration still covers $30,000 of it, so only $20,000 is written off.\n\n```journal\nDec 31, Year 2\nDr. Impairment loss[lo] 20,000\n    Cr. Capitalized contract costs[a] 20,000\n```\n\nTwo reminders: the contract's original $600,000 price does not enter the test, only the consideration still to be received; and under U.S. GAAP the loss is never reversed, even if Bear's estimates later improve.",
+      "followups": [
+        "How is the remaining $30,000 amortized after the impairment?",
+        "Which costs to obtain a contract are capitalized?",
+        "When must costs to fulfill a contract be capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment test for capitalized contract costs. Commissions and fulfillment costs that are capitalized are assets because the contract will bring in enough to cover them. If the contract's remaining economics deteriorate, the asset has to come down.\n\nThe rule: capitalized contract costs are amortized on a systematic basis consistent with the transfer of the related goods or services, and they are tested for impairment. A loss is recognized when the carrying amount exceeds the remaining consideration the entity expects to receive, less the costs of providing the related goods or services that have not yet been recognized as expenses. Under U.S. GAAP, an impairment loss on contract costs is never reversed.\n\nBear's asset carries $50,000 after Year 2 amortization. Bear expects $200,000 more from the customer but must spend $170,000 to earn it, so only $30,000 is available to recover the asset. The $20,000 excess is an impairment loss, and the asset is written down to $30,000, which Bear amortizes over the rest of the contract. The original $600,000 price is history; the test looks only at what is still to come.\n\nSee [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "followups": [
+        "Can Bear expense commissions under the one-year practical expedient?",
+        "Are legal fees for drafting a bid capitalized?",
+        "Over what period are capitalized commissions amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the carrying amount.** $50,000 after Year 2 amortization.\n2. **Compute the net remaining consideration.** $200,000 expected - $170,000 of costs still to incur = $30,000.\n3. **Compare.** The $50,000 carrying amount exceeds $30,000, so the asset is impaired.\n4. **Measure the loss.** $50,000 - $30,000 = $20,000.\n5. **Write it down.** The asset becomes $30,000, and the loss is never reversed.\n6. **Set aside the distractor.** The original $600,000 price plays no part.\n\nThe impairment loss is $20,000. On the exam, always subtract the costs still to be incurred before comparing with the carrying amount.",
+      "followups": [
+        "What if the remaining costs were only $140,000?",
+        "Could Bear reverse the loss if prospects improve?",
+        "What entry records the impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01273.mcq-explain-choices": 1,
+    "MCQ-FAR-01273.mcq-concept": 1,
+    "MCQ-FAR-01273.mcq-steps": 1
+  }
+}

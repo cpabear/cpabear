@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01138",
+  "hash": "83101fb5bba4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. Inside the phase-in range, a business that is not an SSTB starts with 20% of QBI and loses only part of its shortfall below the W-2 wage and property limit, in proportion to how far taxable income has moved into the range.\n\n**$25,000.** This caps the deduction at the full wage limit, 50% × $50,000 = $25,000. That is the rule above the phase-in range, which for a joint return ends at $553,500. At $463,500, Cole and Dina are inside the range, so only part of the shortfall applies.\n\n**$28,000.** This divides the $60,000 excess by $75,000, the range for other filers, to get 80%, then subtracts 80% × $15,000 = $12,000 from $40,000. A joint return has a $150,000 range, so the couple is only 40% through it.\n\n**$31,000.** This subtracts 60% of the shortfall: $40,000 - $9,000. The 60% is the part of the range still ahead of them. The shortfall applies in proportion to the part already crossed, 40%.\n\n**$34,000.** This is the answer. Twenty percent of $200,000 of QBI is $40,000, the wage limit is $25,000, and the $15,000 shortfall times 40% is $6,000: $40,000 - $6,000 = $34,000. That is well under 20% of taxable income, $92,700.\n\n| Step | Amount |\n|---|--:|\n| 20% of QBI | $40,000 |\n| Wage limit (50% × $50,000) | $25,000 |\n| Shortfall | $15,000 |\n| Phase-in fraction ($60,000 ÷ $150,000) | 40% |\n| Reduction (40% × $15,000) | $6,000 |\n| QBI deduction | $34,000 |",
+      "followups": [
+        "What if Polar Outfitters were a consulting firm?",
+        "How would qualified property change the wage limit?",
+        "What if their taxable income were $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the QBI deduction for a taxpayer whose income falls inside the phase-in range. The idea: below the threshold, the deduction is a simple 20% of QBI. Above the range, it is capped by the business's wages and property. Inside the range, the cap phases in gradually, so the deduction does not fall off a cliff.\n\nThe rules for 2026:\n\n- The threshold is $403,500 for a joint return ($201,750 for other filers), and the limits phase in over the next $150,000 ($75,000).\n- For a business that is not an SSTB, the W-2 wage and property limit is the greater of 50% of W-2 wages or 25% of W-2 wages plus 2.5% of UBIA.\n- Inside the range, start with 20% of QBI and subtract the shortfall (20% of QBI minus the limit) times the fraction of the range crossed.\n- The total cannot exceed 20% of taxable income before the deduction, minus net capital gain.\n\nApplied here: taxable income of $463,500 is $60,000 into the range, or 40%. Twenty percent of QBI is $40,000. With no qualified property, the limit is 50% × $50,000 = $25,000, a $15,000 shortfall. Forty percent of it, $6,000, applies, so the deduction is $34,000, below 20% × $463,500 = $92,700.\n\nSee [Qualified Business Income (QBI) Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "How does an SSTB inside the range differ?",
+        "What is the deduction above $553,500 of taxable income?",
+        "Does the QBI deduction reduce AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Locate taxable income in the range.** $463,500 - $403,500 = $60,000 into the range.\n2. **Find the fraction.** $60,000 ÷ $150,000 = 40%.\n3. **Tentative deduction.** 20% × $200,000 = $40,000.\n4. **Wage and property limit.** The greater of 50% × $50,000 = $25,000 or (25% × $50,000) + (2.5% × $0) = $12,500. Use $25,000.\n5. **Shortfall.** $40,000 - $25,000 = $15,000.\n6. **Phase it in.** 40% × $15,000 = $6,000, so $40,000 - $6,000 = $34,000.\n7. **Overall limit.** 20% × $463,500 = $92,700, which does not bind.\n\nThe deduction is $34,000. On the exam, find the fraction of the range first, then apply it only to the shortfall.",
+      "followups": [
+        "What if the business had $400,000 of UBIA?",
+        "How would capital gains change the overall limit?",
+        "What if taxable income were exactly $403,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01138.mcq-explain-choices": 1,
+    "MCQ-REG-01138.mcq-concept": 1,
+    "MCQ-REG-01138.mcq-steps": 1
+  }
+}

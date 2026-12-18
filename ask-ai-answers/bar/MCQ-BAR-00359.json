@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00359",
+  "hash": "3e374876875d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Granting customers liberal credit terms.\" A relaxed investment policy holds more in current assets for a given level of sales, and liberal credit terms do exactly that by raising receivables.\n\n**Financing seasonal inventory with a bank line.** This is a financing decision, how to pay for current assets, not how much to hold. Borrowing short term for the seasonal build-up is the matching strategy, and it says nothing about whether the build-up is large or lean.\n\n**Keeping safety stock to a minimum.** This runs inventory lean, which is a restricted investment policy, the opposite of relaxed. A relaxed policy carries generous safety stock.\n\n**Rolling over 90-day notes to fund permanent assets.** This is also a financing decision, part of the aggressive strategy. It changes where the money comes from, not how much Sun Bear holds in current assets.\n\n**Granting customers liberal credit terms.** This is the answer. Longer terms or looser credit standards mean customers take longer to pay, so receivables are larger for the same sales. A relaxed policy carries extra cash, generous safety stock, and liberal credit terms; a restricted policy runs lean on all three.\n\nThe question turns on the two decisions every working capital strategy makes. The investment decision sets how much to hold, and its words are relaxed and restricted. The financing decision sets how to pay for it, especially how much short-term debt to use.",
+      "followups": [
+        "What does a relaxed policy cost Sun Bear?",
+        "Which strategy holds the most current assets?",
+        "How would liberal credit terms change days sales outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first of the two decisions behind every working capital strategy.\n\n- **Investment:** how much to hold in current assets for a given level of sales. A **relaxed** policy carries extra cash, generous safety stock, and liberal credit terms. A **restricted** policy runs lean on all three.\n- **Financing:** how to pay for those current assets, and in particular how much short-term debt to use. The matching principle sets the benchmark: seasonal needs financed short term, permanent needs long term.\n\n| Practice | Decision | Points to |\n|---|---|---|\n| Financing seasonal inventory with a bank line | Financing | Matching |\n| Keeping safety stock to a minimum | Investment | Restricted |\n| Rolling over 90-day notes to fund permanent assets | Financing | Aggressive |\n| Granting customers liberal credit terms | Investment | Relaxed |\n\nThe two decisions carry different risks. A relaxed investment policy makes the business safer against stockouts and slow quarters but ties up more money that earns little. Heavy short-term financing lowers interest cost but adds refinancing and interest rate risk. The three named strategies combine both choices: the conservative strategy holds ample current assets financed with long-term funds, and the aggressive one runs lean with short-term debt.\n\nOnly liberal credit terms change how much Sun Bear holds, so they are the one practice that belongs to a relaxed investment policy. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "followups": [
+        "What does the matching principle say about permanent current assets?",
+        "Why does holding more current assets lower return on assets?",
+        "How do liberal credit terms affect the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00359.mcq-explain-choices": 1,
+    "MCQ-BAR-00359.mcq-concept": 1,
+    "MCQ-BAR-00359.mcq-remember": 1
+  }
+}

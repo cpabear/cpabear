@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00456",
+  "hash": "a39c975a08a5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000; $820,000. The trademark is written down to its $820,000 fair value in Year 1 and stays there: it is not amortized, and the Year 2 recovery is not recognized.\n\n**$0; $1,000,000.** This applies the ASC 360 recoverability test: the $1,100,000 of undiscounted cash flows exceeds the $1,000,000 carrying amount, so the trademark would pass. That two-step test is for finite-lived long-lived assets. An indefinite-lived intangible is tested in one step, carrying amount against fair value, so the undiscounted cash flows are there to distract.\n\n**$180,000; $738,000.** This gets the loss right but then amortizes the new carrying amount over the 10-year registration term: $820,000 ÷ 10 = $82,000, and $820,000 - $82,000 = $738,000. An impairment does not make the trademark finite-lived. Kodiak can still renew at negligible cost and expects to use it indefinitely, so it is not amortized.\n\n**$180,000; $820,000.** This is the answer. Year 1 loss: $1,000,000 - $820,000 = $180,000. The $820,000 becomes the trademark's new basis, and nothing changes it in Year 2.\n\n**$180,000; $950,000.** This writes the trademark back up to its $950,000 fair value when the value recovers. An impairment loss on an indefinite-lived intangible is never reversed, and a fair value above the carrying amount produces no entry.\n\n```journal\nDec 31, Year 1\nDr. Impairment Loss[lo] 180,000\nCr. Trademark[a] 180,000\n```",
+      "followups": [
+        "What if the Year 2 fair value had fallen to $700,000?",
+        "Did the competitor's launch require a test before year-end?",
+        "When would undiscounted cash flows matter for a trademark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the impairment test for an indefinite-lived intangible other than goodwill, and what happens after a write-down.\n\nAn indefinite-lived asset has no useful life to recover its cost over, so the only question is whether it is still worth its carrying amount. The test is a direct comparison at the individual asset level:\n\nImpairment loss = carrying amount - fair value (if positive)\n\nThree rules follow:\n\n1. **One step.** There is no recoverability step. The ASC 360 test, which first asks whether undiscounted cash flows recover the carrying amount, is for finite-lived long-lived assets.\n2. **New basis.** After a write-down, the fair value becomes the carrying amount and the basis for future tests. If the life is still indefinite, there is still no amortization.\n3. **No reversal.** An impairment loss, once recognized, is never reversed, even if fair value recovers.\n\nFor Kodiak, Year 1: $1,000,000 - $820,000 = $180,000 loss, and the trademark's carrying amount becomes $820,000. The $1,100,000 of undiscounted cash flows plays no part. In Year 2 the fair value recovers to $950,000, above $820,000, so there is no loss and no write-up. Renewal at negligible cost keeps the life indefinite, so nothing is amortized. The answer is $180,000; $820,000. See [Impairment of Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles).",
+      "followups": [
+        "Could Kodiak have started with a qualitative assessment?",
+        "How does the goodwill test differ from this one?",
+        "What if the launch had also shortened the trademark's life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00456.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the test.** The trademark is indefinite-lived (renewal at negligible cost, used indefinitely), so it is tested in one step: carrying amount against fair value. Ignore the undiscounted cash flows.\n2. **Compute the Year 1 loss.** $1,000,000 - $820,000 = $180,000.\n3. **Set the new carrying amount.** $1,000,000 - $180,000 = $820,000.\n4. **Check Year 2 amortization.** None: the life is still indefinite.\n5. **Run the Year 2 test.** Fair value $950,000 against carrying amount $820,000. No loss, and the recovery is not recognized.\n6. **Answer in the order asked.** Impairment loss for Year 1, then carrying amount at December 31, Year 2: $180,000; $820,000.\n\nOn the exam, undiscounted cash flows in a question about an indefinite-lived intangible are a distractor; only fair value matters.",
+      "followups": [
+        "Where does the $180,000 loss appear in the income statement?",
+        "What if the Year 2 fair value had been $760,000?",
+        "Would goodwill's test treat the recovery the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00456.mcq-explain-choices": 1,
+    "MCQ-BAR-00456.mcq-concept": 1,
+    "MCQ-BAR-00456.mcq-steps": 1
+  }
+}

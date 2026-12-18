@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00758",
+  "hash": "ffaa67a4ffca",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. Patron dues worth more than the benefits they buy are part exchange and part contribution. The contribution part is revenue when received, and the exchange part is earned over the membership year.\n\n**$20,000.** This treats all $80,000 as dues earned over the year: $80,000 × 3/12 = $20,000. Only the $100 value of each member's benefits is an exchange. The other $300 a member is a contribution, recognized in full on October 1.\n\n**$60,000.** This recognizes the contribution part, $300 × 200 = $60,000, but none of the dues. Three months of the membership year have passed by December 31, so part of the exchange revenue has been earned.\n\n**$65,000.** This is the answer. The exchange part is 200 × $100 = $20,000, earned over 12 months: $20,000 × 3/12 = $5,000. The contribution part is 200 × $300 = $60,000, recognized when received. Total revenue: $60,000 + $5,000 = $65,000.\n\n**$80,000.** This treats the whole payment as a contribution. Members receive benefits worth $100 a year, and that part is an exchange, earned as Polar provides the benefits.\n\nAt December 31, Year 1, the other $15,000 of the exchange part is dues received in advance, a contract liability. The contribution is without donor restrictions, because the members did not restrict it.",
+      "followups": [
+        "Why is the $60,000 recognized all at once?",
+        "What entry records the patrons' payments on October 1?",
+        "Is the contribution part restricted in any way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP splits dues that are worth more than the benefits they buy.\n\nIn plain English, a patron who pays $400 for $100 of benefits is doing two things: buying a membership for $100 and giving the museum $300. The accounting follows each piece.\n\nThe rule:\n\n- **Exchange part.** The amount equal to the fair value of the benefits is exchange revenue under ASC 606, earned over the membership period. Cash for benefits not yet provided is a contract liability.\n- **Contribution part.** The excess is a contribution, recognized when received, and it is without donor restrictions unless the member restricts it.\n\nFor Polar's 200 patrons:\n\n| Part | Amount | Recognized in Year 1 |\n|---|---:|---:|\n| Contribution: 200 × $300 | $60,000 | $60,000 |\n| Exchange: 200 × $100, 3 of 12 months | 20,000 | 5,000 |\n| Total | $80,000 | $65,000 |\n\n```journal\nOct 1, Year 1\nDr. Cash[a] 80,000\nCr. Contributions without donor restrictions[r] 60,000\nCr. Dues received in advance[l] 20,000\n```\n\n```journal\nDec 31, Year 1\nDr. Dues received in advance[l] 5,000\nCr. Membership dues[r] 5,000\n```\n\nTotal revenue is $65,000, and $15,000 remains a liability. See [Dues That Exceed the Value of Benefits](/far/specialized-reporting/nfp-statement-of-financial-position#dues-that-exceed-the-value-of-benefits).",
+      "followups": [
+        "Where does each part appear in Polar's statements?",
+        "What if the benefits were worth about $400?",
+        "How much of the dues will be earned in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00758.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the cash received.** 200 × $400 = $80,000.\n2. **Split each payment.** Benefits worth $100 are the exchange part; the other $400 - $100 = $300 is a contribution.\n3. **Recognize the contribution when received.** 200 × $300 = $60,000 on October 1, Year 1.\n4. **Earn the exchange part over the year.** 200 × $100 = $20,000, earned over 12 months. October through December is 3 months: $20,000 × 3/12 = $5,000.\n5. **Add the revenue.** $60,000 + $5,000 = $65,000.\n6. **Check the liability.** $20,000 - $5,000 = $15,000 of dues received in advance at December 31, Year 1.\n\nRevenue from the patron memberships is $65,000.\n\nOn the exam, split dues into exchange and contribution parts before you think about timing. Only the exchange part is spread over the membership year.",
+      "followups": [
+        "What if 50 patrons joined on July 1 instead?",
+        "Where is the $15,000 reported at year-end?",
+        "Which class holds the $60,000 contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00758.mcq-explain-choices": 1,
+    "MCQ-FAR-00758.mcq-concept": 1,
+    "MCQ-FAR-00758.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00745",
+  "hash": "a133ceb1bb7f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Interest has been accruing since the last payment on October 31, so November and December are unpaid at year-end: $3,000,000 × 8% × 2/12 = $40,000.\n\n**$20,000.** This is one month of interest, $3,000,000 × 8% ÷ 12 = $20,000. It would be right if interest were paid monthly, as in the chapter's example, but Panda pays quarterly. The last payment was October 31, so two months have accrued, not one.\n\n**$40,000.** This is the answer. Annual interest is $3,000,000 × 8% = $240,000, or $20,000 a month. The October 31 payment covered August through October, leaving November and December unpaid: 2 × $20,000 = $40,000.\n\n**$60,000.** This is the full quarterly payment due January 31, Year 2: 3 × $20,000 = $60,000. One month of that payment, for January, is interest for Year 2, so it is not owed at December 31.\n\n**$100,000.** This is interest expense for Year 1, five months from August 1 through December 31: 5 × $20,000 = $100,000. But the October 31 payment already settled $60,000 of it, so only $100,000 - $60,000 = $40,000 remains payable.\n\nThe bank's confirmation of the principal and the equipment collateral are there to distract. They matter for other parts of the debt audit, but neither changes the interest calculation.",
+      "followups": [
+        "What is Panda's interest expense for Year 1?",
+        "What if Panda had missed the October 31 payment?",
+        "What does the auditor ask the bank to confirm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor recalculates interest and the year-end accrual on debt.\n\nInterest accrues day by day as time passes, but it is paid only on set dates. At year-end, the accrual is the interest earned by the lender since the last payment date and not yet paid. So the recalculation has two parts: the interest for the period, and how much of it is still unpaid at the balance sheet date.\n\nFor Panda:\n\n| Item | Computation | Amount |\n|---|---|---|\n| Annual interest | $3,000,000 × 8% | $240,000 |\n| Monthly interest | $240,000 ÷ 12 | $20,000 |\n| Year 1 expense, August through December | 5 × $20,000 | $100,000 |\n| Paid October 31, August through October | 3 × $20,000 | $60,000 |\n| Accrued at December 31, November and December | 2 × $20,000 | $40,000 |\n\nThe chapter's example uses a term loan with interest paid monthly in arrears, so the accrual there is one month's interest. Panda pays quarterly, so the accrual covers every month since the last quarterly payment.\n\nCutoff matters too: interest through the balance sheet date must be recorded in the right period. If Panda recorded no accrual, interest expense and accrued interest payable would both be understated by $40,000. See [Recalculation and Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#recalculation-and-cutoff).",
+      "followups": [
+        "How is amortization recalculated for bonds issued at a discount?",
+        "Why test interest with analytics as well as recalculation?",
+        "What cutoff errors are common for debt near year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00745.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute annual interest.** $3,000,000 × 8% = $240,000.\n2. **Convert to a monthly amount.** $240,000 ÷ 12 = $20,000 a month.\n3. **Find the last payment date before year-end.** October 31, Year 1, which paid August through October.\n4. **Count the unpaid months to December 31.** November and December: 2 months.\n5. **Compute the accrual.** 2 × $20,000 = $40,000.\n6. **Check against the year's expense.** August through December is 5 months, 5 × $20,000 = $100,000; less the $60,000 paid October 31 leaves $40,000.\n\nThe auditor's recalculation should produce accrued interest of $40,000.\n\nOn the exam, accrued interest always runs from the last payment date, not from the loan date or the start of the year. Find that date first.",
+      "followups": [
+        "What if the note paid interest semiannually instead?",
+        "How much of the January 31 payment is Year 2 interest?",
+        "What entry records the $40,000 accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00745.mcq-explain-choices": 1,
+    "MCQ-AUD-00745.mcq-concept": 1,
+    "MCQ-AUD-00745.mcq-steps": 1
+  }
+}

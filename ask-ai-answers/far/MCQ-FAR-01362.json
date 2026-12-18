@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01362",
+  "hash": "d0d4b4d984a2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the firm commitment to purchase a portfolio of loans from a bank. The fair value option is available for most recognized financial assets and financial liabilities, and for firm commitments that involve only financial instruments, with a short list of exclusions.\n\n**Firm commitment to buy loans.** This is the answer. The commitment involves only financial instruments, the loans and the cash Polar will pay for them, so Polar may elect the option on the date it enters into the commitment.\n\n**Preferred stock classified in equity.** Financial instruments that the issuer classifies, in whole or in part, as equity are excluded. The option is for financial assets and financial liabilities, and the issuer's own equity is neither.\n\n**Deferred compensation obligation.** Obligations for pensions, other postretirement benefits, and other deferred compensation are excluded, because their own standards already set how they are measured.\n\n**Commodity inventory.** Inventory is a nonfinancial asset. The fair value option covers financial assets and financial liabilities, so inventory is not eligible.\n\n| Item | Eligible? | Why |\n|---|---|---|\n| Firm commitment to buy loans | Yes | Involves only financial instruments |\n| Preferred stock in equity | No | The issuer classifies it as equity |\n| Deferred compensation obligation | No | Excluded; its own standard applies |\n| Commodity inventory | No | A nonfinancial asset |",
+      "followups": [
+        "What other items are excluded from the fair value option?",
+        "On what dates may the option be elected?",
+        "Can Polar elect the option for an equity method investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which items are eligible for the fair value option.\n\nThe idea: the fair value option lets an entity measure financial instruments at fair value, with changes in earnings, item by item. It is limited to financial items, and it stays away from items whose measurement another standard already sets.\n\nThe rule: the option is available for most recognized financial assets and financial liabilities, such as investments in debt securities, loans and notes receivable, bonds and notes payable, and investments that would otherwise be accounted for by the equity method. It is also available for firm commitments that involve only financial instruments. Excluded are investments in subsidiaries that must be consolidated; pension, postretirement, and other deferred compensation obligations; financial assets and liabilities recognized under leases; deposit liabilities of banks; and financial instruments the issuer classifies, in whole or in part, as equity. The election is made at specific events, such as first recognition or entering into an eligible firm commitment, and it is irrevocable.\n\nApplied here: Polar's commitment to buy loans for cash involves only financial instruments, so it is eligible. Its preferred stock classified in equity and its deferred compensation obligation are excluded, and inventory is not a financial instrument at all.\n\nSee [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
+      "followups": [
+        "Can Polar switch a cost-basis investment to fair value later?",
+        "Is a note payable eligible for the fair value option?",
+        "Why are lease liabilities excluded from the option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01362.mcq-explain-choices": 1,
+    "MCQ-FAR-01362.mcq-concept": 1,
+    "MCQ-FAR-01362.mcq-remember": 1
+  }
+}

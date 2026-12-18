@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00558",
+  "hash": "97b5f7bad2d7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. A corporation recognizes no loss when it distributes property worth less than its basis (§311(a)), so distributing the equipment wastes its $100,000 - $40,000 = $60,000 built-in loss. Selling it to an unrelated buyer lets Polar deduct the $60,000, saving 21% × $60,000 = $12,600. Dana's $40,000 dividend is the same either way.\n\n**$0.** This assumes Polar can deduct the loss when it distributes the equipment, so the two plans come out the same. A corporation recognizes no loss on a distribution of property, so the loss is available only through a sale.\n\n**$8,400.** This applies 21% to the equipment's $40,000 value: 21% × $40,000. The sale's deduction is the $60,000 loss, not the value of the property.\n\n**$12,600.** This is the answer. Dana receives $40,000 either way, in property or in cash, and has a $40,000 dividend out of Polar's ample E&P.\n\n**$14,280.** This applies Dana's 23.8% dividend rate to the loss: 23.8% × $60,000. The loss is Polar's deduction, so it saves tax at Polar's 21% rate. Dana's tax does not change, so her rate is there to distract.",
+      "followups": [
+        "What if the equipment had appreciated instead?",
+        "What basis does Dana take in distributed equipment?",
+        "What if Polar had no other income to use the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lopsided way a corporation is taxed when it distributes property.\n\nIn plain English, when a corporation hands property to a shareholder, the law treats it as a sale for gains but not for losses. Gain is recognized; loss is not. Because the shareholder takes the property at its FMV, the decline in value is never deducted by anyone.\n\nThe rules:\n\n- **Appreciated property:** the corporation recognizes gain as if it sold the property, and the shareholder has a dividend equal to its FMV, to the extent of E&P.\n- **Property worth less than its basis:** the corporation recognizes **no loss** (§311(a)), and the shareholder still takes an FMV basis.\n- **Planning:** sell loss property to an unrelated buyer, deduct the loss, and distribute the cash.\n\n| Polar and Dana | Distribute the equipment | Sell, then distribute the cash |\n|---|---:|---:|\n| Polar's deductible loss | $0 | $60,000 |\n| Polar's tax saved at 21% | 0 | 12,600 |\n| Dana's dividend | 40,000 | 40,000 |\n\nThe plans differ only in Polar's deduction, so selling first saves $12,600. It is the mirror image of the rule for appreciated property. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property).",
+      "followups": [
+        "How much tax does distributing appreciated property cost?",
+        "Does Dana's basis differ between the two plans?",
+        "Is Polar's loss on the sale ordinary or capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00558.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the built-in loss.** Basis $100,000 - FMV $40,000 = $60,000.\n2. **Plan 1, distribute the equipment.** Polar recognizes no loss on a distribution, so it saves nothing. Dana has a $40,000 dividend.\n3. **Plan 2, sell and distribute cash.** Polar deducts the $60,000 loss against its other income: 21% × $60,000 = $12,600 saved. Dana has a $40,000 dividend in cash.\n4. **Compare.** Dana's tax is the same in both plans. The difference is Polar's $12,600.\n\nAnswer: $12,600.\n\nIn a planning question that gives two taxpayers' rates, ask whose tax actually changes. Here only Polar's does, so Dana's 23.8% never enters the computation.",
+      "followups": [
+        "What is Dana's tax on the $40,000 dividend?",
+        "What if Polar sold the equipment to Dana instead?",
+        "What if the equipment's FMV were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00558.mcq-explain-choices": 1,
+    "MCQ-TCP-00558.mcq-concept": 1,
+    "MCQ-TCP-00558.mcq-steps": 1
+  }
+}

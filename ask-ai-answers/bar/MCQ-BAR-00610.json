@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00610",
+  "hash": "664013327b10",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. When an acquirer is obligated to replace the acquiree's awards, the part included in the consideration transferred is the fair-value-based measure of the acquiree's award times the precombination service completed, divided by the greater of the total service period and the original service period. The total period is 3 + 1 = 4 years, the same as the original 4, so the portion is $400,000 × 3/4 = $300,000.\n\n**$300,000.** This is the answer.\n\n**$330,000.** This applies 3/4 to the $440,000 value of Polar's replacement options: $440,000 × 3/4 = $330,000. The consideration portion is based on Kodiak's award, the one the employees earned service toward before the deal. The $40,000 by which Polar's award is worth more is postcombination compensation.\n\n**$400,000.** This counts the whole value of Kodiak's options. The employees have one of four years of service still to provide, so a quarter of that value, $100,000, pays for service after the combination.\n\n**$440,000.** This counts the whole replacement award. It includes both the unearned year of service and the $40,000 excess over Kodiak's award, and both are postcombination compensation.\n\nThe remaining $440,000 - $300,000 = $140,000 is compensation cost that Polar recognizes over the one year of postcombination service.",
+      "followups": [
+        "What if the replacement options vested after two more years?",
+        "How would fully vested options be split?",
+        "Why is the excess over Kodiak's award compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an acquirer splits replacement share-based awards between the price of the business and pay for future work.\n\nThe idea: Kodiak's employees earned part of their options before the deal, by working for Kodiak. Replacing that earned part is something Polar owes as part of buying Kodiak, so it is consideration. The part still to be earned, and anything extra Polar adds, pays for work after the deal, so it is compensation.\n\nThe rule: the part included in the consideration transferred is\n\n$$\\text{Acquiree award's fair-value-based measure} \\times \\frac{\\text{Precombination service completed}}{\\text{Greater of total and original service periods}}$$\n\nThe rest of the replacement award's value, including any excess of its value over the acquiree award's value, is compensation cost after the combination.\n\n| Piece | Computation | Treatment |\n|---|---|---|\n| Earned part of Kodiak's award | $400,000 × 3/4 = $300,000 | Consideration transferred |\n| Unearned part of Kodiak's award | $400,000 × 1/4 = $100,000 | Postcombination compensation |\n| Excess of Polar's award | $440,000 - $400,000 = $40,000 | Postcombination compensation |\n\nUsing the greater of the two periods means that if the acquirer lengthens the vesting period, a larger share of the value goes to compensation. Here the total period, 3 years before plus 1 after, equals the original 4, so the fraction is 3/4. See [Transactions Separate from the Business Combination](/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination).",
+      "followups": [
+        "How does the $300,000 affect goodwill?",
+        "What if the original vesting period were five years?",
+        "Are payments to sellers who stay on handled similarly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00610.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the precombination service completed.** 3 years.\n2. **Find the total service period.** 3 years before plus 1 year after the combination = 4 years.\n3. **Pick the denominator.** The greater of the total period (4 years) and the original period (4 years): 4 years.\n4. **Take the acquiree award's value.** $400,000, Kodiak's options, not Polar's $440,000.\n5. **Compute the consideration portion.** $400,000 × 3/4 = $300,000.\n6. **Check the remainder.** $440,000 - $300,000 = $140,000 of compensation cost over the next year.\n\nThe answer is $300,000.\n\nOn the exam, the numerator and the base both come from before the deal: service already completed, and the acquiree's award. Whatever is earned afterward, or added by the acquirer, is compensation.",
+      "followups": [
+        "How is the $140,000 recognized after the acquisition?",
+        "What if only 2 of the 4 years were completed?",
+        "Is the $300,000 recorded in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00610.mcq-explain-choices": 1,
+    "MCQ-BAR-00610.mcq-concept": 1,
+    "MCQ-BAR-00610.mcq-steps": 1
+  }
+}

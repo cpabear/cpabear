@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00360",
+  "hash": "04fbdacb6b47",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is controls over the processing may need to be tested. A substantive approach is the usual fallback, but it has a limit: when an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence. Panda, with about 300,000 orders a year and no paper at any step, is that case.\n\n**Substantive procedures can always replace tests of controls.** The word \"always\" is the mistake. A substantive approach is usually available, which is why auditors move toward one when controls are weak. But when processing is highly automated with no paper trail, the evidence of each sale exists only inside the system that the controls govern, and substantive procedures alone may not be enough.\n\n**Controls over the processing may need to be tested.** This is the answer. Panda's orders are accepted, priced, shipped, billed, and recorded electronically. To trust that evidence, the auditor will likely need to test the automated controls over order processing, together with the general IT controls that support them, whatever its preference for a substantive approach.\n\n**The auditor must disclaim an opinion for lack of paper evidence.** Electronic records can be audit evidence. The issue is how to obtain enough of it, and testing controls is the way, not whether the audit can be done.\n\n**Automated controls can be relied on without being tested.** Automated controls perform the same way every time, which is why one test can cover the period. But they still have to be tested, and they perform consistently only if the general IT controls are effective, which the auditor also has to test.\n\nThe stem's \"would prefer a substantive approach\" sets up the trap: the auditor's preference does not decide what evidence is enough.",
+      "followups": [
+        "Which general IT controls matter most for Panda's revenue?",
+        "What does a combined approach involve?",
+        "Would weak general IT controls change this conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how IT controls shape the audit approach, and the one situation where the usual fallback does not work.\n\nWhen IT controls are effective, the auditor can use a **combined approach**: tests of controls plus reduced substantive procedures. When they are not, the auditor generally moves toward a **substantive approach**, gathering evidence directly about the transactions and balances instead of relying on controls.\n\nThat fallback has an important limit. When an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence, and the auditor must test the controls over that processing.\n\nThe reason is where the evidence lives. In a paper-based process, the auditor can vouch a recorded sale to an order, a shipping document, and an invoice created along the way. In a fully electronic process, every one of those records was created and kept by the same system. Whether they can be trusted depends on whether the system processed them correctly, which is what the controls are for.\n\n| Setting | Usual approach |\n|---|---|\n| Effective IT controls | Combined: tests of controls plus reduced substantive procedures |\n| Ineffective IT controls | Generally substantive |\n| High volume, fully electronic, little or no paper trail | Controls over processing may need to be tested |\n\nPanda accepts, prices, ships, bills, and records about 300,000 orders a year electronically, with no paper documents at any step. However much the auditor prefers a substantive approach, it will likely need to test the automated controls over order processing and the general IT controls that support them. See [How IT Controls Affect the Audit](/aud/internal-control/information-technology-controls#how-it-controls-affect-the-audit).",
+      "followups": [
+        "How do effective GITCs let the auditor test once?",
+        "Does the auditor still perform some substantive procedures?",
+        "How does a recent cyber incident change the audit approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00360.mcq-explain-choices": 1,
+    "MCQ-AUD-00360.mcq-concept": 1,
+    "MCQ-AUD-00360.mcq-remember": 1
+  }
+}

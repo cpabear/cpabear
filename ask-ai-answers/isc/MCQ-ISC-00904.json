@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00904",
+  "hash": "d9076e4759bb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00904.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a trigger that looks up the vendor's InactiveDate and rejects the row. A foreign key checks only that the vendor's row exists, so refusing payments to deactivated vendors takes a rule that reads InactiveDate, and inside the database a trigger is the place for it.\n\n**A trigger.** This is the answer. A trigger is a routine the database runs automatically when a row is inserted or changed. Because it runs inside the database, it applies to every payment, whether it comes from the payment screen, an import, or an administrator's direct insert. It can read the vendor's row in Vendors and reject the payment if the vendor has been deactivated.\n\n**A `CHECK` comparing PaymentDate with InactiveDate.** A `CHECK` tests each row on its own, using the fields of that row. InactiveDate is in Vendors, not in Payments, so the condition has nothing to compare. The mistake is treating a `CHECK` as able to look up another table.\n\n**`ON DELETE RESTRICT`.** This rule governs deletes from Vendors: it refuses to delete a vendor that payments still point to. It does nothing when a payment is added, and a deactivated vendor's row is still in Vendors, so the foreign key accepts the payment either way.\n\n**A warning in the payment entry screen.** A warning can be clicked past, and it lives in one application. Imports, interfaces, and direct inserts never pass through that screen, so the rule would not be applied in the database.\n\nEven with a trigger, the auditor tests the data, because a trigger can be switched off. The chapter's query joins Payments to Vendors and keeps the payments dated after the vendor's InactiveDate.",
+      "followups": [
+        "Why does the foreign key accept payments to deactivated vendors?",
+        "Why are dormant vendor records attractive for fraud?",
+        "Why does the query skip payments to active vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00904.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a master file retires a record that has history, and what then keeps new transactions away from it.\n\n`RESTRICT` keeps a vendor with payments from being deleted, so Kodiak deactivates instead: it fills in InactiveDate, which is NULL while the vendor is in use. The row stays, and past payments still join to it. But a foreign key does not look at InactiveDate. It tests only whether the parent row exists, and a deactivated vendor's row still exists, so the foreign key accepts a new payment to it.\n\nSomething else has to refuse new transactions, and there are two places to put it:\n\n- **The application.** A check in the payment screen covers only what is entered there. Imports, interfaces, and direct inserts bypass it.\n- **A trigger.** A routine the database runs automatically when a row is inserted or changed can look up the vendor's InactiveDate and reject the row, whatever program or person enters it.\n\nKodiak wants the database itself to refuse the payment, so the trigger is the design. A `CHECK` will not do, because it tests only the fields of the row being saved, and InactiveDate is in another table.\n\nEither rule can be bypassed or switched off, so the examiner also tests the data, listing payments whose PaymentDate is later than their vendor's InactiveDate. A dormant vendor record that nobody watches is a convenient place to send a fraudulent payment. See [Deactivating Instead of Deleting](/isc/data-management/relational-databases#deactivating-instead-of-deleting).",
+      "followups": [
+        "What query finds payments made after a vendor was deactivated?",
+        "Why not simply delete vendors that are no longer used?",
+        "Would Kodiak need a separate trigger for purchase orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00904.mcq-explain-choices": 1,
+    "MCQ-ISC-00904.mcq-concept": 1
+  }
+}

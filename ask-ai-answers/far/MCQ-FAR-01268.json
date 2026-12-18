@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01268",
+  "hash": "6d4ef286a3af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000. The installation's standalone selling price is estimated at cost plus a margin, and the $15,000 discount is spread over both obligations in proportion to their standalone selling prices.\n\n**$15,000.** This gives the machine its full $120,000 and the installation what is left, $135,000 - $120,000. That puts the whole discount on the installation. A discount goes entirely to some obligations only with observable evidence that it relates to them, and Kodiak has none.\n\n**$22,500.** This uses the $24,000 expected cost as the installation's standalone selling price: $135,000 × $24,000 ÷ $144,000. The expected cost plus a margin approach adds Kodiak's 25% markup, giving $30,000.\n\n**$27,000.** This is the answer. The standalone selling prices are $120,000 and $24,000 × 1.25 = $30,000, a total of $150,000. The installation gets $135,000 × $30,000 ÷ $150,000 = $27,000.\n\n**$30,000.** This is the installation's standalone selling price before the discount. The customer pays $15,000 less than the $150,000 total, so each obligation is allocated less than its standalone selling price.\n\n| Obligation | Standalone selling price | Allocated (90%) |\n|---|---:|---:|\n| Machine | $120,000 | $108,000 |\n| Installation | $30,000 | $27,000 |\n| Total | $150,000 | $135,000 |",
+      "followups": [
+        "When may Kodiak use the residual approach instead?",
+        "How does the adjusted market assessment approach work?",
+        "What if the discount related only to the installation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to find a standalone selling price that cannot be observed, and how to use it in Step 4. The transaction price is shared among the performance obligations in proportion to what each would sell for on its own.\n\nThe rule: the best evidence of standalone selling price is the observable price when the entity sells the item separately. If there is none, the entity estimates it by an adjusted market assessment, by expected cost plus a margin, or, only when the price is highly variable or uncertain, by the residual approach. A discount is then spread over all obligations in proportion to their standalone selling prices, unless observable evidence ties it to some of them.\n\nKodiak sells the machine separately for $120,000, an observable price. It never sells the installation separately, so it estimates the installation's price at expected cost plus its markup: $24,000 × 1.25 = $30,000. The two prices total $150,000, and the $135,000 contract price is 90% of that. With no evidence tying the discount to either obligation, the installation gets 90% × $30,000 = $27,000, and the machine gets $108,000.\n\nSee [Determining Standalone Selling Price](/far/special-topics-and-transactions/revenue-recognition#determining-standalone-selling-price).",
+      "followups": [
+        "When is a standalone selling price highly variable or uncertain?",
+        "How would a competitor's price help estimate standalone selling price?",
+        "When is each allocated amount recognized as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the observable price.** Machine: $120,000.\n2. **Estimate the missing price.** Installation: $24,000 × 1.25 = $30,000.\n3. **Total the standalone selling prices.** $120,000 + $30,000 = $150,000.\n4. **Find the ratio.** $135,000 ÷ $150,000 = 90%.\n5. **Allocate.** Installation: 90% × $30,000 = $27,000. Machine: 90% × $120,000 = $108,000.\n6. **Check.** $27,000 + $108,000 = $135,000.\n\nThe installation is allocated $27,000. On the exam, read a markup as a percentage of cost, and check that the allocations add back to the transaction price.",
+      "followups": [
+        "What if the 25% were a margin on the price?",
+        "How much revenue is recognized when the machine is delivered?",
+        "How would observable evidence change the discount allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01268.mcq-explain-choices": 1,
+    "MCQ-FAR-01268.mcq-concept": 1,
+    "MCQ-FAR-01268.mcq-steps": 1
+  }
+}

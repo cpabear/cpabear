@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00715",
+  "hash": "7e482bd2e15e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Joint costs may be allocated to programs only when the activity meets all three criteria, purpose, audience, and content, and Bruin's mailing fails the audience criterion. So all $90,000 is fundraising expense.\n\n**$0.** This is the answer. Bruin chose the recipients only because they had given to similar charities, not because they have young children who would benefit from the reading message. An audience chosen mainly for its likelihood to give fails the audience criterion, and when any criterion fails, every cost of the activity, including the educational part, is fundraising.\n\n**$36,000.** This allocates the 40% educational share to programs: $90,000 × 40% = $36,000. That would be right if all three criteria were met. The call to action (read to your children 20 minutes a day) can satisfy purpose and content, but the audience test fails, so no allocation is allowed.\n\n**$54,000.** This allocates 60% to programs: $90,000 × 60% = $54,000. That is the share of the content that is not educational, so this both allows an allocation that is barred and uses the wrong percentage.\n\n**$90,000.** This treats the whole mailing as a program activity, as if a mission message made every cost a program cost. The mailing asks for donations and went to an audience chosen for its giving history, so it is a fundraising activity.\n\nThe 40% estimate is there to distract: an estimate of educational content is used only after all three criteria are met.",
+      "followups": [
+        "What audience would have passed the audience criterion?",
+        "Would the answer change if the brochure had no call to action?",
+        "How would the $90,000 split if all three criteria were met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests joint cost allocation for an activity that mixes program and fundraising, such as an educational mailing with a donation card.\n\nThe idea: donors watch how much of an NFP's spending goes to programs, so the rules limit when a mixed activity can count partly as program. The NFP may split the joint costs only when the activity genuinely serves the mission, which means it meets all three criteria:\n\n| Criterion | What it requires | Bruin's mailing |\n|---|---|---|\n| Purpose | The activity calls for a specific action that helps accomplish the mission | Met: read to your children 20 minutes a day |\n| Audience | Not chosen mainly for its ability or likelihood to give, unless also chosen because it needs or can act on the message | Not met: chosen only for past giving |\n| Content | The material includes that call to action, not only a request for money | Met |\n\nIf any criterion fails, all costs of the activity are reported as fundraising, including the cost of the educational content.\n\nHere the audience was chosen only because its members had given to similar charities, not because they have young children. That single failure ends the analysis. The 40% educational estimate would set the split if allocation were allowed ($36,000 program and $54,000 fundraising), but it is not allowed. Program services expense is $0, and all $90,000 is fundraising. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "followups": [
+        "Does a list of past donors always fail the audience test?",
+        "What counts as a call to action for the purpose test?",
+        "Where would the mailing appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00715.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the joint activity.** The mailing educates (reading aloud) and asks for donations (the reply card), so its $90,000 is a joint cost.\n2. **Test purpose and content.** The brochure urges parents to read to their children 20 minutes a day, a specific action that helps the literacy mission. These criteria can be met.\n3. **Test the audience.** Bruin chose recipients only because they had given to similar charities, not because they have young children. An audience chosen mainly for its likelihood to give fails, so the audience criterion is not met.\n4. **Apply the all-or-nothing rule.** When any criterion fails, all costs of the activity are fundraising: $90,000.\n5. **Answer.** Program services expense is $0.\n\nOnly if all three criteria were met would you use the 40% estimate: $90,000 × 40% = $36,000 program and $90,000 - $36,000 = $54,000 fundraising.\n\nOn the exam, test the three criteria before you touch the percentage. A question that hands you a percentage is often checking whether you notice that allocation is not allowed.",
+      "followups": [
+        "What if Bruin had mailed parents of preschool children?",
+        "Would the $90,000 be program expense with no donation request?",
+        "How do I check the purpose criterion quickly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00715.mcq-explain-choices": 1,
+    "MCQ-FAR-00715.mcq-concept": 1,
+    "MCQ-FAR-00715.mcq-steps": 1
+  }
+}

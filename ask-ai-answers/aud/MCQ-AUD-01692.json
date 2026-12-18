@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01692",
+  "hash": "317b0683af15",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honeycomb must register with the PCAOB and be subject to its inspections. Grizzly's shares trade on a national exchange, so it is an issuer, and the PCAOB both sets the standards for issuer audits and registers and inspects the firms that perform them.\n\n**Register with the PCAOB and be subject to its inspections.** This is right. The PCAOB registers and inspects the firms that audit issuers. Honeycomb's clients so far are all nonissuers, so it has not needed to register. Taking on Grizzly changes that: Honeycomb must be registered to issue a report on Grizzly, and its issuer work becomes subject to PCAOB inspection.\n\n**Follows the SASs, as for its other clients.** This applies the nonissuer rules to an issuer. The SASs, codified as AU-C sections, govern audits of private companies, not-for-profits, and governments. Grizzly's audit follows PCAOB standards, even though the firm's other audits stay under the SASs.\n\n**PCAOB standards issued by the Auditing Standards Board.** This mixes up the two standard setters. The Auditing Standards Board is the AICPA body that issues the SASs. The PCAOB sets its own auditing standards, the AS sections, and the SEC approves them.\n\n**Follows the ISAs, because the SASs are converged with them.** Convergence means the SASs largely track the International Standards on Auditing, not that U.S. audits follow the ISAs. An issuer's audit follows PCAOB standards.\n\n| Client | Standard setter | Standards |\n|---|---|---|\n| Nonissuer | AICPA Auditing Standards Board | SASs (AU-C sections) |\n| Issuer | PCAOB, with SEC approval | PCAOB standards (AS sections) |\n\nGrizzly's 2,400 employees and its December 31 year-end do not affect any of this.",
+      "followups": [
+        "What makes a company an issuer rather than a nonissuer?",
+        "Which rules differ between issuer and nonissuer audits?",
+        "Why are some nonissuers audited under PCAOB standards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which body's standards govern an audit, and what that means for the firm that performs it.\n\nIn plain English, there are two sets of U.S. auditing standards, and the client decides which applies. Private companies, not-for-profits, and governments are nonissuers, audited under the Statements on Auditing Standards that the AICPA's Auditing Standards Board issues and codifies as AU-C sections. Companies with securities registered with the SEC are issuers, audited under the PCAOB's auditing standards, which the SEC approves. The PCAOB does more than set standards: it also registers and inspects the firms that audit issuers.\n\nSo the rule has two parts. An issuer's audit follows PCAOB standards, and the firm that performs it must be registered with the PCAOB and is subject to its inspections. Most concepts are shared between the two sets, but report format, critical audit matters, and several independence and documentation rules differ, which is why exam questions say whether the entity is an issuer or a nonissuer.\n\nApplied here: Grizzly's shares trade on a national exchange, so it is an issuer. Honeycomb's audit of Grizzly follows PCAOB standards, and Honeycomb must register with the PCAOB to report on Grizzly, which brings PCAOB inspections. Its audits of private companies and not-for-profits continue under the SASs. The SASs' convergence with the International Standards on Auditing does not make the ISAs the governing standards for either kind of client.\n\nThe chapter's section on [Two Sets of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#two-sets-of-standards) sets out both sides in a table.",
+      "followups": [
+        "Do registered bonds alone make a company an issuer?",
+        "Who sets the auditing standards for not-for-profits?",
+        "What are critical audit matters, and which audits report them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01692.mcq-explain-choices": 1,
+    "MCQ-AUD-01692.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00971",
+  "hash": "f42820b1545f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Investing activities report the cash actually paid and received. Polar paid $220,000 for equipment and received $20,000 from the sale, so net cash used is $220,000 - $20,000 = $200,000.\n\n**$200,000.** This is the answer. Cash paid for equipment is the $300,000 of additions less the $80,000 machine bought with a note to the seller: $220,000. The sale's proceeds are its $15,000 book value ($60,000 - $45,000) plus the $5,000 gain: $20,000.\n\n**$205,000.** This uses the $15,000 book value as the proceeds: $220,000 - $15,000. The equipment sold at a $5,000 gain, so Polar received $15,000 + $5,000 = $20,000.\n\n**$220,000.** This leaves out the proceeds from the sale. Cash received from selling equipment is an investing inflow, reported on its own line, separately from purchases.\n\n**$280,000.** This treats the note-financed machine as a cash purchase: $300,000 - $20,000. It used no cash in Year 2; it is a noncash investing and financing activity, disclosed rather than reported in the statement.\n\nPurchases and proceeds appear on separate lines, and they net to $200,000 of cash used. The note's principal, when Polar pays it in Year 4, will be a financing outflow.",
+      "followups": [
+        "How is the $5,000 gain shown in operating activities?",
+        "What if Polar had paid half the note in Year 2?",
+        "How is the noncash acquisition disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a property, plant, and equipment rollforward turns into the investing section of the statement of cash flows. The rollforward records assets and book values; the investing section records cash only. Two adjustments bridge them.\n\n**Purchases: remove what used no cash.** Additions bought by signing a note to the seller, issuing stock, or trading other assets are in the rollforward but not in investing activities. They are disclosed as noncash investing and financing activities, and later principal payments on a note to the seller are financing outflows.\n\n**Disposals: use the proceeds, not the book value.** A disposal's investing inflow is its cash proceeds, which equal the book value removed in the rollforward plus any gain or less any loss.\n\n| Investing activities | Amount |\n|---|---:|\n| Purchases of equipment ($300,000 - $80,000) | ($220,000) |\n| Proceeds from sale of equipment ($15,000 + $5,000) | 20,000 |\n| Net cash used in investing activities | ($200,000) |\n\nPurchases and proceeds are reported on separate lines, never netted into one figure, though the section's total combines them. The $80,000 machine and its note appear in the noncash disclosure. See [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "followups": [
+        "Why is the note payment a financing outflow later?",
+        "What if part of the additions were bought on account?",
+        "How would a loss on the sale change the proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00971.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cash paid for equipment.** Additions less the note-financed machine: $300,000 - $80,000 = $220,000.\n2. **Find the book value of the equipment sold.** $60,000 - $45,000 = $15,000.\n3. **Find the proceeds.** Book value plus the gain: $15,000 + $5,000 = $20,000.\n4. **Net the section.** $220,000 paid - $20,000 received = $200,000 net cash used.\n5. **Present it.** Purchases of $220,000 and proceeds of $20,000 go on separate lines. The $80,000 machine and its note go in the noncash investing and financing disclosure, and the $5,000 gain is subtracted from net income in operating activities under the indirect method, so the proceeds are not counted twice.\n\nThe answer is $200,000.\n\nOn the exam, a gain or loss tells you the proceeds when the question does not: proceeds equal book value plus a gain, or less a loss.",
+      "followups": [
+        "What if the sale had produced a $5,000 loss?",
+        "What if the machine were bought with stock instead?",
+        "What if the equipment had sold for its book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00971.mcq-explain-choices": 1,
+    "MCQ-FAR-00971.mcq-concept": 1,
+    "MCQ-FAR-00971.mcq-steps": 1
+  }
+}

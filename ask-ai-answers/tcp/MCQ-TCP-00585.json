@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00585",
+  "hash": "7d7453c127a9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Polar recognizes the $60,000 gain on the land but not the loss on the equipment. The gain raises Jordan's basis to $160,000 before the distribution, and the property's $110,000 FMV then reduces it to $50,000.\n\n**$0.** This leaves out the $60,000 gain on the land. Starting from $100,000 and subtracting the $110,000 distribution would take basis to zero, with $10,000 more distributed than basis. But Polar is treated as selling the land for its $90,000 FMV, so the $60,000 gain passes through and increases Jordan's basis first.\n\n**$20,000.** This nets the equipment's $30,000 loss ($50,000 basis - $20,000 FMV) against the land's gain: $100,000 + $60,000 - $30,000 - $110,000. A corporation recognizes gain on distributed appreciated property but never loss on property worth less than its basis.\n\n**$50,000.** This is the answer. Land: $90,000 - $30,000 = $60,000 of gain, which passes through. Equipment: no loss recognized. Basis is increased for the year's income before it is reduced for distributions: $100,000 + $60,000 - $110,000 = $50,000.\n\n**$80,000.** This reduces basis by Polar's $80,000 basis in the property ($30,000 + $50,000): $100,000 + $60,000 - $80,000. A property distribution reduces stock basis by the property's FMV, here $90,000 + $20,000 = $110,000.\n\nJordan takes FMV bases of $90,000 in the land and $20,000 in the equipment, so the equipment's $30,000 loss is gone for good. Selling the equipment and distributing the cash would have passed that loss through to Jordan.",
+      "followups": [
+        "How would selling the equipment first change Jordan's basis?",
+        "What basis does Jordan take in the land?",
+        "Why can't Polar recognize the equipment loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a distribution of property by an S corporation is taxed and how it moves the shareholder's stock basis.\n\nIn plain English, handing property to a shareholder is treated as if the corporation sold it for its FMV and handed over the proceeds. Appreciated property produces gain, which passes through to the shareholders. Property worth less than its basis produces no loss: the rule is one-sided, and the shareholder takes an FMV basis, so the loss simply disappears.\n\nThe rules:\n\n1. Gain on distributed appreciated property is recognized and passes through.\n2. Loss on distributed depreciated property is never recognized.\n3. Stock basis is increased for the year's income before it is reduced for distributions.\n4. The distribution reduces stock basis by the property's FMV.\n\n| Jordan's stock basis | Amount |\n|---|---:|\n| Beginning | $100,000 |\n| Plus: gain on the land passed through | 60,000 |\n| Less: FMV of land and equipment distributed | (110,000) |\n| Ending | $50,000 |\n\nThe planning lesson is in the equipment. Distributing it threw away a $30,000 loss. Selling it to an unrelated buyer and distributing the cash would have passed the loss through to Jordan, reducing both his income and his basis. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property).",
+      "followups": [
+        "What if Polar had been a C corporation until recently?",
+        "Does the land gain keep its character when passed through?",
+        "What if Jordan's starting basis had been $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00585.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat each asset as sold at FMV.** Land: $90,000 - $30,000 = $60,000 gain. Equipment: $20,000 - $50,000 = $30,000 loss.\n2. **Recognize the gain, not the loss.** Only the $60,000 gain is recognized; the equipment loss is not.\n3. **Pass the gain through.** Jordan is the sole shareholder, so all $60,000 is his.\n4. **Increase basis for income first.** $100,000 + $60,000 = $160,000.\n5. **Reduce basis by the FMV distributed.** $90,000 + $20,000 = $110,000. $160,000 - $110,000 = $50,000.\n\nAnswer: $50,000.\n\nMeasure a property distribution at FMV, and add the year's gain to basis before subtracting the distribution.",
+      "followups": [
+        "What if the equipment were worth $60,000?",
+        "What if Polar distributed only the land?",
+        "How would cash of $110,000 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00585.mcq-explain-choices": 1,
+    "MCQ-TCP-00585.mcq-concept": 1,
+    "MCQ-TCP-00585.mcq-steps": 1
+  }
+}

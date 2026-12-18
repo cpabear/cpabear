@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00443",
+  "hash": "f4cf44e2b5d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rises; rises. A higher paper cost decreases supply, so the equilibrium price rises and the quantity falls. Because demand is inelastic, quantity falls by a smaller percentage than the price rises, so total revenue increases.\n\n**Falls; rises.** This gets the supply shift backward. A higher input cost means makers offer fewer notebooks at every price, so supply decreases, which raises the equilibrium price rather than lowering it.\n\n**Rises; falls.** The price is right, but this revenue effect belongs to elastic demand, where buyers cut purchases by a larger percentage than the price rises. With inelastic demand, the price effect dominates, and revenue rises.\n\n**Rises; unchanged.** Total revenue stays the same only when demand is unit elastic, with an elasticity of exactly 1, so that quantity falls in exact proportion to the price increase. Notebook demand is inelastic.\n\n**Rises; rises.** This is the answer. The question takes two steps. First, the cost increase shifts supply to the left, raising the price and lowering the quantity. Second, elasticity decides what happens to revenue, price × quantity: with inelastic demand, the higher price more than makes up for the units lost. That is why makers facing inelastic demand can pass on much of a cost increase to their customers.",
+      "followups": [
+        "What if notebook demand were elastic instead?",
+        "What if the price of paper fell instead?",
+        "Would Bear's profit rise along with its revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: how a cost increase shifts supply, and how elasticity decides what happens to total revenue.\n\n**Step 1: the supply shift.** Input costs are one of the things that shift supply. When paper gets more expensive, every notebook maker is willing to supply fewer notebooks at every price, so supply decreases. With demand unchanged, the equilibrium price rises and the equilibrium quantity falls. The chapter uses this very example: a rise in the cost of paper raises the market price of notebooks and lowers the quantity sold.\n\n**Step 2: elasticity and revenue.** Total revenue is price × quantity, and the two have moved in opposite directions, so the result depends on which moved more. Price elasticity of demand answers that:\n\n| Demand | Absolute value of PED | When price rises, total revenue |\n|---|---|---|\n| Elastic | Greater than 1 | Decreases |\n| Inelastic | Less than 1 | Increases |\n| Unit elastic | Equal to 1 | Unchanged |\n\nWith inelastic demand, quantity falls by a smaller percentage than price rises. For example, if price rises 10% and quantity falls 5%, revenue becomes 1.10 × 0.95 = 1.045 times what it was, 4.5% higher. So the equilibrium price rises and total revenue rises, which is why the answer is rises; rises. How much of a cost increase a maker can pass on depends on how sensitive its customers are to price. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "followups": [
+        "Which companies face inelastic demand, according to the chapter?",
+        "What would an increase in demand do to revenue?",
+        "How is the midpoint method used to measure elasticity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00443.mcq-explain-choices": 1,
+    "MCQ-BAR-00443.mcq-concept": 1,
+    "MCQ-BAR-00443.mcq-remember": 1
+  }
+}

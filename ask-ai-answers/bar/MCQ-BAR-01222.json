@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01222",
+  "hash": "14d82178450f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Estimated Other Financing Sources.\" The budget entry records expected inflows as debits and authorized outflows as credits, and the expected transfer in from the special revenue fund is an expected inflow.\n\n**Estimated Other Financing Sources.** This is the answer. Like Estimated Revenues, it records resources the county expects to receive, here the transfer in, so it is debited in the budget entry and normally has a debit balance.\n\n**Estimated Other Financing Uses.** This records the authorized transfer out to the debt service fund. Authorized outflows are credited in the budget entry, along with Appropriations, so this account normally has a credit balance.\n\n**Appropriations.** Appropriations are the legal ceiling on expenditures, the authority to spend. They are credited when the budget is recorded and normally have a credit balance.\n\n**Budgetary Fund Balance Reserved for Encumbrances.** This account is credited when a purchase order is issued, as the offset to Encumbrances, so it normally has a credit balance. It is a budgetary account, not one of the GASB 54 fund balance classifications.",
+      "followups": [
+        "When does Budgetary Fund Balance have a debit balance?",
+        "What entry records a purchase order?",
+        "How is the budget entry reversed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the normal balances of the budgetary accounts, which follow from how the budget entry is built.\n\nThe idea: budgetary accounts sit alongside the actual accounts with different names, so planned and actual amounts never mix. The budget entry puts the plan on the books: what the government expects to bring in, and what it is authorized to pay out. Expected inflows go on the debit side and authorized outflows on the credit side, and the difference is the planned surplus or deficit.\n\nThe rule:\n\n| Budgetary account | Normal balance | Represents |\n|---|---|---|\n| Estimated Revenues | Debit | Revenues expected |\n| Estimated Other Financing Sources | Debit | Expected transfers in and bond proceeds |\n| Appropriations | Credit | The legal ceiling on expenditures |\n| Estimated Other Financing Uses | Credit | Authorized transfers out |\n| Budgetary Fund Balance | Debit or credit | Planned deficit (debit) or surplus (credit) |\n| Reserve for Encumbrances | Credit | Offset to Encumbrances for open orders |\n\nThe balancing figure is:\n\n$$\\text{Budgetary Fund Balance} = (\\text{Estimated Revenues} + \\text{Estimated OFS}) - (\\text{Appropriations} + \\text{Estimated OFU})$$\n\nGrizzly's expected transfer in from the special revenue fund is an expected inflow, recorded in Estimated Other Financing Sources with a debit. Of the four choices, it is the only one with a normal debit balance. See [Budgetary Accounts and the Budget Entry](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry).",
+      "followups": [
+        "Why are budgetary accounts kept apart from actual accounts?",
+        "What does a debit to Budgetary Fund Balance mean?",
+        "Do bond proceeds go in Estimated Other Financing Sources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01222.mcq-explain-choices": 1,
+    "MCQ-BAR-01222.mcq-concept": 1,
+    "MCQ-BAR-01222.mcq-remember": 1
+  }
+}

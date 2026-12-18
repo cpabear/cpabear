@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00045",
+  "hash": "0a3af9a01047",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $817,000. Revenues are reported gross and gains net, and only items that increase equity through earnings count as either.\n\n**$817,000.** This is the answer. Sales revenue of $800,000 and interest revenue of $10,000 are revenues, reported gross. Selling a delivery truck is peripheral to a manufacturer's operations, so Polar reports only the gain: $22,000 - $15,000 = $7,000. The total is $800,000 + $10,000 + $7,000 = $817,000.\n\n**$832,000.** This reports the full $22,000 of proceeds from the truck as if they were revenue: $800,000 + $10,000 + $22,000. Selling equipment is not Polar's central business, so only the $7,000 excess of the proceeds over the carrying amount is reported.\n\n**$837,000.** This adds the $20,000 of customer advances: $817,000 + $20,000. The goods ship in Year 3, so Polar has not earned that cash yet. It is unearned revenue, a liability, until Polar delivers the goods.\n\n**$917,000.** This adds the $100,000 from issuing common stock: $817,000 + $100,000. An investment by owners increases equity, but it comes from the owners rather than from operations or peripheral transactions, so it is neither a revenue nor a gain. It goes straight to the equity accounts.",
+      "followups": [
+        "What if the truck had sold for $12,000?",
+        "When do the customer advances become revenue?",
+        "Where would the truck gain go in a multiple-step statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as a revenue or a gain, and how each is reported.\n\n**Revenues** come from an entity's ongoing major or central operations: for Polar, a manufacturer, that is selling its products. **Gains** are increases in equity from peripheral or incidental transactions, such as selling a delivery truck. Both reach equity through earnings. Not every inflow of cash or increase in equity is one of them: an investment by owners raises equity without passing through the income statement, and cash collected before goods are delivered is a liability.\n\nThe reporting rule follows from the distinction: **revenues are reported gross, gains and losses net.** Polar reports its $800,000 of sales in full, because selling goods is what it does. For the truck, it reports only the excess of the proceeds over the carrying amount, $22,000 - $15,000 = $7,000.\n\n| Item | Revenue or gain? | Amount reported |\n|---|---|---:|\n| Sales revenue | Revenue | $800,000 |\n| Interest revenue | Revenue | 10,000 |\n| Truck sale | Gain, reported net | 7,000 |\n| Customer advances | Neither: unearned revenue, a liability | 0 |\n| Stock issuance | Neither: investment by owners | 0 |\n| **Total revenues and gains** | | **$817,000** |\n\nThe advances become revenue in Year 3, when Polar ships the goods. See [Elements of the Income Statement](/far/financial-statement-presentation/income-statement#elements-of-the-income-statement).",
+      "followups": [
+        "Why are gains reported net but revenues gross?",
+        "Would a car dealer report truck sales as revenue?",
+        "What makes an expense an expired cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00045.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Sales revenue and interest revenue are revenues. The truck sale is peripheral, so it produces a gain or loss. The customer advances and the stock issuance are not income at all.\n2. **Compute the gain on the truck.** Proceeds less carrying amount: $22,000 - $15,000 = $7,000.\n3. **Drop the items that are neither revenues nor gains.** The $20,000 of advances is unearned revenue, a liability, until the goods ship in Year 3. The $100,000 from issuing stock is an investment by owners, recorded in equity.\n4. **Add up.** $800,000 + $10,000 + $7,000 = $817,000.\n\nTotal revenues and gains: $817,000.\n\nOn the exam, when a stem gives the proceeds from selling equipment or another asset that is not inventory, look for its carrying amount: only the difference reaches the income statement.",
+      "followups": [
+        "What is the journal entry for the truck sale?",
+        "How would a loss on the truck be reported?",
+        "Is interest revenue an operating item for a manufacturer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00045.mcq-explain-choices": 1,
+    "MCQ-FAR-00045.mcq-concept": 1,
+    "MCQ-FAR-00045.mcq-steps": 1
+  }
+}

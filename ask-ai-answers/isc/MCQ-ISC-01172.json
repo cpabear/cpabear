@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01172",
+  "hash": "31360c7f22bd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to describe both methods and the July 1 change between them. A Type 2 description covers the whole period, so it presents the controls that operated during it, and DC9 requires the significant change.\n\n**Describe only the pipeline, since it operated at period end.** Presenting the controls in place at one date is a Type 1 view. Polar's examination covers January 1 to December 31, Year 2, and the Change Advisory Board approved the 146 changes made before July 1: about a third of the year's changes, over half of the period.\n\n**Remove the pipeline control, since it did not operate all year.** The pipeline was implemented and governed every change from July 1. Removing it would leave the second half of the year with no described change control. It belongs in the description, with the date it took over.\n\n**Keep the wording and report the board's changes as deviations.** A deviation is a failure of a control to operate as designed. The board's approvals were not failures of the pipeline; they went through a different control that operated before the pipeline existed. That control must be described, not left to the test results, and the service auditor tests it for the first half of the year.\n\n**Describe both methods and the July 1 change between them.** This is the answer. DC5 asks for the controls that meet the criteria across the period: board approval through June and the pipeline from July 1. Replacing the board with a pipeline changed how 310 of the 456 changes, 68.0%, were approved, so it is a significant change that DC9 requires, with its date and how approval worked before and after it.\n\nThe service auditor then tests each control for the part of the period in which it operated.",
+      "followups": [
+        "How would the DC9 disclosure of this change read?",
+        "Is the never-performed firewall review a similar misstatement?",
+        "Would the service auditor test both change controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a Type 2 description presents a control that changed during the period.\n\nThe idea: a Type 2 report covers a period, not a date, so the description has to tell users how the system worked across the whole period. If a control was replaced halfway through, users need both the old and the new control, and the date of the switch, or they cannot judge the first half of the year.\n\nThe rules: DC5 asks for the controls designed to meet the applicable criteria, and only controls actually implemented belong in the description. DC9 requires a Type 2 description to give the relevant details of significant changes during the period, including the date and how the system worked before and after.\n\nApplied here: Polar's draft says every change goes through the automated pipeline, but the pipeline went live on July 1. Before that, the Change Advisory Board approved changes weekly, and it handled 146 of the year's 456 changes. Describing only the pipeline overstates it for half the period and leaves the board out. Both controls belong in the description, the switch from one to the other is a significant change under DC9, and the service auditor tests the board for January through June and the pipeline from July 1.\n\nThe DC5 and DC9 rows of the worksheet are worked in the case's [Solution](/isc/soc-engagements/evaluating-the-system-description#solution), which also covers the firewall review that was never performed.",
+      "followups": [
+        "Why was the firewall review removed rather than reworded?",
+        "Which criterion covers changes to the system?",
+        "What if management refused to describe the board?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01172.mcq-explain-choices": 1,
+    "MCQ-ISC-01172.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00866",
+  "hash": "d41dc905652c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00866.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to remove duplicate and inactive vendors first, then keep the old file read-only. Data conversion controls clean the old data before the move and keep it, read-only, afterward.\n\n**Convert all 6,200, then remove duplicates in the new system.** Records lost, altered, or duplicated on the way in corrupt the new system from its first day. Converting 450 duplicates means they sit in the new system until someone cleans them, and while they do, the same vendor can be paid twice. Cleaning belongs before the move, so problems are not carried over.\n\n**Remove duplicate and inactive vendors first, then keep the old file read-only.** This follows the chapter. The 450 duplicates and the 900 vendors with no activity in five years are the duplicate and obsolete records that cleaning removes. After go-live, the old file is kept read-only so converted records can be checked later.\n\n**Remove duplicate and inactive vendors first, then delete the old file.** The first half is right. Deleting the old file at go-live, though, removes the record against which converted vendors can be checked if a question comes up later.\n\n**Convert all 6,200, then keep the old file open for updates.** This fails on both counts. The duplicates and obsolete vendors carry over, and an old file that can still be updated drifts away from what was converted, so it no longer shows what the new system started with.\n\nThe record counts and hash totals in the question are controls used during the move. They do not replace cleaning, and they would be compared on the vendors actually converted, after cleaning.",
+      "followups": [
+        "What does a hash total of vendor numbers detect?",
+        "Who signs off on the conversion before go-live?",
+        "What happens at a post-implementation review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00866.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls over moving data into a new system.\n\nThe idea: a new system is only as good as the data it starts with. Master files such as vendors, customers, and employees, along with open balances and transactions, have to be moved in, and any record lost, altered, or duplicated on the way corrupts the new system from its first day.\n\nThe rule, in the order the chapter gives it:\n\n1. **Before the move,** clean the old data: remove duplicate and obsolete records and fix known errors, so problems are not carried over.\n2. **During the move,** compare control totals between the systems: record counts (dropped or duplicated records), dollar totals (altered amounts), and hash totals (changed identifying fields).\n3. **Before go-live,** the business owners reconcile key balances to the new system's opening balances and sign off.\n4. **After go-live,** keep the old data, read-only, so converted records can be checked later.\n\nApplied to Grizzly: its old file has 450 duplicate vendors and 900 with no activity in five years. Those are exactly the records cleaning removes, before conversion. The planned record counts and hash totals are the controls of the second step. And once the new system is live, the old vendor file stays available but locked, as a reference for checking what was converted.\n\nSee [Data Conversion Controls](/isc/information-systems/change-management#data-conversion-controls).",
+      "followups": [
+        "What if record counts agree but dollar totals differ?",
+        "Which balances do business owners reconcile before go-live?",
+        "What is a hash total, and why use one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00866.mcq-explain-choices": 1,
+    "MCQ-ISC-00866.mcq-concept": 1
+  }
+}

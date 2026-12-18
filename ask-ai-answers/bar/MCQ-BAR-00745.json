@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00745",
+  "hash": "7860929a8cc0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00745.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. In an operating lease whose collection is not probable, lease income is limited to the lesser of the straight-line amount and the lease payments collected: the lesser of $45,000 and $30,000.\n\n**$0.** This applies the sales-type rule, under which doubtful collection turns every payment into a deposit liability and stops all income. In an operating lease, doubt only caps lease income at what has been collected; it does not wipe it out. Polar received $30,000 of rent in Year 1.\n\n**$30,000.** This is the answer. Straight-line income is ($30,000 + $45,000 + $60,000) ÷ 3 = $135,000 ÷ 3 = $45,000, but only $30,000 of lease payments has been collected, so Year 1 lease income is $30,000:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 30,000\nCr. Lease Income[r] 30,000\n```\n\n**$40,000.** This adds the $10,000 security deposit to the rent collected. The deposit will be refunded at the end of the lease, so it is a liability Polar owes Panda, not a lease payment, and it never counts as income or as a payment collected.\n\n**$45,000.** This is the straight-line amount, which Polar would recognize if collection were probable, recording a $15,000 receivable for the accrued rent. Because collection is not probable, Polar cannot recognize income ahead of the cash, and lease income stops at the $30,000 collected.\n\nThe $12,000 of depreciation is there to distract. Polar keeps the warehouse and depreciates it, but depreciation is a separate expense, not a reduction of lease income.",
+      "followups": [
+        "What would Year 2 lease income be if Panda pays $45,000?",
+        "Does Polar keep depreciating the warehouse during the lease?",
+        "How does Polar record the security deposit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00745.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessor recognizes income in an operating lease, and how doubtful collection limits it.\n\nThe idea: in an operating lease the lessor has not given up the asset, so it keeps the asset, depreciates it, and earns rent over time. Rent is spread evenly over the lease term, even when the payments rise or fall, because the lessee gets the same use of the asset each year. But when the lessor doubts it will be paid, it should not report income it may never receive.\n\nThe rule: lease income is recognized straight-line over the lease term. If collection of the lease payments is not probable, lease income to date is limited to the lesser of the straight-line amount and the lease payments collected. Doubtful collection affects each lessor classification differently:\n\n| Classification | When collection is not probable |\n|---|---|\n| Sales-type | Payments are a deposit liability; no income |\n| Direct financing | Not possible; the lease is operating |\n| Operating | Income is the lesser of straight-line and payments collected |\n\nFor Polar, straight-line income is $135,000 ÷ 3 = $45,000 a year, but Panda has paid only $30,000 of rent by the end of Year 1. The lesser amount is $30,000. The $10,000 security deposit is refundable, so it is a liability, not a lease payment, and the $12,000 of depreciation is a separate expense. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "followups": [
+        "Why is rent spread straight-line when payments rise?",
+        "How are initial direct costs handled in an operating lease?",
+        "Why does a sales-type lease give $0 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00745.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the classification.** The stem says the lease is operating, so Polar keeps and depreciates the warehouse and recognizes lease income.\n2. **Find the straight-line amount.** Total fixed payments: $30,000 + $45,000 + $60,000 = $135,000. Over three years: $135,000 ÷ 3 = $45,000 for Year 1.\n3. **Find the lease payments collected.** Panda paid the Year 1 rent of $30,000 on December 31. The $10,000 security deposit is refundable, so it is a liability and does not count.\n4. **Apply the collectibility limit.** Collection is not probable, so lease income is the lesser of $45,000 and $30,000: $30,000.\n5. **Leave out depreciation.** The $12,000 is an expense of owning the warehouse, reported separately from lease income.\n\nThe answer is $30,000.\n\nOn the exam, a lessor question with doubtful collection is really a classification question. The same doubt gives $0 in a sales-type lease and the cash collected, capped at straight-line, in an operating lease.",
+      "followups": [
+        "What entry would Polar make if collection were probable?",
+        "How would a rent-free first year change the straight-line amount?",
+        "How would percentage rent change Polar's Year 1 lease income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00745.mcq-explain-choices": 2,
+    "MCQ-BAR-00745.mcq-concept": 2,
+    "MCQ-BAR-00745.mcq-steps": 2
+  }
+}

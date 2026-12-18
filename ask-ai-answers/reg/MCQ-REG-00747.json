@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00747",
+  "hash": "84eef8ce8772",
+  "answers": [
+    {
+      "id": "MCQ-REG-00747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Only the $35,000 paid during 2026 counts for 2026, and starting in 2026 a corporation deducts contributions only above a 1% floor: $35,000 - (1% × $600,000) = $29,000, well under the 10% cap of $60,000.\n\n**$29,000.** This is the answer. The floor is 1% × $600,000 = $6,000 and the cap is 10% × $600,000 = $60,000. Polar deducts $35,000 - $6,000 = $29,000. Because its contributions did not exceed the cap, the $6,000 below the floor does not carry forward.\n\n**$32,000.** This subtracts a 0.5% floor, 0.5% × $600,000 = $3,000, which is the floor for individuals who itemize. A corporation's floor is 1% of its taxable income before the charitable deduction, the DRD, and any NOL or capital loss carryback.\n\n**$35,000.** This ignores the 1% floor that OBBBA added for corporations starting in 2026. Contributions are deductible only to the extent they exceed 1% of modified taxable income.\n\n**$39,000.** This includes the $10,000 gift the board authorized on December 20, 2026: $45,000 - $6,000. An accrual-method corporation may deduct a board-authorized gift in the year of authorization only if it pays it by the 15th day of the 4th month after year end, April 15, 2027. Polar paid it on May 3, so it is a 2027 contribution.\n\nThe statements that Polar received no dividends and has no NOL or capital loss carryback confirm that its modified taxable income is simply the $600,000.",
+      "followups": [
+        "What if Polar had paid the university on April 10, 2027?",
+        "When does the amount below the floor carry forward?",
+        "Does a cash-method corporation get the April 15 rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the corporate charitable deduction, with its new floor, its cap, and its timing rule.\n\nStart with modified taxable income: taxable income before the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Two limits are measured against it:\n\n| Rule | Polar's amount |\n|---|---:|\n| Floor: contributions are deductible only above 1% (from 2026) | 1% × $600,000 = $6,000 |\n| Cap: total deductible contributions cannot exceed 10% | 10% × $600,000 = $60,000 |\n\nExcess over the cap carries forward 5 years. Amounts below the floor carry forward only from a year in which the cap was also exceeded; otherwise they are simply lost, a permanent book-tax difference.\n\nTiming matters too. A corporation normally deducts contributions in the year paid, but an accrual-method corporation may deduct a gift authorized by its board during the year if it pays it by the 15th day of the 4th month after year end.\n\nPolar paid $35,000 during 2026. The $10,000 authorized on December 20 was paid on May 3, 2027, after the April 15 deadline, so it belongs to 2027. Polar deducts $35,000 - $6,000 = $29,000 for 2026, under the $60,000 cap. See [Charitable contributions](/reg/taxation-of-entities/c-corporation#charitable-contributions).",
+      "followups": [
+        "Can excess corporate contributions be carried back?",
+        "How long do contributions over the cap carry forward?",
+        "Does the DRD come before or after the charitable deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00747.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which gifts count for 2026.** The $35,000 paid during 2026 counts. The $10,000 authorized December 20 counts only if paid by April 15, 2027; it was paid May 3, so it is a 2027 contribution.\n2. **Find modified taxable income.** Polar has no dividends and no carryback, so it is the $600,000 before the charitable deduction.\n3. **Compute the floor.** 1% × $600,000 = $6,000.\n4. **Compute the cap.** 10% × $600,000 = $60,000.\n5. **Apply the floor.** $35,000 - $6,000 = $29,000.\n6. **Check the cap.** $29,000 is under $60,000, so Polar deducts $29,000.\n\nBecause the contributions did not exceed the cap, the $6,000 below the floor does not carry forward. The $10,000 paid in May will count toward 2027, under that year's floor and cap.\n\nOn the exam, settle which year each gift belongs to before applying any limit.",
+      "followups": [
+        "What if the $10,000 had been paid on April 15, 2027?",
+        "What if Polar's taxable income were $1,000,000?",
+        "Is the lost $6,000 a permanent book-tax difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00747.mcq-explain-choices": 1,
+    "MCQ-REG-00747.mcq-concept": 1,
+    "MCQ-REG-00747.mcq-steps": 1
+  }
+}

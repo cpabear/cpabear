@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00651",
+  "hash": "bee01ea9a8d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose its involvement and its maximum exposure to loss.\" Grizzly's guarantee is a variable interest in Den, but Grizzly is not the primary beneficiary, so it does not consolidate Den. It discloses the nature of its involvement and its maximum exposure to loss.\n\n**Consolidate Den, since its guarantee exposes it to losses.** Exposure is only half of the primary beneficiary test. The primary beneficiary must also have the power to direct the activities that most significantly affect Den's economic performance. Grizzly has no say, and the other investor, which directs Den's leasing and financing, is the primary beneficiary. Only one party can be.\n\n**Consolidate the share of Den's debt it has guaranteed.** Consolidation is never partial. The primary beneficiary consolidates all of Den's assets and liabilities, and every other party consolidates none of them.\n\n**Apply the equity method, since it has significant influence.** Nothing in the facts gives Grizzly significant influence: it has no say over Den's activities, and it holds a guarantee, not an equity stake. What the VIE guidance requires of a variable interest holder that is not the primary beneficiary is disclosure.\n\n**Disclose its involvement and its maximum exposure to loss.** This is the answer. A party that holds a variable interest in a VIE but is not its primary beneficiary does not consolidate it. Instead it tells readers how it is involved with the VIE and how much it could lose, here through its guarantee of Den's debt.",
+      "followups": [
+        "What if Grizzly also directed Den's leasing decisions?",
+        "Why can only one party be the primary beneficiary?",
+        "Is a debt guarantee always a variable interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a party with a variable interest does when it is not the primary beneficiary.\n\nThe idea: many parties can have a stake in how a VIE performs, through equity, loans, or guarantees, but only one of them runs it and bears significant risk. That party consolidates. The others are exposed to the VIE's results without controlling it, so their readers need to know about the exposure, not to see the VIE's assets and debts on their balance sheets.\n\nThe rule:\n\n| Party | Has | Reports |\n|---|---|---|\n| Primary beneficiary | Power to direct the most significant activities and exposure to losses or benefits that could be significant | Consolidates all of the VIE, with the other parties' equity as a noncontrolling interest |\n| Other variable interest holder | A variable interest, but not both | Does not consolidate; discloses the nature of its involvement and its maximum exposure to loss |\n\nApplied here: Grizzly's guarantee of Den's debt is a variable interest that exposes it to Den's losses. But the other investor directs Den's leasing and financing and holds most of its subordinated debt, so it has both power and economics and is the primary beneficiary. Grizzly, with exposure but no power, discloses its involvement with Den and its maximum exposure to loss. See [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
+      "followups": [
+        "Could Grizzly become the primary beneficiary later?",
+        "What if Grizzly and the investor shared every key decision?",
+        "Does the primary beneficiary need to own equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00651.mcq-explain-choices": 1,
+    "MCQ-BAR-00651.mcq-concept": 1,
+    "MCQ-BAR-00651.mcq-remember": 1
+  }
+}

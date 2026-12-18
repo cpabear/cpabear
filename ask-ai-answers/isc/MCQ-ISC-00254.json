@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00254",
+  "hash": "78b49f95082d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0. One NULL in the subquery's list makes `NOT IN` unknown, never true, for every user not on the list, so no entry passes.\n\n**0.** This is the answer. For entries 701, 702, 704, and 705, the user (jlee, mkim, mkim, tnoor) is on the list, so `NOT IN` is false. For entry 703, xpark differs from jlee, mkim, and tnoor, but its comparison with the NULL is unknown, so the whole test is unknown and the row is dropped. For entry 706, PostedBy is NULL, so every comparison is unknown. No row's test is true, so nothing is returned.\n\n**1.** This is the result the auditor intended, entry 703 by xpark. It ignores the NULL in the list. `NOT IN` requires PostedBy to differ from every value in the list, and no value can be known to differ from NULL.\n\n**2.** This adds entry 706, as if a missing PostedBy were not in the list. A NULL PostedBy makes `NOT IN` unknown even against a list with no NULLs, so this test never returns entry 706.\n\n**6.** This assumes the NULL makes every comparison true. Comparisons with NULL are unknown, never true, and `WHERE` keeps only rows whose condition is true, so the NULL removes rows rather than adding them.\n\nThe danger is that an empty result looks like a clean test: no unauthorized postings. Adding `WHERE UserID IS NOT NULL` inside the subquery returns entry 703, and a `NOT EXISTS` version returns 703 and 706.",
+      "followups": [
+        "Why does NOT EXISTS also return entry 706?",
+        "Would a left join with IS NULL find entry 703?",
+        "How does a NULL UserID get into AuthorizedUsers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the NULL trap in `NOT IN`, which the chapter calls the trap in its strongest form.\n\n`x NOT IN (a, b, c)` means x <> a AND x <> b AND x <> c: every comparison must be true for the row to pass. A comparison with NULL is unknown, neither true nor false, so once the list holds a NULL, the best any row can do is unknown, and `WHERE` keeps only rows whose condition is true.\n\n| Entry | PostedBy | Equals a listed user? | Comparison with the NULL | `NOT IN` |\n|---:|---|---|---|---|\n| 701, 702, 704, 705 | jlee, mkim, mkim, tnoor | Yes | Unknown | False |\n| 703 | xpark | No | Unknown | Unknown |\n| 706 | NULL | Unknown | Unknown | Unknown |\n\nNo row is true, so the query returns 0 rows. The test for unauthorized posting reports no exceptions and looks clean, while xpark's entry 703 slips through.\n\nThe fixes: add `WHERE UserID IS NOT NULL` inside the subquery, which returns 703, or rewrite the test with `NOT EXISTS` or a left join with `IS NULL`, which return 703 and 706. Entry 706, posted with no user recorded, deserves follow-up too. See [Subqueries](/isc/data-management/sql-joins-and-query-review#subqueries).",
+      "followups": [
+        "Does a NULL in the list affect IN the same way?",
+        "How do I rewrite this test with NOT EXISTS?",
+        "Why is entry 706 worth following up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00254.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the subquery's list.** `SELECT UserID FROM AuthorizedUsers` returns jlee, mkim, NULL, and tnoor. The list holds a NULL.\n2. **Rewrite `NOT IN` as comparisons.** PostedBy NOT IN the list means PostedBy <> 'jlee' AND PostedBy <> 'mkim' AND PostedBy <> NULL AND PostedBy <> 'tnoor'.\n3. **Test the listed users.** Entries 701, 702, 704, and 705 each equal a listed value, so one comparison is false, and the whole test is false.\n4. **Test xpark.** Entry 703 differs from jlee, mkim, and tnoor, but xpark <> NULL is unknown. True and unknown together make the test unknown, so the row is dropped.\n5. **Test the entry with no user.** Entry 706's PostedBy is NULL, so every comparison is unknown, and the row is dropped.\n6. **Count.** No row's test is true: 0 rows.\n\nOn the exam, before working out a `NOT IN` result, check whether the subquery's list holds a NULL. If it does, the result is empty.",
+      "followups": [
+        "What would the query return if the NULL row were deleted?",
+        "How many rows would NOT EXISTS return here?",
+        "Can a NULL PostedBy ever pass a NOT IN test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00254.mcq-explain-choices": 1,
+    "MCQ-ISC-00254.mcq-concept": 1,
+    "MCQ-ISC-00254.mcq-steps": 1
+  }
+}

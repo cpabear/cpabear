@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00125",
+  "hash": "8218374dc1c2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The statement explains the change in cash, cash equivalents, and restricted cash together, so moving cash into the restricted account is not a cash flow, but paying the contractor out of it is.\n\n**$0.** This treats payments from restricted cash as outside the statement. Restricted cash is part of the statement's totals, so paying the contractor from it is a cash outflow like any other.\n\n**$150,000.** This is the answer. The payment left the combined total of cash, cash equivalents, and restricted cash, and it was spent to acquire a building, a long-term asset, so it is an investing outflow.\n\n**$200,000.** This reports the transfer into the restricted account as the outflow. Moving cash from the operating checking account to the restricted account leaves the statement's total unchanged, so the transfer is not reported in any section.\n\n**$350,000.** This counts both the transfer and the payment: $200,000 + $150,000. Only the payment to the contractor left cash, cash equivalents, and restricted cash.\n\nThe other $50,000 ($200,000 - $150,000) still sits in the restricted account at year-end and is part of the statement's ending total. Because Bear shows restricted cash on its own balance sheet line, it reconciles its balance sheet lines to that total and discloses the nature of the restriction.",
+      "followups": [
+        "How does Bear reconcile the balance sheet to the statement?",
+        "Would the construction loan proceeds be financing inflows?",
+        "What must Bear disclose about the restricted account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the statement's \"cash\" includes. The statement explains the change in one combined total: cash, cash equivalents, and restricted cash. A cash flow is cash crossing the boundary of that total, in or out. Moving cash between two accounts inside the boundary is not a cash flow, even when one of them is restricted and shown on its own balance sheet line.\n\nFollow Bear's two transactions:\n\n| Event | Unrestricted cash | Restricted cash | Statement's total | Reported? |\n|---|---:|---:|---:|---|\n| Transfer to the restricted account | (200,000) | 200,000 | No change | No |\n| Payment to the contractor | None | (150,000) | (150,000) | Investing outflow |\n\nThe transfer changes only where the cash sits. The payment takes $150,000 out of the total, and because it buys a long-term asset, the warehouse, it is classified as investing.\n\nWhen restricted cash is reported separately on the balance sheet, the entity reconciles the balance sheet lines to the statement's beginning and ending totals, and it discloses the nature of the restrictions. See [What the Statement Explains](/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains).",
+      "followups": [
+        "Is buying a 60-day Treasury bill a cash flow?",
+        "How is restricted cash shown on the balance sheet?",
+        "Why combine restricted cash with cash in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Define the total the statement explains.** Cash, cash equivalents, and restricted cash, together.\n2. **Test the transfer.** $200,000 moves from checking to the restricted account. Both are inside the total, so it does not change: not reported.\n3. **Test the payment.** $150,000 leaves the restricted account for the contractor. The total falls by $150,000, so it is a cash flow.\n4. **Classify the payment.** It pays for building a warehouse, a long-term asset: investing.\n5. **Answer.** The investing outflow is $150,000.\n\nOn the exam, draw a boundary around cash, cash equivalents, and restricted cash. Only cash that crosses it is a cash flow.",
+      "followups": [
+        "What if Bear had paid the contractor from checking instead?",
+        "How much restricted cash does Bear have at year-end?",
+        "Would a transfer out of restricted cash be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00125.mcq-explain-choices": 1,
+    "MCQ-FAR-00125.mcq-concept": 1,
+    "MCQ-FAR-00125.mcq-steps": 1
+  }
+}

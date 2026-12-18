@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01222",
+  "hash": "82ef9b6a24fb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A SOC 1® Type 2 report for a period overlapping Year 2.\" To reduce control risk, Grizzly's auditor needs a report on controls relevant to financial reporting that tests their operating effectiveness during the year it is auditing.\n\n**The SOC 2® Type 2 report on security and availability.** A SOC 2® report measures controls against the Trust Services Criteria for categories such as security and availability. It addresses operational and compliance concerns and is not designed to support a financial statement audit. It says nothing directly about whether Polar Ledger calculates revenue correctly.\n\n**A SOC 3® report on the platform.** A SOC 3® report is a short general-use report with the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries. It has no detailed description and no tests or results, and it addresses the same Trust Services Criteria as a SOC 2® report.\n\n**A SOC 1® Type 2 report for a period overlapping Year 2.** This is the answer. A SOC 1® report evaluates controls against control objectives relevant to user entities' internal control over financial reporting, such as the accuracy of automated calculations, and it supports a financial statement audit directly. The Type 2 version tests operating effectiveness throughout a period, which the auditor needs to reduce control risk.\n\n**A SOC 1® Type 1 report as of December 31, Year 2.** The right kind of report, but the wrong type. A Type 1 report addresses only the description and the suitability of design as of a date, with no procedures on operating effectiveness, so the auditor could use it to understand Polar's controls but not to reduce control risk.",
+      "followups": [
+        "Under which standard is a SOC 1® examination performed?",
+        "Who at Grizzly would use the SOC 2® report?",
+        "What must the auditor check about Grizzly's own CUECs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between SOC 1® and SOC 2® reports, and which one supports a financial statement audit.\n\nThe idea: both reports describe a service organization's system and give an opinion on its controls, but they answer different questions for different readers. A SOC 1® report asks whether controls relevant to customers' financial reporting work. A SOC 2® report asks whether controls over security, availability, and the other categories work.\n\nThe rule: a SOC 1® examination, performed under AT-C section 320 with AT-C sections 105 and 205 and the SOC 1® guide, evaluates controls against control objectives relevant to user entities' internal control over financial reporting. Its primary users are user auditors and user entity management, and it supports a financial statement audit directly. A SOC 2® examination evaluates controls against the Trust Services Criteria and the description criteria; it is used by customers, business partners, and regulators, and it is not designed to support a financial statement audit. Both are restricted use, and SOC 3® is the general-use alternative to SOC 2®.\n\nApplied here: Grizzly's auditor wants to rely on controls over automated revenue calculations, which affect Grizzly's financial statements. That calls for a SOC 1® report, and because reducing control risk requires evidence that the controls operated, a Type 2 report covering a period that overlaps Year 2.\n\nSee [SOC 1® and SOC 2® Compared](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared) for Kingfisher's two reports.",
+      "followups": [
+        "What criteria does a SOC 1® report use?",
+        "Can one provider issue both reports on the same system?",
+        "How would Grizzly's IT team use the SOC 2® report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01222.mcq-explain-choices": 1,
+    "MCQ-ISC-01222.mcq-concept": 1
+  }
+}

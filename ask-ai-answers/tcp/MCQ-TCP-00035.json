@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00035",
+  "hash": "b3d5e2f03e22",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,400. At Jordan's MAGI the $40,400 cap shrinks by $12,000, and Jordan deducts the lesser of the taxes paid and the reduced cap.\n\n**$10,000.** This jumps to the cap's floor, which was also the whole cap before 2025. The floor matters only when the phase-down would take the cap below $10,000. Jordan's MAGI is only $40,000 over the threshold, so the reduced cap is well above it.\n\n**$24,000.** This subtracts the $12,000 reduction from the $36,000 of taxes paid: $36,000 - $12,000 = $24,000. The phase-down reduces the cap, not the taxes. Jordan then deducts the lesser of the taxes paid and the reduced cap.\n\n**$28,400.** This is the answer. The reduction is 30% × ($545,000 - $505,000) = 30% × $40,000 = $12,000, so the cap is $40,400 - $12,000 = $28,400. Jordan paid $36,000, more than the cap, so the deduction is $28,400.\n\n**$36,000.** This compares the taxes paid with the full $40,400 cap. At Jordan's MAGI, the cap is reduced to $28,400.\n\nThe $18,000 of mortgage interest is there to distract. It is a separate itemized deduction and does not affect the SALT limit.",
+      "followups": [
+        "At what MAGI does the cap reach its $10,000 floor?",
+        "Could a pass-through entity tax help Jordan?",
+        "Does the 2/37 limit also cut Jordan's deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SALT cap as OBBBA reshaped it, including its phase-down at high incomes.\n\nThe idea: state and local taxes are deductible only up to a cap, and the cap itself shrinks for high earners, though never below a floor. The phase-down acts on the cap, not on the taxes paid.\n\nThe rule for 2026:\n\n- The cap is $40,400. It was $40,000 for 2025, rises 1% a year through 2029, and falls back to $10,000 in 2030 (half for married filing separately).\n- It is reduced by 30% of MAGI over $505,000 for 2026.\n- It never falls below $10,000 ($5,000 MFS).\n- The deduction is the lesser of the taxes paid and the cap as reduced.\n\n| Jordan | Amount |\n|---|---:|\n| 2026 cap | $40,400 |\n| Reduction: 30% × ($545,000 - $505,000) | (12,000) |\n| Reduced cap | $28,400 |\n| State income and property taxes paid | $36,000 |\n| SALT deduction, the lesser | $28,400 |\n\nThe other $36,000 - $28,400 = $7,600 of taxes is not deductible. See [Itemized Deductions](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions).",
+      "followups": [
+        "What happens to the SALT cap after 2029?",
+        "How does the cap work for married filing separately?",
+        "Are state and local taxes deductible for AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00035.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the 2026 cap.** $40,400.\n2. **Measure MAGI over the threshold.** $545,000 - $505,000 = $40,000.\n3. **Compute the reduction.** 30% × $40,000 = $12,000.\n4. **Reduce the cap and check the floor.** $40,400 - $12,000 = $28,400, above the $10,000 floor.\n5. **Compare with the taxes paid.** Jordan paid $36,000; the deduction is the lesser, $28,400.\n6. **Leave out the mortgage interest.** The $18,000 is a separate itemized deduction and does not enter the SALT computation.\n\nAnswer: $28,400.\n\nThe 30% reduction comes off the cap, never off the taxes paid. Reduce the cap first, then deduct the lesser.",
+      "followups": [
+        "What if Jordan had paid only $25,000 of taxes?",
+        "What if Jordan's MAGI were $650,000?",
+        "What limit applies to Jordan's mortgage interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00035.mcq-explain-choices": 1,
+    "MCQ-TCP-00035.mcq-concept": 1,
+    "MCQ-TCP-00035.mcq-steps": 1
+  }
+}

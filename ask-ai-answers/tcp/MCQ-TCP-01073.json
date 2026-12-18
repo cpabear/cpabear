@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01073",
+  "hash": "204e9c6a3bca",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $37,500. Under §721, a partner recognizes gain on a contribution only when his net liability relief exceeds the basis of what he contributes, and his share of partnership liabilities covers all of the partnership's debts, not just the one he brought.\n\n**$0; $37,500.** This is the answer. Bruin owes $400,000 + $150,000 = $550,000 afterward, and Alex's 25% share is $137,500. His net relief is $150,000 - $137,500 = $12,500, less than his $50,000 basis, so there is no gain. His outside basis is $50,000 - $150,000 + $137,500 = $37,500.\n\n**$0; $50,000.** No gain is right, but this ignores the liabilities in figuring basis. The mortgage Bruin assumes is a deemed distribution of cash that reduces basis, and the increase in his share of liabilities is a deemed contribution of cash that increases it. Netted, they lower his basis by $12,500.\n\n**$62,500; $0.** This counts only Alex's share of the mortgage he contributed: 25% × $150,000 = $37,500, for net relief of $112,500 and gain of $112,500 - $50,000 = $62,500. But Alex also picks up a share of Bruin's existing $400,000 of liabilities, which offsets his relief.\n\n**$100,000; $0.** This applies the corporate rule of §357(c): the whole $150,000 liability minus the $50,000 basis. A partner keeps a share of partnership debt, so only net relief is compared with basis.\n\n| Outside basis | Amount |\n|---|---|\n| Basis of land | $50,000 |\n| Less: mortgage assumed by Bruin | ($150,000) |\n| Plus: 25% of $550,000 of liabilities | $137,500 |\n| Outside basis | $37,500 |",
+      "followups": [
+        "What if Bruin had no other liabilities?",
+        "What is Bruin's basis in the land?",
+        "Would joining a corporation for 25% be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how liabilities work in a §721 contribution to a partnership, including one that already has debts.\n\nThe idea: contributing property to a partnership is tax-free, and unlike §351 there is no control test, so a newcomer can join for any share. Liabilities are the one source of gain. When the partnership takes over a partner's debt, he is treated as receiving cash; when he takes on a share of the partnership's debts, he is treated as contributing cash.\n\nThe rule, from the chapter:\n\n- **Gain** arises only if the partner's net liability relief exceeds the basis of everything he contributed.\n- **Outside basis** = basis of property and cash contributed - liabilities the partnership assumes + the partner's share of partnership liabilities.\n- **Inside basis** is a carryover of the partner's basis.\n\nApplied to Alex: Bruin assumes his $150,000 mortgage, and afterward he holds 25% of all $550,000 of Bruin's liabilities, or $137,500. His net relief is only $12,500, under his $50,000 basis in the land, so he recognizes nothing. His outside basis is $50,000 - $150,000 + $137,500 = $37,500, and Bruin takes a $50,000 basis in the land. The partnership's existing debts are what keep his relief small.\n\nSee [Partnership (§721)](/tcp/entity-tax-planning/formation-and-liquidation#partnership-721).",
+      "followups": [
+        "How are partnership liabilities shared among the partners?",
+        "What if Alex's net relief exceeded his basis?",
+        "Why does a partnership have no control requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total liabilities afterward.** $400,000 existing + $150,000 mortgage = $550,000.\n2. **Alex's share.** 25% × $550,000 = $137,500.\n3. **Net liability relief.** $150,000 relieved - $137,500 picked up = $12,500.\n4. **Test for gain.** $12,500 is less than his $50,000 basis, so gain is $0.\n5. **Outside basis.** $50,000 - $150,000 + $137,500 = $37,500.\n\nThe answer is $0; $37,500. On the exam, figure a new partner's share of all partnership liabilities after the contribution, not just the debt he brings.",
+      "followups": [
+        "What if Bruin had only $100,000 of liabilities?",
+        "How would contributing cash too change the gain test?",
+        "What is Bruin's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01073.mcq-explain-choices": 1,
+    "MCQ-TCP-01073.mcq-concept": 1,
+    "MCQ-TCP-01073.mcq-steps": 1
+  }
+}

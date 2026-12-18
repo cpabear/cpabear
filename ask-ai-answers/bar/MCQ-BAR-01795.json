@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01795",
+  "hash": "bb2f73012939",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $480,000; $22,000. The same purchase is an expenditure in the General Fund and a depreciable capital asset in the government-wide statements.\n\n**$0; $22,000.** This capitalizes the truck in the General Fund. A governmental fund focuses on current financial resources, so cash spent on a capital asset is a capital outlay expenditure. The fund reports no capital assets and no depreciation.\n\n**$480,000; $22,000.** The General Fund reports the full $480,000 as an expenditure. Government-wide, the truck is depreciated straight-line: ($480,000 - $40,000) ÷ 10 = $44,000 a year. It was in service from July 1 to December 31, six months, so Year 2 depreciation is $44,000 × 6/12 = $22,000.\n\n**$480,000; $24,000.** This gets the General Fund right but ignores the $40,000 salvage value: $480,000 ÷ 10 × 6/12 = $24,000. Straight-line depreciation spreads cost less salvage value over the useful life.\n\n**$480,000; $44,000.** This also gets the General Fund right but records a full year of depreciation. Bear records depreciation for the months an asset is in service, and the truck served only half of Year 2.\n\n| | General Fund | Government-wide |\n|---|---|---|\n| Purchase | Expenditure, $480,000 | Machinery and equipment, $480,000 |\n| Year 2 depreciation | None | $22,000, public safety |\n\nThe capitalization threshold only confirms that the truck is capitalized government-wide. It has no effect on the General Fund, which reports every purchase as an expenditure.",
+      "followups": [
+        "Which function is charged with the truck's depreciation?",
+        "How would Year 3 depreciation on the truck differ?",
+        "What if an enterprise fund had bought the truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one capital asset purchase is reported in two sets of statements, and how depreciation is computed in the year an asset is placed in service.\n\nThe idea: governmental funds and the government-wide statements answer different questions. The General Fund shows how current financial resources were spent, so a truck is simply money out the door. The government-wide statements show economic resources, so the truck is an asset that wears out over time.\n\nThe rules:\n\n- **General Fund:** a capital asset purchase is a capital outlay expenditure. No asset and no depreciation.\n- **Government-wide:** the asset is capitalized and depreciated by a systematic and rational method, usually straight-line: (cost - salvage value) ÷ useful life. Depreciation is charged to the function that uses the asset.\n\nApplied to Bear City: the General Fund reports a $480,000 expenditure. Government-wide, annual depreciation is ($480,000 - $40,000) ÷ 10 = $44,000. Bear depreciates by the month, and the truck was in service from July 1, so Year 2 gets $44,000 × 6/12 = $22,000, charged to public safety.\n\nThe chapter's fire truck example is in [Depreciation](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#depreciation).",
+      "followups": [
+        "How does the truck enter the government-wide statements?",
+        "What is unallocated depreciation?",
+        "Can a government use a method other than straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01795.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General Fund.** A governmental fund reports the purchase as a capital outlay expenditure: $480,000.\n2. **Depreciable base.** Cost less salvage value: $480,000 - $40,000 = $440,000.\n3. **Annual depreciation.** $440,000 ÷ 10 years = $44,000.\n4. **Months in service in Year 2.** July 1 to December 31 is 6 months.\n5. **Year 2 depreciation.** $44,000 × 6/12 = $22,000, reported government-wide in the public safety function.\n\nThe answer is $480,000; $22,000. On the exam, answer each part of a two-part question in its own set of statements before you look at the choices.",
+      "followups": [
+        "What would Year 3 depreciation be?",
+        "What is the truck's carrying amount at year-end?",
+        "How is a later change in the truck's life handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01795.mcq-explain-choices": 1,
+    "MCQ-BAR-01795.mcq-concept": 1,
+    "MCQ-BAR-01795.mcq-steps": 1
+  }
+}

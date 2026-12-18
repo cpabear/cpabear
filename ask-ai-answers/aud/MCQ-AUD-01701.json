@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01701",
+  "hash": "c13136aad83d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform more of the audit itself, such as the work at a large subsidiary. When the engagement partner concludes that the firm's participation is not sufficient for it to serve as lead auditor, the firm must take on more of the work before it can serve in that role.\n\n**Make reference to the other firms' audits.** Dividing responsibility changes how the report describes the other firms' work, but it does not add to the portion Honeycomb itself audits. The sufficiency determination weighs Honeycomb's own portion, including its risks, against the portions other auditors audit, so reference leaves the shortfall in place.\n\n**Obtain the audit committee's written approval.** When other firms perform significant parts of the audit, Honeycomb tells the audit committee the basis for concluding that it can serve as lead auditor. That communication explains the conclusion; it does not replace it. Approval does not make an insufficient share sufficient.\n\n**Disclose the portion the other firms perform.** Disclosure describes the shortfall without fixing it. Honeycomb must actually do enough of the work to take responsibility for the opinion.\n\n**Perform more of the audit itself.** This is right. Taking over the audit procedures at one of the large subsidiaries, which carry the significant risks, increases both the size and the importance of Honeycomb's portion and can give it a share that supports serving as lead auditor.\n\nHoneycomb's eight years as Polar's auditor do not bear on whether its participation in this year's audit is sufficient.",
+      "followups": [
+        "What factors decide whether a firm's participation is sufficient?",
+        "Which PCAOB standard governs supervising other auditors without reference?",
+        "Could Honeycomb divide responsibility and still be lead auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the PCAOB's requirement that a firm determine whether its participation in an issuer audit is sufficient for it to serve as lead auditor.\n\nThe idea: the firm that signs the report takes responsibility for the opinion. It cannot do that credibly if other firms audit nearly everything that matters. So before relying on other firms, the engagement partner asks whether the partner's own firm is doing enough of the work to be the lead auditor at all.\n\nThe rule, under AS 2101: the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such. The partner weighs the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion, against the portions other auditors audit. If the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for concluding that it can serve as lead auditor.\n\nApplied to Polar: the subsidiaries hold 80% of the assets and the significant risks, and Honeycomb planned to audit only the small headquarters and the consolidation. The partner found that share insufficient. Honeycomb's fix is to perform more of the audit itself, for example the procedures at one of the large subsidiaries, until its portion is important enough to support the lead auditor role.\n\nSee [Serving as Lead Auditor](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#serving-as-lead-auditor).",
+      "followups": [
+        "What must Honeycomb tell the audit committee about its role?",
+        "How does the nonissuer approach to group audits compare?",
+        "What does the lead auditor's report say when dividing responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01701.mcq-explain-choices": 1,
+    "MCQ-AUD-01701.mcq-concept": 1
+  }
+}

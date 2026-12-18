@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01265",
+  "hash": "7a82f77035d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes, because the results are material in the aggregate and subjective.\" A valuation for an attest client impairs independence when its results, individually or in the aggregate, are material and the service involves a significant degree of subjectivity.\n\n**No, because none of the three valuations is material on its own.** Each value is below the $600,000 materiality: $300,000, $450,000, and $250,000. But the interpretation looks at the results individually or in the aggregate. Together they total $1,000,000, which is material. Splitting a service into pieces does not avoid the test.\n\n**No, because Bear's CFO will oversee the work and accept responsibility.** Meeting the general requirements for nonattest services is necessary for any nonattest service, but it is not enough for this one. When a valuation is both material and significantly subjective, independence is impaired, and management's oversight does not cure it.\n\n**Yes, because the results are material in the aggregate and subjective.** This is the answer. Valuing intangible assets acquired in a business combination involves a significant degree of subjectivity, and the aggregate result of $1,000,000 exceeds materiality. Both tests are met, so independence is impaired.\n\n**Yes, because any valuation for an audit client impairs independence.** This overstates the rule. A valuation whose results are immaterial does not impair independence, and neither does an actuarial valuation of pension liabilities, which ordinarily lacks significant subjectivity, as long as the general requirements are met.\n\n| Test | Facts | Met? |\n|---|---|---|\n| Material, individually or in the aggregate | $1,000,000 against $600,000 | Yes |\n| Significant degree of subjectivity | Business combination valuation | Yes |",
+      "followups": [
+        "Could the firm value only the noncompete agreement?",
+        "Why is an actuarial pension valuation usually allowed?",
+        "Which threat does valuing a client's asset create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the interpretation on appraisal, valuation, and actuarial services.\n\nThe idea: when the firm values an asset for an audit client, the audit team later has to audit that very number. That self-review threat becomes too great when the number matters to the financial statements and depends heavily on judgment.\n\nThe rule: independence is impaired if the firm performs an appraisal, valuation, or actuarial service for an attest client when both:\n\n1. the results, **individually or in the aggregate**, would be material to the financial statements; and\n2. the service involves a **significant degree of subjectivity**.\n\nValuations for a business combination, such as the fair values of acquired intangible assets, generally involve significant subjectivity. An actuarial valuation of pension liabilities ordinarily does not, because established methods applied to the plan's data give consistent results. A service that fails either test may be performed if the general requirements for nonattest services are met.\n\nApplied to Bear: the three intangibles are business combination valuations, so they are subjective. Each is below the $600,000 materiality, but the test includes the aggregate: $300,000 + $450,000 + $250,000 = $1,000,000, which is material. Both tests are met, so the firm's independence would be impaired, and the CFO's oversight does not change that.\n\nThe two tests and the Honey Entertainment example are in [Appraisal, Valuation, and Actuarial Services](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#appraisal-valuation-and-actuarial-services).",
+      "followups": [
+        "Would valuing only the trade name be allowed?",
+        "Can the firm value Bear's pension liability?",
+        "How is auditing an outside appraiser's value different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01265.mcq-explain-choices": 1,
+    "MCQ-AUD-01265.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01038",
+  "hash": "a43df039c39c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $155,000. The auditor accumulates every misstatement it identifies except those that are clearly trivial, whether or not management corrects it. Only the $9,000 duplicate invoice falls below the $12,000 threshold, so the total is $30,000 + $55,000 + $70,000 = $155,000.\n\n**$0.** This uses materiality as the cutoff: no item reaches $250,000, so nothing would be accumulated. The cutoff for accumulating is clearly trivial, a much lower bar than not material. A misstatement that is not clearly trivial is accumulated and evaluated even if it looks immaterial on its own.\n\n**$125,000.** This leaves out the $30,000 interest accrual because management corrected it: $55,000 + $70,000 = $125,000. The auditor keeps a record of corrected and uncorrected misstatements alike, because a pattern of corrected ones can reveal a control deficiency. The $125,000 is the uncorrected part, which the auditor later evaluates against materiality, but it is not the total accumulated.\n\n**$155,000.** This is the answer: the three misstatements above the $12,000 threshold, corrected or not.\n\n**$164,000.** This adds the $9,000 duplicate invoice: $155,000 + $9,000. At $9,000 it is below the $12,000 clearly trivial threshold, so it is not accumulated, even though it was not corrected.",
+      "followups": [
+        "How do firms usually set the clearly trivial threshold?",
+        "Why keep a record of corrected misstatements at all?",
+        "What if the accumulated total neared $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which misstatements the auditor accumulates during the audit.\n\nThe idea is to keep a complete running list. Small errors that look harmless one at a time can add up, and errors management fixes can still say something about its controls. So the auditor accumulates every misstatement it identifies except those that are **clearly trivial**: amounts so small that they would be inconsequential, individually or in the aggregate, judged by size, nature, or circumstances. Firms commonly set that threshold at a small percentage of materiality, often 5% or less.\n\nTwo points decide this question:\n\n- **Clearly trivial is not the same as immaterial.** It is a much lower bar. A misstatement above the clearly trivial threshold is accumulated even if it is far below materiality.\n- **Corrections do not remove an item from the record.** The auditor asks management to correct all accumulated misstatements, then keeps both the corrected and the uncorrected ones. A pattern of corrected misstatements can reveal a control deficiency, a material one the controls would not have caught indicates a material weakness, and the nature and number of misstatements may show that the audit plan needs revising.\n\nFor Polar, the threshold is $12,000. The $9,000 duplicate invoice is below it and drops out. The interest accrual ($30,000), the inventory pricing errors ($55,000), and the depreciation error ($70,000) are all above it, and management's correction of the accrual does not matter. The total accumulated is $155,000. Only the uncorrected $125,000 is then evaluated for its effect on the statements. See [Accumulating Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#accumulating-misstatements).",
+      "followups": [
+        "Can a misstatement be clearly trivial because of its size alone?",
+        "What makes a corrected misstatement an indicator of a material weakness?",
+        "When would the auditor ask management to examine an area?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01038.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the right cutoff.** Accumulation uses the clearly trivial threshold, $12,000, not materiality of $250,000.\n2. **Screen each misstatement against $12,000.**\n   - Duplicate vendor invoice, $9,000: below the threshold, so it is not accumulated.\n   - Omitted interest accrual, $30,000: above it, accumulated.\n   - Inventory pricing errors, $55,000: above it, accumulated.\n   - Depreciation formula error, $70,000: above it, accumulated.\n3. **Ignore the status column for now.** Management corrected the interest accrual, but the auditor accumulates corrected and uncorrected misstatements alike.\n4. **Add the accumulated items.** $30,000 + $55,000 + $70,000 = $155,000.\n5. **Know the next step.** Of that total, the uncorrected items, $55,000 + $70,000 = $125,000, are the ones evaluated against materiality.\n\nThe auditor accumulates $155,000.\n\nOn the exam, read whether the question asks what is accumulated or what is evaluated. Corrected items count in the first and drop out of the second.",
+      "followups": [
+        "Why is the $9,000 left out even though it is uncorrected?",
+        "Is $125,000 compared with materiality individually or in the aggregate?",
+        "What could a pattern of corrected misstatements reveal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01038.mcq-explain-choices": 1,
+    "MCQ-AUD-01038.mcq-concept": 1,
+    "MCQ-AUD-01038.mcq-steps": 1
+  }
+}

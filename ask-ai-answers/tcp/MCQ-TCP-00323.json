@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00323",
+  "hash": "eb1ef1908398",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $733,600. Defer the $20,000 of inventory profit on goods still in Cub Supply's inventory, leave the rent alone, exclude the Cub Supply dividend, and add the Polar dividend to reach adjusted CTI of $860,000. Then subtract the $61,400 charitable deduction and the $65,000 DRD.\n\n**$673,000.** This defers Bear Co.'s whole $80,000 profit, which makes adjusted CTI $780,000 - $80,000 + $100,000 = $800,000, the charitable deduction $70,000 - $8,000 = $62,000, and CTI $800,000 - $62,000 - $65,000 = $673,000. Only the 25% of the goods still in Cub Supply's inventory carries deferred profit, 25% × $80,000 = $20,000.\n\n**$693,200.** This also removes Kodiak Realty's $40,000 of rent income while keeping Cub Supply's deduction. Adjusted CTI becomes $820,000, the charitable deduction $70,000 - $8,200 = $61,800, and CTI $820,000 - $61,800 - $65,000 = $693,200. Intercompany rent cancels out by itself, so neither side is removed.\n\n**$725,000.** This deducts all $70,000 of contributions: $860,000 - $70,000 - $65,000. A corporation deducts only the amount above a floor of 1% of adjusted CTI, here 1% × $860,000 = $8,600, so the deduction is $61,400.\n\n**$733,600.** This is the answer. Adjusted CTI: $780,000 - $20,000 + $100,000 = $860,000. Charitable deduction: $70,000 - $8,600 = $61,400, under the 10% cap of $86,000. CTI before the DRD: $860,000 - $61,400 = $798,600. DRD: 65% × $100,000 = $65,000, well under the limit of 65% × $798,600. CTI: $798,600 - $65,000 = $733,600.\n\nThe $50,000 dividend from Cub Supply is excluded entirely, so it affects neither adjusted CTI nor the DRD.",
+      "followups": [
+        "What if the contributions had been $100,000?",
+        "Why is the Cub Supply dividend left out of adjusted CTI?",
+        "What would the group's tax be at 21%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the consolidated computation: intercompany adjustments first, then the consolidated items, each computed on group totals.\n\nIn plain English, the group first fixes the members' combined ordinary income so that it reflects only dealings with outsiders. Then it adds items that are measured for the group as a whole, such as dividends from outside corporations, and applies the charitable floor and cap and the DRD to the group's totals.\n\n| Step | Amount |\n|---|---:|\n| Members' ordinary income | $780,000 |\n| Defer profit on goods still held: 25% × $80,000 | (20,000) |\n| Intercompany rent: income and deduction offset | 0 |\n| Dividend from Polar (the Cub Supply dividend is excluded) | 100,000 |\n| Adjusted CTI | $860,000 |\n| Charitable deduction: $70,000 - 1% × $860,000 floor | (61,400) |\n| CTI before the DRD | $798,600 |\n| DRD: 65% × $100,000 | (65,000) |\n| CTI | $733,600 |\n\nThree rules from the chapter carry the answer. For inventory, only the profit on goods still inside the group is deferred. Intercompany rent cancels out by itself, so removing only one side is a common error. And the charitable deduction is limited to the contributions above a floor of 1% of adjusted CTI, up to a cap of 10%, here $86,000. The DRD's taxable income limit, 65% × $798,600, is far above $65,000, so it does not apply. See [2026: The Consolidation Worksheet](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
+      "followups": [
+        "What happens to contributions below the 1% floor?",
+        "When would the DRD limit bind for this group?",
+        "Where would a CNOL deduction fit in the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00323.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with ordinary income.** $780,000.\n2. **Defer inventory profit on goods still held.** 25% × $80,000 = $20,000: $780,000 - $20,000 = $760,000.\n3. **Leave the rent alone.** Kodiak Realty's income and Cub Supply's deduction offset: no adjustment.\n4. **Handle the dividends.** Exclude Cub Supply's $50,000. Add Polar's $100,000: adjusted CTI = $860,000.\n5. **Compute the charitable deduction.** Floor: 1% × $860,000 = $8,600. Cap: 10% × $860,000 = $86,000. Deduction: $70,000 - $8,600 = $61,400, under the cap.\n6. **Compute CTI before the DRD.** $860,000 - $61,400 = $798,600.\n7. **Compute the DRD.** Polar is 25% owned: 65% × $100,000 = $65,000. The limit, 65% × $798,600 = $519,090, does not bind.\n8. **Compute CTI.** $798,600 - $65,000 = $733,600.\n\nAnswer: $733,600.\n\nMeasure the charitable floor on adjusted CTI after the intercompany adjustments. A mistake in the inventory or rent step moves the floor too, which is why those wrong choices are not round differences from the answer.",
+      "followups": [
+        "What if Polar were 15% owned?",
+        "What if all the goods were still in inventory?",
+        "What if Cub Supply had capitalized the rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00323.mcq-explain-choices": 1,
+    "MCQ-TCP-00323.mcq-concept": 1,
+    "MCQ-TCP-00323.mcq-steps": 1
+  }
+}

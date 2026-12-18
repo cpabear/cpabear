@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00541",
+  "hash": "4ed71bd46fd3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $123,000. Panda bought identical Polar shares 20 days after selling at a loss, so the wash sale rule disallows the $120,000 - $75,000 = $45,000 loss. The $50,000 land gain stands alone, and the disallowed loss is added to the new shares' cost: $78,000 + $45,000 = $123,000.\n\n**$5,000; $78,000.** This deducts the $45,000 loss against the land gain, $50,000 - $45,000 = $5,000, and leaves the new shares at cost. The repurchase came within 30 days after the sale, so §1091 disallows the loss.\n\n**$50,000; $78,000.** This disallows the loss correctly but leaves the new shares at their $78,000 cost. A loss disallowed by the wash sale rule is added to the basis of the replacement shares, so it is deferred, not lost.\n\n**$50,000; $120,000.** This carries the old shares' $120,000 basis over to the new ones. The new basis is the $78,000 actually paid plus the $45,000 disallowed loss. It is $3,000 above the old basis because Panda paid $3,000 more to buy back than it received on the sale.\n\n**$50,000; $123,000.** This is the answer. Panda will recover the $45,000 loss when it sells the replacement shares. To use the loss against the land gain in 2026, it needed to wait more than 30 days to buy Polar stock again, or buy stock that is not substantially identical.",
+      "followups": [
+        "Why add the disallowed loss to the new shares' basis?",
+        "How does the wash sale rule treat a gain?",
+        "When does Panda finally recover the $45,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wash sale rule on a loss: what it disallows, and where the loss goes.\n\nIn plain English, a corporation cannot sell stock at a loss, buy it right back, and claim the loss while keeping the same investment. The loss is not gone, though. It is folded into the basis of the new shares and comes back when those shares are sold.\n\nThe rule (§1091): if stock or securities are sold at a loss and substantially identical stock or securities are acquired within 30 days before or after the sale, the loss is disallowed and added to the basis of the new shares.\n\n| Panda's Polar shares | Amount |\n|---|---:|\n| Basis of shares sold | $120,000 |\n| Amount realized | 75,000 |\n| Loss, disallowed by §1091 | 45,000 |\n| Cost of replacement shares | 78,000 |\n| Basis of replacement shares ($78,000 + $45,000) | $123,000 |\n\nWith the loss disallowed, Panda's net capital gain is the $50,000 land gain alone, taxed at 21%. The rule runs only one way: a gain followed by a quick repurchase is recognized in full. To harvest a loss and stay invested, a corporation must wait more than 30 days or buy something not substantially identical. See [Harvesting Gains Without Giving Up the Investment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment).",
+      "followups": [
+        "Does buying shares before the sale also trigger the rule?",
+        "Would buying a different company's stock avoid the rule?",
+        "Would the loss be allowed if Panda had no land gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00541.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the result of the Polar sale.** $75,000 - $120,000 = a $45,000 loss.\n2. **Test for a wash sale.** Panda bought 2,000 identical shares on December 10, 20 days after the November 20 sale. That is within 30 days, so the loss is disallowed.\n3. **Find the net capital gain.** With no deductible loss, it is the $50,000 land gain alone.\n4. **Compute the basis of the new shares.** Cost $78,000 + disallowed loss $45,000 = $123,000.\n5. **Answer in the order asked.** Net capital gain first, then basis: $50,000; $123,000.\n\nCount the days from the sale to the repurchase, in either direction. The window runs 30 days before and 30 days after the sale.",
+      "followups": [
+        "What tax does Panda pay on the $50,000 gain?",
+        "What if Panda later sells the new shares for $130,000?",
+        "What if the repurchase came on December 22?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00541.mcq-explain-choices": 1,
+    "MCQ-TCP-00541.mcq-concept": 1,
+    "MCQ-TCP-00541.mcq-steps": 1
+  }
+}

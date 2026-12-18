@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01067",
+  "hash": "6db7e24bb0c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $2,000,000. The donor's gift is restricted net position in two parts: the earnings it allows the city to spend on cemetery maintenance are expendable, and the principal it requires the city to keep intact is nonexpendable.\n\n**$0; $2,000,000.** This leaves out the $150,000 of unspent earnings. The donor restricted them to cemetery maintenance, so they are restricted net position, expendable for that purpose.\n\n**$0; $2,150,000.** This treats the unspent earnings as nonexpendable because they sit in a permanent fund: $2,000,000 + $150,000 = $2,150,000. Only the principal that must be kept intact is nonexpendable. The earnings can be spent, just only on maintenance.\n\n**$150,000; $2,000,000.** This is the answer. Restricted net position totals $2,150,000: $150,000 expendable and $2,000,000 nonexpendable.\n\n**$650,000; $2,000,000.** This adds the council's library endowment to expendable restricted net position: $150,000 + $500,000 = $650,000. The council designated those general resources and can reverse the designation by resolution. A constraint the government's own governing body can remove is not a restriction, and board designations are never shown as restricted, so the $500,000 is unrestricted net position. Calling it an endowment does not change that.",
+      "followups": [
+        "What if the donor allowed earnings to be spent on anything?",
+        "Why can't the council's library endowment be restricted?",
+        "Are expendable and nonexpendable shown as separate lines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how restricted net position is split when a permanent fund or permanent endowment is involved.\n\nThe idea: some restricted resources can be used up for their purpose, and some can never be spent at all. A donor who gives a cemetery endowment usually wants the gift itself preserved forever, with only its earnings going to upkeep. The statement of net position shows that difference.\n\nThe rule: when a permanent fund or permanent endowment is involved, restricted net position is shown in two parts, **expendable** and **nonexpendable**. And only external parties or enabling legislation can restrict net position; a designation by the government's own board is never shown as restricted.\n\n| Resource | Constraint | Component |\n|---|---|---|\n| Principal, $2,000,000 | Donor: keep intact | Restricted, nonexpendable |\n| Unspent earnings, $150,000 | Donor: spend on cemetery maintenance | Restricted, expendable |\n| Library endowment, $500,000 | Council designation, reversible by resolution | Unrestricted |\n\nSo the city reports $150,000 of expendable and $2,000,000 of nonexpendable restricted net position. The library money looks like an endowment, but the only party constraining it is the council, which can undo its own designation. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "followups": [
+        "What happens to restricted net position when the earnings are spent?",
+        "Is the permanent fund principal nonspendable fund balance too?",
+        "What if a state law, not the council, created the library fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the external restrictions.** The donor is an external party, so the cemetery gift is restricted. The council's library designation is not, since the council can reverse it.\n2. **Split the donor's gift.** The $2,000,000 principal must be kept intact, so it is nonexpendable. The $150,000 of unspent earnings may be spent on maintenance, so it is expendable.\n3. **Set aside the library money.** The $500,000 is unrestricted net position.\n4. **Answer in the order asked.** The question asks for expendable, then nonexpendable: $150,000; $2,000,000.\n\nTotal restricted net position is $150,000 + $2,000,000 = $2,150,000.\n\nOn two-part questions, write each amount next to its label before looking at the choices. Here two wrong choices differ only in where the $150,000 lands.",
+      "followups": [
+        "What if the earnings had all been spent by year-end?",
+        "Does the $2,000,000 principal ever leave restricted net position?",
+        "How would a donor-restricted library gift change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01067.mcq-explain-choices": 1,
+    "MCQ-BAR-01067.mcq-concept": 1,
+    "MCQ-BAR-01067.mcq-steps": 1
+  }
+}

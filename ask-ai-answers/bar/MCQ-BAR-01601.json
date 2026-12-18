@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01601",
+  "hash": "7e2f55516c8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01601.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $2,000 gain. When an available-for-sale debt security is hedged in a fair value hedge, the change in its fair value from the hedged risk goes to earnings with the swap's change, and the rest stays in OCI.\n\n**$0.** This assumes the hedge offsets perfectly. Each side is recorded at its own amount: the bonds' $75,000 hedged gain and the swap's $73,000 loss. Their $2,000 difference reaches earnings.\n\n**$2,000 gain.** This is right. $75,000 - $73,000 = $2,000. The $15,000 from the narrowing credit spread is not the hedged risk, so it follows the usual available-for-sale rule and goes to OCI.\n\n**$17,000 gain.** This puts the bonds' whole $90,000 increase in earnings: $90,000 - $73,000. The hedge rule covers only the hedged risk, the benchmark rate. The credit-related $15,000 stays in OCI.\n\n**$73,000 loss.** This applies the usual available-for-sale rule to the whole $90,000, leaving it in OCI, and reports only the swap's loss in earnings. Because the bonds are the hedged item, the $75,000 caused by the benchmark rate moves to earnings to offset the swap.\n\n```journal\nDec 31, Year 1\nDr. Available-for-Sale Debt Securities[a] 90,000\nCr. Gain on Hedged Investment[g] 75,000\nCr. Other Comprehensive Income[oci] 15,000\n```\n\n```journal\nDec 31, Year 1\nDr. Loss on Interest Rate Swap[lo] 73,000\nCr. Interest Rate Swap[l] 73,000\n```\n\n| Part | Earnings | OCI |\n|---|---:|---:|\n| Bonds, benchmark rate | $75,000 gain | |\n| Bonds, credit spread | | $15,000 gain |\n| Swap | $73,000 loss | |\n| Total | $2,000 gain | $15,000 gain |",
+      "followups": [
+        "At what amount are the bonds carried at year-end?",
+        "Why does a pay-fixed swap lose value when rates fall?",
+        "Where is the net $2,000 presented in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01601.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when two rules meet: the available-for-sale rule and fair value hedge accounting. Normally, unrealized gains and losses on available-for-sale debt securities go to OCI. In a fair value hedge, the hedged item's change in fair value from the hedged risk goes to earnings, where it offsets the derivative.\n\nThe hedge rule wins for the hedged risk, and the usual rule covers the rest:\n\n- The part of the bonds' change in fair value caused by the hedged risk, here the benchmark interest rate, goes to earnings, in the same line as the swap's gain or loss.\n- Any other change, such as one from the issuer's credit spread, stays in OCI.\n- The bonds are carried at fair value either way.\n\nGrizzly's bonds pay a fixed rate, so they gain value when market rates fall. Its pay-fixed, receive-variable swap loses value when rates fall, which is the offset. In Year 1, the bonds rose $90,000: $75,000 from the benchmark rate and $15,000 from the credit spread. The swap became a $73,000 liability. Earnings get the $75,000 hedged gain and the $73,000 loss, a net $2,000 gain, presented with the interest income on the bonds. OCI gets the $15,000, and the bonds are carried $90,000 higher than at the start of the year.\n\nSee [Hedging an Available-for-Sale Debt Security](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-an-available-for-sale-debt-security).",
+      "followups": [
+        "What if the credit spread had widened instead?",
+        "Why use a pay-fixed swap to hedge fixed-rate bonds?",
+        "How does this differ from hedging fixed-rate debt payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01601.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the bonds' change.** $90,000 in total: $75,000 from the benchmark rate (hedged) and $15,000 from the credit spread (not hedged).\n2. **Send the hedged part to earnings.** A $75,000 gain.\n3. **Record the swap.** From zero to a $73,000 liability: a $73,000 loss in earnings.\n4. **Net the earnings effects.** $75,000 - $73,000 = $2,000 gain.\n5. **Send the rest to OCI.** The $15,000 credit-related gain stays in OCI under the usual available-for-sale rule.\n\nThe answer is a $2,000 gain. On the exam, split every change in a hedged available-for-sale security into the hedged risk and everything else before you place it.",
+      "followups": [
+        "How much goes to OCI for Year 1?",
+        "What if the swap had lost exactly $75,000?",
+        "Where is the interest income on the bonds presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01601.mcq-explain-choices": 1,
+    "MCQ-BAR-01601.mcq-concept": 1,
+    "MCQ-BAR-01601.mcq-steps": 1
+  }
+}

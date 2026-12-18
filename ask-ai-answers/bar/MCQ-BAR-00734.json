@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00734",
+  "hash": "c59a57f9108e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00734.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Finance lease; operating lease.\" Panda and Kodiak apply the same criteria, but each discounts the payments at its own rate, and here the two rates land on opposite sides of the 90% line.\n\n**Finance lease; operating lease.** This is the answer. Panda cannot readily determine the 8% implicit rate, so it uses its 6% incremental borrowing rate: $110,000 × 4.212364 = $463,360, or 93% of the $500,000 fair value. That is substantially all, so Panda has a finance lease. Kodiak, as lessor, uses the 8% implicit rate: $110,000 × 3.992710 = $439,198, or 88%. The lease term is 5 of 10 years, 50% of the economic life, and no other sales-type criterion is met, so the lease is not sales-type. With no residual value guarantee, the direct financing test also gives 88%, so Kodiak has an operating lease.\n\n**Finance lease; direct financing lease.** This gets Panda right but stops Kodiak one step short. The direct financing test differs from the sales-type test only in counting a residual guaranteed by a third party unrelated to the lessor. No one guarantees a residual here, so the test uses the same $439,198, 88% of fair value. Probable collection is the test's second condition, but both must be met.\n\n**Finance lease; sales-type lease.** This assumes the lessor's classification mirrors the lessee's. It usually does, because both apply the same five criteria, but each runs the present value test at its own rate. At Kodiak's 8%, the payments are only 88% of fair value.\n\n**Operating lease; operating lease.** This has Panda discount at the 8% implicit rate too. A lessee uses the implicit rate only when it is readily determinable; otherwise it uses its incremental borrowing rate. Panda's lower 6% rate gives a higher present value, 93% of fair value.",
+      "followups": [
+        "What if an unrelated insurer guaranteed a residual value?",
+        "Which rate would Panda use if it knew the 8%?",
+        "How does Kodiak account for an operating lease each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00734.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests why a lessee and a lessor can classify the same lease differently.\n\nThe idea: both parties ask the same question, whether the lessee has in effect bought the asset, and both use the same five criteria. But the present value criterion depends on a discount rate, and the two parties may not use the same one. A lower rate gives a higher present value, so a lessee that discounts at a low rate can find the payments are substantially all of fair value when the lessor, at a higher rate, does not.\n\nThe rule:\n\n- The **lessee** discounts at the rate implicit in the lease if it is readily determinable, and otherwise at its incremental borrowing rate. Its two outcomes are finance or operating.\n- The **lessor** discounts at the rate implicit in the lease. If no sales-type criterion is met, it tries the direct financing test, which adds any residual guaranteed by an unrelated third party; failing that, the lease is operating.\n\n| | Panda (lessee) | Kodiak (lessor) |\n|---|---|---|\n| Rate | 6% incremental borrowing rate | 8% implicit rate |\n| Present value of payments | $463,360 | $439,198 |\n| Share of $500,000 fair value | 93% | 88% |\n| Lease term, 5 of 10 years | 50%, not a major part | 50%, not a major part |\n| Classification | Finance | Operating |\n\nKodiak has no third-party guarantee to lift its 88%, so the direct financing test fails as well. That is why the answer is finance lease for Panda and operating lease for Kodiak. See [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
+      "followups": [
+        "Why does a lower discount rate raise the present value?",
+        "Can a finance lease to the lessee be direct financing?",
+        "What else could make the two classifications differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00734.mcq-explain-choices": 2,
+    "MCQ-BAR-00734.mcq-concept": 2,
+    "MCQ-BAR-00734.mcq-remember": 2
+  }
+}

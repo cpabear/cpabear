@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00655",
+  "hash": "5f9203b9181c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00655.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its labor and material costs are incurred mainly in Germany.\" Local costs are the one fact that marks Sun Bear as a self-contained German business. The other three tie it to Bear Co. and the dollar.\n\n**Sales prices move with short-term exchange rate changes.** Prices that respond to short-term rate changes are set by worldwide markets, and that points to the parent's currency. A local functional currency goes with prices set by local competition and government regulation, which do not move each time the exchange rate does.\n\n**Buys most of its components from Bear Co.** This is the expenses indicator pointing the other way: costs that are mainly components obtained from the parent's country point to the dollar. These purchases are also intercompany transactions, and heavy dealings with the parent point to the parent's currency too.\n\n**Labor and material costs incurred mainly in Germany.** This is the answer. When a subsidiary's expenses are mainly local labor, materials, and other local costs, it spends its cash in euros, which points to the euro as the currency of its primary economic environment.\n\n**Borrowings from Bear Co., repaid with Bear Co.'s cash.** Financing that comes from the parent, or that needs the parent's cash to service, points to the dollar. A local functional currency goes with financing in the local currency, serviced by local operations.\n\nThe fact that Sun Bear keeps its books in euros does not settle the question either. That makes the euro its local currency; the functional currency is judged from the indicators, and no single one decides it.",
+      "followups": [
+        "What if Sun Bear's indicators were evenly split?",
+        "Which method applies if the dollar is Sun Bear's functional currency?",
+        "Can a subsidiary's functional currency change later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00655.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a subsidiary's functional currency is identified. The functional currency is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. It is not simply the currency of its books.\n\nASC 830 gives indicators to weigh: cash flows, sales prices, the sales market, expenses, financing, and intercompany transactions. Each can point to the local currency (a self-contained local business) or to the parent's currency (an extension of the parent). The four facts in the question sort this way:\n\n| Fact | Indicator | Points to |\n|---|---|---|\n| Sales prices move with short-term rate changes | Sales prices | U.S. dollar |\n| Most components bought from Bear Co. | Expenses, intercompany transactions | U.S. dollar |\n| Labor and materials incurred mainly in Germany | Expenses | Euro |\n| Borrowings from Bear Co., repaid with its cash | Financing | U.S. dollar |\n\nNo single indicator decides the question. When they are mixed, management uses judgment to pick the currency that best reflects the subsidiary's economic results.\n\nThe answer matters because the functional currency decides the method. A euro functional currency means Sun Bear's statements are translated under the current rate method, with the translation adjustment in OCI. A dollar functional currency means they are remeasured, with the gain or loss in net income. Only local labor and material costs point to the euro, so that is the answer. See [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency).",
+      "followups": [
+        "What does \"readily available for remittance\" mean for cash flows?",
+        "How does the sales market indicator differ from sales prices?",
+        "Does a highly inflationary economy override these indicators?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00655.mcq-explain-choices": 1,
+    "MCQ-BAR-00655.mcq-concept": 1,
+    "MCQ-BAR-00655.mcq-remember": 1
+  }
+}

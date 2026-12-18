@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01211",
+  "hash": "86d4f071cb1b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000; $4,000. Under the cost-accrual approach, premium expense is the expected cost of the premiums earned by the year's sales, and the liability is reduced by every premium sent, whichever year's sales earned it.\n\n**$20,000; $0.** This expenses only the 10,000 bowls sent for Year 2 box tops. Year 2 sales are expected to earn 12,000 bowls, so the 2,000 still to come are accrued too, as $4,000 of expense and liability.\n\n**$24,000; $4,000.** This is the answer. Year 2 sales earn 150,000 × 40% ÷ 5 = 12,000 bowls, at $2 each, $24,000. The liability is $8,000 + $24,000 - (14,000 × $2) = $4,000.\n\n**$28,000; $8,000.** This expenses the bowls as they are sent, 14,000 × $2, and leaves the Year 1 liability untouched. The cost of premiums belongs to the year of the sales that earn them, and the 4,000 bowls for Year 1 box tops were already expensed in Year 1.\n\n**$32,000; $12,000.** This accrues the $24,000 for Year 2 sales but also charges the 4,000 bowls for Year 1 box tops, $8,000, to Year 2 expense. Their cost was accrued in Year 1, so sending them reduces the liability set up then. Charging them to expense leaves the liability overstated by $8,000.\n\n| Estimated premium liability | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $8,000 |\n| Accrual for Year 2 sales | 24,000 |\n| Bowls sent (14,000 × $2) | (28,000) |\n| Balance, December 31, Year 2 | $4,000 |",
+      "followups": [
+        "What if customers sent $0.50 with each set of box tops?",
+        "How are bowls bought but not yet sent reported?",
+        "How would this differ under the material right approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cost-accrual approach to premium offers across two years. A premium offer is like a warranty: the sale has happened, the company expects to give something in return, and experience tells it how much. So the cost of the premiums belongs to the year of the sales that earn them, not the year the bowls go out.\n\nThe rule: estimate how many premiums the year's sales will bring in, accrue their cost as premium expense and a liability in the period of the sale, and charge premiums sent against the liability. When customers send cash along, measure at the net cost.\n\nApplied to Panda in Year 2:\n\n- Box tops expected from Year 2 sales: 150,000 × 40% = 60,000, earning 60,000 ÷ 5 = 12,000 bowls.\n- Premium expense: 12,000 × $2 = $24,000.\n- The 4,000 bowls sent for Year 1 box tops settle the $8,000 liability accrued in Year 1; they are not Year 2 expense.\n- The 10,000 bowls sent for Year 2 box tops reduce the Year 2 accrual, leaving 2,000 bowls, or $4,000, at December 31, Year 2.\n\nUnder ASC 606 a premium can instead be a material right that defers revenue, but the question describes the cost-accrual approach, so follow it.\n\nSee [Premium Offers](/far/liabilities/commitments-and-warranties#premium-offers).",
+      "followups": [
+        "When is a premium offer a material right instead?",
+        "How does cash sent by customers change the cost?",
+        "What entry records the bowls sent in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01211.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the premiums expected from Year 2 sales.** 150,000 × 40% = 60,000 box tops; 60,000 ÷ 5 = 12,000 bowls.\n2. **Compute premium expense.** 12,000 × $2 = $24,000.\n3. **Compute the cost of bowls sent.** 14,000 × $2 = $28,000, all charged to the liability.\n4. **Roll the liability forward.** $8,000 + $24,000 - $28,000 = $4,000.\n5. **Check it.** Year 1 bowls: 4,000 expected, 4,000 sent, nothing left. Year 2 bowls: (12,000 - 10,000) × $2 = $4,000.\n6. **Set aside the noise.** The $4.50 price of a box does not enter.\n\nThe answer is $24,000; $4,000. On the exam, divide box tops by the number needed per premium before multiplying by the cost.",
+      "followups": [
+        "What if only 30% of box tops were expected back?",
+        "What if a customer sent $1 with each claim?",
+        "How would premiums inventory appear if Panda bought extra bowls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01211.mcq-explain-choices": 1,
+    "MCQ-FAR-01211.mcq-concept": 1,
+    "MCQ-FAR-01211.mcq-steps": 1
+  }
+}

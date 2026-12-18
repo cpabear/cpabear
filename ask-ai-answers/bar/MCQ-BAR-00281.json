@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00281",
+  "hash": "06afcb443dfa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50. Debt service coverage compares cash available for debt service, here EBITDA, with everything owed to the lender for the year: ($900,000 + $300,000) ÷ ($200,000 + $600,000) = $1,200,000 ÷ $800,000 = 1.50.\n\n**1.50.** This is the answer. EBITDA of $1,200,000 covers $800,000 of interest and principal 1.5 times.\n\n**2.00.** This compares EBITDA with the principal payments alone: $1,200,000 ÷ $600,000. Debt service includes the year's interest as well as its principal.\n\n**4.50.** This is times interest earned, EBIT ÷ interest = $900,000 ÷ $200,000. It ignores the $600,000 of principal the loan requires this year, which takes cash even though it is not an expense.\n\n**6.00.** This divides EBITDA by interest alone: $1,200,000 ÷ $200,000. The denominator of the ratio is total debt service, interest plus scheduled principal.\n\nThe 25% tax rate is there to distract. The loan agreement measures cash available for debt service as EBITDA, a pretax figure, so taxes are not subtracted.",
+      "followups": [
+        "What if the lender also subtracted taxes?",
+        "What minimum DSCR do lenders usually require?",
+        "Why is depreciation added back to EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the debt service coverage ratio, and why lenders on term loans look beyond times interest earned.\n\nTimes interest earned asks whether earnings cover interest. A term loan also requires scheduled repayments of principal. Principal payments are not an expense, so they never appear in the income statement, but they take cash all the same. The debt service coverage ratio compares the cash a business generates with everything it owes the lender for the year:\n\nDSCR = Cash available for debt service ÷ (Interest + Scheduled principal payments)\n\nCash available is commonly measured as EBITDA, because depreciation and amortization are noncash expenses, but the loan agreement defines the exact measure, and some lenders also subtract taxes or required capital spending. Panda's agreement says EBITDA, so the tax rate does not enter.\n\n| Measure | Panda |\n|---|---|\n| Times interest earned: EBIT ÷ interest | $900,000 ÷ $200,000 = 4.5 |\n| DSCR: EBITDA ÷ (interest + principal) | $1,200,000 ÷ $800,000 = 1.5 |\n\nPanda covers its interest 4.5 times but its total debt service only 1.5 times, a much thinner cushion against a bad year. A ratio below 1.0 would mean the business does not generate enough cash for the year's payments, and lenders typically write a minimum, such as 1.25, into the loan as a financial covenant. See [Debt Service Coverage](/bar/business-analysis-prospective/capital-structure#debt-service-coverage).",
+      "followups": [
+        "What does a DSCR below 1.0 mean?",
+        "Why doesn't principal appear in the income statement?",
+        "Is a DSCR minimum a financial covenant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00281.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** $900,000 + $300,000 = $1,200,000.\n2. **Compute total debt service.** Interest of $200,000 + principal of $600,000 = $800,000.\n3. **Divide.** $1,200,000 ÷ $800,000 = 1.50.\n4. **Leave out the tax rate.** The loan agreement defines cash available for debt service as EBITDA, before taxes.\n5. **Compare with interest coverage.** Times interest earned is $900,000 ÷ $200,000 = 4.5, but once the $600,000 of principal is counted, the cushion is only 1.5 times.\n\nThe answer is 1.50.\n\nOn the exam, read how the question defines cash available for debt service. If it says to subtract taxes or capital spending, do so; if it says EBITDA, stop there.",
+      "followups": [
+        "What DSCR results if principal due were $400,000?",
+        "How does Panda's times interest earned compare?",
+        "Would a 1.25 minimum covenant be breached here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00281.mcq-explain-choices": 1,
+    "MCQ-BAR-00281.mcq-concept": 1,
+    "MCQ-BAR-00281.mcq-steps": 1
+  }
+}

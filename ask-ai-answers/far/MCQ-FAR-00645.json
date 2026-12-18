@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00645",
+  "hash": "b009b51d45d1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00645.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an $18,000 loss. Bear's purchase retires 40% of Polar's bonds from the group's point of view. The group paid $410,000 for debt it carried at 40% × $980,000 = $392,000, so it lost $410,000 - $392,000 = $18,000.\n\n**$10,000 loss.** This compares the $410,000 price with the $400,000 face amount. A gain or loss on retirement is measured against the carrying amount, and these bonds are carried at a discount. The carrying amount of the bonds retired is only $392,000.\n\n**$18,000 gain.** This gets the amount right but the direction backward. Paying more to retire debt than the amount at which it is carried is a loss, not a gain.\n\n**$18,000 loss.** This is the answer. Bear bought $400,000 ÷ $1,000,000 = 40% of the issue. Their carrying amount is 40% × $980,000 = $392,000, and the price was $410,000.\n\n**$30,000 loss.** This deducts the whole $20,000 discount from the $400,000 face amount bought: $410,000 - ($400,000 - $20,000). The discount belongs to the whole $1,000,000 issue. Only 40% of it, $8,000, relates to the bonds Bear bought.\n\nNeither company records this loss in its own books. Polar still shows the bonds as outstanding, and Bear shows an investment of $410,000. The loss appears only in consolidation. The other $600,000 of face amount is still owed to outsiders and stays in consolidated debt.",
+      "followups": [
+        "What if Bear had paid $380,000 for the bonds?",
+        "How are the bonds reported in the consolidated balance sheet?",
+        "Why does neither company record the loss itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00645.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When one member of a group buys another member's bonds from outside investors, the group now owes that money to itself. From the group's point of view, the bonds are retired, just as if the issuer had bought them back. The difference between the bonds' carrying amount and the price paid is a **constructive gain or loss** on retirement, reported in consolidated income even though neither company recorded it.\n\nThe rule is the same as for any early retirement of debt: price above carrying amount is a loss, and price below it is a gain. The carrying amount is the part of the issue bought, at its share of the discount or premium.\n\nHere, Bear bought 40% of Polar's issue. The carrying amount retired is 40% × $980,000 = $392,000, with $8,000 of the $20,000 discount. Bear paid $410,000, so the group's loss is $18,000. The worksheet removes the bonds, their discount, and Bear's investment, and records the loss:\n\n```journal\nDec 31, Year 2\nDr. Bonds payable (Polar)[l] 400,000\nDr. Loss on constructive retirement[lo] 18,000\nCr. Discount on bonds payable (Polar)[cl] 8,000\nCr. Investment in bonds (Bear)[a] 410,000\n```\n\nBecause Bear bought the bonds on the last day of Year 2, there is no interest or amortization on them to eliminate in Year 2. The 80% ownership does not affect the amount. See [Intercompany Bonds](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-bonds).",
+      "followups": [
+        "When would a constructive retirement produce a gain?",
+        "What remains in consolidated bonds payable after the elimination?",
+        "How does this compare with an issuer's early extinguishment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00645.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the share of the issue bought.** $400,000 ÷ $1,000,000 = 40%.\n2. **Find the carrying amount retired.** 40% × $980,000 = $392,000. As a check: the face amount bought, $400,000, less 40% of the $20,000 discount, $8,000, is $392,000.\n3. **Compare with the price.** $410,000 - $392,000 = $18,000.\n4. **Decide the direction.** The group paid more than the carrying amount of the debt it retired, so it is a loss.\n\nThe consolidated income statement reports an $18,000 loss.\n\nOn the exam, measure a constructive retirement against the carrying amount, never the face amount, and share the discount or premium in proportion to the bonds bought. Then ask whether the group paid more or less than that carrying amount.",
+      "followups": [
+        "What if the bonds had been carried at a premium?",
+        "How much of the bonds remains owed to outsiders?",
+        "What if Polar had bought Bear's bonds instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00645.mcq-explain-choices": 1,
+    "MCQ-FAR-00645.mcq-concept": 1,
+    "MCQ-FAR-00645.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00777",
+  "hash": "cba8785c7e27",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00777.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,040,000. The note starts from financial assets and subtracts what donors or the board have put out of reach for general expenditures within the year.\n\n**$1,040,000.** This is the answer. Financial assets are $500,000 + $300,000 + $40,000 + $180,000 + $700,000 = $1,720,000. Subtract the endowment cash ($300,000), the pledges restricted to the enclosure ($180,000), and the board's land reserve ($200,000): $1,720,000 - $300,000 - $180,000 - $200,000 = $1,040,000.\n\n**$1,060,000.** This adds the $20,000 of prepaid expenses. They are not financial assets: they will be used up, not turned into cash, so they never enter the note.\n\n**$1,220,000.** This keeps the $180,000 of pledges because they are due within a year. They will become cash in Year 2, but the donor restricted that cash to building the enclosure, so it is not available for general expenditures. Timing is only one test; the purpose must be general too.\n\n**$1,240,000.** This keeps the $200,000 of board-designated investments. A board designation is an internal limit, so the note subtracts it even though it stays in net assets without donor restrictions. The qualitative part of the note can explain that the board could release it by a vote.\n\nThe accounts receivable, due within 30 days, and the investments without donor restrictions beyond the land reserve stay in the total.",
+      "followups": [
+        "Would the pledges count if they had no purpose restriction?",
+        "What goes in the qualitative part of Grizzly's note?",
+        "Why does the endowment cash appear among financial assets at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00777.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the quantitative part of the liquidity and availability note, which every NFP discloses.\n\nIn plain English, the note asks how much of the NFP's money and near-money it can actually spend on ordinary operations in the coming year. An asset has to pass three tests: it is a financial asset, it will be cash within the year, and neither a donor nor the board has reserved it for something else.\n\n| Item | Financial asset? | Cash within a year? | Free for general use? | Counted |\n|---|---|---|---|---:|\n| Cash and cash equivalents | Yes | Yes | Yes | $500,000 |\n| Endowment cash | Yes | Yes | No: perpetual endowment | 0 |\n| Accounts receivable | Yes | Yes | Yes | 40,000 |\n| Pledges for the enclosure | Yes | Yes | No: restricted to the enclosure | 0 |\n| Investments, less land reserve | Yes | Yes | Yes | 500,000 |\n| Land reserve | Yes | Yes | No: board designation | 0 |\n| Prepaid expenses | No | | | 0 |\n| Available | | | | $1,040,000 |\n\nThe pledges show why timing alone is not enough. A pledge due within a year whose only restriction is time stays in the total, because the restriction ends when the cash arrives. These pledges also carry a purpose restriction, so they come out, just as Grizzly's note subtracts its pledge for the bear enclosure. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "followups": [
+        "How did Grizzly's note reach $1,194,000?",
+        "Would an unused line of credit change the total?",
+        "Why is a board designation subtracted but still unrestricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00777.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the financial assets.** Cash $500,000, endowment cash $300,000, accounts receivable $40,000, pledges $180,000, and investments $700,000. Leave out the prepaid expenses.\n2. **Total them.** $500,000 + $300,000 + $40,000 + $180,000 + $700,000 = $1,720,000.\n3. **Subtract the perpetual endowment.** It must be held forever: -$300,000.\n4. **Subtract the restricted pledges.** They will be collected in Year 2, but only for the enclosure: -$180,000.\n5. **Subtract the board's designation.** The land reserve is an internal limit: -$200,000.\n6. **Finish.** $1,720,000 - $300,000 - $180,000 - $200,000 = $1,040,000.\n\nFinancial assets available for general expenditures within one year are $1,040,000.\n\nOn the exam, test every pledge twice: when will it be collected, and what may the cash be used for? It must pass both to stay in the total.",
+      "followups": [
+        "What if the pledges were due in Year 3 instead?",
+        "How would endowment return appropriated for Year 2 be treated?",
+        "Do the investments count at cost or fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00777.mcq-explain-choices": 1,
+    "MCQ-FAR-00777.mcq-concept": 1,
+    "MCQ-FAR-00777.mcq-steps": 1
+  }
+}

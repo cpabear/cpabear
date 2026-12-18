@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00172",
+  "hash": "ea7af7075d13",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the labor efficiency variance. The plant manager's question is how long the crews took to build the beds, which is the quantity of labor used for the output.\n\n**Labor rate variance.** The rate variance measures the wage paid per hour against the standard rate, and the new union contract changed exactly that. It says nothing about how fast the crews worked, so it would show the $1.50 raise, not the layout's effect.\n\n**Materials quantity variance.** This measures how much material the beds used, not how long the crews took. A new layout aimed at handling time is a labor question.\n\n**Production volume variance.** This compares output with the capacity the fixed overhead rate assumed. It reflects how many beds were made, not the hours each bed took.\n\n**Labor efficiency variance.** This is the answer. It compares actual hours with the standard hours allowed for the beds built: (actual hours - standard hours allowed) × standard rate. Because it prices the hours at the standard rate, the union raise falls entirely in the labor rate variance and cannot distort the comparison.\n\nThe wage increase is there to distract. It happened in the same month, but the variance split is built to keep it apart from the question the plant manager is asking.",
+      "followups": [
+        "Which variance shows the cost of the union raise?",
+        "Would variable overhead efficiency also reflect the new layout?",
+        "Which variance shows whether the layout reduced waste?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the analysis skill the chapter builds toward: working backward from a manager's question to the variance that answers it.\n\nThe method has two steps. First, name the cost driver the question is about. Then choose the variance that isolates that driver and holds everything else at standard or budget.\n\n| The question is about | Use |\n|---|---|\n| The price paid for an input | Materials price, labor rate, or variable overhead spending |\n| How much input the output used | Materials quantity, labor efficiency, or variable overhead efficiency |\n| Output against planned capacity | Production volume |\n\nThe plant manager asks whether the new layout let crews build beds faster. That is about how many labor hours the output used, so the driver is labor quantity, and the variance is labor efficiency: (actual hours - standard hours allowed) × standard rate.\n\nThe design of the variance matters as much as its name. Because the efficiency variance prices hours at the standard rate, the new union wage cannot leak into it; the $1.50 raise lands entirely in the labor rate variance. A change in the efficiency variance after the new layout reflects hours, not wages.",
+      "followups": [
+        "Why does efficiency use standard rather than actual rates?",
+        "Which variance answers whether purchasing paid too much?",
+        "What variance shows idle capacity from lower demand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00172.mcq-explain-choices": 1,
+    "MCQ-BAR-00172.mcq-concept": 1,
+    "MCQ-BAR-00172.mcq-remember": 1
+  }
+}

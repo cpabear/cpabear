@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00489",
+  "hash": "144bd9696d9d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00489.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $290,000. Grizzly capitalizes the reporting component, which had reached technological feasibility when bought, and the testing tool, which has an alternative future use: $200,000 + $90,000 = $290,000. Only the $150,000 prototype is research and development expense.\n\n**$0.** This charges every purchase to research and development. Buying software from an outsider does not make it research. Purchased software is research and development expense only when it has no alternative future use and has not reached technological feasibility, and only the prototype meets both conditions.\n\n**$90,000.** This capitalizes the testing tool but expenses the reporting component. The component was already designed, coded, and tested against its specifications, so technological feasibility existed when Grizzly bought it. Its cost is capitalized, like internal costs incurred after feasibility.\n\n**$200,000.** This capitalizes the component but expenses the testing tool. A tool Grizzly will use on all its current and future projects has an alternative future use, so its cost is capitalized when bought and accounted for according to that use.\n\n**$290,000.** This is the answer: the component and the testing tool. The prototype has not reached technological feasibility and has no other use, so it is expensed, just as Grizzly's own coding of a prototype would be.",
+      "followups": [
+        "What if the prototype could be used in other products?",
+        "How are costs to finish the prototype treated?",
+        "When does the component's cost begin to be amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00489.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how ASC 985-20 treats software a seller buys rather than writes. Paying an outsider does not change the milestone test: what matters is the state of the software when it is bought, and whether it has another use.\n\nThe rule for purchased software to be sold:\n\n| Purchased software | Treatment |\n|---|---|\n| No alternative future use; technological feasibility established at purchase | Capitalize, like costs after feasibility |\n| No alternative future use; feasibility not yet established | Research and development expense |\n| Has an alternative future use, in other projects or in operations | Capitalize when bought, then account for it according to its use |\n\nApplying it to Grizzly:\n\n- The reporting component was already designed, coded, and tested against its specifications, so feasibility existed: capitalize $200,000.\n- The payroll prototype has not reached feasibility and has no other use: research and development expense, $150,000.\n- The testing tool serves all current and future projects, an alternative future use: capitalize $90,000.\n\nGrizzly capitalizes $200,000 + $90,000 = $290,000. Costs it incurs afterward to finish the prototype follow the usual rule: expensed until technological feasibility, capitalized from then until general release. See [Purchased Software to Be Sold](/bar/technical-accounting-assets-and-revenue/internally-developed-software#purchased-software-to-be-sold).",
+      "followups": [
+        "What does \"alternative future use\" mean here?",
+        "Is purchased internal-use software capitalized differently?",
+        "Where is the prototype's cost reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00489.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check each purchase for an alternative future use.** The testing tool will be used on all of Grizzly's current and future projects, so it has one: capitalize $90,000. The component is bought to build into Grizzly's product, and the prototype has no other use.\n2. **Check the other two for technological feasibility at purchase.** The reporting component was designed, coded, and tested against its specifications, so feasibility existed: capitalize $200,000. The payroll prototype had not reached feasibility: research and development expense, $150,000.\n3. **Add the capitalized amounts.** $200,000 + $90,000 = $290,000.\n\nThe answer is $290,000.\n\nOn the exam, ask two questions in order: does the purchase have another use, and if not, had it reached technological feasibility when bought? Only a no to both makes it research and development expense.",
+      "followups": [
+        "What entry records Grizzly's three purchases?",
+        "How much R&D expense does Grizzly report?",
+        "What if the component had failed its specification tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00489.mcq-explain-choices": 1,
+    "MCQ-BAR-00489.mcq-concept": 1,
+    "MCQ-BAR-00489.mcq-steps": 1
+  }
+}

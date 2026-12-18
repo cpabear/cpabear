@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00874",
+  "hash": "5dadd778fe09",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Taking 45 days instead of 30 to pay suppliers.\" The cash conversion cycle is days in inventory plus days sales outstanding minus days payables outstanding. It gets shorter when inventory sells faster, customers pay sooner, or the company pays its suppliers later.\n\n**Giving customers 60 days instead of 30 to pay.** Longer credit terms raise days sales outstanding, which the cycle adds, so the cycle lengthens: Polar waits longer for its cash.\n\n**Holding larger safety stocks of inventory.** Larger inventories raise days in inventory, which the cycle also adds, so it lengthens: cash stays tied up in goods longer.\n\n**Taking 45 days instead of 30 to pay suppliers.** This is the answer. Paying later raises days payables outstanding, which the cycle subtracts, so the cycle gets shorter. If DPO rises by 15 days, the cycle falls by 15 days, because Polar's suppliers finance its inventory for that much longer.\n\n**Paying suppliers early to earn cash discounts.** Paying early lowers DPO. Since the cycle subtracts DPO, a lower DPO lengthens it, even if the discounts are worth taking.\n\nThe cash discount is a reminder that a shorter cycle is not the only goal. The chapter also notes that a very high DPO may signal strained supplier relationships, so stretching payables has limits.",
+      "followups": [
+        "Can stretching payables hurt a company?",
+        "How is the operating cycle different from the cash conversion cycle?",
+        "What would selling inventory faster do to the cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The cash conversion cycle measures how long a company's cash is tied up in its operations: the days between paying suppliers for inventory and collecting cash from customers.\n\nCCC = days in inventory + DSO - DPO\n\n| Component | What it measures | When it rises, the cycle |\n|---|---|---|\n| Days in inventory | How long goods sit before they are sold | Lengthens |\n| Days sales outstanding | How long customers take to pay | Lengthens |\n| Days payables outstanding | How long the company takes to pay suppliers | Shortens |\n\nDPO is subtracted because, for those days, the suppliers rather than the company are financing the inventory. Cash does not leave until the bill is paid.\n\nSo the cycle shortens in three ways: sell inventory faster, collect from customers sooner, or pay suppliers later. Of Polar's four options, only taking 45 days instead of 30 to pay suppliers does one of these. Longer customer terms raise DSO, larger safety stocks raise days in inventory, and paying early for discounts lowers DPO; all three lengthen the cycle.\n\nA shorter cycle is better, but within reason: the chapter notes that a very high DPO may signal strained supplier relationships. See [Cash Conversion Cycle (CCC)](/far/specialized-reporting/financial-ratio-analysis#cash-conversion-cycle-ccc).",
+      "followups": [
+        "Why is a shorter cash conversion cycle better?",
+        "How is DPO computed in this chapter?",
+        "What would a 10-day drop in DSO do to the cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00874.mcq-explain-choices": 1,
+    "MCQ-FAR-00874.mcq-concept": 1,
+    "MCQ-FAR-00874.mcq-remember": 1
+  }
+}

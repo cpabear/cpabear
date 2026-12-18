@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01198",
+  "hash": "522c3d6f7581",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. A deferred inflow of resources arises only when the passage of time is all that is missing. That fits the property taxes paid toward the Year 3 levy and the state aid for Year 3: $150,000 + $100,000 = $250,000.\n\n**$250,000.** This is the answer. The $150,000 of property taxes was received before the period for which the taxes are levied, and the $100,000 of state aid before its time requirement is met. Both wait only for Year 3 to arrive.\n\n**$280,000.** This adds the $30,000 of sales tax paid before the sale: $250,000 + $30,000. Derived taxes received before the underlying exchange occurs are a liability, not a deferred inflow. The January sales have not happened, so there is nothing yet to tax.\n\n**$450,000.** This adds the $200,000 grant advance: $250,000 + $200,000. The city has not met the reimbursement requirement, an eligibility requirement other than time, so the advance is a liability (unearned revenue).\n\n**$480,000.** This treats every early receipt as a deferred inflow: $150,000 + $100,000 + $200,000 + $30,000. Only the receipts waiting on time alone are deferred inflows; the grant advance and the early sales tax, $200,000 + $30,000 = $230,000, are liabilities.",
+      "followups": [
+        "What would the city report as liabilities for these receipts?",
+        "What if the Year 3 lien attached in December, Year 2?",
+        "How does the federal government record its $200,000 advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what cash received early becomes, which depends on why the revenue cannot be recognized yet.\n\n| Why revenue must wait | Recipient records |\n|---|---|\n| Only a time requirement is unmet, or property taxes arrive before the period for which levied | Deferred inflow of resources |\n| Another eligibility requirement is unmet, such as a reimbursement requirement | Liability (unearned revenue) |\n| Derived taxes arrive before the underlying exchange | Liability |\n\nA deferred inflow means the only thing standing between the cash and revenue is the calendar. When something still has to happen first, such as the city incurring allowable costs or a retailer making the taxed sale, the cash is a liability.\n\nBear City's receipts:\n\n| Receipt | What is missing | Reported as |\n|---|---|---|\n| Grant advance, $200,000 | Allowable costs | Liability |\n| Property taxes for the Year 3 levy, $150,000 | The levy year | Deferred inflow |\n| State aid for Year 3 only, $100,000 | Time | Deferred inflow |\n| Sales tax on January sales, $30,000 | The sale | Liability |\n\nDeferred inflows total $150,000 + $100,000 = $250,000. See [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
+      "followups": [
+        "How does the state record the $100,000 it paid early?",
+        "When does the $150,000 become revenue?",
+        "Would the general fund report the same deferred inflows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask what is missing for each receipt.** Time alone gives a deferred inflow; anything else gives a liability.\n2. **Grant advance, $200,000.** Missing allowable costs, an eligibility requirement other than time: liability.\n3. **Property taxes for the Year 3 levy, $150,000.** Missing the period for which levied: deferred inflow.\n4. **State aid for Year 3, $100,000.** Missing only time: deferred inflow.\n5. **Sales tax on January, Year 3, sales, $30,000.** Missing the underlying sale: liability.\n6. **Total the deferred inflows.** $150,000 + $100,000 = $250,000.\n\nThe answer is $250,000.\n\nOn the exam, a deferred inflow means time is the only thing missing. If the government still has to spend, or a taxed sale still has to happen, the cash is a liability.",
+      "followups": [
+        "What total liabilities do these receipts create?",
+        "How would the general fund report the property taxes?",
+        "What if the city had incurred $50,000 of grant costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01198.mcq-explain-choices": 1,
+    "MCQ-BAR-01198.mcq-concept": 1,
+    "MCQ-BAR-01198.mcq-steps": 1
+  }
+}

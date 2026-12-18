@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00970",
+  "hash": "4bb97ac4a276",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00970.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $590,000. With construction in progress included in property, plant, and equipment, the total grows by what was spent, falls by depreciation and the book value of what was sold, and is untouched by transfers between classes.\n\n**$587,000.** This removes the $15,000 of proceeds instead of the machine's book value: $500,000 + $90,000 + $60,000 - $48,000 - $15,000. The rollforward removes the machine's book value, $40,000 - $28,000 = $12,000. The proceeds go to cash, and the $3,000 gain to income.\n\n**$590,000.** This is the answer. $500,000 + $90,000 + $60,000 - $48,000 - $12,000 = $590,000.\n\n**$602,000.** This leaves out the machine sold: $500,000 + $90,000 + $60,000 - $48,000. A disposal removes the asset's cost and its accumulated depreciation, a net $12,000.\n\n**$665,000.** This adds the $75,000 completed project as if it were a new purchase: $590,000 + $75,000. Construction in progress is already part of property, plant, and equipment, so moving the $75,000 to buildings changes the class, not the total. The cost was added when it was spent, in this year or earlier, as construction costs.\n\nGrizzly also reports a $3,000 gain on the sale ($15,000 - $12,000) and a $15,000 investing inflow.",
+      "followups": [
+        "How would the transfer show in a rollforward by class?",
+        "What if construction in progress were reported separately?",
+        "What entry records the machine's sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00970.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net property, plant, and equipment rollforward: beginning balance, plus increases, less decreases, equals ending balance, with each line from its own source.\n\nThe key is knowing what changes the total and what only moves cost around inside it:\n\n| Item | Effect on net PP&E |\n|---|---|\n| Equipment bought | Increase, by its cost |\n| Construction costs added to construction in progress | Increase, by the cost spent |\n| Transfer from construction in progress to buildings | None: one class down, another up |\n| Depreciation | Decrease |\n| Sale of a machine | Decrease, by its book value, not its proceeds |\n\nThe transfer is the trap. Construction in progress is part of property, plant, and equipment, so when a completed project moves to buildings, total cost does not change. The chapter's cost rollforward by class shows this with Grizzly's warehouse addition: a transfers row that sums to zero.\n\nThe sale removes the machine's cost and accumulated depreciation, $40,000 - $28,000 = $12,000 of book value. The $15,000 of proceeds is cash, and the $3,000 difference is a gain.\n\n| Net property, plant, and equipment | Amount |\n|---|---:|\n| Balance, January 1 | $500,000 |\n| Add: equipment bought | 90,000 |\n| Add: construction costs | 60,000 |\n| Less: depreciation | (48,000) |\n| Less: book value of machine sold | (12,000) |\n| Balance, December 31 | $590,000 |\n\nSee [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
+      "followups": [
+        "When does the transferred project start depreciating?",
+        "Why remove book value instead of proceeds?",
+        "How would an impairment fit into this rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00970.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** $500,000.\n2. **Add what was spent.** Equipment, $90,000, and construction costs, $60,000: $500,000 + $90,000 + $60,000 = $650,000.\n3. **Skip the transfer.** Moving $75,000 from construction in progress to buildings stays inside the total.\n4. **Subtract depreciation.** $650,000 - $48,000 = $602,000.\n5. **Find the machine's book value.** $40,000 - $28,000 = $12,000.\n6. **Subtract it.** $602,000 - $12,000 = $590,000.\n\nThe answer is $590,000.\n\nOn the exam, check whether the balance you are rolling forward includes construction in progress. If it does, a transfer out of it is not an addition; if it does not, the transfer is how cost enters the balance.",
+      "followups": [
+        "What if construction in progress were excluded from the balance?",
+        "What gain does Grizzly report on the sale?",
+        "What if the machine had sold for $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00970.mcq-explain-choices": 1,
+    "MCQ-FAR-00970.mcq-concept": 1,
+    "MCQ-FAR-00970.mcq-steps": 1
+  }
+}

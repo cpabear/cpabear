@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00320",
+  "hash": "361481d196d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $98,700. The module cuts the annual cost from $72,000 to $29,100, a saving of $42,900 a year, and three years of savings less the $30,000 setup cost is $98,700.\n\n**$98,700.** This is the answer. Today the work takes 12,000 × 8 minutes = 1,600 hours, or 1,600 × $45 = $72,000 a year. With the module, checking captured data takes 12,000 × 1 minute = 200 hours, and resolving the 15% that fail the match takes 1,800 × 6 minutes = 180 hours. That is 380 hours, or $17,100, plus the $12,000 fee, for $29,100. The saving is $72,000 - $29,100 = $42,900, and 3 × $42,900 - $30,000 = $98,700.\n\n**$123,000.** This leaves out the 1,800 invoices that fail the automatic match. Without their 180 hours, the annual cost is $9,000 + $12,000 = $21,000, the saving $51,000, and 3 × $51,000 - $30,000 = $123,000. Each year's saving is overstated by 180 × $45 = $8,100.\n\n**$128,700.** This is three years of savings, 3 × $42,900, without subtracting the $30,000 setup cost. The net benefit is what is left after the one-time cost.\n\n**$134,700.** This leaves out the module's $12,000 annual fee, so each year's saving is $72,000 - $17,100 = $54,900, and 3 × $54,900 - $30,000 = $134,700.\n\nThe invoice value, about $9,600,000, is there to distract: clerk time depends on the number of invoices and the minutes each takes, not on what the invoices are worth.",
+      "followups": [
+        "What is the module's payback period?",
+        "What controls does the invoice-capture module need?",
+        "How would a higher match rate change the benefit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the chapter compares the cost of a process improvement with its benefits.\n\nThe idea: an improvement is worth making when what it saves over time exceeds what it costs to put in place. So the comparison needs the cost of each way of working, the yearly difference between them, and the one-time cost of the change.\n\nThe rule, as the chapter states it: annual cost is clerk hours at the hourly rate plus the option's fees; the annual saving is today's cost less the new one; and the 3-year net benefit is three years of savings less the one-time cost.\n\n| Item | Hours a year | Annual cost |\n|---|---:|---:|\n| Today: 12,000 × 8 minutes | 1,600 | $72,000 |\n| Check captured data: 12,000 × 1 minute | 200 | 9,000 |\n| Resolve exceptions: 1,800 × 6 minutes | 180 | 8,100 |\n| Module fee | | 12,000 |\n| With the module | 380 | $29,100 |\n\nGrizzly saves $72,000 - $29,100 = $42,900 a year, so the 3-year net benefit is 3 × $42,900 - $30,000 = $98,700, and the setup cost pays back in about $30,000 ÷ $42,900 × 12 = 8.4 months.\n\nThe numbers are only part of the case. The chapter's broader point is that the best change usually removes the root cause and keeps the control in the system of record. The module does both, capturing each invoice once and matching it in the ERP, but it needs controls of its own: change management over its tolerance and matching rules, and someone who works the exception queue. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "followups": [
+        "Why doesn't the invoice value enter the calculation?",
+        "When does payback fail to decide between options?",
+        "What other benefits could the module bring beyond clerk time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00320.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost today.** 12,000 invoices × 8 minutes = 96,000 minutes ÷ 60 = 1,600 hours. 1,600 × $45 = $72,000 a year.\n2. **Hours checking captured data.** 12,000 × 1 minute = 12,000 minutes ÷ 60 = 200 hours.\n3. **Hours on exceptions.** 15% × 12,000 = 1,800 invoices fail the match. 1,800 × 6 minutes = 10,800 minutes ÷ 60 = 180 hours.\n4. **Cost with the module.** (200 + 180) × $45 = 380 × $45 = $17,100 of clerk time, plus the $12,000 annual fee = $29,100.\n5. **Annual saving.** $72,000 - $29,100 = $42,900.\n6. **3-year net benefit.** 3 × $42,900 = $128,700, less the $30,000 setup cost = $98,700.\n\nIgnore the $9,600,000 invoice value; it plays no part. On the exam, write each option's annual cost as hours times the rate plus fees before comparing, and check that the one-time cost is subtracted once, not each year.",
+      "followups": [
+        "What if clerk time cost $40 an hour instead?",
+        "What if only 10% of invoices failed the match?",
+        "Should freed clerk hours always count as cash savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00320.mcq-explain-choices": 1,
+    "MCQ-ISC-00320.mcq-concept": 1,
+    "MCQ-ISC-00320.mcq-steps": 1
+  }
+}

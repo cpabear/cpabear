@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01179",
+  "hash": "3ef0849e4475",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01179.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reperforming a sample of comparisons from across the period. Operating effectiveness asks whether the control worked as described throughout the period, and inquiry must always be combined with inspection, observation, or reperformance.\n\n**Obtaining the analyst's written statement that she did it daily.** A written statement is still the analyst's own account of what she did. Putting inquiry in writing does not turn it into evidence that the comparison was performed, so it cannot stand in for inspection, observation, or reperformance.\n\n**Inspecting Polar's written procedure for the daily comparison.** A procedure document shows how the control is supposed to work. That is evidence about design. It says nothing about whether the analyst actually compared the counts on any given day.\n\n**Reperforming a sample of comparisons from across the period.** This is the answer. For days selected from the whole period, the service auditor takes that day's bank files and ledger postings, redoes the comparison, and checks it against the analyst's signed comparison and any follow-up on differences. That shows directly whether the control was performed and whether it worked, across the period.\n\n**Observing the analyst perform the comparison during fieldwork.** Observation is one of the accepted procedures, but it shows only how the control worked while the service auditor was watching. One day of fieldwork cannot show that the comparison was performed throughout the period.\n\nThe 40 partner banks are background: the number of banks does not change which procedure gives evidence of operation.",
+      "followups": [
+        "How many days should the service auditor sample for a daily control?",
+        "What if one signed comparison has no follow-up on a difference?",
+        "When is observation enough to test a control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01179.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what evidence shows that a control operated effectively.\n\n**The idea.** Design asks whether the control would work if performed. Operation asks whether it actually was performed as described, every time, all period. Only evidence about real instances across the period answers that second question.\n\n**The rule.** The service auditor tests how the control was applied, how consistently, and by whom or by what means, always combining inquiry with inspection, observation, or reperformance. An operating deviation is an instance in which a suitably designed control did not operate as designed: skipped, late, performed by someone without authority, or for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation.\n\n**Applied here.** The service auditor has already asked the analyst and her manager how the comparison works. That inquiry needs corroboration. Reperforming the comparison for a sample of days drawn from the whole period does it: each reperformed day either matches the analyst's signed result or reveals a problem. A written procedure only supports design, a written statement is more inquiry, and observing one day covers only that day.\n\nSee [Operating Effectiveness](/isc/soc-engagements/evaluating-soc-2-controls#operating-effectiveness).",
+      "followups": [
+        "What makes an undocumented review count as a deviation?",
+        "How is reperformance different from inspection?",
+        "Is a review by an unauthorized person a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01179.mcq-explain-choices": 1,
+    "MCQ-ISC-01179.mcq-concept": 1
+  }
+}

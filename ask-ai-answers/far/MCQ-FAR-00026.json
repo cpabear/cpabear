@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00026",
+  "hash": "68818ec8ab31",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. Each asset uses its own measurement attribute: the inventory at the lower of cost and net realizable value ($46,000), the equity securities at fair value ($34,000), and the equipment at depreciated historical cost ($60,000).\n\n**$138,000.** This carries inventory at replacement cost: $44,000 + $34,000 + $60,000. Replacement cost was \"market\" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method. Bear uses FIFO, so its inventory goes to the lower of cost and net realizable value.\n\n**$140,000.** This is the answer. The inventory's net realizable value of $46,000 is below its $50,000 cost, so it is written down to $46,000. The equity securities have readily determinable fair values, so they are carried at fair value, $34,000. The equipment is carried at $100,000 - $40,000 = $60,000. The total is $46,000 + $34,000 + $60,000 = $140,000.\n\n**$144,000.** This carries inventory at its $50,000 cost: $50,000 + $34,000 + $60,000. Net realizable value is below cost, and an asset should not be reported above what is recoverable through use or sale, so the inventory is written down to $46,000.\n\n**$150,000.** This carries the equipment at its appraised value: $46,000 + $34,000 + $70,000. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.\n\nThe $44,000 replacement cost and the $70,000 appraised value are there to distract: neither is the measurement attribute GAAP uses for FIFO inventory or for equipment.",
+      "followups": [
+        "When does replacement cost still matter for inventory?",
+        "Why can't equipment be written up to appraised value?",
+        "Where is the securities' $4,000 increase reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how measurement differs by asset. Chapter 6 of SFAC No. 8 anchors measurement in prices: an entry price is paid to acquire an asset, and an exit price is received to sell it. From these come two systems, which differ in what happens at each reporting date after acquisition:\n\n| | Entry price system | Exit price system |\n|---|---|---|\n| Later reporting dates | Cost is allocated over time, for example through depreciation | The item is remeasured to its current exit price |\n| Bear's assets | Equipment; FIFO inventory | Equity securities |\n\nBoth systems share one premise: an asset should not be reported above what is recoverable through use or sale. That premise is why inventory is written down when its net realizable value falls below cost.\n\nApplied to Bear:\n\n- **FIFO inventory:** the lower of cost ($50,000) and net realizable value ($46,000), so $46,000. Replacement cost serves as \"market\" only under the lower of cost or market rule for LIFO and the retail inventory method.\n- **Equity securities with readily determinable fair values:** fair value, $34,000, under the exit price system.\n- **Equipment:** historical cost less accumulated depreciation, $100,000 - $40,000 = $60,000. The $70,000 appraisal is ignored, because the entry price system does not write assets up.\n\nThe total is $46,000 + $34,000 + $60,000 = $140,000. See [Measurement](/far/introduction-and-conceptual-framework/conceptual-framework#measurement).",
+      "followups": [
+        "Why are traded securities suited to exit prices?",
+        "How does the recoverability premise explain impairment write-downs?",
+        "What are the three levels of the fair value hierarchy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00026.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Inventory, FIFO.** Use the lower of cost and net realizable value. Cost is $50,000 and NRV is $46,000, so $46,000. Ignore the $44,000 replacement cost, which matters only for LIFO or the retail inventory method.\n2. **Equity securities.** They have readily determinable fair values, so use fair value: $34,000.\n3. **Equipment.** Use historical cost less accumulated depreciation: $100,000 - $40,000 = $60,000. Ignore the $70,000 appraised value.\n4. **Add the three.** $46,000 + $34,000 + $60,000 = $140,000.\n\nWhen a question gives several values for one asset, name the asset's measurement attribute first, then pick the one number that matches it.",
+      "followups": [
+        "What if the inventory's NRV were above cost?",
+        "Does the inventory write-down reduce net income?",
+        "Why does equipment belong to the entry price system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00026.mcq-explain-choices": 1,
+    "MCQ-FAR-00026.mcq-concept": 1,
+    "MCQ-FAR-00026.mcq-steps": 1
+  }
+}

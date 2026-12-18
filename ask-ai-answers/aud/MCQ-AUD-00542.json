@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00542",
+  "hash": "97b185cb78f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is credit risk tier (low, medium, high). An ordinal scale has categories with a meaningful order but unequal, unmeasurable gaps between them, and risk tiers are the chapter's own example.\n\n**Customer account number assigned by the ERP system.** An account number is a label. Its digits identify the customer but carry no order or size that means anything, so it is nominal data. Being written in digits does not make it a quantity.\n\n**Credit risk tier (low, medium, high).** This is the answer. High is riskier than medium, and medium riskier than low, so the order means something. But the gap from low to medium is not a measured amount, and it need not equal the gap from medium to high. Ordered categories with unequal gaps are ordinal.\n\n**Date the customer's account was opened.** Dates are ordered with equal gaps, so the number of days between two dates is meaningful. But there is no true zero, which makes dates interval data.\n\n**Balance owed in dollars at year-end.** Dollar amounts have equal gaps and a true zero, so ratios are meaningful: a $20,000 balance is twice a $10,000 balance. That is a ratio scale.\n\nThe scale limits the analysis. The auditor can rank Polar's customers by risk tier or find the median tier, but averaging the tiers, or the account numbers, produces a meaningless number.",
+      "followups": [
+        "What analyses make sense for nominal data like account numbers?",
+        "Why can't the auditor average credit risk tiers?",
+        "What makes days outstanding a ratio scale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests measurement scales. The idea is that the type of data decides which analyses make sense. Each scale adds one property to the one before it:\n\n| Scale | Property | Example in Polar's file | Meaningful operations |\n|---|---|---|---|\n| Nominal | Labels or categories, no order | Customer account number | Counting, grouping |\n| Ordinal | Meaningful order, unequal gaps | Credit risk tier | Ranking, medians |\n| Interval | Order and equal gaps, no true zero | Date the account was opened | Differences, such as days between dates |\n| Ratio | Order, equal gaps, and a true zero | Balance owed in dollars | All arithmetic, including ratios |\n\nThe scale matters to an auditor because an analytics tool will happily compute anything stored as a number. Averaging a nominal field such as an account number, or treating risk tiers as if the steps between them were equal, produces a figure with no meaning. Matching the analysis to the scale keeps the results meaningful.\n\nIn Polar's customer master file, the credit risk tier is the field whose categories have an order (low, medium, high) but no measurable, equal gaps between them. So it is the ordinal field. See [Measurement Scales](/aud/audit-evidence-and-procedures/audit-data-analytics#measurement-scales).",
+      "followups": [
+        "Is the number of invoices discrete or continuous data?",
+        "Why are calendar dates interval rather than ratio data?",
+        "Which scale fits a general ledger account type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00542.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the order with **NOIR**, the French word for black: **N**ominal, **O**rdinal, **I**nterval, **R**atio. Each one adds a property:\n\n- **Nominal:** a name.\n- **Ordinal:** a name with an order.\n- **Interval:** an order with equal steps.\n- **Ratio:** equal steps with a true zero.\n\nFor ordinal, ask: can I rank it, but not measure the distance? Low, medium, high passes that test.\n\nThe trap is the account number. It is made of digits, so it looks like a quantity, but it is a name, the first rung of the ladder.",
+      "followups": [
+        "Is a credit rating like AA or BBB ordinal too?",
+        "What can the auditor do with interval data?",
+        "Why does a true zero matter for ratio data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00542.mcq-explain-choices": 1,
+    "MCQ-AUD-00542.mcq-concept": 1,
+    "MCQ-AUD-00542.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01357",
+  "hash": "a149432fcd54",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the model's data, its logic, and the controls over it. An entity's use of technology, including AI, is an internal factor, and an AI model that estimates a reserve creates new risks around exactly those three things.\n\n**The time the model saves.** Faster preparation is an operating benefit that matters to management and may free up staff. It says nothing about whether the allowance is right. A fast estimate can be just as wrong as a slow one.\n\n**How widely other companies use AI.** Technological change in the wider world is an external factor. It may explain why Polar adopted the model, but it does not tell the auditor how Polar's model reaches its estimate or whether the result is reliable.\n\n**The model's data, logic, and controls.** This is the answer. The allowance for credit losses is an estimate that goes straight into the financial statements. If the model uses incomplete or inaccurate data, applies flawed logic, or can be changed without control, the allowance could be misstated. That is where the risk of material misstatement lies, so that is where the understanding concentrates.\n\n**Whether the model was a sound investment.** Whether $300,000 was money well spent is a business judgment for management. The auditor does not evaluate how well management runs the business, only what could make the statements wrong.\n\nThe vendor built the model, but Polar runs it, so Polar's own controls over the model and its output are part of what the auditor needs to understand.",
+      "followups": [
+        "What other internal factors define the nature of an entity?",
+        "How do IT general controls relate to an AI model?",
+        "Would the risk differ if Polar used AI to approve credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the internal factor the blueprint calls the adoption and use of technologies, including artificial intelligence.\n\n**The idea.** When an entity changes how it produces a number, the risks around that number change too. A spreadsheet has its own risks; an AI model has different ones. The auditor needs to understand the new process well enough to see what could go wrong.\n\n**The rule.** The internal factors that define an entity are its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including AI. An entity that uses an AI model to approve credit or estimate reserves creates new risks around the model's data, logic, and controls.\n\n**Applied here.** Polar now estimates its allowance for credit losses with an AI model. The auditor's understanding therefore concentrates on what data feed the model, how it turns them into an estimate, and how Polar controls the model and its output. Those are the points at which the allowance could be misstated. The time saved and the $300,000 cost are business facts, and AI adoption across the industry is an external factor that does not describe Polar's model.\n\nSee [Internal Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors).",
+      "followups": [
+        "What risks arise from Polar's IT environment generally?",
+        "Is the model's vendor relevant to the auditor's understanding?",
+        "Which internal factor covers related party financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01357.mcq-explain-choices": 1,
+    "MCQ-AUD-01357.mcq-concept": 1
+  }
+}

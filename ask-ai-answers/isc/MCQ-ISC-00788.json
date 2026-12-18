@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00788",
+  "hash": "b8de30ab1bdc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a written assertion from Kingfisher's management as well as Bear Co.'s. Under the inclusive method, Kingfisher's controls become part of the subject matter, so Kingfisher's management asserts about them too.\n\n**A list of CSOCs Bear Co. assumes Kingfisher performs, without tests of them.** This is how the carve-out method presents a subservice organization. Under the inclusive method, Kingfisher's relevant services, components, and controls are described in the description itself, and the service auditor tests Kingfisher's controls along with Bear Co.'s. There is nothing left to assume.\n\n**A statement that Kingfisher's controls were excluded from the examination.** This is the carve-out method's scope statement. An inclusive report's scope covers Kingfisher's relevant controls, so there is no exclusion to state.\n\n**A written assertion from Kingfisher's management as well as Bear Co.'s.** This is the answer. Each management asserts about the controls it is responsible for. Because Kingfisher's controls are described and tested in the inclusive report, Kingfisher's management provides its own written assertion, and the opinion covers both organizations' controls directly.\n\n**A statement that users must obtain separate assurance about Kingfisher.** Users of a carve-out report look to Kingfisher's own SOC report for that assurance. An inclusive report covers the whole chain, Bear Co. and Kingfisher, in one report, so users rely on it for both.\n\nNotice that three of the four choices describe the carve-out method correctly. The question is checking whether you can tell the two methods apart, not whether you know the features exist. The inclusive method also needs Kingfisher's cooperation, including its own assertion, which is why it is the less common choice.",
+      "followups": [
+        "Why is the carve-out method more common in practice?",
+        "When is the inclusive method most practical?",
+        "What does the service auditor test about Kingfisher under carve-out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the choice between the carve-out and inclusive methods changes the report.\n\nThe idea: a subservice organization, like Kingfisher hosting Bear Co.'s payroll servers, performs part of the work behind Bear Co.'s system. Bear Co.'s management chooses how to present it. Under the carve-out method, Kingfisher's controls are left out of the examination. Under the inclusive method, they are brought in and examined as if they were part of Bear Co.'s own system.\n\nThe choice reaches every part of the report:\n\n| Report element | Carve-out | Inclusive |\n|---|---|---|\n| Description | Identifies Kingfisher, describes its services, lists CSOCs | Describes Kingfisher's relevant services, components, and controls |\n| Management's assertion | Bear Co.'s only | Bear Co.'s and Kingfisher's |\n| Scope and opinion | Kingfisher's controls excluded; opinion conditioned on CSOCs | Kingfisher's controls covered directly |\n| Tests and results | Only Bear Co.'s monitoring of Kingfisher | Kingfisher's controls tested too |\n| Users | Obtain separate assurance, usually Kingfisher's own SOC report | Rely on one report for the whole chain |\n\nThe assertion follows the subject matter. When Kingfisher's controls are part of what the service auditor examines and opines on, Kingfisher's management takes responsibility for them in writing, just as Bear Co.'s management does for its own. That is why the inclusive method needs the subservice organization to agree to take part, and why it is most practical when the two are closely related.\n\nSo Bear Co.'s inclusive report includes a written assertion from Kingfisher's management as well as Bear Co.'s. See [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods).",
+      "followups": [
+        "Does the inclusive opinion mention CSOCs at all?",
+        "Who chooses between the carve-out and inclusive methods?",
+        "Are CUECs still listed under the inclusive method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00788.mcq-explain-choices": 1,
+    "MCQ-ISC-00788.mcq-concept": 1,
+    "MCQ-ISC-00788.mcq-remember": 1
+  }
+}

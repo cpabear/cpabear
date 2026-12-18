@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00202",
+  "hash": "6f04e0bf8eb8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,593. Polar records the note at its present value, $79,383, and two years of interest at 8% raise the carrying amount to $92,593. The note is due within a year of December 31, Year 3, so it is current.\n\n**$0.** This leaves the note in noncurrent assets, where it was reported a year earlier. A note received on the sale of land is a nontrade receivable, classified by when it will be collected. At December 31, Year 3, it is due December 31, Year 4, within a year, so it is current.\n\n**$85,734.** This is the carrying amount at December 31, Year 2: $79,383 × 1.08 = $85,734. By December 31, Year 3, Polar has recognized a second year of interest, $85,734 × 8% = $6,859, which raises the carrying amount to $92,593.\n\n**$92,593.** This is the answer. The note is recorded at $100,000 × 0.793832 = $79,383, grows by 8% a year to $85,734 and then $92,593, and is current. As a check, $92,593 is the present value of $100,000 due in one year: $100,000 × 0.925926 = $92,593.\n\n**$100,000.** This reports the note at its face amount. The $100,000 - $92,593 = $7,407 of discount not yet amortized is deducted from the face amount, so the note is reported at its carrying amount.\n\nThe land's $60,000 carrying amount is there to distract. It sets the gain on the sale, $79,383 - $60,000 = $19,383, but not the note's carrying amount.",
+      "followups": [
+        "What entry records the land sale on January 1, Year 2?",
+        "How much interest income does Polar report for Year 3?",
+        "Why is the note recorded at present value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how a non-interest-bearing note is measured, and how a nontrade receivable is classified.\n\n**Measurement.** A non-interest-bearing note is recorded at the present value of its future cash receipts, discounted at the market rate, when the item sold has no established cash price. The discount is amortized to interest income under the effective interest method, so the carrying amount grows by the market rate each year until it reaches face value at maturity.\n\n| Date | Carrying amount | Computation |\n|---|---:|---|\n| Jan 1, Year 2 | $79,383 | $100,000 × 0.793832 |\n| Dec 31, Year 2 | 85,734 | $79,383 × 1.08 |\n| Dec 31, Year 3 | 92,593 | $85,734 × 1.08 |\n| Dec 31, Year 4 | 100,000 | Face, at maturity |\n\n**Classification.** The note came from selling land Polar no longer used, not from a sale to a customer, so it is a nontrade receivable. Each nontrade receivable is current or noncurrent according to when it will be collected. At December 31, Year 3, the note is due December 31, Year 4, within a year, so it moves to current assets.\n\nSo Polar reports $92,593 of notes receivable in current assets, the $100,000 face less $7,407 of unamortized discount. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "followups": [
+        "How was the note classified at December 31, Year 2?",
+        "How would an established cash price for the land change things?",
+        "Why isn't the gain on the land $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the note at present value.** Three years at 8%: $100,000 × 0.793832 = $79,383.\n2. **Add Year 2 interest.** $79,383 × 8% = $6,351, so the carrying amount is $79,383 + $6,351 = $85,734.\n3. **Add Year 3 interest.** $85,734 × 8% = $6,859, so the carrying amount is $85,734 + $6,859 = $92,593.\n4. **Check with the one-period factor.** One year remains, so the carrying amount equals $100,000 × 0.925926 = $92,593.\n5. **Classify the note.** It is due December 31, Year 4, within a year of the balance sheet date, so it is current.\n6. **Answer.** Notes receivable in current assets: $92,593.\n\nOn the exam, the carrying amount of a non-interest-bearing note at any date is the face discounted for the periods still remaining, so the factor table gives a quick check on your year-by-year work.",
+      "followups": [
+        "What is the unamortized discount at December 31, Year 3?",
+        "What journal entry records Year 3 interest?",
+        "What if the note were due December 31, Year 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00202.mcq-explain-choices": 1,
+    "MCQ-FAR-00202.mcq-concept": 1,
+    "MCQ-FAR-00202.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00905",
+  "hash": "d08d6fad07f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00905.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the rule that every purchase order's Amount is required and greater than zero. Domain integrity is about which values a single field may hold, and this rule limits Amount to positive values and forbids leaving it empty.\n\n**PONumber, the primary key, unique and not NULL.** This is entity integrity: every record has a primary key that is unique and never NULL, so each order can be identified without ambiguity. The `PRIMARY KEY` declaration applies it.\n\n**A VendorID that matches a record in Vendors.** This is referential integrity: every foreign key value must match an existing record in the parent table, or be NULL where the design allows a missing link. A `REFERENCES` clause applies it.\n\n**No two vendors share a TIN.** This is uniqueness of an alternate key. The TIN could identify each vendor, so it is a candidate key that was not chosen as the primary key, and a `UNIQUE` constraint keeps it unique, doing for the alternate key what the primary key does for the main one.\n\n**Amount is required and greater than zero.** This is the answer. A field's domain is the set of values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. \"Required\" becomes `NOT NULL`, and \"greater than zero\" becomes `CHECK (Amount > 0)`.\n\n| Rule | What it applies | Constraint |\n|---|---|---|\n| PONumber unique and not NULL | Entity integrity | `PRIMARY KEY` |\n| VendorID exists in Vendors | Referential integrity | `REFERENCES` |\n| Unique TIN | Alternate key uniqueness | `UNIQUE` |\n| Required, positive Amount | Domain integrity | `NOT NULL`, `CHECK` |",
+      "followups": [
+        "Why does a CHECK let a NULL value pass?",
+        "When is a lookup table better than a CHECK?",
+        "How does the data type apply domain integrity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00905.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three data integrity rules and how to tell them apart. Each one guards against a different kind of bad data:\n\n- **Entity integrity:** every table has a primary key, and no key value is NULL or duplicated, so every record can be identified.\n- **Referential integrity:** every foreign key value matches an existing record in the parent table, or is NULL where the design allows a missing link.\n- **Domain integrity:** every value belongs to its field's domain, the values that make sense for it.\n\nA domain is defined by the field's data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply it: `NOT NULL` requires a value, and `CHECK` tests each value against a condition.\n\nPolar's rule that Amount is required and greater than zero is about the values one field may hold, so it is a domain rule, declared as `Amount DECIMAL(12, 2) NOT NULL CHECK (Amount > 0)`. Both parts matter: a `CHECK` alone would let a NULL amount through, because a NULL makes the condition unknown rather than false. The other three rules belong elsewhere: a unique, non-null PONumber key is entity integrity, a VendorID that must exist is referential integrity, and a unique TIN is an alternate key kept with `UNIQUE`.\n\nSee [Domain Integrity](/isc/data-management/relational-databases#domain-integrity) and the table in [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
+      "followups": [
+        "Which constraint applies referential integrity?",
+        "What happens when a status typed as Pd is saved?",
+        "Does NOT NULL stop a blank text value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00905.mcq-explain-choices": 1,
+    "MCQ-ISC-00905.mcq-concept": 1
+  }
+}

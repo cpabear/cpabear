@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00329",
+  "hash": "ff664b015270",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Stock basis is adjusted in a fixed order: income first, then distributions, then nondeductible expenses, then losses and deductions. A gift of property to charity reduces basis by Bear Co.'s adjusted basis in the property, not its FMV.\n\n**$31,000.** This reduces basis by the land's $15,000 FMV: $46,000 - $15,000 = $31,000. For a contribution of property, each shareholder's stock basis falls only by his share of the corporation's adjusted basis in it, here $6,000. The $9,000 of appreciation is deducted without ever reducing basis.\n\n**$40,000.** This is the answer. Income items raise basis to $40,000 + $30,000 + $2,000 = $72,000. The $25,000 distribution brings it to $47,000, the $1,000 penalty to $46,000, and the land's $6,000 basis to $40,000.\n\n**$41,000.** This leaves out the penalty: $47,000 - $6,000 = $41,000. Jordan gets no deduction for a nondeductible expense, but it still reduces his stock basis, after distributions and before losses and deductions.\n\n**$46,000.** This leaves out the charitable contribution. It is a separately stated deduction that Jordan claims on his own return, and like any deduction it reduces his stock basis.\n\nThe tax-exempt interest belongs in basis even though Jordan never pays tax on it. And because Bear Co. has no accumulated E&P and Jordan's basis covers it, the $25,000 distribution is tax-free.",
+      "followups": [
+        "Why is the land measured at basis, not FMV?",
+        "Why does tax-exempt interest increase stock basis?",
+        "What if Bear Co. had a $50,000 ordinary loss too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S shareholder's stock basis is adjusted each year, and the one deduction that has its own measure.\n\nBasis tracks what the shareholder has put in and been taxed on, less what has come out. Because it cannot go below zero, the order of the adjustments matters:\n\n| Step | Adjustment | Jordan |\n|---|---|---:|\n| | Beginning basis | $40,000 |\n| 1 | Income items, including tax-exempt income | 32,000 |\n| 2 | Distributions that are not dividends | (25,000) |\n| 3 | Nondeductible expenses | (1,000) |\n| 4 | Losses and deductions | (6,000) |\n| | Ending basis | $40,000 |\n\nTax-exempt interest goes into basis so it can later come out tax-free. The penalty is not deductible, but it still uses up basis in step 3.\n\nThe charitable contribution is a separately stated deduction in step 4, with a special measure. When an S corporation gives property to charity, each shareholder's stock basis falls by his share of the corporation's **adjusted basis** in the property (§1367(a)(2)), here $6,000, even though the deduction that passes through generally reflects the $15,000 FMV. The $9,000 of appreciation was never taxed to Jordan, so it never entered his basis, and it does not come out of it either.\n\nThat leaves $40,000. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "followups": [
+        "What happens to losses that exceed stock basis?",
+        "Why do distributions come before losses in the order?",
+        "Does the disallowed half of business meals reduce basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $40,000.\n2. **Add all income items.** Ordinary business income and tax-exempt interest both increase basis: $40,000 + $30,000 + $2,000 = $72,000.\n3. **Subtract the distribution.** Bear Co. has no accumulated E&P, so the $25,000 is tax-free to the extent of basis: $72,000 - $25,000 = $47,000.\n4. **Subtract nondeductible expenses.** The penalty: $47,000 - $1,000 = $46,000.\n5. **Subtract losses and deductions.** The charitable contribution reduces basis by Bear Co.'s $6,000 adjusted basis in the land, not its $15,000 FMV: $46,000 - $6,000 = $40,000.\n6. **Answer.** Jordan's stock basis at December 31, 2026, is $40,000.\n\nWhen a question gives both the FMV and the basis of donated property, the FMV is the trap for the basis computation. Stock basis falls by the corporation's basis in the property.",
+      "followups": [
+        "What if the distribution had been $80,000?",
+        "Would a cash gift to charity reduce basis differently?",
+        "Where does Jordan report the charitable contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00329.mcq-explain-choices": 1,
+    "MCQ-TCP-00329.mcq-concept": 1,
+    "MCQ-TCP-00329.mcq-steps": 1
+  }
+}

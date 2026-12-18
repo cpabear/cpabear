@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00153",
+  "hash": "7869d37b7303",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000 unfavorable. The flexible budget variance for revenue compares actual revenue with budgeted revenue for the 8,500 lanterns actually sold.\n\n**$3,000 favorable.** This is the static budget variance for revenue: 8,500 × $38 = $323,000 actual against 8,000 × $40 = $320,000 budgeted. It mixes the 500 extra lanterns with the lower price.\n\n**$16,000 unfavorable.** This applies the $2 price cut to the 8,000 lanterns budgeted: 8,000 × $2. The flexible budget compares revenue at the 8,500 lanterns actually sold.\n\n**$17,000 unfavorable.** This is the answer. The flexible budget is 8,500 × $40 = $340,000, and actual revenue was 8,500 × $38 = $323,000, which is $17,000 less.\n\n**$20,000 favorable.** This is the sales volume variance measured in revenue: 500 extra lanterns × $40, or $340,000 - $320,000. It compares the flexible budget with the static budget.\n\nThe $25 variable cost is there to distract: it matters for contribution margin, not revenue. Because variable cost per lantern was as budgeted, the flexible budget variance in contribution margin is also $17,000 unfavorable.",
+      "followups": [
+        "Why does only price move revenue at the actual volume?",
+        "What is the static budget variance in contribution margin?",
+        "What would the variance be at a $41 price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the flexible budget applied to revenue.\n\nThe flexible budget restates the plan for the volume actually achieved, at budgeted prices. For revenue, that is actual units × budgeted price. Compared with actual revenue, only one thing can differ: the price. So at the actual volume, the flexible budget variance for revenue equals the **sales price variance**, (actual price - budgeted price) × actual units.\n\n| Amount | Computation | Revenue |\n|---|---|---:|\n| Actual | 8,500 × $38 | $323,000 |\n| Flexible budget | 8,500 × $40 | $340,000 |\n| Static budget | 8,000 × $40 | $320,000 |\n\nActual minus the flexible budget is $17,000 unfavorable: the $2 price cut on every lantern sold. The flexible budget minus the static budget is $20,000 favorable: 500 extra lanterns at the $40 budgeted price. Together they make the $3,000 favorable static budget variance.\n\nOn the variance map, the sales price variance is a branch of the flexible budget variance, while the extra lanterns belong to the sales volume variance. The lower price may have helped sell the extra lanterns, but the framework reports the two effects separately. See [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
+      "followups": [
+        "Is the revenue flexible budget variance always the price variance?",
+        "How does the price cut affect contribution margin?",
+        "Where does the sales price variance sit on the variance map?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the actual volume.** 8,500 lanterns.\n2. **Flexible budget revenue.** 8,500 × $40 budgeted price = $340,000.\n3. **Actual revenue.** 8,500 × $38 = $323,000.\n4. **Compare.** $323,000 - $340,000 = -$17,000. Revenue below the flexible budget is unfavorable.\n5. **Check.** The sales price variance is 8,500 × ($38 - $40) = -$17,000, the same amount. The static budget, 8,000 × $40 = $320,000, gives a $20,000 favorable volume effect and a $3,000 favorable static budget variance.\n\nThe answer is $17,000 unfavorable.\n\nOn the exam, the flexible budget variance for revenue and the sales price variance are the same number. A choice built on the budgeted units has mixed in the static budget.",
+      "followups": [
+        "What is the flexible budget variance for variable costs?",
+        "What is the sales volume variance in contribution margin?",
+        "What if Moon Bear had sold 7,500 lanterns at $38?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00153.mcq-explain-choices": 1,
+    "MCQ-BAR-00153.mcq-concept": 1,
+    "MCQ-BAR-00153.mcq-steps": 1
+  }
+}

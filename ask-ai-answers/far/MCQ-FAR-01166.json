@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01166",
+  "hash": "2b983ca16d72",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $600,000. A short-term obligation that the company refinances on a long-term basis before the statements are issued is excluded from current liabilities, but only up to the amount actually refinanced, and issuing stock counts as a refinancing.\n\n**$0; $750,000.** This excludes the whole note from current liabilities. The exclusion cannot exceed the amount refinanced, here the $600,000 of stock proceeds. Panda will pay the other $150,000 from its own cash, a current asset, so that part stays current.\n\n**$150,000; $0.** This takes the refinanced $600,000 out of liabilities altogether, as if issuing the stock had settled the note. At December 31, Year 2, Panda still owes the full $750,000, and the note is not paid until March 31, Year 3. The refinanced part is excluded from current liabilities but remains a liability. It is not reported in equity.\n\n**$150,000; $600,000.** This is the answer. Panda intends to refinance and showed the ability to do so by issuing stock on February 10, Year 3, before it issued its statements on March 5. So $600,000 of the note is noncurrent and $150,000 is current.\n\n**$750,000; $0.** This treats only new long-term debt as a refinancing. The amount excluded is limited to the proceeds of the new long-term debt or equity, so a stock issue after year-end and before the statements are issued qualifies just as a bond issue would.\n\nThe 20,000 shares and their $1 par value do not affect the classification. Only the $600,000 of proceeds matters.",
+      "followups": [
+        "What if Panda paid the note before issuing the stock?",
+        "How does a financing agreement show the ability to refinance?",
+        "What if the stock brought in $800,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the refinancing exception to current classification. Normally a liability due within one year is current. But if the company will replace the debt with long-term financing rather than pay it from current assets, reporting it as current would overstate the claims on working capital.\n\nThe rule: a short-term obligation is excluded from current liabilities when the company intends to refinance it on a long-term basis and shows the ability to do so before the statements are issued, either by actually refinancing or by entering into a qualifying financing agreement. Two limits apply:\n\n- The amount excluded cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the agreement.\n- The refinancing must replace the obligation. Paying it with current assets first and borrowing long-term afterward does not count.\n\nApplied to Panda: the stock issue on February 10, Year 3, came before the statements were issued on March 5, and its $600,000 of proceeds will pay the note. So $600,000 is excluded from current liabilities. The remaining $150,000 will be paid with cash from operations, so it stays current. The note is still owed at year-end, so the $600,000 is reported as a noncurrent liability, not as equity.\n\nSee [Current vs. Non-Current Classification](/far/liabilities/current-liabilities-and-contingencies#current-vs-non-current-classification) for the chapter's example of a partial refinancing with five-year notes.",
+      "followups": [
+        "When does a covenant violation make long-term debt current?",
+        "What if the stock were issued after March 5?",
+        "Can a financing agreement take the place of an actual refinancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01166.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the intent.** Panda issued the stock to refinance the note, so it intends to refinance on a long-term basis.\n2. **Check the timing.** The stock was issued February 10, Year 3, before the statements were issued on March 5, Year 3, so Panda has shown the ability to refinance.\n3. **Find the amount refinanced.** The stock brought in $600,000.\n4. **Cap the exclusion.** The lesser of the $750,000 note and the $600,000 refinanced: $600,000 is noncurrent.\n5. **Classify the rest.** $750,000 - $600,000 = $150,000, paid from operating cash, stays current.\n6. **Keep it a liability.** The $600,000 is a noncurrent liability, not equity, because the note is still owed at year-end.\n\nCurrent $150,000; noncurrent $600,000. On the exam, cap the exclusion at the amount refinanced, then ask what pays the rest.",
+      "followups": [
+        "What if Panda had issued five-year notes instead of stock?",
+        "How would a financing agreement change the answer?",
+        "What if Panda repaid the note before issuing the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01166.mcq-explain-choices": 1,
+    "MCQ-FAR-01166.mcq-concept": 1,
+    "MCQ-FAR-01166.mcq-steps": 1
+  }
+}

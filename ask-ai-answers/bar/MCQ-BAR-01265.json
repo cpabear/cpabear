@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01265",
+  "hash": "544993c84d2b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.5 tents per labor hour and a 1.5% defect rate. Both measures are built on units produced, and labor productivity puts output on top.\n\n**0.4 tents per labor hour; 1.5%.** The defect rate is right, but the productivity figure is upside down: 24,000 hours ÷ 60,000 tents = 0.4 hours per tent. That is labor time per unit, not output per hour. Labor productivity is output ÷ labor hours.\n\n**2.3 tents per labor hour; 1.6%.** This uses the 55,000 tents sold as the base for both measures: 55,000 ÷ 24,000 = 2.3, and 900 ÷ 55,000 = 1.6%. The plant made 60,000 tents with those hours, whatever it sold, so production is the right base for both.\n\n**2.5 tents per labor hour; 1.5%.** This is the answer: 60,000 ÷ 24,000 = 2.5 tents per labor hour, and 900 ÷ 60,000 = 1.5%.\n\n**2.5 tents per labor hour; 1.6%.** Productivity is right, but the defect rate divides the 900 defective tents by the 55,000 sold. The defect rate compares defective units with total units produced.\n\nThe 12% employee turnover rate is a separate employee measure and enters neither calculation.",
+      "followups": [
+        "How could buying parts make labor productivity misleading?",
+        "What would total factor productivity add here?",
+        "How is the employee turnover rate calculated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two of the common non-financial measures: labor productivity and the defect rate. Non-financial measures track the operations that produce financial results, and many are leading indicators. A rising defect rate, for example, tends to show up in operations before it shows up in lost customers and lower revenue.\n\nThe rules:\n\n- **Labor productivity** = output (units or revenue) ÷ labor hours. It is a partial productivity measure: output per unit of one input.\n- **Defect rate** = defective units ÷ total units produced × 100. It is a quality measure.\n\nBoth rest on what the plant produced. Units sold depend on demand and on changes in inventory, not on how efficiently or how well the plant made its product.\n\nFor Moon Bear's tent plant, labor productivity is 60,000 tents ÷ 24,000 hours = 2.5 tents per labor hour, and the defect rate is 900 ÷ 60,000 × 100 = 1.5%. The 55,000 tents sold and the 12% turnover rate are not needed.\n\nThe chapter's table in [Common Non-Financial Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures) lists these with the other measures, and its [Grizzly Industries example](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#worked-example-grizzly-industries) computes each one.",
+      "followups": [
+        "Which balanced scorecard perspective holds the defect rate?",
+        "Why are many non-financial measures leading indicators?",
+        "How is the customer retention rate computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01265.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right output.** Both measures use units produced: 60,000 tents. The 55,000 sold is a distraction.\n2. **Compute labor productivity.** Output ÷ labor hours = 60,000 ÷ 24,000 = 2.5 tents per labor hour.\n3. **Compute the defect rate.** Defective units ÷ units produced × 100 = 900 ÷ 60,000 × 100 = 1.5%.\n4. **Ignore the extra measure.** The 12% turnover rate is not part of either formula.\n\nThe plant's labor productivity is 2.5 tents per labor hour and its defect rate 1.5%. On the exam, check which number goes on top: productivity puts output over input.",
+      "followups": [
+        "What would productivity be if labor hours fell to 20,000?",
+        "How would Moon Bear benchmark its defect rate?",
+        "What does a rising defect rate signal for future results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01265.mcq-explain-choices": 1,
+    "MCQ-BAR-01265.mcq-concept": 1,
+    "MCQ-BAR-01265.mcq-steps": 1
+  }
+}

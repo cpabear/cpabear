@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01755",
+  "hash": "c4889fcf29f4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the schedule of Year 1 selling expenses from Polar's general ledger. An \"in relation to\" opinion is possible only for information derived from, and relating directly to, the records used to prepare the financial statements, for the same period.\n\n**Year 1 selling expenses, from the general ledger.** This is the answer. The general ledger is the record Polar used to prepare its Year 1 statements, and the schedule covers the same year. The firm audited the statements and gave an unmodified opinion, and the schedule will accompany them, so every condition is met.\n\n**Year 1 website visits, from marketing software.** The year matches, but website traffic is not drawn from the accounting and other records used to prepare the financial statements. The mistake is thinking that any data about the entity for the same year qualifies. The audit gave the firm no evidence about the visit counts, so it has no base for an opinion on them in relation to the statements.\n\n**Appraised values of buildings carried at cost.** Polar reports its buildings at cost, so the appraisals are outside the records behind the statements. A candidate might see that the schedule concerns assets on the balance sheet, but relating to the same assets is not the same as being derived from the same records.\n\n**Year 2 budgeted sales.** A budget is a forward-looking estimate for the next year. It is not derived from the records behind the Year 1 statements, and it does not cover their period.\n\n| Schedule | Derived from the records behind the Year 1 statements? |\n|---|---|\n| Year 1 selling expenses | Yes |\n| Year 1 website visits | No |\n| Appraised values of buildings | No |\n| Year 2 budgeted sales | No |\n\nPolar's $64,000,000 of total assets does not affect the answer.",
+      "followups": [
+        "What if Polar's opinion had been a disclaimer?",
+        "Could the firm report on the schedule if issued separately?",
+        "What procedures does the firm perform on the selling expense schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions for reporting on supplementary information in relation to the financial statements as a whole. In plain English: this opinion leans on the audit of the statements, so it only works for information the audit already reached, drawn from the same books for the same period.\n\n**The rule.** Under AU-C 725, the auditor can give an \"in relation to\" opinion only if:\n\n- the information is derived from, and relates directly to, the same records used to prepare the financial statements, and covers the same period;\n- the auditor audited the financial statements and did not issue an adverse opinion or a disclaimer on them; and\n- the information accompanies the audited statements, or the audited statements are readily available.\n\n**Applied here.** Honeycomb audited Polar's Year 1 statements and gave an unmodified opinion, and the schedule will be presented with them, so the second and third conditions are met for any of the four schedules. The first condition sorts them. The schedule of Year 1 selling expenses comes from the general ledger used to prepare the statements, so it qualifies. Website visits come from marketing software, appraised values of buildings carried at cost come from outside the accounting records, and next year's budget is a forecast for a later period. None of them is derived from the records behind the Year 1 statements.\n\nSee [Supplementary Information in Relation to the Financial Statements as a Whole](/aud/completing-the-audit-and-reporting/supplementary-information#supplementary-information-in-relation-to-the-financial-statements-as-a-whole).",
+      "followups": [
+        "What does \"readily available\" mean for the audited statements?",
+        "Does a qualified opinion rule out an \"in relation to\" opinion?",
+        "Can a firm that didn't audit the statements report on it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01755.mcq-explain-choices": 1,
+    "MCQ-AUD-01755.mcq-concept": 1
+  }
+}

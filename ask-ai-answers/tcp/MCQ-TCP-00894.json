@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00894",
+  "hash": "b91470d71db6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00894.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Listed stock that did not trade on the gift date is valued at a weighted average of the means on the nearest trading dates before and after, weighted inversely by the number of trading days between each date and the gift date.\n\n**$45,000.** This is the answer. The mean on May 11 is ($28 + $32) ÷ 2 = $30, and on May 18 it is ($33 + $37) ÷ 2 = $35. May 11 is 2 trading days from the gift and May 18 is 3, so May 11 takes weight 3 and May 18 weight 2: (3 × $30 + 2 × $35) ÷ 5 = $32 a share. The gift is 2,000 × $32 = $64,000, and $64,000 - $19,000 = $45,000 is taxable.\n\n**$46,000.** This takes a simple average of the two means, ($30 + $35) ÷ 2 = $32.50, so the gift is $65,000 and $46,000 is taxable. The average is weighted, so the closer date counts for more.\n\n**$47,000.** This weights each mean by its own distance, 2 for May 11 and 3 for May 18: (2 × $30 + 3 × $35) ÷ 5 = $33 a share, a $66,000 gift. That gives the farther date the larger weight, which is backward. The weights are inverse.\n\n**$64,000.** This is the value of the gift before the annual exclusion. Stock given outright is a present interest, so the first $19,000 of Lee's gift to his niece is excluded.\n\nTwo facts play no part: the $31 closing price on May 11 and Lee's $12 basis. The value uses the means of the high and low prices, and the donor's basis matters only to the niece, who takes it over for figuring gain on a later sale.",
+      "followups": [
+        "What if the shares had traded on May 13?",
+        "What basis does the niece take in the shares?",
+        "Why does the closer trading date get the larger weight?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00894.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how listed stock is valued for gift tax purposes when it did not trade on the day of the gift.\n\nA gift is valued at its fair market value on the date of the gift, and for listed stock the regulations make that mechanical: FMV is the mean of the highest and lowest quoted selling prices that day. The closing price and the donor's cost do not matter.\n\nWhen the stock did not trade on the gift date, there is no high or low to average. The value is then a weighted average of the means on the nearest trading dates before and after the gift, weighted inversely by the number of trading days between each of those dates and the gift date. Inverse weighting means the closer date counts for more: the date 2 trading days away takes the weight 3, and the date 3 trading days away takes the weight 2.\n\nApplied to Lee: the mean is $30 on May 11, 2 trading days before, and $35 on May 18, 3 trading days after. The weighted value is (3 × $30 + 2 × $35) ÷ 5 = $32 a share, so 2,000 shares are worth $64,000. The gift is a present interest, so the $19,000 annual exclusion leaves a $45,000 taxable gift.\n\nSee [Valuing Gifts of Stock](/tcp/gift-taxation#valuing-gifts-of-stock).",
+      "followups": [
+        "Why doesn't the closing price set the gift's value?",
+        "Does Lee's $12 basis affect the gift tax at all?",
+        "How is the niece's basis figured if the stock falls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00894.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the mean on each trading date.** May 11: ($28 + $32) ÷ 2 = $30. May 18: ($33 + $37) ÷ 2 = $35.\n2. **Set the weights inversely.** May 11 is 2 trading days away, so it takes the other date's count, 3. May 18 is 3 trading days away, so it takes 2.\n3. **Compute the weighted value.** (3 × $30 + 2 × $35) ÷ 5 = ($90 + $70) ÷ 5 = $32 a share.\n4. **Value the gift.** 2,000 × $32 = $64,000.\n5. **Subtract the annual exclusion.** $64,000 - $19,000 = $45,000.\n\nThe taxable gift is $45,000. On the exam, check that the closer date ends up with the larger weight, and ignore closing prices and the donor's basis.",
+      "followups": [
+        "What if both dates were three trading days away?",
+        "How would a gift splitting election change the taxable gift?",
+        "Is a gift of listed stock ever a future interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00894.mcq-explain-choices": 1,
+    "MCQ-TCP-00894.mcq-concept": 1,
+    "MCQ-TCP-00894.mcq-steps": 1
+  }
+}

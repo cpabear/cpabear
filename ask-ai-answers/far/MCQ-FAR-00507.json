@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00507",
+  "hash": "813f65d02a77",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Collection of substantially all of the price is not probable.\" An agreement is a contract under ASC 606 only when all five criteria are met: both parties have approved it and are committed to perform, each party's rights are identifiable, the payment terms are identifiable, it has commercial substance, and collection of substantially all of the consideration is probable. The question asks which fact, by itself, breaks one of them.\n\n**The customer has not paid anything and will pay only after delivery.** This confuses identifiable payment terms with payment received. Paying after delivery is an ordinary term, and it is clearly identified, so the payment terms criterion is met. Most contracts start with nothing paid.\n\n**The parties approved the agreement orally rather than in writing.** The approval criterion asks whether both parties approved the contract and are committed to perform, not how they did it. A contract may be approved in writing, orally, or by customary business practice.\n\n**Part of the price is a bonus that depends on an early delivery date.** A bonus makes the consideration variable, which is a Step 3 matter: Panda estimates the bonus and applies the constraint when it determines the transaction price. Variable consideration does not stop the agreement from being a contract.\n\n**Collection of substantially all of the price is not probable.** This is the answer. Probable collection is the fifth criterion, and failing any one criterion means there is no contract under ASC 606. Until the criteria are met, any cash Panda receives is recorded as a liability. It becomes revenue only when the criteria are later met, or when the consideration is nonrefundable and Panda's obligations have ended, for example because the contract has been terminated.",
+      "followups": [
+        "What happens to cash received before the criteria are met?",
+        "What does commercial substance mean for a contract?",
+        "How is the early delivery bonus estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Step 1 of the five-step model asks whether there is a contract at all. A **contract** is an agreement that creates enforceable rights and obligations, and it falls under ASC 606 only when all five criteria are met:\n\n1. Both parties have approved it and are committed to perform\n2. Each party's rights regarding the goods or services are identifiable\n3. The payment terms are identifiable\n4. It has commercial substance\n5. Collection of substantially all of the consideration is probable\n\nThe criteria test whether the deal is real and enforceable, not its form or its details. An oral approval can satisfy the first criterion. A promise to pay after delivery is an identifiable payment term. A bonus for early delivery is simply variable consideration, handled later in Step 3.\n\nCollectibility is different: it asks whether the customer will actually pay. If Panda does not expect to collect substantially all of the price, the arrangement fails Step 1, and the model stops there. Any consideration Panda receives is recorded as a liability, not revenue, until the criteria are met or the consideration is nonrefundable and Panda's obligations have ended. See [Step 1: Identify the Contract](/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract).\n\nSo the answer is \"Collection of substantially all of the price is not probable\": it is the only one of the four facts that fails a criterion.",
+      "followups": [
+        "When are two contracts with one customer combined?",
+        "Can an agreement that fails the criteria become a contract later?",
+        "Is collectibility tested on the stated contract price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00507.mcq-explain-choices": 1,
+    "MCQ-FAR-00507.mcq-concept": 1,
+    "MCQ-FAR-00507.mcq-remember": 1
+  }
+}

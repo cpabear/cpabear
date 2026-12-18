@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00853",
+  "hash": "05c1225e59e0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00853.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. The change in net position of governmental activities is net (expense) revenue, plus general revenues, plus or minus transfers between governmental and business-type activities: $15,500,000 - $14,000,000 - $700,000 = $800,000.\n\n**$400,000.** This also subtracts the $400,000 transfer to the debt service fund: $800,000 - $400,000. The general fund and the debt service fund are both governmental funds, so that transfer stays inside governmental activities and is eliminated.\n\n**$800,000.** This is the answer. General revenues of $15,500,000 less net expense of $14,000,000 leave $1,500,000, and the $700,000 transfer to the transit system reduces that to $800,000.\n\n**$1,500,000.** This leaves out the transfer to the transit system: $15,500,000 - $14,000,000. A transfer between governmental and business-type activities is reported on the transfers line, after general revenues, and it changes each column's net position.\n\n**$2,200,000.** This adds the $700,000 transfer instead of subtracting it: $1,500,000 + $700,000. The transfer goes out of governmental activities, so it is negative in their column and positive in the business-type activities column.",
+      "followups": [
+        "Where do transfers sit relative to general revenues?",
+        "What if the general fund bought transit passes?",
+        "How is each function's net expense computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00853.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bottom of the statement of activities, where the functions' net expense meets the general revenues and transfers.\n\nThe idea: the top of the statement shows how much each function costs taxpayers after its own program revenues. The bottom shows what covered that cost. General revenues pay for the net expense, and transfers move resources between the two activity columns. Whatever is left is the change in net position.\n\nThe rule: change in net position equals net (expense) revenue, plus general revenues, plus or minus transfers between governmental and business-type activities, and, when there are any, contributions to endowments and unusual or infrequent items. Transfers within one activity type are eliminated.\n\n| Governmental activities | Amount |\n|---|---:|\n| Net (expense) revenue | ($14,000,000) |\n| General revenues | 15,500,000 |\n| Transfers (to the transit system) | (700,000) |\n| Change in net position | $800,000 |\n\nThe $700,000 crosses from governmental to business-type activities, so it shows as ($700,000) for governmental activities and $700,000 for business-type activities, netting to zero in the total column. The $400,000 to the debt service fund stays inside governmental activities and is eliminated. See [Example: Bear City Statement of Activities](/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-activities).",
+      "followups": [
+        "Where would an unusual or infrequent item go here?",
+        "Why does the total column show zero transfers?",
+        "How are balances owed between the two activities reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00853.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net (expense) revenue.** ($14,000,000).\n2. **Add general revenues.** $15,500,000 - $14,000,000 = $1,500,000.\n3. **Sort the transfers.** The $700,000 to the transit system, an enterprise fund, crosses to business-type activities, so it is reported. The $400,000 to the debt service fund stays within governmental activities, so it is eliminated.\n4. **Subtract the transfer out.** $1,500,000 - $700,000 = $800,000.\n5. **Check the other column.** Business-type activities show the same transfer as $700,000 in, so the transfers line nets to zero in the total column.\n\nThe answer is $800,000.\n\nOn the exam, before using any transfer, ask whether both funds sit in the same column. Only transfers that cross between the columns reach the statement of activities.",
+      "followups": [
+        "What would business-type activities show for the transfer?",
+        "What if the transit system transferred $700,000 back?",
+        "Does the debt service fund transfer appear anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00853.mcq-explain-choices": 1,
+    "MCQ-BAR-00853.mcq-concept": 1,
+    "MCQ-BAR-00853.mcq-steps": 1
+  }
+}

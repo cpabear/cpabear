@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00824",
+  "hash": "44b473835a75",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00824.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $60,000. The first quarter recognizes the decline, and the second quarter recognizes the recovery as a gain, but only up to the loss recognized earlier in the year.\n\n**$0; $0.** This defers the decline to year-end. Under ASC 270, an inventory decline is recognized in the quarter it occurs unless it is temporary, meaning reasonably expected to reverse before year-end. Bear did not expect this one to reverse, so the $60,000 loss belongs in the first quarter.\n\n**$60,000; $0.** This gets the first quarter right but applies the annual rule that a write-down is never reversed. Within a fiscal year, a recovery in a later quarter on the same inventory is recognized as a gain in that quarter.\n\n**$60,000; $60,000.** This is the answer. The first quarter reports the $60,000 loss. By June 30, the same inventory, all still on hand, has recovered $75,000, but the gain is limited to the $60,000 of losses recognized earlier in the year. The inventory goes back to its original cost.\n\n**$60,000; $75,000.** This recognizes the whole recovery. Of the $75,000 rise, $15,000 would carry the inventory above its original cost, and inventory is never written up above cost. The gain stops at $60,000.",
+      "followups": [
+        "What if Bear had expected the decline to reverse?",
+        "What if half the inventory had been sold by June 30?",
+        "What journal entries record the loss and the recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00824.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an ASC 270 rule for inventory in interim periods. The goal is to keep a quarter from showing a loss or a profit that the year as a whole will not have. Because each quarter is an integral part of the year, a write-down early in the year can be undone later in the same year.\n\n**The rule:**\n\n- A decline in inventory's value below cost is recognized as a loss in the quarter it occurs, not spread over the rest of the year.\n- A decline that is temporary, reasonably expected to reverse before year-end, need not be recognized at all.\n- If the value of the same inventory recovers in a later quarter of the same fiscal year, the recovery is a gain in that quarter, but only up to the losses recognized earlier in the year. Inventory never goes back above cost.\n\n**Applied to Bear.** The decline was not expected to reverse, so the first quarter recognizes it:\n\n```journal\nMar 31, Year 2\nDr. Loss on inventory write-down[lo] 60,000\nCr. Inventory[a] 60,000\n```\n\nBy June 30, value has risen $75,000, to $15,000 above cost. The gain is capped at the $60,000 written off earlier:\n\n```journal\nJun 30, Year 2\nDr. Inventory[a] 60,000\nCr. Gain on recovery of inventory value[g] 60,000\n```\n\nThe inventory is back at its original cost, and the extra $15,000 is not recognized. So the answer is $60,000; $60,000. See [Inventory in Interim Periods](/far/specialized-reporting/public-company-reporting#inventory-in-interim-periods).",
+      "followups": [
+        "How does a temporary LIFO liquidation work in a quarter?",
+        "Which inventory measures declines against market instead?",
+        "Is the first quarter restated after the recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00824.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the first quarter recognizes the decline.** A decline is recognized in the quarter it occurs unless it is temporary. Bear did not expect it to reverse by year-end, so the first quarter reports a $60,000 loss.\n2. **Measure the second-quarter recovery.** By June 30, the value of the same inventory has risen $75,000.\n3. **Apply the cap.** A recovery gain in a later quarter of the same year is limited to the losses recognized earlier in the year: the lesser of $75,000 and $60,000, or $60,000.\n4. **Check against cost.** The inventory was written down to $60,000 below cost, and the $60,000 gain brings it back to cost exactly. The other $75,000 - $60,000 = $15,000, the amount above cost, is not recognized.\n5. **Answer in the order asked.** First-quarter loss, then second-quarter gain: $60,000; $60,000.\n\nOn the exam, ask two questions in order: was the decline expected to reverse by year-end, and how much loss has been recognized so far this year? The second answer is the ceiling on any recovery gain.",
+      "followups": [
+        "What if the recovery had been only $40,000?",
+        "What if prices had fallen another $10,000 by June 30?",
+        "Would a recovery on different inventory count toward the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00824.mcq-explain-choices": 1,
+    "MCQ-FAR-00824.mcq-concept": 1,
+    "MCQ-FAR-00824.mcq-steps": 1
+  }
+}

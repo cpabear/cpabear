@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00510",
+  "hash": "671ec33d4fa1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000: the 2,000 second-quarter units at $200, plus a $20,000 catch-up on the 1,000 first-quarter units now that Grizzly is no longer expected to earn the rebate.\n\n**$340,000.** This makes the first-quarter catch-up in the wrong direction: 2,000 × $180 - $20,000 = $340,000. In the first quarter Kodiak recognized $180 a unit and set up a refund liability for the other $20. Now it expects to keep the full $200, so first-quarter revenue goes up, not down.\n\n**$360,000.** This keeps the original estimate: 2,000 × $180. The estimate of variable consideration, including the constraint, is updated at the end of each period. Grizzly is now expected to buy only 4,000 units, below the 5,000-unit threshold, so no unit will get the $180 price.\n\n**$400,000.** This prices the second-quarter units at $200 (2,000 × $200) but leaves the first-quarter units at $180. The part of a change that relates to goods already transferred is recognized in the period of the change: 1,000 × $20 = $20,000.\n\n**$420,000.** This is the answer: $400,000 + $20,000. Kodiak reverses the first-quarter refund liability:\n\n```journal\nSecond quarter\nDr. Accounts Receivable[a] 400,000\nDr. Refund Liability[l] 20,000\nCr. Sales Revenue[r] 420,000\n```\n\nThe first quarter is not restated. The whole correction runs through the second quarter, the period of the change.",
+      "followups": [
+        "How would Kodiak record the first quarter's sales?",
+        "Why isn't the first quarter restated?",
+        "What if Grizzly were again expected to pass 5,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an estimate of variable consideration is updated after inception.\n\nThe idea: an estimate is the seller's best judgment today, and later facts may change it. When they do, the seller corrects revenue for everything delivered so far in the current period, rather than going back and changing earlier periods.\n\nThe rule: at the end of each reporting period, the seller updates its estimate of variable consideration, including its assessment of the constraint, to reflect the facts at that date. The part of a change that relates to goods or services already transferred is recognized as revenue, or as a reduction of revenue, in the period of the change: a cumulative catch-up.\n\nA retroactive volume rebate shows this well, because reaching the threshold reprices every unit bought in the year:\n\n| | First quarter | Second quarter |\n|---|---|---|\n| Expected price per unit | $180 (rebate expected) | $200 (no rebate expected) |\n| Units bought | 1,000 | 2,000 |\n| Revenue | 1,000 × $180 = $180,000 | 2,000 × $200 + 1,000 × $20 = $420,000 |\n| Refund liability at quarter-end | $20,000 | $0 |\n\nAfter losing a major customer, Grizzly is expected to buy only 4,000 units, short of the 5,000 needed, and Kodiak concludes that a significant reversal is not probable at $200. So all 3,000 units sold so far are priced at $200: cumulative revenue of 3,000 × $200 = $600,000, less the $180,000 recognized in the first quarter, is $420,000 for the second quarter. See [Updating the Estimate Each Period](/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period).",
+      "followups": [
+        "Why is the rebate variable consideration at all?",
+        "What if Grizzly were expected to buy exactly 5,000 units?",
+        "Does the constraint apply when the estimate rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Update the estimate.** Grizzly is now expected to buy 4,000 units, below 5,000, so every unit will be priced at $200, and Kodiak concludes the constraint is met at that price.\n2. **Price the second-quarter units.** 2,000 × $200 = $400,000.\n3. **Catch up the first-quarter units.** They were recognized at $180. The change is $200 - $180 = $20 a unit: 1,000 × $20 = $20,000.\n4. **Add.** $400,000 + $20,000 = $420,000.\n5. **Check cumulatively.** 3,000 units × $200 = $600,000 to date, less $180,000 recognized in the first quarter = $420,000.\n6. **Clear the liability.** The $20,000 refund liability from the first quarter is reversed into revenue.\n\nThe answer is $420,000.\n\nOn the exam, compute cumulative revenue to date at the new price and subtract what earlier periods recognized. That one subtraction gets the catch-up and its direction right.",
+      "followups": [
+        "What would Kodiak report as a refund liability at June 30?",
+        "What if Grizzly bought 2,500 more units in the third quarter?",
+        "Why work cumulatively instead of quarter by quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00510.mcq-explain-choices": 1,
+    "MCQ-BAR-00510.mcq-concept": 1,
+    "MCQ-BAR-00510.mcq-steps": 1
+  }
+}

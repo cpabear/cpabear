@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00351",
+  "hash": "574864389039",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is environmental; avoid. Water scarcity is an environmental risk, and closing the plant exits the activity that creates the exposure.\n\n**Environmental; reduce.** The classification is right, but the response is not. Reducing would keep the plant and lower the risk's likelihood or impact, which is what Panda's competitors did with water recycling equipment. Panda left the region instead.\n\n**Environmental; avoid.** This is the answer. The chapter lists water scarcity, with carbon emissions, waste, and physical climate risks such as floods, as an environmental risk. Avoiding means exiting the activity that creates the risk, and Panda closed the plant and moved the dyeing to regions with ample water.\n\n**Social; avoid.** The response is right, but the classification is not. Social risks include labor practices, data privacy, community relations, and workforce diversity. Water scarcity is environmental.\n\n**Environmental; share.** Sharing transfers part of a risk to another party, through insurance, hedging, or outsourcing. Panda did not pass the risk to anyone; it moved the work to its own plants elsewhere and removed the exposure.\n\nThe competitors' water recycling is in the stem to show what a reduce response would have looked like. It is not what Panda did.",
+      "followups": [
+        "Is installing water recycling a reduce response?",
+        "What examples of governance risks does the chapter give?",
+        "Could Panda have shared its water risk instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the categories of ESG risk and COSO's five risk responses. The COSO and WBCSD guidance brings ESG risks into the same ERM process as other risks, so the same responses apply to them.\n\n**Classify the risk.** ESG risks fall into three groups:\n\n| Category | Examples |\n|---|---|\n| Environmental | Carbon emissions, water scarcity, waste, physical climate risks such as floods |\n| Social | Labor practices, data privacy, community relations, workforce diversity |\n| Governance | Board independence, executive pay, anti-corruption policies, lobbying transparency |\n\nWater shortages are environmental.\n\n**Identify the response.** COSO's five responses are accept, avoid, pursue, reduce, and share. The question to ask is what happened to the activity that creates the risk:\n\n- Keep the plant and install recycling equipment: reduce (what the competitors did).\n- Close the plant and move the work to regions with ample water: avoid (what Panda did).\n\nAvoiding a risk means exiting the activity that creates it. Panda's dyeing no longer happens in a water-scarce region, so the exposure is gone, not made smaller or shifted to someone else. The answer is environmental; avoid. See [ESG Risk Management](/bar/business-analysis-prospective/risk-management#esg-risk-management).",
+      "followups": [
+        "Which COSO component covers assessing Panda's water risk?",
+        "What would accepting the water risk look like?",
+        "Are floods an environmental risk too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00351.mcq-explain-choices": 1,
+    "MCQ-BAR-00351.mcq-concept": 1,
+    "MCQ-BAR-00351.mcq-remember": 1
+  }
+}

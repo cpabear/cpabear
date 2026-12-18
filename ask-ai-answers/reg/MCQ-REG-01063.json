@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01063",
+  "hash": "b6b54f35c8f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,785. The 40% test counts every asset placed in service during the year, other than buildings, at its basis before bonus depreciation, so the computers count at their full $200,000 even though bonus depreciation deducts all of it.\n\n**$44,655.** This reaches the mid-quarter convention but applies it only to the October machinery: $300,000 × 14.29% = $42,870 for the March machinery plus $50,000 × 3.57% = $1,785. When the mid-quarter convention applies, it applies to all property placed in service that year other than buildings, so the March machinery takes the first-quarter rate too.\n\n**$50,015.** This is the draft's number. With the computers left out, the fourth quarter holds $50,000 of $350,000, about 14%, so the half-year convention seems to apply: $350,000 × 14.29% = $50,015. The mistake is measuring basis after bonus depreciation. The test uses basis before it.\n\n**$76,785.** With the computers in, the fourth quarter holds $50,000 + $200,000 = $250,000 of $550,000, or 45.5%, which is more than 40%. The mid-quarter convention applies: $300,000 × 25.00% = $75,000 for the March machinery plus $50,000 × 3.57% = $1,785 for the October machinery.\n\n**$100,000.** This takes a full year of 200% declining balance, $350,000 × 2/7, with no convention at all. Every MACRS asset uses a convention in its first year.\n\n| Measure | Fourth-quarter basis | Total basis | Share | Convention |\n|---|---:|---:|---:|---|\n| Draft (computers left out) | $50,000 | $350,000 | 14% | Half-year |\n| Correct (computers counted) | $250,000 | $550,000 | 45% | Mid-quarter |",
+      "followups": [
+        "What if Grizzly had expensed the computers under Section 179?",
+        "Does the mid-quarter convention change the computers' deduction?",
+        "Are buildings ever counted in the 40% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests step 4 of the review, checking the convention with the 40% test, and in particular what basis the test measures.\n\nThe idea: the half-year convention assumes purchases are spread through the year. When a business loads its purchases into the last quarter, the mid-quarter convention takes away the extra depreciation those late purchases would otherwise get. The test that decides it looks at the year's additions as a whole.\n\nThe rule: if more than 40% of the depreciable basis of property placed in service during the year, other than buildings, was placed in service in the last quarter, the mid-quarter convention applies to all of that property. Basis is measured after any Section 179 deduction and any personal-use portion, but before bonus depreciation. Buildings, land, intangibles, and assets from earlier years stay out.\n\nApplied here: bonus depreciation deducts the computers' full cost, but that does not take them out of the test. Counting them at $200,000, the fourth quarter holds $250,000 of $550,000, about 45%, so the mid-quarter convention applies to the machinery. The March machinery gets the first-quarter rate, 25.00%, and the October machinery the fourth-quarter rate, 3.57%, for $76,785. A draft that drops bonus-depreciated assets from the test can land on the wrong convention for everything else.\n\nThe chapter's [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule) lists what the test counts and what it leaves out.",
+      "followups": [
+        "Which assets are left out of the 40% test?",
+        "How does personal use change the basis in the test?",
+        "Does an asset bought and sold this year count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01063.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the year's additions by quarter.** Leave out buildings, land, intangibles, and assets from earlier years. All three assets count, at basis before bonus depreciation: March machinery $300,000 (first quarter), October machinery $50,000 and December computers $200,000 (fourth quarter).\n2. **Run the 40% test.** Fourth-quarter basis: $50,000 + $200,000 = $250,000. Total basis: $300,000 + $50,000 + $200,000 = $550,000. Share: $250,000 ÷ $550,000 = 45.5%, more than 40%.\n3. **Apply the mid-quarter convention to every asset.** March machinery: $300,000 × 25.00% = $75,000. October machinery: $50,000 × 3.57% = $1,785.\n4. **Add.** $75,000 + $1,785 = $76,785.\n\nThe machinery's 2026 MACRS is $76,785. On the exam, settle the convention for the whole year before computing any asset's depreciation.",
+      "followups": [
+        "What is the computers' total 2026 deduction?",
+        "What if the fourth quarter held exactly 40%?",
+        "How does the mid-quarter convention work in a year of sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01063.mcq-explain-choices": 1,
+    "MCQ-REG-01063.mcq-concept": 1,
+    "MCQ-REG-01063.mcq-steps": 1
+  }
+}

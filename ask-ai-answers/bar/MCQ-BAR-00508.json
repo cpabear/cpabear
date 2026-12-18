@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00508",
+  "hash": "8046dd5484dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $720,000. Polar's practice of accepting less than the invoiced price in new markets makes the consideration variable: the $80,000 it expects to concede ($800,000 - $720,000) is an implicit price concession and reduces the transaction price. The distributor's credit risk is a separate matter, reported as a credit loss expense.\n\n**$705,600.** This deducts the concession and the expected credit loss: $720,000 - 2% × $720,000 = $720,000 - $14,400 = $705,600. An amount Polar may not collect because the customer cannot pay is credit risk. It is a credit loss expense, not a reduction of revenue.\n\n**$720,000.** This is the answer: the invoiced price less the implicit price concession. Polar separately records a $14,400 credit loss expense.\n\n**$784,000.** This reverses the two effects. It reduces revenue for the credit risk, 2% × $800,000 = $16,000, and treats the concession as a credit loss. The concession is what reduces the transaction price; the credit risk does not.\n\n**$800,000.** This recognizes the invoiced price and treats the expected $80,000 shortfall as a credit loss. But Polar intends, when it makes the sale, to accept less as a business practice. A shortfall the seller plans to grant is a price concession, not a failure to collect.\n\nStep 1 is met because collection of substantially all of the $720,000 is probable: the collectibility test is applied to the price after expected concessions, so the planned concession does not make collection doubtful.",
+      "followups": [
+        "What evidence shows a seller intends a price concession?",
+        "How does Polar record the $14,400?",
+        "What if Polar's concession practice began after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between an implicit price concession and credit risk. Both mean Polar will not collect the full invoice, but they are reported in different places.\n\nThe idea: ask why the shortfall will happen. If the seller plans to give it away, to win or keep a customer, the price is really lower. If the customer may simply be unable to pay, the price is unchanged and the problem is collection.\n\n| Cause of the shortfall | What it is | Where it goes |\n|---|---|---|\n| Seller's practice, policy, or intent to accept less | Implicit price concession (variable consideration) | Reduces the transaction price and revenue |\n| Customer's inability to pay | Credit risk | Credit loss expense under ASC 326 |\n\nThe consideration is variable even when the contract states a fixed amount, if the seller's customary business practices, published policies, or specific statements lead the customer to expect less, or other facts show the seller intends to offer a concession at the outset. The Step 1 collectibility test is then applied to the price after expected concessions.\n\nFor Polar, its practice in new markets makes the transaction price $720,000. The 2% the distributor may not pay is credit risk on that amount, $720,000 × 2% = $14,400, reported as an expense. So Polar reports $720,000 of revenue and a separate $14,400 credit loss, which is why $720,000 is the answer. See [Implicit Price Concessions](/bar/technical-accounting-assets-and-revenue/revenue-recognition#implicit-price-concessions).",
+      "followups": [
+        "Why is the credit loss based on $720,000, not $800,000?",
+        "Could a planned concession ever fail Step 1?",
+        "Is an implicit price concession subject to the constraint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00508.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gap between invoice and expected receipt.** $800,000 - $720,000 = $80,000.\n2. **Classify the gap.** Polar's practice in new markets is to accept less, so the $80,000 is an implicit price concession.\n3. **Set the transaction price.** $800,000 - $80,000 = $720,000.\n4. **Check Step 1.** Collection of substantially all of the $720,000 is probable, so a contract exists.\n5. **Classify the 2%.** It arises from the distributor's finances, so it is credit risk, not a price reduction.\n6. **Compute the credit loss.** $720,000 × 2% = $14,400, a credit loss expense.\n7. **Report revenue.** $720,000.\n\nThe answer is $720,000.\n\nOn the exam, look for the cause. Words like \"practice,\" \"intends,\" or \"expects to accept\" signal a concession that reduces revenue; \"finances\" or \"ability to pay\" signal credit risk that becomes an expense.",
+      "followups": [
+        "What would net income show from this sale?",
+        "What if Polar later accepted only $700,000?",
+        "How does a concession differ from consideration payable to a customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00508.mcq-explain-choices": 1,
+    "MCQ-BAR-00508.mcq-concept": 1,
+    "MCQ-BAR-00508.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01851",
+  "hash": "981a519fdd6e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,350,000. Budgetary Fund Balance is the balancing figure in the budget entry, so a known credit to it lets you work back to the one missing amount.\n\n**$4,110,000.** This treats the $120,000 as a planned deficit and subtracts it: $4,480,000 - $250,000 - $120,000. A credit to Budgetary Fund Balance is a planned surplus, which means planned inflows exceed planned outflows by $120,000. The surplus is added, not subtracted.\n\n**$4,170,000.** This leaves out the $180,000 estimated transfer out: $4,300,000 + $120,000 - $250,000. Estimated Other Financing Uses are authorized outflows, credited in the budget entry beside Appropriations, so planned inflows must cover them too.\n\n**$4,230,000.** This leaves out Budgetary Fund Balance altogether and sets planned inflows equal to planned outflows: $4,480,000 - $250,000. That holds only for a balanced budget. Polar's budget planned a $120,000 surplus.\n\n**$4,350,000.** This is the answer. Planned outflows are $4,300,000 + $180,000 = $4,480,000. Planned inflows must be $120,000 more, or $4,600,000. The transfer in supplies $250,000 of that, so estimated revenues are $4,350,000.\n\nThe actual revenues of $4,410,000 play no part. Actual revenues are recorded separately as they occur and never enter the budget entry.\n\n```journal\nDr. Estimated Revenues[bud] 4,350,000\nDr. Estimated Other Financing Sources[bud] 250,000\nCr. Appropriations[bud] 4,300,000\nCr. Estimated Other Financing Uses[bud] 180,000\nCr. Budgetary Fund Balance[bud] 120,000\n```",
+      "followups": [
+        "What if Budgetary Fund Balance had been debited $120,000?",
+        "Which budgetary accounts normally have credit balances?",
+        "Are bond proceeds estimated other financing sources too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the budget entry and the account that balances it.\n\n**The idea.** When a government adopts its budget, it writes the plan into the ledger. Expected inflows go on one side, authorized outflows on the other, and whatever is left over, the planned surplus or deficit, goes to Budgetary Fund Balance. Because that account is the balancing figure, knowing it lets you solve for any other piece of the entry.\n\n**The rule.** Expected inflows, Estimated Revenues and Estimated Other Financing Sources (such as transfers in), are debits. Authorized outflows, Appropriations and Estimated Other Financing Uses (such as transfers out), are credits. Then:\n\nBudgetary Fund Balance = (Estimated Revenues + Estimated OFS) - (Appropriations + Estimated OFU)\n\nA positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.\n\n**Applied here.** Polar credited Budgetary Fund Balance $120,000, so it planned a surplus. Putting the known amounts into the formula: Estimated Revenues + $250,000 - ($4,300,000 + $180,000) = $120,000. So Estimated Revenues = $120,000 + $4,480,000 - $250,000 = $4,350,000. The $4,410,000 of actual revenues is a real result, not part of the plan, so it is not used.\n\nThe chapter's table of budgetary accounts and their normal balances is in [Budgetary Accounts and the Budget Entry](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry).",
+      "followups": [
+        "What if the budget had planned a deficit instead?",
+        "Which budgetary accounts normally have debit balances?",
+        "Does the planned surplus ever reach reported fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01851.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up the authorized outflows.** Appropriations plus the estimated transfer out: $4,300,000 + $180,000 = $4,480,000.\n2. **Read the Budgetary Fund Balance entry.** A credit means a planned surplus, so planned inflows exceed planned outflows by $120,000.\n3. **Find total planned inflows.** $4,480,000 + $120,000 = $4,600,000.\n4. **Take out the other inflow.** The estimated transfer in is an estimated other financing source: $4,600,000 - $250,000 = $4,350,000.\n5. **Ignore actual revenues.** The $4,410,000 is an actual result, recorded separately, not part of the budget entry.\n6. **Check that the entry balances.** Debits: $4,350,000 + $250,000 = $4,600,000. Credits: $4,300,000 + $180,000 + $120,000 = $4,600,000.\n\nEstimated revenues are $4,350,000. On the exam, write out the budget entry with the unknown left blank, then solve for the amount that makes debits equal credits.",
+      "followups": [
+        "How would an amendment raising appropriations be recorded?",
+        "What entry closes this budget at year-end?",
+        "What if the transfer in were left out of the budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01851.mcq-explain-choices": 1,
+    "MCQ-BAR-01851.mcq-concept": 1,
+    "MCQ-BAR-01851.mcq-steps": 1
+  }
+}

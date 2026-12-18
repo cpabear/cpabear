@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00192",
+  "hash": "4a4e365b9104",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $86,116, the present value of all the cash Panda will receive, discounted at the 10% market rate: $100,000 × 0.826446 + $2,000 × 1.735537 = $86,116.\n\n**$82,645.** This discounts only the $100,000 due at maturity: $100,000 × 0.826446 = $82,645. The customer also pays $2,000 of interest each December 31 ($100,000 × 2%), and the present value of those payments, $3,471, is part of what Panda receives for the merchandise.\n\n**$86,116.** This is the answer. The principal is worth $82,645 today, and the two $2,000 interest payments, an ordinary annuity, are worth $2,000 × 1.735537 = $3,471. Together, $82,645 + $3,471 = $86,116.\n\n**$86,463.** This uses the annuity due factor for the interest: $82,645 + $2,000 × 1.909091 = $86,463. An annuity due assumes payments at the start of each period. The interest is paid at the end of each year, each December 31, so it is an ordinary annuity.\n\n**$100,000.** This records the note at its face amount. A 2% rate is far below the 10% market rate, and a note with an unreasonably low stated rate is recorded at the present value of its cash flows at the market rate. Recording $100,000 would overstate sales and understate interest income.\n\nThe $70,000 cost is there to distract. It goes to cost of goods sold and does not affect revenue. The $13,884 difference between face value and present value is a discount, amortized to interest income over the two years along with the stated interest:\n\n```journal\nJan 1, Year 2\nDr. Notes receivable[a] 100,000\nCr. Sales revenue[r] 86,116\nCr. Discount on notes receivable[ca] 13,884\n```",
+      "followups": [
+        "How much interest income does Panda report for Year 2?",
+        "What if the note bore interest at 10%?",
+        "Why is the interest an ordinary annuity here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure a sale when the note received carries an unreasonably low interest rate.\n\nThe idea in plain English: a 2% note in a 10% market is worth less than its face amount. No lender would pay $100,000 for it. Part of what looks like the price of the merchandise is really compensation for lending at a cheap rate, so the seller has to split the note into a sale and a loan.\n\nThe rule: when a note's stated rate is unreasonably low and the goods have no established cash price, the sale is measured at the **present value of the note's cash flows at the market rate**. The difference from face value is a **discount**, amortized to interest income.\n\nPanda's note has two cash flows to discount:\n\n| Cash flow | Amount | Factor at 10%, 2 periods | Present value |\n|---|---:|---:|---:|\n| Principal at maturity | $100,000 | 0.826446 (PV of $1) | $82,645 |\n| Interest each December 31 | $2,000 | 1.735537 (ordinary annuity) | 3,471 |\n| **Sales revenue** | | | **$86,116** |\n\nThe discount is $100,000 - $86,116 = $13,884. Over the two years, Panda earns that discount plus the $4,000 of stated interest. In Year 2, for example, interest income is $86,116 × 10% = $8,612, of which $2,000 is the cash received and $6,612 is discount amortization. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "followups": [
+        "What is the note's carrying amount after Year 2?",
+        "How would an established cash price change the revenue?",
+        "Where is the discount reported on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the low rate.** The note pays 2% in a 10% market, so it is recorded at present value, not face.\n2. **List the cash flows.** $100,000 at maturity, two years out, and interest of $100,000 × 2% = $2,000 at the end of each of the two years.\n3. **Discount the principal.** $100,000 × 0.826446 = $82,645.\n4. **Discount the interest.** Paid each December 31, at the end of each year, so use the ordinary annuity factor: $2,000 × 1.735537 = $3,471.\n5. **Add.** $82,645 + $3,471 = $86,116 of sales revenue.\n6. **Find the discount.** $100,000 - $86,116 = $13,884.\n\nOn the exam, match the factor to the timing. Payments at the end of each period use the ordinary annuity factor; the annuity due factor is for payments at the start.",
+      "followups": [
+        "What gross profit does Panda report on the sale?",
+        "What if the interest were paid each January 1?",
+        "How is the $13,884 discount amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00192.mcq-explain-choices": 1,
+    "MCQ-FAR-00192.mcq-concept": 1,
+    "MCQ-FAR-00192.mcq-steps": 1
+  }
+}

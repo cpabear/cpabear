@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01561",
+  "hash": "3b81bcac00cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak consolidates Den, since it directs the key activities. A VIE's primary beneficiary is the one party with both the power to direct the activities that most significantly affect its performance and exposure to potentially significant losses or benefits.\n\n**Grizzly consolidates Den, since it holds most of Den's equity.** Ownership percentages do not decide who consolidates a VIE. Grizzly has significant exposure through its 60% equity and its guarantee, but exposure is only half of the test. Grizzly handles payroll, bookkeeping, and tax filings, which are routine, so it lacks the power.\n\n**Neither consolidates Den, since power over it is shared.** Power is shared only when the decisions about the most significant activities require the consent of each of the unrelated parties. Here no decision needs both companies' approval. Each directs different activities on its own, so the power belongs to the party directing the activities that matter most.\n\n**Each consolidates its share of Den's assets and liabilities.** Consolidation is never proportionate, and only one party can be the primary beneficiary. That party consolidates all of the VIE's assets and liabilities and presents the other investors' equity as a noncontrolling interest.\n\n**Kodiak consolidates Den, since it directs the key activities.** This is the answer. Kodiak alone decides where Den mines and how much it produces, the decisions that most significantly affect Den's economic performance, and its guarantee of half of Den's debt exposes it to potentially significant losses. With both power and exposure, Kodiak is the primary beneficiary and consolidates 100% of Den, with Grizzly's 60% as a noncontrolling interest.\n\nGrizzly, a variable interest holder that is not the primary beneficiary, discloses its involvement with Den and its maximum exposure to loss.",
+      "followups": [
+        "What if every significant decision needed both companies' approval?",
+        "How does Grizzly report its interest in Den?",
+        "Does Kodiak need a majority of Den's equity to consolidate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between shared power and split power in finding a VIE's primary beneficiary.\n\nThe idea: the primary beneficiary is the party in charge of what matters most that also bears significant risk. When two parties are involved, look at how the decisions are made. If they must agree on every important decision, neither is in charge on its own. If each runs its own part of the business, the one running the most important part is in charge.\n\nThe rule: the primary beneficiary has both the power to direct the activities that most significantly affect the VIE's economic performance and the obligation to absorb losses, or the right to receive benefits, that could be significant. Power is **shared** when those decisions require the consent of each of two or more unrelated parties; then no party is the primary beneficiary, and none consolidates. When parties direct **different** activities, the party directing the activities that most significantly affect performance has the power.\n\nApplied to Den: Kodiak alone decides where Den mines and how much it produces, the most significant decisions, and Grizzly alone handles routine administration. No decision requires both, so power is split, not shared, and it rests with Kodiak. Kodiak's guarantee of half of Den's debt gives it significant exposure, so Kodiak is the primary beneficiary and consolidates Den, though it owns only 40% of the equity.\n\nSee [When Power Is Shared](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#when-power-is-shared).",
+      "followups": [
+        "What disclosures does Grizzly make about Den?",
+        "How does Kodiak present Grizzly's 60% equity in Den?",
+        "Can a party with no equity be the primary beneficiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01561.mcq-explain-choices": 1,
+    "MCQ-BAR-01561.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01125",
+  "hash": "d71082c99bfe",
+  "answers": [
+    {
+      "id": "MCQ-REG-01125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,850. Only the costs that qualify as medical or dental care count, and the deduction is the amount above 7.5% of AGI.\n\n**$850.** This leaves out the $3,000 surgery as cosmetic: $4,600 - $3,750. Cosmetic surgery is excluded only when it does not correct a deformity from disease, accident, or a congenital condition, and Joan's surgery repaired scars from a car accident.\n\n**$3,850.** This is the answer. The braces ($4,000), the surgery ($3,000), and the insulin ($600) total $7,600, and $7,600 - $3,750 = $3,850.\n\n**$4,650.** This adds the $800 of teeth whitening: $8,400 - $3,750. Whitening is a cosmetic procedure, not care for a disease or a deformity.\n\n**$8,850.** This adds the $5,000 funeral: $12,600 - $3,750. Funeral costs are never medical expenses.\n\n| Item | Counts? | Amount |\n|---|---|---:|\n| Daughter's braces | Yes | $4,000 |\n| Surgery to repair accident scars | Yes | $3,000 |\n| Teeth whitening | No | |\n| Insulin | Yes | $600 |\n| Father's funeral | No | |\n| Gym membership | No | |\n| Qualifying total | | $7,600 |\n| Floor (7.5% × $50,000) | | ($3,750) |\n| Deduction | | $3,850 |",
+      "followups": [
+        "Would over-the-counter pain relievers count here?",
+        "What if insurance had reimbursed the braces?",
+        "Are health insurance premiums deductible medical expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which costs count as medical expenses and how the floor works. The deduction is meant for medical care, the treatment of disease and injury, not for appearance or general health.\n\nThe rule: a taxpayer may deduct unreimbursed medical and dental expenses for herself, her spouse, and her dependents, to the extent they exceed 7.5% of AGI. Qualifying costs include payments to physicians and dentists, hospital fees, prescription drugs and insulin, and health insurance paid with after-tax dollars. Cosmetic surgery does not qualify unless it corrects a deformity from disease, accident, or a congenital condition, and over-the-counter medicines other than insulin, gym memberships, and funeral costs do not qualify.\n\nApplied to Joan: her daughter's braces are dental care for a dependent, the surgery repaired damage from an accident, and insulin is named in the rule, so $4,000 + $3,000 + $600 = $7,600 counts. The whitening, the funeral, and the gym membership do not. The floor is 7.5% × $50,000 = $3,750, which leaves a deduction of $3,850.\n\nSee [Medical and Dental Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses).",
+      "followups": [
+        "Is a medical expense deducted when paid or when incurred?",
+        "Do long-term care costs count as medical expenses?",
+        "Would a facelift for appearance ever qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the items that qualify.** Braces for a dependent: $4,000. Surgery repairing accident scars: $3,000. Insulin: $600.\n2. **Drop the items that do not.** Teeth whitening (cosmetic), the funeral, and the gym membership.\n3. **Total the qualifying expenses.** $4,000 + $3,000 + $600 = $7,600.\n4. **Compute the floor.** 7.5% × $50,000 = $3,750.\n5. **Subtract.** $7,600 - $3,750 = $3,850.\n\nThe answer is $3,850. On the exam, screen each item first, then apply the floor once to the total.",
+      "followups": [
+        "What if Joan's AGI were $120,000?",
+        "Would her father's medical bills count if he were her dependent?",
+        "Are prescription drugs treated like insulin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01125.mcq-explain-choices": 1,
+    "MCQ-REG-01125.mcq-concept": 1,
+    "MCQ-REG-01125.mcq-steps": 1
+  }
+}

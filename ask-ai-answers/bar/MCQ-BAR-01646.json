@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01646",
+  "hash": "3d1549d0f59c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01646.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,110,000. A plan records its purchases and sales of investments on the trade date, so bonds sold on December 29 leave investments that day, replaced by a receivable for the sale price.\n\n**$5,710,000.** This removes the bonds from investments, $6,000,000 - $340,000 = $5,660,000, but forgets the $400,000 the broker owes the plan: $5,660,000 + $100,000 - $50,000 = $5,710,000. On the trade date, a sale replaces the investment with a receivable from the broker; it does not make the asset disappear.\n\n**$6,050,000.** This accepts the custodian's settlement-date figures: $6,000,000 + $100,000 - $50,000. Settlement-date accounting is acceptable only when the fair value does not change significantly between the trade date and year-end and the trades do not significantly affect the composition of the plan's assets. The bonds fell from $400,000 to $340,000, or 15%, after the rating cut, so the exception fails.\n\n**$6,110,000.** This is the answer: investments of $5,660,000, the $400,000 receivable for securities sold, and $100,000 of other assets, less $50,000 of liabilities. The plan locked in the $400,000 price on December 29, so the later drop in the bonds' value is not its loss.\n\n**$6,450,000.** This adds the $400,000 receivable but leaves the bonds in investments at $340,000, counting the same bonds twice: once as an investment and once as the money owed for them.\n\n| Basis | Investments | Receivable | Net assets |\n|---|---|---|---|\n| Settlement date (custodian) | $6,000,000 | $0 | $6,050,000 |\n| Trade date | $5,660,000 | $400,000 | $6,110,000 |",
+      "followups": [
+        "When is settlement-date accounting acceptable for a plan?",
+        "How is a purchase near year-end recorded?",
+        "Does the trade date change net appreciation for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01646.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests trade-date accounting for a plan's investments.\n\nThe idea: a trade is executed on the trade date, but the cash and the securities change hands a few days later, on the settlement date. A plan records the trade when it is made. From that day, a security sold is no longer the plan's investment; the plan has a right to the sale proceeds instead. A security bought is the plan's investment, with a liability for the price not yet paid.\n\nThe rule: purchases and sales of investments are recorded on the trade date. Settlement-date accounting is acceptable only when it would make no real difference: for trades that settle after the reporting date, the fair value of the securities must not change significantly from the trade date to the reporting date, and the trades must not significantly affect the composition of the plan's assets.\n\nApplied here: Bear's plan sold the bonds on December 29, Year 2, for $400,000. On the trade date, it removes the bonds, carried by the custodian at $340,000, and reports a $400,000 receivable for securities sold. Net assets are $5,660,000 + $400,000 + $100,000 - $50,000 = $6,110,000. The custodian's settlement-date figures understate net assets by $60,000, because the bonds' value fell after the sale, so the exception does not apply.\n\nThe chapter explains the rule in [Trade-Date Accounting](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#trade-date-accounting).",
+      "followups": [
+        "What liability arises from a purchase just before year-end?",
+        "What if the bonds' value had not changed?",
+        "Can a plan rely on its custodian's settlement-date report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01646.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the custodian's investments.** $6,000,000 at fair value, on the settlement-date basis.\n2. **Check the exception.** The bonds fell from $400,000 to $340,000 between the trade date and year-end, a significant change, so the plan must use the trade date.\n3. **Remove the bonds sold.** $6,000,000 - $340,000 = $5,660,000 of investments.\n4. **Add the receivable for securities sold.** The broker owes the $400,000 sale price.\n5. **Add other assets and subtract liabilities.** $5,660,000 + $400,000 + $100,000 - $50,000 = $6,110,000.\n\nNet assets available for benefits are $6,110,000. On the exam, when a custodian reports on the settlement date, adjust each year-end trade in two places: the investment and the receivable or payable that replaces it.",
+      "followups": [
+        "How would a year-end purchase change these steps?",
+        "Where is the receivable for securities sold reported?",
+        "Would net assets differ if the bonds had held their value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01646.mcq-explain-choices": 1,
+    "MCQ-BAR-01646.mcq-concept": 1,
+    "MCQ-BAR-01646.mcq-steps": 1
+  }
+}

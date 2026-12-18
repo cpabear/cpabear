@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01862",
+  "hash": "51e375609596",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01862.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20 hours; 6 hours. An auditor hired partway through a two-year CPE period may complete a prorated number of hours, and the same fraction applies to both the 80-hour total and the 24 government-related hours.\n\n**20 hours; 6 hours.** This is the answer. Under the firm's method, only full six-month intervals count. Hired on April 1, Year 2, she has one full interval left, July 1 to December 31, Year 2. One of the four intervals remains, so she needs 1/4 × 80 = 20 hours, and 1/4 × 24 = 6 of them must relate directly to government.\n\n**30 hours; 9 hours.** This prorates by months instead of intervals. April through December is 9 of the period's 24 months, so 9/24 × 80 = 30 and 9/24 × 24 = 9. The firm counts only full six-month intervals, so the partial interval is dropped.\n\n**40 hours; 12 hours.** This counts January to June of Year 2 as a remaining interval. That interval was already three months under way when she was hired, so it is not a full interval. Counting it gives 2/4 × 80 = 40 and 2/4 × 24 = 12.\n\n**80 hours; 24 hours.** This applies the full requirement, which is for auditors on GAGAS work for the whole period. An auditor who joins after the period begins may complete a prorated number of hours.\n\nTwo other rules round it out. The 20-hour annual minimum does not apply to a prorated period. And no exemption applies: she plans engagements and spends about 60% of her time on GAGAS work, so she is not an auditor who only performs procedures and charges less than 20% of her time.",
+      "followups": [
+        "What if she had been hired in February, Year 1?",
+        "Which auditors can be exempted from CPE altogether?",
+        "What if she only performed procedures, under 20% of her time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01862.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests prorated CPE for an auditor who joins GAGAS work partway through a two-year period. The idea: GAGAS normally expects 80 hours of CPE over two years, but it would be unfair to demand all 80 from someone who arrives with only months left. So the requirement shrinks in proportion to the time remaining.\n\nThe rule: auditors who plan, direct, perform, or report on GAGAS engagements need 80 hours every two years, at least 20 in each year, and at least 24 of the 80 directly related to government auditing, the government environment, or the audited entity's specific environment. An auditor hired or assigned to GAGAS work after a period has begun may complete a prorated number of hours. One acceptable method counts the full six-month intervals left in the period and divides by the four intervals in a full period. The same fraction applies to the 24-hour requirement, and the 20-hour annual minimum does not apply.\n\nApplied here: the period runs from January 1, Year 1, through December 31, Year 2. Hired on April 1, Year 2, the auditor missed the start of the January to June interval, so only July to December of Year 2 is a full interval. That is 1/4 of the period: 1/4 × 80 = 20 hours in total, including 1/4 × 24 = 6 government-related hours.\n\nThe chapter works a similar example in [Exemptions and Prorated CPE Hours](/aud/attestation-and-review-engagements/governmental-auditing#exemptions-and-prorated-cpe-hours).",
+      "followups": [
+        "How do the 20% exemption and the 40-hour exemption differ?",
+        "Do government-related hours count toward the 80-hour total?",
+        "What if she were hired on December 15, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01862.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the period's intervals.** January 1, Year 1, to December 31, Year 2, holds four six-month intervals: January to June and July to December of each year.\n2. **Count the full intervals left after the hire date.** Hired April 1, Year 2, she joins partway through January to June of Year 2, so that interval does not count. Only July to December of Year 2 remains: 1 interval.\n3. **Find the fraction.** 1 remaining interval / 4 intervals = 1/4.\n4. **Prorate the total.** 1/4 × 80 = 20 hours.\n5. **Prorate the government requirement.** 1/4 × 24 = 6 hours.\n6. **Check for exemptions and the annual minimum.** She plans engagements and spends about 60% of her time on them, so no exemption applies. The 20-hour annual minimum does not apply to a prorated period.\n\nShe needs 20 hours, 6 of them government-related. On the exam, count only the intervals that begin on or after the hire date, then apply the same fraction to both numbers.",
+      "followups": [
+        "What CPE does a full-period GAGAS auditor need each year?",
+        "What if she charged under 40 hours a year to GAGAS?",
+        "Must the government hours come from government auditing courses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01862.mcq-explain-choices": 1,
+    "MCQ-AUD-01862.mcq-concept": 1,
+    "MCQ-AUD-01862.mcq-steps": 1
+  }
+}

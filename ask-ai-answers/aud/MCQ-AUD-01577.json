@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01577",
+  "hash": "8a86f3626d99",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; increase.\" The two changes push the sample size in opposite directions: a lower assessed risk means less substantive evidence is needed, and greater variability means more items are needed for the same precision.\n\n**Decrease; decrease.** The first half is right: a lower assessed risk of material misstatement reduces the sample. The mistake is the second half. In mean-per-unit and the other classical methods, sample size depends on the population's standard deviation, and a wider spread of unit costs raises it, so more items are needed to estimate the total with the same precision.\n\n**Decrease; increase.** This is the answer. Effective pricing controls led the auditor to lower its assessed risk, so it needs less persuasive substantive evidence and a smaller sample. The wider-than-expected spread of unit costs means a larger standard deviation, which calls for a larger sample.\n\n**Increase; decrease.** This reverses both relationships. Sample size rises when risk rises and when variability rises. Here risk fell, which shrinks the sample, and variability rose, which enlarges it.\n\n**Increase; increase.** The second half is right, but a lower assessed risk does not call for more evidence. The auditor needs a larger sample when controls are weak or risk is high, and here the controls were found effective.\n\nThe 12,000 items barely matter: for a large population, the number of items has little effect on sample size.",
+      "followups": [
+        "How does tolerable misstatement affect the sample size?",
+        "Why does variability not drive PPS sample size?",
+        "Would stratifying Honey's inventory reduce the sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the factors that drive sample size in a substantive test of details, and which way each one pushes.\n\nThe idea: the sample has to be large enough to support a conclusion about dollars at the planned confidence. Anything that makes that conclusion harder to reach (more risk, a less predictable population, less room for error) calls for more items.\n\nThe rule, from the chapter's table:\n\n| Factor | Effect on sample size |\n|---|---|\n| Higher assessed risk of material misstatement | Larger |\n| Lower acceptable risk of incorrect acceptance | Larger |\n| Smaller tolerable misstatement | Larger |\n| More expected misstatement | Larger |\n| Greater variability (classical methods) | Larger |\n| More items in a large population | Little effect |\n\nApplied to Honey: the auditor tested the pricing controls, found them effective, and lowered the assessed risk of material misstatement. That reduces the substantive evidence needed, so the sample decreases. Separately, unit costs vary far more than expected. Mean-per-unit is a classical method whose sample size depends on the standard deviation, so the sample increases. The 12,000 items barely matter. The answer is \"Decrease; increase.\"\n\nThe full table is in [Tolerable Misstatement and Sample Size](/aud/audit-sampling/sampling-for-substantive-tests#tolerable-misstatement-and-sample-size).",
+      "followups": [
+        "What does a higher risk of incorrect acceptance do to sample size?",
+        "Why is tolerable misstatement set at or below performance materiality?",
+        "Does the risk of incorrect rejection matter for PPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01577.mcq-explain-choices": 1,
+    "MCQ-AUD-01577.mcq-concept": 1
+  }
+}

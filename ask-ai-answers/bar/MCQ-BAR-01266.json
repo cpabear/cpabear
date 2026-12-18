@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01266",
+  "hash": "7a79971bbd1d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that West's total factor productivity is higher, because it makes more cabinets per dollar of input. Total factor productivity counts every input at its price, and East's extra wood costs more than its labor savings.\n\n**West's is higher.** This is the answer. At $30 an hour and $4 a pound, East's inputs cost 4,000 × $30 + 35,000 × $4 = $120,000 + $140,000 = $260,000, and West's cost 5,000 × $30 + 25,000 × $4 = $150,000 + $100,000 = $250,000. With the same 10,000 cabinets, West makes 40.0 cabinets per $1,000 of input against East's 38.5, about 4% more.\n\n**East's is higher, since it makes 25% more cabinets per labor hour.** The labor figures are right: 2.5 cabinets an hour at East against 2.0 at West. But labor productivity is a partial measure. East saves 1,000 hours, worth $30,000, and uses 10,000 more pounds of wood, worth $40,000. Judged on all its inputs, East is behind.\n\n**The two are equal, since both make 10,000 cabinets.** Equal output is only half the comparison. Productivity divides output by the inputs used, and the plants use different amounts.\n\n**The two cannot be compared, since their inputs are in different units.** This is the problem total factor productivity exists to solve. Hours and pounds cannot be added, but their costs can, and with both plants paying the same prices, the comparison reflects only how much of each input they use.\n\nThe equal defect rates are not needed.",
+      "followups": [
+        "Why measure both plants' inputs at the same prices?",
+        "What is the wood used per cabinet at each plant?",
+        "What else would a full total factor productivity measure include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between partial and total factor productivity. A partial measure, such as labor productivity, divides output by a single input. It is easy to compute and benchmark, but it can mislead when one input replaces another: a plant can look more productive on labor simply because it uses more of something else.\n\nTotal factor productivity looks at all the inputs together. Because inputs come in different units, it adds them up at their prices: units of output ÷ cost of all inputs, measured at the same prices. When comparing two periods, the chapter prices both at the current period's prices; when comparing two plants that pay the same prices, those prices do the job.\n\nFor Panda's plants:\n\n| | East | West |\n|---|--:|--:|\n| Labor cost (hours × $30) | $120,000 | $150,000 |\n| Wood cost (pounds × $4) | 140,000 | 100,000 |\n| Total input cost | $260,000 | $250,000 |\n| Cabinets per $1,000 of input | 38.5 | 40.0 |\n| Cabinets per labor hour | 2.5 | 2.0 |\n\nEast leads on labor productivity by 25%, but it uses 3.5 pounds of wood per cabinet against West's 2.5, and the extra wood costs more than the hours it saves. On all inputs, West is about 4% more productive. The chapter works a similar case over time in [Partial and Total Factor Productivity](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity).",
+      "followups": [
+        "How would the comparison change if wood prices fell?",
+        "Why use current-period prices when comparing two years?",
+        "When does labor productivity give a misleading signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01266.mcq-explain-choices": 1,
+    "MCQ-BAR-01266.mcq-concept": 1
+  }
+}

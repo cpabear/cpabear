@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01499",
+  "hash": "0c3dd3fe9d83",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A performance obligation is satisfied over time only if one of three criteria is met, and Grizzly's press meets none of them, so revenue waits until control passes on delivery in Year 2.\n\n**$0.** This is the answer. Kodiak does not receive and consume benefits as Grizzly works, Kodiak does not control the press while it sits in Grizzly's plant, and although the press has no alternative use, Grizzly lacks an enforceable right to payment for performance to date. The obligation is satisfied at a point in time, on delivery in March, Year 2.\n\n**$200,000.** This recognizes the deposit. Cash received before control passes is a contract liability, whether or not it is refundable. Nonrefundable means Grizzly keeps it if Kodiak cancels, not that Grizzly has earned it.\n\n**$420,000.** This recognizes revenue equal to the costs incurred. That approach applies only to an obligation satisfied over time when the seller cannot reasonably measure its outcome. This obligation is not satisfied over time, so the costs stay in work in process.\n\n**$630,000.** This applies cost-to-cost: $420,000 ÷ $600,000 = 70%, and 70% × $900,000 = $630,000. It assumes the third criterion is met. The press has no alternative use, but the right to payment must cover performance to date, an amount that covers costs to date plus a reasonable margin. If Kodiak canceled at year-end, Grizzly would keep only $200,000 against $420,000 of costs, so the right to payment is missing.\n\nBoth halves of the third criterion must hold: no alternative use, and an enforceable right to payment for work to date.",
+      "followups": [
+        "What contract terms would make this press revenue over time?",
+        "How should Grizzly record the $200,000 deposit?",
+        "Which indicators show that control passed on delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a performance obligation is satisfied over time or at a point in time. The idea: revenue follows control. If the customer gains control bit by bit as the seller works, revenue is recognized over time; if not, it is recognized all at once when control passes.\n\nThe rule: an obligation is satisfied over time if any one of three criteria is met:\n\n1. The customer simultaneously receives and consumes the benefits as the seller performs.\n2. The seller's performance creates or enhances an asset the customer controls.\n3. The asset has no alternative use to the seller, and the seller has an enforceable right to payment for performance to date.\n\nIf none is met, revenue is recognized at the point in time control passes, judged by indicators such as a present right to payment, legal title, physical possession, the risks and rewards of ownership, and acceptance.\n\nGrizzly's press fails the first criterion because Kodiak gets nothing usable until delivery, and the second because the press is built in Grizzly's plant and Kodiak has no title or possession until delivery. The third criterion is only half met: the press is custom, with no alternative use, but if Kodiak canceled, Grizzly would keep only the $200,000 deposit, not payment for its work to date. So the $900,000 is recognized on delivery in Year 2, and Year 1 revenue is $0.\n\nSee [Over Time or at a Point in Time](/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time).",
+      "followups": [
+        "What if Grizzly built the press on Kodiak's premises?",
+        "How do customer acceptance clauses affect the timing?",
+        "Why is cleaning service revenue recognized over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01499.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the first criterion.** Does Kodiak receive and consume benefits as Grizzly works? No; it gets the press only on delivery.\n2. **Test the second criterion.** Does Kodiak control the press as it is built? No; it is in Grizzly's plant, and title and possession pass on delivery.\n3. **Test the third criterion.** No alternative use: yes. Enforceable right to payment for work to date: no. Work to date is worth about 70% × $900,000 = $630,000, but a cancellation leaves Grizzly only the $200,000 deposit.\n4. **Conclude.** No criterion is met, so the obligation is satisfied at a point in time, on delivery in March, Year 2.\n5. **Year 1 revenue.** $0. The $200,000 deposit is a contract liability, and the $420,000 of costs are carried as work in process.\n\nRevenue for Year 1 is $0. On the exam, check both halves of the third criterion before using cost-to-cost.",
+      "followups": [
+        "What if Kodiak had to pay for work to date on cancellation?",
+        "How much revenue does Grizzly recognize in Year 2?",
+        "How is the deposit shown on the Year 1 balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01499.mcq-explain-choices": 1,
+    "MCQ-BAR-01499.mcq-concept": 1,
+    "MCQ-BAR-01499.mcq-steps": 1
+  }
+}

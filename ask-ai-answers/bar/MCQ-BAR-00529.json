@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00529",
+  "hash": "17dd58054443",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50.0 days. The $365,000 sale belongs in Year 3, so the correction removes it from both revenue and receivables: $1,000,000 ÷ $7,300,000 × 365 = 50.0 days.\n\n**47.6 days.** This removes the sale from receivables but leaves it in revenue: $1,000,000 ÷ $7,665,000 × 365 = 47.6 days. The sale is reversed as a whole, so revenue falls to $7,300,000 too.\n\n**50.0 days.** This is the answer. Corrected receivables: $1,365,000 - $365,000 = $1,000,000. Corrected revenue: $7,665,000 - $365,000 = $7,300,000. DSO: $1,000,000 ÷ $7,300,000 × 365 = 50.0 days.\n\n**65.0 days.** This is the DSO before the correction: $1,365,000 ÷ $7,665,000 × 365 = 65.0 days. Removing the cutoff error changes both the receivables and the revenue.\n\n**68.3 days.** This removes the sale from revenue but not from receivables: $1,365,000 ÷ $7,300,000 × 365 = 68.3 days. Control passes on shipment, January 4, Year 3, and the customer does not have to pay until delivery, so at December 31 Grizzly had no right to payment. The billing is reversed along with the revenue.\n\nThe correction explains 15 of the 17 days DSO rose since Year 1: 65 - 48 = 17, and 65 - 50 = 15. The other 2 days remain for the controller to look into.",
+      "followups": [
+        "Why does a year-end sale raise DSO so sharply?",
+        "What entry corrects the cutoff error?",
+        "What else could explain the remaining 2 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cutoff error distorts days sales outstanding, and how to correct both.\n\nThe idea: DSO compares what customers owe at year-end with a year of sales. A sale billed in the last days of the year lands almost entirely in receivables, because no one has had time to pay it, while it adds only a little to annual revenue. So a premature year-end sale pushes DSO up sharply, which is why a rising DSO is a signal worth tracing.\n\nThe rule:\n\n$$\\text{DSO} = \\frac{\\text{Accounts receivable}}{\\text{Revenue for the period}} \\times \\text{Days in the period}$$\n\nRevenue belongs in the period control passes. Grizzly's contract passes control on shipment, January 4, Year 3, and the customer owes nothing until delivery. So the December 30 billing and revenue were both early, and the correction removes the sale from each.\n\n| | Recorded | Correction | Corrected |\n|---|--:|--:|--:|\n| Accounts receivable | $1,365,000 | (365,000) | $1,000,000 |\n| Revenue | $7,665,000 | (365,000) | $7,300,000 |\n| DSO (× 365 days) | 65.0 days | | 50.0 days |\n\nYear 1 DSO was 48 days, so the cutoff error accounts for 15 of the 17 days added. That is the workflow the chapter teaches for data questions: identify the anomaly, form a hypothesis, trace it to source documents, correct it, and recompute. The corrected DSO is 50.0 days. See [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
+      "followups": [
+        "How would quarterly DSO be computed?",
+        "What other errors make DSO rise while revenue grows?",
+        "What source documents would confirm the shipping date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00529.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide when the sale belongs.** Control passes on shipment, January 4, Year 3, so the sale is Year 3 revenue.\n2. **Correct receivables.** The customer owed nothing at December 31: $1,365,000 - $365,000 = $1,000,000.\n3. **Correct revenue.** $7,665,000 - $365,000 = $7,300,000.\n4. **Recompute DSO.** $1,000,000 ÷ $7,300,000 = 0.13699, × 365 = 50.0 days.\n5. **Compare.** Before the correction: 65.0 days. After: 50.0 days. Year 1: 48 days. The error explains 15 of the 17-day rise.\n\nThe answer is 50.0 days.\n\nOn the exam, a cutoff correction almost always changes both the numerator and the denominator of a ratio. A choice that adjusts only one of them is a distractor.",
+      "followups": [
+        "Which other analytics would catch this cutoff error?",
+        "How does the correction affect Year 3 revenue?",
+        "What does a DSO of 48 days mean in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00529.mcq-explain-choices": 1,
+    "MCQ-BAR-00529.mcq-concept": 1,
+    "MCQ-BAR-00529.mcq-steps": 1
+  }
+}

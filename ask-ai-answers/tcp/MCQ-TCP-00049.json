@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00049",
+  "hash": "2d9faa7230a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,400. The AMT add-back is the state and local tax actually deducted for regular tax, which here is the reduced SALT cap.\n\n**$0.** This treats state and local taxes as deductible for AMT. They are not, so whatever was deducted for regular tax is added back.\n\n**$10,000.** This uses the $10,000 cap that applied before 2025, which now serves only as the floor of the phase-down. Alex's MAGI is only $20,000 over the threshold, so the reduced cap is $34,400.\n\n**$15,600.** This adds back the taxes the cap disallowed: $50,000 - $34,400 = $15,600. Those were never deducted for regular tax, so there is nothing to add back for them.\n\n**$34,400.** This is the answer. The cap falls by 30% × ($525,000 - $505,000) = 30% × $20,000 = $6,000, to $40,400 - $6,000 = $34,400. Alex paid $50,000, so the regular tax deduction is $34,400, and that is the amount added back in computing alternative minimum taxable income.",
+      "followups": [
+        "Could a pass-through entity tax shrink Alex's add-back?",
+        "At what MAGI does the cap reach its $10,000 floor?",
+        "What is the SALT floor for married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two rules stack: the SALT cap for regular tax, and the AMT's disallowance of state and local taxes.\n\nThe idea: alternative minimum taxable income starts from regular taxable income and adds back deductions the AMT does not allow. An add-back can only undo a deduction that was actually taken. So the AMT adjustment for state and local taxes equals what the cap let through for regular tax, not what was paid.\n\n**Step 1, regular tax.** The 2026 SALT cap is $40,400, reduced by 30% of MAGI over $505,000, but never below $10,000.\n\n| Alex | Amount |\n|---|---:|\n| 2026 cap | $40,400 |\n| Reduction: 30% × ($525,000 - $505,000) | (6,000) |\n| Reduced cap | $34,400 |\n| Taxes paid | $50,000 |\n| Regular tax deduction, the lesser | $34,400 |\n\n**Step 2, AMT.** State and local taxes are not deductible in computing AMTI, so Alex adds back the $34,400 deducted. The $15,600 the cap disallowed never reduced regular taxable income and needs no adjustment.\n\nThe two move together: a larger SALT deduction for regular tax means a larger add-back for AMT. See [Itemized Deductions](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions).",
+      "followups": [
+        "What happens to the SALT cap after 2029?",
+        "Would a taxpayer taking the standard deduction add back SALT?",
+        "Does the 1% yearly increase also raise the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00049.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure MAGI over the threshold.** $525,000 - $505,000 = $20,000.\n2. **Reduce the cap.** 30% × $20,000 = $6,000, and $40,400 - $6,000 = $34,400, above the $10,000 floor.\n3. **Find the regular tax deduction.** The lesser of the $50,000 paid and the $34,400 cap: $34,400.\n4. **Find the AMT add-back.** State and local taxes are not deductible for AMT, so add back the amount deducted: $34,400.\n5. **Ignore the disallowed part.** $50,000 - $34,400 = $15,600 was never deducted, so it is not added back.\n\nAnswer: $34,400.\n\nAn AMT add-back mirrors the regular tax deduction actually taken. Work the regular tax limit first, then add back that number.",
+      "followups": [
+        "What if Alex's MAGI were $650,000?",
+        "What if Alex had paid only $30,000 of taxes?",
+        "What if Alex's MAGI were $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00049.mcq-explain-choices": 1,
+    "MCQ-TCP-00049.mcq-concept": 1,
+    "MCQ-TCP-00049.mcq-steps": 1
+  }
+}

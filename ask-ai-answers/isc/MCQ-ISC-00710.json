@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00710",
+  "hash": "fbcc6ee30c45",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a misstatement of fact in the description. The draft says a weekly privileged account review is performed, and it never has been.\n\n**As an operating deviation to report in the results of tests.** A deviation is an instance in which an implemented control did not operate as designed. This review exists only in Bear Co.'s security policy; it was never put in place, so there is nothing to deviate from. The problem is not in how a control ran but in what the description says.\n\n**As a misstatement of fact in the description.** This is the answer. One of the four kinds of description misstatement is a misstatement of fact, such as a control described that has not been implemented. A description that states or implies that controls have been implemented when they are not being performed is not presented in accordance with the description criteria. Management should remove the review from the description.\n\n**As inappropriate information that cannot be evaluated.** Inappropriate information includes puffery such as \"world-class security,\" which no criterion can measure. A weekly review of all privileged accounts is a specific, testable claim. It can be evaluated, and it turns out to be false.\n\n**As an omission of necessary information.** An omission is something required that the description leaves out, such as a CUEC or an incident. Here nothing is missing; the problem is a statement that is in the description and should not be.\n\nRemoving the review is not the end of it. The service auditor then evaluates whether the related criteria are met without it, which may reveal a design deficiency. If management refused to remove it, the opinion on the description would be modified.",
+      "followups": [
+        "What if the review was performed but only some weeks?",
+        "How would the service auditor learn the review never happened?",
+        "What does the report say if management refuses to remove it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a problem in the description and a problem in the controls.\n\nThe idea: a SOC 2® report has two kinds of subject matter. The description is management's account of the system, measured against the description criteria. The controls are what actually happens, measured against the trust services criteria. A control that exists only on paper is a false statement in the description, not a control that failed.\n\nThe rule: a description misstatement is a difference between the description and the criteria, and the SOC 2® guide gives four kinds:\n\n| Kind | Example |\n|---|---|\n| Inappropriate information | \"World-class security\" |\n| Omission of necessary information | A missing CUEC, incident, or change |\n| Change without reasonable justification | Switching a vendor from inclusive to carve-out midway without good reason |\n| Misstatement of fact | A control described that has not been implemented |\n\nA description is not presented in accordance with the description criteria if it states or implies that controls have been implemented when they are not being performed. Bear Co.'s weekly privileged account review was written into policy but never performed, so describing it is a misstatement of fact.\n\nIt is not a deviation, because a deviation needs an implemented control that sometimes failed to operate. Management should remove the review, and the service auditor then asks whether the related criteria are met without it. See [Comparing the Description to the Criteria](/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria).",
+      "followups": [
+        "What would make removing the review a design deficiency?",
+        "Which kind of misstatement is \"bank-grade security\"?",
+        "How does the comparison look for overstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00710.mcq-explain-choices": 1,
+    "MCQ-ISC-00710.mcq-concept": 1,
+    "MCQ-ISC-00710.mcq-remember": 1
+  }
+}

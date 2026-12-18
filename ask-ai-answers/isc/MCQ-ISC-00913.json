@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00913",
+  "hash": "871a3ae46c81",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00913.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the rule that Amount must equal the sum of the invoice's lines. Each of the other rules has a constraint behind it, but this one involves a second table, which a `CHECK` on Invoices cannot see.\n\n**CustomerID is required and must exist in Customers.** `NOT NULL` makes the field required, and `REFERENCES Customers (CustomerID)` makes every value match an existing customer. Both parts of the entry are applied.\n\n**Status must be Open, Paid, or Disputed.** `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` lists exactly the dictionary's three values, and `NOT NULL` keeps the field from being left empty.\n\n**Amount is required and must be greater than 0.** `NOT NULL` and `CHECK (Amount > 0)` apply both parts.\n\n**Amount must equal the sum of the invoice's lines.** This is the answer. The lines are rows in InvoiceLines, and a `CHECK` tests each row of Invoices on its own, using only that row's fields. Nothing in the declaration adds up the lines and compares the total with Amount, so the rule depends on the program that calculates the amount.\n\nA dictionary rule with no constraint behind it is a rule the database does not enforce, so the examiner tests it in the data. For each invoice, total Quantity times UnitPrice across its lines and compare the result with Amount; any difference is an exception. In Bear's sample data the lines agree: invoice 5001 is 20 tents at $400 plus 50 stoves at $80, or $12,000. The dictionary's Source column, \"Calculated,\" is the clue that the test is needed.",
+      "followups": [
+        "What does the InvoiceDate entry tell an auditor?",
+        "Which constraint would apply a rule with no constraint yet?",
+        "Why might a stored total drift from its lines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00913.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first comparison an examiner makes with a data dictionary: dictionary against schema. Each rule in the dictionary should appear as a constraint, and a rule with no constraint behind it is a rule nobody enforces.\n\nBear's sample dictionary for Invoices records, for each field, its type, key status, whether it is required, its allowed values, and its source. Reading Bear's declaration against it:\n\n| Dictionary rule | Constraint in the schema |\n|---|---|\n| CustomerID required, must exist in Customers | `NOT NULL REFERENCES Customers` |\n| Status is Open, Paid, or Disputed | `CHECK (Status IN (...))` |\n| Amount required, greater than 0 | `NOT NULL CHECK (Amount > 0)` |\n| Amount equals the sum of the lines | None |\n\nThe last rule has no constraint because it spans two tables. A `CHECK` tests each row on its own, and the lines are in InvoiceLines. The dictionary's Source column marks Amount as calculated, so the rule is left to the program that does the calculating, and if that program errs, or someone changes a line afterward, the database accepts the mismatch.\n\nSo the examiner moves to the second comparison, dictionary against data: recompute each invoice's total from its lines (Quantity times UnitPrice) and compare it with Amount. The same reading tells the auditor which field drives cutoff: Bear's InvoiceDate is defined as the date the goods shipped. See [A Sample Dictionary](/isc/data-management/relational-databases#a-sample-dictionary) and [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
+      "followups": [
+        "What does it mean when data breaks a declared constraint?",
+        "What should an examiner do about an undocumented field?",
+        "Why is the dictionary the standard for testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00913.mcq-explain-choices": 1,
+    "MCQ-ISC-00913.mcq-concept": 1
+  }
+}

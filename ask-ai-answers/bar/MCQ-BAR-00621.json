@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00621",
+  "hash": "ab59e912df29",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $340,000. Of the three events, only the appraisal is a measurement period adjustment: it gives new information about the equipment's value on March 1, the acquisition date, within one year. Equipment rises by $60,000, and goodwill falls by the same amount: $400,000 - $60,000 = $340,000.\n\n**$340,000.** This is the answer.\n\n**$370,000.** This also adds the $30,000 increase in the contingent consideration to goodwill: $340,000 + $30,000. The increase came from Panda's sales after the acquisition, so it is a loss in earnings.\n\n**$385,000.** This also adds the $45,000 storm loss to goodwill: $340,000 + $45,000. The storm happened on June 1, after the acquisition date, so it says nothing about conditions on March 1. It is a loss in earnings.\n\n**$460,000.** This moves goodwill the wrong way: $400,000 + $60,000. A higher value for an acquired asset increases the identifiable net assets, so goodwill, the residual, falls.\n\nGrizzly also records in Year 1 the extra depreciation on the $60,000 from March 1.",
+      "followups": [
+        "How does Grizzly record the $30,000 increase?",
+        "What if the appraisal had arrived in April, Year 2?",
+        "What if the storm had struck before March 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort events after an acquisition into measurement period adjustments and ordinary post-acquisition events.\n\nThe idea: goodwill is measured from what was true on the acquisition date. Information that measures that date's values more accurately refines goodwill. Things that happen afterward belong to the combined company's results.\n\nThe test has two parts, and both must be met:\n\n1. The information is about facts and circumstances that **existed at the acquisition date**.\n2. It is learned within the **measurement period**, which never lasts more than one year from the acquisition date.\n\n| Event | About March 1 facts? | Treatment |\n|---|---|---|\n| June 1 storm, $45,000 loss | No | Loss in Year 1 earnings |\n| September 10 appraisal, equipment worth $60,000 more | Yes | Measurement period adjustment: goodwill falls |\n| November 30 rise in contingent consideration, $30,000 | No | Loss in Year 1 earnings |\n\n```journal\nSep 10, Year 1\nDr. Equipment[a] 60,000\nCr. Goodwill[a] 60,000\n```\n\nGoodwill is $400,000 - $60,000 = $340,000. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "followups": [
+        "How is the extra depreciation back to March 1 recorded?",
+        "What if the appraisal showed the equipment was overvalued?",
+        "When can acquisition accounting be revised after a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00621.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the events by date and cause.** Storm, June 1: after the acquisition. Appraisal, September 10: new information about March 1 values. Contingent consideration, November 30: a change from Panda's sales after the acquisition.\n2. **Keep only the measurement period adjustment.** The appraisal, received within one year.\n3. **Find its direction.** Equipment up $60,000 means identifiable net assets up $60,000, so goodwill down $60,000.\n4. **Compute goodwill.** $400,000 - $60,000 = $340,000.\n5. **Send the rest to earnings.** The $45,000 storm loss and the $30,000 loss on the contingent consideration.\n\nThe answer is $340,000.\n\nOn the exam, ask of each event whether it was already true on the acquisition date. Only a yes, learned within a year, moves goodwill.",
+      "followups": [
+        "What total losses reach Year 1 earnings from these events?",
+        "Would an insurance recovery on the storm affect goodwill?",
+        "What if the earn-out were classified as equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00621.mcq-explain-choices": 1,
+    "MCQ-BAR-00621.mcq-concept": 1,
+    "MCQ-BAR-00621.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00036",
+  "hash": "5b06e8f4da31",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. The 2/37 limit reduces itemized deductions by 2/37 of the lesser of the deductions or the amount by which taxable income plus the deductions passes the start of the 37% bracket.\n\n**$0.** This stops because taxable income, $731,700, is below the $768,700 start of the 37% bracket. The test adds the itemized deductions back: $731,700 + $74,000 = $805,700, which is over the line.\n\n**$1,480.** This cuts the deductions by 2% of their total, 2% × $74,000 = $1,480, as if the rule simply moved every dollar's value from 37 to 35 cents. The statute takes a fraction, 2/37, of the lesser amount.\n\n**$2,000.** This is the answer. $805,700 - $768,700 = $37,000, which is less than the $74,000 of deductions. The reduction is 2/37 × $37,000 = $2,000.\n\n**$4,000.** This applies 2/37 to all $74,000 of deductions: 2/37 × $74,000 = $4,000. The base is the lesser of the deductions or the excess over the bracket's start, and here the excess, $37,000, is lower.\n\nAfter the limit, itemized deductions are $74,000 - $2,000 = $72,000, and taxable income rises to $731,700 + $2,000 = $733,700.",
+      "followups": [
+        "Does the limit apply after the SALT cap and charitable floor?",
+        "Why does 2/37 leave about 35 cents per dollar?",
+        "Would the limit apply if they took the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 2/37 limit, which OBBBA put in place of the old Pease limitation starting in 2026.\n\nThe idea: an itemized deduction saves 37 cents per dollar for a taxpayer in the 37% bracket, and Congress wanted to hold that to about 35 cents. Cutting the deductions that save tax at 37% by 2/37 leaves 35/37 of them, and 35/37 × 37% = 35%.\n\nThe rule: itemized deductions are reduced by 2/37 of the lesser of\n\n- total itemized deductions, or\n- the amount by which taxable income plus itemized deductions exceeds the start of the 37% bracket.\n\nBecause the test adds the deductions back, it can reach a couple whose taxable income, after the deductions, is below the 37% bracket. It applies after every other limit, including the SALT cap and the 0.5% charitable floor.\n\n| Morgan and Pat | Amount |\n|---|---:|\n| Taxable income before the limit | $731,700 |\n| Plus itemized deductions | 74,000 |\n| Total | $805,700 |\n| Less start of the 37% bracket (MFJ, 2026) | (768,700) |\n| Excess | $37,000 |\n| Lesser of $74,000 and $37,000 | $37,000 |\n| Reduction: 2/37 × $37,000 | $2,000 |\n\nOnly the $37,000 of deductions that would otherwise save tax at 37% is trimmed. See [Itemized Deductions](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions).",
+      "followups": [
+        "When is the reduction based on total itemized deductions?",
+        "How does the 2/37 limit affect large charitable gifts?",
+        "What if their taxable income before the limit were $900,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00036.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the starting figures.** The $74,000 is already after the SALT cap and the 0.5% charitable floor, and the 2/37 limit comes after every other limit, so it applies to that amount.\n2. **Add the deductions back.** $731,700 + $74,000 = $805,700.\n3. **Measure the excess over the 37% bracket.** $805,700 - $768,700 = $37,000.\n4. **Take the lesser.** Itemized deductions of $74,000 or the $37,000 excess: $37,000. That $37,000 is the slice of deductions that would otherwise save tax at 37%.\n5. **Apply 2/37.** 2/37 × $37,000 = $2,000.\n6. **Finish the return figures.** Deductions fall to $74,000 - $2,000 = $72,000, and taxable income rises to $731,700 + $2,000 = $733,700.\n\nAnswer: $2,000.\n\nDo not stop when taxable income is under the 37% bracket. Add the itemized deductions back first; the limit can still apply.",
+      "followups": [
+        "What if taxable income before the limit were $700,000?",
+        "What if their itemized deductions were only $30,000?",
+        "Do the temporary deductions count as itemized deductions here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00036.mcq-explain-choices": 1,
+    "MCQ-TCP-00036.mcq-concept": 1,
+    "MCQ-TCP-00036.mcq-steps": 1
+  }
+}

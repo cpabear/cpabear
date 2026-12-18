@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00693",
+  "hash": "a08962025977",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00693.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. A roof expensed under §179 is §1245 property to the extent of the deduction, so the gain attributable to it is ordinary income in full.\n\n**$114,000.** This recaptures only the §179 deduction in excess of straight-line: $120,000 - $6,000 = $114,000. That is the §1250 rule for bonus depreciation on qualified improvement property. Real property expensed under §179 goes further: it is §1245 property to the extent of the deduction, and §1245 recaptures all of it.\n\n**$120,000.** This is the answer. The roof's basis is $0 after the §179 deduction, and $120,000 of the gain is attributable to it, all §1245 ordinary income. The building's adjusted basis is $500,000 - $140,000 = $360,000, so the total gain is $620,000 - $360,000 = $260,000. The other $140,000 comes from the building, which used straight-line, so it has no §1250 recapture.\n\n**$148,000.** This adds 20% × $140,000 = $28,000 under §291 to the roof's $120,000. Section 291 applies only to C corporations, and Casey is a sole proprietor.\n\n**$260,000.** This recaptures the building's straight-line depreciation too, as if the whole building were §1245 property. Only the roof's §179 deduction is recaptured in full; the building's $140,000 is §1231 gain.\n\nThe $6,000 of straight-line depreciation on the roof is there to distract. It would matter for bonus depreciation on QIP, but §179 recapture does not compare the deduction with straight-line. The building's $140,000 of §1231 gain is all unrecaptured §1250 gain, since it does not exceed the building's $140,000 of depreciation.",
+      "followups": [
+        "What if Casey had claimed bonus depreciation on QIP instead?",
+        "How much of the gain is taxed at up to 25%?",
+        "Which real property improvements qualify for §179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00693.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how §179 expensing of a real property improvement is recaptured, and how that differs from bonus depreciation on qualified improvement property.\n\nIn plain English, an improvement to a building is normally §1250 property, with recapture only of depreciation beyond straight-line. But when the taxpayer deducts the whole cost of a roof, HVAC system, or similar improvement under §179, the law treats that improvement as §1245 property to the extent of the deduction. On a sale, every dollar of the deduction can come back as ordinary income.\n\nThe contrast:\n\n| Improvement | Recapture class | Ordinary income on sale |\n|---|---|---|\n| QIP with bonus depreciation | §1250 | Bonus depreciation in excess of straight-line |\n| Roof or HVAC expensed under §179 | §1245 to the extent of the §179 deduction | The full deduction, limited to the gain |\n\nCasey's $260,000 gain:\n\n| Part | Amount | Character |\n|---|---:|---|\n| Gain attributable to the roof | $120,000 | §1245 ordinary income |\n| Gain on the building | 140,000 | §1231 gain, all unrecaptured §1250 gain |\n| Total ($620,000 - $360,000) | $260,000 | |\n\nThe roof's $6,000 straight-line figure does not enter the §1245 computation. That is why the answer is $120,000. See [Bonus Depreciation and §179 on Real Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#bonus-depreciation-and-179-on-real-property).",
+      "followups": [
+        "Why does §179 on a roof get harsher recapture than bonus?",
+        "What if only $80,000 of the gain were from the roof?",
+        "Is the building's $140,000 taxed at 15% or 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00693.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the adjusted basis.** Building: $500,000 - $140,000 = $360,000. Roof: $120,000 - $120,000 §179 deduction = $0.\n2. **Compute the total gain.** $620,000 - $360,000 = $260,000.\n3. **Classify the roof.** Real property expensed under §179 is §1245 property to the extent of the deduction.\n4. **Apply §1245 to the roof.** The lesser of the $120,000 gain attributable to the roof or the $120,000 deduction: $120,000 of ordinary income.\n5. **Check the building for §1250 recapture.** Straight-line depreciation, so none.\n6. **Classify the rest.** $260,000 - $120,000 = $140,000 of §1231 gain, all unrecaptured §1250 gain.\n\nAnswer: $120,000.\n\nSpot the deduction's name. \"Bonus depreciation\" on an improvement points to §1250 and a straight-line comparison; \"§179\" points to §1245 and full recapture.",
+      "followups": [
+        "What if Casey had owned the building through a C corporation?",
+        "How much is taxed at 0%, 15%, or 20%?",
+        "Is the roof's recapture deferred in an installment sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00693.mcq-explain-choices": 2,
+    "MCQ-TCP-00693.mcq-concept": 2,
+    "MCQ-TCP-00693.mcq-steps": 2
+  }
+}

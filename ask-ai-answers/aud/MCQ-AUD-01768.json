@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01768",
+  "hash": "1b98fd930121",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honeycomb makes reference to another firm's report on a subsidiary's ICFR. AS 2201 requires a modified report in several situations besides a material weakness, and relying on and referring to another auditor's report is one of them.\n\n**Polar's management evaluated the effectiveness of its ICFR against the COSO framework.** This is the normal case. Management must use a suitable framework, almost always COSO, and the opinion section of every report states that the opinion is based on the criteria management used. Nothing here calls for a modification.\n\n**Honeycomb communicated two significant deficiencies to the audit committee in writing.** That communication is required, but it is private. Significant deficiencies are not reported publicly, and with no material weakness the opinion is unqualified. The mistake is thinking that every deficiency must appear in the report.\n\n**Honeycomb used the work of Polar's internal auditors in some lower-risk areas.** The top-down approach lets the auditor use the work of others, such as internal auditors, in lower-risk areas. The auditor keeps full responsibility for the opinion and does not mention their work in the report. This choice confuses using others' work with relying on another auditor's report.\n\n**Honeycomb makes reference to another firm's report on a subsidiary's ICFR.** When the auditor relies on another auditor's report for part of the company and refers to it, the opinion rests in part on that report, and the report on ICFR must be modified to say so.\n\nThe situations that call for a modified report on ICFR:\n\n- a material weakness, which leads to an adverse opinion;\n- elements of management's report that are incomplete or improperly presented;\n- a restriction on the scope of the engagement;\n- reliance on, and reference to, another auditor's report for part of the company; and\n- additional information in management's report, such as corrective actions, on which the auditor disclaims an opinion.",
+      "followups": [
+        "What does the Basis for Opinion section say?",
+        "How does the auditor treat management's corrective actions?",
+        "What does the Definition and Limitations section warn about?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the report on ICFR contains and when AS 2201 requires the auditor to change it.\n\nThe idea: the report on ICFR has a standard form that readers expect. The auditor departs from it only when readers need to know something more about the opinion, such as that another auditor stands behind part of it.\n\nThe rule: the report follows the same plan as the PCAOB report on the financial statements. The opinion section states whether the company maintained, in all material respects, effective ICFR as of year-end, based on the criteria management used. The Basis for Opinion section identifies management's report, states management's responsibilities, gives the firm's PCAOB registration and independence, and describes the audit. A section on the definition and limitations of ICFR follows. AS 2201 requires a modification for a material weakness, for elements of management's report that are incomplete or improperly presented, for a restriction on the scope, when the auditor relies on and refers to another auditor's report for part of the company, and when management's report includes additional information.\n\nApplied to Polar: there is no material weakness, so the opinion is unqualified. Using the COSO criteria, communicating significant deficiencies privately, and using internal auditors' work in lower-risk areas all fit the standard report. Referring to the other firm's report on the subsidiary is one of the listed situations, so the report is modified.\n\nThe chapter's section [What the Report Contains](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#what-the-report-contains) describes each part of the report.",
+      "followups": [
+        "Does the report name the framework management used?",
+        "What if the scope of the ICFR audit were restricted?",
+        "Where do the firm's independence and registration appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01768.mcq-explain-choices": 1,
+    "MCQ-AUD-01768.mcq-concept": 1
+  }
+}

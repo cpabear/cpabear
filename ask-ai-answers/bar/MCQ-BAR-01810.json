@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01810",
+  "hash": "d9c1b84e228f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $41,800,000. Total indebtedness includes every long-term liability of governmental and business-type activities, with bonds at their carrying amounts, and nothing that is not a liability.\n\n**$37,800,000.** This leaves out the $4,000,000 total OPEB liability, perhaps because the city pays retiree health benefits as they come due. Pay-as-you-go describes how the plan is funded, not whether a liability exists. A plan not administered through a trust reports its total OPEB liability, with no plan assets to subtract.\n\n**$40,800,000.** This subtracts the $1,000,000 general fund reserve. Money a government sets aside on its own, outside a qualifying trust, is not plan assets. It is an asset of the city and does not reduce the OPEB liability.\n\n**$41,200,000.** This subtracts the $600,000 of deferred outflows of resources related to OPEB. Deferred outflows are a separate element of the statement of net position, not a reduction of any liability, so they stay out of total indebtedness.\n\n**$41,800,000.** This is the answer:\n\n| Liability | Amount |\n|---|--:|\n| General obligation bonds, $25,000,000 - $500,000 | $24,500,000 |\n| Revenue bonds, $10,000,000 + $300,000 | 10,300,000 |\n| Lease liabilities | 3,000,000 |\n| Total OPEB liability | 4,000,000 |\n| **Total indebtedness** | **$41,800,000** |\n\nThe electric utility's revenue bonds count too: total indebtedness covers business-type activities as well as governmental activities.",
+      "followups": [
+        "How would a qualifying trust change the OPEB amount?",
+        "Which of these liabilities would the general fund report?",
+        "How is total indebtedness split on the face of the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to calculate total indebtedness. Total indebtedness is the government's long-term debt in the broad sense: every long-term liability of both governmental and business-type activities, as reported in the government-wide statement of net position. Bonds go in at their carrying amount, face plus unamortized premium or less unamortized discount.\n\nThree kinds of items stay out. Assets set aside to pay a liability do not reduce it, unless they are plan assets held in a qualifying trust. Deferred outflows and deferred inflows of resources are separate elements, not liabilities or reductions of them. And no liability is left out because of how it is funded: a pay-as-you-go OPEB plan still has a total OPEB liability.\n\nApplied to Bear City: general obligation bonds of $24,500,000, revenue bonds of $10,300,000, lease liabilities of $3,000,000, and the total OPEB liability of $4,000,000 sum to $41,800,000. The reserve is a city asset, and the $600,000 of deferred outflows sits in its own section of the statement.\n\nSee [Calculating Total Indebtedness](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#calculating-total-indebtedness), which works a longer list for Grizzly County.",
+      "followups": [
+        "Do compensated absences count in total indebtedness?",
+        "Is a landfill closure liability part of total indebtedness?",
+        "Would qualifying bond anticipation notes count here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Carry the general obligation bonds net of the discount.** $25,000,000 - $500,000 = $24,500,000.\n2. **Carry the revenue bonds plus the premium.** $10,000,000 + $300,000 = $10,300,000. Business-type debt is included.\n3. **Add the other long-term liabilities.** Lease liabilities $3,000,000 and the total OPEB liability $4,000,000.\n4. **Leave out what is not a liability.** The $1,000,000 reserve is an asset, and the $600,000 of deferred outflows is a separate element.\n5. **Total.** $24,500,000 + $10,300,000 + $3,000,000 + $4,000,000 = $41,800,000.\n\nTotal indebtedness is $41,800,000. On the exam, mark each line as a liability, an asset, or a deferral before adding.",
+      "followups": [
+        "What if the reserve were held in a qualifying trust?",
+        "How would a net pension liability change the total?",
+        "Which of these items appear in the electric utility's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01810.mcq-explain-choices": 1,
+    "MCQ-BAR-01810.mcq-concept": 1,
+    "MCQ-BAR-01810.mcq-steps": 1
+  }
+}

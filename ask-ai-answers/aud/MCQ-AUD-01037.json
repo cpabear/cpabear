@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01037",
+  "hash": "77974b2b361a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Panda's $600,000 allowance falls below the auditor's range of $700,000 to $800,000, so the judgmental misstatement runs to the nearest end of the range: $700,000 - $600,000 = $100,000.\n\n**$0.** Estimates involve judgment, but that does not make every estimate acceptable. One that falls outside the auditor's range of reasonable amounts is not reasonable, and the difference is a judgmental misstatement, accumulated with the factual and projected ones. The answer would be $0 only if the $600,000 sat inside the range.\n\n**$100,000.** This is the answer. Any allowance from $700,000 to $800,000 would be reasonable, so the smallest change that makes Panda's estimate reasonable is $100,000. The allowance is understated, so net receivables and pretax income are overstated by that amount.\n\n**$150,000.** This measures to the midpoint of the range: ($700,000 + $800,000) ÷ 2 = $750,000, and $750,000 - $600,000 = $150,000. The midpoint is not the auditor's \"true\" amount. Every amount in the range is reasonable, so the misstatement runs only to the nearest one.\n\n**$200,000.** This measures to the far end of the range, $800,000 - $600,000. An allowance of $700,000 would already be reasonable, so this overstates the misstatement by $100,000.\n\nThe prior-year allowance of $550,000 and the $480,000 of write-offs are there to distract. They are inputs the auditor considers in developing the range, not part of measuring the misstatement.",
+      "followups": [
+        "What if Panda's estimate fell inside the auditor's range?",
+        "How is a judgmental misstatement different from a factual one?",
+        "Does a range ever signal management bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor measures a misstatement in an accounting estimate.\n\nA misstatement is a difference between an item as reported and what the financial reporting framework requires. The chapter sorts misstatements into three types: factual (no doubt exists about it), judgmental (it arises from estimates the auditor considers unreasonable or policies it considers inappropriate), and projected (the auditor's best estimate for a population, from errors found in a sample). An allowance for credit losses is an estimate, so a misstatement in it is judgmental.\n\nFor an estimate, the auditor often develops a range of reasonable amounts rather than a single figure. The rule then depends on where management's estimate lands:\n\n| Management's estimate | Misstatement |\n|---|---|\n| Inside the range | None, though the auditor watches for a pattern of bias across estimates |\n| Below the range | Low end of the range minus the estimate |\n| Above the range | The estimate minus the high end of the range |\n\nThe logic is that any amount within the range would be reasonable, so the auditor measures only the distance to the nearest reasonable amount.\n\nPanda recorded $600,000, below the range of $700,000 to $800,000. The misstatement is $700,000 - $600,000 = $100,000: the allowance is understated, and receivables and pretax income are overstated. The prior-year balance and the write-offs helped the auditor build the range but play no part in the measurement. So the auditor accumulates $100,000, and it joins the summary of uncorrected misstatements if Panda does not record it. See [Types of Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements).",
+      "followups": [
+        "Why does a projected misstatement carry sampling risk?",
+        "What does the auditor do if estimates lean one direction?",
+        "Is an inappropriate accounting policy also a judgmental misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01037.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the type.** The allowance for credit losses is an estimate, and the auditor has a range of reasonable amounts, so any misstatement is judgmental.\n2. **Place management's estimate.** $600,000 is below the low end of the range, $700,000, so it is outside the range and misstated.\n3. **Measure to the nearest end.** $700,000 - $600,000 = $100,000. Not the midpoint ($750,000 - $600,000 = $150,000) or the far end ($800,000 - $600,000 = $200,000), because any amount in the range is reasonable.\n4. **Note the direction.** The allowance is understated by $100,000, so net receivables and pretax income are overstated by $100,000.\n5. **Set aside the extra facts.** The prior-year allowance of $550,000 and the $480,000 of write-offs went into building the range. They are not part of the measurement.\n\nThe auditor accumulates $100,000.\n\nOn the exam, check first whether management's number is inside the range. If it is, the misstatement is $0; if it is not, measure only to the closer end.",
+      "followups": [
+        "How would the answer change if Panda recorded $850,000?",
+        "Where does this $100,000 go if management declines to correct it?",
+        "Does the auditor ever use a single point estimate instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01037.mcq-explain-choices": 1,
+    "MCQ-AUD-01037.mcq-concept": 1,
+    "MCQ-AUD-01037.mcq-steps": 1
+  }
+}

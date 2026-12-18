@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00005",
+  "hash": "ed1d7067aede",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Under accrual accounting, December's net income is the revenue earned in December less the expenses incurred in December, whenever the cash moves.\n\n**$5,000.** This expenses the insurance: $15,000 - $4,000 - $6,000. The policy covers Year 2, so the $6,000 is a prepaid asset at December 31, Year 1.\n\n**$11,000.** This is the answer. The $15,000 of services performed and billed in December is earned, although it is collected in January. The $4,000 of utilities used in December is incurred, although it is paid in January. $15,000 - $4,000 = $11,000.\n\n**$14,000.** This is cash-basis income: $20,000 collected less $6,000 paid. Accrual accounting does not follow the cash.\n\n**$31,000.** This counts the $20,000 advance as revenue: $20,000 + $15,000 - $4,000. Kodiak has not performed those services, so the cash is unearned revenue, a liability, until it does.\n\nEach of the four transactions tests one accrual idea:\n\n| Transaction | December effect |\n|---|---|\n| Cash collected for January services | Unearned revenue, a liability |\n| Services performed, collected in January | Revenue, and a receivable |\n| Insurance paid for Year 2 | Prepaid insurance, an asset |\n| Utilities used, paid in January | Expense, and a liability |",
+      "followups": [
+        "Why is cash-basis income different from accrual income?",
+        "How do accrued expenses differ from prepaid expenses?",
+        "Which of these items appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests accrual accounting: an entity recognizes economic events when they happen, not when cash changes hands. Revenue is recognized when it is earned, and expenses when they are incurred.\n\nThe common mistake, as the chapter warns, is treating every cash receipt as revenue and every cash payment as an expense. Kodiak's four transactions are built to catch it:\n\n- **Earned without cash:** the $15,000 of services performed in December is revenue, with a receivable for the January collection.\n- **Cash without earning:** the $20,000 collected for January services is unearned revenue, a liability.\n- **Cash without expense:** the $6,000 paid for Year 2 insurance is a prepaid asset.\n- **Expense without cash:** the $4,000 of utilities used in December is an expense, with a liability for the January payment.\n\nSo December's net income is $15,000 - $4,000 = $11,000. Net cash for December was $20,000 - $6,000 = $14,000, a different number, because accrual income follows the earning and using. The balance sheet holds the timing differences: a receivable, unearned revenue, prepaid insurance, and utilities payable. See [Core Presentation Ideas Tested in FAR](/far/introduction-and-conceptual-framework/introduction#core-presentation-ideas-tested-in-far).",
+      "followups": [
+        "How do adjusting entries handle these timing differences?",
+        "Is a receivable created when services are billed?",
+        "Why does GAAP use accrual instead of cash basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00005.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the revenue earned in December.** Services performed and billed in December: $15,000. The $20,000 collected for January services is not earned yet, so leave it out.\n2. **List the expenses incurred in December.** Utilities used in December: $4,000. The $6,000 insurance covers Year 2, so it is a prepaid asset, not a December expense.\n3. **Ignore when the cash moves.** The $15,000 is collected in January and the $4,000 paid in January; neither changes the month they belong to.\n4. **Compute net income.** $15,000 - $4,000 = $11,000.\n\nA quick check on the exam: label each item revenue, expense, asset, or liability for December. Only the revenue and expense labels go into net income.",
+      "followups": [
+        "What would Kodiak's December 31 balance sheet show?",
+        "How would the cash basis treat these items?",
+        "What adjusting entries would Kodiak record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00005.mcq-explain-choices": 1,
+    "MCQ-FAR-00005.mcq-concept": 1,
+    "MCQ-FAR-00005.mcq-steps": 1
+  }
+}

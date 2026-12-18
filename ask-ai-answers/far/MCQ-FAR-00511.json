@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00511",
+  "hash": "ca23a0c4073f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $112,360. The customer paid two years before delivery, so Panda is the borrower in a significant financing component. It accrues interest expense on the contract liability at 6%, and the revenue at delivery includes that interest.\n\n**$89,000.** This discounts the $100,000, about $100,000 ÷ (1.06 × 1.06), as if Panda were the lender. Discounting applies when the entity delivers first and the customer pays later. Here the customer paid first, so the liability grows with interest instead of shrinking.\n\n**$100,000.** This ignores the financing component. The practical expedient lets an entity skip the adjustment only when payment and transfer are one year or less apart. Here they are two years apart, and the contract has a significant financing component.\n\n**$106,000.** This accrues one year of interest: $100,000 × 1.06. Interest accrues for both years between payment and delivery, and Year 2 interest is on the larger balance.\n\n**$112,360.** This is the answer. Year 1 interest is $100,000 × 6% = $6,000, raising the liability to $106,000. Year 2 interest is $106,000 × 6% = $6,360, raising it to $112,360. At delivery, the whole balance becomes revenue:\n\n```journal\nDec 31, Year 2\nDr. Contract liability[l] 112,360\nCr. Revenue[r] 112,360\n```",
+      "followups": [
+        "What entry records the Year 1 interest?",
+        "What if delivery came only 10 months after payment?",
+        "How does this differ when the customer pays late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When payment and delivery are far apart, one party is effectively lending to the other, and ASC 606 separates that financing from the sale. If the timing gives either party a **significant financing benefit**, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed when payment and transfer are expected to be one year or less apart.\n\nThe adjustment runs in both directions:\n\n| Who pays first | Who is financing | Effect on revenue |\n|---|---|---|\n| Entity delivers, customer pays later | Entity lends to the customer | Revenue is the cash selling price; the rest is interest income |\n| Customer pays well in advance | Customer lends to the entity | Entity accrues interest expense on the contract liability; revenue includes the interest |\n\nPanda received $100,000 two years before delivery, and the customer accepted a lower price for paying early. Panda is the borrower, so it records a $100,000 contract liability and accrues interest at the 6% rate it would pay to borrow from the customer:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 6,000\nCr. Contract liability[l] 6,000\n```\n\nYear 2 interest is $106,000 × 6% = $6,360, bringing the liability to $112,360. When control of the machine transfers on December 31, Year 2, that balance becomes revenue. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
+      "followups": [
+        "Why is revenue larger than the cash Panda received?",
+        "Where is the interest expense reported?",
+        "What if payment were due two years after delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the expedient applies.** Payment is January 1, Year 1, and delivery December 31, Year 2: two years apart. The expedient covers one year or less, so Panda must account for the financing.\n2. **Identify the borrower.** The customer paid first, so Panda is borrowing from the customer. The $100,000 is a contract liability that grows with interest.\n3. **Accrue Year 1 interest.** $100,000 × 6% = $6,000. Liability: $106,000.\n4. **Accrue Year 2 interest.** $106,000 × 6% = $6,360. Liability: $112,360.\n5. **Recognize revenue at delivery.** Control transfers on December 31, Year 2, so the $112,360 liability becomes revenue.\n\nTotal interest expense over the two years is $6,000 + $6,360 = $12,360, and revenue exceeds the cash received by the same amount.\n\nOn the exam, ask who paid first. A customer that pays well in advance makes revenue larger than the cash; a customer that pays well after delivery makes it smaller.",
+      "followups": [
+        "What if the contract had no significant financing component?",
+        "Would one year of prepayment need any adjustment?",
+        "What if the borrowing rate were 5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00511.mcq-explain-choices": 1,
+    "MCQ-FAR-00511.mcq-concept": 1,
+    "MCQ-FAR-00511.mcq-steps": 1
+  }
+}

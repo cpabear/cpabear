@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01205",
+  "hash": "2156a9028601",
+  "answers": [
+    {
+      "id": "MCQ-REG-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,587. Fees from a trade or business carried on regularly for profit belong on Schedule C, where expenses reduce them, and the self-employment tax on the net profit brings an adjustment to income for half of that tax.\n\n**$62,174.** This deducts the whole $2,826 of self-employment tax from AGI: $45,000 + $20,000 - $2,826. Only half of the self-employment tax, $1,413, is an adjustment to income.\n\n**$63,587.** This is the answer. Net profit is $24,000 - $4,000 = $20,000. Self-employment tax is $20,000 × 92.35% × 15.3% = $2,826, and half of it, $1,413, is an adjustment. AGI is $45,000 + $20,000 - $1,413 = $63,587.\n\n**$65,000.** This moves the fees to Schedule C and deducts the $4,000 of expenses, but leaves out the adjustment for half of the self-employment tax. Once Schedule SE is added, that adjustment comes with it.\n\n**$69,000.** This is the draft's AGI: $45,000 of wages plus the $24,000 of fees as other income on Schedule 1, line 8z. Line 8z is for income that has no line of its own and does not come from a business, so the draft skips the expenses, the self-employment tax, and the adjustment.\n\nThe correction lowers AGI by $5,413 but adds $2,826 of self-employment tax, so total tax usually rises even as AGI falls. The business may also bring a QBI deduction, but that comes after AGI and does not change the answer.",
+      "followups": [
+        "What if Dot judged one contest instead of running a business?",
+        "How would Dot's total tax change after the correction?",
+        "Would the QBI deduction change Dot's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where fees reported on Form 1099-NEC belong and what moving them does to AGI.\n\nThe idea: Form 1099-NEC says only that someone who is not an employee was paid. Whether the fees are business income depends on the work. When it is a trade or business, carried on regularly for profit, the fees go on Schedule C with the expenses of earning them, and the net profit bears self-employment tax.\n\nThe rule: business fees go on Schedule C. Net profit is subject to self-employment tax on Schedule SE, at 15.3% of 92.35% of net earnings, and half of that tax is an adjustment to income on Schedule 1. Schedule 1, line 8z is for income that has no line of its own and does not come from a business. A draft that puts business fees on line 8z skips the expenses, the self-employment tax, and the adjustment, so the correction usually lowers AGI while it raises total tax.\n\nApplied to Dot: her weekend design work is a regular business, so the $24,000 moves to Schedule C, and the $4,000 of expenses leaves $20,000 of net profit. Self-employment tax is $20,000 × 92.35% × 15.3% = $2,826, and half of it, $1,413, is an adjustment. AGI is $45,000 + $20,000 - $1,413 = $63,587, down from the draft's $69,000.\n\nSee [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
+      "followups": [
+        "When do Form 1099-NEC fees belong on line 8z?",
+        "How do Dot's wages affect her self-employment tax?",
+        "Is the QBI deduction an adjustment to income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the fees.** Regular weekend design work is a trade or business, so the fees go on Schedule C.\n2. **Compute net profit.** $24,000 - $4,000 = $20,000.\n3. **Compute net earnings from self-employment.** $20,000 × 92.35% = $18,470.\n4. **Compute self-employment tax.** $18,470 × 15.3% = $2,826.\n5. **Compute the adjustment.** $2,826 ÷ 2 = $1,413.\n6. **Compute AGI.** $45,000 + $20,000 - $1,413 = $63,587.\n\nAGI is $63,587. On the exam, whenever fees move to Schedule C, carry them through Schedule SE and back to Schedule 1 for the half-tax adjustment.",
+      "followups": [
+        "By how much did the draft overstate Dot's AGI?",
+        "What if Dot's wages exceeded the Social Security wage base?",
+        "Does the half-tax adjustment require itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01205.mcq-explain-choices": 1,
+    "MCQ-REG-01205.mcq-concept": 1,
+    "MCQ-REG-01205.mcq-steps": 1
+  }
+}

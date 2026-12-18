@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01544",
+  "hash": "3fe4ab4741cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01544.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. A contingency whose fair value cannot be determined is still recognized if a liability was probable at the acquisition date and can be reasonably estimated, and the seller's promise to reimburse it is an indemnification asset recognized on the same basis, up to the contractual limit.\n\n**$250,000.** This keeps the $150,000 indemnification asset but leaves out the lawsuit because Sloth never recorded it: $3,000,000 - ($2,600,000 + $150,000). The acquirer recognizes liabilities the acquiree never recorded, and this one meets the probable and reasonably estimable test. An indemnification asset is recognized only alongside the item it indemnifies.\n\n**$400,000.** This measures the indemnification asset at the full $200,000, so the asset and the liability cancel: $3,000,000 - $2,600,000. The seller reimburses only up to $150,000, and the indemnification asset takes that contractual limit into account.\n\n**$450,000.** This is the answer. Identifiable net assets are $2,600,000 - $200,000 + $150,000 = $2,550,000, and goodwill is $3,000,000 - $2,550,000 = $450,000.\n\n**$600,000.** This recognizes the $200,000 liability but no indemnification asset: $3,000,000 - $2,400,000. When the seller promises to reimburse a specific contingency, the acquirer recognizes an indemnification asset at the same time and on the same basis as the liability.\n\nThe seller is financially sound, so collectibility does not reduce the asset. Bear bears the $50,000 of the estimated loss above the cap, which is why goodwill is higher than it would be with an unlimited indemnification.",
+      "followups": [
+        "What if a loss were only reasonably possible?",
+        "What if the seller's promise had no limit?",
+        "What if the seller were unlikely to pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01544.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an acquirer recognizes an acquiree's contingencies and the seller's promise to cover them.\n\nThe idea: the price Bear pays reflects the lawsuit hanging over Sloth and the seller's promise to pay part of any loss. Both belong in the identifiable net assets, so that goodwill is measured correctly.\n\nThe rules:\n\n- **Fair value first.** If the acquisition-date fair value of a contingency can be determined during the measurement period, it is recognized at fair value.\n- **Otherwise, probable and estimable.** If fair value cannot be determined, the contingency is recognized only if it is probable that the liability had been incurred at the acquisition date and the amount can be reasonably estimated. If not, nothing is recognized, and ASC 450 applies afterward.\n- **Indemnification asset.** When the seller agrees to reimburse a specific contingency, the acquirer recognizes an indemnification asset at the same time and on the same basis as the indemnified item, taking into account any contractual limit and, for an asset not measured at fair value, whether it can be collected.\n\nApplied to Bear: fair value cannot be determined, but the loss was probable and reasonably estimable at $200,000, so Bear recognizes a $200,000 liability even though Sloth never recorded it. The indemnification asset follows the liability but is capped at $150,000, and the seller can pay. Identifiable net assets are $2,600,000 - $200,000 + $150,000 = $2,550,000, so goodwill is $450,000.\n\nThe chapter covers both rules in [Contingencies and Indemnification Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingencies-and-indemnification-assets).",
+      "followups": [
+        "Can a reasonably possible loss ever be recognized at acquisition?",
+        "What if Bear could determine the lawsuit's fair value?",
+        "How would a measurement period adjustment affect this liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01544.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to recognize the lawsuit.** Fair value cannot be determined, so apply the fallback test: the loss was probable on June 1 and reasonably estimable at $200,000. Recognize a $200,000 liability.\n2. **Measure the indemnification asset.** Same basis as the liability, limited by the contract: the lesser of the $200,000 liability and the $150,000 cap, or $150,000. The seller can pay, so there is no reduction for collectibility.\n3. **Compute identifiable net assets.** $2,600,000 - $200,000 + $150,000 = $2,550,000.\n4. **Compute goodwill.** $3,000,000 - $2,550,000 = $450,000.\n\nGoodwill is $450,000. On the exam, settle the indemnified item first: the indemnification asset is never recognized without it and never exceeds the contractual limit.",
+      "followups": [
+        "What if the estimated loss were $120,000?",
+        "Would goodwill change if Sloth had recorded the liability?",
+        "How is this different from a fair value measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01544.mcq-explain-choices": 1,
+    "MCQ-BAR-01544.mcq-concept": 1,
+    "MCQ-BAR-01544.mcq-steps": 1
+  }
+}

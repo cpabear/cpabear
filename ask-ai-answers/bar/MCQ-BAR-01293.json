@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01293",
+  "hash": "7c275f60bde8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is higher; lower. The two methods account for the same total cost and differ only in how they treat beginning work in process, so whatever FIFO adds to one part, it takes from the other. With rising costs, FIFO puts the current, higher costs in ending work in process and sends the cheaper beginning costs out with the units completed.\n\n**Lower; lower.** Total cost to account for is the same under both methods: transferred out plus ending work in process equals beginning cost plus current cost. FIFO cannot assign less to both.\n\n**Lower; higher.** This is the effect of weighted average compared with FIFO, the reverse of what the question asks. Weighted average blends the cheaper beginning costs into one cost per equivalent unit and uses it for both ending work in process and the units transferred out, so its ending work in process is lower and its transferred-out cost higher.\n\n**Higher; lower.** This is the answer. FIFO's cost per equivalent unit is the current month's cost alone, the higher cost, and ending work in process is all current work, so it carries that higher cost. Beginning inventory's lower costs stay with the beginning units, which are transferred out, so the transferred-out cost is lower than under weighted average.\n\n**Higher; higher.** As with lower and lower, the total is fixed, so FIFO cannot assign more to both.\n\nThe chapter's Polar Inc. example shows the pattern: FIFO's ending work in process is $30,000 against $29,500 under weighted average, and its transferred-out cost $251,100 against $251,600, with total cost of $281,100 either way. A large beginning inventory, as in this question, makes the gap wider.",
+      "followups": [
+        "When do the two methods give nearly the same answer?",
+        "Which method better measures the current month's performance?",
+        "How do I convert weighted average equivalent units to FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why weighted average and FIFO assign different costs, and in which direction.\n\nBoth methods follow the same five steps, account for the same units, and assign the same total cost. They differ only in beginning work in process. Weighted average treats the work and costs already in beginning inventory as if they belonged to the current month, so its cost per equivalent unit blends last month's costs with this month's. FIFO keeps beginning inventory separate: its cost per equivalent unit is this month's cost alone, and beginning inventory's older costs travel out with the beginning units.\n\nThe rule that follows: when costs are rising and beginning inventory is large, weighted average's blended cost per equivalent unit is below the current cost. FIFO values ending work in process, all current work, at the higher current cost, so its ending work in process is higher. Because the total is the same, its cost transferred out is lower. When costs are stable or beginning inventory is small, the methods give nearly the same answer.\n\nGrizzly Industries' Plating Department has both conditions: a large beginning inventory and steadily rising prices. So FIFO gives a higher ending work in process and a lower cost of units transferred out than weighted average: higher; lower.\n\nSee [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ) for the Polar Inc. comparison.",
+      "followups": [
+        "Why is FIFO better for judging the current month's costs?",
+        "What if prices were falling instead?",
+        "Do the two methods ever give the same equivalent units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01293.mcq-explain-choices": 1,
+    "MCQ-BAR-01293.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00534",
+  "hash": "fbc2c3a70462",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Incorporating a partnership this way is a §351 exchange, and the only gain is the §357(c) excess of the $400,000 of liabilities over the $300,000 basis of the assets.\n\n**$0.** This treats every partnership-to-corporation conversion as tax-free. Section 351 does apply, but liabilities that exceed the basis of the assets transferred still produce gain under §357(c).\n\n**$100,000.** This is the answer. Andean Partners is the transferor and owns all of Andean Inc.'s stock immediately afterward, so it has control under §351. The corporation's assumption of business liabilities is not boot, but the $400,000 of liabilities exceeds the $300,000 basis of the assets by $400,000 - $300,000 = $100,000, which is gain. It passes through to the partners.\n\n**$400,000.** This treats the whole liability as boot, the §357(b) rule for a liability with a tax-avoidance purpose or no business purpose. These liabilities were all incurred in the business, so only the excess over basis is taxed.\n\n**$600,000.** This treats the incorporation as a taxable sale of the assets: $900,000 - $300,000 = $600,000. That is how a C corporation's conversion into a partnership is taxed, as a liquidation. A partnership's incorporation runs the other direction and is a §351 exchange.\n\nAndean Inc. takes a $300,000 + $100,000 = $400,000 basis in the assets, and the stock's basis is $300,000 - $400,000 + $100,000 = $0.",
+      "followups": [
+        "What if the liabilities were only $250,000?",
+        "How does a C corporation become a partnership?",
+        "Would an LLC electing corporate status be taxed the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how converting a partnership into a corporation is taxed.\n\nThe idea: there is no special conversion rule. The transaction is treated as what it is, here a transfer of the partnership's assets and liabilities to a new corporation for all of its stock, followed by a distribution of that stock to the partners in liquidation. The first step is a §351 exchange, with all of its usual results.\n\n| Conversion | Tax result |\n|---|---|\n| Partnership to corporation | Tax-free under §351 if the 80% control test is met; gain if liabilities exceed basis |\n| C corporation to partnership or LLC | Treated as a liquidation, taxing all appreciation at both levels |\n\nFor Andean:\n\n| Andean's incorporation | Amount |\n|---|---:|\n| Basis of the assets transferred | $300,000 |\n| Liabilities Andean Inc. assumes | 400,000 |\n| Gain under §357(c): $400,000 - $300,000 | $100,000 |\n| Andean Inc.'s basis in the assets: $300,000 + $100,000 | $400,000 |\n| Basis of the stock: $300,000 - $400,000 + $100,000 | $0 |\n\nThe partnership owns all the stock right after the transfer, so control is met. The liabilities were incurred in the business, so §357(b) does not apply. Of the $600,000 of appreciation in the assets, only the $100,000 excess of liabilities over basis is taxed now, and it passes through to the partners; the other $500,000 stays deferred in Andean Inc.'s $400,000 basis. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "followups": [
+        "Why is going from C corporation to partnership so costly?",
+        "Could Andean Inc. elect S status after incorporating?",
+        "What if one liability had no business purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00534.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check §351.** Andean Partners transfers property and owns 100% of the stock immediately afterward, so it has control.\n2. **Check §357(b).** All of the liabilities were incurred in the business, so none is boot.\n3. **Apply §357(c).** Liabilities of $400,000 exceed the assets' $300,000 basis by $400,000 - $300,000 = $100,000.\n4. **Recognize that excess as gain.** $100,000, which passes through to the partners.\n5. **Leave the rest deferred.** The other $900,000 - $300,000 - $100,000 = $500,000 of appreciation stays in Andean Inc.'s $400,000 basis in the assets.\n\nAnswer: $100,000.\n\nOn the exam, when a business with liabilities changes into a corporation, compare total liabilities with total asset basis. Any excess is gain, even when every other fact says §351 applies.",
+      "followups": [
+        "Who reports the $100,000 gain?",
+        "What if the assets' basis were $450,000?",
+        "Why isn't the assumption of business debt treated as boot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00534.mcq-explain-choices": 1,
+    "MCQ-TCP-00534.mcq-concept": 1,
+    "MCQ-TCP-00534.mcq-steps": 1
+  }
+}

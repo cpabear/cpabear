@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00178",
+  "hash": "fe0852314f85",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $434. The check must bring the currency back to the old $300 fixed amount and then add $200 to raise the fund to $500.\n\n**$234.** This replenishes the fund to $300 ($300 - $66) but leaves out the increase. Raising the fixed amount from $300 to $500 takes another $200, debited to Petty cash.\n\n**$427.** This adds the $200 increase to the $227 of receipts ($110 + $85 + $32) but leaves out the shortage. The receipts and currency account for $227 + $66 = $293, so $7 is missing. The replenishment check has to restore the currency to $300, so it covers the $7 too, debited to cash over and short.\n\n**$434.** This is the answer. Replenishing the fund takes $300 - $66 = $234, which is the $227 of receipts plus the $7 shortage. Raising the fund to $500 takes $200 more: $234 + $200 = $434.\n\n**$500.** This writes a check for the whole new fixed amount, as if the fund were being set up from nothing. The $66 of currency already in the fund stays there, so only $500 - $66 = $434 more brings it to $500.\n\nThe entry records the expenses from the receipts, the shortage, and the larger fund:\n\n```journal\nDec 31, Year 2\nDr. Office supplies expense[x] 110\nDr. Postage expense[x] 85\nDr. Delivery expense[x] 32\nDr. Cash over and short[x] 7\nDr. Petty cash[a] 200\nCr. Cash[a] 434\n```",
+      "followups": [
+        "What if the fund had been $5 over instead?",
+        "Why is no entry made when the custodian pays a bill?",
+        "What would the entry be to reduce the fund instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the imprest system for petty cash, and the one event that changes the Petty Cash account itself.\n\nUnder the **imprest system**, the company writes a check to set up the fund at a fixed amount. The custodian pays small bills from it and keeps a receipt for each, with no entry at the time. When the fund runs low, the company **replenishes** it with a check that brings the currency back to the fixed amount, and records the expenses then, from the receipts. Any gap between the receipts plus remaining currency and the fixed amount goes to **cash over and short**: an expense when cash is short, a revenue when it is over.\n\nThe Petty Cash account changes only when the fund is set up or its fixed amount changes. Replenishing it debits expenses, not Petty cash.\n\nPolar does both at once on December 31:\n\n| Part | Computation | Debit |\n|---|---|---|\n| Expenses from receipts | $110 + $85 + $32 = $227 | Expense accounts |\n| Shortage | $300 - ($227 + $66) = $7 | Cash over and short |\n| Increase in the fund | $500 - $300 = $200 | Petty cash |\n| **Check written** | **$227 + $7 + $200 = $434** | **Credit to cash** |\n\nReplenishing at year-end also puts the expenses in the right year and makes the petty cash reported equal to the currency on hand. See [Petty Cash Funds](/far/assets/cash-and-receivables#petty-cash-funds).",
+      "followups": [
+        "How is cash over and short reported on the income statement?",
+        "What entry sets up a petty cash fund?",
+        "What if Polar had not replenished at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00178.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the receipts.** $110 + $85 + $32 = $227.\n2. **Count the fund.** Receipts plus currency: $227 + $66 = $293.\n3. **Find the shortage.** $300 - $293 = $7 short, debited to cash over and short.\n4. **Compute the replenishment.** The check restores the currency to $300: $300 - $66 = $234, which is the $227 of receipts plus the $7 shortage.\n5. **Add the increase.** Raising the fixed amount from $300 to $500 takes $200 more, debited to Petty cash.\n6. **Total the credit to cash.** $234 + $200 = $434.\n\nAs a check, the fund now holds $66 + $434 = $500 of currency, the new fixed amount.\n\nOn the exam, compute the replenishment as the fixed amount less the currency on hand. That one subtraction picks up the shortage or overage automatically.",
+      "followups": [
+        "What if the fund held $80 of currency instead?",
+        "Which accounts are debited for the $234 replenishment?",
+        "When does the Petty Cash account itself change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00178.mcq-explain-choices": 1,
+    "MCQ-FAR-00178.mcq-concept": 1,
+    "MCQ-FAR-00178.mcq-steps": 1
+  }
+}

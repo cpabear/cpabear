@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01478",
+  "hash": "a77db873aae0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,060. Under FIFO, damaged goods are carried at the lower of cost and net realizable value, and net realizable value is the selling price less the costs to complete and sell.\n\nEach tent's net realizable value is $90 - $15 repair - $6 commission = $69. Against a cost of $120, the write-down is $51 a tent.\n\n**$1,200.** This writes the tents down to their $100 replacement cost: ($120 - $100) × 60. Replacement cost is the starting point for market under lower of cost or market, which applies only to LIFO and the retail inventory method. Kodiak uses FIFO.\n\n**$2,160.** This deducts the commission but not the $15 repair, giving $84 a tent and a write-down of $36 × 60. The tents cannot be sold until the poles are fixed, so the repair is a cost to complete and comes out of net realizable value.\n\n**$3,060.** This is the answer: ($120 - $69) × 60. The written-down amount, $69 a tent or $4,140 in all, becomes the tents' new cost.\n\n**$4,260.** This also subtracts the $20 normal profit margin, giving $49 a tent and a write-down of $71 × 60. Net realizable value less a normal profit margin is the floor under lower of cost or market. Lower of cost and net realizable value has no floor and deducts no profit.\n\nThe write-down is a separate line from shrinkage. The count is priced at the records' unit costs first, so that comparing it with the records isolates goods that are missing; then goods that are present but worth less than cost are written down.",
+      "followups": [
+        "How is the write-down recorded in the journal?",
+        "What if the repaired tents could sell for $150?",
+        "Why is the write-down kept separate from shrinkage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the write-down of damaged inventory found in a count.\n\nThe idea: a count measures more than quantity. Goods can be on the shelf and still be worth less than they cost, because they are damaged, obsolete, or hard to sell. Shrinkage covers goods that are missing; a write-down covers goods that are present but worth less than cost.\n\nThe rule: Kodiak uses FIFO, so it measures inventory at the lower of cost and net realizable value. Net realizable value is the estimated selling price less the costs to complete and sell the goods. When it falls below cost, the goods are written down to it, the write-down is a loss in the period it occurs, and the written-down amount becomes the goods' new cost. Replacement cost and a normal profit margin play no part; they belong to lower of cost or market, used only for LIFO and the retail inventory method.\n\nApplied here: each tent sells for $90, but Kodiak must spend $15 to repair it and $6 to sell it, so net realizable value is $69. The tents cost $120, so each is written down by $51, and the 60 tents by $3,060.\n\n```journal\nDec 31, Year 2\nDr. Loss on inventory write-down[lo] 3,060\n    Cr. Inventory[a] 3,060\n```\n\nThe chapter's own tents example in [Damaged Goods Found in the Count](/far/accounting-basics/reconciling-inventory-ppe-and-payables#damaged-goods-found-in-the-count) works the same way.",
+      "followups": [
+        "What carrying amount do the tents have after the write-down?",
+        "Why is the count priced at the records' unit costs first?",
+        "How would LIFO change the measurement of these tents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01478.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the selling price.** $90 a tent.\n2. **Deduct the cost to complete.** The $15 repair: $90 - $15 = $75.\n3. **Deduct the cost to sell.** The $6 commission: $75 - $6 = $69, the net realizable value.\n4. **Compare with cost.** $120 - $69 = $51 a tent, so a write-down is needed.\n5. **Multiply by the quantity.** $51 × 60 = $3,060.\n\nKodiak records a $3,060 loss on the write-down. On the exam, check the cost flow method first: FIFO means net realizable value, so cross out replacement cost and the normal profit margin before you compute.",
+      "followups": [
+        "What new cost do the tents carry into Year 3?",
+        "What if net realizable value were above $120?",
+        "Does the write-down change the shrinkage computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01478.mcq-explain-choices": 1,
+    "MCQ-FAR-01478.mcq-concept": 1,
+    "MCQ-FAR-01478.mcq-steps": 1
+  }
+}

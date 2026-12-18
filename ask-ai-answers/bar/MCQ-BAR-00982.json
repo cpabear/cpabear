@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00982",
+  "hash": "6162db4105d0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Explain it in the general fund analysis as a limit on its resources.\" The major fund analysis explains significant changes in each major fund's balance, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use.\n\n**Explain it in the general fund analysis as a limit on its resources.** This is the answer. The general fund is always a major fund. Its balance rose $2,000,000, but $1,800,000 of that is committed to the youth employment program, so only $2,000,000 - $1,800,000 = $200,000 of the increase is not committed. A reader who saw only the $2,000,000 increase would overestimate what the city can spend, so MD&A must explain the commitment.\n\n**Leave it to the fund balance note, since commitments are not MD&A topics.** The notes disclose fund balance policies, but MD&A must also discuss commitments that significantly affect the availability of a major fund's resources. The two serve different purposes.\n\n**Describe it only in the statistical section's fund balance trends.** The statistical section shows ten-year trends in fund balances. It does not replace MD&A's analysis of this year's changes.\n\n**Omit it, because a commitment is not a restriction by an outside party.** The requirement covers commitments and assignments as well as restrictions. A commitment by the city's own council, made by ordinance, can limit available resources just as much as an outside restriction.",
+      "followups": [
+        "What other points does a general fund analysis typically cover?",
+        "Would an assignment by management need discussion too?",
+        "Can the general fund analysis refer to the government-wide analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the major fund analysis must cover beyond the change in a fund's balance: how much of that balance is actually available.\n\nThe idea: a fund balance can grow while the money a government is free to spend barely grows at all, because parts of the balance are set aside. Restrictions come from outside parties, such as grantors or laws; commitments come from the government's own highest decision-making body, such as a council ordinance; assignments reflect an intended use. Each limits what the balance can pay for, so a reader needs to know about them.\n\nThe rule: in the detailed analyses, management explains the significant changes in each major fund's fund balance and results, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use.\n\n| Panda City general fund | Amount |\n|---|---:|\n| Increase in fund balance | $2,000,000 |\n| Committed by ordinance to the youth employment program | (1,800,000) |\n| Increase not committed | $200,000 |\n\nThe general fund is always a major fund, and a commitment of $1,800,000 out of a $2,000,000 increase is significant. So MD&A explains the commitment in the general fund analysis. See [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses).",
+      "followups": [
+        "Would a restriction by a grantor be handled the same way?",
+        "Which funds does the major fund analysis cover?",
+        "What does the government-wide analysis explain instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00982.mcq-explain-choices": 1,
+    "MCQ-BAR-00982.mcq-concept": 1,
+    "MCQ-BAR-00982.mcq-remember": 1
+  }
+}

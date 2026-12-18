@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00539",
+  "hash": "826b6b7f95cb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00539.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. The $60,000 gain on land used in the business for 10 years is a net §1231 gain, but the 5-year lookback recaptures $25,000 of it as ordinary income because of the 2023 net §1231 loss. Only the remaining $35,000 is long-term capital gain, and only capital gain can absorb the carryforward.\n\n**$25,000.** This reverses the lookback, treating $25,000 as the capital gain. The recapture works the other way: the first $25,000 of net §1231 gain, equal to the prior net §1231 loss, is ordinary income, and the rest, $35,000, is capital gain.\n\n**$35,000.** This is the answer. $60,000 - $25,000 = $35,000 of long-term capital gain, which the carryforward offsets, saving 21% × $35,000 = $7,350.\n\n**$60,000.** This treats the whole net §1231 gain as long-term capital gain and ignores the lookback. Panda deducted the 2023 net §1231 loss against ordinary income, so an equal amount of later net §1231 gain is taxed as ordinary.\n\n**$100,000.** This lets the carryforward offset ordinary income too. A corporation's capital losses offset only capital gains, so Panda's ample ordinary income, mentioned to distract, cannot absorb any of it.\n\nThe other $100,000 - $35,000 = $65,000 of the carryforward expires unused after 2026, unless Panda also sells appreciated capital assets before the year ends.",
+      "followups": [
+        "What if the §1231 loss had been in 2019?",
+        "Why does the lookback make part of the gain ordinary?",
+        "How much tax does the carryforward save here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00539.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules together: a net §1231 gain can absorb a corporation's capital loss carryforward, and the 5-year lookback decides how much of that gain is capital.\n\nIn plain English, a net §1231 gain on business property is treated as long-term capital gain, so selling appreciated business property is one way to use an expiring capital loss. But if the business deducted a net §1231 loss as ordinary in the last 5 years, the Code takes that benefit back: an equal amount of the new net §1231 gain is ordinary income.\n\nThe rules:\n\n1. A corporation's capital loss carryforward offsets only capital gains.\n2. A net §1231 gain is treated as long-term capital gain, except that it is recaptured as ordinary income to the extent of net §1231 losses deducted in the 5 preceding years.\n\n| Panda's 2026 land sale | Amount |\n|---|---:|\n| Net §1231 gain | $60,000 |\n| Recaptured as ordinary (2023 net §1231 loss) | (25,000) |\n| Long-term capital gain | $35,000 |\n| Carryforward used | $35,000 |\n\nThe carryforward uses $35,000 and saves 21% × $35,000 = $7,350. The other $65,000 expires after 2026. See [Capital Loss Carryovers](/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers).",
+      "followups": [
+        "How could Panda use the rest of the carryforward?",
+        "Is the recaptured $25,000 still taxed at 21%?",
+        "Why is business land §1231 property, not a capital asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00539.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the gain.** Land used in the business for 10 years is §1231 property. It is Panda's only property transaction, so the net §1231 gain is $60,000.\n2. **Apply the 5-year lookback.** The 2023 net §1231 loss of $25,000 falls within 2021 through 2025, so $25,000 of the gain is recaptured as ordinary income.\n3. **Find the capital gain.** $60,000 - $25,000 = $35,000 of long-term capital gain.\n4. **Apply the carryforward.** It offsets capital gains only, so $35,000 of the $100,000 is used.\n5. **Note what expires.** $100,000 - $35,000 = $65,000 expires after 2026.\n\nAnswer: $35,000.\n\nWhen a question mentions an earlier net §1231 loss, check whether it falls in the 5 years before the sale. If it does, the ordinary part of the gain comes first.",
+      "followups": [
+        "What if the 2023 §1231 loss had been $70,000?",
+        "What if Panda had sold the land at a loss?",
+        "Would selling investment land instead change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00539.mcq-explain-choices": 2,
+    "MCQ-TCP-00539.mcq-concept": 2,
+    "MCQ-TCP-00539.mcq-steps": 2
+  }
+}

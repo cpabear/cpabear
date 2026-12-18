@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01656",
+  "hash": "4dabe5910924",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01656.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the pension trust with Bear's officers as trustees. ASC 850 defines related parties by control and influence, and a trust for the benefit of employees that management manages or oversees as trustee is on its list.\n\n**The shareholder with exactly 10%.** A principal owner is an owner of more than 10% of the voting interests. Exactly 10% does not cross that line. The mistake is reading the threshold as \"10% or more.\" With no board seat or other means of influence, this shareholder is not a related party.\n\n**The 5% company with no board seat.** Equity method investees are related parties, so a candidate who sees an investment in another company may stop there. But a 5% stake with no board seat gives Bear no significant influence over the company's policies, so the company is not an equity method investee, and nothing suggests it influences Bear. It is not a related party.\n\n**The pension trust with Bear's officers as trustees.** This is the answer. ASC 850 names trusts for the benefit of employees, such as pension and profit-sharing trusts, that are managed by management or under its trusteeship. The same officers make decisions for Bear and for the trust, so dealings between them may not be at arm's length.\n\n**The supplier of 70% of raw materials.** This confuses importance with relationship. Heavy dependence on one supplier is a concentration, which may call for disclosure under other guidance, but the supplier deals on its standard terms and has no influence over Bear's policies.\n\n| Party | Related? | Why |\n|---|---|---|\n| Exactly 10% shareholder | No | Principal owners hold more than 10% |\n| 5% investee, no board seat | No | Not an equity method investee, no influence |\n| Pension trust run by officers | Yes | Employee trust managed by management |\n| 70% supplier, standard terms | No | Concentration, not influence |",
+      "followups": [
+        "Would an 11% shareholder's spouse be a related party?",
+        "Are equity method investees always related parties?",
+        "What must Bear disclose about transactions with the pension trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01656.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who counts as a related party. The idea is simple: a related party is someone who can steer the entity, or be steered by it, so that one side might not fully pursue its own interests. Deals between such parties may not be negotiated at arm's length.\n\nThe rule comes from ASC 850. Related parties include:\n\n- Affiliates and equity method investees\n- Trusts for the benefit of employees, such as pension plans managed by management or under its trusteeship\n- Principal owners (more than 10% of the voting interests) and their immediate families\n- Management and their immediate families\n- Any other party that can significantly influence the entity's policies, or be significantly influenced by it\n\nSize and importance do not count on their own. A big customer, a big supplier, or a lender on ordinary terms is not related unless influence runs between the parties.\n\nApplied to Bear, the pension trust is related because Bear's officers are its trustees: the same people sit on both sides of any dealing between Bear and the trust. The 10% shareholder sits at the threshold but not above it, the 5% stake with no board seat gives Bear no significant influence, so the company is not an equity method investee, and the 70% supplier is a concentration.\n\nThe chapter's section [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party) lists the categories and the parties that are not related.",
+      "followups": [
+        "Is a company owned by the CFO's brother a related party?",
+        "Why isn't a major customer a related party?",
+        "What does a related party disclosure have to include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01656.mcq-explain-choices": 1,
+    "MCQ-AUD-01656.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00053",
+  "hash": "5e10d54695ff",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,500. Kim held the shares only 9 months, so they are ordinary income property deductible at basis, and her basis is the $40,000 of income she reported when the shares were delivered.\n\n**$0.** This gives the shares a zero basis because Kim paid nothing for them. When the units vested and Bear Co. delivered the shares, Kim reported 1,000 × $40 = $40,000 of ordinary income, and that became her basis.\n\n**$38,500.** This is the answer. The holding period started on delivery, March 1, 2026, so by December 1, 2026, Kim had held the shares 9 months. Property held one year or less is deductible at basis (or FMV if lower): $40,000. The 0.5% floor is 0.5% × $300,000 = $1,500, so $40,000 - $1,500 = $38,500.\n\n**$40,000.** This gets the basis right but leaves out the 0.5% floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, here $1,500.\n\n**$53,500.** This deducts the shares at FMV, 1,000 × $55 = $55,000, less $1,500, as if the holding period began at the 2024 grant. For RSUs, the holding period starts when the shares are delivered, so these shares are short-term.",
+      "followups": [
+        "When could Kim give the shares at full FMV?",
+        "What if Kim sold the shares and gave the cash?",
+        "What if Kim's AGI were $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how an RSU sets basis and the holding period, and how a gift of short-term property is measured.\n\n**RSUs.** An RSU produces ordinary income when the shares are delivered, equal to their value then. That income becomes the employee's basis, and the holding period starts on delivery, not at the grant. Kim reported 1,000 × $40 = $40,000 on March 1, 2026.\n\n**Short-term property given to charity.** Property held one year or less is ordinary income property, deductible at basis (or FMV if lower), within 50% of AGI. A donor deducts appreciation only when it would have been long-term capital gain on a sale.\n\n| Kim's gift on December 1, 2026 | Amount |\n|---|---:|\n| Fair market value: 1,000 × $55 | $55,000 |\n| Held 9 months, so measured at basis (income reported at delivery) | $40,000 |\n| 0.5% floor: 0.5% × $300,000 | (1,500) |\n| Deduction | $38,500 |\n\nThe $55,000 - $40,000 = $15,000 of appreciation since delivery is never deducted. Had Kim waited until after March 1, 2027, the shares would have been long-term capital gain property deductible at full FMV. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "What if the stock had fallen to $35 instead?",
+        "Which AGI limit applies to Kim's gift?",
+        "Why isn't the $15,000 of appreciation deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00053.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Kim's basis.** On delivery Kim reported 1,000 × $40 = $40,000 of ordinary income, which is her basis.\n2. **Find the holding period.** It starts on delivery, March 1, 2026. The gift on December 1, 2026, comes 9 months later: short-term.\n3. **Measure the gift.** Short-term property is ordinary income property, deductible at basis or FMV if lower. FMV is 1,000 × $55 = $55,000, so the deduction is measured at the $40,000 basis.\n4. **Check the AGI limit.** 50% × $300,000 = $150,000, and $40,000 is well within it.\n5. **Apply the 0.5% floor.** 0.5% × $300,000 = $1,500, and $40,000 - $1,500 = $38,500.\n\nAnswer: $38,500.\n\nFor shares from equity compensation, the holding period starts when the employee is taxed on them, not at the grant.",
+      "followups": [
+        "What if Kim had given the shares in April 2027?",
+        "Which AGI limit would apply to long-term shares?",
+        "Does the 0.5% floor depend on the size of the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00053.mcq-explain-choices": 1,
+    "MCQ-TCP-00053.mcq-concept": 1,
+    "MCQ-TCP-00053.mcq-steps": 1
+  }
+}

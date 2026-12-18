@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01262",
+  "hash": "e48cf1496046",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01262.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $78,000. A modification that adds distinct goods at their standalone selling price is a separate contract, so the original contract runs on unchanged and the added units are a new contract.\n\n**$72,000.** This charges the new $90 price on all 800 units (800 × $90). The new price belongs only to the added units. The 600 original units still carry the $100 price of the original contract, which the modification did not change.\n\n**$76,500.** This is the cumulative catch-up method: $156,000 of total consideration over 1,600 units is $97.50 a unit, and 1,400 delivered units × $97.50 = $136,500, less the $60,000 already recognized. A catch-up applies only when the modification is not a separate contract and the remaining goods are not distinct from those delivered.\n\n**$76,800.** This is the prospective method: $60,000 still due under the original contract plus $36,000 for the added units, spread over 1,000 undelivered units at $96 each, and 800 × $96 = $76,800. That method treats the modification as ending the old contract and starting a new one, which applies only when the modification fails the separate-contract test.\n\n**$78,000.** This is the answer: 600 × $100 = $60,000 under the original contract plus 200 × $90 = $18,000 under the new contract.\n\n| Method | When it applies | Revenue here |\n|---|---|---:|\n| Separate contract | Distinct goods at standalone selling price | $78,000 |\n| Prospective | Not separate; remaining goods distinct | $76,800 |\n| Cumulative catch-up | Not separate; remaining goods not distinct | $76,500 |",
+      "followups": [
+        "What if the added units were priced at $80?",
+        "How would a catch-up adjustment be recorded?",
+        "Can a modification reduce the scope instead of adding units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01262.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to account for a change to a contract already in progress. The first question is whether the change is really a new deal. If the customer is simply buying more distinct goods at the going price, nothing about the original contract needs to change: the seller has two contracts.\n\nThe rule: a modification is a separate contract when both conditions are met. The scope increases because of distinct goods or services, and the price increases by their standalone selling price. If either fails, the modification changes the existing contract, accounted for prospectively when the remaining goods are distinct from those already transferred, or with a cumulative catch-up when they are not.\n\nBear's modification adds 400 units, each a distinct good, at $90, the product's standalone selling price at the time. Both conditions are met, so the original contract keeps its $100 price for its remaining 600 units, and the 400 added units are a new contract at $90. For the 800 units delivered in the rest of Year 1, revenue is 600 × $100 + 200 × $90 = $78,000. The lower $90 price does not pull down the original units, because the original contract was never changed.\n\nSee [Contract Modifications](/far/special-topics-and-transactions/revenue-recognition#contract-modifications).",
+      "followups": [
+        "Why can a lower price still be the standalone selling price?",
+        "What happens to revenue already recognized under the prospective method?",
+        "How do I tell whether remaining goods are distinct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01262.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a separate contract.** The added units are distinct, and $90 is their standalone selling price at the time of the modification. Both conditions are met.\n2. **Keep the original contract as it was.** Its remaining 600 units stay at $100: 600 × $100 = $60,000.\n3. **Account for the new contract.** Bear delivered 200 of the 400 added units at $90: 200 × $90 = $18,000.\n4. **Add them up.** $60,000 + $18,000 = $78,000.\n5. **Compare with the other methods.** Prospective pooling would give $96,000 ÷ 1,000 = $96 a unit, or $76,800; a catch-up would give $76,500. Neither applies to a separate contract.\n\nRevenue is $78,000. On the exam, run the two-condition separate-contract test first, before you reach for any blended price.",
+      "followups": [
+        "What revenue will the other 200 added units bring?",
+        "How would the answer change if the units were not distinct?",
+        "What if the $90 price were below standalone selling price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01262.mcq-explain-choices": 1,
+    "MCQ-FAR-01262.mcq-concept": 1,
+    "MCQ-FAR-01262.mcq-steps": 1
+  }
+}

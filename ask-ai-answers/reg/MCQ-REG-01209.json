@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01209",
+  "hash": "372154e1706e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000 of winnings and a $5,400 deduction. All gambling winnings are income, whether or not a form was issued, and losses are an itemized deduction figured at 90% of the losses and limited to the year's winnings.\n\n**$2,000; $0.** This nets the $6,000 of losses against the $8,000 of winnings and reports $2,000 on Schedule 1. Losses are never netted against winnings there: winnings go on Schedule 1 in full, and losses can be deducted only on Schedule A.\n\n**$5,000; $5,000.** This is the draft's treatment. It reports only the jackpot on the Form W-2G and then limits the $5,400 of allowable losses to those $5,000 of winnings. The $3,000 of blackjack winnings is income even though no form was issued, and it also raises the limit on the loss deduction.\n\n**$8,000; $5,400.** This is the answer. Winnings are $5,000 + $3,000 = $8,000. The deduction is 90% × $6,000 = $5,400, which is within the $8,000 limit. Kip's itemized deductions, $20,000 + $5,400 = $25,400, exceed the $16,100 standard deduction, so he itemizes and gets the deduction.\n\n**$8,000; $6,000.** This deducts all of the losses, as the law allowed before 2026. Starting in 2026, only 90% of gambling losses count, and that amount is then limited to the year's winnings.\n\nThe correction adds $3,000 of income on Schedule 1 and $400 of deduction on Schedule A, so taxable income rises by $2,600.",
+      "followups": [
+        "What if Kip took the standard deduction instead?",
+        "What if Kip's losses had been $10,000?",
+        "Can unused gambling losses carry over to 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how gambling winnings and losses are reported, including winnings with no Form W-2G.\n\nThe idea: Form W-2G is issued only for winnings above set thresholds, but the tax law reaches every dollar won. Losses are treated separately and less generously: they never reduce winnings on Schedule 1, they help only a taxpayer who itemizes, and starting in 2026 they count at only 90%.\n\nThe rule: all gambling winnings go on Schedule 1 in full, whether or not a form was issued. Gambling losses are an itemized deduction on Schedule A, figured as 90% of the year's losses and limited to the year's winnings. A taxpayer who takes the standard deduction gets no deduction for gambling losses at all. A draft that nets losses against winnings understates AGI.\n\nApplied to Kip: the $5,000 jackpot and the $3,000 of blackjack winnings make $8,000 of winnings on Schedule 1. His losses count at 90% × $6,000 = $5,400, which is less than the $8,000 of winnings, so the full $5,400 is deductible. With $20,000 of other itemized deductions, his total of $25,400 is well above the $16,100 standard deduction, so itemizing is the right choice.\n\nSee [Gambling Winnings on Form W-2G](/reg/taxation-of-individuals/how-to-review-form-1040#gambling-winnings-on-form-w-2g).",
+      "followups": [
+        "What if Kip's other itemized deductions were only $5,000?",
+        "Why can't losses be netted against winnings on Schedule 1?",
+        "Does a missing Form W-2G change how winnings are taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total all winnings.** Jackpot $5,000 + blackjack $3,000 = $8,000, all on Schedule 1.\n2. **Apply the 90% rule to losses.** 90% × $6,000 = $5,400.\n3. **Apply the winnings limit.** $5,400 is less than $8,000, so it is not reduced.\n4. **Check that itemizing pays.** $20,000 + $5,400 = $25,400, more than the $16,100 standard deduction.\n5. **State the answer.** Winnings of $8,000 and a gambling loss deduction of $5,400.\n\nOn the exam, take the 90% first, then apply the winnings limit, and count winnings that came with no form.",
+      "followups": [
+        "What if the losses had been $12,000?",
+        "How does the correction change Kip's taxable income?",
+        "Would netting the losses change Kip's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01209.mcq-explain-choices": 1,
+    "MCQ-REG-01209.mcq-concept": 1,
+    "MCQ-REG-01209.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00102",
+  "hash": "6711fff4da0c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A commercial bank.\" Most commercial and industrial companies present a classified balance sheet, separating current from noncurrent items. Banks and other financial institutions often present an unclassified one, listing items in order of liquidity, because the current and noncurrent split tells their readers less.\n\n**A commercial bank.** This is the answer. Most of a bank's assets and liabilities are financial, such as loans, securities, and deposits, and they turn over continuously. Drawing a line at one year says little about them, so banks commonly list their assets and liabilities in order of liquidity instead.\n\n**A grocery chain.** Nothing about a retailer makes the split less useful. Its inventory, receivables, and payables move through a short operating cycle, and its lenders want to compare current assets with current liabilities, so it uses the classified format that most commercial companies use.\n\n**A furniture manufacturer.** A manufacturer is the typical classified-balance-sheet company. It separates current and noncurrent items, which lenders and investors use to judge its liquidity, for example through working capital and the current ratio.\n\n**A winery that ages its wine for years.** This mistakes a long operating cycle for a reason to drop the classification. A long cycle changes where the line between current and noncurrent falls, not whether the balance sheet is classified. The winery uses its operating cycle as the dividing line, so its aging wine is a current asset on a classified balance sheet.",
+      "followups": [
+        "Would an insurance company use an unclassified balance sheet?",
+        "How does a winery decide what counts as current?",
+        "Does an unclassified balance sheet still list items in an order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways a balance sheet can be organized and who uses each.\n\nA **classified** balance sheet separates assets and liabilities into current and noncurrent groups. The dividing line is one year from the balance sheet date or the operating cycle, whichever is longer. The split lets lenders and investors judge liquidity: whether the assets that will turn into cash soon cover the obligations coming due soon. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively.\n\nAn **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because their assets and liabilities are mostly financial and turn over continuously, so the current and noncurrent line means little for them.\n\n| Entity | Format | Why |\n|---|---|---|\n| Grocery chain, furniture manufacturer | Classified, one-year line | Short operating cycle |\n| Winery aging its wine | Classified, operating-cycle line | Long operating cycle moves the line |\n| Commercial bank | Unclassified, in order of liquidity | Split is less meaningful |\n\nSo of the four, the commercial bank is the one most likely to present an unclassified balance sheet. See [Classified and Unclassified Balance Sheets](/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets).",
+      "followups": [
+        "What exactly is an operating cycle?",
+        "How is working capital computed from a classified balance sheet?",
+        "How does a classified balance sheet help measure liquidity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00102.mcq-explain-choices": 1,
+    "MCQ-FAR-00102.mcq-concept": 1,
+    "MCQ-FAR-00102.mcq-remember": 1
+  }
+}

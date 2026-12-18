@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00455",
+  "hash": "93090722afa7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,900. Erin is an active-duty member of the Army moving under orders for a permanent change of station, one of the few taxpayers who keep the moving expense deduction. She deducts the $4,000 to move her household goods and the $900 of lodging while traveling to the new home: $4,000 + $900 = $4,900.\n\n**$0.** This applies the repeal to Erin. OBBBA permanently repealed the moving expense deduction for almost everyone, but active-duty members of the Armed Forces moving under military orders for a permanent change of station keep it.\n\n**$4,000.** This deducts only the movers. The deductible costs are the reasonable costs of moving household goods and of traveling to the new home, and travel includes lodging on the way.\n\n**$4,900.** This is the answer: household goods plus lodging. Neither the meals nor the house-hunting trip is a cost of moving her goods or of traveling to the new home.\n\n**$5,200.** This adds the $300 of meals on the drive: $4,900 + $300 = $5,200. Travel to the new home includes lodging but not meals.\n\nThe $1,200 house-hunting trip is there to distract. It came before the move and is not part of moving her goods or traveling to the new home, so it is not deductible.",
+      "followups": [
+        "Can a civilian employee deduct moving costs in 2026?",
+        "What if Erin's lodging had cost $1,500?",
+        "Is the moving deduction an itemized deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the moving expense deduction that survives OBBBA's repeal.\n\nOBBBA permanently repealed the moving expense deduction for almost everyone. Two groups keep it: active-duty members of the Armed Forces who move under military orders for a permanent change of station, and, beginning in 2026, certain intelligence-community employees and new appointees who must relocate. For them it is an adjustment to income, deducted whether or not they itemize.\n\nWhat counts is narrow: the reasonable costs of moving household goods, and of traveling to the new home, including lodging but not meals.\n\n| Erin's cost | Amount | Deductible? |\n|---|---:|---|\n| Movers for household goods | $4,000 | Yes |\n| Lodging on the drive | 900 | Yes |\n| Meals on the drive | 300 | No |\n| House-hunting trip before the move | 1,200 | No |\n\nErin qualifies because she is on active duty and moving under orders for a permanent change of station. Her deduction is $4,000 + $900 = $4,900. The house-hunting trip is not part of moving her goods or traveling to the new home, and meals are left out of travel costs. See [Moving Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#moving-expenses).",
+      "followups": [
+        "Which intelligence-community employees keep the deduction?",
+        "What if Erin's move were not a permanent change of station?",
+        "What other adjustments are most often claimed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00455.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that Erin can deduct moving costs at all.** She is on active duty in the Army and moving under military orders for a permanent change of station, so the repeal does not reach her.\n2. **List the costs of moving household goods.** Movers: $4,000.\n3. **List the costs of traveling to the new home.** Lodging on the drive, $900, counts. Meals, $300, do not.\n4. **Drop costs outside those two categories.** The $1,200 house-hunting trip before the move is neither.\n5. **Add.** $4,000 + $900 = $4,900.\n\nThe answer is $4,900. On the exam, a moving expense question usually turns on two things: whether the taxpayer is in one of the groups that keep the deduction, and the meals hidden in the travel costs.",
+      "followups": [
+        "What if Erin paid $500 for lodging and $400 for meals?",
+        "What if the movers had cost $6,000 instead?",
+        "Does this deduction lower Erin's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00455.mcq-explain-choices": 1,
+    "MCQ-REG-00455.mcq-concept": 1,
+    "MCQ-REG-00455.mcq-steps": 1
+  }
+}

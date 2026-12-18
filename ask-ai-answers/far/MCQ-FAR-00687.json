@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00687",
+  "hash": "c0145adc8db5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00687.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Income taxes follow a special rule: an uncertain tax position is measured on the information available at the reporting date, and a later settlement is recognized in the period in which it occurs.\n\n**$0.** This treats the position as settled at year-end. At December 31, Year 3, the taxing authority's examination of the Year 1 return was still open, so the liability stays on the Year 3 balance sheet.\n\n**$15,000.** This is the reduction the settlement produces, $40,000 - $25,000. That reduction is recognized in Year 4, the period of the settlement, as a benefit in income tax expense. It is not the year-end liability.\n\n**$25,000.** This adjusts the liability to the settlement amount, as for a lawsuit that existed at year-end. That is the general rule for recognized subsequent events, but ASC 740 overrides it for tax positions: a settlement after year-end is recognized in the period it occurs.\n\n**$40,000.** This is the answer. The February 15, Year 4, settlement falls before the March 10, Year 4, issue date, so it is a subsequent event of the Year 3 statements, but a nonrecognized one. Bear reports the liability as measured at December 31, Year 3, and discloses the settlement if it is significant. The Year 1 return is only where the position came from; the balance sheet in question is Year 3's.",
+      "followups": [
+        "How is a tax rate enacted after year-end treated?",
+        "Where does the $15,000 benefit appear in Year 4?",
+        "Why do tax positions break the usual subsequent events rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00687.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the income tax exception to the rule for recognized subsequent events.\n\nUnder the general rule, a settlement after year-end of a matter that existed at year-end is a recognized (Type I) event: a lawsuit settled in February adjusts the year-end accrual. A dispute over a tax position looks the same. Bear's position from its Year 1 return was under examination at December 31, Year 3, so it existed at the balance sheet date.\n\nBut ASC 740 measures tax positions and deferred taxes using the facts and the tax law in effect at the balance sheet date, and it records later changes in the period they occur. So a settlement with the taxing authority after year-end is a nonrecognized subsequent event, disclosed if significant, even when it comes before the statements are issued. The same rule covers a new tax rate enacted after year-end.\n\n| Matter settled in February, Year 4 | December 31, Year 3, balance sheet |\n|---|---|\n| Lawsuit over a Year 3 injury | Adjusted to the settlement |\n| Uncertain tax position under examination at year-end | Stays at the year-end measurement |\n\nBear reports its $40,000 liability at December 31, Year 3. In Year 4 it recognizes the $40,000 - $25,000 = $15,000 benefit in income tax expense. See [Type II: Nonrecognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-ii-nonrecognized-subsequent-events).",
+      "followups": [
+        "Does Bear disclose the tax settlement in its Year 3 statements?",
+        "What entry does Bear record when it settles for $25,000?",
+        "What if Bear had settled before December 31, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00687.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the balance sheet.** The question asks about December 31, Year 3. The position came from the Year 1 return and was still under examination at year-end, so Bear carried a $40,000 liability for unrecognized tax benefits.\n2. **Note the event.** On February 15, Year 4, before the March 10, Year 4, issuance, Bear settled for $25,000. It falls within the evaluation period.\n3. **Apply the tax rule, not the general one.** ASC 740 measures tax positions on the information available at the reporting date and recognizes a later settlement in the period it occurs, so the settlement is not recognized in Year 3.\n4. **Report the liability.** $40,000, unchanged.\n5. **Look ahead.** In Year 4, Bear recognizes a $40,000 - $25,000 = $15,000 benefit, and the Year 3 statements disclose the settlement if it is significant.\n\nOn the exam, when a subsequent event involves income taxes, such as a settlement or a new tax law, leave the year-end tax amounts alone.",
+      "followups": [
+        "What would the answer be for a lawsuit instead?",
+        "How does the settlement change Year 4 income tax expense?",
+        "Is a new tax rate enacted in February treated the same?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00687.mcq-explain-choices": 2,
+    "MCQ-FAR-00687.mcq-concept": 2,
+    "MCQ-FAR-00687.mcq-steps": 2
+  }
+}

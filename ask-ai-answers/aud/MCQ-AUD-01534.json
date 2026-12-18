@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01534",
+  "hash": "e66e44a0c9d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The Year 3 allowance may be understated. The allowance fell as a share of receivables while the aging got worse, which is the opposite of what a well-supported estimate would do.\n\nStart with the ratios: $72,000 / $1,200,000 = 6.0% in Year 1, $70,000 / $1,400,000 = 5.0% in Year 2, and $64,000 / $1,600,000 = 4.0% in Year 3.\n\n**The allowance is reasonable, since its dollar amount changed little.** Looking only at the dollars, $72,000 to $64,000, hides the trend. Receivables grew by a third over the same period, so the allowance covers a much smaller share of them. Trend analysis compares related amounts, not one figure in isolation.\n\n**The Year 3 allowance may be overstated.** This gets the direction backward. An overstated allowance would show up as a rising ratio with steady or improving collections. Here the ratio fell and more balances aged past 90 days.\n\n**The Year 3 allowance may be understated.** This is the answer. With the same customers and credit terms and a growing share of balances more than 90 days past due, the ratio should hold steady or rise. A drop from 6.0% to 4.0% suggests the allowance has not kept up with the risk, a valuation risk the auditor addresses with further procedures.\n\n**Bear's customers are paying faster than in Year 1.** The aging says the opposite: more balances are more than 90 days past due, so customers are paying more slowly.\n\nThe trend does not prove a misstatement. It tells the auditor where to look.",
+      "followups": [
+        "How would the auditor test the allowance after this finding?",
+        "What is the difference between trend and variance analysis?",
+        "Could a regression model help set the expectation here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests trend analysis, one of the interpretation techniques auditors use to read data.\n\nThe idea: amounts that move together should keep moving together. When a relationship that should be stable starts to drift, something may have changed in the business, or the numbers may be wrong. Trend analysis looks for those unusual changes over time, such as a buildup of inventory over three years or a falling allowance-to-receivables ratio.\n\nThe technique: compute the relationship for each period, look at its direction, and ask whether the business explains it. Variance analysis is the close cousin: it compares recorded amounts with budgets, prior periods, or benchmarks.\n\nAt Bear Co., the allowance as a share of gross receivables fell from 6.0% to 5.0% to 4.0% over three years. Nothing in the business explains that: customers and credit terms did not change, and the aging got worse, with more balances more than 90 days past due. A worsening aging calls for a larger allowance relative to receivables, not a smaller one. So the trend points to a risk that the Year 3 allowance is understated, a valuation risk. It is a signal, not a conclusion: the auditor follows up by testing management's estimate.\n\nSee [Interpretation Techniques](/aud/audit-evidence-and-procedures/audit-data-analytics#interpretation-techniques).",
+      "followups": [
+        "How does regression analysis differ from trend analysis?",
+        "Which assertion does a falling allowance ratio affect?",
+        "What other trends would suggest a valuation risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01534.mcq-explain-choices": 1,
+    "MCQ-AUD-01534.mcq-concept": 1
+  }
+}

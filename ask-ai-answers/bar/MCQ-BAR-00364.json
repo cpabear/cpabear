@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00364",
+  "hash": "60820c720fe2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 85 days. Each days figure is measured against the daily amount that matches how its balance is carried: receivables at sales per day, inventory and payables at cost of goods sold per day. Sales per day are $29,200,000 ÷ 365 = $80,000, and cost of goods sold per day is $21,900,000 ÷ 365 = $60,000.\n\n**74 days.** This converts all three balances at sales per day. Inventory becomes $4,800,000 ÷ $80,000 = 60 days and payables $2,100,000 ÷ $80,000 = 26.25 days, for 60 + 40 - 26.25 = 73.75, or 74. Inventory and payables are carried at cost, so they are measured with cost of goods sold per day: 80 days and 35 days.\n\n**85 days.** This is the answer. DSO = $3,200,000 ÷ $80,000 = 40 days, DIO = $4,800,000 ÷ $60,000 = 80 days, and DPO = $2,100,000 ÷ $60,000 = 35 days. CCC = DIO + DSO - DPO = 80 + 40 - 35 = 85 days.\n\n**98 days.** This measures receivables with cost of goods sold per day: $3,200,000 ÷ $60,000 = 53.3 days, for 80 + 53.3 - 35 = 98.3, or 98. Receivables are carried at selling price, so DSO uses sales per day.\n\n**120 days.** This is the operating cycle, DIO plus DSO: 80 + 40. The cash conversion cycle subtracts the 35 days of credit that suppliers provide, because they finance that part of the cycle.",
+      "followups": [
+        "How much cash is one day of DSO worth here?",
+        "How would paying suppliers in 45 days change the cycle?",
+        "What is Kodiak's net investment in working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cash conversion cycle: how long a company's own money is tied up in its operations.\n\nThe idea: the operating cycle runs from receiving inventory to collecting cash from the customer who buys it, DIO plus DSO. But suppliers give credit, so the company's own money is out only from the day it pays the supplier to the day its customer pays it. That shorter span is the cash conversion cycle.\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nEach days figure divides a balance by the daily amount that matches how the balance is carried. Receivables are at selling price, so DSO uses sales per day ($80,000). Inventory and payables are at cost, so DIO and DPO use cost of goods sold per day ($60,000).\n\n| Measure | Calculation | Days |\n|---|---|---:|\n| DSO | $3,200,000 ÷ $80,000 | 40 |\n| DIO | $4,800,000 ÷ $60,000 | 80 |\n| DPO | $2,100,000 ÷ $60,000 | 35 |\n| Operating cycle | 80 + 40 | 120 |\n| Cash conversion cycle | 120 - 35 | 85 |\n\nOn a timeline, goods arrive on day 0, Kodiak pays its supplier on day 35, sells the goods on credit on day 80, and collects on day 120. Its own cash is out from day 35 to day 120: 85 days. A shorter cycle means Kodiak gets its money back sooner and needs less financing. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
+      "followups": [
+        "Can a company have a negative cash conversion cycle?",
+        "Why does a shorter cycle mean less financing?",
+        "How much cash does Kodiak's cycle tie up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find sales per day.** $29,200,000 ÷ 365 = $80,000.\n2. **Find cost of goods sold per day.** $21,900,000 ÷ 365 = $60,000.\n3. **Compute DSO, at sales per day.** $3,200,000 ÷ $80,000 = 40 days.\n4. **Compute DIO, at cost per day.** $4,800,000 ÷ $60,000 = 80 days.\n5. **Compute DPO, at cost per day.** $2,100,000 ÷ $60,000 = 35 days.\n6. **Combine.** CCC = DIO + DSO - DPO = 80 + 40 - 35 = 85 days.\n\nThe answer is 85 days.\n\nOn the exam, write the two daily figures at the top of the scratch work and tag each balance with the one it uses: receivables with sales, inventory and payables with cost of goods sold. The wrong pairings, and the 120-day operating cycle, are the usual wrong choices.",
+      "followups": [
+        "What if Kodiak collected in 30 days instead?",
+        "How much cash would cutting inventory by 10 days free?",
+        "Why is the operating cycle longer than the cash cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00364.mcq-explain-choices": 1,
+    "MCQ-BAR-00364.mcq-concept": 1,
+    "MCQ-BAR-00364.mcq-steps": 1
+  }
+}

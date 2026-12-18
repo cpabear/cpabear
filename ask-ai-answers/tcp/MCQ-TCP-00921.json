@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00921",
+  "hash": "9d98d22f70da",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Under *Connelly v. United States*, life insurance proceeds a corporation collects to fund a stock redemption increase the corporation's value, and the obligation to redeem the shares does not offset them.\n\n**$1,500,000.** This values Grizzly at $3,000,000, as if the duty to pay the proceeds out to Kai's estate cancelled them. That was the estate's argument in Connelly, and the Supreme Court rejected it in 2024: the redemption obligation does not offset the proceeds.\n\n**$2,000,000.** This is the answer. Grizzly's business and other assets are worth $3,000,000, and the $1,000,000 of proceeds raises its value to $4,000,000. Kai's 50% is worth $4,000,000 × 50% = $2,000,000, with no discounts.\n\n**$2,500,000.** This adds all $1,000,000 of proceeds to Kai's half of the business: $1,500,000 + $1,000,000. The policy belonged to Grizzly and paid Grizzly, so the proceeds are a corporate asset, and Kai's half of the stock carries only half of them.\n\n**$4,000,000.** This is the value of the whole corporation with the proceeds. Kai owned half of the stock, so only half of that value is in his estate.\n\nThe $45,000 of premiums Grizzly paid does not affect the value. The planning lesson: a cross-purchase agreement, in which Kai and Lee each owned a policy on the other's life, would have kept the proceeds out of Grizzly's value, so Kai's stock would have been valued without them.",
+      "followups": [
+        "How would a cross-purchase agreement change Kai's estate?",
+        "When is life insurance included in the insured's gross estate?",
+        "What if Kai had owned the policy on his own life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea: when a company owns life insurance on a shareholder, the payout is cash in the company's hands, and the company's stock is worth more because of it. Estate tax values a decedent's stock at what the company is worth at death, so the proceeds flow into that value.\n\nThe rule comes from *Connelly v. United States* (2024). When a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.\n\nApplied here: Grizzly is worth $3,000,000 apart from the insurance. It collects $1,000,000 on Kai's life, so it is worth $4,000,000 at his death, and its duty to buy Kai's shares does not reduce that figure. Kai owned 50%, so his estate includes stock worth $2,000,000. The proceeds are not added a second time as life insurance, because Grizzly, not Kai, owned the policy and received the payout.\n\nSee [Life Insurance](/tcp/personal-financial-planning#life-insurance).",
+      "followups": [
+        "Why does a cross-purchase agreement avoid the Connelly problem?",
+        "What counts as an incident of ownership in a policy?",
+        "How does an irrevocable life insurance trust help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00921.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the corporation without the insurance.** Grizzly's business and other assets: $3,000,000.\n2. **Add the proceeds.** Grizzly owns the policy and collects $1,000,000: $3,000,000 + $1,000,000 = $4,000,000.\n3. **Do not subtract the redemption obligation.** Under *Connelly v. United States*, the duty to buy Kai's shares does not offset the proceeds.\n4. **Take Kai's share.** $4,000,000 × 50% = $2,000,000.\n5. **Ignore what does not matter.** The $45,000 of premiums plays no part, and the question says to ignore discounts.\n\nThe answer is $2,000,000. On the exam, when a corporation owns the policy in a redemption plan, add the proceeds to the company's value before taking the shareholder's percentage.",
+      "followups": [
+        "What if Kai had owned 60% of Grizzly?",
+        "What if Lee had bought Kai's shares instead?",
+        "Would a cross-purchase agreement change the $2,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00921.mcq-explain-choices": 1,
+    "MCQ-TCP-00921.mcq-concept": 1,
+    "MCQ-TCP-00921.mcq-steps": 1
+  }
+}

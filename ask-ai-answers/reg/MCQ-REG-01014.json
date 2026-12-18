@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01014",
+  "hash": "34b40c2805b1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear is not excused, because the terms were fair when the contract was made. Unconscionability looks at the bargain when it was struck, not at how it turned out.\n\n**Excused, the price is now far above market.** This judges the contract with hindsight. A court may refuse to enforce a contract or clause that was grossly unfair when the contract was made. An $8 price that matched the market in January was fair then, and a later fall to $5 does not change that.\n\n**Excused, commercial impracticability.** This borrows a neighboring defense, and it fails on its own terms. Impracticability excuses performance only when an event whose nonoccurrence was a basic assumption of the contract makes performance impracticable. A change in market price is an ordinary risk that a fixed-price contract allocates, and paying $8 a bag is not impracticable for Bear, just more expensive than buying today.\n\n**Not excused, only consumers may claim unconscionability.** The result is right but the reason is wrong. Any party to a sales contract may raise unconscionability, though it rarely succeeds between businesses that bargained with lawyers. Bear loses because the deal was fair at the start.\n\n**Not excused, the terms were fair when made.** This is the answer. Bear agreed to the market price, with lawyers on both sides. Nothing about the bargain was grossly unfair when it was made, so the court will enforce it.",
+      "followups": [
+        "What kind of clause might a court find unconscionable?",
+        "How long does Bear have to sue for a breach?",
+        "When could a market change excuse a seller from delivering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests unconscionability, one of the defenses the chapter describes as specific to Article 2.\n\n**The idea.** Courts will not lend their power to enforce a bargain that was shockingly one-sided from the start. But they also will not rescue a party from a fair deal that later turned out badly, because shifting market prices are the risk every fixed-price contract allocates.\n\n**The rule.** A court may refuse to enforce a contract or clause that was grossly unfair when the contract was made. The test is applied as of the time of contracting. It is separate from commercial impracticability, which excuses performance only when an event whose nonoccurrence was a basic assumption of the contract makes performance impracticable; a change in price alone is usually not enough.\n\n**Applied here.** In January, Bear agreed to pay $8 a bag, the market price, after negotiating with lawyers on both sides. That bargain was not grossly unfair when made. The drop to $5 by November is a market movement, which Bear accepted when it locked in a price. Neither unconscionability nor impracticability lets Bear out, so Bear must buy the salt at $8 a bag.\n\nSee [Other Defenses](/reg/business-law/sales-article-of-the-ucc#other-defenses) and [Commercial Impracticability](/reg/business-law/sales-article-of-the-ucc#commercial-impracticability).",
+      "followups": [
+        "Do fraud and duress also apply to sales of goods?",
+        "Can the parties shorten the statute of limitations?",
+        "Could Bear and Polar agree to lower the price now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01014.mcq-explain-choices": 1,
+    "MCQ-REG-01014.mcq-concept": 1
+  }
+}

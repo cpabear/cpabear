@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00683",
+  "hash": "56958a0e6bc2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Lee's QBI is his $80,000 of net profit less the business-related deductions he takes elsewhere on the return: $80,000 - $5,652 - $6,348 - $8,000 = $60,000. The deduction is the lesser of 20% × $60,000 = $12,000 or 20% × $75,000 = $15,000.\n\n**$10,870.** This subtracts the full $11,304 of self-employment tax instead of the deductible half: 20% × ($80,000 - $11,304 - $6,348 - $8,000). Only the $5,652 Lee deducts reduces QBI.\n\n**$12,000.** This is the answer. 20% of QBI, $12,000, is less than 20% of taxable income, $15,000, so the QBI amount controls.\n\n**$13,600.** This leaves the SEP contribution in QBI: 20% × ($80,000 - $5,652 - $6,348) = 20% × $68,000. Contributions to a self-employed retirement plan are attributable to the business, so they reduce QBI.\n\n**$16,000.** This is 20% of Schedule C net profit: 20% × $80,000. QBI is net profit reduced by the business-related deductions taken elsewhere on the return.\n\nTwo facts are there to distract. The $3,000 of savings account interest is investment income, not QBI, and the spouse's wages are not QBI either. Both are already inside the $75,000 of taxable income, which only sets the limit.",
+      "followups": [
+        "What if their taxable income had been $50,000?",
+        "Does the QBI deduction reduce Lee's AGI?",
+        "Why does the SEP contribution reduce QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sole proprietor figures qualified business income (QBI) and the §199A deduction below the threshold where the SSTB and W-2 wage limits begin.\n\nThe idea: QBI should measure the business's own net income. Schedule C net profit is the start, but some costs of the business are deducted elsewhere on the return, as adjustments to income. Those reduce QBI too:\n\n| Item | Effect on QBI | Lee |\n|---|---|---:|\n| Schedule C net profit | Starting point | $80,000 |\n| Deductible half of SE tax | Subtract | (5,652) |\n| Self-employed health insurance | Subtract | (6,348) |\n| SEP contribution | Subtract | (8,000) |\n| Interest on a personal savings account | Not QBI | 0 |\n| Spouse's wages | Not QBI | 0 |\n| QBI | | $60,000 |\n\nBelow the threshold, the deduction is the lesser of:\n\n- 20% of QBI: 20% × $60,000 = $12,000, or\n- 20% of taxable income before the QBI deduction, minus net capital gain: 20% × ($75,000 - $0) = $15,000.\n\nThe lesser is $12,000. The deduction reduces taxable income but not AGI, and it does not reduce self-employment tax. See [Figuring QBI from Schedule C](/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c).",
+      "followups": [
+        "Are wages from a second job ever QBI?",
+        "Do capital gains ever count as QBI?",
+        "Does the QBI deduction lower self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00683.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Schedule C net profit.** $80,000.\n2. **Subtract the business-related adjustments.** Half of SE tax $5,652, health insurance $6,348, and the SEP contribution $8,000: $80,000 - $5,652 - $6,348 - $8,000 = $60,000 of QBI.\n3. **Leave out non-business items.** The $3,000 of savings interest and the spouse's wages are not QBI.\n4. **Compute 20% of QBI.** 20% × $60,000 = $12,000.\n5. **Compute the taxable income limit.** 20% × ($75,000 - $0 of net capital gain) = $15,000.\n6. **Take the lesser.** $12,000.\n\nOn the exam, compute both 20% figures every time. Either one can be the smaller, and a question often makes the other one bind.",
+      "followups": [
+        "What if Lee had no SEP contribution?",
+        "What if their taxable income included $40,000 of capital gain?",
+        "How is Lee's half of SE tax computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00683.mcq-explain-choices": 1,
+    "MCQ-REG-00683.mcq-concept": 1,
+    "MCQ-REG-00683.mcq-steps": 1
+  }
+}

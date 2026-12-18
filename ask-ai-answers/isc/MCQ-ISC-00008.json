@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00008",
+  "hash": "d3f4b7654dce",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is managing the application's code and the data it holds. Kodiak builds its own application on a ready-made development platform, so the model is platform as a service (PaaS), and under PaaS the customer manages the applications it builds and its data.\n\n**Managing the application's code and the data it holds.** This is the answer. The provider supplies the servers, storage, operating systems, database software, and development tools. Kodiak's developers write and deploy the code and load the inventory data, so both are Kodiak's to manage.\n\n**Patching the operating systems the application runs on.** The customer patches the operating system under infrastructure as a service (IaaS), where it rents virtual servers and installs its own operating system. Here the provider supplies the operating systems as part of the platform, so it maintains and patches them.\n\n**Maintaining the database software and development tools.** Database software is middleware, and under PaaS the provider supplies middleware and development tools as part of the platform. Kodiak uses them but does not maintain them.\n\n**Securing the data centers that house the servers.** Physical security of the data centers belongs to the provider under every cloud service model: IaaS, PaaS, and SaaS alike.\n\nThe customers checking stock from their phones is there to distract. How people reach the application is a feature of the service; it does not change who manages which layer.",
+      "followups": [
+        "Who manages user access to Kodiak's application under PaaS?",
+        "What would change if Kodiak rented bare virtual servers?",
+        "Does Kodiak still need assurance over the provider's controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three cloud service models and how to tell them apart: by how much of the technology stack the provider runs.\n\n| Model | What the provider supplies | What the customer manages |\n|---|---|---|\n| IaaS | Virtualized servers, storage, and networking | Operating systems, middleware, applications, and data |\n| PaaS | IaaS plus operating systems, middleware, and development tools | The applications it builds and its data |\n| SaaS | A complete application, used through a browser or app | Configuration, user access, and data |\n\nThe chapter's exam tip is to ask who manages what. A company that rents virtual servers and installs its own operating system and software is using IaaS. One that builds an app on a ready-made development platform is using PaaS. One that simply subscribes to a hosted application is using SaaS.\n\nKodiak's facts fit the middle row. The provider supplies the servers, storage, operating systems, database software (middleware), and development tools. Kodiak writes and deploys its own code and loads its own data. A custom application on someone else's platform is PaaS, so Kodiak manages the application's code and the data it holds, and the provider handles everything beneath.\n\nTwo neighbors help fix the line. Under IaaS, Kodiak would also patch the operating systems and maintain the database software. Under SaaS, Kodiak would not write code at all, because the provider would run the application too. See [Cloud Service Models](/isc/information-systems/it-infrastructure#cloud-service-models).",
+      "followups": [
+        "Which model suits a standard need like payroll?",
+        "Why would a company choose PaaS over IaaS?",
+        "What can a PaaS customer not change about the platform?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00008.mcq-explain-choices": 1,
+    "MCQ-ISC-00008.mcq-concept": 1,
+    "MCQ-ISC-00008.mcq-remember": 1
+  }
+}

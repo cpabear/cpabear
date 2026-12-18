@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01273",
+  "hash": "91ea2f442ddf",
+  "answers": [
+    {
+      "id": "MCQ-REG-01273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. An NOL that arose after 2017 carries forward indefinitely, with no carryback, and each year's deduction is the lesser of the NOL remaining and 80% of taxable income before the NOL deduction.\n\n**$40,000.** This deducts the full 80% limit in 2027, $160,000, as if the whole NOL were still available. Polar used $200,000 of the NOL in 2026, so only $100,000 is left, and the deduction cannot exceed what remains.\n\n**$100,000.** This is the answer. In 2026, Polar deducts 80% × $250,000 = $200,000, leaving $100,000 of the NOL. In 2027 the limit is 80% × $200,000 = $160,000, more than the $100,000 left, so Polar deducts all of it. Taxable income is $200,000 - $100,000 = $100,000.\n\n**$120,000.** This applies 80% to the $100,000 NOL balance, deducting $80,000. The 80% limit is measured against taxable income, not against the loss. Once the remaining NOL is below the limit, all of it is deductible.\n\n**$150,000.** This deducts the NOL in full in 2026, $250,000, leaving only $50,000 for 2027: $200,000 - $50,000 = $150,000. Deduction in full is the rule only for NOLs that arose before 2018. Polar's 2025 NOL is limited to 80% of taxable income each year.\n\n| Year | Income before NOL | 80% limit | NOL deducted | NOL left |\n|---|---:|---:|---:|---:|\n| 2026 | $250,000 | $200,000 | $200,000 | $100,000 |\n| 2027 | 200,000 | 160,000 | 100,000 | 0 |\n\nThe 2023 and 2024 income does not matter, because a post-2017 NOL cannot be carried back.",
+      "followups": [
+        "What if Polar also had a 2016 NOL left?",
+        "Why can't Polar carry the 2025 NOL back?",
+        "How does the DRD affect a corporation's NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a post-2017 NOL is used over several years under the 80% limit.\n\nThe idea: a loss year lets a corporation reduce tax in later profitable years, but not to zero. The 80% limit makes the corporation pay some tax in every profitable year while it works through the loss, which stretches the NOL across more years.\n\nThe rules for NOLs arising after 2017, from the chapter:\n\n- **No carryback**, apart from narrow exceptions.\n- **Indefinite carryforward.**\n- Each year's deduction is limited to **80% of taxable income** before the NOL deduction.\n\nSo each year the deduction is the lesser of the NOL still unused and 80% of that year's income. The limit binds while the NOL is large; once the remaining NOL is smaller than 80% of income, the whole remainder is deducted.\n\nApplied to Polar: the 2025 NOL cannot go back to 2023 or 2024. In 2026, 80% × $250,000 = $200,000 is deducted, and $100,000 remains. In 2027 the limit is 80% × $200,000 = $160,000, more than the $100,000 left, so the whole remainder is deducted and 2027 taxable income is $100,000. The NOL is used up after two years.\n\nSee [Net operating losses](/reg/taxation-of-entities/c-corporation#net-operating-losses) for the table comparing NOLs from before 2018 and after 2017.",
+      "followups": [
+        "How is a corporation's current-year NOL computed?",
+        "Do charitable contributions add to an NOL?",
+        "What is Polar's 2026 taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rule out a carryback.** The NOL arose in 2025, after 2017, so it only carries forward. Ignore 2023 and 2024.\n2. **Apply the 2026 limit.** 80% × $250,000 = $200,000. The $300,000 NOL exceeds it, so deduct $200,000.\n3. **Find the NOL left.** $300,000 - $200,000 = $100,000.\n4. **Apply the 2027 limit.** 80% × $200,000 = $160,000.\n5. **Deduct the lesser.** The lesser of the $100,000 left and the $160,000 limit is $100,000.\n6. **Compute 2027 taxable income.** $200,000 - $100,000 = $100,000.\n\nThe answer is $100,000. On the exam, track the NOL balance year by year in a small table.",
+      "followups": [
+        "What is Polar's 2026 taxable income?",
+        "What if 2027 income were only $100,000?",
+        "How would a pre-2018 NOL change the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01273.mcq-explain-choices": 1,
+    "MCQ-REG-01273.mcq-concept": 1,
+    "MCQ-REG-01273.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00164",
+  "hash": "1f2e941ce63d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A statement of substantial doubt, with the conditions and management's plans.\" Management's plan to sell the warehouse cannot alleviate the doubt, because the board has not approved it and no buyer has been found, so the notes must say that substantial doubt exists.\n\n**The conditions and management's plans, without a statement of substantial doubt.** This is the disclosure when management's plans alleviate the doubt. A plan counts only if it is probable that it will be effectively implemented within the year and probable that it will mitigate the conditions, and generally it must be approved before the statements are issued. An unapproved sale with no buyer meets none of that.\n\n**A statement of substantial doubt, with the conditions and management's plans.** This is the answer. Because the plans do not alleviate the doubt, the notes describe the principal conditions (the $4,000,000 loan Grizzly cannot repay and the lender's refusal to extend it), management's evaluation of their significance, and the plans intended to mitigate them, plus a statement that there is substantial doubt about Grizzly's ability to continue as a going concern within one year after the date the statements are issued.\n\n**A statement that the liquidation basis of accounting has been adopted.** The liquidation basis applies only when liquidation is imminent. Substantial doubt is not the same thing, and Grizzly still reports on the going concern basis, with the required disclosures.\n\n**No going concern disclosure, because the loan is due after the balance sheet date.** The evaluation covers obligations due within one year after the issuance date, March 15, Year 3, so the window runs through March 15, Year 4. The loan's September 30, Year 3, maturity falls well inside it.\n\nThe key fact is the board's lack of approval. An intention, however sensible, is not a plan that can be relied on.",
+      "followups": [
+        "What if the board had approved the sale before March 15?",
+        "How is the loan classified on the balance sheet?",
+        "What must the statement of substantial doubt say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens after substantial doubt is raised: whether management's plans can alleviate it, and what the notes say either way.\n\nOnce conditions raise substantial doubt, management gets a chance to show it has a credible way out, such as selling assets, borrowing, or cutting costs. Only a plan that is likely to happen and likely to work counts, because readers need more than intentions.\n\nThe rule under ASC 205-40: a plan alleviates the doubt only if it is probable that it will be effectively implemented within one year after the issuance date and probable that it will mitigate the conditions. Generally, the plan must be approved before the statements are issued. The notes then take one of two forms:\n\n| Result of the evaluation | What the notes disclose |\n|---|---|\n| Plans alleviate the doubt | The principal conditions, management's evaluation of their significance, and the plans that alleviated the doubt |\n| Plans do not alleviate the doubt | The same information, with the plans intended to mitigate the conditions, plus a statement that there is substantial doubt |\n\nEither way, the statements are still prepared on the going concern basis; the liquidation basis applies only when liquidation is imminent.\n\nFor Grizzly, the $4,000,000 loan due September 30, Year 3, falls within a year of the March 15, Year 3, issuance date, and the lender has refused to extend it. The warehouse sale is not approved by the board and has no buyer, so it is not probable of being effectively implemented. The plans do not alleviate the doubt, and the notes must include the statement of substantial doubt along with the conditions and plans. See [Going Concern](/far/financial-statement-presentation/notes-to-financial-statements#going-concern).",
+      "followups": [
+        "What kinds of plans can alleviate substantial doubt?",
+        "When does substantial doubt exist in the first place?",
+        "Does the evaluation use events after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00164.mcq-explain-choices": 1,
+    "MCQ-FAR-00164.mcq-concept": 1,
+    "MCQ-FAR-00164.mcq-remember": 1
+  }
+}

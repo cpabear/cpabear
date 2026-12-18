@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00678",
+  "hash": "bbabda8fad82",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00678.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $273,000. The $12,000 check was dated December 28 and cleared on January 5, so it was outstanding at year-end. Outstanding checks were $40,000 + $12,000 = $52,000, and the corrected adjusted bank balance is $300,000 - $52,000 + $25,000 = $273,000.\n\n**$248,000.** This subtracts all $52,000 of outstanding checks but leaves out the deposit in transit: $300,000 - $52,000 = $248,000. Polar recorded the $25,000 deposit in December and the bank credited it later, so it is added to the bank balance.\n\n**$273,000.** This is the answer. The general ledger shows $285,000, which is $285,000 - $273,000 = $12,000 more than the true balance. That is the pattern left when someone hides a cash shortage by leaving a check off the outstanding list, so the auditor proposes reducing cash to $273,000 and investigates the shortage as a possible fraud.\n\n**$285,000.** This accepts the reconciliation as prepared. It balanced only because the $12,000 check was missing from the list, which understated outstanding checks and raised the adjusted bank balance to match the books.\n\n**$297,000.** This adds the omitted check instead of subtracting it: $300,000 - $40,000 + $12,000 + $25,000 = $297,000. A check written before year-end that had not cleared reduces the adjusted bank balance.\n\nThe balance per bank agrees with the confirmation, so the $300,000 is reliable. The problem sits in a reconciling item, not in the bank's figure.",
+      "followups": [
+        "How did the auditor find the missing check?",
+        "What should the auditor do about the possible fraud?",
+        "What if the check had been dated January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00678.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: testing a bank reconciliation from the cutoff statement back to the outstanding check list, and correcting cash once a missing check turns up.\n\nA reconciliation adjusts the balance per bank to what the books should show: balance per bank, less outstanding checks, plus deposits in transit. The bank's figure here is solid, since it agrees with the bank confirmation. The weak point is the outstanding check list, which someone at Polar prepared. To test it for omissions, the auditor starts from the cutoff bank statement, which comes directly from the bank, and compares the checks dated on or before year-end that cleared in January with the list. A check that cleared but is missing from the list means outstanding checks were understated.\n\nThe $12,000 check, written December 28 and cleared January 5, is one. Correcting for it:\n\n| | Reconciliation as prepared | Corrected |\n|---|---:|---:|\n| Balance per bank | $300,000 | $300,000 |\n| Less outstanding checks | (40,000) | (52,000) |\n| Plus deposit in transit | 25,000 | 25,000 |\n| Adjusted balance | $285,000 | $273,000 |\n\nThe books show $285,000, so cash is overstated by $12,000. Leaving checks off the list is a classic way to hide a cash shortage, so the auditor proposes reducing cash to $273,000 and investigates. See [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
+      "followups": [
+        "Why does tracing listed checks never find this omission?",
+        "Which duties let an employee hide a shortage this way?",
+        "How does a proof of cash differ from this reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00678.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the bank.** The balance per bank, $300,000, agrees with the bank confirmation, so it is the anchor.\n2. **Decide whether the $12,000 check belongs on the list.** It was dated December 28 and cleared January 5, so it was outstanding at December 31.\n3. **Correct the outstanding checks.** $40,000 + $12,000 = $52,000.\n4. **Recompute the adjusted bank balance.** $300,000 - $52,000 + $25,000 = $273,000.\n5. **Compare with the books.** $285,000 - $273,000 = $12,000 of cash that is on the books but not supported by the bank.\n\nPolar should report $273,000 of cash in this account at December 31, Year 1.\n\nOn the exam, when a reconciliation turns out to have a missing item, rebuild it from the confirmed bank balance rather than adjusting the book figure, and treat any gap left in the books as a possible concealed shortage.",
+      "followups": [
+        "What if the missing check had cleared on January 20?",
+        "Would a missing deposit in transit raise or lower cash?",
+        "How much did the reconciliation overstate cash by?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00678.mcq-explain-choices": 1,
+    "MCQ-AUD-00678.mcq-concept": 1,
+    "MCQ-AUD-00678.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01194",
+  "hash": "9fd29b40031d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01194.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,650,000. Gifts are voluntary nonexchange transactions, recognized when all eligibility requirements are met. A gift that may be spent only in a future year is a deferred inflow until then, but endowments, permanent or term, are revenue when received, with the resulting net position restricted.\n\n**$150,000.** This treats both endowments as deferred inflows because the city cannot spend them yet. Permanent and term endowments are the exception to the time requirement rule: GASB 33 has the government recognize revenue when it receives them, with the net position reported as restricted.\n\n**$2,150,000.** This defers the term endowment until its 10 years have passed: $2,000,000 + $150,000. Like a permanent endowment, a term endowment is revenue when received, and its net position is restricted until it may be spent.\n\n**$2,650,000.** This is the answer: the permanent endowment ($2,000,000), the term endowment ($500,000), and the playground gift ($150,000), which carries only a purpose restriction.\n\n**$2,950,000.** This adds the $300,000 youth sports gift that may be spent only in fiscal Year 3. That is a time requirement on when the money may be used, so the gift is a deferred inflow of resources until fiscal Year 3.",
+      "followups": [
+        "How is the permanent endowment's net position classified?",
+        "What if the youth sports gift had no time limit?",
+        "When does the term endowment's restriction end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01194.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how time-related terms on private gifts are treated, and the exception for endowments.\n\nGifts from private donors are voluntary nonexchange transactions, recognized when all eligibility requirements are met. Normally, cash received before a time requirement is met is a **deferred inflow of resources**. Endowments are the exception. When a donor requires the government to hold the resources permanently (a permanent endowment) or not to spend them until a number of years have passed (a term endowment), GASB 33 has the government recognize revenue when it receives them, provided all other eligibility requirements are met. The net position is reported as restricted for as long as the donor's requirement lasts, and as nonexpendable for a permanent endowment's principal.\n\n| Gift | Term | Fiscal Year 2 |\n|---|---|---|\n| Park maintenance, invested permanently | Permanent endowment | Revenue, $2,000,000; restricted, nonexpendable |\n| Library books, after 10 years | Term endowment | Revenue, $500,000; restricted |\n| Youth sports, fiscal Year 3 only | Time requirement | Deferred inflow, $300,000 |\n| Playground, any time | Purpose restriction | Revenue, $150,000; restricted |\n\nThe difference: an endowment is meant to be held, while the youth sports gift is meant to be spent, just not yet. Revenue is $2,000,000 + $500,000 + $150,000 = $2,650,000. See [Endowments and Donated Capital Assets](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#endowments-and-donated-capital-assets).",
+      "followups": [
+        "When will the $300,000 become revenue?",
+        "Is the playground gift's net position restricted?",
+        "What entry records the youth sports gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01194.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Permanent endowment.** Held permanently: revenue when received, $2,000,000.\n2. **Term endowment.** Held for 10 years: revenue when received, $500,000.\n3. **Youth sports gift.** May be spent only in fiscal Year 3, a time requirement: a deferred inflow of $300,000.\n4. **Playground gift.** Spendable at any time, with only a purpose: revenue, $150,000.\n5. **Total.** $2,000,000 + $500,000 + $150,000 = $2,650,000.\n\nThe answer is $2,650,000.\n\nOn the exam, ask whether the donor wants the gift kept or spent later. Kept, permanently or for years, is revenue now; spent in a named future year is a deferred inflow until that year.",
+      "followups": [
+        "What would deferred inflows total at year-end?",
+        "How much net position is restricted from these gifts?",
+        "What if the term endowment lasted only two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01194.mcq-explain-choices": 1,
+    "MCQ-BAR-01194.mcq-concept": 1,
+    "MCQ-BAR-01194.mcq-steps": 1
+  }
+}

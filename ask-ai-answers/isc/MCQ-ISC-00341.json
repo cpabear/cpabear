@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00341",
+  "hash": "7d2510f5f49b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Den is a business associate, and Ursa must have an agreement with it. HIPAA's obligations follow the PHI down the chain of vendors, and each link signs with the link above it.\n\n**Den is outside HIPAA, because it has no contract with Grizzly Health.** HIPAA does not reach Den through a contract with the hospital. It reaches Den because Den maintains PHI on behalf of Ursa, a business associate, and a subcontractor that creates, receives, maintains, or transmits PHI for a business associate is itself a business associate.\n\n**Den is a business associate, and Ursa must have an agreement with it.** This is the answer. Grizzly Health is a covered entity, Ursa is its business associate, and Den keeps copies of Grizzly Health's patient records for Ursa. That makes Den a business associate too, directly subject to parts of the HIPAA rules, and the business associate agreement runs between Ursa and Den.\n\n**Den is a business associate, and Grizzly Health must sign an agreement with it.** The first half is right, but the agreement is in the wrong place. The business associate, not the covered entity, must have the agreement with its subcontractor. Grizzly Health's agreement is with Ursa.\n\n**Den is a covered entity, because it maintains patient records.** Holding patient records does not make an organization a covered entity. Covered entities are health plans, clearinghouses, and providers that transmit health information electronically in standard transactions. Storing records for others makes Den a business associate.\n\nThe fact that Grizzly Health did not know Ursa had hired Den is there to distract. HIPAA does not require the covered entity to approve a business associate's subcontractor in advance, so the hospital's lack of knowledge changes nothing about Den's status or the agreement Ursa needs.",
+      "followups": [
+        "Who notifies whom if Den suffers a breach?",
+        "How does the GDPR handle a processor hiring another processor?",
+        "Could Grizzly Health have blocked Ursa from hiring Den?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how HIPAA follows PHI down a chain of vendors.\n\nThe idea is that protection should not stop at the first vendor. If a hospital's cloud host can hand the records to a backup company, and that company owes nothing under HIPAA, the rules would leak at the second step. So HIPAA treats every vendor in the chain the same way: a **subcontractor** that creates, receives, maintains, or transmits PHI on behalf of a business associate is itself a **business associate**, directly subject to parts of the HIPAA rules.\n\nThe agreements run one link at a time:\n\n| Link | Parties | Agreement |\n|---|---|---|\n| Covered entity to its vendor | Grizzly Health and Ursa Cloud | Business associate agreement, signed by Grizzly Health and Ursa |\n| Vendor to its subcontractor | Ursa Cloud and Den Backup Services | Business associate agreement, signed by Ursa and Den |\n\nThe covered entity has no agreement with the subcontractor and does not need to approve it in advance. The chapter contrasts this with the GDPR, where a processor may not engage another processor without the controller's prior written authorization.\n\nDen maintains Grizzly Health's patient records for Ursa, so Den is a business associate, and Ursa must have the agreement with it. Den's lack of a contract with the hospital does not take it outside HIPAA, and storing records does not make it a covered entity. See [Who HIPAA Covers](/isc/regulations-standards-and-frameworks/#who-hipaa-covers).",
+      "followups": [
+        "Is Den still a business associate if the backups are encrypted?",
+        "Does Grizzly Health still need its own agreement with Ursa?",
+        "Does the chain continue if Den hires its own vendor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00341.mcq-explain-choices": 1,
+    "MCQ-ISC-00341.mcq-concept": 1,
+    "MCQ-ISC-00341.mcq-remember": 1
+  }
+}

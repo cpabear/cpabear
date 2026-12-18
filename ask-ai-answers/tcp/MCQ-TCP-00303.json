@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00303",
+  "hash": "547f84064c9b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Bear Co.'s deferred net profit of $20,000 comes back as Cub Supply depreciates the fee over the machine's 5-year life: $20,000 ÷ 5 = $4,000 a year.\n\n**$0.** This keeps the profit deferred until Cub Supply sells the machine, as it would be for land. Land is not depreciated, so its deferred gain waits for a sale outside the group. The fee here is part of a depreciable asset, so Bear Co. takes its profit into account as Cub Supply depreciates it.\n\n**$4,000.** This is the answer. Bear Co.'s intercompany item is its $50,000 fee less its $30,000 of costs, $20,000, deferred in 2026 because Cub Supply capitalized the fee. From 2027 Cub Supply deducts $50,000 ÷ 5 = $10,000 a year on the fee, while a single corporation would have deducted only $30,000 ÷ 5 = $6,000 on what it spent. The extra $4,000 of depreciation is matched by $4,000 of Bear Co.'s profit.\n\n**$10,000.** This matches all of Cub Supply's depreciation on the fee. Bear Co.'s $30,000 of costs were part of its intercompany item, deferred along with the fee, so only its $20,000 net profit was ever deferred. Matching $10,000 a year would bring back $50,000 over five years, more than was deferred.\n\n**$20,000.** This takes the whole deferred profit into account when the machine is placed in service. Placing it in service starts the depreciation; it does not end the deferral. The profit comes in only as Cub Supply depreciates the machine, from 2027 through 2031.",
+      "followups": [
+        "What is the group's net deduction each year from 2027?",
+        "What if Cub Supply sold the machine in 2029?",
+        "Why were Bear Co.'s salaries deferred in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a deferred service profit once the asset it was capitalized into starts to be depreciated.\n\nIn plain English, Bear Co. did installation work for its own group and charged a markup of $20,000 over its costs. As one company, the group would simply have capitalized the $30,000 it spent. Cub Supply instead capitalized $50,000, so it gets bigger depreciation deductions. The matching rule brings in Bear Co.'s markup at the same pace as those extra deductions.\n\nThe rules from the chapter: if B capitalizes an intercompany fee, S's income is deferred and taken into account as B depreciates the asset. S's intercompany item includes its own costs of doing the work, so what is deferred is S's net profit.\n\n| Each year, 2027 through 2031 | Amount |\n|---|---:|\n| Cub Supply's depreciation on the fee: $50,000 ÷ 5 | $10,000 |\n| Single corporation's depreciation: $30,000 ÷ 5 | 6,000 |\n| Bear Co.'s profit taken in: $20,000 ÷ 5 | $4,000 |\n| Group's net deduction: $10,000 - $4,000 | $6,000 |\n\nSo Bear Co. takes $4,000 into account in 2027, and the group's net deduction equals depreciation on the $30,000 a single corporation would have spent. See [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest).",
+      "followups": [
+        "Is the $4,000 ordinary income?",
+        "How is this different from a fee Cub Supply deducts?",
+        "What happens if Bear Co. sells the Cub Supply stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure Bear Co.'s intercompany item.** Fee less related costs: $50,000 - $30,000 = $20,000.\n2. **Confirm it was deferred.** Cub Supply capitalized the fee into the machine, so in 2026 there was no deduction to match.\n3. **Find when matching starts.** The machine is placed in service on January 1, 2027, so depreciation, and matching, start in 2027.\n4. **Compute Cub Supply's extra depreciation.** On the fee, $50,000 ÷ 5 = $10,000; a single corporation would deduct $30,000 ÷ 5 = $6,000. Extra: $4,000.\n5. **Take in the matching profit.** $4,000 in 2027, which also equals $20,000 ÷ 5.\n\nAnswer: $4,000.\n\nA shortcut: when B depreciates the asset straight-line, S's deferred net profit comes back evenly over the same life. Divide the deferred amount by the recovery period.",
+      "followups": [
+        "How much profit remains deferred after 2027?",
+        "What if the machine had a 10-year life?",
+        "What if Bear Co.'s costs had been $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00303.mcq-explain-choices": 1,
+    "MCQ-TCP-00303.mcq-concept": 1,
+    "MCQ-TCP-00303.mcq-steps": 1
+  }
+}

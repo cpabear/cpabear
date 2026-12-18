@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01744",
+  "hash": "6d02364b64d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the representation letter signed by the CEO and CFO. It is the only one of these letters that Bear's management addresses to the auditor.\n\n**The representation letter.** This is the answer. The auditor drafts it, but it is management's letter: printed on Bear's letterhead, addressed to Honeycomb & Hollow, signed by the CEO and CFO, and dated as of the report date, March 6, Year 2.\n\n**The engagement letter.** This runs the other way. Honeycomb & Hollow writes it to Bear's audit committee to set out the terms of the audit, and Bear's CEO signs only to acknowledge and agree to those terms.\n\n**The audit inquiry letter.** Bear writes this letter, but to its lawyer, Thicket & Den LLP, asking the firm to respond to the auditor. The lawyer's reply goes directly to Honeycomb & Hollow; the letter itself is addressed to the lawyer.\n\n**The confirmation request.** Bear writes this to its customer, Sun Bear Sporting Goods, on its own letterhead. Sun Bear's reply goes directly to the auditor, but the request is addressed to Sun Bear.\n\n| Letter | From | To |\n|---|---|---|\n| Engagement letter | Auditor | Audit committee |\n| Confirmation request | Bear | Customer, with the reply to the auditor |\n| Audit inquiry letter | Bear | Lawyer, with the reply to the auditor |\n| Representation letter | Management | Auditor |\n| Internal control letter | Auditor | Management and those charged with governance |\n\nThe release date, March 13, Year 2, has no bearing on who writes to whom.",
+      "followups": [
+        "Which letters does the auditor sign?",
+        "How is each letter dated?",
+        "Why do the client's letters ask for replies to the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the direction of each letter in an audit: who writes it and to whom.\n\nThe idea: the auditor writes to the client when it sets the terms of the audit and when it reports control problems. The client writes everything else, because the client has the relationship with the customer and the lawyer, and because the representations are the client's own. Of the client's letters, only one is addressed to the auditor.\n\nThe rule: the engagement letter goes from the auditor to management or those charged with governance, and the client acknowledges it. The confirmation request and the audit inquiry letter go from the client to the third party, under the auditor's control, with replies directly to the auditor. The representation letter goes from management to the auditor, signed by the CEO and CFO and dated as of the auditor's report date. The internal control letter goes from the auditor to management and those charged with governance.\n\nApplied to Bear: Honeycomb & Hollow wrote the engagement letter to the audit committee, and the CEO acknowledged it. Bear wrote to Sun Bear and to Thicket & Den, and their replies came to the auditor. The representation letter is the one Bear's management addressed to Honeycomb & Hollow, dated March 6, Year 2.\n\nSee [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
+      "followups": [
+        "Why is the confirmation request on Bear's letterhead?",
+        "When is the internal control letter due?",
+        "Who drafts the representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01744.mcq-explain-choices": 1,
+    "MCQ-AUD-01744.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01448",
+  "hash": "3facc45bdf61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is discounts customers earn by paying early. A contra-revenue account records a reduction in the price customers pay, so the records keep both the gross amount billed and the reductions from it.\n\n**Estimated credit losses.** Credit losses come from customers who cannot pay, not from a lower price. Polar records them in the allowance for credit losses, a contra-asset that reduces accounts receivable, with the other side to an expense. Net sales are not affected.\n\n**Freight to customers.** Freight-out is a selling expense. Delivering the goods is a cost of making the sale; customers still pay the full price, so sales are not reduced.\n\n**Discounts for paying early.** Sales discounts are one of the two usual contra-revenue accounts, along with sales returns and allowances. A customer that pays within the discount period pays less for the same goods, so the discount reduces gross sales to net sales. Like other contra-revenue accounts, it has a debit balance.\n\n**Sales commissions.** Commissions are a cost of selling, so they are an expense. They are paid to Polar's own staff and do not change what customers pay.\n\nA quick test sorts all four: ask whether the item changes what the customer pays. If it does, it is contra-revenue. If it is a cost Polar bears to make the sale, it is an expense. An amount Polar does not expect to collect reduces receivables through a contra-asset.",
+      "followups": [
+        "How are sales returns and allowances recorded?",
+        "What is the normal balance of sales discounts?",
+        "How are contra-revenue accounts closed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what belongs in a contra-revenue account. The idea is to keep two numbers in the records: the gross amount Polar billed and the reductions customers received from it. Recording the reductions separately, instead of debiting sales directly, shows how much of the gross price was given back.\n\nThe rule: a contra-revenue account has a debit balance and reduces a revenue account. The usual examples are sales returns and allowances (goods customers send back, and price reductions they accept for damaged or wrong goods) and sales discounts (reductions customers earn by paying early). The income statement reports net sales: gross sales less returns, allowances, and discounts. Costs of making a sale, such as freight-out and sales commissions, are expenses, because they do not reduce the price the customer pays.\n\nApplied to Polar: the early-payment discount lowers what the customer pays for the gear, so it is contra-revenue. Freight-out and commissions are costs Polar bears to make sales, so they are selling expenses. Estimated credit losses are amounts Polar expects not to collect; they reduce accounts receivable through the allowance for credit losses, a contra-asset, rather than reducing sales.\n\nThe chapter's section on [Contra-Revenue Accounts](/far/accounting-basics/types-of-accounts#contra-revenue-accounts) works through an example of net sales.",
+      "followups": [
+        "How does Polar compute net sales from gross sales?",
+        "Why not debit sales revenue directly for a discount?",
+        "Where does the allowance for credit losses appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01448.mcq-explain-choices": 1,
+    "MCQ-FAR-01448.mcq-concept": 1,
+    "MCQ-FAR-01448.mcq-remember": 1
+  }
+}

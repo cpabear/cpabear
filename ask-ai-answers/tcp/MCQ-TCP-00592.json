@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00592",
+  "hash": "fcb8fb9d0acf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,776. Jordan's QBI is Polar's ordinary income after his salary and the employer's share of FICA, $113,880, and below the threshold the deduction is simply 20% of it.\n\n**$22,776.** This is the answer. The employer's FICA is 7.65% × $80,000 = $6,120. Polar's ordinary business income is $200,000 - $80,000 - $6,120 = $113,880, and that is Jordan's QBI. The wage limit does not apply below the threshold, and 20% of taxable income is larger, so the deduction is 20% × $113,880 = $22,776.\n\n**$24,000.** This is 20% × ($200,000 - $80,000) = 20% × $120,000. It leaves out the employer's share of FICA, which Polar deducts in computing its ordinary income and which therefore reduces QBI.\n\n**$38,776.** This is 20% × ($113,880 + $80,000) = 20% × $193,880. It counts Jordan's $80,000 salary as QBI. Wages an S corporation pays its shareholder are wage income, not qualified business income, even though the shareholder owns the business.\n\n**$40,000.** This is 20% × $200,000, Polar's income before it pays Jordan. The salary and the employer's FICA are deductions that reduce Polar's ordinary income, and only that remaining income is QBI.\n\nEach extra dollar of salary adds FICA and shrinks QBI, one more reason not to overpay salary. Above the threshold the balance shifts, because the W-2 wage limit can make some salary necessary to keep the deduction.",
+      "followups": [
+        "What if Polar paid Jordan a $100,000 salary?",
+        "Why isn't Jordan's salary qualified business income?",
+        "How does the W-2 wage limit change this above the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation owner's salary interacts with the qualified business income (QBI) deduction.\n\nIn plain English, an S corporation owner who works in the business has two kinds of income from it: a salary, which is wages, and the rest of the profit, which passes through. Only the pass-through profit is QBI. So every dollar the corporation pays as salary, plus the employer's FICA on it, comes out of QBI and shrinks the 20% deduction.\n\nThe rules, as the chapter states them:\n\n- The salary is wages: the corporation deducts it and pays its 7.65% share of FICA, which it also deducts.\n- Wages paid to a shareholder are **not QBI**. QBI is the corporation's ordinary business income after those deductions.\n- Below the income threshold, the deduction is 20% of QBI (limited by 20% of taxable income, which does not bind here).\n- Above the threshold, the deduction is limited by W-2 wages, which include the owner's own salary.\n\n| Polar's 2026 income | Amount |\n|---|---:|\n| Income before paying Jordan | $200,000 |\n| Salary to Jordan | (80,000) |\n| Employer FICA, 7.65% × $80,000 | (6,120) |\n| Ordinary business income = Jordan's QBI | $113,880 |\n| QBI deduction, 20% | $22,776 |\n\nJordan is below the threshold, so the wage limit plays no part, and the deduction is $22,776. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
+      "followups": [
+        "How much FICA does the $80,000 salary bear in total?",
+        "How is a reasonable salary decided?",
+        "What if the IRS found the salary too low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00592.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the employer's FICA.** 7.65% × $80,000 = $6,120.\n2. **Compute Polar's ordinary business income.** $200,000 - $80,000 - $6,120 = $113,880.\n3. **Identify QBI.** Jordan's QBI is the $113,880 that passes through. His $80,000 salary is wages, not QBI.\n4. **Check the limits.** Jordan is below the threshold, so the W-2 wage limit does not apply, and 20% of taxable income exceeds 20% of QBI.\n5. **Compute the deduction.** 20% × $113,880 = $22,776.\n\nAnswer: $22,776.\n\nRemember the employer's FICA. It is easy to subtract the salary and stop, but the corporation's share of payroll tax is a deduction too.",
+      "followups": [
+        "What if the salary were $60,000?",
+        "What if Polar earned $300,000 before the salary?",
+        "Does the employee's share of FICA reduce QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00592.mcq-explain-choices": 1,
+    "MCQ-TCP-00592.mcq-concept": 1,
+    "MCQ-TCP-00592.mcq-steps": 1
+  }
+}

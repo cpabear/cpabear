@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00906",
+  "hash": "0500aaf4041e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00906.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `Posted CHAR(1) NOT NULL DEFAULT 'N'` on new journal entries. A default is safe when it states something true of every new record, and every new journal entry is unposted until it is approved and posted.\n\n**`UnitPrice ... DEFAULT 0`.** The price charged is a fact about each sale. If a line is keyed without a price, the default bills the goods at zero, and the zero looks exactly like a price someone entered. Without the default, `NOT NULL` would have refused the line until the clerk supplied the price.\n\n**`Posted ... DEFAULT 'N'`.** This is the answer. Like the chapter's example \"new invoices are open,\" it describes the state every new record starts in. A journal entry becomes posted only through approval and posting, so N is the true value at the moment the entry is created.\n\n**`HireDate ... DEFAULT CURRENT_DATE`.** The hire date is a fact about the employee, not about the day the record is keyed. An employee entered a week after starting would get the date of keying, and nothing would show that nobody entered it. This is the same problem as an InvoiceDate default of the current date, which can move a sale into the wrong year.\n\n**`Country ... DEFAULT 'US'`.** Where a vendor is located is a fact that someone should supply. A foreign vendor keyed without a country would be recorded as a U.S. vendor, and every report that relies on the country would be wrong with no sign of it.\n\nThe examiner's test is the same for each: read the default against the dictionary and ask whether it states a business rule or fills in a fact. The second kind turns missing data into wrong data.",
+      "followups": [
+        "Does a default apply when an insert supplies NULL?",
+        "How can a default move a sale into the wrong year?",
+        "Why is NOT NULL without a default safer for facts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00906.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a default does and when it becomes a risk. A default is the value the database stores when an insert leaves a field out. Used with `NOT NULL`, it keeps a required field from ever being empty.\n\nThat is also the risk. A default supplies a value nobody entered, and it looks exactly like one somebody did. So the examiner asks one question of each default, read against the dictionary: does it state a true business rule, such as \"new invoices are open,\" or fill in a fact that someone should have supplied, such as the shipping date? The second kind turns missing data into wrong data, and no search for missing values will find it, because nothing is missing.\n\nApplied to Panda's four defaults:\n\n- **Posted = 'N'** is a business rule: every new journal entry starts unposted, and only approval and posting change it.\n- **UnitPrice = 0** fills in a price the clerk should have entered.\n- **HireDate = CURRENT_DATE** fills in the date of an event with the date of keying.\n- **Country = 'US'** fills in where the vendor is located.\n\nFor the last three, `NOT NULL` without a default is the better design: it refuses the row and makes someone supply the fact. See [Default Values](/isc/data-management/relational-databases#default-values).",
+      "followups": [
+        "What happens when an insert supplies NULL on purpose?",
+        "Why did an InvoiceDate default move a sale between years?",
+        "Where does a data dictionary record a field's default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00906.mcq-explain-choices": 1,
+    "MCQ-ISC-00906.mcq-concept": 1
+  }
+}

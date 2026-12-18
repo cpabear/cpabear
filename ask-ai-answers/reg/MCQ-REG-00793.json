@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00793",
+  "hash": "d40022325a82",
+  "answers": [
+    {
+      "id": "MCQ-REG-00793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. After the basis adjustments that come before losses, Derek has $13,000 of stock basis, and his direct loan gives him $8,000 of debt basis: $13,000 + $8,000 = $21,000.\n\n**$13,000.** This is Derek's stock basis after the income, distribution, and nondeductible items: $20,000 + $4,000 - $10,000 - $1,000 = $13,000. It stops there and leaves out his debt basis. Once losses reduce stock basis to zero, they reduce debt basis, and Derek's $8,000 loan made directly to Kodiak gives him $8,000 more.\n\n**$21,000.** This is the answer. Stock basis rises for the tax-exempt interest, then falls for the distribution and the penalties, leaving $13,000. The $30,000 loss uses that $13,000 and then the $8,000 of debt basis, so $21,000 is deductible and $30,000 - $21,000 = $9,000 is suspended and carried forward.\n\n**$26,000.** This counts the $5,000 bank loan Derek guaranteed: $21,000 + $5,000. A guarantee does not give an S corporation shareholder debt basis. Kodiak owes that money to the bank, not to Derek.\n\n**$30,000.** This applies the loss before the distribution. Taken in that order, Derek would have $20,000 + $4,000 - $1,000 + $8,000 = $31,000 of basis, enough for the whole loss. But stock basis is reduced by distributions before losses, so the $10,000 distribution uses basis that would otherwise absorb the loss.\n\nThe question asks for the limit before the at-risk and passive activity rules, so the basis limit is the only one applied.",
+      "followups": [
+        "When can Derek deduct the suspended $9,000?",
+        "What if Kodiak had not made the distribution?",
+        "How does income next year restore Derek's debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis limit on S corporation losses. A shareholder can deduct passed-through losses only up to the amount he has invested in the corporation, measured as stock basis plus debt basis. Losses beyond that are suspended, not lost, and carry forward until basis returns.\n\nThe rule combines three pieces:\n\n| Piece | Rule |\n|---|---|\n| Ordering | Stock basis is increased for income, then decreased for distributions, then nondeductible expenses, then losses |\n| Debt basis | Losses reduce stock basis to zero first, then debt basis; debt basis comes only from direct loans |\n| Excess | Suspended and carried forward indefinitely |\n\nApplied to Derek:\n\n- Stock basis: $20,000 + $4,000 of tax-exempt interest = $24,000; less the $10,000 distribution = $14,000; less $1,000 of penalties = $13,000.\n- Debt basis: $8,000 from his direct loan. The guaranteed bank loan adds nothing.\n- Loss allowed: $13,000 + $8,000 = $21,000. Suspended: $30,000 - $21,000 = $9,000.\n\nThe ordering matters most here. Because the distribution comes off before the loss, it uses $10,000 of basis that would otherwise have let Derek deduct the whole loss. See [Losses limited to stock and debt basis](/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis).",
+      "followups": [
+        "Can a distribution ever reduce debt basis?",
+        "What happens if Kodiak repays the $8,000 loan later?",
+        "Would a capital contribution in 2026 free more of the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00793.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with stock basis.** $20,000.\n2. **Add income items.** Tax-exempt interest of $4,000: $24,000.\n3. **Subtract the distribution.** $24,000 - $10,000 = $14,000.\n4. **Subtract nondeductible expenses.** Penalties of $1,000: $13,000.\n5. **Find debt basis.** Derek's direct loan of $8,000 counts. His guarantee of the $5,000 bank loan does not.\n6. **Apply the loss.** Total basis is $13,000 + $8,000 = $21,000, so $21,000 of the $30,000 loss is deductible. Stock basis and debt basis both fall to zero.\n7. **Find the suspended loss.** $30,000 - $21,000 = $9,000, carried forward.\n8. **Answer.** Derek may deduct $21,000.\n\nOn the exam, a distribution in a loss year is a signal: take it out before the loss, then check debt basis before you stop.",
+      "followups": [
+        "What if Derek's loan to Kodiak were $15,000?",
+        "What if the distribution had been $20,000?",
+        "What if Derek paid $5,000 on the guarantee in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00793.mcq-explain-choices": 1,
+    "MCQ-REG-00793.mcq-concept": 1,
+    "MCQ-REG-00793.mcq-steps": 1
+  }
+}

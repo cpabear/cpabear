@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00579",
+  "hash": "0284f427759e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to run a tabletop exercise that walks the team through a scenario. Of the four steps, it is the only one that tests whether the team can carry the plan out, and it does so before a real incident forces the question.\n\n**Run a tabletop exercise.** This is the answer. The team talks through a realistic incident, such as ransomware on the accounting servers, step by step. That shows whether people know their roles, whether contacts and tools work, whether escalation and notification steps run as written, and where the plan has gaps. Its lessons then feed an update to the plan, as a real incident's would.\n\n**Have senior management approve the plan again.** Approval gives the plan management's authority, and Kodiak's plan already has it. A second approval says nothing about whether the team can perform the plan under pressure.\n\n**Wait to update the plan until after the next significant incident.** The plan should be updated after every significant incident, but waiting for one makes the incident itself the first real test of the plan. The point of testing in advance is to find the gaps while finding them is cheap.\n\n**Email the plan to every employee and record who opens it.** This builds awareness, but opening or even reading a plan is not the same as being able to carry it out. Every team member has already read it, and that is the problem the stem sets up: reading shows nothing about ability.\n\nThe facts that the plan was approved and read, and that no incident has occurred, are what make testing the missing step.",
+      "followups": [
+        "What scenarios make good tabletop exercises?",
+        "How would a CPA test that a tabletop exercise happened?",
+        "Should tabletop exercises test out-of-band communication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three things a sound incident response plan needs besides its content: approval, testing, and updating.\n\nThe chapter states the rule in one line: senior management should approve the plan, it should be tested (for example, through tabletop exercises), and it should be updated after every significant incident. Each does a different job:\n\n| Step | What it gives the plan | What it cannot show |\n|---|---|---|\n| Approval | Management's authority | Whether the team can perform it |\n| Testing, such as a tabletop exercise | Evidence that the plan works and where it does not | Nothing about authority |\n| Updating | Lessons from tests and real incidents | Anything, until a test or incident supplies lessons |\n\nA tabletop exercise is a structured discussion. The team gathers and walks through a realistic scenario, deciding at each step who does what. It surfaces the problems that only appear in use: a contact number that is out of date, a role no one is sure belongs to them, an escalation step that skips the insurer, a backup channel no one has tried.\n\nKodiak's plan is approved and read, but it has never been exercised, and with no significant incident since approval, nothing has tested it. Re-approving it, waiting for an incident, or emailing it around adds nothing about ability. Running a tabletop exercise is the step that would best show whether the team can carry the plan out. See [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
+      "followups": [
+        "Which NIST phase includes running tabletop exercises?",
+        "Can a SOC 2 auditor test a tabletop exercise?",
+        "What should happen with the exercise's lessons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00579.mcq-explain-choices": 1,
+    "MCQ-ISC-00579.mcq-concept": 1,
+    "MCQ-ISC-00579.mcq-remember": 1
+  }
+}

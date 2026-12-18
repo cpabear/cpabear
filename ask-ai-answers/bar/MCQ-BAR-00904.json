@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00904",
+  "hash": "dceb704e2f1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00904.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Only in a separate schedule of noncash activities.\" No cash changed hands, so the contribution never enters the body of the statement of cash flows. As a significant noncash capital activity, it is disclosed in a separate schedule.\n\n**As a capital and related financing inflow.** Capital contributions received in cash are capital and related financing inflows, which makes this tempting. But the statement of cash flows reports only cash receipts and payments. The developer handed over water mains, not cash, so there is no inflow to report.\n\n**As both an inflow and an outflow of capital financing.** This grosses up the transaction as if the fund had received $2,000,000 of cash and spent it on the mains. Nothing of the kind happened. Inventing offsetting cash flows would overstate both the fund's capital receipts and its capital spending, so noncash transactions stay out of the body of the statement.\n\n**As a reconciling item for operating cash flows.** The reconciliation starts from operating income and adjusts it for noncash operating items, such as depreciation, and for changes in operating assets and liabilities. A capital contribution is not part of operating income at all: under GASB 103 it is an other nonoperating revenue. So it has nothing to reconcile.\n\n**Only in a separate schedule of noncash activities.** This is the answer. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement. The mains still appear elsewhere: as a $2,000,000 capital contribution in the operating statement and as capital assets in the statement of net position.",
+      "followups": [
+        "How does the operating statement report the contributed mains?",
+        "What if the developer had contributed cash for the mains?",
+        "What other noncash items go in the separate schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00904.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a basic boundary of the statement of cash flows: it reports cash, and only cash.\n\nThe idea: some significant transactions change a fund's capital assets or debt without any cash moving. A developer donates water mains, or the fund acquires equipment through a lease. Leaving them out entirely would hide important capital activity, but putting them in the body would misstate the fund's cash receipts and payments. GASB's answer is a separate schedule.\n\nThe rule: the body of the statement of cash flows reports only cash receipts and payments, in four categories. Significant noncash investing, capital, and financing activities are disclosed in a separate schedule.\n\nHow Bear City's $2,000,000 of contributed mains appears across the statements:\n\n| Statement | Reported? |\n|---|---|\n| Statement of revenues, expenses, and changes in fund net position | Yes: a capital contribution, an other nonoperating revenue |\n| Statement of net position | Yes: capital assets of $2,000,000 more |\n| Statement of cash flows, body | No: no cash received or paid |\n| Schedule of noncash activities | Yes: disclosed as a noncash capital activity |\n\nSo the contribution is reported only in the separate schedule of noncash activities. See [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example-1).",
+      "followups": [
+        "Is the contribution part of operating income?",
+        "How do the mains affect net investment in capital assets?",
+        "Does depreciation on the mains affect operating cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00904.mcq-explain-choices": 1,
+    "MCQ-BAR-00904.mcq-concept": 1,
+    "MCQ-BAR-00904.mcq-remember": 1
+  }
+}

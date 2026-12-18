@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00557",
+  "hash": "f66d66c18fa8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00557.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,269. The reasonably certain purchase option changes two things: its price is a lease payment, and the ROU asset is amortized over the machine's useful life.\n\nFirst, the ROU asset: $25,000 × 3.312127 = $82,803 for the payments, plus $10,000 × 0.735030 = $7,350 for the purchase price, for $90,153.\n\n**$10,350.** This leaves the $10,000 purchase price out of the lease payments: $82,803 ÷ 8. The exercise price of a purchase option the lessee is reasonably certain to exercise is a lease payment, so its present value is part of the liability and the ROU asset.\n\n**$11,269.** This is the answer: $90,153 ÷ 8 = $11,269. Polar expects to buy and keep the machine, so it amortizes over the 8-year useful life, with no salvage value.\n\n**$18,481.** This is total Year 1 expense: $11,269 of amortization plus $7,212 of interest ($90,153 × 8%). The question asks for amortization only, and a finance lease reports the two separately.\n\n**$22,538.** This amortizes over the 4-year lease term: $90,153 ÷ 4. That period applies when the lessee will give the asset back. When a purchase option is reasonably certain to be exercised, the lessee amortizes the ROU asset over the asset's useful life.",
+      "followups": [
+        "What is the lease liability at the end of Year 1?",
+        "What if Polar were not reasonably certain to buy it?",
+        "How is the $10,000 purchase recorded at the end of Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00557.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a purchase option the lessee is reasonably certain to exercise. If Polar is reasonably certain to buy the machine at the end of the lease, it is in substance buying the machine over time, and the accounting follows that view in three ways:\n\n1. **Classification.** The lease meets the W criterion (a written purchase option reasonably certain to be exercised), so it is a finance lease.\n2. **Measurement.** The option's exercise price is a lease payment. Its present value goes into the lease liability and the ROU asset: $25,000 × 3.312127 + $10,000 × 0.735030 = $82,803 + $7,350 = $90,153.\n3. **Amortization period.** Polar expects to keep the machine after the lease ends, so it amortizes the ROU asset over the machine's useful life, not the lease term.\n\n| Amortization period | When it applies |\n|---|---|\n| Lease term, or useful life if shorter | The lessee will return the asset |\n| Useful life | Ownership transfers, or a purchase option is reasonably certain to be exercised |\n\nWith no salvage value, Year 1 amortization is $90,153 ÷ 8 = $11,269. Interest of $90,153 × 8% = $7,212 is a separate expense. That is why amortization is $11,269. See [Lease Payments](/far/special-topics-and-transactions/lease-accounting#lease-payments).",
+      "followups": [
+        "Does a fair value purchase option go into lease payments?",
+        "Would a transfer of title change the amortization period too?",
+        "Why is the option price discounted with the $1 factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00557.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Include the purchase option.** Polar is reasonably certain to exercise it, so the $10,000 price is a lease payment (and the lease is a finance lease).\n2. **PV of the annual payments.** $25,000 × 3.312127 = $82,803.\n3. **PV of the purchase price.** It is paid at the end of Year 4, a single amount: $10,000 × 0.735030 = $7,350.\n4. **ROU asset.** $82,803 + $7,350 = $90,153. With no initial direct costs or incentives, it equals the lease liability.\n5. **Pick the amortization period.** Polar expects to keep the machine, so use its 8-year useful life.\n6. **Amortize.** $90,153 ÷ 8 = $11,269, with no salvage value.\n\nYear 1 amortization of the ROU asset is $11,269.\n\nOn the exam, a purchase option the lessee is reasonably certain to exercise and a transfer of title both switch the amortization period from the lease term to the asset's useful life.",
+      "followups": [
+        "What is Polar's total Year 1 expense on this lease?",
+        "What would Year 2 amortization be?",
+        "How would an operating lease's Year 1 cost compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00557.mcq-explain-choices": 1,
+    "MCQ-FAR-00557.mcq-concept": 1,
+    "MCQ-FAR-00557.mcq-steps": 1
+  }
+}

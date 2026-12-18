@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00455",
+  "hash": "27b3f668fc6e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an impairment test at its usual annual test date. Goodwill is tested at least annually, at the same time each year, whether or not anything suggests it is impaired.\n\n**No impairment test, because no indicators arose.** This mixes up the two reasons for a test. Indicators decide whether Panda must also test between annual dates. The annual test happens regardless, so good results excuse an interim test, not the October 1 test.\n\n**A quantitative impairment test, with no qualitative option.** At its test date, Panda may start with the optional qualitative assessment, which weighs these same indicators. Revenue and cash flows on plan, a stable industry, and a rising share price would likely lead Panda to conclude that it is not more likely than not that the unit's fair value is below its carrying amount. The test would stop there, with no quantitative measurement.\n\n**Amortization over 10 years in place of an impairment test.** Amortizing goodwill is part of the private company alternative, which a public business entity may not elect. And even under that alternative, goodwill is still tested for impairment when a triggering event occurs.\n\n**An impairment test at its usual annual test date.** This is the answer. Panda keeps the October 1 date it uses every year. Because the test can begin with the qualitative assessment, the favorable facts may make it short, but it still has to be done.",
+      "followups": [
+        "What would force Panda to test before October 1?",
+        "Can Panda skip the qualitative step now and use it later?",
+        "Does the same annual rule apply to a trademark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when goodwill must be tested for impairment, and where impairment indicators fit in.\n\nA public business entity does not amortize goodwill, so the annual test is the only regular check that its carrying amount is still supported. The rule has two triggers:\n\n| Trigger | When | Excused by good news? |\n|---|---|---|\n| Annual test | At least once a year, at the same time each year | No |\n| Interim test | Between annual dates, when events or circumstances suggest impairment | Yes: no indicators, no interim test |\n\nImpairment indicators, such as a deteriorating economy, declining revenue or cash flows, the loss of a major customer, or a sustained decrease in share price, do two jobs. They decide whether an interim test is needed, and they are the inputs to the optional qualitative assessment. An indicator does not mean the goodwill is impaired, and the absence of indicators never excuses the annual test.\n\nFor Panda, the favorable Year 2 results mean no interim test, but the October 1 test still happens. Panda may begin with the qualitative assessment and, on these facts, would likely conclude that it is not more likely than not that the unit's fair value is below its carrying amount, ending the test there. See [Impairment Indicators](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators).",
+      "followups": [
+        "What happens if the qualitative assessment points to impairment?",
+        "What does \"more likely than not\" mean here?",
+        "Can Panda test in October one year and June the next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00455.mcq-explain-choices": 1,
+    "MCQ-BAR-00455.mcq-concept": 1,
+    "MCQ-BAR-00455.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00562",
+  "hash": "7bfd5580bea6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,000. The $900,000 - $600,000 = $300,000 paid above reasonable compensation is not deductible and is treated as a dividend. Losing that deduction raises Grizzly's taxable income by $300,000, which costs 21% × $300,000 = $63,000.\n\n**$63,000.** This is the answer. The question asks only about Grizzly's tax, so only the 21% corporate rate applies.\n\n**$71,400.** This applies Morgan's 23.8% dividend rate to the $300,000. That rate measures Morgan's tax on the recharacterized dividend, not Grizzly's tax.\n\n**$111,000.** This applies Morgan's 37% rate on wages to the $300,000. That is Morgan's tax on the amount had it stayed salary, not Grizzly's.\n\n**$189,000.** This disallows the whole $900,000 salary: 21% × $900,000. The $600,000 of reasonable compensation stays deductible; only the excess is recharacterized.\n\nMorgan's rates are there to distract from the question asked, though they show what the determination costs overall: ignoring payroll taxes, the tax on the $300,000 rises from $111,000 (wages, taxed once) to $63,000 + $71,400 = $134,400 (a dividend, taxed twice).",
+      "followups": [
+        "How does Morgan's own tax change after the determination?",
+        "How can Grizzly support the reasonableness of Morgan's pay?",
+        "Would §162(m) apply to Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reasonable compensation rule for owner-employees of a C corporation.\n\nIn plain English, salary is deductible to the corporation and taxed once, to the employee. Dividends are not deductible, so they are taxed twice. That gives a shareholder-employee a reason to pay himself a large salary. The IRS can push back: pay above what the services are worth is treated as a disguised dividend.\n\nThe rules:\n\n- **Reasonable compensation** is deductible by the corporation and taxed once to the employee-shareholder.\n- **Unreasonable compensation:** the excess is not deductible and is treated as a dividend.\n\n| Tax on Morgan's $300,000 excess | As salary | As a dividend |\n|---|---:|---:|\n| Grizzly's tax (21% × $300,000) | $0 | $63,000 |\n| Morgan's tax | 111,000 | 71,400 |\n| Combined | $111,000 | $134,400 |\n\nThe question asks about Grizzly alone: the lost deduction on $300,000 costs it $63,000. Morgan's own tax falls, but the combined bill rises by $23,400, which is why owner-employees document the reasonableness of their pay before the IRS asks. See [Compensation Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#compensation-planning).",
+      "followups": [
+        "How does §162(m) limit pay at public companies?",
+        "When does a corporation deduct deferred compensation?",
+        "Why is a dividend taxed twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00562.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the excess.** $900,000 paid - $600,000 reasonable = $300,000.\n2. **Recharacterize it.** The excess is treated as a dividend, which a corporation cannot deduct. The $600,000 of reasonable salary stays deductible.\n3. **Find Grizzly's added taxable income.** Its salary deduction falls from $900,000 to $600,000, so taxable income rises by $300,000.\n4. **Apply the corporate rate.** 21% × $300,000 = $63,000.\n5. **Set aside Morgan's rates.** The 37% wage rate and the 23.8% dividend rate measure Morgan's tax, not Grizzly's. That is why 37% × $300,000 = $111,000 and 23.8% × $300,000 = $71,400 both appear among the choices.\n\nAnswer: $63,000.\n\nWhen a question gives rates for two taxpayers, mark whose tax it asks about before you compute.",
+      "followups": [
+        "What is Morgan's tax on the $300,000 dividend?",
+        "What if reasonable pay were $800,000?",
+        "Does the $600,000 salary remain deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00562.mcq-explain-choices": 1,
+    "MCQ-TCP-00562.mcq-concept": 1,
+    "MCQ-TCP-00562.mcq-steps": 1
+  }
+}

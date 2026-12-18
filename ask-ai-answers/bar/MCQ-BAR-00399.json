@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00399",
+  "hash": "1cfe67b64e2b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00399.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is frames. ABC analysis ranks items by annual dollar usage, units used times unit cost, and frames have the highest: 30,000 × $40 = $1,200,000.\n\n**Frames.** This is the answer. Their $1,200,000 of dollar usage is just over half of the four parts' $2,350,000 total, more than the other three combined, so frames are the leading A item and get the tightest control.\n\n**Motors.** Motors have the highest unit cost, $500, but Polar uses only 300 a year: 300 × $500 = $150,000, the lowest dollar usage of the four. Unit cost alone does not decide the class.\n\n**Bearings.** Bearings are used in the largest numbers, 400,000 a year, but at $2 each their dollar usage is $800,000, second to the frames'. Unit volume alone does not decide the class either.\n\n**Filters.** The filters' dollar usage is 10,000 × $20 = $200,000, which is low. The two stockouts last year are there to distract: they call for a look at the filters' safety stock, but ABC analysis ranks items by dollar usage, not by recent problems.",
+      "followups": [
+        "What control methods do A items get?",
+        "Which of these parts would likely be C items?",
+        "How should Polar respond to the filter stockouts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00399.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ABC analysis, a way to decide where to spend the effort of inventory control.\n\nA company that stocks many items cannot apply careful EOQ and safety stock calculations, frequent counts, and close review to all of them. ABC analysis sorts items by how much money flows through them, so the effort goes where the money is. A few items usually account for most of the spending.\n\nThe rule: rank items by annual dollar usage, units used a year × unit cost. A items, often 10-20% of the items but 70-80% of the dollar usage, get the tightest control. C items, often half or more of the items but a small share of the usage, get simple control, such as a two-bin system. B items fall between.\n\n| Part | Annual usage × unit cost | Dollar usage |\n|---|---|---:|\n| Frames | 30,000 × $40 | $1,200,000 |\n| Bearings | 400,000 × $2 | 800,000 |\n| Filters | 10,000 × $20 | 200,000 |\n| Motors | 300 × $500 | 150,000 |\n| Total | | $2,350,000 |\n\nFrames carry just over half of the total, so they are the leading A item and most need Polar's tightest control. Neither the highest unit cost (motors) nor the most units (bearings) decides the ranking, and a recent stockout (filters) is a safety stock question, not a classification question. See [ABC Inventory Control](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control).",
+      "followups": [
+        "Why do C items get generous safety stock?",
+        "How does a two-bin system work?",
+        "How many items are usually A items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00399.mcq-explain-choices": 1,
+    "MCQ-BAR-00399.mcq-concept": 1,
+    "MCQ-BAR-00399.mcq-remember": 1
+  }
+}

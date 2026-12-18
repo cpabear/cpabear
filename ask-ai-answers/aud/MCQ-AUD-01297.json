@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01297",
+  "hash": "3f37054455b3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is professional skepticism. Of the general requirements in AU-C 200, skepticism is the one that describes an attitude: a questioning mind that treats unusual results as possible signs of misstatement and wants evidence before accepting management's explanations.\n\n**Compliance with relevant ethical requirements.** Ethical requirements, including independence, govern the auditor's relationships with the client and keep the auditor free of conflicts. They make the auditor's work trustworthy, but they do not describe how the auditor weighs an explanation like the controller's.\n\n**Compliance with every relevant AU-C section.** This requirement says the auditor must follow every AU-C section relevant to the audit and may not claim compliance with GAAS otherwise. It is about which rules apply, not about the attitude the auditor brings to evidence.\n\n**Professional skepticism.** This is the answer. Inventory up 35% while sales fall 10% is unusual. Treating the increase as a possible risk rather than good news, and holding off on accepting the stocking-up explanation until other evidence supports it, is skepticism at work.\n\n**Professional judgment.** Judgment is closely related but different. It is the auditor's use of training and experience to make decisions, such as which extra procedures to perform on inventory. Skepticism is what flags the increase; judgment is what shapes the response to it.\n\nThe chapter's own example draws the same line: skepticism treats an unusual increase as a possible risk, judgment shapes the extra procedures, and the auditor does not conclude until the evidence explains the increase. The steady 30% gross margin is a distraction.",
+      "followups": [
+        "How do skepticism and judgment work together on unusual results?",
+        "What are the five general requirements of GAAS?",
+        "What evidence might support the stocking-up explanation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the overall requirements that apply to every audit of a nonissuer, and in particular the difference between professional skepticism and professional judgment.\n\nThe idea: GAAS ask the auditor to bring a certain mindset to the whole audit, not just to follow procedures. Skepticism is that mindset. It means not treating an explanation as settled until evidence supports it.\n\nThe rule: AU-C 200 requires the auditor to:\n\n1. comply with relevant ethical requirements, including independence;\n2. plan and perform the audit with professional skepticism;\n3. exercise professional judgment throughout the audit;\n4. obtain sufficient appropriate audit evidence to reduce audit risk to an acceptably low level; and\n5. comply with every AU-C section relevant to the audit.\n\nApplied here: Kodiak's inventory rose 35% while sales fell 10%. The controller's story about stocking up for a new contract may be true, but the auditor treats the increase as a possible sign of misstatement and does not accept the story until other evidence supports it. That attitude is skepticism. Deciding which procedures to perform next is judgment, and gathering the evidence serves the requirement to obtain sufficient appropriate evidence. The steady gross margin does not change which requirement the attitude reflects.\n\nSee [The General Requirements of GAAS](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas).",
+      "followups": [
+        "What is the difference between \"must\" and \"should\" in GAAS?",
+        "Can an auditor claim GAAS compliance after skipping a relevant section?",
+        "How does skepticism apply to a revenue spike?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01297.mcq-explain-choices": 1,
+    "MCQ-AUD-01297.mcq-concept": 1
+  }
+}

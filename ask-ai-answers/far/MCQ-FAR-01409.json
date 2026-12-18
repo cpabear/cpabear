@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01409",
+  "hash": "238a11a81592",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $631,000. The revenue formula links cash collected and accrual revenue, and working backward from revenue to cash reverses each adjustment.\n\n**$631,000.** This is the answer. Revenue of $650,000 includes $12,000 that is still uncollected (receivables rose from $48,000 to $60,000) and $7,000 earned from cash collected in Year 1 (unearned fees fell from $25,000 to $18,000). Neither brought in cash in Year 2: $650,000 - $12,000 - $7,000 = $631,000.\n\n**$645,000.** This handles receivables correctly but adds the $7,000 decrease in unearned fees. When unearned fees fall, Kodiak is earning revenue from cash it received in an earlier year, so Year 2 collections are lower than revenue, not higher.\n\n**$655,000.** This adds the $12,000 increase in receivables. That increase is revenue Kodiak has earned but not yet collected, so it must come out of revenue to reach cash.\n\n**$669,000.** This adds both adjustments, $650,000 + $12,000 + $7,000, which is the cash-to-accrual direction. Here the starting figure is already accrual revenue, so each sign flips.\n\nA quick check runs the formula forward: $631,000 collected + $60,000 - $48,000 + $25,000 - $18,000 = $650,000 of revenue. The salaries payable affect expenses only.",
+      "followups": [
+        "How would Kodiak compute its accrual salaries expense?",
+        "What if unearned fees had increased instead?",
+        "How do write-offs change the cash collected computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the formula that converts cash collected to accrual revenue, used here in reverse.\n\nThe idea: revenue is earned when Kodiak does the work, and cash comes in when clients pay. The two differ by what clients still owe and by what they paid in advance. Receivables hold revenue that is not yet cash, and unearned fees hold cash that is not yet revenue.\n\nThe rule: accrual revenue = cash collected + ending receivables - beginning receivables + beginning unearned revenue - ending unearned revenue. Every sign follows from the T-accounts: an increase in receivables adds to revenue, and an increase in unearned revenue subtracts from it.\n\nApplied to Kodiak: $650,000 = cash collected + $60,000 - $48,000 + $25,000 - $18,000, so $650,000 = cash collected + $19,000, and cash collected is $631,000. In words, revenue exceeds collections because clients still owe $12,000 more than they did a year ago, and $7,000 of the year's revenue came from fees collected in Year 1. Salaries payable belong to the expense formula, not this one.\n\nThe chapter sets out both formulas in [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
+      "followups": [
+        "What is the matching formula for expenses?",
+        "Why does a decrease in unearned revenue add to revenue?",
+        "How do prepaid expenses fit into the expense formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01409.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the revenue formula.** Revenue = cash collected + ending A/R - beginning A/R + beginning unearned fees - ending unearned fees.\n2. **Compute the receivables change.** $60,000 - $48,000 = $12,000 increase.\n3. **Compute the unearned fees change.** $25,000 - $18,000 = $7,000 decrease, which adds $7,000 in the formula.\n4. **Plug in.** $650,000 = cash collected + $12,000 + $7,000 = cash collected + $19,000.\n5. **Solve.** Cash collected = $650,000 - $19,000 = $631,000.\n6. **Ignore salaries payable.** It affects expenses, not collections.\n\nThe answer is $631,000. On the exam, write the formula first and solve for the unknown, rather than guessing which way each change goes.",
+      "followups": [
+        "What if receivables had decreased by $12,000?",
+        "How would a $5,000 write-off change cash collected?",
+        "What would revenue be if Kodiak collected $640,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01409.mcq-explain-choices": 1,
+    "MCQ-FAR-01409.mcq-concept": 1,
+    "MCQ-FAR-01409.mcq-steps": 1
+  }
+}

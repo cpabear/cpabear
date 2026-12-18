@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00391",
+  "hash": "a8a26066fd5b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Implementation Examples. They give notional, action-oriented examples of steps an organization might take to achieve each Subcategory's outcome, which is exactly what Bear's IT manager wants for the hardware inventory outcome.\n\n**Community Profiles.** A Community Profile is a shared baseline of outcomes that a sector or other group develops for organizations with similar needs. It tells an organization which outcomes matter, not what steps achieve one of them.\n\n**Implementation Examples.** This is the answer. For the outcome that hardware inventories are maintained, one Implementation Example suggests monitoring networks continuously to detect new hardware and update the inventory automatically. That is a concrete step tied to one particular outcome. The examples are illustrations, not requirements, and not a complete list of what could achieve the outcome.\n\n**Informative References to SP 800-53.** Informative References map Core outcomes to other standards, guidelines, and regulations, such as the SP 800-53 control for system component inventory. The manager already has this mapping. She wants example steps, not related controls.\n\n**Quick-Start Guides.** Quick-Start Guides are brief documents on specific topics, often written for a particular audience, such as small businesses. They are a good place for an organization that does not know where to begin, but they are not examples written for each Subcategory.\n\nBear's Tier 3 practices are there to distract. The Tier describes how rigorous Bear's practices are; it does not change which resource gives example steps.",
+      "followups": [
+        "Are Implementation Examples requirements Bear must follow?",
+        "Why does NIST keep these resources online?",
+        "How do Informative References link the CSF to SP 800-53?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the online resources NIST publishes to support the CSF, and what each one is for.\n\nThe idea: the CSF itself is short and deliberately general. Its Subcategories say what outcome to achieve, not how. Rather than revise the framework every time practice changes, NIST supplements it with online resources it can update on their own.\n\n| Resource | What it provides |\n|---|---|\n| **Informative References** | Mappings from Core outcomes to other standards, guidelines, and regulations, such as SP 800-53 controls |\n| **Implementation Examples** | Notional, action-oriented examples of steps toward each Subcategory's outcome |\n| **Quick-Start Guides** | Brief documents on specific topics, often for a particular audience such as small businesses |\n\nImplementation Examples are illustrations. They are not a complete list of the actions that could achieve an outcome, and not a baseline every organization must follow.\n\nThe chapter's own example is the outcome in Bear's question. For \"inventories of hardware are maintained,\" an Implementation Example suggests monitoring networks continuously to detect new hardware and update the inventory automatically, while an Informative Reference points to the SP 800-53 control for system component inventory. Bear's manager already has the reference and wants concrete steps for this one outcome, so the resource she needs is Implementation Examples. See [Online Resources That Support the CSF](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#online-resources-that-support-the-csf).",
+      "followups": [
+        "Where would a small business start with the CSF?",
+        "What is a Community Profile used for?",
+        "Which CIS Control covers hardware inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00391.mcq-explain-choices": 1,
+    "MCQ-ISC-00391.mcq-concept": 1,
+    "MCQ-ISC-00391.mcq-remember": 1
+  }
+}

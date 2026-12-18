@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01252",
+  "hash": "7fca19a94446",
+  "answers": [
+    {
+      "id": "MCQ-REG-01252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. After the basis limit, a loss must clear the at-risk limit, and the amount at risk counts only what the partner could actually lose: cash contributed, plus her share of income, less losses and distributions, plus debt she is personally liable for. Ordinary nonrecourse debt is not at risk.\n\n**$40,000.** This counts only the cash Dana contributed. Her amount at risk moves each year like basis does: her $10,000 share of 2025 income raised it, and the $8,000 cash distribution lowered it.\n\n**$42,000.** This is the answer: $40,000 + $10,000 - $8,000 = $42,000. Her $60,000 share of the truck loan is nonrecourse and not qualified nonrecourse financing, so it adds nothing to her amount at risk.\n\n**$50,000.** This adds Dana's share of 2025 income but skips the $8,000 distribution. A distribution reduces the amount at risk, just as it reduces basis.\n\n**$70,000.** This allows the whole loss, which happens if the truck loan is treated as at risk. Dana's basis is $102,000, so the basis limit alone would allow all $70,000. But qualified nonrecourse financing must be borrowed for the activity of holding real property and secured by that real property. A bank loan secured by delivery trucks is ordinary nonrecourse debt, even though it comes from a commercial lender.\n\nThe $28,000 of the loss that the at-risk rules block is suspended and carries forward until Dana's amount at risk grows. Her wages play no part in this limit.",
+      "followups": [
+        "What if the loan were a bank mortgage on a building?",
+        "When can Dana deduct the suspended $28,000?",
+        "Why is the truck loan still included in Dana's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the at-risk limit and the narrow exception for qualified nonrecourse financing.\n\nThe idea: a share of nonrecourse debt raises a limited partner's basis, but she could never be made to repay it. The at-risk rules (§465) stop her from deducting losses funded by money she cannot lose. So a loss clears the basis limit first and then the at-risk limit.\n\nThe rule: the amount at risk is cash and the adjusted basis of property contributed, plus the partner's share of income, less losses and distributions, plus any debt for which she is personally liable. Ordinary nonrecourse debt is not at risk. The exception is qualified nonrecourse financing: nonrecourse debt borrowed for the activity of holding real property, from a commercial lender or a government, secured by that real property, and not convertible into equity.\n\nApplied to Dana: her basis is $40,000 + $60,000 + $10,000 - $8,000 = $102,000, enough for the $70,000 loss. Her amount at risk leaves out the truck loan, because trucks are not real property, so it is $40,000 + $10,000 - $8,000 = $42,000. That much of the loss is allowed under the at-risk rules, and the passive activity rules apply next. The other $28,000 is suspended.\n\nSee [Amount at risk](/reg/taxation-of-entities/limited-partnership#amount-at-risk) in the chapter.",
+      "followups": [
+        "Why does seller financing never count as at risk?",
+        "What limit applies after the at-risk rules?",
+        "Would a personal guarantee of the loan change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01252.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check basis first.** $40,000 cash + $60,000 share of the loan + $10,000 income - $8,000 distribution = $102,000. That covers the $70,000 loss, so basis does not limit it.\n2. **Start the amount at risk with cash.** $40,000.\n3. **Add income, subtract distributions.** $40,000 + $10,000 - $8,000 = $42,000.\n4. **Test the debt.** The loan is nonrecourse and secured by trucks, not real property, so it is not qualified nonrecourse financing and adds nothing.\n5. **Apply the limit.** The loss allowed is the smaller of the $70,000 loss and the $42,000 at risk: $42,000.\n6. **Carry the rest.** $70,000 - $42,000 = $28,000 is suspended under the at-risk rules.\n\nThe answer is $42,000. On the exam, run the limits in order, basis, then at risk, then passive, and stop to ask of each loan whether it is qualified nonrecourse financing.",
+      "followups": [
+        "How would the passive activity rules treat the $42,000?",
+        "How would a bank mortgage on real estate change step 4?",
+        "Does the $28,000 suspended loss expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01252.mcq-explain-choices": 1,
+    "MCQ-REG-01252.mcq-concept": 1,
+    "MCQ-REG-01252.mcq-steps": 1
+  }
+}

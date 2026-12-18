@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01125",
+  "hash": "7b45ffbecac5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000 of net earnings from self-employment and $60,000 of qualified business income. Only the part of a minimum that the percentage share does not cover is a guaranteed payment, and the label decides how each part is taxed.\n\n**$30,000; $60,000.** This gets the split right but applies the limited partner rule to self-employment income. A limited partner's self-employment income is limited to guaranteed payments for services. Morgan is a general partner, so her distributive share is self-employment income as well.\n\n**$90,000; $0.** This treats the whole $90,000 minimum as a guaranteed payment. Morgan's 20% share, 20% × $300,000 = $60,000, is her distributive share, and only the $30,000 shortfall is guaranteed. The distributive share is qualified business income.\n\n**$90,000; $60,000.** This is the answer. Self-employment income for a general partner is the $30,000 guaranteed payment plus the $60,000 distributive share. Qualified business income excludes guaranteed payments, so it is the $60,000 distributive share.\n\n**$90,000; $90,000.** This treats the whole minimum as distributive share. The 20% share falls $30,000 short, and that shortfall is a guaranteed payment, which is not qualified business income.\n\n| Part of Morgan's $90,000 | Amount | Self-employment income? | QBI? |\n|---|---|---|---|\n| Distributive share (20% × $300,000) | $60,000 | Yes, as a general partner | Yes |\n| Guaranteed payment (the shortfall) | $30,000 | Yes, for services | No |\n\nThe $50,000 cash distribution only reduces her outside basis.",
+      "followups": [
+        "What if Kodiak earned $500,000 instead?",
+        "What if Morgan were a limited partner?",
+        "How much ordinary income do the other partners report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a minimum guaranteed amount is split between a guaranteed payment and a distributive share, and why the split matters.\n\nThe idea: a working partner often gets a percentage of income with a floor. In a good year, the percentage covers the floor and everything is distributive share. In a lean year, the partnership tops the partner up, and only the top-up is guaranteed.\n\nThe rule: first compute the partner's share as if there were no guaranteed payment. If it meets the minimum, all of it is distributive share. If it falls short, the shortfall is a guaranteed payment, which the partnership deducts before dividing the rest, and the partner's distributive share stays at the amount first computed (Reg. §1.707-1(c)). Guaranteed payments are not qualified business income, while the distributive share generally is. For a general partner, both are self-employment income.\n\nApplied here: 20% × $300,000 = $60,000, which is $30,000 short of the $90,000 minimum. So Morgan has a $30,000 guaranteed payment and a $60,000 distributive share. As a general partner, her net earnings from self-employment are $90,000, and her qualified business income is $60,000.\n\nSee [Minimum Guaranteed Amounts](/tcp/entity-tax-planning/tax-planning-for-partnerships#minimum-guaranteed-amounts).",
+      "followups": [
+        "How does Kodiak divide its remaining $270,000 of income?",
+        "Would a limited partner's answer differ?",
+        "Does the guaranteed payment increase Morgan's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the percentage share before guaranteed payments.** 20% × $300,000 = $60,000.\n2. **Compare with the minimum.** $90,000 - $60,000 = $30,000 shortfall, which is a guaranteed payment.\n3. **Distributive share.** Stays at $60,000.\n4. **Self-employment income.** Morgan is a general partner, so both count: $30,000 + $60,000 = $90,000.\n5. **Qualified business income.** Guaranteed payments are excluded: $60,000.\n6. **Ignore the distribution.** The $50,000 of cash reduces outside basis only.\n\nThe answer is $90,000; $60,000. On the exam, label each dollar of a minimum first, then apply the self-employment and QBI rules to each label.",
+      "followups": [
+        "What if the minimum were $50,000?",
+        "How does a limited partner's self-employment income differ?",
+        "What is Morgan's total ordinary income from Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01125.mcq-explain-choices": 1,
+    "MCQ-TCP-01125.mcq-concept": 1,
+    "MCQ-TCP-01125.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00850",
+  "hash": "b1bdcc9c91e9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to accept it from signers with the needed responsibility and knowledge. \"To the best of our knowledge and belief\" is common, acceptable wording, and Panda's CEO and CFO are the people the standard expects to sign.\n\n**Accept it from signers with the needed responsibility and knowledge.** This is the answer. Written representations come from members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned, normally the CEO and CFO. The auditor may accept the qualifying phrase when it is satisfied that the signers have that responsibility and knowledge, as Panda's do.\n\n**Treat the wording as a refusal.** A refusal means a requested representation is missing. Every representation the auditor requested is in Panda's letter. The phrase qualifies how the representations are made; it does not leave any of them out.\n\n**Obtain separate letters from the three division controllers.** The CFO's questions to the controllers are how management informs itself before signing, and the letter may say that management made such inquiries. The controllers support the CEO's and CFO's representations; they do not replace them, and nothing in the wording calls for letters from them.\n\n**Qualify the opinion, because the representations are not unconditional.** Representations made to the best of management's knowledge and belief are acceptable, so there is no scope limitation and nothing to qualify.\n\nThe detail about the controllers is there to make the letter sound weaker than it is. Inquiry of others is the normal way the CEO and CFO of a large organization put themselves in a position to sign.",
+      "followups": [
+        "Can the auditor ask the board for representations too?",
+        "What would make the qualifying phrase unacceptable?",
+        "Must the letter say which people management consulted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who provides written representations and how far management may hedge them.\n\nThe CEO and CFO of a large company cannot know every detail firsthand. The standard accepts that in two ways. First, to make informed representations, management may ask others, such as division controllers, the general counsel, or the people who prepared particular accounts, and the auditor may ask management to state in the letter that it made the inquiries it considered appropriate. Second, management often says its representations are made \"to the best of our knowledge and belief,\" and the auditor may accept that wording if satisfied that the representations come from people with appropriate responsibilities for the financial statements and knowledge of the matters concerned.\n\nTwo limits keep the hedge from going too far:\n\n- The qualifier does not let management leave out any required representation.\n- The CEO and CFO still sign the letter themselves. The people they consult support management's representations but do not replace them.\n\nPanda's letter fits within those limits. It contains every requested representation, the CEO and CFO signed it, and the CFO's questions to the division controllers are exactly the kind of inquiry the opening paragraph describes. So the auditor accepts the wording from signers with the needed responsibility and knowledge, with no refusal, no extra letters, and no effect on the opinion. See [Qualifying Language in the Letter](/aud/completing-the-audit-and-reporting/written-representations#qualifying-language-in-the-letter).",
+      "followups": [
+        "Why are the CEO and CFO the normal signers?",
+        "Is the lawyer's letter part of the representation letter?",
+        "What if the CFO refused to sign the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00850.mcq-explain-choices": 1,
+    "MCQ-AUD-00850.mcq-concept": 1,
+    "MCQ-AUD-00850.mcq-remember": 1
+  }
+}

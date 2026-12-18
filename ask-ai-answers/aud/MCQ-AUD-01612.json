@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01612",
+  "hash": "08479f8b3d2e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,360,000. Fixed production overhead is allocated on the basis of normal capacity, but when production is abnormally high, the rate per unit falls so that inventory is not carried above actual cost.\n\n**$1,000,000.** This is 40,000 × $25, direct costs only. It treats fixed production overhead as a period expense, but GAAP assigns it to the units produced, so each unit in ending inventory carries a share.\n\n**$1,360,000.** This is the answer. At 200,000 units, the normal-capacity rate of $12 would assign more overhead than Panda incurred, so the rate falls to $1,800,000 ÷ 200,000 = $9. Each unit costs $25 + $9 = $34, and 40,000 × $34 = $1,360,000.\n\n**$1,450,000.** This divides the overhead by the 160,000 units sold: $1,800,000 ÷ 160,000 = $11.25, so each unit costs $36.25. Overhead attaches to the units produced, not the units sold, and 200,000 were produced.\n\n**$1,480,000.** This uses the normal-capacity rate: $1,800,000 ÷ 150,000 = $12, so each unit costs $37. Applied to 200,000 units, that rate assigns $2,400,000 of overhead when only $1,800,000 was incurred, carrying inventory above actual cost.\n\nThe normal-capacity rate works as a ceiling: it keeps the rate from rising in a slow year, and abnormally high production lowers it in a busy one. The $60 selling price only confirms that net realizable value is well above the $34 unit cost, so no write-down is needed.",
+      "followups": [
+        "What if production had been abnormally low instead?",
+        "Where does unallocated fixed overhead go?",
+        "How does the auditor test overhead allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fixed production overhead is assigned to inventory when production is abnormally high.\n\nThe idea: fixed overhead, such as plant depreciation and supervisors' salaries, is the same whether the plant makes many units or few. Inventory should carry its fair share of that cost, but never more than the cost actually incurred.\n\nThe rule: GAAP allocates fixed overhead on the basis of normal capacity, the production expected over a number of periods under normal circumstances. When production is abnormally low, the rate does not rise, and the unallocated overhead is expensed as incurred. When production is abnormally high, the rate per unit falls, so inventory is not carried above actual cost. The auditor compares the year's production with normal capacity and recalculates the rate.\n\nApplied to Panda: the normal-capacity rate is $1,800,000 ÷ 150,000 = $12. Production of 200,000 units is abnormally high, and at $12 Panda would assign $2,400,000, more than the $1,800,000 incurred. So the rate drops to $1,800,000 ÷ 200,000 = $9, a unit costs $25 + $9 = $34, and the 40,000 units in ending inventory are $1,360,000.\n\nSee [Fixed Overhead and Abnormal Capacity](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#fixed-overhead-and-abnormal-capacity).",
+      "followups": [
+        "Why does a slow year risk overstating inventory?",
+        "What counts as normal capacity?",
+        "How would a strike affect the overhead rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the normal-capacity rate.** $1,800,000 ÷ 150,000 = $12 a unit.\n2. **Check it against actual production.** At $12, 200,000 units would absorb 200,000 × $12 = $2,400,000, more than the $1,800,000 incurred. Production was abnormally high, so the rate falls.\n3. **Compute the actual rate.** $1,800,000 ÷ 200,000 = $9 a unit.\n4. **Build the unit cost.** $25 direct costs + $9 fixed overhead = $34.\n5. **Price ending inventory.** 40,000 × $34 = $1,360,000.\n6. **Check net realizable value.** The $60 selling price is far above $34, so no write-down.\n\nEnding inventory is $1,360,000. On the exam, compare production with normal capacity first: low production keeps the normal rate, and high production lowers it.",
+      "followups": [
+        "What if Panda produced exactly 150,000 units?",
+        "How much fixed overhead goes to cost of sales?",
+        "What if Panda had used the $12 rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01612.mcq-explain-choices": 1,
+    "MCQ-AUD-01612.mcq-concept": 1,
+    "MCQ-AUD-01612.mcq-steps": 1
+  }
+}

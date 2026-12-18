@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00630",
+  "hash": "5ed962a3cad4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00630.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate them as a possible control deficiency. When a control fails, the auditor reassesses control risk at a higher level, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency. Grizzly's auditor has done the first two; the deviations still have to be evaluated.\n\n**Propose an adjusting entry for each one.** A deviation means the review was not performed, not necessarily that an amount is wrong. An invoice paid without review may be entirely correct. Dollar misstatements are found and measured by substantive procedures.\n\n**Replace each one.** Replacement is only for items that were never subject to the control, such as voided documents. These invoices were subject to the review, and it was not performed, so they are deviations and cannot be discarded.\n\n**Disregard them.** The expanded substantive work responds to the higher risk, but it does not make the control failures go away. They are still evidence about how Grizzly's internal control works and have to be evaluated.\n\n**Evaluate them as a possible control deficiency.** This is the answer. An upper deviation rate of 9.1% against a 5% tolerable rate shows the review is not operating effectively. Depending on its severity, the deficiency may need to be communicated to management and those charged with governance.",
+      "followups": [
+        "When must a deficiency be communicated to governance?",
+        "Could another control take the place of the failed review?",
+        "Why isn't a deviation a dollar misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00630.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does when a test of controls fails. If the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned, and the chapter lists four responses:\n\n1. **Reassess control risk** for the related assertions at a higher level.\n2. **Expand substantive procedures** to make up for the lost reliance.\n3. **Look for other controls** that address the same risk and could be tested instead.\n4. **Evaluate the deviations as a control deficiency**, which may need to be communicated to management and those charged with governance.\n\nThe first three deal with the audit plan: how to get enough evidence without the control. The fourth deals with the control itself: the failure is a finding about Grizzly's internal control, whatever the substantive work turns up.\n\nKeep two kinds of evidence apart. A deviation means the control was not performed; it is not a dollar misstatement. Whether the unreviewed invoices were actually wrong is a question for the substantive procedures.\n\nFor Grizzly, the upper deviation rate of 9.1% is well above the 5% tolerable rate. The auditor has already raised control risk and expanded its substantive procedures for accounts payable. What remains for the deviations is to evaluate them as a possible control deficiency. See [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
+      "followups": [
+        "Can the auditor test more invoices to rescue the control?",
+        "What substantive procedures respond to a failed control?",
+        "What if the upper rate had been 4.9%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00630.mcq-explain-choices": 1,
+    "MCQ-AUD-00630.mcq-concept": 1,
+    "MCQ-AUD-00630.mcq-remember": 1
+  }
+}

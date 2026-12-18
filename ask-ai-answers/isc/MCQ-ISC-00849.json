@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00849",
+  "hash": "a7e2d22e6628",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A second power supply in each server.\" The outage came from a component inside the server, so only redundancy at that level would have kept the server running.\n\n**A UPS whose batteries last two hours.** A UPS takes over the instant utility power fails and normally lasts minutes, long enough for a generator to start. Here utility power never went off, and power kept reaching the server. The failed part was the server's own power supply, so a bigger battery upstream would not have helped. The mistake is treating every power problem as a utility outage.\n\n**A second utility feed into the building.** Two utility feeds are a redundant power path, but at the building level: they protect against losing one utility line. Grizzly's building had power throughout, and the single point of failure was inside the ERP server. This is the right idea, redundancy, at the wrong level.\n\n**A second generator with a larger fuel tank.** A generator carries the load for hours or days after a utility outage. Since there was no outage, the existing generator never started, and a second one would not have either.\n\n**A second power supply in each server.** Two power supplies in each server, on separate circuits, mean that one can fail while the other carries the load. This is the redundant power path that keeps one failed component from stopping the equipment, and it is the only choice that addresses what actually failed.\n\nThe monthly load tests of the UPS and the generator are sound practice. They simply protect against a different failure.",
+      "followups": [
+        "Why does a UPS need a generator during long outages?",
+        "What protects a server room from fire without water damage?",
+        "How long can a UPS usually carry the load?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Power failures are among the most common causes of outages, so data centers layer several protections, each aimed at a different failure. The question tests whether you can match the protection to the failure that actually happened.\n\nThe chapter's three core protections:\n\n- **Uninterruptible power supply (UPS):** batteries that take over the instant utility power fails and last minutes.\n- **Backup generator:** starts within seconds to a minute and carries the load for hours or days, as long as its fuel lasts.\n- **Redundant power paths:** two utility feeds, or two power supplies in each server on separate circuits, so that one failed component does not stop the equipment.\n\nThe UPS and the generator work as a pair against a utility outage: the UPS bridges the gap while the generator starts. Redundant power paths answer a different problem, the failure of a single component in the path.\n\nApplied to Grizzly: utility power never went off, so the UPS and the generator had nothing to do. The failure was the single power supply inside the ERP server, a single point of failure. A second utility feed adds redundancy at the building, upstream of the problem. Only a second power supply in each server, on a separate circuit, would have let the server keep running when one supply failed.\n\nThe chapter's section on [Protecting the Primary Site](/isc/information-systems/availability#protecting-the-primary-site) also covers protections against heat, fire, and water.",
+      "followups": [
+        "What happens if the generator's fuel has gone stale?",
+        "What protects servers against overheating?",
+        "Do these protections appear in the SOC 2 availability criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00849.mcq-explain-choices": 1,
+    "MCQ-ISC-00849.mcq-concept": 1
+  }
+}

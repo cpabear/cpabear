@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00773",
+  "hash": "ec34f4f4c4d3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00773.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Split between land and building, the building's gain is $230,000, and the part that reflects its $180,000 of depreciation is unrecaptured §1250 gain.\n\n**$180,000.** This is the answer. The building's adjusted basis is $600,000 - $180,000 = $420,000, so its gain is $650,000 - $420,000 = $230,000. Straight-line depreciation means no §1250 recapture, so the whole gain is §1231 gain, and unrecaptured §1250 gain is the lesser of the gain ($230,000) or the depreciation ($180,000). With no other §1231 items and none in the prior five years, nothing reduces it.\n\n**$230,000.** This treats the building's whole gain as unrecaptured §1250 gain. It is limited to the $180,000 of depreciation; the other $50,000, the building's gain above its cost, is taxed at 0%, 15%, or 20%.\n\n**$280,000.** This adds the land's gain to the depreciation: $250,000 - $150,000 = $100,000, plus $180,000. Land is not depreciable, so none of its gain reflects depreciation, and it is taxed at 0%, 15%, or 20%.\n\n**$330,000.** This treats the draft's whole gain as unrecaptured §1250 gain. Only the part of the building's gain that reflects depreciation is taxed at up to 25%.\n\nThe draft's real mistake is the single line coded as land: it hid the building, its depreciation, and the 25% layer. The 12-year holding period only confirms that the gain is long-term.",
+      "followups": [
+        "Where does the building go on the corrected Form 4797?",
+        "What if Morgan had a $50,000 nonrecaptured §1231 loss?",
+        "Would a corporation selling this building have a §291 amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00773.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two things a reviewer checks on a sale of real property: whether the price and basis are split between land and building, and how much of the building's gain is taxed at up to 25%.\n\nIn plain English, land and a building are different assets for tax purposes. A building is depreciated, so part of its gain is the depreciation coming back. Land is never depreciated, so none of its gain is. When the draft puts both on one line coded as land, it loses the depreciation and the 25% layer with it.\n\nThe rules:\n\n1. Split the price and the basis between land and building, using the contract's allocation.\n2. A building depreciated straight-line has no §1250 recapture, so its whole gain is §1231 gain, reported in Form 4797, Part III.\n3. **Unrecaptured §1250 gain** is the lesser of the building's gain or its depreciation, limited to the net §1231 gain and reduced first by any lookback. It is taxed at up to 25%.\n\n| Morgan's sale | Land | Building |\n|---|---:|---:|\n| Price | $250,000 | $650,000 |\n| Adjusted basis | 150,000 | 420,000 |\n| Gain | $100,000 | $230,000 |\n| Taxed at up to 25% | $0 | $180,000 |\n| Taxed at 0%, 15%, or 20% | $100,000 | $50,000 |\n\nWith no lookback, the whole $330,000 is a net §1231 gain and long-term capital gain: $180,000 taxed at up to 25%, entered on Schedule D, line 19, and $150,000 at the lower rates. So the answer is $180,000. The basis line of the [Review Checklist](/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist) catches this error: buildings and land are split.",
+      "followups": [
+        "Why does a depreciated building in Part I raise a message?",
+        "How would a lookback change the 25% gain?",
+        "Is the land's gain ever subject to recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00773.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Split the sale.** Use the contract: $250,000 to the land and $650,000 to the building.\n2. **Compute the land's gain.** $250,000 - $150,000 = $100,000. Land has no depreciation, so none of it is in the 25% layer.\n3. **Compute the building's adjusted basis.** $600,000 - $180,000 = $420,000.\n4. **Compute the building's gain.** $650,000 - $420,000 = $230,000.\n5. **Check for §1250 recapture.** Straight-line depreciation, so none; the whole $230,000 is §1231 gain.\n6. **Net §1231 items and check the lookback.** $100,000 + $230,000 = $330,000 net §1231 gain. No §1231 transactions in the prior five years means no lookback, so all of it is long-term capital gain.\n7. **Take the lesser of the building's gain or its depreciation.** Lesser of $230,000 or $180,000 = $180,000.\n\nAnswer: $180,000, taxed at up to 25%. The other $150,000 ($100,000 on the land and $50,000 on the building) is taxed at 0%, 15%, or 20%.\n\nOn the exam, a single line for a building and its land is a signal to split it before anything else. The 25% layer comes only from the building.",
+      "followups": [
+        "What if the building had sold for $580,000?",
+        "Does the corrected return change Morgan's total gain?",
+        "What rate applies to the land's $100,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00773.mcq-explain-choices": 2,
+    "MCQ-TCP-00773.mcq-concept": 2,
+    "MCQ-TCP-00773.mcq-steps": 2
+  }
+}

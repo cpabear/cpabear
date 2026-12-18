@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01050",
+  "hash": "f6c6d4eed26c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,400,000. Of the two deferred inflows, only the $400,000 of unavailable revenue is a reconciling item. The $650,000 of taxes collected in advance for next year is a deferred inflow on both bases.\n\n**$16,400,000.** This is the answer: $5,000,000 + $20,000,000 capital assets, net - $9,000,000 bonds + $400,000 unavailable revenue = $16,400,000. The government-wide statements have no availability test, so current-year taxes that will not be collected within 60 days are revenue already earned.\n\n**$16,650,000.** This adds the $650,000 of advance collections instead of the $400,000: $5,000,000 + $20,000,000 - $9,000,000 + $650,000. It has the two deferred inflows reversed. The taxes levied for next year are deferred on both bases, while the uncollected current-year taxes are revenue government-wide.\n\n**$17,050,000.** This adds both deferred inflows: $16,400,000 + $650,000. GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for the year beginning July 1, Year 2, have not met their time requirement. They stay a deferred inflow in the statement of net position, just as in the fund, so they need no reconciling line.\n\n**$28,400,000.** This adds the capital assets at their $32,000,000 cost: $16,400,000 + $12,000,000. Net position includes them net of accumulated depreciation, $32,000,000 - $12,000,000 = $20,000,000.",
+      "followups": [
+        "When will the $650,000 be recognized as revenue?",
+        "What if the $400,000 were collected within 60 days?",
+        "Are unavailable grant receivables treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which deferred inflows belong in the reconciliation of fund balance to net position.\n\nThe test is simple: an item needs a reconciling line only when the two views report it differently.\n\n**Unavailable revenue** differs. A governmental fund recognizes revenue only when it is measurable and available, so current-year taxes that will not be collected soon enough after year-end are offset by a deferred inflow. The accrual basis has no availability test, so the statement of activities has already reported them as revenue, and the reconciliation adds them.\n\n**A time requirement** does not differ. GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for next year and collected in advance are a deferred inflow in the fund and in the statement of net position alike.\n\n| Deferred inflow in the general fund | Government-wide | Reconciliation |\n|---|---|---|\n| Current-year taxes not collected within 60 days, $400,000 | Revenue already earned | Add |\n| Next year's taxes collected in advance, $650,000 | Deferred inflow | None |\n\nWith capital assets, net, of $32,000,000 - $12,000,000 = $20,000,000 and the bonds, net position is $5,000,000 + $20,000,000 - $9,000,000 + $400,000 = $16,400,000. See [Deferred Inflows That Are Not Reconciling Items](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#deferred-inflows-that-are-not-reconciling-items).",
+      "followups": [
+        "Why do next year's taxes stay deferred government-wide?",
+        "What worksheet entry recognizes the unavailable revenue?",
+        "Do deferred inflows related to pensions get reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $5,000,000.\n2. **Add capital assets, net.** $32,000,000 - $12,000,000 = $20,000,000. Running total: $25,000,000.\n3. **Subtract the bonds.** $25,000,000 - $9,000,000 = $16,000,000.\n4. **Test each deferred inflow.** The $400,000 is for the year just ended and is deferred only because it is not available, so it is revenue government-wide: add it. The $650,000 is for the next fiscal year and is deferred on both bases: leave it out.\n5. **Add the unavailable revenue.** $16,000,000 + $400,000 = $16,400,000.\n\nThe answer is $16,400,000.\n\nOn the exam, ask why each deferred inflow exists. \"Not available\" means add it; \"levied for a later period\" means leave it where it is.",
+      "followups": [
+        "What if both deferred inflows were for the current year?",
+        "How would the $650,000 appear in the statement of net position?",
+        "What changes when the $400,000 is finally collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01050.mcq-explain-choices": 1,
+    "MCQ-BAR-01050.mcq-concept": 1,
+    "MCQ-BAR-01050.mcq-steps": 1
+  }
+}

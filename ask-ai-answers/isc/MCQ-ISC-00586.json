@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00586",
+  "hash": "d456e9f731f9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 8. The breach was discovered on March 9, when the IT analyst, a workforce member other than the receptionist, knew of it, and HIPAA allows at most 60 days from discovery.\n\n**April 8.** This counts 30 days from March 9: 22 days remain in March, and 8 more reach April 8. Thirty days is the deadline under rules such as the FTC Safeguards Rule. HIPAA allows up to 60 days from discovery.\n\n**May 1.** This counts 60 days from March 2, the day the receptionist looked up the records. But the person who committed the breach does not count when deciding who knew of it. Her own knowledge on March 2 does not start the clock.\n\n**May 8.** This is the answer. A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The IT analyst knew on March 9. Counting 60 days: 22 days remain in March, 30 pass in April, and 8 more reach May 8.\n\n**May 29.** This counts 60 days from March 30, when the privacy officer learned of the breach. The entity is treated as knowing what any workforce member knows, so the clock started on March 9, when the analyst noticed the lookups. The 21 days the report took to climb from the analyst to the manager to the privacy officer do not extend the deadline.\n\nMay 8 is an outer limit, not a target. Polar should notify the 40 patients without unreasonable delay.",
+      "followups": [
+        "What if no one had reviewed the access log for months?",
+        "Can law enforcement ask Polar to delay the notices?",
+        "Must Polar report this breach to HHS right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when HIPAA's 60-day clock starts.\n\nHIPAA requires notice to affected individuals without unreasonable delay and within 60 days of the day the breach is **discovered**, and it defines that day broadly:\n\n- A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it.\n- The entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach.\n\nThe idea is that an organization cannot slow the clock by being slow internally. Once anyone on staff, apart from the wrongdoer, knows, the entity knows. And a breach that went unnoticed only because no one reviewed the logs may be treated as discovered when a reasonable review would have found it.\n\n| Date | What happened | Starts the clock? |\n|---|---|---|\n| March 2 | The receptionist looks up 40 neighbors' records | No: she committed the breach |\n| March 9 | The IT analyst notices the lookups | Yes: a workforce member other than the wrongdoer knows |\n| March 30 | The privacy officer is told | No: the clock is already running |\n\nFrom March 9, 60 days runs to May 8. That is the latest date. The 60 days are an outer limit, not a grace period, so if Polar has what it needs earlier it should notify earlier. See [When the HIPAA Clock Starts](/isc/confidentiality-privacy-and-incident-response/incident-response#when-the-hipaa-clock-starts).",
+      "followups": [
+        "Why doesn't the receptionist's own knowledge count?",
+        "How does the GDPR's awareness test compare?",
+        "When does Polar report this breach to HHS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00586.mcq-explain-choices": 1,
+    "MCQ-ISC-00586.mcq-concept": 1,
+    "MCQ-ISC-00586.mcq-remember": 1
+  }
+}

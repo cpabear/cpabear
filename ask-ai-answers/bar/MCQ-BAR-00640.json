@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00640",
+  "hash": "e35d9342277e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Consolidate Cub as its primary beneficiary.\" Cub is a VIE, so the VIE model decides who consolidates it, and Polar is the one party with both the power and the economic exposure.\n\n**Consolidate Cub as its primary beneficiary.** This is the answer. Under the management agreement, Polar decides which equipment Cub buys and to whom it leases it, the activities that most significantly affect a leasing company's performance. Its 25% of the equity and a subordinated loan equal to 40% of Cub's total assets expose it to losses that could be significant. With both, Polar consolidates 100% of Cub and presents the other investor's 75% as a noncontrolling interest.\n\n**Apply the equity method to its 25% interest.** This applies the voting interest model's percentage guide, under which 25% would usually mean significant influence. For a VIE, ownership percentages do not decide who consolidates; power and exposure do.\n\n**Disclose its involvement with Cub but not consolidate.** This is the treatment for a party that holds a variable interest but is not the primary beneficiary. Polar has both power and exposure, so it is the primary beneficiary and consolidates.\n\n**Consolidate 25% of Cub's assets and liabilities.** Consolidation is never proportionate. The primary beneficiary brings in all of Cub's assets and liabilities, and the other investor's 75% appears as a noncontrolling interest in equity.\n\nThe other investor's 75% is the largest stake, but it comes with no say over Cub's purchasing or leasing, so it gives that investor no power.",
+      "followups": [
+        "Why doesn't the 75% investor consolidate Cub?",
+        "How does Polar present Cub's assets on its balance sheet?",
+        "Is the subordinated loan a variable interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the VIE model picks the party that consolidates, whatever the ownership percentages.\n\nThe idea: some entities are built with thin equity and run by someone other than their owners. For them, counting votes would point to the wrong party. The VIE model instead looks for the party that both runs the entity and stands to lose, or gain, significantly from how it is run.\n\nThe analysis takes two steps:\n\n1. **Is the entity a VIE?** Cub's equity at risk is only 4% of its total assets, too little to finance its activities without additional subordinated financial support. So Cub is a VIE, and the voting interest model does not apply.\n2. **Who is the primary beneficiary?** The one party with both power and economics:\n\n| Test | Polar | Other investor |\n|---|---|---|\n| Power to direct the activities that most significantly affect performance | Yes: decides what equipment Cub buys and to whom it leases it | No: no say over those decisions |\n| Exposure to losses or benefits that could be significant | Yes: 25% of the equity plus a subordinated loan equal to 40% of total assets | Yes: 75% of the equity |\n\nOnly Polar has both. It consolidates all of Cub, not 25% of it, and reports the other investor's 75% as a noncontrolling interest, even though Polar owns only a quarter of the equity. This is the pattern of the chapter's Kodiak Receivables example: thin equity plus one party that supplies the support and the management. See [Example: Bear Co. and Kodiak Receivables](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#example-bear-co-and-kodiak-receivables).",
+      "followups": [
+        "What if the 75% investor made the leasing decisions?",
+        "How is Cub's noncontrolling interest presented?",
+        "How often is Cub's primary beneficiary reassessed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00640.mcq-explain-choices": 1,
+    "MCQ-BAR-00640.mcq-concept": 1,
+    "MCQ-BAR-00640.mcq-remember": 1
+  }
+}

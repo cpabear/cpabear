@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01051",
+  "hash": "7d8bc474ede3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Panda has a legally enforceable right to settle net and plans to do so.\" Amounts owed to and by the same party may be netted only when a right of setoff exists, and under ASC 210-20 that takes all four conditions: determinable amounts owed each way, the right to set off, the intent to set off, and a right enforceable at law.\n\n**Enforceable right and plans to settle net.** This is the answer. The amounts are fixed and owed each way, Panda has the right to set off, it intends to use it, and the right is enforceable at law. Panda may report one $40,000 receivable ($70,000 - $30,000).\n\n**Plans to settle net, same due date.** This treats intent plus matching due dates as enough. Timing is not one of the conditions. Without a right to set off, Panda reports a $70,000 receivable and a $30,000 payable.\n\n**Enforceable right, but plans to settle separately.** This drops the intent condition. Having a right is not enough if Panda will collect and pay the two balances separately, so they stay gross.\n\n**Informal understanding not enforceable at law.** This drops the enforceability condition. Panda intends to net, but an understanding a court would not enforce is not a right of setoff.\n\n| Situation | Intent to net | Enforceable right | Report net? |\n|---|---|---|---|\n| Enforceable right, plans to net | Yes | Yes | Yes |\n| Same due date | Yes | No | No |\n| Enforceable right, settles separately | No | Yes | No |\n| Informal understanding | Yes | No | No |",
+      "followups": [
+        "Can a receivable from Polar offset a payable to Grizzly?",
+        "How does this test apply to bank overdrafts?",
+        "Is netting required once all four conditions are met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a company may net amounts it owes and is owed.\n\n**The idea.** Netting hides information. A $40,000 net receivable tells a reader less than a $70,000 receivable and a $30,000 payable, so the balance sheet reports assets and liabilities gross unless the two really will cancel each other out.\n\n**The rule.** A receivable from one party is never subtracted from a payable to another, and even amounts owed to and by the same party stay gross unless a right of setoff exists. Under ASC 210-20, a right of setoff exists only when all four of these conditions are met:\n\n1. Each of the two parties owes the other determinable amounts.\n2. The reporting entity has the right to set off the amount it owes against the amount owed to it.\n3. The reporting entity intends to set off.\n4. The right of setoff is enforceable at law.\n\n**Applied here.** Polar owes Panda $70,000 and Panda owes Polar $30,000, both fixed, so the first condition is met in every situation. Only the situation with a legally enforceable right that Panda plans to use meets the other three, so only there may Panda report a single $40,000 receivable. In the others, Panda reports a $70,000 receivable and a $30,000 payable.\n\nSee [Offsetting Assets and Liabilities](/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities).",
+      "followups": [
+        "Why may overdrafts at the same bank be netted?",
+        "What if Panda's payable were to Polar's parent instead?",
+        "What if the amount Panda owes were still in dispute?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01051.mcq-explain-choices": 1,
+    "MCQ-FAR-01051.mcq-concept": 1,
+    "MCQ-FAR-01051.mcq-remember": 1
+  }
+}

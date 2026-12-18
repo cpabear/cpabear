@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01366",
+  "hash": "dbdcf5f0c0a9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Management and general covers the costs of running the organization as a whole: the executive office, accounting, human resources, and similar overhead.\n\n**$40,000.** This moves the executive director's $90,000 salary to program services, perhaps because she oversees the programs. The executive office is a management and general cost. Only $25,000 + $15,000 = $40,000 is left.\n\n**$130,000.** This is the answer: the executive director ($90,000), bookkeeping and payroll services ($25,000), and insurance on the administrative office ($15,000). None of these carries out the mission or raises money; they support the organization as a whole.\n\n**$138,000.** This adds the $8,000 of adoption flyers, treating promotion as overhead. Finding homes for animals is Bear Haven's mission, and the flyers ask for no donations, so their cost is a program service.\n\n**$142,000.** This adds the $12,000 for maintaining donor lists and mailing requests for gifts. Soliciting contributions is fundraising, the other supporting service, not management and general.\n\n| Expense | Function |\n|---|---|\n| Veterinary and kennel staff, $300,000 | Program services |\n| Adoption flyers, $8,000 | Program services |\n| Executive director, $90,000 | Management and general |\n| Bookkeeping and payroll, $25,000 | Management and general |\n| Office insurance, $15,000 | Management and general |\n| Donor lists and gift requests, $12,000 | Fundraising |",
+      "followups": [
+        "What is Bear Haven's total program services expense?",
+        "Is grant writing fundraising or management and general?",
+        "How is a mailing that teaches and asks for money classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the functional classification of NFP expenses.\n\n**The idea.** Donors want to know how much of each dollar goes to the mission. So NFPs sort expenses by what they were for: the mission itself, running the organization, or raising money.\n\n**The rule.** Expenses are reported by function:\n\n- **Program services:** direct mission activities, such as animal care, education, patient care, and research.\n- **Management and general:** accounting, human resources, the executive office, and other costs of running the organization.\n- **Fundraising:** donor solicitation, special events, grant writing.\n\nSalaries, insurance, and similar costs are natural classes; by function, each goes to the activity it serves.\n\n**Applied here.** The veterinary and kennel staff and the adoption flyers carry out Bear Haven's mission, so they are program services ($308,000). Maintaining donor lists and mailing requests for gifts is fundraising ($12,000). What remains supports the organization as a whole: the executive director, bookkeeping and payroll, and the office insurance, $90,000 + $25,000 + $15,000 = $130,000 of management and general.\n\nSee [Program Services vs. Supporting Services](/far/specialized-reporting/not-for-profit-accounting#program-services-vs-supporting-services).",
+      "followups": [
+        "Why are the adoption flyers not fundraising?",
+        "How must Bear Haven also analyze these expenses by nature?",
+        "When can a mailing's cost be split between functions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01366.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each expense by what it was for.**\n   - Veterinary and kennel staff: program services.\n   - Executive director: management and general.\n   - Bookkeeping and payroll: management and general.\n   - Donor lists and gift requests: fundraising.\n   - Adoption flyers with no donation request: program services.\n   - Office insurance: management and general.\n2. **Add the management and general items.** $90,000 + $25,000 + $15,000 = $130,000.\n3. **Check the total.** Program services $308,000 + management and general $130,000 + fundraising $12,000 = $450,000, which equals all six expenses.\n\nManagement and general expense is $130,000. On the exam, classify every line before adding, and make the three functions add up to total expenses.",
+      "followups": [
+        "What is Bear Haven's fundraising expense here?",
+        "Would a donation request change the flyers' classification?",
+        "Where does the natural classification of these expenses appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01366.mcq-explain-choices": 1,
+    "MCQ-FAR-01366.mcq-concept": 1,
+    "MCQ-FAR-01366.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01443",
+  "hash": "acc9e87014fb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Blanket lien; the least protection.\" Inventory financing arrangements differ in how much control the lender has over the goods, and the one that lets the borrower sell freely gives the lender the least.\n\n**Blanket lien; the most protection.** The arrangement fits, but the protection is backward. Under a blanket lien, the lender's claim floats over all the inventory, and Grizzly sells the goods freely, so the collateral can shrink without the lender's control. That is the least protection of the three arrangements.\n\n**Trust receipt; the least protection.** A trust receipt, or floor planning, covers specific, costly goods identified by serial number, such as cars, boats, and appliances, with the loan on each item repaid when it sells. Tracking thousands of nails and hinges one by one is exactly what Grizzly wants to avoid.\n\n**Blanket lien; the least protection.** This is the answer. A blanket, or floating, lien gives the lender a claim on all of Grizzly's inventory, which Grizzly may sell freely. It suits many low-cost items, and because the lender has no control over individual goods, it gives the least protection.\n\n**Warehouse receipt; the most protection.** A warehouse receipt does give the lender the most protection, but only because a third party holds the goods and releases them with the lender's approval. Grizzly needs to sell any item at any time, so this arrangement does not fit.\n\n| Arrangement | Lender's control | Typical use |\n|---|---|---|\n| Blanket (floating) lien | Least | Many low-cost items |\n| Trust receipt | Item by item | Costly, identifiable goods |\n| Warehouse receipt | Most | Staple goods such as grain, lumber, and metals |",
+      "followups": [
+        "How is the effective rate on an inventory loan computed?",
+        "Why do lenders advance less against inventory than receivables?",
+        "What is a field warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the arrangements for borrowing against inventory and how they differ in the lender's control over the goods.\n\nInventory can secure a loan, as receivables can, though lenders usually advance a smaller share of its value, because inventory must still be sold before it becomes cash and may fetch much less in a forced sale. Three arrangements are common:\n\n- **Blanket (floating) lien:** a claim on all the borrower's inventory, which the borrower may sell freely. It suits many low-cost items and gives the lender the least protection.\n- **Trust receipt (floor planning):** specific items, identified by serial number, are held in trust for the lender, and the loan on each is repaid when it sells. It suits costly, identifiable goods such as cars, boats, and appliances.\n- **Warehouse receipt:** a third party holds the goods, in a public warehouse or a field warehouse on the borrower's premises, and releases them only with the lender's approval. It gives the lender the most protection.\n\nGrizzly stocks thousands of cheap items and must sell any of them at any time without tracking each one or waiting for approval. Only a blanket lien allows that, and the other side of that freedom is that the lender gets the least protection.\n\nSee [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
+      "followups": [
+        "Which arrangement would a boat dealer use?",
+        "Why is a warehouse loan's effective rate often higher?",
+        "How does lender control affect who can borrow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01443.mcq-explain-choices": 1,
+    "MCQ-BAR-01443.mcq-concept": 1
+  }
+}

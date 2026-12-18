@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00801",
+  "hash": "06e2013dae30",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00801.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion because of a scope limitation. Management refuses to provide the contracts and invoices or to let the auditor contact the seller, and the auditor cannot get evidence another way, so it lacks sufficient appropriate evidence about the purchases. The possible effects are material but not pervasive, so the opinion is qualified.\n\n**Qualified because of a scope limitation.** This is the answer. The problem is missing evidence, imposed by management, and its possible effects stop short of pervasive.\n\n**Qualified because of a departure from GAAP.** Management disclosed the relationship and the purchases, and the auditor has found no misstatement. The problem is not that something in the statements is wrong but that the auditor cannot tell.\n\n**Disclaimer because of a scope limitation.** The kind of problem is right, but the degree is wrong. A disclaimer fits a scope limitation whose possible effects are pervasive, and the auditor judged these material but not pervasive.\n\n**Unmodified with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points to a matter that is properly presented and supported by evidence. It cannot make up for evidence management would not let the auditor obtain.\n\nBecause management imposed the limitation, the auditor also communicates it to those charged with governance and considers what it says about management's integrity and its other representations.",
+      "followups": [
+        "What if the possible effects were pervasive?",
+        "Could the auditor withdraw from the engagement here?",
+        "How would an undisclosed purchase change the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00801.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how related party findings affect the opinion. The chapter sorts them into three kinds of problem:\n\n| Problem | Example | Opinion |\n|---|---|---|\n| None: properly accounted for and disclosed | Purchases from a CEO-owned supplier, fully disclosed | Unmodified, with an optional emphasis-of-matter paragraph |\n| Misstatement: a departure from the framework | An undisclosed material transaction, or an unsupported arm's-length claim | Qualified or adverse |\n| Scope limitation: no sufficient appropriate evidence | Management will not provide records of transactions with a company the CEO owns | Qualified or disclaimer |\n\nWithin each row, pervasiveness picks the opinion: material but not pervasive is qualified; pervasive is adverse for a misstatement and a disclaimer for a scope limitation.\n\nWhen management imposes the limitation, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations. When the possible effects are pervasive, withdrawal may be appropriate where practicable.\n\nPanda disclosed the relationship and the $900,000 of purchases, so nothing is shown to be misstated. But management withholds the contracts and invoices and blocks contact with the seller, and no other evidence is available: a scope limitation. With possible effects that are material but not pervasive, the opinion is qualified because of a scope limitation. See [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#effect-on-the-auditors-report).",
+      "followups": [
+        "Does the auditor tell those charged with governance?",
+        "When is withdrawal appropriate for a related party limitation?",
+        "What if Panda had left the purchases out of the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00801.mcq-explain-choices": 1,
+    "MCQ-AUD-00801.mcq-concept": 1,
+    "MCQ-AUD-00801.mcq-remember": 1
+  }
+}

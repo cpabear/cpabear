@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01192",
+  "hash": "883e44cdf10e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is every 40th change, from a random start among the first 40. The service auditor selects items from the whole population for the whole period by a method that gives every item a chance of selection.\n\n**The first 25 changes on the list, from the period's first weeks.** These cover only the start of the period. Nothing in them shows how the control operated in the rest of the year, and later changes had no chance of selection.\n\n**Changes drawn at random from those with an approval on file.** Random selection is fine, but not from a filtered list. Limiting the population to approved changes removes exactly the changes that would be deviations, so the test could never find one.\n\n**Every 40th change, from a random start among the first 40.** This is the answer. Systematic selection from a random start is one of the methods the chapter names. The interval is 1,000 / 25 = 40, so the selection runs through the whole list, every change has a chance of being picked, and Panda cannot predict which ones will be.\n\n**The 25 largest changes, measured by lines of code.** A selection by size leaves small changes with no chance of selection, so the result does not represent the population. The control requires approval of every change, small ones included.\n\nThe service auditor's agreeing the list to the deployment log matters too: it shows the population is complete before any items are selected.",
+      "followups": [
+        "Can the service auditor test at an interim date?",
+        "What if Panda's IT manager offers tickets to test?",
+        "Why must Panda be unable to predict the selection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor selects items for a test of controls. The aim is a selection that represents the whole population, so the result says something about every change, not only the ones picked.\n\nThe rule: the service auditor, not the service organization, chooses the items. It selects them from the whole population for the whole period, at random, systematically from a random start, or by another method that gives every item a chance of selection, so that the service organization cannot predict which items will be tested. A set of items that skips part of the period, filters out some items, or follows the service organization's choice is not a sample of the population.\n\nApplied to Panda: the population of 1,000 changes is complete, since the list agrees to the deployment log. For 25 items, a systematic selection uses an interval of 1,000 / 25 = 40. Starting at a random change among the first 40 and taking every 40th after it gives 25 changes spread across the year. The first weeks' changes, approved changes only, or the largest changes would each leave part of the population with no chance of selection.\n\nTesting at an interim date works the same way, as long as more items are later selected from the rest of the period.\n\nSee [Selecting the Items](/isc/soc-engagements/evaluating-soc-2-controls#selecting-the-items).",
+      "followups": [
+        "How many items come from months after an interim visit?",
+        "Is a random selection better than a systematic one?",
+        "Why is a set chosen by management not a sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01192.mcq-explain-choices": 1,
+    "MCQ-ISC-01192.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01654",
+  "hash": "4b50a23e6438",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200,000. Governmental activities take in every governmental fund plus the internal service funds that mainly serve governmental departments, while enterprise funds go to business-type activities and fiduciary funds are left out.\n\n**$2,800,000.** This adds the general fund, the special revenue fund, and the permanent fund but leaves out the fleet maintenance fund's $400,000. An internal service fund is a proprietary fund, but in the government-wide statements it is folded into the activities it mainly serves. This one serves general government and public safety, so its cash belongs with governmental activities.\n\n**$2,900,000.** This leaves out the permanent fund's $300,000, as if it were a fiduciary trust. A permanent fund whose earnings pay for the city's own cemetery care supports the government's programs, so it is a governmental fund and reports with governmental activities.\n\n**$3,200,000.** This is the answer: $2,000,000 + $500,000 + $300,000 + $400,000. It counts the three governmental funds and the internal service fund, and nothing else.\n\n**$3,450,000.** This adds the custodial fund's $250,000. Custodial funds are fiduciary funds: the taxes belong to the school districts and cannot be used for the city's programs, so they never appear in the government-wide statements.\n\n| Fund | Where it goes | Cash counted |\n|---|---|---|\n| General, special revenue, permanent | Governmental activities | $2,800,000 |\n| Fleet maintenance (internal service) | Governmental activities | $400,000 |\n| Water utility (enterprise) | Business-type activities | None |\n| Custodial (fiduciary) | Left out | None |",
+      "followups": [
+        "What if the fleet fund mainly served the water utility?",
+        "Where are fiduciary funds reported instead?",
+        "How are discretely presented component units shown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which funds feed each column of the government-wide statements. These statements report the whole primary government, sorted by how each activity is financed, and leave out resources the government holds for others.\n\nThe rule:\n\n- **Governmental activities** include the general, special revenue, debt service, capital projects, and permanent funds, plus internal service funds that mainly serve governmental funds.\n- **Business-type activities** include the enterprise funds, and any internal service fund that mainly serves them.\n- **Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds) are never included, because those resources belong to others.\n\nApplied to Bear City: the general fund, the road maintenance special revenue fund, and the cemetery permanent fund are governmental funds, so their $2,800,000 of cash goes to governmental activities. The fleet maintenance fund mainly serves general government and public safety, so its $400,000 is folded in too, for $3,200,000. The water utility's $900,000 belongs in the business-type activities column, and the custodial fund's $250,000 appears only in the fiduciary fund statements.\n\nThe chapter's section on [Activities Reported](/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported) sets out the columns, including the one for discretely presented component units.",
+      "followups": [
+        "Is a total column for the whole reporting entity required?",
+        "Why are internal service funds not shown in their own column?",
+        "Does the water utility's cash appear in the total column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01654.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each fund into a column.** The general, special revenue, and permanent funds are governmental funds. The fleet fund is an internal service fund that mainly serves governmental departments. The water utility is an enterprise fund, and the custodial fund is fiduciary.\n2. **Add the governmental funds.** $2,000,000 + $500,000 + $300,000 = $2,800,000.\n3. **Add the internal service fund.** It goes with the activities it mainly serves: $2,800,000 + $400,000 = $3,200,000.\n4. **Leave out the rest.** The water utility's $900,000 goes to business-type activities, and the custodial fund's $250,000 is left out of the government-wide statements entirely.\n\nCash of governmental activities is $3,200,000. On the exam, label every fund as governmental, proprietary, or fiduciary before adding anything, and check whom each internal service fund mainly serves.",
+      "followups": [
+        "What would business-type activities report as cash?",
+        "Would the answer change if the fleet fund served mostly enterprise funds?",
+        "How would a private-purpose trust fund's cash be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01654.mcq-explain-choices": 1,
+    "MCQ-BAR-01654.mcq-concept": 1,
+    "MCQ-BAR-01654.mcq-steps": 1
+  }
+}

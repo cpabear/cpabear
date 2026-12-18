@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00446",
+  "hash": "bde9f5b8058b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00446.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the attorney's Year 1 opinion on an unchanged financing structure. Before using information from earlier audits, the auditor evaluates whether it remains relevant and reliable, and evidence about a matter that has not changed is the kind that can.\n\n**The Year 1 confirmation of a $900,000 receivable.** A confirmation speaks to a balance at one date. Receivables turn over: the Year 1 balance has been collected and replaced by new sales, so evidence from a prior-year substantive procedure gives little or no evidence about the Year 2 amount.\n\n**The Year 1 understanding of how sales flow through the accounting system.** Understanding from an earlier audit can carry forward when nothing has changed, but here something has. Grizzly replaced its accounting system in March, Year 2, so last year's understanding describes a system no longer in use. The auditor must update it, for example by walking a transaction through the new system.\n\n**An attorney's Year 1 opinion on an unchanged financing structure.** This is the answer. A legal opinion on the structure of an arrangement stays relevant as long as the terms are the same. The auditor has read Grizzly's current agreements, which is how it confirms the arrangement has not changed.\n\n**The Year 1 test counts at the largest warehouse.** Test counts give evidence about quantities on the count date. Inventory has turned over since then, so last year's counts say nothing about the Year 2 count.\n\nThe two facts in the stem each do a job: the new system rules out last year's process understanding, and reading the current agreements supports the legal opinion.",
+      "followups": [
+        "How does the auditor confirm that nothing has changed?",
+        "What if the financing agreement had been amended in Year 2?",
+        "Can prior-year tests of controls be used this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00446.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when evidence from an earlier audit can count in the current one.\n\nThe idea is simple: evidence was gathered for a period, and the question is whether it still describes this period. So before using information from previous audits, or from the firm's acceptance and continuance procedures, the auditor evaluates whether it **remains relevant and reliable**. A change since then, such as a new accounting system, new management, or a new line of business, can make last year's understanding out of date. The auditor learns of changes through inquiry and confirms what it hears by observation or inspection.\n\nPrior-year **substantive** evidence is a special case. Balances and transactions turn over every year, so in most cases it provides little or no evidence for the current period. The exceptions involve matters that have not changed, such as a legal opinion on an arrangement whose terms are the same today.\n\n| Year 1 item | Has the underlying matter changed? | Still relevant? |\n|---|---|---|\n| Receivable confirmation | Yes, balance collected and replaced | No |\n| Inventory test counts | Yes, inventory turned over | No |\n| Understanding of the sales process | Yes, new system in March | No, must be updated |\n| Legal opinion on the financing structure | No, current agreements read | Yes |\n\nOnly the attorney's opinion concerns something that has stayed the same, and the auditor has already done the work to show it. See [Evidence From Earlier Audits](/aud/audit-evidence-and-procedures/audit-evidence#evidence-from-earlier-audits).",
+      "followups": [
+        "Why does prior-year substantive evidence rarely help?",
+        "How would the auditor update its understanding of the new system?",
+        "Does evidence from client acceptance procedures follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00446.mcq-explain-choices": 1,
+    "MCQ-AUD-00446.mcq-concept": 1,
+    "MCQ-AUD-00446.mcq-remember": 1
+  }
+}

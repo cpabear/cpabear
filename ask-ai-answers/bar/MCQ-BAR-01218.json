@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01218",
+  "hash": "501470960ba6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,185,000. An enterprise fund uses the accrual basis, so its expenses are wages earned in Year 2 of $915,000, interest of $120,000, and depreciation of $150,000.\n\n**$1,185,000.** This is the answer. Wages earned: $900,000 paid - $40,000 earned in Year 1 + $55,000 earned but unpaid at year-end = $915,000. Interest was due and paid on December 31, so the $120,000 paid is the year's expense. The pump is capitalized and depreciated, and depreciation is $150,000. Total: $915,000 + $120,000 + $150,000 = $1,185,000.\n\n**$1,225,000.** This adds the $55,000 owed at year-end but does not remove the $40,000 paid in Year 2 for work done in Year 1: $900,000 + $55,000 = $955,000 of wages. The $40,000 was an expense of Year 1, accrued then, so paying it in Year 2 only settles a liability.\n\n**$1,235,000.** This expenses the pump instead of depreciating it: $1,185,000 + $200,000 - $150,000 = $1,235,000. An enterprise fund capitalizes the pump as a capital asset. Only depreciation, which already includes the new pump, is an expense.\n\n**$1,485,000.** This includes the $300,000 of principal: $1,185,000 + $300,000 = $1,485,000. Repaying revenue bonds reduces the bond liability; it is not an expense.",
+      "followups": [
+        "How would a general fund report these same payments?",
+        "Where does the $300,000 principal payment get recorded?",
+        "What entry accrues the $55,000 of wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a proprietary fund recognizes expenses: on the accrual basis, with the economic resources measurement focus, just as a business does.\n\nThe idea: an enterprise fund such as a water utility reports the cost of resources used up in the year, not the cash it paid. So wages are expensed when employees earn them, capital assets are capitalized and depreciated, and debt principal is a reduction of a liability.\n\n| Payment or item | Year 2 expense | Why |\n|---|--:|---|\n| Wages | $915,000 | Earned in Year 2: $900,000 - $40,000 + $55,000 |\n| Principal on revenue bonds | 0 | Reduces the bond liability |\n| Interest on revenue bonds | 120,000 | Accrued and paid December 31 |\n| New pump | 0 | Capitalized |\n| Depreciation, including the pump | 150,000 | Allocates capital asset cost |\n| Total | $1,185,000 | |\n\nThe year-end wages are accrued in the fund itself, as a business would:\n\n```journal\nDec 31, Year 2\nDr. Operating Expenses (Wages)[x] 55,000\nCr. Accrued Wages Payable[l] 55,000\n```\n\nProprietary funds record these entries in the fund, so the utility's statement of revenues, expenses, and changes in fund net position reports $1,185,000 of expenses for these items. See [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
+      "followups": [
+        "What entry recorded the $40,000 of wages in Year 1?",
+        "Would interest due January 1 be accrued here?",
+        "Is the pump's depreciation recorded in the fund itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01218.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert wages paid to wages earned.** $900,000 paid - $40,000 owed at the start of the year + $55,000 owed at year-end = $915,000.\n2. **Remove the principal.** The $300,000 reduces the revenue bonds payable: $0 expense.\n3. **Keep the interest.** Due and paid December 31, so nothing accrues across year-end: $120,000.\n4. **Capitalize the pump.** The $200,000 is a capital asset: $0 expense.\n5. **Add depreciation.** $150,000, which already includes the new pump.\n6. **Total the expenses.** $915,000 + $120,000 + $150,000 = $1,185,000.\n\nThe answer is $1,185,000.\n\nOn the exam, treat an enterprise fund exactly like a business. Convert each cash payment to the expense it represents, and strip out the payments that buy assets or repay debt.",
+      "followups": [
+        "What if wages owed had fallen to $30,000 at year-end?",
+        "How would the pump be reported in a governmental fund?",
+        "What journal entry records the principal payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01218.mcq-explain-choices": 1,
+    "MCQ-BAR-01218.mcq-concept": 1,
+    "MCQ-BAR-01218.mcq-steps": 1
+  }
+}

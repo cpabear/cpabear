@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01114",
+  "hash": "069f4b46f60d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000. Goods leave inventory when the buyer obtains control: bill-and-hold goods only when all four criteria are met, and goods the seller must buy back not at all.\n\n**$370,000.** This treats the transfer to Polar as a sale and leaves the $50,000 of goods out ($400,000 - $30,000). Panda must buy the goods back, so Polar cannot direct their use and never obtains control. Because the $63,000 repurchase price is at least the $60,000 Panda received, the arrangement is a financing, and the goods stay in Panda's inventory.\n\n**$395,000.** This removes both bill-and-hold groups ($400,000 - $30,000 - $25,000 + $50,000). Group 2 fails the fourth criterion: Panda may use those goods to fill other orders, so the customer does not control them, and they stay in Panda's inventory.\n\n**$420,000.** This is the answer: $400,000 - $30,000 + $50,000. Group 1 meets all four criteria and leaves inventory, Group 2 stays, and the goods at Polar come back in.\n\n**$450,000.** This keeps Group 1 in inventory ($400,000 + $50,000). Group 1 meets every criterion: a substantive reason (the customer's store is not finished), goods identified as the customer's, ready to ship, and set aside so that Panda cannot use them. The customer controls them, so they are not Panda's inventory, even though they sit in its warehouse.\n\n| Goods | Control passed? | Adjustment |\n|---|---|---:|\n| Group 1, bill-and-hold, all criteria met | Yes | -$30,000 |\n| Group 2, bill-and-hold, Panda may use them | No | None |\n| Goods at Polar, must be bought back | No | +$50,000 |",
+      "followups": [
+        "How much interest does Panda accrue by December 31?",
+        "What if the repurchase price were below $60,000?",
+        "When does Panda recognize revenue on Group 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two exceptions to the rule that goods belong to whoever holds title. Both come from ASC 606, which asks whether the buyer has obtained control of the goods.\n\nIn a bill-and-hold arrangement, the seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four criteria are met: the reason for the arrangement is substantive, the goods are identified separately as the customer's, they are ready for physical transfer, and the seller cannot use them or direct them to another customer. If any one fails, the goods stay in the seller's inventory.\n\nIn a repurchase agreement, the seller must or may buy the goods back, so the buyer cannot direct their use, and control has not passed. When the repurchase price is at least the original selling price, the arrangement is a financing: the goods stay in the seller's inventory, and the cash received is a liability.\n\nPanda's Group 1 meets all four criteria and comes out of the count. Group 2 fails the last one and stays. The goods at Polar must be bought back for $63,000, more than the $60,000 received, so they go back into inventory: $400,000 - $30,000 + $50,000 = $420,000.\n\nSee [Repurchase Agreements and Bill-and-Hold Sales](/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales).",
+      "followups": [
+        "How does Panda record the $60,000 it received from Polar?",
+        "Does a right to repurchase also prevent a sale?",
+        "What if Group 1's customer had no substantive reason?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the count.** $400,000 of goods in Panda's warehouse.\n2. **Test Group 1 against the four bill-and-hold criteria.** Substantive reason: yes. Identified as the customer's: yes. Ready to ship: yes. Panda unable to use them: yes. Control has passed, so remove them: $400,000 - $30,000 = $370,000.\n3. **Test Group 2.** Panda may use the goods for other orders, so the last criterion fails. They stay in inventory, with no change.\n4. **Classify the Polar transfer.** Panda must buy the goods back for $63,000, at least the $60,000 it received, so the transfer is a financing, not a sale.\n5. **Add the goods at Polar.** $370,000 + $50,000 = $420,000, at Panda's cost, not at the cash received.\n\nInventory is $420,000. On the exam, test each bill-and-hold group against all four criteria, since one failure keeps the goods in inventory.",
+      "followups": [
+        "What liability does Panda report to Polar at year-end?",
+        "How is the $3,000 difference recognized?",
+        "Does Panda record revenue for Group 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01114.mcq-explain-choices": 1,
+    "MCQ-FAR-01114.mcq-concept": 1,
+    "MCQ-FAR-01114.mcq-steps": 1
+  }
+}

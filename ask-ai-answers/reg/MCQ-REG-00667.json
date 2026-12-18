@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00667",
+  "hash": "36b2fae19d32",
+  "answers": [
+    {
+      "id": "MCQ-REG-00667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,800. Cub's books expensed all $41,000. The return deducts $5,000 in the year the business begins, plus six months of amortization on the remaining $36,000 over 180 months: $36,000 ÷ 180 × 6 = $1,200. The return deducts $6,200 in all, so Cub adds back $41,000 - $6,200 = $34,800.\n\n**$33,600.** This takes a full year of amortization: $36,000 ÷ 180 × 12 = $2,400, and $41,000 - $5,000 - $2,400 = $33,600. Amortization starts in July, the month the business began, so 2026 has only 6 months.\n\n**$34,800.** This is the answer: $41,000 - ($5,000 + $1,200).\n\n**$36,000.** This allows the $5,000 first-year deduction but no amortization: $41,000 - $5,000. The remaining $36,000 is amortized starting in July, so $1,200 is deductible in 2026.\n\n**$41,000.** This adds back the whole book expense, as if none of the start-up costs were deductible in 2026. Both the first-year deduction and six months of amortization are.\n\nThe $5,000 deduction is not reduced, because Cub's start-up costs are under $50,000. The add-back is a temporary difference that reverses as the rest of the $36,000 is amortized in later years.",
+      "followups": [
+        "What if Cub's start-up costs had been $53,000?",
+        "How much will Cub subtract on Schedule M-1 in 2027?",
+        "Does this difference create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the book-tax difference for start-up costs.\n\nOn the books, start-up costs are expensed when incurred. For tax, they are capital costs with a special recovery rule: a corporation deducts $5,000 in the year the active business begins (reduced when the costs exceed $50,000) and amortizes the rest straight-line over 180 months, starting with the month the business begins. Organizational costs follow the same pattern.\n\nSo in the first year the books deduct far more than the return, and taxable income is higher than book income. The add-back is temporary, because the return deducts the rest over the remaining months of the 180.\n\n| | Amount |\n|---|---:|\n| Book expense, 2026 | $41,000 |\n| First-year tax deduction | 5,000 |\n| Amortization: $36,000 ÷ 180 × 6 months (July through December) | 1,200 |\n| Total tax deduction, 2026 | 6,200 |\n| Schedule M-1 add-back | $34,800 |\n\nCub began business on July 1, so 2026 has six months of amortization, not twelve. Because taxable income is higher now and lower later, the difference gives rise to a deferred tax asset. See [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
+      "followups": [
+        "What if Cub elected to forgo the $5,000 deduction?",
+        "Are organizational costs handled the same way?",
+        "When does the start-up cost amortization end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00667.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Book expense.** The books expensed all $41,000 in 2026.\n2. **First-year deduction.** The costs are under $50,000, so the full $5,000 is allowed.\n3. **Amount to amortize.** $41,000 - $5,000 = $36,000.\n4. **Monthly amortization.** $36,000 ÷ 180 = $200 a month.\n5. **Months in 2026.** The business began July 1, so July through December: 6 × $200 = $1,200.\n6. **Total tax deduction.** $5,000 + $1,200 = $6,200.\n7. **Add-back.** $41,000 - $6,200 = $34,800.\n\nOn the exam, start the 180 months in the month the active business begins, not the month the costs were paid or January.",
+      "followups": [
+        "What if the business had begun on October 1?",
+        "What if Cub's start-up costs were $20,000?",
+        "How would Schedule M-3 show this difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00667.mcq-explain-choices": 1,
+    "MCQ-REG-00667.mcq-concept": 1,
+    "MCQ-REG-00667.mcq-steps": 1
+  }
+}

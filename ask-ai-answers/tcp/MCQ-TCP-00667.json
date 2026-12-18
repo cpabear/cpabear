@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00667",
+  "hash": "c123bb9a26d9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. A real property lease with 30 or more years remaining is like kind to a warehouse, so only the delivery van, which is boot, triggers gain.\n\n**$0.** This treats the van as part of the like-kind property received. Since 2018, §1031 covers only real property, so a delivery van is boot.\n\n**$50,000.** This is the answer. Bear's realized gain is $450,000 + $50,000 - $300,000 = $200,000. The van is $50,000 of boot, and Bear recognizes the lesser of $50,000 or $200,000.\n\n**$150,000.** This is the gain Bear defers, $200,000 - $50,000, not the gain it recognizes.\n\n**$200,000.** This treats the lease as not like kind to the warehouse Bear owned, which would make the whole exchange taxable. A leasehold of real property with 30 or more years remaining is treated as real property, and a 35-year lease qualifies.\n\nThe van takes a basis equal to its $50,000 FMV, and the lease takes $300,000 - $50,000 + $0 + $50,000 = $300,000, which is its $450,000 FMV less the $150,000 deferred gain.",
+      "followups": [
+        "What if the lease had only 20 years remaining?",
+        "What if Grizzly had paid $50,000 of cash instead?",
+        "When does the van's holding period begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules: what counts as real property for §1031, and how boot is taxed.\n\nOn the first, §1031 covers only real property held for business or investment, and a leasehold of real property with 30 or more years remaining is treated as real property, so it is like kind to a building owned outright. Personal property received, such as a van, is boot.\n\nOn the second, gain is recognized to the extent of boot received, never more than the realized gain, and each property received gets its own basis:\n\n| Bear receives | FMV | Treatment | Basis |\n|---|---:|---|---:|\n| 35-year lease on a retail building | $450,000 | Like kind | $300,000 |\n| Delivery van | 50,000 | Boot | 50,000 |\n| Total | $500,000 | | $350,000 |\n\nRealized gain is $500,000 - $300,000 = $200,000. Boot is $50,000, so Bear recognizes $50,000 and defers $150,000. The lease's basis, $300,000 - $50,000 + $50,000 = $300,000, is its FMV less the deferred gain, and the van's basis is its FMV. See [Qualifying Property](/tcp/property-transactions/nontaxable-disposition-of-assets#qualifying-property).",
+      "followups": [
+        "Does the warehouse's holding period tack onto the lease?",
+        "Would vacant land have qualified just as well?",
+        "Why does the lease take a $300,000 basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00667.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify what Bear receives.** A lease of real property with 35 years remaining is real property, like kind to the warehouse. The van is personal property: boot.\n2. **Find the amount realized.** $450,000 + $50,000 = $500,000.\n3. **Find the realized gain.** $500,000 - $300,000 = $200,000.\n4. **Find the recognized gain.** The lesser of $50,000 of boot or $200,000 = $50,000.\n5. **Check the rest.** Deferred gain: $200,000 - $50,000 = $150,000. Lease basis: $450,000 - $150,000 = $300,000. Van basis: $50,000.\n\nAnswer: $50,000.\n\nWhen a question offers a lease, check the years remaining first. Thirty or more makes it real property; fewer makes the whole exchange taxable.",
+      "followups": [
+        "What if Bear's basis in the warehouse were $480,000?",
+        "Would a lease with exactly 30 years left qualify?",
+        "What is Bear's total basis in everything it received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00667.mcq-explain-choices": 1,
+    "MCQ-TCP-00667.mcq-concept": 1,
+    "MCQ-TCP-00667.mcq-steps": 1
+  }
+}

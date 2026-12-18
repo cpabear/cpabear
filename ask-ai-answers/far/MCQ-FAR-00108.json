@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00108",
+  "hash": "87848657278a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $175,000. The statement of cash flows explains the change in cash, cash equivalents, and restricted cash together, so its ending total includes the checking account, any investment with an original maturity of three months or less, and restricted cash.\n\n**$125,000.** This adds the checking account and the Treasury bill, $95,000 + $30,000, but leaves out the $50,000 held in escrow. Restricted cash may sit on its own line of the balance sheet, but the statement of cash flows includes it in its beginning and ending totals.\n\n**$175,000.** This is the answer: $95,000 + $30,000 + $50,000. The Treasury bill was bought December 1, Year 2, and matures February 15, Year 3, an original maturity of two and a half months, so it is a cash equivalent. The escrow cash is restricted cash, which the statement includes.\n\n**$195,000.** This adds the $20,000 of trading equity securities: $175,000 + $20,000. Shares of another company's stock have no maturity date, so they are not cash equivalents. Buying and selling them for trading are operating cash flows instead.\n\n**$215,000.** This adds the $40,000 certificate of deposit: $175,000 + $40,000. Its original maturity is six months, more than three, so it is an investment, and buying it was an investing outflow. The test is the maturity when Polar bought it.\n\nPolar's balance sheet would show $125,000 of cash and cash equivalents and $50,000 of restricted cash on separate lines, and Polar reconciles those two lines to the $175,000 in the statement, on its face or in the notes.",
+      "followups": [
+        "Why is buying the certificate of deposit an investing outflow?",
+        "Is moving cash into escrow reported as a cash flow?",
+        "How does Polar reconcile its balance sheet to the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"cash\" means in the statement of cash flows. The statement does not explain the change in the checking account alone. It explains the change in cash, cash equivalents, and restricted cash together, as one total.\n\nA **cash equivalent** is a short-term, highly liquid investment with an original maturity of three months or less from the date the entity buys it, such as a Treasury bill, commercial paper, or a money market fund. It is so close to cash that buying one only moves money from one pocket to another, so the purchase is not a cash flow. **Restricted cash** is cash the entity cannot use freely, such as cash held in escrow under a loan agreement. It may be shown on its own balance sheet line, but the statement still includes it in its beginning and ending totals.\n\nApplied to Polar's items:\n\n| Item | In the total? | Why |\n|---|---|---|\n| Checking account, $95,000 | Yes | Cash |\n| Treasury bill, $30,000 | Yes | Original maturity of two and a half months |\n| Certificate of deposit, $40,000 | No | Original maturity of six months |\n| Escrow cash, $50,000 | Yes | Restricted cash |\n| Trading equity securities, $20,000 | No | Stock has no maturity date |\n\nSo the total is $95,000 + $30,000 + $50,000 = $175,000. Because Polar shows restricted cash separately on its balance sheet, it reconciles its $125,000 of cash and cash equivalents and its $50,000 of restricted cash to the $175,000, on the face of the statement or in the notes. See [What the Statement Explains](/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains).",
+      "followups": [
+        "What if Polar bought the CD with two months left?",
+        "What if the Treasury bill had matured in four months?",
+        "Where do purchases of trading securities go in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00108.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash.** The checking account balance, $95,000, is cash.\n2. **Test each investment for its original maturity.** A cash equivalent must have an original maturity of three months or less when Polar buys it. The Treasury bill runs from December 1, Year 2, to February 15, Year 3, two and a half months, so the $30,000 is a cash equivalent. The certificate of deposit is a six-month instrument, so the $40,000 is an investment.\n3. **Drop the stock.** The $20,000 of trading equity securities is another company's stock, which has no maturity date, so it is not a cash equivalent.\n4. **Add restricted cash.** The $50,000 held in escrow is restricted cash, and the statement includes it in its totals even though the balance sheet may show it on its own line.\n5. **Add them up.** $95,000 + $30,000 + $50,000 = $175,000.\n\nOn the exam, count the months from the purchase date to the maturity date, not from the balance sheet date to the maturity date.",
+      "followups": [
+        "Would a three-month certificate of deposit count?",
+        "What must Polar disclose about the restricted cash?",
+        "Is buying a 60-day Treasury bill an investing outflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00108.mcq-explain-choices": 1,
+    "MCQ-FAR-00108.mcq-concept": 1,
+    "MCQ-FAR-00108.mcq-steps": 1
+  }
+}

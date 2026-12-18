@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00313",
+  "hash": "048164f73d78",
+  "answers": [
+    {
+      "id": "MCQ-REG-00313.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; $2,000. Ivy's own loss, measured from her $25,000 cost, is $5,000. Her father's disallowed loss cannot add to it, and the $3,000 limit applies to what she has.\n\n**$0; $0.** This disallows Ivy's loss as well. Section 267 disallowed Grant's loss on the sale to his daughter, but Ivy sells to an unrelated buyer, so her own loss is allowed.\n\n**$3,000; $2,000.** This is the answer. Ivy's basis is her $25,000 cost, so selling for $20,000 gives her a $25,000 - $20,000 = $5,000 capital loss, long-term because she held the shares two years. With no other capital gains or losses, she deducts $3,000 against ordinary income and carries $5,000 - $3,000 = $2,000 forward.\n\n**$3,000; $17,000.** This adds Grant's $15,000 disallowed loss ($25,000 - $40,000) to Ivy's: $5,000 + $15,000 = $20,000, less the $3,000 deducted. A disallowed related-party loss can reduce the buyer's later gain, but it never creates or increases a loss. Because Ivy sold at a loss, Grant's $15,000 is lost permanently.\n\n**$5,000; $0.** This deducts the whole $5,000 capital loss this year. An individual may deduct only $3,000 of a net capital loss against ordinary income each year, and the rest carries forward.",
+      "followups": [
+        "What if Ivy had sold the shares for $35,000?",
+        "Is Ivy's $2,000 carryforward long-term or short-term?",
+        "Would Grant's loss be allowed if Ivy were his niece?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00313.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the related-party loss rule with the $3,000 limit on capital losses.\n\n**Section 267.** A loss on a sale between related parties, such as a parent and child, is disallowed. The buyer takes a cost basis. If the buyer later sells to an unrelated party at a **gain**, the seller's disallowed loss can reduce that gain, but not below zero. It never creates or increases a loss for the buyer.\n\nSo Grant's disallowed loss helps only if Ivy's later sale is at a gain. Hers is at a loss, so Grant's $15,000 ($25,000 - $40,000) does nothing for her and is lost permanently.\n\n**Ivy's own loss.** Her sale is to an unrelated buyer, so §267 does not touch it. Measured from her $25,000 cost, her loss is $25,000 - $20,000 = $5,000, long-term because she held the shares two years.\n\n**The limit.** With no other capital gains or losses, Ivy's net capital loss is $5,000, and an individual may deduct only $3,000 of a net capital loss against ordinary income each year.\n\n| Seller | Loss | Treatment |\n|---|---:|---|\n| Grant, to his daughter | $15,000 | Disallowed, and lost for good because Ivy's resale is at a loss |\n| Ivy, to an unrelated buyer | 5,000 | Allowed: $3,000 deducted, $2,000 carried forward |\n\nSo Ivy deducts $3,000 this year and carries $2,000 forward as a long-term capital loss.",
+      "followups": [
+        "How does the rule work if the buyer resells at a gain?",
+        "Who counts as a related party under §267?",
+        "How is a §267 loss different from a wash sale loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00313.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grant's loss.** $25,000 - $40,000 = a $15,000 loss, disallowed under §267 because Ivy is his daughter.\n2. **Ivy's basis.** Her cost: $25,000.\n3. **Ivy's loss.** $20,000 - $25,000 = a $5,000 loss, long-term because she held the shares two years.\n4. **Try to use Grant's loss.** It can only reduce a gain. Ivy has a loss, so it does nothing for her and is lost permanently.\n5. **Apply the limit.** Ivy's net capital loss is $5,000; as a single filer she deducts $3,000 against ordinary income.\n6. **Carry forward the rest.** $5,000 - $3,000 = $2,000.\n\nThe answer is $3,000; $2,000. In a related-party resale, first ask whether the buyer's own sale is at a gain or a loss. Only a gain lets the seller's disallowed loss do anything.",
+      "followups": [
+        "What if Ivy had held the shares only six months?",
+        "How much of Grant's loss could Ivy use at $38,000?",
+        "Can Ivy use her $2,000 carryforward against next year's gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00313.mcq-explain-choices": 1,
+    "MCQ-REG-00313.mcq-concept": 1,
+    "MCQ-REG-00313.mcq-steps": 1
+  }
+}

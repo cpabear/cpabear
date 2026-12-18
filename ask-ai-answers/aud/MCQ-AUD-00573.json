@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00573",
+  "hash": "b4ac62a7b95a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to contact the customer directly to verify that it sent the reply. Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A reply from a free webmail account, rather than the customer's own domain, is a warning sign, because anyone can open an account with a similar name.\n\n**Contact the customer directly.** This is the answer. The auditor resolves the doubt by reaching the customer through contact details it verified independently, such as the website it already used for the address, and asking whether the customer sent the reply.\n\n**Accept the reply because it agrees with the recorded balance.** Agreement with Panda's records says nothing about who sent the reply. A fabricated response would be written to agree, so agreement is no comfort here.\n\n**Have Panda's credit manager call the customer.** The client would control the contact, and an oral response is not an external confirmation. This replaces a doubtful written reply with weaker evidence.\n\n**Treat the reply as a nonresponse and examine Panda's invoices.** The auditor first tries to resolve its doubts about the source. Jumping to alternative procedures sets aside a reply that may be genuine, and Panda's own invoices are internal documents, weaker evidence than a reliable reply from the customer.",
+      "followups": [
+        "What other signs suggest a reply is not genuine?",
+        "What if the customer says it never sent the reply?",
+        "Is an oral confirmation ever acceptable evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a confirmation response is reliable, which depends on where it came from as much as on what it says.\n\nA confirmation is persuasive only because it is a direct written reply from a third party. If the reply might not have come from that third party, its content proves nothing, however neatly it agrees with the records. So before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly.\n\nWarning signs include:\n\n- A reply from an unexpected email address\n- A reply routed through the client\n- Signs that a response was altered\n\nAny of these calls for follow-up, such as contacting the confirming party directly through details the auditor verified itself. An oral response is not an external confirmation, so a phone call can help resolve doubts but cannot stand in for the written reply.\n\nApplied to Panda: the auditor sent the request to an address it took from the customer's website, but the reply came back from a free webmail account whose name only resembles the customer's. That is the unexpected-address warning sign, so the auditor contacts the customer directly to verify that it sent the reply. If the auditor concludes the response is not reliable, it evaluates the effect on its assessment of the related risks of material misstatement, including the risk of fraud, and on its other procedures. See [Is the Response Reliable?](/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable)",
+      "followups": [
+        "How does restrictive language affect a response's reliability?",
+        "Why isn't an oral response an external confirmation?",
+        "What if the client forwards a reply it received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00573.mcq-explain-choices": 1,
+    "MCQ-AUD-00573.mcq-concept": 1,
+    "MCQ-AUD-00573.mcq-remember": 1
+  }
+}

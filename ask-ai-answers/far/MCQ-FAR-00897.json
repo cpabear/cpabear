@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00897",
+  "hash": "309eb91e1ce5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Interest receivable and interest income, for interest earned in December.\" It is the only entry whose purpose is to update timing at period-end. The other three fix errors.\n\n**Cash and accounts receivable, for a customer payment that was never posted.** This records a transaction that was missed, so it fixes an error. It also involves cash, which a correcting entry may do but an adjusting entry never does.\n\n**Interest receivable and interest income, for interest earned in December.** This is the answer. Interest earned but not yet received is accrued revenue. The entry updates timing at period-end, pairs one balance sheet account with one income statement account, and involves no cash.\n\n**Service revenue and sales revenue, for service fees posted to the sales account.** This moves an amount between two income statement accounts to fix a posting error. An adjusting entry always pairs one income statement account with one balance sheet account.\n\n**Supplies and utilities expense, for a supplies purchase posted to utilities expense.** This one has the shape of an adjustment: one balance sheet account, one income statement account, and no cash. But its purpose is to fix a misposting, which makes it a correcting entry. The shape of an entry is a clue; its purpose decides.",
+      "followups": [
+        "Can a correcting entry touch two balance sheet accounts?",
+        "How are errors found after the statements are issued handled?",
+        "Why is the interest accrual a timing adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an adjusting entry and a correcting entry.\n\nAn **adjusting entry** updates timing at period-end so that revenues and expenses fall in the period they belong to. It is routine: accruals and deferrals are made every period, not because anything went wrong. Adjusting entries share three features: they are recorded at period-end, before the statements are issued; they do not involve cash; and each touches one income statement account and one balance sheet account.\n\nA **correcting entry** fixes an error, such as a transaction that was missed or posted to the wrong account. It may involve cash, and it may touch two balance sheet accounts or two income statement accounts.\n\n| | Adjusting entry | Correcting entry |\n|---|---|---|\n| Purpose | Update timing | Fix an error |\n| Cash | Never | May be involved |\n| Accounts | One income statement, one balance sheet | Any combination |\n\nThe deciding test is purpose. The interest accrual records interest Bear earned in December but has not received, so it is the adjusting entry. The supplies entry looks like an adjustment, with one balance sheet account, one income statement account, and no cash, but it exists only because the purchase was misposted, so it is a correcting entry. See [Correcting Entries Are Different](/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different).",
+      "followups": [
+        "Is recording depreciation an adjusting entry?",
+        "Why can't an adjusting entry involve cash?",
+        "What other entries are accruals like this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00897.mcq-explain-choices": 1,
+    "MCQ-FAR-00897.mcq-concept": 1,
+    "MCQ-FAR-00897.mcq-remember": 1
+  }
+}

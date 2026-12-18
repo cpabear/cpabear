@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00989",
+  "hash": "629714afe860",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00989.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500,000. A bank reports its interest revenue net of the interest it pays: net interest income is $9,000,000 - $3,500,000 = $5,500,000, and adding noninterest revenue of $2,000,000 gives total net revenue of $7,500,000.\n\n**$2,900,000.** This is income before income taxes, a later line: $7,500,000 - $600,000 - $4,000,000 = $2,900,000. The question asks for total net revenue, which comes before the provision for credit losses and noninterest expense.\n\n**$5,500,000.** This is net interest income alone. Total net revenue also includes the $2,000,000 of noninterest revenue, such as fees and trading income.\n\n**$6,900,000.** This deducts the $600,000 provision for credit losses: $7,500,000 - $600,000. A bank reports the provision after total net revenue, as an expense of its own, because it is one of a bank's largest and most closely watched costs.\n\n**$7,500,000.** This is the answer: $5,500,000 of net interest income plus $2,000,000 of noninterest revenue.\n\nThe provision for credit losses and the noninterest expense are there to distract. Both are expenses reported below total net revenue, so neither enters this subtotal.",
+      "followups": [
+        "Why does a bank net interest expense against interest income?",
+        "What is a provision for credit losses, exactly?",
+        "Why has a bank's income statement no cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00989.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a bank's income statement differs from a merchant's. A bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So the interest it pays is not a financing cost set below operating income, as it is for Bear Co. It is what the bank pays for the money it lends, and it is netted against interest income near the top of the statement.\n\nA bank's statement, condensed, in the order JPMorgan Chase uses:\n\n| Line | Kodiak, Year 2 |\n|---|---:|\n| Noninterest revenue | $2,000,000 |\n| Interest income | 9,000,000 |\n| Interest expense | (3,500,000) |\n| Net interest income | 5,500,000 |\n| Total net revenue | 7,500,000 |\n| Provision for credit losses | (600,000) |\n| Noninterest expense | (4,000,000) |\n| Income before income taxes | $2,900,000 |\n\nTotal net revenue is noninterest revenue plus net interest income, $7,500,000. There is no cost of goods sold. The provision for credit losses, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line after total net revenue, followed by noninterest expense such as compensation. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
+      "followups": [
+        "How does a bank's balance sheet differ from Bear's?",
+        "Why is interest income other income for most companies?",
+        "What does noninterest revenue include for a bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00989.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net interest income.** $9,000,000 - $3,500,000 = $5,500,000.\n2. **Add noninterest revenue.** $5,500,000 + $2,000,000 = $7,500,000.\n3. **Stop at the subtotal.** Total net revenue comes before the provision for credit losses and noninterest expense, so neither is deducted.\n4. **Answer.** Total net revenue is $7,500,000.\n\nFor completeness, the rest of the statement runs $7,500,000 - $600,000 - $4,000,000 = $2,900,000 of income before income taxes, which is one of the wrong choices.\n\nOn the exam, treat a bank's interest expense as the cost of what it sells, netted at the top, and look for the provision for credit losses on its own line just below total net revenue.",
+      "followups": [
+        "Where does a bank report its loans on the balance sheet?",
+        "What if Kodiak's interest expense rose to $4,000,000?",
+        "Why is the provision shown on its own line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00989.mcq-explain-choices": 1,
+    "MCQ-FAR-00989.mcq-concept": 1,
+    "MCQ-FAR-00989.mcq-steps": 1
+  }
+}

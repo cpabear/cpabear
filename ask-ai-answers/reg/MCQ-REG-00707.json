@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00707",
+  "hash": "04eb4841aa19",
+  "answers": [
+    {
+      "id": "MCQ-REG-00707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $10,000. Lee, the general partner, has his share of ordinary business income plus his guaranteed payment. Dana, a limited partner, has only her guaranteed payment for services.\n\n**$30,000; $10,000.** This counts only the guaranteed payments. Dana's $10,000 is right, but a general partner's distributive share of ordinary business income is also self-employment income, so Lee's 60% × $100,000 = $60,000 share belongs in his total.\n\n**$60,000; $0.** This leaves out both guaranteed payments. A guaranteed payment for services is self-employment income to the partner who receives it, general or limited.\n\n**$90,000; $0.** Lee's amount is right, but this excludes Dana's guaranteed payment because she is a limited partner. The limited partner rule excludes her distributive share, not payments for services she performs. Keeping the books is a service, so her $10,000 is self-employment income.\n\n**$90,000; $10,000.** This is the answer. Lee: 60% × $100,000 + $30,000 = $90,000. Dana: her 40% × $100,000 = $40,000 distributive share is excluded, leaving her $10,000 guaranteed payment.\n\nThe $20,000 long-term capital gain is in neither total. Lee's $12,000 share and Dana's $8,000 share are capital gains, which are not self-employment income for any partner.",
+      "followups": [
+        "What if Sun Bear had an ordinary loss instead?",
+        "Is either guaranteed payment qualified business income?",
+        "How does Sun Bear treat the guaranteed payments itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which partnership income is self-employment income, and how the answer differs between general and limited partners.\n\nThe idea: self-employment tax falls on earnings from a trade or business a person carries on. A general partner carries on the partnership's business, so his share of its operating income counts. A limited partner is generally a passive investor, so her distributive share is left out. Any partner paid for services has self-employment income from that payment.\n\n| | General partner (Lee) | Limited partner (Dana) |\n|---|---|---|\n| Distributive share of ordinary business income | Included: 60% × $100,000 = $60,000 | Excluded |\n| Guaranteed payment for services | Included: $30,000 | Included: $10,000 |\n| Share of capital gain | Excluded | Excluded |\n| Self-employment income | $90,000 | $10,000 |\n\nCapital gains are left out for every partner, because gains on property other than inventory are not earnings from the trade or business.\n\nThat is why the answer is $90,000; $10,000. See [Self-employment tax](/reg/taxation-of-entities/general-partnership#self-employment-tax).",
+      "followups": [
+        "What other K-1 items are excluded from SE income?",
+        "How does Schedule SE adjust Lee's $90,000?",
+        "Why does Dana's bookkeeping payment count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00707.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each partner's items.** Lee: a 60% share of ordinary business income, a $30,000 guaranteed payment, and a 60% share of the capital gain. Dana: a 40% share of ordinary business income, a $10,000 guaranteed payment, and a 40% share of the capital gain.\n2. **Lee, the general partner.** His distributive share of ordinary business income counts: 60% × $100,000 = $60,000. Add the guaranteed payment for managing: $60,000 + $30,000 = $90,000.\n3. **Dana, the limited partner.** Her distributive share, 40% × $100,000 = $40,000, is excluded. Her $10,000 guaranteed payment for keeping the books is for services, so it counts: $10,000.\n4. **Drop the capital gain for both.** Lee's $12,000 and Dana's $8,000 shares of the $20,000 gain are not self-employment income.\n5. **Answer in the order asked.** $90,000; $10,000.\n\nOn the exam, for a limited partner ask one question about each item: was it paid for services? If so, it counts. The distributive share generally does not.",
+      "followups": [
+        "What are Lee's net earnings from self-employment?",
+        "What if Sun Bear's ordinary business income were $50,000?",
+        "Does Sun Bear deduct Lee's $30,000 payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00707.mcq-explain-choices": 1,
+    "MCQ-REG-00707.mcq-concept": 1,
+    "MCQ-REG-00707.mcq-steps": 1
+  }
+}

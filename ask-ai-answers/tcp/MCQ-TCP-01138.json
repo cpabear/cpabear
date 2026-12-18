@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01138",
+  "hash": "590ec0b7f264",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01138.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Jordan and his mother are related parties, and the land was sold within 2 years, but the sale came after his mother's death, and dispositions after the death of either party are an exception to the related party rule.\n\n**$0.** This is the answer. The 2-year rule exists to stop related parties from shifting basis between them and then cashing out. A sale by an estate after a death is not that kind of planned cash-out, so the rule excepts it. Jordan's $160,000 gain stays deferred in the duplex.\n\n**$20,000.** This is the increase in the land's value from $250,000 at the exchange to the $270,000 sale price. That gain belongs to whoever owns and sells the land, here the estate. Jordan gave up the land in the exchange, so its later appreciation is never his.\n\n**$160,000.** This applies the 2-year rule without its exceptions. Without the death exception, the estate's sale 13 months after the exchange would have ended Jordan's deferral, and he would have recognized his $250,000 - $90,000 = $160,000 deferred gain in 2027, the year of the sale. The exception applies, so he does not.\n\n**$180,000.** This adds the $20,000 of later appreciation to Jordan's $160,000 deferred gain. Even when the related party rule does end the deferral, the taxpayer recognizes only the gain he deferred in the exchange, not the gain on the other party's sale.\n\nThe chapter lists three exceptions to the related party rule: dispositions after the death of either party, involuntary conversions, and transactions without tax avoidance as a principal purpose. Jordan keeps his $90,000 basis in the duplex, which still carries the $160,000 of deferred gain.",
+      "followups": [
+        "What if Jordan's mother had sold the land while alive?",
+        "Who counts as a related party for this rule?",
+        "Would a condemnation of the land also be an exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01138.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the related party rule for like-kind exchanges and its exceptions. The idea: related parties could swap a high-basis property for a low-basis one tax-free, and then the one holding the high-basis property could sell it for cash with little gain. The 2-year rule shuts that down.\n\nThe rule: if the parties to a like-kind exchange are related (family members, controlled entities, and so on), both must keep the property they received for at least 2 years. If either one disposes of it sooner, the exchange is disqualified, and the deferred gain becomes taxable in the year of the later disposition. Exceptions apply for:\n\n- dispositions after the death of either party,\n- involuntary conversions, and\n- transactions in which tax avoidance was not a principal purpose.\n\nJordan and his mother are related, and the land left the family 13 months after the April 2026 exchange, which would normally make Jordan's $250,000 - $90,000 = $160,000 deferred gain taxable in 2027. But the estate sold the land after his mother died in January 2027, so the death exception applies. Jordan recognizes $0, and the $160,000 stays deferred in his $90,000 basis in the duplex. The $20,000 the land gained after the exchange is never Jordan's gain.\n\nSee [Related Party Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#related-party-exchanges).",
+      "followups": [
+        "What if the estate had sold the land in 2029?",
+        "How does the rule apply when a QI is used?",
+        "Would Jordan's own sale of the duplex trigger the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01138.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the parties are related.** A mother and son are family members, so the 2-year rule applies.\n2. **Check the timing.** The exchange was in April 2026 and the land sold in May 2027, 13 months later, which is within 2 years.\n3. **Check the exceptions.** The sale came after Jordan's mother died in January 2027, and dispositions after the death of either party are excepted.\n4. **Compute what stays deferred.** $250,000 - $90,000 = $160,000 of deferred gain remains in Jordan's $90,000 basis in the duplex.\n5. **Set aside the later appreciation.** The $270,000 - $250,000 = $20,000 increase is not Jordan's gain in any case.\n\nJordan recognizes $0. On the exam, after finding a related party disposition within 2 years, always check for a death, an involuntary conversion, or no tax avoidance purpose.",
+      "followups": [
+        "What if the mother had died after selling the land?",
+        "In which year is the gain taxed when the rule applies?",
+        "Does the 2-year rule apply to unrelated parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01138.mcq-explain-choices": 2,
+    "MCQ-TCP-01138.mcq-concept": 2,
+    "MCQ-TCP-01138.mcq-steps": 2
+  }
+}

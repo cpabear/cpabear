@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01820",
+  "hash": "30d9a0f2f3c5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,090,000. Contractual-basis statements follow the agreement's financial reporting provisions, so net earnings are GAAP net income adjusted for exactly what the provisions change: here, taking out unrealized gains and losses on equity securities.\n\n**$1,090,000.** This is the answer. GAAP net income of $1,200,000 includes a $150,000 unrealized gain, which comes out, and a $40,000 unrealized loss, which goes back in: $1,200,000 - $150,000 + $40,000 = $1,090,000.\n\n**$1,200,000.** This is GAAP net income with no adjustment. The statements are not prepared under GAAP but under the loan agreement's provisions, which leave out both unrealized items.\n\n**$1,240,000.** This adds back the $40,000 loss but leaves the $150,000 gain in net earnings: $1,200,000 + $40,000. The provisions exclude unrealized gains as well as losses, so the gain has to come out too.\n\n**$1,390,000.** This gets the direction of the gain wrong: $1,200,000 + $150,000 + $40,000. The gain is already inside GAAP net income, so removing it lowers net earnings; adding it counts it a second time.\n\n| Item in GAAP net income | Effect on GAAP net income | Adjustment to reach net earnings |\n|---|---|---|\n| Unrealized gain, $150,000 | Increased it | Subtract $150,000 |\n| Unrealized loss, $40,000 | Decreased it | Add $40,000 |\n\nThe $1,000,000 covenant does not enter the computation. The bank compares net earnings with it after they are measured, and $1,090,000 meets it.",
+      "followups": [
+        "Why must the report on these statements restrict its use?",
+        "What if the agreement were silent on a particular gain?",
+        "Does the report describe the purpose of these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a contractual basis is and how it changes the numbers. The idea: when a loan agreement tells the borrower how to compute certain amounts, the statements prepared for the lender follow those rules, not GAAP.\n\nThe rule: a contractual basis is one the entity uses to comply with an agreement with a third party other than a regulator. The statements follow the agreement's financial reporting provisions. Because the provisions are written for the parties to the contract, the statements are meaningful mainly to them, which is why the auditor's report on them restricts its use.\n\nPolar's provisions follow GAAP except that unrealized gains and losses on equity securities are left out of net earnings. GAAP net income already includes both, so:\n\n- Remove the $150,000 unrealized gain: $1,200,000 - $150,000 = $1,050,000.\n- Add back the $40,000 unrealized loss: $1,050,000 + $40,000 = $1,090,000.\n\nNet earnings under the agreement are $1,090,000. The $1,000,000 covenant is a test the bank applies to that figure; it plays no part in measuring it.\n\nThe chapter's section on [Regulatory and Contractual Bases](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-and-contractual-bases) describes both bases, and [When the Report Restricts Its Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use) explains the alert on contractual-basis reports.",
+      "followups": [
+        "How does a regulatory basis differ from a contractual basis?",
+        "What must the statements disclose about contract interpretations?",
+        "What should the restricted-use alert say for Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01820.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the framework.** Contractual basis: GAAP, except that net earnings exclude unrealized gains and losses on equity securities.\n2. **Start from GAAP net income.** $1,200,000.\n3. **Remove the unrealized gain.** It increased GAAP net income, so subtract it: $1,200,000 - $150,000 = $1,050,000.\n4. **Remove the unrealized loss.** It decreased GAAP net income, so add it back: $1,050,000 + $40,000 = $1,090,000.\n5. **Check the leftover facts.** The $1,000,000 covenant is a threshold, not an adjustment.\n\nNet earnings are $1,090,000. On the exam, when you take an item out of income, reverse its sign: subtract gains and add back losses.",
+      "followups": [
+        "Does Polar meet its $1,000,000 net earnings covenant?",
+        "What if the provisions also excluded realized gains?",
+        "Who may use the auditor's report on these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01820.mcq-explain-choices": 1,
+    "MCQ-AUD-01820.mcq-concept": 1,
+    "MCQ-AUD-01820.mcq-steps": 1
+  }
+}

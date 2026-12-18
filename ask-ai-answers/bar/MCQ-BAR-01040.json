@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01040",
+  "hash": "f2d864c38f9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Building Authority and the Pension Plan. The three kinds of component units are reported in different places: blended units in both sets of statements, discretely presented units only in the government-wide statements, and fiduciary units only in the fiduciary fund statements.\n\n**The Building Authority only.** This leaves out the pension plan. A fiduciary component unit is reported in the fiduciary fund statements, alongside the primary government's own fiduciary funds, and those are part of the fund financial statements.\n\n**The Building Authority and the Airport Authority.** Discretely presented component units appear only in the government-wide statements, never in the fund statements.\n\n**The Airport Authority and the Pension Plan.** This reverses the treatment of the two authorities. Blended component units are reported as funds of the primary government, and discretely presented ones are left out of the fund statements.\n\n**The Building Authority and the Pension Plan.** This is the answer. The blended Building Authority is reported as funds of the city, and the fiduciary Pension Plan is reported in the fiduciary fund statements. The Airport Authority appears only in the government-wide statements, in its own rows and columns.",
+      "followups": [
+        "Does the pension plan appear in the government-wide statements?",
+        "Which fund types would the Building Authority's funds use?",
+        "Why isn't the Airport Authority in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where each kind of component unit is reported, a frequent exam trap.\n\nThe idea: how a component unit is presented decides which statements it appears in. A blended unit is treated as part of the primary government, so it goes wherever the government's own funds go. A discretely presented unit is shown beside the government, in the government-wide statements only. A fiduciary component unit, such as a legally separate pension plan, is reported like the government's own fiduciary funds: in the fiduciary fund statements only.\n\n| Type | Government-wide statements | Fund statements |\n|---|---|---|\n| Primary government | Included | Included |\n| Blended component unit (Building Authority) | Combined with the primary government | Reported as funds of the primary government |\n| Discretely presented component unit (Airport Authority) | Separate columns and rows | Not included |\n| Fiduciary component unit (Pension Plan) | Not included | Reported in the fiduciary fund statements |\n\nApplied here: the fund financial statements, including the fiduciary fund statements, show the Building Authority and the Pension Plan. The Airport Authority appears only in the government-wide statements. The fiduciary component unit is the reverse of the discretely presented one: fund statements only, never government-wide. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "Is the Building Authority in the government-wide statements too?",
+        "How does the Airport Authority appear in the statement of activities?",
+        "Where does the city's own pension trust fund appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01040.mcq-explain-choices": 1,
+    "MCQ-BAR-01040.mcq-concept": 1,
+    "MCQ-BAR-01040.mcq-remember": 1
+  }
+}

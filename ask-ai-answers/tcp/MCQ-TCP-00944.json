@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00944",
+  "hash": "4a112df112c4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. The 30% tax on FDAP income has gaps, such as the portfolio interest exemption, but the exemption has limits, and gain on a U.S. real property interest is taxed under FIRPTA whether or not the seller has a U.S. business.\n\n**$30,000.** This taxes only the Polar interest and treats the Grizzly gain like other capital gains, which a foreign corporation without a U.S. business does not pay tax on. But FIRPTA reaches more than land and buildings: stock of a U.S. corporation at least half of whose assets are U.S. real property is a U.S. real property interest. Grizzly's assets are 70% U.S. real property, so the gain is taxed.\n\n**$72,000.** This is the answer. The Polar interest is not portfolio interest, because Moon Bear Ltd. owns 10% or more of Polar's voting stock, so it bears 30%: 30% × $100,000 = $30,000. The Grizzly gain is taxed under FIRPTA as effectively connected income at 21%: 21% × $200,000 = $42,000. The total is $72,000.\n\n**$87,000.** This adds 30% × $50,000 = $15,000 on the Treasury interest. Interest on debt in registered form, which includes U.S. Treasury securities, is exempt portfolio interest, and none of the exceptions applies to Moon Bear Ltd.'s Treasury notes.\n\n**$90,000.** This taxes the Grizzly gain at the 30% FDAP rate: $30,000 + 30% × $200,000. FIRPTA does not make the gain FDAP income. It treats the gain as effectively connected income, taxed at the regular 21% rate.\n\n| Item | Treatment | Tax |\n|---|---|---|\n| Polar bond interest | Not portfolio interest (20% owner): 30% | $30,000 |\n| Treasury note interest | Portfolio interest: exempt | $0 |\n| Grizzly stock gain | FIRPTA, taxed as ECI: 21% | $42,000 |",
+      "followups": [
+        "Is gain on stock of a company without real property taxed?",
+        "When else is registered-form interest not portfolio interest?",
+        "Are dividends ever exempt the way portfolio interest is?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gaps in the 30% tax on a foreign corporation's U.S. investment income, and the FIRPTA rule that closes one of them.\n\nThe 30% tax on FDAP income is broad, but three rules matter here. First, portfolio interest is exempt: interest on debt in registered form, including most corporate bonds and U.S. Treasury securities, paid to a foreign corporation. The exemption does not apply if the recipient owns 10% or more of the payer's voting stock, is a bank lending in the ordinary course of its business, or is a CFC receiving interest from a related person. Second, capital gains are not FDAP income, so a foreign corporation without a U.S. business normally pays no U.S. tax on them. Third, FIRPTA overrides that second rule for U.S. real property interests, which include U.S. land and buildings and generally stock of a U.S. corporation at least half of whose assets are U.S. real property. Gain on them is taxed as effectively connected income at 21%.\n\nApplied to Moon Bear Ltd.: it owns 20% of Polar's voting stock, so the Polar bond interest is not portfolio interest and bears 30%, or $30,000. The Treasury interest is portfolio interest and is exempt. Grizzly's assets are 70% U.S. real property, so its stock is a U.S. real property interest, and the $200,000 gain bears 21%, or $42,000. The total is $72,000.\n\nSee [What the 30% Tax Does Not Reach](/tcp/entity-tax-compliance/c-corporations#what-the-30-tax-does-not-reach).",
+      "followups": [
+        "How much must a buyer withhold under FIRPTA?",
+        "Is interest on U.S. bank deposits taxed to a foreign corporation?",
+        "How would a treaty change the tax on the Polar interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00944.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Polar bond interest.** Registered-form interest is usually portfolio interest, but Moon Bear Ltd. owns 20% of Polar's voting stock, at least 10%, so the exemption fails: 30% × $100,000 = $30,000.\n2. **Treasury interest.** Registered-form government debt, and no exception applies: portfolio interest, $0.\n3. **Grizzly stock gain.** Grizzly's assets are 70% U.S. real property, at least half, so its stock is a U.S. real property interest. FIRPTA taxes the gain as effectively connected income: 21% × $200,000 = $42,000.\n4. **Add the taxes.** $30,000 + $0 + $42,000 = $72,000.\n\nTotal U.S. tax is $72,000. On the exam, check every interest item against the exceptions to the portfolio interest exemption, and check every stock sale for real property behind the stock.",
+      "followups": [
+        "What if Moon Bear Ltd. owned only 5% of Polar?",
+        "What if Grizzly's assets were mostly equipment, not real property?",
+        "How does FIRPTA withholding work on the Grizzly sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00944.mcq-explain-choices": 1,
+    "MCQ-TCP-00944.mcq-concept": 1,
+    "MCQ-TCP-00944.mcq-steps": 1
+  }
+}

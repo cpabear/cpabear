@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00993",
+  "hash": "5b1594ee3f2f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00993.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,630,000. Work from cost of goods sold to purchases, then from purchases to payments: $3,600,000 + $90,000 = $3,690,000 of purchases, less the $60,000 increase in accounts payable, is $3,630,000 paid.\n\n**$3,570,000.** This reverses both adjustments: $3,600,000 - $90,000 + $60,000. Inventory that grew was bought but not sold, so it adds to purchases. Payables that grew were not yet paid, so they reduce payments.\n\n**$3,600,000.** This is cost of goods sold, unchanged. Purchases differ from it by the change in inventory, and payments differ from purchases by the change in accounts payable.\n\n**$3,630,000.** This is the answer. Bear bought $3,690,000 of merchandise and owed $60,000 more at year-end than at the start, so it paid $3,690,000 - $60,000 = $3,630,000.\n\n**$3,690,000.** This is purchases. It adjusts for the inventory but not for the payables. Bear paid $60,000 less than it bought, because that much was still owed at December 31.",
+      "followups": [
+        "How do these changes appear in the indirect method?",
+        "What if accounts payable had decreased by $60,000?",
+        "Why are purchases more than cost of goods sold here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00993.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find a cash payment from accrual amounts with two roll-forwards, the way the direct method reports cash paid to suppliers.\n\nCost of goods sold is what Bear's merchandise cost when it was sold, not what Bear paid during the year. Two accounts stand between the two:\n\n- **Inventory.** Beginning inventory + purchases - cost of goods sold = ending inventory. If inventory grew, Bear bought more than it sold, so purchases exceed cost of goods sold.\n- **Accounts payable.** Beginning payables + purchases - payments = ending payables. If payables grew, Bear paid less than it bought.\n\n| Step | Amount |\n|---|---:|\n| Cost of goods sold | $3,600,000 |\n| Plus increase in inventory | 90,000 |\n| Purchases | 3,690,000 |\n| Less increase in accounts payable | (60,000) |\n| Cash paid to suppliers | $3,630,000 |\n\nThe indirect method makes the same two adjustments, starting from net income: the $90,000 increase in inventories is subtracted and the $60,000 increase in accounts payable is added, as on Bear's statement of cash flows. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "followups": [
+        "How would a decrease in inventory change purchases?",
+        "What does a direct-method statement show for suppliers?",
+        "How is cash collected from customers found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00993.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cost of goods sold.** $3,600,000.\n2. **Adjust for inventory to get purchases.** Inventory increased, so Bear bought more than it sold: $3,600,000 + $90,000 = $3,690,000.\n3. **Adjust for accounts payable to get payments.** Payables increased, so Bear paid less than it bought: $3,690,000 - $60,000 = $3,630,000.\n4. **Answer.** Bear paid its suppliers $3,630,000.\n\nOn the exam, work the two steps separately rather than netting the changes, so neither sign gets flipped. An increase in inventory adds (more was bought); an increase in payables subtracts (less was paid).",
+      "followups": [
+        "What if inventory had decreased by $90,000 instead?",
+        "Why does the inventory increase reduce operating cash flow?",
+        "What would purchases be if inventory had not changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00993.mcq-explain-choices": 1,
+    "MCQ-FAR-00993.mcq-concept": 1,
+    "MCQ-FAR-00993.mcq-steps": 1
+  }
+}

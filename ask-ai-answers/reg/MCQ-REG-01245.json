@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01245",
+  "hash": "73a99982fa84",
+  "answers": [
+    {
+      "id": "MCQ-REG-01245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,760. Organizational costs and start-up costs are two separate categories, each with its own $5,000 first-year deduction that shrinks dollar for dollar above $50,000, and syndication costs are never deductible.\n\n**$1,360.** This lumps the $4,500 of organizational costs with the $56,700 of start-up costs into one $61,200 pool. That pool is above $55,000, so it gets no first-year deduction, and all of it is amortized: $61,200 ÷ 180 × 4 = $1,360. Each category is tested on its own, and the organizational costs alone qualify for the deduction.\n\n**$5,760.** This is the answer. The $4,500 of organizational costs is under $5,000, so all of it is deducted. The start-up costs exceed $50,000 by $6,700, which wipes out their $5,000 deduction, so all $56,700 is amortized for the four months from September: $56,700 ÷ 180 × 4 = $1,260. Total: $4,500 + $1,260 = $5,760.\n\n**$6,460.** This adds the $9,500 of broker commissions to the organizational costs, making $14,000: $5,000 deducted plus $9,000 ÷ 180 × 4 = $200, or $5,200, plus the $1,260 of start-up amortization. Commissions for selling partnership interests are syndication costs, which are capitalized and never deducted or amortized.\n\n**$8,280.** This takes twelve months of amortization on the start-up costs: $56,700 ÷ 180 × 12 = $3,780, plus the $4,500. Amortization begins in the month business begins, September, so 2026 has four months.\n\n| Cost | Amount | 2026 deduction |\n|---|---|---|\n| Organizational | $4,500 | $4,500 |\n| Start-up | $56,700 | $1,260 |\n| Syndication | $9,500 | $0 |",
+      "followups": [
+        "What if start-up costs had been $52,000?",
+        "Are market research costs start-up or organizational costs?",
+        "Which costs count as organizational costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deduction for **organizational and start-up costs**, and the exclusion of **syndication costs**.\n\n**The idea.** The costs of forming a partnership and getting ready to do business would normally be capitalized, because they benefit the business for its whole life. The tax law lets a small business write off a modest amount right away and spread the rest over 15 years, but large budgets lose the quick write-off. The costs of raising capital by selling interests get no write-off at all.\n\n**The rule.** For each category separately, organizational and start-up, the partnership deducts up to $5,000 in the year it begins business, reduced dollar for dollar once that category's costs exceed $50,000, and amortizes the rest over 180 months starting with the month business begins. Syndication costs, such as commissions for selling partnership interests, are capitalized and never deductible or amortizable.\n\n**Applied here.** Organizational costs of $4,500 are fully deducted. Start-up costs of $56,700 are $6,700 over $50,000, so their first-year deduction is zero, and $56,700 ÷ 180 × 4 = $1,260 is amortized for September through December. The $9,500 of commissions gets nothing. Total: $5,760.\n\nSee [Organizational and start-up costs](/reg/taxation-of-entities/general-partnership#organizational-and-start-up-costs).",
+      "followups": [
+        "At what total do start-up costs lose the whole deduction?",
+        "Does training employees before opening count as a start-up cost?",
+        "How much will Bruin amortize in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Organizational: $4,500. Start-up: $56,700. Syndication (broker commissions): $9,500, never deductible.\n2. **Organizational deduction.** $4,500 is under $5,000 and far under $50,000, so deduct all $4,500. Nothing is left to amortize.\n3. **Start-up deduction.** Excess over $50,000: $56,700 - $50,000 = $6,700. Deduction: $5,000 - $6,700, limited to $0.\n4. **Start-up amortization.** Amount to amortize: $56,700 - $0 = $56,700. Months in 2026 from September: 4. $56,700 ÷ 180 × 4 = $1,260.\n5. **Add.** $4,500 + $1,260 + $0 = $5,760.\n\nAnswer: $5,760. Exam habit: run the $5,000 and $50,000 tests separately for each category, and strike syndication costs first.",
+      "followups": [
+        "What if Bruin had begun business on July 1?",
+        "What if organizational costs were $7,700?",
+        "What if start-up costs were $53,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01245.mcq-explain-choices": 1,
+    "MCQ-REG-01245.mcq-concept": 1,
+    "MCQ-REG-01245.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00398",
+  "hash": "304dfb7348d6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the ERP's pricing of every order from the approved price master. When several controls map to one assertion, the auditor selects the one that addresses the risk most directly and precisely and that is efficient to test.\n\n**The ERP's pricing of every order from the approved price master.** This is the answer. It acts on every order at the exact price, so it addresses the accuracy of each price directly. Because it is automated, it works the same way every time, and with effective general IT controls over the price master and the configuration, it may need only one test.\n\n**The CFO's quarterly review of gross margin by product line.** A margin review is broad and indirect. Many pricing errors would be too small, or too scattered, to move a product line's margin enough to be noticed.\n\n**The controller's monthly review of total sales against budget.** A comparison of total sales with budget is the least precise of the four. Individual pricing errors disappear in the total.\n\n**The monthly reconciliation of the receivables subledger to the ledger.** A wrong price flows into both the subledger and the ledger, so they still agree. The reconciliation does not address price accuracy at all.",
+      "followups": [
+        "What evidence shows the pricing control is designed well?",
+        "Who should be able to change the price master?",
+        "What errors does a subledger reconciliation actually catch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests precision in choosing a key control.\n\nA control's precision is how small a misstatement it would reliably catch. A control that acts on each transaction, at the level where the error happens, is precise. A review of totals, such as margin or sales against budget, is imprecise: it notices only errors large enough, or patterned enough, to move the total. The chapter's habits for choosing key controls put this first: prefer a control that addresses the risk directly and precisely over one that touches it only broadly. Efficiency counts too: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period.\n\nRank Honey's four controls by how directly they reach a wrong price:\n\n| Control | Reaches each price? |\n|---|---|\n| ERP pricing from the price master | Yes: every order, at the exact price |\n| Quarterly gross margin review | Only if errors move a product line's margin |\n| Monthly sales against budget | Only if errors move total sales |\n| Subledger-to-ledger reconciliation | No: a wrong price is in both records |\n\nThe automated pricing control wins on both counts: it is the most precise, and it is the most efficient to test. Its reliability depends on the general IT controls that protect the price master and the configuration, so the auditor tests those as well. See [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
+      "followups": [
+        "How would the auditor test access to the price master?",
+        "Can a margin review ever be a useful control?",
+        "Why does a reconciliation miss a wrong price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00398.mcq-explain-choices": 1,
+    "MCQ-AUD-00398.mcq-concept": 1,
+    "MCQ-AUD-00398.mcq-remember": 1
+  }
+}

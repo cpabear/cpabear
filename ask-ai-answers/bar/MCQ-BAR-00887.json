@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00887",
+  "hash": "92162635f83b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Interest accrued on bonds but not yet due.\" Governmental funds do not record interest on long-term debt until it is due, but the government-wide statements accrue it, so it is subtracted in the reconciliation.\n\n**Supplies inventory reported in the general fund.** Inventory is a current asset, reported in the fund and in the government-wide statements at the same amount, so no adjustment is needed. In the fund it also makes part of fund balance nonspendable, but that is a classification within fund balance, not a difference between the two sets of statements.\n\n**Unspent bond proceeds held in a capital projects fund.** The cash is an asset in both sets of statements. The bonds themselves are a reconciling item, subtracted because the fund does not report them, but the unspent cash they brought in is not.\n\n**Property taxes collected within 60 days after year-end.** Taxes that are available are revenue on both bases, and the receivable is reported in both. Only unavailable taxes, offset by a deferred inflow in the funds, need an adjustment.\n\n**Interest accrued on bonds but not yet due.** This is the answer. The government-wide statements report accrued interest payable as a liability, while the funds report nothing until the interest is due. The reconciliation subtracts it.",
+      "followups": [
+        "What if the interest came due on December 31?",
+        "Why are unavailable property taxes a reconciling item?",
+        "Is the internal service fund a reconciling item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the fund-balance-to-net-position reconciliation adjusts for, and why.\n\nThe idea: both totals describe governmental activities at the same date. The reconciliation exists only because the funds use the current financial resources focus and modified accrual, while the government-wide statements use the economic resources focus and full accrual. So an item is a reconciling item only if the two bases **measure it differently** or one of them leaves it out.\n\n| Item | In the funds | Government-wide | Reconciling? |\n|---|---|---|---|\n| Supplies inventory | Asset | Asset, same amount | No |\n| Unspent bond proceeds (cash) | Asset | Asset, same amount | No |\n| Taxes collected within 60 days | Receivable and revenue | Receivable and revenue | No |\n| Interest accrued, not yet due | Not recorded | Liability | Yes, subtract |\n\nThe chapter's full list follows the same logic: capital assets (added), long-term liabilities such as bonds, compensated absences, and the net pension liability (subtracted), deferred outflows and inflows related to pensions and OPEB, unavailable revenue (added), internal service fund net position (added), and accrued interest on long-term debt (subtracted).\n\nOf the four items here, only the accrued interest is recorded on one basis and not the other. See [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position).",
+      "followups": [
+        "Why are capital assets added back?",
+        "How does matured interest differ from accrued interest?",
+        "Why is unavailable revenue added, not subtracted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00887.mcq-explain-choices": 1,
+    "MCQ-BAR-00887.mcq-concept": 1,
+    "MCQ-BAR-00887.mcq-remember": 1
+  }
+}

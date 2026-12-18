@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00762",
+  "hash": "e2afe1f42e50",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is identifying the risks that could keep the commitment from being met. Evaluating design starts from the risks to each commitment, which the service auditor links to the controls meant to address them.\n\n**Inspecting the backup system's logs for 25 days spread across the period.** Inspecting instances across the period tests operating effectiveness, the second question the service auditor asks. Design is the first question: would the controls meet the commitment if they were performed perfectly? A sample of 25 days answers whether they were performed, not whether they were good enough.\n\n**Setting the tolerable rate of deviation for the test of the backup job.** The tolerable rate, the highest rate at which a control can fail and still be considered effective, drives the sample size for testing operation. It plays no part in judging the design.\n\n**Identifying the risks that could keep the commitment from being met.** This is the answer. The service auditor identifies the risks to Panda's commitment that customer data is backed up every day (A1.2), links them to the controls meant to address them, and asks whether those controls would prevent the failure, or detect and correct it, in time. The evidence for that judgment is inquiry, inspection of policies and settings, and a walkthrough.\n\n**Reading management's response to last year's backup exceptions.** Management's response is management's own statement, in the other information section of last year's report. It does not show whether this year's controls are suitably designed.",
+      "followups": [
+        "What evidence shows a control is suitably designed?",
+        "What risks might threaten a daily backup commitment?",
+        "When does a design gap become a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the evaluation of design consists of, as distinct from the test of operating effectiveness.\n\nThe idea: every control gets two questions in order. First: if it were performed perfectly, by the right person or system, every time, would that be enough? Second: was it actually performed that way all period? The first is answered by thinking about risks and how the controls respond to them. The second is answered by testing instances.\n\nThe rule: a control is suitably designed if, operating as described, it would provide reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria. To judge that, the service auditor:\n\n1. identifies the risks to each commitment,\n2. links them to the controls meant to address them, and\n3. asks whether those controls would prevent the failure, or detect and correct it, in time.\n\nThe evidence is inquiry, inspection of policies and settings, and a walkthrough confirming that the control is in place.\n\n| Procedure | Belongs to |\n|---|---|\n| Identifying risks to the daily backup commitment | Design |\n| Inspecting logs for 25 days across the period | Operating effectiveness |\n| Setting the tolerable rate of deviation | Operating effectiveness |\n| Reading last year's management response | Neither |\n\nApplied to Panda: before asking whether the backups ran, the service auditor asks what could stop customer data from being backed up every day, such as a failed job that no one notices, and whether Panda's controls would catch and correct that in time.\n\nSo the procedure that is part of the design evaluation is identifying the risks that could keep the commitment from being met. See [Suitability of Design](/isc/soc-engagements/evaluating-soc-2-controls#suitability-of-design).",
+      "followups": [
+        "Does a design deficiency affect a Type 2 operating opinion?",
+        "How does a walkthrough fit into the design evaluation?",
+        "Which procedures in a Type 2 test operation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00762.mcq-explain-choices": 1,
+    "MCQ-ISC-00762.mcq-concept": 1,
+    "MCQ-ISC-00762.mcq-remember": 1
+  }
+}

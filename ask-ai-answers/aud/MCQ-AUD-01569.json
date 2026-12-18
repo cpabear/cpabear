@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01569",
+  "hash": "583ede4da3cb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one week's payroll register. The sampling unit should match the way the control operates, and the controller's review is performed once a week, on the whole register.\n\n**One employee's paycheck.** The controller does not review paychecks one at a time; the review is a single act performed on each week's register before payroll is released. A sample of paychecks would pull several paychecks from some weeks and none from others, and a paycheck by itself does not show whether that week's review took place.\n\n**One employee's personnel file.** Personnel files support hiring, pay rates, and deductions, which other controls address. A file shows nothing about whether the controller reviewed a particular week's register.\n\n**One quarterly payroll tax return.** Payroll tax returns are prepared each quarter and are not what the controller reviews. Using them as the unit would test a different process on a different schedule.\n\n**One week's payroll register.** This is the answer. The control is performed once on each weekly register, so the population is every register for the period of reliance, all of Year 2, and each register is one sampling unit. The auditor examines each selected register for the controller's signature, the evidence that the review was performed.\n\nThe 300 employees and 15,600 paychecks measure the volume of payroll, not how many times the control operated. The chapter's daily cash receipts example works the same way: a daily review is sampled by day, with one day's reconciliation as the unit.",
+      "followups": [
+        "What population goes with a daily control?",
+        "How would a missing payroll register be treated?",
+        "What if the controller's review changed midyear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor chooses the population and the sampling unit for a test of controls.\n\nThe idea: a sample can only tell the auditor about what it is drawn from. If the auditor wants to know how often a control failed, each item in the sample has to be one occasion on which the control should have been performed.\n\nThe rule: the population must include every item that was subject to the control during the period the auditor intends to rely on it, and the sampling unit, the individual item the auditor selects and examines, should match the way the control operates. A control applied to each purchase order is sampled by purchase order; a control performed once a day, such as Grizzly Industries' daily review of the cash receipts reconciliation, is sampled by day, with one day's reconciliation as the unit.\n\nApplied to Polar: the controller reviews and signs the payroll register once each week, before payroll is released. Each weekly register is one performance of the control, so the population is every weekly register in Year 2, and the sampling unit is one week's register. For each register selected, the auditor looks for the controller's signature. The paychecks inside a register are not separate performances of this control, so the 15,600 paychecks are not the population.\n\nSee [Defining the Population and Sampling Unit](/aud/audit-sampling/sampling-for-tests-of-controls#defining-the-population-and-sampling-unit).",
+      "followups": [
+        "What if the auditor tested only January to September?",
+        "How is a properly voided item handled?",
+        "Why must the population cover the whole period of reliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01569.mcq-explain-choices": 1,
+    "MCQ-AUD-01569.mcq-concept": 1
+  }
+}

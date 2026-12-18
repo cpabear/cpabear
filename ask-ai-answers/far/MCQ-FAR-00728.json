@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00728",
+  "hash": "ddd5cf84be99",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00728.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. With no donor stipulation about how long the MRI unit must be used, the restriction on the gift expires in full when the unit is placed in service on July 1, Year 2.\n\n**$0.** This keeps the gift restricted while the unit is in use, as if the donor had required the hospital to keep it for a set period. Only an explicit donor stipulation about how long an asset must be used keeps a restriction in place after the asset is placed in service. This donor made none.\n\n**$20,000.** This releases the gift as the unit is depreciated: $400,000 ÷ 10 × 6/12 = $20,000. The NFP may not imply a time restriction over the asset's useful life, so the release is not spread out. The whole restriction expires when the unit is placed in service.\n\n**$400,000.** This is the answer. The donor's purpose, buying an MRI unit, was met when the hospital bought it and placed it in service on July 1, Year 2. The full restricted gift is released then.\n\n**$500,000.** This releases the full cost of the unit. Only the $400,000 gift was restricted. The hospital's own $100,000 came from unrestricted cash and was never in net assets with donor restrictions, so there is nothing to release.\n\nThe depreciation facts do not affect the release. Year 2 depreciation of $500,000 ÷ 10 × 6/12 = $25,000 is an expense in the without donor restrictions column, and nothing more is released in later years.",
+      "followups": [
+        "What if the donor required the unit be used for five years?",
+        "Where is the $25,000 of depreciation reported?",
+        "How was the $400,000 gift classified in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00728.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a restriction on a gift for a long-lived asset expires.\n\nThe idea: a donor who gives cash \"to buy an MRI unit\" wants the unit bought. Once the hospital buys it and puts it to use, the donor's purpose is accomplished, so the restriction ends then, all at once.\n\nThe rules:\n\n- Cash restricted to buying or building a long-lived asset stays **with donor restrictions until the asset is placed in service**. Then the whole restriction expires, and the release is reported in that period, not spread over the useful life.\n- The NFP **may not imply** a time restriction over the asset's useful life.\n- Only an **explicit donor stipulation** about how long the asset must be used keeps a restriction after the asset is placed in service, and then the restriction expires over the stipulated period.\n\n| Event | Year | Effect |\n|---|---|---|\n| Gift received | Year 1 | $400,000 contribution with donor restrictions |\n| Unit placed in service, July 1 | Year 2 | $400,000 released to without donor restrictions |\n| Depreciation, $500,000 ÷ 10 × 6/12 | Year 2 | $25,000 expense, without donor restrictions |\n| Later years | Year 3 on | Depreciation only, no further releases |\n\n```journal\nJuly 1, Year 2\nDr. Net assets with donor restrictions[e] 400,000\nCr. Net assets without donor restrictions[e] 400,000\n```\n\nSo Bear Valley reports $400,000 released from restrictions in Year 2. See [Gifts of Long-Lived Assets](/far/specialized-reporting/not-for-profit-accounting#gifts-of-long-lived-assets).",
+      "followups": [
+        "Why can't the hospital spread the release over 10 years?",
+        "What if the hospital had not bought the unit by year-end?",
+        "How would a donated MRI unit with no stipulations be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00728.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the restricted amount.** Only the donor's $400,000 was restricted. The hospital's own $100,000 was unrestricted from the start.\n2. **Check for a use-period stipulation.** The donor did not say how long the unit must be used, so no restriction survives past placement in service.\n3. **Find when the purpose was met.** The unit was placed in service on July 1, Year 2. The whole restriction expires then.\n4. **Release the full amount.** $400,000 is released in Year 2.\n5. **Set the depreciation aside.** $500,000 ÷ 10 × 6/12 = $25,000 of Year 2 depreciation is an expense in the without donor restrictions column. It does not drive any release.\n\nNet assets released from restrictions for this gift in Year 2: $400,000.\n\nOn the exam, look for a phrase about how long the asset must be used. Without one, release everything when the asset goes into service; with one, release over the stipulated period.",
+      "followups": [
+        "What if the unit were placed in service in Year 3?",
+        "What if the donor required ten years of use?",
+        "How much depreciation does the hospital report in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00728.mcq-explain-choices": 1,
+    "MCQ-FAR-00728.mcq-concept": 1,
+    "MCQ-FAR-00728.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00987",
+  "hash": "5b30fa7437f3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00987.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No; yes.\" HHS treats a mere conduit, a carrier that only passes data along, as outside the definition of a business associate, but a company that stores ePHI maintains it and is a business associate, encrypted or not.\n\n**No; no.** This gets Kermode Broadband right but treats Moon Bear Mail as a conduit too. The mistake is thinking that because the copies are encrypted and Moon Bear Mail has no key, it is not really handling PHI. HHS's view is that encryption protects confidentiality, but the host still controls the messages' integrity and availability, for example through its backups and its defenses against malware.\n\n**No; yes.** This is the answer. Kermode Broadband only carries the claims and holds them no longer than the transmission requires, which makes it a conduit. Moon Bear Mail keeps every message for seven years, which is maintaining ePHI on Grizzly Health's behalf.\n\n**Yes; no.** This reverses the rule. It treats the carrier as the business associate and the storage company as the conduit, when storage is precisely what the conduit idea does not cover.\n\n**Yes; yes.** This gets Moon Bear Mail right but misses the conduit exception for Kermode Broadband. The mistake is assuming that any vendor whose systems touch PHI needs an agreement. An internet service provider that only carries data, like the Postal Service carrying letters, does not.\n\n| Vendor | What it does with ePHI | Business associate? |\n|---|---|---|\n| Kermode Broadband | Carries it, storing it no longer than transmission requires | No, a conduit |\n| Moon Bear Mail | Stores it for seven years, encrypted, with no key | Yes, it maintains ePHI |",
+      "followups": [
+        "Does a courier delivering sealed records need an agreement?",
+        "Is a specialist who receives records for treatment a business associate?",
+        "Are unpaid volunteers business associates or workforce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00987.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "HIPAA follows PHI out of the covered entity and into the hands of the vendors that work with it. But not everyone who touches PHI is a business associate, and the exceptions are narrow.\n\nThe rule: a business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Three kinds of parties fall outside the definition: the covered entity's own workforce, providers who receive PHI to treat a patient, and mere conduits. HHS treats a courier such as the Postal Service, or an internet service provider that only carries data and stores it no longer than the transmission requires, as a conduit.\n\nStorage does not fit the conduit idea. A company that maintains ePHI, such as a cloud or email host, is a business associate even if the data is encrypted and it holds no key. HHS's reasoning is that encryption protects confidentiality but not integrity and availability, which the host still controls.\n\nApplied here: Kermode Broadband passes Grizzly Health's claims to insurers and keeps nothing beyond the transmission, so it is a conduit and needs no business associate agreement. Moon Bear Mail keeps copies of every message for seven years. That is maintaining ePHI, so Grizzly Health must have a business associate agreement with it, whatever the encryption. The contract terms play no part in either answer.\n\nThe chapter's section on [Who Is Not a Business Associate](/isc/regulations-standards-and-frameworks#who-is-not-a-business-associate) walks through each exception with Grizzly Health's own vendors.",
+      "followups": [
+        "What if Moon Bear Mail deleted messages right after delivery?",
+        "Who signs the agreement with a vendor's subcontractor?",
+        "Is Moon Bear Mail directly subject to the HIPAA rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00987.mcq-explain-choices": 1,
+    "MCQ-ISC-00987.mcq-concept": 1
+  }
+}

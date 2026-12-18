@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00741",
+  "hash": "8524c0ee4189",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,472. Cost of goods sold is the machine's carrying amount minus the unguaranteed residual asset: $80,000 - $14,000 × 0.680583 = $80,000 - $9,528 = $70,472.\n\n**$66,000.** This subtracts the $14,000 residual at its undiscounted amount: $80,000 - $14,000. Kodiak gets the machine back in five years, so the part it keeps is measured at present value, $9,528.\n\n**$70,472.** This is the answer. The part of the machine Kodiak expects to get back, the unguaranteed residual asset of $9,528, has not been sold, so it comes out of cost of goods sold: $80,000 - $9,528 = $70,472.\n\n**$80,000.** This is the full carrying amount. It charges cost of goods sold with the whole machine, including the piece Kodiak keeps. Since revenue leaves the unguaranteed residual out, cost must leave it out too, or the two would not match.\n\n**$99,818.** This subtracts the residual from the machine's $109,346 fair value instead of its carrying amount: $109,346 - $9,528 = $99,818. That is the revenue figure, so it would make the selling profit zero. Cost of goods sold starts from what the machine cost Kodiak.\n\nAs a check, revenue is the lease receivable, $25,000 × 3.992710 = $99,818, and the selling profit is $99,818 - $70,472 = $29,346, the same as fair value less carrying amount, $109,346 - $80,000.",
+      "followups": [
+        "What is Kodiak's net investment in the lease?",
+        "Why does the profit equal fair value less carrying amount?",
+        "What if Panda had guaranteed the $14,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the unguaranteed residual is left out of both revenue and cost of goods sold in a sales-type lease.\n\nThe idea: Kodiak has sold Panda the use of the machine for most of its life, but not the piece of value that comes back at the end. That piece was never sold, so it should not show up as sales revenue, and its cost should not show up as cost of goods sold. It sits on the balance sheet instead, as the unguaranteed residual asset.\n\nThe rule: revenue is the fair value or, if lower, the lease receivable. Cost of goods sold is the carrying amount minus the unguaranteed residual asset. Removing the same amount from both sides leaves the selling profit unchanged.\n\n| Line | Calculation | Amount |\n|---|---|--:|\n| Revenue (lease receivable) | $25,000 × 3.992710 | $99,818 |\n| Cost of goods sold | $80,000 - $14,000 × 0.680583 | $70,472 |\n| Selling profit | | $29,346 |\n\nThe $9,528 residual is removed from both revenue (fair value $109,346 becomes $99,818) and cost ($80,000 becomes $70,472), so the profit is still $109,346 - $80,000 = $29,346. Cost of goods sold is $70,472. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "followups": [
+        "What entry does Kodiak record at commencement?",
+        "How does the residual asset earn interest over the lease?",
+        "Would a lessee guarantee change cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00741.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount.** The machine cost Kodiak $80,000.\n2. **Identify the unguaranteed residual.** Kodiak expects the machine back worth $14,000, and no one guarantees it.\n3. **Discount it.** $14,000 × 0.680583 = $9,528, the unguaranteed residual asset.\n4. **Compute cost of goods sold.** $80,000 - $9,528 = $70,472.\n5. **Check with the profit.** Revenue is $25,000 × 3.992710 = $99,818, and $99,818 - $70,472 = $29,346, which equals fair value less carrying amount, $109,346 - $80,000.\n\nThe answer is $70,472.\n\nOn the exam, whatever comes out of revenue for the unguaranteed residual comes out of cost of goods sold too. Use the profit check to confirm.",
+      "followups": [
+        "What is Kodiak's revenue from the lease?",
+        "What would cost of goods sold be with no residual?",
+        "How much interest does Kodiak earn in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00741.mcq-explain-choices": 1,
+    "MCQ-BAR-00741.mcq-concept": 1,
+    "MCQ-BAR-00741.mcq-steps": 1
+  }
+}

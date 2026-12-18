@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01464",
+  "hash": "b22ef1445d9f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,150. A credit check compares the customer's balance after the order, the open balance plus the full order, with the credit limit when the order is entered.\n\n**$0.** This compares the order alone, $23,650, with the $80,000 limit and finds it well under. But the check is about the customer's total exposure. A customer already owing $61,500 cannot take on another $23,650 within an $80,000 limit.\n\n**$4,200.** This prices only what shipped: 90 tents and 40 stoves, or $18,900 + $3,800 = $22,700, for exposure of $61,500 + $22,700 = $84,200. The credit check runs when the order is entered, before anything ships, so it uses the full order of 50 stoves. The backorder came later.\n\n**$5,150.** This is the answer. The order is 90 × $210 = $18,900 plus 50 × $95 = $4,750, or $23,650. Exposure is $61,500 + $23,650 = $85,150, which is $5,150 over the $80,000 limit.\n\n**$14,150.** This adds the $9,000 past due to the $61,500 open balance, for exposure of $94,150. But the open balance already includes the past-due amount, so it is counted twice.\n\n| Item | Amount |\n|---|---:|\n| Open balance (includes $9,000 past due) | $61,500 |\n| Order: 90 tents at $210 | 18,900 |\n| Order: 50 stoves at $95 | 4,750 |\n| Exposure after the order | $85,150 |\n| Credit limit | 80,000 |\n| Over the limit | $5,150 |\n\nA check working as designed should have held this order, so if it went through, the auditor asks why.",
+      "followups": [
+        "What if the order had not been held?",
+        "Why does the past-due balance still matter?",
+        "Which assertion does a credit check address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a credit check works, which a walkthrough tests by tracing an order and recomputing the customer's exposure.\n\nThe idea: a credit limit caps how much a customer may owe at once. When a new order comes in, what matters is not the order by itself but where it would leave the customer: what it already owes plus what it is about to be billed. If that total exceeds the limit, the order should wait for someone with credit authority.\n\nThe rule: the ERP holds any order that would take the customer's balance over its limit, at the moment the order is entered. Exposure is the open balance plus the full order. Sales to customers who cannot pay affect the valuation of receivables. In a walkthrough, the auditor recomputes the exposure for the order it traces and checks whether the order was held. In the Bear Co. walkthrough, an established customer's order went $13,400 over its limit without a hold, which led to the finding that the check covered only new customers.\n\nApplied to Grizzly: the order is $18,900 + $4,750 = $23,650. Exposure is $61,500 + $23,650 = $85,150, or $5,150 over the $80,000 limit. The $9,000 past due is already inside the $61,500, and the later backorder does not change what was ordered. If the order was not held, the auditor investigates whether the check is configured for every customer.\n\nSee [Walkthrough Notes: Sales Order SO-48213](/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213).",
+      "followups": [
+        "How did Bear Co.'s credit check fall short?",
+        "What substantive work responds to a weak credit check?",
+        "Why do clerks changing credit limits matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price the full order.** The check runs when the order is entered, so use quantities ordered, not shipped: 90 × $210 = $18,900 for tents and 50 × $95 = $4,750 for stoves, a total of $23,650.\n2. **Start from the open balance as given.** The $61,500 already includes the $9,000 past due, so do not add it again.\n3. **Compute exposure after the order.** $61,500 + $23,650 = $85,150.\n4. **Compare with the limit.** $85,150 - $80,000 = $5,150 over the limit.\n5. **Decide what the control should have done.** Exposure exceeds the limit, so the ERP should have held the order for credit approval.\n\nThe order took the customer $5,150 over its limit. On the exam, check the timing of the control first: a control at order entry uses the order, not the later shipment.",
+      "followups": [
+        "What if the past-due amount were excluded from the balance?",
+        "Would the answer change if the stoves cost $100 each?",
+        "How would the auditor document this walkthrough step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01464.mcq-explain-choices": 1,
+    "MCQ-AUD-01464.mcq-concept": 1,
+    "MCQ-AUD-01464.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00220",
+  "hash": "a1515157476d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 22,500 lanterns. CVP formulas run on pretax income, so the $84,000 net income target is grossed up first: $84,000 ÷ (1 - 30%) = $120,000. With a contribution margin of $40 - $24 = $16, Panda needs ($240,000 + $120,000) ÷ $16 = 22,500 lanterns.\n\n**15,000 lanterns.** This is the breakeven volume, $240,000 ÷ $16. It covers fixed costs but leaves no profit.\n\n**20,250 lanterns.** This adds the after-tax target straight to fixed costs: ($240,000 + $84,000) ÷ $16 = 20,250. That volume earns $84,000 before tax, but tax takes 30% of it, leaving only $58,800.\n\n**21,825 lanterns.** This grosses up by multiplying the target by 1.30: $84,000 × 1.30 = $109,200, and ($240,000 + $109,200) ÷ $16 = 21,825. Tax is 30% of pretax income, not 30% of net income, so pretax income must be $84,000 ÷ 0.70 = $120,000.\n\n**22,500 lanterns.** This is the answer. To check: 22,500 × $16 = $360,000 of contribution margin, less $240,000 of fixed costs, is $120,000 before tax; tax of 30% × $120,000 = $36,000 leaves $84,000.",
+      "followups": [
+        "How would the answer change at a 25% tax rate?",
+        "What sales revenue does the target require?",
+        "Why can't I add the net income target directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to use an after-tax profit target in CVP analysis.\n\nThe idea: managers usually set goals as net income, but the CVP equation (contribution margin - fixed costs = operating income) runs before tax. Income tax takes a percentage of pretax income, so to keep a given amount after tax, the company must earn more than that amount before tax.\n\nThe rule:\n\nRequired pretax income = Target net income ÷ (1 - tax rate)\n\nRequired units = (Fixed costs + Required pretax income) ÷ Contribution margin per unit\n\n| Step | Computation | Result |\n|---|---|---:|\n| Contribution margin per lantern | $40 - $24 | $16 |\n| Required pretax income | $84,000 ÷ 0.70 | $120,000 |\n| Required lanterns | ($240,000 + $120,000) ÷ $16 | 22,500 |\n\nThe gross-up divides by (1 - tax rate). It does not multiply by (1 + tax rate), because the tax is a share of the larger pretax figure: 30% of $120,000 is $36,000, which leaves exactly $84,000. Skipping the gross-up altogether is the more common error, and the chapter's Bear Co. example shows its cost: adding $180,000 of target net income straight to fixed costs would understate the requirement at 9,000 coolers instead of 10,000. See [Target Profit After Tax](/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax).",
+      "followups": [
+        "What if the target were a percentage of sales?",
+        "Does the tax rate change the breakeven point itself?",
+        "How do I check an after-tax target answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution margin.** $40 - $24 = $16 a lantern.\n2. **Gross up the target.** $84,000 ÷ (1 - 30%) = $84,000 ÷ 0.70 = $120,000 of pretax income.\n3. **Add the target to fixed costs.** $240,000 + $120,000 = $360,000.\n4. **Divide by the contribution margin.** $360,000 ÷ $16 = 22,500 lanterns.\n5. **Check.** 22,500 × $16 = $360,000; less $240,000 of fixed costs is $120,000; less tax of $36,000 is $84,000.\n\nThe answer is 22,500 lanterns.\n\nOn the exam, whenever a stem gives a tax rate and a net income target, divide by (1 - tax rate) before you do anything else.",
+      "followups": [
+        "What if Panda's fixed costs rose by $16,000?",
+        "How many lanterns earn $84,000 before tax?",
+        "What is the answer in sales dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00220.mcq-explain-choices": 1,
+    "MCQ-BAR-00220.mcq-concept": 1,
+    "MCQ-BAR-00220.mcq-steps": 1
+  }
+}

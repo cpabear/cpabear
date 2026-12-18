@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00763",
+  "hash": "f6b3b2aceb6f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Each installment must be at least 25% of the lesser of 100% of the current year's tax ($100,000) and 100% of the prior year's tax ($60,000). Bear is not a large corporation, and 2025 was a full 12-month year with a positive tax, so it may use the prior-year amount for all four installments: 25% × $60,000 = $15,000.\n\n**$15,000.** This is the answer. The prior-year tax is the lower base, and nothing stops Bear from using it all year.\n\n**$16,500.** This uses 110% of the prior year's tax: 25% × 110% × $60,000 = $16,500. That is the safe harbor for individuals with higher incomes. A corporation uses 100% of the prior year's tax.\n\n**$22,500.** This uses 90% of the current year's tax: 25% × 90% × $100,000 = $22,500. That is the safe harbor for individuals. A corporation's current-year safe harbor is 100% of the current year's tax.\n\n**$25,000.** This bases each installment on the current year's tax: 25% × $100,000. A corporation that is not a large corporation may use the prior year's tax when it is lower.\n\nBear pays four installments of $15,000, or $60,000 in all, and pays the remaining $40,000 of its 2026 tax by the return's due date, April 15, 2027, without penalty.",
+      "followups": [
+        "What if Bear had earned $1.2 million in 2024?",
+        "What if Bear's 2025 return covered only nine months?",
+        "What if Bear's 2026 tax were $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the safe harbors that let a corporation avoid an underpayment penalty on estimated tax.\n\nA corporation that expects to owe $500 or more pays estimated tax in four installments, on the 15th day of the 4th, 6th, 9th, and 12th months of its tax year. Each installment must be at least 25% of the lesser of:\n\n- 100% of the current year's tax, or\n- 100% of the prior year's tax, if the prior year was a full 12-month year with a positive tax.\n\nA large corporation, one with taxable income of $1 million or more in any of the three preceding years, may use the prior-year amount only for its first installment. Other corporations may use it for all four.\n\nCorporations do not get the individual safe harbors, which is where most wrong choices come from:\n\n| Taxpayer | Current-year safe harbor | Prior-year safe harbor |\n|---|---|---|\n| Corporation | 100% | 100% |\n| Individual | 90% | 100%, or 110% for higher incomes |\n\nBear has never had taxable income of $1 million or more, and 2025 was a full year with $60,000 of tax. The lesser base is $60,000, so each installment is 25% × $60,000 = $15,000. See [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments).",
+      "followups": [
+        "When are Bear's four installments due?",
+        "How does a large corporation's second installment work?",
+        "What happens if Bear owes less than $500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00763.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check large corporation status.** Bear has never had taxable income of $1 million or more, so it is not a large corporation.\n2. **Check the prior year.** 2025 was a full 12-month year with a positive tax of $60,000, so the prior-year safe harbor is available.\n3. **Pick the lesser base.** 100% of the current year's tax, $100,000, or 100% of the prior year's, $60,000: $60,000.\n4. **Compute each installment.** 25% × $60,000 = $15,000.\n5. **Settle the rest at filing.** Bear pays the other $100,000 - $60,000 = $40,000 by April 15, 2027, without penalty.\n\nOn the exam, run two checks before using the prior year: is the corporation large, and was the prior year a full 12-month year with a positive tax? Either one can take the prior-year option away.",
+      "followups": [
+        "What if Bear's 2025 tax were $120,000?",
+        "What would Bear's first installment be if it were large?",
+        "What if Bear's 2025 tax had been zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00763.mcq-explain-choices": 1,
+    "MCQ-REG-00763.mcq-concept": 1,
+    "MCQ-REG-00763.mcq-steps": 1
+  }
+}

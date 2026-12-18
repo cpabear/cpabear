@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01137",
+  "hash": "180464bd45c7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. A building that returns to held for use is measured at the lower of its pre-classification carrying amount less the depreciation it would have recognized, and its fair value at the date of the decision.\n\n**$0.** This leaves the building at its $270,000 held-for-sale amount. Once Grizzly decides not to sell, the building is remeasured under the rules for a change in plan, and here that raises it.\n\n**$12,000.** This is the answer. The first amount is $300,000 - ($36,000 × 6/12) = $282,000. The second is the $320,000 fair value. The lower is $282,000, which is $12,000 above the $270,000 carrying amount, and the increase is included in income from continuing operations.\n\n**$30,000.** This returns the building to its $300,000 carrying amount from July 1. That ignores the $18,000 of depreciation that would have been recognized for July through December had the building stayed held for use. Without that adjustment, a temporary reclassification would let a company skip depreciation.\n\n**$50,000.** This writes the building up to its $320,000 fair value. Fair value is only a ceiling: the building cannot return at more than its depreciated carrying amount, $282,000.\n\nThe $15,000 of costs to sell is not used. Costs to sell matter only while an asset is held for sale; on the return to held for use, the comparison is with fair value.\n\n| Measure | Amount |\n|---|---:|\n| Carrying amount on July 1, less six months of depreciation | $282,000 |\n| Fair value at December 31 | $320,000 |\n| New carrying amount (the lower) | $282,000 |\n| Held-for-sale carrying amount | 270,000 |\n| Increase | $12,000 |",
+      "followups": [
+        "What if the building's fair value were $275,000?",
+        "When does depreciation on the building resume?",
+        "What if Grizzly had never written the building down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a company changes its mind about selling an asset. While the building was held for sale, it was not depreciated. If it could simply go back to its old carrying amount, a company could skip depreciation by classifying an asset as held for sale for a while. The rule prevents that, and it also keeps the asset from coming back at more than it is worth.\n\nThe rule: an asset that stops being held for sale is measured at the **lower** of (1) its carrying amount before it was classified as held for sale, less the depreciation that would have been recognized had it been held for use the whole time, and (2) its fair value at the date of the decision not to sell. The adjustment goes to income from continuing operations in the period of the decision.\n\nFor Grizzly, the building's carrying amount on July 1 was $300,000, and six months of depreciation at $36,000 a year would have been $18,000, giving $282,000. Its fair value on December 31 is $320,000. The lower amount is $282,000, so Grizzly raises the building from $270,000 to $282,000, an increase of $12,000, and resumes depreciation from $282,000.\n\nSee [Changes to a Plan of Sale](/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale).",
+      "followups": [
+        "Where is the $12,000 adjustment reported?",
+        "Why aren't costs to sell used in this measurement?",
+        "What criteria made the building held for sale originally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the depreciated carrying amount.** $300,000 - ($36,000 × 6/12) = $300,000 - $18,000 = $282,000.\n2. **Find fair value at the decision date.** $320,000. Costs to sell are not used.\n3. **Take the lower amount.** $282,000 is lower than $320,000.\n4. **Compare with the current carrying amount.** $282,000 - $270,000 = $12,000 increase.\n5. **Report the adjustment.** Include the $12,000 in income from continuing operations for Year 2.\n\nThe answer is $12,000. On the exam, compute both measures before comparing either with the held-for-sale carrying amount.",
+      "followups": [
+        "What if fair value had been below $270,000?",
+        "What depreciation base does Grizzly use going forward?",
+        "How was the $30,000 write-down recorded on July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01137.mcq-explain-choices": 1,
+    "MCQ-FAR-01137.mcq-concept": 1,
+    "MCQ-FAR-01137.mcq-steps": 1
+  }
+}

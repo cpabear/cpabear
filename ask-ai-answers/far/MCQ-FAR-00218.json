@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00218",
+  "hash": "3753d2c3b939",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $74,000. Kodiak uses LIFO, so it applies the lower of cost or market item by item, where market is replacement cost held between a ceiling (NRV) and a floor (NRV less a normal profit).\n\nThe limits per unit: Lanterns have a ceiling of $64 - $8 = $56 and a floor of $56 - $10 = $46. Stoves have a ceiling of $50 - $5 = $45 and a floor of $45 - $9 = $36.\n\n**$64,000.** This uses the floor as market for both items: 1,000 × $46 + 500 × $36. The floor applies only when replacement cost is below it, as it is for stoves. The lanterns' $58 replacement cost is above the $56 ceiling, so their market is the ceiling.\n\n**$73,000.** This uses replacement cost as market with no limits: 1,000 × $58 + 500 × $30. Market cannot exceed the ceiling ($56 for lanterns) or fall below the floor ($36 for stoves).\n\n**$74,000.** This is the answer. Lanterns: replacement cost of $58 is above the $56 ceiling, so market is $56, below the $60 cost: 1,000 × $56 = $56,000. Stoves: replacement cost of $30 is below the $36 floor, so market is $36, below the $40 cost: 500 × $36 = $18,000. Total: $74,000.\n\n**$76,000.** This applies the lower of cost and NRV: lanterns at their $56 NRV, but stoves at their $40 cost, because their NRV is $45: 1,000 × $56 + 500 × $40. Kodiak uses LIFO, so it applies the lower of cost or market, and the stoves' market is the $36 floor.",
+      "followups": [
+        "What if the stoves' replacement cost were $42?",
+        "What is the total write-down on the two items?",
+        "What if the stoves' normal profit were $20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lower of cost or market rule, which still applies to inventory measured using LIFO or the retail inventory method. Market starts from replacement cost, what it would cost to buy the goods now, but it is held within two limits:\n\n- The **ceiling** is NRV, the selling price less costs to sell. Market cannot be more than the company will recover.\n- The **floor** is NRV less a normal profit margin. Market cannot be so low that later sales would show more than a normal profit.\n- **Market** is the middle value of replacement cost, the ceiling, and the floor. Then compare market with cost and take the lower.\n\n| Per unit | Lanterns | Stoves |\n|---|---:|---:|\n| Replacement cost | $58 | $30 |\n| Ceiling (NRV) | 56 | 45 |\n| Floor (NRV less normal profit) | 46 | 36 |\n| Market (the middle value) | 56 | 36 |\n| Cost | 60 | 40 |\n| Lower of cost or market | 56 | 36 |\n\nEach item hits a different limit: the lanterns' replacement cost is too high, so the ceiling caps it, and the stoves' is too low, so the floor props it up. Inventory is 1,000 × $56 + 500 × $36 = $56,000 + $18,000 = $74,000. See [Lower of Cost or Market](/far/assets/inventory#lower-of-cost-or-market).",
+      "followups": [
+        "How does this differ from lower of cost and NRV?",
+        "Which cost flow methods still use lower of cost or market?",
+        "What if market were above cost for an item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00218.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lanterns: find the ceiling and floor.** Ceiling: $64 - $8 = $56. Floor: $56 - $10 = $46.\n2. **Lanterns: find market.** Replacement cost of $58 is above the ceiling, so market is $56.\n3. **Lanterns: compare with cost.** $56 is below the $60 cost: 1,000 × $56 = $56,000.\n4. **Stoves: find the ceiling and floor.** Ceiling: $50 - $5 = $45. Floor: $45 - $9 = $36.\n5. **Stoves: find market.** Replacement cost of $30 is below the floor, so market is $36.\n6. **Stoves: compare with cost.** $36 is below the $40 cost: 500 × $36 = $18,000.\n7. **Add.** $56,000 + $18,000 = $74,000.\n\nOn the exam, line up replacement cost, the ceiling, and the floor and take the middle one; then, as a separate step, compare it with cost.",
+      "followups": [
+        "What if lanterns' replacement cost were $50?",
+        "What would the answer be applying the test in total?",
+        "How much is the loss on the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00218.mcq-explain-choices": 1,
+    "MCQ-FAR-00218.mcq-concept": 1,
+    "MCQ-FAR-00218.mcq-steps": 1
+  }
+}

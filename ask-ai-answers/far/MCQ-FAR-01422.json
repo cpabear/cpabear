@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01422",
+  "hash": "4cd3babe244c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($1.50). The preferred dividend reduces income from continuing operations and net income, but the per-share amount for discontinued operations is that line divided by the shares, with no dividend adjustment.\n\n**($2.00).** This adds the $40,000 preferred dividend to the $120,000 loss from discontinued operations: $160,000 ÷ 80,000. The dividend adjustment belongs to the continuing operations line, which flows into net income, not to the discontinued operations line. Charging it to both would subtract it twice.\n\n**($1.50).** This is the answer: $120,000 ÷ 80,000. The discontinued operations line is divided by the weighted average shares as reported.\n\n**$3.00.** This is basic EPS for net income: ($280,000 - $40,000) ÷ 80,000. Kodiak reports it, but it is not the amount for discontinued operations.\n\n**$4.50.** This is basic EPS from continuing operations: ($400,000 - $40,000) ÷ 80,000. Kodiak reports it too, but the question asks for the discontinued operations line.\n\n| Line | Numerator | Basic per share |\n|---|---:|---:|\n| Continuing operations, after the preferred dividend | $360,000 | $4.50 |\n| Discontinued operations | (120,000) | (1.50) |\n| Net income, after the preferred dividend | $240,000 | $3.00 |\n\nThe per-share amounts add across, $4.50 - $1.50 = $3.00, because the dividend reduces the continuing operations line and, through it, net income, once.",
+      "followups": [
+        "Where may Kodiak present EPS for discontinued operations?",
+        "What if the continuing operations line were a loss?",
+        "Would an undeclared cumulative dividend change these amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the preferred dividend adjustment goes when an income statement reports discontinued operations.\n\nThe idea: preferred shareholders have a claim on the company's earnings ahead of common shareholders. That claim reduces what is left for common shareholders, and it is charged once, against income from continuing operations, which then flows into net income. The discontinued operations line is one piece of the year's result, not a separate claim, so its per-share amount needs no adjustment.\n\nThe rule: when the income statement reports discontinued operations, the preferred dividend is subtracted from income from continuing operations as well as from net income. The per-share amount for discontinued operations is simply that line divided by the weighted average shares. Because the dividend reduces both the continuing operations line and net income, the per-share amounts add across.\n\nApplied to Kodiak: continuing operations is ($400,000 - $40,000) ÷ 80,000 = $4.50 per share. Discontinued operations is a loss of $120,000 ÷ 80,000 = ($1.50) per share, with no dividend adjustment. Net income is ($280,000 - $40,000) ÷ 80,000 = $3.00 per share, and $4.50 - $1.50 = $3.00.\n\nSee [Net Losses and Discontinued Operations](/far/specialized-reporting/public-company-reporting#net-losses-and-discontinued-operations).",
+      "followups": [
+        "How does the dividend affect a loss from continuing operations?",
+        "What if the preferred dividend had not been declared?",
+        "Must EPS for discontinued operations appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the line asked for.** The question wants basic EPS for discontinued operations only.\n2. **Decide whether to adjust it.** Preferred dividends reduce income from continuing operations and net income, not the discontinued operations line. No adjustment.\n3. **Divide.** ($120,000) ÷ 80,000 = ($1.50).\n4. **Check that the lines add across.** Continuing operations: ($400,000 - $40,000) ÷ 80,000 = $4.50. Net income: ($280,000 - $40,000) ÷ 80,000 = $3.00. $4.50 - $1.50 = $3.00.\n\nBasic loss per share from discontinued operations is ($1.50). On the exam, compute all three lines when discontinued operations appear; if they add across, the dividend went in the right place.",
+      "followups": [
+        "What if Kodiak had a loss from continuing operations?",
+        "Which line is the benchmark for testing dilution?",
+        "Where can the discontinued operations per-share amount be shown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01422.mcq-explain-choices": 1,
+    "MCQ-FAR-01422.mcq-concept": 1,
+    "MCQ-FAR-01422.mcq-steps": 1
+  }
+}

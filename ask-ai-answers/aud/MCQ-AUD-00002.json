@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00002",
+  "hash": "0949673df357",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that unusual circumstances would make following GAAP misleading. The Accounting Principles Rule has one exception, and it depends on whether GAAP would mislead in this case, not on who accepts the departure or what compliance costs.\n\n**Polar's competitors use the same treatment as Polar does.** Industry practice does not justify a departure from GAAP. A common practice says nothing about whether following GAAP would make Polar's statements misleading, which is the only question the exception asks.\n\n**Polar's lender has agreed in writing to the departure.** One user's agreement does not change what GAAP requires, and the statements serve other users too. The exception turns on whether following GAAP would be misleading, not on who accepts the departure.\n\n**Unusual circumstances would make following GAAP misleading.** This is the answer. The rule prohibits a member from stating that statements with a material departure conform to GAAP unless the member can show that, because of unusual circumstances, following GAAP would have made the statements misleading. When that is so, the departure, its approximate effects, and the reasons it was necessary must be disclosed.\n\n**Following GAAP would be costly for a company of Polar's size.** The cost of complying is a business reason, not an unusual circumstance that makes GAAP misleading, so it does not permit the departure.\n\nThe note in the stem that describes the departure, its effects, and the reason is not enough by itself. Disclosure goes with the exception once it applies; it does not create the exception.",
+      "followups": [
+        "Who has to show that following GAAP would mislead?",
+        "What must be disclosed when the exception applies?",
+        "Which bodies' standards must members follow under the Code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Accounting Principles Rule. In plain English, a member may not say financial statements follow GAAP when they materially do not. The rule allows one narrow exception, for the rare case in which following GAAP would itself mislead readers.\n\nThe precise rule: a member may not state that financial statements are presented in conformity with GAAP if they contain a material departure from it, unless the member can demonstrate that, because of unusual circumstances, following GAAP would have made the statements misleading. When the exception applies, the departure, its approximate effects, and the reasons it was necessary must be disclosed.\n\nTwo things follow from that wording.\n\n- **The test is about the statements, not the people around them.** It asks whether GAAP would mislead, so a lender's agreement, competitors' practice, and the cost to a smaller company are all beside the point.\n- **Disclosure goes with the exception but does not create it.** A note that explains a departure does not make the departure acceptable unless the unusual circumstances are there.\n\nFor Polar, the departure is material and described in a note, but Honeycomb may state conformity with GAAP only if unusual circumstances would make following GAAP misleading. That is why that reason, and none of the others, allows it. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
+      "followups": [
+        "Why can't industry practice justify a departure from GAAP?",
+        "How is this different from departing from an interpretation?",
+        "Is the Accounting Principles Rule enforceable like other rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00002.mcq-explain-choices": 1,
+    "MCQ-AUD-00002.mcq-concept": 1,
+    "MCQ-AUD-00002.mcq-remember": 1
+  }
+}

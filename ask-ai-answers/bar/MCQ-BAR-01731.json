@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01731",
+  "hash": "0c8c982555e2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01731.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Transparency. Setting the original budget beside the final budget, with the variance between them, reveals how much the budget was amended during the year, and that is the transparency objective.\n\n**Legal compliance.** Legal compliance asks whether the government stayed within its legally authorized appropriations. The final-to-actual comparison answers that, with actual amounts measured on the budgetary basis. Two budgets contain no actual spending, so comparing them cannot show compliance. Legal compliance is the objective that drives the schedule's design, which makes it tempting, but it is not what the two budget columns do.\n\n**Accountability.** Accountability shows citizens and oversight bodies how actual results compared with the approved budget. The key word is actual: the original and final budgets are both plans.\n\n**Transparency.** This is the answer. The original-to-final variance column shows that Bear City's council added $1,200,000 of appropriations and raised the sales tax estimate by $300,000 during the year. Readers see how far the budget moved from the one first adopted.\n\n**Performance evaluation.** Performance evaluation highlights variances between actual results and the budget that management should explain. Two budgets side by side show how the plan changed, not how the city performed against it.\n\n| Objective | What it looks at |\n|---|---|\n| Legal compliance | Actual spending (budgetary basis) against final appropriations |\n| Accountability | Actual results against the approved budget |\n| Transparency | How much the budget was amended during the year |\n| Performance evaluation | Variances that management should explain |",
+      "followups": [
+        "Where are significant original-to-final variances explained?",
+        "What counts as part of the original budget?",
+        "Why is the actual column on the budgetary basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01731.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a budgetary comparison is for, and which part of the schedule serves which purpose.\n\nIn plain English: a government's budget is law, so readers want to know two things. Did the government live within it, and how much did the law change along the way? One schedule answers several questions at once, and the chapter names four objectives:\n\n- **Legal compliance:** whether the government stayed within its legally authorized appropriations.\n- **Accountability:** how actual results compared with the approved budget, for citizens and oversight bodies.\n- **Transparency:** how much the budget was amended during the year.\n- **Performance evaluation:** variances that management should explain.\n\nThe schedule's columns follow from them. GASB 103 requires the original budget, the final budget, actual amounts on the budgetary basis, and two variance columns: original to final, and final to actual. The original-to-final column is the one that shows amendments. The comparison of actual amounts with the final budget serves the other objectives, legal compliance above all.\n\nApplied to Bear City: the council amended the budget four times, adding $1,200,000 of appropriations and raising the sales tax estimate by $300,000. Showing the original budget beside the final one tells readers how far the budget moved from what was first adopted, which is transparency. That spending stayed within the final appropriations is a compliance fact, shown by a different comparison.\n\nThe chapter's [Purpose and Objectives](/bar/governmental-financial-statements/budgetary-comparison-reporting#purpose-and-objectives) section lists the four objectives, and [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103) describes each column.",
+      "followups": [
+        "Which funds need a budgetary comparison schedule?",
+        "How is the final budget defined?",
+        "Is the schedule covered by the auditor's opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01731.mcq-explain-choices": 1,
+    "MCQ-BAR-01731.mcq-concept": 1
+  }
+}

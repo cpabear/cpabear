@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01801",
+  "hash": "49d69c64e9e7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01801.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to read the claim and stay alert for signs that it is materially misstated. AU-C 720 asks the auditor to remain alert for misstatements even in other information that has no link to the statements or to what the auditor learned in the audit.\n\n**Read it and stay alert.** This is the answer. The auditor reads all the other information. It compares selected items with the financial statements and considers the rest against its knowledge from the audit. For an item like the award, which matches nothing in the statements and nothing the auditor knows, the remaining duty is to stay alert for signs that it is materially misstated. That calls for no extra procedures.\n\n**None, since the award has no link.** This stops at the two comparisons, with the statements and with the auditor's knowledge. The duty to remain alert exists precisely for information that neither comparison reaches, so the auditor's responsibility is not zero.\n\n**Confirm the award.** A confirmation is audit evidence. The auditor does not audit or review the other information, provides no assurance on it, and does not seek outside evidence to verify it.\n\n**Describe it as unverified.** The Other Information section describes only an uncorrected material misstatement of the other information. It does not list claims the auditor did not check, and here the auditor has no reason to think the claim is wrong.\n\nIf something did come to the auditor's attention suggesting the award was never granted, the auditor would discuss it with management, as it would any apparent misstatement of the other information. The MD&A and selected financial data in the annual report do not change how the award claim is handled.",
+      "followups": [
+        "What if the auditor knew the award was never granted?",
+        "How is this different from comparing amounts with the statements?",
+        "What term does AU-C 720 use for wrong other information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01801.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the scope of the auditor's duty for other information under AU-C 720.\n\nThe idea: the auditor does not audit the other information, but it should not let something it can see is wrong pass in silence. So its duty is to read, compare what it can, and keep its eyes open for the rest.\n\nThe rule has four parts. The auditor:\n\n1. Reads the other information.\n2. Considers whether it is materially inconsistent with the financial statements.\n3. Considers whether it is materially inconsistent with the auditor's knowledge obtained in the audit.\n4. Remains alert for signs that other information unrelated to the statements or to that knowledge appears to be materially misstated.\n\nThe auditor provides no assurance on any of it and does not gather evidence to verify it.\n\nApplied to Polar: the architecture award is not in the financial statements, so step 2 has nothing to compare. Nothing in the audit bears on it, so step 3 has nothing either. Step 4 still applies: the auditor reads the claim and stays alert for signs that it is materially misstated. It does not confirm the award with the group that granted it, and the report does not single the claim out.\n\nThe chapter lists these duties in [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities).",
+      "followups": [
+        "How does AS 2710 describe the same kinds of problems?",
+        "Does the auditor compare every amount with the statements?",
+        "What does the auditor do after spotting an apparent misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01801.mcq-explain-choices": 1,
+    "MCQ-AUD-01801.mcq-concept": 1
+  }
+}

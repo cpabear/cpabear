@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00460",
+  "hash": "6640b2a77a8c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000. Using the $44,000,000 fair value, which reflects a control premium, the shortfall is $46,000,000 - $44,000,000 = $2,000,000, and goodwill falls from $8,000,000 to $6,000,000.\n\n**$0.** This writes off all $8,000,000 of goodwill because the unit failed the test. The loss is the $2,000,000 shortfall; goodwill is only the cap.\n\n**$2,000,000.** This uses the market capitalization as the unit's fair value: 1,000,000 shares × $40 = $40,000,000, a $46,000,000 - $40,000,000 = $6,000,000 loss, leaving $8,000,000 - $6,000,000 = $2,000,000. A share price is the price of a single share, a noncontrolling interest. A buyer of the whole unit would pay a control premium, so the unit's fair value can exceed its market capitalization. This choice is also a trap of another kind: $2,000,000 is the correct loss, but the question asks for goodwill after the test.\n\n**$6,000,000.** This is the answer. $46,000,000 - $44,000,000 = $2,000,000 loss, less than the $8,000,000 cap, so goodwill is $8,000,000 - $2,000,000 = $6,000,000.\n\n**$8,000,000.** This compares fair value with the carrying amount excluding goodwill: $46,000,000 - $8,000,000 = $38,000,000, which is below $44,000,000, so there would be no loss. The test uses the carrying amount including goodwill.",
+      "followups": [
+        "Is a falling share price an impairment indicator?",
+        "What if the unit's fair value were $50,000,000?",
+        "What entry records the $2,000,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure a reporting unit's fair value when the unit is a whole public company.\n\nA quoted share price looks like the obvious evidence of value, and quoted prices in active markets are the best evidence of fair value. But the share price is the price of one share, a noncontrolling interest. A buyer of the whole unit would gain control, with the synergies and other benefits that come with it, and is often willing to pay more per share. That control premium can make the unit's fair value higher than its market capitalization.\n\nSo market capitalization need not be the only basis for fair value in the goodwill test. Panda may use a valuation that includes the premium a buyer would pay, as long as the result reflects what market participants would pay for the unit as a whole.\n\n| | Market capitalization | Fair value with control premium |\n|---|---:|---:|\n| Value of the unit | $40,000,000 | $44,000,000 |\n| Carrying amount, including goodwill | 46,000,000 | 46,000,000 |\n| Shortfall | 6,000,000 | 2,000,000 |\n| Goodwill after the test | 2,000,000 | 6,000,000 |\n\nThe $44,000,000 is $40,000,000 plus the 10% premium, and it is the measure that reflects the unit as a whole, so the loss is $2,000,000 and goodwill is $6,000,000. A market capitalization well below the carrying amount still deserves attention: a sustained decrease in share price is an impairment indicator, and a large gap needs a reasonable explanation. See [Market Capitalization and the Control Premium](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#market-capitalization-and-the-control-premium).",
+      "followups": [
+        "Could Panda use an income approach instead?",
+        "What does a buyer gain by paying a control premium?",
+        "Does a brief dip in share price require a test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00460.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the fair value.** Market capitalization is 1,000,000 × $40 = $40,000,000, but a share price reflects a noncontrolling interest. Use the $44,000,000 valuation that includes the control premium a buyer of the whole unit would pay.\n2. **Compute the shortfall.** Carrying amount including goodwill $46,000,000 - fair value $44,000,000 = $2,000,000.\n3. **Apply the cap.** $2,000,000 is less than the $8,000,000 of goodwill, so the loss is $2,000,000.\n4. **Compute goodwill after the test.** $8,000,000 - $2,000,000 = $6,000,000.\n\nThe answer is $6,000,000.\n\nOn the exam, read the last line of the question twice: this one asks for goodwill after the test, not the loss, and both $2,000,000 and $6,000,000 are among the choices.",
+      "followups": [
+        "What would goodwill be with no control premium?",
+        "What if the unit's fair value were $36,000,000?",
+        "Would the qualitative assessment have ended the test here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00460.mcq-explain-choices": 1,
+    "MCQ-BAR-00460.mcq-concept": 1,
+    "MCQ-BAR-00460.mcq-steps": 1
+  }
+}

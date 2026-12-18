@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01884",
+  "hash": "e7adc82bf788",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01884.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion that Kodiak did not comply. Compliance opinions follow the logic of audit opinions, and material noncompliance that is also pervasive calls for an adverse opinion.\n\n**An adverse opinion that Kodiak did not comply.** This is right. The CPA judged the noncompliance material, and it is pervasive: the disclosure was missing from 9,400 of 10,200 loans, about 92%, for eleven of the twelve months. Because material noncompliance exists, the CPA reports directly on Kodiak's compliance, not on management's assertion that Kodiak complied.\n\n**A qualified opinion, except for the omitted disclosures.** A qualified opinion fits material noncompliance that is not pervasive, such as a problem in one month or a few loans. The mistake is stopping at \"material\" without asking whether the noncompliance reaches most of the subject matter. Here it does.\n\n**An unmodified opinion with a paragraph on the omissions.** An unmodified opinion says Kodiak complied in all material respects, which the evidence contradicts. Describing the noncompliance in an added paragraph does not fix that; material noncompliance requires a modified opinion.\n\n**A disclaimer of opinion on Kodiak's compliance.** A disclaimer answers a scope limitation whose possible effects could be material and pervasive. The CPA tested every loan file, so it has the evidence, and the evidence shows noncompliance. Missing evidence and proven noncompliance lead to different opinions.\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance, not pervasive | Qualified |\n| Material and pervasive noncompliance | Adverse |\n| Cannot obtain sufficient appropriate evidence | Qualified or disclaimer |",
+      "followups": [
+        "What if only one month's loans lacked the disclosure?",
+        "Why does the CPA report on compliance, not the assertion?",
+        "When does a scope limitation lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01884.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a practitioner chooses the opinion in an examination of compliance when it finds noncompliance.\n\nThe idea: compliance opinions work like audit opinions. The CPA asks two questions. Is the problem material? If so, is it pervasive, meaning it reaches much of the subject matter rather than a contained part of it?\n\nThe rule:\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance, not pervasive | Qualified, with \"except for\" wording |\n| Material and pervasive noncompliance | Adverse: the entity did not comply |\n| Unable to obtain sufficient appropriate evidence | Qualified or disclaimer |\n\nWhen material noncompliance exists, the practitioner reports directly on compliance, the subject matter, rather than on management's assertion.\n\nApplied to Kodiak: the CPA judged the missing disclosures material. They also run from February through December and affect 9,400 of the 10,200 loans made in Year 2, so the noncompliance is not confined to part of the year or a few loans; it is pervasive. The CPA tested every loan file, so this is not a scope limitation. The opinion is adverse, stating that Kodiak did not comply, and it is expressed directly on compliance even though management's assertion says Kodiak complied.\n\nSee [Modified Opinions on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
+      "followups": [
+        "How would a few immaterial exceptions affect the opinion?",
+        "What if records for most months were destroyed instead?",
+        "Does an adverse compliance opinion address management's assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01884.mcq-explain-choices": 1,
+    "MCQ-AUD-01884.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01210",
+  "hash": "fb311b9ca8d6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $286,000. Each message points to a line that does not match its source document, and the fixes run in both directions: two excluded items come off, and two taxable items go on.\n\n**$286,000.** This is the answer: $300,000 - $4,000 - $50,000 + $15,000 + $25,000. The municipal bond interest moves to line 2a, the gift comes off line 8z, the punitive damages go on line 8z, and the guaranteed payments join the box 1 income on Schedule E.\n\n**$290,000.** This fixes the gift, the damages, and the guaranteed payments but leaves the $4,000 of box 8 interest on Schedule B. Interest on state and local bonds is excluded under §103. It is still reported, on line 2a, but line 2a is not part of total income.\n\n**$316,000.** This adds the $30,000 of cash distributions in box 19 as well as the guaranteed payments. A distribution is a withdrawal that reduces Lea's basis in the partnership. She is taxed on her share of income and her guaranteed payments whether or not cash changes hands, so the cash itself is not income.\n\n**$336,000.** This leaves the $50,000 gift from Lea's aunt on line 8z. A gift is excluded under §102 and is not reported on Form 1040 at all. The missing information return is the clue: no one issues a Form 1099 for a gift.\n\n| Message | Item | Change |\n|---|---|---:|\n| 1 | Municipal bond interest | -$4,000 |\n| 2 | Gift | -$50,000 |\n| 3 | Punitive damages | +$15,000 |\n| 4 | Guaranteed payments | +$25,000 |\n| | Net change | -$14,000 |",
+      "followups": [
+        "Why is tax-exempt interest reported if it is not taxed?",
+        "Are the compensatory damages ever taxable?",
+        "How do Lea's guaranteed payments affect her self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests tracing each line of a return to its source document, the core of reviewing Form 1040. A software message only says that something does not match. The reviewer finds the cause in the source data, decides where the item belongs, and expects errors that pull in opposite directions.\n\nThe rules behind these four messages:\n\n- **Tax-exempt interest** (Form 1099-INT, box 8) is excluded under §103 but reported on line 2a, outside total income.\n- **Gifts** are excluded under §102 and not reported at all.\n- **Damages** for a physical injury are excluded under §104(a)(2), but punitive damages are taxable even in a physical injury case, so they go on Schedule 1, line 8z.\n- **Guaranteed payments** are ordinary income to the partner, reported on Schedule E with the box 1 amount. Distributions only reduce basis.\n\nApplied to Kai and Lea: the draft included $54,000 of excluded items (the interest and the gift) and left out $40,000 of taxable ones (the damages and the guaranteed payments). The total moved only $14,000, from $300,000 to $286,000. A reviewer who compared total income with last year's would see nothing wrong; only tracing each line finds the errors.\n\nExercise 1 works the same kinds of messages in its [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution).",
+      "followups": [
+        "What does box 14, code A include besides box 1?",
+        "Why do offsetting errors make a review harder?",
+        "Where do punitive damages go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01210.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the draft.** Total income is $300,000.\n2. **Message 1, municipal bond interest.** Box 8 interest is excluded and moves to line 2a: $300,000 - $4,000 = $296,000.\n3. **Message 2, the gift.** A gift is excluded under §102: $296,000 - $50,000 = $246,000.\n4. **Message 3, the damages.** The punitive damages are taxable; the compensatory damages stay off: $246,000 + $15,000 = $261,000.\n5. **Message 4, the K-1.** Box 14, code A of $85,000 less box 1 of $60,000 shows $25,000 of omitted guaranteed payments: $261,000 + $25,000 = $286,000.\n6. **Leave out the distributions.** The $30,000 in box 19 reduces Lea's basis and adds nothing.\n\nCorrected total income is $286,000. On the exam, write each message's change with its sign before you add, so offsetting errors do not hide each other.",
+      "followups": [
+        "Would the guaranteed payments change the couple's adjustments too?",
+        "What if the gift had come with a Form 1099?",
+        "Where on Form 1040 does line 2a interest matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01210.mcq-explain-choices": 1,
+    "MCQ-REG-01210.mcq-concept": 1,
+    "MCQ-REG-01210.mcq-steps": 1
+  }
+}

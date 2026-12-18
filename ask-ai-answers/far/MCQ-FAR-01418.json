@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01418",
+  "hash": "87e6c5547a39",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the six months ended September 30, Year 2 and Year 1. A 10-Q's statement of cash flows covers the fiscal year to date and the same period of the preceding year, and Panda's fiscal year began April 1.\n\n**Three months ended September 30.** This is the quarter alone. The income statement presents the current quarter, but beside the year to date; the statement of cash flows presents only the year to date.\n\n**Three and six months ended September 30.** This is the rule for the income statement and the statement of comprehensive income, which present both the quarter and the year to date, with the same periods of the preceding year. The statement of cash flows does not present the quarter separately.\n\n**Nine months ended September 30.** This counts the year to date from January 1, as for a company with a December 31 year-end. Panda's fiscal year runs from April 1 to March 31, so September 30 ends its second quarter, and the year to date is six months.\n\n**Six months ended September 30.** This is the answer. The statements of cash flows cover April 1 through September 30 of Year 2, compared with the same six months of Year 1.\n\n| Statement | Panda's 10-Q for September 30, Year 2 |\n|---|---|\n| Balance sheet | September 30, Year 2, and March 31, Year 2 |\n| Income statement | Three and six months ended September 30, Year 2 and Year 1 |\n| Statement of cash flows | Six months ended September 30, Year 2 and Year 1 |\n\nBecause the business is not seasonal, no balance sheet at September 30, Year 1, is needed.",
+      "followups": [
+        "When is a prior-year quarter-end balance sheet required?",
+        "What periods does a first-quarter 10-Q present?",
+        "When is Panda's 10-Q for this quarter due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which periods each statement in a 10-Q presents.\n\nThe idea: a quarterly report compares like with like. Results for a period are compared with the same period a year earlier, and the balance sheet is compared with the most recent audited balance sheet, at the end of the last fiscal year. Cash flows are shown only for the year to date.\n\nThe rule for Item 1 of Form 10-Q:\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | End of the current quarter and end of the preceding fiscal year |\n| Income statement and comprehensive income | Current quarter and year to date, with the same periods of the preceding year |\n| Statement of cash flows | Year to date and the same period of the preceding year |\n\nA balance sheet at the same quarter-end of the preceding year is added only when it is needed to understand seasonal swings.\n\nApplied to Panda: its fiscal year ends March 31, so the fiscal year that includes September 30, Year 2, began April 1, Year 2. The quarter ended September 30 is its second quarter, and the year to date is six months. Its statements of cash flows cover the six months ended September 30, Year 2 and Year 1. The business is not seasonal, which affects only the balance sheets, not the cash flows.\n\nSee [Periods Presented in a 10-Q](/far/specialized-reporting/public-company-reporting#periods-presented-in-a-10-q).",
+      "followups": [
+        "Which balance sheets does Panda's 10-Q present?",
+        "What if Panda's business were seasonal?",
+        "Does the 10-Q include changes in stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01418.mcq-explain-choices": 1,
+    "MCQ-FAR-01418.mcq-concept": 1,
+    "MCQ-FAR-01418.mcq-remember": 1
+  }
+}

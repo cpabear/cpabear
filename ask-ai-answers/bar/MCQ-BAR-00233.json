@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00233",
+  "hash": "204bea938389",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 40.0%. The margin of safety is $2,000,000 - $1,600,000 = $400,000, or $400,000 ÷ $2,000,000 = 20% of budgeted sales. The degree of operating leverage is its reciprocal, 1 ÷ 20% = 5.0, so an 8% drop in sales cuts operating income by 5.0 × 8% = 40%.\n\n**1.6%.** This multiplies the 8% drop by the 20% margin of safety: 8% × 20% = 1.6%. DOL is the reciprocal of the margin of safety percentage, 5.0, so the drop is multiplied by 5.\n\n**8.0%.** This assumes operating income moves in proportion to sales. Fixed costs make it move by more: with a 20% margin of safety, DOL is 5.0.\n\n**10.0%.** This divides the 8% drop by the 80% share of budgeted sales needed to break even: 8% ÷ 80% = 10%. DOL is 1 divided by the margin of safety percentage, 20%, not by the breakeven share.\n\n**40.0%.** This is the answer. To check: every sales dollar above breakeven earns the 35% CM ratio as operating income, so budgeted income is $400,000 × 35% = $140,000. At sales of $2,000,000 × 92% = $1,840,000, the margin of safety is $240,000 and income is $240,000 × 35% = $84,000, a drop of $56,000, or 40%.",
+      "followups": [
+        "Why is DOL the reciprocal of the margin of safety?",
+        "What is Polar's budgeted operating income?",
+        "What if sales came in 8% above budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the link the chapter draws between the margin of safety and operating leverage.\n\nThe idea: both describe the same risk. The margin of safety says how far sales can fall before income hits zero. Operating leverage says how sharply income responds when sales move. A thin cushion means income comes from a small slice of sales above breakeven, so any change in sales is a big change in that slice.\n\nThe rule:\n\nDOL = Contribution margin ÷ Operating income = % change in operating income ÷ % change in sales = 1 ÷ Margin of safety %\n\nThe last form is the one this question uses. Operating income comes only from sales above breakeven, each dollar earning the CM ratio, so operating income = margin of safety × CM ratio, while contribution margin = sales × CM ratio. Dividing the second by the first leaves sales ÷ margin of safety.\n\n| Item | Computation | Result |\n|---|---|---:|\n| Margin of safety | $2,000,000 - $1,600,000 | $400,000 |\n| Margin of safety % | $400,000 ÷ $2,000,000 | 20% |\n| DOL | 1 ÷ 20% | 5.0 |\n| Change in operating income | 5.0 × 8% | 40% decrease |\n\nThe CM ratio confirms it: budgeted income is $400,000 × 35% = $140,000, and after an 8% shortfall it is $240,000 × 35% = $84,000, 40% lower. See [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
+      "followups": [
+        "How large a sales drop would wipe out operating income?",
+        "Does DOL stay at 5.0 after sales fall?",
+        "What would raise Polar's margin of safety?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the margin of safety.** $2,000,000 - $1,600,000 = $400,000.\n2. **Express it as a percentage.** $400,000 ÷ $2,000,000 = 20%.\n3. **Find DOL.** 1 ÷ 20% = 5.0.\n4. **Apply DOL.** 5.0 × 8% = a 40% drop in operating income.\n5. **Check with the CM ratio.** Budgeted income: $400,000 × 35% = $140,000. New sales: $2,000,000 × 92% = $1,840,000, so the margin of safety is $1,840,000 - $1,600,000 = $240,000 and income is $240,000 × 35% = $84,000. The drop is $140,000 - $84,000 = $56,000, and $56,000 ÷ $140,000 = 40%.\n\nThe answer is 40.0%.\n\nOn the exam, when a stem gives budgeted and breakeven sales, DOL = 1 ÷ margin of safety % saves building the income statement.",
+      "followups": [
+        "What is Polar's budgeted contribution margin?",
+        "What are Polar's fixed costs?",
+        "What if sales fell 20% short of budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00233.mcq-explain-choices": 1,
+    "MCQ-BAR-00233.mcq-concept": 1,
+    "MCQ-BAR-00233.mcq-steps": 1
+  }
+}

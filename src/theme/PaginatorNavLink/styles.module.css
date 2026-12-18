@@ -1,0 +1,16 @@
+/* Lucide's chevron sits a third of the icon box in from each side. Pull the
+   outer side in so the chevron's tip lines up with the page name below it,
+   and keep a small gap on the side next to the word. */
+.chevron {
+  flex: none;
+}
+
+.prev {
+  margin-left: -0.33em;
+  margin-right: 0.05em;
+}
+
+.next {
+  margin-left: 0.05em;
+  margin-right: -0.33em;
+}

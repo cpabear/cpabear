@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01038",
+  "hash": "660dce753c61",
+  "answers": [
+    {
+      "id": "MCQ-REG-01038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Realized gain is the amount realized minus adjusted basis, and the amount realized counts everything the seller receives, including debt the buyer assumes and services at their fair market value, less selling expenses.\n\n**($25,000).** This leaves out the $45,000 mortgage Polar assumed. When a buyer takes over the seller's debt, the seller is relieved of a liability, which is as good as receiving cash. Without it, the amount realized is $110,000 + $12,000 - $9,000 = $113,000, and $113,000 - $138,000 is a $25,000 loss.\n\n**$8,000.** This leaves out the landscaping services. Grizzly receives something of value besides cash, and services received count at their fair market value: $146,000 - $138,000 = $8,000.\n\n**$15,000.** This counts the services at the $7,000 they cost Polar to provide. What the buyer spends is the buyer's concern; the seller includes what it receives at fair market value, $12,000. Using $7,000 gives $153,000 - $138,000 = $15,000.\n\n**$20,000.** This is the answer. The amount realized is $110,000 + $45,000 + $12,000 - $9,000 = $158,000. The adjusted basis is the $120,000 cost plus the $18,000 spent to clear and grade the land, $138,000. The gain is $158,000 - $138,000 = $20,000.\n\n| Item | Amount |\n|---|---:|\n| Cash | $110,000 |\n| Mortgage assumed by Polar | 45,000 |\n| Landscaping services, at fair market value | 12,000 |\n| Less commissions and transfer taxes | (9,000) |\n| Amount realized | $158,000 |\n| Less adjusted basis ($120,000 + $18,000) | (138,000) |\n| Realized gain | $20,000 |",
+      "followups": [
+        "Is Grizzly's gain capital or ordinary?",
+        "What if Polar took the land subject to the mortgage?",
+        "Would a like-kind exchange defer Grizzly's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure realized gain or loss on a sale. The idea is simple: a seller's gain is the value of everything it gets, minus its investment in what it gave up.\n\nThe rule is:\n\n$$\\text{Gain or Loss} = \\text{Amount Realized} - \\text{Adjusted Basis}$$\n\nThe amount realized includes cash, the fair market value of any property or services received, and any of the seller's debt that the buyer assumes or takes the property subject to, minus selling expenses such as commissions, legal fees, and transfer taxes. Adjusted basis is cost, increased by improvements and reduced by depreciation.\n\nHere, Grizzly receives three things: $110,000 of cash, relief from its $45,000 mortgage, and landscaping services worth $12,000. The services count at their fair market value, not at what they cost Polar to provide. Subtracting the $9,000 of commissions and transfer taxes gives an amount realized of $158,000. Grizzly's basis is its $120,000 cost plus the $18,000 improvement, or $138,000, so its realized gain is $20,000. Land held for investment is a capital asset, so the gain is a capital gain.\n\nThe chapter's section on [Computing Gain or Loss](/reg/property-transactions/gains-and-losses#computing-gain-or-loss) works through a similar sale of a warehouse.",
+      "followups": [
+        "When is a realized gain not recognized?",
+        "How does depreciation affect adjusted basis?",
+        "Do selling expenses reduce basis or the amount realized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01038.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up what Grizzly receives.** Cash, the mortgage Polar assumed, and the services at fair market value: $110,000 + $45,000 + $12,000 = $167,000.\n2. **Subtract selling expenses.** $167,000 - $9,000 = $158,000 amount realized.\n3. **Compute adjusted basis.** Cost plus the improvement: $120,000 + $18,000 = $138,000.\n4. **Subtract basis from the amount realized.** $158,000 - $138,000 = $20,000.\n5. **Ignore the buyer's cost.** The $7,000 Polar spends to provide the services does not enter Grizzly's computation.\n\nThe realized gain is $20,000. On the exam, list every item the seller receives before you compute, so that assumed debt and noncash items are not missed.",
+      "followups": [
+        "What if Polar had paid with equipment instead of services?",
+        "How would depreciation on a building change the basis?",
+        "Is Grizzly's gain short-term or long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01038.mcq-explain-choices": 1,
+    "MCQ-REG-01038.mcq-concept": 1,
+    "MCQ-REG-01038.mcq-steps": 1
+  }
+}

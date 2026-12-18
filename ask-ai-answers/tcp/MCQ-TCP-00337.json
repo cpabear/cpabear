@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00337",
+  "hash": "e138a20e8494",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $36,000. Tax-exempt interest increases stock basis but not AAA, so the dividend layer starts sooner than basis alone would suggest.\n\n**$0; $21,000.** This treats the whole $75,000 as a return of basis, as for an S corporation with no AE&P: $96,000 - $75,000 = $21,000. Panda has $30,000 of AE&P, so the part beyond AAA is a dividend.\n\n**$9,000; $30,000.** This adds the $6,000 of tax-exempt interest to AAA, making it $66,000, so only $9,000 is a dividend and basis falls to $96,000 - $66,000 = $30,000. Tax-exempt income goes to the other adjustments account (OAA), not AAA.\n\n**$15,000; $21,000.** This gets the dividend right but reduces stock basis by the whole $75,000. The $15,000 taxed as a dividend out of AE&P does not reduce basis.\n\n**$15,000; $36,000.** This is the answer. Ordinary income raises AAA from $20,000 to $60,000. The first $60,000 of the distribution comes from AAA, tax-free, and the remaining $15,000 is a dividend out of AE&P. Dana's stock basis rises with both kinds of income, $50,000 + $40,000 + $6,000 = $96,000, and only the $60,000 from AAA reduces it, to $36,000.\n\nNotice that Dana's $96,000 of basis covers the whole distribution, yet $15,000 is still a dividend. The dividend layer starts where AAA ends, not where basis ends.",
+      "followups": [
+        "When can the tax-exempt interest come out tax-free?",
+        "How much AE&P does Panda have left?",
+        "Can AAA ever go below zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between AAA and stock basis, and why it matters when an S corporation has AE&P.\n\nAAA looks like stock basis, but it measures something narrower: roughly, the taxable income the shareholders have already been taxed on and not yet taken out. It is a corporate account, reported on Schedule M-2 of Form 1120-S, while stock basis belongs to the shareholder. Three items move one but not the other:\n\n| Item | Stock basis | AAA |\n|---|---|---|\n| Tax-exempt income and related expenses | Increase or decrease | No effect (tracked in OAA) |\n| Contributions of money or property | Increase | No effect |\n| Losses | Stop at zero | Can go below zero |\n\nBecause distributions come out of AAA, then AE&P, then basis, the dividend layer begins where AAA ends. For Panda:\n\n- AAA: $20,000 + $40,000 = $60,000. The $6,000 of tax-exempt interest stays out.\n- Stock basis: $50,000 + $40,000 + $6,000 = $96,000.\n- Distribution: $60,000 from AAA, tax-free, then $15,000 from AE&P as a dividend.\n- Ending basis: $96,000 - $60,000 = $36,000, since the dividend does not reduce it.\n\nThe answer is $15,000; $36,000. The tax-exempt interest is still in Dana's basis and in OAA, and it can come out tax-free only after AE&P is gone. See [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
+      "followups": [
+        "What is the other adjustments account used for?",
+        "Would a cash contribution by Dana increase AAA?",
+        "What does a reviewer check on Schedule M-2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Update AAA for taxable income only.** $20,000 + $40,000 = $60,000. The $6,000 of tax-exempt interest goes to OAA, not AAA.\n2. **Update stock basis for all income.** $50,000 + $40,000 + $6,000 = $96,000.\n3. **Take the first layer from AAA.** $60,000 of the $75,000 is tax-free and reduces basis to $96,000 - $60,000 = $36,000.\n4. **Take the next layer from AE&P.** $75,000 - $60,000 = $15,000, well within Panda's $30,000 of AE&P, is a dividend. It does not reduce basis.\n5. **Check for anything left.** Nothing remains to come out of basis, and Panda has $30,000 - $15,000 = $15,000 of AE&P left.\n6. **Answer in the order asked.** Dividend, then ending basis: $15,000; $36,000.\n\nWhen a question gives tax-exempt income and AE&P together, keep two running balances, AAA and basis, side by side. The tax-exempt item goes into only one of them.",
+      "followups": [
+        "What if the distribution had been $100,000?",
+        "What is Panda's AAA at year-end?",
+        "How would a $10,000 contribution by Dana change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00337.mcq-explain-choices": 1,
+    "MCQ-TCP-00337.mcq-concept": 1,
+    "MCQ-TCP-00337.mcq-steps": 1
+  }
+}

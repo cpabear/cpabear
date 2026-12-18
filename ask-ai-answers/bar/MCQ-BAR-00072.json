@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00072",
+  "hash": "6e738394df02",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8,000. The paddle line's segment margin is zero when its contribution margin just covers its traceable fixed costs: $96,000 ÷ ($30 - $18) = $96,000 ÷ $12 = 8,000 paddles.\n\n**3,200.** This divides the traceable fixed costs by the $30 selling price: $96,000 ÷ $30 = 3,200. Each paddle also carries $18 of variable cost, so only $12 of its price is available for fixed costs.\n\n**5,333.** This divides by the $18 variable cost: $96,000 ÷ $18 ≈ 5,333. Variable cost is what a paddle uses up; what it contributes toward fixed costs is its $12 contribution margin.\n\n**8,000.** This is the answer. Check: 8,000 × $12 = $96,000 of contribution margin, less $96,000 of traceable fixed costs, is zero.\n\n**11,333.** This also covers the $40,000 of allocated common costs: ($96,000 + $40,000) ÷ $12 ≈ 11,333. Common costs would remain if the line were dropped, so segment margin does not deduct them. This volume would bring the line's income after allocations to zero, which is a different measure.",
+      "followups": [
+        "What is the segment margin at 10,000 paddles?",
+        "Why aren't common costs part of segment margin?",
+        "What does the line contribute below 8,000 paddles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: segment margin and breakeven analysis.\n\nSegment margin is a segment's contribution margin less the fixed costs traceable to it. It leaves out common costs, which support several segments and would remain if any one were dropped. Breakeven analysis asks how many units it takes for the contribution margin to cover a block of fixed costs. Put together, \"segment margin is zero\" becomes a breakeven question whose fixed costs are the traceable ones only:\n\nUnits for zero segment margin = Traceable fixed costs ÷ CM per unit\n\nFor Kodiak's paddles, the contribution margin is $30 - $18 = $12 a paddle and the traceable fixed costs are $96,000, so segment margin reaches zero at $96,000 ÷ $12 = 8,000 paddles.\n\nThe $40,000 of allocated common costs stays out. Dropping the line would not remove those costs, so they do not enter segment margin. Above 8,000 paddles, the line helps pay the common costs; below it, the line does not even cover the costs it causes. See [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
+      "followups": [
+        "What sales dollars give a zero segment margin?",
+        "Is a zero segment margin the same as companywide breakeven?",
+        "Why might allocating common costs mislead managers here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Contribution margin per paddle.** $30 - $18 = $12.\n2. **Pick the fixed costs to cover.** Segment margin deducts only traceable fixed costs: $96,000. Leave out the $40,000 of allocated common costs.\n3. **Divide.** $96,000 ÷ $12 = 8,000 paddles.\n4. **Check.** 8,000 × $12 = $96,000 of contribution margin, and $96,000 - $96,000 = $0 of segment margin.\n\nThe answer is 8,000 paddles.\n\nOn the exam, read the target carefully. A segment margin of zero covers only the traceable fixed costs, while zero income after allocations would also cover the common costs, giving ($96,000 + $40,000) ÷ $12 ≈ 11,333 paddles.",
+      "followups": [
+        "What segment margin would 9,000 paddles produce?",
+        "How many paddles give a $24,000 segment margin?",
+        "What is the paddle line's CM ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00072.mcq-explain-choices": 1,
+    "MCQ-BAR-00072.mcq-concept": 1,
+    "MCQ-BAR-00072.mcq-steps": 1
+  }
+}

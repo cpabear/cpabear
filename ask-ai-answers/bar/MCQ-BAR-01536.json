@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01536",
+  "hash": "e68d18521f5c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01536.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. In-process R&D from a business combination is tested by comparing fair value with carrying amount, and after an impairment the written-down amount is the new basis.\n\n**$0.** This applies the recoverability step of the ASC 360 model for finite-lived assets: the $2,400,000 of undiscounted cash flows exceeds the carrying amount, so no loss would be recognized. In-process R&D is an indefinite-lived intangible, and its test has no recoverability step.\n\n**$150,000.** This is the answer. After the Year 2 write-down, the carrying amount is $1,100,000. Fair value at December 31, Year 3, is $950,000, so the loss is $1,100,000 - $950,000 = $150,000.\n\n**$450,000.** This adds the $300,000 spent in Year 3 to the asset: $1,100,000 + $300,000 - $950,000. Costs the buyer incurs to continue or complete the project are R&D expense as incurred under ASC 730; they are not added to the asset.\n\n**$550,000.** This compares fair value with the original $1,500,000: $1,500,000 - $950,000. The Year 2 loss already reduced the asset to $1,100,000, which became its new basis, so measuring from $1,500,000 counts the Year 2 loss again.\n\n| Step | Amount |\n|---|---:|\n| Recognized in the business combination | $1,500,000 |\n| Year 2 impairment loss | (400,000) |\n| Carrying amount at the end of Year 2 (new basis) | $1,100,000 |\n| Fair value at the end of Year 3 | 950,000 |\n| Year 3 impairment loss | $150,000 |",
+      "followups": [
+        "What if the fair value had risen to $1,300,000?",
+        "How is the asset treated if Kodiak abandons the project?",
+        "When does Kodiak start amortizing the project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01536.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests impairment testing of in-process R&D acquired in a business combination.\n\n**The idea.** While the project is under way, acquired in-process R&D is an indefinite-lived intangible: it is not amortized, so impairment testing is what keeps its carrying amount honest. Each test compares what the asset is worth now with what it is carried at, starting from wherever the last test left it.\n\n**The rule.** The asset is tested at least annually, and sooner if events such as a failed trial or a competitor's breakthrough suggest it may be impaired. The quantitative test is a single step: compare fair value with carrying amount, and recognize a loss for any excess of carrying amount over fair value. There is no recoverability step using undiscounted cash flows. The written-down amount becomes the new basis, and the loss is never reversed. Costs the buyer incurs to continue or complete the project are R&D expense as incurred, not additions to the asset.\n\n**Applied here.** The Year 2 loss left Kodiak's project at $1,100,000. The $300,000 spent in Year 3 is R&D expense. At December 31, Year 3, fair value is $950,000, so Kodiak recognizes a $150,000 loss, and $950,000 becomes the new basis. The $2,400,000 of undiscounted cash flows plays no part.\n\nSee [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
+      "followups": [
+        "Can Kodiak reverse the Year 2 loss if value recovers?",
+        "How does the test for finite-lived assets differ?",
+        "What happens to the asset when the project is completed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01536.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount before the Year 3 test.** $1,500,000 - $400,000 Year 2 loss = $1,100,000, the new basis.\n2. **Keep the Year 3 costs out of the asset.** The $300,000 is R&D expense, so the carrying amount stays $1,100,000.\n3. **Compare fair value with carrying amount.** $950,000 is below $1,100,000, so the asset is impaired.\n4. **Compute the loss.** $1,100,000 - $950,000 = $150,000.\n5. **Ignore the undiscounted cash flows.** An indefinite-lived intangible has no recoverability step.\n\nThe impairment loss is $150,000. On the exam, start every impairment test from the current carrying amount, after earlier write-downs, not the original amount.",
+      "followups": [
+        "What entry records the Year 3 impairment?",
+        "What total expense does the project produce in Year 3?",
+        "What if fair value were $1,200,000 at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01536.mcq-explain-choices": 1,
+    "MCQ-BAR-01536.mcq-concept": 1,
+    "MCQ-BAR-01536.mcq-steps": 1
+  }
+}

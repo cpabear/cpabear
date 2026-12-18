@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00411",
+  "hash": "3ebb386edcfc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $370,000. Each of the three draft errors overstated income, and the correction for each is the difference between the draft and the right treatment.\n\n**$170,000.** This corrects the warranty ($20,000) and the cleanup ($150,000) but leaves the jury award in income. A verdict under appeal is a gain contingency: it is not realized, so the $200,000 receivable and gain are reversed.\n\n**$220,000.** This corrects the warranty ($20,000) and the jury award ($200,000) but accepts the draft's treatment of the cleanup. The contamination happened at a plant Kodiak closed in Year 1, before year-end. The January notice is evidence, received before the statements are issued, about a condition that existed at year-end, so the $150,000 best estimate is accrued in Year 1.\n\n**$370,000.** This is the answer:\n\n| Correction | Effect on pretax income |\n|---|---:|\n| Warranty: $90,000 expected less $70,000 already expensed | ($20,000) |\n| Jury award under appeal reversed | (200,000) |\n| Environmental cleanup accrued | (150,000) |\n| Total decrease | ($370,000) |\n\n**$440,000.** This adds the full $90,000 warranty accrual on top of the $70,000 already expensed: $90,000 + $200,000 + $150,000. The claims paid should have been charged against the warranty liability, so total warranty expense is $90,000, only $20,000 more than the draft's $70,000.\n\nThe March 15, Year 2, issue date matters only to confirm that the January 20 notice arrived before the statements were issued.",
+      "followups": [
+        "What happens to the jury award once the appeal ends?",
+        "How do the corrections change Kodiak's liabilities?",
+        "What if the contamination began in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three rules from the chapter's review of draft statements. Each, done wrong, overstates income.\n\n**Warranty costs belong to the year of sale.** An assurance-type warranty's expected cost is accrued when the products are sold, and claims paid reduce the liability. Kodiak expensed only the $70,000 paid; the right expense is the $90,000 expected, so the correction adds $20,000:\n\n```journal\nDec 31, Year 1\nDr. Warranty expense[x] 20,000\nCr. Warranty liability[l] 20,000\n```\n\n**A gain under appeal is not realized.** A jury award the defendant has appealed is a gain contingency. It is disclosed, without implying that it will be collected, but not recognized until the matter is resolved, however confident counsel is. The $200,000 gain is reversed.\n\n**What matters is when the condition arose.** The notice came on January 20, Year 2, but the contamination happened at a plant Kodiak ran until Year 1. Information received before the statements are issued about a condition that existed at year-end is used to measure that condition. Cleanup is probable with a best estimate, so $150,000 is accrued in Year 1.\n\nTogether: $20,000 + $200,000 + $150,000 = $370,000 less pretax income, which is the answer. See [Corrected Accruals and Note](/far/liabilities/commitments-and-warranties#corrected-accruals-and-note).",
+      "followups": [
+        "How is the jury award described in the notes?",
+        "What if the contamination arose after year-end?",
+        "What is the warranty liability after the correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Warranty.** Correct expense: the $90,000 expected on Year 1 sales. Draft expense: $70,000 of claims paid. Extra expense: $90,000 - $70,000 = $20,000.\n2. **Jury award.** Under appeal, so it is a gain contingency, not recognized. Reverse the $200,000 gain.\n3. **Environmental notice.** The contamination happened before year-end, and the notice arrived January 20, Year 2, before the March 15 issue date. Cleanup is probable with a best estimate, so accrue $150,000 in Year 1.\n4. **Add the decreases.** $20,000 + $200,000 + $150,000 = $370,000.\n\nThe answer is $370,000.\n\nOn the exam, for each draft item, ask what income should show and what it does show, and take only the difference. Adding a full correct amount on top of what the draft already recorded is the most common slip.",
+      "followups": [
+        "How do the corrections change total liabilities?",
+        "What does the note say about the jury award?",
+        "What if the statements were issued on January 10?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00411.mcq-explain-choices": 1,
+    "MCQ-FAR-00411.mcq-concept": 1,
+    "MCQ-FAR-00411.mcq-steps": 1
+  }
+}

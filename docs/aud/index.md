@@ -1,0 +1,101 @@
+---
+uid: aud
+id: index
+slug: /aud
+title: Auditing and Attestation (AUD)
+---
+
+# Auditing and Attestation (AUD)
+
+Auditing and Attestation is the Core section of the CPA exam that asks you to think like an auditor. You decide whether to accept a client, assess where the financial statements could go wrong, gather evidence to find out whether they did, and then say so in a report that other people will rely on. The same reasoning carries over to reviews, compilations, attestation engagements, and audits of governments and federal award recipients. This section of the CPA Bear Book follows that sequence, from the ethical rules that come first to the reports that come last.
+
+Whether a publicly traded company like **Grizzly Industries** files its statements with the SEC or a private business like **Honey Entertainment** needs a review for its bank, the ideas in this section apply. The difference is which set of standards governs the work, and the exam expects you to notice it.
+
+:::info[Exam Structure]
+
+The AUD exam is **4 hours** long and contains **78 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 39 MCQs each, then three of simulations (2, 3, and 2 TBSs).
+
+Core sections can be scheduled year-round, apart from the July 2027 pause described below.
+
+:::
+
+---
+
+## The Exam at a Glance {/* #the-exam-at-a-glance */}
+
+The AICPA blueprint divides AUD's content into four areas:
+
+| Blueprint area | Weight |
+|---|---|
+| I. Ethics, Professional Responsibilities and General Principles | 15-25% |
+| II. Assessing Risk and Developing a Planned Response | 25-35% |
+| III. Performing Further Procedures and Obtaining Evidence | 30-40% |
+| IV. Forming Conclusions and Reporting | 10-20% |
+
+The blueprint also sets how much of the exam tests each skill level: Remembering and Understanding 30-40%, Application 30-40%, Analysis 15-25%, and Evaluation 5-15%. In practice, that means you need to know the rules, but most of your points come from applying them to a fact pattern. Questions tell you whether the entity is an issuer or a nonissuer and which kind of engagement is involved ("an audit of an issuer," "a review engagement," "a compilation engagement"), so read those words first.
+
+### What the 2027 Blueprint Changes {/* #what-the-2027-blueprint-changes */}
+
+This book is written for the **2027 CPA Exam Blueprints**, which take effect January 1, 2027. For AUD, the AICPA says the revisions are not intended to change the nature or scope of the section in any significant way. Four representative tasks in Area III were reworded:
+
+- **Reliability of data and information** now gives, as examples, analyses, schedules, or reconciliations "generated using various technologies including artificial intelligence."
+- **Sufficient appropriate evidence** adds information generated using technologies, including artificial intelligence, to the list of sources the auditor may use as audit evidence.
+- **Sampling techniques** now pairs the methods with the procedures: attribute sampling for tests of controls and variables sampling for tests of details.
+- **Investments in securities** now focuses on the audit considerations for measuring and disclosing the fair value of investments, rather than on the accounting itself.
+
+Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which become eligible on July 12, 2027, the first day of testing in the third quarter); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
+
+:::note[Testing before January 1, 2027?]
+
+This book still works for you. The 2026 and 2027 AUD blueprints are nearly identical, and the standards taught here are the ones in force. The exceptions are QC 1000, SAS 149, and SSARS 27, which are not tested until January 1, 2027. Until then, the exam tests the rules they replace, such as the earlier group audit standard (extant AU-C 600) and the PCAOB's interim quality control standards. Each affected page points out the difference.
+
+:::
+
+Exam delivery is also changing in 2027. No appointments are available from July 1 to July 11, 2027, and testing resumes on July 12, 2027 on a new delivery platform. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule, so plan your credit window with that in mind and check your board of accountancy's rules.
+
+For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
+
+---
+
+## How This Section Is Organized {/* #how-this-section-is-organized */}
+
+The pages follow the order of an actual engagement, which is also the order of the blueprint.
+
+**Ethics, Professional Responsibilities, and General Principles** (Area I) starts with the AICPA Code of Professional Conduct and its independence rules, then the stricter SEC, PCAOB, GAO, and Department of Labor rules. It continues with professional skepticism, the types of engagements, engagement acceptance and terms, documentation, communications with management and those charged with governance, and quality management at the firm and engagement level.
+
+**Audit Planning and Risk Assessment** and **Internal Control** (Area II) cover the overall strategy, understanding the entity and its environment, materiality, risk assessment, fraud risk, and compliance with laws and regulations. The internal control pages explain the COSO framework, the limits of any control system, IT general controls, [business processes and walkthroughs](./internal-control/business-processes-and-walkthroughs.md), [controls in business processes](./internal-control/controls-in-business-processes.md) (including how to conclude whether transaction-level controls are effectively designed and placed in operation), and how a user auditor relies on a SOC 1 report.
+
+**Audit Evidence and Procedures**, **Audit Sampling**, and **Auditing Specific Accounts and Transactions** (Area III) are the heart of fieldwork: what makes evidence sufficient and appropriate, tests of controls and substantive procedures, analytical procedures, data analytics, confirmations, using the work of others, sampling, and the audit approach for cash, receivables, inventory, estimates, litigation, related parties, and other accounts.
+
+**Completing the Audit and Reporting** (Areas III and IV) covers subsequent events, going concern, written representations, forming an opinion, modified reports, emphasis-of-matter and other-matter paragraphs, reporting on internal control, and the other reporting topics the blueprint lists: consistency, other information, interim reviews, supplementary information, and special-purpose frameworks.
+
+**Attestation and Review Engagements** (Areas I, II, and IV) covers SSAE examinations, reviews, and agreed-upon procedures; SSARS preparation, compilation, and review engagements; reporting on compliance; and audits under Government Auditing Standards and the Uniform Guidance for single audits.
+
+---
+
+## Standards You Will Use {/* #standards-you-will-use */}
+
+| Abbreviation | Full name | Applies to |
+|---|---|---|
+| **GAAS** (AU-C sections) | Statements on Auditing Standards, issued by the AICPA Auditing Standards Board | Audits of nonissuers |
+| **PCAOB standards** (AS sections) | Auditing standards and ethics and independence rules of the Public Company Accounting Oversight Board | Audits of issuers and SEC-registered broker-dealers |
+| **SSAEs** (AT-C sections) | Statements on Standards for Attestation Engagements | Examinations, reviews, and agreed-upon procedures |
+| **SSARSs** (AR-C sections) | Statements on Standards for Accounting and Review Services | Preparation, compilation, and review of nonissuer financial statements |
+| **SQMSs** | Statements on Quality Management Standards | A firm's system of quality management |
+| **GAGAS** (the Yellow Book) | Government Auditing Standards, issued by the GAO | Audits of governments and entities receiving government awards |
+
+:::caution[Issuer or nonissuer?]
+
+The single most useful habit on AUD is to ask which entity type the question describes. Issuers (public companies) are audited under PCAOB standards and SEC independence rules. Nonissuers are audited under GAAS and the AICPA Code. Many rules overlap, but the differences (documentation deadlines, partner rotation, prohibited services, internal control reporting) are exactly what the exam likes to test.
+
+:::
+
+---
+
+## How to Study This Section {/* #how-to-study-this-section */}
+
+Start with ethics. Independence and the threats-and-safeguards approach show up in planning, evidence, and reporting questions, so the rest of the section makes more sense once they are familiar. Then work through the pages in order, because each stage of the audit builds on the one before it.
+
+As you read, focus on the reason behind each requirement. AUD questions often present several plausible procedures and ask for the *best* one or the one to perform *next*. Candidates who know why a procedure exists (what risk it addresses and what evidence it produces) can reason their way to the answer even when the scenario is unfamiliar. Work through the examples with companies like **Polar Inc.**, **Kodiak Partners**, and **Bear Co.** actively, and use the journal entry blocks on the account pages to connect what the auditor tests to what you learned in FAR.
+
+Ready to begin? Start with the **[Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.

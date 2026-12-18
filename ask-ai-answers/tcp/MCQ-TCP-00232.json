@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00232",
+  "hash": "0adcbb9fd122",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00232.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. The 2024 distribution brought E&P down to zero, not below, so the $40,000 earned in 2025 is all accumulated E&P at the start of 2026.\n\n**$5,000.** This counts only 2026's current E&P. Accumulated E&P is also a source of dividends, and Panda starts 2026 with $40,000 of it.\n\n**$15,000.** This lets the 2024 distribution push E&P below zero: $50,000 + $30,000 - $110,000 = a $30,000 deficit, which the $40,000 of 2025 earnings brings back only to $10,000. Add $5,000 of current E&P and the dividend looks like $15,000. A distribution reduces E&P only to the extent of E&P, so the 2024 distribution brought it to zero. The $30,000 return of capital reduced Alex's basis, not E&P.\n\n**$45,000.** This is the answer. In 2024, Panda had $50,000 + $30,000 = $80,000 of E&P, so $80,000 of the $110,000 was a dividend, and accumulated E&P was $0 on January 1, 2025. Panda earned $40,000 in 2025 and distributed nothing, so it started 2026 with $40,000. The 2026 dividend is $5,000 of current E&P + $40,000 of accumulated E&P = $45,000.\n\n**$60,000.** This never charges the 2024 distribution against E&P, so accumulated E&P looks like $50,000 + $30,000 + $40,000 = $120,000, enough to cover the whole $60,000. The 2024 dividend of $80,000 used up all of the E&P that existed then.\n\nAlex's stock basis does not affect the dividend. It decides only how the rest of each distribution is taxed: the 2024 return of capital took it from $100,000 to $70,000, and the remaining $15,000 of the 2026 distribution reduces it to $55,000.",
+      "followups": [
+        "What if Panda had a current E&P deficit in 2025?",
+        "How was the 2024 distribution taxed to Alex?",
+        "What is Panda's accumulated E&P on January 1, 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00232.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how accumulated E&P rolls forward from year to year, and the limit on how far a distribution can reduce it.\n\nThe idea: accumulated E&P is the running total of past earnings not yet paid out as dividends. Each year it moves forward:\n\nEnding accumulated E&P = beginning accumulated E&P + current E&P (or - a current deficit) - distributions charged to E&P\n\nThe limit is in the last term. A distribution reduces E&P only to the extent of E&P, so it reduces E&P only by the part that is a dividend. The part that is a return of capital or capital gain leaves E&P alone. Distributions can bring E&P to zero, but only a current deficit from operations can make it negative.\n\n| Year | Beginning | Current E&P | Distribution | Charged to E&P | Ending |\n|---|---:|---:|---:|---:|---:|\n| 2024 | $50,000 | $30,000 | $110,000 | $80,000 | $0 |\n| 2025 | 0 | 40,000 | 0 | 0 | 40,000 |\n| 2026 | 40,000 | 5,000 | 60,000 | 45,000 | 0 |\n\nWithout the limit, 2024 would end with a $30,000 deficit, and 2026 would start with only $10,000. That understates the 2026 dividend, which is the trap. Panda's 2026 dividend is the $5,000 of current E&P plus the $40,000 of accumulated E&P, or $45,000. See [Rolling Accumulated E&P Forward](/tcp/entity-tax-compliance/c-corporations#rolling-accumulated-ep-forward).",
+      "followups": [
+        "Can a distribution ever create an E&P deficit?",
+        "What if the 2026 distribution were $30,000?",
+        "What happens to Alex's basis over the three years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00232.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the E&P available in 2024.** $50,000 accumulated + $30,000 current = $80,000.\n2. **Charge the 2024 distribution.** $80,000 of the $110,000 is a dividend. E&P falls to $0, not below; the other $30,000 is a return of capital that reduces Alex's basis to $70,000.\n3. **Roll forward through 2025.** $0 + $40,000 of current E&P - $0 distributed = $40,000 of accumulated E&P on January 1, 2026.\n4. **Find the E&P available in 2026.** $5,000 current + $40,000 accumulated = $45,000.\n5. **Measure the 2026 dividend.** The $60,000 distribution is a dividend up to $45,000.\n6. **Handle the rest.** $60,000 - $45,000 = $15,000 is a return of capital, reducing Alex's basis from $70,000 to $55,000.\n\nAnswer: $45,000.\n\nWhen you roll E&P forward, subtract only the dividend part of each distribution. If a distribution would push the balance below zero, stop at zero.",
+      "followups": [
+        "Would the answer change if the 2024 distribution were $80,000?",
+        "What if Alex's basis had been only $20,000?",
+        "What if Panda had distributed $40,000 in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00232.mcq-explain-choices": 1,
+    "MCQ-TCP-00232.mcq-concept": 1,
+    "MCQ-TCP-00232.mcq-steps": 1
+  }
+}

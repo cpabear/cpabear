@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00007",
+  "hash": "c54dae234376",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 45.6 days. Days sales outstanding is 365 divided by receivables turnover, and the turnover is net credit sales over average net receivables.\n\n**36.5 days.** This uses total sales of $1,200,000: $1,200,000 ÷ $120,000 = 10.0, and 365 ÷ 10.0 = 36.5 days. The $240,000 of cash sales were collected at once and never passed through receivables, so counting them makes collection look faster than it is.\n\n**45.6 days.** This is the answer. Credit sales are $1,200,000 - $240,000 = $960,000. Average receivables are ($100,000 + $140,000) ÷ 2 = $120,000. Turnover is $960,000 ÷ $120,000 = 8.0, and 365 ÷ 8.0 = 45.6 days.\n\n**53.2 days.** This divides credit sales by the ending balance: $960,000 ÷ $140,000 = 6.86, and 365 ÷ 6.86 = 53.2 days. Sales flow in all year, so when both balances are given, the denominator is their average.\n\n**60.8 days.** This uses cost of sales: $720,000 ÷ $120,000 = 6.0, and 365 ÷ 6.0 = 60.8 days. Cost of sales is the numerator for inventory turnover. Receivables are carried at selling prices, so their turnover uses net credit sales.\n\nThe cost of sales figure is there to distract; it plays no part in this ratio.",
+      "followups": [
+        "What if Cub's credit terms were net 30?",
+        "Why does a rising DSO worry an analyst?",
+        "What if only the ending receivables balance were given?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests receivables turnover and days sales outstanding (DSO), the activity ratios that show how fast a company collects from its customers.\n\nThe idea: receivables come only from sales on credit. Turnover counts how many times a year the average balance is collected and replaced; DSO turns that into the average number of days a sale waits to be collected. Each part of the formula must match what passes through receivables:\n\n- **Numerator:** net credit sales. Cash sales never become receivables.\n- **Denominator:** average net receivables. Sales are a flow for the whole year and the balance sheet is a snapshot, so the beginning and ending balances are averaged when both are given.\n\nThe rules: Receivables turnover = Net credit sales ÷ Average net receivables, and DSO = 365 ÷ Receivables turnover.\n\nFor Cub, credit sales are $1,200,000 - $240,000 = $960,000, average receivables are ($100,000 + $140,000) ÷ 2 = $120,000, and turnover is 8.0 times. DSO is 365 ÷ 8.0 = 45.6 days, the answer.\n\nWhether 45.6 days is good depends on Cub's credit terms. If it sells on net 30, customers are paying about two weeks late on average, and the analyst would look at the aging schedule. See [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
+      "followups": [
+        "How does days in inventory differ from DSO?",
+        "What would DSO be if every sale were on credit?",
+        "What could make DSO rise from one year to the next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00007.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net credit sales.** $1,200,000 - $240,000 of cash sales = $960,000.\n2. **Average the receivables.** ($100,000 + $140,000) ÷ 2 = $120,000.\n3. **Compute receivables turnover.** $960,000 ÷ $120,000 = 8.0 times.\n4. **Convert to days.** 365 ÷ 8.0 = 45.625, or 45.6 days.\n5. **Set aside cost of sales.** The $720,000 belongs to inventory turnover.\n6. **Interpret.** If Cub sells on net 30 terms, customers are paying about 45.6 - 30 = 15.6 days late on average, roughly two weeks.\n\nThe answer is 45.6 days.\n\nOn the exam, check the numerator first: a stem that mentions cash sales is testing whether you take them out. Then check the denominator for two balances to average.",
+      "followups": [
+        "What is Cub's receivables turnover using total sales?",
+        "How would an aging schedule help interpret 45.6 days?",
+        "Why does inventory turnover use cost of sales instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00007.mcq-explain-choices": 1,
+    "MCQ-BAR-00007.mcq-concept": 1,
+    "MCQ-BAR-00007.mcq-steps": 1
+  }
+}

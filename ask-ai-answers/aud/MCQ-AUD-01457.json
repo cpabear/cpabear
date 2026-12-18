@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01457",
+  "hash": "f088274fc3bd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a control the auditor plans to rely on to reduce substantive tests. Design and implementation are evaluated for every identified control, but operating effectiveness must be tested only when the auditor relies on a control, when substantive procedures alone are not enough, or in an integrated audit.\n\n**A control over journal entries.** AU-C 315 requires the auditor to identify controls over journal entries in every audit and to evaluate their design and implementation. That requirement stops there. Their operation must be tested only if the auditor plans to rely on them. Confusing \"must identify\" with \"must test\" leads to this choice.\n\n**A control over a significant risk, with a substantive response planned.** Controls over significant risks are also identified controls, so their design and implementation are evaluated. With a substantive response planned and no reliance, their operation need not be tested. A significant risk calls for an evaluation of the control, not automatically for a test of it.\n\n**A control the auditor plans to rely on.** This is the answer. Relying on a control means assessing control risk below the maximum and doing less substantive work. That requires evidence that the control operated effectively throughout the period of reliance.\n\n**A control seen in a walkthrough.** A walkthrough is how design and implementation are usually evaluated: one transaction, followed through the process. It does not create a requirement to test operation. Reliance does.\n\nPanda's facts close off the other two triggers: it is a nonissuer, so there is no integrated audit, and substantive procedures alone are enough for every assertion.",
+      "followups": [
+        "When are substantive procedures alone not enough?",
+        "How large is a test of operating effectiveness?",
+        "What does an integrated audit require for controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between design and implementation and operating effectiveness, and when each is required.\n\nThe idea: design and implementation ask whether a control could prevent or detect a material misstatement and whether it is in use. Operating effectiveness asks whether it actually worked, consistently, throughout the period. The first is part of understanding the entity; the second is what lets the auditor lean on the control.\n\nThe rule: in every audit, the auditor evaluates the design and implementation of the controls it identifies. These include controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate. Testing operating effectiveness is required in three cases: when the auditor plans to rely on a control, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. Design and implementation leave control risk at the maximum; only tested operation lets it go lower.\n\nApplied to Panda: Panda is a nonissuer, so there is no integrated audit, and substantive procedures alone are enough for every assertion. That leaves reliance as the only trigger. The journal entry control, the control over a significant risk, and the control seen in a walkthrough all need design and implementation work, and no more. The control the auditor plans to rely on must also be tested for operation across the period of reliance.\n\nSee [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "followups": [
+        "Why evaluate design before implementation?",
+        "How is an interim test rolled forward to year-end?",
+        "Does one test suffice for an automated control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01457.mcq-explain-choices": 1,
+    "MCQ-AUD-01457.mcq-concept": 1
+  }
+}

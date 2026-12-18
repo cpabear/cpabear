@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00233",
+  "hash": "86acc83fa576",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,850. Each line's expression is computed first, and the results are then summed. Line 2's discount is NULL, so its whole calculation is NULL, and `SUM` skips it.\n\n**NULL.** This assumes one NULL makes the total NULL. Arithmetic with a NULL does return NULL, but only for that row's calculation. `SUM`, like every aggregate except `COUNT(*)`, ignores NULLs, so the other three lines are still added.\n\n**$1,700.** This subtracts each discount from the unit price before multiplying, as if the expression read `Quantity * (UnitPrice - Discount)`: 10 × $50 + 20 × $50 + 8 × $25 = $500 + $1,000 + $200 = $1,700. Multiplication comes before subtraction, so each discount comes off the line total once.\n\n**$2,850.** This is the answer. Line 1 is 10 × $100 - $50 = $950, line 3 is 20 × $50 - $0 = $1,000, and line 4 is 8 × $125 - $100 = $900. Line 2 is 5 × $200 minus an unknown discount, which is unknown. $950 + $1,000 + $900 = $2,850.\n\n**$3,850.** This treats the missing discount as zero, so line 2 adds $1,000: $2,850 + $1,000 = $3,850. Arithmetic with NULL does not ignore the NULL and use the other values; it returns NULL. `COALESCE(Discount, 0)` inside the expression would produce $3,850, if a missing discount really means no discount.\n\nThe $1,000 of sales on line 2 vanishes from the total without any error, which is why a reviewer has to ask how a query treats empty fields.",
+      "followups": [
+        "Where exactly does COALESCE go in this expression?",
+        "Would COUNT(Discount) reveal the missing discount?",
+        "When is replacing a NULL with zero the wrong choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how NULL behaves in two different places, in a row's arithmetic and in an aggregate function, which follow opposite rules.\n\n**Arithmetic spreads NULL.** Any calculation that includes a NULL returns NULL. If the discount is unknown, then quantity times price minus the discount is unknown too. There is no error and no warning; the row's result is simply NULL.\n\n**Aggregates skip NULL.** `SUM`, `AVG`, `MIN`, and `MAX` ignore NULL values and work on the rest. Only `COUNT(*)` counts every row.\n\nPut together, a NULL inside a summed expression wipes out that row's whole contribution, not just the missing piece:\n\n| Line | Calculation | Result |\n|---:|---|---:|\n| 1 | 10 × $100 - $50 | $950 |\n| 2 | 5 × $200 - NULL | NULL, skipped |\n| 3 | 20 × $50 - $0 | $1,000 |\n| 4 | 8 × $125 - $100 | $900 |\n\n`SUM` adds the three values present: $950 + $1,000 + $900 = $2,850. That is why the answer is $2,850, and why the $1,000 of sales on line 2 has quietly disappeared.\n\n`COALESCE` is the tool for this. It returns the first of its arguments that is not NULL, so `COALESCE(Discount, 0)` turns a missing discount into zero and would bring line 2 back, giving $3,850. Use it only when the replacement means what the procedure needs: here, only if a discount that was never keyed really means no discount. See [NULL in Calculations and COALESCE](/isc/data-management/sql-queries#null-in-calculations-and-coalesce).",
+      "followups": [
+        "How would AVG treat line 2's NULL result?",
+        "What are ISNULL and NVL used for?",
+        "How would I list the lines with no discount keyed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each line's expression first.** Multiplication comes before subtraction, so each line is Quantity × UnitPrice - Discount.\n2. **Line 1.** 10 × $100 - $50 = $1,000 - $50 = $950.\n3. **Line 2.** 5 × $200 - NULL. Arithmetic with NULL returns NULL, so this line's result is NULL.\n4. **Line 3.** 20 × $50 - $0 = $1,000. A zero discount is a known value, so the line counts in full.\n5. **Line 4.** 8 × $125 - $100 = $1,000 - $100 = $900.\n6. **Sum, skipping the NULL.** `SUM` ignores NULL results: $950 + $1,000 + $900 = $2,850.\n\nThe answer is $2,850.\n\nOn the exam, compute every row's expression before you aggregate, and mark any row whose expression touches a NULL. That row drops out of the total entirely, not just its missing part.",
+      "followups": [
+        "What total would COALESCE(Discount, 0) give?",
+        "Would SUM(Quantity * UnitPrice) - SUM(Discount) give a different total?",
+        "Why does a zero discount behave differently from NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00233.mcq-explain-choices": 1,
+    "MCQ-ISC-00233.mcq-concept": 1,
+    "MCQ-ISC-00233.mcq-steps": 1
+  }
+}

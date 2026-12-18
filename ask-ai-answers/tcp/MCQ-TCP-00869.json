@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00869",
+  "hash": "4d6ffa9e49a1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00869.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to take the $20,000 RMD first, then convert the $50,000. An RMD cannot be rolled over or converted, and the first dollars distributed in a year count toward it, so the RMD has to come out before any conversion.\n\n**Take the RMD first, then convert.** This is the answer. The $20,000 distribution satisfies the 2026 RMD, and the next $50,000 can then move to the Roth IRA as a conversion. Both are 2026 ordinary income, $70,000 in all.\n\n**Convert first, since a conversion satisfies the RMD.** A conversion is a distribution, so the first $20,000 of it would count toward the RMD, but an RMD cannot be converted. Only $30,000 of the transfer could be a valid conversion. The mistake is thinking the conversion can do double duty.\n\n**Convert $70,000, including the RMD.** This makes the same mistake with a larger transfer. The first $20,000 out of the IRA is the RMD whatever it is called, and that part cannot go into the Roth IRA.\n\n**Convert now, take the RMD by April 1, 2027.** The April 1 delay is only for the first RMD, the one for the year the owner reaches the applicable age. Frankie, born in 1952, reached 73 in 2025, so the 2026 RMD is due by December 31, 2026. And whatever the deadline, the first dollars distributed in a year count toward that year's RMD.\n\nThe order is the whole point: the RMD comes out first, then the conversion.",
+      "followups": [
+        "What happens if Frankie misses the 2026 RMD entirely?",
+        "Does the conversion lower Frankie's 2027 RMD?",
+        "Can Frankie convert more than $50,000 after the RMD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00869.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how required minimum distributions interact with a Roth conversion.\n\n**The idea.** A Roth conversion is a distribution from the traditional IRA that is moved into a Roth IRA. Required minimum distributions exist to force money out of tax-deferred accounts, so the law will not let an RMD slip into a Roth IRA, where it could grow tax-free.\n\n**The rule.** An RMD cannot be rolled over or converted to a Roth IRA, and the first dollars distributed in a year count toward that year's RMD. So a client planning a December Roth conversion must take the RMD first. Each year's RMD is due by December 31; only the first RMD may wait until April 1 of the next year. Both the RMD and the converted amount, less any basis, are ordinary income.\n\n**Applied here.** Frankie, born in 1952, reached 73 in 2025, so the 2026 RMD of $20,000 is due by December 31, 2026, and it is not a first RMD that could wait. Frankie takes the $20,000 out first, then converts $50,000. Any other order would leave $20,000 of the transfer as an RMD that cannot be converted. Frankie reports $70,000 of ordinary income for 2026, which raises MAGI, so the NIIT and other phase-outs are worth checking too.\n\nSee [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "followups": [
+        "Should Frankie convert in a lower-income year instead?",
+        "What if Frankie had been born in 1960?",
+        "How is the 2026 RMD amount figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00869.mcq-explain-choices": 1,
+    "MCQ-TCP-00869.mcq-concept": 1
+  }
+}

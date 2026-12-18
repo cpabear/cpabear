@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01521",
+  "hash": "67f58ebf054e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a higher expected volatility at the grant date. An equity-classified option's cost is its grant-date fair value, so only grant-date inputs can change it, and higher volatility raises an option's value.\n\n**A higher expected dividend yield at the grant date.** This is a grant-date input, so it does affect the cost, but in the wrong direction. Dividends go to shareholders, not option holders, and paying them lowers the share price, so higher expected dividends lower the option's value and the cost.\n\n**A higher share price on December 31, Year 1.** Options settled in shares are measured once, at the grant date, and never remeasured. A later rise in the share price makes the options more valuable to the employees, but it does not change the cost Bear recognizes.\n\n**A higher volatility estimate made after the grant date.** Volatility does raise option values, but this estimate comes too late. Because the options are not remeasured, a new estimate after the grant date has no effect on their cost.\n\n**A higher expected volatility at the grant date.** This is the answer. The option holder gains when the share price rises and loses at most the option's value when it falls. More volatility widens the range of possible prices, adding upside without adding downside, so it raises the grant-date fair value and every year's cost.\n\n| Change | Grant-date input? | Effect on cost |\n|---|---|---|\n| Higher dividend yield at grant | Yes | Decreases |\n| Higher year-end share price | No | None |\n| Higher volatility, estimated later | No | None |\n| Higher volatility at grant | Yes | Increases |",
+      "followups": [
+        "Which other inputs decrease an option's fair value?",
+        "How does a longer expected term affect the value?",
+        "Would these changes matter for cash-settled SARs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question combines two ideas: when an equity-classified option is measured, and how option pricing inputs move its value.\n\nThe idea: the cost of an option is fixed by its value on the day it is granted. After that, nothing about the share price or the company's estimates changes the cost, as long as the award will be settled in shares. So to change the cost, an input has to change the grant-date fair value.\n\nThe rules:\n\n- An equity-classified award is measured once, at its grant-date fair value, and is never remeasured.\n- In the Black-Scholes-Merton model, a higher current share price, a longer expected term, a higher risk-free rate, and higher expected volatility each increase an option's value. A higher exercise price and higher expected dividends decrease it.\n\nThe intuition behind the directions: an option holder gains from the upside but has limited downside, so anything that widens the range of outcomes adds value, and anything that lowers the expected share price, such as dividends the holder does not receive, takes it away.\n\nBear's choices sort on both points. The year-end share price and the later volatility estimate come after the grant date, so they have no effect. The higher dividend yield is a grant-date input, but it lowers value. Only higher expected volatility at the grant date raises the fair value, and so the total cost.\n\nSee [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs) for the table of inputs.",
+      "followups": [
+        "How does a binomial model differ from Black-Scholes-Merton?",
+        "Why does a higher risk-free rate raise option value?",
+        "How can a nonpublic entity estimate volatility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01521.mcq-explain-choices": 1,
+    "MCQ-BAR-01521.mcq-concept": 1
+  }
+}

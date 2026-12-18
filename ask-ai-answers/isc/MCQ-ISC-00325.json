@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00325",
+  "hash": "1fc4a6f4a209",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the reconciliation of the AP subledger (step 7). Every other control in the list has a place on the flowchart; the senior accountant's monthly reconciliation appears only in the narrative.\n\n**The three-way match of every invoice (step 4).** The flowchart shows the match as a step in the AP clerk's box, \"Three-way match, every invoice,\" fed by the POs and receipts data store from Purchasing.\n\n**The AP manager's approval in the ERP system (step 5).** The flowchart's decision \"Over $10,000?\" sends large invoices along its Yes branch to \"Manager approves in ERP\" in the box for the AP manager and controller.\n\n**The controller's signature on each check (step 6).** The flowchart shows \"Controller signs check\" as a manual operation, followed by the check to the vendor as a document.\n\n**The reconciliation of the AP subledger (step 7).** This is the answer. Nothing on the flowchart shows the senior accountant, the subledger, or a monthly comparison with the general ledger. The flowchart follows each invoice from the vendor to the check, and a monthly reconciliation does not ride along with any one invoice, so it has no natural place on the drawing.\n\nThat is why the first step of a walkthrough lists every step, document, system, and control the documentation describes, whichever document describes it. A reviewer who worked from the flowchart alone would never test step 7. The walkthrough notes later confirm that the October reconciliation was prepared, reviewed, and agreed.",
+      "followups": [
+        "Which documented step was out of date by November 2026?",
+        "Why does a reviewer list controls from every document?",
+        "Why record a step that agrees in the reconciliation table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each form of process documentation captures and leaves out, and why a reviewer reads them together.\n\nThe idea: a flowchart is built around the flow of a transaction. It follows each invoice through its documents, inputs, processing, decisions, and approvals. That makes it excellent for controls that act on each transaction as it passes, like a match or an approval. A control that runs apart from that flow, such as a monthly reconciliation of the subledger to the general ledger, has no natural place on it. A narrative, written in words, has no such limit, so it fills in what diagrams leave out.\n\n| Narrative step | On the flowchart? |\n|---|---|\n| 4. Three-way match of every invoice | Yes, in the AP clerk's box |\n| 5. Manager's approval over $10,000 | Yes, after the \"Over $10,000?\" decision |\n| 6. Controller signs each check | Yes, as a manual operation |\n| 7. Monthly AP subledger reconciliation | No |\n\nThe rule for the walkthrough follows: its first step lists each step, document, system, and control the documentation describes, drawn from every document on file, not only the drawing. Otherwise a control described only in the narrative would never be compared with what really happens.\n\nSo the control that does not appear on Polar's flowchart at all is the monthly reconciliation of the AP subledger to the general ledger. The walkthrough notes later confirm the October reconciliation was performed, which the reconciliation table records as no difference. See [The Documented Process](/isc/data-management/reconciling-and-improving-processes#the-documented-process).",
+      "followups": [
+        "Why does a flowchart suit transaction-level controls?",
+        "What did the walkthrough find about check signing?",
+        "What else does the narrative say that the flowchart omits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00325.mcq-explain-choices": 1,
+    "MCQ-ISC-00325.mcq-concept": 1,
+    "MCQ-ISC-00325.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01460",
+  "hash": "5217ffd0e2a0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to buy ¥150,000,000 forward. A company that buys and sells in the same currency should hedge its net exposure, foreign currency assets minus foreign currency liabilities, and the sign of that net position tells it whether to buy or sell forward.\n\n**Buy ¥150,000,000 forward.** This is the answer. Sloth is owed ¥200,000,000 and owes ¥350,000,000, a net liability of ¥150,000,000. When the customers pay, Sloth can use their yen toward the suppliers, and it needs ¥150,000,000 more. Buying that amount forward fixes its dollar cost.\n\n**Buy ¥350,000,000 forward.** This hedges the gross payables. But the ¥200,000,000 coming in from customers already covers part of what Sloth owes. Buying all ¥350,000,000 forward would leave Sloth with ¥200,000,000 more than it needs, a new long position that loses if the yen weakens: an overhedge.\n\n**Sell ¥150,000,000 forward.** The amount is right, but the direction is reversed. Selling forward protects a net asset position against a weaker currency. Sloth's net liability loses when the yen strengthens, so it needs to lock in a purchase price, not a sale price.\n\n**Sell ¥200,000,000 forward.** This hedges the receivables alone and ignores the payables. Locking in the dollars from customers would leave the full ¥350,000,000 of payables unhedged, more exposure than the ¥150,000,000 Sloth had before.\n\n| Position | Amount |\n|---|---|\n| Receivables (assets) | ¥200,000,000 |\n| Payables (liabilities) | (¥350,000,000) |\n| Net exposure | (¥150,000,000), short |\n| Hedge | Buy ¥150,000,000 forward |\n\nThe spot rate of $0.0068 per yen affects neither the size nor the direction of the hedge.",
+      "followups": [
+        "How much would Sloth lose if the yen rose $0.0002?",
+        "What does a long position in a currency mean?",
+        "Why not hedge each position separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure and hedge net transaction exposure.\n\nIn plain English, a company that both sells and buys in the same foreign currency has receivables and payables that move together. If the currency weakens, its receivables are worth fewer dollars, but its payables also cost fewer dollars, so the two partly offset. What is really at risk is only the difference.\n\nThe rule:\n\nNet exposure = foreign currency assets - foreign currency liabilities\n\nA positive net exposure (long) loses when the currency weakens, so it is hedged by selling the net amount forward. A negative net exposure (short) loses when the currency strengthens, so it is hedged by buying the net amount forward. The gain or loss is about the net exposure times the change in the exchange rate. A forward on either gross amount would overhedge or leave the company exposed in the other direction.\n\nApplied to Sloth: ¥200,000,000 of receivables minus ¥350,000,000 of payables is -¥150,000,000, a net liability. If the yen strengthens, Sloth's payables cost more dollars than its receivables bring in. To remove that risk without overhedging, Sloth buys ¥150,000,000 forward, and its customers' yen cover the rest of what it owes.\n\nSee [Measuring Net Transaction Exposure](/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure).",
+      "followups": [
+        "What if the receivables exceeded the payables instead?",
+        "How do I compute the net exchange gain or loss?",
+        "What is the risk of overhedging?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01460.mcq-explain-choices": 1,
+    "MCQ-BAR-01460.mcq-concept": 1
+  }
+}

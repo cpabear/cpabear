@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00702",
+  "hash": "c80eb2932cbd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is data. Under DC3, data are the information the system uses and supports, including transaction streams, files, databases, and output, and the payroll registers are output.\n\n**Infrastructure.** Infrastructure is the physical and virtual resources, such as data centers, servers, storage, and networks. The servers the client portal runs on are infrastructure, but the registers are the information they hold, not the resources that hold it.\n\n**Software.** The payroll application that produces the registers is software, as are the operating systems and databases it runs on. The registers it produces are not programs; they are what the program creates.\n\n**Procedures.** Producing the registers and posting them to the portal are procedures, automated or manual. But the registers themselves are what those procedures handle, not the steps.\n\n**Data.** This is the answer. Data are the information used and supported by the system, and DC3's examples of data include output. A payroll register produced for each employer each pay period is the system's output, so the description presents it as data.\n\nA useful habit is to trace one item through all five components. For Bear Co.'s registers: the servers are infrastructure, the payroll application is software, the staff who run and support it are people, producing and posting the registers are procedures, and the registers themselves are data. The 640 employers do not affect the answer.",
+      "followups": [
+        "Where would the hours employers upload fit among the components?",
+        "What counts as people under DC3?",
+        "Why do the components also mark the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five system components that DC3 asks a SOC 2® description to present.\n\nThe idea: a system is more than its application. It is the hardware it runs on, the programs, the people who run and secure it, the procedures they follow, and the information that moves through it. Naming each component helps readers see the whole system and marks where its boundaries lie.\n\nThe rule: DC3 asks the description to present the system's components:\n\n| Component | What it is | Bear Co.'s payroll system |\n|---|---|---|\n| Infrastructure | Physical and virtual resources | The servers and network the portal and application run on |\n| Software | Application programs and system software | The payroll application, operating systems, databases |\n| People | Personnel in governance, operations, security, and use of the system | Developers, operators, security and support staff |\n| Procedures | Automated and manual procedures | Producing the registers and posting them to the portal |\n| Data | Information used and supported by the system: transaction streams, files, databases, and output | The uploaded hours and the payroll registers |\n\nThe registers are the output of each pay period's processing. Output is one of DC3's own examples of data, so the description presents the payroll registers as data. See [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
+      "followups": [
+        "Are security tools like a SIEM inside the boundaries?",
+        "Which functions may lie outside the system's boundaries?",
+        "What does the inclusive method add about a vendor's components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00702.mcq-explain-choices": 1,
+    "MCQ-ISC-00702.mcq-concept": 1,
+    "MCQ-ISC-00702.mcq-remember": 1
+  }
+}

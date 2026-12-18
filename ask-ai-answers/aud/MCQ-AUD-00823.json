@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00823",
+  "hash": "00d8a9cb5473",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a new letter dated March 22 that covers every representation. The auditor redated the entire report March 22, so the whole report speaks as of that date, and written representations are dated as of the date of the auditor's report.\n\n**A new letter dated March 19, the date the bonds were issued.** Representations are dated as of the report date, not the date of the event. A March 19 letter would leave March 20 through 22 uncovered, though the report now speaks through March 22.\n\n**A new letter dated March 22 that covers every representation.** This is the answer. With a single later date, the auditor's responsibility for all subsequent events runs to March 22. It extends its subsequent events procedures to that date and requests written representations from management as of March 22, covering everything the original letter covered, including that all subsequent events requiring adjustment or disclosure have been reflected.\n\n**A representation dated March 22 about the bonds alone.** A representation limited to the revised matter fits dual dating, where the auditor's work after the original date covers only that matter. Here the auditor chose to redate the whole report, so it needs updated representations on everything.\n\n**No new representations, since management signed the letter on March 5.** The March 5 letter reaches only March 5. The report now speaks as of March 22, and representations must be dated as of the report date, so the old letter falls 17 days short.\n\nThe $10,000,000 bond issuance is a nonrecognized subsequent event, which Grizzly discloses in Note 16 rather than recording in Year 1.",
+      "followups": [
+        "What if the auditor had dual dated the report instead?",
+        "Should the auditor also update the legal letter?",
+        "Why is the bond issuance only disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the evidence must keep up with the report date when a report is redated.\n\nThe date on a report tells readers how far the auditor's work reaches, so each way of dating a revised report needs evidence that reaches as far as its date:\n\n| | Dual dating | Single later date |\n|---|---|---|\n| Work after the original date | Only the revised matter and its note | All subsequent events procedures, extended to the new date |\n| Written representations | Possibly one about the revised matter | A full set as of the new report date |\n| Legal counsel | Not updated beyond what the revised matter needs | Usually an update, since the response should be dated close to the report date |\n\nThe reason for the full set of representations is simple: written representations are dated as of the date of the auditor's report. When the whole report moves to a new date, the representations must move with it.\n\nGrizzly's report was first dated March 5, and management signed its letter then. After the March 19 bond issuance, the auditor did not dual date; it dated the entire report March 22. So its responsibility for all subsequent events now runs to March 22, it extends its procedures (inquiry of management, reading minutes and the latest interim statements) to that date, and it requests written representations from management as of March 22 on every matter. See [Updating Evidence for the Later Date](/aud/completing-the-audit-and-reporting/subsequent-events#updating-evidence-for-the-later-date).",
+      "followups": [
+        "What would dual dating have required instead?",
+        "Why does the legal letter usually need an update too?",
+        "Which subsequent events procedures move to March 22?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00823.mcq-explain-choices": 1,
+    "MCQ-AUD-00823.mcq-concept": 1,
+    "MCQ-AUD-00823.mcq-remember": 1
+  }
+}

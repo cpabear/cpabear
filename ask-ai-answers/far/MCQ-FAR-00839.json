@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00839",
+  "hash": "fa62c456e3bc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In its Form 10-K, due 60 days after year-end.\" There is no 10-Q for the fourth quarter; the annual report covers it, and a large accelerated filer files its 10-K within 60 days.\n\n**In its Form 10-K, due 60 days after year-end.** This is the answer. Form 10-Q is filed only for the first three fiscal quarters, so October through December is reported in the Year 2 10-K. Polar is a large accelerated filer, with public float of $700 million or more, so the 10-K is due 60 days after December 31, Year 2.\n\n**In its Form 10-K, due 75 days after year-end.** The form is right, but 75 days is the 10-K deadline for an accelerated filer, whose public float is at least $75 million but below $700 million. A large accelerated filer has 60 days.\n\n**In its Form 10-K, due 90 days after year-end.** The form is right, but 90 days is the 10-K deadline for a non-accelerated filer. Larger filers have the shortest deadlines, so Polar has 60 days.\n\n**In a Form 10-Q, due 40 days after the quarter ends.** 40 days is a real 10-Q deadline for a large accelerated filer, but there is no fourth-quarter 10-Q. The 10-Q is filed for the first three fiscal quarters only, and the 10-K covers the fourth.",
+      "followups": [
+        "Are the 10-K financial statements audited or reviewed?",
+        "What are Polar's 10-Q deadlines for the first three quarters?",
+        "What does Item 7 of the 10-K contain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two facts about the SEC's periodic reports: which form covers which period, and when each is due.\n\n**Which form.** A public company files three quarterly reports and one annual report a year:\n\n| Period | Report |\n|---|---|\n| First, second, and third fiscal quarters | Form 10-Q for each |\n| Fourth quarter and the full year | Form 10-K |\n\nThere is no fourth-quarter 10-Q because the 10-K, filed soon after year-end, covers it.\n\n**When.** Deadlines depend on filer category, set by public float, and larger filers have the shortest:\n\n| Filer type | 10-Q (after quarter-end) | 10-K (after year-end) |\n|---|---|---|\n| Large accelerated filer | 40 days | 60 days |\n| Accelerated filer | 40 days | 75 days |\n| Non-accelerated filer | 45 days | 90 days |\n\n**Applied to Polar.** October through December is Polar's fourth quarter, so it is reported in the Year 2 10-K, not a 10-Q. As a large accelerated filer, Polar files that 10-K within 60 days after December 31, Year 2. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "followups": [
+        "Why do larger filers get the shortest deadlines?",
+        "What sets a company's filer category?",
+        "Which items are in Part I of the 10-Q?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00839.mcq-explain-choices": 1,
+    "MCQ-FAR-00839.mcq-concept": 1,
+    "MCQ-FAR-00839.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01565",
+  "hash": "3f56780bb7cc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the risk of incorrect acceptance, which threatens the audit's effectiveness. The sample made a materially misstated balance look fairly stated, and accepting it can lead to the wrong opinion.\n\n**Risk of incorrect rejection; efficiency.** This is the opposite case. Incorrect rejection is when the sample makes a fairly stated balance look materially misstated. It costs extra work but usually corrects itself. Here the sample made a $400,000 overstatement look like $30,000, so the balance looked better, not worse.\n\n**Risk of incorrect acceptance; effectiveness.** This is the answer. The projected misstatement of $30,000 fell below tolerable misstatement of $120,000, so the auditor accepted receivables, though they were overstated by $400,000. The procedures were properly performed, so the miss came from the sample itself, which makes it sampling risk. Accepting a materially misstated balance can end in an unmodified opinion on misstated statements, a threat to effectiveness.\n\n**Risk of incorrect acceptance; efficiency.** The risk is named correctly, but the consequence is wrong. Efficiency risks lead to extra work that usually shows the population was fine. Accepting a materially misstated balance leads to too little work and possibly an inappropriate opinion.\n\n**Risk of assessing control risk too low; effectiveness.** The consequence is right, but this is the effectiveness risk in a test of controls. Confirming balances is a test of details, where the matching risk is incorrect acceptance.\n\n| Procedure | Effectiveness risk | Efficiency risk |\n|---|---|---|\n| Test of controls | Assessing control risk too low | Assessing control risk too high |\n| Test of details | Incorrect acceptance | Incorrect rejection |",
+      "followups": [
+        "Why is incorrect rejection called self-correcting?",
+        "How does the confidence level relate to incorrect acceptance?",
+        "What if staff had misread the confirmations instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four sampling risks and which of them threaten the audit's opinion.\n\nThe idea: a sample can mislead the auditor in two directions. It can make things look better than they are, so the auditor stops too soon, or worse than they are, so the auditor does more work than needed. The first kind is the dangerous one.\n\nThe rule: in a test of details, the **risk of incorrect acceptance** is that the sample suggests the balance is fairly stated when it is materially misstated, and the **risk of incorrect rejection** is the reverse. In a test of controls, the matching risks are assessing control risk **too low** (overreliance) and **too high** (underreliance). Incorrect acceptance and assessing control risk too low threaten **effectiveness**, because they can end in an inappropriate opinion. Incorrect rejection and assessing control risk too high threaten **efficiency**: the auditor does extra work, which usually shows the population was fine. Sample size planning focuses on the two effectiveness risks.\n\nApplied to Sloth: confirming receivables is a test of details. The sample projected only $30,000 of misstatement, below the $120,000 tolerable misstatement, so the auditor accepted the balance. In fact it was overstated by $400,000. The procedures were properly performed, so this is sampling risk, specifically incorrect acceptance, and it threatens effectiveness.\n\nSee [The Four Sampling Risks](/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks).",
+      "followups": [
+        "What does the risk of overreliance lead to?",
+        "Why does sample size planning focus on effectiveness risks?",
+        "How does a larger sample affect incorrect acceptance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01565.mcq-explain-choices": 1,
+    "MCQ-AUD-01565.mcq-concept": 1
+  }
+}

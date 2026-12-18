@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00970",
+  "hash": "0570fa9fe9b9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00970.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Co-sureties share a loss in proportion to the maximum each guaranteed, and a co-surety that pays more than its share recovers the excess from the others.\n\nThe limits total $60,000 + $20,000 = $80,000, so Grizzly's share is 75% and Panda's 25%. Of the $60,000 loss, Panda's share is $15,000 and Grizzly's $45,000.\n\n**$0.** This assumes that because Panda paid exactly its $20,000 limit, it paid only its share. A limit is the most the creditor can collect from a surety; it is not the surety's share of the loss. Panda's share is $15,000, so it overpaid.\n\n**$5,000.** This is the answer. Panda paid $20,000 against a $15,000 share, so it recovers the $5,000 excess from Grizzly. Grizzly paid $40,000 against a $45,000 share, so paying Panda $5,000 brings it to its share too.\n\n**$15,000.** This is Panda's own share of the loss, the part Panda must bear itself, not the amount it recovers.\n\n**$20,000.** This is everything Panda paid. Panda could claim that full amount from Kodiak through reimbursement, but Kodiak has no assets. From a co-surety, contribution reaches only the excess over Panda's own share.\n\n| | Grizzly | Panda |\n|---|---:|---:|\n| Limit | $60,000 | $20,000 |\n| Share of the loss | $45,000 | $15,000 |\n| Paid to Polar Bank | $40,000 | $20,000 |\n| Contribution | Pays $5,000 | Receives $5,000 |",
+      "followups": [
+        "Could Polar Bank have collected all $60,000 from Grizzly?",
+        "What if Polar Bank released Panda without Grizzly's consent?",
+        "Can Panda still pursue Kodiak for reimbursement later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00970.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests contribution among co-sureties.\n\nThe idea: when several sureties back the same debt, the creditor can collect from whichever it chooses, but the sureties should end up sharing the loss fairly among themselves. Contribution is how they even things out.\n\nThe rule: each co-surety bears a share of the loss in proportion to the maximum amount it agreed to guarantee. Each is liable to the creditor up to its own limit, so the creditor may collect more than a surety's share from it. A co-surety that pays more than its share recovers the excess from the others through contribution.\n\nApplied here: the limits are $60,000 and $20,000, or 75% and 25% of $80,000. On a $60,000 loss, Panda's share is $15,000 and Grizzly's $45,000. Polar Bank took $20,000 from Panda, which it could do because that was within Panda's limit, and $40,000 from Grizzly. Panda overpaid by $5,000 and Grizzly underpaid by the same amount, so Panda recovers $5,000 from Grizzly.\n\nThe key distinction is between a surety's limit, which caps what the creditor can collect from it, and its share, which decides what it bears in the end.\n\nThe chapter works a three-surety example in [Co-Sureties](/reg/business-law/debtor-creditor-relationships#co-sureties).",
+      "followups": [
+        "How do the shares work with three co-sureties?",
+        "Can Panda also step into Polar Bank's shoes against Kodiak?",
+        "What if Polar Bank released Grizzly without Panda's consent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00970.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the limits.** $60,000 + $20,000 = $80,000.\n2. **Find each share.** Grizzly: $60,000 / $80,000 = 75%. Panda: $20,000 / $80,000 = 25%.\n3. **Apply the shares to the loss.** Panda: 25% × $60,000 = $15,000. Grizzly: 75% × $60,000 = $45,000.\n4. **Compare with what each paid.** Panda paid $20,000, which is $20,000 - $15,000 = $5,000 more than its share. Grizzly paid $40,000, which is $45,000 - $40,000 = $5,000 less than its share.\n5. **Settle the difference.** Panda recovers $5,000 from Grizzly through contribution.\n\nThe answer is $5,000. On the exam, base the shares on the limits but apply them to the actual loss, then compare each surety's payment with its share.",
+      "followups": [
+        "What if Kodiak had defaulted on only $40,000?",
+        "Would the answer change if both limits were $60,000?",
+        "How would a third co-surety change the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00970.mcq-explain-choices": 1,
+    "MCQ-REG-00970.mcq-concept": 1,
+    "MCQ-REG-00970.mcq-steps": 1
+  }
+}

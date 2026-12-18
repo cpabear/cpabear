@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01167",
+  "hash": "7d488da01c71",
+  "answers": [
+    {
+      "id": "MCQ-REG-01167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $860. Each rate applies only to the income within its bracket, so a bonus that crosses a breakpoint is taxed partly at the lower rate and partly at the higher one.\n\n**$572.** This taxes only the $2,600 of the bonus that lands above $50,400, at 22%. It skips the first $2,400 of the bonus, which fills the rest of the 12% bracket and adds $2,400 × 12% = $288 of tax.\n\n**$600.** This taxes the whole $5,000 at 12%, the marginal rate Jade had before the bonus. Her marginal rate changes partway through the bonus: only $50,400 - $48,000 = $2,400 of it fits in the 12% bracket.\n\n**$860.** This is the answer. The first $2,400 is taxed at 12%, or $288, and the remaining $2,600 at 22%, or $572: $288 + $572 = $860.\n\n**$1,100.** This taxes the whole $5,000 at 22%, the marginal rate after the bonus. Reaching a higher bracket does not pull the income below the breakpoint up into it; that income stays at 12%.\n\nYou can confirm the answer by computing the whole tax twice:\n\n| Taxable income | 10% part | 12% part | 22% part | Total tax |\n|---|---:|---:|---:|---:|\n| $48,000 | $1,240 | $4,272 | $0 | $5,512 |\n| $53,000 | $1,240 | $4,560 | $572 | $6,372 |\n\nThe difference, $6,372 - $5,512, is $860. The standard deduction plays no part here, because the brackets apply to taxable income, which the question gives directly.",
+      "followups": [
+        "What is Jade's average tax rate after the bonus?",
+        "How much would a $5,000 deduction save her?",
+        "What would a $5,000 credit save Jade instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a progressive rate schedule works. Income is not taxed at one rate. The schedule splits taxable income into brackets, and each rate applies only to the income that falls within its own bracket. The marginal rate is the rate on the next dollar; the average rate is total tax divided by taxable income.\n\nThe rule: ordinary income is taxed at seven rates, 10%, 12%, 22%, 24%, 32%, 35%, and 37%, which OBBBA made permanent. The bracket thresholds are indexed and differ by filing status, so the exam gives them to you. For a single filer in 2026, the 12% bracket ends at $50,400, and the 22% bracket runs from there to $105,700.\n\nThe practical consequence is that extra income is taxed at the rate of each bracket it passes through. Moving into a higher bracket never raises the tax on income you already had.\n\nApplied to Jade: before the bonus, her taxable income of $48,000 sits in the 12% bracket, $2,400 below the breakpoint. The first $2,400 of the bonus is taxed at 12% ($288), and the remaining $2,600 crosses into the 22% bracket ($572). The bonus adds $860 of tax, or 17.2% of the bonus, a rate between the two marginal rates.\n\nThe chapter's [Ordinary Income Rates](/reg/taxation-of-individuals/tax-computation-and-credits#ordinary-income-rates) section shows the same bracket-by-bracket computation for a whole return.",
+      "followups": [
+        "Why does crossing a bracket not raise tax on earlier income?",
+        "How is the average rate different from the marginal rate?",
+        "Are bracket thresholds the same for head of household?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01167.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the room left in the current bracket.** Jade's taxable income is $48,000, and the 12% bracket ends at $50,400: $50,400 - $48,000 = $2,400.\n2. **Tax that part of the bonus at 12%.** $2,400 × 12% = $288.\n3. **Find the part of the bonus above the breakpoint.** $5,000 - $2,400 = $2,600, all within the 22% bracket, which runs to $105,700.\n4. **Tax it at 22%.** $2,600 × 22% = $572.\n5. **Add the pieces.** $288 + $572 = $860.\n6. **Check with full computations if time allows.** Tax on $53,000: $1,240 + $4,560 + $572 = $6,372. Tax on $48,000: $1,240 + 12% × $35,600 = $5,512. Difference: $860.\n\nThe bonus increases Jade's tax by $860. On the exam, when income changes across a breakpoint, split the change at the breakpoint before applying any rate.",
+      "followups": [
+        "What if the bonus were only $2,000?",
+        "What is Jade's marginal rate after the bonus?",
+        "How is the tax on $53,000 computed in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01167.mcq-explain-choices": 1,
+    "MCQ-REG-01167.mcq-concept": 1,
+    "MCQ-REG-01167.mcq-steps": 1
+  }
+}

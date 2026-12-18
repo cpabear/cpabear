@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00847",
+  "hash": "657b4d812c2c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion, with no going concern section required. Management's plans alleviate the substantial doubt, and Polar's notes give the disclosures GAAP requires, so there is nothing to modify and no remaining doubt to draw attention to.\n\n**An unmodified opinion with a going concern section on the lost customer.** A going concern section is required only when substantial doubt remains after the auditor evaluates management's plans. The binding contract to sell the factory for $7,000,000, enough to repay Polar's debts due within the look-ahead period, alleviates the doubt, so there is no section.\n\n**An unmodified opinion, with no going concern section required.** This is the answer. When the plans alleviate the doubt, the auditor still evaluates whether the notes give the disclosures ASC 205-40 requires: the principal conditions that raised substantial doubt, management's evaluation of their significance, and the plans that alleviated it. Polar's notes describe the lost customer, management's evaluation, and the sale, so the disclosure is adequate and the opinion is unmodified. The auditor may add an emphasis-of-matter paragraph to draw attention to the disclosure, but it is not required.\n\n**A qualified opinion, because the notes describe conditions that raised doubt.** Disclosing the conditions is what GAAP requires once doubt has been raised, even when it is alleviated. Adequate disclosure is the opposite of a departure from GAAP, so it cannot be a reason to qualify.\n\n**An unmodified opinion with an other-matter paragraph about the plans.** An other-matter paragraph addresses matters that are not presented or disclosed in the statements. Polar's plans are disclosed in its notes. If the auditor wanted to point to them, the tool would be an optional emphasis-of-matter paragraph.\n\nPolar's 400 employees are there to distract.",
+      "followups": [
+        "What would change if the sale were only being negotiated?",
+        "How is an emphasis-of-matter paragraph different from other-matter?",
+        "What if Polar's notes left out the lost customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor reports when management's plans alleviate substantial doubt.\n\nThe sequence runs: conditions raise substantial doubt, the auditor evaluates management's plans, and then the report depends on the outcome. A plan alleviates the doubt only if it is probable it will be effectively implemented and probable it will mitigate the conditions within the look-ahead period. A binding contract to sell an idle factory for $7,000,000, enough to repay the debts due within the period, meets that test.\n\nWhen the doubt is alleviated, two things are true at once:\n\n| Where | What happens |\n|---|---|\n| Polar's notes | Disclosure is still required: the principal conditions that raised the doubt (the lost customer), management's evaluation of their significance, and the plans that alleviated it (the sale). No statement that substantial doubt exists. |\n| The auditor's report | No going concern section or paragraph. The auditor evaluates the disclosure, and the opinion is unmodified if it is adequate. An emphasis-of-matter paragraph about the matter is allowed but not required. |\n\nA going concern section exists to draw attention to a doubt that remains, so with the doubt alleviated there is nothing for it to say. And because the notes give the required disclosures, there is no departure from GAAP to qualify.\n\nPolar's notes describe the lost customer, management's evaluation, and the sale, so the auditor expresses an unmodified opinion with no going concern section required. See [Other Outcomes](/aud/completing-the-audit-and-reporting/going-concern#other-outcomes).",
+      "followups": [
+        "Why does a binding contract make the plan probable?",
+        "What if the sale proceeds covered only half the debts?",
+        "Would an issuer's report handle this the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00847.mcq-explain-choices": 1,
+    "MCQ-AUD-00847.mcq-concept": 1,
+    "MCQ-AUD-00847.mcq-remember": 1
+  }
+}

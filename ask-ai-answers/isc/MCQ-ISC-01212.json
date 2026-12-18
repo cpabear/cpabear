@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01212",
+  "hash": "9319e202abe6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inspected approvals for a sample of 25 changes deployed during the period.\" Each entry in the description of tests and results has four columns, and the test performed column says what the service auditor did.\n\n**The change manager approves each change before deployment.** This is the control, stated as it appears in Polar's description. It goes in the control column.\n\n**Inspected approvals for a sample of 25 changes.** This is the answer. The test performed column gives the nature of the test, here inspection of documents, and its extent, here a sample of 25 changes drawn from the period. Both matter: users judge the strength of the evidence from what was done and how much of it.\n\n**No exceptions noted for the approvals inspected.** This is a result. It goes in the results column, which reads \"No exceptions noted\" or gives a factual description of each exception, with the number of items tested and the number and nature of the deviations.\n\n**CC8.1, the Trust Services criterion for managing changes.** This identifies the criterion the control addresses, which goes in the criterion column.\n\nPut together, the entry reads:\n\n| Criterion | Control | Test performed | Results |\n|---|---|---|---|\n| CC8.1 | The change manager approves each change before it is deployed to production | Inspected approvals for a sample of 25 changes deployed during the period | No exceptions noted |\n\nThe 410 changes made during the year are the population the sample was drawn from; they do not change which column each item belongs in.",
+      "followups": [
+        "Why is inquiry alone never enough to support a result?",
+        "When would observation be the right test?",
+        "How should results read if two approvals were missing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an entry in a SOC 2® Type 2 report's description of tests of controls and results is put together.\n\nThe idea: the tests and results section lets users see the evidence behind the opinion. For each control, they can read what the service auditor did and what it found, and judge for themselves whether a control that matters to them held up.\n\nThe rule: each entry has four parts. The criterion is the Trust Services criterion the control addresses, such as CC8.1. The control is the service organization's control, as stated in the description. The test performed is what the service auditor did, including the nature of the test and the sample tested. The results are \"No exceptions noted,\" or a factual description of each exception. The tests themselves are inquiry, observation, inspection, and reperformance, and inquiry alone is never enough to conclude that a control operated effectively.\n\nApplied here: the change manager's approval is the control, CC8.1 is the criterion, and \"Inspected approvals for a sample of 25 changes deployed during the period\" is the test performed, stating both the nature of the test (inspection) and its extent (25 changes from the period). \"No exceptions noted\" would be the result. Polar's 410 changes are the population the sample came from.\n\nSee [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains) for the four tests with examples.",
+      "followups": [
+        "What is the difference between inspection and reperformance?",
+        "Should the entry also mention inquiry of the change manager?",
+        "Where do management's responses to exceptions go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01212.mcq-explain-choices": 1,
+    "MCQ-ISC-01212.mcq-concept": 1
+  }
+}

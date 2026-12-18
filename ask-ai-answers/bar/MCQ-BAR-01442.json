@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01442",
+  "hash": "e582fd351711",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 70.0%. ABC analysis ranks items by annual dollar usage, units used times unit cost, and the A items are usually a small share of the items but a large share of the dollars.\n\n**33.3%.** This is the A items' share of the products, two of six. ABC analysis cares about their share of the money: a small fraction of the items typically accounts for most of the dollar usage.\n\n**40.0%.** This ranks the products by unit cost, which picks kayaks ($200) and tents ($150), with dollar usage of $100,000 and $300,000. Kayaks sell only 500 units a year, so despite their price they rank third by dollar usage.\n\n**45.0%.** This ranks the products by units used, which picks tent stakes (250,000) and headlamps (50,000), with dollar usage of $50,000 and $400,000. Tent stakes are used in the largest numbers but cost $0.20 each, so they have the smallest dollar usage of all.\n\n**70.0%.** This is the answer. Headlamps ($400,000) and tents ($300,000) lead the dollar ranking, $700,000 of the $1,000,000 total.\n\n| Product | Dollar usage | Rank |\n|---|---:|---:|\n| Headlamps | $400,000 | 1 |\n| Tents | 300,000 | 2 |\n| Kayaks | 100,000 | 3 |\n| Camp stoves | 90,000 | 4 |\n| Water bottles | 60,000 | 5 |\n| Tent stakes | 50,000 | 6 |\n| Total | $1,000,000 | |",
+      "followups": [
+        "What control suits the tent stakes?",
+        "Why do A items need frequent counts?",
+        "How does a two-bin system work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests ABC inventory control, which decides where to spend the effort of controlling inventory. A distributor may stock thousands of items, and careful control takes work, so the work goes where the money is.\n\nThe rule: rank items by annual dollar usage, units used a year times unit cost. A items are often 10-20% of the items but 70-80% of the dollar usage, C items half or more of the items but a small share of the usage, and B items fall between. A items get the tightest control: careful EOQ and safety stock calculations, frequent review, accurate perpetual records, and frequent counts. C items get simple control, such as a two-bin system. Dollar usage, not unit price or unit volume, decides the class.\n\nFor Sun Bear: headlamps 50,000 × $8 = $400,000, tents 2,000 × $150 = $300,000, kayaks $100,000, camp stoves $90,000, water bottles $60,000, and tent stakes $50,000, a total of $1,000,000. The two A items are headlamps and tents, a third of the products but 70% of the dollar usage. The kayaks have the highest price and the tent stakes the most units, yet neither makes the A class.\n\nSee [ABC Inventory Control](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control).",
+      "followups": [
+        "Why are C items ordered with generous safety stock?",
+        "How did the chapter classify Panda's tent and kayak?",
+        "Which items should get perpetual records and counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01442.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Dollar usage of each product.** Kayaks 500 × $200 = $100,000; tents 2,000 × $150 = $300,000; headlamps 50,000 × $8 = $400,000; camp stoves 1,000 × $90 = $90,000; water bottles 20,000 × $3 = $60,000; tent stakes 250,000 × $0.20 = $50,000.\n2. **Total.** $1,000,000.\n3. **Rank and take the top two.** Headlamps and tents: $400,000 + $300,000 = $700,000.\n4. **Share.** $700,000 ÷ $1,000,000 = 70.0%.\n\nThe answer is 70.0%. On the exam, multiply before you rank: neither unit cost nor units alone decides the class.",
+      "followups": [
+        "What share of dollar usage do the other four have?",
+        "What if kayak sales rose to 2,500 units?",
+        "Which products might be B items here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01442.mcq-explain-choices": 1,
+    "MCQ-BAR-01442.mcq-concept": 1,
+    "MCQ-BAR-01442.mcq-steps": 1
+  }
+}

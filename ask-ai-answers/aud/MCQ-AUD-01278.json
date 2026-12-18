@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01278",
+  "hash": "13b00943faf5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to complete the tests needed for sufficient appropriate evidence. Fee pressure and tight budgets can encourage cutting procedures, but none of these pressures is an excuse: the standards require sufficient appropriate evidence regardless of budget.\n\n**Complete the tests.** Revenue is a significant risk at Panda, and the planned tests are how the team gets evidence about it. The hours will run past the budget, and the fixed fee means the engagement earns less this year, but the audit still needs the evidence.\n\n**Conclude on the evidence obtained so far.** This is the cut the pressure invites. The fixed fee and the budget change what the engagement earns, not what the opinion needs. Concluding early on a significant risk leaves the opinion without the evidence the planned tests were meant to provide.\n\n**Replace the remaining tests with written representations.** Representations are a form of inquiry of management. They complement other evidence but cannot stand in for tests of a significant risk.\n\n**Ask Panda to approve a higher fee first.** This makes the necessary work depend on the client's agreement to pay more, which puts the firm's financial interest ahead of the evidence the audit requires.\n\nThe engagement's profitable history does not change this year's evidence requirement. How the firm sets budgets is a matter for its system of quality management under SQMS No. 1, which expects resources, including financial resources, to be planned consistently with the firm's commitment to quality.",
+      "followups": [
+        "How should a firm set budgets under SQMS No. 1?",
+        "Does deadline pressure excuse skipping procedures?",
+        "How can partner pay create incentives that erode skepticism?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests incentives and pressures as impediments to skepticism and judgment.\n\nThe idea: some impediments come from the way audits are run, not from the auditor's mind. Fee pressure and tight budgets can encourage cutting procedures. Deadline pressure can lead to hurried conclusions. The desire to keep a profitable client can discourage taking a hard position. The rule is simple: none of these is an excuse. The standards require sufficient appropriate evidence regardless of budget.\n\nAt Panda, the team has used 95% of its hours with the revenue tests unfinished, and revenue is a significant risk. Stopping now, swapping the tests for management's representations, or making the work wait on a fee increase would all let the budget decide how much evidence the opinion rests on. The team completes the tests, and the cost of the overrun falls on the firm.\n\nResponsibility does not stop with the team. An individual auditor cannot fix incentives the firm creates, so SQMS No. 1 asks the firm to plan its resources, including financial resources, consistently with its commitment to quality, for example by budgeting hours from each engagement's risks rather than from last year's fee.\n\nSee [Incentives and Pressures](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#incentives-and-pressures) and [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
+      "followups": [
+        "How does SQMS No. 1 address partner compensation?",
+        "What if Panda wants the report earlier than planned?",
+        "Why can't an individual auditor fix firm incentives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01278.mcq-explain-choices": 1,
+    "MCQ-AUD-01278.mcq-concept": 1,
+    "MCQ-AUD-01278.mcq-remember": 1
+  }
+}

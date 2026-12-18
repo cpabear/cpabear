@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01716",
+  "hash": "da8c9277387f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000,000; $2,000,000. GASB 38's schedule of short-term debt activity shows every borrowing and repayment during the year, so the tax anticipation notes count even though they were repaid before year-end.\n\n**$3,000,000; $2,000,000.** This gets the ending balance right but leaves the $6,000,000 of tax anticipation notes out of increases because they were repaid in March. The schedule exists to show borrowing within the year, which is why it is required even when nothing is outstanding at year-end.\n\n**$9,000,000; $1,000,000.** Increases are right, but this takes the ending balance as increases less decreases, $9,000,000 - $8,000,000 = $1,000,000. It forgets the $1,000,000 owed on the line on July 1, Year 1.\n\n**$9,000,000; $2,000,000.** This is the answer. Increases: $6,000,000 + $3,000,000 = $9,000,000. Decreases: $6,000,000 + $2,000,000 = $8,000,000. Ending balance: $1,000,000 + $9,000,000 - $8,000,000 = $2,000,000.\n\n**$9,000,000; $4,000,000.** This counts the repayment of the notes but not the $2,000,000 repaid on the line in May: $1,000,000 + $9,000,000 - $6,000,000 = $4,000,000.\n\n| Schedule of short-term debt activity | Amount |\n|---|--:|\n| Beginning balance | $1,000,000 |\n| Increases | 9,000,000 |\n| Decreases | (8,000,000) |\n| Ending balance | $2,000,000 |\n\nThe $20,000,000 of variable-rate bonds is long-term debt, so it belongs in the long-term liability rollforward, not in this schedule.",
+      "followups": [
+        "How is interest on the variable-rate bonds computed?",
+        "What purpose must the short-term debt note describe?",
+        "When are bond anticipation notes short-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GASB 38 disclosure for short-term debt.\n\nShort-term borrowing shows how a government manages its cash, often borrowing in the fall and repaying in the spring when property taxes come in. Short-term debt never appears in the long-term liability rollforward, and it may be fully repaid by year-end, so a reader of the statement of net position alone might never know it happened.\n\nGASB 38 requires a schedule of short-term debt activity for the year: the beginning balance, increases, decreases, and ending balance, along with the purpose for which the debt was issued. The schedule is required even if no short-term debt is outstanding at year-end. Short-term debt includes tax anticipation notes, bond anticipation notes that do not qualify as long-term, and draws on lines of credit.\n\nApplied to Bear City, the schedule starts with the $1,000,000 owed on the line of credit. Increases are the $6,000,000 of notes plus the $3,000,000 drawn, $9,000,000. Decreases are the $6,000,000 of notes repaid plus the $2,000,000 repaid on the line, $8,000,000. The ending balance is $2,000,000, and the note explains the purpose of the borrowing, such as financing operations until property taxes were collected.\n\nThe variable-rate bonds get a different disclosure: they are in the rollforward and the debt service schedule, with interest computed at the 3% rate in effect at the statement date. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "followups": [
+        "What would the schedule show if nothing were outstanding?",
+        "How much fiscal Year 3 interest would the bonds show?",
+        "Why use the statement-date rate for variable-rate debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01716.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Bear City owed $1,000,000 on the line of credit on July 1, Year 1.\n2. **Add every borrowing as an increase.** Tax anticipation notes of $6,000,000 plus the $3,000,000 draw: $6,000,000 + $3,000,000 = $9,000,000.\n3. **Subtract every repayment as a decrease.** The notes repaid in March plus the May repayment on the line: $6,000,000 + $2,000,000 = $8,000,000.\n4. **Compute the ending balance.** $1,000,000 + $9,000,000 - $8,000,000 = $2,000,000, all owed on the line.\n5. **Leave out the long-term debt.** The $20,000,000 of variable-rate bonds goes in the long-term liability rollforward.\n\nThe answer is $9,000,000; $2,000,000. On the exam, build the four-line schedule from the beginning balance, and count a borrowing repaid within the year as both an increase and a decrease.",
+      "followups": [
+        "What if the line had no beginning balance?",
+        "Does the schedule show interest paid on the notes?",
+        "Where would long-term bond anticipation notes go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01716.mcq-explain-choices": 1,
+    "MCQ-BAR-01716.mcq-concept": 1,
+    "MCQ-BAR-01716.mcq-steps": 1
+  }
+}

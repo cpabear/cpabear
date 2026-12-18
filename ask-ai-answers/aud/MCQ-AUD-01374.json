@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01374",
+  "hash": "dc10289f49f0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to hold the discussion among the team and treat the CFO's meeting as an inquiry. The engagement team discussion is the one risk assessment procedure the team performs among its own members, so a meeting with management cannot stand in for it.\n\n**Approve the meeting, since management knows best.** This confuses the discussion with an inquiry of management. Inquiry is a separate risk assessment procedure, and management's answers are not independent of the statements it prepares. Management may also leave out the very matters the auditor most needs to hear.\n\n**Approve the meeting if the partner attends.** The partner's presence does not change what the meeting is: management briefing the team. The discussion exists so that the partner and the more experienced members share their knowledge of Kodiak, each member sees how a risk in one area could affect the areas assigned to others, and specialists such as the IT auditor add their own view.\n\n**Hold the discussion among the team, and treat the meeting as an inquiry.** This keeps both procedures in their places. AU-C 315 requires the engagement partner and other key members to discuss how the applicable financial reporting framework applies to Kodiak and how susceptible its statements are to material misstatement, whether due to error or fraud. The CFO's views still help, as inquiry.\n\n**Hold the discussion only if a fraud risk appears.** The discussion is required, not triggered by a finding, and it covers error as well as fraud. It also comes early, because it helps the team identify the risks in the first place.\n\nThe 5% revenue growth does not bear on the answer.",
+      "followups": [
+        "Must every team member attend the discussion?",
+        "Does the team discussion happen only once?",
+        "Who else besides management should the auditor ask?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the engagement team discussion: what it is and why it cannot be swapped for something else.\n\nIn plain English, the discussion pools what the team knows. The partner and the more experienced members share their knowledge of the entity, each member sees how a risk in one area could affect the areas assigned to others, and specialists who attend, such as an IT auditor, add their own view. It is the one risk assessment procedure the team performs among its own members.\n\nThe rule: AU-C 315 requires the engagement partner and other key members of the team to discuss two things: how the applicable financial reporting framework applies to the entity's facts and circumstances, and how susceptible the financial statements are to material misstatement, whether due to error or fraud. The discussion comes early, because it helps identify the risks, and team members keep sharing information about risks as the audit goes on. The partner decides which matters to communicate to members who were not part of it.\n\nApplied to Kodiak: a meeting where the CFO says where errors are likely is an inquiry of management, a different risk assessment procedure. It can add information, but management's answers are not independent of the statements management prepares, and the meeting does not pool the team's own knowledge. So the partner holds the discussion with the manager, the senior, and the IT specialist, and treats the CFO meeting as inquiry.\n\nSee [The Engagement Team Discussion](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-engagement-team-discussion) for the requirement and an example.",
+      "followups": [
+        "What if a staff auditor joins after the discussion?",
+        "Does PCAOB AS 2110 require a similar discussion?",
+        "Why are management's answers not independent evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01374.mcq-explain-choices": 1,
+    "MCQ-AUD-01374.mcq-concept": 1
+  }
+}

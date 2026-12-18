@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01337",
+  "hash": "974f6cb2abb5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the partner keeps overall responsibility for quality on the entire audit. Under AU-C 220, the engagement partner has overall responsibility for managing and achieving quality on the engagement, and assigning tasks to others does not move that responsibility.\n\n**Overall responsibility stays with the partner.** Engagement performance includes directing, supervising, and reviewing the work. Assigning the review of cash, prepaid expenses, and payroll to the manager is part of directing and supervising, and the partner remains responsible for quality across the whole audit, including the areas the manager reviews.\n\n**The manager becomes responsible for her areas.** The manager answers to the partner for the work she does, but AU-C 220 does not divide overall responsibility by area. Thinking that delegation transfers responsibility leads to this choice.\n\n**The partner must review every workpaper.** This overstates the partner's involvement. The partner must be sufficiently and appropriately involved throughout, not review everything personally. Reviewing the significant judgments, revenue and the inventory reserve, and supervising the manager's review can be enough, and before dating the report the partner determines that his or her involvement was sufficient.\n\n**An engagement quality reviewer covers the delegated areas.** Polar is a nonissuer, and the firm's policies do not call for a review, so there is no reviewer. Even where there is one, a reviewer evaluates the team's significant judgments, not routine areas the partner delegated.\n\nLeading the planning meeting and personally reviewing the significant judgments are the kind of involvement that supports the partner's overall responsibility.",
+      "followups": [
+        "What must the partner determine before dating the report?",
+        "Who is on the engagement team under SAS 146?",
+        "What are the engagement partner's six areas of responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the engagement partner's responsibility under AU-C 220, as rewritten by SAS 146.\n\n**The idea.** The firm's system sets the environment; the engagement partner applies it to one engagement. A partner cannot do every task on an audit, so the standard lets the partner direct, supervise, and review others' work. What the partner cannot hand off is accountability for the result.\n\n**The rule.** The engagement partner has overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout. The partner's responsibilities cover leadership, relevant ethical requirements, acceptance and continuance, engagement resources, engagement performance (direction, supervision, and review; consultation; and differences of opinion), and monitoring and remediation. Before dating the report, the partner takes a step back and determines that his or her involvement was sufficient and appropriate to take overall responsibility for the engagement.\n\n**Applied here.** The Polar partner assigns review of the routine areas to the audit manager, leads planning, and personally reviews revenue and the inventory reserve, the areas of significant judgment. That is direction, supervision, and review in action. The manager's role does not change who holds overall responsibility: the partner does, for the whole audit. Polar's audit has no engagement quality review, and even if it had one, the reviewer would not stand in for the partner on routine areas.\n\nSee [Quality Management on the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#quality-management-on-the-engagement).",
+      "followups": [
+        "Who is excluded from the engagement team?",
+        "What does the partner do with the firm's monitoring information?",
+        "Which PCAOB standard covers the engagement partner's duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01337.mcq-explain-choices": 1,
+    "MCQ-AUD-01337.mcq-concept": 1
+  }
+}

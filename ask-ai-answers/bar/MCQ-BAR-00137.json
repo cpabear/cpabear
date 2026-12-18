@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00137",
+  "hash": "a166220c2838",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,000. When the price variance is recorded at purchase, Raw Materials is debited at standard cost for every pound bought, and the price difference goes to the variance account.\n\n**$49,500.** This is the standard cost of the 16,500 pounds used, 16,500 × $3.00. It is the amount later credited to Raw Materials when the resin goes into production, not the amount debited when it is bought.\n\n**$51,975.** This is the actual cost of the 16,500 pounds used, 16,500 × $3.15. The purchase entry covers all 18,000 pounds bought, and at standard, not actual.\n\n**$54,000.** This is the answer: 18,000 pounds × $3.00 standard. The actual price was $56,700 ÷ 18,000 = $3.15, so the $2,700 difference (18,000 × $0.15) is an unfavorable price variance.\n\n**$56,700.** This records the purchase at actual cost. Black Bear records the price variance at purchase, so the $2,700 goes to Materials Price Variance and Raw Materials holds standard cost.\n\n```journal\nApril purchase\nDr. Raw Materials[a] 54,000\nDr. Materials Price Variance[var] 2,700\nCr. Accounts Payable[l] 56,700\n```\n\nThe 16,500 pounds used and the 16,000 pounds allowed are there to distract: they matter for the quantity variance and the entry when the resin is used, not for the purchase.",
+      "followups": [
+        "What entry records the resin used in April?",
+        "Why is the price variance a debit here?",
+        "What is the Raw Materials balance after April's use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a standard costing system records a materials purchase when the price variance is taken at purchase.\n\nThe idea: once the purchasing manager has paid more or less than standard, that difference is isolated right away in a variance account. From then on, every pound of resin is carried at its $3.00 standard, so the inventory accounts hold standard cost.\n\nThe rule: debit Raw Materials for the quantity purchased × the standard price, credit Accounts Payable for the actual cost, and put the difference in Materials Price Variance, a debit when unfavorable. Black Bear paid $56,700 ÷ 18,000 = $3.15 a pound, so:\n\n```journal\nApril purchase\nDr. Raw Materials[a] 54,000\nDr. Materials Price Variance[var] 2,700\nCr. Accounts Payable[l] 56,700\n```\n\nWhen the resin is used, Work in Process gets the standard quantity allowed at standard (16,000 × $3.00), and the 500 extra pounds go to the quantity variance (500 × $3.00):\n\n```journal\nApril use\nDr. Work in Process[a] 48,000\nDr. Materials Quantity Variance[var] 1,500\nCr. Raw Materials[a] 49,500\n```\n\nThe 1,500 pounds left in the storeroom stay in Raw Materials at $54,000 - $49,500 = $4,500, still at standard. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "followups": [
+        "How would the entries differ with the variance taken at use?",
+        "Why is purchase the better point for control?",
+        "Where does the Materials Price Variance balance end up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the timing.** Black Bear records the price variance at purchase, so Raw Materials is carried at standard.\n2. **Find the pounds purchased.** 18,000 pounds. The 16,500 used and 16,000 allowed are for later entries.\n3. **Price them at standard.** 18,000 × $3.00 = $54,000.\n4. **Check the variance.** Actual price: $56,700 ÷ 18,000 = $3.15. Price variance: 18,000 × ($3.15 - $3.00) = $2,700 unfavorable, a debit to Materials Price Variance.\n5. **Check that the entry balances.** $54,000 + $2,700 = $56,700, the credit to Accounts Payable.\n\nThe answer is $54,000.\n\nOn the exam, a question about a debit to Raw Materials under the purchase method wants quantity purchased × standard price. The actual price only sizes the variance.",
+      "followups": [
+        "What would Raw Materials be debited under the use method?",
+        "How much is credited to Raw Materials when resin is used?",
+        "What is April's materials quantity variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00137.mcq-explain-choices": 1,
+    "MCQ-BAR-00137.mcq-concept": 1,
+    "MCQ-BAR-00137.mcq-steps": 1
+  }
+}

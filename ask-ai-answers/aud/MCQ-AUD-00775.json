@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00775",
+  "hash": "34e72e059bec",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. For an unasserted claim, the first question is whether assertion is probable. Only the claims that pass that test are evaluated like any other loss contingency, and of those, only the warranty class action has a loss that is probable and estimated.\n\n**$0.** This treats unasserted claims as never accrued. That holds only when assertion is not probable. Once assertion is probable, the claim is evaluated like any loss contingency, and a probable, estimable loss, such as the warranty claim's $250,000, is accrued.\n\n**$250,000.** This is the answer. The warranty class action is probable of assertion and probable of loss, with an estimate of $250,000, so it alone is accrued.\n\n**$650,000.** This adds the patent claim: $250,000 + $400,000 = $650,000. The patent claim passes the assertion test, but its loss is only reasonably possible, so Bear discloses it with its $400,000 estimate and accrues nothing.\n\n**$1,150,000.** This adds the environmental fine instead: $250,000 + $900,000 = $1,150,000. A loss would be probable if the fine were asserted, but assertion is remote, so the fine fails the first test. It is neither accrued nor disclosed, however large the potential loss.",
+      "followups": [
+        "What would Bear disclose about the patent claim?",
+        "What if the agency became aware of the environmental violation?",
+        "Does the letter of audit inquiry cover unasserted claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the extra step ASC 450 adds for unasserted claims: claims no one has made yet, where the potential claimant has shown no awareness of them.\n\nIn plain English, an entity does not have to announce claims that no one may ever make. So before asking how likely a loss is, it asks whether anyone is likely to make the claim:\n\n1. **Is assertion probable?** If not, nothing is accrued or disclosed, however large the potential loss.\n2. **If it is, evaluate the claim like any loss contingency.** Accrue a loss that is probable and can be reasonably estimated; disclose a loss that is at least reasonably possible.\n\nApplied to Bear's list:\n\n| Matter | Assertion probable? | Loss if asserted | Treatment |\n|---|---|---|---|\n| Patent infringement | Yes | Reasonably possible | Disclose with the $400,000 estimate; no accrual |\n| Environmental fine | No (remote) | Not reached | Nothing |\n| Warranty class action | Yes | Probable, $250,000 | Accrue $250,000 |\n\nThe environmental fine shows why the order matters. Its loss would be probable if the fine were asserted, but because assertion is remote, the second question is never reached. So Bear accrues only the warranty claim, $250,000. See [Unasserted Claims and Assessments](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#unasserted-claims-and-assessments).",
+      "followups": [
+        "Why not disclose a claim that is unlikely to be asserted?",
+        "How does the auditor learn about unasserted claims?",
+        "What if the warranty loss could not be estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00775.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen each claim for assertion.** No claimant has shown awareness, so start with the likelihood of assertion. The patent claim and the warranty class action are probable of assertion. The environmental fine is remote, so it drops out: nothing accrued, nothing disclosed.\n2. **Classify the loss on the claims that remain.** The patent claim's loss is reasonably possible: disclose, do not accrue. The warranty class action's loss is probable and estimated at $250,000: accrue.\n3. **Add the accruals.** $0 for the patent claim + $250,000 for the warranty claim = $250,000.\n4. **Note the disclosures.** Bear discloses the patent claim with its $400,000 estimate. The environmental fine gets no disclosure.\n\nBear accrues $250,000.\n\nOn the exam, read the columns in order. \"Probable\" in the loss column means nothing for an unasserted claim until the assertion column says probable too.",
+      "followups": [
+        "What if the patent claim's loss became probable?",
+        "Would a reasonably possible assertion change the fine's treatment?",
+        "How does Polar's heater recall example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00775.mcq-explain-choices": 1,
+    "MCQ-AUD-00775.mcq-concept": 1,
+    "MCQ-AUD-00775.mcq-steps": 1
+  }
+}

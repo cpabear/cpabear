@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00435",
+  "hash": "1cd2a165fd59",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The whole $30,000 loss clears the at-risk limit, so the amount at risk falls by $30,000, even though the passive rules then suspend $18,000 of it.\n\n**$20,000.** This is the answer. The loss clears basis ($65,000) and the amount at risk ($50,000) in full. At the passive limit, Jordan's $12,000 of passive income absorbs $12,000, and $30,000 - $12,000 = $18,000 is suspended under §469. The amount at risk falls by everything that cleared it: $50,000 - $30,000 = $20,000.\n\n**$35,000.** This is Jordan's ending outside basis, $65,000 - $30,000. Basis includes his $15,000 share of the seller note, but the amount at risk leaves out nonrecourse debt that is not qualified nonrecourse financing, and seller financing never qualifies. That $15,000 is the gap between the two running balances, at the start of the year and at the end.\n\n**$38,000.** This reduces the amount at risk only by the $12,000 Jordan deducts: $50,000 - $12,000. It falls by every dollar that clears the at-risk limit, including the $18,000 the passive rules then suspend. Otherwise $18,000 of at-risk amount that this loss already used could support a second loss.\n\n**$50,000.** This leaves the amount at risk unchanged, as if only contributions, distributions, and changes in debt moved it. Losses that clear the at-risk limit reduce it, just as they reduce basis.\n\nThe $12,000 of passive income decides how much of the loss Jordan deducts this year. It has no effect on the at-risk carryforward.",
+      "followups": [
+        "How will the $18,000 passive loss be released later?",
+        "What if the loss had been $60,000?",
+        "What if Panda refinanced the seller note with a bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the amount at risk is carried from year to year when the passive rules suspend part of a loss.\n\nIn plain English, each loss limit keeps its own running balance. A loss uses up the basis and the amount at risk it clears, whether or not a later limit then stops it. The passive rules decide only when the loss is deducted; they do not give back the at-risk amount the loss already used.\n\nThe rules:\n\n1. A loss meets basis first, then the amount at risk, then the passive limit.\n2. The amount at risk is basis less nonrecourse debt that is not qualified nonrecourse financing, such as a note to the seller of the property.\n3. The amount at risk falls by the whole loss that clears the at-risk limit, including any part the passive rules suspend.\n\n| Jordan | Outside basis | Amount at risk |\n|---|---:|---:|\n| Start of 2026 | $65,000 | $50,000 |\n| Loss that cleared the limit | (30,000) | (30,000) |\n| End of 2026 | $35,000 | $20,000 |\n\nThe passive limit then splits the $30,000: $12,000 is deducted against Jordan's passive income, and $18,000 is suspended under §469. Neither number changes the at-risk balance. Carrying $38,000 forward would let the same $18,000 of at-risk amount clear the limit again next year. The chapter corrects the same error in Riley's Panda carryforward in [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
+      "followups": [
+        "What increases a partner's amount at risk?",
+        "What if Jordan sold his interest in 2027?",
+        "Why is seller financing left out of the amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00435.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit.** Loss $30,000 against outside basis of $65,000: all of it clears, and basis falls to $65,000 - $30,000 = $35,000.\n2. **Apply the at-risk limit.** Amount at risk $50,000 (basis less the $15,000 seller note): all $30,000 clears.\n3. **Reduce the amount at risk.** $50,000 - $30,000 = $20,000.\n4. **Apply the passive limit.** Passive income of $12,000 allows $12,000; $30,000 - $12,000 = $18,000 is suspended under §469.\n5. **Leave the at-risk balance alone.** The suspended passive loss is not added back, so the amount at risk stays at $20,000.\n\nAnswer: $20,000, carried forward on Form 6198.\n\nTreat basis and the amount at risk as balances that fall by whatever clears them, and the passive limit as a separate pile. Nothing the passive limit does feeds back into the balances above it.",
+      "followups": [
+        "How much of the loss does Jordan deduct for 2026?",
+        "Why do outside basis and amount at risk differ?",
+        "Where is the $18,000 passive carryforward tracked?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00435.mcq-explain-choices": 1,
+    "MCQ-TCP-00435.mcq-concept": 1,
+    "MCQ-TCP-00435.mcq-steps": 1
+  }
+}

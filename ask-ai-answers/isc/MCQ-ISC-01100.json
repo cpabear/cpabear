@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01100",
+  "hash": "7b7e906681bc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC7.3. The control evaluates recorded security events against defined criteria to decide which of them are security incidents, and that evaluation is the step CC7.3 describes.\n\n**CC7.2.** This criterion covers monitoring system components for anomalies and analyzing them to find security events. At Polar, the SIEM has already done that work: it analyzed the anomalies and recorded about 40 security events a day. The analyst's control starts from those events, so it sits one step after CC7.2.\n\n**CC7.3.** This is the answer. Under CC7.3 the entity evaluates security events to find those that could cause, or have caused, it to fail to meet its objectives. Those are its security incidents. The analyst applies defined criteria to each recorded event and declares the ones that meet them, which is exactly this step.\n\n**CC7.4.** This criterion covers responding to identified incidents through a defined incident response program that understands, contains, remediates, and communicates them. Polar's control stops at the declaration of an incident, which is where CC7.4 begins.\n\n**CC7.5.** This criterion covers recovering from identified incidents. A control that decides which events are incidents in the first place comes well before recovery.\n\n| Criterion | Step | Starts from |\n|---|---|---|\n| CC7.2 | Monitor and find security events | Anomalies |\n| CC7.3 | Evaluate events to identify incidents | Security events |\n| CC7.4 | Respond to incidents | Declared incidents |\n| CC7.5 | Recover from incidents | Incidents after the response |\n\nA quick way to place a control is to ask what it takes in and what it produces. This one takes in security events and produces declared incidents, so it is CC7.3.",
+      "followups": [
+        "What evidence would a service auditor inspect for CC7.3?",
+        "How do the TSC define a security incident?",
+        "What criteria decide whether an event is escalated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the Trust Services Criteria divide incident handling into steps, and where a given control fits among them.\n\nIn plain English, an organization first watches for anything unusual, then decides which unusual things matter, then deals with the ones that do, and then gets back to normal. The Trust Services Criteria, which a SOC 2® examination uses, give each step its own common criterion:\n\n1. **CC7.2:** monitor systems for anomalies and analyze them to find security events.\n2. **CC7.3:** evaluate security events to find those that could cause, or have caused, the entity to miss its objectives. Those are its security incidents.\n3. **CC7.4:** respond to incidents through a defined incident response program that understands, contains, remediates, and communicates them.\n4. **CC7.5:** recover from incidents.\n\nThe TSC define a security incident as a security event that requires action on the part of an entity to protect information assets and resources. So the CC7.3 step is a judgment about which events cross that line.\n\nAt Polar, the SIEM handles CC7.2 by analyzing anomalies and recording about 40 security events a day. The analyst's daily control then applies defined criteria to each recorded event and declares the ones that threaten Polar's objectives as incidents. That evaluation is CC7.3. What happens to a declared incident afterward, containment and recovery, would be tested under CC7.4 and CC7.5.\n\nThe chapter's section on [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents) sets out the four criteria and the escalation criteria organizations use.",
+      "followups": [
+        "How does the general definition of a security event differ?",
+        "Which control would a service auditor test under CC7.4?",
+        "What severity levels do incidents usually receive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01100.mcq-explain-choices": 1,
+    "MCQ-ISC-01100.mcq-concept": 1
+  }
+}

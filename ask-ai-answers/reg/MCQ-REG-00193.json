@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00193",
+  "hash": "f42337f18a16",
+  "answers": [
+    {
+      "id": "MCQ-REG-00193.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $7,065. Dee is an independent contractor, so Kodiak owes no employment taxes on what it pays her, and Dee pays both halves of Social Security and Medicare herself as self-employment tax.\n\n**$0; $7,065.** This is the answer. Dee works from her own studio, with her own equipment, on her own hours, for many clients. Kodiak controls only the result of her work, so under the common law control test she is a contractor. Kodiak withholds nothing and owes no FICA or FUTA; its only duty is to report the payments on Form 1099-NEC. Dee's tax is figured on 92.35% of her net earnings: $50,000 × 92.35% = $46,175, and $46,175 × 15.3% = $7,064.78, or $7,065. She has no wages and is far below the Social Security wage base, so the full 15.3% applies.\n\n**$0; $7,650.** Kodiak's half is right, but this applies 15.3% to the full $50,000. Self-employment tax applies to only 92.35% of net self-employment earnings, a factor that stands in for the deduction an employer would get for its half of FICA.\n\n**$3,825; $3,825.** This treats Dee as an employee: Kodiak pays 7.65% of $50,000, or $3,825, as its share of FICA, and withholds a matching $3,825 from her. That is the split for an employee. A contractor has no employer share, so she pays both halves herself as self-employment tax.\n\n**$3,825; $7,065.** This gets Dee's tax right and then adds an employer's share of FICA on top of it. A business owes no FICA on payments to an independent contractor. Her self-employment tax already covers both halves, so charging Kodiak as well would tax the same earnings twice.\n\nDee also deducts half of the unrounded tax, $3,532, in computing AGI, but that deduction does not reduce the tax itself.",
+      "followups": [
+        "What if Kodiak set Dee's hours and trained her?",
+        "Does Kodiak file anything for Dee at year-end?",
+        "What happens if Kodiak misclassifies an employee as a contractor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00193.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how worker classification decides who pays employment taxes.\n\nThe idea is simple: Social Security and Medicare get paid in full either way, but who pays and how depends on whether the worker is an employee or an independent contractor. For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done. A business that controls only the result is dealing with a contractor.\n\n| | Employee | Independent contractor |\n|---|---|---|\n| Business withholds income tax and FICA | Yes | No |\n| Business pays its own FICA and FUTA | Yes, 7.65% FICA plus FUTA | No |\n| Business reports the pay on | Form W-2 | Form 1099-NEC |\n| Worker pays | 7.65% through withholding | 15.3% of 92.35% of net earnings, as self-employment tax |\n\nDee decides how, when, and where she works, uses her own equipment, and serves many clients. Behavioral and financial control both sit with her, so she is a contractor. Kodiak's employment taxes are $0. Dee pays both halves of FICA on her own earnings: $50,000 × 92.35% = $46,175, and $46,175 × 15.3% = $7,065, rounded. Half of that is deductible in computing her AGI.\n\nThat is why the answer is $0; $7,065. See [Worker Classification](/reg/business-law/government-regulation-of-business#worker-classification).",
+      "followups": [
+        "Which facts would make Dee an employee instead?",
+        "How can Kodiak get an IRS ruling on Dee's status?",
+        "How do statutory nonemployees fit into this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00193.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Dee first.** She works from her own studio, uses her own equipment, sets her own hours, and has many other clients. Kodiak controls only the result, so she is an independent contractor. This one decision settles both halves of the answer.\n2. **Find Kodiak's employment taxes.** A business withholds nothing from a contractor and owes no FICA or FUTA on her pay. It only reports the $50,000 on Form 1099-NEC. Kodiak's amount is $0.\n3. **Find Dee's self-employment earnings.** $50,000 × 92.35% = $46,175.\n4. **Check the wage base.** Dee has no wages, and $46,175 is well under the Social Security wage base, so all of it bears the full 15.3%.\n5. **Compute her self-employment tax.** $46,175 × 15.3% = $7,064.78, which rounds to $7,065.\n6. **Answer in the order asked.** Kodiak's taxes, then Dee's: $0; $7,065.\n\nOn the exam, multiply by 92.35% before you apply 15.3%. The choice built on the full $50,000 ($7,650) is the trap almost every self-employment tax question sets.",
+      "followups": [
+        "How much of Dee's self-employment tax can she deduct?",
+        "What would Kodiak owe if Dee were an employee?",
+        "What is the Form 1099-NEC reporting threshold now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00193.mcq-explain-choices": 2,
+    "MCQ-REG-00193.mcq-concept": 2,
+    "MCQ-REG-00193.mcq-steps": 2
+  }
+}

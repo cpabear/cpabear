@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00898",
+  "hash": "69ad62afe8d6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that the auditor was engaged to audit the statements. A disclaimer changes more than the opinion: the report says the auditor was engaged to audit the statements rather than that it audited them, omits the statement that the evidence is sufficient and appropriate, revises the auditor's responsibilities section, and leaves out key audit matters.\n\n**A statement that the auditor was engaged to audit the statements.** This is the answer. The Disclaimer of Opinion section says the auditor was engaged to audit the statements and does not express an opinion, because the audit could not be completed. The Basis for Disclaimer of Opinion section explains why: the flood destroyed most of the records.\n\n**A statement that the auditor audited the financial statements.** This is the wording of an unmodified, qualified, or adverse report, where the auditor completed the audit. A disclaimer cannot say it.\n\n**A statement that the evidence obtained is sufficient and appropriate.** A disclaimer omits this statement. The whole reason for the disclaimer is that the auditor could not obtain sufficient appropriate evidence, and the auditor's responsibilities section is revised to say so.\n\n**A key audit matters section describing the most significant matters.** Grizzly engaged the auditor to report KAMs, but they are not reported with a disclaimer unless law or regulation requires them. Describing individual matters could suggest the auditor obtained more evidence than it did.\n\nThe engagement to report KAMs is the fact meant to mislead: the disclaimer overrides it.",
+      "followups": [
+        "What does the Basis for Disclaimer of Opinion section explain?",
+        "Would KAMs appear if a law required them?",
+        "How does the auditor's responsibilities section change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a disclaimer of opinion changes the auditor's report. The idea: every part of a normal report that implies a completed audit has to come out, because the auditor could not complete one.\n\nThe opinion section changes with each kind of modification:\n\n| Modification | Opinion section heading | What the opinion says | Section explaining the reason |\n|---|---|---|---|\n| Qualified | Qualified Opinion | Except for the effects of the matter described, the statements present fairly | Basis for Qualified Opinion |\n| Adverse | Adverse Opinion | The statements do not present fairly | Basis for Adverse Opinion |\n| Disclaimer | Disclaimer of Opinion | The auditor was engaged to audit them and does not express an opinion | Basis for Disclaimer of Opinion |\n\nA disclaimer goes further than the other two. The report:\n\n- Says the auditor was **engaged to audit** the statements, not that it audited them.\n- **Omits** the statement that the evidence obtained is sufficient and appropriate.\n- **Revises** the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence.\n- Does **not report key audit matters**, unless law or regulation requires them.\n\nGrizzly's flood left the auditor without sufficient appropriate evidence, with possible effects that are material and pervasive, so the auditor disclaims. Of the four statements, only \"engaged to audit\" fits a report on an audit that could not be completed, and the KAMs drop out even though Grizzly engaged the auditor to report them. See [How the Report Changes](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes).",
+      "followups": [
+        "Does a disclaimer say the statements are misstated?",
+        "Does an issuer's disclaimer include critical audit matters?",
+        "Must the basis section mention other problems too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00898.mcq-explain-choices": 1,
+    "MCQ-AUD-00898.mcq-concept": 1,
+    "MCQ-AUD-00898.mcq-remember": 1
+  }
+}

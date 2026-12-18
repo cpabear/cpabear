@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01021",
+  "hash": "eb038b6c9f30",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01021.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $6,000. In a nonliquidating distribution, money reduces outside basis first, inventory and unrealized receivables take the partnership's basis next (or all that is left, if less), and other property gets only what remains.\n\n**$0; $6,000.** This is the answer. After the $4,000 of cash, $6,000 of basis is left. It is less than Kodiak's $8,000 basis in the inventory, so the inventory takes all $6,000 and the land takes zero.\n\n**$2,000; $4,000.** This splits the $6,000 in proportion to Kodiak's bases, $4,000 and $8,000: one third to the land and two thirds to the inventory. Section 732(c) does not prorate between the two classes; inventory and receivables come first.\n\n**$4,000; $2,000.** This serves the land first at Kodiak's $4,000 basis and gives the inventory the $2,000 left. The order is the reverse: inventory and receivables first, then other property.\n\n**$4,000; $8,000.** This carries over Kodiak's bases, $12,000 in all. In a nonliquidating distribution, a partner cannot take more basis in distributed property than the outside basis she has left after the money, so the properties share her $6,000.\n\nKim recognizes no gain: the cash is less than her basis, and a distribution of property other than money never produces gain. Her outside basis ends at zero.",
+      "followups": [
+        "What if this had been a liquidating distribution?",
+        "Why does inventory get priority over the land?",
+        "What happens if Kim sells the land next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01021.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how a partner's remaining basis is spread over several distributed properties. When outside basis cannot cover every property at the partnership's basis, §732(c) decides which property absorbs the shortfall.\n\nThe rule: money comes out first. Then unrealized receivables and inventory take the partnership's basis in them, which preserves the ordinary income built into them; they take less only if the basis left is too small even for them. Whatever basis remains goes to the other properties. In a nonliquidating distribution, the partner never recognizes gain on a distribution of property, and her basis cannot go below zero. In a liquidating distribution, by contrast, all remaining basis must be used, and other property can take more than the partnership's basis.\n\nApplied here, $10,000 - $4,000 of cash leaves $6,000. Kodiak's basis in the inventory is $8,000, more than Kim has left, so the inventory takes the whole $6,000 and the land takes zero. Kim's outside basis falls to zero, and she recognizes no gain. If she later sells the land, its zero basis makes the whole amount realized gain.\n\nSee [Allocating Basis Among Distributed Properties](/tcp/entity-tax-compliance/how-to-review-basis-schedules#allocating-basis-among-distributed-properties).",
+      "followups": [
+        "When does a partner recognize a loss on liquidation?",
+        "Why do problems say §751(b) does not apply?",
+        "How would $25,000 of basis be allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01021.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Take out the money first.** $10,000 - $4,000 = $6,000 of basis left.\n2. **Serve inventory and receivables next.** The inventory would take Kodiak's $8,000 basis, but only $6,000 is left, so it takes $6,000.\n3. **Give other property what remains.** $6,000 - $6,000 = $0 for the land.\n4. **Check gain and ending basis.** Cash of $4,000 did not exceed $10,000 of basis, so there is no gain, and outside basis ends at $0.\n\nThe answer is $0; $6,000. On the exam, list the properties in the §732(c) order (money, then receivables and inventory, then other property) and pour the basis down the list.",
+      "followups": [
+        "What if the cash had been $12,000?",
+        "What basis would the land take in a liquidation?",
+        "How does the inventory's basis preserve ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01021.mcq-explain-choices": 2,
+    "MCQ-TCP-01021.mcq-concept": 2,
+    "MCQ-TCP-01021.mcq-steps": 2
+  }
+}

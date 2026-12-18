@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01115",
+  "hash": "7b240aec0a47",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kodiak Partners', prepared under the AICPA's FRF for SMEs. FRF for SMEs is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited and reported on under AU-C 800.\n\n**Grizzly Industries', prepared under IFRS as issued by the IASB.** IFRS as issued by the International Accounting Standards Board is set by one of the bodies the AICPA's Council designates, so it is a general-purpose framework, and the audit and report follow AU-C 700. The trap is assuming that anything other than U.S. GAAP is special-purpose.\n\n**Bear City's, prepared under the standards of the GASB.** The GASB's standards are generally accepted accounting principles for state and local governments, a general-purpose framework, so the report takes the usual AU-C 700 form.\n\n**Panda Industries', prepared under GAAP with private company alternatives.** The private company alternatives are offered by the FASB as part of U.S. GAAP. Statements that use them are still GAAP statements, reported on under AU-C 700.\n\n**Kodiak Partners', prepared under the AICPA's FRF for SMEs.** This is the answer. FRF for SMEs is a set of simplified accrual-basis principles, a blend of traditional accounting methods and accrual income tax methods, that a privately held company may choose instead of GAAP. Coming from a respected body does not make it general-purpose. The report includes a Basis of Accounting paragraph but no restricted-use alert, like any other-basis report.\n\nThe stem says each set of statements is fairly presented under its framework, so the question turns only on which auditing standard applies, not on the type of opinion.",
+      "followups": [
+        "What does an IFRS opinion name instead of GAAP?",
+        "Why is FRF for SMEs in the other-basis category?",
+        "Does an FRF for SMEs report restrict its use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the line between general-purpose and special-purpose frameworks falls. \"Special-purpose\" does not mean \"anything other than U.S. GAAP,\" and a framework written by a respected body can still be special-purpose.\n\nA general-purpose framework is designed to meet the common needs of a wide range of users. The frameworks set by the bodies the AICPA's Council designates are general-purpose:\n\n| Framework | Set by | Auditing standard |\n|---|---|---|\n| U.S. GAAP, including the private company alternatives | FASB | AU-C 700 |\n| Standards for state and local governments | GASB | AU-C 700 |\n| IFRS as issued by the IASB | IASB | AU-C 700 |\n| FRF for SMEs | AICPA, in the other-basis category | AU-C 800 |\n\nFRF for SMEs is a set of simplified accrual-basis principles that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are special-purpose statements. The report has a Basis of Accounting paragraph but no restricted-use alert.\n\nOf Honeycomb & Hollow's four clients, Grizzly Industries (IFRS), Bear City (GASB), and Panda Industries (GAAP with private company alternatives) all use general-purpose frameworks reported on under AU-C 700. Kodiak Partners' FRF for SMEs statements are the ones audited and reported on under AU-C 800. See [Frameworks That Are Not Special-Purpose](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#frameworks-that-are-not-special-purpose).",
+      "followups": [
+        "Who may choose FRF for SMEs instead of GAAP?",
+        "Do IFRS statements need a Basis of Accounting paragraph?",
+        "Are private company alternatives a departure from GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01115.mcq-explain-choices": 1,
+    "MCQ-AUD-01115.mcq-concept": 1,
+    "MCQ-AUD-01115.mcq-remember": 1
+  }
+}

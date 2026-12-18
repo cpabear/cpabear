@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01566",
+  "hash": "d1d948f61a79",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the acceptable risk of incorrect acceptance decreases and the sample size increases. Both drivers of the acceptable risk moved the same way: the assessed risk rose, and the analytical procedure that shared the work is gone.\n\n**Increases; increases.** The sample size is right, but the risk goes the wrong way. This treats the acceptable risk as if it were the confidence level. A lower acceptable risk of incorrect acceptance is a higher confidence level, and that higher confidence is what calls for the larger sample.\n\n**Increases; decreases.** This reverses both parts. A higher assessed risk of material misstatement calls for a lower acceptable risk of incorrect acceptance, not a higher one. Losing the analytical procedure aimed at existence pushes the same way, because the confirmations now carry the whole load.\n\n**Decreases; decreases.** The acceptable risk does fall, but the sample size goes the wrong way. Accepting less risk of incorrect acceptance means working at a higher confidence level, which requires more items, not fewer.\n\n**Decreases; increases.** This is the answer. Last year the low assessed risk and the precise analytical procedure let the auditor accept a higher risk, for example 20% (80% confidence). This year the high assessed risk and the lack of any other existence evidence allow only a low risk, for example 5% (95% confidence), and the sample must be larger.\n\nThe $6,000,000 receivables balance is the same both years, so it does not change the answer.",
+      "followups": [
+        "Why do auditors accept only low risk in control tests?",
+        "Would a valuation analytic let the auditor accept more risk?",
+        "How does the confidence level relate to acceptable risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor sets the acceptable risk of incorrect acceptance in a test of details, and how that drives sample size.\n\nThe idea: a confirmation sample is one source of evidence about existence. The more the auditor depends on it, the less risk the auditor can accept that it gives the wrong answer, and the bigger it has to be.\n\nThe rule: in a test of details, the acceptable risk of incorrect acceptance depends on how much other evidence the auditor has about the same assertion. Two things drive it:\n\n- **The assessed risk of material misstatement.** The higher the assessed risk, the lower the risk of incorrect acceptance the auditor can accept, and the larger the sample.\n- **Other substantive procedures directed at the same assertion.** A substantive analytical procedure or another test of details aimed at the same assertion shares the work, so the sample can carry a higher risk and be smaller. Procedures aimed at a different assertion do not count.\n\nThe confidence level is the complement of this risk, so a lower acceptable risk is a higher confidence level.\n\nApplied to Bear: last year, a low assessed risk and a precise analytical procedure aimed at existence let the auditor accept a higher risk with a smaller sample. This year the assessed risk is high and the confirmations are the only evidence about existence. The acceptable risk of incorrect acceptance decreases, and the sample size increases.\n\nSee [Setting the Acceptable Risk](/aud/audit-sampling/audit-sampling-concepts#setting-the-acceptable-risk).",
+      "followups": [
+        "What confidence level matches a 10% risk of incorrect acceptance?",
+        "Does the risk of incorrect rejection set the confidence level?",
+        "What acceptable risk is common in tests of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01566.mcq-explain-choices": 1,
+    "MCQ-AUD-01566.mcq-concept": 1
+  }
+}

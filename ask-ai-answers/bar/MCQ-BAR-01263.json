@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01263",
+  "hash": "3c58b03b1ea2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the liquidity measure that excludes cash paid for severance. In a filing, Item 10(e) of Regulation S-K bars a liquidity measure from excluding charges that required, or will require, cash settlement, with an exception only for EBIT and EBITDA.\n\n**Liquidity measure excluding cash severance.** This is prohibited. Severance paid in cash is a charge that required cash settlement. A liquidity measure is meant to show the ability to generate cash, and leaving out a cash payment overstates it. No reconciliation or statement of purpose cures the problem; the presentation is barred outright.\n\n**Adjusted net income per share.** This is permitted. The per-share ban applies to liquidity measures, such as free cash flow. A performance measure like adjusted net income may be shown per share, so long as it meets the reconciliation, prominence, and purpose requirements and is not misleading.\n\n**EBITDA as a liquidity measure.** This is permitted. EBITDA excludes interest and taxes, which are paid in cash, so it would otherwise run into the same ban. But Item 10(e) names EBIT and EBITDA as exceptions. It must still be calculated exactly as the acronym says.\n\n**Free cash flow, operating cash flow less capital expenditures.** This is permitted. It subtracts capital spending from a GAAP amount rather than excluding a charge, and it is presented in total, not per share.\n\n| Measure | Kind | Permitted in a filing? |\n|---|---|---|\n| Liquidity measure excluding cash severance | Liquidity | No |\n| Adjusted net income per share | Performance | Yes |\n| EBITDA | Liquidity | Yes, by exception |\n| Free cash flow | Liquidity | Yes, not per share |",
+      "followups": [
+        "Why are EBIT and EBITDA excepted from the cash-charge ban?",
+        "Could Bear present free cash flow per share?",
+        "What does Regulation G require outside of filings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the prohibited adjustments in Item 10(e) of Regulation S-K. The SEC does not ban non-GAAP measures; it requires transparency. Regulation G applies whenever a public company discloses a non-GAAP measure, and Item 10(e) adds requirements for measures in SEC filings: the comparable GAAP measure with equal or greater prominence, a reconciliation, and a statement of why the measure is useful. On top of those conditions, Item 10(e) prohibits some presentations outright.\n\nTwo of those prohibitions deal with liquidity measures, which show the ability to generate cash:\n\n- A liquidity measure may not exclude charges or liabilities that required, or will require, cash settlement. EBIT and EBITDA are the stated exceptions.\n- A liquidity measure may not be presented per share.\n\nApplied to Bear: severance paid in cash is a cash-settled charge, so a liquidity measure that excludes it is prohibited, even with a full reconciliation. Adjusted net income per share is a performance measure, so the per-share ban does not reach it. EBITDA is a named exception. Free cash flow subtracts capital spending rather than excluding a charge and is not shown per share, so it is fine.\n\nPerformance measures have limits of their own, such as the bar on calling an item non-recurring when a similar item occurred within the prior two years. The chapter's table in [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures) lists each requirement.",
+      "followups": [
+        "Where may non-GAAP measures not appear at all?",
+        "What makes a measure a liquidity measure rather than performance?",
+        "When must a measure called EBITDA be renamed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01263.mcq-explain-choices": 1,
+    "MCQ-BAR-01263.mcq-concept": 1
+  }
+}

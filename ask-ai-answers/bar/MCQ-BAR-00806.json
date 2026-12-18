@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00806",
+  "hash": "a0e0fecb4d85",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00806.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Not required, but encouraged.\" A defined benefit pension plan that reports under ASC 960 is exempt from presenting a statement of cash flows, but a plan that holds investments that are not highly liquid or borrows to finance its investments is encouraged to present one, and the Bear Co. plan does both.\n\n**Required, as for any business entity.** ASC 230 requires a statement of cash flows in a full set of financial statements, but it exempts defined benefit pension plans that report under ASC 960, along with other employee benefit plans that present similar information.\n\n**Required, because the plan holds illiquid investments.** Illiquid investments and borrowing do not make the statement required. They are the two examples the standard gives of when a plan is encouraged to present one.\n\n**Not permitted, because plans report net assets instead.** A plan may present a statement of cash flows; it simply does not have to. The two net asset statements are required either way.\n\n**Not required, but encouraged.** This is the answer. The exemption applies, so the statement is optional. But the plan's real estate partnerships cannot be sold quickly, and its bank borrowing must be repaid, so net assets could look ample while the cash needed to pay benefits is tied up or owed to the bank. A statement of cash flows would show that, which is why the plan is encouraged to present one.",
+      "followups": [
+        "Why are pension plans exempt from the statement of cash flows?",
+        "Does the exemption also cover defined contribution plans?",
+        "What statements must the Bear Co. plan present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00806.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the statement of cash flows exemption for employee benefit plans, and the situations in which a plan should present one anyway.\n\nThe idea: a participant reading the plan's statements wants to know whether the plan's resources cover the benefits. The statement of net assets, the statement of changes in net assets, and, for a defined benefit plan, the accumulated plan benefit information answer that directly. Where the cash came from matters less, so the usual requirement is lifted.\n\nThe rule has two parts:\n\n1. **Exempt.** ASC 230 does not require a statement of cash flows from a defined benefit pension plan that reports under ASC 960, or from other employee benefit plans, including defined contribution plans, that present similar information.\n2. **Encouraged.** A plan is encouraged to present one when it would give relevant information about the plan's ability to pay benefits. The standard's two examples are a plan that invests in assets that are not highly liquid, such as real estate, and a plan that borrows to finance its investments.\n\nThe Bear Co. plan fits both examples. Its real estate partnerships cannot be sold quickly, and part of its investments are financed with bank debt, so its net assets could look ample while the cash it needs for benefits is tied up or owed to the bank. That is when a cash flow statement adds information. The exemption still applies, though, so the answer is \"Not required, but encouraged.\" See [The Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#the-statement-of-cash-flows).",
+      "followups": [
+        "What does a defined contribution plan's complete set include?",
+        "How would the bank loan appear on the statement of net assets?",
+        "Why does liquidity matter if net assets exceed benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00806.mcq-explain-choices": 1,
+    "MCQ-BAR-00806.mcq-concept": 1,
+    "MCQ-BAR-00806.mcq-remember": 1
+  }
+}

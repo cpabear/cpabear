@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00612",
+  "hash": "a57248bfcb1c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $94,000. Line 1a is box 1, and box 1 already treats both kinds of deferral correctly: the $6,000 of traditional deferrals (code D) is excluded, and the $10,000 of Roth deferrals (code AA) is included, because Roth contributions come out of after-tax pay.\n\n**$84,000.** This is the draft's figure, which subtracts the Roth deferrals from box 1: $94,000 - $10,000. Roth deferrals are already included in box 1 and stay in wages; subtracting them, as if they were traditional deferrals, understates wages by $10,000.\n\n**$88,000.** This subtracts the traditional deferrals from box 1 again: $94,000 - $6,000. Box 1 already excludes the $6,000 reported with code D.\n\n**$94,000.** This is the answer: line 1a is box 1, with no adjustment.\n\n**$100,000.** This uses Medicare wages from box 5. Boxes 3 and 5 include both kinds of deferral, because both are subject to payroll taxes: $94,000 + $6,000 = $100,000.\n\nCal's total deferrals, $6,000 + $10,000 = $16,000, are within the $24,500 limit for 2026, and he worked for one employer, so there is no excess to add back.",
+      "followups": [
+        "Do Roth and traditional deferrals share one limit?",
+        "Why do boxes 3 and 5 include the Roth deferrals?",
+        "What if Cal had a second employer during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how Form W-2 handles the two kinds of elective deferral to a 401(k) plan.\n\nA traditional deferral (box 12, code D or E) comes out of pre-tax pay, so it is excluded from box 1. A designated Roth contribution (box 12, code AA or BB) comes out of after-tax pay, so it stays in box 1. Both are still subject to Social Security and Medicare taxes, so boxes 3 and 5 include both.\n\n| Deferral | Box 12 code | In box 1? | In boxes 3 and 5? |\n|---|---|---|---|\n| Traditional 401(k) | D | No | Yes |\n| Roth 401(k) | AA | Yes | Yes |\n\nCheck Cal's form against that: box 5 is $100,000, and box 1 is $100,000 - $6,000 = $94,000. Only the traditional deferral came out, so the form is consistent, and line 1a is box 1, $94,000.\n\nThe draft subtracted the $10,000 of Roth deferrals as if they were code D, which understates wages, the exact error the chapter warns about. The two kinds of deferral do share one limit ($24,500 for 2026, more for catch-up contributions at age 50 or older), which applies to the employee rather than to each plan, but Cal's $16,000 is within it, and he had only one employer. See [Roth Deferrals and Excess Deferrals](/reg/taxation-of-individuals/how-to-review-form-1040#roth-deferrals-and-excess-deferrals).",
+      "followups": [
+        "What happens if deferrals at two jobs exceed the limit?",
+        "What does code E in box 12 mean?",
+        "What would box 1 show with no Roth deferrals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with box 1.** $94,000.\n2. **Check code D.** $6,000 of traditional deferrals, already excluded from box 1. No change.\n3. **Check code AA.** $10,000 of Roth deferrals, paid from after-tax pay, already included in box 1. No change.\n4. **Confirm the form ties.** Box 5, $100,000, less the traditional deferrals, $6,000, equals box 1, $94,000. The Roth deferrals sit in both.\n5. **Check the limit.** $6,000 + $10,000 = $16,000, within the $24,500 limit, and Cal had one employer, so nothing is added.\n6. **Report line 1a.** $94,000, which is $94,000 - $84,000 = $10,000 more than the draft.\n\nOn the exam, the Roth codes (AA and BB) are the deferrals that stay in box 1. A choice that subtracts them treats after-tax pay as if it were pre-tax.",
+      "followups": [
+        "How does age 50 change the deferral limit?",
+        "What does code BB in box 12 mean?",
+        "Are Roth deferrals subject to Social Security tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00612.mcq-explain-choices": 1,
+    "MCQ-REG-00612.mcq-concept": 1,
+    "MCQ-REG-00612.mcq-steps": 1
+  }
+}

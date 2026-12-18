@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00041",
+  "hash": "71d115bf8d93",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,645. With no observable price for the land or the note, the note is measured at the present value of its single $100,000 payment, and the gain is the excess of that amount over the land's carrying amount.\n\n**$0.** This waits until the note is collected, as the cash basis would. Under the accrual basis, the gain is recognized when the land is sold on January 1, Year 2, measured using the present value of the note.\n\n**$12,645.** This is the answer. The $100,000 is due in two years, so use the two-period present value of $1: $100,000 × 0.826446 = $82,645 (rounded). The gain is $82,645 - $70,000 = $12,645.\n\n**$20,909.** This discounts the note for one period: $100,000 × 0.909091 = $90,909, less $70,000. The note is due on December 31, Year 3, two years after the sale, so the two-period factor applies.\n\n**$30,000.** This measures the note at its face amount: $100,000 - $70,000. A noninterest-bearing note due in two years is worth less than its face. The $17,355 difference ($100,000 - $82,645) is interest Grizzly earns over Year 2 and Year 3, not part of the gain.\n\nThe annuity factors are there to distract. An annuity is a series of equal payments, and this note has a single payment, so only the present value of $1 applies.",
+      "followups": [
+        "How much interest income does Grizzly record in Year 2?",
+        "What if the note carried a market rate of interest?",
+        "What if the land's fair value were known?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests present value as a measurement attribute. Chapter 6 anchors measurement in prices, and when no price is observable, the present value of future cash flows is used to estimate one. Here neither the land nor the note has a readily determinable fair value, so the note is measured at the present value of its cash flow at the market rate for a note of this kind, 10%.\n\nThe idea is that $100,000 to be received in two years is worth less than $100,000 today. A noninterest-bearing note hides its interest inside the face amount, and discounting separates the two parts:\n\n| Part | Amount | When recognized |\n|---|---:|---|\n| Present value of the note: the price of the land | $82,645 | At the sale |\n| Discount: interest | 17,355 | Over Year 2 and Year 3 |\n| Face amount | $100,000 | |\n\nThe present value is $100,000 × 0.826446 = $82,645 (rounded), using the two-period factor for a single payment. Grizzly's gain is $82,645 - $70,000 = $12,645:\n\n```journal\nJan 1, Year 2\nDr. Notes receivable[a] 100,000\nCr. Discount on notes receivable[ca] 17,355\nCr. Land[a] 70,000\nCr. Gain on sale of land[g] 12,645\n```\n\nThe $17,355 discount becomes interest income as it is amortized over the two years. See [Measurement](/far/introduction-and-conceptual-framework/conceptual-framework#measurement).",
+      "followups": [
+        "How is the discount amortized over the two years?",
+        "When would the annuity factor apply instead?",
+        "Why discount at the market rate rather than zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cash flow.** One payment of $100,000 on December 31, Year 3, two years after the sale on January 1, Year 2. No interest is paid along the way.\n2. **Choose the factor.** A single payment calls for the present value of $1, not the annuity factor. Two periods at 10%: 0.826446.\n3. **Measure the note.** $100,000 × 0.826446 = $82,644.60, which rounds to $82,645.\n4. **Compute the gain.** $82,645 - $70,000 = $12,645.\n5. **Account for the rest.** $100,000 - $82,645 = $17,355 is interest income, earned over Year 2 and Year 3 as the discount is amortized.\n\nOn the exam, count the periods from the sale date to the payment date, then match the factor to the payments: one lump sum uses the present value of $1, and equal periodic payments use the annuity factor.",
+      "followups": [
+        "What if the note were due in one year?",
+        "What is the note's carrying amount at December 31, Year 2?",
+        "How is the discount shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00041.mcq-explain-choices": 1,
+    "MCQ-FAR-00041.mcq-concept": 1,
+    "MCQ-FAR-00041.mcq-steps": 1
+  }
+}

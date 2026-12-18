@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00251",
+  "hash": "7ca423f3e22a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00251.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. An asset that goes back to held for use is measured at the lower of (1) its carrying amount before it was classified as held for sale, less the depreciation it would have had in the meantime, and (2) its fair value at the date of the decision not to sell.\n\nThe two amounts:\n\n- Carrying amount before classification: $1,000,000 - $400,000 = $600,000. Depreciation it would have had for April through December: $48,000 × 9/12 = $36,000. Adjusted amount: $600,000 - $36,000 = $564,000.\n- Fair value on December 31, Year 2: $550,000.\n\n**$550,000.** This is the answer: the lower of $564,000 and $550,000.\n\n**$560,000.** This keeps the held-for-sale carrying amount, fair value less costs to sell on March 31. Once Grizzly decides to keep the warehouse, it leaves the held-for-sale model and is remeasured as an asset held for use.\n\n**$564,000.** This is what the warehouse would be carried at if it had never been classified as held for sale. It is only the first of the two amounts; the warehouse cannot return at more than its $550,000 fair value.\n\n**$600,000.** This restores the March 31 carrying amount without the $36,000 of depreciation Grizzly would have recorded. The reclassification cannot be used to skip nine months of depreciation.\n\nThe $10,000 drop from $560,000 to $550,000 is included in income from continuing operations for Year 2.",
+      "followups": [
+        "What if the fair value had been $580,000?",
+        "Why are two amounts compared instead of one?",
+        "When does depreciation resume on the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00251.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a company **changes its plan to sell**. The idea: an asset held for sale was not depreciated, and it may have been written down to fair value less costs to sell. When it goes back to held for use, it should look as if it had been held for use all along, but it should never come back above what it is worth.\n\nThe rule: the asset is measured at the **lower** of two amounts:\n\n1. Its carrying amount before it was classified as held for sale, **less the depreciation** that would have been recognized had it been held for use the whole time.\n2. Its **fair value** at the date of the decision not to sell.\n\nThe first amount keeps a company from skipping depreciation through a temporary reclassification; the second keeps the asset from returning at more than it is worth. Any adjustment to the carrying amount is included in income from continuing operations in the period of the decision.\n\nFor Grizzly:\n\n| Measure | Computation | Amount |\n|---|---|---:|\n| Adjusted carrying amount | $600,000 - ($48,000 × 9/12) | $564,000 |\n| Fair value, December 31 | Given | $550,000 |\n| Lower of the two | | $550,000 |\n\nThe warehouse goes from $560,000 to $550,000, a $10,000 charge in income from continuing operations, and depreciation resumes from $550,000. See [Changes to a Plan of Sale](/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale).",
+      "followups": [
+        "What if the criteria simply stopped being met?",
+        "What if fair value were above $564,000?",
+        "What if Grizzly had never written the warehouse down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00251.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount before classification.** $1,000,000 - $400,000 = $600,000 on March 31.\n2. **Compute the depreciation skipped.** April 1 to December 31 is nine months: $48,000 × 9/12 = $36,000.\n3. **Adjust the carrying amount.** $600,000 - $36,000 = $564,000.\n4. **Take fair value at the decision date.** $550,000 on December 31.\n5. **Pick the lower.** $550,000 is less than $564,000.\n6. **Find the adjustment.** From the $560,000 held-for-sale carrying amount down to $550,000: a $10,000 charge in income from continuing operations.\n\nThe answer is $550,000.\n\nLeave the held-for-sale carrying amount out when you compute the new measure. It matters only for finding the adjustment that goes to income.",
+      "followups": [
+        "What if fair value on December 31 were $570,000?",
+        "What journal entry records the $10,000 adjustment?",
+        "Where does the warehouse appear on the balance sheet now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00251.mcq-explain-choices": 1,
+    "MCQ-FAR-00251.mcq-concept": 1,
+    "MCQ-FAR-00251.mcq-steps": 1
+  }
+}

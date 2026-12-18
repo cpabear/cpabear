@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00117",
+  "hash": "775fc70c43d5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is producing more units than it sells. Extra production spreads the year's fixed overhead over more units and leaves part of it in ending inventory, so absorption cost of goods sold falls. Variable costing expenses all of the year's fixed overhead regardless, so its income does not move.\n\n**Producing more units than it sells.** This is the answer. Each unit produced but not sold carries part of the year's fixed overhead onto the balance sheet, which raises absorption income with no change in sales. Variable costing income moves only with sales, so it is unchanged.\n\n**Cutting fixed factory maintenance.** Spending less on fixed overhead raises income under both methods. Variable costing expenses fixed overhead too, so it reports the saving in full, and the question asks for an action that leaves variable costing income unchanged.\n\n**Lowering sales commissions per unit.** Commissions are a selling cost, a period cost under both methods, so the saving raises both incomes by the same amount.\n\n**Drawing down inventory instead of producing.** This moves absorption income the wrong way. Selling units carried over from earlier years releases the fixed overhead deferred in them into cost of goods sold, which lowers absorption income. Variable costing income does not change.",
+      "followups": [
+        "How can Grizzly remove the incentive to overproduce?",
+        "Why does a real cost cut raise both incomes?",
+        "What happens to absorption income when the extra units sell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the choice between absorption and variable costing matters to managers. The two methods differ in one respect: absorption costing inventories fixed manufacturing overhead, while variable costing expenses it as incurred.\n\nThat difference creates an incentive. Under absorption costing, each unit produced but not sold carries part of the year's fixed overhead into ending inventory, so cost of goods sold falls and income rises, even though sales did not change. A manager rewarded on absorption income can raise reported profit by building inventory, leaving the fixed costs in a warehouse. Variable costing income moves only with sales.\n\n| Production compared with sales | Inventory | Higher income |\n|---|---|---|\n| Production greater than sales | Increases | Absorption costing |\n| Production less than sales | Decreases | Variable costing |\n| Production equals sales | No change | Same under both |\n\nNow test each action against both incomes. Real cost savings, in fixed factory maintenance or in commissions, raise both incomes, because both methods expense those costs. Drawing down inventory lowers absorption income and leaves variable income alone. Only overproduction raises absorption income while leaving variable income unchanged.\n\nThat is why many companies evaluate managers on variable costing income: it cannot be raised by producing for the warehouse. See [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
+      "followups": [
+        "Why do companies use variable costing internally?",
+        "Does overproducing raise total income over several years?",
+        "Which method must Grizzly use in its external statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00117.mcq-explain-choices": 1,
+    "MCQ-BAR-00117.mcq-concept": 1,
+    "MCQ-BAR-00117.mcq-remember": 1
+  }
+}

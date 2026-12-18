@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01068",
+  "hash": "edea68355ca9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $786,000. Ending retained earnings is the restated beginning balance, plus net income, less dividends declared, with the prior period adjustment made net of tax.\n\n**$786,000.** This is the answer. Expensing the machine overstated Year 1 expense by $60,000, but Year 1 should have carried $12,000 of depreciation, so Year 1 income before tax was understated by $48,000. Net of tax, $48,000 × 75% = $36,000 increases beginning retained earnings to $676,000. Then $676,000 + $210,000 - $30,000 - $70,000 = $786,000.\n\n**$795,000.** This corrects the full $60,000 net of tax, $45,000, and forgets the $12,000 of Year 1 depreciation the machine should have recorded. The correction covers the net misstatement of Year 1 income, $48,000.\n\n**$798,000.** This adds the $48,000 correction before tax. A prior period adjustment is reported net of its tax effect, which here is $12,000, so the adjustment is $36,000.\n\n**$806,000.** This subtracts only the $50,000 of common dividends paid instead of the $70,000 declared. Retained earnings falls when a dividend is declared; the $20,000 unpaid at year-end sits in dividends payable, a liability.\n\nThe $15,000 of OCI belongs in none of these. It goes to the AOCI column, never to retained earnings.\n\n| Retained earnings | Amount |\n|---|---:|\n| Beginning, as previously reported | $640,000 |\n| Prior period adjustment, net of $12,000 tax | 36,000 |\n| Beginning, as restated | $676,000 |\n| Net income | 210,000 |\n| Preferred dividends declared | (30,000) |\n| Common dividends declared | (70,000) |\n| Ending | $786,000 |",
+      "followups": [
+        "What if the error had overstated Year 1 income?",
+        "How would comparative statements show this correction?",
+        "Does a change in useful life adjust beginning retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the retained earnings column of the statement of changes in stockholders' equity, including how a prior-year error is corrected.\n\nThe idea: retained earnings is the running total of the earnings a company has kept. Each year it rises with net income and falls with dividends declared. If last year's earnings were wrong, the opening balance is wrong too, and it is fixed directly rather than through this year's income.\n\nThe rule: ending retained earnings equals beginning retained earnings, plus net income, less dividends declared, plus or minus prior period adjustments. A correction of a prior-year error is shown as a change to the beginning balance, net of tax: the beginning balance as previously reported, the adjustment, then the beginning balance as restated.\n\nApplied to Polar: expensing a $60,000 machine that should have carried $12,000 of depreciation understated Year 1 income by $48,000 before tax, or $36,000 after the 25% tax. Restated beginning retained earnings is $640,000 + $36,000 = $676,000. Add $210,000 of net income and subtract the $100,000 of dividends declared on preferred and common stock, paid or not, for $786,000. The OCI stays in the AOCI column.\n\nSee [The Retained Earnings Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-retained-earnings-column).",
+      "followups": [
+        "Why does the correction skip Year 2 net income?",
+        "Why is the correction reported net of tax?",
+        "Do stock dividends reduce retained earnings too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01068.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 1 misstatement before tax.** Expense recorded, $60,000, less the depreciation that belonged in Year 1, $12,000 = $48,000 understatement of income.\n2. **Take it net of tax.** $48,000 × (1 - 25%) = $36,000.\n3. **Restate beginning retained earnings.** $640,000 + $36,000 = $676,000.\n4. **Add net income.** $676,000 + $210,000 = $886,000.\n5. **Subtract all dividends declared.** $886,000 - $30,000 - $70,000 = $786,000. The $20,000 still unpaid does not matter.\n6. **Leave out OCI.** The $15,000 goes to AOCI.\n\nRetained earnings is $786,000. On the exam, set up the reconciliation (as previously reported, adjustment, as restated) before adding the year's activity.",
+      "followups": [
+        "Would a large stock dividend change this answer?",
+        "What if Polar presented Year 1 comparatively?",
+        "Where does the $15,000 of OCI appear in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01068.mcq-explain-choices": 1,
+    "MCQ-FAR-01068.mcq-concept": 1,
+    "MCQ-FAR-01068.mcq-steps": 1
+  }
+}

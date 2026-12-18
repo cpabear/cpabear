@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01392",
+  "hash": "5a550a238058",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,860,000. Total net assets equal total assets minus total liabilities, so only corrections that change an asset or a liability change the total; corrections that only move amounts between the two classes leave it alone.\n\n**$1,860,000.** This is the answer: $1,800,000, plus $30,000 for the unrealized gain and $50,000 for the land, less $20,000 for the dues. The gain raises investments, the land adds an asset, and the dues become dues received in advance, a liability.\n\n**$1,875,000.** This also adds the $15,000 release. Recording a release debits net assets with donor restrictions and credits net assets without donor restrictions. One class goes up, the other goes down, and the total does not change.\n\n**$1,880,000.** This leaves out the dues. Taking $20,000 out of membership dues revenue and recording dues received in advance adds a liability, so total net assets fall by $20,000.\n\n**$1,960,000.** This adds the endowment gift as if it were new. The cash was recorded when received; the bookkeeper's only mistake was the class. Moving the gift to contributions with donor restrictions shifts $100,000 between the classes and leaves the total unchanged.\n\n| Correction | Changes an asset or liability? | Effect on total |\n|---|---|---:|\n| Unrealized gain | Yes, investments | $30,000 |\n| Endowment class | No | 0 |\n| Dues in advance | Yes, a liability | (20,000) |\n| Release | No | 0 |\n| Land gift | Yes, land | 50,000 |\n| Net effect | | $60,000 |",
+      "followups": [
+        "How do the corrections affect net assets with donor restrictions?",
+        "Which corrections change net assets without donor restrictions?",
+        "Where does the endowment's cash belong on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which corrections change total net assets and which only move amounts between the classes.\n\nThe idea: net assets are what is left after liabilities are subtracted from assets. If a correction does not touch an asset or a liability, it cannot change what is left; it can only change which class it sits in.\n\nThe rule: total net assets = total assets - total liabilities. Corrections that record a missing asset, remeasure one, or add a liability change the total. Corrections that fix the class of a gift, record a release, or reverse a misrecorded board designation only reclassify, so their effect on the total is zero.\n\nApplied to Bruin:\n\n- The unrealized gain raises investments: $30,000 more.\n- The land gift adds an asset: $50,000 more.\n- The December dues become a liability: $20,000 less.\n- The endowment and the release only move amounts between the classes: no change.\n\nTotal net assets after correction: $1,800,000 + $30,000 + $50,000 - $20,000 = $1,860,000.\n\nGrizzly's table works the same way. Its total column moves only for the pledge, investments, land, conditional grant, and dues adjustments, while the endowment, X-ray release, and board designation lines total zero. Use the total column as a check on the two class columns.\n\nSee [Effect on Net Assets](/far/specialized-reporting/nfp-statement-of-financial-position#effect-on-net-assets).",
+      "followups": [
+        "What is the effect on net assets with donor restrictions?",
+        "Why does a conditional grant correction lower total net assets?",
+        "How does closing the trial balance confirm the totals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the corrections.** Ask of each one: does it change an asset or a liability?\n2. **Unrealized gain.** Yes, investments rise: +$30,000.\n3. **Endowment class.** No, it only moves the gift between classes: 0.\n4. **Dues in advance.** Yes, a liability is added: -$20,000.\n5. **Release.** No, it moves amounts between classes: 0.\n6. **Land gift.** Yes, an asset is added: +$50,000.\n7. **Total the effects.** $30,000 - $20,000 + $50,000 = $60,000.\n8. **Apply them to the starting total.** $1,800,000 + $60,000 = $1,860,000.\n\nTotal net assets are $1,860,000. On the exam, mark each correction \"total\" or \"class only\" before doing any arithmetic.",
+      "followups": [
+        "What are net assets without donor restrictions after correction?",
+        "Would a pledge discount correction change the total?",
+        "What if the dues were for the current year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01392.mcq-explain-choices": 1,
+    "MCQ-FAR-01392.mcq-concept": 1,
+    "MCQ-FAR-01392.mcq-steps": 1
+  }
+}

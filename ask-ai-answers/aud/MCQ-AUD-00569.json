@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00569",
+  "hash": "2ca6ae264e31",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the operations director who negotiated the arrangement. Responses are more relevant and reliable when the request goes to someone at the confirming party who knows the information being confirmed, and the terms of a bill-and-hold arrangement are known to whoever negotiated them.\n\n**The accounts payable clerk.** The clerk can confirm amounts billed and paid, which is what a balance confirmation needs. But the auditor wants to confirm terms, such as whether the customer asked Bear to hold the goods and when delivery will occur, and the clerk is unlikely to know them.\n\n**The receiving supervisor at the current warehouse.** A receiving supervisor sees goods that arrive. These goods have not been delivered; Bear is storing them until the new warehouse opens, so the supervisor has nothing to check and would not know the terms.\n\n**The operations director who negotiated the arrangement.** This is the answer. The director made the deal, so the director can confirm that the customer asked for it, when and how delivery will happen, and whether anything else was agreed.\n\n**Bear's sales manager.** The sales manager works for Bear, not the customer. A reply from inside the entity is not an external confirmation at all, however well the manager knows the account.",
+      "followups": [
+        "What terms should a bill-and-hold confirmation ask about?",
+        "Why isn't a reply from Bear's employee an external confirmation?",
+        "Would the clerk be the right contact for a balance confirmation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who should receive a confirmation request, which matters as much as what the request asks.\n\nThe idea is simple: a confirmation is evidence only if the person answering actually knows the answer. Responses are more relevant and reliable when the request goes to someone at the confirming party who is knowledgeable about the information being confirmed. Different people at the same customer know different things:\n\n| Person at the customer | Can confirm |\n|---|---|\n| Accounts payable clerk | Amounts billed, paid, and owed |\n| Receiving staff | Goods that actually arrived |\n| The manager who negotiated the deal | The terms: delivery, returns, payment, holding arrangements |\n\nA second requirement is hidden in the choices: the respondent must be a third party. Someone at the entity being audited, however well informed, cannot provide an external confirmation.\n\nApplied to Bear: the auditor wants to confirm the terms of a bill-and-hold arrangement, under which the customer asked Bear to store $800,000 of finished goods until its new warehouse opens. The goods have not been delivered, so receiving staff have seen nothing, and the payables clerk sees invoices, not terms. The operations director who negotiated the arrangement is the knowledgeable person, so the request goes there. See [Confirming Terms and Side Agreements](/aud/audit-evidence-and-procedures/external-confirmations#confirming-terms-and-side-agreements).",
+      "followups": [
+        "Can the auditor rely on Bear for the director's contact details?",
+        "What other terms are commonly confirmed with customers?",
+        "How does a side agreement differ from a bill-and-hold arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00569.mcq-explain-choices": 1,
+    "MCQ-AUD-00569.mcq-concept": 1,
+    "MCQ-AUD-00569.mcq-remember": 1
+  }
+}

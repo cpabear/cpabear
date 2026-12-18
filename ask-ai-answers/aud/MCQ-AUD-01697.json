@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01697",
+  "hash": "4c1e1edf27d5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statements of income, retained earnings, and cash flows. In a first-year audit, an unverified opening inventory affects the statements that report the year's results, not the year-end balance sheet, and each statement can receive its own opinion.\n\n**The income statement only.** This stops one step too soon. Opening inventory enters Year 2 cost of sales and net income, net income flows into the statement of retained earnings, and cash flows from operations depend on it as well. All three statements rest on the unverified amount.\n\n**The statements of income, retained earnings, and cash flows.** This is right. Because the possible effects are material and pervasive, the auditor disclaims an opinion on these three statements. Had the effects been material but not pervasive, they would receive a qualified opinion instead.\n\n**The balance sheet and the statement of income.** The year-end balance sheet is fully supported: the auditor obtained evidence for every December 31, Year 2, balance. An error in opening inventory reverses through net income by year-end, so it does not reach the ending balance sheet, which can receive an unmodified opinion.\n\n**All four statements, because the opinions must be the same.** The report covers each statement presented, and the opinions need not match. Disclaiming on the balance sheet would ignore the evidence the auditor obtained for it.\n\nThis is not a piecemeal opinion. A piecemeal opinion is an unmodified opinion on part of the statements in a report that expresses an adverse opinion or disclaims an opinion on the statements as a whole. Here, separate statements receive separate opinions, and no opinion covers the statements as a whole.",
+      "followups": [
+        "What would change if the effects were not pervasive?",
+        "Why does net income carry the opening inventory problem?",
+        "Could the auditor give an unmodified opinion on cash alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that the auditor's report covers each statement presented, and the opinions on them need not be the same.\n\nThe idea: different statements depend on different evidence. In a first-year audit, an auditor that could not verify opening inventory may still have fully supported every year-end balance. The ending balance sheet then stands on its own. The year's results do not: opening inventory enters cost of sales, so net income, the statement of retained earnings, and cash flows from operations all depend on an amount the auditor could not verify.\n\nThe rule: the auditor may express an unmodified opinion on the balance sheet and a modified opinion on the statements of income, retained earnings, and cash flows. The modification depends on the possible effects: a qualified opinion when they are material but not pervasive, and a disclaimer when they are pervasive. What the auditor may not do is give a piecemeal opinion, an unmodified opinion on a single statement or on specific elements in a report that expresses an adverse opinion or disclaims an opinion on the statements as a whole.\n\nApplied to Sloth: the year-end balances are all supported, so the balance sheet receives an unmodified opinion. The Year 1 count records were lost, and the possible effects on Year 2 results are material and pervasive, so the auditor disclaims an opinion on the statements of income, retained earnings, and cash flows. No opinion covers the statements as a whole, so nothing here is piecemeal.\n\nSee [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
+      "followups": [
+        "Why isn't the ending balance sheet affected by opening inventory?",
+        "When would the income statement get a qualified opinion instead?",
+        "Why is a piecemeal opinion not allowed with a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01697.mcq-explain-choices": 1,
+    "MCQ-AUD-01697.mcq-concept": 1
+  }
+}

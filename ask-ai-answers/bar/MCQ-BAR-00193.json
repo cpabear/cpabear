@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00193",
+  "hash": "deecec1c76a1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $262,000. Exponential smoothing combines the latest actual result with the latest forecast, weighted by the smoothing constant: 0.4 × $280,000 + 0.6 × $250,000 = $112,000 + $150,000 = $262,000.\n\n**$260,000.** This is a three-month moving average of January through March: ($240,000 + $260,000 + $280,000) ÷ 3 = $260,000. A moving average weights each period equally; exponential smoothing uses only the latest actual and the latest forecast.\n\n**$262,000.** This is the answer. Put another way, the forecast moves 40% of the way from the $250,000 forecast toward the $280,000 actual: $250,000 + 0.4 × $30,000 = $262,000.\n\n**$268,000.** This reverses the weights: 0.6 × $280,000 + 0.4 × $250,000 = $168,000 + $100,000. The smoothing constant, 0.4, is the weight on the most recent actual result, and 1 - 0.4 = 0.6 goes on the forecast.\n\n**$280,000.** This uses March's actual sales as the April forecast, which is exponential smoothing with a constant of 1. With a constant of 0.4, only 40% of the latest result enters the forecast.\n\nJanuary and February sales are there to distract. The March forecast already reflects them, so the formula does not need them.",
+      "followups": [
+        "What if the smoothing constant were 0.7 instead?",
+        "Why does a moving average lag a strong trend?",
+        "How would I forecast May once April's sales are known?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests exponential smoothing, a forecasting method that gives more weight to recent results without throwing away the past. Each new forecast is a weighted average of what just happened and what was forecast for it:\n\n$$F_{t+1} = \\alpha \\times A_t + (1 - \\alpha) \\times F_t$$\n\nF is the forecast, A the actual result, and α the smoothing constant, between 0 and 1. A constant near 1 makes the forecast react quickly to the latest result; a constant near 0 makes it change slowly.\n\nThe same formula can be read another way: the new forecast moves a fraction α of the way from the old forecast toward the actual result, closing part of the error.\n\nFor Kodiak, March's forecast was $250,000 and actual sales were $280,000, an error of $30,000. With α of 0.4, the April forecast closes 40% of that gap: $250,000 + 0.4 × $30,000 = $262,000.\n\nBecause each forecast already carries the earlier history, January and February sales do not enter the computation. That is the main difference from a moving average, which averages a fixed number of past periods equally. See [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
+      "followups": [
+        "What does a smoothing constant near zero do?",
+        "How is this different from trend analysis?",
+        "How can I tell which constant forecasts better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00193.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the inputs.** Latest actual (March): $280,000. Latest forecast (March): $250,000. Smoothing constant: 0.4.\n2. **Weight the actual.** 0.4 × $280,000 = $112,000.\n3. **Weight the forecast.** (1 - 0.4) × $250,000 = 0.6 × $250,000 = $150,000.\n4. **Add.** $112,000 + $150,000 = $262,000.\n5. **Check with the error.** March's error was $280,000 - $250,000 = $30,000, and 0.4 × $30,000 = $12,000, so $250,000 + $12,000 = $262,000.\n\nThe answer is $262,000.\n\nOn the exam, the smoothing constant always goes on the latest actual result. Older actual sales in the stem are usually there to tempt you into a moving average.",
+      "followups": [
+        "What if April's actual sales came in at $270,000?",
+        "How is a three-month moving average computed?",
+        "Which method follows a strong trend better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00193.mcq-explain-choices": 1,
+    "MCQ-BAR-00193.mcq-concept": 1,
+    "MCQ-BAR-00193.mcq-steps": 1
+  }
+}

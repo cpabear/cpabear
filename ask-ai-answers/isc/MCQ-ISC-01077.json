@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01077",
+  "hash": "63fc1609e6fa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Transfer the risk. A risk owner chooses one of four responses, mitigate, transfer, avoid, or accept, and Panda's contract clause and insurance both shift the financial consequences of a breach to someone else.\n\n**Accept the risk.** Accepting means keeping the risk as it is, without further action, and IT risk management policies usually require acceptance of the most serious risks to be approved at a stated level of management. Panda did act: it negotiated a reimbursement clause and bought insurance.\n\n**Avoid the risk.** Avoiding means not doing the activity that creates the risk, such as keeping payroll processing in-house. Panda went ahead with the move, so it did not avoid the risk.\n\n**Mitigate the risk.** Mitigating means reducing the likelihood or impact of the risk with controls, such as requiring the provider to encrypt payroll data or reviewing the provider's SOC 2 report. Neither of Panda's actions makes a breach less likely. They change who pays if one happens.\n\n**Transfer the risk.** A clause requiring the provider to reimburse breach losses and an insurance policy covering them both move the financial consequences to another party. That is transferring the risk.\n\nA transfer moves the financial loss but not the breach itself: the employees' payroll data would still be exposed. Panda may combine the transfer with mitigation, such as assessing the provider's controls.",
+      "followups": [
+        "Who must approve accepting a risk rated high?",
+        "What else should the CPA check in this trace?",
+        "Why start a risk management walkthrough from a significant change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the parts of an IT risk management process that a walkthrough traces, and in particular the four risk responses.\n\nThe idea: when a significant change happens, such as moving payroll to an outside provider, the policy should set the risk process in motion. Each resulting risk is assessed, rated for likelihood and impact, and given an owner and a response, acceptance of the most serious risks is approved at a stated level of management, and the register records it all.\n\nThe four responses:\n\n| Response | What it means | Example for Panda |\n|---|---|---|\n| Mitigate | Reduce likelihood or impact with controls | Require the provider to encrypt data |\n| Transfer | Shift the financial consequences to another party | Reimbursement clause, cyber insurance |\n| Avoid | Stop, or never start, the activity | Keep payroll in-house |\n| Accept | Keep the risk, with approval at the stated level | Approve the risk as it stands |\n\nApplied to Panda: the reimbursement clause makes the provider pay for breach losses, and the insurance pays for them too. Both move the cost of a breach elsewhere, so the response is transfer. In the walkthrough, the CPA confirms each step of the trace: the move was assessed before it happened, rated high, given the CFO as owner and a response, approved at the level the policy requires, and recorded in the register.\n\nSee [Walking Through IT Risk Management](/isc/security/security-testing#walking-through-it-risk-management).",
+      "followups": [
+        "What if the move never reached the risk register?",
+        "How often should Panda reassess its IT risks?",
+        "How would the CPA walk through the human resources process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01077.mcq-explain-choices": 1,
+    "MCQ-ISC-01077.mcq-concept": 1
+  }
+}

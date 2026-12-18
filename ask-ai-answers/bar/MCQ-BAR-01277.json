@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01277",
+  "hash": "9cb81f4cbf92",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. Breakeven needs the CM ratio and total fixed costs, and a traditional income statement shows neither: you have to regroup its costs by behavior first.\n\n**$600,000.** This divides selling and administrative expenses of $180,000 by the 30% gross margin ratio ($360,000 ÷ $1,200,000). That treats cost of goods sold as all variable and selling and administrative expenses as all fixed. In fact cost of goods sold includes $180,000 of fixed overhead, and selling and administrative expenses include $60,000 of variable commissions.\n\n**$750,000.** This is the answer. Variable costs are $660,000 of manufacturing cost ($840,000 - $180,000) plus $60,000 of commissions, $720,000 in all, so the CM ratio is $480,000 ÷ $1,200,000 = 40%. Fixed costs are $180,000 + $120,000 = $300,000. Breakeven is $300,000 ÷ 0.40 = $750,000.\n\n**$800,000.** This classifies the commissions as fixed. Fixed costs become $360,000 and the CM ratio ($1,200,000 - $660,000) ÷ $1,200,000 = 45%, so $360,000 ÷ 0.45 = $800,000. Commissions are paid on each sale, so they are variable.\n\n**$1,000,000.** This finds the right fixed costs, $300,000, but divides them by the 30% gross margin ratio instead of the 40% CM ratio. Gross margin is not contribution margin: it is after fixed manufacturing overhead and before the variable commissions.\n\n| Cost | Variable | Fixed |\n|---|---:|---:|\n| Cost of goods sold | $660,000 | $180,000 |\n| Selling and administrative | 60,000 | 120,000 |\n| Total | $720,000 | $300,000 |",
+      "followups": [
+        "What is Grizzly's margin of safety in Year 2?",
+        "How much would operating income rise if sales rose $100,000?",
+        "Why can't I use the gross margin ratio for CVP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the contribution format income statement: grouping costs by behavior instead of by function.\n\nThe idea: a traditional income statement groups costs by what they are for, production or selling, and reports gross margin. Each line mixes fixed and variable costs, so the statement cannot tell you how profit responds to volume. CVP needs that answer, so it needs the contribution format.\n\nThe rule: in the contribution format, sales less all variable costs, manufacturing and nonmanufacturing, gives the contribution margin, and the contribution margin less all fixed costs gives operating income. Breakeven in sales dollars is then total fixed costs ÷ CM ratio.\n\nApplied to Grizzly: pull the fixed overhead out of cost of goods sold, leaving $660,000 of variable manufacturing cost, and pull the commissions out of selling and administrative expenses, leaving $120,000 of fixed cost.\n\n| Contribution format | Amount |\n|---|---:|\n| Sales | $1,200,000 |\n| Variable costs ($660,000 manufacturing, $60,000 commissions) | 720,000 |\n| Contribution margin | $480,000 |\n| Fixed costs ($180,000 manufacturing, $120,000 selling and administrative) | 300,000 |\n| Operating income | $180,000 |\n\nThe CM ratio is 40%, so breakeven is $300,000 ÷ 0.40 = $750,000. The 30% gross margin ratio cannot stand in for it, because gross margin is after fixed overhead and before the variable commissions.\n\nSee [The Contribution Format Income Statement](/bar/business-analysis-historical/managerial-and-cost-accounting#the-contribution-format-income-statement).",
+      "followups": [
+        "How do I find breakeven in units instead of dollars?",
+        "How does operating income change when sales rise 10%?",
+        "What sales would earn Grizzly $240,000 of operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split cost of goods sold.** Variable manufacturing cost = $840,000 - $180,000 fixed overhead = $660,000.\n2. **Split selling and administrative expenses.** Commissions are variable, $60,000; the rest is fixed, $180,000 - $60,000 = $120,000.\n3. **Total the variable costs.** $660,000 + $60,000 = $720,000.\n4. **Compute the CM ratio.** ($1,200,000 - $720,000) ÷ $1,200,000 = $480,000 ÷ $1,200,000 = 40%.\n5. **Total the fixed costs.** $180,000 + $120,000 = $300,000.\n6. **Compute breakeven.** $300,000 ÷ 0.40 = $750,000.\n7. **Check.** 40% × $750,000 = $300,000 of contribution margin, which equals fixed costs, so operating income is zero.\n\nBreakeven is $750,000 of sales. On the exam, when a CVP question gives a traditional income statement, rebuild it in contribution format before you compute anything.",
+      "followups": [
+        "How would a 10% price cut change breakeven?",
+        "How many units is breakeven if the price is $60?",
+        "What if the commissions were a fixed salary instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01277.mcq-explain-choices": 1,
+    "MCQ-BAR-01277.mcq-concept": 1,
+    "MCQ-BAR-01277.mcq-steps": 1
+  }
+}

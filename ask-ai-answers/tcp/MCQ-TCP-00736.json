@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00736",
+  "hash": "a05f60647a6f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00736.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Property converted from personal use to rental has two bases, and a price that falls between them produces neither gain nor loss.\n\n**($90,000).** This measures the loss from Rowan's $380,000 cost and ignores both the depreciation and the conversion rule: $290,000 - $380,000. Depreciation reduces basis, and the basis for a loss starts from the lower value at conversion.\n\n**($64,000).** This is the draft's loss, from the original cost less depreciation: $290,000 - ($380,000 - $26,000) = ($64,000). For a loss, the starting basis is the lesser of FMV or adjusted basis at conversion, $300,000, so the basis for a loss is $274,000.\n\n**$0.** This is the answer. The basis for a gain is $380,000 - $26,000 = $354,000, and the $290,000 price is below it, so there is no gain. The basis for a loss is $300,000 - $26,000 = $274,000, and the price is above it, so there is no loss.\n\n**$16,000.** This uses the basis for a loss to compute a gain: $290,000 - $274,000. A gain is measured from the ordinary adjusted basis, $354,000, and the price is below that.\n\nThe $80,000 decline in value while Rowan lived in the house ($380,000 - $300,000) was a personal loss. The two-basis rule keeps it from becoming a deductible rental loss.",
+      "followups": [
+        "What if Rowan had sold the house for $250,000?",
+        "Why can't Rowan deduct the $80,000 decline in value?",
+        "Does the lower basis also set Rowan's depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00736.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-basis rule for property converted from personal use to business or rental use.\n\nWhile Rowan lived in the house, its value fell from $380,000 to $300,000. A decline in the value of a home is a nondeductible personal loss. If Rowan could measure a rental loss from his original cost, that personal loss would slip into a deductible one. The conversion rule blocks it by giving the property two bases:\n\n| Purpose | Starting basis | Depreciation | Basis at sale |\n|---|---:|---:|---:|\n| Figuring a gain: adjusted basis | $380,000 | (26,000) | $354,000 |\n| Figuring a loss: lesser of FMV or adjusted basis at conversion | 300,000 | (26,000) | 274,000 |\n\nThen compare the price with each:\n\n- Above $354,000: a gain, measured from $354,000.\n- Below $274,000: a loss, measured from $274,000.\n- Between the two: neither gain nor loss.\n\nRowan sold for $290,000, between $274,000 and $354,000, so he reports the sale with neither gain nor loss. The draft measured the loss from original cost and overstated it. The reviewer needs the value at conversion, usually from an appraisal in the client's file.\n\nThe answer is $0. See [Mixed-Use and Converted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#mixed-use-and-converted-property).",
+      "followups": [
+        "What if the house was worth more than cost at conversion?",
+        "How does this rule differ from the gift dual basis rule?",
+        "Why does the depreciation come off both bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00736.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis for a gain.** Start from the ordinary adjusted basis, the $380,000 cost, and subtract depreciation: $380,000 - $26,000 = $354,000.\n2. **Find the basis for a loss.** Start from the lesser of FMV ($300,000) or adjusted basis ($380,000) at conversion, $300,000, and subtract depreciation: $300,000 - $26,000 = $274,000.\n3. **Test for a gain.** $290,000 is below $354,000, so there is no gain.\n4. **Test for a loss.** $290,000 is above $274,000, so there is no loss.\n5. **Conclude.** The price falls between the two bases, so Rowan reports neither gain nor loss.\n\nAnswer: $0.\n\nRun both tests every time. A choice built from the wrong basis, such as a $16,000 gain from the basis for a loss, is the usual trap.",
+      "followups": [
+        "What if Rowan had sold the house for $370,000?",
+        "Where would the reviewer find the value at conversion?",
+        "Would a sale at exactly $274,000 produce a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00736.mcq-explain-choices": 1,
+    "MCQ-TCP-00736.mcq-concept": 1,
+    "MCQ-TCP-00736.mcq-steps": 1
+  }
+}

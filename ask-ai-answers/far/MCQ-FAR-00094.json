@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00094",
+  "hash": "9281739f42be",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Current; noncurrent.\" Classification turns on the lender's rights, not on what the borrower expects: First Bank can demand payment at any time, while Second Bank can demand it only if Kodiak's condition deteriorates, which is remote.\n\n**Current; current.** This treats the subjective acceleration clause as making the Second Bank note callable. The clause alone does not make debt current. It does so only when circumstances, such as recurring losses or liquidity problems, make acceleration likely. Kodiak is consistently profitable with ample cash, and Second Bank has never accelerated a loan with a similar clause.\n\n**Noncurrent; current.** This reverses both rules. First Bank's right to demand payment at any time makes its note current, and the remote chance of acceleration leaves the Second Bank note noncurrent.\n\n**Noncurrent; noncurrent.** This gets the Second Bank note right but classifies the demand note by when Kodiak expects to pay it, in Year 5. A note payable on demand is current, because the bank can require payment at any time, however patient it has been.\n\n**Current; noncurrent.** This is the answer. The $400,000 demand note is current whatever Kodiak expects. The $900,000 note due in Year 8 stays noncurrent, and because acceleration is remote, Kodiak need not even disclose the clause.\n\nFirst Bank's history of never demanding payment and Kodiak's plan to repay in Year 5 are there to pull the demand note toward noncurrent. Neither changes the bank's right.",
+      "followups": [
+        "What if Kodiak had reported losses for several years?",
+        "When must Kodiak disclose the acceleration clause?",
+        "How does a subjective clause differ from a covenant violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for debt that the lender can call before its stated due date. Both rest on one idea: classification turns on the lender's rights, not on what the borrower expects.\n\n**Demand notes.** An obligation that is due on demand, or will become due on demand within one year, is a current liability, even if the lender has never called a loan and the borrower expects to repay it over several years. The lender's right to demand payment exists today.\n\n**Subjective acceleration clauses.** Some long-term debt lets the lender demand repayment if, in its own judgment, the borrower's financial condition deteriorates. Unlike a covenant, the clause sets no measurable test. The lender's right depends on a judgment it has not made, so the clause alone does not make the debt current. The circumstances decide:\n\n| Circumstances | Treatment |\n|---|---|\n| Recurring losses or liquidity problems make acceleration likely | Current liability |\n| Acceleration is remote: the borrower is strong, and the lender has not accelerated loans with similar clauses | Noncurrent liability, with no disclosure needed |\n| Anything in between | Noncurrent liability, with the clause disclosed |\n\nApplied to Kodiak, the First Bank note is due on demand, so it is current despite the bank's patience and Kodiak's Year 5 plan. The Second Bank note falls in the remote row: Kodiak is consistently profitable with ample cash, and the bank has never used a similar clause. The answer is \"Current; noncurrent.\" See [Demand Notes and Acceleration Clauses](/far/financial-statement-presentation/balance-sheet#demand-notes-and-acceleration-clauses).",
+      "followups": [
+        "What counts as \"anything in between\" for disclosure?",
+        "What if Second Bank had accelerated similar loans before?",
+        "How does a covenant violation make debt callable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00094.mcq-explain-choices": 1,
+    "MCQ-FAR-00094.mcq-concept": 1,
+    "MCQ-FAR-00094.mcq-remember": 1
+  }
+}

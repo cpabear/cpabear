@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00938",
+  "hash": "c2aee9d41db4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Expenditure; addition.\" The same payment looks different from each side: the general fund reports an expenditure, and the pension trust fund reports employer contributions among its additions.\n\n**Pension expense; addition.** The pension trust fund side is right, but pension expense is measured under the employer standards and reported in the government-wide statements. The general fund uses the modified accrual basis and reports an expenditure.\n\n**Transfer out; transfer in.** The contribution pays the city's pension cost as employer; it is not a transfer between the city's own funds. The plan reports it as employer contributions.\n\n**Expenditure; revenue.** The general fund side is right, but fiduciary funds report additions, not revenues, because the resources belong to the plan's members.\n\n**Expenditure; addition.** This is the answer. In the general fund:\n\n```journal\nDr. Expenditures (pension contributions)[xp] 3,000,000\nCr. Cash[a] 3,000,000\n```\n\nIn the pension trust fund:\n\n```journal\nDr. Cash[a] 3,000,000\nCr. Employer Contributions[add] 3,000,000\n```",
+      "followups": [
+        "How do the government-wide statements report the pension cost?",
+        "What if the contribution were unpaid at year-end?",
+        "Why aren't fiduciary inflows called revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one payment is reported by the employer and by the plan.\n\nThe idea: when Bear City pays its required contribution, two different funds see it. The general fund is the city acting as employer, paying a cost. The pension trust fund is the city acting as trustee for its employees, receiving resources that belong to them. Each side uses its own vocabulary.\n\n| Side | Fund | Basis | Reports the $3,000,000 as |\n|---|---|---|---|\n| Employer | General fund | Modified accrual | Expenditure |\n| Plan | Pension trust fund | Accrual | Addition: employer contributions |\n\nTwo neighboring treatments do not apply. Pension expense and the net pension liability are the employer's measures in the government-wide statements, not in the general fund. And the payment is not a transfer between the city's own funds: it pays the city's pension cost as employer. Fiduciary funds also call their inflows additions, not revenues, because the resources belong to the plan's members.\n\nSo the general fund reports an expenditure and the pension trust fund an addition. See [What Fiduciary Funds Do Not Include](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#what-fiduciary-funds-do-not-include).",
+      "followups": [
+        "Where does the city report its net pension liability?",
+        "What other additions does a pension trust fund report?",
+        "How does the plan record contributions still receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00938.mcq-explain-choices": 1,
+    "MCQ-BAR-00938.mcq-concept": 1,
+    "MCQ-BAR-00938.mcq-remember": 1
+  }
+}

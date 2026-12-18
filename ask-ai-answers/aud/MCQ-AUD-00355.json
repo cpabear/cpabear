@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00355",
+  "hash": "c39da9773358",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is neither automated control can be relied on from a single test, so more substantive work is likely. Testing an automated control once works only if the auditor can show its program stayed the same all year, and Polar's program change controls cannot show that.\n\n**Each control can still be tested once, because access and operations controls are effective.** A single test covers the whole period only if program change controls show that the control's logic did not change. Effective access controls show that unauthorized people could not get in, and effective operations controls show that jobs ran, but neither shows that the programmers, who are authorized users, did not alter the matching logic or the edit check. Those controls do not fill the gap.\n\n**Only programs changed during the year are affected.** This assumes the auditor knows which programs changed. Programmers move their own changes into production without testing or approval, and no one reviews the change log, so the auditor cannot rely on the log to say what changed. A program change weakness is pervasive within the application.\n\n**The auditor must modify the opinion because of a scope limitation.** A control deficiency is not a scope limitation. The auditor can still obtain sufficient appropriate evidence, by testing more extensively or by performing more substantive procedures, so the opinion is not modified for this reason. The weakness is evaluated as a control deficiency.\n\n**Neither control can be relied on from a single test, so more substantive work is likely.** This is the answer. Without effective change controls, no one can be sure the three-way match and the duplicate check worked the same way all year. The auditor either obtains other evidence that they operated throughout the period or, more often, moves toward a substantive approach.",
+      "followups": [
+        "Could the auditor test each control several times instead?",
+        "Are system-generated reports from the ERP affected too?",
+        "What should Polar's change process include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a weakness in general IT controls changes the audit plan.\n\nAutomated controls have one great advantage: they perform the same way every time. That is why an auditor can test an automated control once and rely on it for the whole period. But the advantage holds only if general IT controls show that the program was not changed and the control was not bypassed. Change controls do the first job and access controls the second, so a weakness in either one removes the basis for \"test once.\"\n\n| IT control environment | Effect on the audit |\n|---|---|\n| Effective GITCs and application controls | The auditor may test and rely on automated controls, assess control risk below the maximum, and reduce substantive testing |\n| Ineffective GITCs | The auditor cannot simply rely on automated controls or system reports in the affected applications; more substantive testing, or testing of the data itself, is needed |\n\nA GITC weakness is also **pervasive**. If program change controls over the ERP system are ineffective, every automated control and every system-generated report in that system is in question, not just one.\n\nAt Polar, programmers move their own changes into production without testing or approval, and nobody reviews the change log. Access and operations controls are effective, but they cannot show that the three-way match and the duplicate invoice check kept the same logic all year. So one test of each no longer covers the period. The auditor either gets other evidence that the controls operated throughout the year or, more often, shifts toward a substantive approach, and evaluates the weakness as a control deficiency. See [How IT Controls Affect the Audit](/aud/internal-control/information-technology-controls#how-it-controls-affect-the-audit).",
+      "followups": [
+        "What is the difference between a combined and substantive approach?",
+        "When can't a substantive approach alone provide enough evidence?",
+        "Does this weakness affect manual controls that use ERP reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00355.mcq-explain-choices": 1,
+    "MCQ-AUD-00355.mcq-concept": 1,
+    "MCQ-AUD-00355.mcq-remember": 1
+  }
+}

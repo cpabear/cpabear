@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00522",
+  "hash": "0220ed358db6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rent expense under long-term leases with fixed monthly payments. It meets both sets of conditions in the question: those for substantive analytical procedures and those for interim testing.\n\n**Rent expense under long-term leases with fixed monthly payments.** This is the answer. Fixed payments produce a stable, predictable amount, ideal for an analytical expectation: the auditor can build it from the lease terms and the months in the year and compare it with recorded rent. A low-risk, stable balance also suits interim work, with procedures covering the rest of the year to extend the conclusion to year-end.\n\n**Revenue from three large contracts that Polar signed in December.** A few large transactions call for tests of details, such as examining each contract, not an analytical expectation. And contracts signed in December fall after any interim date, so the work belongs at or near year-end.\n\n**The allowance for credit losses after a major customer filed for bankruptcy.** The allowance is a judgmental balance, and the bankruptcy makes it volatile and raises its risk. That calls for direct evidence at or near year-end, such as testing the aging and examining later cash receipts, not an interim analytical procedure.\n\n**Inventory at a warehouse where controls over the physical count failed.** Weak controls point to year-end testing and tests of details, such as observing the count, because interim conclusions could not be reliably extended to year-end without effective controls over the remaining period.",
+      "followups": [
+        "How would the auditor build an expectation for rent expense?",
+        "What procedures would cover rent for the rest of the year?",
+        "When are analytical procedures too imprecise to rely on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the chapter's tests: when substantive analytical procedures work, and when interim testing is appropriate. An account must pass both.\n\n**Substantive analytical procedures** work best when the relationships among the data are plausible and predictable, the data used to build the expectation are reliable, and the expectation is precise enough to detect a material misstatement. Tests of details are the natural choice when the risk is high, when an account consists of a few large items, or when the relationships are not predictable.\n\n**Interim testing** is more appropriate when:\n\n| Factor | Interim testing more appropriate | Year-end testing more appropriate |\n|---|---|---|\n| Assessed risk | Lower | Higher |\n| Internal controls | Effective over the remaining period | Weak or untested |\n| Nature of the account | Predictable, stable balances | Volatile or judgmental balances |\n\nRun each account through both tests. Rent under fixed long-term leases is predictable, low risk, and stable: it passes both. Revenue from three large December contracts is a few large items, and they fall after any interim date. The allowance after a major customer's bankruptcy is judgmental, volatile, and higher risk. Inventory where count controls failed has weak controls. Each of those three fails at least one test and calls for tests of details at or near year-end. See [Nature, Timing, and Extent](/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent).",
+      "followups": [
+        "Why do a few large items call for tests of details?",
+        "Which procedures suit the allowance after the bankruptcy?",
+        "Could rent be tested at year-end with analytics instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00522.mcq-explain-choices": 1,
+    "MCQ-AUD-00522.mcq-concept": 1,
+    "MCQ-AUD-00522.mcq-remember": 1
+  }
+}

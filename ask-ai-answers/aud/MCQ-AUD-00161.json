@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00161",
+  "hash": "edd71c1aef80",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tell the appropriate people in the firm the review cannot be completed. SQMS 2 gives the reviewer an escalation path: first the engagement partner, and then, if the concern is not resolved to her satisfaction, the appropriate individuals in the firm, as its policies designate.\n\n**Test the warranty claims data and revise the reserve herself.** The reviewer evaluates the team's judgments from outside the team. Performing procedures and setting the reserve would make her part of the work she is reviewing, and she would then be evaluating her own conclusion.\n\n**Report the concern directly to Bear's board of directors.** The escalation runs inside the firm. Communicating with Bear's board is the engagement team's role, not the reviewer's.\n\n**Tell the appropriate people in the firm the review cannot be completed.** This is the answer. She has already taken the first step by raising the concern with the engagement partner. Because it remains unresolved, she notifies the individuals the firm's policies name, such as whoever appoints the firm's reviewers, that the review cannot be completed. The disagreement is also a difference of opinion, so the firm's policies for resolving differences of opinion apply as well.\n\n**Complete the review and record her disagreement in the review documentation.** A reviewer with unresolved concerns does not complete the review. Completion is what lets the engagement partner release the report, so signing off with a note of dissent would let the report go out over her objection.",
+      "followups": [
+        "Who in the firm decides how the disagreement ends?",
+        "Can the engagement partner date the report in the meantime?",
+        "How does the PCAOB handle a reviewer's unresolved concern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an engagement quality reviewer does under SQMS 2 when she disagrees with the team.\n\nThe idea: the reviewer has no power to change the team's work, but she does not have to approve it either. Her leverage is that the report cannot be released until she completes the review. SQMS 2 turns that leverage into an escalation path:\n\n1. **Raise it with the engagement partner.** If she has concerns that the team's significant judgments, or the conclusions reached on them, are not appropriate, she notifies the engagement partner.\n2. **Escalate inside the firm.** If the concerns are not resolved to her satisfaction, she notifies the appropriate individuals in the firm that the engagement quality review cannot be completed. The firm's policies name those individuals and may require consultation inside or outside the firm.\n3. **Resolve it as a difference of opinion.** A disagreement between the team and the reviewer is a difference of opinion, so the firm's policies for resolving differences of opinion apply. Until it is resolved, the review is not complete, and the report waits.\n\nFor issuer audits, the PCAOB reaches the same place through concurring approval: under AS 1220, the reviewer gives it only if she is not aware of a significant engagement deficiency.\n\nBear's reviewer has done the first step, and her concern about the warranty reserve remains. Her next step is to tell the appropriate people in the firm that the review cannot be completed. She does not redo the work, go to Bear's board, or sign off with a dissent. See [When the Reviewer Has Concerns](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#when-the-reviewer-has-concerns).",
+      "followups": [
+        "What counts as a difference of opinion under AU-C 220?",
+        "Can the reviewer's concern lead to consultation outside the firm?",
+        "How did the Panda Industries reviewer resolve her concern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00161.mcq-explain-choices": 1,
+    "MCQ-AUD-00161.mcq-concept": 1,
+    "MCQ-AUD-00161.mcq-remember": 1
+  }
+}

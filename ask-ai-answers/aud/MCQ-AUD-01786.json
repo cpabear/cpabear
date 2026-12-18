@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01786",
+  "hash": "8284a0fb5fa5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Operation; design. A well-designed control performed by someone without the competence to do it is a deficiency in operation, and a control that would not meet its objective even if performed as designed is a deficiency in design.\n\n**Design; design.** The second half is right, but the warranty review is not a design problem. Bear's policy calls for a manager to review the estimate, which is a sound control. It fails because the sales manager assigned to it lacks the accounting knowledge to evaluate the assumptions, and a control performed by someone without the necessary competence is a deficiency in operation.\n\n**Operation; design.** This is the answer. The review is well designed but performed by someone who cannot do it effectively, an operating deficiency. The reconciliation compares the subledger with a report drawn from that same subledger, so it could never reveal a difference from the general ledger even if performed perfectly, a design deficiency.\n\n**Design; operation.** This reverses the two. The review's flaw is who performs it; the reconciliation's flaw is what it compares.\n\n**Operation; operation.** The first half is right, but this treats the reconciliation as an operating failure because a clerk performs it. The clerk does exactly what the procedure calls for every month. The flaw is built into the procedure, so it is a deficiency in design.\n\n| Type | When it exists | Bear's example |\n|---|---|---|\n| Design | A needed control is missing, or would not work even if operated as designed | The receivables reconciliation |\n| Operation | A well-designed control does not operate as designed, or is performed by someone without the authority or competence | The warranty review |",
+      "followups": [
+        "How would the auditor decide whether either is a material weakness?",
+        "Would a missing review be a design or operation deficiency?",
+        "Must these deficiencies be communicated to those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ways a control can be deficient: in design or in operation.\n\nThe idea: a control can fail because it was built wrong, or because it was built right but not carried out properly. The distinction tells the auditor and management what needs fixing: the procedure itself, or how and by whom it is performed.\n\nThe rule: a deficiency exists when the design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A deficiency in design exists when a needed control is missing or would not work even if operated as designed. A deficiency in operation exists when a well-designed control does not operate as designed or is performed by someone without the authority or competence to do it.\n\nApplied to Bear: the warranty review policy is a sound control, but the sales manager who performs it cannot evaluate the estimate's assumptions. That is a lack of competence, so it is a deficiency in operation. The receivables reconciliation is performed each month exactly as written, but it compares the subledger with a report drawn from that same subledger, so it could never find a difference from the general ledger. It would fail even if performed perfectly, so it is a deficiency in design.\n\nSee [Definitions](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#definitions) for the definitions of a deficiency, a significant deficiency, and a material weakness.",
+      "followups": [
+        "How does a significant deficiency differ from a material weakness?",
+        "Does the type of deficiency affect its severity?",
+        "What if the reviewer lacked authority rather than competence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01786.mcq-explain-choices": 1,
+    "MCQ-AUD-01786.mcq-concept": 1
+  }
+}

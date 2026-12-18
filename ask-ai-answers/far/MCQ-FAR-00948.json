@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00948",
+  "hash": "200aa1f31a3b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00948.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,325. Routine maintenance keeps the packaging line working without extending its life or adding capacity, so it is expensed, not capitalized. Correcting it moves the $9,000 to expense and reverses the depreciation the register already took on it.\n\n**$8,100.** This reverses a full year of depreciation on the $9,000: $9,000 ÷ 10 = $900, and $9,000 - $900 = $8,100. The register depreciated it from April, the month it was recorded as an addition, so it took April through December, nine months, not twelve.\n\n**$8,325.** This is the answer. The register took $9,000 ÷ 10 × 9/12 = $675 of depreciation on the maintenance. Expensing the $9,000 lowers income, and reversing the $675 raises it: $9,000 - $675 = $8,325.\n\n**$8,550.** This reverses a half year of depreciation, $450, as a half-year convention would: $9,000 - $450 = $8,550. Grizzly depreciates from the month placed in service, so the register took nine months.\n\n**$9,000.** This expenses the maintenance but leaves the depreciation the register took on it. Once the cost is removed from equipment, the $675 of depreciation on it goes too, or Grizzly would be depreciating a cost it no longer carries.\n\nThe oven and the packaging equipment are real additions, and their costs and placed-in-service dates are there to distract. The correction:\n\n```journal\nDec 31, Year 2\nDr. Repairs and maintenance expense[x] 9,000\nDr. Accumulated depreciation[ca] 675\nCr. Equipment[a] 9,000\nCr. Depreciation expense[x] 675\n```",
+      "followups": [
+        "What if the $9,000 overhaul had extended the line's life?",
+        "How would this error show in the cash flow statement?",
+        "What if the maintenance had been recorded on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00948.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a capitalization error is corrected, and why the correction reaches depreciation too.\n\n**The rule.** A cost that keeps an asset in working order, without extending its life or adding capacity, is an ordinary repair and is expensed when incurred. A cost that gets an asset ready for use, or extends its life, is capitalized. Routine maintenance on the packaging line is the first kind.\n\n**Why depreciation changes.** Grizzly's register depreciates whatever cost it holds, from the month it is recorded. So once the $9,000 was booked as an addition on April 1, the register depreciated it for nine months. Removing the cost means removing that depreciation as well.\n\n| Effect of the correction | Income before taxes |\n|---|---:|\n| Expense the maintenance | (9,000) |\n| Reverse depreciation taken on it ($9,000 ÷ 10 × 9/12) | 675 |\n| **Net decrease** | **(8,325)** |\n\nThis is why reviewers test the additions line in both directions: vouching each addition to its invoice and work order finds repairs that were capitalized, like this one, and scanning repairs expense finds capital costs that were expensed. The chapter's example is the same pattern, a $6,000 oven servicing recorded on July 1 and corrected for a net $5,700. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).\n\nSo income before taxes decreases by $8,325.",
+      "followups": [
+        "How does vouching additions find this kind of error?",
+        "What costs of a new machine should be capitalized?",
+        "How did the chapter's oven servicing example work out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00948.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the error.** Only the $9,000 of routine maintenance is wrongly capitalized. The oven and the packaging equipment are real additions and are not affected.\n2. **Count the months the register depreciated it.** It was recorded April 1, and Grizzly depreciates from that month, so April through December: 9 months.\n3. **Compute that depreciation.** $9,000 ÷ 10 × 9/12 = $675.\n4. **Expense the maintenance.** Income falls by $9,000.\n5. **Reverse the depreciation.** Income rises by $675.\n6. **Net the two.** $9,000 - $675 = $8,325 decrease.\n\nOn the exam, a correction that moves a cost out of an asset almost always carries a depreciation reversal. Count the months from the date the cost was recorded, not from the start of the year.",
+      "followups": [
+        "What would Grizzly's correct Year 2 depreciation on the oven be?",
+        "What if Grizzly used a half-year convention?",
+        "Why isn't the reversal a full year of depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00948.mcq-explain-choices": 1,
+    "MCQ-FAR-00948.mcq-concept": 1,
+    "MCQ-FAR-00948.mcq-steps": 1
+  }
+}

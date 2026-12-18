@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00634",
+  "hash": "787426332377",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00634.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is shipping documents issued during the year. The population for a test of controls is every item subject to the control during the period of reliance, and the sampling unit should match the way the control operates. Panda's clerk performs the control on each shipping document, matching it to a sales invoice so that every shipment is billed.\n\n**Sales invoices recorded in the sales journal.** These were already billed. Starting from invoices cannot reveal a shipment that was never invoiced, which is exactly the failure the control is meant to catch.\n\n**Customer balances on the year-end aging.** Year-end balances are a population for a substantive test of receivables. The control is performed on each shipment during the year, not on balances at year-end.\n\n**Shipping documents issued during the year.** This is the answer. Every shipping document issued in Year 2 was subject to the clerk's match, so those documents are the population, and one shipping document is the sampling unit. The auditor checks each selected document for the clerk's initials and the matching invoice.\n\n**Cash receipts recorded during the year.** Cash receipts come from collections, not billing. A shipment that was never billed would never produce a receipt to select.",
+      "followups": [
+        "What counts as a deviation in this test?",
+        "How should shipping documents be selected across the year?",
+        "What if a selected shipping document cannot be found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00634.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two ideas: the population for a test of controls, and the direction of a test.\n\n**Population and sampling unit.** The population is every item subject to the control during the period of reliance, and the sampling unit should match the way the control operates. Panda's clerk takes each shipping document, matches it to a sales invoice, and initials it, so each shipping document is one performance of the control.\n\n**Direction.** The control's purpose is that every shipment is billed. To learn whether something was left out, the auditor has to start from a population that would contain the omission. A shipment that was never billed appears among the shipping documents but has no invoice.\n\n| Population | Could a sample from it reveal an unbilled shipment? |\n|---|---|\n| Shipping documents issued during Year 2 | Yes: a document with no match to an invoice |\n| Sales invoices in the sales journal | No: every item there was billed |\n| Customer balances on the year-end aging | No, and it is a population for a substantive test |\n| Cash receipts recorded during the year | No: an unbilled shipment produces no receipt |\n\nSo the auditor samples shipping documents from all of Year 2 and checks each for the clerk's match and initials. See [Defining the Population and Sampling Unit](/aud/audit-sampling/sampling-for-tests-of-controls#defining-the-population-and-sampling-unit).",
+      "followups": [
+        "How would the auditor test that billed sales really shipped?",
+        "What if Panda changed this control midyear?",
+        "Is this a test of controls or a test of details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00634.mcq-explain-choices": 1,
+    "MCQ-AUD-00634.mcq-concept": 1,
+    "MCQ-AUD-00634.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01193",
+  "hash": "3bf8e678feb0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reperformed the reconciliation for a sample of 25 of the 250 business days.\" A test description says what the service auditor did, by type of procedure, and whether it covered all items or a selection, with the number tested.\n\n**\"Inspected the signed reconciliation...\"** Inspection is examining documents or records, such as the signed reconciliation, as evidence the control was performed. The service auditor did more: it redid the reconciliation from the banks' files. Calling that inspection understates the work and tells readers less about the evidence than they should know.\n\n**\"Reperformed the reconciliation for a sample of 25...\"** This is the answer. Independently redoing the control and comparing the results is reperformance. The entry names the procedure, shows that it covered a selection, and gives the number tested.\n\n**\"Observed the supervisor perform the reconciliation...\"** Observation means watching the control being performed. The service auditor never watched the supervisor; it worked from the banks' files after the fact.\n\n**\"Reperformed the reconciliation and determined that it operated effectively.\"** It names the right procedure but states a conclusion, which belongs in the opinion, and it omits that the test covered a selection of 25 of the 250 days.\n\nWith no differences found, the results column next to the description reads \"No exceptions noted.\"",
+      "followups": [
+        "What must the results add when deviations are found?",
+        "Can inquiry alone support a test of operation?",
+        "Where does the conclusion on operating effectiveness appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a test of controls is described in a Type 2 SOC 2® report. Readers judge a result by how it was reached, so the description has to say exactly what the service auditor did.\n\nThe rule: each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description names the procedure (inquiry, inspection, observation, or reperformance) and says whether it covered all items or a selection, with the number tested. With no deviations, the result reads \"No exceptions noted.\" Conclusions, such as whether the control operated effectively, belong in the opinion.\n\nThe four procedures differ in what the service auditor does:\n\n| Procedure | What the service auditor does |\n|---|---|\n| Inquiry | Asks the people who perform the control |\n| Inspection | Examines documents, records, or settings |\n| Observation | Watches the control being performed |\n| Reperformance | Independently performs the control again |\n\nApplied to Polar: the service auditor took the banks' files, redid the reconciliation for 25 of the 250 business days, and agreed its totals to the supervisor's. That is reperformance of a selection, so the description reads \"Reperformed the reconciliation for a sample of 25 of the 250 business days,\" and the result reads \"No exceptions noted.\"\n\nSee [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "followups": [
+        "How would the entry change if differences were found?",
+        "Why can't inquiry alone support operating effectiveness?",
+        "Should the entry mention internal audit's work if used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01193.mcq-explain-choices": 1,
+    "MCQ-ISC-01193.mcq-concept": 1
+  }
+}

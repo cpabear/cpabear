@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01617",
+  "hash": "a0bd10ae7ae8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01617.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is selecting machines on the plant floors and finding them in the register. To find assets that were never recorded, a test has to start from the assets themselves, not from the records.\n\n**Selecting machines on the plant floors and finding them in the register.** This is the answer. Polar's concern is completeness: machines in use that the register leaves out. Starting with the machines at the three plants and looking for each one in the register is the only one of these tests that can turn up a machine that was never recorded.\n\n**Selecting machines in the register and finding them on the plant floors.** This runs the same inspection in the opposite direction, which tests existence. It catches recorded machines that are not there, an overstatement. A machine that was never entered in the register can never be selected from it.\n\n**Vouching recorded additions to vendor invoices and approved capital requests.** Vouching confirms the cost, authorization, and existence of additions that were recorded. The mistake is starting from the recorded population again: an unrecorded machine is not in it.\n\n**Recalculating depreciation for a sample of machines in the register.** This tests the accuracy of depreciation on recorded machines. It says nothing about whether every machine in use is recorded.\n\n| Direction | Starts from | Tests | Finds |\n|---|---|---|---|\n| Register to plant floor | The records | Existence | Recorded assets that are not there |\n| Plant floor to register | The assets on hand | Completeness | Assets on hand that were never recorded |\n\nThe size of the $2,400,000 contract does not change which direction to test.",
+      "followups": [
+        "How does the auditor test that recorded machines actually exist?",
+        "Why might a machine in use be missing from the register?",
+        "How is this like test counts for inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01617.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the direction of a test. Every test of details starts from one population and looks for matches in another, and the direction decides which kind of error it can find.\n\nFor PP&E, physical inspection works in two directions, just as test counts do for inventory:\n\n- **From the register to the premises.** The auditor selects assets in the asset register and finds them on the premises. This tests **existence**: a recorded asset that cannot be found is an overstatement.\n- **From the premises to the register.** The auditor selects assets on the premises and finds them in the register. This tests **completeness**: an asset on hand but missing from the register is an understatement.\n\nA procedure that begins with the records can show that recorded items are real and correctly valued, but it can never reach an item that was left out of the records.\n\nApplied to Polar: the concern is machines in use at the three plants that were never entered in the register. That is a completeness concern, so the auditor starts on the plant floors, selects machines, and looks for each one in the register. Vouching recorded additions and recalculating depreciation both begin with the register, so they cannot answer this concern, however carefully they are done.\n\nThe chapter covers both directions in [Vouching Additions](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#vouching-additions).",
+      "followups": [
+        "What documents does the auditor examine when vouching an addition?",
+        "Does inspecting a machine prove that Polar owns it?",
+        "What errors does expensing a capital item cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01617.mcq-explain-choices": 1,
+    "MCQ-AUD-01617.mcq-concept": 1
+  }
+}

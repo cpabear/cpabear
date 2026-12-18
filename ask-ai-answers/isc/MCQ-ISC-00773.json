@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00773",
+  "hash": "4b4ceabe90f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00773.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a missing file from a bank that then stops sending. Kodiak's two controls catch duplicates, gaps in the middle of a series, and files that disagree with their own totals, but nothing notices a sender that has gone silent.\n\n**A second copy of a file already loaded from a bank.** The sequence check catches this. A duplicate carries a number already received from that bank, and the job rejects any number it has seen before, so the second copy is stopped as it arrives.\n\n**A missing file from a bank that then stops sending.** This is the answer. A sequence check notices a gap only when a later file arrives and its number skips ahead. If the bank sends nothing more, no later file ever reveals the gap. The trailer comparison cannot help either, because it checks only files that arrive. Closing this blind spot takes a schedule of expected files, with an alert when one has not arrived by its deadline.\n\n**A file whose dollar total does not match its trailer.** The trailer comparison catches this. It compares each file's record count and dollar total with the control totals in the file's own trailer record, so a file that disagrees with itself is caught.\n\n**A file missing from the middle of a bank's series.** The sequence check catches this one. When the next file arrives, its number shows the gap (file 142 after file 140, say), and the job holds the later file until the missing one is found.\n\nThe question asks which failure would **not** be detected, so three of the choices describe failures the controls do catch. This is the same blind spot as Case 1, where one bank's files stopped after it changed its transfer address.",
+      "followups": [
+        "How does an expected-file schedule work alongside the sequence check?",
+        "How would the service auditor test Kodiak's sequence check?",
+        "Why can't the trailer comparison catch a duplicate file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00773.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each input control over files can and cannot see.\n\nThe idea: every check needs something to look at. A trailer comparison looks inside one file. A sequence check looks at the number on the file that just arrived and compares it with the last one. Neither can look at a file that never shows up, so a missing file is caught only if something else later points to it.\n\n| Control | What it compares | Catches | Misses |\n|---|---|---|---|\n| Trailer comparison | A file's record count and dollar total with its own trailer | A file that disagrees with itself | Missing files and duplicates |\n| Sequence check | A file's number with the last one received from that sender | Duplicates on arrival; gaps when the next file arrives | A gap after which no file ever arrives |\n| Expected-file schedule with an alert | Files received with files due by a deadline | A file not received on time, including from a sender that has stopped | Not designed to check contents |\n\nKodiak has the first two. A bank that misses a file and then stops sending leaves the sequence check with nothing to compare, because the gap would appear only when the next number arrived. That is why the chapter pairs a sequence check with a schedule of expected files and an alert, like the missing-file alert Polar Inc. added in October. So the failure Kodiak's controls would not detect is the missing file from a bank that then stops sending. See [Sequence Checks for Missing and Duplicate Files](/isc/soc-engagements/soc-2-control-cases#sequence-checks-for-missing-and-duplicate-files).",
+      "followups": [
+        "Which PI criterion do these input controls address?",
+        "What does the job do with a file that follows a gap?",
+        "Would Kodiak's missing control be a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00773.mcq-explain-choices": 1,
+    "MCQ-ISC-00773.mcq-concept": 1,
+    "MCQ-ISC-00773.mcq-remember": 1
+  }
+}

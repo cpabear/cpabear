@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01660",
+  "hash": "97de26dbece0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is obtaining Kodiak's financial statements to evaluate its ability to pay. When a related party owes the entity a large balance, the auditor considers whether the party can actually pay it, and the party's financial statements are the usual evidence.\n\n**Relying on Kodiak's confirmation.** The confirmation shows that Kodiak agrees it owes $1,500,000 on the stated terms. That supports existence and the terms of the note. But agreeing to a debt is not the same as being able to pay it, so the confirmation does not answer the auditor's concern about collection. The mistake is stretching evidence for one assertion to cover another.\n\n**A representation from Bear's CEO.** The CEO owns Kodiak, so the CEO is on both sides of the loan and has a personal interest in saying it will be repaid. A representation from management cannot take the place of evidence about Kodiak's finances, least of all from the person who controls the borrower.\n\n**Obtaining Kodiak's financial statements.** This is the answer. Kodiak's balance sheet, income, and cash flows show whether it has the resources to repay the note when it comes due in Year 4. A company owned by the CEO may have borrowed on terms an unrelated lender would refuse, so its ability to pay cannot be assumed.\n\n**Recomputing interest at year-end.** Recomputing interest at 6% tests the accuracy of the interest receivable and interest income. It says nothing about whether Kodiak can repay the principal. The mistake is choosing a procedure that addresses accuracy when the concern is collectibility.\n\nThe auditor has already read the agreement, checked the board's approval, and confirmed the terms. Collectibility is the remaining gap, and only evidence about Kodiak's finances closes it.",
+      "followups": [
+        "What if management couldn't explain the loan's business purpose?",
+        "When should the auditor confirm with a guarantor or bank?",
+        "How is the note disclosed in Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor responds to a significant related party transaction once it has been identified. The idea: a related party transaction may not have been negotiated at arm's length, so the auditor looks harder at its purpose, its terms, and whether the amounts are real and recoverable.\n\nThe rule: for each significant related party transaction, the auditor:\n\n- Reads the underlying agreements and evaluates the business purpose, whether the terms match management's explanation, and whether the transaction was properly authorized and approved\n- Evaluates the accounting and disclosure, including whether the amounts and balances in the notes are complete and accurate\n- Considers confirming the amounts and terms with the related party or with intermediaries, such as banks or guarantors\n- For a large balance owed by a related party, considers the related party's ability to pay, for example by obtaining its financial statements\n\nApplied to Bear, the auditor has done the first steps: it read the note agreement, found the board's approval, and received Kodiak's confirmation of the $1,500,000 balance and terms. What is left is whether Kodiak can repay. Kodiak is owned by Bear's CEO, so its ability to pay cannot be taken on trust, and the auditor obtains Kodiak's financial statements to evaluate it. That evidence bears on whether the note is recoverable at its carrying amount.\n\nThe chapter lists these procedures in [Responding to Related Party Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions).",
+      "followups": [
+        "What should the auditor do about an undisclosed related party?",
+        "Can the auditor confirm that terms were arm's length?",
+        "Why evaluate a related party transaction's business purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01660.mcq-explain-choices": 1,
+    "MCQ-AUD-01660.mcq-concept": 1
+  }
+}

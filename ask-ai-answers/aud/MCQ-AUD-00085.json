@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00085",
+  "hash": "a6965e314cec",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform alternative procedures that achieve its intent and document why. A presumptively mandatory requirement must be followed, except that in rare circumstances the auditor may depart from it by reaching the requirement's intent another way and documenting the justification.\n\n**Omit the procedure, because presumptively mandatory requirements are optional.** \"Presumptively mandatory\" does not mean optional. The requirement is followed unless the auditor, in rare circumstances, departs from it and achieves its intent another way. Simply dropping the procedure achieves nothing in its place.\n\n**Perform the procedure anyway, because GAAS never permits a departure.** That describes an unconditional requirement, marked by the word \"must.\" A presumptively mandatory requirement, marked by \"should,\" permits a departure in rare circumstances, and performing a procedure the auditor has concluded would not be effective would not serve the requirement's purpose anyway.\n\n**Describe the departure in the report and express a qualified opinion.** A justified departure, with alternative procedures that achieve the requirement's intent, is not a scope limitation. The auditor still obtains the evidence it needs, so there is nothing to qualify and nothing to describe in the report.\n\n**Perform alternative procedures that achieve its intent and document why.** This is the answer. Bear's unusual circumstances are the rare case the departure exists for. The documentation gives the justification for the departure and explains how the alternative procedures achieved the requirement's intent.",
+      "followups": [
+        "What words mark each level of GAAS requirement?",
+        "Can an unconditional requirement ever be skipped?",
+        "Where is a justified departure recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two levels of obligation in GAAS. Not every requirement binds the auditor in the same way, and the standards signal the difference with a single word.\n\n| Level | Word | Rule |\n|---|---|---|\n| Unconditional requirement | \"must\" | Followed whenever it is relevant, with no exceptions |\n| Presumptively mandatory requirement | \"should\" | Followed, except that in rare circumstances the auditor may depart from it |\n\nA departure from a presumptively mandatory requirement is narrow. It needs three things: rare circumstances, alternative procedures that achieve the requirement's intent, and documentation of the justification and of how the alternative procedures achieved that intent. The point is to reach the same place by a different road, not to reach less.\n\nBecause the requirement's intent is still achieved, a justified departure is not a scope limitation and does not change the auditor's report.\n\nAt Bear Co., the auditor has concluded that the procedure a \"should\" requirement calls for would not be effective in Bear's unusual circumstances. That is the rare case. The auditor performs alternative procedures that achieve the requirement's intent and documents why. See [The General Requirements of GAAS](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas).",
+      "followups": [
+        "What are the five general requirements of AU-C 200?",
+        "Where does professional judgment fit in these requirements?",
+        "Is skipping an irrelevant section a departure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00085.mcq-explain-choices": 1,
+    "MCQ-AUD-00085.mcq-concept": 1,
+    "MCQ-AUD-00085.mcq-remember": 1
+  }
+}

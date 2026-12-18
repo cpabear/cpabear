@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00925",
+  "hash": "4a14b6d6a3f7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Basis for Opinion. AU-C 700 puts the Opinion section first and the Basis for Opinion section immediately after it, so the reader gets the conclusion and then what supports it.\n\n**Basis for Opinion.** This is the answer. Right after the opinion, this section states that the audit was conducted in accordance with GAAS, refers the reader to the auditor's responsibilities section, states that the auditor is required to be independent and meet its other ethical responsibilities, and says the evidence obtained is sufficient and appropriate to provide a basis for the opinion.\n\n**Responsibilities of Management for the Financial Statements.** This section comes third, after Basis for Opinion. It describes management's responsibility for preparing the statements, for internal control, and for evaluating going concern.\n\n**Auditor's Responsibilities for the Audit of the Financial Statements.** This section comes after the management section, near the end of the report. Management's responsibilities are described first, then the auditor's: objectives, reasonable assurance, the bulleted procedures, and communication with those charged with governance.\n\n**Key Audit Matters.** A nonissuer report includes key audit matters only when the auditor is engaged to communicate them, and Bear did not engage the firm to do so. The report has no such section at all, so it cannot come after the opinion. The stem also rules out going concern and other matters, so nothing else sits between the opinion and its basis in any case.",
+      "followups": [
+        "Is the report signed by a partner or the firm?",
+        "Where would key audit matters go if Bear engaged the firm?",
+        "How does the issuer report order its sections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of sections in a nonissuer auditor's report under AU-C 700.\n\nThe order puts the verdict first, then the support for it, then who is responsible for what. The chapter's unmodified sample for Bear shows the layout:\n\n1. **Opinion.** Identifies the statements audited and states the opinion.\n2. **Basis for Opinion.** GAAS, independence and ethics, and the statement that the evidence obtained is sufficient and appropriate.\n3. **Responsibilities of Management for the Financial Statements.** Preparation and fair presentation, internal control, and the going concern evaluation.\n4. **Auditor's Responsibilities for the Audit of the Financial Statements.** Objectives, reasonable assurance, the procedures, and communication with those charged with governance.\n\nThe report is then signed in the firm's name, with the city and state and the date.\n\nOptional sections, such as key audit matters, appear only when they apply, and Bear's facts rule them out: the firm was not engaged to communicate key audit matters, and there is no going concern or other matter to report. So the section immediately after the Opinion is Basis for Opinion. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "followups": [
+        "What does the management section say about going concern?",
+        "What does the Basis for Opinion section say about independence?",
+        "How do the section headings change in a qualified report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00925.mcq-explain-choices": 1,
+    "MCQ-AUD-00925.mcq-concept": 1,
+    "MCQ-AUD-00925.mcq-remember": 1
+  }
+}

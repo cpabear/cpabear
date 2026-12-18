@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00843",
+  "hash": "7139e5c64455",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.27. The options are dilutive and lower EPS to $3.27. The convertible preferred, at $3.75 per incremental share, would raise EPS, so it is antidilutive and left out.\n\n**$3.21.** This adds back the preferred dividends net of tax: $90,000 × (1 - 0.25) = $67,500, an incremental $67,500 ÷ 24,000 = $2.81 per share, which makes the preferred look dilutive. Including it gives ($510,000 + $67,500) ÷ (156,000 + 24,000) = $577,500 ÷ 180,000 = $3.21. Preferred dividends are not tax-deductible, so the add-back is the full $90,000.\n\n**$3.27.** This is the answer. Basic EPS is ($600,000 - $90,000) ÷ 150,000 = $3.40. The options' $600,000 of proceeds (30,000 × $20) buy back $600,000 ÷ $25 = 24,000 shares, adding 6,000: $510,000 ÷ 156,000 = $3.27. The preferred would add $90,000 and 12,000 × 2 = 24,000 shares, $3.75 per share, which is above $3.27, so it is excluded.\n\n**$3.33.** This includes the convertible preferred along with the options: ($510,000 + $90,000) ÷ (156,000 + 24,000) = $600,000 ÷ 180,000 = $3.33. That is higher than $3.27, so including the preferred raises EPS. Antidilutive securities are left out.\n\n**$3.40.** This is basic EPS, which leaves out the options too. The $20 exercise price is below the $25 average market price, so the options are in the money and dilutive.\n\nThe 25% tax rate is there to distract. Neither security needs it: options have no income effect, and preferred dividends are not tax-affected.",
+      "followups": [
+        "Why aren't preferred dividends added back net of tax?",
+        "What if the preferred converted into 4 common shares each?",
+        "Must Panda disclose the excluded preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **antidilution** rule when a company has more than one potentially dilutive security.\n\n**The idea.** Diluted EPS shows the most that EPS could be diluted. A security that would raise EPS (or reduce a loss per share) does not dilute anything, so it is **antidilutive** and excluded.\n\n**The rule.** Compute each security's incremental EPS (increase in numerator ÷ increase in denominator), rank them from lowest to highest, and add them one at a time. Stop when the next security would raise EPS.\n\n**Applied to Panda:**\n\n| Security | Numerator | Denominator | Incremental EPS |\n|---|---:|---:|---:|\n| Options: 30,000 - ($600,000 ÷ $25) | $0 | +6,000 | $0.00 |\n| Convertible preferred: 12,000 × 2 | +$90,000 | +24,000 | $3.75 |\n\n1. Basic EPS: ($600,000 - $90,000) ÷ 150,000 = $3.40\n2. Add options: $510,000 ÷ 156,000 = $3.27, dilutive\n3. Add preferred: $600,000 ÷ 180,000 = $3.33, higher than $3.27, so antidilutive\n\nDiluted EPS is $3.27. The preferred's add-back is the full $90,000, because preferred dividends are not tax-deductible. A quick check: a security is antidilutive when its incremental EPS ($3.75) is above the EPS it would join ($3.27). See [Antidilution](/far/specialized-reporting/public-company-reporting#antidilution).",
+      "followups": [
+        "Why rank securities before adding them?",
+        "What is the control number for the antidilution test?",
+        "Would the preferred be dilutive with a $60,000 dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00843.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basic EPS.** ($600,000 - $90,000) ÷ 150,000 = $510,000 ÷ 150,000 = $3.40.\n2. **Options, treasury stock method.** $20 is below the $25 average, so in the money. Proceeds: 30,000 × $20 = $600,000. Buyback: $600,000 ÷ $25 = 24,000. Net shares: 6,000. Incremental EPS: $0.\n3. **Convertible preferred, if-converted method.** Add back the full $90,000 dividend (no tax effect) and 12,000 × 2 = 24,000 shares. Incremental EPS: $90,000 ÷ 24,000 = $3.75.\n4. **Add the most dilutive first.** Options: $510,000 ÷ 156,000 = $3.27.\n5. **Test the next one.** $3.75 is above $3.27, so the preferred would raise EPS. Check: $600,000 ÷ 180,000 = $3.33. Exclude it.\n6. **Answer.** Diluted EPS is $3.27.\n\nOn the exam, compare each security's incremental EPS with the running EPS after the securities already added, not only with basic EPS.",
+      "followups": [
+        "What if the average market price were $30?",
+        "What if Panda also had convertible bonds outstanding?",
+        "What if the options' exercise price were $26?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00843.mcq-explain-choices": 1,
+    "MCQ-FAR-00843.mcq-concept": 1,
+    "MCQ-FAR-00843.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00209",
+  "hash": "bf55bf3eb824",
+  "answers": [
+    {
+      "id": "MCQ-REG-00209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. Under the RMBCA, after a distribution the corporation must still be able to pay its debts as they come due, and its total assets must be at least its total liabilities plus the amount preferred shareholders would receive in a dissolution. The second test sets the limit here: $900,000 - $500,000 - $150,000 = $250,000.\n\n**$220,000.** This caps the dividend at retained earnings, a rule some older statutes used. The RMBCA applies the two insolvency tests instead, and they can allow a distribution larger than retained earnings, as they do here.\n\n**$250,000.** This is the answer. Panda passes the first test, since it can pay its debts after any of the dividends. For the second, assets after the dividend must be at least $500,000 + $150,000 = $650,000, so the dividend can be at most $900,000 - $650,000 = $250,000.\n\n**$300,000.** This protects the preferred stock's $100,000 par value: $900,000 - $500,000 - $100,000 = $300,000. The test protects what preferred shareholders would receive in a dissolution, which is their $150,000 liquidation preference, not par.\n\n**$400,000.** This is total assets minus total liabilities, which ignores the preferred stock altogether. Unless the articles provide otherwise, the liquidation preference must remain covered after a dividend on common stock, and Panda's articles say nothing about distributions.\n\nThe $80,000 of common stock and additional paid-in capital and the $220,000 of retained earnings are there to distract. Under the RMBCA, neither sets the limit.",
+      "followups": [
+        "What if Panda could not pay its debts afterward?",
+        "Who is liable if the board pays $300,000 anyway?",
+        "Do shareholders have a right to a dividend before declaration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the RMBCA's limits on distributions to shareholders.\n\nShareholders have no right to a dividend until the board declares one, and the board's power to declare is limited to protect creditors and shareholders with superior preferences. The RMBCA does not look at retained earnings or par value. It asks whether the corporation would be insolvent after the distribution, under either of two tests:\n\n1. **Debts as they come due:** the corporation could not pay its debts as they come due.\n2. **Assets against claims:** its total assets would be less than its total liabilities plus the amount needed to pay shareholders with superior preferences if it dissolved.\n\nA distribution that fails either test is barred. Directors who carelessly vote for one are personally liable to the corporation for the excess.\n\nFor Panda, the first test is met, since it can pay its debts after any of the dividends. The second test protects the creditors' $500,000 and the preferred shareholders' $150,000 liquidation preference. Assets after the dividend must be at least $650,000, so the largest lawful dividend on common stock is $900,000 - $650,000 = $250,000. That is more than the $220,000 of retained earnings, which the RMBCA does not use as a limit. See [Owners and Managers](/reg/business-law/business-structures#owners-and-managers).",
+      "followups": [
+        "Why does the test use the liquidation preference, not par?",
+        "Can directors recover from shareholders who took an unlawful dividend?",
+        "What if Panda had no preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Under the RMBCA, a distribution must pass two tests afterward: Panda can pay its debts as they come due, and total assets are at least total liabilities plus the preferred shareholders' preference in a dissolution.\n2. **Apply the first test.** The stem says Panda can pay its debts after any of the dividends, so this test does not limit it.\n3. **Find what the second test protects.** Liabilities plus the preferred stock's liquidation preference: $500,000 + $150,000 = $650,000. Use the $150,000 preference, not the $100,000 par value.\n4. **Compute the most that can be paid out.** $900,000 - $650,000 = $250,000.\n5. **Ignore the equity accounts.** Retained earnings of $220,000 and common stock and paid-in capital of $80,000 do not set the limit under the RMBCA.\n\nThe largest lawful dividend is $250,000.\n\nOn the exam, when preferred stock shows both a par value and a liquidation preference, the distribution test uses the preference.",
+      "followups": [
+        "What if total liabilities were $600,000?",
+        "What if the liquidation preference were $250,000?",
+        "How would the answer change under a retained earnings rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00209.mcq-explain-choices": 1,
+    "MCQ-REG-00209.mcq-concept": 1,
+    "MCQ-REG-00209.mcq-steps": 1
+  }
+}

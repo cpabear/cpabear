@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00220",
+  "hash": "7543e1f269d0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A decline below the price of a noncancelable purchase commitment is a loss, unless the amounts to be realized from the goods are protected by firm sales contracts. Only the aluminum is unprotected.\n\n**$0.** This treats the aluminum as protected too. Only the copper is covered by a firm sales contract, so the aluminum's decline from $120,000 to $105,000 is a Year 2 loss.\n\n**$15,000.** This is the answer: $120,000 - $105,000 = $15,000 on the aluminum, measured at December 31, Year 2. The copper's $30,000 decline is not a loss, because Kodiak has already agreed to sell the products made from it at a price that covers the copper's contract price and all other costs.\n\n**$20,000.** This measures the aluminum loss with the February 10 market value: $120,000 - $100,000. The loss is measured at the balance sheet date; the further $5,000 decline belongs to Year 3.\n\n**$45,000.** This also recognizes the copper's decline: $30,000 + $15,000. Kodiak will recover the copper's full contract price through the sales contract, so it is not worse off, and there is no loss.\n\nThe February 10 values are there to distract twice over: they come after the balance sheet date, and the copper's further fall does not matter while the sales contract protects it.",
+      "followups": [
+        "What happens to the aluminum liability on delivery?",
+        "What entry records the aluminum loss?",
+        "What if the copper sales contract covered only half the copper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a firm purchase commitment produces no loss. Normally, when the market price of goods under a noncancelable purchase contract falls below the contract price, the company recognizes a loss in the period of the decline. But a price drop hurts only if the company will not get its money back. ASC 330 says there is no loss when the amounts to be realized from the goods are adequately protected by firm sales contracts: for example, an agreement already in place to sell the goods, or the products made from them, at a price that covers the contract price and the remaining costs.\n\n| Commitment | Decline at December 31, Year 2 | Protected by a firm sales contract? | Year 2 loss |\n|---|---:|---|---:|\n| Copper | $30,000 | Yes | $0 |\n| Aluminum | 15,000 | No | 15,000 |\n\nThe protection reaches only the goods the sales contract covers, so the aluminum is tested on its own. Its loss is measured at the balance sheet date: $120,000 - $105,000 = $15,000. The further $5,000 decline by February 10 is a Year 3 loss. The copper records no loss and no liability, and it goes into inventory at its $200,000 contract price when it arrives. See [Commitments Protected by Sales Contracts](/far/assets/inventory#commitments-protected-by-sales-contracts).",
+      "followups": [
+        "Why does a sales contract remove the loss?",
+        "What if the copper's market value had risen instead?",
+        "What entry records the copper when it arrives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the commitments.** The copper is covered by a firm sales contract that recovers its contract price and all other costs; the aluminum is not.\n2. **Set the protected commitment aside.** No loss on the copper, however far its market value falls.\n3. **Measure the aluminum loss at the balance sheet date.** $120,000 contract price - $105,000 market value at December 31, Year 2 = $15,000.\n4. **Ignore the later values.** The February 10 value of $100,000 comes after year-end, so the extra $5,000 decline is a Year 3 loss.\n5. **Answer.** The Year 2 loss on purchase commitments is $15,000.\n\nOn the exam, check two things before computing a commitment loss: whether a firm sales contract protects the goods, and which date is the balance sheet date.",
+      "followups": [
+        "What if the aluminum were also under a sales contract?",
+        "What liability does Kodiak report for the aluminum?",
+        "How much loss does Kodiak recognize in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00220.mcq-explain-choices": 1,
+    "MCQ-FAR-00220.mcq-concept": 1,
+    "MCQ-FAR-00220.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01161",
+  "hash": "191c5ae0a875",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the date of the change and how access worked before and after it. DC9 asks a Type 2 description for the relevant details of significant changes during the period, including the date of each and how the system differed before and after.\n\n**The date of the change and how access worked before and after it.** This is the answer. On May 1, Year 2, Kodiak replaced the tool that grants and removes access to production and began requiring a second sign-in factor for administrators. That changed the security controls partway through the period, so the description gives the date and explains how access was granted, removed, and authenticated before and after it.\n\n**Only the new tool, since it was in operation at the end of the period.** This is the Type 1 treatment. A Type 1 description presents the system as of a single date, so a change before that date simply appears as part of the system. A Type 2 description covers the whole year, and the old tool was in use from January through April. Showing only the new tool would hide four months of the period.\n\n**The change's nature, timing, extent, and disposition, as an incident.** These are the elements of a DC4 incident disclosure. DC4 asks for incidents that resulted from controls that failed or that caused a significant failure to meet a commitment. A planned replacement of a tool is neither; it is a change.\n\n**The cost of the new tool and the name of the approving manager.** DC9 asks for the details users need to understand how the system changed. The project's budget and approvals tell users nothing about how the system works.\n\nThe 300 customers do not affect the answer.",
+      "followups": [
+        "Would the old tool's controls also appear under DC5?",
+        "Which kinds of changes does DC9 give as examples?",
+        "Is a new security director a significant change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests DC9, the disclosure of significant changes in a Type 2 description.\n\nA Type 2 report covers a period, often a year. If the system worked one way in January and another way in December, a reader needs to know both, and when the switch happened. Otherwise the description would make the year look uniform when it was not.\n\nThe rule: DC9 applies to Type 2 reports. It asks for the relevant details of significant changes to the system and controls during the period, including the date of each and how the system differed before and after. Examples include changes to the services, to IT and security personnel, to processes, architecture, and applications, to laws that affect the system requirements, and to the organizational structure. A Type 1 description has no DC9 disclosures, because it presents the system as of one date.\n\nApplied to Kodiak: on May 1, Year 2, Kodiak replaced the identity management tool that grants and removes access to production and began requiring a second sign-in factor for administrators. That is a significant change to its security controls during the Year 2 period. The description gives the May 1 date and explains how access was managed before and after it. Presenting only the new tool would suit a Type 1 description as of December 31, Year 2, but not a description that covers the whole year.\n\nSee [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
+      "followups": [
+        "What records reveal changes the change log misses?",
+        "Does a new law affecting the requirements count as a change?",
+        "How would a Type 1 description as of June 30 differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01161.mcq-explain-choices": 1,
+    "MCQ-ISC-01161.mcq-concept": 1
+  }
+}

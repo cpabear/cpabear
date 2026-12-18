@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01471",
+  "hash": "1d7778693051",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a customer payment from April that is still unapplied. The review checklist ends with follow-through: timing items clear next period, while stale items, such as old outstanding checks and unapplied cash, are investigated.\n\n**A customer payment from April that is still unapplied.** This is the answer. Cash that has sat unapplied for eight months is not a timing difference that will clear by itself. Either a customer's account in the subledger has gone uncredited since April, leaving that customer's balance and the aging wrong, or Polar does not know whose money it holds. Carrying it forward again would leave the same problem in place for another period.\n\n**A deposit recorded December 31 that the bank credited January 2.** This is an ordinary deposit in transit, a timing difference with the right cutoff. Polar lists it and confirms that it clears in January.\n\n**A check written December 29 that the bank paid January 6.** This is an ordinary outstanding check. It cleared within days of year-end, so the only follow-up is seeing it paid on the January statement.\n\n**A transfer to payroll recorded on both sides December 30.** A transfer recorded on both sides on the same date is correct in the books. Until the banks catch up, it is an outstanding check in one account's reconciliation and a deposit in transit in the other's, and both clear in January.",
+      "followups": [
+        "What else does the review checklist require before sign-off?",
+        "How should Polar handle a check outstanding for a year?",
+        "Why reconcile each aging bucket separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the follow-through step of the review checklist. A reconciliation is not finished when the two sides agree: the reviewer also decides what happens to each reconciling item next.\n\nThe checklist's rule: timing items clear next period; stale items, such as old outstanding checks and unapplied cash, are investigated; and control findings are reported. The idea is that a timing item has a known end: the bank credits the deposit or pays the check within days. A stale item has no end in sight, and each period it is carried forward is another period of a misstated account or an unanswered question.\n\nApplied to Polar's four items:\n\n| Item | Kind | Response |\n|---|---|---|\n| Deposit credited January 2 | Timing, cutoff right | Confirm it clears |\n| Check paid January 6 | Timing, cutoff right | Confirm it clears |\n| Transfer recorded on both sides December 30 | Timing items in two reconciliations | Confirm both clear |\n| Payment unapplied since April | Stale item | Investigate |\n\nThe unapplied payment is the one that calls for investigation. Polar needs to find out whose money it is and apply it, which corrects that customer's account and the aging on which the allowance is computed.\n\nSee [Review Checklist](/far/accounting-basics/reconciliations-and-rollforwards#review-checklist).",
+      "followups": [
+        "What does \"gross, not net\" mean on the checklist?",
+        "How should Polar handle stale outstanding checks?",
+        "Why check shipping records around year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01471.mcq-explain-choices": 1,
+    "MCQ-FAR-01471.mcq-concept": 1,
+    "MCQ-FAR-01471.mcq-remember": 1
+  }
+}

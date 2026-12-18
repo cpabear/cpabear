@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00887",
+  "hash": "75d32e55ac4f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The $25,000 allowance, after its phase-out, covers only losses from rental real estate in which the taxpayer actively participates. It does not reach a passive loss from a business.\n\n**$0.** This applies the limited partner rule to the house. A limited partner is treated as not actively participating in the partnership's own rental real estate. Ainsley owns the house outright and makes the management decisions, so Ainsley actively participates in it, whatever Ainsley's role in Kodiak.\n\n**$15,000.** This reduces the allowance by the full $10,000 of MAGI above $100,000: $25,000 - $10,000. The reduction is 50% of the excess, $5,000, so the allowance is $20,000.\n\n**$18,000.** This is the answer. The allowance is $25,000 - 50% × ($110,000 - $100,000) = $20,000. The house's $18,000 loss fits within it, so all of it offsets nonpassive income. Kodiak's $9,000 loss is suspended.\n\n**$20,000.** This lets the allowance cover the Kodiak loss as well, deducting the full $20,000 against $27,000 of passive losses. The allowance applies only to losses from rental real estate with active participation. Kodiak runs a manufacturing business, so its loss gets no help from the allowance.\n\n| Loss | Amount | Deducted |\n|---|---|---|\n| Rental house | $18,000 | $18,000 |\n| Kodiak, a business | $9,000 | $0 |",
+      "followups": [
+        "What if Kodiak owned rental real estate instead?",
+        "What if Ainsley owned only 5% of the house?",
+        "When can Ainsley use the suspended Kodiak loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two limits on the $25,000 allowance: what it covers, and who can use it.\n\nThe idea: the allowance is a narrow break for owners who manage their own rental real estate. It is not a general license to deduct passive losses, so other passive losses, such as those from a business in which the taxpayer does not materially participate, stay under the ordinary rules.\n\nThe rule: an individual who actively participates in rental real estate may deduct up to $25,000 of losses from those rentals against nonpassive income, reduced by 50% of MAGI above $100,000. The allowance covers what is left of the losses from rentals with active participation after passive income has absorbed what it can. A limited partner is treated as not actively participating in the partnership's rental real estate, and an owner of less than 10% cannot actively participate.\n\nApplied to Ainsley: MAGI of $110,000 leaves an allowance of $20,000. Ainsley owns the house outright and manages it, so the limited partner rule, which concerns only Kodiak's own rentals, does not matter. The house's $18,000 loss is within the allowance and deductible in full. Kodiak's $9,000 loss comes from a manufacturing business, so the allowance does not reach it, and with no passive income it is suspended.\n\nSee [Limits on the $25,000 Allowance](/tcp/passive-activity-and-at-risk-loss-limitations#limits-on-the-25000-allowance).",
+      "followups": [
+        "Why can't a limited partner actively participate in partnership rentals?",
+        "How does passive income affect the allowance?",
+        "What if Ainsley's MAGI were $145,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00887.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the allowance.** 50% × ($110,000 - $100,000) = $5,000, so $25,000 - $5,000 = $20,000.\n2. **Sort the losses.** The house is rental real estate with active participation: $18,000. Kodiak is a business in which Ainsley does not materially participate: $9,000, passive but not eligible for the allowance.\n3. **Check for passive income.** There is none, so nothing absorbs either loss first.\n4. **Apply the allowance to the rental loss only.** The lesser of $18,000 and $20,000 = $18,000 deducted.\n5. **Suspend the rest.** Kodiak's $9,000 is suspended and carried forward.\n\nThe answer is $18,000. On the exam, apply the allowance only to rental real estate losses with active participation.",
+      "followups": [
+        "What if the rental loss were $24,000?",
+        "What if Ainsley materially participated in Kodiak?",
+        "How is the suspended Kodiak loss released later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00887.mcq-explain-choices": 1,
+    "MCQ-TCP-00887.mcq-concept": 1,
+    "MCQ-TCP-00887.mcq-steps": 1
+  }
+}

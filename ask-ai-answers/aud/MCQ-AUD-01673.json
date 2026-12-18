@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01673",
+  "hash": "6694692fb262",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is procedures on the lease and Note 17 alone. Under dual dating, the report speaks as of March 5 for everything except Note 17, so the auditor's added work is limited to that matter.\n\n**An updated letter from legal counsel.** Counsel's response should be dated close to the report date, and for all but Note 17 that date is still March 5. An update from counsel goes with a single later date, when the whole report speaks as of the new date.\n\n**Procedures on the lease and Note 17 alone.** This is the answer. With dual dating, the auditor performs the procedures needed on the revision and the note that describes it, and it may obtain a written representation from management about that matter. Nothing else is updated, because the rest of the report still speaks as of March 5.\n\n**A reading of minutes and interim statements to March 19.** Extending the subsequent events procedures (inquiry, minutes, interim statements) to the new date is what a single later date requires. Under dual dating, the auditor's responsibility for other events still ends on March 5.\n\n**A full representation letter dated March 19.** Written representations are dated as of the auditor's report date. Under dual dating, that is March 5 for everything but Note 17, so a representation about the lease alone is enough. A full new letter would be needed if the whole report were dated March 19.\n\n| Work after March 5 | Dual dating | Single later date |\n|---|---|---|\n| Procedures | The revised matter only | All subsequent events procedures to the new date |\n| Representations | May cover the revised matter | Full letter as of the new date |\n| Legal counsel | Not updated | Usually updated |",
+      "followups": [
+        "Why might Polar's auditor choose a single later date?",
+        "Does Polar adjust its Year 1 statements for the lease?",
+        "What date does the legal letter need under redating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far the auditor's evidence must reach for each way of dating a revised report.\n\nThe idea: the date on a report tells readers how far the auditor's work reaches, so the evidence must reach as far as the date. A dual-dated report has two dates, one for most of the report and one for the revised matter, and the evidence follows each.\n\nThe rules:\n\n- **Dual dating.** The auditor's work after the original date is limited to the revised matter. It performs the procedures needed on the revision and the note that describes it, and it may obtain a written representation from management about that matter. Nothing else is updated.\n- **A single later date.** The whole report speaks as of the new date. The auditor extends its subsequent events procedures (inquiry of management, reading minutes and the latest interim statements) to that date, requests written representations as of the new report date, and usually obtains an update from legal counsel, whose response should be dated close to the report date.\n\nApplied to Polar: the report reads \"March 5, Year 2, except for Note 17, as to which the date is March 19, Year 2.\" The rest of the report still speaks as of March 5, so the March 5 representation letter and counsel's March 2 response still serve it. The auditor's added work covers the lease and Note 17, perhaps with a representation about that matter.\n\nSee [Updating Evidence for the Later Date](/aud/completing-the-audit-and-reporting/subsequent-events#updating-evidence-for-the-later-date).",
+      "followups": [
+        "What if the auditor dated the whole report March 19?",
+        "Why is dual dating usually preferred?",
+        "Is a lease signed in March a recognized event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01673.mcq-explain-choices": 1,
+    "MCQ-AUD-01673.mcq-concept": 1
+  }
+}

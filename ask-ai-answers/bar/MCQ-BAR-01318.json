@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01318",
+  "hash": "7d76bcb18e9a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $256,800. Every variance is a step between actual cost and the standard cost allowed, so actual cost equals the standard cost allowed plus the net unfavorable variances.\n\n**$252,800.** This leaves out the $4,000 production volume variance and adds only the net $2,800 of the others. The volume variance is not a spending overrun, but it is still part of the gap: the standard cost allowed includes only the fixed overhead applied to the output, while actual cost includes all the fixed overhead incurred.\n\n**$256,800.** This is the answer. The unfavorable variances total $3,200 + $2,400 + $600 + $800 + $4,000 = $11,000, and the favorable ones $1,800 + $900 + $1,500 = $4,200. The net is $6,800 unfavorable, and $250,000 + $6,800 = $256,800.\n\n**$261,000.** This adds the $11,000 of unfavorable variances and ignores the favorable ones. A favorable variance means actual cost was below standard for that piece, so it reduces the total.\n\n**$265,200.** This adds all eight variances, $11,000 + $4,200 = $15,200, as if every one were unfavorable. Favorable variances are subtracted.\n\n| Group | Unfavorable | Favorable |\n|---|---:|---:|\n| Materials | $3,200 | $1,800 |\n| Labor | 2,400 | 900 |\n| Variable overhead | 1,400 | 0 |\n| Fixed overhead | 4,000 | 1,500 |\n| **Total** | **$11,000** | **$4,200** |\n\nBecause the materials price variance is measured at use, it covers only the materials that went into production, so the variances reconcile exactly to the actual cost of production.",
+      "followups": [
+        "How would measuring the price variance at purchase change this?",
+        "Which of these variances would a production manager control?",
+        "Why is the volume variance part of the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of actual cost to standard cost. Each input's actual cost moves to its standard cost allowed in two steps: from actual cost to actual input at the standard price (the price, rate, or spending variance), and from there to the standard cost allowed for the output (the quantity, efficiency, or volume variance). Together, the variances account for the whole difference.\n\nThe rule: actual cost = standard cost allowed + unfavorable variances - favorable variances. For fixed overhead, the steps are actual to budget (spending) and budget to applied (volume), so the volume variance is part of the reconciliation even though it reflects capacity use, not spending.\n\nApplied to Kodiak: the eight variances net to $11,000 unfavorable less $4,200 favorable, or $6,800 unfavorable. Actual manufacturing cost was $250,000 + $6,800 = $256,800. The materials price variance is measured at use, so it relates only to the materials used and the reconciliation is exact. Measured at purchase, it would also include the price variance on materials still in the storeroom, and the variances would differ from the cost of production by that amount.\n\nRead as a manager would, the $4,000 volume variance is the largest item, but it is not a cost overrun: it reflects output below the denominator level.\n\nSee [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
+      "followups": [
+        "How are these variances closed at year-end?",
+        "What does the $4,000 volume variance tell managers?",
+        "How does the three-column reconciliation table work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01318.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the unfavorable variances.** $3,200 + $2,400 + $600 + $800 + $4,000 = $11,000.\n2. **Total the favorable variances.** $1,800 + $900 + $1,500 = $4,200.\n3. **Net them.** $11,000 - $4,200 = $6,800 unfavorable.\n4. **Add the net to standard cost allowed.** $250,000 + $6,800 = $256,800.\n5. **Check the direction.** The net variance is unfavorable, so actual cost must be above the $250,000 standard, as $256,800 is.\n\nActual manufacturing costs were $256,800. On the exam, total the unfavorable and favorable columns separately before netting, so no sign gets flipped, and keep the volume variance in.",
+      "followups": [
+        "What if the materials price variance were measured at purchase?",
+        "Which variances belong to the purchasing manager?",
+        "What would two-way overhead analysis show here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01318.mcq-explain-choices": 1,
+    "MCQ-BAR-01318.mcq-concept": 1,
+    "MCQ-BAR-01318.mcq-steps": 1
+  }
+}

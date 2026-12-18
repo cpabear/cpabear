@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00245",
+  "hash": "2f3fe2f9238c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. With the test, Kodiak launches only when the product will succeed, so the failure branch is worth $0 instead of -$150,000. Then the cost of the test comes off.\n\n**$35,000.** This subtracts the test's cost from the expected NPV of launching without it: $75,000 - $40,000. That treats the test as a pure cost. The test changes the decision: when it shows failure, Kodiak does not launch and avoids the $150,000 loss.\n\n**$75,000.** This is the expected NPV of launching without the test: 0.30 × $600,000 + 0.70 × (-$150,000) = $180,000 - $105,000 = $75,000. It leaves the test out entirely.\n\n**$140,000.** This is the answer. With the test, Kodiak launches on success and walks away on failure: 0.30 × $600,000 + 0.70 × $0 = $180,000. Less the $40,000 test, the expected NPV is $140,000.\n\n**$180,000.** This is the expected NPV of deciding with perfect information, but it leaves out the $40,000 Kodiak pays for the test.\n\nThe test is worth buying, since it raises the expected NPV from $75,000 to $140,000. The information is worth $180,000 - $75,000 = $105,000, the expected loss it avoids (0.70 × $150,000), and it costs only $40,000.",
+      "followups": [
+        "Why does the failure branch count as $0?",
+        "What if the test were not perfectly reliable?",
+        "How would a decision tree show this choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests decision trees and the value of information.\n\nThe idea: information is valuable only when it could change what you do. Without the test, Kodiak decides blind. Launching has a positive expected NPV, so it would launch and accept a 70% chance of losing $150,000. A test that reveals the outcome lets Kodiak launch only when the product will succeed and skip it when it will fail.\n\nThe rule: solve a tree backward from the payoffs. At each uncertain point, take the expected value of the outcomes; at each decision, choose the branch with the highest expected value.\n\n| Path | Success (30%) | Failure (70%) | Expected NPV |\n|---|---:|---:|---:|\n| Launch without the test | $600,000 | ($150,000) | $75,000 |\n| Buy the test, then decide | $600,000 (launch) | $0 (do not launch) | $180,000 |\n| Less: cost of the test | | | (40,000) |\n| Buy the test, net | | | $140,000 |\n\nThe expected value of perfect information (EVPI) is $180,000 - $75,000 = $105,000, the same as the expected loss the test avoids, 0.70 × $150,000. It is the most Kodiak should pay for a perfectly reliable test. At $40,000, the test is well worth buying, and with it the expected NPV is $140,000. See [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
+      "followups": [
+        "Why is EVPI a ceiling on what any forecast is worth?",
+        "What if the test cost $120,000?",
+        "How does Bear Co.'s cooler-line example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value launching without the test.** 0.30 × $600,000 + 0.70 × (-$150,000) = $180,000 - $105,000 = $75,000. That beats the $0 of not launching, so without the test Kodiak would launch.\n2. **Value the success branch with the test.** The test shows success 30% of the time, and Kodiak launches: 0.30 × $600,000 = $180,000.\n3. **Value the failure branch with the test.** The test shows failure 70% of the time, and Kodiak does not launch: 0.70 × $0 = $0.\n4. **Add the branches.** $180,000 + $0 = $180,000, the expected NPV of deciding with perfect information.\n5. **Subtract the cost of the test.** $180,000 - $40,000 = $140,000.\n6. **Compare.** $140,000 is more than $75,000, so the test is worth buying.\n\nThe answer is $140,000.\n\nOn the exam, read whether the question asks for the expected NPV with the test, net of its cost, or the most Kodiak should pay for it, the EVPI of $105,000. They are different numbers.",
+      "followups": [
+        "What if success had only a 20% probability?",
+        "Should Kodiak buy the test if it cost $110,000?",
+        "How is the EVPI found from these numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00245.mcq-explain-choices": 1,
+    "MCQ-BAR-00245.mcq-concept": 1,
+    "MCQ-BAR-00245.mcq-steps": 1
+  }
+}

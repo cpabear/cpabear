@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00501",
+  "hash": "f3cb5e13b2fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Cost of sales includes the amortization of the tax product, $120,000, and the duplication and packaging cost of the copies sold, 3,000 × $10 = $30,000: $120,000 + $30,000 = $150,000.\n\n**$150,000.** This is the answer. Amortization of capitalized software to be sold is charged to cost of sales, and duplication and packaging costs are inventory costs that become cost of sales as units are sold.\n\n**$160,000.** This includes the duplication cost of all 4,000 copies, $40,000. The 1,000 unsold copies, 1,000 × $10 = $10,000, stay in inventory until they are sold.\n\n**$195,000.** This adds the expense-reporting system's $45,000 of amortization. Amortization of internal-use software follows the function the software supports, here administration, so it is selling and administrative expense.\n\n**$230,000.** This adds the $80,000 of coding before technological feasibility: $150,000 + $80,000 = $230,000. Those costs are research and development expense, not cost of sales.",
+      "followups": [
+        "Where does the $10,000 of unsold copies appear?",
+        "Why isn't the early coding capitalized?",
+        "Where is the tax product's capitalized cost reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where each software-related cost lands on the income statement. Each cost goes where its benefit goes: costs of the product sold go to cost of sales, a system that runs the office is an office cost, and research before feasibility is research.\n\n| Bear's cost | Rule | Year 2 line |\n|---|---|---|\n| Tax product amortization, $120,000 | Amortization of software to be sold goes to cost of sales or a similar expense | Cost of sales |\n| Duplication and packaging, $40,000 | Inventory, charged to cost of sales as units are sold | $30,000 to cost of sales; $10,000 stays in inventory |\n| Expense-reporting system amortization, $45,000 | Internal-use amortization follows the function the software supports | Selling and administrative expense |\n| Coding before technological feasibility, $80,000 | Costs before feasibility are research and development | R&D expense |\n\nDuplication and packaging are not capitalized software. They come after the product masters are finished and are the cost of the physical units, so they follow the units into cost of sales. Only the 3,000 copies sold, 3,000 × $10 = $30,000, are expensed in Year 2.\n\nCost of sales is $120,000 + $30,000 = $150,000. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
+      "followups": [
+        "What are product masters, exactly?",
+        "Where is capitalized internal-use software reported?",
+        "Are software impairment losses part of cost of sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00501.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax product amortization.** Software to be sold: cost of sales, $120,000.\n2. **Duplication and packaging.** Inventory costs that become cost of sales as copies are sold: 3,000 × $10 = $30,000 to cost of sales. The other 1,000 × $10 = $10,000 stays in inventory.\n3. **Expense-reporting system amortization.** Internal-use software that supports administration: selling and administrative expense, not cost of sales.\n4. **Coding before technological feasibility.** Research and development expense, not cost of sales.\n5. **Add.** $120,000 + $30,000 = $150,000.\n\nThe answer is $150,000.\n\nOn the exam, multiply a per-copy duplication cost by the copies sold, not the copies made.",
+      "followups": [
+        "What is Bear's R&D expense from these costs?",
+        "How much administrative expense do these costs add?",
+        "When will the $10,000 in inventory be expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00501.mcq-explain-choices": 1,
+    "MCQ-BAR-00501.mcq-concept": 1,
+    "MCQ-BAR-00501.mcq-steps": 1
+  }
+}

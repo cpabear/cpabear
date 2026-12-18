@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00499",
+  "hash": "ee832e1c97ba",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is when ready for its intended use; at general release. Amortization starts where each model's capitalization period ends: for internal-use software, when it is substantially complete and ready for its intended use, and for software to be sold, when the product is available for general release.\n\n**When placed in service; at general release.** The second half is right, but the first is not. Internal-use software is amortized from the date it is ready for its intended use, whether or not it has been placed in service.\n\n**When ready for its intended use; at technological feasibility.** The first half is right, but technological feasibility is when capitalization of software to be sold begins. Amortization waits until the product is available for general release.\n\n**When ready for its intended use; at the first sale.** The first half is right again, but amortization of software to be sold begins when the product is available for general release, not when the first copy is sold. From then on, sales affect only how much is amortized each year, through the revenue-based amount, with straight-line as a floor.\n\n**When ready for its intended use; at general release.** This is the answer: each kind starts amortizing on the day it stops capitalizing.",
+      "followups": [
+        "How is each kind of software amortized after that?",
+        "Where is each kind's amortization reported?",
+        "Why doesn't the placed-in-service date matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when amortization begins for each kind of software. An asset starts being used up when it is finished, so amortization starts the moment capitalization stops.\n\n| | Internal use (ASC 350-40) | For sale (ASC 985-20) |\n|---|---|---|\n| Capitalization starts | Preliminary stage complete and funding committed, completion probable | Technological feasibility |\n| Capitalization stops and amortization starts | Substantially complete and ready for intended use (all substantial testing done) | Available for general release |\n| Amortization method | Straight-line over useful life | Greater of revenue-based or straight-line |\n\nFor the inventory system, a later in-service date does not delay amortization, and in a system built in modules, each module that works on its own starts when it is ready. For the tax product, the first sale is not a milestone, and technological feasibility starts capitalization, not amortization.\n\nSo Bear amortizes the inventory system from the date it is ready for its intended use and the tax product from general release. See [Summary](/bar/technical-accounting-assets-and-revenue/internally-developed-software#summary).",
+      "followups": [
+        "How does the revenue-based amortization method work?",
+        "Does an abandoned project ever start amortizing?",
+        "How is each kind tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00499.mcq-explain-choices": 1,
+    "MCQ-BAR-00499.mcq-concept": 1,
+    "MCQ-BAR-00499.mcq-remember": 1
+  }
+}

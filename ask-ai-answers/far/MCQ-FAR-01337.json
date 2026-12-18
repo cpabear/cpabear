@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01337",
+  "hash": "935bf63b538b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $5,000 gain. With an indirect quote (yen per dollar), you divide to convert, and a falling quote means the yen has strengthened.\n\n**$5,000 gain.** This is the answer. Bear recorded the receivable at ¥18,000,000 ÷ 150 = $120,000. At December 31 it is worth ¥18,000,000 ÷ 144 = $125,000. Each dollar now buys fewer yen, so each yen is worth more dollars, and the receivable gained $5,000.\n\n**$5,000 loss.** The arithmetic is right, but the direction is wrong. It reads the drop from 150 to 144 yen per dollar as a weaker yen. With an indirect quote, a lower number means the foreign currency strengthened, and a stronger currency is a gain on a receivable.\n\n**$7,500 loss.** This uses the February 1 rate: ¥18,000,000 ÷ 160 = $112,500, compared with $120,000. That rate was known before Bear issued its statements, but the receivable is measured at the spot rate on the balance sheet date. The later change belongs to Year 2, when it happened.\n\n**$12,500 loss.** This is the Year 2 effect, the drop from $125,000 at December 31 to $112,500 at collection. It is a real loss, but it belongs in the Year 2 income statement.\n\n| Date | Yen per dollar | Dollar value of the receivable |\n|---|---:|---:|\n| November 1, Year 1 | 150 | $120,000 |\n| December 31, Year 1 | 144 | $125,000 |\n| February 1, Year 2 | 160 | $112,500 |",
+      "followups": [
+        "How do I turn 144 yen per dollar into a direct quote?",
+        "What would the answer be for a yen payable?",
+        "What entry does Bear make on February 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to work with an indirect quote. An exchange rate can be quoted two ways: a direct quote gives dollars per unit of foreign currency (such as $1.30 per pound), and an indirect quote gives foreign currency units per dollar (such as 150 yen per dollar). Each is the reciprocal of the other, and the accounting is the same with either. Only the arithmetic changes.\n\nThe rule has two parts:\n\n- **Converting.** Multiply a foreign currency amount by a direct quote, or divide it by an indirect quote.\n- **Reading a change.** A rising direct quote means the foreign currency strengthened. A rising indirect quote means it weakened, because a dollar buys more of it, so a falling indirect quote means it strengthened.\n\nBear's quote fell from 150 to 144 yen per dollar, so the yen strengthened. Its receivable, recorded at ¥18,000,000 ÷ 150 = $120,000, is remeasured at December 31 to ¥18,000,000 ÷ 144 = $125,000. A stronger foreign currency is good news for the holder of a receivable, so Bear reports a $5,000 transaction gain in Year 1. The rate at collection affects only Year 2.\n\nThe chapter's section on [Direct and Indirect Quotes](/far/special-topics-and-transactions/foreign-currency-issues#direct-and-indirect-quotes) works a yen example with a payable.",
+      "followups": [
+        "Is 144 yen per dollar about $0.0069 per yen?",
+        "Why does a falling indirect quote mean a stronger yen?",
+        "Would a yen payable show a gain or a loss here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the quote.** The rates are yen per dollar, an indirect quote, so divide the yen by the rate.\n2. **Record the receivable.** ¥18,000,000 ÷ 150 = $120,000.\n3. **Remeasure at the balance sheet date.** ¥18,000,000 ÷ 144 = $125,000. Set aside the February 1 rate; it belongs to Year 2.\n4. **Compute the change.** $125,000 - $120,000 = $5,000.\n5. **Sign it.** The quote fell, so the yen strengthened. A receivable in a stronger currency brings in more dollars: a gain.\n\nBear reports a $5,000 transaction gain in Year 1. On the exam, check the units of the rate table first, and confirm the direction by asking whether the dollar amount of the receivable went up or down.",
+      "followups": [
+        "What is the Year 2 gain or loss on this receivable?",
+        "How would I check the direction with a direct quote?",
+        "Does the issuance date ever change the year-end rate used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01337.mcq-explain-choices": 1,
+    "MCQ-FAR-01337.mcq-concept": 1,
+    "MCQ-FAR-01337.mcq-steps": 1
+  }
+}

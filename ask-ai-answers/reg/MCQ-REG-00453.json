@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00453",
+  "hash": "78a254bdce92",
+  "answers": [
+    {
+      "id": "MCQ-REG-00453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Nadia was eligible for 9 months, so her limit is 9/12 × ($4,400 + $1,000) = $4,050, and her employer's $1,050 uses part of it: $4,050 - $1,050 = $3,000.\n\n**$3,000.** This is the answer. Nadia was eligible on the first day of each month from January through September, 9 months. She was not eligible on December 1, so the last-month rule does not apply and the limit is prorated. The catch-up is prorated the same way, and employer contributions count against the prorated limit.\n\n**$3,250.** This prorates the $4,400 limit but adds the full catch-up: 9/12 × $4,400 + $1,000 - $1,050 = $3,250. The $1,000 catch-up is earned month by month too, so only 9/12 × $1,000 = $750 of it is available.\n\n**$4,050.** This is Nadia's prorated limit before the employer's contribution. The $1,050 her employer put in is excluded from her income and uses up part of the same limit, so she deducts only the rest.\n\n**$4,350.** This uses the full-year limit: $4,400 + $1,000 - $1,050 = $4,350. A partial-year taxpayer gets the full limit only under the last-month rule, which requires eligibility on December 1. On October 1 Nadia moved to a plan that is not an HDHP, so she was not eligible for October through December.\n\nNadia contributed $4,500, so $4,500 - $3,000 = $1,500 is an excess contribution.",
+      "followups": [
+        "What if Nadia had kept the HDHP through December?",
+        "How is Nadia's $1,500 excess contribution taxed?",
+        "Does enrolling in Medicare end HSA eligibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the HSA limit works when a taxpayer is eligible for only part of the year.\n\nThe annual limits assume a full year of eligibility. A taxpayer eligible for only part of the year earns the limit a month at a time: 1/12 of the annual limit for each month in which she is eligible on the first day of the month. Three details follow:\n\n- The $1,000 catch-up for age 55 or older is prorated the same way.\n- Employer contributions still count against the prorated limit.\n- The last-month rule, which allows the full annual limit, applies only to a taxpayer eligible on December 1.\n\nFor Nadia:\n\n| Step | Amount |\n|---|---:|\n| Annual limit with catch-up: $4,400 + $1,000 | $5,400 |\n| Prorated for 9 months (January through September): 9/12 × $5,400 | $4,050 |\n| Less: employer contribution | (1,050) |\n| Deductible | $3,000 |\n\nOn October 1 she switched to a traditional plan that is not an HDHP, so she was not eligible on the first day of October, November, or December, and the last-month rule cannot help her. She deducts $3,000, and the other $1,500 of her $4,500 is an excess contribution. See [Partial-Year Eligibility](/reg/taxation-of-individuals/adjustments-and-deductions#partial-year-eligibility).",
+      "followups": [
+        "What if Nadia had switched plans on October 15?",
+        "What testing period comes with the last-month rule?",
+        "Can Nadia withdraw the excess to avoid the excise tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months of eligibility.** A month counts if Nadia is eligible on its first day. She had HDHP coverage from January 1 through September 30: 9 months.\n2. **Check the last-month rule.** She was not eligible on December 1, so it does not apply, and her limit is prorated.\n3. **Build the full-year limit.** Self-only limit plus the catch-up for age 55 or older: $4,400 + $1,000 = $5,400.\n4. **Prorate it.** 9/12 × $5,400 = $4,050.\n5. **Subtract the employer's contribution.** $4,050 - $1,050 = $3,000.\n6. **Compare with her own contribution.** She put in $4,500, more than $3,000, so she deducts $3,000. The other $1,500 is an excess contribution.\n\nThe answer is $3,000. On the exam, prorate the catch-up along with the regular limit; it is the step most often skipped.",
+      "followups": [
+        "What if Nadia had been 50 instead of 57?",
+        "What if her employer had contributed $2,000?",
+        "What if she had switched plans on December 2 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00453.mcq-explain-choices": 1,
+    "MCQ-REG-00453.mcq-concept": 1,
+    "MCQ-REG-00453.mcq-steps": 1
+  }
+}

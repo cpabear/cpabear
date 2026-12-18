@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00337",
+  "hash": "8adf95218c27",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to assess a higher risk for the reserve's valuation and expand substantive work. The retrospective review found the reserve short in each of the prior three years, by 20% to 25%, always in the same direction, and Kodiak built its Year 3 reserve on the same assumptions.\n\n**Require Kodiak to restate the prior years for the shortfalls.** Shortfalls against estimates made with the information available at the time do not by themselves mean the prior statements were misstated. The review looks for a pattern, not prior-year errors.\n\n**Accept the Year 3 reserve, because each past estimate was reasonable when made.** Each estimate may have been within a reasonable range, but estimates that fall short year after year are an indicator of management bias that the auditor cannot ignore. Using the same assumptions again suggests the Year 3 reserve leans the same way.\n\n**Increase the Year 3 reserve by 25% and treat the difference as a misstatement.** A pattern of bias is an indicator, not a measure of misstatement. The 25% is simply the top of the past shortfalls. The auditor obtains evidence about the current reserve before concluding whether it is misstated, and by how much.\n\n**Assess a higher risk for the reserve's valuation and expand substantive work.** This is the answer. The consistent shortfall suggests a bias toward understating the reserve. The auditor raises the assessed risk of material misstatement for valuation and obtains more persuasive evidence about the Year 3 reserve, such as developing an independent estimate, while applying more skepticism to management's assumptions.",
+      "followups": [
+        "Why doesn't a single shortfall suggest bias?",
+        "Which override procedure includes the retrospective review?",
+        "How does this pattern relate to management override?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does with the results of a retrospective review.\n\nThe idea: one miss is noise; the same miss every year is a signal. If the reserve has been too small three years running, by a similar margin, and management used the same assumptions again, the best prediction is that this year's reserve is too small too.\n\nThe rule from the chapter: the retrospective review compares the judgments and assumptions behind prior-year estimates with how things actually turned out. It is not a second look at last year's audit, so a single difference does not mean the prior statements were misstated. What it looks for is a pattern, such as estimates that consistently turn out too low, suggesting that management is shading its current estimates as well. When it finds one, the auditor raises the assessed risk for the estimate's valuation and expands substantive testing, as in the chapter's Grizzly warranty example.\n\n| Kodiak's finding | What it means |\n|---|---|\n| Write-downs exceeded the reserve every year, by 20% to 25% | A consistent pattern in one direction |\n| The Year 3 reserve uses the same assumptions | The pattern is likely to continue |\n| The auditor's response | A higher assessed risk for valuation, more persuasive substantive evidence such as an independent estimate, and more skepticism |\n\nThe pattern is an indicator, not a measured misstatement, so the auditor neither requires prior years to be restated nor books a 25% adjustment, and it cannot simply accept the reserve. It assesses a higher risk for the reserve's valuation and expands substantive work. See [2. Review Accounting Estimates for Bias](/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias).",
+      "followups": [
+        "What else counts as an indicator of management bias?",
+        "How does skepticism change the work on assumptions?",
+        "Would shortfalls in alternating directions suggest bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00337.mcq-explain-choices": 1,
+    "MCQ-AUD-00337.mcq-concept": 1,
+    "MCQ-AUD-00337.mcq-remember": 1
+  }
+}

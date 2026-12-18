@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00679",
+  "hash": "64872ac91d4e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The settlement of a lawsuit over a Year 1 product injury.\" It is the only one of the four events whose cause existed at December 31, Year 1.\n\n**The issuance of bonds to finance a new production line.** Issuing debt after year-end is a new financing transaction. It says nothing about conditions at December 31, Year 1, so Grizzly discloses it if material and does not recognize it.\n\n**The settlement of a lawsuit over a Year 1 product injury.** This is the answer. The injury happened before year-end, so the obligation existed at the balance sheet date. The settlement is better evidence of its amount, and Grizzly adjusts its Year 1 accrual to the settlement.\n\n**A decline in the fair value of its equity investments.** The decline reflects market conditions in February, Year 2. The investments stay at their December 31, Year 1, fair value, and Grizzly discloses a significant decline.\n\n**A customer's bankruptcy caused by a February warehouse fire.** The customer could pay at year-end and failed because of a fire after the balance sheet date. Grizzly discloses the loss if it is material but does not adjust its Year 1 receivables. Had the customer failed because of financial difficulty that existed at year-end, the bankruptcy would be recognized.",
+      "followups": [
+        "Must Grizzly disclose the February bond issue?",
+        "Is a stock dividend after year-end ever reflected in Year 1?",
+        "What if the product injury had happened in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the core test for subsequent events: did the condition exist at the balance sheet date?\n\nA **recognized** (Type I) subsequent event gives more evidence about a condition that existed at the balance sheet date. The statements are adjusted, because the event improves the estimate of an amount that belongs in them. A **nonrecognized** (Type II) event reflects a condition that arose after that date. It is not recognized, but it is disclosed if leaving it out would make the statements misleading.\n\nTo apply the test, ask when the cause arose, not when the event happened or became known:\n\n| February event | Cause | Type |\n|---|---|---|\n| Bond issue | New financing in Year 2 | II |\n| Lawsuit settlement | Product injury in Year 1 | I |\n| Fall in fair value | Market conditions in Year 2 | II |\n| Customer bankruptcy | Warehouse fire in Year 2 | II |\n\nAll four events happened in February, so their timing alone sorts nothing. Only the lawsuit traces back to a condition at December 31, Year 1, so it is the one Grizzly recognizes. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
+      "followups": [
+        "What if the customer had been failing since Year 1?",
+        "When must a nonrecognized event be disclosed?",
+        "Is discovering a Year 1 fraud a recognized event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00679.mcq-explain-choices": 1,
+    "MCQ-FAR-00679.mcq-concept": 1,
+    "MCQ-FAR-00679.mcq-remember": 1
+  }
+}

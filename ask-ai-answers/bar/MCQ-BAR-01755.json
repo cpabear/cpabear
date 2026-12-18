@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01755",
+  "hash": "c1ee1ee873db",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a blended component unit.\" The authority is a component unit because the city appoints its board and is obligated for its debt, and it is blended because its total debt is expected to be repaid entirely with city resources.\n\n**Outside the reporting entity, with no disclosure.** This overlooks the appointments. Even with no financial accountability, appointing a voting majority of the board would make the authority at least a related organization, disclosed in the notes. Here the city is also obligated for the debt, so the authority is a component unit.\n\n**As a related organization, with note disclosure only.** A related organization is one whose board majority the government appoints without being financially accountable for it. Bear City has pledged its hotel occupancy tax to the authority's bonds, so it is obligated for the authority's debt, a financial burden. Majority appointment plus a burden is financial accountability.\n\n**As a discretely presented component unit.** This follows from looking only at the first two blending criteria: the board is not the city council, and the convention center serves the public. But a component unit is blended if it meets any one criterion, and the authority meets the debt criterion.\n\n**As a blended component unit.** This is the answer. A component unit is blended when its total debt outstanding, including leases, is expected to be repaid entirely or almost entirely with the primary government's resources. The authority's only debt is the $60,000,000 of bonds, to be repaid entirely with the city's hotel occupancy tax. The $4,000,000 of rental fees cover operating costs, not debt, so they do not change the result.",
+      "followups": [
+        "What if the authority repaid half its bonds from rental fees?",
+        "Which fund types would the blended authority's funds become?",
+        "Would the authority's bonds appear in governmental activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a component unit is **blended**, reported as though it were part of the primary government, rather than discretely presented.\n\nThe idea: most component units are kept apart from the primary government in their own columns. Blending is reserved for units that are, in substance, part of the government. When the government's own tax revenues will pay off all of an organization's debt, the organization is really a financing arm of the government, whatever its board looks like and whoever uses its facilities.\n\nThe rule: a component unit is blended if it meets any one of these criteria:\n\n1. Its governing body is substantively the same as the primary government's, plus a financial benefit or burden relationship or operational responsibility by the primary government's management.\n2. It provides services entirely or almost entirely to the primary government, or otherwise exclusively or almost exclusively benefits it.\n3. Its total debt outstanding, including leases, is expected to be repaid entirely or almost entirely with the primary government's resources.\n4. It is a not-for-profit corporation in which the primary government is the sole corporate member.\n\nApplied here: the mayor appoints the whole board and the city is obligated for the authority's debt, so it is a component unit. Its board is not the council, so the first criterion fails, and it serves the public, so the second fails. But its only debt, $60,000,000 of bonds, will be repaid entirely with the city's hotel occupancy tax, so the third is met, and the authority is blended.\n\nSee [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
+      "followups": [
+        "How are a blended unit's funds shown in the fund statements?",
+        "What if the city were the authority's sole corporate member?",
+        "What happens to a blended unit's own general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01755.mcq-explain-choices": 1,
+    "MCQ-BAR-01755.mcq-concept": 1
+  }
+}

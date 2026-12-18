@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01079",
+  "hash": "a71387ae4583",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC7, system operations. The Trust Services Criteria point to both kinds of technical testing, but in different series: vulnerability scanning under CC7.1 and penetration testing under CC4.1.\n\n**CC4, monitoring activities.** CC4 covers ongoing and separate evaluations of whether controls are present and functioning. A point of focus for CC4.1 names penetration testing as one kind of separate evaluation. It is easy to carry that over to scans, but scanning for known weaknesses and fixing what scans find sit under CC7.\n\n**CC6, logical and physical access.** CC6 covers access security, granting and removing access, physical access, and protection against outside threats. Scans may find weaknesses that matter to those controls, but detecting vulnerabilities is listed under system operations.\n\n**CC7, system operations.** CC7 covers detecting vulnerabilities and anomalies, evaluating security events, and responding to and recovering from incidents. A point of focus for CC7.1 has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis, which is what Kingfisher does.\n\n**CC8, change management.** Kingfisher scans after significant changes, which can make CC8 look tempting. But CC8 covers authorizing, designing, testing, approving, and implementing changes. A scan looks for weaknesses in the system, whatever their source.\n\n| Testing | Series | Point of focus |\n|---|---|---|\n| Vulnerability scans | CC7, system operations | CC7.1 |\n| Penetration tests | CC4, monitoring activities | CC4.1, a separate evaluation |",
+      "followups": [
+        "What four questions does the auditor ask about scan reports?",
+        "How is a vulnerability scan different from a penetration test?",
+        "Must the people who run the scans be independent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the entity's own vulnerability scanning fits in the Trust Services Criteria, and how a CPA uses it as evidence.\n\nThe idea: a vulnerability scan is an automated, frequent check for known weaknesses, and a penetration test is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. A CPA usually does not run either. Instead, the CPA inspects the entity's reports.\n\nThe rule: a point of focus for CC7.1, in the system operations series, has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis. A point of focus for CC4.1, in the monitoring series, names penetration testing as one kind of separate evaluation. When the CPA uses either kind of report, four questions apply. Did the tests cover the in-scope systems? Were they performed as often as policy requires? Were the testers qualified and, for penetration tests, independent of the people who run the systems? Were findings fixed or formally accepted within the policy's deadlines?\n\nApplied to Kingfisher: monthly scans of the in-scope systems, extra scans after significant changes, and tracking of each finding until it is fixed match the CC7.1 point of focus. The service auditor inspects the scan reports and tracking records to answer the four questions.\n\nSee [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
+      "followups": [
+        "How does the auditor test remediation deadlines from scan records?",
+        "What does a gray-box penetration test simulate?",
+        "What if two monthly scans were skipped during the period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01079.mcq-explain-choices": 1,
+    "MCQ-ISC-01079.mcq-concept": 1
+  }
+}

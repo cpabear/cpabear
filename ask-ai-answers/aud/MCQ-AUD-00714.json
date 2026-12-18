@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00714",
+  "hash": "fee1e5a07586",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00714.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Under FOB destination terms, goods remain the seller's inventory until they are delivered. Bear's goods were still in transit on December 31, so Bear owned them, and they go back into its inventory at their cost.\n\n**$0.** This treats shipment as the moment ownership passes, which is the rule for FOB shipping point. Under FOB destination, Bear owned the goods until they arrived on January 3, Year 2, so they belong in its year-end inventory even though they had left its warehouse and missed the count.\n\n**$15,000.** This is the gross profit Bear recorded too early: $45,000 - $30,000 = $15,000. It measures how much Year 1 gross profit is overstated, not how much is missing from inventory.\n\n**$30,000.** This is the answer. Inventory is carried at cost, so the auditor proposes adding the goods' $30,000 cost back to inventory. The $45,000 sale and the $30,000 cost of sales move to Year 2, when the goods were delivered.\n\n**$45,000.** This restores the goods at their selling price. Inventory is carried at cost, $30,000; the $45,000 is revenue recorded too early, which the adjustment takes out of Year 1 sales.\n\nUntil corrected, the error understates inventory by $30,000, overstates Year 1 sales by $45,000 and cost of sales by $30,000, and so overstates gross profit by $15,000. Cutoff tests find this kind of error: the auditor examines the shipping documents near the last one recorded at the count and checks each shipment's terms against the period in which the sale was recorded.",
+      "followups": [
+        "What if the goods had shipped FOB shipping point instead?",
+        "How does the auditor use the last shipping document number?",
+        "Which other accounts does a sales cutoff error misstate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00714.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests cutoff and ownership. Inventory belongs to whoever owns it, not whoever has it. Near year-end, goods in transit belong to the buyer or the seller depending on the shipping terms, so cutoff testing checks that each shipment, and the sale that goes with it, lands in the right period.\n\n| Terms | Ownership passes | Goods in transit at year-end belong to |\n|---|---|---|\n| FOB shipping point | When the goods are shipped | The buyer |\n| FOB destination | When the goods are delivered | The seller |\n\nFor the seller, goods shipped before year-end under FOB shipping point terms are excluded from inventory and recorded in cost of sales. Goods shipped under FOB destination terms stay in the seller's inventory until they arrive. An inventory cutoff error also has a partner: a sale recorded in the wrong period misstates revenue as well.\n\nBear shipped the goods on December 30 under FOB destination terms, and they arrived on January 3, Year 2. So on December 31 they were still Bear's, but Bear had already recorded the sale and dropped them from its inventory records and its count. The correction puts the goods back in inventory at cost, $30,000, and moves the $45,000 sale and the $30,000 cost of sales to Year 2. The selling price never enters inventory, because inventory is measured at cost.\n\nThe auditor finds this kind of error by testing cutoff: starting from the last shipping document recorded at the count, it examines the shipments near year-end and compares each one's terms with the period in which the sale was recorded. The amount to add to inventory is $30,000. See [Cutoff and Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership).",
+      "followups": [
+        "How does purchases cutoff work for goods received after year-end?",
+        "Why record shipping document numbers during the count?",
+        "Who owns consigned goods sitting in a customer's store?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00714.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the terms and the dates.** Shipped December 30, Year 1, FOB destination; delivered January 3, Year 2.\n2. **Decide who owned the goods on December 31.** Under FOB destination, ownership passes on delivery. Delivery came in Year 2, so Bear still owned the goods at year-end.\n3. **Compare with Bear's records.** Bear recorded the sale and removed the goods from inventory on December 30, and they were not in the count. So they are missing from year-end inventory.\n4. **Measure the adjustment at cost.** Inventory is carried at cost, so the amount to add is $30,000, not the $45,000 selling price.\n5. **Note the partner errors.** The $45,000 sale and the $30,000 cost of sales move to Year 2. Year 1 gross profit falls by $45,000 - $30,000 = $15,000.\n\nThe auditor should propose adding $30,000 to Bear's December 31, Year 1, inventory.\n\nOn the exam, settle ownership from the shipping terms first, then value any inventory adjustment at cost. The selling price and the gross profit belong to the revenue side of the correction.",
+      "followups": [
+        "What if Bear had not recorded the sale until January?",
+        "How would a buyer treat these goods under FOB destination?",
+        "What is the effect on Bear's Year 1 net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00714.mcq-explain-choices": 2,
+    "MCQ-AUD-00714.mcq-concept": 2,
+    "MCQ-AUD-00714.mcq-steps": 2
+  }
+}

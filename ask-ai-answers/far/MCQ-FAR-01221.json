@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01221",
+  "hash": "c7662f639d10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is increases; decreases. Under the effective interest method, interest expense is a constant rate times a carrying amount that falls toward face for a premium bond, and amortization is the fixed cash interest less that expense.\n\n**Increases; decreases.** This is the answer. As the premium is amortized, the carrying amount falls, so interest expense falls. Cash interest never changes, so the gap between the cash paid and the expense, which is the premium amortized, widens each period.\n\n**Decreases; decreases.** The expense half is right, but the amortization moves the other way. With cash interest fixed and expense falling, the difference between them must grow.\n\n**Increases; increases.** This is the pattern for a discount bond, whose carrying amount rises toward face, so its interest expense rises. A premium bond's carrying amount falls, so its interest expense falls. (On a discount bond, the amortization also grows each period.)\n\n**Stays the same; stays the same.** This is the straight-line method, which spreads the premium in equal amounts and so gives the same expense every period. It is allowed only when the result is not materially different from the effective interest method, which Bear uses.\n\n| | Premium bond | Discount bond |\n|---|---|---|\n| Carrying amount | Falls toward face | Rises toward face |\n| Interest expense | Decreases | Increases |\n| Amortization | Increases | Increases |",
+      "followups": [
+        "Why does amortization grow for both premiums and discounts?",
+        "When is the straight-line method allowed?",
+        "What is a premium bond's carrying amount at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the effective interest method behaves over a bond's life.\n\nThe idea: interest expense should reflect the true cost of borrowing, a constant rate on the amount actually owed. For a premium bond, the amount owed (the carrying amount) starts above face and falls to face by maturity, because part of each coupon gives back the premium investors paid up front.\n\nThe rule:\n\n- Interest expense is the carrying amount at the start of the period times the market rate at issuance.\n- Amortization is the cash interest less interest expense.\n\nApplied to Bear's premium bonds: the carrying amount falls each period, and a falling base times a constant rate gives a **decreasing** interest expense. Cash interest is fixed (face times the coupon rate), so the amount by which it exceeds interest expense, the premium amortized, **increases** each period. That is why the answer is increases; decreases.\n\nThe straight-line method would amortize equal amounts and give the same expense each period, which is why it is allowed only when the results are not materially different. For a discount bond, the carrying amount rises, so interest expense increases, and amortization still grows.\n\nThe chapter describes both patterns in [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "followups": [
+        "Why does the carrying amount equal face at maturity?",
+        "How does straight-line amortization compare in the early years?",
+        "Does a noninterest-bearing note follow the discount pattern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01221.mcq-explain-choices": 1,
+    "MCQ-FAR-01221.mcq-concept": 1,
+    "MCQ-FAR-01221.mcq-remember": 1
+  }
+}

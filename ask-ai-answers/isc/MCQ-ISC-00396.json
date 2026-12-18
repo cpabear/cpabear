@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00396",
+  "hash": "6525d3a763fb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that SP 800-53 is required for federal systems and open to voluntary use by others. Its controls are mandatory for U.S. federal information systems under FISMA and related federal standards, and Revision 5 wrote them so that any organization, such as Kodiak, can adopt them.\n\n**Voluntary for every organization, federal agencies included.** Half right. Use is voluntary for Kodiak, but federal agencies have no choice: the controls are required for federal information systems under the Federal Information Security Modernization Act (FISMA) and related federal standards.\n\n**Required for federal systems and closed to all other organizations.** Also half right. The federal requirement is real, but nothing closes the catalog to others. Revision 5 wrote the controls as outcomes, without naming who must implement them, precisely so that state and local governments, private companies, and others can use them.\n\n**Required for every organization that stores personal data about U.S. residents.** No law makes SP 800-53 mandatory for a private organization because of the data it holds. The catalog does include privacy controls, which Revision 5 integrated, and that may be what makes this choice sound plausible. But outside federal systems, adopting it is voluntary.\n\n**Required for federal systems and open to voluntary use by others.** This is the answer. Mandatory where FISMA applies, and available to everyone else. Kodiak, a private company with no government contracts, may adopt and tailor the controls if it chooses.\n\nThe fact that Kodiak has no government contracts matters: it confirms that nothing makes the catalog mandatory for Kodiak.",
+      "followups": [
+        "What would change if Kodiak ran a system for a federal agency?",
+        "Who is SP 800-53 written for?",
+        "How does Kodiak decide which controls it needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the applicability of NIST SP 800-53, Revision 5, one of the four things the blueprint asks candidates to recall about the publication (purpose, applicability, target audience, and organizational responsibilities).\n\nThe idea: SP 800-53 is a catalog of security and privacy controls written for the federal government, but written in a way anyone can use. Federal agencies must apply it; everyone else may.\n\nThe rule has two halves:\n\n- **Required:** the controls are required for U.S. federal information systems under the Federal Information Security Modernization Act (FISMA) and related federal standards.\n- **Voluntary for others:** Revision 5 wrote the controls as outcomes, without naming who must implement them, so that state and local governments, private companies, and other organizations can use them voluntarily.\n\nWhoever uses it, the organization decides which controls it needs. It manages risk through a defined process, selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time.\n\nKodiak is a private company with no government contracts, so nothing requires it to use SP 800-53. It may still adopt the catalog as its source of controls, as its consultant suggests. The chapter's Polar example shows the other side: Polar must use SP 800-53 for the one payroll system it runs for a federal agency. So the best description is required for federal systems and open to voluntary use by others. See [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
+      "followups": [
+        "What threats is the catalog meant to address?",
+        "What did Revision 5 change about who performs controls?",
+        "How is SP 800-53 different from the CIS Controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00396.mcq-explain-choices": 1,
+    "MCQ-ISC-00396.mcq-concept": 1,
+    "MCQ-ISC-00396.mcq-remember": 1
+  }
+}

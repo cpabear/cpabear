@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01133",
+  "hash": "b855e2f256ec",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000 of ordinary income and $80,000 of capital gain. Section 736 splits payments to a retiring partner into §736(b) payments for partnership property, taxed as distributions, and §736(a) payments for everything else, taxed as ordinary income.\n\n**$0; $130,000.** This treats every payment as a §736(b) payment, as in a partnership where capital is a material income-producing factor. Sun Bear is a service firm and Jordan a general partner, so the $50,000 for unrealized receivables is a §736(a) payment and ordinary income.\n\n**$50,000; $80,000.** This is the answer. The receivables payment, $50,000, is §736(a) ordinary income. The goodwill payment is §736(b) because the agreement provides for it, so the §736(b) payments are $70,000 + $80,000 = $150,000. They exceed Jordan's $70,000 basis by $80,000, a capital gain.\n\n**$50,000; $150,000.** This classifies the payments correctly but treats all $150,000 of §736(b) payments as gain. A distribution is first a tax-free recovery of outside basis; only the $80,000 above Jordan's $70,000 basis is gain.\n\n**$130,000; $0.** This treats the goodwill payment as §736(a) ordinary income, which is right only when the agreement is silent about goodwill. Here the agreement provides for it, so it is a §736(b) payment for partnership property.\n\n| Payment | Amount | Category | Treatment to Jordan |\n|---|---|---|---|\n| Cash | $70,000 | §736(b) | Recovers his basis |\n| Unrealized receivables | $50,000 | §736(a) | Ordinary income |\n| Goodwill (agreement provides) | $80,000 | §736(b) | Capital gain |",
+      "followups": [
+        "What if the agreement were silent on goodwill?",
+        "How do §736(a) payments affect the other partners?",
+        "What if Sun Bear were a manufacturer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §736 classifies payments to a retiring partner, and the planning choice the agreement makes about goodwill.\n\nThe idea: when a partnership buys out a retiring partner, some of the payments are for the partner's share of partnership property, like a liquidating distribution, and some are more like continued compensation. The Code taxes the two differently, and the partners can shape the split.\n\nThe rule: §736(b) payments, for the partner's share of partnership property, are treated as distributions: capital gain or loss to the retiring partner and no deduction for the partnership. §736(a) payments, everything else, are treated as guaranteed payments or distributive share: ordinary income to the retiring partner that reduces the remaining partners' income. In a partnership where capital is not a material income-producing factor, payments to a retiring general partner for unrealized receivables, and for goodwill unless the agreement provides for it, are §736(a) payments.\n\nApplied here: Sun Bear is an engineering firm where capital is not material, and Jordan is a general partner, so the $50,000 for receivables is §736(a) ordinary income. The agreement provides for goodwill, so the $80,000 is a §736(b) payment, like the $70,000 for cash. Those $150,000 of distributions exceed his $70,000 basis by $80,000, a capital gain.\n\nSee [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
+      "followups": [
+        "Why do continuing partners prefer §736(a) treatment?",
+        "Does Sun Bear deduct the receivables payment?",
+        "How does a sale of the interest compare with retirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the partnership.** Capital is not material and Jordan is a general partner, so receivables, and goodwill the agreement does not provide for, go to §736(a).\n2. **Receivables.** $50,000, §736(a): ordinary income.\n3. **Goodwill.** The agreement provides for it, so the $80,000 is §736(b).\n4. **Total §736(b) payments.** $70,000 cash + $80,000 goodwill = $150,000.\n5. **Capital gain.** $150,000 - $70,000 outside basis = $80,000.\n\nThe answer is $50,000; $80,000. On the exam, classify each payment under §736 before you compare anything with basis.",
+      "followups": [
+        "What if the agreement were silent on goodwill?",
+        "What if Jordan were a limited partner?",
+        "What if Jordan's outside basis were $160,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01133.mcq-explain-choices": 1,
+    "MCQ-TCP-01133.mcq-concept": 1,
+    "MCQ-TCP-01133.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01747",
+  "hash": "865462cda18c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is emphasis of matter; optional. The section points to a properly disclosed matter and says the opinion is not modified, which makes it an emphasis-of-matter paragraph, and a catastrophe after year-end is a matter the auditor may emphasize but is not required to.\n\n**Other matter; required by GAAS.** Both parts are wrong. The section refers to Note 14, a disclosure inside the financial statements, so it is not an other-matter paragraph, which covers matters the statements do not contain. And no AU-C section requires a paragraph on a flood after year-end.\n\n**Other matter; optional.** The \"optional\" half is right, but the kind of paragraph is wrong. An other-matter paragraph tells readers about the audit, the auditor's responsibilities, or the report, such as a predecessor's audit of the prior year. A paragraph that begins \"As discussed in Note 14\" is pointing to the statements.\n\n**Emphasis of matter; required by GAAS.** The kind of paragraph is right, but required emphasis-of-matter paragraphs come from specific AU-C sections: a change in accounting principle or the correction of a material misstatement (AU-C 708) and a special-purpose framework (AU-C 800). A flood is not on that list.\n\n**Emphasis of matter; optional.** This is the answer. A major catastrophe that significantly affects the entity's financial position, or an unusually important subsequent event, is among the matters the auditor may choose to emphasize when it judges the matter fundamental to users' understanding.\n\nThe 80% insurance coverage affects how much of the loss Sloth bears, not how the section is classified.",
+      "followups": [
+        "What other matters may the auditor choose to emphasize?",
+        "Must the flood paragraph name the note it refers to?",
+        "What if Sloth had not disclosed the flood at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two skills: recognizing an emphasis-of-matter paragraph from its wording, and knowing when one is the auditor's choice rather than a requirement.\n\nIn plain English, an emphasis-of-matter paragraph says \"look at this note\" and \"this does not change our opinion.\" Some of these paragraphs are required by specific standards. The rest are added because the auditor thinks a disclosed matter is so important that users should not miss it.\n\nThe rule: under AU-C 706, an emphasis-of-matter paragraph refers to a matter appropriately presented or disclosed in the statements, appears in a separate section with a heading that includes \"Emphasis of Matter,\" and states that the opinion is not modified. Other AU-C sections require one for a change in accounting principle, the correction of a material misstatement, and a special-purpose framework. Beyond those, the auditor may add one for matters such as unusually important litigation, a major catastrophe, significant related party transactions, or an unusually important subsequent event.\n\nApplied to Sloth: the section opens \"As discussed in Note 14,\" so it points to a disclosure in the statements, and it closes by saying the opinion is not modified. That is an emphasis-of-matter paragraph. Its subject, a flood after year-end that destroyed much of the inventory, is both a major catastrophe and an important subsequent event, and nothing in GAAS requires a paragraph on it. The auditor added it by choice.\n\nThe chapter's list of discretionary matters, with a similar example about a fire, is in [When It Is the Auditor's Choice](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-it-is-the-auditors-choice).",
+      "followups": [
+        "How do I tell an emphasis paragraph from an other-matter paragraph?",
+        "Can an emphasis paragraph accompany a qualified opinion?",
+        "Must the auditor tell the audit committee about this paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01747.mcq-explain-choices": 1,
+    "MCQ-AUD-01747.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00692",
+  "hash": "22a789faf9cf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is outside, except for the daily file that triggers access changes. The HR system as a whole is not part of the Polar Ledger service, but the file it sends starts the procedure that removes or adjusts access to production, and Polar's security commitments depend on that procedure.\n\n**Outside, except for the daily file that triggers access changes.** This is the answer. Most of the HR system, which keeps records on Polar's own staff, is not needed to provide Polar Ledger. The daily file of departures and job changes is different: it is the trigger for disabling or adjusting access to the production environment. Without it, a departed employee's access might never be removed. So the boundary splits the HR system, exactly as it does for item 9 in the chapter's Bear Co. example.\n\n**Entirely inside the boundaries, since it holds records about the system's people.** People are a system component, but that means the personnel who govern, operate, and secure the system, not every record about them. Polar's HR records for its own 400 employees are not needed to provide Polar Ledger. Only the part that starts access changes is.\n\n**Entirely outside, since it serves only Polar's own employees.** Most of the HR system is outside, but the daily file is part of the access procedure. Treating all of it as outside would remove the trigger for a key security control from the system.\n\n**As a subservice organization presented by the carve-out method.** A subservice organization is a vendor. Polar's own HR system is not a vendor, so there is nothing to carve out. The only question is where the boundaries lie.\n\nThe 400 employees are a detail that does not affect the answer.",
+      "followups": [
+        "How should the description present the split boundary?",
+        "What if the HR system's file sometimes arrived late?",
+        "Is the identity management tool inside the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a boundary that runs through the middle of a system rather than around it.\n\nThe idea: boundaries do not have to follow whole systems. A component that has nothing to do with the service can still produce one output the service depends on. When that happens, the boundary takes in the output and leaves the rest of the component outside.\n\nThe rule: the boundaries are the aspects of the infrastructure, software, people, procedures, and data needed to provide the services and meet the commitments. One question decides each item: is it needed to provide the service or to meet the commitments? The chapter's worked example shows the split case. Bear Co.'s HR system is outside, but the termination notice it sends to IT is inside, because it starts the procedure for removing a departing employee's access.\n\n| Part of Polar's HR system | Needed for the service or commitments? | Inside? |\n|---|---|---|\n| Personnel records of Polar's 400 employees | No | No |\n| Daily file of departures and job changes sent to identity management | Yes, it starts access removal and adjustment | Yes |\n\nPolar's security commitment depends on restricting access to Polar Ledger's production environment to authorized users. The daily file is what tells the identity management tool whose access to disable or adjust. So Polar's description treats the HR system as outside, except for the daily file that triggers access changes. See [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
+      "followups": [
+        "Which other Bear Co. example items mark the system's edges?",
+        "Why is the client service line inside Bear Co.'s boundaries?",
+        "Why are employers' timekeeping systems outside Bear Co.'s boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00692.mcq-explain-choices": 1,
+    "MCQ-ISC-00692.mcq-concept": 1,
+    "MCQ-ISC-00692.mcq-remember": 1
+  }
+}

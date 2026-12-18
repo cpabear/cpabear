@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00844",
+  "hash": "2ecd473ddd88",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Grizzly Inc. stock. A gift to a public charity is deductible at fair market value only for long-term capital gain property; ordinary income property and tangible personal property the charity will not use in its exempt purpose are limited to basis, and property worth less than its basis is deductible only at its value.\n\n**The Polar Inc. stock.** Held 10 months, it is ordinary income property, because a sale would produce short-term gain. Its deduction is its $26,000 basis, not its $34,000 value. Its value is the second highest, which is what makes it tempting.\n\n**The Kodiak Corp. stock.** Its $36,000 basis is the highest of the four, but it is worth only $29,000. A gift of property worth less than its basis is deductible at fair market value, $29,000, and the $7,000 built-in loss disappears.\n\n**The sculpture.** It has the highest value, $40,000, and has been held long term, but it is tangible personal property, and the charity will sell it rather than use it in its exempt purpose. The deduction is limited to its $28,000 basis.\n\n**The Grizzly Inc. stock.** This is the answer. It is long-term capital gain stock, so it is deductible at its full $30,000 value, and its $21,000 of appreciation is never taxed.\n\n| Asset | Rule | Deduction |\n|---|---|---|\n| Polar Inc. stock | Short-term: basis | $26,000 |\n| Kodiak Corp. stock | Worth less than basis: FMV | $29,000 |\n| Sculpture | Unrelated use: basis | $28,000 |\n| Grizzly Inc. stock | Long-term: FMV | $30,000 |\n\nIf Taylor also wants to get rid of the Kodiak stock, selling it and giving the cash would preserve the $7,000 loss.",
+      "followups": [
+        "What if the charity displayed the sculpture instead?",
+        "What AGI limit applies to the Grizzly stock gift?",
+        "When does a gift of property need a qualified appraisal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the type of property given to a public charity sets the amount of the deduction.\n\nThe idea: a donor can deduct appreciation only on long-term capital gain property, whose gain would have been taxed as capital gain if sold. For other property, the deduction stops at what the donor invested, and for property that has lost value, at what it is worth now.\n\nThe rules for gifts to public charities:\n\n- **Long-term capital gain property** (held more than 1 year): fair market value, subject to the 30% of AGI limit (or basis with a 50% limit if the donor elects).\n- **Ordinary income property** (inventory, property held 1 year or less): basis, or FMV if lower.\n- **Tangible personal property** the charity does not use in its exempt purpose: basis, or FMV if lower.\n- **Property worth less than basis:** FMV, so the built-in loss is never deducted.\n\nApplied to Taylor's choices: the Grizzly stock, held 3 years, is deductible at its $30,000 value. The Polar stock, held 10 months, gives only its $26,000 basis. The sculpture, which the charity will sell, gives only its $28,000 basis. The Kodiak stock, worth less than its basis, gives its $29,000 value. Grizzly wins, and it also escapes tax on $21,000 of appreciation.\n\nThe planning rules that follow: give appreciated long-term property, and sell loss property and give the cash. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "What if Taylor waited until the Polar stock was long term?",
+        "How do the AGI limits differ for cash and stock?",
+        "Why sell loss property instead of donating it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00844.mcq-explain-choices": 1,
+    "MCQ-TCP-00844.mcq-concept": 1
+  }
+}

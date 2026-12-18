@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01620",
+  "hash": "f4a8aa27edf0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.0%. The implied rate is the year's depreciation expense divided by the average depreciable cost of the class, and the auditor compares it with the rate the entity's useful lives imply.\n\n**10.0%.** This is the rate Bear's 10-year policy implies (1 ÷ 10). It is the benchmark, not the result: the analysis computes the rate the recorded expense implies and then compares the two. Picking the policy rate skips the computation the procedure is for.\n\n**11.3%.** This divides the $540,000 by the December 31 cost of $4,800,000. Cost rose during the year, so not all of the year-end equipment was in service all year. The average of the opening and closing cost is the base.\n\n**12.0%.** This is the answer. Average cost is ($4,200,000 + $4,800,000) ÷ 2 = $4,500,000, and $540,000 ÷ $4,500,000 = 12.0%.\n\n**12.9%.** This divides by the January 1 cost of $4,200,000, which ignores the rise in cost during the year and overstates the rate.\n\nThe result matters because it does not match the policy. A 12.0% rate implies an average life of about 8.3 years, against the policy's 10. At 10%, the expected expense is about $450,000, so the recorded $540,000 runs $90,000 high. If that exceeds the threshold set for the procedure, the auditor investigates, looking at causes such as shorter lives on some assets or a full year of depreciation taken on additions. Accumulated depreciation of $1,900,000 is not part of the calculation.",
+      "followups": [
+        "What could explain expense running $90,000 above expectation?",
+        "How do fully depreciated assets affect the implied rate?",
+        "How does the auditor build an expectation of depreciation expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests an analytical procedure for depreciation: the implied rate.\n\nThe idea in plain English: if a class of assets is depreciated straight-line over 10 years, each year's expense should be about one tenth of the cost being depreciated. Divide the expense by that cost, and the rate that comes out tells the auditor what useful life the books are really using.\n\nThe rule: the auditor divides each class's depreciation expense by its average depreciable cost (cost less salvage value, averaged over the year) to get an implied rate. That rate should be consistent with the useful lives in the entity's policy, and a difference larger than the threshold set for the procedure calls for investigation. The procedure often supplements recalculation of depreciation for a sample of assets, and the auditor also checks that methods and lives are applied consistently from year to year.\n\nApplied to Bear: with no salvage value, depreciable cost is cost, so the average is ($4,200,000 + $4,800,000) ÷ 2 = $4,500,000. The implied rate is $540,000 ÷ $4,500,000 = 12.0%, which corresponds to a life of about 8.3 years. The policy's 10-year life implies 10.0%, or about $450,000 of expense. None of the equipment is fully depreciated, so the base needs no adjustment, and the $90,000 gap points to something the auditor should look into, such as lives shorter than the policy states or a full year taken on additions.\n\nSee [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
+      "followups": [
+        "Why does salvage value come out of the base?",
+        "How would the auditor recalculate depreciation for one machine?",
+        "What do recurring gains on disposals suggest about lives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the base.** The rate uses average depreciable cost. With no salvage value, depreciable cost is cost.\n2. **Average the cost.** ($4,200,000 + $4,800,000) ÷ 2 = $4,500,000.\n3. **Divide the recorded expense by the base.** $540,000 ÷ $4,500,000 = 12.0%.\n4. **Compare with the policy.** A 10-year life implies 1 ÷ 10 = 10.0%. Expected expense at that rate is $4,500,000 × 10% = $450,000, so recorded expense is $540,000 - $450,000 = $90,000 higher.\n5. **Set aside what the rule does not use.** Accumulated depreciation of $1,900,000 is not part of the calculation.\n\nThe implied rate is 12.0%. On the exam, average the opening and closing cost before you divide, and keep the policy rate as the benchmark, not the answer.",
+      "followups": [
+        "What decides whether the $90,000 gap needs investigating?",
+        "How would fully depreciated equipment change the base?",
+        "What does an implied life of 8.3 years suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01620.mcq-explain-choices": 1,
+    "MCQ-AUD-01620.mcq-concept": 1,
+    "MCQ-AUD-01620.mcq-steps": 1
+  }
+}

@@ -1,0 +1,1294 @@
+import React, {
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type KeyboardEvent,
+  type ReactNode,
+  type Ref,
+} from "react";
+import clsx from "clsx";
+import { useLocation } from "@docusaurus/router";
+import { Drawer } from "@base-ui/react/drawer";
+import { Popover } from "@base-ui/react/popover";
+import {
+  ArrowUp,
+  BookOpen,
+  Check,
+  Copy,
+  ArrowRight,
+  LogIn,
+  Quote,
+  ScrollText,
+  Sparkles,
+  Square,
+  SquarePen,
+  ThumbsDown,
+  ThumbsUp,
+  Undo2,
+  X,
+} from "lucide-react";
+import useBaseUrl from "@docusaurus/useBaseUrl";
+import Answer from "./Answer";
+import InfoIcon from "./InfoIcon";
+import { holdReadingPlace } from "./keepPlace";
+import { resetAskWidth, setAskWidth, widthLimits } from "./width";
+import { focusToggle } from "./Toggle";
+import {
+  FIRST_PRESETS,
+  presetsFor,
+  type Preset,
+  type PresetFacts,
+} from "./presets";
+import { FEEDBACK_REASONS, LIMITS } from "./protocol";
+import {
+  ASK_AI_NAME,
+  ask,
+  askAfterSignIn,
+  askPreset,
+  currentView,
+  closeAskAI,
+  closeFeedback,
+  dismissNotice,
+  guestAnswersLeft,
+  newChat,
+  openAskAI,
+  rate,
+  removeContext,
+  removeQuote,
+  restoreContext,
+  setDraft,
+  goToSignIn,
+  stop,
+  updateTarget,
+  useAskAI,
+  usedKey,
+  type AskState,
+  type AssistantMessage,
+  type QuestionAttachment,
+  type UserMessage,
+} from "./store";
+import styles from "./panel.module.css";
+
+// The Ask AI panel. On desktop it sits along the right edge, below the
+// navbar, and custom.css hides the sidebar and the table of contents to make
+// room (see the data-ask-ai-panel attribute in Root.tsx). On phones it is a bottom
+// sheet, like the reader settings. Both hold the same chat.
+
+const PHONE_QUERY = "(max-width: 996px)";
+
+// A polar bear gazing into a crystal ball (static/img/ask-ai), a 3D render
+// in the style of the home page's bears, under the intro before the first
+// question.
+function IntroBear() {
+  const src = useBaseUrl("/img/ask-ai/bear-crystal-ball.webp");
+  return <img src={src} alt="" width={194} height={256} />;
+}
+
+function useIsPhone(): boolean {
+  return useSyncExternalStore(
+    (listener) => {
+      const query = window.matchMedia(PHONE_QUERY);
+      query.addEventListener("change", listener);
+      return () => query.removeEventListener("change", listener);
+    },
+    () => window.matchMedia(PHONE_QUERY).matches,
+    () => false,
+  );
+}
+
+export default function Panel(): React.JSX.Element {
+  const phone = useIsPhone();
+  const { open } = useAskAI();
+  return phone ? <Sheet open={open} /> : <Aside open={open} />;
+}
+
+/* Desktop */
+
+function Aside({ open }: { open: boolean }): React.JSX.Element {
+  // The panel starts where the navbar ends, which moves while the
+  // announcement bar above it scrolls away and when it is closed, and as
+  // the navbar slides away and back with scrolling. The position goes on
+  // <html> as --ask-ai-top, so the folded docs sidebar
+  // (src/theme/DocRoot/Layout/Sidebar) hangs from the same line.
+  useEffect(() => {
+    if (!open) return;
+    const root = document.documentElement;
+    // If the navbar's slide is skipped, it jumps instead: its class changes.
+    const navbarClass = new MutationObserver(() => place());
+    let watched: Element | null = null;
+    const measure = () => {
+      // Look the navbar up each time: a page change can replace it.
+      const navbar = document.querySelector<HTMLElement>(".navbar");
+      if (!navbar) return;
+      if (navbar !== watched) {
+        navbarClass.disconnect();
+        navbarClass.observe(navbar, { attributeFilter: ["class"] });
+        watched = navbar;
+      }
+      const bottom = Math.max(0, navbar.getBoundingClientRect().bottom);
+      root.style.setProperty("--ask-ai-top", `${bottom}px`);
+    };
+    let frame = 0;
+    const place = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(measure);
+    };
+    // While the navbar slides (a transform transition), follow it frame by
+    // frame. The panel sits under the navbar, so it never shows a gap.
+    let sliding = 0;
+    const follow = () => {
+      measure();
+      sliding = requestAnimationFrame(follow);
+    };
+    const onSlide = (event: TransitionEvent) => {
+      const target = event.target as Element | null;
+      if (event.propertyName !== "transform" || !target?.classList?.contains("navbar")) return;
+      cancelAnimationFrame(sliding);
+      if (event.type === "transitionrun") sliding = requestAnimationFrame(follow);
+      else place();
+    };
+    place();
+    // The window's size, and the page's height, which changes when the
+    // announcement bar is closed.
+    const observer = new ResizeObserver(place);
+    observer.observe(document.body);
+    const page = document.getElementById("__docusaurus");
+    if (page) observer.observe(page);
+    window.addEventListener("scroll", place, { passive: true });
+    for (const type of ["transitionrun", "transitionend", "transitioncancel"] as const) {
+      document.addEventListener(type, onSlide, true);
+    }
+    return () => {
+      cancelAnimationFrame(frame);
+      cancelAnimationFrame(sliding);
+      observer.disconnect();
+      navbarClass.disconnect();
+      window.removeEventListener("scroll", place);
+      for (const type of ["transitionrun", "transitionend", "transitioncancel"] as const) {
+        document.removeEventListener(type, onSlide, true);
+      }
+      root.style.removeProperty("--ask-ai-top");
+    };
+  }, [open]);
+
+  const onKeyDown = (event: KeyboardEvent) => {
+    if (event.key !== "Escape" || event.defaultPrevented) return;
+    closeFromPanel();
+  };
+
+  return (
+    <aside
+      id="ask-ai-panel"
+      className={styles.aside}
+      aria-label={ASK_AI_NAME}
+      hidden={!open}
+      onKeyDown={onKeyDown}
+    >
+      {open ? <Resizer /> : null}
+      <Chat phone={false} />
+    </aside>
+  );
+}
+
+/** How far an arrow key moves the panel's edge, in pixels; with Shift, four
+ *  times as far. */
+const KEY_STEP = 16;
+
+/**
+ * The handle along the panel's left edge: drag it to make the panel wider
+ * or narrower, double-click it to go back to the default width (width.ts).
+ * With the keyboard it is a separator: the left and right arrows move it,
+ * Home and End go to the narrowest and widest. While the panel's width
+ * changes, the chapter's text wraps again, and the reader's place holds
+ * still (holdReadingPlace).
+ */
+function Resizer(): React.JSX.Element {
+  const ref = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState<number | null>(null);
+  const [limits, setLimits] = useState<{ min: number; max: number } | null>(null);
+  const [dragging, setDragging] = useState(false);
+
+  // The width the panel has, and the limits, for the separator's value.
+  const measure = () => {
+    const aside = ref.current?.parentElement;
+    if (!aside) return;
+    setWidth(Math.round(aside.getBoundingClientRect().width));
+    const next = widthLimits();
+    setLimits({ min: Math.round(next.min), max: Math.round(next.max) });
+  };
+  useLayoutEffect(() => {
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, []);
+
+  // The spotlight's bar and the folded sidebar follow the panel's edge.
+  const changed = () => {
+    window.dispatchEvent(new Event("ask-ai-view"));
+    measure();
+  };
+
+  const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0) return;
+    const handle = event.currentTarget;
+    const aside = handle.parentElement;
+    if (!aside) return;
+    event.preventDefault();
+    handle.setPointerCapture(event.pointerId);
+    const startX = event.clientX;
+    const startWidth = aside.getBoundingClientRect().width;
+    let last = startWidth;
+    let frame = 0;
+    const root = document.documentElement;
+    root.setAttribute("data-ask-ai-resizing", "");
+    setDragging(true);
+    const finish = holdReadingPlace({ untilDone: true });
+    const onMove = (move: PointerEvent) => {
+      // The panel grows to the left, as the edge moves left.
+      const wanted = startWidth + (startX - move.clientX);
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        last = setAskWidth(wanted);
+        changed();
+      });
+    };
+    const onEnd = () => {
+      cancelAnimationFrame(frame);
+      handle.removeEventListener("pointermove", onMove);
+      handle.removeEventListener("pointerup", onEnd);
+      handle.removeEventListener("pointercancel", onEnd);
+      handle.removeEventListener("lostpointercapture", onEnd);
+      root.removeAttribute("data-ask-ai-resizing");
+      setDragging(false);
+      if (Math.round(last) !== Math.round(startWidth)) setAskWidth(last, true);
+      finish();
+      changed();
+    };
+    handle.addEventListener("pointermove", onMove);
+    handle.addEventListener("pointerup", onEnd);
+    handle.addEventListener("pointercancel", onEnd);
+    handle.addEventListener("lostpointercapture", onEnd);
+  };
+
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    const aside = event.currentTarget.parentElement;
+    if (!aside) return;
+    const now = aside.getBoundingClientRect().width;
+    const step = event.shiftKey ? KEY_STEP * 4 : KEY_STEP;
+    const { min, max } = widthLimits();
+    const next =
+      event.key === "ArrowLeft"
+        ? now + step
+        : event.key === "ArrowRight"
+          ? now - step
+          : event.key === "Home"
+            ? min
+            : event.key === "End"
+              ? max
+              : null;
+    if (next === null) return;
+    event.preventDefault();
+    holdReadingPlace();
+    setAskWidth(next, true);
+    changed();
+  };
+
+  const onDoubleClick = () => {
+    holdReadingPlace();
+    resetAskWidth();
+    changed();
+  };
+
+  return (
+    <div
+      ref={ref}
+      className={styles.resizer}
+      role="separator"
+      aria-orientation="vertical"
+      aria-label={`Resize ${ASK_AI_NAME}`}
+      aria-controls="ask-ai-panel"
+      aria-valuenow={width ?? undefined}
+      aria-valuemin={limits?.min}
+      aria-valuemax={limits?.max}
+      title="Drag to resize. Double-click to reset."
+      tabIndex={0}
+      data-dragging={dragging ? "" : undefined}
+      onPointerDown={onPointerDown}
+      onKeyDown={onKeyDown}
+      onDoubleClick={onDoubleClick}
+    />
+  );
+}
+
+/** Closes the desktop panel from inside it and hands keyboard focus to the
+ *  toggle that shows again outside it, once the panel is gone. */
+function closeFromPanel(): void {
+  const focused = document.activeElement;
+  const inPanel = Boolean(focused?.closest("#ask-ai-panel"));
+  closeAskAI();
+  if (inPanel) requestAnimationFrame(focusToggle);
+}
+
+/* Phones */
+
+function Sheet({ open }: { open: boolean }): React.JSX.Element {
+  return (
+    <Drawer.Root
+      open={open}
+      onOpenChange={(next) => (next ? openAskAI({ focus: false }) : closeAskAI())}
+    >
+      <Drawer.Portal>
+        <Drawer.Backdrop className={styles.backdrop} />
+        <Drawer.Viewport className={styles.viewport}>
+          <Drawer.Popup className={styles.sheet} id="ask-ai-panel">
+            <div className={styles.handle} aria-hidden="true" />
+            <Drawer.Content className={styles.sheetContent}>
+              <Chat phone />
+            </Drawer.Content>
+          </Drawer.Popup>
+        </Drawer.Viewport>
+      </Drawer.Portal>
+    </Drawer.Root>
+  );
+}
+
+/* The chat */
+
+function IconButton({
+  label,
+  onClick,
+  disabled,
+  pressed,
+  className,
+  buttonRef,
+  children,
+}: {
+  label: string;
+  onClick?: () => void;
+  disabled?: boolean;
+  pressed?: boolean;
+  className?: string;
+  buttonRef?: Ref<HTMLButtonElement>;
+  children: ReactNode;
+}): React.JSX.Element {
+  return (
+    <button
+      ref={buttonRef}
+      type="button"
+      className={clsx(styles.iconButton, className)}
+      aria-label={label}
+      title={label}
+      aria-pressed={pressed}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      {children}
+    </button>
+  );
+}
+
+function Chat({ phone }: { phone: boolean }): React.JSX.Element {
+  const s = useAskAI();
+  const Title = phone ? Drawer.Title : "h2";
+  const empty = s.messages.length === 0 && !s.question && s.quotes.length === 0;
+  const available = Boolean(s.status?.available);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // On desktop, focus moves into the panel when it opens from a toggle in
+  // the navbar or the corner: to the message box when there is one
+  // (Composer, a child, does that first), or else to the panel's own
+  // toggle.
+  useEffect(() => {
+    if (phone || !s.open) return;
+    const active = document.activeElement;
+    if (!active || active === document.body || active.matches("[data-ask-ai-toggle]")) {
+      toggleRef.current?.focus();
+    }
+  }, [phone, s.open, s.focusRequest]);
+
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
+  return (
+    <div className={styles.chat}>
+      <header className={styles.header}>
+        <div className={styles.titleGroup}>
+          <Title className={styles.title}>
+            <img className={styles.titleHat} src={hat} alt="" width={64} height={60} />
+            {ASK_AI_NAME}
+          </Title>
+          <AboutAnswers />
+        </div>
+        <div className={styles.headerActions}>
+          {available ? (
+            <IconButton
+              label="New chat"
+              onClick={newChat}
+              disabled={empty}
+              className={styles.newChat}
+            >
+              <SquarePen aria-hidden="true" />
+            </IconButton>
+          ) : null}
+          {/* Closes the panel: lucide's X, so it does not repeat the
+              navbar's toggle beside it. */}
+          {phone ? (
+            <Drawer.Close
+              className={clsx(styles.iconButton, styles.toggle)}
+              aria-label={`Close ${ASK_AI_NAME}`}
+              title={`Close ${ASK_AI_NAME}`}
+            >
+              <X aria-hidden="true" />
+            </Drawer.Close>
+          ) : (
+            <IconButton
+              label={`Close ${ASK_AI_NAME}`}
+              onClick={closeFromPanel}
+              className={styles.toggle}
+              buttonRef={toggleRef}
+            >
+              <X aria-hidden="true" />
+            </IconButton>
+          )}
+        </div>
+      </header>
+      <Body state={s} phone={phone} />
+    </div>
+  );
+}
+
+/**
+ * The info button beside the panel's name, with the reminder that answers
+ * can be wrong in a popover: it opens on hover with a mouse, and on a click
+ * or tap.
+ */
+function AboutAnswers(): React.JSX.Element {
+  return (
+    <Popover.Root>
+      <Popover.Trigger
+        className={clsx(styles.iconButton, styles.info)}
+        aria-label={`About ${ASK_AI_NAME}'s answers`}
+        openOnHover
+        delay={150}
+      >
+        <InfoIcon />
+      </Popover.Trigger>
+      <Popover.Portal>
+        <Popover.Positioner
+          className={styles.infoPositioner}
+          side="bottom"
+          align="start"
+          sideOffset={6}
+          collisionPadding={12}
+        >
+          <Popover.Popup className={styles.infoPopup}>
+            Answers can be wrong. Check them against the chapter.
+          </Popover.Popup>
+        </Popover.Positioner>
+      </Popover.Portal>
+    </Popover.Root>
+  );
+}
+
+function Body({ state, phone }: { state: AskState; phone: boolean }): React.JSX.Element {
+  if (!state.status) {
+    return (
+      <div className={styles.center}>
+        {state.statusState === "error" ? (
+          <p className={styles.quiet}>
+            {ASK_AI_NAME} is not available right now. Try again later.
+          </p>
+        ) : (
+          <p className={clsx(styles.quiet, styles.thinking)}>Loading</p>
+        )}
+      </div>
+    );
+  }
+  if (!state.status.available) {
+    return (
+      <div className={styles.center}>
+        <p className={styles.quiet}>
+          {ASK_AI_NAME} is not available right now. Try again later.
+        </p>
+      </div>
+    );
+  }
+  // A reader who is not signed in can read the saved answers to suggested
+  // questions (store.ts), and signs in to ask anything else.
+  return <Conversation state={state} phone={phone} guest={!state.status.user} />;
+}
+
+/* Suggested questions */
+
+function factsOf(question: QuestionAttachment): PresetFacts {
+  return {
+    question: question.id,
+    calculation: question.calculation ?? false,
+  };
+}
+
+/** The presets for a question: only multiple-choice questions have them. */
+function presetsOf(question: QuestionAttachment | null): Preset[] {
+  return question?.kind === "multiple-choice" ? presetsFor(factsOf(question)) : [];
+}
+
+/** Whether some of a question's presets are not asked yet. */
+function presetsLeft(state: AskState, question: QuestionAttachment): boolean {
+  return presetsOf(question).some(
+    (preset) => !state.used.includes(usedKey(question.id, preset.id)),
+  );
+}
+
+/** A suggested question: a preset about a question, or a follow-up the
+ *  model wrote. */
+type Suggestion = { key: string; label: string; presetId?: string };
+
+const asPreset =
+  (question: QuestionAttachment) =>
+  (preset: Preset): Suggestion => ({
+    key: usedKey(question.id, preset.id),
+    label: preset.label,
+    presetId: preset.id,
+  });
+
+function Suggestions({
+  items,
+  question = null,
+  used = [],
+  disabled,
+  caption,
+  signIn = false,
+}: {
+  items: Suggestion[];
+  /** The question the presets in `items` are about. */
+  question?: QuestionAttachment | null;
+  used?: string[];
+  disabled: boolean;
+  /** Names the question the presets are about, in the heading above them. */
+  caption?: string;
+  /** For a reader who is not signed in: questions only a live answer can
+   *  answer, which go to sign-in, kept in the message box for after. */
+  signIn?: boolean;
+}): React.JSX.Element | null {
+  const headingId = useId();
+  if (items.length === 0) return null;
+  return (
+    <div>
+      {/* A small heading says these are suggested questions, and names the
+          question they are about when it is not the chat's own. */}
+      <p className={styles.suggestionsHeading} id={headingId}>
+        {caption ? <ScrollText aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
+        {caption ? `Suggested questions about ${caption}` : "Suggested questions"}
+      </p>
+      {signIn ? (
+        <p className={styles.suggestionsFor}>
+          <LogIn aria-hidden="true" />
+          Sign in to ask one of these
+        </p>
+      ) : null}
+      <ul className={styles.suggestions} aria-labelledby={headingId}>
+        {items.map((item) => {
+          const done = used.includes(item.key);
+          return (
+            <li key={item.key}>
+              <button
+                type="button"
+                className={styles.suggestion}
+                disabled={disabled || done}
+                data-used={done ? "" : undefined}
+                title={done ? "Asked" : undefined}
+                onClick={() =>
+                  item.presetId && question
+                    ? askPreset(item.presetId, question)
+                    : signIn
+                      ? askAfterSignIn(item.label)
+                      : void ask({ text: item.label, suggested: true })
+                }
+              >
+                {done ? (
+                  <ArrowRight className={styles.suggestionIcon} role="img" aria-label="Asked:" />
+                ) : (
+                  <ArrowRight className={styles.suggestionIcon} aria-hidden="true" />
+                )}
+                <span>{item.label}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+/**
+ * What to ask next, under the latest answer. Suggestions belong to the
+ * practice question the reader is on (state.target), so they follow the
+ * reader: scrolled well away from the question an answer was about, its
+ * suggestions go, and they come back, with what was asked, when the reader
+ * returns. On the same question: after a preset, its other presets, with
+ * the asked ones marked as done; after the reader's own question, or once
+ * every preset is asked, the three follow-ups the model wrote. On another
+ * multiple-choice question: that question's presets, under its label.
+ */
+function FollowUps({
+  state,
+  guest,
+}: {
+  state: AskState;
+  guest: boolean;
+}): React.JSX.Element | null {
+  const count = state.messages.length;
+  const answer = state.messages[count - 1];
+  const asked = state.messages[count - 2];
+  if (state.busy || answer?.role !== "assistant" || answer.state !== "done") return null;
+  if (asked?.role !== "user") return null;
+
+  const target = state.target;
+  const about = asked.about;
+  // The reader moved on to another question.
+  if (target && target.id !== about) {
+    if (!presetsLeft(state, target)) return null;
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+          caption={target.label}
+        />
+      </div>
+    );
+  }
+  // The question the answer was about is off screen, for now.
+  if (about && !target) return null;
+
+  if (target && asked.presetId && presetsLeft(state, target)) {
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+        />
+      </div>
+    );
+  }
+  if (answer.followups.length === 0) return null;
+  // Not signed in, the model's follow-ups lead to signing in.
+  return (
+    <div className={styles.followUps}>
+      <Suggestions
+        items={answer.followups.map((text) => ({ key: text, label: text }))}
+        used={state.used}
+        disabled={state.busy}
+        signIn={guest}
+      />
+    </div>
+  );
+}
+
+/* Where the reader is */
+
+/** What the reader is most likely looking at (page.ts): a practice
+ *  question, a section, or the chapter's opening. */
+type Reading = { kind: "question" | "section"; id: string | null; label: string };
+
+/** What Ask AI will read with the next message, kept up to date as the
+ *  reader scrolls, answers questions, and moves between pages. */
+function useReading(): Reading | null {
+  const location = useLocation();
+  const { open } = useAskAI();
+  const [reading, setReading] = useState<Reading | null>(null);
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const view = currentView();
+        const next =
+          view?.focus && view.focusLabel
+            ? { kind: view.focus.kind, id: view.focus.id, label: view.focusLabel }
+            : null;
+        setReading((previous) =>
+          previous?.label === next?.label && previous?.id === next?.id ? previous : next,
+        );
+        updateTarget(view);
+      });
+    };
+    update();
+    // The new page renders just after the location changes.
+    const timer = window.setTimeout(update, 150);
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("ask-ai-view", update);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      window.removeEventListener("ask-ai-view", update);
+    };
+  }, [location.pathname, open]);
+  return reading;
+}
+
+/* The conversation */
+
+function Conversation({
+  state,
+  phone,
+  guest,
+}: {
+  state: AskState;
+  phone: boolean;
+  /** Not signed in: suggested questions with saved answers, and a way to
+   *  sign in in place of the message box. */
+  guest: boolean;
+}): React.JSX.Element {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const stick = useRef(true);
+  const reading = useReading();
+  const count = state.messages.length;
+  const target = state.target;
+  // A new chat starts with the presets for the question the reader is on,
+  // unless they have highlighted text to ask about.
+  const presets =
+    target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
+
+  // The view stays at the end until the reader scrolls up, and returns to it
+  // when they scroll back down. Only scrolling up lets go: by the time a
+  // scroll event arrives, more of the conversation may have appeared below,
+  // such as the suggested questions under a finished answer, and that gap
+  // is not the reader's doing.
+  const lastTop = useRef(0);
+  const onScroll = () => {
+    const el = scrollRef.current;
+    if (!el) return;
+    if (el.scrollHeight - el.scrollTop - el.clientHeight < 48) stick.current = true;
+    else if (el.scrollTop < lastTop.current - 1) stick.current = false;
+    lastTop.current = el.scrollTop;
+  };
+
+  // A new question scrolls to the bottom; an answer coming in keeps the
+  // view at the bottom only if the reader has not scrolled up to read.
+  const last = state.messages[count - 1];
+  useLayoutEffect(() => {
+    stick.current = true;
+  }, [count]);
+  useLayoutEffect(() => {
+    const el = scrollRef.current;
+    if (el && stick.current) el.scrollTop = el.scrollHeight;
+  }, [count, last?.role === "assistant" ? last.text : null, state.notice]);
+  // Anything else that makes the conversation taller while the reader is at
+  // its end keeps the end in view too: the buttons under a finished answer,
+  // the suggested questions after it, and math or a table that lays out late.
+  const intro = count === 0;
+  useEffect(() => {
+    const el = scrollRef.current;
+    const content = el?.firstElementChild;
+    if (!el || !content || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(() => {
+      if (stick.current) el.scrollTop = el.scrollHeight;
+    });
+    observer.observe(content);
+    return () => observer.disconnect();
+  }, [intro]);
+
+  return (
+    <>
+      <div className={styles.scroll} ref={scrollRef} onScroll={onScroll}>
+        {count === 0 ? (
+          <div className={styles.intro}>
+            <p className={styles.lead}>
+              {!guest ? (
+                <>
+                  Ask about anything in the book. {ASK_AI_NAME} reads what is on
+                  your screen, practice questions included, so you can ask about
+                  "this table" or "question 3".
+                </>
+              ) : target ? (
+                <>Pick a question to read {ASK_AI_NAME}'s answer. No account needed.</>
+              ) : (
+                <>
+                  {ASK_AI_NAME} answers questions about the book, reading what is
+                  on your screen. On a multiple-choice question, you can read its
+                  answers to the suggested questions without an account.
+                </>
+              )}
+            </p>
+            {target ? (
+              <Suggestions
+                items={presets.map(asPreset(target))}
+                question={target}
+                disabled={state.busy}
+                caption={target.label}
+              />
+            ) : null}
+            <div className={styles.introArt} aria-hidden="true">
+              <IntroBear />
+            </div>
+          </div>
+        ) : (
+          <div className={styles.messages}>
+            {state.messages.map((message) =>
+              message.role === "user" ? (
+                <UserBubble key={message.key} message={message} />
+              ) : (
+                <AnswerBlock key={message.key} message={message} phone={phone} guest={guest} />
+              ),
+            )}
+            <FollowUps state={state} guest={guest} />
+          </div>
+        )}
+      </div>
+      {guest ? (
+        <GuestBar state={state} />
+      ) : (
+        <Composer state={state} phone={phone} reading={reading} />
+      )}
+    </>
+  );
+}
+
+function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
+  return (
+    <div className={styles.userTurn}>
+      {message.question ? (
+        <span className={styles.attachmentLabel}>
+          <ScrollText aria-hidden="true" />
+          {message.question.label}
+        </span>
+      ) : null}
+      {/* Where the reader was, when that changed since their last message. */}
+      {message.whereText ? (
+        <span className={styles.attachmentLabel} title="What you were reading">
+          {message.where?.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          {message.whereText}
+        </span>
+      ) : null}
+      {message.quotes.map((quote) => (
+        <blockquote key={quote.key} className={styles.sentQuote}>
+          {quote.text}
+        </blockquote>
+      ))}
+      <div className={styles.userText}>{message.text}</div>
+    </div>
+  );
+}
+
+function AnswerBlock({
+  message,
+  phone,
+  guest,
+}: {
+  message: AssistantMessage;
+  phone: boolean;
+  guest: boolean;
+}): React.JSX.Element {
+  return (
+    <div className={styles.answerTurn}>
+      {message.state === "thinking" ? (
+        <p className={clsx(styles.quiet, styles.thinking)}>Thinking</p>
+      ) : message.text ? (
+        <Answer
+          text={message.text}
+          streaming={message.state === "streaming"}
+          marks={message.marks}
+          onNavigate={phone ? () => closeAskAI() : undefined}
+        />
+      ) : null}
+      {message.state === "stopped" ? <p className={styles.quiet}>Stopped.</p> : null}
+      {message.state === "refusal" ? (
+        <p className={styles.quiet}>
+          {ASK_AI_NAME} can't help with that one. Try a question about the
+          book's topics.
+        </p>
+      ) : null}
+      {message.state === "error" ? <p className={styles.error}>{message.error}</p> : null}
+      {(message.id || message.saved) && (message.state === "done" || message.state === "stopped") ? (
+        <AnswerActions message={message} canRate={!guest} />
+      ) : null}
+    </div>
+  );
+}
+
+/** Copying an answer, and rating it, which needs an account. */
+function AnswerActions({
+  message,
+  canRate,
+}: {
+  message: AssistantMessage;
+  canRate: boolean;
+}): React.JSX.Element {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(message.text);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1500);
+    } catch {
+      // Clipboard blocked: nothing to do.
+    }
+  };
+  return (
+    <>
+      <div className={styles.actions}>
+        <IconButton label={copied ? "Copied" : "Copy answer"} onClick={() => void copy()}>
+          {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
+        </IconButton>
+        {canRate ? (
+          <>
+            <IconButton
+              label="Good answer"
+              pressed={message.rating === 1}
+              className={message.rating === 1 ? styles.rated : undefined}
+              onClick={() => void rate(message.key, message.rating === 1 ? 0 : 1)}
+            >
+              <ThumbsUp aria-hidden="true" />
+            </IconButton>
+            <IconButton
+              label="Bad answer"
+              pressed={message.rating === -1}
+              className={message.rating === -1 ? styles.rated : undefined}
+              onClick={() => void rate(message.key, message.rating === -1 ? 0 : -1)}
+            >
+              <ThumbsDown aria-hidden="true" />
+            </IconButton>
+          </>
+        ) : null}
+      </div>
+      {message.feedback === "asking" ? <FeedbackForm message={message} /> : null}
+      {message.feedback === "sent" ? (
+        <p className={styles.quiet}>Thanks for the feedback.</p>
+      ) : null}
+    </>
+  );
+}
+
+function FeedbackForm({ message }: { message: AssistantMessage }): React.JSX.Element {
+  const [reason, setReason] = useState<string | null>(null);
+  const [comment, setComment] = useState("");
+  const ready = Boolean(reason || comment.trim());
+  const send = () => {
+    if (!ready) return;
+    void rate(message.key, -1, {
+      reason: reason ?? undefined,
+      comment: comment.trim() || undefined,
+    });
+  };
+  return (
+    <div className={styles.feedback}>
+      <div className={styles.feedbackHeader}>
+        <p className={styles.feedbackPrompt} id={`feedback-${message.key}`}>
+          What was wrong with it?
+        </p>
+        <button
+          type="button"
+          className={styles.feedbackClose}
+          aria-label="Skip"
+          title="Skip"
+          onClick={() => closeFeedback(message.key)}
+        >
+          <X aria-hidden="true" />
+        </button>
+      </div>
+      <div className={styles.reasons} role="group" aria-labelledby={`feedback-${message.key}`}>
+        {FEEDBACK_REASONS.map((item) => (
+          <button
+            key={item}
+            type="button"
+            className={styles.reason}
+            aria-pressed={reason === item}
+            onClick={() => setReason(reason === item ? null : item)}
+          >
+            {item}
+          </button>
+        ))}
+      </div>
+      <div className={styles.commentRow}>
+        <input
+          type="text"
+          className={styles.feedbackComment}
+          maxLength={LIMITS.comment}
+          placeholder="Add a comment (optional)"
+          aria-label="Comment"
+          value={comment}
+          onChange={(event) => setComment(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              send();
+            }
+          }}
+        />
+        <button type="button" className={styles.feedbackSend} disabled={!ready} onClick={send}>
+          Send
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/* Attachments and the message box */
+
+function Attachments({
+  state,
+  removable = true,
+  reading = null,
+}: {
+  state: AskState;
+  removable?: boolean;
+  reading?: Reading | null;
+}): React.JSX.Element | null {
+  // The reader took the context away: say so, with a way to put it back.
+  if (state.contextOff) {
+    return (
+      <div className={styles.attachments}>
+        <span className={styles.contextOff} role="status">
+          Context removed
+          {removable ? (
+            <button type="button" className={styles.undo} onClick={restoreContext}>
+              <Undo2 aria-hidden="true" />
+              Undo
+            </button>
+          ) : null}
+        </span>
+        {state.quotes.map((quote) => (
+          <QuoteChip key={quote.key} quote={quote} removable={removable} />
+        ))}
+      </div>
+    );
+  }
+  const question = state.question && !state.questionSent ? state.question : null;
+  // The question chip already says so when the reader is on that question.
+  const where = reading && reading.id !== question?.id ? reading : null;
+  if (!where && !question && state.quotes.length === 0) return null;
+  // Either chip's x takes the whole context away (removeContext): the
+  // chat's question and what the reader is on.
+  const remove = (label: string) =>
+    removable ? (
+      <button
+        type="button"
+        className={styles.chipRemove}
+        aria-label={`Remove ${label} from the context`}
+        title="Remove from the context"
+        onClick={removeContext}
+      >
+        <X aria-hidden="true" />
+      </button>
+    ) : null;
+  return (
+    <div className={styles.attachments}>
+      {where ? (
+        <span
+          className={styles.reading}
+          title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
+        >
+          {where.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          <span className={styles.chipText}>{where.label}</span>
+          {remove(where.label)}
+        </span>
+      ) : null}
+      {question ? (
+        <span className={styles.chip}>
+          <ScrollText aria-hidden="true" />
+          <span className={styles.chipText}>{question.label}</span>
+          {remove(question.label)}
+        </span>
+      ) : null}
+      {state.quotes.map((quote) => (
+        <QuoteChip key={quote.key} quote={quote} removable={removable} />
+      ))}
+    </div>
+  );
+}
+
+function QuoteChip({
+  quote,
+  removable,
+}: {
+  quote: AskState["quotes"][number];
+  removable: boolean;
+}): React.JSX.Element {
+  return (
+    <span className={styles.chip} title={quote.text}>
+      <Quote aria-hidden="true" />
+      <span className={styles.chipText}>{quote.text}</span>
+      {removable ? (
+        <button
+          type="button"
+          className={styles.chipRemove}
+          aria-label="Remove the highlighted text"
+          onClick={() => removeQuote(quote.key)}
+        >
+          <X aria-hidden="true" />
+        </button>
+      ) : null}
+    </span>
+  );
+}
+
+function resetTime(resetsAt: string): string {
+  return new Date(resetsAt).toLocaleTimeString([], {
+    hour: "numeric",
+    minute: "2-digit",
+  });
+}
+
+function Composer({
+  state,
+  phone,
+  reading,
+}: {
+  state: AskState;
+  phone: boolean;
+  reading: Reading | null;
+}): React.JSX.Element {
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const usage = state.status?.usage ?? null;
+  // Null when signed out or with no daily limit (admins).
+  const left =
+    usage && usage.limit !== null ? Math.max(0, usage.limit - usage.used) : null;
+
+  useEffect(() => {
+    if (!phone && state.open) inputRef.current?.focus();
+  }, [state.focusRequest, state.open, phone]);
+
+  // The box grows with its text, up to about eight lines.
+  useLayoutEffect(() => {
+    const input = inputRef.current;
+    if (!input) return;
+    input.style.height = "auto";
+    input.style.height = `${Math.min(input.scrollHeight, 192)}px`;
+  }, [state.draft]);
+
+  const submit = () => {
+    if (!state.busy && state.draft.trim()) void ask({ text: state.draft });
+  };
+  const onKeyDown = (event: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) {
+      event.preventDefault();
+      submit();
+    }
+  };
+
+  return (
+    <div className={styles.composer}>
+      {state.notice ? (
+        <div className={styles.notice} role="status">
+          <span>
+            {state.notice.message}
+            {state.notice.kind === "limit" && usage
+              ? ` More questions at ${resetTime(usage.resetsAt)}.`
+              : null}
+          </span>
+          {state.notice.kind === "too-long" || state.notice.kind === "ended" ? (
+            <button type="button" className={styles.textButton} onClick={newChat}>
+              New chat
+            </button>
+          ) : (
+            <IconButton label="Dismiss" onClick={dismissNotice}>
+              <X aria-hidden="true" />
+            </IconButton>
+          )}
+        </div>
+      ) : null}
+      <Attachments state={state} reading={reading} />
+      <div className={styles.inputBox}>
+        <textarea
+          ref={inputRef}
+          className={styles.input}
+          rows={1}
+          maxLength={LIMITS.message}
+          placeholder={state.messages.length ? "Ask a follow-up" : "Ask a question"}
+          aria-label="Your question"
+          value={state.draft}
+          onChange={(event) => setDraft(event.target.value)}
+          onKeyDown={onKeyDown}
+          data-base-ui-swipe-ignore="y"
+        />
+        {state.busy ? (
+          <button
+            type="button"
+            className={clsx(styles.send, styles.stop)}
+            aria-label="Stop the answer"
+            title="Stop"
+            onClick={stop}
+          >
+            <Square aria-hidden="true" />
+          </button>
+        ) : (
+          <button
+            type="button"
+            className={styles.send}
+            aria-label="Send"
+            title="Send"
+            disabled={!state.draft.trim() || left === 0}
+            onClick={submit}
+          >
+            <ArrowUp aria-hidden="true" />
+          </button>
+        )}
+      </div>
+      {/* The day's count, for a reader with a daily limit. The reminder
+          that answers can be wrong is in the header's info popover. */}
+      {left === null ? null : (
+        <p className={styles.footnote}>
+          {left === 0
+            ? `No questions left today. More at ${resetTime(usage!.resetsAt)}.`
+            : `${left} of ${usage!.limit ?? 0} questions left today.`}
+        </p>
+      )}
+    </div>
+  );
+}
+
+/**
+ * In place of the message box, for a reader who is not signed in: why to
+ * sign in, the two ways to, and, once they have read a few saved answers,
+ * how many are left today. A notice from the store (a question only a live
+ * answer gives, or the day's last saved answer read) shows above it.
+ */
+function GuestBar({ state }: { state: AskState }): React.JSX.Element {
+  const left = guestAnswersLeft(state);
+  return (
+    <div className={styles.composer}>
+      {state.notice ? (
+        <div className={styles.notice} role="status">
+          <span>{state.notice.message}</span>
+          <IconButton label="Dismiss" onClick={dismissNotice}>
+            <X aria-hidden="true" />
+          </IconButton>
+        </div>
+      ) : null}
+      <p className={styles.guestLead}>
+        Sign in to ask your own questions. It is free, for up to{" "}
+        {state.status?.limit ?? 0} a day.
+      </p>
+      <div className={styles.guestButtons}>
+        <button type="button" className={styles.signInButton} onClick={() => goToSignIn("sign-in")}>
+          Sign in
+        </button>
+        <button type="button" className={styles.providerButton} onClick={() => goToSignIn("sign-up")}>
+          Create an account
+        </button>
+      </div>
+      {state.guestPlayed > 0 ? (
+        <p className={styles.footnote}>
+          {left} of {LIMITS.guestAnswers} answers left today without an account.
+        </p>
+      ) : null}
+    </div>
+  );
+}

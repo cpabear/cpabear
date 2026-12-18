@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01084",
+  "hash": "6f9f60fae3de",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A subsequent event is recognized only when it gives evidence about a condition that existed at the balance sheet date, and only the first lawsuit traces back to such a condition.\n\n**$0.** This treats the first lawsuit as a Year 2 event because the suit was filed in January. What matters is when the event behind the claim happened. The injury occurred in December, Year 1, so the obligation existed at year-end, and the February settlement measures it.\n\n**$90,000.** This is the answer. Polar recognizes a $90,000 loss and liability in its Year 1 statements for the settled lawsuit, the only matter whose underlying condition existed at December 31, Year 1.\n\n**$130,000.** This adds the $40,000 drop in the equity securities: $90,000 + $40,000. The market decline happened in February, a new condition after year-end. Polar discloses it if material and records the loss in Year 2, when it occurs.\n\n**$150,000.** This adds the $60,000 probable loss on the second lawsuit: $90,000 + $60,000. That injury happened in January, Year 2, so the claim did not exist at the balance sheet date. It is a nonrecognized subsequent event, disclosed with an estimate of its effect.\n\nThe bond issue is a nonrecognized event too, but it is a financing, not a loss, so it enters none of these totals.\n\n| Event | Condition existed at year-end? | Treatment |\n|---|---|---|\n| Settled lawsuit, December injury | Yes | Recognize $90,000 |\n| Securities decline in February | No | Disclose |\n| Lawsuit over January injury | No | Disclose |\n| Bond issue | No | Disclose |",
+      "followups": [
+        "What if Polar were the plaintiff in the settled suit?",
+        "Through what date does Polar evaluate subsequent events?",
+        "Must a non-SEC filer disclose its evaluation date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between recognized and nonrecognized subsequent events. The idea: the year-end statements describe the company at December 31. Information that arrives later can sharpen an estimate of something that already existed then, or it can describe something new. Only the first kind changes the numbers.\n\nThe rule, under ASC 855: subsequent events occur after the balance sheet date but before the statements are issued or available to be issued. A recognized event gives more evidence about a condition that existed at the balance sheet date, such as a lawsuit settled after year-end for a claim that arose before it, and the statements are adjusted. A nonrecognized event concerns a condition that arose after the balance sheet date, and the notes disclose its nature and an estimate of its effect without adjusting.\n\nApplied to Polar: the first customer was injured in December, Year 1, so the claim arose before year-end even though the suit was filed in January, and the $90,000 settlement is recognized. The February market decline, the January injury behind the second suit, and the bond issue are all new conditions, so they are disclosed, not recognized. Total Year 1 losses from these events are $90,000.\n\nSee [Subsequent Events (ASC 855)](/far/financial-statement-presentation/notes-to-financial-statements#subsequent-events-asc-855).",
+      "followups": [
+        "Is a customer bankruptcy in January a recognized event?",
+        "How does Polar describe the second lawsuit in its notes?",
+        "When does the subsequent events period end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01084.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the balance sheet date and the window.** The balance sheet date is December 31, Year 1, and the window runs to the March 5, Year 2, issuance date. All four events fall inside it.\n2. **For each event, ask when the underlying condition arose.**\n   - Settled lawsuit: injury in December, Year 1. It existed at year-end, so recognize it.\n   - Securities decline: a February market drop. It arose after year-end, so disclose it.\n   - Second lawsuit: injury in January, Year 2. It arose after year-end, so disclose it.\n   - Bond issue: a new financing, not a loss. Disclose it if material.\n3. **Add the recognized losses.** $90,000.\n\nThe answer is $90,000. On the exam, date the condition, not the filing of the lawsuit or the settlement.",
+      "followups": [
+        "What if the first injury had occurred on January 2?",
+        "Would a settlement above an existing accrual change the answer?",
+        "How is a nonrecognized event's estimated effect disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01084.mcq-explain-choices": 1,
+    "MCQ-FAR-01084.mcq-concept": 1,
+    "MCQ-FAR-01084.mcq-steps": 1
+  }
+}

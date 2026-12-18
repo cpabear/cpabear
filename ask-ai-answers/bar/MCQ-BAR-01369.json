@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01369",
+  "hash": "099fb77c8461",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is extrapolation beyond the data. A regression is reliable only within the range of the data it was fitted on, and a territory with 32 dealers lies far outside data drawn from 5 to 15.\n\n**Extrapolation beyond the data.** The model will return a number for 32 dealers, but nothing in the data says the relationship stays linear that far out. Dealers crowded into one territory may take sales from each other, so the forecast could be far too high. The $25,000 advertising budget is within range; the dealer count is the problem.\n\n**Correlation mistaken for causation.** This is a real limit of regression, but Grizzly's facts address it for advertising. The budgets were assigned at random in a controlled test, the method the chapter recommends for finding out whether a driver causes the result. And the forecast's trouble is not cause and effect; it is that the new territory is unlike any in the data.\n\n**Overfitting from too many drivers.** Overfitting comes from many variables and few observations, and its symptom is a model that matches the past but predicts badly. Grizzly's model has two significant drivers and 60 territories, and it predicted well on a holdout sample of territories it was not fitted on, which is the usual test.\n\n**Multicollinearity between the drivers.** Multicollinearity arises when drivers move together. Because the budgets were assigned at random, they vary independently of the dealer counts, so the model can separate the two effects.\n\nThe question rewards reading the facts: each of the three wrong choices names a real limit that the stem rules out.",
+      "followups": [
+        "How should Grizzly forecast the 32-dealer territory instead?",
+        "Why does a holdout sample guard against overfitting?",
+        "Is extrapolating across time also a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits of a regression model, and in particular extrapolation.\n\nThe idea: a regression learns the relationship between its drivers and the result only over the values it has seen. Inside that range, the equation is a reasonable summary. Outside it, the equation still produces a number, but nothing in the data supports it, because the relationship may bend or break where there are no observations.\n\nThe chapter names three limits:\n\n- **Extrapolation.** Rely on a model only within the range of its data, across drivers and across time.\n- **Correlation is not causation.** A coefficient shows that a driver and the result move together, not that one causes the other; a controlled test settles it.\n- **Overfitting.** A model with too many variables for its data matches the past and predicts the future badly. Prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test on a holdout sample.\n\nFor Grizzly, the facts rule out the last two, and multicollinearity as well: the budgets were set at random, which settles cause and effect for advertising and keeps the drivers independent, and the model has two significant drivers that held up on a holdout sample. What remains is the new territory's 32 dealers, more than twice the most in the data. The model cannot say whether each dealer in so crowded a territory would still add the same sales, so Grizzly should look for other evidence, such as results in similar markets or a pilot.\n\nSee [Limits: Extrapolation, Causation, and Overfitting](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting).",
+      "followups": [
+        "Why does adding a variable always raise R Square?",
+        "How does a controlled test show cause and effect?",
+        "Can a model fitted on one year predict a recession?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01369.mcq-explain-choices": 1,
+    "MCQ-BAR-01369.mcq-concept": 1
+  }
+}

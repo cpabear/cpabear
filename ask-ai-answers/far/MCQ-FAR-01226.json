@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01226",
+  "hash": "64fa0b7c0bea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $205,000. When a debtor settles debt by transferring an asset in a troubled debt restructuring, it first adjusts the asset to fair value, recognizing a gain or loss on disposition, and then recognizes a gain on restructuring for the excess of the debt's carrying amount over the asset's fair value.\n\n**$0; $125,000.** This skips the first step and measures a single gain against the equipment's $400,000 carrying amount: $525,000 - $400,000 = $125,000. The net effect on income matches, but the two parts must be reported separately: an $80,000 loss on the equipment and a $205,000 gain on restructuring.\n\n**$80,000; $125,000.** The loss is right, but the gain on restructuring is still measured against the equipment's carrying amount. Once the equipment is written down to its $320,000 fair value, the debt is settled with an asset worth $320,000, so the gain is $525,000 - $320,000.\n\n**$80,000; $180,000.** This compares the fair value with the $500,000 principal alone. The debt settled also includes $25,000 of accrued interest, so its carrying amount is $525,000.\n\n**$80,000; $205,000.** This is the answer. The equipment's carrying amount is $600,000 - $200,000 = $400,000, so the $320,000 fair value gives an $80,000 loss on disposal. The debt's $525,000 carrying amount exceeds the $320,000 fair value by $205,000, the gain on restructuring.\n\n```journal\nDr. Notes payable[l] 500,000\nDr. Interest payable[l] 25,000\nDr. Accumulated depreciation[ca] 200,000\nDr. Loss on disposal of equipment[lo] 80,000\n    Cr. Equipment[a] 600,000\n    Cr. Gain on restructuring[g] 205,000\n```",
+      "followups": [
+        "What if the equipment's fair value exceeded its carrying amount?",
+        "How would settling with shares change the gain?",
+        "Why is accrued interest part of the debt's carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a troubled debt restructuring settled by a transfer of assets.\n\nThe idea: when a lender accepts an asset worth less than the debt in full settlement, the debtor has done two things at once. It has disposed of an asset, which may be worth more or less than its book value, and it has been released from debt for less than it owed. The two are reported separately, so a reader can tell an ordinary gain or loss on the asset from the benefit of the creditor's concession.\n\nThe rule, for the debtor:\n\n1. Adjust the transferred asset to fair value and recognize the difference as a gain or loss on disposition.\n2. Recognize a gain on restructuring for the excess of the debt's carrying amount, including accrued interest, over the asset's fair value.\n\nFor Grizzly:\n\n- Equipment: carrying amount $600,000 - $200,000 = $400,000; fair value $320,000; loss on disposal $80,000.\n- Debt: $500,000 + $25,000 = $525,000; gain on restructuring $525,000 - $320,000 = $205,000.\n\nThe net effect on income is a $125,000 gain, but it is reported as an $80,000 loss and a $205,000 gain.\n\nThe chapter's land example in [Transfer of Assets](/far/liabilities/long-term-liabilities-and-bonds#transfer-of-assets) shows the same two steps with a gain on the asset.",
+      "followups": [
+        "How does an equity transfer differ from an asset transfer?",
+        "What if the equipment settled only part of the debt?",
+        "What makes this a troubled debt restructuring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01226.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Carrying amount of the equipment.** $600,000 - $200,000 = $400,000.\n2. **Loss on disposal.** $400,000 - $320,000 fair value = $80,000.\n3. **Carrying amount of the debt.** $500,000 + $25,000 accrued interest = $525,000.\n4. **Gain on restructuring.** $525,000 - $320,000 fair value = $205,000.\n5. **Check.** Net effect: $205,000 - $80,000 = $125,000, the same as $525,000 - $400,000.\n\nGrizzly reports an $80,000 loss and a $205,000 gain. On the exam, measure both pieces against fair value, and include accrued interest in the debt.",
+      "followups": [
+        "What journal entry records the settlement?",
+        "What if the equipment's fair value were $450,000?",
+        "Would the lender use the same accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01226.mcq-explain-choices": 1,
+    "MCQ-FAR-01226.mcq-concept": 1,
+    "MCQ-FAR-01226.mcq-steps": 1
+  }
+}

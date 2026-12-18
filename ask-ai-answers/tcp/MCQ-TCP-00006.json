@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00006",
+  "hash": "b72d1602c5fe",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000 short-term capital gain. For shares bought with a nonqualified option, basis is the value at exercise and the holding period starts at exercise, so the gain is small and short-term.\n\n**$7,000 long-term capital gain.** The amount is right, but this starts the holding period at the March 2024 grant. The holding period for shares acquired with a nonqualified option starts at exercise, here May 1, 2026. Emery sold on January 4, 2027, about 8 months later.\n\n**$7,000 short-term capital gain.** This is the answer. Emery's basis is the $25,000 value at exercise: the $10,000 paid plus the $15,000 bargain element taxed as wages in 2026. The gain is 1,000 × $32 - $25,000 = $7,000, and holding the shares 1 year or less makes it short-term.\n\n**$22,000 short-term capital gain.** This uses only the $10,000 exercise price as basis: $32,000 - $10,000 = $22,000. The $15,000 bargain element, ($25 - $10) × 1,000, was already taxed as wages at exercise, so it is part of basis. Leaving it out would tax it twice.\n\n**$22,000 ordinary income.** This treats the whole gain over the exercise price as compensation at the sale. A nonqualified option produces compensation at exercise, in 2026, and any gain after that is capital.\n\nThe 2024 grant date is there to distract. A nonqualified option with no readily ascertainable value is not taxed at grant, and the shares' holding period starts only when Emery acquires them by exercising.",
+      "followups": [
+        "What if Emery had sold the shares for $20 each?",
+        "What if the options had been ISOs instead?",
+        "Does Panda Industries deduct the $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis and holding period of shares acquired by exercising a nonqualified option.\n\nThe idea: a nonqualified option is taxed at exercise. The bargain element becomes wages, so the shares are treated as bought for their full value at exercise, part paid in cash and part paid as taxed compensation. From then on they are an ordinary investment.\n\nThe rules:\n\n- **Basis** is the shares' value at exercise: the exercise price plus the bargain element taxed as wages.\n- **Holding period** starts at exercise, not at grant.\n- **Later gain or loss** is capital, long-term only if the shares are held more than 1 year after exercise.\n\n| Emery's shares | Amount |\n|---|---:|\n| Exercise price paid, $10 × 1,000 | $10,000 |\n| Bargain element taxed as wages in 2026 | 15,000 |\n| Basis | $25,000 |\n| Sale proceeds, $32 × 1,000 | $32,000 |\n| Capital gain | $7,000 |\n\nEmery held the shares from May 1, 2026, to January 4, 2027, about 8 months, so the gain is short-term and taxed at ordinary rates. That is why the answer is $7,000 short-term capital gain. See [Nonqualified Stock Options (NQSOs)](/tcp/individual-compliance-and-tax-planning/#nonqualified-stock-options-nqsos).",
+      "followups": [
+        "Is the $15,000 at exercise subject to FICA?",
+        "Why doesn't the 2024 grant start the holding period?",
+        "How does restricted stock's holding period differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00006.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Exercise, May 1, 2026.** Bargain element = ($25 - $10) × 1,000 = $15,000, taxed as wages for 2026.\n2. **Basis.** $10,000 paid + $15,000 taxed = $25,000.\n3. **Amount realized.** $32 × 1,000 = $32,000.\n4. **Gain.** $32,000 - $25,000 = $7,000.\n5. **Holding period.** It starts at exercise on May 1, 2026. January 4, 2027, is about 8 months later, not more than 1 year, so the gain is short-term.\n6. **Character.** Capital, because the compensation was fixed at exercise.\n\nAnswer: $7,000 short-term capital gain.\n\nThe grant date matters for the ISO and ESPP holding-period tests, not for shares bought with a nonqualified option. For those, count from the exercise date.",
+      "followups": [
+        "What if Emery had held the shares until June 2027?",
+        "What rate applies to a short-term capital gain?",
+        "Would a 2026 sale change Emery's wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00006.mcq-explain-choices": 1,
+    "MCQ-TCP-00006.mcq-concept": 1,
+    "MCQ-TCP-00006.mcq-steps": 1
+  }
+}

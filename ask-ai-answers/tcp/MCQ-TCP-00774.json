@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00774",
+  "hash": "13e86c262822",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00774.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report the exchange on Form 8824 so the proceeds tie to the return. Every Form 1099-S must tie to a line, even when the gain is deferred.\n\n**Clear the message with a workpaper note.** A Form 1099-S with no matching line is a missing disposition, not a harmless mismatch. The exchange must be reported even though no gain is recognized, and a note in the file cannot take its place. A note fits a message that is right as reported, such as Panda's mortgage assumed by the buyer, where the return already shows the correct amount.\n\n**Report a sale in Form 4797, Part III, with its gain.** This treats the exchange as a taxable sale. A warehouse is real property, which still qualifies under §1031, and the exchange met the deadlines and had no boot on either side, so the whole gain is deferred.\n\n**Ask for a corrected Form 1099-S showing zero.** The Form 1099-S is correct, because the warehouse was transferred for value. The return, not the information return, must account for it.\n\n**Report the exchange on Form 8824.** This is the answer. Form 8824 shows the warehouse given up and the building received, computes the realized gain, the recognized gain (zero here, with no boot), and the replacement building's basis, and carries any recognized gain to Form 4797. With the exchange on the return, the proceeds tie and the message clears, and the replacement building goes on the depreciation schedule at its carryover basis.",
+      "followups": [
+        "What basis does the replacement building take?",
+        "What if Grizzly had received $100,000 of cash boot?",
+        "Why does a truck trade-in need no Form 8824?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00774.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the completeness pass of a disposition review: every information return must tie to a line on the return, even when the gain it reports turns out to be deferred.\n\nIn plain English, a Form 1099-S reports that property changed hands for a price. If nothing on the return accounts for that price, the return looks as if it left out a sale, whatever the reason the preparer had for omitting it. The fix is never to drop the transaction or change the document. It is to report the transaction on the form that shows why no gain is taxed.\n\nThe rules:\n\n1. Every Form 1099-S, 1099-B, and 1099-DA ties to a line, even when the gain is deferred or excluded.\n2. A like-kind exchange of real property is reported on **Form 8824**, which computes the realized gain, the recognized gain, and the basis of the property received, and carries any recognized gain to Form 4797.\n3. With no boot, recognized gain is zero, and the replacement property takes a **carryover basis**.\n\n| Response to the message | Result |\n|---|---|\n| Workpaper note | The return still omits the disposition |\n| Sale in Form 4797, Part III | Taxes a gain that §1031 defers |\n| Corrected Form 1099-S | Changes an information return that is correct |\n| Form 8824 | Ties the proceeds and shows the deferral |\n\nGrizzly's warehouse went to a qualified intermediary and the replacement building came back within the deadlines, with no boot, so the exchange qualifies. Form 8824 is the only response that both reports it and keeps the gain deferred. The [Review Checklist](/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist) starts with this completeness test.",
+      "followups": [
+        "Which information returns must tie to the disposition schedule?",
+        "When can a reviewer clear a message with a note?",
+        "Does an excluded gain still need to be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00774.mcq-explain-choices": 1,
+    "MCQ-TCP-00774.mcq-concept": 1,
+    "MCQ-TCP-00774.mcq-remember": 1
+  }
+}

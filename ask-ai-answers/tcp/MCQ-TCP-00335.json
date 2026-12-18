@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00335",
+  "hash": "c8d8c599b12e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. In a year when a loan is repaid, that year's net income restores debt basis first, effective immediately before the repayment.\n\n**$0.** This treats the repayment of principal as tax-free, as if debt basis were back to $25,000. Even after the year's income restores it, Dana's debt basis is only $17,000, and the $8,000 difference is gain.\n\n**$8,000.** This is the answer. The $12,000 of income raises debt basis from $5,000 to $17,000 immediately before the repayment, still below the note's $25,000 face, so none of it reaches stock basis. The repayment produces $25,000 - $17,000 = $8,000 of gain, capital gain because the loan is evidenced by a note.\n\n**$13,000.** This restores debt basis by the year's income but starts from zero: $25,000 - $12,000 = $13,000. It leaves out the $5,000 of debt basis Dana still had after the 2025 losses.\n\n**$20,000.** This ignores the restoration: $25,000 - $5,000 = $20,000. That is the result if the $12,000 of income goes to stock basis, or if debt basis is restored only after the repayment. Net income restores debt basis first, effective immediately before the repayment.\n\nThe 6% interest is there to distract. Interest on the note is ordinary income that Dana reports separately; it does not change the gain on the principal.",
+      "followups": [
+        "What if Bear Co. had $25,000 of income in 2026?",
+        "Why is the gain capital rather than ordinary?",
+        "What is Dana's stock basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how net income restores debt basis, and the timing rule for a year in which the loan is repaid.\n\nIn plain English, when the corporation earns income again, the shareholder's basis in the loan is rebuilt before stock basis grows. If the loan is repaid in the same year, the rebuilding counts immediately before the repayment, so the year's income shrinks the gain on the repayment.\n\nThe rules:\n\n1. Net income restores **debt basis first**, up to its original amount, before increasing stock basis.\n2. In a year the loan is repaid, the restoration is effective **immediately before the repayment**.\n3. Repaying a loan whose debt basis is still reduced produces gain equal to the repayment minus the reduced basis: **capital** if the loan is evidenced by a note, **ordinary** if it is an open account advance.\n\n| Dana's note | Amount |\n|---|---:|\n| Debt basis after the 2025 losses | $5,000 |\n| Restored by 2026 income | 12,000 |\n| Debt basis immediately before the repayment | $17,000 |\n| Principal repaid | 25,000 |\n| Gain on the repayment | $8,000 |\n\nThe $12,000 does not bring debt basis back to the $25,000 face, so all of it goes to debt basis and none to stock basis, which stays at zero. Dana holds a note, so the $8,000 is capital gain. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "followups": [
+        "What if the loan had been an open account advance?",
+        "What if Bear Co. had repaid only half the note?",
+        "Does income ever go to stock basis before debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00335.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with debt basis after the 2025 losses.** $5,000; stock basis is zero.\n2. **Apply the year's net income to debt basis first.** Bear Co.'s $12,000 restores debt basis, effective immediately before the repayment: $5,000 + $12,000 = $17,000.\n3. **Check the ceiling.** Debt basis is restored only up to the note's $25,000 face. $17,000 is below it, so no income is left for stock basis.\n4. **Compute the gain.** Principal repaid $25,000 - debt basis $17,000 = $8,000.\n5. **Decide the character.** The loan is evidenced by a note, so the gain is capital gain.\n6. **Set aside the interest.** The 6% interest is ordinary income reported separately and does not enter this computation.\n\nAnswer: $8,000.\n\nWhen a loan is repaid in a year with income, restore debt basis before you measure the gain. The order inside the year decides the answer.",
+      "followups": [
+        "How much gain if 2026 income were $20,000?",
+        "Must Dana attach Form 7203 for 2026?",
+        "Where does Dana report the interest on the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00335.mcq-explain-choices": 1,
+    "MCQ-TCP-00335.mcq-concept": 1,
+    "MCQ-TCP-00335.mcq-steps": 1
+  }
+}

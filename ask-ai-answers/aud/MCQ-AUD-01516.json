@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01516",
+  "hash": "d94c7dfef976",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the shift to thousands of small customers who pay erratically. Extent, the quantity of testing, rises when the assessed risk is higher or when each item of evidence is less persuasive, and this change raises the risk for receivables.\n\n**Thousands of small customers who pay erratically.** This is the answer. Many small accounts with erratic payment patterns make the balances riskier and harder to predict than before, so the auditor needs a larger sample of confirmations to obtain persuasive evidence. The chapter's own example makes the same comparison.\n\n**A few large, long-standing customers who pay on time.** This change runs the other way. Reliable, stable customers lower the risk, which supports a smaller sample, not a larger one.\n\n**Controls tested and found effective.** Effective controls over billing and cash receipts lower the assessed risk of material misstatement, which allows less extensive substantive testing. This would support confirming fewer balances, not more.\n\n**Confirming at December 31 instead of October 31.** This changes the timing of the procedure, not its extent. Testing at the balance sheet date gives more direct evidence about the year-end balance and removes the need to cover a remaining period, but it does not by itself call for confirming more items.\n\nThe total of $4,200,000, about the same as last year, does not drive the decision: the makeup of the balance and the risk it carries do.",
+      "followups": [
+        "How does nature differ from extent in responding to risk?",
+        "When is testing at an interim date acceptable?",
+        "Does a larger sample make a weak procedure strong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the assessed risk shapes the extent of substantive procedures. The higher the risk, the more persuasive the evidence must be, and persuasiveness comes from three dimensions: nature (the type of procedure), timing (when it is done), and extent (how much testing).\n\nThe rule for extent: more testing is needed when the assessed risk is higher or when each item of evidence is less persuasive, and lower risk supports smaller samples. Extent has a limit, though: testing more items with a weak procedure does not make it a strong one, which is why nature matters most.\n\nApplied to Grizzly: the auditor confirmed 50 balances last year. A shift to thousands of small customers with erratic payment patterns raises the risk and makes the balances less predictable, so the auditor confirms more of them. The other changes point to the same or less testing: a few long-standing customers who pay on time lower the risk, effective controls lower the assessed risk, and moving the confirmation date to year-end changes timing, not extent.\n\n| Dimension | Higher risk | Lower risk |\n|---|---|---|\n| Nature | Tests of details, confirmations, inspection | Analytical procedures may suffice |\n| Timing | At or near year-end | Some work at an interim date |\n| Extent | Larger samples | Smaller samples |\n\nSee [Nature, Timing, and Extent](/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent) for the full comparison.",
+      "followups": [
+        "Why does nature matter more than extent?",
+        "What must the auditor do after interim confirmations?",
+        "Which factors favor testing at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01516.mcq-explain-choices": 1,
+    "MCQ-AUD-01516.mcq-concept": 1
+  }
+}

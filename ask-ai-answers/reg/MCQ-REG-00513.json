@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00513",
+  "hash": "7582f0c1441c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00513.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. Rob reports his share for Grizzly's year ended September 30, 2026, the partnership year that ends within his 2026 year. Giving away part of his interest does not close the partnership's year for him.\n\n**$8,000.** This reports only the period from October 1 through the gift. That period is part of Grizzly's year ending September 30, 2027, so it goes on Rob's 2027 return. Meanwhile his share for the year ended September 30, 2026, still belongs on his 2026 return.\n\n**$24,000.** This applies the two-thirds Rob kept to the year ended September 30, 2026: $36,000 × 2/3. He owned his whole interest for all of that year; the gift came on December 1, 2026, two months after it ended. The gift affects only how Grizzly's later items are shared.\n\n**$36,000.** This is the answer. The year ended September 30, 2026, ends within Rob's 2026 year, so his full share for it is reported there, and nothing else is.\n\n**$44,000.** This closes the partnership's year for Rob at the gift: $36,000 + $8,000. The year closes only for a partner whose entire interest ends, by sale, liquidation, or death. Rob gave away one-third and still owns two-thirds, so he keeps reporting on the partnership's normal schedule.\n\nThe $8,000 is not lost. It goes on Rob's 2027 return with the rest of his share for Grizzly's year ending September 30, 2027.",
+      "followups": [
+        "What if Rob had sold his entire interest on December 1?",
+        "Does a new partner joining close Rob's year?",
+        "Could Rob ever report more than 12 months at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00513.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the timing exception for departing partners stops. The general rule: a partner reports partnership items in the partner's tax year in which the partnership's year ends. The exception: the partnership's year closes for a partner whose entire interest ends, by sale, liquidation, or death, and that partner's share for the short period goes on the return for the year that includes the date.\n\nThe exception is about partners who leave. A partner who stays has nothing to close out:\n\n| Event | Does the year close for the partner? | Short-period share reported |\n|---|---|---|\n| Entire interest ends by sale, liquidation, or death | Yes | In the year the interest ends |\n| Sells or gives away part of an interest | No | With the rest of the partnership year, when it ends |\n| Share shrinks because a new partner joins | No | With the rest of the partnership year, when it ends |\n\nRob gave his son one-third of his interest and kept two-thirds, so he is still a partner and the year does not close for him. His 2026 return picks up only the partnership year that ends in 2026, the year ended September 30, 2026, for which his share is $36,000. His $8,000 share for October 1 through December 1, 2026, waits for Grizzly's year ending September 30, 2027, and goes on his 2027 return. See [When a Partner's Entire Interest Ends](/reg/taxation-of-individuals/pass-through-entity-reporting#when-a-partners-entire-interest-ends).",
+      "followups": [
+        "Does a partner's death close the partnership year?",
+        "What if Grizzly used a calendar year?",
+        "Can a partnership pick any fiscal year-end it likes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00513.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the partnership year that ends in Rob's 2026.** Grizzly's year ended September 30, 2026.\n2. **Take Rob's share for that year.** He owned his whole interest throughout it: $36,000.\n3. **Ask whether Rob's entire interest ended.** No. He gave away one-third and kept two-thirds, so the partnership's year did not close for him on December 1.\n4. **Place the later share.** The $8,000 for October 1 through December 1, 2026, belongs to Grizzly's year ending September 30, 2027, and goes on his 2027 return.\n5. **Total for 2026.** $36,000.\n\nThe answer is $36,000.\n\nOn the exam, \"entire interest\" is the trigger. A sale, gift, or dilution of part of an interest never pulls the next year's income forward.",
+      "followups": [
+        "What will Rob's 2027 return include from Grizzly?",
+        "What if the $8,000 had been a loss instead?",
+        "What if Rob had kept only one-tenth of his interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00513.mcq-explain-choices": 1,
+    "MCQ-REG-00513.mcq-concept": 1,
+    "MCQ-REG-00513.mcq-steps": 1
+  }
+}

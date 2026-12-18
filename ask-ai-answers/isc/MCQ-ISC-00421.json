@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00421",
+  "hash": "b335977e48bf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 3, Data Protection. Classifying data by sensitivity, keeping an inventory of where sensitive data is stored, setting retention periods, and securely erasing data when they end cover the life cycle of data, which is Control 3's job: identify, classify, securely handle, retain, and dispose of data.\n\n**Control 1, Inventory and Control of Enterprise Assets.** Control 1 inventories the devices connected to the environment, such as laptops and servers. Grizzly does keep an inventory, but it is an inventory of where its data is stored, and its practices govern the data itself, not the devices.\n\n**Control 3, Data Protection.** This is the answer. Control 3 calls for processes and controls to identify, classify, securely handle, retain, and dispose of data. Grizzly's classification scheme, its inventory of sensitive data, its retention periods, and its secure erasure all serve this Control.\n\n**Control 8, Audit Log Management.** Control 8 collects, reviews, and retains audit logs that help detect and recover from attacks. The word \"retention\" may suggest it, but Grizzly's retention periods apply to its business data, not to logs.\n\n**Control 11, Data Recovery.** Control 11 covers backup and recovery practices that restore assets to a trusted state, like Grizzly's nightly server backups. The backups are in the stem to make this choice tempting, but the question asks about classification, retention, and disposal, which are data protection.",
+      "followups": [
+        "Which CIS Control covers the nightly backups?",
+        "Why does Control 3 include secure disposal?",
+        "How does Control 3 differ from Control 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overview of CIS Control 3, Data Protection, and the Controls nearest to it.\n\nThe idea: data has a life. It is created or collected, stored, used, kept for as long as it is needed, and then destroyed. Each stage carries risk, especially for sensitive data: the organization has to know what it holds, where it is, how sensitive it is, and when and how to get rid of it. Control 3 covers that whole life cycle.\n\n| Control | Its job | Grizzly's practice |\n|---|---|---|\n| **3, Data Protection** | Identify, classify, securely handle, retain, and dispose of data | Classification, data inventory, retention periods, secure erasure |\n| 11, Data Recovery | Maintain backup and recovery practices to restore assets to a trusted state | Nightly backups |\n| 8, Audit Log Management | Collect, review, and retain logs that help detect and recover from attacks | None described |\n| 1, Inventory and Control of Enterprise Assets | Know every device connected to the environment | None described |\n\nThe Controls close to Control 3 each share a word with it, which is what makes them tempting. Control 1 shares \"inventory,\" but of devices. Control 8 shares \"retain,\" but for logs. Control 11 shares \"data,\" but protects availability through backups.\n\nGrizzly's classification, retention, and disposal practices, with the inventory of where its sensitive data lives, follow data from start to finish, so they carry out Control 3. The nightly backups are Control 11. See [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
+      "followups": [
+        "What are the CIS Implementation Groups?",
+        "Which Privacy Framework Function covers destroying data under policy?",
+        "Does Control 3 cover encrypting sensitive data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00421.mcq-explain-choices": 1,
+    "MCQ-ISC-00421.mcq-concept": 1,
+    "MCQ-ISC-00421.mcq-remember": 1
+  }
+}

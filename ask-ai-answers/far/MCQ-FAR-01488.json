@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01488",
+  "hash": "0a036507e88e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,500. Accrued liabilities are corrected item by item until the account agrees with a complete schedule: items in the wrong account are reclassified out, and unrecorded year-end obligations are accrued.\n\n**$55,000.** This is the schedule as it stands, $46,000 + $9,000. It treats the schedule as complete, but agreement does not prove completeness. The inventory received on December 30 and the December repairs were owed at year-end and are missing from both the account and the schedule.\n\n**$63,500.** This reclassifies the invoice and accrues the goods received not invoiced, but leaves out the repairs because the bill came in January. The repairs were performed on December 18, so their cost is a Year 2 expense and a year-end liability whenever the invoice arrives.\n\n**$67,500.** This is the answer: $70,000 - $15,000 + $8,500 + $4,000. The corrected account agrees with the completed schedule: $46,000 + $9,000 + $8,500 + $4,000 = $67,500.\n\n**$82,500.** This adds both accruals but leaves the $15,000 furniture invoice in accrued liabilities. An invoiced amount owed to a vendor is a payable, and the subledger already carries it in the vendor's account, so the ledger is the record that is wrong, and the amount is reclassified to accounts payable.\n\nThe goods shipped FOB destination stay out of every correct figure: title passed when they arrived on January 4, so they are a Year 3 purchase.\n\n```journal\nDec 31, Year 2\nDr. Accrued liabilities[l] 15,000\n    Cr. Accounts payable[l] 15,000\n```\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 8,500\nDr. Repairs and maintenance expense[x] 4,000\n    Cr. Accrued liabilities[l] 12,500\n```",
+      "followups": [
+        "Why accrue the goods at the purchase order price?",
+        "How do these corrections change accounts payable?",
+        "What if the repairs were performed on January 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the corrected reconciliations of payables and accrued liabilities fit together. Each account must agree with its own support, and that support must be complete.\n\nThe accrued liabilities account is a ledger balance, and its schedule is the detail behind it, much like a subledger. A difference between them is traced and fixed in whichever record is wrong. Then, because both can miss the same item, the year-end review adds what neither holds.\n\nThe rules:\n\n- An invoice owed to a vendor is a payable. If it was coded to accrued liabilities, the ledger is reclassified to accounts payable.\n- Goods received by year-end with no invoice are accrued as goods received not invoiced.\n- Services received by year-end are accrued, whenever the bill arrives.\n- Goods shipped FOB destination and still in transit at year-end are not yet the buyer's and are not accrued.\n\nPolar's account shows $70,000 against a $55,000 schedule; the $15,000 difference is the furniture invoice, which moves to accounts payable. The December 30 receipt ($8,500) and the December repairs ($4,000) are added to both the account and the schedule. The FOB destination goods belong to Year 3. Corrected accrued liabilities are $67,500, in agreement with the completed schedule.\n\nSee [Corrected Reconciliations and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-reconciliations-and-entries).",
+      "followups": [
+        "What happens to the accrual when the invoice arrives?",
+        "Why must the receiving report list match the payables cutoff?",
+        "How are the FOB destination goods handled in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01488.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Explain the account-to-schedule difference.** $70,000 - ($46,000 + $9,000) = $15,000, the furniture invoice coded to accrued liabilities.\n2. **Reclassify it.** It is a vendor payable already in the subledger: $70,000 - $15,000 = $55,000.\n3. **Accrue goods received not invoiced.** Received December 30: $55,000 + $8,500 = $63,500.\n4. **Accrue December services.** Repairs performed December 18: $63,500 + $4,000 = $67,500.\n5. **Exclude goods not yet owned.** The FOB destination goods arrived January 4: no accrual.\n6. **Agree to the schedule.** $46,000 + $9,000 + $8,500 + $4,000 = $67,500.\n\nThe answer is $67,500. Exam habit: for each item, ask when Polar received the goods or services, not when the invoice came.",
+      "followups": [
+        "How much do accounts payable rise from these corrections?",
+        "What if the furniture invoice were missing from the subledger?",
+        "Does the inventory accrual affect the year-end count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01488.mcq-explain-choices": 1,
+    "MCQ-FAR-01488.mcq-concept": 1,
+    "MCQ-FAR-01488.mcq-steps": 1
+  }
+}

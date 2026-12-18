@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01292",
+  "hash": "de1bb3a0bf2b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18,000. FIFO counts only the work done this month, and a material is counted where it goes in: units that pass the 50% point this month get their zippers this month, and units short of it have none.\n\n**14,000.** This gives the beginning jackets no materials this month, the way the chapter's FIFO example treats beginning work in process when materials go in at the start. But these jackets were only 30% complete on October 1, short of the 50% point, so they had no zippers yet and received all 4,000 in October.\n\n**18,000.** This is the answer: 4,000 for the beginning jackets, 14,000 for the jackets started and completed, and none for the ending jackets, which at 40% have not reached the 50% point.\n\n**20,000.** This treats the zippers as added at the start of the process: none for the beginning jackets, which would already have had them, and all 20,000 for the jackets started, including the 6,000 still in process. With the zipper at 50%, both parts of that are wrong.\n\n**24,000.** This gets the beginning jackets right but gives the 6,000 ending jackets their zippers. At 40% complete they are short of the 50% point.\n\n| Group | Jackets | Passed 50% in October? | Equivalent units of materials |\n|---|---:|---|---:|\n| Beginning work in process (30% to 100%) | 4,000 | Yes | 4,000 |\n| Started and completed | 14,000 | Yes | 14,000 |\n| Ending work in process (0% to 40%) | 6,000 | No | 0 |\n| Total | | | 18,000 |",
+      "followups": [
+        "What are the FIFO equivalent units of conversion here?",
+        "Would weighted average give a different count for materials?",
+        "What if the ending jackets were 60% complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests FIFO equivalent units when a material goes in partway through the process.\n\nFIFO counts only the work done in the current period, in three groups: finishing the beginning units, the units started and completed, and the work in the ending units. For each input, ask what happened to each group this month. A material added at a point in the process is all or nothing: a unit that passes that point this month gets the whole material this month, and a unit short of it has none.\n\nThe chapter's worked example adds materials at the start, so its beginning units needed no materials in the current month. That shortcut does not carry over when the material goes in later. Before counting, check where each input is added and where each group of units started and ended the month.\n\nFor Moon Bear's Sewing Department, with the zipper at 50%:\n\n- Beginning jackets went from 30% to 100%, passing 50% in October: 4,000\n- Started and completed (18,000 completed - 4,000 beginning): 14,000\n- Ending jackets went from 0% to 40%, short of 50%: 0\n- FIFO equivalent units of materials: 18,000\n\nWeighted average gives 18,000 too here, because the beginning jackets had no zippers when October began.\n\nSee [FIFO](/bar/business-analysis-historical/costing-methods#fifo) for the three groups and [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average) for the other method.",
+      "followups": [
+        "How do I count FIFO equivalent units of conversion?",
+        "When do FIFO and weighted average equivalent units differ?",
+        "How is the FIFO cost per equivalent unit computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01292.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Units completed.** 4,000 + 20,000 - 6,000 = 18,000.\n2. **Split them.** 4,000 beginning jackets and 18,000 - 4,000 = 14,000 started and completed.\n3. **Beginning jackets.** They went from 30% to 100% and passed the 50% point in October: 4,000 equivalent units.\n4. **Started and completed.** All got zippers in October: 14,000.\n5. **Ending jackets.** They are at 40%, short of 50%: 0.\n6. **Add.** 4,000 + 14,000 + 0 = 18,000.\n\nThe department added 18,000 equivalent units of materials. On the exam, sketch a line from 0% to 100% with the point where the material goes in, and mark where each group starts and ends the month.",
+      "followups": [
+        "What are equivalent units of conversion under FIFO here?",
+        "What if the zipper were added at 25%?",
+        "How would the count change under weighted average?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01292.mcq-explain-choices": 1,
+    "MCQ-BAR-01292.mcq-concept": 1,
+    "MCQ-BAR-01292.mcq-steps": 1
+  }
+}

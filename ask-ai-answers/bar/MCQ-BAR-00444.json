@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00444",
+  "hash": "16248adaeeb7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00444.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48.00. To find a real price, divide the nominal price by the price index, with the base year at 1.00: $60 ÷ 1.25 = $48.\n\n**$40.00.** This deflates the Year 1 price: $50 ÷ 1.25 = $40. The Year 1 price is already in Year 1 dollars, since Year 1 is the base year. It is the Year 4 price that must be converted.\n\n**$48.00.** This is the answer. The index of 125 means prices in general are 25% higher than in Year 1, so $60 in Year 4 buys what $48 bought in Year 1. Although Polar raised its price 20% in nominal terms, from $50 to $60, its real price fell from $50 to $48, a drop of $2 ÷ $50 = 4%.\n\n**$60.00.** This is the nominal price, stated in Year 4 dollars. Prices in general have risen 25% since Year 1, so $60 buys less than it did then.\n\n**$75.00.** This multiplies by the index instead of dividing: $60 × 1.25 = $75. Multiplying adds inflation on top of a price that already includes it, rather than removing it.\n\nIn purchasing power, customers now pay less for a jacket than they did in Year 1. If Polar's own costs have risen with inflation, each jacket's revenue buys less of its inputs.",
+      "followups": [
+        "What nominal price would keep the real price at $50?",
+        "What is the difference between CPI and the GDP deflator?",
+        "How is a real interest rate found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00444.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between nominal and real values.\n\nThe idea: a nominal price is stated in the dollars of its own year. A real price removes the effect of inflation, so it measures purchasing power and can be compared across years. Raising a price does not make a product more expensive in real terms unless the price rises faster than prices in general.\n\nThe rule: real price = nominal price ÷ price index, with the base year at 1.00. An index of 125, with Year 1 at 100, becomes 1.25. The chapter's example: a product that cost $100 in the base year and $110 today, when the index stands at 1.10, has the same real price as before.\n\n| | Year 1 | Year 4 |\n|---|---:|---:|\n| Nominal price | $50 | $60 |\n| Price index (Year 1 = 1.00) | 1.00 | 1.25 |\n| Real price, in Year 1 dollars | $50 | $48 |\n\nPolar raised its price 20% in nominal terms, but prices in general rose 25%, so its real price fell from $50 to $48, a 4% decline. That is why the answer is $48.00.\n\nThe business meaning: customers pay less for a jacket in purchasing power than they did in Year 1, and if Polar's costs have kept pace with inflation, each jacket's revenue buys less of its inputs than it used to. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
+      "followups": [
+        "What if the index stood at 120 in Year 4?",
+        "How do I state the Year 1 price in Year 4 dollars?",
+        "How does the Fisher equation relate real and nominal rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00444.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the index to a factor.** With Year 1 at 100, an index of 125 is 125 ÷ 100 = 1.25.\n2. **Divide the Year 4 nominal price by the factor.** $60 ÷ 1.25 = $48.\n3. **Compare with Year 1.** The Year 1 price of $50 is already in Year 1 dollars. The real price fell $50 - $48 = $2, or $2 ÷ $50 = 4%.\n4. **Check against the nominal change.** The nominal price rose ($60 - $50) ÷ $50 = 20%, less than the 25% rise in prices in general, so a real decline makes sense.\n\nThe answer is $48.00.\n\nOn the exam, divide to remove inflation and multiply to add it. A quick check: if the nominal price rose by less than the index, the real price fell.",
+      "followups": [
+        "What would the jacket's real price be at $65?",
+        "How do I find the inflation rate from the index?",
+        "Why does a falling real price matter to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00444.mcq-explain-choices": 1,
+    "MCQ-BAR-00444.mcq-concept": 1,
+    "MCQ-BAR-00444.mcq-steps": 1
+  }
+}

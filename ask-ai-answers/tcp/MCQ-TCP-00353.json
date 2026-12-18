@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00353",
+  "hash": "90c2d163f3d6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00353.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $30,000. In a complete liquidation, Panda recognizes its loss on the land as if it sold it at FMV. The loss passes through and reduces Sam's stock basis, and Sam then measures his gain on the stock against that lower basis.\n\n**$0; $10,000.** This applies the rule for a nonliquidating distribution, under which a corporation recognizes gain but never loss on distributing property. In a complete liquidation, §336 lets Panda recognize the $20,000 loss. With no loss passing through, Sam's gain would be $50,000 - $40,000 = $10,000.\n\n**$0; $30,000.** This recognizes no loss and values the land at Panda's $50,000 basis: $20,000 of cash + $50,000 = $70,000, less Sam's $40,000 basis = $30,000. The gain figure happens to match, but for the wrong reason. The land is worth $30,000, and Panda's $20,000 loss passes through.\n\n**$20,000; $10,000.** This passes the loss through but measures Sam's gain against his original $40,000 basis: $50,000 - $40,000 = $10,000. The loss reduces his stock basis to $20,000 before the gain on the stock is measured.\n\n**$20,000; $30,000.** This is the answer. Panda's loss on the land is $50,000 - $30,000 = $20,000, a capital loss that reduces Sam's basis to $40,000 - $20,000 = $20,000. Sam receives $20,000 of cash and land worth $30,000, $50,000 in all, and recognizes a $50,000 - $20,000 = $30,000 capital gain on his stock (§331).\n\nTogether, the $20,000 loss and the $30,000 gain net to $10,000, exactly what Sam received over his original basis. The related-party loss limits do not apply: Panda bought the land for cash rather than receiving it in a §351 transfer or as a contribution to capital, and a distribution to the only shareholder is pro rata.",
+      "followups": [
+        "What is Sam's basis in the land he receives?",
+        "What if the land came in a §351 transfer last year?",
+        "Can Sam's capital loss offset his capital gain here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00353.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation's complete liquidation is taxed: at the corporate level as if it sold its assets at FMV, with the result passing through, and then at the shareholder level as a sale of stock.\n\nIn plain English, a liquidation ends the corporation, so the Code treats it as a sale on both sides. Because Panda is an S corporation, its gain or loss is not taxed to Panda; it passes through to Sam and adjusts his stock basis. Sam then compares what he receives with that adjusted basis. The result is one level of tax on the net economics.\n\nThe rules:\n\n1. **Corporation (§336).** In a complete liquidation, gain and loss are recognized as if each asset were sold at FMV. A nonliquidating distribution, by contrast, can produce gain but never loss.\n2. **Pass-through.** The gain or loss passes through and adjusts stock basis first.\n3. **Shareholder (§331).** Capital gain or loss equals the FMV received minus the adjusted stock basis, and the shareholder takes the property at FMV.\n4. **Loss limits.** No loss is recognized on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata, or if the corporation acquired the property in a §351 transfer or as a contribution to capital during the 5 years before the distribution.\n\n| Step | Amount |\n|---|---:|\n| Panda's loss on the land: $30,000 - $50,000 | ($20,000) |\n| Sam's stock basis: $40,000 - $20,000 | $20,000 |\n| Received: $20,000 of cash + $30,000 of land | $50,000 |\n| Sam's gain on the stock: $50,000 - $20,000 | $30,000 |\n\nPanda bought the land for cash and distributed everything to its only shareholder, so the loss limits do not apply. The answer is $20,000; $30,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/s-corporations#liquidating-distributions).",
+      "followups": [
+        "Would the loss be allowed in a nonliquidating distribution?",
+        "How would mortgaged land change Sam's amount realized?",
+        "Why does a liquidation produce only one level of tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00353.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Panda's result on the land.** Treated as sold at FMV (§336): $30,000 - $50,000 = a $20,000 loss.\n2. **Check the loss limits.** Sam owns more than 50%, but the distribution is pro rata, since he is the only shareholder, and Panda bought the land for cash, so the loss is allowed.\n3. **Pass the loss through.** Sam reports a $20,000 capital loss, and his stock basis falls to $40,000 - $20,000 = $20,000.\n4. **Compute what Sam receives.** $20,000 of cash + $30,000 of land at FMV = $50,000. Panda has no liabilities, so nothing is subtracted.\n5. **Compute Sam's gain on the stock (§331).** $50,000 - $20,000 = $30,000 capital gain.\n6. **Answer in the order asked.** Loss passed through, then gain on the stock: $20,000; $30,000.\n\nCheck: -$20,000 + $30,000 = $10,000, which equals $50,000 received - $40,000 original basis.\n\nIn an S corporation liquidation, finish the corporate level first. The passed-through gain or loss changes the basis that the shareholder's gain or loss is measured against.",
+      "followups": [
+        "What if the land had risen in value instead?",
+        "How would a C corporation's liquidation be taxed differently?",
+        "Is Sam's loss from Panda long-term or short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00353.mcq-explain-choices": 2,
+    "MCQ-TCP-00353.mcq-concept": 2,
+    "MCQ-TCP-00353.mcq-steps": 2
+  }
+}

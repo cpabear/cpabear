@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00512",
+  "hash": "0320589a53d5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,000. The pricing error is projected: $2,500 ÷ $500,000 = 0.5%, and 0.5% × $4,000,000 = $20,000. The duplicate posting is an anomaly, so it is not projected, but because it is uncorrected it is added at its actual amount: $20,000 + $6,000 = $26,000.\n\n**$8,500.** This adds the two misstatements found in the sample, $2,500 + $6,000, without projecting the pricing error. The sample is $500,000 of a $4,000,000 population, so the pricing error must be projected to estimate the misstatement in the population.\n\n**$20,000.** This projects the pricing error correctly but leaves out the anomaly altogether. An anomaly is excluded from the projection, not from the estimate. Since the $6,000 duplicate has not been corrected, it still misstates purchases and is added at its actual amount.\n\n**$26,000.** This is the answer. The auditor reviewed every posting from the day of the interface failure and the interface logs for the year, which gives it a high degree of certainty that the duplicate is not representative of the population. That justifies treating it as an anomaly: excluded from the projection, added back at $6,000. The vendor's pricing error has no such support, so it is projected to $20,000.\n\n**$68,000.** This projects both misstatements: ($2,500 + $6,000) ÷ $500,000 = 1.7%, and 1.7% × $4,000,000 = $68,000. Projecting the duplicate assumes the interface failure could have happened throughout the population, which the auditor's additional procedures ruled out with a high degree of certainty.",
+      "followups": [
+        "What if management's explanation were the only support for the anomaly?",
+        "What if Polar corrected the duplicate posting before year-end?",
+        "Why does the vendor's pricing error get projected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an anomaly is treated when the auditor projects misstatements from a sample.\n\nSometimes a misstatement in a sample looks like a one-time event that could not have happened elsewhere in the population, such as a duplicate caused by a system failure on one day that has since been fixed. Projecting it would assume the same thing happened throughout the population, and that would overstate the estimate. The standards allow the auditor to call such an error an **anomaly**, but set a high bar:\n\n- only in extremely rare circumstances;\n- only after obtaining a **high degree of certainty**, through additional audit procedures, that it is not representative of the population; and\n- never on management's explanation alone.\n\nAn anomaly is left out of the projection but not ignored. If it is not corrected, the auditor adds it, at its actual amount, to the projected misstatement from the rest of the sample.\n\n| Misstatement | Treatment | Amount |\n|---|---|---|\n| Vendor pricing error, $2,500 | Projected: $2,500 ÷ $500,000 = 0.5%, × $4,000,000 | $20,000 |\n| Duplicate posting, $6,000 (anomaly, uncorrected) | Added at actual amount | $6,000 |\n| Best estimate of misstatement | Projection plus anomaly | $26,000 |\n\nPolar's auditor reviewed every posting from the day of the interface failure and the interface logs for the year, which meets the high-certainty bar. See [Anomalous Misstatements](/aud/audit-evidence-and-procedures/substantive-procedures#anomalous-misstatements).",
+      "followups": [
+        "Why do the standards make anomalies so hard to claim?",
+        "Could a systematic error ever be treated as an anomaly?",
+        "What would happen to the $26,000 estimate next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which misstatements are anomalies.** The duplicate posting came from a one-day interface failure, and the auditor's review of every posting from that day and of the year's interface logs gives a high degree of certainty that it is not representative. It is an anomaly. The pricing error is not.\n2. **Project the rest.** The pricing error rate is $2,500 ÷ $500,000 = 0.5%. Projected to the population: 0.5% × $4,000,000 = $20,000.\n3. **Add back the uncorrected anomaly.** The duplicate has not been corrected, so it is added at its actual amount: $6,000.\n4. **Total.** $20,000 + $6,000 = $26,000.\n\nThe auditor's best estimate of misstatement in the population is $26,000.\n\nOn the exam, treat an anomaly as \"out of the projection, back in the total\" whenever it is uncorrected. Watch for stems that offer only management's explanation; without the auditor's own procedures, the error is projected like any other.",
+      "followups": [
+        "Does the interface failure say anything about controls?",
+        "What if the pricing error were $5,000 instead?",
+        "What procedures give a high degree of certainty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00512.mcq-explain-choices": 1,
+    "MCQ-AUD-00512.mcq-concept": 1,
+    "MCQ-AUD-00512.mcq-steps": 1
+  }
+}

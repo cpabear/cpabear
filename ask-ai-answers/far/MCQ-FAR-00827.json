@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00827",
+  "hash": "9e8c27bc7661",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The dismissal of its independent auditor.\" A change in the company's certifying accountant is one of the listed triggering events for Form 8-K.\n\n**Its auditor's review of its third-quarter financial statements.** This is part of the routine quarterly reporting cycle. The reviewed third-quarter statements go in the 10-Q. Form 8-K reports events between periodic filings, not the periodic work itself.\n\n**A 5% decline in the market price of its common stock.** A change in the market price of the company's stock is not a corporate event. The 8-K covers things the company does or that happen to it, such as material agreements, acquisitions, bankruptcy, and changes in management, control, or auditors.\n\n**The hiring of a new regional sales manager.** Departures and appointments of directors and principal officers require an 8-K. A regional sales manager is not a principal officer, so hiring one is not a triggering event.\n\n**The dismissal of its independent auditor.** This is the answer. Changes in the company's certifying accountant are a listed triggering event, so Kodiak must file an 8-K, generally within four business days. Investors care because an auditor change can signal a disagreement or a problem with the financial statements.",
+      "followups": [
+        "What if the auditor resigned instead of being dismissed?",
+        "Would the departure of Kodiak's CFO require an 8-K?",
+        "What if Kodiak signed a material new supply agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what Form 8-K is for and which events trigger it.\n\n**The idea.** The 10-K and 10-Q are periodic: they come on a schedule. Form 8-K is the **current report**: it reports **material events** as they happen, so investors do not have to wait for the next 10-Q or 10-K. It is generally due within **four business days** of the event.\n\n**The common triggering events:**\n\n- Entry into or termination of a material agreement\n- Bankruptcy or receivership\n- Completion of a significant acquisition or disposition of assets\n- A material cybersecurity incident\n- Changes in the company's certifying accountant\n- A conclusion that previously issued financial statements should no longer be relied on\n- Changes in control of the registrant\n- Departure or appointment of directors or principal officers\n- Unregistered sales of equity securities\n\n**Applying it.** Each choice can be tested against two questions: is it a company event outside the routine reporting cycle, and is it on the list?\n\n| Event | 8-K? | Why |\n|---|---|---|\n| Auditor's quarterly review | No | Routine work that goes in the 10-Q |\n| 5% drop in stock price | No | A market movement, not a company event |\n| New regional sales manager | No | Not a director or principal officer |\n| Dismissal of the auditor | Yes | A change in the certifying accountant |\n\nOnly the auditor's dismissal passes both tests. See [Form 8-K (Current Report)](/far/specialized-reporting/public-company-reporting#form-8-k-current-report).",
+      "followups": [
+        "When does an 8-K include financial statements?",
+        "When does the cybersecurity 8-K clock start?",
+        "Is a change in control of Kodiak an 8-K event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00827.mcq-explain-choices": 1,
+    "MCQ-FAR-00827.mcq-concept": 1,
+    "MCQ-FAR-00827.mcq-remember": 1
+  }
+}

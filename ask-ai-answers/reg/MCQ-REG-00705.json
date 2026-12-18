@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00705",
+  "hash": "3ef6cf9bb6c4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,000: $45,000 + $60,000 + $12,000 - $50,000. The $30,000 guaranteed payment does not enter the computation.\n\n**$37,000.** This subtracts the guaranteed payment as if it were a distribution: $67,000 - $30,000. A guaranteed payment is compensation for Lee's services, paid as Sun Bear would pay an outsider. It is ordinary income to him, not a withdrawal of his capital, so it does not reduce his basis.\n\n**$55,000.** This leaves out Lee's $12,000 share of long-term capital gain: $45,000 + $60,000 - $50,000. Separately stated income items increase basis just as ordinary business income does.\n\n**$67,000.** This is the answer. Beginning basis of $45,000, plus his $60,000 share of ordinary business income and his $12,000 share of long-term capital gain, minus $50,000 of distributions. His share of liabilities did not change, so nothing is added or subtracted for debt.\n\n**$97,000.** This adds the guaranteed payment as an income item: $67,000 + $30,000. Sun Bear deducted the payment, so it is not part of the partnership income that flows through to the partners. The $60,000 share is already after that deduction.\n\nThe guaranteed payment's only effect on basis is indirect: by reducing ordinary business income, it lowered every partner's share of the income that adds to basis.",
+      "followups": [
+        "Is Lee's $30,000 guaranteed payment self-employment income?",
+        "Would the $50,000 distribution ever be taxable here?",
+        "What if Lee's share of liabilities had risen $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guaranteed payment affects the receiving partner's outside basis. The short answer: it does not, directly.\n\nThe reasoning runs through BASE. Basis goes up by the partner's share of partnership income and down by distributions. A guaranteed payment fits neither:\n\n- **It is not a distribution.** The partnership pays it as compensation, as it would pay an outsider, so it is not subtracted.\n- **It is not partnership income that flows through.** The partnership deducts it in computing ordinary business income, so it is not one of the income items BASE adds.\n\nIts only effect is indirect. The deduction lowers ordinary business income, so it lowers every partner's share of the income that increases basis. The partner who receives it is taxed on it as ordinary income, outside the basis computation.\n\nFor Lee:\n\n| Adjustment | Amount |\n|---|---:|\n| Beginning basis | $45,000 |\n| Share of ordinary business income, after the guaranteed payment | 60,000 |\n| Share of long-term capital gain | 12,000 |\n| Cash distributions | (50,000) |\n| Guaranteed payment | No effect |\n| Ending basis | $67,000 |\n\nThat is why the answer is $67,000. See [Guaranteed payments and outside basis](/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis).",
+      "followups": [
+        "How is the $30,000 taxed on Lee's own return?",
+        "Is the guaranteed payment qualified business income?",
+        "Does Lee's capital gain share bear self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00705.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $45,000.\n2. **Add Lee's share of ordinary business income.** It is already after deducting all guaranteed payments: $45,000 + $60,000 = $105,000.\n3. **Add his share of separately stated income.** $105,000 + $12,000 of long-term capital gain = $117,000.\n4. **Subtract the distributions.** $117,000 - $50,000 = $67,000. They do not exceed his basis, so they are tax free.\n5. **Leave the guaranteed payment out.** It is neither a distribution nor pass-through income. It is ordinary income to Lee on his own return.\n6. **Check liabilities.** His share did not change, so there is no adjustment.\n\nLee's outside basis at December 31, 2026, is $67,000.\n\nOn the exam, when a guaranteed payment and a distribution appear in the same question, only the distribution goes into the basis computation.",
+      "followups": [
+        "What if Lee's distributions had been $130,000?",
+        "How would a $5,000 share of tax-exempt income change basis?",
+        "Is Lee's $60,000 share self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00705.mcq-explain-choices": 1,
+    "MCQ-REG-00705.mcq-concept": 1,
+    "MCQ-REG-00705.mcq-steps": 1
+  }
+}

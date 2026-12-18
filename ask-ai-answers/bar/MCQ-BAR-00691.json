@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00691",
+  "hash": "3d37fb227a62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00691.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$7,500 gain; $8,500 loss.\" Cub's books are in Hong Kong dollars and its functional currency is the yen, so Bear remeasures into yen, with the gain in net income, and then translates into U.S. dollars, with the adjustment in OCI.\n\n**$0; $1,000 loss.** This translates the Hong Kong dollars straight into U.S. dollars, as if they were the functional currency. The cash's dollar value did fall $1,000: HK$500,000 × ¥16 × $0.0080 = $64,000 on January 1, and HK$500,000 × ¥18 × $0.0070 = $63,000 on December 31. But going straight to dollars skips the remeasurement into yen, whose gain belongs in net income.\n\n**$1,000 loss; $0.** This remeasures straight into U.S. dollars, as if the U.S. dollar were the functional currency, and sends the whole $1,000 decline to net income. With the yen as the functional currency, the yen statements are translated, and that step's adjustment goes to OCI.\n\n**$7,000 gain; $8,000 loss.** This translates the ¥1,000,000 remeasurement gain at the $0.0070 year-end rate: $7,000. Income, including a remeasurement gain, is translated at the average rate. The OCI figure then comes out as the plug: -$1,000 - $7,000 = -$8,000.\n\n**$7,500 gain; $8,500 loss.** This is the answer. Remeasurement: cash is monetary, so in yen it goes from HK$500,000 × ¥16 = ¥8,000,000 to HK$500,000 × ¥18 = ¥9,000,000, a ¥1,000,000 gain, translated at the $0.0075 average: $7,500 in net income. Translation: net assets fell from $64,000 to $63,000, a $1,000 decrease, so the translation adjustment is -$1,000 - $7,500 = -$8,500, a loss in OCI.",
+      "followups": [
+        "How is the $8,500 loss split into its parts?",
+        "Why does the Hong Kong dollar's rise create a gain?",
+        "What if Cub had held equipment instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00691.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the two steps split one year's rate movements between net income and OCI.\n\nThe idea: Cub's only asset is Hong Kong dollar cash, but two exchange rates moved during Year 2, and each step of the conversion catches one of them.\n\n- **Step 1, remeasure into yen (net income).** The Hong Kong dollar rose against the yen, from ¥16 to ¥18. Cash is monetary, so it takes the current rate, and Cub's cash went from ¥8,000,000 to ¥9,000,000: a ¥1,000,000 remeasurement gain. As income, it is translated at the $0.0075 average: $7,500.\n- **Step 2, translate into U.S. dollars (OCI).** The yen fell against the U.S. dollar, from $0.0080 to $0.0070. Translation takes all net assets at the current rate, so Cub's positive yen net assets lost dollar value.\n\n| Translation loss on | Calculation | Loss |\n|---|---|--:|\n| Opening net assets | ¥8,000,000 × ($0.0080 - $0.0070) | $8,000 |\n| Year's income | ¥1,000,000 × ($0.0075 - $0.0070) | 500 |\n| Total, in OCI | | $8,500 |\n\nCheck: net assets went from ¥8,000,000 × $0.0080 = $64,000 to ¥9,000,000 × $0.0070 = $63,000, down $1,000, which is $7,500 of net income less the $8,500 OCI loss. So Bear reports a $7,500 gain in net income and an $8,500 loss in OCI. The chapter's Cub Entertainment example shows the same split with a fuller set of books. See [Example: Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-cub-entertainment).",
+      "followups": [
+        "Why is the remeasurement gain translated at the average rate?",
+        "What if the yen had risen against the dollar?",
+        "How does Cub Entertainment reach $39,300 of net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00691.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the order.** Books in Hong Kong dollars, functional currency yen, reporting currency U.S. dollars: remeasure into yen, then translate into dollars.\n2. **Remeasure the cash into yen.** Cash is monetary, so it takes the current rate at each date. January 1: HK$500,000 × ¥16 = ¥8,000,000. December 31: HK$500,000 × ¥18 = ¥9,000,000.\n3. **Find the remeasurement gain.** ¥9,000,000 - ¥8,000,000 = ¥1,000,000, in net income.\n4. **Translate the gain.** Income takes the average rate: ¥1,000,000 × $0.0075 = $7,500.\n5. **Translate net assets at each date.** January 1: ¥8,000,000 × $0.0080 = $64,000. December 31: ¥9,000,000 × $0.0070 = $63,000.\n6. **Find the translation adjustment as the plug.** Net assets fell $1,000 while net income added $7,500, so the adjustment is -$1,000 - $7,500 = -$8,500, a loss.\n7. **Check it directly.** ¥8,000,000 × $0.0010 = $8,000, plus ¥1,000,000 × $0.0005 = $500: $8,500.\n\nThe answer is $7,500 gain; $8,500 loss.\n\nOn the exam, finish the whole remeasurement in the functional currency before you touch a dollar rate.",
+      "followups": [
+        "What if Cub's functional currency were the U.S. dollar?",
+        "Why does the yen's fall go to OCI?",
+        "What rate does Cub's common stock take in step 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00691.mcq-explain-choices": 1,
+    "MCQ-BAR-00691.mcq-concept": 1,
+    "MCQ-BAR-00691.mcq-steps": 1
+  }
+}

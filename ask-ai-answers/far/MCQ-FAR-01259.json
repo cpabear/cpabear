@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01259",
+  "hash": "db83d94c5f94",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01259.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. In an installment liquidation, creditors are paid first, and each partner then receives a safe payment: what its capital could spare if every remaining noncash asset brought nothing and any partner pushed below zero could not pay.\n\n**$20,000.** This is the answer. A total loss of the $120,000 of noncash assets, shared 50:30:20, would leave Bear with $25,000, Polar with $34,000, and Panda with an $8,000 deficit. Bear and Polar absorb that deficit 5:3, so Bear's safe payment is $25,000 - $5,000.\n\n**$21,000.** This splits Panda's $8,000 potential deficiency equally, $4,000 each. The remaining partners absorb a deficiency in their relative profit-and-loss ratio, 50:30, so Bear bears five-eighths.\n\n**$25,000.** This stops after the potential loss and ignores Panda's negative balance. The safe-payment method assumes a partner with a debit balance cannot pay, so Bear and Polar must hold back enough to cover Panda's $8,000.\n\n**$25,500.** This divides the $51,000 available in Bear's 50% profit-and-loss ratio. Partners are owed their capital balances, not a share of the cash, and the profit-and-loss ratio applies only to the potential loss.\n\n| Partner | Capital | Potential loss | Balance | Panda's deficiency | Safe payment |\n|---|---:|---:|---:|---:|---:|\n| Bear | $85,000 | ($60,000) | $25,000 | ($5,000) | $20,000 |\n| Polar | 70,000 | (36,000) | 34,000 | (3,000) | 31,000 |\n| Panda | 16,000 | (24,000) | (8,000) | 8,000 | 0 |\n| Total | $171,000 | ($120,000) | $51,000 | $0 | $51,000 |\n\nThe safe payments total the $51,000 left after paying the $30,000 of liabilities.",
+      "followups": [
+        "What if $10,000 of cash were held back for costs?",
+        "When will Panda start receiving cash?",
+        "How much does Polar receive in this installment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01259.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests safe payments in an installment liquidation. Partners often want cash before every asset is sold. The danger is paying someone now and finding, after later losses, that the partner owes some of it back. Safe payments avoid that by assuming the worst.\n\nThe rule: pay all creditors first. Then assume the remaining noncash assets will bring nothing, so their whole carrying amount is a potential loss, allocated in the profit-and-loss ratio. Next, assume any partner whose capital would then be negative cannot pay, and have the others absorb that deficiency in their relative ratio. Whatever capital each partner has left can be paid now.\n\nHere Kodiak pays its $30,000 of liabilities, leaving $51,000. A total loss of the $120,000 of noncash assets would cost Bear $60,000, Polar $36,000, and Panda $24,000, leaving $25,000, $34,000, and an $8,000 deficit. Bear and Polar absorb the deficit 5:3, $5,000 and $3,000. Bear's safe payment is $20,000, Polar's $31,000, and Panda's nothing for now. The two payments add to the $51,000 available, as they should.\n\nThe chapter sets out the two assumptions in [Installment Liquidations](/far/equity/partnerships#installment-liquidations).",
+      "followups": [
+        "Is cash held back for liquidation costs a potential loss?",
+        "What happens to Panda once more assets sell?",
+        "How does this differ from a one-time liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01259.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pay the creditors.** $81,000 - $30,000 = $51,000 to distribute.\n2. **Assume a total loss on noncash assets.** The potential loss of $120,000 is allocated 50:30:20: Bear $60,000, Polar $36,000, Panda $24,000.\n3. **Compute the balances.** Bear $25,000; Polar $34,000; Panda $16,000 - $24,000 = -$8,000.\n4. **Absorb Panda's potential deficiency 5:3.** Bear: $8,000 × 5/8 = $5,000. Polar: $8,000 × 3/8 = $3,000.\n5. **Find the safe payments.** Bear $25,000 - $5,000 = $20,000; Polar $34,000 - $3,000 = $31,000.\n6. **Check.** $20,000 + $31,000 = $51,000.\n\nBear receives $20,000. Exam habit: in an installment liquidation, assume every unsold asset is worthless and every deficient partner is broke, then pay what is left.",
+      "followups": [
+        "Why assume Panda cannot pay its deficiency?",
+        "Can liabilities still be unpaid when partners get cash?",
+        "How is the next installment computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01259.mcq-explain-choices": 1,
+    "MCQ-FAR-01259.mcq-concept": 1,
+    "MCQ-FAR-01259.mcq-steps": 1
+  }
+}

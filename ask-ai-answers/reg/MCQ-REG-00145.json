@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00145",
+  "hash": "4eb1f402d641",
+  "answers": [
+    {
+      "id": "MCQ-REG-00145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The bank's release of the $30,000 of collateral discharges Grizzly only to the extent of the collateral's value, and none of the other facts gives Grizzly a defense: $100,000 - $30,000 = $70,000.\n\n**$0.** This treats the release of collateral as a complete discharge, or treats Kodiak's insolvency or the bank's failure to sue or notify as a defense. None of these releases Grizzly in full. A release of collateral discharges a surety only to the extent of the collateral's value. The debtor's insolvency is a defense personal to the debtor, which a surety cannot use. And a surety is primarily liable, so the creditor need not sue the debtor or give notice first.\n\n**$30,000.** This is the value of the released equipment, the amount by which Grizzly's liability shrinks. It is not what Grizzly still owes.\n\n**$70,000.** This is the answer. Had Grizzly paid, subrogation would have given it the bank's security interest in the equipment, worth $30,000. By releasing that interest without Grizzly's consent, the bank destroyed $30,000 of Grizzly's protection, so Grizzly's liability falls by that much: $100,000 - $30,000 = $70,000.\n\n**$100,000.** This ignores the release. It would be right if Grizzly had consented to the release, or if the bank still held its interest in the equipment, but neither is true here.",
+      "followups": [
+        "What if Grizzly had consented to the release?",
+        "Why isn't Kodiak's insolvency a defense for Grizzly?",
+        "Could Grizzly recover the $70,000 from Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which defenses a surety can raise against the creditor, and how much a release of collateral is worth.\n\nA surety can use most defenses the debtor could raise on the contract, plus defenses of its own, but not defenses personal to the debtor. Three facts in this question fall on different sides of that line:\n\n| Fact | Defense for Grizzly? |\n|---|---|\n| Polar Bank released the equipment without Grizzly's consent | Yes, to the extent of the collateral's value |\n| Kodiak is insolvent | No, it is personal to the debtor |\n| Polar Bank did not sue Kodiak or notify Grizzly first | No, a surety is primarily liable |\n\nThe release defense comes from the surety's right of subrogation. A surety that pays the debt steps into the creditor's shoes and takes over its rights in the collateral. When the creditor gives up that collateral without the surety's consent, it destroys part of what the surety would have received for paying. The creditor bears that loss, but only up to what the collateral was worth.\n\nHere the equipment was worth $30,000, so Grizzly is released from $30,000 of the debt and still owes $100,000 - $30,000 = $70,000. The debtor's inability to pay is the very risk a surety agrees to bear, so Kodiak's insolvency does not reduce the amount. See [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
+      "followups": [
+        "Which defenses are personal to the debtor?",
+        "How does a material modification affect a surety?",
+        "What if the bank released Kodiak instead of the collateral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the debt in default.** Kodiak defaulted on the full $100,000.\n2. **Test each fact as a defense.** A surety is primarily liable, so the bank's failure to sue Kodiak or notify Grizzly is no defense. Kodiak's insolvency is personal to the debtor, so it is no defense either. The release of collateral without Grizzly's consent is a defense.\n3. **Measure the release.** A release of collateral discharges the surety only to the extent of the collateral's value. The equipment was worth $30,000.\n4. **Compute what Grizzly owes.** $100,000 - $30,000 = $70,000.\n\nThe answer is $70,000.\n\nOn the exam, when a surety question lists several facts, sort each one into \"defense\" or \"no defense\" before you compute. Questions like this one often pair one real defense with others that only look like defenses.",
+      "followups": [
+        "What if the equipment had been worth $120,000?",
+        "Would a paid surety be treated differently here?",
+        "Does the release also discharge Kodiak's debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00145.mcq-explain-choices": 1,
+    "MCQ-REG-00145.mcq-concept": 1,
+    "MCQ-REG-00145.mcq-steps": 1
+  }
+}

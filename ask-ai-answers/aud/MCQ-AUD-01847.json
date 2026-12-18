@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01847",
+  "hash": "0eee88badfa7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to tell management and the board that it will seek to prevent use of its report. The accountant has discussed the matter and agreed that the statements need revision, and management will not act, so the next step is to notify management and those charged with governance that the accountant will seek to prevent further use of its report, and to consider legal advice.\n\n**Take no further action.** The subsequent discovery steps apply after the report date to compilations and reviews alike, even though the engagement is over. Two banks still rely on a report on statements misstated by a fact that existed at the report date.\n\n**Revise the statements itself and send them to the banks.** The statements are management's. Revising them and informing the users likely to rely on them is the appropriate action management should take. The accountant's remedy when management fails to act concerns the accountant's own report.\n\n**Tell management and the board it will seek to prevent use of its report.** This is the answer. Panda's board is its governing body, so the notice goes to management and the board. The accountant also considers whether to obtain legal advice.\n\n**Notify the two banks directly.** This skips the step that comes first when management does not act: telling management and those charged with governance that the accountant will seek to prevent further use of its report.\n\nThe steps, in order:\n\n1. Discuss the matter with management and, if appropriate, those charged with governance.\n2. Determine whether the statements need revision.\n3. If they do, consider whether management is taking appropriate action to inform likely users.\n4. If management does not act, notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider legal advice.\n\nPanda is at the fourth step. The customer's bankruptcy in November, Year 2, existed at the report date, which is why the steps apply at all.",
+      "followups": [
+        "What if the bankruptcy had happened after the report date?",
+        "What counts as appropriate action by Panda's management?",
+        "Does the accountant have to keep searching for such facts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accountant's duty when it learns, after the report date, of facts that existed at that date.\n\nThe idea: a compilation or review report can outlive the engagement, because banks and other users keep relying on it. If the accountant later learns that the statements were wrong when the report was issued, it cannot simply walk away, even though the engagement is over.\n\nThe rule: when the accountant learns after the report date of facts that existed at that date and might have changed the report, the accountant:\n\n1. Discusses the matter with management and, if appropriate, those charged with governance\n2. Determines whether the financial statements need revision\n3. If they do, considers whether management is taking appropriate action to inform users likely to rely on the statements\n4. If management does not act, notifies management and those charged with governance that the accountant will seek to prevent further use of the report, and considers whether to obtain legal advice\n\nApplied to Panda: the customer filed for bankruptcy in November, Year 2, before the balance sheet date, so the fact behind the misstated $450,000 receivable existed at the February 20, Year 3, report date. The accountant has discussed it with management and the board, and they agree the statements need revision. Management refuses to revise them or to inform the two banks, so the accountant moves to the fourth step: it tells management and the board that it will seek to prevent further use of its report and considers legal advice.\n\nSee [Subsequent Discovery of Facts](/aud/attestation-and-review-engagements/accounting-and-review-services#subsequent-discovery-of-facts).",
+      "followups": [
+        "Does the same duty apply after a review?",
+        "What if management agrees to inform the banks?",
+        "Why does the accountant act after the engagement ends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01847.mcq-explain-choices": 1,
+    "MCQ-AUD-01847.mcq-concept": 1
+  }
+}

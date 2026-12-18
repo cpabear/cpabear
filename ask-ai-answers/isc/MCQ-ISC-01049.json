@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01049",
+  "hash": "f901e7dfe588",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Mobile device management (MDM).\" Grizzly needs two things, enforced settings on every phone and remote erasure of a lost one, and MDM is the endpoint control built for both.\n\n**Antivirus and anti-malware software.** Antivirus detects and removes malicious software using signatures and behavior analysis. It protects a phone from malware, but it has no say over the phone's settings and cannot erase it. The mistake is reaching for the best-known endpoint tool rather than the one that matches the need.\n\n**Host-based firewall.** A host-based firewall controls the traffic into and out of an individual device. It would protect a phone on a hostile network, but neither a missing screen lock nor a phone left in a taxi is a traffic problem.\n\n**Device encryption.** Encryption protects stored data if a device is lost or stolen, so it helps with part of the taxi problem. But it cannot require a screen lock, and it cannot erase the phone remotely. A phone whose screen lock is turned off also opens for whoever finds it, so encryption alone does little for the representatives who disabled their locks. The mistake is choosing a control that helps with lost devices without meeting either of Grizzly's stated needs.\n\n**Mobile device management (MDM).** MDM enforces security settings on mobile devices and allows remote wipe. IT can require a screen lock on all 80 phones, so representatives cannot simply turn it off, and it can erase a lost phone wherever it is.\n\n| Control | Enforces settings? | Remote wipe? |\n|---|---|---|\n| Antivirus | No | No |\n| Host-based firewall | No | No |\n| Device encryption | No | No |\n| MDM | Yes | Yes |",
+      "followups": [
+        "What does endpoint detection and response add to antivirus?",
+        "Should Grizzly's phones also use device encryption?",
+        "When does a host-based firewall matter most?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Endpoint security protects each device that connects to the network, one device at a time. It matters most for devices that leave the office, like a sales representative's phone, because they spend most of their time outside the protection of the corporate network.\n\nThe rule is that each endpoint control has its own job:\n\n| Control | Purpose |\n|---|---|\n| Endpoint detection and response (EDR) | Monitors devices continuously for suspicious behavior and can respond automatically |\n| Antivirus and anti-malware | Detects and removes malicious software |\n| Host-based firewall | Controls the traffic into and out of the device |\n| Device encryption | Protects stored data if the device is lost or stolen |\n| Mobile device management (MDM) | Enforces security settings on mobile devices and allows remote wipe |\n\nTo answer a question like this one, match the need to the purpose. Grizzly has two needs. Representatives turned off their screen locks, so Grizzly needs settings that users cannot override, which is enforcement. A phone was left in a taxi and could not be erased, so Grizzly needs remote wipe. Only MDM does both. Encryption is a useful companion, since it protects the data on a lost phone, but it neither enforces settings nor erases anything.\n\nThe chapter's section on [Endpoint Security](/isc/security/mitigation#endpoint-security) lists the five controls and their purposes.",
+      "followups": [
+        "How does EDR differ from antivirus software?",
+        "Which endpoint control protects a laptop on hotel Wi-Fi?",
+        "What should a BYOD policy require on personal phones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01049.mcq-explain-choices": 1,
+    "MCQ-ISC-01049.mcq-concept": 1
+  }
+}

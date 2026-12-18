@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00917",
+  "hash": "83cf8f297433",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00917.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In the city's own governmental funds.\" Without a qualifying trust, money a government sets aside for its own employees' benefits is still the government's own money.\n\n**In the city's own governmental funds.** This is the answer. For pension and OPEB resources, the fiduciary test turns on whether the plan is administered through a qualifying trust. Bear City's account is not: the council can redirect the money by resolution, and the city's creditors can reach it. So the $5,000,000 stays in the city's own funds and in its government-wide statements.\n\n**In an OPEB (employee benefit) trust fund.** A trust fund is used only when the plan is administered through a qualifying trust: contributions are irrevocable, the assets are dedicated to paying benefits, and the assets are legally protected from creditors. A bank account the council can redirect meets none of these.\n\n**In a custodial fund for retiree benefits.** A custodial fund reports assets held for someone else outside a trust. The city can spend this money on anything, so it is not held for anyone else; it is still the city's own.\n\n**In a private-purpose trust fund.** Private-purpose trust funds report trust arrangements that benefit individuals, organizations, or other governments. This money is neither in a trust nor held for others.",
+      "followups": [
+        "What would make this account qualify as an OPEB trust?",
+        "How is a separate bank account different from a trust?",
+        "Why does the council's power to redirect matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00917.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 84 decides whether pension and OPEB resources are fiduciary.\n\nThe idea: fiduciary funds report resources a government holds for someone else. Money a government saves for its own future bills, even bills owed to its retirees, is still the government's money unless it has been put beyond the government's reach.\n\nThe test has two steps. First, the government must **control** the assets: it holds them or can direct how they are used. Second, the assets must be **held for others**. For pension and OPEB plans, that second step asks one question: is the plan administered through a **qualifying trust**?\n\n| Qualifying trust feature | Bear City's account |\n|---|---|\n| Contributions are irrevocable | No: the council can redirect the money by resolution |\n| Assets are dedicated to paying benefits | No: they can go to other uses |\n| Assets are legally protected from creditors | No: the city's creditors can reach them |\n\nBear City controls the $5,000,000, so the first step is met, but the account fails every part of the trust test. The resources are not fiduciary. They stay in the city's own governmental funds and in its government-wide statements, however clearly the city has earmarked them for retiree health. See [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity).",
+      "followups": [
+        "What is the test for activities other than pensions?",
+        "Which fund type reports a qualifying OPEB trust?",
+        "Does control alone make an activity fiduciary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00917.mcq-explain-choices": 1,
+    "MCQ-BAR-00917.mcq-concept": 1,
+    "MCQ-BAR-00917.mcq-remember": 1
+  }
+}

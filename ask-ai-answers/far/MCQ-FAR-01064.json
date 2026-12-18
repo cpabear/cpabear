@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01064",
+  "hash": "ed1505eea0e0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 83,000 shares issued and 82,000 outstanding. Shares issued change only when shares are created or cancelled; shares outstanding are the shares issued less those held in treasury.\n\n**83,000 shares; 79,000 shares.** The issued count is right, but this also subtracts the 3,000 retired shares from the outstanding count. Those shares stopped being outstanding on May 1, when Polar bought them back. Retiring them on August 1 cancels them, which reduces shares issued, but they were already out of the outstanding count.\n\n**83,000 shares; 82,000 shares.** This is the answer. The split doubles 40,000 shares to 80,000. Issued: 80,000 - 3,000 retired + 6,000 sold = 83,000. Treasury: 5,000 bought - 3,000 retired - 1,000 reissued = 1,000. Outstanding: 83,000 - 1,000 = 82,000.\n\n**84,000 shares; 82,000 shares.** This treats the December reissuance as a new issue and adds 1,000 to shares issued. Treasury shares are already issued; reissuing them only moves them back into the outstanding count.\n\n**86,000 shares; 82,000 shares.** This ignores the retirement: 80,000 + 6,000 = 86,000. The outstanding count still comes out at 82,000 (86,000 less 4,000 in treasury), which shows that retiring treasury shares changes the issued count and nothing else.\n\n| Transaction | Shares issued | Shares outstanding |\n|---|---|---|\n| Stock split | Changes in proportion | Changes in proportion |\n| Buy treasury stock | No change | Decreases |\n| Retire treasury stock | Decreases | No change |\n| Reissue treasury stock | No change | Increases |\n| Issue new shares | Increases | Increases |",
+      "followups": [
+        "How would a stock dividend change these counts?",
+        "Do treasury shares receive a stock dividend?",
+        "Does the split change any dollar amounts in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the share columns of the statement of changes in stockholders' equity. The required disclosure covers the number of shares as well as dollars, and the two share counts move by different rules.\n\n**Shares issued** are shares the company has put out and not cancelled. They rise with new issuances and stock dividends, change in proportion to a stock split, and fall only when shares are retired.\n\n**Shares outstanding** are the shares issued less the shares held in treasury. So they also fall when treasury stock is bought and rise when it is reissued.\n\nBecause of this, the two counts can move separately. Buying back stock takes shares out of the outstanding count while they stay issued. Retiring those treasury shares later cancels them, so the issued count falls while the outstanding count, which already dropped at the purchase, stays put.\n\nApplied to Polar: the split takes both counts to 80,000. The May purchase leaves 80,000 issued and 75,000 outstanding. The August retirement makes it 77,000 issued and still 75,000 outstanding. The October sale adds 6,000 to both (83,000 and 81,000), and the December reissuance adds 1,000 to outstanding only. Polar ends the year with 83,000 shares issued and 82,000 outstanding.\n\nSee [Reconciling Shares Outstanding](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding).",
+      "followups": [
+        "Why are treasury shares excluded from shares outstanding?",
+        "Can the share and dollar columns move independently?",
+        "How does a stock dividend show in the share columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the split.** Two for one doubles the 40,000 shares: 80,000 issued and 80,000 outstanding.\n2. **Buy treasury stock.** Issued stays 80,000; treasury is 5,000; outstanding is 80,000 - 5,000 = 75,000.\n3. **Retire treasury shares.** Issued: 80,000 - 3,000 = 77,000. Treasury: 5,000 - 3,000 = 2,000. Outstanding stays 75,000.\n4. **Issue new shares.** Issued: 77,000 + 6,000 = 83,000. Outstanding: 75,000 + 6,000 = 81,000.\n5. **Reissue treasury shares.** Treasury: 2,000 - 1,000 = 1,000. Outstanding: 81,000 + 1,000 = 82,000. Issued stays 83,000.\n6. **Check.** Issued less treasury: 83,000 - 1,000 = 82,000.\n\nThe answer is 83,000 shares issued and 82,000 outstanding. On the exam, keep three running columns (issued, in treasury, outstanding) and post each transaction in date order.",
+      "followups": [
+        "Would the answer change if Polar retired all its treasury shares?",
+        "Does the par value change affect the common stock column?",
+        "How would a 10% stock dividend in November change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01064.mcq-explain-choices": 1,
+    "MCQ-FAR-01064.mcq-concept": 1,
+    "MCQ-FAR-01064.mcq-steps": 1
+  }
+}

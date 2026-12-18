@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01341",
+  "hash": "9f4b1128687f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 512 hours. Under the cumulative average-time model, the first doubling reveals the learning rate, and each later doubling cuts the average time per unit by the same percentage.\n\n**288 hours.** This reads the second unit's own time, 320 - 200 = 120 hours, as the average for 2 units, which implies a 60% curve: an average of 120 × 0.60 = 72 hours at 4 units, and 4 × 72 = 288. Under this model, the learning rate applies to the cumulative average, 320 ÷ 2 = 160 hours, not to the time for the latest unit.\n\n**512 hours.** This is the answer. The average falls from 200 hours for 1 unit to 160 hours for 2, so the curve is 160 ÷ 200 = 80%. At 4 units, the average is 160 × 0.80 = 128 hours, and the total is 4 × 128 = 512 hours.\n\n**640 hours.** This applies the 2-unit average of 160 hours to all 4 units. It stops after one doubling; when output doubles again from 2 to 4 units, the average falls again, to 128 hours.\n\n**800 hours.** This budgets every unit at the first unit's 200 hours, ignoring the learning effect entirely. That would overstate labor cost, which is the problem a learning curve corrects.\n\n| Cumulative units | Average hours | Total hours |\n|--:|--:|--:|\n| 1 | 200 | 200 |\n| 2 | 160 | 320 |\n| 4 | 128 | 512 |\n\nThe $45 wage rate and the $3,000 of materials per unit are not needed for hours. Labor for the 4 units would cost 512 × $45 = $23,040; materials are unaffected by learning.",
+      "followups": [
+        "How many hours would units 3 and 4 take?",
+        "What would the first 8 units take in total?",
+        "Why does learning not reduce materials cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the learning curve, and in particular how to read the learning rate from the cumulative average-time model.\n\nThe idea: when workers start a new product, each unit takes less time than the one before as they learn the job. Budgeting every unit at the first unit's time would overstate labor cost, so a learning curve models the improvement.\n\nThe rule under the cumulative average-time model: each time cumulative output doubles, the average time per unit for all units made so far falls to a fixed percentage of the previous average. That percentage is the learning rate. Because the model works with averages and cumulative totals, the hours for any later units are a difference between two totals. The learning effect applies to labor-driven costs, not to materials.\n\nApplied to Cub: the first unit took 200 hours, and the first 2 took 320 in total, an average of 160. So the average fell to 160 ÷ 200 = 80% with the first doubling: an 80% curve. When output doubles again to 4 units, the average falls to 160 × 0.80 = 128 hours, for a total of 4 × 128 = 512 hours. Units 3 and 4 together take 512 - 320 = 192 hours. The trap is to treat the second unit's own 120 hours as the new average, which would imply a much steeper curve.\n\nSee [Learning Curves](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#learning-curves).",
+      "followups": [
+        "What does a 90% learning curve mean?",
+        "Does the learning curve apply to overhead?",
+        "How would Cub budget labor cost for units 5 to 8?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the 2-unit average.** 320 ÷ 2 = 160 hours.\n2. **Find the learning rate.** 160 ÷ 200 = 80%.\n3. **Apply the next doubling.** Average for 4 units = 160 × 0.80 = 128 hours.\n4. **Convert to a total.** 4 × 128 = 512 hours.\n5. **Set aside the costs.** The $45 wage rate and $3,000 of materials do not affect hours.\n\nCub should expect the first 4 units to take 512 hours. On the exam, build a small table of cumulative units, average hours, and total hours, doubling one row at a time.",
+      "followups": [
+        "What would labor for units 3 and 4 cost?",
+        "How many hours would the first 8 units take?",
+        "What if the first 2 units had taken 360 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01341.mcq-explain-choices": 1,
+    "MCQ-BAR-01341.mcq-concept": 1,
+    "MCQ-BAR-01341.mcq-steps": 1
+  }
+}

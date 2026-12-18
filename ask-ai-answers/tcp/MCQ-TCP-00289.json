@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00289",
+  "hash": "541ad3d8ad67",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Affiliation requires 80% of both the total voting power and the total value. After the new common stock is issued, Bear Co. holds 88% of the vote but only 76% of the value, so Kodiak Realty stops being a member at the end of the day on June 30. Only its income through that day, $30,000, goes on the group's return.\n\n**$30,000.** This is the answer. Kodiak Realty's tax year ends at the end of the day on June 30, and without a ratable election, the group takes its actual income for January 1 through June 30.\n\n**$60,000.** This splits the year's $30,000 + $90,000 = $120,000 evenly between the two halves. Without the ratable election, each part of the year uses Kodiak Realty's actual results.\n\n**$90,000.** This is the income for July through December, after Kodiak Realty left. It goes on Kodiak Realty's own separate return.\n\n**$120,000.** This treats Bear Co.'s 88% of the vote as enough to keep Kodiak Realty in the group all year. Both tests must be met, and 76% of the value fails.\n\nThe new shares are common stock, not plain nonvoting preferred, so they count in both tests. Their limited voting rights explain why the vote stays above 80% while the value falls below it.",
+      "followups": [
+        "What if the new shares were plain nonvoting preferred stock?",
+        "Can Kodiak Realty rejoin if Bear Co. buys the shares back?",
+        "Does Kodiak Realty take any group losses with it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the vote and value tests, and what happens when a member stops meeting them partway through the year.\n\nThe idea: affiliation is not decided once and for all. The group must keep 80% of both the vote and the value of each member. When a stock issuance dilutes the parent below 80% on either test, the subsidiary leaves the group at that moment, just as if the parent had sold it.\n\nThe rules:\n\n- A member must be owned at least 80% by vote and 80% by value. Only plain nonvoting preferred stock that meets all four tests of §1504(a)(4) is left out of the count, and new common stock is not that.\n- A corporation stops being a member at the end of the day its ownership changes, and its tax year ends then.\n- Without a ratable election, each part of the year uses actual results.\n\n| Test | Bear Co. after June 30 | Met? |\n|---|---:|---|\n| Voting power | 88% | Yes |\n| Value | 76% | No |\n\nKodiak Realty leaves at the end of the day on June 30. The group's 2026 return includes its $30,000 for January through June, and its separate return takes the $90,000 for July through December. With no deferred intercompany items, nothing else comes due. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "followups": [
+        "Would 79% of the value also fail the test?",
+        "What would the ratable election put on the group's return?",
+        "Is Kodiak Realty liable for the group's 2026 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00289.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test affiliation after the issuance.** Bear Co. holds 88% of the vote, which passes, and 76% of the value, which fails. Both must be at least 80%.\n2. **Check whether the new stock is left out.** It is common stock with limited voting rights, not plain nonvoting preferred stock, so it counts in both tests.\n3. **Find the day Kodiak Realty leaves.** At the end of the day on June 30, 2026, when the shares are issued. Its tax year ends then.\n4. **Split the year on actual results.** No ratable election: January 1 through June 30, $30,000, goes on the group's return; July 1 through December 31, $90,000, goes on Kodiak Realty's separate return.\n5. **Check for accelerated items.** There are no deferred intercompany items, so nothing is added.\n\nThe answer is $30,000.\n\nOn the exam, a member can leave the group without being sold. Any change in its stock, such as a new issuance to outsiders, calls for a fresh vote and value test.",
+      "followups": [
+        "What if Bear Co. had sold land to Kodiak Realty earlier?",
+        "Does Kodiak Realty keep the calendar year after leaving?",
+        "Who extends Kodiak Realty's separate return for July to December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00289.mcq-explain-choices": 1,
+    "MCQ-TCP-00289.mcq-concept": 1,
+    "MCQ-TCP-00289.mcq-steps": 1
+  }
+}

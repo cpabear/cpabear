@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01050",
+  "hash": "2c45e126478b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Paying cash to a supplier on account.\" When the current ratio is above 1.0, an equal decrease in current assets and current liabilities raises it, and an equal increase lowers it. Bear's ratio starts at $450,000 ÷ $300,000 = 1.50.\n\n**Buying inventory on credit.** Inventory and accounts payable both rise by $30,000, giving $480,000 ÷ $330,000, about 1.45. Adding the same amount to both terms pulls a ratio above 1.0 down toward 1.0. Working capital stays at $150,000.\n\n**Collecting cash on account.** Cash rises and receivables fall by $30,000, so total current assets do not change, and neither do current liabilities. The ratio stays at 1.50.\n\n**Declaring a cash dividend.** The declaration creates a $30,000 current liability, dividends payable, while current assets stay at $450,000: $450,000 ÷ $330,000, about 1.36. Both the ratio and working capital fall on the declaration date, before any cash is paid.\n\n**Paying a supplier.** This is the answer. Cash and accounts payable both fall by $30,000, giving $420,000 ÷ $270,000, about 1.56. Working capital is unchanged at $150,000, but the ratio rises because the same $30,000 is a larger share of the smaller number.\n\n| Transaction | Current ratio | Working capital |\n|---|---|---|\n| Buy inventory on credit | Decreases | No effect |\n| Collect a receivable | No effect | No effect |\n| Declare a cash dividend | Decreases | Decreases |\n| Pay a supplier | Increases | No effect |\n\nThe total assets of $1,600,000 play no part.",
+      "followups": [
+        "What if Bear's current ratio were below 1.0?",
+        "How does reclassifying long-term debt as current affect working capital?",
+        "Would borrowing on a 90-day note change the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how transactions move working capital and the current ratio differently.\n\n**The idea.** Working capital is a difference, and the current ratio is a quotient. A transaction that changes current assets and current liabilities by the same amount leaves the difference alone but changes the quotient, unless the quotient is exactly 1.0.\n\n**The rule.**\n\n- Working capital = current assets - current liabilities.\n- Current ratio = current assets ÷ current liabilities.\n\nWhen the ratio is above 1.0, an equal decrease in both terms raises it and an equal increase lowers it; when it is below 1.0, the effects reverse. A transaction that changes only one term, such as declaring a cash dividend, moves both measures in the same direction.\n\n**Applied here.** Bear starts at $450,000 ÷ $300,000 = 1.50. Paying $30,000 to a supplier lowers both terms: $420,000 ÷ $270,000, about 1.56, an increase. Buying $30,000 of inventory on credit raises both: $480,000 ÷ $330,000, about 1.45. Collecting a receivable swaps one current asset for another, so nothing changes. Declaring a dividend adds a current liability, so the ratio drops to about 1.36.\n\nSee [Working Capital and the Current Ratio](/far/financial-statement-presentation/balance-sheet#working-capital-and-the-current-ratio).",
+      "followups": [
+        "Why can a misclassified liability breach a loan covenant?",
+        "What is Bear's working capital after paying the supplier?",
+        "How does a stock dividend affect working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01050.mcq-explain-choices": 1,
+    "MCQ-FAR-01050.mcq-concept": 1,
+    "MCQ-FAR-01050.mcq-remember": 1
+  }
+}

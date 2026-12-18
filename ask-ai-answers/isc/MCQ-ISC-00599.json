@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00599",
+  "hash": "d64eb89de8b6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to pre-arrange approved firms and notify the insurer on escalation. Both problems came from a plan that left the policy's terms out, so the fix is to build them in: the insurer's approved firms among the outside specialists, and notice to the insurer as part of escalation.\n\n**Pre-arrange approved firms and notify the insurer on escalation.** This is the answer. Outside specialists are often arranged in advance, and the plan should list the insurer's approved forensic firms and lawyers so no one has to choose under pressure. And the communication protocol should notify the insurer, along with executives and legal counsel, as soon as a critical or high incident is escalated. That fixes both the unapproved firm and the two-week delay.\n\n**Have communications notify the insurer once the incident is closed.** This moves notice later, not earlier. Policies require prompt notice, and late notice can jeopardize coverage. Notice belongs at escalation, not after the incident ends.\n\n**Let the IT director pick whichever forensic firm can start fastest.** That is essentially what went wrong. A firm outside the insurer's list may not be paid for, however quickly it starts.\n\n**Ask senior management to reapprove the plan after each renewal.** Approval gives the plan authority, and reviewing it at renewal is sensible, but approval alone does not put the policy's vendor and notice terms into the plan. Management could approve the same flawed plan again.\n\nThe stem's detail that the IT director did not know of these terms is the clue: the knowledge needed to be in the plan, not in one person's head.",
+      "followups": [
+        "Who else is notified when an incident is escalated?",
+        "What other policy terms should the plan reflect?",
+        "How would a CPA test whether the insurer was notified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how cyber insurance and the incident response plan are tied together.\n\nAn insurance policy is a contract with conditions, and some of those conditions apply during an incident, when no one has time to read the policy. The chapter lists the links:\n\n- **Required controls**, such as multi-factor authentication and offline backups, are conditions of coverage.\n- **Approved vendors.** Many policies require the insured to use the insurer's approved forensic firms, lawyers, and notification vendors.\n- **Prompt notice.** Policies require quick notice, and late notice can jeopardize coverage, so the response plan should include it.\n- **Limits** and sub-limits cap what is paid.\n\nThe plan is where those terms become actions. Its roles section can list the approved firms among the outside specialists, arranged in advance. Its communication protocol can name the insurer as one of the parties told when an incident is rated critical or high, along with executives and legal counsel.\n\nPolar's plan did neither. The IT director, unaware of the terms, hired an unapproved firm and told the insurer two weeks late, and the insurer questioned both. The change that prevents a repeat is to pre-arrange the approved firms and add insurer notice to escalation. Notifying at closure would make notice later still, letting the fastest firm start repeats the vendor problem, and reapproval adds authority but not content. See [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).",
+      "followups": [
+        "What happens to a claim if a required control lapsed?",
+        "Which role in the plan holds overall authority?",
+        "When should outside specialists be arranged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00599.mcq-explain-choices": 1,
+    "MCQ-ISC-00599.mcq-concept": 1,
+    "MCQ-ISC-00599.mcq-remember": 1
+  }
+}

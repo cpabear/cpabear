@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00103",
+  "hash": "3762c2b88904",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask the predecessor why Panda is changing auditors. The predecessor's understanding of the reasons for the change is one of the matters the successor must inquire about before accepting the engagement.\n\n**Review the predecessor's audit documentation for Year 2.** A workpaper review helps with opening balances, but it usually happens after acceptance and is not required at all. It is not a step that must come before acceptance.\n\n**Wait for the predecessor to initiate contact about the change.** The successor initiates the communication. Waiting for the predecessor would leave the required inquiries unmade.\n\n**Ask the predecessor why Panda is changing auditors.** This is the answer. Panda has authorized the predecessor to respond fully, so Honeycomb now makes its inquiries, and the reasons for the change are on the required list, along with management's integrity, disagreements, communications about fraud, noncompliance, and control deficiencies, and related parties and significant unusual transactions.\n\n**Obtain the predecessor's consent to Panda's change of auditors.** The permission that matters is the client's, authorizing the predecessor to respond. The predecessor has no say over whether Panda changes auditors.\n\nThe stem's other facts, Panda's authorization and Honeycomb's staff and expertise, clear two earlier hurdles. They do not replace the inquiry itself.",
+      "followups": [
+        "What other matters must the successor ask about?",
+        "When does the workpaper review usually happen?",
+        "What if Panda refused to authorize the predecessor's response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the successor must do before accepting an engagement from a client that is changing auditors. The predecessor has seen the client up close, so the standards require the successor to ask what it knows before deciding.\n\nThe communication runs in a set order, and its timing is the key:\n\n**Before acceptance (required):**\n- The successor asks the client to authorize the predecessor to respond fully.\n- The successor initiates the inquiry, covering information bearing on management's integrity; disagreements with management; communications to those charged with governance about fraud, noncompliance, and internal control deficiencies; related parties and significant unusual transactions; and the predecessor's understanding of why the entity is changing auditors.\n- The successor documents the inquiries and the responses.\n\n**After acceptance (optional):**\n- The successor may ask to review the predecessor's audit documentation, which helps with opening balances, consistency, and planning.\n\nPanda has authorized the predecessor to respond, and Honeycomb has confirmed it can staff the audit. The next required step is the inquiry, and of the four choices, only asking why Panda is changing auditors is part of it. The workpaper review belongs to the after-acceptance stage, the successor does not wait to be contacted, and the predecessor's consent to the change is not part of the process. See [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
+      "followups": [
+        "Why does the reason for the change matter?",
+        "Must the predecessor answer every inquiry?",
+        "Does the same inquiry apply to issuer audits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00103.mcq-explain-choices": 1,
+    "MCQ-AUD-00103.mcq-concept": 1,
+    "MCQ-AUD-00103.mcq-remember": 1
+  }
+}

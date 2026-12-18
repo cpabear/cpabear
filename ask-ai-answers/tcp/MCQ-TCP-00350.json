@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00350",
+  "hash": "b811365efc3d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The contribution adds the equipment's basis less the loan Cub assumed, the year's adjustments follow the fixed order, and the loss then uses stock basis and debt basis.\n\n**$30,000.** This is the answer. The contribution adds $20,000 - $5,000 = $15,000; the loan is less than the equipment's basis, so there is no §357(c) gain. With the $4,000 gain, stock basis is $10,000 + $15,000 + $4,000 = $29,000. The $6,000 distribution brings it to $23,000 and the $1,000 penalty to $22,000. The loss uses that $22,000 and the $8,000 of debt basis: $30,000.\n\n**$35,000.** This adds the equipment's $20,000 basis without subtracting the $5,000 loan Cub assumed: stock basis of $27,000 after the distribution and penalty, plus $8,000 of debt basis. The assumed loan is treated as money Kim received, so it reduces the basis she adds.\n\n**$36,000.** This applies the loss before the $6,000 distribution: $29,000 - $1,000 = $28,000 of stock basis, plus $8,000. Distributions reduce stock basis before losses do.\n\n**$45,000.** This adds the equipment at its $35,000 FMV less the loan, $30,000 in all, for $37,000 of stock basis after the distribution and penalty, plus $8,000. A §351 contribution adds the property's adjusted basis, not its FMV, less the liability assumed.\n\nKim deducts $30,000, carries $20,000 forward, and ends the year with zero stock basis and zero debt basis. The $6,000 distribution is tax-free, because Cub has no AE&P and Kim's basis covers it.",
+      "followups": [
+        "What if the loan Cub assumed had been $25,000?",
+        "Which basis does next year's income restore first?",
+        "What is Cub's basis in the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter: the basis a §351 contribution adds, the order of basis adjustments, and the use of debt basis for losses.\n\n**The contribution.** Kim controls Cub, so §351 applies. She adds the equipment's adjusted basis less the liability Cub assumes, which is treated as money she received: $20,000 - $5,000 = $15,000. The loan is less than the basis, so §357(c) creates no gain, and the $35,000 FMV does not enter.\n\n**The order.** Contributions and income come first, then distributions, then nondeductible expenses, then losses:\n\n| Kim's stock basis | Amount |\n|---|---:|\n| Beginning | $10,000 |\n| Contribution, net of the loan | 15,000 |\n| Long-term capital gain | 4,000 |\n| Distribution | (6,000) |\n| Nondeductible penalty | (1,000) |\n| Available for the loss | $22,000 |\n\n**The loss limit.** Losses reduce stock basis first, then debt basis. Kim's $8,000 note gives her debt basis, so the limit is $22,000 + $8,000 = $30,000. The other $20,000 of the $50,000 loss is suspended until she has basis again, and both bases end the year at zero.\n\nThe answer is $30,000. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "followups": [
+        "Does Kim's suspended loss carry forward indefinitely?",
+        "How would next year's income restore Kim's debt basis?",
+        "Why does the penalty come before the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00350.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the basis the contribution adds.** §351 applies, and the $5,000 loan is less than the $20,000 basis, so there is no gain: $20,000 - $5,000 = $15,000.\n2. **Add contributions and income.** $10,000 + $15,000 + $4,000 = $29,000.\n3. **Subtract the distribution.** Cub has no AE&P, and basis covers it, so it is tax-free: $29,000 - $6,000 = $23,000.\n4. **Subtract the nondeductible expense.** $23,000 - $1,000 = $22,000.\n5. **Apply the loss to stock basis.** $22,000 of the loss takes stock basis to zero.\n6. **Apply the rest to debt basis.** The next $8,000 takes debt basis to zero. Total deductible: $22,000 + $8,000 = $30,000.\n7. **Carry the rest forward.** $50,000 - $30,000 = $20,000 is suspended.\n\nAnswer: $30,000.\n\nOn a long basis question, write the four steps of the order down the page and drop each item into its step before doing any arithmetic.",
+      "followups": [
+        "What if Cub had distributed $30,000 instead?",
+        "What is Kim's stock basis at year-end?",
+        "What if Kim had no debt basis at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00350.mcq-explain-choices": 1,
+    "MCQ-TCP-00350.mcq-concept": 1,
+    "MCQ-TCP-00350.mcq-steps": 1
+  }
+}

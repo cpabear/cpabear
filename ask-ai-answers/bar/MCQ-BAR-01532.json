@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01532",
+  "hash": "72ae3b019471",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000; $190,000. Research Polar performs for Panda, which owns the results, is not Polar's own R&D; its costs are contract costs matched with the fee.\n\n**$380,000; $0.** This charges all $640,000 of costs to R&D and subtracts Panda's $260,000 fee as a recovery. The fee is contract revenue under the revenue guidance, not a reduction of R&D expense, and the costs of the contract are cost of contract services.\n\n**$450,000; $190,000.** This is the answer. Polar's own project costs $310,000 + $80,000 + $40,000 + $20,000 = $450,000 of R&D expense. The contract work costs $120,000 + $45,000 + $15,000 + $10,000 = $190,000, reported as cost of contract services against the $260,000 of revenue.\n\n**$475,000; $165,000.** This keeps the contract's $15,000 share of depreciation and $10,000 of overhead in R&D because the equipment is research equipment. What matters is whose project the cost serves. Those shares serve Panda's project, so they are costs of the contract.\n\n**$640,000; $0.** This reports the contract work as R&D because it looks like research. When another party owns the results, the work is not the company's own R&D.\n\n| Cost | Own project (R&D) | Panda contract (cost of services) |\n|---|---:|---:|\n| Personnel | $310,000 | $120,000 |\n| Materials | $80,000 | $45,000 |\n| Depreciation | $40,000 | $15,000 |\n| Overhead | $20,000 | $10,000 |\n| Total | $450,000 | $190,000 |",
+      "followups": [
+        "What gross profit does Polar earn on the Panda contract?",
+        "What if Polar kept the rights to the results?",
+        "How would funding Polar must repay regardless change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests R&D performed for others, alongside a company's own projects.\n\n**The idea.** R&D expense measures a company's investment in its own future products and processes. When a company does research for a client who owns what it finds, the company is selling a service. Its costs are the cost of that service, not an investment in its own knowledge.\n\n**The rule.** When a company performs R&D under contract for someone else, and the other party owns the results, the work is not the company's own R&D. Its costs are contract costs (cost of services) matched with the contract revenue under the revenue guidance, and they are not reported as R&D expense. Shared costs, such as depreciation on equipment used for both kinds of work and allocated overhead, follow the project they serve.\n\n**Applied here.** Polar's own project, including its shares of depreciation and overhead, costs $450,000, all R&D expense. The project for Panda, which owns the results, costs $190,000, reported as cost of contract services and matched against Panda's $260,000 fee. The fee does not reduce R&D expense.\n\nThe chapter's [Example: Contract R&D Alongside the Company's Own Projects](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-contract-rd-alongside-the-companys-own-projects) shows the journal entries for both kinds of cost.",
+      "followups": [
+        "How does a funding arrangement differ from contract R&D?",
+        "Is equipment bought only for the contract R&D expense?",
+        "What if Polar hired a lab for its own project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whose project each column is.** Polar's own project is R&D. The Panda project is contract work, because Panda owns the results.\n2. **Total the own project.** $310,000 + $80,000 + $40,000 + $20,000 = $450,000 of R&D expense.\n3. **Total the contract.** $120,000 + $45,000 + $15,000 + $10,000 = $190,000 of cost of contract services.\n4. **Keep the fee out of R&D.** Panda's $260,000 is contract revenue, matched with the $190,000 of contract costs.\n\nThe answer is $450,000; $190,000. On the exam, follow each cost to the project it serves, including shared depreciation and overhead, and never net a fee against R&D expense.",
+      "followups": [
+        "What journal entry records the contract costs?",
+        "How should shared overhead be split between projects?",
+        "Would investors who bear the risk change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01532.mcq-explain-choices": 1,
+    "MCQ-BAR-01532.mcq-concept": 1,
+    "MCQ-BAR-01532.mcq-steps": 1
+  }
+}

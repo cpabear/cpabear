@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00040",
+  "hash": "d38ad4aa829e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20. Net promoter score is the percentage of promoters less the percentage of detractors, with all 800 respondents as the base.\n\n**-10.** This treats the 240 passives as detractors: detractors become (240 + 200) ÷ 800 = 55%, and 45% - 55% = -10. Passives, the 7s and 8s, count in the total but belong to neither group.\n\n**20.** This is the answer. Promoters are 360 ÷ 800 = 45% of respondents, and detractors are 200 ÷ 800 = 25%, so the score is 45 - 25 = 20.\n\n**45.** This is the percentage of promoters alone. The score subtracts the percentage of detractors, so it measures promoters net of the customers who would steer others away.\n\n**50.** This counts the passives as promoters: (360 + 240) ÷ 800 = 75%, and 75% - 25% = 50. Only scores of 9 or 10 are promoters.\n\nThe 90% retention rate is there to distract. It is a separate customer measure and does not enter the score.",
+      "followups": [
+        "Why are passives left in the base?",
+        "Can a net promoter score be negative?",
+        "How does NPS fit into a balanced scorecard?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Net promoter score asks one survey question, how likely a customer is to recommend the company on a scale of 0 to 10, and turns the answers into a single number for customer loyalty.\n\nThe rule is a difference of two percentages:\n\n$$\n\\text{NPS} = \\% \\text{ Promoters} - \\% \\text{ Detractors}\n$$\n\nEvery respondent is in the base, but only two groups enter the score:\n\n| Group | Scores | Cub's count | Share of 800 | Effect on score |\n|---|---|---:|---:|---|\n| Promoters | 9 or 10 | 360 | 45% | Adds |\n| Passives | 7 or 8 | 240 | 30% | None, but counted in the base |\n| Detractors | 0 to 6 | 200 | 25% | Subtracts |\n\nCub's score is 45 - 25 = 20. It is reported as a number from -100 (every respondent a detractor) to 100 (every respondent a promoter), not as a percentage.\n\nPassives still matter even though they add nothing: they stay in the base and dilute both percentages. With all 800 respondents as the base, the answer is 20. In a balanced scorecard, NPS sits in the customer perspective, next to the retention rate, which measures loyalty from actual behavior rather than survey answers. See [Common Non-Financial Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures).",
+      "followups": [
+        "Is NPS a leading or a lagging indicator?",
+        "How is the retention rate calculated?",
+        "Why is NPS not reported as a percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00040.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the respondents.** Promoters (9 or 10): 360. Passives (7 or 8): 240. Detractors (0 to 6): 200. Check: 360 + 240 + 200 = 800.\n2. **Compute the promoter percentage.** 360 ÷ 800 = 45%.\n3. **Compute the detractor percentage.** 200 ÷ 800 = 25%.\n4. **Subtract.** 45 - 25 = 20.\n\nThe answer is 20.\n\nOn the exam, divide by all respondents, passives included, and drop the percent sign at the end: NPS is a score, not a percentage. If a choice equals the promoter share alone, it has skipped the subtraction.",
+      "followups": [
+        "What would the score be if 100 passives became promoters?",
+        "How does Cub's 20 compare with the scale's range?",
+        "What does a score above zero tell Cub?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00040.mcq-explain-choices": 1,
+    "MCQ-BAR-00040.mcq-concept": 1,
+    "MCQ-BAR-00040.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00837",
+  "hash": "0aca3576f6e8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. The senior deduction is $6,000 for each taxpayer age 65 or older, reduced by 6% of MAGI above $150,000 on a joint return.\n\n**$0.** This uses the $75,000 threshold that applies to other filers: 6% × ($180,000 - $75,000) = $6,300, which would wipe out the $6,000 deduction. On a joint return the threshold is $150,000, so the reduction is much smaller.\n\n**$4,200.** This is the answer. Only Sam is 65 or older, so the starting amount is $6,000. MAGI exceeds $150,000 by $30,000, and 6% × $30,000 = $1,800. The deduction is $6,000 - $1,800 = $4,200.\n\n**$6,000.** This leaves out the phase-out. The deduction starts falling once MAGI passes $150,000 on a joint return, and the couple's MAGI is $30,000 over.\n\n**$8,400.** This gives each spouse a reduced $4,200 deduction. Each qualifying spouse on a joint return gets one, but Pat is 62, so only Sam qualifies.\n\nA few conditions round out the rule: a married couple must file jointly, and the Social Security number must be on the return. The deduction is taken after AGI, so it lowers taxable income but not AGI, and it is available whether the couple takes the standard deduction or itemizes. Its dollar amount and threshold are fixed in the statute, not indexed, which is why they can be tested.",
+      "followups": [
+        "Can Sam and Pat take it if they itemize?",
+        "Would filing separate returns change the result?",
+        "Does excluded foreign income count in MAGI here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the senior deduction, one of the four temporary deductions OBBBA created for 2025 through 2028.\n\nThe idea: older taxpayers get an extra deduction on top of the standard deduction or itemized deductions, but it fades out as income rises, so it mainly helps middle-income seniors.\n\nThe rule: each taxpayer age 65 or older can deduct $6,000. The deduction is reduced by 6% of MAGI over $75,000, or $150,000 on a joint return, where MAGI is AGI plus excluded foreign and possessions income. Married taxpayers must file jointly, and the Social Security number must be on the return. On a joint return, each qualifying spouse gets a deduction, but a spouse under 65 does not. Like the other temporary deductions, it is taken after AGI, whether or not the taxpayer itemizes, and its amounts are fixed in the statute rather than indexed.\n\nFor Sam and Pat: only Sam is 65 or older, so the starting amount is $6,000. Their MAGI of $180,000 is $30,000 over the joint threshold, so the reduction is 6% × $30,000 = $1,800, leaving $4,200. Their choice of the standard deduction does not matter.\n\nSee [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "followups": [
+        "At what MAGI would Sam's deduction disappear?",
+        "How does the tips deduction phase out?",
+        "Do the temporary deductions reduce AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00837.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who qualifies.** Sam is 67 and qualifies; Pat is 62 and does not. Starting amount: $6,000.\n2. **Pick the threshold.** On a joint return, the phase-out starts at $150,000 of MAGI.\n3. **Find the excess.** $180,000 - $150,000 = $30,000.\n4. **Compute the reduction.** 6% × $30,000 = $1,800.\n5. **Subtract.** $6,000 - $1,800 = $4,200.\n\nThe senior deduction is $4,200. On the exam, count only the spouses who are 65 or older, and use the joint threshold for a joint return.",
+      "followups": [
+        "What if their MAGI were $240,000?",
+        "What would a single filer with the same MAGI get?",
+        "Is the $6,000 amount indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00837.mcq-explain-choices": 1,
+    "MCQ-TCP-00837.mcq-concept": 1,
+    "MCQ-TCP-00837.mcq-steps": 1
+  }
+}

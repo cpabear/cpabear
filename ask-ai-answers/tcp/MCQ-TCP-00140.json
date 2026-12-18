@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00140",
+  "hash": "b451e520594e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $12,000. Work the hurdles in order: basis allows $50,000 of the loss, the at-risk limit allows $20,000 of that, and the passive rules allow $8,000 of that.\n\n**$0; $42,000.** This counts the nonrecourse debt as at risk, so all $50,000 that cleared basis would clear the at-risk limit, and $50,000 - $8,000 = $42,000 would be suspended under the passive rules. Nonrecourse debt that is not qualified nonrecourse financing is not at risk, so Harper's amount at risk is only the $20,000 of cash.\n\n**$15,000; $12,000.** This reports the $15,000 suspended under the basis limit ($65,000 - $50,000) as the at-risk suspension. That amount is suspended under §704(d), not §465. Of the $50,000 that cleared basis, $50,000 - $20,000 = $30,000 is suspended under the at-risk rules.\n\n**$30,000; $12,000.** This is the answer. At-risk suspension: $50,000 - $20,000 = $30,000. Passive suspension: the $20,000 that cleared the at-risk limit offsets the $8,000 of passive income, leaving $20,000 - $8,000 = $12,000. Harper deducts $8,000.\n\n**$30,000; $20,000.** This ignores the $8,000 of net income from Harper's other passive activity, which the passive loss offsets before anything is suspended.\n\nBasis and the amount at risk both end the year at zero, because each falls by the loss that cleared it, even though a later limit suspended part of that loss.",
+      "followups": [
+        "What if Harper's amount at risk were $50,000?",
+        "How would a recourse share of the debt change this?",
+        "Where is each suspended amount tracked going forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the loss limits, and how a review of an owner's schedules splits one loss among them.\n\nIn plain English, a loss clears hurdles one at a time. Each hurdle passes only part of what reaches it, and the part it stops is tracked under that hurdle's own rules. Only the amount that clears one hurdle moves on to the next.\n\nThe rule: the order is basis (§704(d) for a partner), then at-risk (§465), then passive activity (§469), then excess business loss. Basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it.\n\n| Hurdle | Loss reaching it | Limit | Allowed | Suspended |\n|---|---:|---:|---:|---:|\n| Basis | $65,000 | $50,000 | $50,000 | $15,000 |\n| At risk | 50,000 | 20,000 | 20,000 | 30,000 |\n| Passive | 20,000 | 8,000 | 8,000 | 12,000 |\n\nHarper's basis includes the $30,000 share of nonrecourse debt, but that debt is not at risk, so the at-risk limit is just the $20,000 of cash. As a limited partner who does not materially participate, Harper has a passive loss, which offsets the $8,000 of passive income from the other activity and no more. The amounts suspended under the at-risk rules and the passive rules are $30,000 and $12,000, and Harper deducts $8,000. See [Reviewing Basis Schedules and Supporting Documentation](/tcp/passive-activity-and-at-risk-loss-limitations/#reviewing-basis-schedules-and-supporting-documentation).",
+      "followups": [
+        "Why does basis fall by the full $50,000?",
+        "What releases the $30,000 suspended under §465?",
+        "Would the excess business loss limit matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basis limit.** Outside basis $50,000 ($20,000 of cash + $30,000 share of nonrecourse debt). Allowed: $50,000. Suspended under §704(d): $65,000 - $50,000 = $15,000.\n2. **At-risk limit.** Amount at risk $20,000, the cash only, because the nonrecourse debt is not qualified nonrecourse financing. Allowed: $20,000. Suspended under §465: $50,000 - $20,000 = $30,000.\n3. **Passive activity limit.** Harper does not materially participate, so the $20,000 is a passive loss. It offsets the $8,000 of passive income. Suspended under §469: $20,000 - $8,000 = $12,000.\n4. **Deductible amount.** $8,000.\n5. **Check the total.** $15,000 + $30,000 + $12,000 + $8,000 = $65,000, the whole loss.\n6. **Answer in the order asked.** At-risk first, then passive: $30,000; $12,000.\n\nOn the exam, set up one line per hurdle and pass only the allowed amount down to the next line. A choice built from the basis suspension is the usual trap.",
+      "followups": [
+        "What are Harper's basis and amount at risk at year end?",
+        "What if Harper's other passive income were $25,000?",
+        "How does the $15,000 basis suspension come back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00140.mcq-explain-choices": 1,
+    "MCQ-TCP-00140.mcq-concept": 1,
+    "MCQ-TCP-00140.mcq-steps": 1
+  }
+}

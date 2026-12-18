@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00700",
+  "hash": "dad89d34e338",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00700.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. The auditor starts with goods physically on the floor and looks for them in the count records, which is the direction that finds items left out of the records.\n\n**Completeness.** This is the answer. If a bin on the floor has no tag, or its tag shows fewer units than the auditor counts, the count records leave out goods that Grizzly has. Tracing from the floor to the records is how the auditor catches that.\n\n**Existence.** Existence is tested in the opposite direction: the auditor selects tags from the count records and goes to the floor to find the goods. That catches recorded items that are not really there. A test that starts on the floor cannot find a fictitious tag, because it never selects one.\n\n**Rights and obligations.** Counting goods shows that they are there, not who owns them. Ownership is tested through cutoff documents, consignment agreements, and confirmations.\n\n**Valuation.** Valuation concerns cost and net realizable value, tested by vouching unit costs and comparing them with selling prices after year-end. A test count addresses quantities only.\n\nThe prenumbered tags and the perpetual records are there to distract. They are part of Grizzly's count controls, but they do not change which assertion this direction of testing addresses.",
+      "followups": [
+        "How would the auditor test existence at the same count?",
+        "What does the auditor do when a test count disagrees?",
+        "Why account for all the prenumbered tags after the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00700.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the direction of a test count. Where a test starts decides what it can find.\n\n- **From the floor to the count records tests completeness.** The auditor picks goods that physically exist and checks that they are recorded, in the right quantity. An item with no tag, or an understated tag, is an omission.\n- **From the count records to the floor tests existence.** The auditor picks recorded tags and finds the goods. A tag for goods that are not there is an overstatement.\n\nA test that starts in the records can only find problems with what was recorded, and a test that starts with the goods can only find goods missing from the records. That is why the auditor makes test counts in both directions; in the chapter's Grizzly example, the auditor makes 40 test counts in both directions.\n\nIn this question, the auditor selects bins on the warehouse floor, counts them, and agrees each count to the tag. The starting point is the physical goods, so the procedure primarily tests completeness. Ownership (rights and obligations) and cost and net realizable value (valuation) need other evidence. The tags and perpetual records describe Grizzly's controls; they do not change the direction of the test. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "followups": [
+        "Which direction would catch a fictitious tag?",
+        "What else does the auditor record during the count?",
+        "Who is responsible for taking the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00700.mcq-explain-choices": 1,
+    "MCQ-AUD-00700.mcq-concept": 1,
+    "MCQ-AUD-00700.mcq-remember": 1
+  }
+}

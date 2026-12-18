@@ -1,0 +1,366 @@
+---
+uid: isc-confidentiality-and-privacy-practice
+chapter: isc-confidentiality-and-privacy
+title: Confidentiality and Privacy Practice Set
+sidebar_label: Confidentiality and Privacy
+description: Practice questions on confidentiality and privacy for the ISC section of the CPA exam, grouped by the sections of the Confidentiality and Privacy chapter.
+---
+
+These questions practice the [Confidentiality and Privacy](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Symmetric and Asymmetric Encryption {/* #symmetric-and-asymmetric-encryption */}
+
+These questions test [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).
+
+<MultipleChoice id="MCQ-ISC-01083">
+
+Grizzly Inc. backs up its 3-terabyte customer database every night to a cloud storage service, and it must encrypt each backup before the backup leaves its data center. Only Grizzly will ever restore the backups, so no other party needs to decrypt them. Each backup must finish within a four-hour overnight window. Which algorithm should Grizzly use to encrypt the backups?
+
+- RSA
+  > RSA is asymmetric, and asymmetric encryption is slow and computationally heavy. It suits exchanging keys and signing, not encrypting terabytes of data in a four-hour window.
+- [o] AES
+  > AES is the current symmetric standard. Symmetric encryption is fast and suited to large volumes of data, and since only Grizzly decrypts the backups, there is no key to send to anyone else.
+- SHA-256
+  > SHA-256 is a hashing algorithm, and hashing is one-way. Grizzly could never turn a hashed backup back into its database, so it could not restore it.
+- Triple DES (3DES)
+  > 3DES is symmetric, but it is obsolete. AES has replaced it as the standard.
+
+Symmetric encryption uses one shared key to encrypt and decrypt, and it is fast, which suits bulk data such as nightly backups. Its main weakness, getting the key safely to the other party, does not arise here, because Grizzly both encrypts and decrypts. AES is the current symmetric standard; DES and 3DES are obsolete. Asymmetric algorithms such as RSA are too slow for bulk data and are used to exchange keys and to sign. A hash such as SHA-256 cannot be reversed, so it cannot protect data that must be restored. Grizzly must still manage its AES keys, storing them apart from the backups.
+
+</MultipleChoice>
+
+## Hashing {/* #hashing */}
+
+These questions test [Hashing](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#hashing).
+
+<MultipleChoice id="MCQ-ISC-01084">
+
+Each week Polar Inc. sends Bear Co. a payroll file, and in a separate message it sends the file's SHA-256 hash. When this week's file arrives, Bear computes its SHA-256 hash, and the result does not match the hash Polar sent. The file opens normally, and its totals look reasonable. What does the mismatch show?
+
+- Someone outside the two companies has read the file
+  > Hashing checks integrity, not confidentiality. A hash shows whether data has changed; it reveals nothing about who has seen it.
+- The file is intact, since a hash changes each time it is computed
+  > A hash is the same every time it is computed from the same input. A different result means a different input.
+- SHA-256 is broken, so its hash values cannot be relied on
+  > SHA-256 is the current standard. MD5 and SHA-1 are the broken algorithms, because attackers can create collisions with them.
+- [o] The file differs from the one Polar hashed
+  > Changing even one character of the input produces a completely different hash, so the file Bear received is not the file Polar hashed.
+
+A hash is a fixed-length output that a one-way function computes from the input. The same input always gives the same hash, and any change, even one character, gives a completely different one. Matching hashes therefore show that a file has not changed, and a mismatch shows that it has, however normal it looks when opened. Bear should not process the file until it learns why, for example by asking Polar to confirm the hash and send the file again. The mismatch says nothing about whether anyone read the file, since hashing provides integrity, not confidentiality.
+
+</MultipleChoice>
+
+## Storing Passwords as Salted Hashes {/* #storing-passwords-as-salted-hashes */}
+
+These questions test [Storing Passwords as Salted Hashes](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#storing-passwords-as-salted-hashes).
+
+<MultipleChoice id="MCQ-ISC-01085">
+
+Polar Inc.'s customer portal stores each password as a SHA-256 hash, computed with a random salt that is different for each user and stored beside the hash. Polar's security team is concerned that an attacker who copied the password table could use graphics processors that compute billions of SHA-256 hashes a second to guess each user's password in turn. The portal has 120,000 accounts. Which change best addresses this concern?
+
+- Encrypt each password with AES instead of hashing it
+  > Encryption is reversible: an attacker who obtained the key could decrypt every password at once. A system only needs to check passwords, so it should hash them.
+- Give each user a longer random salt than before
+  > Salts already make every stored hash unique, which defeats precomputed tables. A longer salt does not make each guess any slower to compute.
+- [o] Hash passwords with a slow function such as Argon2
+  > Functions built for passwords, such as bcrypt, scrypt, Argon2, and PBKDF2, are deliberately slow, so each guess costs the attacker far more time than one SHA-256 calculation.
+- Replace SHA-256 with SHA-3, the newer hashing standard
+  > SHA-3 is a newer general-purpose hash, but like SHA-256 it is quick to compute. Switching to it leaves each guess just as cheap.
+
+A salt defeats rainbow tables, because it makes every stored hash unique, but it does not stop an attacker from guessing one user's password at a time: hash a likely password with that user's salt and compare the result with the stored hash. With a fast function like SHA-256, billions of guesses a second are possible. Password hashing functions such as bcrypt, scrypt, Argon2, and PBKDF2 are deliberately slow, so each guess costs far more. Polar should keep a unique salt for each user and move to one of these functions. The number of accounts does not change the answer.
+
+</MultipleChoice>
+
+## Data at Rest and Data in Transit {/* #data-at-rest-and-data-in-transit */}
+
+These questions test [Data at Rest and Data in Transit](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-at-rest-and-data-in-transit).
+
+<MultipleChoice id="MCQ-ISC-01086">
+
+Bear Co. backs up its customer database to magnetic tapes each week. A courier carries the tapes by van to an offsite vault, where they are kept for one year behind guards and cameras. Bear is concerned that a tape could be lost or stolen on the way to the vault. Which control best protects the customer data on the tapes?
+
+- [o] Encryption of each backup as it is written
+  > A tape is backup media, so its data is at rest even while the tape is moving. Encrypted backups keep a lost or stolen tape unreadable to anyone without the key.
+- Full-disk encryption on the database server's drives
+  > Full-disk encryption protects the server's own drives. The backup software reads the database in readable form, so the tapes are not encrypted unless the backups themselves are.
+- A hash of each backup, checked when it is restored
+  > A hash shows whether a backup has changed, which protects integrity. It does nothing to keep a thief from reading the tape.
+- A TLS connection between Bear and the offsite vault
+  > TLS protects data moving across a network. The tapes travel in a van, not over a network, so TLS never touches them.
+
+Data at rest is data stored on disks, in databases, or on backup media; data in transit is data moving across a network. A tape in a courier's van is stored data that happens to be moving, so it needs an at-rest control: encrypted backups, with the keys kept apart from the tapes. TLS and VPNs protect network traffic, full-disk encryption protects only the drives it is set up on, and hashing checks integrity. The vault's guards and cameras protect the tapes only once they arrive.
+
+</MultipleChoice>
+
+## Key Management {/* #key-management */}
+
+These questions test [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).
+
+<MultipleChoice id="MCQ-ISC-01087">
+
+Kingfisher Industries encrypts its archived sales records under a key generated inside a hardware security module. Two members of its security team must act together to use the key, the key is stored apart from the records, and it is replaced every year. When the module fails beyond repair, Kingfisher finds that it kept no other copy of the current key, and the records encrypted under that key can no longer be decrypted. Which key management practice would have prevented this loss?
+
+- Replacing the key more often than once a year
+  > Rotation limits how much data any one key protects. However often Kingfisher rotated, the records under the latest key would still be lost with the only copy of that key.
+- Requiring dual control for every use of the key
+  > Kingfisher already required two people to act together. Dual control keeps one person from misusing a key; it does nothing to keep a key from being lost.
+- [o] Backing up the key in a second module
+  > Data encrypted under a lost key cannot be recovered, so keys must be backed up securely and separately. A copy in a second module, ideally at a recovery site, would have let Kingfisher decrypt the records.
+- Storing the key apart from the records it protects
+  > Kingfisher already did this. Storing keys apart from the data keeps a stolen copy of the data unreadable, but it does not protect against losing the key.
+
+Key management covers a key's whole life: generation, distribution, storage, rotation, backup, and destruction. Encryption turns the problem of protecting data into the problem of protecting keys, and that cuts both ways: whoever holds a key can read the data, and whoever loses it loses the data. Kingfisher stored its key apart from the data, required dual control, and rotated on schedule, all sound practices, but it skipped the backup. Keys should be backed up securely and separately, for example in a second hardware security module at a recovery site, and destroyed, with every backup copy, only when they are no longer needed.
+
+</MultipleChoice>
+
+## Confidentiality and Privacy Compared {/* #confidentiality-and-privacy-compared */}
+
+These questions test [Confidentiality and Privacy Compared](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared).
+
+<MultipleChoice id="MCQ-ISC-01088">
+
+A Grizzly Inc. engineer emails Grizzly's proprietary formula for an industrial coating to a competitor. The formula contains no information about any person, and Grizzly's nondisclosure agreements with two of its suppliers require it to keep the formula secret. Which of the following best describes the incident?
+
+- [o] A confidentiality failure with no privacy issue
+  > The formula is sensitive business information that reached an unauthorized party, which is a confidentiality failure. It describes no identifiable person, so privacy is not involved.
+- A privacy failure, because the leak breaks a nondisclosure agreement
+  > Contracts and nondisclosure agreements are the typical source of confidentiality obligations. Privacy obligations come mainly from laws and the entity's privacy notice.
+- A privacy failure, because the engineer is an identifiable person
+  > Privacy protects information about identifiable people, such as customers and employees. The person who leaks information does not make the information personal.
+- Both failures, because privacy depends on confidentiality
+  > Privacy depends on confidentiality, but the dependence runs one way. Much confidential information, such as a proprietary formula, has nothing to do with privacy.
+
+Confidentiality is about keeping any sensitive information, such as trade secrets, financial data, and plans, from unauthorized access or disclosure, and its obligations usually come from contracts, nondisclosure agreements, and the entity's own policies. Privacy is about personal information, information about identifiable people, and its obligations come mainly from laws and the entity's privacy notice. The coating formula is confidential but not personal, so its leak is a confidentiality failure only. A leak of customer records, by contrast, would be both.
+
+</MultipleChoice>
+
+## Protecting Confidential Data in Applications {/* #protecting-confidential-data-in-applications */}
+
+These questions test [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).
+
+<MultipleChoice id="MCQ-ISC-01089">
+
+Polar Inc. is building a new customer billing application. During design, Polar classified the data the application will use, and its developers built tokenization and encryption into the code. The application has now passed testing with masked test data and will move into production next week. Which protection step belongs to the stage Polar is now entering?
+
+- Classifying each data field the application uses
+  > Classification belongs to the design stage, where Polar decides how each class of data must be protected. Polar has already done it.
+- Building tokenization and encryption into the code
+  > Building protections into the application is the development stage's job, which Polar's developers have finished.
+- Replacing real data with masked test data
+  > Masked, tokenized, or synthetic test data belongs to the testing stage, which the application has passed.
+- [o] Turning on dynamic masking in production
+  > At implementation, Polar turns on dynamic masking and access controls in production and extends data loss prevention monitoring to the new application.
+
+Each stage of the development life cycle has its own protection step. Design classifies the data and sets how each class must be protected; development builds tokenization, masking, and encryption into the application; testing uses masked, tokenized, or synthetic data instead of real production data; and implementation turns on dynamic masking and access controls in production and extends data loss prevention monitoring to the new application. Polar is moving into production, which is the implementation stage.
+
+</MultipleChoice>
+
+## Tokenization and PCI DSS Scope {/* #tokenization-and-pci-dss-scope */}
+
+These questions test [Tokenization and PCI DSS Scope](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#tokenization-and-pci-dss-scope).
+
+<MultipleChoice id="MCQ-ISC-01090">
+
+Grizzly Inc. stores customers' card numbers in its order system, encrypted with AES-256. The keys are held in a hardware security module that Grizzly administers, on a network segment separate from the order system. Grizzly processes about 2 million card payments a year. Its IT director argues that the order system falls outside the scope of PCI DSS because every stored card number is encrypted. Is the order system within the scope of PCI DSS?
+
+- No, because AES-256 makes the stored numbers unreadable
+  > Strong encryption keeps the numbers from outsiders, but an encrypted card number is still cardholder data for an entity that holds the key.
+- No, because the keys are kept on a separate network segment
+  > Separating the keys protects them, but Grizzly still holds them and can decrypt the numbers, so the order system still stores card data.
+- [o] Yes, because Grizzly can decrypt the card numbers
+  > Anyone with the key can recover an encrypted card number, so it remains cardholder data, and a system that stores it stays in scope for an entity that can decrypt it.
+- Yes, because every system that stores tokens is in scope
+  > A system that holds only tokens, cannot exchange them for card numbers, and is segmented can fall outside scope. Tokens are what could take the order system out.
+
+PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. Encryption does not take card data out of scope, because anyone with the key can turn an encrypted card number back into the real number, and Grizzly has the key. Tokenization works differently: a random token has no mathematical relationship to the card number, and only the vault can map it back. To shrink its scope, Grizzly could replace the stored numbers with tokens; the order system, once segmented and unable to retrieve card numbers, could then fall outside scope. The payment volume does not change the answer.
+
+</MultipleChoice>
+
+## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
+
+These questions test [Data Loss Prevention (DLP)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp).
+
+<MultipleChoice id="MCQ-ISC-01091">
+
+Bear Co.'s policy lets its HR staff email files of employees' Social Security numbers to Bear's benefits administrator, provided the data never leaves Bear unencrypted. HR staff send such files several times a day, and any delay holds up employees' benefit enrollments. Bear's network DLP tool already recognizes Social Security numbers and the administrator's email domain. Which action should the DLP rule take on these emails?
+
+- Block each email and tell the sender to find another channel
+  > Blocking stops a transfer the policy allows. The policy limits how the data may leave, not whether it may go to the administrator.
+- [o] Encrypt each email automatically before it leaves Bear
+  > Encrypting is one of the actions DLP can enforce. It lets the permitted transfer go through at once while meeting the policy's requirement that the data leave only encrypted.
+- Quarantine each email until the security team reviews it
+  > Quarantine suits transfers that may or may not be allowed. These are allowed, and holding each one for review would delay enrollments for no gain.
+- Allow each email and send an alert to the security team
+  > An alert records the transfer but lets the Social Security numbers leave in plaintext, which the policy forbids.
+
+DLP tools inspect content, consider context, and enforce policy. Here the content (Social Security numbers) and the context (HR staff sending to the benefits administrator) are already recognized, so the question is the enforcement action: block, quarantine, encrypt, or alert. Bear's policy allows the transfer but requires encryption, so the rule should encrypt the email automatically. Blocking or quarantining would stop or delay permitted work, and an alert alone would let the data leave unencrypted. Emails with Social Security numbers bound anywhere else can still be blocked.
+
+</MultipleChoice>
+
+## What DLP Cannot See {/* #what-dlp-cannot-see */}
+
+These questions test [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).
+
+<MultipleChoice id="MCQ-ISC-01092">
+
+Illini Security's network DLP blocks outbound email that contains Social Security numbers, and its mail gateway inspects every outbound message and attachment. An employee takes a screenshot of a report listing 200 customers' Social Security numbers and emails the image file to a personal address. The email leaves without an alert. Which change best closes this gap?
+
+- Turn on TLS inspection at the web proxy
+  > TLS inspection lets DLP read encrypted web traffic. The gateway already reads every outbound email; the numbers were hidden in an image, not by encryption.
+- [o] Apply optical character recognition to outbound images
+  > DLP looks for patterns in text. Recognizing the characters in an image first turns the screenshot's numbers back into text that the existing rules can match.
+- Add patterns for more Social Security number formats
+  > New patterns still look for text. An image holds pictures of the numbers, not text, so no pattern can match until the image is read.
+- Block outbound attachments that are password-protected
+  > The screenshot was an ordinary image, not a locked file, so a rule for files DLP cannot open would not catch it.
+
+DLP inspects content, so it is blind to content it cannot read. Encryption is the largest blind spot, but images are another: a screenshot or photo of a document carries the numbers as pixels, not text, so pattern rules never fire. A DLP tool can read content inside images only if it applies optical character recognition first. TLS inspection and blocking password-protected files close different gaps, traffic encrypted in transit and files locked by the user, and new patterns cannot match text the tool never sees.
+
+</MultipleChoice>
+
+## Financial and Operational Implications of a Data Breach {/* #financial-and-operational-implications-of-a-data-breach */}
+
+These questions test [Financial and Operational Implications of a Data Breach](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach).
+
+<MultipleChoice id="MCQ-ISC-01093">
+
+A Polar Inc. sales laptop holding the names and Social Security numbers of 15,000 customers is stolen from a hotel room. The laptop's drive uses full-disk encryption, but the employee kept the drive's recovery key on a printed card in the laptop case, which the thief took along with the laptop. The breach laws that apply exempt encrypted personal information unless the key was acquired as well. Which of the following best describes Polar's duty to notify the affected customers?
+
+- No notices, since the drive used full-disk encryption
+  > Encryption exempts data from notification only when the key stays safe. Here the key went with the laptop, so the encryption no longer protects the data.
+- [o] Notices are likely owed, since the key went with the drive
+  > With the key in the thief's hands, the data is treated as readable, so Polar likely owes notices, credit monitoring, and the other costs that grow with each of the 15,000 customers.
+- No notices, unless the thief is shown to have opened the files
+  > The exemption turns on whether the key was kept safe, not on proof that the thief used it. Once the key is taken, the data is treated as unencrypted.
+- No notices, once Polar rotates the drive's encryption key
+  > Rotating a key protects data that Polar still holds. The stolen drive stays encrypted under the old key, which the thief has.
+
+Notification duties generally attach to data an outsider can read. HIPAA requires notice only for unsecured health information, the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key, and most state laws exempt encrypted personal information unless the key was taken too. Encryption saves breach costs only when the key is kept apart from the data. Polar's recovery key traveled with the laptop, so the data is treated as unencrypted, and Polar should expect the full direct costs, including the investigation, notices to 15,000 customers, credit monitoring, and a call center, along with the regulatory and reputational costs that can follow.
+
+</MultipleChoice>
+
+## Putting a Number on Breach Risk {/* #putting-a-number-on-breach-risk */}
+
+These questions test [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).
+
+<MultipleChoice id="MCQ-ISC-01094">
+
+Grizzly Inc. values its customer database at \$2,000,000. It estimates that a breach would destroy 40% of that value, and it expects a breach once every two years. Encrypting the database would cost \$160,000 a year. Encryption would not change how often a breach is expected, but by removing most notification costs, it would cut the share of the database's value that a breach destroys to 25%. The database holds 60,000 customer records. Measured with annualized loss expectancy, what is the annual value of encrypting the database?
+
+- [o] (\$10,000)
+  > The ALE falls from \$400,000 to \$250,000, a reduction of \$150,000, which is \$10,000 less than the \$160,000 annual cost. On these estimates, encryption costs more than the risk it removes.
+- \$140,000
+  > This compares the single loss expectancies, \$800,000 and \$500,000, without multiplying them by the ARO of 0.5, and then deducts the cost.
+- \$150,000
+  > This is the reduction in ALE before the \$160,000 annual cost of encryption, which must be deducted to find its value.
+- \$440,000
+  > This treats once every two years as two breaches a year, an ARO of 2 rather than 0.5, which makes both ALEs four times too large.
+
+A control's value is the ALE before it, less the ALE after it, less its annual cost. Before encryption, the SLE is \$2,000,000 × 40% = \$800,000, and a breach once every two years is an ARO of 0.5, so the ALE is \$800,000 × 0.5 = \$400,000. Encryption lowers the exposure factor, not the ARO: the SLE becomes \$2,000,000 × 25% = \$500,000, and the ALE \$500,000 × 0.5 = \$250,000. The value is \$400,000 - \$250,000 - \$160,000 = (\$10,000), so on these estimates the cost of encryption exceeds the risk it removes. The number of records is already reflected in the estimates.
+
+</MultipleChoice>
+
+## Controls Over Confidential and Personal Data {/* #controls-over-confidential-and-personal-data */}
+
+These questions test [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).
+
+<MultipleChoice id="MCQ-ISC-01095">
+
+Kingfisher Industries is setting the retention period for its customer invoices. Tax rules require it to keep invoices for six years. A contract with its largest customer requires it to keep that customer's invoices for three years, and its sales team uses two years of invoices for trend analysis. No other law, regulation, contract, or business need applies. The invoices are classified as confidential. How long should Kingfisher's retention schedule keep the invoices?
+
+- 2 years
+  > This meets only the sales team's business need. Destroying invoices after two years would break the tax rules and the customer contract.
+- 3 years
+  > This meets the contract and the business need but not the tax rules, which require six years.
+- [o] 6 years
+  > Six years is the longest of the legal, contractual, and business needs, so it meets all three, and keeping the invoices any longer adds cost and risk without adding value.
+- 11 years
+  > This adds the three periods together. The needs run at the same time, so the longest one sets the period.
+
+A retention schedule keeps each class of data long enough to meet legal, regulatory, contractual, and business needs, and no longer. The needs overlap rather than add up, so the period is the longest of them: the six years the tax rules require, which also covers the contract's three years and the sales team's two. Keeping invoices past six years would add cost and breach risk without adding value, and destroying them sooner would break the tax rules. At the end of the period, the invoices should be securely deleted, with documentation, unless a legal hold applies.
+
+</MultipleChoice>
+
+## Legal Holds {/* #legal-holds */}
+
+These questions test [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).
+
+<MultipleChoice id="MCQ-ISC-01096">
+
+Bear Co., which is subject to the GDPR, receives a request from a former client to erase all of her personal data. She has also sued Bear over the engagement, and Bear's general counsel has placed a legal hold on the engagement's files. Apart from the hold, she is entitled to have all of her data erased, including her entry on Bear's marketing mailing list. What should Bear do?
+
+- Erase all of her data, since the right to erasure overrides the hold
+  > The right to erasure does not apply to data needed to establish, exercise, or defend legal claims. Destroying the held files would be spoliation of evidence.
+- [o] Keep the files under the hold, and erase her other data
+  > The hold preserves only the records relevant to the lawsuit, which the GDPR lets Bear keep. Her other data, such as her mailing list entry, is not covered and must be erased.
+- Keep all of her data until the lawsuit ends, then erase it
+  > A hold covers only the records relevant to the matter. Her mailing list entry has nothing to do with the lawsuit, so keeping it ignores a valid erasure request.
+- Anonymize the held files, and erase all her other data
+  > Anonymizing strips out the details the hold exists to preserve, so it destroys the evidence as surely as erasure would.
+
+A legal hold overrides the retention schedule for records relevant to a lawsuit or investigation, and destroying them is spoliation of evidence. Privacy law allows for this: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims (Article 17(3)). But a hold covers only the records relevant to the matter. Bear should keep the engagement files until counsel releases the hold and erase her other data, such as her mailing list entry, as her request requires. When the lawsuit ends and counsel releases the hold, the files return to the normal schedule.
+
+</MultipleChoice>
+
+## Confidentiality (C1) {/* #confidentiality-c1 */}
+
+These questions test [Confidentiality (C1)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-c1).
+
+<MultipleChoice id="MCQ-ISC-01097">
+
+Polar Inc.'s SOC 2® examination includes the confidentiality category. Polar's policy requires each client's confidential files to be kept for seven years after the engagement ends and then securely deleted. The files hold clients' business plans and pricing and contain no personal information. The auditor finds that a cleanup script deleted the files of 12 clients only two years after their engagements ended, while files older than seven years are deleted on schedule. To which criterion, if any, does the early deletion most directly relate?
+
+- [o] C1.1, since the files had to be kept for the full period
+  > C1.1 covers identifying and maintaining confidential information, including setting its retention period and protecting it until then. Files erased five years early were not protected for their retention period.
+- C1.2, since the script disposed of the files
+  > C1.2 covers disposal once the retention period ends, which Polar does on schedule. The problem is that these files were erased before their period ended.
+- P4, since the files were deleted before they should have been
+  > P4 covers the use, retention, and disposal of personal information. These files hold no personal information, so the confidentiality criteria apply.
+- None, since deleting files early leaves less data to breach
+  > Data should be kept as long as legal, contractual, and business needs require. Losing clients' files early breaks Polar's commitments as surely as keeping them too long would.
+
+The confidentiality category has two criteria. C1.1 covers identifying and maintaining confidential information, which includes setting how long it is retained and protecting it from erasure until then; C1.2 covers disposing of it once the retention period ends. Polar's disposal after seven years works, so C1.2 is met. But the script erased 12 clients' files five years too soon, so Polar failed to maintain them for their retention period, a C1.1 finding. Because the files contain no personal information, the privacy criteria do not apply.
+
+</MultipleChoice>
+
+## Privacy (P1-P8) {/* #privacy-p1-p8 */}
+
+These questions test [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).
+
+<MultipleChoice id="MCQ-ISC-01098">
+
+Bear Co. sets each customer's credit limit from the annual income the customer reported when opening the account. Bear's privacy notice says that it collects income for this purpose, and customers can view and correct their data online, though few do. Bear never asks customers to update their incomes, and a review finds that 60% of the incomes on file are more than five years old, so many credit limits rest on figures that no longer hold. Bear's SOC 2® examination includes the privacy category. To which group of privacy criteria does this finding most directly relate?
+
+- Collection (P3)
+  > P3 requires collecting personal information only for the purposes identified. Bear collects income for the purpose its notice states.
+- Use, retention, and disposal (P4)
+  > P4 covers using personal information only for the stated purposes and keeping it only as long as needed. Bear uses income only to set credit limits, and it still needs the data.
+- Access (P5)
+  > P5 lets people see and correct their personal information, and Bear's customers can do both online. The gap is that Bear itself does nothing to keep the data current.
+- [o] Quality (P7)
+  > P7 requires personal information to be kept accurate, complete, and relevant. Incomes that are years out of date, yet still drive credit decisions, are not accurate.
+
+The privacy criteria follow personal information through its life. Bear collected the income for a stated purpose (P3), uses it only for that purpose (P4), and lets customers see and correct it (P5). What it does not do is keep the information accurate: most incomes on file are stale, and they still drive decisions about customers. That falls under quality, P7, which requires personal information to be kept accurate, complete, and relevant. Asking customers to confirm their incomes from time to time, and before changing a limit, would address it.
+
+</MultipleChoice>
+
+## Walking Through a Data Subject Request {/* #walking-through-a-data-subject-request */}
+
+These questions test [Walking Through a Data Subject Request](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walking-through-a-data-subject-request).
+
+<MultipleChoice id="MCQ-ISC-01099">
+
+Kingfisher Industries, a controller subject to the GDPR, receives a request on March 10 from a customer who wants a copy of all the personal data it holds about her. She sent the request through her online account, so her identity is not in doubt. Because her data sits in 14 systems, the request is complex, and on March 30 Kingfisher tells her that it is extending the period for its response, and why. Kingfisher has about 50,000 customers in the European Union. Under the GDPR, what is the latest date by which Kingfisher must respond?
+
+- April 10
+  > This is one month from receipt, the normal limit. Kingfisher extended it in time, which the GDPR allows for complex requests.
+- May 10
+  > This treats the extension as bringing the total to two months. The GDPR allows two further months on top of the first one.
+- May 30
+  > This counts two months from the day Kingfisher told her of the extension. The two further months follow the first month, which runs from receipt.
+- [o] June 10
+  > One month from receipt, April 10, plus two further months is June 10. Kingfisher told her of the extension and its reasons within the first month, as required.
+
+Under Article 12(3), a controller acts on a request without undue delay and within one month of receiving it. When requests are complex or numerous, it may extend that period by two further months, provided it tells the person of the extension, and the reasons, within the first month. Kingfisher received the request on March 10, so the first month ends on April 10. It told her of the extension on March 30, within that month, so it has two further months, to June 10. The number of customers does not matter; the complexity of this request does.
+
+</MultipleChoice>

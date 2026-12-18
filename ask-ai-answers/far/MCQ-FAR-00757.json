@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00757",
+  "hash": "2beb7091cb71",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00757.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $45,000. Dues that buy benefits worth about what members pay are an exchange transaction, earned evenly as Grizzly provides the benefits over the membership year.\n\n**$0; $60,000.** This waits until the membership year ends. Grizzly provides admission, the magazine, and discounts throughout the 12 months, so it earns the dues as time passes. By December 31, three months, a quarter of the year, have passed.\n\n**$15,000; $45,000.** This is the answer. The dues total 400 × $150 = $60,000. Three of the 12 months, October through December, have passed: $60,000 × 3/12 = $15,000 of revenue. The other $60,000 - $15,000 = $45,000 is dues received in advance, a contract liability for benefits Grizzly still owes its members.\n\n**$45,000; $15,000.** This reverses the two amounts, as if nine months had passed. Only October, November, and December fall in Year 1; the other nine months are in Year 2.\n\n**$60,000; $0.** This treats the dues as a contribution, recognized when received. Members receive benefits worth about what they pay, so nothing is given away: the dues are an exchange under ASC 606, earned over the membership year.\n\nThe year-end entry moves the earned part out of the liability:\n\n```journal\nDec 31, Year 1\nDr. Dues received in advance[l] 15,000\nCr. Membership dues[r] 15,000\n```",
+      "followups": [
+        "What if the dues were well above the benefits' value?",
+        "Why aren't these dues a restricted contribution?",
+        "Where do dues received in advance appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00757.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether membership dues are a contribution or an exchange, and what that means for timing.\n\nIn plain English, a contribution is a gift: the donor gets nothing of equal value back. An exchange is a sale: the member pays and receives something worth about the same. Dues that buy free admission, a magazine, and gift shop discounts worth about what members pay are a sale of a year of benefits.\n\nThe rule: dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow ASC 606 and are earned over the membership period. Cash received before the benefits are provided is a contract liability, dues received in advance. It is not a restriction: no donor has limited anything, and the NFP still owes members their benefits.\n\nFor Grizzly, the $60,000 (400 × $150) is earned at $5,000 a month:\n\n```journal\nOct 1, Year 1\nDr. Cash[a] 60,000\nCr. Dues received in advance[l] 60,000\n```\n\n```journal\nDec 31, Year 1\nDr. Dues received in advance[l] 15,000\nCr. Membership dues[r] 15,000\n```\n\nThree months earned gives $15,000 of revenue, and $45,000 remains a liability. Grizzly's $36,000 of December dues for the next year is the same idea in [Membership Dues Received in Advance](/far/specialized-reporting/nfp-statement-of-financial-position#5-membership-dues-received-in-advance): none of that membership year had passed, so all of it was a liability.",
+      "followups": [
+        "How does a contribution differ from an exchange?",
+        "What if the membership had started on July 1?",
+        "Are dues received in advance part of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00757.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the dues.** 400 × $150 = $60,000.\n2. **Classify them.** Members receive benefits worth about what they pay, so the dues are an exchange, earned over the 12-month membership.\n3. **Find the monthly revenue.** $60,000 / 12 = $5,000.\n4. **Count the months earned in Year 1.** October, November, and December: 3 months, so 3 × $5,000 = $15,000 of revenue.\n5. **Find the liability.** $60,000 - $15,000 = $45,000 of dues received in advance at December 31, Year 1.\n6. **Answer in the order asked.** Revenue first, then the liability: $15,000; $45,000.\n\nOn two-part questions, match each amount to the item named first and second before looking at the choices; a choice that reverses them is almost always there.",
+      "followups": [
+        "What entry records the dues on October 1?",
+        "How much revenue will Grizzly report in Year 2?",
+        "What if 100 more members joined on December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00757.mcq-explain-choices": 1,
+    "MCQ-FAR-00757.mcq-concept": 1,
+    "MCQ-FAR-00757.mcq-steps": 1
+  }
+}

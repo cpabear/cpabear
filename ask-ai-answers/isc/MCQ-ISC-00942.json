@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00942",
+  "hash": "1995baf78894",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00942.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `WHERE c.CustomerID IS NULL`. After a left join, a NULL in the right table's primary key can only mean that no row matched, so it is the reliable test for unmatched records.\n\n**`WHERE c.CustomerID IS NULL`.** This is the answer. CustomerID is the primary key of Customers, and a primary key is never NULL in a real row. On a matched row it holds the customer's ID; on an unmatched row the left join fills it with NULL. Only invoice 5007, billed to nonexistent customer 199, has that NULL, so the query returns it alone.\n\n**`WHERE i.CustomerID IS NULL`.** This tests the wrong table. The invoice's own CustomerID is 199 for invoice 5007, not NULL, so the test misses the orphan. It would catch only an invoice saved with no customer number at all, a different problem.\n\n**`WHERE c.CreditLimit IS NULL`.** This column can be NULL on a matched row. Sun Bear Sporting exists, but its CreditLimit is NULL, so invoice 5009 passes the test alongside invoice 5007. The query cannot tell a missing customer from a missing value.\n\n**`WHERE c.CustomerID <> i.CustomerID`.** On a matched row the two IDs are equal, so the test is false. On invoice 5007's row, `c.CustomerID` is NULL, and a comparison with NULL is unknown, so `WHERE` discards that row too. The query returns nothing.\n\n| Test | Invoice 5007 | Invoice 5009 | Result |\n|---|---|---|---|\n| `c.CustomerID IS NULL` | Kept | Dropped | 5007 only |\n| `i.CustomerID IS NULL` | Dropped | Dropped | No rows |\n| `c.CreditLimit IS NULL` | Kept | Kept | 5007 and 5009 |\n| `c.CustomerID <> i.CustomerID` | Dropped | Dropped | No rows |",
+      "followups": [
+        "How would I find customers that have no invoices?",
+        "Could NOT EXISTS find invoice 5007 instead?",
+        "Why isn't invoice 5009 an orphan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00942.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the standard way to find unmatched records: a left join followed by a test for NULL. A left join keeps every row of the left table, here every invoice, and fills the right table's columns with NULLs wherever no row matches. Those NULLs mark the unmatched records, so the query looks for them.\n\nThe rule has one condition that is easy to miss: test a column of the right table that cannot be NULL on a matched row. The primary key is the natural choice, because a primary key is never NULL. A column that can legitimately be NULL, such as a credit limit, blurs two different things, a missing customer and a customer with a missing value.\n\nApplied here, the left join from Invoices to Customers returns every invoice. Invoice 5007, for customer 199, finds no customer, so every Customers column on its row is NULL, including `c.CustomerID`. Invoice 5009, for Sun Bear Sporting, does find its customer, so `c.CustomerID` is 105, but `c.CreditLimit` is NULL because Sun Bear has no limit on file. `WHERE c.CustomerID IS NULL` therefore returns only invoice 5007, the true orphan.\n\nThe same pattern finds payments to vendors not on the approved list and payroll checks for people not in the employee master file. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
+      "followups": [
+        "Why does a right-table condition in WHERE undo a left join?",
+        "What does COUNT(i.InvoiceID) show for a customer without invoices?",
+        "How would I find customers with no credit limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00942.mcq-explain-choices": 1,
+    "MCQ-ISC-00942.mcq-concept": 1
+  }
+}

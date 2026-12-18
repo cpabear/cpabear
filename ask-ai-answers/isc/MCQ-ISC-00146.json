@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00146",
+  "hash": "834ff258a8d6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `DECIMAL(12, 2)`, an exact number with two decimals. Money needs a type that stores every amount exactly, to the cent, and adds, sorts, and compares by value.\n\n**`INTEGER`, a whole number that is stored exactly.** It is exact, but it has no place for cents, so a payment of $1,250.75 cannot be stored as it is. A whole-number type would suit only a design that records amounts in cents, and Panda's records dollars and cents.\n\n**`FLOAT`, an approximate number with a very wide range.** A floating-point type trades exactness for range. It stores many fractions, such as 0.10, only approximately, so totals can drift by fractions of a cent, and a reconciliation that tests whether a payment equals an invoice amount can report a difference that is not there. The wide range is wasted anyway, since no payment reaches $50 million.\n\n**`DECIMAL(12, 2)`, an exact number with two decimals.** This is the answer. `DECIMAL(p, s)` stores up to p digits, s of them after the decimal point, with no rounding. Twelve digits with two after the point leaves ten before it, so the largest amount is $9,999,999,999.99, far more than the largest payment. Totals, sorts, and comparisons come out to the cent.\n\n**`VARCHAR(15)`, text of up to fifteen characters.** Text is compared character by character, so \"900\" would sort above \"4500\", and every total would depend on converting the text back to numbers first.\n\nEach fact in the stem points to the answer: dollars and cents rule out a whole number, totaling and reconciling rule out text and an approximate type, and the $50 million ceiling fits comfortably within twelve digits.",
+      "followups": [
+        "What would DECIMAL(8, 2) allow as its largest amount?",
+        "When would INTEGER work for an amount field?",
+        "What type should a field of ZIP codes use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which data type suits money, and the tradeoff between exact and approximate numbers.\n\nIn plain English: an accounting amount has to be stored exactly as entered, to the cent, and treated as a number, so that it adds, sorts, and compares by value. Each common type fails one of those tests except an exact decimal:\n\n| Type | Keeps cents exactly? | Compares and sorts by value? |\n|---|---|---|\n| `INTEGER` | No: no place for cents | Yes |\n| `FLOAT` or `REAL` | No: many fractions are approximate | Yes |\n| `VARCHAR` | Only as characters | No: character by character |\n| `DECIMAL(12, 2)` | Yes | Yes |\n\nThe rule: `DECIMAL(p, s)` stores up to p digits, s of them after the decimal point, with no rounding. A floating-point type stores many fractions only approximately, which suits scientific measurements but not ledgers, where a reconciliation that tests whether two amounts are equal can fail by a fraction of a cent.\n\nPanda's facts point to one type. Dollars and cents rule out a whole number. Totaling, sorting, and reconciling rule out text and an approximate type. And no payment will reach $50 million, well within the $9,999,999,999.99 that `DECIMAL(12, 2)` allows. So Amount should use `DECIMAL(12, 2)`, an exact number with two decimals.\n\nThe type is also evidence for an examiner: an amount field declared as text or as a floating-point number is a design finding before any wrong value appears.",
+      "followups": [
+        "Why is a text amount field a design finding?",
+        "How do I read DECIMAL(10, 4)?",
+        "Which fields made of digits should still be text?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00146.mcq-explain-choices": 1,
+    "MCQ-ISC-00146.mcq-concept": 1,
+    "MCQ-ISC-00146.mcq-remember": 1
+  }
+}

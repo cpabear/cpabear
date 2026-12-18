@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01753",
+  "hash": "9f9add846d73",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01753.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear City can access a majority of the society's resources.\" Under GASB 39, a legally separate, tax-exempt organization is a component unit only if three criteria are all met, and this is the one the society was missing.\n\n**Bear City can access a majority of the society's resources.** This is the answer. The society's resources are already almost entirely for the direct benefit of the city's zoo, and they are already significant to the city. Access to a majority of them completes the test, so leaving the society out would be misleading, and it becomes a discretely presented component unit.\n\n**Bear City appoints three of nine board members.** Three seats are not a voting majority, so they do not create financial accountability through appointment. Board seats also play no part in the GASB 39 test, and the society would still fail the access criterion.\n\n**Bear City guarantees the society's bank loan.** A guarantee is a financial burden, but a burden counts only together with the appointment of a voting majority or fiscal dependency, and the city has neither. A guarantee also runs the wrong way for GASB 39: it puts the city's resources at risk for the society rather than giving the city access to the society's resources.\n\n**Most members live in Bear City.** Where the members live is irrelevant. The test looks at who benefits from the resources, whether the primary government can reach them, and whether they are significant to it.\n\n| GASB 39 criterion | Met by the society? |\n|---|---|\n| Resources almost entirely for the direct benefit of the primary government, its component units, or its constituents | Yes |\n| Primary government or its component units can access a majority of the resources | Only with the new fact |\n| Resources significant to the primary government | Yes |",
+      "followups": [
+        "How would Bear City present the society once it qualifies?",
+        "What if the resources were not significant to Bear City?",
+        "Could the society be a related organization instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01753.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the third route to component unit status: an organization is a component unit if leaving it out would make the reporting entity's statements **misleading**.\n\nThe idea: some organizations exist to support a government even though the government neither appoints their boards nor stands behind their finances. A foundation that raises money for a city's zoo or parks is the classic case. If the city can tap those resources and they matter to it, readers of the city's statements need to see them.\n\nThe rule: GASB 39 makes a legally separate, tax-exempt organization a discretely presented component unit when all three of these are true:\n\n1. Its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents.\n2. The primary government or its component units are entitled to, or can otherwise access, a majority of those resources.\n3. Those resources are significant to the primary government.\n\nApplied here: the Zoo Society's resources go almost entirely to the city's zoo, so the first criterion is met, and they are significant to Bear City, so the third is met. What is missing is the second, the city's access to a majority of the resources. Add that fact and all three are met. The other facts (three board seats, a loan guarantee, members who live in the city) satisfy none of the criteria and create no financial accountability.\n\nThe chapter states the GASB 39 criteria in [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria), and its [Example: Bear City](/bar/governmental-financial-statements/financial-reporting-entity#example-bear-city) shows a foundation that fails the access test.",
+      "followups": [
+        "Is a GASB 39 foundation ever blended?",
+        "Does Bear City need to appoint any of the board?",
+        "How would the society appear in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01753.mcq-explain-choices": 1,
+    "MCQ-BAR-01753.mcq-concept": 1
+  }
+}

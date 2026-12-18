@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01004",
+  "hash": "5c3e8c83e799",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is controls over the period-end financial reporting process. Entity-level controls work across the whole company rather than inside one transaction cycle, and AS 2201 names the period-end financial reporting process among them.\n\n**Controls over the period-end financial reporting process.** This is the answer. The period-end process is where journal entries are recorded, adjustments are made, and the financial statements and disclosures are put together, so it affects every significant account and disclosure at once. That reach is what makes it entity-level, and it is always an important control to evaluate.\n\n**Matching vendor invoices to purchase orders and receiving reports.** The three-way match is a process-level control in the expenditure cycle. It addresses specific assertions about purchases and payables, such as occurrence and accuracy, and nothing outside that cycle.\n\n**Approving customer credit before shipment.** Credit approval is a process-level control in the revenue cycle. It addresses the collectibility of receivables, and so their valuation.\n\n**Comparing physical inventory counts with the perpetual records.** This is a process-level control over the existence and accuracy of inventory, one account in one cycle.\n\nAll three wrong choices are familiar key controls that an auditor might well test later in the top-down approach, after identifying significant accounts and their relevant assertions. They are simply not entity-level.",
+      "followups": [
+        "How can entity-level controls reduce testing at the process level?",
+        "Is the control environment precise enough to detect misstatements?",
+        "Where do walkthroughs fit in the top-down approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between entity-level and process-level controls in the top-down approach of AS 2201.\n\nThe auditor of ICFR does not test every control. It starts at the top, with the financial statements and the overall risks to ICFR, then evaluates entity-level controls, then identifies significant accounts and disclosures and their relevant assertions, understands the likely sources of misstatement, and only then selects process-level controls to test. Entity-level controls come early because they can change how much testing is needed below them.\n\n**Entity-level controls** reach across the company. The chapter lists:\n\n- the control environment and controls over management override;\n- the company's risk assessment process;\n- centralized processing and controls, including shared service centers;\n- controls that monitor results of operations, and controls that monitor other controls (internal audit, the audit committee, self-assessment programs);\n- controls over the period-end financial reporting process; and\n- policies on significant business control and risk management practices.\n\n**Process-level controls** sit inside one cycle and address particular assertions about particular accounts.\n\nOf the choices, only the controls over the period-end financial reporting process appear on the entity-level list. The three-way match, credit approval, and the comparison of counts with perpetual records each belong to one cycle (expenditure, revenue, and inventory). See [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
+      "followups": [
+        "Why is the control environment entity-level if it detects nothing itself?",
+        "What makes an account significant in an integrated audit?",
+        "Why is the period-end process always important to evaluate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01004.mcq-explain-choices": 1,
+    "MCQ-AUD-01004.mcq-concept": 1,
+    "MCQ-AUD-01004.mcq-remember": 1
+  }
+}

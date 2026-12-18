@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00434",
+  "hash": "a35965224361",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is endpoint detection and response on the server. The attack leaves no file to scan, so only a control that watches behavior, such as PowerShell loading code into memory and sending files out, would detect it.\n\n**A full backup of the file server each night.** A backup lets Polar restore files later if they are lost or damaged. It does not watch what runs on the server, and the attacker did not change or delete the files; the attacker copied them out. A backup detects nothing.\n\n**More frequent antivirus scans of the server's files.** This is the tempting choice, since the nightly scan plainly missed the attack. But the scan missed it because nothing was written to disk. Antivirus software that scans files for known signatures has nothing to flag, and scanning more often does not change that.\n\n**A mantrap at the entrance to the data center.** A mantrap stops someone from following an authorized person into a secured area. The attacker worked remotely with a stolen administrator password and never came near the building.\n\n**Endpoint detection and response on the server.** This is the answer. EDR tools watch what programs do, not what files contain, so they can flag unusual use of scripting tools, such as PowerShell loading code directly into memory and sending data to an outside address.\n\nThe stolen administrator password explains how the attacker got in. Multi-factor authentication on administrator accounts would have made it less useful, but the question asks what would detect the activity on the server.",
+      "followups": [
+        "How does fileless malware survive a restart?",
+        "Why do attackers prefer built-in tools like PowerShell?",
+        "What other controls limit the use of scripting tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests fileless malware and why the defense against it looks at behavior rather than files.\n\nMost antivirus software works like a wanted poster: it scans files on disk and compares them with signatures of known malware. Fileless malware gives it nothing to compare. It writes no program file to disk, runs in memory, and works through tools already built into the operating system, such as PowerShell and other scripting tools administrators use every day. Because those tools belong on the system, their presence is normal; only the way they are used is not. Restarting the computer clears the malware from memory, which is why attackers often add a scheduled task or a registry setting to start it again.\n\nThe chapter's defenses therefore watch behavior:\n\n- Endpoint detection and response (EDR) tools that flag unusual use of scripting tools.\n- Limits on who may run those tools.\n- Logging of the commands they run.\n\nAt Polar, an attacker with a stolen administrator password used PowerShell to load code into the file server's memory and send copies of files to an outside address. Nothing touched the disk, so the nightly antivirus scan reported no threats, and more frequent scans would find the same nothing. A backup supports recovery, not detection, and a mantrap guards a door the attacker never used. EDR on the server sees a scripting tool loading code into memory and shipping data out, so it is the control most likely to detect the activity. See [Logic Bombs and Fileless Malware](/isc/security/threats-and-attacks#logic-bombs-and-fileless-malware).",
+      "followups": [
+        "Why do attackers add scheduled tasks to fileless malware?",
+        "Would multi-factor authentication have stopped this attack?",
+        "How does a logic bomb also evade antivirus software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00434.mcq-explain-choices": 1,
+    "MCQ-ISC-00434.mcq-concept": 1,
+    "MCQ-ISC-00434.mcq-remember": 1
+  }
+}

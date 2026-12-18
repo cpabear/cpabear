@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01151",
+  "hash": "f28976fce7b0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $380,000. When an investor sells part of an equity method investment and loses significant influence, the retained shares keep their carrying amount as their starting basis, and from then on they are equity securities under ASC 321, measured at fair value through net income.\n\n**$330,000.** This is the retained shares' carrying amount right after the sale: two-fifths of the $825,000 balance on July 1. It is only their starting basis. Polar is listed, so the shares have a readily determinable fair value and are remeasured to fair value at December 31.\n\n**$350,000.** This keeps the equity method going on the 10% Bear kept: $330,000 + 10% × $300,000 of income after July 1 - $10,000 of dividends. Bear lost significant influence on July 1, so it stops applying the equity method and treats the dividend as income.\n\n**$360,000.** This values the retained shares at the July 1 sale price, $540,000 for 15%, or $36,000 for each 1%. Equity securities are measured at fair value at each balance sheet date, and the December 31 fair value is $380,000.\n\n**$380,000.** This is the answer. The retained shares are reported at their December 31 fair value, with the $50,000 increase over their $330,000 basis in net income.\n\nThe other numbers matter for net income, not the balance: equity in earnings through June 30 is $75,000, the gain on the shares sold is $540,000 - $495,000 = $45,000, and the $10,000 November dividend is dividend income.",
+      "followups": [
+        "What if Bear had kept significant influence after the sale?",
+        "How is the gain on the July 1 sale computed?",
+        "What if Polar's shares were not listed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to the shares an investor keeps after selling part of an equity method investment. The idea: the equity method depends on significant influence. When a sale takes the investor below that line, the remaining shares become an ordinary passive investment, and they are accounted for like any other stock from that day on. Nothing is restated for the past.\n\nThe rule: the investor first brings the equity method up to the date of sale and computes the gain or loss on the shares sold. If significant influence remains, it continues the equity method on the rest. If not, it stops: the retained shares keep their carrying amount, with no retroactive adjustment, and from then on they are equity securities under ASC 321, measured at fair value through net income.\n\nApplied to Bear: through June 30, the investment grows to $750,000 + 25% × $300,000 = $825,000. Three-fifths, $495,000, goes out with the sale, for a $45,000 gain. The two-fifths kept, $330,000, become an equity security. Bear's 10% share of the November dividend, $10,000, is dividend income, and at December 31 the shares are measured at their $380,000 fair value, with the $50,000 increase in net income.\n\nThe chapter's section on [Selling an Equity Method Investment](/far/assets/investments#selling-an-equity-method-investment) walks through a sale that keeps significant influence.",
+      "followups": [
+        "What total amount does Bear report in Year 2 net income?",
+        "How would Bear record the July 1 sale?",
+        "What if Bear later regains significant influence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01151.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bring the equity method up to July 1.** $750,000 + 25% × $600,000 × 6/12 = $750,000 + $75,000 = $825,000.\n2. **Remove the shares sold.** Three-fifths: $825,000 × 3/5 = $495,000. Gain: $540,000 - $495,000 = $45,000.\n3. **Find the retained basis.** $825,000 - $495,000 = $330,000.\n4. **Check influence.** At 10% with no significant influence, the equity method stops; the shares are equity securities at fair value through net income.\n5. **Handle the dividend.** 10% × $100,000 = $10,000 of dividend income; it does not reduce the investment.\n6. **Remeasure at year-end.** $380,000 fair value; $380,000 - $330,000 = $50,000 gain in net income.\n\nThe answer is $380,000. On the exam, decide first whether influence survives the sale: that decides the method for the shares kept.",
+      "followups": [
+        "What would the balance be if influence remained?",
+        "How much does the sale add to Year 2 net income?",
+        "What if the remaining shares fell to $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01151.mcq-explain-choices": 1,
+    "MCQ-FAR-01151.mcq-concept": 1,
+    "MCQ-FAR-01151.mcq-steps": 1
+  }
+}

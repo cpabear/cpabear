@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00629",
+  "hash": "4d6b81fd9b2b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Co.'s review of exceptions in Kingfisher's SOC 2® report. Under the carve-out method, the service auditor does not test the subservice organization's controls, but it does test the service organization's own controls for monitoring it.\n\n**Kingfisher's controls restricting physical access to the data center.** Under the carve-out method, Kingfisher's controls are excluded from the examination. Bear Co.'s description lists them as CSOCs, controls Bear Co. assumes Kingfisher performs, but the service auditor does not test them.\n\n**Bear Co.'s review of exceptions in Kingfisher's SOC 2® report.** This is the answer. Bear Co.'s monitoring of Kingfisher, such as reviewing Kingfisher's report and following up on the exceptions in it, is one of Bear Co.'s own controls and part of Bear Co.'s system. The service auditor tests it like any other control in the description.\n\n**Kingfisher's environmental protections against fire and power loss.** These are CSOCs too. The carve-out method excludes them from testing, and users look to Kingfisher's own report for assurance about them.\n\n**Kingfisher's CSOCs, through inquiry of its data center manager.** Carved-out controls are not tested at all, by inquiry or by any other procedure. And inquiry alone would never be enough to test a control in any case: the service auditor combines it with inspection, observation, or reperformance.",
+      "followups": [
+        "What would change if Kingfisher were presented by the inclusive method?",
+        "Where do users get assurance about Kingfisher's own controls?",
+        "What must Bear Co.'s description say about Kingfisher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the service auditor tests, and does not test, when a subservice organization is carved out.\n\nUnder the carve-out method, the subservice organization's controls are excluded from the examination. Bear Co.'s description still has to deal with Kingfisher: it identifies Kingfisher, describes the hosting services it provides, and lists the complementary subservice organization controls (CSOCs) that Bear Co. assumes Kingfisher performs, here physical access and environmental protections.\n\nThe rule for testing:\n\n| Control | Tested under carve-out? |\n|---|---|\n| Kingfisher's own controls, listed as CSOCs | No, by any procedure |\n| Bear Co.'s controls for monitoring Kingfisher | Yes, as part of Bear Co.'s system |\n\nThe reasoning is that Bear Co. still has a job to do about Kingfisher, even though Kingfisher's controls sit outside the examination. Reviewing Kingfisher's SOC 2® report and following up on the exceptions in it is how Bear Co. watches its vendor, and that monitoring belongs to Bear Co.'s system. Users get assurance about Kingfisher's physical and environmental controls separately, usually from Kingfisher's own SOC report.\n\nSo of the four controls listed, the service auditor tests only Bear Co.'s review of exceptions in Kingfisher's SOC 2® report.",
+      "followups": [
+        "How do CSOCs differ from CUECs?",
+        "How often does Bear Co. review Kingfisher's report?",
+        "Why is the carve-out method more common than the inclusive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00629.mcq-explain-choices": 1,
+    "MCQ-ISC-00629.mcq-concept": 1,
+    "MCQ-ISC-00629.mcq-remember": 1
+  }
+}

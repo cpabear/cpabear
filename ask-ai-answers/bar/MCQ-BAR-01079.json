@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01079",
+  "hash": "1967c6fd6695",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a large net pension liability for city employees. The general fund does not report it, but the government-wide statements do, and with no related asset it reduces unrestricted net position.\n\n**Large unspent proceeds of bonds for a new courthouse.** Unspent proceeds are offset by the debt attributable to them, in the same component, usually restricted. The cash and the debt cancel, so they do not push unrestricted net position below zero.\n\n**A large unspent grant restricted to road repairs.** A restricted grant adds to restricted net position, not unrestricted, and it would not be part of the general fund's unassigned balance either. It cannot explain a gap between those two figures.\n\n**Heavy accumulated depreciation on roads and buildings.** Depreciation reduces net investment in capital assets, the component that holds the capital assets. It does not touch unrestricted net position.\n\n**A large net pension liability for city employees.** This is the answer. Governmental funds use the current financial resources measurement focus, so they leave out long-term liabilities such as the net pension liability, and the general fund's unassigned balance can be large. The government-wide statements use the economic resources focus and report the liability in full. It has no related capital asset or restricted asset, so it falls into unrestricted net position, often driving it negative.",
+      "followups": [
+        "What other liabilities commonly cause an unrestricted deficit?",
+        "Does a negative unrestricted balance signal financial distress?",
+        "Why do the funds leave out the net pension liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why fund balance and unrestricted net position can point in opposite directions.\n\nThe idea: the general fund and the government-wide statements measure different things. The general fund asks what current financial resources are available to spend now. The government-wide statements ask what the government owns and owes in total, including obligations that will be paid decades from now.\n\nThe rule: governmental funds use the current financial resources measurement focus and the modified accrual basis, so they do not report capital assets or long-term liabilities. The government-wide statements use the economic resources focus and the accrual basis, and they report both. Unrestricted net position is the residual after net investment in capital assets and restricted net position, so any long-term liability with no related asset lands there.\n\n| Cause | Why it reduces unrestricted net position |\n|---|---|\n| Net pension and OPEB liabilities | Large obligations with no offsetting asset |\n| Debt for assets the government does not own | Not capital-related, so it falls into unrestricted |\n| Compensated absences, claims, and landfill obligations | Liabilities funded from future revenues |\n\nA large net pension liability is the classic case: it never reaches the general fund's balance sheet, but it can push the government-wide residual below zero. That is how Bear City can show a large unassigned fund balance and a deficit in unrestricted net position at the same time. The deficit does not by itself mean the city is in trouble; it has taxing power and ongoing revenues to meet obligations over time. See [Unrestricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#unrestricted-net-position).",
+      "followups": [
+        "How would debt for another government's schools cause this?",
+        "Where does depreciation show up instead?",
+        "Why do unspent bond proceeds not reduce unrestricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01079.mcq-explain-choices": 1,
+    "MCQ-BAR-01079.mcq-concept": 1,
+    "MCQ-BAR-01079.mcq-remember": 1
+  }
+}

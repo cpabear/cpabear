@@ -1,0 +1,35 @@
+/* Docusaurus's sticky box for the desktop table of contents */
+.tableOfContents {
+  max-height: calc(100vh - (var(--ifm-navbar-height) + 2rem));
+  overflow-y: auto;
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+@media (max-width: 996px) {
+  .tableOfContents {
+    display: none;
+  }
+}
+
+/* "On this page": Inter at 600 in the text color, lined up with the links
+   below it (the list's 0.5rem padding plus each item's 0.5rem margin). */
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0 0 1rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ifm-font-color-base);
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+/* No rule down the left side of the list */
+.tableOfContents :global(.table-of-contents__left-border) {
+  border-left: none;
+}

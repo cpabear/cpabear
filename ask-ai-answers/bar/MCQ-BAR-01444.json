@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01444",
+  "hash": "110b90df64ef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01444.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.13%. Skipping a discount is a loan from the supplier: the buyer gives up the discount to keep the net amount for N - D more days, and the compounded formula raises one plus the cost per period to the number of periods in a year.\n\n**13.01%.** This compounds over the full 30-day net period, 365 ÷ 30 = 12.17 periods a year. Kodiak could pay on day 10 at no cost, so skipping the discount buys only 20 more days of credit, and there are 365 ÷ 20 = 18.25 periods a year.\n\n**18.43%.** This is the simple annual cost: 0.01 ÷ 0.99 × 365 ÷ 20. The question asks for the compounded (effective) cost, which lets each period's cost build on the last and comes out higher.\n\n**19.91%.** This compounds 1% as the cost per period: 1.01 raised to the 18.25 power, less 1. Kodiak gives up $1 to keep $99 for 20 more days, so the cost per period is 1 ÷ 99 = 1.0101%, not 1%.\n\n**20.13%.** This is the answer: 1 + 0.01 ÷ 0.99 = 1.010101, which raised to the 18.25 power is 1.2013, and less 1 is 20.13%.\n\n| Method | Cost per period | Periods a year | Annual cost |\n|---|---:|---:|---:|\n| Simple | 1.0101% | 18.25 | 18.43% |\n| Compounded | 1.0101% | 18.25 | 20.13% |\n\nEither way, the cost is far above the 8% bank line, so Kodiak should borrow and pay on day 10.",
+      "followups": [
+        "How much would Kodiak save a year by taking the discount?",
+        "What if Kodiak stretched payment to day 60?",
+        "Why divide the discount by one minus the discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01444.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cost of skipping a trade discount. Trade credit is free through the discount period. After that, skipping the discount means paying more in exchange for more days of credit, which is a loan from the supplier and often an expensive one.\n\nThe rule has two parts. The cost per period is d ÷ (1 - d), because the buyer gives up the discount to keep the net amount longer: under 1/10, net 30, Kodiak gives up $1 to keep $99. The number of periods in a year is 365 ÷ (N - D), because skipping the discount buys only the days between the end of the discount period and the due date. The simple annual cost multiplies the two. The compounded (effective) annual cost is 1 + d ÷ (1 - d), raised to the power 365 ÷ (N - D), less 1.\n\nFor Kodiak, the cost per period is 0.01 ÷ 0.99 = 1.0101%, and there are 365 ÷ 20 = 18.25 periods. Simple: 18.43%. Compounded: 1.010101 raised to the 18.25 power, less 1, = 20.13%. Either rate is far above the 8% line, and the decision rule is to borrow to take the discount whenever the borrowing rate is below the cost of skipping it.\n\nSee [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "followups": [
+        "What does skipping 2/10, net 30 cost?",
+        "When should a buyer pay within the discount period?",
+        "How does stretching payables change the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01444.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost per period.** 0.01 ÷ (1 - 0.01) = 0.010101.\n2. **Days of extra credit.** 30 - 10 = 20 days.\n3. **Periods a year.** 365 ÷ 20 = 18.25.\n4. **Compound.** 1.010101 raised to the 18.25 power = 1.2013.\n5. **Subtract 1.** 1.2013 - 1 = 20.13%.\n6. **Compare.** 20.13% is above the 8% line, so borrow and take the discount.\n\nThe answer is 20.13%. On the exam, check whether the question wants the simple or the compounded cost, then use N - D for the period and d ÷ (1 - d) for the cost.",
+      "followups": [
+        "What is the simple cost for the same terms?",
+        "How would a 360-day year change the result?",
+        "What borrowing rate would make skipping worthwhile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01444.mcq-explain-choices": 1,
+    "MCQ-BAR-01444.mcq-concept": 1,
+    "MCQ-BAR-01444.mcq-steps": 1
+  }
+}

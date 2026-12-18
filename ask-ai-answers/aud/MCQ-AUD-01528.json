@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01528",
+  "hash": "377e543a6b54",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01528.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The number of devices installed. Two separate classifications apply: the measurement scale (nominal, ordinal, interval, or ratio) and whether the data are discrete (countable) or continuous (any value in a range). Only the count of devices is both discrete and ratio.\n\n**The technician's employee number.** An employee number is a label that identifies a person. It is nominal data: the auditor can count or group work orders by technician, but adding or averaging employee numbers means nothing. Being made of digits does not make a field a quantity.\n\n**The customer's satisfaction rating.** Poor, fair, good, and excellent have a meaningful order, but the gaps between them are not equal or measurable, so the ratings are ordinal. The auditor can rank them or find the median rating, but they are not a ratio scale.\n\n**The number of devices installed.** This is the answer. A count takes whole values (2 devices or 3, never 2.4), so it is discrete. It has equal gaps and a true zero, since zero devices means none, so it is ratio data, and all arithmetic, including ratios, is meaningful.\n\n**The hours spent on site.** Hours are ratio data too, with a true zero. But elapsed time can take any value in a range, such as 2.75 hours, so it is continuous, not discrete. This choice gets the scale right and the second classification wrong.\n\n| Field | Scale | Discrete or continuous |\n|---|---|---|\n| Employee number | Nominal | Not a measured quantity |\n| Satisfaction rating | Ordinal | Not a measured quantity |\n| Devices installed | Ratio | Discrete |\n| Hours on site | Ratio | Continuous |",
+      "followups": [
+        "Why are calendar dates interval data rather than ratio data?",
+        "Can I compute a median of ordinal data?",
+        "Which analyses make sense for a nominal field?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01528.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how auditors classify data, which decides which analyses make sense.\n\nThe idea: before analyzing a field, ask what kind of number it is. Some numbers are just names, some only rank things, and some are true quantities.\n\nThe rule has two parts. By measurement scale:\n\n- **Nominal:** labels with no order (vendor ID, state). Count and group only.\n- **Ordinal:** ordered categories with unequal gaps (risk ratings). Rank and find medians.\n- **Interval:** ordered with equal gaps but no true zero (calendar dates). Differences are meaningful.\n- **Ratio:** equal gaps and a true zero (dollar amounts, quantities). All arithmetic, including ratios.\n\nSeparately, **discrete** data take countable values (the number of invoices), and **continuous** data can take any value in a range (weight, elapsed time).\n\nApply both to Sloth's work orders. The employee number is nominal and the satisfaction rating ordinal, so neither is ratio. The hours on site are ratio but continuous, because time can be 3.4 hours or any other value. The number of devices installed is a count, so it is discrete, and with a true zero it is ratio. That makes it the only field that is both.\n\nMatching the analysis to the scale is the practical point: averaging devices per work order is meaningful, while averaging employee numbers produces a number with no meaning.\n\nSee [Measurement Scales](/aud/audit-evidence-and-procedures/audit-data-analytics#measurement-scales).",
+      "followups": [
+        "Why can't I average ordinal risk ratings?",
+        "What makes dollar amounts ratio data?",
+        "Which scale fits a general ledger account type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01528.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Use **NOIR**, the French word for black: **N**ominal, **O**rdinal, **I**nterval, **R**atio. Each scale adds one property to the one before it:\n\n- Nominal: names only\n- Ordinal: adds order\n- Interval: adds equal gaps\n- Ratio: adds a true zero\n\nFor discrete versus continuous, ask \"Do I count it or measure it?\" If you count it in whole units, it is discrete; if you measure it and it can fall anywhere in a range, it is continuous.\n\nHere, devices installed reach the end of NOIR (a count with a true zero, so ratio), and you count them, so they are discrete. Hours on site also reach ratio, but you measure them, so they are continuous.",
+      "followups": [
+        "Where do calendar dates fall in NOIR?",
+        "Is the number of employees discrete or continuous?",
+        "Why is a risk rating ordinal rather than interval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01528.mcq-explain-choices": 1,
+    "MCQ-AUD-01528.mcq-concept": 1,
+    "MCQ-AUD-01528.mcq-remember": 1
+  }
+}

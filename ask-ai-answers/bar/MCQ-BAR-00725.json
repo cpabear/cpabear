@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00725",
+  "hash": "a68648ec1197",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00725.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000,000; $70,000 gain. Without documentation at inception, hedge accounting is not available, so the swap gets the default treatment and the note is not adjusted.\n\n**$4,000,000; $0.** The note is right, but this leaves the swap's gain out of earnings, as if it were deferred in OCI or not recognized at all. Every derivative is carried at fair value, and without a hedge designation every change goes to earnings.\n\n**$4,000,000; $70,000 gain.** This is the answer. The swap goes from zero to a $70,000 asset, a $70,000 gain in earnings. The note is not a hedged item, so it stays at its $4,000,000 amortized cost, and its $72,000 increase in fair value is not recorded.\n\n**$4,070,000; $0.** This adjusts the note by the swap's change in fair value, as the shortcut method would, so the two offset. The shortcut method is a way of applying hedge accounting, and like any hedge it needs formal designation and documentation at inception.\n\n**$4,072,000; $2,000 loss.** This is what fair value hedge accounting would produce: the note adjusted for its $72,000 change from the benchmark rate, offsetting the swap's $70,000 gain, for a net $2,000 loss. It requires formal designation and documentation at inception, which Kodiak lacks.\n\nThe treasurer's intent does not count. Hedge accounting depends on formal documentation, not on what anyone meant. The result is the mismatch hedge accounting would have fixed: earnings rise by $70,000 though Kodiak's economic position barely changed.",
+      "followups": [
+        "What could Kodiak do to apply hedge accounting from now on?",
+        "Would the shortcut method have applied with documentation?",
+        "Why does the $72,000 change in the note go unrecorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00725.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: hedge accounting must be earned with documentation at inception, and a derivative without it gets the default treatment.\n\n**The default.** Every derivative is carried at fair value. If it is not designated as a hedge, every change in fair value goes to earnings in the period it occurs. The item it was meant to protect keeps its usual accounting: a note payable stays at amortized cost.\n\n**Hedge accounting.** An entity may instead apply fair value hedge accounting, adjusting the note for the change in its fair value caused by the hedged risk, through earnings, so the two changes offset. But hedge accounting is elective and must be earned: formal designation and documentation at inception, an eligible hedged item and instrument, and an expectation of high effectiveness. Intent is not documentation.\n\n| | No documentation (Kodiak) | Fair value hedge accounting |\n|---|--:|--:|\n| Note's carrying amount | $4,000,000 | $4,072,000 |\n| Swap's gain in earnings | $70,000 | $70,000 |\n| Hedge adjustment in earnings | None | ($72,000) |\n| Net effect on earnings | $70,000 gain | $2,000 loss |\n\nKodiak prepared no documentation, so it lands in the first column. Its earnings rise by $70,000 even though the swap and the note nearly offset economically. That is the mismatch hedge accounting exists to fix. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
+      "followups": [
+        "What must hedge documentation include?",
+        "What if Kodiak documented the hedge in Year 2?",
+        "Why is the note carried at amortized cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00725.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for hedge accounting.** Kodiak prepared no hedge documentation, so hedge accounting is not available, whatever the treasurer intended.\n2. **Measure the swap.** At inception its fair value was zero, since both legs were at 6%. At December 31, Year 1, it is a $70,000 asset.\n3. **Send the change to earnings.** Without a hedge designation, the $70,000 increase is a gain in earnings.\n4. **Leave the note alone.** It is not a hedged item, so it stays at amortized cost. Issued at par, it is still $4,000,000. Its $72,000 increase in fair value is not recorded.\n5. **Answer in the order asked.** Note first, then the swap's effect on earnings.\n\nThe answer is $4,000,000; $70,000 gain.\n\nOn the exam, look for the documentation fact before doing any hedge arithmetic. If it is missing, the hedged item's change in fair value is a distractor.",
+      "followups": [
+        "What would the shortcut method have recorded?",
+        "What happens if rates rise in Year 2?",
+        "What entry records the swap's $70,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00725.mcq-explain-choices": 1,
+    "MCQ-BAR-00725.mcq-concept": 1,
+    "MCQ-BAR-00725.mcq-steps": 1
+  }
+}

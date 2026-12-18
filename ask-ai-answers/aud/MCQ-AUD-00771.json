@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00771",
+  "hash": "ae8757c1589c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Only the warranty reserve lies outside its range, and its misstatement runs to the nearest end: $320,000 - $300,000 = $20,000. The other two amounts are inside their ranges, so they are not misstated on their own.\n\n**$0.** This treats differences in judgment as something other than misstatements. The warranty reserve of $300,000 is below the bottom of the auditor's range, $320,000, so the difference to the nearest end is a judgmental misstatement and goes on the summary.\n\n**$20,000.** This is the answer. The warranty reserve is understated by $320,000 - $300,000 = $20,000. The obsolescence reserve, $150,000, is within $145,000 to $185,000, and the allowance, $210,000, is within $205,000 to $265,000, so neither adds anything to the summary.\n\n**$50,000.** This measures the warranty reserve from the midpoint of its range: ($320,000 + $380,000) ÷ 2 = $350,000, and $350,000 - $300,000 = $50,000. Every amount in the range is reasonable, so the misstatement runs only to the nearest end.\n\n**$90,000.** This adds each estimate's distance from the midpoint of its range: $50,000 for the warranty reserve, $165,000 - $150,000 = $15,000 for the obsolescence reserve, and $235,000 - $210,000 = $25,000 for the allowance, a total of $90,000. Amounts within a range are not misstated, and the warranty reserve is misstated only to the nearest end.\n\nAll three amounts lean toward higher income, though. That is an indicator of possible management bias, so beyond the $20,000, the auditor considers whether their combined effect causes the statements as a whole to be materially misstated.",
+      "followups": [
+        "How would the auditor weigh the combined effect of all three?",
+        "What if Grizzly's warranty reserve were $390,000?",
+        "Does the bias indicator change the $20,000 recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: how a misstatement in an estimate is measured against a range, and how management bias can sit inside amounts that are each reasonable.\n\n**Measuring against a range.** Every amount in a supported range is reasonable. If management's estimate lies outside the range, the misstatement is at least the difference between management's amount and the nearest end of the range, and it goes on the summary of misstatements as a judgmental misstatement. If management's estimate lies inside, there is no misstatement to record for it.\n\n| Estimate | Grizzly | Auditor's range | Inside? | Misstatement |\n|---|---:|---:|---|---:|\n| Warranty reserve | $300,000 | $320,000 to $380,000 | No | $20,000 |\n| Inventory obsolescence reserve | 150,000 | 145,000 to 185,000 | Yes | 0 |\n| Allowance for credit losses | 210,000 | 205,000 to 265,000 | Yes | 0 |\n\nSo the summary of misstatements gets $20,000, an understatement of the warranty reserve.\n\n**Looking at the pattern.** All three of Grizzly's amounts sit near or beyond the end that increases income. Choosing assumptions that consistently sit at the favorable end of the range is one of the chapter's indicators of management bias. Indicators of bias do not, by themselves, make an estimate misstated, so they add nothing to the summary. But the auditor considers them in its risk assessment and in evaluating whether the statements as a whole are free of material misstatement, because the combined effect of several favorable choices may be material.\n\nSee [Indicators of Management Bias](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias).",
+      "followups": [
+        "Why doesn't the auditor record the midpoint differences?",
+        "Could bias inside the ranges ever be a fraud matter?",
+        "What if the auditor's evidence supported point estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00771.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check each amount against its range.**\n   - Warranty reserve: $300,000 against $320,000 to $380,000. Below the range.\n   - Obsolescence reserve: $150,000 against $145,000 to $185,000. Inside.\n   - Allowance: $210,000 against $205,000 to $265,000. Inside.\n2. **Measure the one outside.** Nearest end for the warranty reserve is $320,000: $320,000 - $300,000 = $20,000, an understatement.\n3. **Record nothing for amounts inside.** An amount within the auditor's range is reasonable, so the obsolescence reserve and the allowance add $0.\n4. **Total the summary.** $20,000 + $0 + $0 = $20,000.\n5. **Consider the pattern separately.** All three lean toward higher income, an indicator of possible bias, so the auditor also evaluates their combined effect on the statements as a whole.\n\nThe auditor records $20,000.\n\nOn the exam, keep two tracks apart: the summary of misstatements, which takes only amounts outside the ranges, and the bias evaluation, which looks at where all the amounts sit.",
+      "followups": [
+        "What if the allowance were $200,000 instead?",
+        "Which way do the other two amounts lean?",
+        "Why does a lower warranty reserve increase income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00771.mcq-explain-choices": 1,
+    "MCQ-AUD-00771.mcq-concept": 1,
+    "MCQ-AUD-00771.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01763",
+  "hash": "ee74a5482e26",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000,000; $260,000. Government-wide, bond proceeds and principal repayments change the liability rather than fund balance, and interest is accrued as it is incurred, so the year-end accrued interest is the amount owed but not yet due.\n\n**$11,000,000; $260,000.** The bonds amount leaves out the $3,000,000 of new bonds. That is how the funds see them: an other financing source. Government-wide, the worksheet replaces the proceeds with the liability.\n\n**$14,000,000; $60,000.** The bonds are right, but the accrued interest is the year's increase, $260,000 - $200,000 = $60,000, not the balance. The increase is what the worksheet adds to interest expense; the statement of net position reports the $260,000 owed at June 30, Year 2.\n\n**$14,000,000; $260,000.** This is the answer. Bonds: $12,000,000 + $3,000,000 - $1,000,000 = $14,000,000. Accrued interest: the $260,000 accrued but not due until August 1.\n\n**$15,000,000; $260,000.** The bonds amount does not subtract the $1,000,000 of principal repaid. The funds charged it as a debt service expenditure, but government-wide it reduces the liability.\n\nThe $650,000 of interest expenditures is not needed for either balance. It matters only for interest expense: $650,000 + $60,000 = $710,000.",
+      "followups": [
+        "What interest expense should Kodiak report for the year?",
+        "How would a bond premium change the bonds payable amount?",
+        "Why do the funds not accrue interest before it is due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the long-term debt adjustments. The funds treat borrowing and repaying as flows of current financial resources; the government-wide statements treat them as changes in a liability.\n\nThe rule: on the conversion worksheet, remove bond proceeds (an other financing source) and add the liability, and remove principal payments (an expenditure) and reduce the liability. Then accrue interest that is owed but not yet due, because the funds record interest only when it is due, while the accrual basis records it as it is incurred.\n\nApplied to Kodiak County:\n\n- Bonds payable start at $12,000,000. The $3,000,000 of proceeds become new debt, and the $1,000,000 of principal repaid reduces it: $14,000,000.\n- Accrued interest payable is the interest owed at June 30, Year 2, but not due until August 1: $260,000. The balance rose by $60,000 from $200,000, and that increase is added to interest expense.\n\nSo Kodiak reports $14,000,000 of bonds payable and $260,000 of accrued interest payable. In the reconciliation of the net change in fund balances, the same facts appear as -$3,000,000 for the proceeds, +$1,000,000 for the principal, and -$60,000 for the increase in accrued interest. See [The Conversion Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments).",
+      "followups": [
+        "How are notes and lease liabilities handled on the worksheet?",
+        "What if the bonds had been issued at a discount?",
+        "How does repaying principal affect the change in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01763.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balances.** Bonds payable $12,000,000; accrued interest payable $200,000.\n2. **Replace the proceeds with debt.** The funds reported $3,000,000 as an other financing source. Government-wide, it is a liability: $12,000,000 + $3,000,000 = $15,000,000.\n3. **Replace the principal expenditure with a reduction of debt.** $15,000,000 - $1,000,000 = $14,000,000.\n4. **Set accrued interest to the amount owed but not due at year-end.** $260,000. The worksheet entry records only the increase: $260,000 - $200,000 = $60,000, debited to interest expense.\n5. **Set aside what the question does not ask.** The $650,000 of interest expenditures affects interest expense, not either balance.\n\nKodiak reports $14,000,000; $260,000. On the exam, keep balances and changes apart: the statement of net position shows balances, and the reconciliation shows changes.",
+      "followups": [
+        "What would interest expense be for the year?",
+        "How would these items appear in the change reconciliation?",
+        "What if the new bonds were issued at 103?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01763.mcq-explain-choices": 1,
+    "MCQ-BAR-01763.mcq-concept": 1,
+    "MCQ-BAR-01763.mcq-steps": 1
+  }
+}

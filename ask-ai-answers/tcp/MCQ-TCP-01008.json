@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01008",
+  "hash": "62ed12c0c206",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Under §735, distributed unrealized receivables always produce ordinary income in the partner's hands, while distributed inventory produces ordinary income only if the partner sells it within 5 years of the distribution. After that, its character depends on how the partner holds it.\n\n**$0.** This uses Jordan's investment purpose for both items. That works for the inventory, because he sold it after 5 years, but not for the receivables. Unrealized receivables stay ordinary income property for good, and collecting them, with a $0 basis, gives Jordan $15,000 of ordinary income.\n\n**$15,000.** This is the answer. The receivables give $15,000 of ordinary income. The inventory, with a $20,000 basis, sells for $32,000 more than 5 years after the distribution, so its $12,000 gain is capital gain.\n\n**$21,000.** This keeps the inventory's $6,000 of appreciation at the distribution ordinary and treats only the later $6,000 as capital. Section 735 does not split the gain that way: within 5 years, all of the gain is ordinary, and after 5 years, all of it takes its character from how the partner holds the inventory.\n\n**$27,000.** This treats the inventory gain as ordinary too: $15,000 + $12,000. That would be right for a sale within 5 years of the distribution, however Jordan held the inventory. He sold it after the 5 years ended, while holding it as an investment, so the gain is capital.\n\n| Item | Basis to Jordan | Proceeds | Gain | Character |\n|---|---|---|---|---|\n| Receivables | $0 | $15,000 | $15,000 | Ordinary (always) |\n| Inventory | $20,000 | $32,000 | $12,000 | Capital (after 5 years) |",
+      "followups": [
+        "What if Jordan sold the inventory three years after the distribution?",
+        "What holding period does Jordan have in distributed land?",
+        "How would a dealer's sale of the inventory be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §735, which keeps distributed property from changing character just because it left the partnership. The idea: if a partnership could hand its receivables or inventory to a partner who then sold them as an investor, ordinary income would become capital gain. Section 735 blocks that for receivables permanently and for inventory for 5 years.\n\nThe rule:\n\n- A partner who sells or collects distributed **unrealized receivables** always has ordinary income or loss.\n- A partner who sells distributed **inventory** within **5 years** of the distribution has ordinary income or loss, even if the partner holds it as an investment. After 5 years, the character depends on how the partner holds it.\n- For other distributed property, the partner's holding period includes the partnership's.\n\nJordan's outside basis is large enough that he takes Kodiak's bases: $0 for the receivables and $20,000 for the inventory. Collecting the receivables gives him $15,000 of ordinary income. He holds the inventory as an investor and sells it in 2032, after the 5-year period has run, so his $32,000 - $20,000 = $12,000 gain is capital gain. His total ordinary income is $15,000.\n\nSee [Character of Distributed Property (§735)](/tcp/entity-tax-compliance/partnerships#character-of-distributed-property-735).",
+      "followups": [
+        "What if Jordan were a dealer in this inventory?",
+        "How does §724 treat contributed inventory by comparison?",
+        "Why do the receivables have a zero basis to Jordan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01008.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Jordan's bases.** His $80,000 outside basis covers Kodiak's bases, so the receivables take $0 and the inventory $20,000.\n2. **Receivables.** Collected for $15,000 - $0 = $15,000, always ordinary.\n3. **Inventory gain.** $32,000 - $20,000 = $12,000.\n4. **Check the 5-year window.** Sold in 2032, more than 5 years after the 2026 distribution.\n5. **Find the inventory gain's character.** Held as an investment, so capital, not ordinary.\n6. **Total ordinary income.** $15,000 + $0 = $15,000.\n\nJordan reports $15,000 of ordinary income. On the exam, check the sale date against the 5-year window before deciding character.",
+      "followups": [
+        "What is Jordan's outside basis after the distribution?",
+        "What if Jordan sold the inventory in 2029 instead?",
+        "Would the inventory gain be long-term capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01008.mcq-explain-choices": 1,
+    "MCQ-TCP-01008.mcq-concept": 1,
+    "MCQ-TCP-01008.mcq-steps": 1
+  }
+}

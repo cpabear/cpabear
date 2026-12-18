@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01120",
+  "hash": "ca2519ecd686",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in the enterprise fund and the pension trust fund. Proprietary and fiduciary funds use the economic resources measurement focus, so their own statements report the capital assets each fund holds, with depreciation. Governmental funds report none.\n\n**In none of the three funds.** This limits capital assets to the government-wide statements. That is true only of governmental funds. The enterprise fund and the pension trust fund measure economic resources, so each reports its building in its own statements.\n\n**In the enterprise fund only.** This leaves out the pension trust fund. Fiduciary fund statements report the capital assets the fund holds, such as a building used to administer the plan, and depreciate them. The pension trust fund's statement of fiduciary net position includes the office building.\n\n**In the General Fund, the enterprise fund, and the pension trust fund.** This includes the General Fund. A governmental fund focuses on current financial resources: it reported the purchase of city hall as a capital outlay expenditure, and its balance sheet reports no capital assets.\n\n**In the enterprise fund and the pension trust fund.** This is the answer. The treatment plant appears in the enterprise fund's statement of net position and the pension office building in the pension trust fund's statement of fiduciary net position, each with depreciation. City hall appears only in the government-wide statements, among governmental activities' capital assets.",
+      "followups": [
+        "Where does the treatment plant appear government-wide?",
+        "How did city hall get into the government-wide statements?",
+        "Does the enterprise fund depreciate the treatment plant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where capital assets are reported, which follows from each fund type's measurement focus.\n\nThe idea: a statement reports capital assets only if it measures economic resources, everything the entity controls that provides service. Governmental funds measure something narrower, current financial resources, the money available to spend soon. A building is not money to spend, so it never appears there.\n\n| Fund type | Measurement focus | Reports capital assets? |\n|---|---|---|\n| Governmental funds (General Fund) | Current financial resources | No; purchases are expenditures |\n| Proprietary funds (enterprise fund) | Economic resources | Yes, with depreciation |\n| Fiduciary funds (pension trust fund) | Economic resources | Yes, if the fund holds any, with depreciation |\n\nApplied to Bear City's buildings:\n\n| Building | Fund statements |\n|---|---|\n| City hall | None: the General Fund reports no capital assets |\n| Treatment plant | Enterprise fund |\n| Pension office building | Pension trust fund |\n\nCity hall still appears in the government-wide statement of net position, among governmental activities, through the conversion adjustments. So the fund statements that report these buildings as capital assets are the enterprise fund's and the pension trust fund's. See [Where Capital Assets Are Reported](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#where-capital-assets-are-reported).",
+      "followups": [
+        "Do fiduciary funds depreciate their capital assets?",
+        "How does the General Fund record buying a building?",
+        "Where is city hall's depreciation reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01120.mcq-explain-choices": 1,
+    "MCQ-BAR-01120.mcq-concept": 1,
+    "MCQ-BAR-01120.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01475",
+  "hash": "89f42e1500b7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $660,000. When an indefinite life ends, Bear tests the trade name for impairment first, then amortizes its carrying amount prospectively over the remaining life, starting July 1, Year 2.\n\n**$600,000.** This takes a full year of amortization, $720,000 ÷ 6 = $120,000, for Year 2. The trade name became finite-lived on July 1, Year 2, and amortization starts then, so Year 2 bears only 6 months: $60,000.\n\n**$660,000.** This is the answer. The impairment test compares the $840,000 fair value with the $720,000 carrying amount: no loss. Amortization from July 1 is $120,000 a year, or $60,000 for 6 months. $720,000 - $60,000 = $660,000.\n\n**$720,000.** This leaves the trade name unamortized, as if it were still indefinite-lived. Bear's decision to phase out the brand and stop using the name after 6 years puts a limit on its life, so it is amortized from that date.\n\n**$770,000.** This writes the trade name up to its $840,000 fair value and then amortizes that amount: $840,000 ÷ 6 × 6/12 = $70,000. The impairment test before reclassification can only lower the carrying amount. An intangible asset is not written up to fair value, so the $720,000 cost is the amount amortized.\n\nThe decision to stop using the asset is also an impairment indicator, one more reason the test comes first.",
+      "followups": [
+        "What if the fair value had been $600,000?",
+        "What entry records the Year 2 amortization?",
+        "Can the trade name later become indefinite-lived again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an indefinite-lived intangible turns out to have a finite life.\n\nUseful lives are reassessed every period. An asset carried unamortized because no one could see an end to it gets amortized once an end comes into view. Before that switch, the entity makes sure the carrying amount is still supported, using the test that applied while the asset was indefinite-lived.\n\nThe rule:\n\n1. Test the asset for impairment **first**, with the indefinite-lived test: fair value against carrying amount. Any loss is recognized; a higher fair value is ignored.\n2. Then amortize the remaining carrying amount **prospectively** over the remaining useful life.\n\nApplied to Bear: on July 1, Year 2, Bear decides to phase out the brand within 6 years, so the trade name's life is no longer indefinite. Its $840,000 fair value exceeds its $720,000 carrying amount, so there is no impairment and no write-up. The $720,000 is then amortized straight-line over 6 years, $120,000 a year, starting July 1. Year 2 gets 6 months, $60,000, leaving $660,000 at December 31, Year 2.\n\nThe chapter's section [Reclassification From Indefinite to Finite Life](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#reclassification-from-indefinite-to-finite-life) shows the same two steps with an impairment, and [From Finite to Indefinite Life](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#from-finite-to-indefinite-life) covers the move the other way.",
+      "followups": [
+        "What happens when a finite life becomes indefinite?",
+        "How often must Bear reassess the trade name's life?",
+        "How would the answer change if fair value were $660,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01475.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the change in life.** On July 1, Year 2, Bear expects to stop using the name after 6 years, so it is now finite-lived.\n2. **Test for impairment first.** Fair value $840,000 against carrying amount $720,000: fair value is higher, so no loss and no write-up.\n3. **Compute annual amortization.** $720,000 ÷ 6 = $120,000.\n4. **Prorate for Year 2.** July 1 to December 31 is 6 months: $120,000 × 6/12 = $60,000.\n5. **Compute the carrying amount.** $720,000 - $60,000 = $660,000.\n\nThe trade name is reported at $660,000. On the exam, note the date the life changed and prorate the first year's amortization from that date.",
+      "followups": [
+        "What is the Year 3 amortization on the trade name?",
+        "What if the life changed on January 1, Year 2?",
+        "What if fair value were $600,000 on July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01475.mcq-explain-choices": 1,
+    "MCQ-BAR-01475.mcq-concept": 1,
+    "MCQ-BAR-01475.mcq-steps": 1
+  }
+}

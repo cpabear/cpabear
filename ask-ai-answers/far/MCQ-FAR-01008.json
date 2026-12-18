@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01008",
+  "hash": "71f17ece7f9e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is timeliness, an enhancing characteristic. Information is timely when it is available to decision makers before it loses its capacity to influence their decisions, and Kodiak's statements arrived after its lenders had already decided.\n\n**Comparability, an enhancing characteristic.** Comparability lets users see similarities and differences between entities or periods. Kodiak used the same methods as in Year 1, so its Year 2 statements compare with Year 1's as well as ever. A late report is no harder to compare.\n\n**Faithful representation, a fundamental characteristic.** The statements were complete, neutral, and free from error, the three components of faithful representation. The delay affects when the information arrived, not whether it depicts Kodiak's position accurately.\n\n**Verifiability, an enhancing characteristic.** Verifiability means knowledgeable, independent observers could reach consensus that the information is faithfully represented. The auditor's unmodified opinion points the other way, and lateness does not make the numbers harder to check.\n\n**Timeliness, an enhancing characteristic.** This is the answer. Statements issued 11 months after year-end, after the lenders had made their credit decisions for Year 3, came too late to influence those decisions. Kodiak's normal 60-day schedule shows what timely looks like for this company.\n\nTimeliness is an enhancing characteristic, not a fundamental one: it makes information that is already relevant and faithfully represented more useful. That fits here. Kodiak's statements were still relevant and faithful, just much less useful by the time they appeared.",
+      "followups": [
+        "How is verifiability different from faithful representation?",
+        "What does understandability require?",
+        "Which qualitative characteristics are fundamental rather than enhancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Even accurate, relevant information is worth little if it arrives after the decision it was meant to inform. A lender who has already renewed or refused a loan cannot use statements issued afterward for that decision.\n\nThe rule: the framework's enhancing characteristics make information that is already relevant and faithfully represented more useful. There are four: comparability, verifiability, timeliness, and understandability. Timeliness means information is available to decision makers before it loses its capacity to influence decisions. The fundamental characteristics, relevance and faithful representation, are required; the enhancing ones add to usefulness.\n\nApplied here: Kodiak's Year 2 statements used the same methods as Year 1, so they were comparable. They were complete, neutral, and free from error, so they were faithfully represented. They drew an unmodified audit opinion, which points to verifiability. What they lacked was timing. Issued 11 months after year-end instead of the usual 60 days, they reached the lenders after the credit decisions for Year 3 were made, so they had lost much of their capacity to make a difference. That is a failure of timeliness.\n\nSee the table in [Enhancing Characteristics](/far/introduction-and-conceptual-framework/conceptual-framework#enhancing-characteristics).",
+      "followups": [
+        "What is the difference between direct and indirect verification?",
+        "Why are the enhancing characteristics not required?",
+        "How does comparability differ from consistency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01008.mcq-explain-choices": 1,
+    "MCQ-FAR-01008.mcq-concept": 1,
+    "MCQ-FAR-01008.mcq-remember": 1
+  }
+}

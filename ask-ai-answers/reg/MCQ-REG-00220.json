@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00220",
+  "hash": "78fcebdeb7dd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes; no. Hal, a manager, breached the duty of loyalty, and Ivy, a member who is not a manager, did not breach a fiduciary duty. In a manager-managed LLC, fiduciary duties are owed by the managers; in a member-managed LLC, by the members.\n\n**Yes; yes.** This treats every member of an LLC as a fiduciary. That is the rule for a member-managed LLC, where every member manages. Salmon is manager-managed, so Ivy owes no fiduciary duty just because she is a member.\n\n**Yes; no.** This is the answer. Hal is a manager, and the duty of loyalty requires him to put Salmon's interests first and avoid self-dealing and taking its business opportunities. Secretly steering a profitable Salmon booking to his own company breaches it. Ivy is only a member, so she owes Salmon no fiduciary duty and may open a competing business.\n\n**No; yes.** This reverses the roles. Hal, the manager, is the fiduciary, and Ivy, a member of a manager-managed LLC, is not.\n\n**No; no.** This misses Hal's breach. The managers of a manager-managed LLC owe it fiduciary duties, including loyalty, and steering its business to a company Hal owns is self-dealing.\n\nThe operating agreement's silence on competition and fiduciary duties matters: with nothing in it, the default rules decide.",
+      "followups": [
+        "What if Salmon were member-managed?",
+        "Can Ivy bind Salmon to a contract?",
+        "What duty would Hal breach by deciding carelessly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who owes fiduciary duties in an LLC, which depends on how the LLC is managed.\n\nIn plain English, fiduciary duties follow management. Whoever runs the LLC and can bind it owes it care, loyalty, and good faith. An owner with no management role is closer to a passive investor and owes no such duties just by being an owner.\n\n| How the LLC is managed | Who manages and binds it | Who owes fiduciary duties |\n|---|---|---|\n| Member-managed (the usual default) | Every member | The members |\n| Manager-managed | Only the designated managers | The managers |\n\nThe duty of loyalty requires a fiduciary to put the entity's interests first: no self-dealing, no conflicts of interest, and no taking business opportunities that belong to the entity.\n\nSalmon is manager-managed, and its operating agreement says nothing to change the defaults. Hal is a manager, so he owes Salmon loyalty, and secretly steering a profitable Salmon booking to a company he owns is self-dealing, a breach. Ivy is a member but not a manager, so she owes Salmon no fiduciary duty, and opening a competing concert business breaches none. The answer is yes for Hal and no for Ivy. See [LLC](/reg/business-law/business-structures#llc).",
+      "followups": [
+        "Which is the default, member-managed or manager-managed?",
+        "Does Gia owe Salmon the same duties as Hal?",
+        "How is Salmon taxed unless it elects otherwise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00220.mcq-explain-choices": 1,
+    "MCQ-REG-00220.mcq-concept": 1,
+    "MCQ-REG-00220.mcq-remember": 1
+  }
+}

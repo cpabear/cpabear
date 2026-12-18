@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01110",
+  "hash": "b0667bce8189",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,200,000. Construction in progress holds only the costs of projects not yet placed in service. The library opened on October 1, Year 2, so its costs moved to buildings, and only the unfinished fire station remains.\n\n**$0.** This applies the governmental fund treatment, where construction costs are capital outlay expenditures and no asset is reported. The government-wide statements capitalize the costs as construction in progress until the project is placed in service.\n\n**$2,200,000.** This is the answer: the fire station's construction costs at December 31, Year 2.\n\n**$2,300,000.** This adds the $100,000 of interest on the bonds issued to finance the station. Under GASB 89, interest incurred during construction is an expense, not part of the asset's cost.\n\n**$4,600,000.** This leaves the library in construction in progress: $2,200,000 + $1,500,000 + $900,000 = $4,600,000. When the library was placed in service, its $2,400,000 of accumulated costs was reclassified to buildings, and depreciation began.",
+      "followups": [
+        "What entry moved the library out of construction in progress?",
+        "Is construction in progress depreciated?",
+        "Where is the $100,000 of interest reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what construction in progress holds and when costs leave it.\n\nThe idea: while a project is being built, its costs pile up in one account, construction in progress (CIP). The asset is not yet providing service, so it is not depreciated. Once the project opens, it becomes a building or other asset like any other, and depreciation starts.\n\nThe rules: costs of unfinished projects accumulate in CIP, which is not depreciated. When a project is placed in service, CIP is reclassified to the proper asset class and depreciation begins. Under GASB 89, interest incurred during construction is not capitalized.\n\nPolar's CIP during Year 2:\n\n| | Library | Fire station | Total CIP |\n|---|--:|--:|--:|\n| January 1, Year 2 | $1,500,000 | $0 | $1,500,000 |\n| Year 2 construction costs | 900,000 | 2,200,000 | 3,100,000 |\n| Reclassified to buildings October 1 | (2,400,000) | | (2,400,000) |\n| December 31, Year 2 | $0 | $2,200,000 | $2,200,000 |\n\nThe reclassification:\n\n```journal\nOct 1, Year 2\nDr. Buildings[a] 2,400,000\nCr. Construction in Progress[a] 2,400,000\n```\n\nThe $100,000 of interest is an expense, not CIP. That leaves $2,200,000. See [Construction in Progress](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#construction-in-progress).",
+      "followups": [
+        "How is construction in progress included in net capital assets?",
+        "How did the governmental funds report the library's costs?",
+        "What if construction of the fire station were stopped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01110.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Accumulate the library's costs.** $1,500,000 in Year 1 + $900,000 in Year 2 = $2,400,000.\n2. **Reclassify the library.** It was placed in service October 1, Year 2, so its $2,400,000 moves from CIP to buildings. Library CIP at year-end: $0.\n3. **Accumulate the fire station's costs.** $2,200,000 spent; the station is unfinished, so it stays in CIP.\n4. **Exclude the interest.** The $100,000 of interest is an expense under GASB 89.\n5. **Total CIP at December 31, Year 2.** $0 + $2,200,000 = $2,200,000.\n\nThe answer is $2,200,000.\n\nOn the exam, check each project's status at the balance sheet date. A project placed in service by then has left construction in progress, however recently it opened.",
+      "followups": [
+        "When does depreciation of the library begin?",
+        "What would CIP have been at December 31, Year 1?",
+        "What if the library opened in January, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01110.mcq-explain-choices": 1,
+    "MCQ-BAR-01110.mcq-concept": 1,
+    "MCQ-BAR-01110.mcq-steps": 1
+  }
+}

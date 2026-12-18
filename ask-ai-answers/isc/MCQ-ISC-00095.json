@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00095",
+  "hash": "7e5dfce010b9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is validating the installation after deployment. Grizzly's procedure ends at deploying the patch and closing the ticket, so nothing confirmed that the patch actually installed, and 6 of the 40 servers stayed exposed for three weeks.\n\n**Monitoring vendor releases and security advisories.** Grizzly watches vendor advisories, which is how it learned of this patch in the first place. The step is in the procedure and it worked; the failure came after deployment.\n\n**Prioritizing the patch by severity and system importance.** Grizzly ranks each patch, and it correctly treated this one as critical and sent it to every production server. Prioritizing decides how urgently to act, not whether the action succeeded.\n\n**Testing the patch in a non-production environment.** Grizzly tests patches in staging, which checks that a patch does not break anything before it is deployed. Testing happens before deployment, so it cannot show that the patch later failed to install on 6 particular servers.\n\n**Validating the installation after deployment.** This is the answer. Validation confirms that the patch installed correctly and the system works, and it includes monitoring afterward for unexpected effects. A check right after deployment, such as a scan or a report from the patching tool showing each server's patch level, would have found the 6 failures at once rather than three weeks later. The final step, documenting what was patched, where, and with what result, would also have shown that the job was not finished before the ticket was closed.\n\nDeployed is not the same as installed. The vulnerability scan did the validation's job, but three weeks late.",
+      "followups": [
+        "What if the patch had broken an application after installing?",
+        "When can a critical patch skip normal testing?",
+        "What should the patch documentation record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the steps of patch management and why the process does not end when the patch is pushed out.\n\nThe idea in plain English: sending a patch to a server and having it take effect are two different things. Installations fail for many reasons (a server was offline, a reboot did not happen, a dependency was missing), so a sound process checks the result rather than assuming it.\n\nThe chapter lists the process in seven steps:\n\n1. **Monitoring** vendor releases and security advisories.\n2. **Prioritizing** each patch by the severity of the vulnerability and the importance of the affected systems.\n3. **Testing** the patch in a non-production environment.\n4. **Scheduling** deployment for a window that limits disruption.\n5. **Deploying** the patch to production.\n6. **Validating** that the patch installed correctly and the system works, and monitoring afterward.\n7. **Documenting** what was patched, where, and with what result.\n\nApplied to Grizzly, its procedure covers the first five steps and then closes the ticket. Steps 6 and 7 are missing. That is why a critical patch could fail on 6 of 40 production servers with no one noticing until a vulnerability scan three weeks later. Of the choices offered, only validation addresses that gap: a post-deployment scan or a patch-level report would have caught the failures the same day. Monitoring, prioritizing, and testing are all in Grizzly's procedure and all happen before deployment, so none could reveal a failed installation. See [Patch Management](/isc/information-systems/change-management#patch-management).",
+      "followups": [
+        "Why is patch management also a security control?",
+        "How does prioritizing affect the deployment schedule?",
+        "What happens when a patch cannot be applied at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00095.mcq-explain-choices": 1,
+    "MCQ-ISC-00095.mcq-concept": 1,
+    "MCQ-ISC-00095.mcq-remember": 1
+  }
+}

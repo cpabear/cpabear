@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00430",
+  "hash": "8d9d577c4a22",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The cash comes out of Kim's outside basis first, leaving $6,000, and the stock takes the lesser of Kodiak's $9,000 basis and that $6,000.\n\n**$1,000.** This gives Kim a basis equal to the stock's $15,000 FMV: $16,000 - $15,000 = $1,000. An FMV basis is the rule for property an S corporation distributes, because the corporation recognizes gain on the distribution. A partnership recognizes none, so the partner takes the partnership's basis, limited to her remaining outside basis.\n\n**$7,000.** This gives Kim Kodiak's full $9,000 basis: $16,000 - $9,000 = $7,000. After the $14,000 of cash, she has only $20,000 - $14,000 = $6,000 of outside basis left, and her basis in the stock cannot exceed it.\n\n**$10,000.** This is the answer. Outside basis after the cash: $20,000 - $14,000 = $6,000. The stock takes the lesser of $9,000 and $6,000, or $6,000 (§732(a)(2)), and her outside basis falls to zero. The cash did not exceed her basis, so neither Kim nor Kodiak recognizes gain on the distribution. On the sale, $16,000 - $6,000 = $10,000.\n\n**$16,000.** This gives the stock no basis, as if nothing were left for it after the cash. Cash does come out first, but the $6,000 of basis that remains goes to the stock.\n\nThe $3,000 of basis the stock lost in the distribution ($9,000 - $6,000) is why the gain is so large: it shows up as extra gain when she sells. The stock's $15,000 FMV is there to distract, since a partner's basis in property distributed this way does not depend on its value.",
+      "followups": [
+        "What if Kodiak had a §754 election in effect?",
+        "Is Kim's gain on the sale long-term?",
+        "What if the cash had been $22,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner takes basis in property a partnership distributes when her outside basis is running low.\n\nIn plain English, a partnership distribution moves basis rather than creating gain. The partnership recognizes nothing, so the built-in gain stays in the property and travels with it to the partner. The partner can take over the partnership's basis only to the extent she has outside basis to give up.\n\nThe rules for a nonliquidating distribution:\n\n1. Cash comes out of outside basis first. Cash in excess of basis would be gain under §731(a); here there is none.\n2. Other property takes the partnership's basis, limited to the partner's remaining outside basis (§732(a)(2)).\n3. Outside basis falls by the basis the property takes.\n4. The partner's holding period includes the partnership's.\n\n| Kim | Amount |\n|---|---:|\n| Outside basis before the distribution | $20,000 |\n| Cash distributed | (14,000) |\n| Remaining outside basis | $6,000 |\n| Stock: lesser of Kodiak's $9,000 and $6,000 | (6,000) |\n| Outside basis after the distribution | $0 |\n\nKim's stock has a $6,000 basis. The $3,000 of Kodiak's basis that it could not carry is not taxed now; it comes back as extra gain on the sale, $16,000 - $6,000 = $10,000. If Kodiak had a §754 election in effect, it would add that $3,000 to the basis of its remaining property under §734(b), as [The §734(b) Adjustment](/tcp/entity-tax-compliance/reviewing-basis-schedules#the-734b-adjustment) explains.",
+      "followups": [
+        "How would an S corporation shareholder's basis differ here?",
+        "Does Kim file a form for the property distribution?",
+        "Why does the partner keep the partnership's holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00430.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the cash out of outside basis first.** $20,000 - $14,000 = $6,000 left. The cash does not exceed basis, so there is no §731 gain.\n2. **Set the stock's basis.** The lesser of Kodiak's basis, $9,000, and Kim's remaining outside basis, $6,000: $6,000.\n3. **Reduce outside basis.** $6,000 - $6,000 = $0.\n4. **Set aside the FMV.** The stock's $15,000 value does not enter Kim's basis.\n5. **Compute the gain on the sale.** $16,000 - $6,000 = $10,000.\n6. **Check the holding period.** Kim's includes Kodiak's several years, and she held the stock two more, so the gain is long-term.\n\nAnswer: $10,000.\n\nOrder decides this one. Take cash out before property; reverse the order and the stock would take Kodiak's full $9,000, leaving too little basis for the cash.",
+      "followups": [
+        "What if Kim's outside basis had been $30,000?",
+        "What happens to the $3,000 of lost basis?",
+        "Why does cash come out before property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00430.mcq-explain-choices": 1,
+    "MCQ-TCP-00430.mcq-concept": 1,
+    "MCQ-TCP-00430.mcq-steps": 1
+  }
+}

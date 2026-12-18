@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00061",
+  "hash": "bcbbd1e95a9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. Segment margin is the line's contribution margin less the fixed costs traceable to it, and it stops before any allocated common costs.\n\n**$20,000.** This also subtracts the $150,000 of allocated common corporate costs: $170,000 - $150,000 = $20,000. Those costs would remain if the line were dropped, so they are not part of segment margin.\n\n**$170,000.** This is the answer. Variable costs are the $420,000 of manufacturing costs and the $60,000 of commissions, so the contribution margin is $900,000 - $420,000 - $60,000 = $420,000. Subtracting the $250,000 of traceable fixed costs leaves $170,000.\n\n**$230,000.** This leaves out the sales commissions: $900,000 - $420,000 - $250,000 = $230,000. Commissions rise with sales, so they are a variable cost, deducted with the variable manufacturing costs to reach the contribution margin.\n\n**$420,000.** This is the contribution margin. It stops one step short: segment margin also deducts the $250,000 of fixed costs that exist because of the line.",
+      "followups": [
+        "Why is segment margin better than operating income for a segment?",
+        "What would dropping the Outdoor line do to Panda's profit?",
+        "Are sales commissions always a variable cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the segment income statement in contribution format, which charges each segment only with the costs it causes.\n\nA segment, such as a product line, causes some costs and shares others. A **traceable fixed cost** exists because of the segment and would go away in time if the segment did, like the line's own advertising or its manager's salary. A **common fixed cost** supports several segments and would remain if any one were dropped, like headquarters costs. Segment margin subtracts only the first kind:\n\nSegment margin = Contribution margin - Traceable fixed costs\n\nFor the Outdoor line:\n\n| Outdoor line, Year 2 | Amount |\n|---|---:|\n| Sales | $900,000 |\n| Variable manufacturing costs | (420,000) |\n| Sales commissions | (60,000) |\n| Contribution margin | $420,000 |\n| Traceable fixed costs | (250,000) |\n| Segment margin | $170,000 |\n| Allocated common costs | (150,000) |\n| Operating income after allocations | $20,000 |\n\nThe $20,000 at the bottom depends on how Panda chose to spread costs it would incur anyway, so it says little about the line itself. Segment margin, $170,000, is the chapter's measure of the line's long-run profitability, because it charges the line only with costs it causes. See [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
+      "followups": [
+        "How do I tell a traceable cost from a common cost?",
+        "Is a traceable fixed cost always avoidable?",
+        "Why can allocated costs make a good segment look bad?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs by behavior.** Variable: manufacturing costs of $420,000 and sales commissions of $60,000. Fixed: $250,000 traceable to the line and $150,000 of allocated common costs.\n2. **Compute the contribution margin.** $900,000 - $420,000 - $60,000 = $420,000.\n3. **Subtract the traceable fixed costs.** $420,000 - $250,000 = $170,000.\n4. **Stop there.** The $150,000 of common corporate costs would remain if the line were dropped, so they are not part of segment margin.\n\nThe answer is $170,000.\n\nOn the exam, read every expense line for its behavior before you compute. Commissions sit with selling expenses on a traditional income statement, but they rise with sales, so they belong above the contribution margin.",
+      "followups": [
+        "What is the Outdoor line's contribution margin ratio?",
+        "What if part of the traceable costs were unavoidable?",
+        "What sales would bring segment margin to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00061.mcq-explain-choices": 1,
+    "MCQ-BAR-00061.mcq-concept": 1,
+    "MCQ-BAR-00061.mcq-steps": 1
+  }
+}

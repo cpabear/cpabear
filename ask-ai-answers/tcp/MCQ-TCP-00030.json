@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00030",
+  "hash": "c2f604afa3d8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,640. A withdrawal not used for qualified medical expenses is included in gross income, and before age 65 it also bears a 20% additional tax.\n\n**$0.** This treats every HSA distribution as tax-free. Only distributions for qualified medical expenses are, and a vacation is not one. Avery has no unreimbursed medical expenses that the withdrawal could be matched with either.\n\n**$1,200.** This charges only the 20% additional tax: 20% × $6,000 = $1,200. The withdrawal is also included in gross income and taxed at Avery's 24% rate.\n\n**$1,440.** This charges only the income tax, 24% × $6,000 = $1,440, as if the age 59½ cutoff for IRA penalties applied. For an HSA, the additional tax applies until age 65, and Avery is 62.\n\n**$2,640.** This is the answer. The $6,000 is taxed at 24%, $1,440, and because Avery is under 65, it also bears the 20% additional tax, $1,200: $1,440 + $1,200 = $2,640.",
+      "followups": [
+        "What would the same withdrawal cost Avery at age 66?",
+        "Does the 20% tax apply if Avery becomes disabled?",
+        "Can an HSA pay medical costs after Medicare begins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax on an HSA distribution that is not used for medical care.\n\nThe HSA's triple tax advantage depends on how the money comes out. Contributions go in pretax and earnings grow tax-free, but distributions are tax-free only when they pay qualified medical expenses. Money taken for anything else loses that last benefit and, for most account holders, pays a price on top.\n\nThe rule for a nonqualified distribution:\n\n1. It is included in gross income and taxed at the account holder's ordinary rate.\n2. It also bears a 20% additional tax, unless the account holder is 65 or older, disabled, or has died.\n\n| Avery's $6,000 withdrawal | At 62 | At 65 or older |\n|---|---:|---:|\n| Income tax at 24% | $1,440 | $1,440 |\n| 20% additional tax | 1,200 | 0 |\n| Total | $2,640 | $1,440 |\n\nAt 62, Avery owes both. After 65, the same withdrawal would cost only the income tax, like a distribution from a traditional IRA. That is why a client who can pay current medical bills out of pocket can let the HSA grow as a supplemental retirement account. Note that the age is 65, not the 59½ that governs IRA penalties. See [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "followups": [
+        "How is this different from the 10% testing period tax?",
+        "Can Avery keep contributing after enrolling in Medicare?",
+        "Why is the HSA called a triple tax advantage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00030.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the withdrawal.** $6,000 spent on a vacation, with no unreimbursed medical expenses for the year: a nonqualified distribution.\n2. **Include it in income.** At Avery's 24% marginal rate: 24% × $6,000 = $1,440 of income tax.\n3. **Check the age for the additional tax.** Avery is 62, under 65, and the question gives no other exception, so the 20% additional tax applies: 20% × $6,000 = $1,200.\n4. **Add the two.** $1,440 + $1,200 = $2,640.\n\nAnswer: $2,640.\n\nA shortcut: before 65, a nonqualified HSA withdrawal costs the marginal rate plus 20%, here 44% × $6,000 = $2,640. Watch for the IRA's age 59½ as a distractor; for an HSA, the line is 65.",
+      "followups": [
+        "What if Avery had $6,000 of unreimbursed medical bills?",
+        "How much would it cost at a 32% marginal rate?",
+        "Are HSA earnings taxed when spent on medical costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00030.mcq-explain-choices": 1,
+    "MCQ-TCP-00030.mcq-concept": 1,
+    "MCQ-TCP-00030.mcq-steps": 1
+  }
+}

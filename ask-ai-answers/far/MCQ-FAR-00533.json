@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00533",
+  "hash": "aacdd8db8ad6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Cub expects to be entitled to breakage, so it recognizes the expected breakage in proportion to the pattern of redemptions. Redemptions of $90,000 are 40% of the $225,000 Cub expects to be redeemed, so 40% of the $25,000 of expected breakage, $10,000, is recognized too.\n\n**$135,000.** This recognizes all $25,000 of expected breakage in Year 1: $250,000 - $90,000 - $25,000. Breakage the entity expects to be entitled to is recognized in proportion to redemptions, and only 40% of the expected redemptions have happened.\n\n**$150,000.** This is the answer. Revenue is $90,000 + $10,000 = $100,000, and the contract liability is $250,000 - $100,000 = $150,000.\n\n**$151,000.** This measures progress against all $250,000 of cards sold: $90,000 ÷ $250,000 = 36%, and 36% × $25,000 = $9,000 of breakage, leaving $250,000 - $99,000. Progress is measured against the $225,000 expected to be redeemed, since the breakage itself will never be redeemed.\n\n**$160,000.** This recognizes no breakage until the cards expire or redemption becomes remote: $250,000 - $90,000. That approach applies only when the entity does not expect to be entitled to the breakage, and Cub does.\n\n```journal\nDr. Contract liability[l] 100,000\nCr. Revenue[r] 100,000\n```",
+      "followups": [
+        "What if Cub had to remit unredeemed balances to the state?",
+        "How is breakage recognized when Cub is not entitled to it?",
+        "What if redemptions reached $225,000 next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A **gift card** is a prepayment for future goods or services, so the cash received is a **contract liability**. Some cards are never used; the unredeemed amount is called **breakage**. The question is when, if ever, breakage becomes revenue:\n\n| Situation | Breakage is recognized |\n|---|---|\n| Entity expects to be entitled to breakage | In proportion to the pattern of customer redemptions |\n| Entity does not expect to be entitled to it | Only when the chance of redemption becomes remote |\n| Entity must remit unredeemed amounts to a state | Never: it is a liability to the state |\n\nThe proportional method moves breakage into revenue along with the cards that are used, measured against the cards **expected** to be redeemed, not all cards sold.\n\nCub is entitled to breakage, and no unclaimed property law applies:\n\n- Expected redemptions: $250,000 × 90% = $225,000. Expected breakage: $25,000.\n- Progress: $90,000 ÷ $225,000 = 40%.\n- Breakage recognized: 40% × $25,000 = $10,000.\n- Revenue: $90,000 + $10,000 = $100,000.\n- Contract liability: $250,000 - $100,000 = $150,000.\n\nSee [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards).",
+      "followups": [
+        "How are loyalty points like gift cards?",
+        "When would all of the breakage be recognized?",
+        "Why is progress measured against expected redemptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the cards into expected redemptions and breakage.** Expected redemptions: $250,000 × 90% = $225,000. Expected breakage: $250,000 × 10% = $25,000.\n2. **Check entitlement.** No law requires Cub to remit unredeemed amounts, so it expects to be entitled to breakage and recognizes it in proportion to redemptions.\n3. **Measure progress.** $90,000 ÷ $225,000 = 40%.\n4. **Compute breakage recognized.** 40% × $25,000 = $10,000.\n5. **Compute revenue.** $90,000 redeemed + $10,000 breakage = $100,000.\n6. **Compute the contract liability.** $250,000 - $100,000 = $150,000.\n\nCheck: 60% of the expected redemptions and 60% of the expected breakage remain, and 60% × $250,000 = $150,000.\n\nOn the exam, divide redemptions by the expected redemptions, never by total cards sold.",
+      "followups": [
+        "What journal entry records the Year 1 revenue?",
+        "How much breakage remains to be recognized?",
+        "What if Cub expected 20% breakage instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00533.mcq-explain-choices": 1,
+    "MCQ-FAR-00533.mcq-concept": 1,
+    "MCQ-FAR-00533.mcq-steps": 1
+  }
+}

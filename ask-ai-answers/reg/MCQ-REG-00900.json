@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00900",
+  "hash": "29f0d9865091",
+  "answers": [
+    {
+      "id": "MCQ-REG-00900.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the CPA must return the records Marcus must attach to his return and let him copy the rest. Circular 230 normally requires the return of all client records, but a state law that allows retention during a fee dispute narrows that duty.\n\n**Keep every record until he pays.** State law does not cancel Circular 230's rule; it only narrows it. Even where state law allows a practitioner to keep records during a fee dispute, the records the client must attach to the return must still be returned. The mistake is reading the state-law exception as complete.\n\n**Return attachments, let him copy the rest.** This is the answer. Marcus's Forms W-2 are attached to his Form 1040, so the CPA must return them. The brokerage statements and charitable receipts are not attached, so the CPA may keep them under state law, but must give Marcus reasonable access to review and copy them.\n\n**Return everything promptly.** This is the general rule, and it would apply if state law gave no right to keep records. Here state law does, so the duty narrows to the attachments. The mistake is ignoring the state-law exception.\n\n**Return everything plus the completed return.** The finished Form 1040 is the CPA's own work product, not a client record, and the CPA may hold it until it is paid. And the state's law lets the CPA keep most of Marcus's records too.\n\n| Item | Must the CPA hand it over? |\n|---|---|\n| Forms W-2 | Yes, they are attached to the return |\n| Brokerage statements, receipts | No, but Marcus may review and copy them |\n| Completed Form 1040 | No, it is work product |",
+      "followups": [
+        "What if the state's law gave no right to keep records?",
+        "May the CPA keep copies of the records it returns?",
+        "When may a CPA charge a contingent fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00900.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Circular 230 rule on returning client records during a fee dispute.\n\nThe idea: a client should not lose the ability to meet its tax obligations because it is fighting with its accountant over a bill. A practitioner's leverage in a fee dispute is its own work, not the client's papers.\n\nThe rule has a general case and an exception:\n\n- **General rule.** At the client's request, the practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. The practitioner may keep copies. A return the practitioner prepared and has not delivered is its own work product, which it may hold until paid.\n- **State-law exception.** If state law lets a practitioner keep a client's records during a fee dispute, Circular 230 requires the return of only the records the client must attach to the return. The practitioner must give the client reasonable access to review and copy the rest.\n\nApplied here, the CPA's state allows retention, so the exception governs. Marcus's Forms W-2 must be attached to his Form 1040, so the CPA returns them. The brokerage statements and charitable receipts stay with the CPA, but Marcus may review and copy them. The finished Form 1040 is the CPA's work product, which it may keep until the $1,800 fee is paid.\n\nSee [Fees, Records, and Advertising](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising).",
+      "followups": [
+        "What counts as the practitioner's own work product?",
+        "How may an enrolled agent describe the credential in ads?",
+        "Does a fee dispute ever excuse returning records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00900.mcq-explain-choices": 1,
+    "MCQ-REG-00900.mcq-concept": 1
+  }
+}

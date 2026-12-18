@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01154",
+  "hash": "4c11e59ecb4c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. An S corporation shareholder may deduct losses only up to stock basis plus debt basis from loans made directly to the corporation, and the rest is suspended.\n\n**$0.** This leaves out the $10,000 distribution in 2025. Distributions reduce stock basis, so Bea's basis is not $30,000 + $6,000 + $5,000 = $41,000, which would cover the whole $40,000 loss, but $31,000.\n\n**$9,000.** This is the answer. Stock basis is $30,000 + $6,000 - $10,000 = $26,000, and the direct loan gives $5,000 of debt basis, for $31,000. The loss allowed under the basis limit is $31,000, and $40,000 - $31,000 = $9,000 is suspended.\n\n**$14,000.** This counts only stock basis: $40,000 - $26,000. An S corporation shareholder also has debt basis from loans she makes directly to the corporation, and Bea lent Kodiak $5,000.\n\n**$15,000.** This leaves out Bea's $6,000 share of 2024 income, giving $30,000 - $10,000 + $5,000 = $25,000 of basis and $40,000 - $25,000 suspended. Income passed through to a shareholder increases stock basis just as a cash investment does.\n\n| Item | Amount |\n|---|---:|\n| Purchase price of stock | $30,000 |\n| Share of 2024 income | 6,000 |\n| 2025 distribution | (10,000) |\n| Stock basis | $26,000 |\n| Debt basis from direct loan | 5,000 |\n| Total basis | $31,000 |\n\nThe suspended $9,000 carries forward indefinitely until Bea has new basis.",
+      "followups": [
+        "What if Bea had guaranteed a bank loan to Kodiak instead?",
+        "How would a 2027 profit let Bea use the suspended loss?",
+        "Would a partner's basis include the entity's bank debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first hurdle for a pass-through loss: the basis limit. The idea is that an owner can deduct losses only up to what she has invested in the entity for tax purposes. A loss larger than that is not lost, but it waits.\n\nThe rule for an S corporation shareholder: basis is stock basis plus debt basis. Stock basis starts with the investment, goes up by the shareholder's share of income, and goes down by distributions and losses; it cannot go below zero. Debt basis comes only from loans the shareholder makes directly to the corporation, not from the corporation's own borrowing, even if she guarantees it. A loss above total basis is suspended and carries forward indefinitely until there is new basis.\n\nApplied to Bea: her stock basis is the $30,000 she paid, plus her $6,000 share of 2024 income, less the $10,000 distributed in 2025, or $26,000. Her $5,000 loan to Kodiak adds $5,000 of debt basis, for $31,000. Of the $40,000 loss, $31,000 clears the basis hurdle and $9,000 is suspended. Because she works full time in the business, the passive activity rules will not stop the allowed part.\n\nThe chapter explains how S corporation and partnership basis differ in [Hurdle 1: Basis](/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis).",
+      "followups": [
+        "Why don't Kodiak's bank loans add to Bea's basis?",
+        "What happens to the suspended $9,000 next year?",
+        "Which hurdle does the allowed $31,000 face next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the investment.** Bea paid $30,000 for her stock.\n2. **Add her share of income.** 2024 income adds $6,000: $30,000 + $6,000 = $36,000. Kodiak broke even in 2025, so nothing more is added.\n3. **Subtract distributions.** The 2025 distribution reduces stock basis: $36,000 - $10,000 = $26,000.\n4. **Add debt basis.** Her direct $5,000 loan to Kodiak adds debt basis: $26,000 + $5,000 = $31,000.\n5. **Compare with the loss.** The $40,000 loss exceeds basis by $40,000 - $31,000 = $9,000, which is suspended.\n\nThe answer is $9,000. On the exam, build stock basis year by year, then add only loans the shareholder made directly.",
+      "followups": [
+        "What if Bea had lent Kodiak $10,000 instead?",
+        "What if Kodiak had earned $8,000 in 2025?",
+        "Would a partner in Bea's position have more basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01154.mcq-explain-choices": 1,
+    "MCQ-REG-01154.mcq-concept": 1,
+    "MCQ-REG-01154.mcq-steps": 1
+  }
+}

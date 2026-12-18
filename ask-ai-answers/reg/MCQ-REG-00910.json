@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00910",
+  "hash": "2a4722a69cb7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00910.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A model law from NASBA and the AICPA, adopted state by state.\" The UAA is a template for state accountancy laws, written jointly by NASBA and the AICPA. It binds no one until a state enacts it, and each state adopts it in its own way.\n\n**A federal statute.** No national body issues CPA licenses or sets one licensing rule for the country. Each state, the District of Columbia, and each U.S. territory licenses its own CPAs through its own board of accountancy, under its own accountancy law. That is why there are 55 boards rather than one federal regulator.\n\n**A model law from NASBA and the AICPA.** This is the answer. Most state accountancy laws are based on the UAA, but because each state adopts it in its own way, the details vary. The exam tests the common framework the UAA creates, not any one state's version.\n\n**A code of conduct the AICPA enforces on its members.** This confuses the UAA with the AICPA's Code of Professional Conduct. The Code binds only the AICPA's voluntary members. The UAA is a model for state statutes, which reach every licensee whether or not the licensee belongs to the AICPA.\n\n**A set of NASBA rules that binds every board.** NASBA is the association through which the boards work together, and it co-wrote the UAA, but it has no power to bind a board. Each board is a government agency whose authority comes from its own jurisdiction's statute.\n\n| Body | What it is | Binds |\n|---|---|---|\n| State board | Government agency created by state law | Every licensee in the state |\n| NASBA | Association of the 55 boards | No one directly |\n| AICPA | Voluntary professional association | Its members only |\n| UAA | Model law by NASBA and the AICPA | No one until a state enacts it |\n\nThe nine board members are a detail the question does not use. Once State X enacts its law, the board's rules under it will have the force of law.",
+      "followups": [
+        "Why do licensing rules differ from state to state?",
+        "What does NASBA actually do for the state boards?",
+        "Does the AICPA's Code bind CPAs who are not members?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00910.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where a CPA's license comes from and what the Uniform Accountancy Act is.\n\nThe idea: there is no national CPA license. Each of the 55 jurisdictions (the states, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands) licenses its own CPAs through a board of accountancy. To keep those 55 sets of rules from drifting far apart, NASBA and the AICPA wrote a model law that states can build on.\n\nThe rule: a board of accountancy is a government agency created by its jurisdiction's accountancy law, so its rules have the force of law and reach every licensee in the state, AICPA member or not. Most state laws are based on the UAA, a model law written jointly by NASBA and the AICPA. A model law binds no one on its own. It matters only as each state enacts it, and each state adopts it in its own way, so the details vary. NASBA is the association through which the boards work together, not a regulator above them.\n\nApplied here: State X is building its new law on the UAA. The UAA is not a federal statute, not the AICPA's membership code, and not a set of NASBA rules that bind the board. It is the model, adopted state by state. Once State X enacts its version, the State X board will adopt rules under it that bind every State X licensee.\n\nThe chapter covers the boards, NASBA, and the UAA in [Role and Authority](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority).",
+      "followups": [
+        "How many boards of accountancy are there?",
+        "What does a state board typically do?",
+        "Why does the exam test the UAA instead of one state's law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00910.mcq-explain-choices": 1,
+    "MCQ-REG-00910.mcq-concept": 1
+  }
+}

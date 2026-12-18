@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00802",
+  "hash": "7c6659508baa",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00802.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700: the $900 of interest Jamie actually paid plus $1,800 of imputed interest, which is the forgone interest capped at Jamie's net investment income.\n\n**$900.** This reports only the interest actually paid, as if no interest were imputed. The $10,000 de minimis exception covers only gift loans between individuals totaling $10,000 or less. This loan is $90,000, so interest at the AFR is imputed, subject to the net investment income cap.\n\n**$1,800.** This is the imputed interest alone. Pat also received $900 of interest from Jamie, and that real interest is income too.\n\n**$2,700.** This is the answer. Forgone interest on a demand loan is $90,000 × (5% - 1%) = $3,600. This is a gift loan between individuals of more than $10,000 but not more than $100,000, with no tax avoidance purpose, so for income tax the imputed interest is limited to Jamie's net investment income of $1,800. That income is more than $1,000, so the imputed interest is not treated as zero. Pat reports $900 + $1,800 = $2,700.\n\n**$4,500.** This imputes the full $3,600 of forgone interest and adds the $900 actually paid, the same as charging the full 5% AFR on $90,000. For a gift loan of $100,000 or less, the net investment income cap limits the imputed part to $1,800.\n\nThe cap is an income tax rule only. For gift tax, Pat is still treated as giving Jamie the full $3,600 of forgone interest. Jamie's use of the money toward a home does not change the computation: the cap depends on the loan's size and Jamie's net investment income.",
+      "followups": [
+        "What if Jamie's net investment income were $800?",
+        "How much is Pat's gift to Jamie for 2027?",
+        "Can Jamie deduct the interest she is treated as paying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00802.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the de minimis rules for gift loans under §7872, and in particular the net investment income cap.\n\nIn plain English, when a parent lends a child money at less than the AFR, the Code pretends the parent charged the full AFR, gave the child the missing interest as a gift, and got it back as interest income. For modest family loans, the Code softens the income tax side: the parent is taxed on imputed interest only up to the child's net investment income for the year.\n\nThe rules for gift loans between individuals:\n\n| Total loans between the two | Income tax result |\n|---|---|\n| $10,000 or less | No imputed interest, unless the loan is used to buy or carry income-producing assets |\n| More than $10,000, up to $100,000 | Imputed interest limited to the borrower's net investment income, and treated as $0 if that income is $1,000 or less; not available if tax avoidance is a principal purpose |\n| More than $100,000 | The full forgone interest is imputed |\n\nFor a demand loan, forgone interest each year is the principal × (AFR - stated rate): $90,000 × (5% - 1%) = $3,600. Pat's $90,000 loan falls in the middle row, and Jamie's $1,800 of net investment income is above $1,000, so the imputed interest is $1,800. Pat's interest income is the $900 Jamie actually paid plus the $1,800 imputed, $2,700.\n\nThe cap does not reach the gift tax side: Pat's gift is the full $3,600 of forgone interest. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
+      "followups": [
+        "What if the loan had been $120,000?",
+        "Why does a demand loan use the short-term AFR?",
+        "How is a gift term loan treated for income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00802.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** Parent to child, so it is a gift loan between individuals. It is a demand loan, so forgone interest is computed each year at the short-term AFR.\n2. **Compute the forgone interest.** $90,000 × (5% - 1%) = $90,000 × 4% = $3,600.\n3. **Check the $10,000 exception.** The loan is $90,000, more than $10,000, so interest is imputed.\n4. **Apply the net investment income cap.** The loan is not more than $100,000 and has no tax avoidance purpose, so the imputed interest for income tax is the lesser of $3,600 or Jamie's $1,800 of net investment income: $1,800.\n5. **Check the $1,000 floor.** $1,800 is more than $1,000, so the imputed interest is not treated as zero.\n6. **Add the interest actually paid.** $900 + $1,800 = $2,700.\n\nAnswer: $2,700.\n\nKeep the two sides of a gift loan apart. The net investment income cap limits only the interest income; the gift is still the full $3,600.",
+      "followups": [
+        "What if Jamie had paid no interest at all?",
+        "What if Jamie's net investment income were $5,000?",
+        "How does Jamie report the deemed interest payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00802.mcq-explain-choices": 2,
+    "MCQ-TCP-00802.mcq-concept": 2,
+    "MCQ-TCP-00802.mcq-steps": 2
+  }
+}

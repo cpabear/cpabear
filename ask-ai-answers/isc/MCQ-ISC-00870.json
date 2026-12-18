@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00870",
+  "hash": "95f86475707f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00870.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a normal change, reviewed by a change advisory board. Bear's move is high-risk, affects several other systems, and must be timed around the close, which is what a change advisory board (CAB) is for.\n\n**Standard change, pre-authorized.** A standard change is low-risk, made often, follows a documented procedure, and has a known outcome, such as adding storage to a virtual server. Bear's move has never been done before and will take three applications offline for six hours. It fits none of those criteria, and labeling it standard would let a high-risk change skip review.\n\n**Emergency change, approved by phone.** The emergency route is for changes that cannot wait, such as a production failure or a flaw attackers are exploiting. The move is not urgent, so there is no reason to deploy first and approve later.\n\n**Normal change, reviewed by a CAB.** This is the answer. Normal changes follow the full process: request, assessment, approval, testing, and scheduling. Higher-risk normal changes go to a CAB, drawn from IT operations, security, development, and the business areas affected, which weighs the change's risk, timing, and effect on other systems before it is authorized. All three matter here.\n\n**Normal change, approved by the administrator.** Normal is the right category, but the person who makes a change should not approve it. And a change that affects order entry, billing, and payroll needs the business areas that depend on them in the review, not one administrator's judgment.\n\n| Category | When it applies | Approval |\n|---|---|---|\n| Standard | Low-risk, frequent, documented procedure | Once, as a type |\n| Normal | Changes that are neither standard nor emergency | Each change, by a CAB for higher risk |\n| Emergency | Cannot wait | Formally, after the fact |",
+      "followups": [
+        "Who usually sits on a change advisory board?",
+        "How does an auditor test standard changes?",
+        "What if a risky change is logged as standard?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00870.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ITIL change categories and where a higher-risk change goes.\n\nThe idea: not every change deserves the same review. A routine, low-risk change does not need a committee, and a risky one needs more than a single approver. Matching the review to the risk keeps the process both workable and safe.\n\nThe rule: many organizations use three categories from the ITIL service management framework.\n\n- **Standard change:** low-risk, made often, with a documented procedure and a known outcome. Management approves each type once, in a catalog, and each instance is pre-authorized, though still logged in a ticket.\n- **Normal change:** the full process of request, assessment, approval, testing, and scheduling. Higher-risk normal changes often go to a **change advisory board**, a group from IT operations, security, development, and the business areas affected, which weighs risk, timing, and effect on other systems before the change is authorized.\n- **Emergency change:** the expedited route for changes that cannot wait, with documentation, testing, and approval after the fact.\n\nApplied to Bear: the database move is not urgent, so it is not an emergency. It has never been done, so it has no documented procedure or known outcome, and it is not standard. It is a normal change, and a high-risk one: it takes order entry, billing, and payroll offline and must avoid the month-end close. That is exactly the risk, timing, and effect on other systems a change advisory board weighs.\n\nSee [Standard Changes](/isc/information-systems/change-management#standard-changes).",
+      "followups": [
+        "What are examples of standard changes?",
+        "Does a standard change still need a ticket?",
+        "What qualifies a change as an emergency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00870.mcq-explain-choices": 1,
+    "MCQ-ISC-00870.mcq-concept": 1
+  }
+}

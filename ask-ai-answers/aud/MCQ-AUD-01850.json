@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01850",
+  "hash": "a2a739dc797c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that GAAP would decrease the investment by $55,000. When a compilation report describes a known departure, it gives the effects if management has determined them or if the accountant knows them from the compilation work, and Birch & Burrow knows this one.\n\n**GAAP would decrease the investment by $55,000.** This is the answer. Birch & Burrow read the broker's statement Panda provided with its records, which shows a fair value of $95,000 for shares carried at their $150,000 cost. The effect is $150,000 - $95,000 = $55,000, known from the compilation work, so the paragraph states it even though management refused to calculate it.\n\n**Management has not determined the effects.** True, but not enough. The paragraph says the effects have not been determined only when no one knows them: not management, and not the accountant from the compilation. Here the accountant knows them, so this statement would leave readers without information the report should give.\n\n**The accountant is not required to determine the effects.** This is a real rule, and it is what allows the \"not determined\" wording when the effects are unknown. But it does not let the accountant keep quiet about effects it already knows, and the report does not explain the accountant's duties in any case.\n\n**The investment may be materially overstated.** A compilation report expresses no conclusion of any kind, and this sentence reads like one. It is also vague where the report must be specific: the known effect is $55,000.\n\nThe $4,000 of dividends is a fact the rule does not use. The dividends are income either way and do not change how the shares are measured.",
+      "followups": [
+        "What if Birch & Burrow had never seen the broker's statement?",
+        "When must the accountant withdraw instead of adding a paragraph?",
+        "Does the departure paragraph change the rest of the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a compilation report deals with a known departure from GAAP, and in particular when the report must give the departure's effects.\n\nThe idea: a compilation gives no assurance, so there is no opinion or conclusion to qualify when the statements are wrong. Instead, the report keeps its standard wording and adds a paragraph that tells readers what is wrong. A reader can then adjust the numbers, but only if the paragraph says how far off they are when that is known.\n\nThe rule: when management will not correct a material departure, and a paragraph can adequately communicate it, the report adds a separate paragraph that describes the departure. It gives the effects when management has determined them or when the accountant knows them from the compilation work. The accountant is not required to determine the effects; if no one has, the paragraph says the effects have not been determined. If a paragraph could not adequately communicate the problem, the accountant withdraws.\n\nApplied to Panda: GAAP requires its listed shares to be measured at fair value, and the broker's statement Birch & Burrow read during the compilation shows $95,000 against a $150,000 carrying amount. Management will not calculate the effect, but the accountant knows it from its own work, so the paragraph states that GAAP would decrease the investment by $55,000.\n\nThe chapter's land example, with its $250,000 effect, is in [Known Departures in a Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report).",
+      "followups": [
+        "How would a review report handle the same departure?",
+        "What does the paragraph say when effects are unknown?",
+        "Must the accountant ask management to correct it first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01850.mcq-explain-choices": 1,
+    "MCQ-AUD-01850.mcq-concept": 1
+  }
+}

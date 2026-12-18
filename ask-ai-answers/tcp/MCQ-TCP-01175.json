@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01175",
+  "hash": "1d7c6aae2296",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01175.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. All §1245 recapture is recognized in the year of sale, even if little or no cash is received that year, and only the gain above the recapture can be spread over the payments. Here the whole gain is recapture.\n\n**$13,750.** This applies the installment method to the entire $110,000 gain: $110,000 ÷ $160,000 = 68.75%, times the $20,000 received at closing. Recapture cannot be deferred, so the installment method reaches only the gain above the recapture, which here is nothing.\n\n**$20,000.** This reports recapture only as cash arrives, capping 2027's gain at the $20,000 received. Recapture is recognized in full in the year of sale, whatever the payment schedule.\n\n**$110,000.** This is the answer. The gain is $160,000 - $50,000 = $110,000, less than the $150,000 of depreciation, so all of it is §1245 recapture, ordinary income in 2027.\n\n**$150,000.** This recaptures all of the depreciation taken. Section 1245 recaptures the lesser of the gain or the depreciation, and Riley cannot recognize more gain than the $110,000 realized.\n\nBecause the recapture is added to basis in computing gross profit, the installment gain is $160,000 - $50,000 - $110,000 = $0. The four $35,000 installments from 2028 on are a tax-free recovery of basis, though the interest on them is taxable. Riley owes tax on $110,000 for 2027 while collecting only $20,000 that year.",
+      "followups": [
+        "What if Riley had sold the equipment for $250,000?",
+        "Is the recapture ordinary income or §1231 gain?",
+        "How would this work for a building depreciated straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01175.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that depreciation recapture is never deferred under the installment method. The idea: recapture reverses ordinary deductions the seller already took, so the Code does not let the seller postpone that ordinary income just because the buyer pays over time.\n\nThe rule: all §1245 and §1250 recapture is recognized in the year of sale, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. To keep the recapture from being taxed twice, it is added to basis when computing the gross profit percentage. Section 1245 recapture is the lesser of the gain or all the depreciation taken.\n\nApplied to Riley: the equipment's adjusted basis is $50,000, so the $160,000 sale produces a $110,000 gain. Riley took $150,000 of depreciation, more than the gain, so all $110,000 is §1245 recapture, ordinary income in 2027. With the recapture added to basis, gross profit for the installment method is $160,000 - $50,000 - $110,000 = $0, so the gross profit percentage is 0%. Riley reports $110,000 in 2027 although only $20,000 arrives that year, and the four later installments carry no gain, only interest.\n\nContrast the chapter's equipment example, where the gain exceeded the depreciation: there, the gain above the recapture was spread over the payments.\n\nSee [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
+      "followups": [
+        "Is unrecaptured §1250 gain also recognized in the year of sale?",
+        "What gross profit percentage applies when the gain exceeds depreciation?",
+        "Does the installment method apply to a sale at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01175.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Adjusted basis.** $200,000 - $150,000 = $50,000.\n2. **Gain.** $160,000 - $50,000 = $110,000.\n3. **§1245 recapture.** The lesser of the $110,000 gain or the $150,000 of depreciation = $110,000, all recognized in 2027.\n4. **Installment gain.** $160,000 - $50,000 - $110,000 = $0, so the gross profit percentage is 0%.\n5. **2027 total.** $110,000 of recapture + 0% × $20,000 = $110,000.\n\nThe answer is $110,000. On the exam, take the recapture out of the gain first and run only what is left through the installment method.",
+      "followups": [
+        "What if the equipment sold for $260,000?",
+        "How much gain does Riley recognize in 2028?",
+        "What if Riley had taken only $80,000 of depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01175.mcq-explain-choices": 2,
+    "MCQ-TCP-01175.mcq-concept": 2,
+    "MCQ-TCP-01175.mcq-steps": 2
+  }
+}

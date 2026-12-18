@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01228",
+  "hash": "4c7848923765",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $310,000: final appropriation less expenditures less outstanding encumbrances, $2,500,000 - $1,990,000 - $200,000 = $310,000.\n\n**$210,000.** This starts from the original appropriation: $2,400,000 - $1,990,000 - $200,000 = $210,000. The available appropriation is measured against the final budget, which includes the council's $100,000 amendment.\n\n**$300,000.** This subtracts the $700,000 estimate for the goods received instead of their $690,000 cost: $2,500,000 - ($700,000 + $1,300,000) - $200,000 = $300,000. Once the goods arrive, the encumbrance is reversed at the estimate and the expenditure is recorded at the actual invoice amount, $690,000. The $10,000 saving frees that much appropriation.\n\n**$310,000.** This is the answer. Expenditures are the $690,000 of invoices plus $1,300,000 of costs that were never encumbered, $1,990,000. Outstanding encumbrances are the orders not yet filled, at their estimated cost: $900,000 - $700,000 = $200,000. So $2,500,000 - $1,990,000 - $200,000 = $310,000.\n\n**$510,000.** This ignores the $200,000 of purchase orders still open: $2,500,000 - $1,990,000 = $510,000. Outstanding encumbrances reduce the available appropriation even though they are not expenditures. That is the point of encumbering them: so the same money cannot be committed twice.",
+      "followups": [
+        "What if the invoices had totaled $720,000?",
+        "What happens to the open orders at year-end?",
+        "Is the $200,000 of open orders an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how encumbrances and expenditures together use up an appropriation, and which amount, estimate or actual, each one carries.\n\nThe idea: an appropriation is spending authority. It is used up in two ways: by money actually spent (expenditures) and by money promised on open orders (encumbrances). A purchase order sets aside its estimated cost so no one commits the same money twice. When the goods arrive, the estimate comes off and the actual cost goes on.\n\nThe rule:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nUse the final appropriation. The encumbrance is reversed at the **estimated** amount it was recorded at, and the expenditure is recorded at the **actual** amount. Any difference simply uses more or less of the appropriation; no other entry is needed.\n\n| Item | Amount |\n|---|--:|\n| Final appropriation | $2,500,000 |\n| Less: expenditures on orders received (actual) | (690,000) |\n| Less: costs not encumbered | (1,300,000) |\n| Less: orders still open, at estimate ($900,000 - $700,000) | (200,000) |\n| Available appropriation | $310,000 |\n\nThe goods came in $10,000 under their $700,000 estimate, so the department has $10,000 more authority than if they had cost exactly the estimate. See [Example: Goods Received at a Different Cost](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-goods-received-at-a-different-cost).",
+      "followups": [
+        "What entries record the goods received here?",
+        "Is an outstanding encumbrance a liability?",
+        "Why reverse the encumbrance at the estimate, not the invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the final appropriation.** $2,400,000 + $100,000 amendment = $2,500,000.\n2. **Total the expenditures.** Goods received are recorded at the invoices, $690,000. Add the costs that were not encumbered, $1,300,000: $690,000 + $1,300,000 = $1,990,000.\n3. **Find the outstanding encumbrances.** Orders issued at estimate less the estimate for goods received: $900,000 - $700,000 = $200,000.\n4. **Compute what is available.** $2,500,000 - $1,990,000 - $200,000 = $310,000.\n\nThe answer is $310,000.\n\nOn the exam, keep two numbers apart for goods received: the estimate comes off encumbrances, and the invoice goes into expenditures.",
+      "followups": [
+        "What if $50,000 of the open orders were canceled?",
+        "How are the open orders reported in fund balance?",
+        "Would $310,000 carry over to Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01228.mcq-explain-choices": 1,
+    "MCQ-BAR-01228.mcq-concept": 1,
+    "MCQ-BAR-01228.mcq-steps": 1
+  }
+}

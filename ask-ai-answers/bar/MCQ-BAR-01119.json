@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01119",
+  "hash": "cf1921d73431",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,800: the copier at $12,800, including delivery and installation, and the vehicle at $45,000. Each laptop is below the $5,000 per-item threshold, so the laptops are expensed.\n\n**$57,000.** This leaves out the copier's $800 of delivery and installation: $12,000 + $45,000 = $57,000. Historical cost includes the charges needed to place an asset in its intended location and condition, so the copier's cost is $12,000 + $800 = $12,800.\n\n**$57,800.** This is the answer: $12,800 + $45,000 = $57,800.\n\n**$59,000.** This adds the $1,200 of vehicle insurance: $57,800 + $1,200 = $59,000. Insurance for a year of use is an operating cost of the period it covers, not a cost of acquiring the vehicle.\n\n**$117,800.** This capitalizes the laptops because their $60,000 total exceeds $5,000: $57,800 + $60,000 = $117,800. The threshold applies to each item, and each laptop costs only $1,500.\n\nIn the General Fund itself, every one of these payments is an expenditure. The capitalization decision matters only for the government-wide statements.",
+      "followups": [
+        "How are the laptops reported in the government-wide statements?",
+        "Would a $6,000 server be capitalized under this policy?",
+        "How does the General Fund classify these payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for adding capital assets: the capitalization threshold and what goes into historical cost.\n\n**The threshold.** Each government sets a capitalization threshold, such as $5,000 per item, below which purchases are simply expensed. The threshold is applied item by item, not to the total of a purchase.\n\n**Historical cost.** A capital asset is recorded at historical cost, including the charges needed to place it into its intended location and condition, such as freight, site preparation, and professional fees. Costs of using the asset afterward, such as insurance, are operating costs.\n\n| Item | Treatment | Added to machinery and equipment |\n|---|---|--:|\n| 40 laptops at $1,500 each | Each below $5,000: expensed | $0 |\n| Copier | Capitalized | 12,000 |\n| Copier delivery and installation | Part of the copier's cost | 800 |\n| Vehicle | Capitalized | 45,000 |\n| Vehicle insurance | Operating cost of the year | 0 |\n| Total | | $57,800 |\n\nIn the government-wide statements, the addition is:\n\n```journal\nDr. Machinery and Equipment[a] 57,800\nCr. Cash[a] 57,800\n```\n\nIn the General Fund, all $119,000 of these payments are expenditures. See [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
+      "followups": [
+        "Can each government choose its own threshold?",
+        "What entry records the copier government-wide?",
+        "What other costs are included in historical cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01119.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the threshold to each item.** Laptops: $1,500 each, below $5,000, so expensed. Copier: $12,000, capitalized. Vehicle: $45,000, capitalized.\n2. **Build the copier's cost.** $12,000 + $800 of delivery and installation = $12,800.\n3. **Build the vehicle's cost.** $45,000. The $1,200 of insurance covers a period of use, so it is an operating cost.\n4. **Add the capitalized items.** $12,800 + $45,000 = $57,800.\n\nThe answer is $57,800.\n\nOn the exam, apply the threshold one item at a time, and add to each capitalized item only the costs of getting it ready for use.",
+      "followups": [
+        "What if each laptop cost $5,500?",
+        "Would freight on the vehicle be capitalized?",
+        "What if the threshold were $1,000 per item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01119.mcq-explain-choices": 1,
+    "MCQ-BAR-01119.mcq-concept": 1,
+    "MCQ-BAR-01119.mcq-steps": 1
+  }
+}

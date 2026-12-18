@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01356",
+  "hash": "6a2fb1b81fb8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 400,000. Cross-price elasticity measures how demand for one product responds to a change in another product's price, and the quantity change is the price change times the elasticity. A positive cross-price elasticity means the products are substitutes.\n\n**400,000.** This is the answer. The rival cut its price 10%, and the cross-price elasticity is 2.0, so demand for Panda's drink changes by 2.0 × (-10%) = -20%. Expected sales are 500,000 × 80% = 400,000 cases.\n\n**460,000.** This uses Panda's own price elasticity of 0.8: 0.8 × 10% = 8% fewer cases, or 460,000. Own price elasticity measures the response to a change in Panda's price, which did not change. The rival's price changed, so the cross-price elasticity applies.\n\n**475,000.** This divides the price change by the elasticity: 10% ÷ 2.0 = 5% fewer cases. Rearranging the formula, the quantity change is the elasticity times the price change, not the price change divided by it.\n\n**600,000.** This gets the direction wrong, as if the drinks were complements and a cheaper rival drink would lift Panda's sales by 20%. With a positive cross-price elasticity, the drinks are substitutes: when the rival gets cheaper, buyers switch to it.\n\nFor the auditor, the result means management's forecast of 500,000 cases is 100,000 cases too high, and any inventory produced for that volume may need a closer look. The $24 price does not enter the computation.",
+      "followups": [
+        "What would a negative cross-price elasticity tell the auditor?",
+        "How would the forecast change if the rival raised prices?",
+        "Could the shortfall affect Panda's inventory valuation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cross-price elasticity of demand and how the auditor uses it to judge a forecast.\n\n**The idea.** An entity's sales depend not only on its own price but on the prices of other products. If a rival's product gets cheaper, some buyers switch. If a product used with the entity's product gets more expensive, buyers need less of both.\n\n**The rule.** Cross-price elasticity of demand = % change in quantity demanded of product A ÷ % change in price of product B. It is positive for substitutes and negative for complements. To predict the quantity change, multiply the price change by the elasticity.\n\n**Applied here.** The rival's drink is a substitute for Panda's, and the elasticity is +2.0. The rival's price fell 10%, so Panda's quantity changes by 2.0 × (-10%) = -20%, from 500,000 to 400,000 cases. Panda's own price elasticity of 0.8 does not apply, because Panda's price stayed at $24. Management's forecast of 500,000 cases ignores the rival's move, so the auditor should challenge it and consider whether inventory built for that volume will sell at full price.\n\nSee [Income and Cross-Price Elasticity](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity).",
+      "followups": [
+        "How does income elasticity differ from cross-price elasticity?",
+        "What would happen if the drinks were complements?",
+        "How should the auditor respond to the overstated forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01356.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right elasticity.** The rival's price changed, not Panda's, so use the cross-price elasticity of 2.0. Set aside the own price elasticity of 0.8.\n2. **Note the sign.** A positive cross-price elasticity means substitutes, so a lower rival price lowers Panda's demand.\n3. **Compute the quantity change.** 2.0 × (-10%) = -20%.\n4. **Apply it to the base.** 500,000 × (1 - 0.20) = 500,000 × 0.80 = 400,000 cases.\n5. **Compare with the forecast.** 500,000 - 400,000 = 100,000 cases fewer than management expects.\n6. **Ignore the price per case.** The $24 price is not needed to forecast units.\n\nThe auditor should expect 400,000 cases. Exam habit: ask whose price changed before you pick the elasticity.",
+      "followups": [
+        "What revenue should the auditor expect at $24 per case?",
+        "What if the cross-price elasticity were 0.5?",
+        "How would a rival price increase change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01356.mcq-explain-choices": 1,
+    "MCQ-AUD-01356.mcq-concept": 1,
+    "MCQ-AUD-01356.mcq-steps": 1
+  }
+}

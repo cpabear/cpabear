@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00478",
+  "hash": "abbe36076c2e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000; $7,000. Investment interest is deductible only up to net investment income, and without the election Theo's net investment income is just his $5,000 of taxable interest. The other $12,000 - $5,000 = $7,000 carries forward.\n\n**$0; $0.** This treats the margin interest as nondeductible personal interest. Interest on money borrowed to buy taxable investments is investment interest, an itemized deduction up to net investment income.\n\n**$5,000; $0.** This gets the deduction right but drops the excess. Investment interest disallowed by the limit carries forward indefinitely, so the $7,000 is not lost.\n\n**$5,000; $7,000.** This is the answer. Qualified dividends and net long-term capital gain are left out of investment income unless the taxpayer elects to have them taxed at ordinary rates, and Theo does not elect. Net investment income is the $5,000 of interest, so he deducts $5,000 and carries $7,000 to 2027.\n\n**$8,000; $4,000.** This counts the $3,000 of qualified dividends as investment income: $5,000 + $3,000 = $8,000, leaving $12,000 - $8,000 = $4,000 to carry forward. Like net long-term capital gain, qualified dividends count only if Theo elects to give up their lower rates.",
+      "followups": [
+        "How much should Theo elect to treat as ordinary income?",
+        "What if Theo's dividends were nonqualified instead?",
+        "Can the $7,000 carryforward ever expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Investment interest is interest on money borrowed to buy taxable investments, such as a margin loan. The Code lets an investor deduct it, but only against the income the investments produce: the deduction is limited to **net investment income**, and any excess carries forward indefinitely. It is an itemized deduction.\n\nNet investment income is investment income, such as taxable interest, nonqualified dividends, and short-term capital gains on investments, less any deductible investment expenses. Qualified dividends and net long-term capital gain are left out, because they are taxed at the lower capital gain rates. A taxpayer may elect to have them taxed at ordinary rates instead, and then they count. The election can cover just the amount needed.\n\n| Theo's income | Counts without the election? |\n|---|---|\n| $5,000 taxable interest | Yes |\n| $3,000 qualified dividends | No |\n| $8,000 net long-term capital gain | No |\n\nWithout the election, net investment income is $5,000, so Theo deducts $5,000 of his $12,000 and carries $7,000 to 2027. An election covering $7,000 of his dividends and gains would let him deduct all $12,000 now, at the cost of the lower rate on that $7,000. He did not elect, so the answer is $5,000; $7,000. See [Investment Interest](/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest).",
+      "followups": [
+        "When is making the election worth it?",
+        "Do short-term capital gains count as investment income?",
+        "Is investment interest deductible with the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00478.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the interest.** The margin loan bought taxable stocks and bonds, so the $12,000 is investment interest.\n2. **List the investment income.** Taxable interest $5,000, qualified dividends $3,000, and net long-term capital gain $8,000.\n3. **Remove the items taxed at lower rates.** Theo makes no election, so the $3,000 of qualified dividends and the $8,000 of net long-term capital gain drop out.\n4. **Find net investment income.** $5,000, with no investment expenses to subtract.\n5. **Apply the limit.** Deduct the lesser of $12,000 or $5,000: $5,000.\n6. **Carry the rest forward.** $12,000 - $5,000 = $7,000, to 2027 and later years without a time limit.\n\nThe answer is $5,000; $7,000. On the exam, look for the election in the stem. A stem that says the taxpayer does not elect is telling you to leave out qualified dividends and net long-term capital gain.",
+      "followups": [
+        "What if Theo elected to include $7,000 of gains?",
+        "What if the $8,000 gain were short-term instead?",
+        "What if Theo's taxable interest were $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00478.mcq-explain-choices": 1,
+    "MCQ-REG-00478.mcq-concept": 1,
+    "MCQ-REG-00478.mcq-steps": 1
+  }
+}

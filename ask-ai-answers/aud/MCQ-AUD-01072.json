@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01072",
+  "hash": "25438cb32012",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Years 2 and 3. A change in depreciation method is accounted for prospectively, so the explanatory paragraph stays in each later report until every period presented uses the new method. Grizzly presents three years of income and cash flows, so the paragraph drops out only when the oldest year shown is Year 2.\n\n**Year 2 only.** Limiting the paragraph to the year of the change is the rule for a change applied retrospectively to all periods presented. A change in depreciation method is applied prospectively, so the earlier years presented stay on the double-declining-balance method, and the paragraph continues.\n\n**Years 2 and 3.** This is the answer. The Year 3 statements of income and cash flows cover Years 1 through 3, and Year 1 was depreciated under double-declining-balance, so the Year 3 report still needs the paragraph. The Year 4 statements cover Years 2 through 4, all straight-line.\n\n**Years 2, 3, and 4.** By Year 4, every period presented, Years 2 through 4, uses straight-line depreciation. The change no longer affects comparability within the periods presented, so the Year 4 report omits the paragraph.\n\n**Every year in which Grizzly uses straight-line depreciation.** The paragraph is not permanent. It is needed only until the new principle is applied in all periods presented.\n\nThe two-year balance sheets do not decide this; the three-year income and cash flow statements reach back furthest, so they do.",
+      "followups": [
+        "What if Grizzly presented only two years of income statements?",
+        "Why is a depreciation method change treated as a principle?",
+        "What would the explanatory paragraph say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how a change in depreciation method is treated, and how long the consistency paragraph lasts.\n\n**The treatment.** A change in depreciation method is a change in estimate effected by a change in principle. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a change in accounting principle. Grizzly is an issuer, so AS 2820 requires an explanatory paragraph (the nonissuer equivalent is an emphasis-of-matter paragraph under AU-C 708).\n\n**How long it lasts.** For a change applied retrospectively to all periods presented, the paragraph is needed only in the year of the change. For a change that is not applied retrospectively, the paragraph continues in later reports until every period presented uses the new principle. Prospective application leaves the earlier years on the old method, so the paragraph waits for them to drop out of the statements.\n\nGrizzly changed to straight-line effective January 1, Year 2, and presents three years of income and cash flows:\n\n| Report | Income statement years presented | Any year on double-declining-balance? | Paragraph? |\n|---|---|---|---|\n| Year 2 | Year 2 and the two years before it | Yes | Yes |\n| Year 3 | Years 1 through 3 | Yes, Year 1 | Yes |\n| Year 4 | Years 2 through 4 | No | No |\n\nSo the paragraph appears in the Year 2 and Year 3 reports. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "followups": [
+        "How would a retrospective change differ for Grizzly?",
+        "Does the paragraph modify the opinion?",
+        "Why do issuers present three years of income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01072.mcq-explain-choices": 1,
+    "MCQ-AUD-01072.mcq-concept": 1,
+    "MCQ-AUD-01072.mcq-remember": 1
+  }
+}

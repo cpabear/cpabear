@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00864",
+  "hash": "5babec4174d1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.00. Debt-to-EBITDA divides interest-bearing debt at year-end by EBITDA for the year.\n\n- EBITDA = $220,000 + $60,000 + $70,000 + $50,000 = $400,000.\n- Debt, as the loan agreement defines it, is the interest-bearing notes, current portion included: $100,000 + $700,000 = $800,000.\n- Ratio = $800,000 ÷ $400,000 = 2.00, within the 3.0 covenant limit.\n\n**1.75.** This leaves out the current portion of the notes: $700,000 ÷ $400,000. The $100,000 due within a year is classified as a current liability, but it is still interest-bearing debt, so it stays in the numerator.\n\n**2.00.** This is the answer.\n\n**2.29.** This divides by EBIT: $800,000 ÷ ($220,000 + $60,000 + $70,000) = $800,000 ÷ $350,000. EBITDA also adds back the $50,000 of depreciation and amortization.\n\n**2.65.** This uses total liabilities: ($180,000 + $80,000 + $100,000 + $700,000) ÷ $400,000 = $1,060,000 ÷ $400,000. Accounts payable and accrued liabilities are operating liabilities, not borrowings, and the agreement counts only interest-bearing borrowings.\n\nAt 2.00, Kodiak would need two years of EBITDA to repay its borrowings, ignoring interest, taxes, and capital spending, so it has room under the 3.0 cap.",
+      "followups": [
+        "Why is the current portion of the notes still included?",
+        "How much more could Kodiak borrow under the covenant?",
+        "How does this ratio differ from debt-to-equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Debt-to-EBITDA measures leverage against earning power rather than against assets or equity. It answers a lender's practical question: how many years of operating earnings, before interest, taxes, and noncash charges, would it take to repay what the company has borrowed?\n\nDebt-to-EBITDA = interest-bearing debt ÷ EBITDA\n\nTwo definitions matter:\n\n- **Debt** is borrowed money: notes, bonds, and other loans, including the current portion of long-term debt. Operating liabilities such as accounts payable and accrued expenses are left out, which makes this ratio narrower than debt-to-assets and debt-to-equity, which use total liabilities.\n- **EBITDA** is net income plus interest, taxes, depreciation, and amortization.\n\nDebt is measured at year-end and EBITDA for the year. Loan agreements commonly cap the ratio as a covenant, and a covenant test follows the agreement's own definitions when they differ from the usual ones.\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Current portion of long-term notes | $100,000 |\n| Long-term notes, less current portion | 700,000 |\n| Interest-bearing debt | $800,000 |\n| EBITDA: $220,000 + $60,000 + $70,000 + $50,000 | $400,000 |\n| Debt-to-EBITDA: $800,000 ÷ $400,000 | 2.00 |\n\nAt 2.00, Kodiak is within its 3.0 limit: two years of EBITDA would repay its borrowings. A lower ratio is safer. See [Debt-to-EBITDA](/far/specialized-reporting/financial-ratio-analysis#debt-to-ebitda).",
+      "followups": [
+        "Why are accounts payable left out of debt here?",
+        "Is a debt-to-EBITDA ratio of 2.00 considered safe?",
+        "What if the agreement defined debt as total liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00864.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** $220,000 + $60,000 + $70,000 + $50,000 = $400,000.\n2. **Pick out the interest-bearing debt.** The current portion of the notes, $100,000, plus the long-term notes, $700,000, is $800,000. Accounts payable and accrued liabilities are operating liabilities, so they stay out.\n3. **Divide.** $800,000 ÷ $400,000 = 2.00.\n4. **Compare with the covenant.** 2.00 is below the 3.0 limit, so Kodiak complies.\n\nOn the exam, read the agreement's definitions first: when the question says what counts as debt, that definition controls. Watch for the current portion of long-term debt, which sits among current liabilities but is still a borrowing.",
+      "followups": [
+        "How far could EBITDA fall before Kodiak breaks the covenant?",
+        "What would Kodiak's times interest earned ratio be?",
+        "Why is debt measured at year-end but EBITDA for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00864.mcq-explain-choices": 1,
+    "MCQ-FAR-00864.mcq-concept": 1,
+    "MCQ-FAR-00864.mcq-steps": 1
+  }
+}

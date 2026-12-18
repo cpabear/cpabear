@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00268",
+  "hash": "6df3783df7ae",
+  "answers": [
+    {
+      "id": "MCQ-REG-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,800. Without an applicable financial statement, Panda's de minimis limit is $2,500 per item or invoice. Each printer, at $2,300, falls under it and is deducted. Each laptop, at $3,200, exceeds it, so none of a laptop's cost qualifies, and 4 × $3,200 = $12,800 is capitalized.\n\n**$0.** This applies the $5,000 limit, which would cover both the printers and the laptops. That limit is available only to a taxpayer with an applicable financial statement, such as audited financial statements. Panda has none, so its limit is $2,500.\n\n**$2,800.** This capitalizes only the amount by which each laptop exceeds the limit: 4 × ($3,200 - $2,500) = 4 × $700. The limit is a ceiling, not an allowance. An item that costs more than $2,500 does not qualify at all, so Panda cannot deduct the first $2,500 of a laptop and capitalize the rest.\n\n**$12,800.** This is the answer. The printers, 10 × $2,300 = $23,000, are deducted under the safe harbor, and the laptops are capitalized and depreciated.\n\n**$35,800.** This capitalizes everything, $23,000 + $12,800, as if only a taxpayer with an applicable financial statement could use the safe harbor. A taxpayer without one may still elect it, as long as it expenses the items on its books, with the lower $2,500 limit.\n\nThe statement that every item will last more than 12 months rules out the separate materials and supplies rule, so the question turns on the safe harbor alone.",
+      "followups": [
+        "What counts as an applicable financial statement?",
+        "How does the $200 materials and supplies rule work?",
+        "What written policy does a company with audited statements need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the de minimis safe harbor, an annual election that lets a business deduct inexpensive items instead of capitalizing and depreciating them.\n\nA cost that creates an asset lasting more than a year is normally capitalized and recovered through depreciation. The safe harbor spares a business from tracking every printer as a depreciable asset. Its limit depends on the business's financial statements:\n\n| Taxpayer | Limit per item or invoice |\n|---|---|\n| Has an applicable financial statement (such as audited statements) | $5,000 |\n| Has none | $2,500 |\n\nEither way, the taxpayer must also expense the items on its books, and one with an applicable financial statement must have a written accounting policy to that effect at the start of the year.\n\nThe limit is a ceiling, not an allowance. An item that costs more than the limit does not qualify at all, so none of its cost is deducted under the safe harbor.\n\nPanda has no applicable financial statement, so its limit is $2,500. The printers, at $2,300 each, qualify and are deducted. The laptops, at $3,200 each, are over the ceiling, so their full cost, 4 × $3,200 = $12,800, is capitalized. See [Capitalize or Expense?](/reg/property-transactions/determination-of-basis#capitalize-or-expense).",
+      "followups": [
+        "What if Panda had audited financial statements?",
+        "Must Panda make the de minimis election every year?",
+        "Could Panda deduct a $150 item without the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Panda's limit.** No applicable financial statement, so the limit is $2,500 per item or invoice. Panda elected the safe harbor and expenses such items on its books, so it may use it.\n2. **Test the printers.** $2,300 is not more than $2,500, so all 10 qualify and are deducted: 10 × $2,300 = $23,000.\n3. **Test the laptops.** $3,200 is more than $2,500, so no part of a laptop's cost qualifies.\n4. **Capitalize the laptops in full.** 4 × $3,200 = $12,800.\n5. **Answer.** Panda capitalizes $12,800 and depreciates it.\n\nOn the exam, test each item against the limit, then capitalize the whole cost of any item that fails. There is no partial deduction of the first $2,500.",
+      "followups": [
+        "What if each laptop had cost exactly $2,500?",
+        "What if the printers would last less than 12 months?",
+        "How much does Panda deduct for the printers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00268.mcq-explain-choices": 1,
+    "MCQ-REG-00268.mcq-concept": 1,
+    "MCQ-REG-00268.mcq-steps": 1
+  }
+}

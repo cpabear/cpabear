@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01288",
+  "hash": "dff6d678b43d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is throughout Year 2 and during the engagement. Under Government Auditing Standards, the auditor and the audit organization must be independent in mind and in appearance during two periods: the period covered by the subject matter and the period of the engagement.\n\n**Throughout Year 2 and during the engagement.** This is the answer. Year 2 is the period the financial statements cover, and the engagement runs from the engagement letter in February, Year 3, through the report expected in June.\n\n**Only during the engagement.** This covers the time the firm does the work but leaves out the period the statements report on. A relationship with the city during Year 2 bears on the audit of that same year, which is why GAGAS reaches back to it. The mistake is treating independence as a matter of the engagement alone.\n\n**Only throughout Year 2.** This covers the subject matter's period but stops before the audit is performed. The firm must stay independent while it does the work and issues its report.\n\n**Only on the report date.** Independence under GAGAS is not a test on a single date. Both periods matter, not just the day the auditor signs.\n\nBeing the city's new auditor does not shorten either period: the firm still looks back over all of Year 2. The DOL takes a similar approach for ERISA plan audits, applying its rules during the engagement, at the opinion date, and during the period covered by the financial statements.",
+      "followups": [
+        "What are the GAO's ethical principles?",
+        "How do the DOL's independence periods compare with GAGAS's?",
+        "What must I determine before a GAGAS nonaudit service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an auditor must be independent under Government Auditing Standards. Independence is not only about the weeks the auditor spends on the engagement. If the auditor had a relationship with the government during the year being audited, the audit of that year could be compromised, even if the relationship ended before the work began.\n\nThe rule: auditors who perform audits or attestation engagements under GAGAS follow the GAO's ethical principles and its independence requirements. The auditor and the audit organization must be independent in mind and in appearance, both during the period covered by the subject matter and during the engagement. GAGAS then applies a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level.\n\nApplied to Bear City: the subject matter is the city's Year 2 financial statements, so the firm and its auditors must be independent throughout Year 2. The engagement began with the letter in February, Year 3, and runs through the report expected in June, Year 3, so they must stay independent through that period as well. A single-date test, or either period alone, falls short.\n\nThe chapter's section on [Government Auditing Standards (GAO)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao) also covers the GAO's ethical principles and its rules for nonaudit services.",
+      "followups": [
+        "What makes a nonaudit service a significant threat under GAGAS?",
+        "Which edition of GAGAS is current?",
+        "What are the seven threat categories under GAGAS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01288.mcq-explain-choices": 1,
+    "MCQ-AUD-01288.mcq-concept": 1
+  }
+}

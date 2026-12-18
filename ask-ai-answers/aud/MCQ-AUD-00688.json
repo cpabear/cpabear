@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00688",
+  "hash": "7b96ec559ead",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear's customers are agencies known not to answer confirmations. AU-C 330 presumes that the auditor of a nonissuer will confirm accounts receivable, and the presumption is overcome only when the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other planned substantive procedures address it. Customers known not to respond make confirmation ineffective.\n\n**Confirming would take longer and cost more.** Cost and inconvenience are not among the three conditions. An auditor cannot skip a presumed procedure because another one is cheaper.\n\n**Management has represented that all receivables are valid.** A written representation supports other evidence but never replaces procedures the auditor can perform. It does not overcome the presumption.\n\n**Last year's confirmations found no exceptions.** Clean results last year may inform the risk assessment, but this year's assessed risk is moderate, not low, so the low-risk condition is not met.\n\n**Customers are agencies known not to answer.** This is the answer. Sending requests that will not be answered would produce no evidence, so confirmation would be ineffective. The auditor performs other substantive procedures and documents how the presumption was overcome.\n\nThe stem rules out the other two conditions on purpose: the receivables are material, and the risk is moderate. That leaves ineffectiveness as the only way out.",
+      "followups": [
+        "What other procedures replace confirmation for Bear's receivables?",
+        "What must the auditor document when skipping confirmation?",
+        "How would the rule differ if Bear were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Confirmation sends a request directly to the customer and asks the customer to reply directly to the auditor. It is strong evidence that a receivable exists, because it comes from an independent outside party. For that reason, both standard setters expect receivables to be confirmed, though they frame the rule differently.\n\nFor a nonissuer, AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor may skip confirmation only when one of three conditions applies:\n\n1. The overall account balance is immaterial.\n2. Confirmation would be ineffective, for example because the customers are known not to respond.\n3. The assessed risk of material misstatement is low, and other planned substantive procedures address that risk.\n\nAn auditor who does not confirm must document how the presumption was overcome. For an issuer, AS 2310 instead requires confirming or directly accessing information held by a knowledgeable external source.\n\nApplied to Bear Co., a nonissuer: the receivables are material, so the first condition fails, and the risk is moderate, so the third fails. Only the second can apply. Customers that are agencies known not to answer confirmations make confirmation ineffective, so that finding overcomes the presumption. Cost, management's representation, and last year's clean results are not conditions. See [When Confirmation Is Expected](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#when-confirmation-is-expected).",
+      "followups": [
+        "Why is a confirmation weaker evidence of valuation?",
+        "What happens under AS 2310 if confirming is not feasible?",
+        "Could Bear's auditor use negative requests here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00688.mcq-explain-choices": 1,
+    "MCQ-AUD-00688.mcq-concept": 1,
+    "MCQ-AUD-00688.mcq-remember": 1
+  }
+}

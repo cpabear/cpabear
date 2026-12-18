@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00669",
+  "hash": "064c6f86a630",
+  "answers": [
+    {
+      "id": "MCQ-REG-00669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $643,000: $750,000 - $50,000 + $10,000 - $60,000 - $12,000 + $5,000. The starting point is income before federal income tax, so there is no tax expense to add back.\n\n**$633,000.** This subtracts the equity income but does not add the dividends: $643,000 - $10,000. The books treated the $10,000 as a return of the investment, but for tax, dividends from Polar are income.\n\n**$643,000.** This is the answer. Subtract the $50,000 of equity income and add the $10,000 of dividends, subtract the $60,000 of goodwill amortization and the $12,000 of municipal bond interest, and add back the $5,000 fine.\n\n**$683,000.** This leaves the equity method amounts as the books have them: $750,000 - $60,000 - $12,000 + $5,000. Polar's earnings are not Bear's taxable income, so the $50,000 comes out, and the $10,000 of dividends goes in, a net subtraction of $40,000.\n\n**$703,000.** This leaves out the goodwill amortization: $643,000 + $60,000. Goodwill from a purchase of a business's assets is amortized for tax over 15 years, and Bear's books record no amortization, so the $60,000 is a deduction on the return not on the books and is subtracted.\n\nThe question stops before special deductions, so the dividends-received deduction does not enter this figure. It comes next: 65% × $10,000 = $6,500, because Bear owns 30% of Polar.",
+      "followups": [
+        "What would Bear's taxable income be after special deductions?",
+        "Which of these adjustments are permanent differences?",
+        "What if Bear's books recorded a goodwill impairment loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three of the chapter's sections: equity method investments, goodwill, and the permanent differences, all reconciled from pretax book income.\n\n| Item | Books | Return | Adjustment | Kind |\n|---|---|---|---:|---|\n| Equity in Polar's earnings | Income | Not income | ($50,000) | Temporary |\n| Dividends from Polar | Return of investment | Income | 10,000 | Temporary |\n| Goodwill amortization | None | $60,000 deduction | (60,000) | Temporary |\n| Municipal bond interest | Income | Excluded | (12,000) | Permanent |\n| Fine paid to a state agency | Expense | Not deductible | 5,000 | Permanent |\n\nThe equity method pair is the heart of the question. On the books, Bear reports its 30% share of Polar's earnings as income and treats dividends as a return of its investment. The tax law does the reverse, so Bear subtracts the equity income and adds the dividends. The goodwill works the same way as any public company's: the return amortizes it over 15 years, and the books do not.\n\n$750,000 - $50,000 + $10,000 - $60,000 - $12,000 + $5,000 = $643,000. The dividends-received deduction, a permanent difference, comes after this figure as a special deduction. See [Equity Method Investments](/reg/taxation-of-entities/book-tax-differences#equity-method-investments).",
+      "followups": [
+        "Why is the dividends-received deduction not on Schedule M-1?",
+        "When does the equity method difference reverse?",
+        "What if Bear's income were given after federal tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00669.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** $750,000 is before federal income tax: no tax add-back.\n2. **Remove the equity income.** $750,000 - $50,000 = $700,000.\n3. **Add the dividends.** $700,000 + $10,000 = $710,000.\n4. **Subtract the goodwill amortization.** $710,000 - $60,000 = $650,000.\n5. **Subtract the municipal bond interest.** $650,000 - $12,000 = $638,000.\n6. **Add back the fine.** $638,000 + $5,000 = $643,000.\n7. **Stop where the question stops.** It asks for taxable income before the NOL deduction and special deductions, so the dividends-received deduction is left for the next step.\n\nOn the exam, the goodwill fact sits after the table in this question. Read the whole stem before you start adding, so an item outside the table does not get missed.",
+      "followups": [
+        "What if the fine had been a lobbying expense?",
+        "What if Polar paid Bear $50,000 of dividends?",
+        "How would Schedule M-3 split these adjustments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00669.mcq-explain-choices": 1,
+    "MCQ-REG-00669.mcq-concept": 1,
+    "MCQ-REG-00669.mcq-steps": 1
+  }
+}

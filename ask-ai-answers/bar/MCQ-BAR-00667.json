@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00667",
+  "hash": "2f23cf4c9ed9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,000. The AOCI line in Bear's equity holds only Bear's share of the cumulative translation adjustment: 70% × $90,000 = $63,000.\n\n**$28,000.** This is Bear's 70% of the $40,000 balance at the start of Year 2: 70% × $40,000 = $28,000. It stops a year early. Bear's share of the Year 2 gain, 70% × $50,000 = $35,000, is added to AOCI by December 31, Year 2.\n\n**$35,000.** This is Bear's 70% of the Year 2 translation gain, the other comprehensive income attributable to Bear for the year. That is a one-year flow. The balance sheet reports the amount accumulated since the acquisition.\n\n**$63,000.** This is the answer: 70% × ($40,000 + $50,000) = 70% × $90,000 = $63,000, the same as $28,000 + $35,000. The NCI's 30%, 30% × $90,000 = $27,000, is part of the noncontrolling interest balance.\n\n**$90,000.** This puts the whole cumulative translation adjustment in Bear's AOCI. The NCI bears its share of the exchange rate effect, so its 30% is attributed to it and carried in the noncontrolling interest balance, not in the parent's AOCI.\n\nBruin's $200,000 of net income is there to distract. Net income flows to retained earnings and the NCI balance, not to AOCI.",
+      "followups": [
+        "How does consolidated OCI for Year 2 show the $50,000?",
+        "What would the NCI balance include from these gains?",
+        "What happens to the $63,000 if Bear sells Bruin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the translation adjustment as a yearly flow and as an accumulated balance, when a noncontrolling interest owns part of the subsidiary.\n\nThe idea: the NCI owns 30% of Bruin, so it bears 30% of the exchange rate effect on Bruin's net assets. Its share of each year's translation adjustment is attributed to it, just like its share of net income.\n\nThe rule plays out in two places:\n\n- **Statement of comprehensive income (the flow):** consolidated OCI shows the full year's adjustment, then the attribution lines split it between the parent and the NCI.\n- **Balance sheet (the balance):** the AOCI line in the parent's equity holds only the parent's share of the cumulative amount. The NCI's share is inside the noncontrolling interest balance.\n\n| Translation gain | Year 1 | Year 2 | Cumulative |\n|---|--:|--:|--:|\n| In consolidated OCI | $40,000 | $50,000 | $90,000 |\n| Attributed to the NCI (30%) | 12,000 | 15,000 | 27,000 |\n| Attributed to Bear (70%), in Bear's AOCI | 28,000 | 35,000 | 63,000 |\n\nThe question asks for accumulated other comprehensive income in the December 31, Year 2, balance sheet, the bottom-right figure: $63,000. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "followups": [
+        "Why does the NCI bear part of the translation adjustment?",
+        "Is the NCI's $27,000 shown separately in equity?",
+        "What happens to AOCI if Bear sells 10% and keeps control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00667.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cumulative translation adjustment.** $40,000 + $50,000 = a $90,000 credit since the acquisition.\n2. **Take Bear's share.** 70% × $90,000 = $63,000.\n3. **Place the NCI's share.** 30% × $90,000 = $27,000, carried in the noncontrolling interest balance, not in Bear's AOCI.\n4. **Set aside net income.** Bruin's $200,000 goes to retained earnings and the NCI, not AOCI.\n5. **Check by year.** 70% × $40,000 + 70% × $50,000 = $28,000 + $35,000 = $63,000.\n\nThe answer is $63,000.\n\nOn the exam, \"accumulated\" asks for a balance since acquisition. \"Other comprehensive income for Year 2\" would ask for a flow: $50,000 consolidated, of which $35,000 is attributable to Bear.",
+      "followups": [
+        "What is comprehensive income attributable to the NCI for Year 2?",
+        "How would a translation loss in Year 2 change this?",
+        "What if Bear had owned 100% of Bruin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00667.mcq-explain-choices": 1,
+    "MCQ-BAR-00667.mcq-concept": 1,
+    "MCQ-BAR-00667.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00257",
+  "hash": "8cc935995426",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Units-of-production depreciation spreads cost less salvage value over the total estimated miles, then charges each year for the miles driven in it.\n\nThe rate is ($90,000 - $10,000) / 200,000 miles = $0.40 a mile.\n\n**$16,000.** This is straight-line depreciation over five years: $80,000 / 5. Kodiak ties depreciation to use, so the miles, not the five-year life, set each year's charge.\n\n**$18,000.** This is the answer: 45,000 miles driven in Year 2 × $0.40 = $18,000.\n\n**$20,250.** This divides the $90,000 cost by 200,000 miles, $0.45 a mile, and charges 45,000 miles. Units-of-production depreciation, like straight-line and sum-of-the-years'-digits, uses the depreciable base, cost less salvage value.\n\n**$30,000.** This is accumulated depreciation for both years: (30,000 + 45,000) × $0.40. Year 2 depreciation covers only the 45,000 miles driven in Year 2; Year 1's 30,000 miles produced $12,000 of depreciation in Year 1.\n\nThe five-year useful life is there to distract. Under units of production, the estimated total use, 200,000 miles, takes the place of a life in years.",
+      "followups": [
+        "What is the truck's book value at December 31, Year 2?",
+        "Can units-of-production depreciation go below salvage value?",
+        "How is depletion like units-of-production depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **units-of-production** method. The idea: some assets wear out with use rather than with time. A truck driven 45,000 miles in a year wears more than one driven 30,000, so depreciation follows the miles.\n\nThe rule:\n\nDepreciation = (cost - salvage value) / total estimated units × units used in the period\n\nLike straight-line and sum-of-the-years'-digits, the method starts from the depreciable base, cost less salvage value. The useful life in years does not enter the computation; the total estimated units take its place.\n\nFor Kodiak's truck, the rate is ($90,000 - $10,000) / 200,000 = $0.40 a mile:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Miles driven | 30,000 | 45,000 |\n| Rate per mile | $0.40 | $0.40 |\n| Depreciation | $12,000 | $18,000 |\n\nBecause the charge follows the miles, Year 2's heavier use brings a larger charge than Year 1's. Year 2 depreciation is 45,000 × $0.40 = $18,000. See [Depreciation](/far/assets/property-plant-and-equipment#depreciation).",
+      "followups": [
+        "When does units of production fit better than straight-line?",
+        "How do the methods compare in total depreciation?",
+        "What if the truck had no salvage value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the depreciable base.** $90,000 - $10,000 = $80,000.\n2. **Compute the rate per mile.** $80,000 / 200,000 miles = $0.40.\n3. **Use only Year 2's miles.** 45,000 miles.\n4. **Compute Year 2 depreciation.** 45,000 × $0.40 = $18,000.\n\nThe answer is $18,000. As a check, Year 1 was 30,000 × $0.40 = $12,000, and book value at the end of Year 2 is $90,000 - $12,000 - $18,000 = $60,000.\n\nWhen a units-of-production question also gives a life in years, the years are almost always a distractor.",
+      "followups": [
+        "How many more miles until the truck is fully depreciated?",
+        "What would straight-line give for Year 2?",
+        "How would a revised mileage estimate be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00257.mcq-explain-choices": 1,
+    "MCQ-FAR-00257.mcq-concept": 1,
+    "MCQ-FAR-00257.mcq-steps": 1
+  }
+}

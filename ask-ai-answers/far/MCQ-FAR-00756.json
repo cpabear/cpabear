@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00756",
+  "hash": "2ed16367161e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. The license was the barrier, and the clinic is a purpose restriction. Overcoming the barrier made the whole promise revenue in Year 2, and the restriction put all of it in the with donor restrictions class.\n\n**$0.** This reports the gift as without donor restrictions, as if meeting the condition also met the restriction. The license only settled when the gift became revenue. The trust limited the money to the clinic, and that is a separate restriction that lasts until Grizzly spends the money on it.\n\n**$30,000.** This counts only the amount spent on the clinic. Spending releases part of the restriction, but the release is reported separately. Contribution revenue is the whole gift.\n\n**$50,000.** This reports the revenue net of the $30,000 released. The release is a reclassification from net assets with donor restrictions to net assets without donor restrictions, shown on its own line. It leaves $50,000 restricted at year-end, but contribution revenue is the full $80,000.\n\n**$80,000.** This is the answer. The promise became unconditional when Grizzly obtained the license in March, Year 2, and because the trust limited it to the clinic, all $80,000 is contribution revenue with donor restrictions.\n\nWhen Grizzly obtains the license in March, Year 2:\n\n```journal\nDr. Pledges receivable[a] 80,000\nCr. Contributions with donor restrictions[r] 80,000\n```\n\nAnd as it spends $30,000 on the clinic during Year 2:\n\n```journal\nDr. Net assets with donor restrictions[e] 30,000\nCr. Net assets without donor restrictions[e] 30,000\n```",
+      "followups": [
+        "How is the $30,000 release shown in the statement of activities?",
+        "What would Grizzly report before obtaining the license?",
+        "What if the clinic money had no purpose restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a condition and a restriction work together on one gift.\n\nIn plain English, the condition is the gate and the restriction is the leash. The gate (the license) decides when the gift becomes revenue. The leash (the clinic) decides which class it goes in and how long it stays there.\n\nThe rules:\n\n- **Condition.** A promise with a barrier and a right of return or release is conditional. Nothing is revenue until the barrier is overcome; then the whole promise is recognized at once.\n- **Restriction.** Once a promise is unconditional, its class follows the donor's stipulations, like any other gift. A gift for a specific purpose is a contribution with donor restrictions.\n- **Release.** As the NFP spends the money for the purpose, it reclassifies that amount to net assets without donor restrictions. The release is reported on its own line; it does not reduce contribution revenue.\n\nFor Grizzly, the barrier was overcome in March, Year 2, so all $80,000 is Year 2 contribution revenue with donor restrictions. The $30,000 spent on the clinic is released, leaving $80,000 - $30,000 = $50,000 in net assets with donor restrictions at December 31, Year 2.\n\nThe chapter makes the same point about Kodiak's grant: had it been limited to a new rehabilitation clinic, the full amount would be contributions with donor restrictions in the year the barrier was overcome, released as Grizzly spent it. See [When the Barrier Is Overcome](/far/specialized-reporting/nfp-statement-of-financial-position#when-the-barrier-is-overcome).",
+      "followups": [
+        "Is the release reported as an expense?",
+        "Can a gift be conditional but unrestricted?",
+        "What happens to the remaining $50,000 in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00756.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the barrier.** The promise is payable only if Grizzly obtains a state license, and the trust is released if it does not. That is a condition.\n2. **Find when the barrier is overcome.** Grizzly obtained the license in March, Year 2, so the promise becomes unconditional in Year 2. Receiving the cash in April does not change the timing.\n3. **Recognize the whole promise.** All $80,000 is contribution revenue in Year 2.\n4. **Classify it.** The trust limited the gift to the clinic, so the $80,000 is with donor restrictions.\n5. **Treat the spending separately.** The $30,000 spent on supplies and training is a release of restriction, reported on its own line. It does not reduce contribution revenue, and it leaves $50,000 restricted at year-end.\n\nContribution revenue with donor restrictions for Year 2 is $80,000.\n\nOn the exam, keep contribution revenue gross. Releases appear as a separate reclassification between the classes, never as a deduction from the gift.",
+      "followups": [
+        "What is net assets with donor restrictions at year-end?",
+        "What if Grizzly obtained the license in Year 3?",
+        "What entry records the cash received in April?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00756.mcq-explain-choices": 1,
+    "MCQ-FAR-00756.mcq-concept": 1,
+    "MCQ-FAR-00756.mcq-steps": 1
+  }
+}

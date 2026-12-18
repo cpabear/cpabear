@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00590",
+  "hash": "c980f0661838",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 19.95%. The effective tax rate is total income tax expense divided by pretax financial income, and only permanent differences move it away from the statutory rate.\n\n**18.27%.** This divides only current tax expense by pretax income: $182,700 ÷ $1,000,000. The effective rate uses total income tax expense, which also includes the $80,000 × 21% = $16,800 of deferred tax on the depreciation difference.\n\n**19.74%.** This removes the municipal bond interest but treats the fines as deductible: ($1,000,000 - $60,000) × 21% = $197,400, and $197,400 ÷ $1,000,000 = 19.74%. Nondeductible fines are a permanent difference too, and they push the rate up.\n\n**19.95%.** This is the answer. Taxable income is $1,000,000 - $60,000 + $10,000 - $80,000 = $870,000, so current tax is $870,000 × 21% = $182,700. Deferred tax expense on the depreciation is $16,800, for total expense of $199,500, and $199,500 ÷ $1,000,000 = 19.95%. The shortcut gives the same total: ($1,000,000 - $60,000 + $10,000) × 21% = $950,000 × 21% = $199,500.\n\n**21.00%.** This assumes the effective rate always equals the statutory rate. That holds only when there are no permanent differences. Here the tax-free interest pulls the rate down by more than the nondeductible fines push it up.",
+      "followups": [
+        "Why doesn't the depreciation difference change the effective rate?",
+        "How would a public company show this rate reconciliation?",
+        "What would the rate be with only the fines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective tax rate and why only permanent differences move it.\n\nThe effective tax rate is total income tax expense, current plus deferred, divided by pretax financial income. Temporary differences shift tax between years, but each one comes with a deferred tax that offsets its effect on this year's expense, so on their own they leave total expense at the statutory rate times book income. Permanent differences never reverse and get no deferred tax, so they change total expense for good and move the effective rate.\n\nGrizzly's total expense is $182,700 current + $16,800 deferred = $199,500, or 19.95% of $1,000,000. A rate reconciliation, like the one a public business entity presents, shows where the gap from 21% comes from:\n\n| | Amount | Percent |\n|---|--:|--:|\n| Tax at the statutory rate ($1,000,000 × 21%) | $210,000 | 21.00% |\n| Municipal bond interest, nontaxable ($60,000 × 21%) | (12,600) | (1.26%) |\n| Fines, nondeductible ($10,000 × 21%) | 2,100 | 0.21% |\n| Income tax expense and effective rate | $199,500 | 19.95% |\n\nThe $80,000 depreciation difference does not appear: it lowers current tax by $16,800 and raises deferred tax by the same $16,800. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "followups": [
+        "What if the enacted rate changed during the year?",
+        "Do tax credits change the effective rate too?",
+        "Which items appear in a rate reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income.** $1,000,000 - $60,000 (tax-free interest) + $10,000 (nondeductible fines) - $80,000 (extra tax depreciation) = $870,000.\n2. **Compute current tax.** $870,000 × 21% = $182,700.\n3. **Compute deferred tax.** The extra tax depreciation will be taxed later: $80,000 × 21% = $16,800 of deferred tax expense.\n4. **Total the expense.** $182,700 + $16,800 = $199,500.\n5. **Divide by pretax financial income.** $199,500 ÷ $1,000,000 = 19.95%.\n\nA faster route on the exam: with one rate for all years, apply it to book income adjusted for permanent differences only. ($1,000,000 - $60,000 + $10,000) × 21% = $199,500, which gives 19.95% without touching the temporary difference.",
+      "followups": [
+        "What if the fines had been $30,000?",
+        "What would Grizzly's income taxes payable be?",
+        "What if tax depreciation were $80,000 less than book?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00590.mcq-explain-choices": 1,
+    "MCQ-FAR-00590.mcq-concept": 1,
+    "MCQ-FAR-00590.mcq-steps": 1
+  }
+}

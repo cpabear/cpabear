@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00660",
+  "hash": "f1e135d64cb4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is all four banks. The auditor sends confirmation requests to every bank the client did business with during the year, whatever the size of the year-end balance, and including a bank where the client closed its account.\n\n**East Bank only.** This treats the bank confirmation as a check on recorded loans. The standard form asks each bank to report its deposit balances as well as its direct loans, and the reason for sending it to every bank is that a reply can reveal a balance or a loan the client never recorded. Confirming only the bank with a known loan cannot find an unknown one somewhere else.\n\n**East Bank and South Bank.** This limits the requests to the material balances. The size of a recorded balance says nothing about what is unrecorded: West Bank could hold a loan or another arrangement that Kodiak has not booked. This choice also skips North Bank.\n\n**East Bank, South Bank, and West Bank.** This leaves out North Bank because Kodiak closed the account in April. A closed account may have been reopened, and the bank relationship may include a loan Kodiak has not recorded. Kodiak did business with North Bank during Year 1, so it gets a request.\n\n**All four banks.** This is the answer. Kodiak used all four banks during Year 1, so all four receive requests. Neither the year-end balances, material or not, nor the April closing changes the list.",
+      "followups": [
+        "What does the standard bank confirmation form ask for?",
+        "How are lines of credit and guarantees confirmed?",
+        "Must a nonissuer's auditor confirm cash at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which banks the auditor confirms with. A bank confirmation is not only a check on the balances the client reports; it is also a search for what the client did not report. A bank can tell the auditor about a deposit or a loan that never reached the books, but only if the auditor asks it.\n\nThe rule: the auditor sends requests to every bank the client did business with during the year, including banks where the client closed an account. The AICPA's Standard Form to Confirm Account Balance Information with Financial Institutions asks each bank to report each deposit balance and each direct loan, with its interest rate, due date, and collateral. The form does not ask the bank to search its records comprehensively, so the auditor confirms lines of credit, compensating balance arrangements, and guarantees separately, usually by letter to the bank officer responsible for the relationship.\n\nApplied to Kodiak:\n\n| Bank | Position during Year 1 | Request? |\n|---|---|---|\n| North Bank | Account closed in April | Yes: it may have been reopened or hold an unrecorded loan |\n| South Bank | Material balance at year-end | Yes |\n| East Bank | Material balance and a term loan | Yes |\n| West Bank | Immaterial balance at year-end | Yes: a small balance does not rule out an unrecorded loan |\n\nSo the auditor sends requests to all four banks. See [Confirming Cash](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#confirming-cash).",
+      "followups": [
+        "Why can't a small balance rule out a problem?",
+        "Is confirming cash required when the client is an issuer?",
+        "Can bank confirmations be sent through an electronic service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00660.mcq-explain-choices": 1,
+    "MCQ-AUD-00660.mcq-concept": 1,
+    "MCQ-AUD-00660.mcq-remember": 1
+  }
+}

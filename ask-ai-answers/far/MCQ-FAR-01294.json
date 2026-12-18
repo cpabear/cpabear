@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01294",
+  "hash": "861d48ebbce5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01294.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,200. The tax owed for a year is current tax expense, the tax on taxable income, and estimated payments above it are a receivable. Deferred taxes do not change what is owed.\n\n**$0.** This compares the $75,000 of payments with total income tax expense of $79,800: current tax of $58,800 plus $21,000 of deferred tax on the depreciation difference. On that basis Panda would seem to owe $4,800 more. But the deferred part is not payable this year; only the $58,800 of current tax is.\n\n**$12,000.** This taxes the municipal bond interest, computing taxable income as $400,000 - $100,000 = $300,000 and tax of $63,000. The interest is never taxable, so it comes out of taxable income too.\n\n**$16,200.** This is the answer. Taxable income is $400,000 - $20,000 - $100,000 = $280,000, current tax is $280,000 × 21% = $58,800, and the payments exceed it by $75,000 - $58,800 = $16,200.\n\n**$58,800.** This is current tax expense for the year, not the receivable. The receivable is the excess of the estimated payments over it.\n\n| Amount | Computation |\n|---|---|\n| Current tax expense | $280,000 × 21% = $58,800 |\n| Deferred tax expense | $100,000 × 21% = $21,000 |\n| Total income tax expense | $58,800 + $21,000 = $79,800 |\n| Income tax receivable | $75,000 - $58,800 = $16,200 |",
+      "followups": [
+        "What journal entry records Panda's Year 1 income taxes?",
+        "What if Panda had paid only $50,000?",
+        "How would a warranty accrual change taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01294.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two parts of income tax expense and the difference between tax expense and tax owed. Total tax expense is current tax plus deferred tax. Only current tax, the tax on the year's return, is owed for the year; deferred tax is the change in balances that will be settled as temporary differences reverse.\n\nThe rules: current tax expense is taxable income times the enacted rate. Income taxes payable is current tax less the estimated payments made during the year, and if the payments are larger, the difference is an income tax receivable. Deferred tax expense is the change in deferred tax liabilities less the change in deferred tax assets.\n\nFor Panda, taxable income removes the municipal bond interest (never taxed) and the extra tax depreciation: $400,000 - $20,000 - $100,000 = $280,000. Current tax is $280,000 × 21% = $58,800. Panda paid $75,000, so it overpaid by $16,200 and reports a receivable. Separately, the depreciation difference creates a $21,000 deferred tax liability, bringing total tax expense to $79,800, but that liability is not due this year and has no effect on the receivable.\n\nSee [Computing Tax Expense](/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense).",
+      "followups": [
+        "Why is deferred tax measured using enacted rates?",
+        "How do you compute deferred tax expense from balances?",
+        "What is Panda's effective tax rate for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01294.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income.** Remove the nontaxable interest and the extra tax depreciation: $400,000 - $20,000 - $100,000 = $280,000.\n2. **Compute current tax.** $280,000 × 21% = $58,800.\n3. **Compare with the payments.** $75,000 - $58,800 = $16,200 overpaid.\n4. **Classify it.** Payments above current tax are an income tax receivable.\n5. **Set deferred tax aside.** The $21,000 deferred tax liability ($100,000 × 21%) is part of tax expense but not of the amount due.\n\nThe receivable is $16,200. On the exam, compare estimated payments only with current tax, never with total tax expense.",
+      "followups": [
+        "What is Panda's total income tax expense for Year 1?",
+        "How would Panda record the receivable in a journal entry?",
+        "What if tax depreciation were lower than book depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01294.mcq-explain-choices": 1,
+    "MCQ-FAR-01294.mcq-concept": 1,
+    "MCQ-FAR-01294.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00400",
+  "hash": "aee9196595f9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00400.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Year 2 warranty expense has two parts: the accrual for Year 2 sales, and the change in estimate for claims still to come on Year 1 sales.\n\n**$30,000.** This is only the accrual for Year 2 sales: 10,000 × 3% × $100 = $30,000. It leaves out the $15,000 shortfall on Year 1 sales. That shortfall is a change in accounting estimate, recognized in Year 2, the period of the change, rather than by restating Year 1.\n\n**$45,000.** This is the answer. After $35,000 of claims on Year 1 sales, $60,000 - $35,000 = $25,000 of the liability remains for them, but $40,000 is now expected. Polar increases the liability by $40,000 - $25,000 = $15,000. Warranty expense is $30,000 + $15,000 = $45,000.\n\n**$50,000.** This is the claims paid in Year 2, as if warranty costs were expensed when paid. An assurance-type warranty is expensed when the products are sold, and claims paid reduce the liability.\n\n**$70,000.** This adds the whole $40,000 now expected on Year 1 sales to the $30,000 accrual. Only the increase over the $25,000 already in the liability is new expense; the rest was expensed in Year 1.\n\nThe $150 selling price is there to distract, since the accrual uses the claim rate and the cost per claim. The ending liability is $60,000 + $45,000 - $50,000 = $55,000: $40,000 expected on Year 1 sales plus $30,000 - $15,000 = $15,000 left on Year 2 sales.",
+      "followups": [
+        "How does the rollforward show the $15,000 increase?",
+        "Why isn't Year 1 restated for the shortfall?",
+        "What if Year 1 claims now needed only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00400.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in a warranty estimate is recognized.\n\nA warranty accrual is an estimate made at the sale, and claims experience later shows whether it was right. When claims on earlier sales will need more or less than the liability still on the books, the company adjusts the liability. The adjustment is a **change in accounting estimate**: it goes into warranty expense in the period of the change, and earlier statements are not restated, because the original accrual was the best estimate the information then allowed.\n\nSo Year 2 warranty expense holds two things: the accrual for Year 2 sales, and the revision of the estimate for Year 1 sales.\n\n| Warranty liability | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $60,000 |\n| Accruals for warranties issued in Year 2 (10,000 × 3% × $100) | 30,000 |\n| Change in estimate for preexisting warranties ($40,000 - $25,000) | 15,000 |\n| Claims paid | (50,000) |\n| Balance, December 31, Year 2 | $55,000 |\n\nThe $25,000 is what was left for Year 1 sales after $35,000 of claims on them ($60,000 - $35,000). The two middle lines are both Year 2 warranty expense: $30,000 + $15,000 = $45,000, which is the answer. The notes show the change in estimate on its own line, so readers can tell the cost of new sales from revisions of old estimates. See [Changes in Warranty Estimates](/far/liabilities/commitments-and-warranties#changes-in-warranty-estimates).",
+      "followups": [
+        "What if the estimate for Year 1 sales decreased?",
+        "How is a change in estimate different from an error?",
+        "Why does the $150 selling price not matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00400.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Accrue for Year 2 sales.** 10,000 × 3% = 300 expected claims × $100 = $30,000.\n2. **Find what is left for Year 1 sales.** The January 1 balance was all for Year 1 sales: $60,000 - $35,000 of Year 1 claims paid = $25,000.\n3. **Compare with the new estimate.** Claims data says the rest of the Year 1 claims will cost $40,000. Shortfall: $40,000 - $25,000 = $15,000.\n4. **Treat the shortfall as a change in estimate.** It is added to the liability and charged to Year 2 warranty expense. Year 1 is not restated.\n5. **Add the two parts.** $30,000 + $15,000 = $45,000.\n6. **Check with the liability.** $60,000 + $45,000 - $50,000 = $55,000, which equals $40,000 for Year 1 sales plus $15,000 left for Year 2 sales ($30,000 - $15,000 of Year 2 claims paid).\n\nThe answer is $45,000.\n\nOn the exam, split claims paid by the year of the sales they relate to. Only that split tells you how much of the old liability remains.",
+      "followups": [
+        "What would the warranty rollforward show for Year 2?",
+        "Where does the $15,000 appear in the notes?",
+        "Would a decrease in the estimate reduce expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00400.mcq-explain-choices": 1,
+    "MCQ-FAR-00400.mcq-concept": 1,
+    "MCQ-FAR-00400.mcq-steps": 1
+  }
+}

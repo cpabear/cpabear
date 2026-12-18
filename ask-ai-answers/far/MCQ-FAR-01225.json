@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01225",
+  "hash": "ed299dc8b54b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.95. Covenant compliance is measured with the definitions in the debt agreement, which may differ from the usual ones, and Polar's agreement excludes the current portion of long-term debt from current liabilities.\n\n**1.00.** This divides only cash and receivables, $400,000, by $400,000, which is the quick ratio. The covenant is a current ratio, which counts all current assets, including inventory and prepaid expenses.\n\n**1.30.** This is the current ratio under the usual definition: $780,000 ÷ $600,000. It includes the $200,000 current portion of the note, which the agreement leaves out. Using it, Polar would appear to be below the required 1.5 and in technical default when it is not.\n\n**1.85.** This leaves out the $40,000 of prepaid expenses: $740,000 ÷ $400,000. Prepaid expenses are current assets, and the agreement changes only how current liabilities are measured.\n\n**1.95.** This is the answer. Current assets are $150,000 + $250,000 + $340,000 + $40,000 = $780,000. Current liabilities under the agreement are $600,000 - $200,000 = $400,000, and $780,000 ÷ $400,000 = 1.95, above the required 1.5.\n\nThe $1,400,000 of total equity would matter for a debt-to-equity covenant, not this one.",
+      "followups": [
+        "What happens if Polar violates the covenant at year-end?",
+        "How would a waiver keep the note noncurrent?",
+        "What if the agreement also excluded inventory from current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to check compliance with a debt covenant.\n\nThe idea: lenders protect themselves with covenants, conditions in the loan agreement such as a minimum current ratio. Breaking one is a technical default even if every payment is on time, and if it makes the debt callable, the whole debt may have to be reported as current. So the ratio has to be computed exactly as the agreement says.\n\nThe rule: compute each ratio with the **definitions in the agreement**, which may differ from textbook definitions, and compare it with the required level.\n\nFor Polar:\n\n- Current assets: $150,000 + $250,000 + $340,000 + $40,000 = $780,000. The agreement does not change this.\n- Current liabilities as defined: $600,000 less the $200,000 current portion of long-term debt = $400,000.\n- Current ratio under the agreement: $780,000 ÷ $400,000 = 1.95.\n\nPolar meets the 1.5 requirement. Under the usual definition, the ratio would be 1.30, a violation, which shows why the agreement's wording matters: it decides whether Polar is in default and whether its debt might be reclassified.\n\nSee [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "followups": [
+        "How does a grace period affect classification after a violation?",
+        "When does a covenant violation change the debt's classification?",
+        "How is times interest earned computed under an agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01225.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the agreement's definitions.** Current liabilities exclude the current portion of long-term debt; current assets are as usual.\n2. **Current assets.** $150,000 + $250,000 + $340,000 + $40,000 = $780,000.\n3. **Current liabilities as defined.** $600,000 - $200,000 = $400,000.\n4. **Ratio.** $780,000 ÷ $400,000 = 1.95.\n5. **Compare.** 1.95 is at least 1.5, so Polar meets the covenant.\n\nThe current ratio under the agreement is 1.95. On the exam, read the agreement's definitions before you compute anything, since they can differ from the textbook ratio.",
+      "followups": [
+        "What if the current portion were $300,000?",
+        "Would Polar meet the covenant under the usual definition?",
+        "Which exceptions keep callable debt noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01225.mcq-explain-choices": 1,
+    "MCQ-FAR-01225.mcq-concept": 1,
+    "MCQ-FAR-01225.mcq-steps": 1
+  }
+}

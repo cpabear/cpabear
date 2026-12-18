@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00081",
+  "hash": "88a47f61da06",
+  "answers": [
+    {
+      "id": "MCQ-REG-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is actual damages. Negligence law compensates actual losses, and the amended return made Panda whole: it received the full refund with interest and incurred no other cost.\n\n**A duty owed to Panda.** Panda can prove this. By taking the engagement, the CPA owed Panda a duty to perform with the skill and care of a reasonably competent tax practitioner.\n\n**A breach of that duty.** Panda can prove this too. Leaving off a $30,000 deduction that the facts clearly supported falls below reasonable competence. The standard is not perfection, but this was not a close judgment call.\n\n**Proximate cause.** This is the tempting wrong answer, because the facts say nothing bad followed from the error. But causation asks whether the breach caused the loss, and the CPA's omission would have been the cause of any loss here. The problem is not the link between breach and harm; it is that there is no harm at the end of the link.\n\n**Actual damages.** This is the answer. Without the deduction, Panda would have overpaid its tax. The controller caught the omission, the amended return recovered the full refund with interest, and Panda incurred no other cost. With no actual loss, the claim fails, even though the CPA's work fell below the standard.\n\nCompare the chapter's Kodiak Partners example, where a missed election cost the partners $12,000 of extra tax. There, the loss was real and stayed with the client, so all four elements could be met.",
+      "followups": [
+        "What if the amended return had cost Panda $2,000 in fees?",
+        "What evidence helps show a CPA breached the standard?",
+        "How does a fraud claim differ from negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four elements of a negligence claim, and in particular the last one.\n\nNegligence is the most common claim against tax preparers. The idea is that a professional who does careless work must pay for the harm it causes. Every word of that sentence matters: there must be a duty, careless work, a harm, and a link between them. The client must prove all four:\n\n| Element | What it asks | Panda's facts |\n|---|---|---|\n| Duty | Did the CPA owe the skill and care of a reasonably competent tax practitioner? | Yes, from the engagement |\n| Breach | Did the CPA fall short of that standard? | Yes, a clearly supported deduction was omitted |\n| Causation | Was the failure the proximate cause of the loss? | It would have been, had there been a loss |\n| Damages | Did the client suffer an actual loss? | No: full refund with interest, no other cost |\n\nA claim that fails any one element fails entirely. Panda's controller caught the error before the IRS processed the return, and the amended return erased the harm. Negligence law compensates actual losses rather than punishing careless work, so there is nothing for Panda to recover. That is why actual damages is the element Panda will most likely be unable to prove. See [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence).",
+      "followups": [
+        "When does carelessness become constructive fraud?",
+        "What defenses can a CPA raise to negligence?",
+        "Are punitive damages ever available for negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00081.mcq-explain-choices": 1,
+    "MCQ-REG-00081.mcq-concept": 1,
+    "MCQ-REG-00081.mcq-remember": 1
+  }
+}

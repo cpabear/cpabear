@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01078",
+  "hash": "b92fc97cce4c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statistical section's ten-year revenue trends. In an ACFR, the introductory and statistical sections are other information that the auditor reads and considers under AU-C 720. Each of the other items falls under a different standard.\n\n**Management's discussion and analysis.** For a business, MD&A is other information. For a government, GASB requires MD&A, so it is required supplementary information, and the auditor applies the limited procedures of AU-C 730 to it instead of reading it under AU-C 720.\n\n**The statistical section's ten-year revenue trends.** This is the answer. The statistical section, with its ten-year trends and demographic and economic data, is other information. The auditor reads it, considers whether it is materially inconsistent with the financial statements or with its knowledge from the audit, and identifies it in the Other Information section of its report.\n\n**The combining statements for nonmajor governmental funds.** Combining and individual fund statements are supplementary information, usually reported on in relation to the financial statements as a whole under AU-C 725. The auditor reports on them, so they are not other information.\n\n**The budgetary comparison schedule for the general fund, presented as RSI.** A budgetary comparison schedule presented as required supplementary information falls under AU-C 730 with the rest of the RSI, not under AU-C 720.",
+      "followups": [
+        "Why is a government's MD&A treated differently from a company's?",
+        "Is the letter of transmittal other information too?",
+        "What procedures does AU-C 730 call for on RSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the parts of a government's annual report sort into the auditor's categories. An ACFR is one document, but the auditor's responsibility changes from part to part.\n\n| ACFR content | Auditor's responsibility |\n|---|---|\n| Introductory section (letter of transmittal, organization chart, list of officials) | Reads and considers it as other information (AU-C 720) |\n| Basic financial statements and notes | Audits them |\n| MD&A, budgetary comparison schedules presented as RSI, and other RSI | Applies the limited procedures for required supplementary information (AU-C 730) |\n| Combining and individual fund statements and schedules | Usually reports on them in relation to the statements as a whole (AU-C 725) |\n| Statistical section (ten-year trends, demographic and economic data) | Reads and considers it as other information (AU-C 720) |\n\nThe rule for other information is the same as for a business: the auditor reads it and considers whether it is materially inconsistent with the statements or its knowledge from the audit, without auditing it. What differs is which items land in that category. A company's MD&A is other information, but GASB requires a government's MD&A, which makes it RSI.\n\nFor Bear City, MD&A and the budgetary comparison schedule are RSI, and the combining statements for nonmajor funds are supplementary information under AU-C 725. The statistical section's ten-year revenue trends are the only item that is other information. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
+      "followups": [
+        "Does the auditor's report name the statistical section?",
+        "Would the answer change for a nonissuer company's MD&A?",
+        "What are supplementary information and RSI in plain terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01078.mcq-explain-choices": 1,
+    "MCQ-AUD-01078.mcq-concept": 1,
+    "MCQ-AUD-01078.mcq-remember": 1
+  }
+}

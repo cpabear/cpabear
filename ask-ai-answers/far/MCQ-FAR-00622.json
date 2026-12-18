@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00622",
+  "hash": "0c3e37ee0b04",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00622.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,280,000. Consolidation brings in all of a subsidiary's assets at their full acquisition-date fair value, even when the parent owns less than 100%, and the parent's own assets stay at their carrying amounts.\n\n**$1,200,000.** This adds the two carrying amounts, $900,000 + $300,000. Polar's equipment is an asset acquired, so it enters at its $380,000 fair value, not at Polar's book value.\n\n**$1,204,000.** This includes only Bear's 80% share of Polar's equipment at fair value: $900,000 + (80% × $380,000) = $900,000 + $304,000. Because Bear controls Polar, the consolidated balance sheet includes 100% of Polar's assets. The other owners' 20% claim appears in equity as the noncontrolling interest, not as a reduction of the assets.\n\n**$1,264,000.** This steps the equipment up for only Bear's 80% share of the $80,000 excess: $900,000 + $300,000 + (80% × $80,000) = $1,264,000. Under U.S. GAAP the subsidiary's assets are stepped up to 100% of fair value, because the noncontrolling interest is measured at fair value too.\n\n**$1,280,000.** This is the answer: Bear's equipment at its $900,000 carrying amount plus all of Polar's equipment at its $380,000 fair value.\n\nThe $720,000 price and the $180,000 noncontrolling interest are not needed for this amount; they matter for goodwill, not for equipment.",
+      "followups": [
+        "Where does the $80,000 step-up go in the elimination entry?",
+        "How is the equipment step-up depreciated after the acquisition?",
+        "Why is the noncontrolling interest shown in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00622.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas that work together in a consolidation with a noncontrolling interest: control brings in all of the subsidiary, and the acquisition method measures all of it at fair value.\n\n**All, not 80%.** Consolidated statements present the parent and its subsidiary as one economic entity. Bear controls Polar, so the consolidated balance sheet includes every asset Polar has, not 80% of each. The claim of Polar's other owners is not subtracted from the assets; it is shown separately, as the noncontrolling interest within equity.\n\n**Full fair value, not a partial step-up.** Under U.S. GAAP the subsidiary's identifiable assets are measured at 100% of their acquisition-date fair value, and the noncontrolling interest is measured at fair value too. Together, Bear's $720,000 and the noncontrolling interest's $180,000 measure 100% of Polar.\n\n| Equipment | Carrying amount | Consolidated |\n|---|---:|---:|\n| Bear's | $900,000 | $900,000 |\n| Polar's | 300,000 | 380,000 |\n| Total | $1,200,000 | $1,280,000 |\n\nThe $80,000 step-up is recorded in the elimination entry, under the B (book value to fair value) of CAR IN BIG. See [Example: Acquisition with a Noncontrolling Interest](/far/special-topics-and-transactions/business-combinations#example-acquisition-with-a-noncontrolling-interest).",
+      "followups": [
+        "How would IFRS's option for the noncontrolling interest change things?",
+        "Would the equipment amount differ if Bear owned 100% of Polar?",
+        "What does each letter of CAR IN BIG stand for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00622.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the parent's own equipment.** Bear's equipment stays at its carrying amount: $900,000.\n2. **Measure the subsidiary's equipment at fair value.** Polar's equipment enters at its acquisition-date fair value, $380,000, a step-up of $380,000 - $300,000 = $80,000.\n3. **Include all of it.** Bear controls Polar, so 100% of Polar's equipment is consolidated. The 80% ownership does not reduce it.\n4. **Add.** $900,000 + $380,000 = $1,280,000.\n\nThe $720,000 price and the $180,000 noncontrolling interest are needed for goodwill, not for equipment.\n\nOn the exam, an ownership percentage below 100% is a common trap in questions about assets. It affects the noncontrolling interest in equity, never the amount of the subsidiary's assets.",
+      "followups": [
+        "Where does the noncontrolling interest's 20% claim appear?",
+        "How would the step-up affect Year 1 depreciation?",
+        "What if Polar's equipment were worth less than its carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00622.mcq-explain-choices": 1,
+    "MCQ-FAR-00622.mcq-concept": 1,
+    "MCQ-FAR-00622.mcq-steps": 1
+  }
+}

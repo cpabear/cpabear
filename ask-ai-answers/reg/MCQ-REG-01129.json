@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01129",
+  "hash": "bdfd9aa6c8ba",
+  "answers": [
+    {
+      "id": "MCQ-REG-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,675. Real property tax for the year of a sale is split by time, and the buyer is treated as paying the tax from the date of sale through year-end, whoever actually paid the county.\n\n**$0.** This denies Marcus a deduction because Lily wrote the check to the county. Who pays the bill does not decide who deducts the tax. The year's tax is split between seller and buyer by days, and Marcus also repaid Lily for his share at closing, so he bore that part of the cost.\n\n**$3,660.** This gives the date of sale to Lily, counting 121 days for her and 244 for Marcus: 244 × $15 = $3,660. The seller's share covers only the days before the date of sale. The buyer's share starts on that date, so May 1 belongs to Marcus.\n\n**$3,675.** This is the answer. Of the 365 days in 2026, 120 fall before May 1, leaving 245 for Marcus: 245 × $15 = $3,675.\n\n**$5,475.** This deducts the whole year's tax because Marcus owns the home on December 31. Ownership at year-end does not decide the split. Lily is treated as paying the tax for her 120 days, $1,800, and she deducts that part.\n\n| Party | Days | Deduction |\n|---|--:|--:|\n| Lily (January 1 to April 30) | 120 | $1,800 |\n| Marcus (May 1 to December 31) | 245 | $3,675 |\n| Total | 365 | $5,475 |\n\nThe $350,000 sale price plays no part in the computation.",
+      "followups": [
+        "What if Marcus had paid the whole bill in December instead?",
+        "Does the SALT cap limit Marcus's property tax deduction?",
+        "How is state income tax timed under the cash method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how real property tax is divided when a home is sold during the year. The idea is simple: each owner bears the tax for the days they own the home, no matter who actually writes the check to the county.\n\nThe rule: the seller is treated as paying the tax for the part of the year before the date of sale, and the buyer is treated as paying the tax for the rest of the year, starting on the date of sale. Each deducts only that share. When the buyer pays the seller's share and is not repaid, the seller still deducts it (and adds it to the amount realized), and the buyer adds it to the home's basis instead of deducting it.\n\nApplied here: the 2026 tax is $15 a day. Lily owned the home for the 120 days from January 1 through April 30, so her share is 120 × $15 = $1,800. Marcus is treated as paying the tax from May 1, the date of sale, through December 31, which is 245 days, so his share is 245 × $15 = $3,675. Lily paid the whole $5,475 in February, but Marcus repaid her for his share at closing, so each bears and deducts exactly their own part. Marcus deducts $3,675, and Lily deducts $1,800.\n\nThe chapter covers this in [When Taxes Are Deductible](/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
+      "followups": [
+        "What if the buyer pays the seller's share and is not repaid?",
+        "Is a January estimate for last year deductible this year?",
+        "How does the SALT cap affect property tax deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01129.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the daily tax.** $5,475 ÷ 365 = $15 a day, as the question says.\n2. **Count the seller's days.** The days before the date of sale, January 1 through April 30: 31 + 28 + 31 + 30 = 120.\n3. **Count the buyer's days.** The rest of the year, starting on the date of sale: 365 - 120 = 245.\n4. **Compute Marcus's share.** 245 × $15 = $3,675.\n5. **Check who paid.** Lily paid the county, but Marcus repaid his share at closing, so the split by days stands. Lily deducts 120 × $15 = $1,800.\n6. **Check the cap.** The SALT cap does not limit Marcus, so he deducts all $3,675.\n\nMarcus deducts $3,675. On the exam, give the date of sale to the buyer and ignore who wrote the check.",
+      "followups": [
+        "What if the sale closed on July 1 instead?",
+        "How would the buyer treat the seller's share he paid?",
+        "Does Lily's $1,800 count toward her SALT cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01129.mcq-explain-choices": 1,
+    "MCQ-REG-01129.mcq-concept": 1,
+    "MCQ-REG-01129.mcq-steps": 1
+  }
+}

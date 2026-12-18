@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01190",
+  "hash": "32ca5fcbc834",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000. On the accrual basis, the county earns $1,200,000 when it incurs the allowable costs in fiscal Year 2. In the special revenue fund, the revenue must also be available, so the $250,000 expected five months after year-end is left out: $500,000 + $450,000 = $950,000.\n\n**$450,000.** This counts only the reimbursements received within the availability period and leaves out the advance, as if it had been revenue of fiscal Year 1. The advance was a liability (unearned revenue) until the county incurred allowable costs in fiscal Year 2. It became revenue then, and the cash was already in hand.\n\n**$950,000.** This is the answer: the $500,000 advance, earned in fiscal Year 2, plus the $450,000 of the billing received within 90 days.\n\n**$1,200,000.** This is the accrual-basis revenue reported in the government-wide statements: $500,000 + $700,000. In the fund, the $250,000 expected five months after year-end falls outside the 90-day availability period, so it is a deferred inflow of resources (unavailable revenue).\n\n**$2,000,000.** This recognizes the whole award. On a cost-reimbursement grant, the eligibility requirements are met only as allowable costs are incurred, and the county has incurred $1,200,000.",
+      "followups": [
+        "How was the $500,000 advance reported in fiscal Year 1?",
+        "When does the $250,000 become fund revenue?",
+        "What if costs had been only $400,000 in fiscal Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a cost-reimbursement grant on both bases, with an advance in one year and the costs in the next.\n\nA reimbursement requirement is an eligibility requirement: the provider pays only for allowable costs the recipient has incurred. Until those costs are incurred, cash received is a **liability** (unearned revenue), not revenue and not a deferred inflow. As costs are incurred, revenue is recognized up to their amount. The fund then adds the availability test.\n\n**Fiscal Year 1.** The $500,000 advance arrives with no costs incurred:\n\n```journal\nFiscal Year 1\nDr. Cash[a] 500,000\nCr. Unearned Revenue (Grant Advance)[l] 500,000\n```\n\n**Fiscal Year 2.** The county incurs $1,200,000 of costs, applies the advance, and bills $700,000. Of the billing, $450,000 arrives within 90 days and $250,000 five months after year-end. In the special revenue fund:\n\n```journal\nFiscal Year 2\nDr. Unearned Revenue (Grant Advance)[l] 500,000\nDr. Intergovernmental Receivable[a] 700,000\nCr. Grant Revenue[r] 950,000\nCr. Deferred Inflows of Resources (Unavailable Revenue)[di] 250,000\n```\n\nFund revenue is $500,000 + $450,000 = $950,000. Government-wide, with no availability test, it is $1,200,000. See [Example: A Cost-Reimbursement Grant](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-cost-reimbursement-grant).",
+      "followups": [
+        "Why is the advance a liability and not a deferred inflow?",
+        "What entry records the $250,000 when it arrives?",
+        "What if the grant also had a fiscal Year 3 time requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fiscal Year 1: classify the advance.** No allowable costs were incurred, so the reimbursement requirement is unmet. The $500,000 is a liability, not revenue.\n2. **Fiscal Year 2: apply the accrual test.** Allowable costs of $1,200,000 meet the requirement for $1,200,000: the $500,000 advance plus the $700,000 billed.\n3. **Apply the availability test.** The advance is already in hand: available, $500,000. Of the billing, $450,000 arrived within 90 days: available. The $250,000 due in five months is not: a deferred inflow.\n4. **Total fund revenue.** $500,000 + $450,000 = $950,000.\n\nThe answer is $950,000.\n\nOn the exam, an advance that becomes earned is always available, because the cash came in earlier. Only amounts still to be collected face the availability test.",
+      "followups": [
+        "What would the government-wide statements report?",
+        "What if the county had a 180-day availability period?",
+        "How would the federal government record its $500,000 advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01190.mcq-explain-choices": 1,
+    "MCQ-BAR-01190.mcq-concept": 1,
+    "MCQ-BAR-01190.mcq-steps": 1
+  }
+}

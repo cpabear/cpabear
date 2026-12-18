@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01139",
+  "hash": "5665b78e6a03",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000; $650,000. A deferred exchange fails when the taxpayer has actual or constructive receipt of the proceeds, and once it fails, the transaction is an ordinary taxable sale followed by a purchase.\n\n**$0; $300,000.** This treats the exchange as valid because Panda identified the building within 45 days and bought it within 180 days. Those deadlines matter only if the proceeds never reach the taxpayer. The buyer paid the $600,000 into Panda's own account, so Panda had actual receipt, and the timing cannot save the exchange.\n\n**$350,000; $300,000.** This taxes the gain correctly but then gives the building the basis it would have had in a valid exchange: the $250,000 carried over plus the $50,000 Panda added. A carryover basis goes with deferred gain. Once the whole gain is taxed, the building is simply a purchase.\n\n**$350,000; $600,000.** This bases the building on the $600,000 of sale proceeds Panda put toward it and leaves out the $50,000 of its own cash. Basis in a purchase is the full cost, $650,000.\n\n**$350,000; $650,000.** This is the answer. Panda's gain is $600,000 - $250,000 = $350,000, all recognized in 2026. The office building is a separate purchase with a $650,000 cost basis and a new holding period.\n\nThe fix was a qualified intermediary. Had a QI held the $600,000 and bought the building, Panda would have received no boot, deferred the whole $350,000, and taken a $300,000 basis, the building's $650,000 value less the $350,000 deferred gain.",
+      "followups": [
+        "What counts as constructive receipt of the proceeds?",
+        "What if the QI had paid Panda the leftover cash?",
+        "Can Panda identify more than one replacement property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the core safeguard of a deferred, or Starker, exchange. The idea: in a deferred exchange the taxpayer gives up its property first and gets the replacement later, so for a while there is cash in the picture. If that cash reaches the taxpayer, it has sold the property, not exchanged it.\n\nThe rules from the chapter:\n\n- A qualified intermediary holds the sale proceeds between the two transfers, so the taxpayer never touches the cash.\n- The replacement must be identified in writing within 45 days and received within 180 days, or by the due date of the return, with extensions, if that is earlier.\n- If the taxpayer has actual or constructive receipt of the proceeds, for example because they were deposited in its own bank account, the exchange fails and the transaction is a taxable sale.\n\nPanda met both deadlines: March 20 is within 45 days after March 1, and May 15 is within 180 days. But the buyer deposited the $600,000 in Panda's own account, so Panda had actual receipt. The transaction is a sale, with a $600,000 - $250,000 = $350,000 gain recognized in 2026, and the office building is a purchase with a $650,000 cost basis.\n\nSee [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges) for the timeline and the identification rules.",
+      "followups": [
+        "What happens if the return is due before day 180?",
+        "How many replacement properties can Panda identify?",
+        "What exactly does the qualified intermediary do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01139.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check who held the proceeds.** The buyer paid $600,000 into Panda's own bank account, so Panda had actual receipt.\n2. **Decide whether §1031 applies.** Actual receipt makes the exchange fail, even though the 45-day and 180-day deadlines were met. The sale is taxable.\n3. **Compute the gain.** $600,000 - $250,000 = $350,000, all recognized in 2026.\n4. **Set the building's basis.** The building is a separate purchase: $600,000 + $50,000 = $650,000 cost basis.\n\nThe answer is $350,000; $650,000. On the exam, before counting days in a deferred exchange, check where the cash went.",
+      "followups": [
+        "What would Panda's basis be if a QI had held the cash?",
+        "What if Panda bought the building on day 200?",
+        "What if Panda identified the building on day 50?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01139.mcq-explain-choices": 1,
+    "MCQ-TCP-01139.mcq-concept": 1,
+    "MCQ-TCP-01139.mcq-steps": 1
+  }
+}

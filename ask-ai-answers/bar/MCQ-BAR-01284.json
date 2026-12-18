@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01284",
+  "hash": "f45980bcbdba",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01284.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Cost of goods manufactured is the full cost, from their job cost sheets, of the jobs finished during the month, whether or not they have been delivered.\n\n**$21,500.** This counts only Job 42, which sits in finished goods on June 30. Job 41 was also finished in June. Its delivery moved it on from finished goods to cost of goods sold, but it was still manufactured in June, so it is part of cost of goods manufactured.\n\n**$31,000.** This leaves out the $14,000 Job 41 had accumulated before June 1. A job cost sheet collects every cost of the job from start to finish, so when the job is finished, all of it moves from work in process to finished goods.\n\n**$33,000.** This leaves out the overhead applied in June: 150% of Job 41's $3,000 of labor ($4,500) and of Job 42's $5,000 ($7,500). Each job carries applied overhead along with its materials and labor.\n\n**$45,000.** This is the answer: Job 41 at $23,500 plus Job 42 at $21,500.\n\n| Job | Computation | Total | Where it ends June |\n|---|---|---:|---|\n| 41 | $14,000 + $2,000 + $3,000 + $4,500 | $23,500 | Cost of goods sold |\n| 42 | $9,000 + $5,000 + $7,500 | $21,500 | Finished goods |\n| 43 | $6,000 + $2,500 + $3,750 | $12,250 | Work in process |\n\nJob 43 is still in process, so its $12,250 stays in work in process and is not part of cost of goods manufactured.",
+      "followups": [
+        "What would Cub report as cost of goods sold for June?",
+        "How do job cost sheets support the work in process balance?",
+        "What entry moves Job 41 into cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01284.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how job cost sheets feed the inventory accounts.\n\nEach job has a job cost sheet, the subsidiary record that collects its costs: direct materials from requisitions, direct labor from time records, and overhead applied at the predetermined rate. The cost sheets of unfinished jobs support the Work in Process balance, and those of finished but unsold jobs support Finished Goods. When a job is finished, its whole accumulated cost, including anything carried from earlier months, moves from Work in Process to Finished Goods. The total of those transfers is the cost of goods manufactured.\n\nFor Cub Co., overhead is 150% of each job's direct labor:\n\n- Job 41, finished and delivered: $14,000 from May + $2,000 + $3,000 + $4,500 = $23,500\n- Job 42, finished and on hand: $9,000 + $5,000 + $7,500 = $21,500\n- Job 43, in process: $6,000 + $2,500 + $3,750 = $12,250\n\nCost of goods manufactured is $23,500 + $21,500 = $45,000. Job 41 then moves on to cost of goods sold, Job 42 supports the June 30 finished goods balance, and Job 43 supports work in process. Delivery decides whether a finished job is in finished goods or cost of goods sold; it does not decide whether the job was manufactured.\n\nSee [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet) for a full cost sheet and [Journal Entries for the Flow of Costs](/bar/business-analysis-historical/costing-methods#journal-entries-for-the-flow-of-costs) for the entries.",
+      "followups": [
+        "How is the cost per unit on a job found?",
+        "Is the overhead on a job cost sheet an actual cost?",
+        "What is Cub's work in process balance on June 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01284.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the jobs by status.** Jobs 41 and 42 are finished; Job 43 is in process.\n2. **Apply overhead to each finished job's June labor.** Job 41: 150% × $3,000 = $4,500. Job 42: 150% × $5,000 = $7,500.\n3. **Total Job 41, including its June 1 cost.** $14,000 + $2,000 + $3,000 + $4,500 = $23,500.\n4. **Total Job 42.** $9,000 + $5,000 + $7,500 = $21,500.\n5. **Add the finished jobs.** $23,500 + $21,500 = $45,000.\n\nCost of goods manufactured is $45,000. On the exam, sort the jobs first: finished jobs make up cost of goods manufactured, delivered ones make up cost of goods sold, and unfinished ones stay in work in process.",
+      "followups": [
+        "What is Cub's finished goods balance on June 30?",
+        "How would underapplied overhead change these job costs?",
+        "What if Job 43 were also finished by June 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01284.mcq-explain-choices": 1,
+    "MCQ-BAR-01284.mcq-concept": 1,
+    "MCQ-BAR-01284.mcq-steps": 1
+  }
+}

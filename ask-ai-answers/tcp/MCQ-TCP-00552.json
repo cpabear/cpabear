@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00552",
+  "hash": "b30020c51769",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The prior-year option is available only if the prior year was a full 12-month year with a positive tax. Cub's 2025 tax was zero, so the only option is 100% of the 2026 tax: 25% × $120,000 = $30,000 a quarter.\n\n**$0.** This uses 2025's zero tax as the required annual payment. If that worked, a corporation coming off a loss year could skip estimated tax entirely the next year. The prior-year option requires a positive tax.\n\n**$25,000.** This bases the installments on 2024's $100,000 tax, two years back: 25% × $100,000. The prior-year option looks only at the immediately preceding year, 2025.\n\n**$27,000.** This uses 90% of the current year's tax, 90% × $120,000 ÷ 4, the safe harbor for individuals. A corporation's current-year option is 100% of the current year's tax.\n\n**$30,000.** This is the answer: $120,000 ÷ 4.\n\nWhether Cub is a large corporation does not matter here, since it cannot use the prior-year option for any installment.",
+      "followups": [
+        "What if Cub's 2025 tax had been $1,000?",
+        "What if 2025 had been a short tax year?",
+        "Could the annualized method lower Cub's installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions on the prior-year option for corporate estimated tax.\n\nIn plain English, a corporation can usually pay estimated tax based on last year's tax and avoid a penalty, even if this year's tax turns out higher. That shortcut assumes last year produced a real amount to match. When last year's tax was zero, or the year was short, the shortcut is gone, and the corporation must pay on this year's tax.\n\nThe rule: each installment is 25% of the required annual payment, which is the lesser of:\n\n- 100% of the **current year's** tax, or\n- 100% of the **prior year's** tax, if the prior year was a full 12-month year with a **positive** tax.\n\n| Option for Cub | Available? | Why |\n|---|---|---|\n| 100% of the 2026 tax ($120,000) | Yes | Always available |\n| 100% of the 2025 tax | No | The tax was zero |\n| 100% of the 2024 tax | No | Not the preceding year |\n\nThe only option is $120,000, or $30,000 a quarter. The large corporation rule does not come into play, because Cub cannot use the prior-year option even for its first installment. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
+      "followups": [
+        "How does a large corporation use the prior-year option?",
+        "What is the threshold for owing estimated tax?",
+        "When are Cub's four installments due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the options.** 100% of the 2026 tax, or 100% of the 2025 tax if 2025 was a full year with a positive tax.\n2. **Test the prior-year option.** 2025 was a full 12-month year, but the tax was zero, so the option is not available.\n3. **Ignore 2024.** Only the immediately preceding year counts.\n4. **Use the current year.** Required annual payment: 100% × $120,000 = $120,000.\n5. **Divide into four equal installments.** $120,000 ÷ 4 = $30,000.\n\nAnswer: $30,000.\n\nBefore using last year's tax, check three things: it was the immediately preceding year, it was a full 12 months, and the tax was positive.",
+      "followups": [
+        "What if Cub expected its 2026 tax to be $80,000?",
+        "Would the answer change if Cub were a large corporation?",
+        "What penalty applies if Cub pays $25,000 a quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00552.mcq-explain-choices": 1,
+    "MCQ-TCP-00552.mcq-concept": 1,
+    "MCQ-TCP-00552.mcq-steps": 1
+  }
+}

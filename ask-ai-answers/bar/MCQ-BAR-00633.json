@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00633",
+  "hash": "32e399cda083",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Consolidated revenue includes only sales to outsiders, so all intercompany sales, in both directions, come out in full: $2,400,000 + $1,000,000 - $300,000 - $100,000 = $3,000,000.\n\n**$3,000,000.** This is the answer. It combines 100% of Polar's revenue with Bear's and eliminates both the $300,000 of downstream sales (Bear to Polar) and the $100,000 of upstream sales (Polar to Bear). Because each company resold all the goods to outside customers before year-end, the sales to outsiders are already in the remaining revenue, and there is no unrealized intercompany profit to defer.\n\n**$3,100,000.** This eliminates only Bear's $300,000 of sales to Polar: $3,400,000 - $300,000. Upstream sales from the subsidiary to the parent are just as much a transaction inside the group, and they are eliminated in full too.\n\n**$3,160,000.** This eliminates only 60% of the intercompany sales: 60% × $400,000 = $240,000, and $3,400,000 - $240,000 = $3,160,000. Intercompany transactions are eliminated 100%, whatever the parent's ownership percentage. The 40% outside ownership matters only when net income is attributed.\n\n**$3,400,000.** This adds the two companies' revenue with no eliminations. When Bear sells goods to Polar and Polar sells the same goods to a customer, counting both sales reports revenue twice for one sale to an outsider.\n\nThe $48,000 of net income attributable to the noncontrolling interest is there to distract. It affects how consolidated net income is split between Bear and the NCI, not the revenue line.",
+      "followups": [
+        "Would the answer change if Bear owned 100% of Polar?",
+        "How is the NCI shown on the consolidated income statement?",
+        "Are intercompany receivables eliminated in full too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two of the four things consolidating means: combine 100% and eliminate 100%.\n\nThe idea: consolidated statements present the parent and its subsidiary as one company. One company cannot earn revenue by selling to itself, so a sale between Bear and Polar just moves goods from one part of the group to another. Only the later sale to an outside customer is revenue of the group.\n\nThe rules, under the voting interest model:\n\n1. **Combine** 100% of the subsidiary's revenues and expenses with the parent's, even though Bear owns only 60%.\n2. **Eliminate** 100% of intercompany transactions, whatever the ownership percentage and whichever direction the sale runs.\n3. **Attribute** consolidated net income between the parent and the NCI. This is the only step where the 60% matters.\n\nApplied to Bear and Polar:\n\n| | Amount |\n|---|--:|\n| Bear's revenue | $2,400,000 |\n| Polar's revenue | 1,000,000 |\n| Less: Bear's sales to Polar (downstream) | (300,000) |\n| Less: Polar's sales to Bear (upstream) | (100,000) |\n| Consolidated revenue | $3,000,000 |\n\nBecause all the goods were resold to outsiders by December 31, Year 2, no unrealized intercompany profit is left to defer. The $48,000 attributable to the NCI belongs to step 3, the split of net income, and does not touch revenue. See [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
+      "followups": [
+        "Why are upstream sales eliminated the same as downstream?",
+        "What if Bear owned only 45% of Polar?",
+        "Where does the NCI appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00633.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Combine 100% of both companies' revenue.** $2,400,000 + $1,000,000 = $3,400,000. Use all of Polar's revenue, not 60% of it.\n2. **Find the intercompany sales.** Bear to Polar (downstream): $300,000. Polar to Bear (upstream): $100,000. Total: $300,000 + $100,000 = $400,000.\n3. **Eliminate all of them.** $3,400,000 - $400,000 = $3,000,000. Elimination is 100%, whatever Bear's ownership percentage.\n4. **Set aside the rest.** The $48,000 attributable to the NCI affects only how net income is split. And since each company resold all the goods to outsiders before year-end, there is no unrealized profit to defer.\n\nThe answer is $3,000,000.\n\nOn the exam, the ownership percentage never scales an elimination. When a stem about consolidated revenue or balances gives the parent's percentage, it is usually there to tempt you into eliminating only that share.",
+      "followups": [
+        "How would consolidated net income be attributed here?",
+        "What does net income attributable to the NCI represent?",
+        "What four things does consolidating involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00633.mcq-explain-choices": 1,
+    "MCQ-BAR-00633.mcq-concept": 1,
+    "MCQ-BAR-00633.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00382",
+  "hash": "941740ee5f33",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to notify its acquirer and the card brands under its plan. Requirement 12.10.1 calls for an incident response plan that includes notifying the payment brands and the acquirer, so Kodiak activates its plan and reports to them.\n\n**Give no notice, because PCI DSS is enforced only by contract.** PCI DSS is enforced by contract, but that is what makes it bind Kodiak. Its acquiring bank requires compliance, and compliance includes Requirement 12.10.1's incident response plan, with its notice to the acquirer and the card brands.\n\n**Notify each affected cardholder within 60 days of discovery.** Sixty days is HIPAA's deadline for notifying individuals after a breach of unsecured PHI. Kodiak is not a covered entity, and PCI DSS sets no deadline for telling cardholders.\n\n**Notify its acquirer and the card brands under its plan.** This is the answer. PCI DSS has no breach notice rule with a deadline for cardholders. Instead, it requires an incident response plan, ready to be activated, that includes notifying the payment brands and the acquirer. Kodiak activates the plan and reports to its acquiring bank and the card brands.\n\n**Notify the PCI Security Standards Council within 72 hours.** Seventy-two hours is the GDPR's deadline for a controller to notify a supervisory authority, and Kodiak offers nothing to people in the EU. The Council publishes the standard; incident reports go to the acquirer and the card brands.\n\nThe stem rules out the other two sources on purpose: Kodiak is not a HIPAA covered entity and offers nothing to people in the EU. Other laws may still require Kodiak to tell its customers, but PCI DSS itself does not. The planted script also points to a gap under Requirement 6, which in v4.0.1 includes managing the scripts that run on payment pages.",
+      "followups": [
+        "Which requirement covers scripts on payment pages?",
+        "What must Kodiak's incident response plan include?",
+        "What would change if Kodiak sold to customers in Ireland?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how PCI DSS handles a card data incident, compared with the breach notice rules in HIPAA and the GDPR.\n\nThe idea: HIPAA and the GDPR are laws that protect individuals, so they tell organizations when to notify the people affected and the regulator. PCI DSS is an industry standard that the card brands and the banks enforce by contract on the businesses that handle cards, so it routes incident reports up the payment chain rather than out to cardholders.\n\n| Source | Whom to notify | Deadline |\n|---|---|---|\n| HIPAA | Affected individuals; HHS; media when more than 500 residents of a state are affected | Within 60 days of discovery, or HHS at year-end for smaller breaches |\n| GDPR | Supervisory authority; individuals when the risk is high | 72 hours for the authority; without undue delay for individuals |\n| PCI DSS | The payment brands and the acquirer, under the incident response plan | No deadline for telling cardholders |\n\nRequirement 12.10.1 requires an incident response plan that includes notifying the payment brands and the acquirer. So when Kodiak discovers that a planted script copied about 3,000 customers' card numbers, its PCI DSS duty is to activate its plan and report to its acquiring bank and the card brands. HIPAA and the GDPR do not reach Kodiak here, and other laws may separately require notice to the customers.\n\nThe planted script also points to a gap under Requirement 6, which in v4.0.1 includes managing the scripts that run on payment pages. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "followups": [
+        "How did Grizzly Health handle the same kind of script?",
+        "Does encrypting stored card numbers help with a skimming script?",
+        "Which goal does Requirement 12 fall under?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00382.mcq-explain-choices": 1,
+    "MCQ-ISC-00382.mcq-concept": 1,
+    "MCQ-ISC-00382.mcq-remember": 1
+  }
+}

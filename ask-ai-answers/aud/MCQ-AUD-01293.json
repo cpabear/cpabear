@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01293",
+  "hash": "92f6b2ea767e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the company whose bonds are registered with the SEC. PCAOB standards govern audits of issuers, and an issuer is, broadly, an entity whose securities are registered with the SEC or that must file reports with the SEC. Every other entity is a nonissuer.\n\n**Privately held retailer with $2 billion of revenue.** This choice treats size as the test, and it is not. A private company with no registered securities and no duty to file reports with the SEC is a nonissuer however large it is, so its audit follows GAAS, the Statements on Auditing Standards.\n\n**County whose audit is required by a federal grant.** Governments are nonissuers. The grant brings in Government Auditing Standards (GAGAS), issued by the GAO, which build on the SASs. Public interest in a government's finances does not make it an issuer.\n\n**Not-for-profit hospital with large bank loans.** Most not-for-profits are nonissuers, and a bank loan is private borrowing, not a security registered with the SEC. The hospital's audit follows GAAS.\n\n**Company whose bonds are registered with the SEC.** This is the issuer. Bonds are securities, and the definition looks at any registered securities, not only stock. The company's stock does not need to trade for it to be an issuer, so its audit follows PCAOB standards.\n\n| Client | Issuer? | Audit standards |\n|---|---|---|\n| Private retailer | No | GAAS |\n| County with a federal grant | No | GAGAS, building on GAAS |\n| Not-for-profit hospital | No | GAAS |\n| Company with registered bonds | Yes | PCAOB |\n\nThe 500-plus employees each client has are a distraction: headcount, like revenue, plays no part in the definition.",
+      "followups": [
+        "Which standards govern a review of an issuer's quarterly statements?",
+        "Who issues the standards for compiling a nonissuer's statements?",
+        "Do GAGAS replace GAAS in a government audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first step in choosing auditing standards: is the client an issuer?\n\nThe idea: two different bodies write auditing standards, and the kind of entity decides which set applies. Companies in the SEC's system are audited under the PCAOB's standards. Everyone else is audited under the AICPA's.\n\nThe rule: an **issuer** is, broadly, an entity whose securities are registered with the SEC or that must file reports with the SEC. Its audit follows PCAOB auditing standards (AS sections). Every other entity, including private companies, most not-for-profits, and governments, is a **nonissuer**, audited under GAAS: the Statements on Auditing Standards issued by the AICPA's Auditing Standards Board and codified as AU-C sections. Audits of governments and of entities receiving government awards may also follow Government Auditing Standards, issued by the GAO, which build on the SASs.\n\nApplied here: the definition turns on securities and SEC reporting, not on size, headcount, or borrowing. The retailer's $2 billion of revenue, the hospital's bank loans, and each client's 500-plus employees say nothing about SEC registration. The county is a government, so it is a nonissuer, and its grant points to GAGAS. The company with SEC-registered bonds is an issuer even though none of its stock trades, so only its audit must follow PCAOB standards.\n\nThe chapter's table in [Who Sets the Standards](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#who-sets-the-standards) matches each kind of engagement and entity to its standard-setter.",
+      "followups": [
+        "Which standards govern a review of a nonissuer's annual statements?",
+        "Who issues the standards for attestation engagements?",
+        "Which standards apply when a nonissuer's auditor reviews interim information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01293.mcq-explain-choices": 1,
+    "MCQ-AUD-01293.mcq-concept": 1
+  }
+}

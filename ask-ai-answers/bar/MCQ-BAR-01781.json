@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01781",
+  "hash": "7a7ed74af45d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000,000; $1,500,000. The debt attributable to unspent bond proceeds leaves net investment in capital assets and travels with the unspent cash into restricted net position, where the two cancel.\n\n**$40,000,000; $5,500,000.** This subtracts all $30,000,000 of bonds from capital assets and counts the $4,000,000 of unspent proceeds as restricted without their debt. The two components still add up to the same amount, but they are misclassified: $4,000,000 of the bonds has no capital asset behind it yet. That part of the debt belongs in restricted net position with the cash.\n\n**$44,000,000; $1,500,000.** This is the answer. Net investment in capital assets is $70,000,000 - ($30,000,000 - $4,000,000) = $44,000,000. Restricted net position is ($4,000,000 - $4,000,000) + $1,500,000 = $1,500,000.\n\n**$44,000,000; $2,200,000.** This adds the $700,000 the council committed to a park. A commitment by ordinance is a constraint the government's own governing body imposes and can remove, so it is unrestricted net position, even though it is committed fund balance in the governmental funds.\n\n**$44,000,000; $5,500,000.** This removes the $4,000,000 of debt from net investment in capital assets but then counts the unspent cash as restricted without that debt. The same $4,000,000 is counted twice, and unrestricted net position, as the residual, would be understated by $4,000,000.\n\nThe net pension liability is neither capital-related nor payable from restricted assets, so it lands in unrestricted net position.",
+      "followups": [
+        "How would I compute unrestricted net position from here?",
+        "How would a deferred loss on refunding change the answer?",
+        "What happens as the unspent proceeds are spent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exam trap the chapter warns about: unspent bond proceeds in a full calculation of the components.\n\nThe idea: when a government borrows for construction and has not spent all the money yet, part of the debt has no capital asset behind it. It has cash restricted to construction behind it instead. So that part of the debt is matched with the cash rather than with the capital assets.\n\nThe rule: net investment in capital assets is capital assets, net, less capital-related debt excluding the portion attributable to unspent proceeds, plus or minus related deferrals. The excluded debt goes into the same component as the unspent cash, usually restricted, where the two offset. Restricted net position also includes externally restricted resources, less related liabilities, but never commitments or designations by the government's own governing body.\n\nApplied to Kodiak County:\n\n- Debt in net investment in capital assets: $30,000,000 - $4,000,000 = $26,000,000.\n- Net investment in capital assets: $70,000,000 - $26,000,000 = $44,000,000.\n- Restricted: ($4,000,000 of cash - $4,000,000 of debt) + $1,500,000 of grantor resources = $1,500,000.\n- The park commitment and the net pension liability are unrestricted.\n\nWork the components in order: total, then net investment in capital assets, then restricted, then unrestricted as the residual. See [Complete Worked Example](/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example).",
+      "followups": [
+        "Why do the unspent proceeds and their debt offset exactly?",
+        "What if a liability were payable from the grantor resources?",
+        "Where does a deferred loss on refunding go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01781.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the bonds.** Of the $30,000,000, $4,000,000 is attributable to unspent proceeds and $26,000,000 to capital assets already built or bought.\n2. **Net investment in capital assets.** $70,000,000 - $26,000,000 = $44,000,000. No deferrals relate to the assets or the bonds.\n3. **Unspent proceeds in restricted.** Cash of $4,000,000 less the $4,000,000 of debt left out of step 2: $0.\n4. **Other restricted resources.** Grantor resources with no related liabilities: $1,500,000. The $700,000 park commitment is self-imposed, so it is unrestricted.\n5. **Restricted net position.** $0 + $1,500,000 = $1,500,000.\n6. **Leave the rest to unrestricted.** The $15,000,000 net pension liability is neither capital-related nor restricted.\n\nThe answer is $44,000,000; $1,500,000. On the exam, when you remove debt from net investment in capital assets for unspent proceeds, net it against the cash in restricted in the very next step.",
+      "followups": [
+        "What would unrestricted net position be if total were given?",
+        "How do resources restricted by enabling legislation fit in?",
+        "What if the unspent proceeds were not restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01781.mcq-explain-choices": 1,
+    "MCQ-BAR-01781.mcq-concept": 1,
+    "MCQ-BAR-01781.mcq-steps": 1
+  }
+}

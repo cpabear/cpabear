@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00501",
+  "hash": "c8f00fe864fd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is allowing access to work data only through approved apps. The risk is unapproved apps reaching corporate data, here a free note-taking app that stores documents on its maker's servers, and the BYOD response that answers that risk is limiting corporate data to apps Polar has approved.\n\n**Requiring encryption and a passcode on every enrolled phone.** Encryption and a passcode protect data on a phone that is lost or stolen. But documents copied into the note-taking app have already left the phone for the app maker's servers, outside Polar's protection. Securing the phone does not bring them back or stop the next copy.\n\n**Requiring a minimum operating system version for access.** A current operating system addresses the risk of outdated, insecure devices. A fully updated phone can run the same note-taking app, so this does not control which apps can reach corporate data.\n\n**Stating what Polar can and cannot see on personal phones.** A clear statement answers employees' privacy concerns, which matters for getting them to enroll. It does nothing to keep work documents out of unapproved apps.\n\n**Allowing access to work data only through approved apps.** This is the answer. Restricting corporate data to approved apps, usually inside a managed work container, keeps it from being copied into apps Polar has not vetted, such as one that stores data on servers outside its control.\n\nEach choice is a real BYOD policy response, matched to a different risk. The question is which risk the stem describes, and the stem's detail about the app maker's servers points to unapproved apps.",
+      "followups": [
+        "How does containerization block copying data out?",
+        "Which BYOD response fits a lost phone?",
+        "Does mobile device management enforce approved apps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a BYOD (bring your own device) policy matches each risk with a response.\n\nThe organization controls personal devices less than its own, so a BYOD policy has to compensate, risk by risk. The chapter pairs them:\n\n| BYOD risk | Policy response |\n|---|---|\n| Data exposed when a personal device is lost or stolen | Require encryption, a passcode, and remote wipe |\n| Personal and work data mixed together | Use containerization to keep work data in a separate, managed space |\n| Outdated or insecure devices | Require a minimum operating system version and current updates |\n| Unapproved apps reaching corporate data | Allow access to corporate data only through approved apps |\n| Employee privacy concerns | State clearly what the organization can and cannot see or erase |\n\nThe skill the question tests is reading the stem for the risk, then picking the response from the same row. Every choice offered is a sound policy response; only one belongs to the risk described.\n\nPolar's employees copy work documents into a free note-taking app that stores its data on the app maker's servers. The phone itself may be encrypted, passcode-protected, and fully updated, and the data still leaves Polar's control, because an app Polar never vetted is now holding it. That is the \"unapproved apps\" row. Allowing access to work data only through approved apps, typically inside a managed work container that blocks copying data out, addresses the risk most directly. See [BYOD and Mobile Devices](/isc/security/mitigation#byod-and-mobile-devices).",
+      "followups": [
+        "What is a selective wipe?",
+        "Why does a BYOD policy need a privacy statement?",
+        "What did Illini Entertainment require for email on personal phones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00501.mcq-explain-choices": 1,
+    "MCQ-ISC-00501.mcq-concept": 1,
+    "MCQ-ISC-00501.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00888",
+  "hash": "d9cf1ba4a83e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00888.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000,000. Sarah's gain is $21,200,000 - $1,200,000 = $20,000,000. Her stock, acquired in 2015 and held more than 5 years, gets a 100% exclusion, but only for the gain within the per-company cap: the greater of $10,000,000 or 10 × $1,200,000 = $12,000,000. She excludes $12,000,000 and includes $20,000,000 - $12,000,000 = $8,000,000.\n\n**$5,000,000.** This uses the $15 million dollar cap: $20,000,000 - $15,000,000 = $5,000,000. That cap applies only to stock acquired after July 4, 2025. Sarah bought in 2015, so her dollar cap is $10 million.\n\n**$8,000,000.** This is the answer. The 10-times-basis cap of $12,000,000 is greater than the $10,000,000 dollar cap, so $12,000,000 of the gain is eligible, all of it is excluded at 100%, and the other $8,000,000 is included.\n\n**$10,000,000.** This uses the $10 million dollar cap alone: $20,000,000 - $10,000,000 = $10,000,000. The cap is the greater of the dollar cap or 10 times the basis of the shares sold, and 10 × $1,200,000 = $12,000,000 is greater.\n\n**$20,000,000.** This denies the exclusion because the gain exceeds the cap. The cap limits how much gain is eligible for the exclusion; gain up to the cap is still excluded, and only the gain above it is included.\n\nThe $8,000,000 above the cap is taxed as regular long-term capital gain, at rates of up to 20%. The $30 million of gross assets just confirms that Cub met the small-business test ($50 million for stock issued before July 5, 2025) when Sarah bought.",
+      "followups": [
+        "What if Sarah had bought the stock in August 2025?",
+        "How does the cap work if she sells over two years?",
+        "Would a corporation get the exclusion on this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00888.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the per-company cap on the §1202 exclusion for qualified small business stock (QSBS).\n\nIn plain English, a noncorporate holder of QSBS can exclude some or all of the gain on a sale, but only up to a cap for each company's stock. Gain above the cap is taxed.\n\nThe rule works in two layers, in this order:\n\n1. **The cap sets the eligible gain.** The gain on one company's stock that is eligible for the exclusion is capped at the greater of a dollar cap or 10 times the basis of the shares sold during the year. The dollar cap is $10 million for stock acquired before July 5, 2025, and $15 million (indexed after 2026) for stock acquired later, reduced by eligible gain on that company's stock taken into account in earlier years.\n2. **The exclusion percentage applies to the eligible gain.** Stock acquired after September 27, 2010, and before July 5, 2025, and held more than 5 years gets 100%. Stock acquired after July 4, 2025, gets 50% after 3 years, 75% after 4, and 100% after 5.\n\n| Step | Sarah |\n|---|---:|\n| Gain: $21,200,000 - $1,200,000 | $20,000,000 |\n| Dollar cap (stock acquired in 2015) | $10,000,000 |\n| 10 × basis: 10 × $1,200,000 | $12,000,000 |\n| Eligible gain, the greater of the two | $12,000,000 |\n| Excluded at 100% | $12,000,000 |\n| Included in gross income | $8,000,000 |\n\nThe $8,000,000 above the cap is taxed as regular long-term capital gain. See [Qualifying for the QSBS exclusion](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#qualifying-for-the-qsbs-exclusion).",
+      "followups": [
+        "What if Sarah's basis had been $800,000?",
+        "What if Sarah's stock had qualified for only 50%?",
+        "Can a venture fund pass the exclusion to its partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00888.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain.** $21,200,000 - $1,200,000 = $20,000,000.\n2. **Find the exclusion percentage.** Sarah acquired the stock in 2015, after September 27, 2010, and before July 5, 2025, and held it more than 5 years, so the exclusion is 100%.\n3. **Pick the dollar cap.** Stock acquired before July 5, 2025, has a $10,000,000 dollar cap. She has never sold other Cub stock, so no earlier gain reduces it.\n4. **Compute 10 times basis.** 10 × $1,200,000 = $12,000,000.\n5. **Take the greater as the cap.** $12,000,000 is greater than $10,000,000, so $12,000,000 of the gain is eligible.\n6. **Apply the percentage to the eligible gain.** 100% × $12,000,000 = $12,000,000 excluded.\n7. **Find the included gain.** $20,000,000 - $12,000,000 = $8,000,000.\n\nSarah includes $8,000,000 in gross income, as long-term capital gain.\n\nOn the exam, apply the cap before the percentage: find the eligible gain first, then the share of it excluded. At 100% the order makes no difference, but at 50% or 75% it does.",
+      "followups": [
+        "What if Sarah had sold half the stock in 2024?",
+        "Does the 28% rate ever apply to QSBS gain?",
+        "What if Cub's gross assets had been $60 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00888.mcq-explain-choices": 2,
+    "MCQ-REG-00888.mcq-concept": 2,
+    "MCQ-REG-00888.mcq-steps": 2
+  }
+}

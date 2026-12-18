@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00151",
+  "hash": "887a14beec21",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Corporate bonds, valued using quoted prices for similar bonds.\" The level depends on the inputs behind the measurement: quoted prices for identical items in active markets are Level 1, other observable inputs are Level 2, and the entity's own assumptions are Level 3.\n\n**Corporate bonds, valued using quoted prices for similar bonds.** This is the answer. A quoted price for a similar bond is observable, since anyone can see it in the market, but it is not the price of the identical bond. That makes it an observable input other than a Level 1 price, which is the definition of Level 2.\n\n**Shares of a listed company, valued at their closing exchange price.** This is Level 1. The closing exchange price is an unadjusted quoted price in an active market for the identical shares Polar holds, the most reliable input in the hierarchy.\n\n**Private company shares, valued using Polar's cash flow forecasts.** This is Level 3. Polar's own forecasts are unobservable inputs: no market participant can see them, and they reflect the entity's own assumptions.\n\n**Contingent consideration, valued using management's probability estimates.** This is also Level 3. Management's probability estimates are unobservable, so the measurement relies on significant unobservable inputs. Level 3 measurements carry the most disclosure, including the changes in the balance during the period and quantitative information about the significant unobservable inputs.\n\nThe key word in the correct choice is \"similar.\" Change it to \"identical,\" with the bonds trading in an active market, and the measurement would move to Level 1.",
+      "followups": [
+        "What does a Level 3 rollforward show?",
+        "How is a transfer between levels reported?",
+        "Why are management's estimates unobservable inputs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fair value hierarchy, which ASC 820 requires entities to disclose for every asset and liability measured at fair value.\n\nThe idea in plain English: some fair values come straight from a market price, and others are built from the entity's own estimates. Readers need to know which, because the more a number depends on management's judgment, the less certain it is. So each measurement is sorted into a level by the inputs used:\n\n| Level | Inputs | Example |\n|---|---|---|\n| Level 1 | Unadjusted quoted prices in active markets for identical items | Listed shares at their closing price |\n| Level 2 | Other observable inputs, such as quoted prices for similar items or yield curves | Bonds priced from similar bonds |\n| Level 3 | Unobservable inputs based on the entity's own assumptions | Private shares from a cash flow forecast |\n\nApplied to Polar's four measurements, the listed shares use the identical asset's price in an active market, so they are Level 1. The private company shares and the contingent consideration rest on Polar's forecasts and management's probability estimates, so both are Level 3. The corporate bonds use prices that are observable but for similar bonds, not the identical ones, so they land in between, at Level 2. That makes the corporate bonds the answer.\n\nThe disclosure table shows each item's fair value in a column for its level, and Level 3 items get the most extra disclosure. See [Fair Value Measurements](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-measurements).",
+      "followups": [
+        "Can an adjusted quoted price still be Level 1?",
+        "Does the hierarchy table include held-to-maturity bonds?",
+        "Can a liability be a Level 3 measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00151.mcq-explain-choices": 1,
+    "MCQ-FAR-00151.mcq-concept": 1,
+    "MCQ-FAR-00151.mcq-remember": 1
+  }
+}

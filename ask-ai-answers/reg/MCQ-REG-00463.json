@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00463",
+  "hash": "94a94f5fcff3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,150. The additional standard deduction is allowed for each condition of each spouse. Ken is 65 or older (one amount), and Lia is 65 or older and blind (two amounts), so they add 3 × $1,650 = $4,950 to the $32,200 basic amount: $32,200 + $4,950 = $37,150.\n\n**$32,200.** This is the basic standard deduction alone, as if the senior deduction for 2025 through 2028 had replaced the additional standard deduction. The senior deduction is a separate deduction allowed on top of it, and the additional amounts for age and blindness still apply.\n\n**$33,850.** This allows one additional amount for the whole return: $32,200 + $1,650. The additional standard deduction is per person and per condition, not per return.\n\n**$35,500.** This gives each spouse one amount for age, $32,200 + (2 × $1,650), and misses Lia's blindness. A spouse who is both 65 or older and blind adds two amounts.\n\n**$37,150.** This is the answer: three conditions at the married rate, 3 × $1,650 = $4,950, added to $32,200. The $2,050 rate in the stem is for unmarried taxpayers, so it does not apply on a joint return.",
+      "followups": [
+        "What if Ken were also blind?",
+        "Do Ken and Lia also get the senior deduction?",
+        "What if Lia were single and filing alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the additional standard deduction for age and blindness.\n\nAfter computing AGI, a taxpayer subtracts the larger of the standard deduction or itemized deductions. The standard deduction has a basic amount for the filing status, plus an additional amount for each condition: being 65 or older, and being blind. The additional amount is counted per condition, per person, and it is larger for unmarried taxpayers ($1,650 per condition if married and $2,050 if unmarried, for 2026).\n\n| Spouse | 65 or older | Blind | Additional amounts |\n|---|---|---|---:|\n| Ken (67) | Yes | No | 1 |\n| Lia (66) | Yes | Yes | 2 |\n| Total | | | 3 |\n\nTheir standard deduction is the $32,200 basic amount for a joint return plus 3 × $1,650 = $4,950, or $37,150.\n\nKeep the senior deduction separate. For 2025 through 2028, each taxpayer 65 or older may also deduct up to $6,000, reduced at higher MAGI. It is a deduction from AGI allowed on top of the additional standard deduction for age, not part of the standard deduction. See [Standard Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction).",
+      "followups": [
+        "How does the senior deduction phase out?",
+        "Should Ken and Lia itemize instead?",
+        "Does a head of household get the unmarried amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00463.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the basic amount.** Joint return: $32,200.\n2. **Count the conditions, spouse by spouse.** Ken: 65 or older, 1. Lia: 65 or older and blind, 2. Total: 3.\n3. **Use the married rate.** They are married filing jointly, so $1,650 per condition, not the $2,050 unmarried rate.\n4. **Compute the additional amount.** 3 × $1,650 = $4,950.\n5. **Add.** $32,200 + $4,950 = $37,150.\n\nThe answer is $37,150. On the exam, make a small grid of spouses and conditions and count the boxes; it keeps you from missing a spouse who is both 65 and blind.",
+      "followups": [
+        "What if only Ken were 65 or older?",
+        "What would their standard deduction be for 2027?",
+        "Does blindness alone qualify for the additional amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00463.mcq-explain-choices": 1,
+    "MCQ-REG-00463.mcq-concept": 1,
+    "MCQ-REG-00463.mcq-steps": 1
+  }
+}

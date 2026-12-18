@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00434",
+  "hash": "380ac6ce5a62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Without the hedge, Grizzly would buy euros at the settlement-date spot rate and pay 400,000 × $1.17 = $468,000. With the forward, it pays 400,000 × $1.12 = $448,000. The hedge saves $468,000 - $448,000 = $20,000.\n\n**$0.** This assumes a hedge cannot change what Grizzly pays. The forward fixes the rate at $1.12, so when the euro rose to $1.17, Grizzly paid less than it would have unhedged.\n\n**$8,000.** This is 400,000 × ($1.12 - $1.10), the gap between the forward rate and the spot rate on the day Grizzly hedged. That compares the forward with the wrong spot rate. Without a hedge, Grizzly would have paid the spot rate on the settlement date, not the rate on the day it signed the forward.\n\n**$20,000.** This is the answer. The saving is 400,000 × ($1.17 - $1.12) = 400,000 × $0.05 = $20,000.\n\n**$28,000.** This is 400,000 × ($1.17 - $1.10), the euro's whole rise. Grizzly locked in $1.12, not the $1.10 spot rate on the day it hedged, so it still bears the first $0.02 of the rise. The forward protects it only from movement above $1.12.\n\nHad the euro fallen below $1.12 instead, Grizzly would still have paid $448,000 and given up the saving. A hedge buys certainty, not profit.",
+      "followups": [
+        "What if the euro had fallen to $1.08?",
+        "Does the forward remove all of Grizzly's currency risk?",
+        "How would Grizzly hedge a euro receivable instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a forward contract hedges transaction exposure.\n\nThe idea: Grizzly owes a fixed number of euros, but its cost in dollars depends on the exchange rate on the day it pays. A stronger euro raises that cost. A forward contract fixes the exchange rate today for an exchange on a future date, so Grizzly knows its dollar cost now, whatever the euro does.\n\nThe rule: the hedged cost is the foreign amount × the forward rate. Compared with not hedging, the hedge saves (or costs) the foreign amount × the difference between the spot rate at settlement and the forward rate.\n\n| | Rate | Dollars paid |\n|---|---:|---:|\n| Unhedged, at the settlement-date spot rate | $1.17 | $468,000 |\n| Hedged, at the forward rate | $1.12 | $448,000 |\n| Reduction from hedging | $0.05 | $20,000 |\n\nThe euro rose past the forward rate, so the forward saved Grizzly $20,000, which is why that is the answer. The $1.10 spot rate on the day Grizzly hedged plays no part in the comparison.\n\nThis is the mirror of the chapter's example. There, Grizzly expects to receive euros and fears a weaker euro, so it sells euros forward. Here it owes euros and fears a stronger euro, so it buys euros forward. In both cases the trade-off is the same: if the euro had moved the other way, Grizzly would have given up the gain. See [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
+      "followups": [
+        "Why does a hedge buy certainty, not profit?",
+        "What if Grizzly also had euro receivables?",
+        "Which type of currency exposure does this forward remove?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00434.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the hedged cost.** 400,000 × $1.12 = $448,000.\n2. **Find the unhedged cost at settlement.** 400,000 × $1.17 = $468,000.\n3. **Subtract.** $468,000 - $448,000 = $20,000.\n4. **Check with the rate gap.** 400,000 × ($1.17 - $1.12) = 400,000 × $0.05 = $20,000.\n5. **Set aside today's spot rate.** The $1.10 rate on the day Grizzly hedged does not enter the comparison.\n\nThe answer is $20,000.\n\nOn the exam, compare the forward rate with the spot rate on the settlement date, never with the spot rate on the day of the hedge.",
+      "followups": [
+        "What would the hedge save at a $1.20 spot rate?",
+        "What if Grizzly had hedged only half the payable?",
+        "Why doesn't the $1.10 spot rate matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00434.mcq-explain-choices": 1,
+    "MCQ-BAR-00434.mcq-concept": 1,
+    "MCQ-BAR-00434.mcq-steps": 1
+  }
+}

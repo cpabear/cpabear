@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00881",
+  "hash": "48cf497cc273",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the owner who works 90 hours in a business where no one else works. A taxpayer materially participates by meeting any one of the seven tests, and test 2 has no hours minimum: it asks whether the taxpayer's participation is substantially all of the participation by all individuals.\n\n**Owner who works 90 hours alone.** This is the answer. No one else works in the business, so the owner's participation is all of the participation by all individuals, which meets test 2. The 100-hour and 500-hour thresholds belong to other tests.\n\n**Limited partner who works 400 hours.** Working more than anyone else would meet test 3 for another owner with more than 100 hours. A limited partner, though, can generally qualify only under tests 1, 5, or 6. In a first year there are no prior years for tests 5 and 6, and 400 hours is not more than 500.\n\n**Owner who works 95 hours, with three employees at 80 each.** The owner works the most hours, but test 3 requires more than 100. And 95 of the 335 total hours, about 28%, is not substantially all of the participation, so test 2 fails too. Test 7 also needs more than 100 hours.\n\n**Owner with 4 of the prior 10 years.** Test 5 requires material participation in any 5 of the 10 preceding years, so 4 falls one short. The business is not a personal service activity, so test 6 does not apply, and 50 hours, with employees running the business, meets no current-year test.\n\nFor the three owners who fail, income or loss from the business is passive.",
+      "followups": [
+        "Does a spouse's work count toward material participation?",
+        "What counts as a significant participation activity?",
+        "Do hours spent reviewing financial reports count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the seven material participation tests, and especially the one that has no hours threshold.\n\nThe idea: material participation means involvement in operations that is regular, continuous, and substantial. The regulations turn that into seven tests, and meeting any one makes the business nonpassive. Some look at hours alone, some compare the owner with everyone else, and some look back at earlier years.\n\nThe rule: test 1 is more than 500 hours. Test 2 is participation that is substantially all of the participation by all individuals, including employees. Test 3 is more than 100 hours, with no other individual participating more. Test 4 covers significant participation activities totaling more than 500 hours. Test 5 is material participation in any 5 of the prior 10 years, and test 6 is any 3 prior years in a personal service activity. Test 7 is facts and circumstances, with more than 100 hours. A limited partner can generally qualify only under tests 1, 5, or 6.\n\nApplied here: the owner who works alone meets test 2 with only 90 hours. The limited partner's 400 hours fail test 1, and test 3 is closed to a limited partner. The 95-hour owner falls short of test 3's 100-hour floor and is far from substantially all of the work. The owner with 4 prior years misses test 5 by one year.\n\nSee [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations#material-participation-tests).",
+      "followups": [
+        "How does test 6 differ from test 5?",
+        "Can a limited partner ever use the 100-hour tests?",
+        "How does grouping change the way hours are counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00881.mcq-explain-choices": 1,
+    "MCQ-TCP-00881.mcq-concept": 1
+  }
+}

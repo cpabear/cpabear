@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00841",
+  "hash": "717781b74e7c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. A grant is program revenue only when it is restricted to a function or program, and a multipurpose grant qualifies only if the award or application identifies the amount for each program. The general aid grant ($400,000) and the health and parks grant ($600,000) fail those tests: $400,000 + $600,000 = $1,000,000.\n\n**$0.** This treats every grant as program revenue. The general aid grant may be used for any purpose, so it is not tied to a function, and it is a general revenue.\n\n**$400,000.** This counts only the general aid grant and treats the health and parks grant as program revenue. That grant is restricted, but to two programs, with no amount specified for either. A multipurpose grant without amounts by program is a general revenue.\n\n**$1,000,000.** This is the answer: the general aid grant and the health and parks grant.\n\n**$2,000,000.** This adds the training and roads grant: $1,000,000 + $1,000,000. That grant is multipurpose too, but its award specifies $700,000 for police training and $300,000 for road repairs. So it is program revenue: an operating grant of $700,000 for public safety and $300,000 for public works.",
+      "followups": [
+        "Where are unrestricted investment earnings reported?",
+        "What if the health and parks application listed amounts?",
+        "How would the $700,000 appear in public safety's row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a grant is program revenue of a function and when it is a general revenue.\n\nThe idea: program revenues reduce the net cost of a particular function. To assign a grant to a function, the statement needs to know how much belongs there. A grant tied to one function is easy. A grant spread across several functions can be assigned only if the amount for each is known.\n\nThe rule: grants and contributions are program revenues only when restricted to a particular function or program. A multipurpose grant is program revenue only if the grant award or the grant application identifies the amount for each program; otherwise it is a general revenue. A grant the government may use for any purpose is a general revenue.\n\n| Grant | Restricted? | Amount for each program identified? | Reported as |\n|---|---|---|---|\n| Training and roads, $1,000,000 | Yes | Yes, $700,000 and $300,000 | Program revenue of public safety and public works |\n| General aid, $400,000 | No | Not applicable | General revenue |\n| Health and parks, $600,000 | Yes | No | General revenue |\n\nGeneral revenues from these grants total $400,000 + $600,000 = $1,000,000. See [Classifying Program Revenues](/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues).",
+      "followups": [
+        "Is the training grant an operating or a capital grant?",
+        "Are all taxes general revenues, too?",
+        "What items appear below general revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00841.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each grant for a restriction.** Training and roads: restricted. General aid: not restricted, so a general revenue. Health and parks: restricted.\n2. **Test the restricted multipurpose grants for amounts.** Training and roads: the award specifies $700,000 and $300,000, so it is program revenue. Health and parks: no amount for either program, so it is a general revenue.\n3. **Place the program revenue.** The $700,000 goes in public safety's operating grants and the $300,000 in public works', which keeps the training and roads grant out of general revenues.\n4. **Add the general revenues.** $400,000 + $600,000 = $1,000,000.\n\nThe answer is $1,000,000.\n\nOn the exam, a restricted multipurpose grant needs one more check: look for the amounts by program in the award or the application. Without them, the restriction alone does not make it program revenue.",
+      "followups": [
+        "What if the general aid grant were restricted to parks?",
+        "Where do general revenues appear on the statement?",
+        "When would a grant be a capital grant instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00841.mcq-explain-choices": 1,
+    "MCQ-BAR-00841.mcq-concept": 1,
+    "MCQ-BAR-00841.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00881",
+  "hash": "596b4f216106",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one row per sales line. A fact table can be summed up to any coarser level but never broken down below its grain, so the question needs a table whose rows carry both the customer and a date fine enough to group by week.\n\n**One row per store per day.** Daily rows can be summed into weeks, but each row is a store's total for the day. Customers were summed away before loading, and the rows have no customer key to join to the customer dimension.\n\n**One row per customer per month.** The rows carry the customer, but a month cannot be split into weeks: the table does not record which days within the month the sales fell on. Weeks also cross month ends, so monthly totals cannot be rearranged into weekly ones.\n\n**One row per product per week.** The rows are weekly, but each row totals a product's sales to all customers together. The customer detail is gone.\n\n**One row per sales line.** This is the answer. Each sales line is the finest detail the sales system records, with its date and its customer. Grouping the lines by customer, and by week through the date dimension, gives exactly what the controller wants: `GROUP BY` sums the lines up to that level.\n\n| Fact table grain | Has the customer? | Has the week? |\n|---|---|---|\n| Store per day | No | Yes |\n| Customer per month | Yes | No |\n| Product per week | No | Yes |\n| Sales line | Yes | Yes |",
+      "followups": [
+        "Why can't a fact table be broken down below its grain?",
+        "What grain would a sales-by-store report need?",
+        "Is a finer grain than needed ever a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the grain of a fact table: the level of detail that one row represents.\n\nA fact table could hold one row per sales line, the finest detail the sales system records, or one row per store per day with each store's daily totals, or something coarser still. Whatever details were summed away before loading are gone for good, because the rows no longer carry them or the keys that would join them to a dimension.\n\nThe rule: a table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. So check a table's grain against the question. A table at too coarse a grain cannot answer the question at all, while one at a finer grain than needed is simply summed with `GROUP BY`.\n\nApplied to Kodiak: the controller wants sales by customer by week, so the table must carry both the customer and a date at least as fine as a week. Daily store totals have the date but no customer. Weekly product totals have the week but no customer. Monthly customer totals have the customer, but months cannot be split into weeks. Only the sales line table carries each sale's customer and date, and its lines sum up to customer-weeks through the date dimension.\n\nSee [The Grain of a Fact Table](/isc/data-management#the-grain-of-a-fact-table).",
+      "followups": [
+        "Could a table at one row per customer per day answer this?",
+        "How do dimension tables help roll months up to quarters?",
+        "What questions can a product-per-month table answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00881.mcq-explain-choices": 1,
+    "MCQ-ISC-00881.mcq-concept": 1
+  }
+}

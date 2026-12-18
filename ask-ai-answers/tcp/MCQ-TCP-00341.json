@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00341",
+  "hash": "aa2f3e5f5e90",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $100,000. In a complete liquidation, Bear Co. recognizes gain as if it sold the land at FMV, that gain passes through and raises Jordan's stock basis, and then Jordan recognizes capital gain or loss on his stock.\n\n**$0; $20,000.** This lets the land leave Bear Co. with no gain, as land would leave a partnership, and measures Jordan's loss against his original basis: $230,000 - $250,000 = a $20,000 loss. A liquidating S corporation recognizes gain as if it sold its assets at FMV (§336), and the gain passes through.\n\n**$80,000; $0.** This passes the gain through but recognizes no loss on the stock, as in a partnership liquidation in which the partner receives land. A shareholder in a corporate liquidation recognizes gain or loss under §331, whatever property is received.\n\n**$80,000; $20,000.** This passes the gain through but measures the loss against Jordan's original $250,000 basis. The pass-through gain increases basis first, to $330,000.\n\n**$80,000; $100,000.** This is the answer. Bear Co.'s gain is $200,000 - $120,000 = $80,000, which raises Jordan's basis to $330,000. He receives $30,000 of cash and land worth $200,000, or $230,000, for stock with a $330,000 basis: a $100,000 capital loss.\n\nTogether, the $80,000 gain and the $100,000 loss net to a $20,000 loss, exactly the $230,000 received less the $250,000 original basis: one level of tax, measured in two places. Jordan's basis in the land is its $200,000 FMV.",
+      "followups": [
+        "Could Bear Co. owe built-in gains tax here?",
+        "Why does the gain increase basis before the loss is measured?",
+        "What if the land had been worth $350,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a complete liquidation of an S corporation is taxed: once, but in two steps.\n\nIn plain English, the corporation is treated as selling everything at FMV, and the shareholder is treated as selling the stock for what he receives. Because the corporation's gain passes through and raises stock basis, the two steps together tax only the shareholder's overall gain or loss, one level of tax.\n\nThe rules:\n\n1. **Corporate level (§336).** The S corporation recognizes gain and loss on its assets as if sold at FMV. That gain or loss passes through and adjusts stock basis first.\n2. **Shareholder level (§331).** The shareholder recognizes capital gain or loss equal to the FMV received minus the adjusted stock basis.\n3. **Property received.** The shareholder's basis is its FMV.\n\n| Jordan | Amount |\n|---|---:|\n| Beginning stock basis | $250,000 |\n| Plus pass-through gain ($200,000 - $120,000) | 80,000 |\n| Adjusted stock basis | $330,000 |\n| FMV received ($30,000 + $200,000) | 230,000 |\n| Capital loss on the stock | ($100,000) |\n\nThe $80,000 gain and the $100,000 loss net to a $20,000 loss, what Jordan received less his original basis. The answer is $80,000; $100,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/s-corporations#liquidating-distributions).",
+      "followups": [
+        "What if Bear Co. had converted from C status recently?",
+        "How would a mortgage on the land change the result?",
+        "What if the land had fallen in value instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Bear Co.'s gain on the land.** Treated as sold at FMV: $200,000 - $120,000 = $80,000, long-term capital gain on land held eight years.\n2. **Pass the gain through to Jordan.** Stock basis: $250,000 + $80,000 = $330,000.\n3. **Total what Jordan receives.** $30,000 of cash + land worth $200,000 = $230,000. Bear Co. has no liabilities, so nothing reduces it.\n4. **Compute the gain or loss on the stock.** $230,000 - $330,000 = a $100,000 capital loss.\n5. **Check the total.** $80,000 - $100,000 = a $20,000 net loss, equal to $230,000 - $250,000.\n6. **Answer in the order asked.** Pass-through gain, then capital loss: $80,000; $100,000.\n\nThe check in step 5 catches most mistakes on liquidation questions: the corporate and shareholder results together must equal what the shareholder received less his original basis.",
+      "followups": [
+        "What if Jordan's stock basis had been $100,000?",
+        "How would a $50,000 mortgage on the land change step 3?",
+        "What would a partnership liquidation have produced here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00341.mcq-explain-choices": 1,
+    "MCQ-TCP-00341.mcq-concept": 1,
+    "MCQ-TCP-00341.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00780",
+  "hash": "80314f2f1fff",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. In a governmental fund, principal and interest on general long-term debt are generally recognized as expenditures when they are due, and the bonds themselves are not a liability of the fund.\n\n**$237,000.** This is the interest expense the government-wide statements report on the accrual basis: $4,000,000 × 6% × 9/12 = $180,000 for January through September, plus $3,800,000 × 6% × 3/12 = $57,000 for October through December. The General Fund uses modified accrual, so it reports interest when it is due rather than as it accrues, and it also reports the principal repayment as an expenditure.\n\n**$240,000.** This counts the two interest payments but leaves out the $200,000 of principal. The General Fund carries no bonds payable, so repaying principal does not reduce a fund liability. It uses current financial resources, which makes it an expenditure.\n\n**$440,000.** This is the answer. Interest due April 1: $4,000,000 × 6% × 6/12 = $120,000. Interest due October 1: another $120,000, still on $4,000,000, because the principal was repaid that same day. Principal due October 1: $200,000. Total: $120,000 + $120,000 + $200,000 = $440,000.\n\n**$497,000.** This adds $57,000 of interest accrued from October 1 to December 31 ($3,800,000 × 6% × 3/12) to the $440,000. That interest is not due until April 1, Year 2, so the General Fund reports it as an expenditure in Year 2. Only the government-wide statements accrue it at December 31, Year 1.",
+      "followups": [
+        "What if the city had a debt service fund instead?",
+        "How do the government-wide statements report the principal repayment?",
+        "Why is interest not accrued at year-end in the fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the main exception to how a governmental fund recognizes expenditures.\n\nUnder modified accrual, expenditures are generally recognized when the related fund liability is incurred. Principal and interest on general long-term debt are different: they are generally recognized when they are **due**. The reason is the measurement focus. A governmental fund reports current financial resources and the near-term claims against them, so it reports no bonds payable at all. The bonds become the fund's concern only when a payment comes due and must be paid from its resources. That leads to two results that surprise candidates:\n\n- **Interest is not accrued at year-end.** Interest that builds up after the last payment date waits until it is due.\n- **Principal repaid is an expenditure.** With no liability in the fund to reduce, paying principal uses resources just as any other outflow does.\n\nThe government-wide statements, on the accrual basis, treat the same payments differently:\n\n| Item | General Fund (modified accrual) | Governmental activities (accrual) |\n|---|---|---|\n| Interest | $240,000, as it comes due | $237,000, as it accrues |\n| Principal repaid | $200,000 expenditure | Reduces bonds payable; not an expense |\n| Total for Year 1 | $440,000 of expenditures | $237,000 of expense |\n\nSo Bear City's General Fund reports the two $120,000 interest payments and the $200,000 of principal, all due in Year 1: $440,000. See [Modified Accrual in Practice](/far/specialized-reporting/governmental-accounting#modified-accrual-in-practice).",
+      "followups": [
+        "Are there exceptions to the when-due rule?",
+        "Does the same rule apply to claims and judgments?",
+        "How is the bond issue itself reported in the General Fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00780.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** The General Fund is a governmental fund on modified accrual, so debt service is an expenditure when it is due. List what came due in Year 1: interest on April 1, interest on October 1, and principal on October 1.\n2. **Compute the April 1 interest.** $4,000,000 × 6% × 6/12 = $120,000.\n3. **Compute the October 1 interest.** The principal is repaid on October 1, so the interest for April through September is still on $4,000,000: $4,000,000 × 6% × 6/12 = $120,000.\n4. **Add the principal.** The $200,000 due October 1 is an expenditure, because the fund reports no bonds payable to reduce.\n5. **Leave out the accrued interest.** Interest from October 1 to December 31, $3,800,000 × 6% × 3/12 = $57,000, is not due until April 1, Year 2.\n6. **Add it up.** $120,000 + $120,000 + $200,000 = $440,000.\n\nThe answer is $440,000.\n\nOn the exam, a governmental fund question about debt service usually has two traps in its choices: leaving out the principal and accruing interest past the last payment date. Count only what came due during the year, principal included.",
+      "followups": [
+        "What would the government-wide interest expense be?",
+        "What if a payment had been due January 1, Year 2?",
+        "Where does the remaining $3,800,000 of bonds appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00780.mcq-explain-choices": 1,
+    "MCQ-FAR-00780.mcq-concept": 1,
+    "MCQ-FAR-00780.mcq-steps": 1
+  }
+}

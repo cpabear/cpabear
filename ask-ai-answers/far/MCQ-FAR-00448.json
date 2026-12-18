@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00448",
+  "hash": "bddafdec8d42",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Induced conversion expense is the fair value of the consideration transferred beyond what the original conversion terms provide, measured on the date the holders accept.\n\nThe 800 bonds that converted receive 800 × 25 = 20,000 shares, exactly what the original terms provide, plus 800 × $50 = $40,000 in cash. Only the cash is extra.\n\n**$0.** This treats the cash as part of an ordinary conversion. Consideration beyond what the original conversion terms provide is an inducement, expensed when the holders accept.\n\n**$40,000.** This is the answer: 800 bonds × $50 = $40,000.\n\n**$50,000.** This applies the $50 to all 1,000 bonds. Only the holders of 800 bonds accepted, so only they received the cash.\n\n**$124,000.** This measures the 20,000 shares at their market value, 20,000 × $45 = $900,000, and expenses their excess over the converted bonds' carrying amount, 80% × $1,020,000 = $816,000, along with the cash: $84,000 + $40,000 = $124,000. Shares issued under the original terms are recorded at the bonds' carrying amount, with no gain or loss.\n\nThe $45 stock price is there to distract: the shares the holders received are the ones the original terms promised, so their market value does not enter the expense.\n\n```journal\nDr. Bonds payable[l] 800,000\nDr. Premium on bonds payable[l] 16,000\nDr. Induced conversion expense[x] 40,000\nCr. Common stock[e] 40,000\nCr. Additional paid-in capital[e] 776,000\nCr. Cash[a] 40,000\n```",
+      "followups": [
+        "What happens to the 200 bonds that were not converted?",
+        "Does this offer pass the ASU 2024-04 test?",
+        "What if Kodiak offered 27 shares per bond instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an induced conversion paid with cash. An issuer can sweeten the terms of its convertible bonds for a limited time to get holders to convert early. What the holders would have received anyway under the original terms is an ordinary conversion. What they receive beyond that is the cost of inducing the conversion, so it is an expense.\n\nThe rule: induced conversion expense equals the fair value of all securities and other consideration transferred in excess of the fair value of the securities issuable under the original conversion terms, measured on the date the holder accepts. Under ASU 2024-04, the settlement qualifies only if the holder receives at least the consideration, in form and amount, that the existing conversion terms provide.\n\nKodiak's offer passes: each converting holder gets the 25 shares the original terms provide plus $50 in cash. So:\n\n- **Ordinary conversion:** 800 bonds × 25 = 20,000 shares, recorded at the converted bonds' carrying amount, 80% × $1,020,000 = $816,000, with no gain or loss.\n- **Inducement:** 800 bonds × $50 = $40,000 in cash, expensed.\n\nThe stock's $45 price does not affect the expense, because the shares are exactly what the original terms promised. The 200 bonds not converted stay outstanding, with their share of the premium.\n\nThat is why the answer is $40,000. See [Convertible Bonds and Induced Conversions](/far/liabilities/long-term-liabilities-and-bonds#convertible-bonds-and-induced-conversions).",
+      "followups": [
+        "How is the $816,000 split between stock and paid-in capital?",
+        "What if the sweetener were extra shares instead of cash?",
+        "What if the offer gave fewer shares than originally promised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00448.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the bonds converted under the offer.** 800 of the 1,000.\n2. **Find what the original terms provide.** 800 × 25 = 20,000 shares.\n3. **Find what the holders received.** The same 20,000 shares plus $50 in cash per bond.\n4. **Isolate the excess.** Only the cash: 800 × $50 = $40,000. That is the induced conversion expense.\n5. **Record the conversion itself.** The converted bonds' carrying amount, 80% × $1,020,000 = $816,000, goes to equity: 20,000 × $2 = $40,000 to common stock and $816,000 - $40,000 = $776,000 to additional paid-in capital. Cash is credited for $40,000, and the expense is debited.\n\nKodiak recognizes $40,000 of induced conversion expense.\n\nOn the exam, compare what each converting holder gets with what the original terms promised, and count only the bonds actually converted under the offer.",
+      "followups": [
+        "What carrying amount remains for the unconverted bonds?",
+        "Why isn't the $45 stock price used?",
+        "What if all 1,000 bonds had been converted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00448.mcq-explain-choices": 1,
+    "MCQ-FAR-00448.mcq-concept": 1,
+    "MCQ-FAR-00448.mcq-steps": 1
+  }
+}

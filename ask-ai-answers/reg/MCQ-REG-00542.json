@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00542",
+  "hash": "823cee79e837",
+  "answers": [
+    {
+      "id": "MCQ-REG-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000. Lin's NOL arose in 2024, a tax year beginning after 2017, so the deduction for it cannot exceed 80% of taxable income computed before the NOL deduction: 80% × $70,000 = $56,000. The other $90,000 - $56,000 = $34,000 carries forward to 2027.\n\n**$56,000.** This is the answer: the 80% limit, applied to taxable income.\n\n**$70,000.** This deducts the NOL up to 100% of taxable income, the rule for NOLs from tax years beginning before 2018. Lin's 2024 NOL is subject to the 80% limit.\n\n**$72,000.** This applies the 80% to the NOL instead of to taxable income: 80% × $90,000. The limit is a percentage of taxable income before the NOL deduction.\n\n**$90,000.** This deducts the whole carryforward, more than her $70,000 of taxable income. The deduction cannot exceed 80% of taxable income, and the rest carries forward.\n\nThe 2022 taxable income is a distractor. An NOL from a tax year beginning after 2017 generally cannot be carried back (farming losses are a limited exception), so Lin cannot use the loss against her 2022 income. Closing the business does not matter either: the NOL carries forward indefinitely and offsets her income as an employee. After the deduction, she has $70,000 - $56,000 = $14,000 of taxable income.",
+      "followups": [
+        "What if Lin's NOL were only $30,000?",
+        "Does the 80% limit apply to an NOL from 2016?",
+        "Do farming losses get any carryback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an individual uses an NOL that arose after 2017.\n\nIn plain English, a business loss larger than the year's income does not disappear. It becomes a net operating loss that the taxpayer deducts in later years. For losses arising in tax years beginning after 2017, the terms are: no carryback, an unlimited carryforward, and a cap that keeps at least 20% of a later year's taxable income taxable.\n\n| Rule | Detail |\n|---|---|\n| Carryback | Generally none (farming losses are a limited exception) |\n| Carryforward | Indefinite |\n| Annual limit | 80% of taxable income computed before the NOL deduction |\n| Older NOLs | From tax years beginning before 2018: no 80% limit, used first |\n\nLin's NOL arose in 2024, so the newer rules apply. She cannot carry it back to 2022, so her $40,000 of income that year is beside the point. In 2026 the deduction is limited to 80% × $70,000 = $56,000, leaving $14,000 of taxable income. The remaining $34,000 carries forward to 2027 and later years. See [Net Operating Losses for Individuals](/reg/taxation-of-individuals/loss-limitations#net-operating-losses-for-individuals).",
+      "followups": [
+        "How is an individual's NOL computed in the loss year?",
+        "What if Lin also had a pre-2018 NOL?",
+        "Does an excess business loss become part of an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date the NOL.** It arose in 2024, a tax year beginning after 2017.\n2. **Rule out a carryback.** Post-2017 NOLs generally cannot be carried back, and this is not a farming loss, so the 2022 income does not matter.\n3. **Find taxable income before the NOL deduction.** $70,000, with no QBI deduction to consider.\n4. **Apply the 80% limit.** 80% × $70,000 = $56,000.\n5. **Compare with the carryforward.** The $90,000 available exceeds $56,000, so the deduction is $56,000.\n6. **Carry forward the rest.** $90,000 - $56,000 = $34,000 to 2027.\n\nThe answer is $56,000.\n\nOn the exam, the 80% applies to taxable income, never to the NOL. If the NOL is smaller than 80% of taxable income, the whole NOL is deducted.",
+      "followups": [
+        "What would Lin deduct in 2027 with $50,000 of taxable income?",
+        "Can Lin's wages absorb her old business NOL?",
+        "What if Lin's 2026 taxable income were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00542.mcq-explain-choices": 1,
+    "MCQ-REG-00542.mcq-concept": 1,
+    "MCQ-REG-00542.mcq-steps": 1
+  }
+}

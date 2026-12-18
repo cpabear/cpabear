@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00431",
+  "hash": "495ac9d0d1dc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00431.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. With a §754 election in effect, Kodiak increases the basis of its remaining property by Kim's §731 gain and by the basis the land lost when Kim took it.\n\n**$0.** This assumes an adjustment needs a gain or loss at the partnership level. Kodiak recognizes nothing on the distribution, but with a §754 election, §734(b) adjusts for the distributee's gain and for any excess of the partnership's basis in the distributed property over the distributee's basis in it.\n\n**$6,000.** This counts Kim's gain, $30,000 - $24,000 = $6,000, but leaves out the land. The cash used up all of her outside basis, so she takes the land at zero, and the $15,000 of Kodiak's basis that she could not take is the second part of the adjustment.\n\n**$15,000.** This counts the basis the land lost, $15,000 - $0, but leaves out Kim's $6,000 of gain under §731(a)(1), which also increases the basis of Kodiak's remaining property.\n\n**$21,000.** This is the answer. The $30,000 of cash exceeds Kim's $24,000 outside basis by $6,000, which is gain, and no basis is left for the land, so her basis in it is zero. The adjustment is $6,000 + ($15,000 - $0) = $21,000. Under §755, the increase goes to Kodiak's remaining capital assets and §1231 property.\n\nThe land's $25,000 FMV is there to distract: §734(b) compares Kodiak's basis in the land with Kim's, not with its value.",
+      "followups": [
+        "Who benefits from the §734(b) increase?",
+        "What if Kodiak had no §754 election?",
+        "How does §734(b) differ from §743(b)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00431.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the partnership's basis adjustment under §734(b) after a distribution.\n\nIn plain English, when a distribution makes a partner recognize gain, or makes her take property at less than the partnership's basis, basis drops out of the partnership. Its remaining assets then carry more built-in gain than the partners' outside bases reflect. A §754 election lets the partnership put that basis back on its remaining property.\n\nThe rule: with a §754 election in effect, after a distribution the partnership increases the basis of its remaining property by\n\n1. the gain the distributee recognized under §731(a)(1), plus\n2. the excess of the partnership's basis in the distributed property over the distributee's basis in it.\n\nWithout the election, no adjustment is made, except that a decrease of more than $250,000 is required anyway. Under §755, an increase from the distributee's gain, or from basis lost on a capital asset, goes to the remaining capital assets and §1231 property.\n\n| Kodiak's §734(b) increase | Amount |\n|---|---:|\n| Kim's §731 gain ($30,000 - $24,000) | $6,000 |\n| Kodiak's basis in the land | 15,000 |\n| Less Kim's basis in the land | (0) |\n| Increase | $21,000 |\n\nThe adjustment belongs to the partnership as a whole, so it benefits every partner, unlike a §743(b) adjustment, which belongs only to a partner who bought or inherited an interest. See [The §734(b) Adjustment](/tcp/entity-tax-compliance/reviewing-basis-schedules#the-734b-adjustment).",
+      "followups": [
+        "When does §734(b) call for a decrease instead?",
+        "What if Kim's outside basis had been $40,000?",
+        "Which of Kodiak's assets get the increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00431.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the cash to Kim's outside basis.** $30,000 of cash - $24,000 of basis = $6,000 in excess, which is gain under §731(a)(1). Her outside basis falls to zero.\n2. **Set Kim's basis in the land.** The lesser of Kodiak's $15,000 basis and her remaining outside basis of $0: $0.\n3. **Measure the basis the land lost.** Kodiak's $15,000 - Kim's $0 = $15,000.\n4. **Confirm the election.** A §754 election is in effect, so Kodiak makes the adjustment.\n5. **Add the two pieces.** $6,000 + $15,000 = $21,000.\n6. **Set aside the FMV.** The land's $25,000 value does not enter the computation.\n\nAnswer: $21,000.\n\nWork the partner's side of the distribution first. The §734(b) adjustment is built entirely from her results: the gain she recognized and the basis she took in what she received.",
+      "followups": [
+        "Is Kim's $6,000 gain capital or ordinary?",
+        "What is Kim's holding period in the land?",
+        "How did Exercise 2 reach a $22,000 adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00431.mcq-explain-choices": 2,
+    "MCQ-TCP-00431.mcq-concept": 2,
+    "MCQ-TCP-00431.mcq-steps": 2
+  }
+}

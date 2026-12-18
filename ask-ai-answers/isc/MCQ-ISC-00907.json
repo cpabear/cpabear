@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00907",
+  "hash": "602f7d695d00",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00907.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `TaxID IS NULL OR TRIM(TaxID) = ''`. A missing TIN can be stored three ways (NULL, an empty string, or spaces), and no single test catches all three.\n\n**`TaxID IS NULL`.** This finds only NULLs. In most databases an empty string is a value, and so is a string of spaces, so a vendor saved with either passes this test though no TIN was entered. It is the test that makes a vendor file look complete when it is not.\n\n**`TRIM(TaxID) = ''`.** `TRIM` strips the spaces, so this catches both empty and all-space values. It misses the NULLs: trimming a NULL gives NULL, comparing NULL with anything gives unknown, and a `WHERE` clause keeps only rows where the condition is true.\n\n**`TaxID IS NULL AND TRIM(TaxID) = ''`.** With `AND`, a row must meet both conditions, and no TaxID is both NULL and blank. For a NULL, the second part is unknown, so the whole condition is unknown; for anything else, the first part is false. The query returns nothing.\n\n**`TaxID IS NULL OR TRIM(TaxID) = ''`.** This is the answer. A vendor is listed if either test is true: the TIN is missing, or nothing is left once its spaces are trimmed away.\n\n| TaxID stored as | `IS NULL` | `TRIM(TaxID) = ''` | Joined with `OR` |\n|---|---|---|---|\n| NULL | True | Unknown | True |\n| Empty string | False | True | True |\n| All spaces | False | True | True |\n| 36-1234567 | False | False | False |\n\nPlaceholders such as 00-0000000 pass even this test, so the auditor also counts how often each TaxID value occurs.",
+      "followups": [
+        "How do placeholder TINs like 00-0000000 get into the data?",
+        "What CHECK would refuse a blank TaxID?",
+        "Does Oracle treat an empty string differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00907.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a blank and a NULL. NULL means no value at all. In most databases an empty piece of text, written `''`, is a value, and so is a string of spaces. (Oracle is the main exception: it stores an empty string as NULL.)\n\nThat difference matters for both constraints and tests. `NOT NULL` refuses only NULL, so a vendor saved with a TaxID of `''` passes it and looks complete, though no TIN was entered. And a test that searches only for NULLs misses every blank. The examiner's test for missing values therefore checks both:\n\n```sql\nSELECT VendorID, VendorName\nFROM Vendors\nWHERE TaxID IS NULL OR TRIM(TaxID) = '';\n```\n\n`TRIM` removes leading and trailing spaces, so an all-space value becomes empty and matches `''`. `IS NULL` catches the NULLs, which the `TRIM` test cannot, because any comparison with NULL is unknown. The two must be joined with `OR`: a vendor is missing a TIN if either is true.\n\nGrizzly's TaxID has no constraint at all, so NULLs, empty strings, and spaces are all possible, and the auditor needs the full condition. To keep blanks out going forward, the field needs a `CHECK` that refuses them, such as `CHECK (TRIM(TaxID) <> '')`, or better, a check of the TIN's format. Placeholders such as 00-0000000 pass any test that does not check the value itself, which is why the auditor also counts how often each TIN occurs. See [Blank Is Not NULL](/isc/data-management/relational-databases#blank-is-not-null).",
+      "followups": [
+        "Why does a CHECK let a NULL TaxID pass?",
+        "How does counting values with GROUP BY expose placeholders?",
+        "Would a format check refuse 00-0000000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00907.mcq-explain-choices": 1,
+    "MCQ-ISC-00907.mcq-concept": 1
+  }
+}

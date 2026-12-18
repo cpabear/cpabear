@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00155",
+  "hash": "14914d3c1d2e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,500. Under ASU 2023-09, a reconciling item outside the eight required categories gets its own line when it is at least 5% of pretax income multiplied by the statutory rate: 5% × ($3,000,000 × 21%) = 5% × $630,000 = $31,500.\n\n**$31,500.** This is the answer. The base is tax at the statutory rate, $630,000, which is also the first line of Polar's reconciliation. Items outside the categories at or above $31,500 are shown separately and described by their nature; smaller ones are grouped as other adjustments.\n\n**$35,000.** This applies 5% to income taxes paid: 5% × $700,000. A 5% test on taxes paid does exist, but it decides which individual jurisdictions are broken out in the income taxes paid disclosure, not which reconciling items get their own line.\n\n**$39,000.** This applies 5% to reported income tax expense: 5% × $780,000. Tax expense is where the reconciliation ends, not its base. The threshold is built from tax at the statutory rate, so it does not depend on Polar's 26% effective rate ($780,000 ÷ $3,000,000).\n\n**$150,000.** This applies 5% to pretax income itself: 5% × $3,000,000. The base is pretax income multiplied by the statutory rate, so this leaves out the 21% step.\n\nThe $700,000 of taxes paid and the $780,000 of tax expense are there to distract. Neither enters the threshold, though both appear elsewhere in Polar's income tax note.",
+      "followups": [
+        "Are the eight required categories shown even when small?",
+        "What would Polar disclose about the $700,000 paid?",
+        "How do private companies handle reconciling items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rate reconciliation that ASU 2023-09 requires of public business entities.\n\nThe rate reconciliation explains why a company's effective tax rate (income tax expense divided by pretax income) differs from the statutory rate. It starts with the tax that pretax income would bear at the statutory rate and walks, item by item, to reported income tax expense, in both dollars and percentages.\n\nASU 2023-09 made the reconciliation more uniform in two ways:\n\n- **Eight required categories** are always presented: state and local income tax (net of the federal effect), foreign tax effects, changes in tax laws or rates enacted in the period, cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits.\n- **A 5% threshold** decides which other items stand alone. Any reconciling item equal to at least 5% of pretax income times the statutory rate is shown separately by its nature, including one outside the eight categories. Smaller items outside the categories are grouped as other adjustments.\n\nFor Polar:\n\n| Step | Amount |\n|---|---:|\n| Tax at the statutory rate: $3,000,000 × 21% | $630,000 |\n| Threshold: 5% × $630,000 | $31,500 |\n| Reported income tax expense | $780,000 |\n| Effective rate: $780,000 ÷ $3,000,000 | 26% |\n\nThe reconciliation explains the walk from $630,000 to $780,000. Any item outside the eight categories of $31,500 or more gets its own line. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
+      "followups": [
+        "What does every entity disclose about income taxes paid?",
+        "Why is the threshold based on the statutory rate?",
+        "Does the threshold apply to items inside the categories?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00155.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute tax at the statutory rate.** Pretax income from continuing operations times the federal statutory rate: $3,000,000 × 21% = $630,000.\n2. **Apply 5%.** 5% × $630,000 = $31,500.\n3. **Set aside the other figures.** Income taxes paid ($700,000) drive a different 5% test, the one for individual jurisdictions in the taxes paid disclosure. Income tax expense ($780,000) is where the reconciliation ends, not its base.\n4. **Read the result.** A reconciling item outside the eight required categories gets its own line, described by its nature, if it is $31,500 or more. Smaller ones are grouped as other adjustments.\n\nThe answer is $31,500.\n\nOn the exam, remember the threshold as \"5% of tax at the statutory rate.\" Tax at the statutory rate is always the first line of the reconciliation, so the base is easy to find.",
+      "followups": [
+        "What if the statutory rate were 25%?",
+        "What is Polar's effective tax rate?",
+        "Would a $40,000 item outside the categories get its own line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00155.mcq-explain-choices": 1,
+    "MCQ-FAR-00155.mcq-concept": 1,
+    "MCQ-FAR-00155.mcq-steps": 1
+  }
+}

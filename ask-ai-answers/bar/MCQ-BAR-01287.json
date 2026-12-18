@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01287",
+  "hash": "04f75aba01a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $153,600. A material over- or underapplied balance is prorated among Work in Process, Finished Goods, and Cost of Goods Sold, here on their total ending balances, and an underapplied balance increases each of them.\n\n**$146,400.** This finds finished goods' 15% share, $3,600, but subtracts it. Underapplied overhead is a debit balance: jobs were charged less than was spent, so they are undercosted, and closing the balance adds cost to the accounts that hold them.\n\n**$150,000.** This leaves finished goods as it was, as if the whole $24,000 went to cost of goods sold. Closing to cost of goods sold alone is the treatment for an immaterial balance. Bear considers this one material, so the inventory accounts take their share.\n\n**$153,000.** This prorates on applied overhead, where finished goods holds $50,000 of $400,000, or 12.5%, and receives $3,000. Applied overhead is the more accurate basis, but Bear prorates on total ending balances.\n\n**$153,600.** This is the answer. Finished goods holds $150,000 of the $1,000,000 total, or 15%, so it receives 15% × $24,000 = $3,600.\n\n| Account | Ending balance | Share | Adjustment | Adjusted balance |\n|---|---:|---:|---:|---:|\n| Work in process | $100,000 | 10% | $2,400 | $102,400 |\n| Finished goods | $150,000 | 15% | $3,600 | $153,600 |\n| Cost of goods sold | $750,000 | 75% | $18,000 | $768,000 |\n| Total | $1,000,000 | 100% | $24,000 | $1,024,000 |",
+      "followups": [
+        "What would finished goods be if the balance were overapplied?",
+        "Why is prorating on applied overhead more accurate?",
+        "How does prorating affect income compared with closing it entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a material over- or underapplied overhead balance is disposed of.\n\nBecause the predetermined rate is an estimate, the overhead charged to jobs rarely equals the overhead spent. When the difference is immaterial, it is closed to cost of goods sold, since most of the miscosted jobs have been sold anyway. When it is material, closing it all to cost of goods sold would misstate both inventory and income, so it is prorated among the three accounts that hold the year's jobs: Work in Process, Finished Goods, and Cost of Goods Sold.\n\nThe most accurate basis is the applied overhead in each account's ending balance; some questions use total ending balances instead. Underapplied overhead, a debit balance, adds to the accounts; overapplied overhead, a credit balance, reduces them.\n\nFor Bear Co., on total ending balances of $1,000,000:\n\n- Work in process: 10% × $24,000 = $2,400\n- Finished goods: 15% × $24,000 = $3,600\n- Cost of goods sold: 75% × $24,000 = $18,000\n\nFinished goods becomes $150,000 + $3,600 = $153,600. Had Bear prorated on applied overhead, finished goods would have received 12.5%, or $3,000.\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead) for both bases and the closing entries.",
+      "followups": [
+        "When should the balance go entirely to cost of goods sold?",
+        "What does the proration entry look like for overapplied overhead?",
+        "What would cost of goods sold be on applied overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01287.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the basis.** Bear prorates on total ending balances, so set aside the applied overhead column.\n2. **Total the balances.** $100,000 + $150,000 + $750,000 = $1,000,000.\n3. **Find finished goods' share.** $150,000 ÷ $1,000,000 = 15%.\n4. **Allocate the balance.** 15% × $24,000 = $3,600.\n5. **Decide the direction.** Underapplied means undercosted, so add: $150,000 + $3,600 = $153,600.\n\nFinished goods is $153,600. On the exam, check two things before computing: which basis the question names, and whether the balance is under- or overapplied.",
+      "followups": [
+        "What share would work in process receive on applied overhead?",
+        "What if the $24,000 had been overapplied?",
+        "What journal entry records this proration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01287.mcq-explain-choices": 1,
+    "MCQ-BAR-01287.mcq-concept": 1,
+    "MCQ-BAR-01287.mcq-steps": 1
+  }
+}

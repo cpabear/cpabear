@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00985",
+  "hash": "0a93f011947f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00985.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,000. Income taxes payable rolls forward from the beginning balance, up by the current tax owed for the year and down by the taxes paid: $65,000 + $177,000 - payments = $70,000, so payments are $172,000.\n\n**$172,000.** This is the answer: $65,000 + $177,000 - $70,000 = $172,000. Bear owed $5,000 more at year-end than at the start, so it paid $5,000 less than its current tax for the year.\n\n**$177,000.** This is the current tax expense, the tax owed for Year 2, and it ignores the change in the payable. Taxes payable grew from $65,000 to $70,000, so $5,000 of the year's tax was still unpaid at December 31.\n\n**$182,000.** This adds the $5,000 increase in taxes payable to current tax expense: $177,000 + $5,000. The adjustment goes the wrong way. A rising payable means less was paid, not more.\n\n**$197,000.** This is total income tax expense. The $20,000 of deferred tax expense is recorded in the deferred tax liability and is not owed this year, so it never passes through taxes payable or cash. On top of that, the $5,000 increase in the payable is still unpaid.\n\nThe $20,000 of deferred tax expense and the $197,000 total are there to distract: only current tax expense enters taxes payable.",
+      "followups": [
+        "Where does Bear report income taxes paid?",
+        "How does the taxes payable change appear in operating activities?",
+        "What if taxes payable had fallen to $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00985.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the roll-forward, the basic tool for finding a cash flow that no statement shows directly. Every balance sheet account moves from its beginning balance to its ending balance through the year's activity, so if you know the balances and all but one of the changes, the missing change is the plug.\n\nIncome taxes payable works like this:\n\n| Income taxes payable | Amount |\n|---|---:|\n| Beginning balance | $65,000 |\n| Plus current tax expense, owed for Year 2 | 177,000 |\n| Less taxes paid | (172,000) |\n| Ending balance | $70,000 |\n\nOnly current tax expense enters the payable. Deferred tax expense is the change in the deferred tax liability, tax that will be owed in later years, so it never reaches taxes payable or cash this year. That is why total income tax expense of $197,000 is the wrong starting point.\n\nThe indirect method does not show taxes paid, so it is a supplemental disclosure. Bear reports income taxes paid of $172,000 at the bottom of its statement of cash flows, and the $5,000 increase in taxes payable appears in operating activities as an addition to net income. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "followups": [
+        "How would Bear find the interest it paid?",
+        "What other accounts can be rolled forward this way?",
+        "Why is the payable increase added in operating activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00985.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the taxes payable roll-forward.** Beginning balance + tax owed for the year - taxes paid = ending balance.\n2. **Pick the right expense.** Only current tax expense, $177,000, is owed for the year. The $20,000 of deferred tax expense goes to the deferred tax liability, not to taxes payable.\n3. **Fill in the balances.** $65,000 + $177,000 - taxes paid = $70,000.\n4. **Solve for taxes paid.** $65,000 + $177,000 - $70,000 = $172,000.\n5. **Check the direction.** The payable rose by $5,000, so Bear paid less than it owed: $177,000 - $5,000 = $172,000.\n\nBear should disclose income taxes paid of $172,000.\n\nOn the exam, when a liability increases, the cash paid is less than the expense; when it decreases, the cash paid is more.",
+      "followups": [
+        "What if Bear had prepaid some of its taxes?",
+        "How is cash paid to suppliers found the same way?",
+        "Does the deferred tax liability ever affect taxes paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00985.mcq-explain-choices": 1,
+    "MCQ-FAR-00985.mcq-concept": 1,
+    "MCQ-FAR-00985.mcq-steps": 1
+  }
+}

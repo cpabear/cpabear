@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00125",
+  "hash": "9045b03eed87",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is retention rules and tested procedures to retrieve the invoices. Moving invoices that are no longer in daily use, but still required, to long-term storage is the archival stage of the data life cycle, and archival's key controls are retention policies, access controls, and retrieval procedures.\n\n**Retention rules and tested procedures to retrieve the invoices.** This is the answer. Bear must keep the invoices for seven years, so retention rules keep them from being destroyed early, and tested retrieval makes sure they can actually be produced when an auditor or tax authority asks for them. An archive that cannot be searched or restored defeats the reason for keeping it.\n\n**Input validation of each invoice's fields as the invoice is created.** Input validation is a control of the creation or collection stage. These invoices were validated when they were first recorded, two or more years ago; validating fields again does nothing for the risks of archival.\n\n**Audit trails recording who changes invoice records during processing.** Audit trails belong to active use, when records are processed and changed. Archived invoices should not be changing at all.\n\n**Secure destruction of the invoices, with documentation of each step.** Destruction belongs to disposition, the last stage, which comes only after the seven-year retention period ends. Destroying these invoices now would break the tax and legal requirement.\n\nThe lower cost of the new storage is a detail of the move, not a control. What matters is that the invoices stay kept and findable.",
+      "followups": [
+        "How is an archive different from a backup?",
+        "When may Bear destroy these invoices?",
+        "What controls apply while invoices are in active use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **data life cycle**, the span of the use of information from creation to final disposition, and the controls that belong to each stage.\n\nThe idea: each stage of data's life has a different main risk, so each needs its own controls.\n\n| Stage | What happens | Key controls |\n|---|---|---|\n| Creation or collection | Data is generated or collected | Input validation, authorization, data quality checks |\n| Storage | Data is kept in databases and other repositories | Access controls, encryption, backup and recovery |\n| Active use | Data is accessed, processed, analyzed, and shared | Access controls, processing integrity controls, audit trails, encryption in transit |\n| Archival | Data no longer in active use but still required moves to long-term storage | Retention policies, access controls, retrieval procedures |\n| Disposition | Data no longer needed is destroyed | Secure deletion or destruction, documentation of destruction, adherence to retention schedules |\n\nAt the archival stage, the risks are that required data is destroyed too soon, or is kept but cannot be found and produced when someone asks for it.\n\nBear's invoices are more than two years old, no longer used day to day, and still required for seven years, so they are at the archival stage. The controls that matter most are retention rules that keep them for the full period and retrieval procedures, tested so that the invoices can be produced for an auditor or tax authority. Input validation, audit trails, and secure destruction belong to other stages. See [The Data Life Cycle](/isc/data-management/#the-data-life-cycle).",
+      "followups": [
+        "Why test retrieval rather than simply keep the data?",
+        "Which life-cycle stage is most often neglected?",
+        "Who decides how long the invoices are kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00125.mcq-explain-choices": 1,
+    "MCQ-ISC-00125.mcq-concept": 1,
+    "MCQ-ISC-00125.mcq-remember": 1
+  }
+}

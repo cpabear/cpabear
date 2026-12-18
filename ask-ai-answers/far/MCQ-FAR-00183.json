@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00183",
+  "hash": "e0bfc796721c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000: the $250,000 of customer debit balances less the $10,000 allowance. Everything else in the $272,000 control account belongs somewhere else on the balance sheet.\n\n**$234,000.** This nets the $6,000 of credit balances against the debit balances: $250,000 - $6,000 - $10,000 = $234,000. A customer with a credit balance has overpaid, so Polar owes it money. That is a current liability, and one customer's overpayment does not reduce what other customers owe.\n\n**$240,000.** This is the answer. Trade receivables are the amounts customers owe for goods and services: $250,000 - $10,000 = $240,000. The credit balances, the advance to the president, and the tax refund are all reported elsewhere.\n\n**$248,000.** This counts the $8,000 income tax refund as a trade receivable: $240,000 + $8,000 = $248,000. The refund does not arise from a sale to a customer. It is a nontrade receivable, current because it will be collected soon, but reported apart from trade receivables.\n\n**$260,000.** This includes the $20,000 advance to Polar's president: $240,000 + $20,000 = $260,000. A receivable from an officer is always shown separately, never under a general heading such as accounts receivable. This one is also noncurrent, because it is not due until Year 4.\n\nStarting from the control account and subtracting the allowance, $272,000 - $10,000 = $262,000, would be wrong for the same reasons: the account mixes trade, nontrade, and liability balances that each go to their own line.",
+      "followups": [
+        "How should the $6,000 of credit balances be reported?",
+        "What if the president's advance were due in Year 3?",
+        "Is the allowance applied to the tax refund too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in trade receivables when the accounts receivable control account mixes in other balances.\n\nThe control account is a net figure, and some of what it nets belongs elsewhere:\n\n- **Credit balances.** When a customer overpays or pays in advance, its subledger account has a credit balance: the company owes the customer. Credit balances are a current liability, not netted against other customers' debit balances.\n- **Nontrade receivables.** Advances to officers and employees, loans to affiliates, income tax refunds, and notes from selling property do not come from sales to customers. They are reported apart from trade receivables, and those from officers, employees, and affiliates are always shown separately. Each is current or noncurrent by when it will be collected.\n\nPolar's $272,000 sorts out like this:\n\n| Item | Amount | Where reported |\n|---|---:|---|\n| Customer debit balances, less $10,000 allowance | $240,000 | Trade accounts receivable, net |\n| Customer credit balances | $6,000 | Current liability |\n| Advance to president, due Year 4 | $20,000 | Separate noncurrent receivable |\n| Income tax refund | $8,000 | Current nontrade receivable |\n\nSo trade accounts receivable, net, is $250,000 - $10,000 = $240,000. See [Credit Balances and Nontrade Receivables](/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables).",
+      "followups": [
+        "Why must officer receivables always be shown separately?",
+        "Are installment receivables ever current beyond one year?",
+        "What if a customer is owed a refund for returned goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ignore the $272,000 control balance.** It nets several kinds of balances together. Break it into its parts.\n2. **Keep only the customer debit balances.** $250,000 is what customers owe.\n3. **Move the credit balances.** The $6,000 owed to customers is a current liability.\n4. **Move the nontrade receivables.** The $20,000 advance to the president is a separate, noncurrent receivable (due Year 4). The $8,000 tax refund is a separate, current nontrade receivable.\n5. **Subtract the allowance.** The $10,000 allowance covers the customer accounts: $250,000 - $10,000 = $240,000.\n6. **Answer.** Trade accounts receivable, net, is $240,000.\n\nAs a check, the parts tie back to the control account: $250,000 - $6,000 + $20,000 + $8,000 = $272,000.\n\nOn the exam, a receivables table that adds up to the control balance usually hides at least one item that belongs elsewhere. Classify every line before you add anything.",
+      "followups": [
+        "What would total current receivables be here?",
+        "How would a loan to an affiliate be classified?",
+        "What if the credit balances came from advance payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00183.mcq-explain-choices": 1,
+    "MCQ-FAR-00183.mcq-concept": 1,
+    "MCQ-FAR-00183.mcq-steps": 1
+  }
+}

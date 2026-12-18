@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01188",
+  "hash": "e3f44ca46160",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to list the $1,400 and $2,900 differences and describe the threshold. The engaging party agreed in the engagement letter that differences under $1,000 need not be reported, so the report may leave out the $350 and $600 differences, but it must describe the threshold.\n\n**List all four differences, since materiality has no role in these engagements.** The premise is half right. Materiality does not decide which findings to report, and without an agreement every exception is reported, however small. But First Den Bank agreed to a $1,000 threshold, and the report may apply it.\n\n**List the $1,400 and $2,900 differences and describe the threshold.** This is the answer. The two differences of $1,000 or more are reported. The $350 and $600 differences fall below the agreed threshold and may be left out, and the report states the threshold, such as \"differences of less than $1,000 per item are not reported,\" so readers know smaller exceptions may exist.\n\n**List the $1,400 and $2,900 differences without mentioning the threshold.** This lists the right differences but hides the rule that filtered them. A reader would assume the two listed differences are the only ones the procedure found. An agreed threshold must be described in the report.\n\n**State that no difference was material to the inventory as a whole.** That is a conclusion about the inventory, which an agreed-upon procedures report never gives. Findings are reported as facts, and judging materiality is left to the users.",
+      "followups": [
+        "Could Honeycomb & Hollow set the threshold on its own?",
+        "What if the bank had agreed to a $500 threshold?",
+        "How should each listed difference be described?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one way an agreed-upon procedures report can leave out exceptions. In an audit, materiality decides which misstatements matter. An agreed-upon procedures engagement draws no conclusions, so materiality plays no part in deciding which findings to report: normally the report lists every exception, however small, as the chapter's sample does for misaged invoices of $4,300 and $1,150.\n\nThe exception is a threshold agreed in advance. The engaging party and the practitioner may agree that exceptions below a stated amount need not be reported. When they do, two conditions follow:\n\n- The report must **describe the threshold**, so readers know smaller exceptions may exist that the report does not list.\n- The threshold must come from **that agreement**. The practitioner cannot set one on its own view of what matters to the user.\n\nApplied to the four differences, with the $1,000 threshold First Den Bank agreed to:\n\n| Difference | Reported? |\n|---|---|\n| $350 | No, below $1,000 |\n| $600 | No, below $1,000 |\n| $1,400 | Yes |\n| $2,900 | Yes |\n\nSo the report lists the $1,400 and $2,900 differences and describes the $1,000 threshold. See [Materiality Limits for Reporting Findings](/aud/attestation-and-review-engagements/sample-accountant-reports#materiality-limits-for-reporting-findings).",
+      "followups": [
+        "Why does materiality not decide which findings are reported?",
+        "Where would the threshold be recorded besides the report?",
+        "Does the threshold make the report give any assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01188.mcq-explain-choices": 1,
+    "MCQ-AUD-01188.mcq-concept": 1,
+    "MCQ-AUD-01188.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01411",
+  "hash": "ed65b85ffdb7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $436,000; $11,000. Write-offs are revenue that never became cash, so they are added back to revenue, and credit loss expense is whatever brings the allowance to its required ending balance.\n\n**$422,000; $11,000.** The expense is right, but revenue leaves out the $14,000 written off: $410,000 + $62,000 - $50,000 = $422,000. Those accounts were revenue when Grizzly made the sales. They were never collected and are no longer in ending receivables, so neither the cash nor the change in receivables picks them up.\n\n**$436,000; $11,000.** This is the answer. Revenue is $410,000 + $62,000 - $50,000 + $14,000 = $436,000. Credit loss expense is $14,000 + $6,000 - $9,000 = $11,000.\n\n**$436,000; $14,000.** Revenue is right, but this treats the write-offs as the expense, which is how the income tax basis handles credit losses. On the accrual basis, the allowance fell by $3,000: part of the write-offs used up allowance built in earlier years, so the expense is $3,000 less than the write-offs.\n\n**$439,000; $11,000.** This uses receivables net of the allowance. Net receivables rose from $41,000 to $56,000, a $15,000 change, giving $410,000 + $15,000 + $14,000. Revenue uses gross receivables; the allowance belongs in the expense computation.\n\nTwo T-account checks confirm the answer. Gross receivables: $50,000 + $436,000 - $410,000 - $14,000 = $62,000. Allowance: $9,000 + $11,000 - $14,000 = $6,000.",
+      "followups": [
+        "How would an increase in the allowance change the expense?",
+        "How does unearned revenue fit into this formula?",
+        "What would credit loss expense be on the income tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the third thing that can happen to a receivable: the company writes it off.\n\nThe idea: the ordinary revenue formula assumes every receivable is either collected or still on the books. A written-off account was revenue when the sale was made, but it never became cash, and it is gone from ending receivables. So neither cash collected nor the change in receivables picks it up, and it has to be added back.\n\nThe rules:\n\n- Accrual revenue = cash collected + ending gross A/R - beginning gross A/R + accounts written off, plus the unearned revenue adjustment when there is one.\n- Accrual credit loss expense = write-offs plus any increase in the allowance, or less any decrease.\n\nApplied to Grizzly: revenue is $410,000 + $62,000 - $50,000 + $14,000 = $436,000. The allowance fell from $9,000 to $6,000, so credit loss expense is $14,000 - $3,000 = $11,000. The write-offs are not the accrual-basis expense; they would be under the income tax basis, which deducts credit losses when specific accounts are written off.\n\nThe chapter covers this in [Receivables Written Off](/far/specialized-reporting/modified-cash-basis#receivables-written-off).",
+      "followups": [
+        "Why use gross receivables instead of net receivables?",
+        "How does the income tax basis treat credit losses?",
+        "What if the allowance had risen to $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in gross receivables.** $62,000 - $50,000 = $12,000 increase.\n2. **Compute revenue.** $410,000 collected + $12,000 + $14,000 written off = $436,000.\n3. **Find the change in the allowance.** $6,000 - $9,000 = $3,000 decrease.\n4. **Compute credit loss expense.** $14,000 written off - $3,000 decrease = $11,000.\n5. **Check the allowance.** $9,000 + $11,000 - $14,000 = $6,000, the required ending balance.\n\nThe answer is $436,000; $11,000. On the exam, use gross receivables and write-offs for revenue, and the allowance only for the expense.",
+      "followups": [
+        "What if the allowance had increased by $3,000 instead?",
+        "What net receivables would Grizzly report at year-end?",
+        "What if the write-offs had been $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01411.mcq-explain-choices": 1,
+    "MCQ-FAR-01411.mcq-concept": 1,
+    "MCQ-FAR-01411.mcq-steps": 1
+  }
+}

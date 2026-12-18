@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00811",
+  "hash": "9c5f52e8ae97",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,750,000. A plan records purchases and sales of investments on the trade date, and the settlement-date exception does not apply because both trades significantly change the mix of the plan's assets. Adjusting the custodian's figure: $9,800,000 - $200,000 + $150,000 = $9,750,000.\n\n**$9,600,000.** This removes the bonds sold but does not add the stocks bought: $9,800,000 - $200,000. The December 29 purchase is also recorded on its trade date, so the stocks are already plan investments at December 31, with a $150,000 liability for the price owed.\n\n**$9,750,000.** This is the answer. The bonds sold on December 30 leave investments, replaced by a $200,000 receivable from the broker, and the stocks bought on December 29 enter investments at their $150,000 fair value, with a $150,000 liability due to the broker.\n\n**$9,800,000.** This accepts the custodian's settlement-date figure. Settlement-date accounting is acceptable only when the securities' fair value does not change significantly from the trade date to year-end and the trades do not significantly affect the composition of the plan's assets. The stem says both trades significantly change the mix, so the exception fails.\n\n**$9,950,000.** This adds the stocks bought but leaves in the bonds sold: $9,800,000 + $150,000. On the trade date, the bonds left investments, replaced by a receivable for the $200,000 of proceeds.",
+      "followups": [
+        "Does trade-date accounting change the plan's net assets?",
+        "What liability does the plan report for the stock purchase?",
+        "When may a plan use the settlement date instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests trade-date accounting for plan investments.\n\nThe idea: a plan owns what it has agreed to buy, and no longer owns what it has agreed to sell, from the day the order is executed. Settlement a few days later only moves the cash and the securities. So trades made just before year-end belong in the year-end statement, even when the custodian still reports holdings on the settlement date.\n\nThe rule: a plan records purchases and sales of investments on the **trade date**. Settlement-date accounting for trades that settle after the reporting date is acceptable only if both of these are true: the fair value of the securities does not change significantly from the trade date to the reporting date, and the trades do not significantly affect the composition of the plan's assets. Grizzly's trades significantly change the mix, so the plan uses the trade date and adjusts the custodian's figures:\n\n```journal\nDec 29, Year 2\nDr. Investments at fair value[a] 150,000\nCr. Due to broker for securities purchased[l] 150,000\n```\n\n```journal\nDec 30, Year 2\nDr. Receivable for securities sold[a] 200,000\nCr. Investments at fair value[a] 200,000\n```\n\nInvestments are $9,800,000 - $200,000 + $150,000 = $9,750,000. Net assets come out the same on either basis, because the $200,000 receivable replaces the bonds sold and the $150,000 liability offsets the stocks bought. What changes is the mix, which is why the exception turns on the composition of the plan's assets. See [Trade-Date Accounting](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#trade-date-accounting).",
+      "followups": [
+        "What happens to the receivable when the sale settles?",
+        "Would small trades with stable prices change the answer?",
+        "How is the amount due to the broker shown on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00811.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the exception applies.** Settlement-date accounting is allowed only if prices did not change significantly and the trades do not significantly affect the plan's asset mix. The stem says both trades significantly change the mix, so use the trade date.\n2. **Start with the custodian's figure.** $9,800,000, on the settlement-date basis.\n3. **Remove the bonds sold on December 30.** They left investments on the trade date: $9,800,000 - $200,000 = $9,600,000. The plan reports a $200,000 receivable for securities sold instead.\n4. **Add the stocks bought on December 29.** They joined investments on the trade date at their $150,000 fair value: $9,600,000 + $150,000 = $9,750,000. The plan reports a $150,000 liability due to the broker.\n\nThe answer is $9,750,000.\n\nOn the exam, for each trade near year-end, ask whether it was traded before year-end but settled after. If so, move it to the trade-date side: sales come out of investments, and purchases go in.",
+      "followups": [
+        "How do these two trades affect total net assets?",
+        "What if the stocks were worth $160,000 at year-end?",
+        "Why doesn't the custodian's basis decide the plan's accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00811.mcq-explain-choices": 1,
+    "MCQ-BAR-00811.mcq-concept": 1,
+    "MCQ-BAR-00811.mcq-steps": 1
+  }
+}

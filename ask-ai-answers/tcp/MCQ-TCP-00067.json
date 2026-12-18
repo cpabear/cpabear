@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00067",
+  "hash": "d0ce989ca781",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00067.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The installment method does not apply to stock traded on an established securities market, so Sloane reports the whole gain in 2026, even though most of the cash arrives in 2027.\n\n**$12,000.** This applies the installment method: the gross profit percentage is $60,000 ÷ $100,000 = 60%, and 60% × $20,000 = $12,000. That would be right for investment land sold on the same terms. Polar Inc. shares trade on the New York Stock Exchange, though, and the method is not available for publicly traded stock, even in a private sale.\n\n**$20,000.** This treats the $20,000 received in 2026 as all gain, with no recovery of basis, and leaves the rest for 2027. Even under the installment method, only 60% of each payment would be gain, and for publicly traded stock all the payments are treated as received in the year of sale.\n\n**$60,000.** This is the answer. The gain is $100,000 - $40,000 = $60,000, all of it reported in 2026, the year of sale. Sloane held the shares for six years, so it is long-term capital gain.\n\n**$100,000.** This reports the whole price as gain. Sloane recovers the $40,000 basis, so the gain is $60,000.\n\nThe private sale, the unrelated buyer, and the adequate interest do not change the answer. The exclusion turns on the stock being traded on an established market, not on who buys it or how the deal is structured. The interest on the deferred payment is income to Sloane when received.",
+      "followups": [
+        "What if Polar Inc. stock were closely held instead?",
+        "What does electing out of the installment method do?",
+        "How is the interest on the deferred payment taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00067.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests a limit on the installment method: it is not available for stock or securities traded on an established market.\n\nIn plain English, the installment method lets a seller pay tax on a gain as the cash comes in. Under §453 it applies automatically when at least one payment arrives after the year of sale, unless the seller elects out, and each payment of principal is part gain at the gross profit percentage (gross profit ÷ contract price). But the method has exclusions. It does not apply to a sale at a loss, to inventory, or to stock or securities traded on an established market, even when a private buyer pays over time. For those, the whole gain is reported in the year of sale. Shares that trade on an exchange can be turned into cash any day, so a seller cannot defer the gain just by agreeing to be paid later.\n\nHere is the same deal priced both ways:\n\n| | If the method applied (land, say) | Sloane's Polar Inc. stock |\n|---|---:|---:|\n| Gross profit percentage | $60,000 ÷ $100,000 = 60% | Not used |\n| Gain reported in 2026 | 60% × $20,000 = $12,000 | $60,000 |\n| Gain reported in 2027 | 60% × $80,000 = $48,000 | $0 |\n\nPolar Inc. trades on the New York Stock Exchange, an established securities market, so Sloane reports the whole $100,000 - $40,000 = $60,000 gain in 2026 as long-term capital gain. The private buyer does not matter. See [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
+      "followups": [
+        "Does the installment method work for a sale at a loss?",
+        "Is depreciation recapture deferred in an installment sale?",
+        "How else could Sloane push the gain into 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00067.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the realized gain.** Amount realized $100,000 - basis $40,000 = $60,000.\n2. **Ask whether the installment method could apply.** A payment arrives after the year of sale, so it normally would, automatically.\n3. **Check the exclusions.** Polar Inc. shares trade on the New York Stock Exchange, an established securities market. The method is not available for them, even in a private sale to an unrelated buyer.\n4. **Report the gain in the year of sale.** All the payments are treated as received in 2026, so Sloane reports the whole $60,000 for 2026.\n5. **Determine the character.** Sloane held the shares for six years, so the gain is long-term capital gain.\n6. **Set aside the interest.** The interest on the $80,000 is income when Sloane receives it, separate from the gain.\n\nAnswer: $60,000.\n\nBefore computing a gross profit percentage, run through the limits: a sale at a loss, inventory, and publicly traded stock or securities get no installment reporting, and depreciation recapture is taxed in the year of sale whatever the terms.",
+      "followups": [
+        "How much gain does Sloane report for 2027?",
+        "What gross profit percentage would apply to land here?",
+        "Does the buyer's credit risk matter for this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00067.mcq-explain-choices": 2,
+    "MCQ-TCP-00067.mcq-concept": 2,
+    "MCQ-TCP-00067.mcq-steps": 2
+  }
+}

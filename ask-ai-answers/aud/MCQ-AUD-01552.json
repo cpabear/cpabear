@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01552",
+  "hash": "39e1f1b7a919",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the reference is allowed if the report says it does not reduce Honeycomb's responsibility. A report with an unmodified opinion never refers to an auditor's specialist, but a modified report may, when the reference helps explain the modification.\n\n**Not allowed, since a report may never refer to a specialist.** This overstates the rule. The ban covers reports containing an unmodified opinion, because readers might take the reference as a qualification or a division of responsibility. A qualified opinion is already modified, so a reference that helps explain it is permitted.\n\n**Allowed, and it divides responsibility with the actuary.** Using a specialist never divides responsibility. The only report wording that does is a reference to another auditor's audit of a component in a group audit.\n\n**Allowed if the report says it does not reduce Honeycomb's responsibility.** This is the answer. The reference must help explain the modification, and the report must state that it does not reduce the auditor's responsibility for the opinion.\n\n**Allowed only if the actuary's report is presented with Honeycomb's.** This borrows a rule from group audits: a referred-to auditor is named only with its permission and when its report is presented with the group auditor's report. Nothing similar applies to a specialist.\n\n| Report | Reference to an auditor's specialist |\n|---|---|\n| Unmodified opinion | Not allowed |\n| Modified opinion | Allowed if it helps explain the modification, with a statement that it does not reduce the auditor's responsibility |",
+      "followups": [
+        "Why is a specialist reference barred in an unmodified report?",
+        "What must Honeycomb agree on with its actuary?",
+        "What if the actuary had been management's specialist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an auditor's report may mention a specialist the auditor used.\n\nThe idea: a specialist helps the auditor obtain evidence, but the opinion is still the auditor's alone. If an ordinary clean report named the specialist, readers might think the auditor was hedging, or that the specialist shared the responsibility. So the standards keep specialists out of unmodified reports.\n\nThe rule:\n\n- In a report containing an **unmodified** opinion, the auditor does not refer to an auditor's specialist.\n- In a **modified** report, the auditor may refer to the specialist when the reference helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility.\n\nApplied to Polar: management refused to give the actuary the census data, Honeycomb could not obtain the evidence it needed on the pension obligation, and it is expressing a qualified opinion. That is a modified opinion, so a reference to the actuary is allowed if it helps explain the qualification, together with a statement that the reference does not reduce Honeycomb's responsibility. The reference does not divide responsibility; only making reference to another auditor's audit of a component in a group audit does that.\n\nSee [Using the Work of Specialists](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists).",
+      "followups": [
+        "How does an auditor's specialist differ from management's specialist?",
+        "What does the auditor evaluate about its actuary's work?",
+        "Can a report ever divide responsibility with another party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01552.mcq-explain-choices": 1,
+    "MCQ-AUD-01552.mcq-concept": 1
+  }
+}

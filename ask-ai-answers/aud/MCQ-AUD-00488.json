@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00488",
+  "hash": "b100189dc3a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda's online sales leave no evidence outside its systems for substantive testing. Under AU-C 330, the auditor must test operating effectiveness when it plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence. Panda is a nonissuer, so the third trigger, an integrated audit, does not apply.\n\n**A few large equipment sales, with a substantive approach preferred.** This is the situation where testing controls is a choice, not a requirement. With few, large transactions, testing the sales directly is often more efficient. Choosing that approach means control risk is assessed at the maximum, so the risk of material misstatement equals inherent risk, and no tests of controls are needed.\n\n**Online sales leave no evidence outside Panda's systems.** This is the answer. In a highly automated process with little or no paper trail, evidence about the amounts may exist only if the controls over processing are effective. Substantive procedures alone cannot do the job, so Honeycomb must test those controls.\n\n**Sales controls that are well designed and implemented.** Evaluating design and implementation is part of risk assessment on every audit. It shows that a control exists and could work, but it creates no duty to test whether it did. Honeycomb could still decide not to rely on these controls.\n\n**A significant risk in revenue, addressed with tests of details.** A significant risk requires Honeycomb to evaluate the design and implementation of the related controls and to perform substantive procedures that respond specifically to the risk. The controls must be tested for operating effectiveness only if Honeycomb plans to rely on them, and here it plans to rely on tests of details instead.",
+      "followups": [
+        "How does maximum control risk affect substantive work?",
+        "How would an integrated audit change the answer?",
+        "Why isn't inquiry enough to test an automated sales process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between understanding controls, which every audit requires, and testing them, which only some situations require.\n\nDuring risk assessment, the auditor evaluates the design of relevant controls and determines whether they have been implemented. That shows a control exists and could work. A test of operating effectiveness shows that it did work, consistently, over the period. AU-C 330 requires that test in two situations:\n\n| Situation | Must test operating effectiveness? |\n|---|---|\n| The risk assessment assumes controls operate effectively (planned reliance) | Yes |\n| Substantive procedures alone cannot provide sufficient appropriate evidence | Yes |\n| Integrated audit of an issuer (AS 2201) | Yes |\n| None of these: the auditor chooses a substantive approach | No; control risk is at the maximum |\n\nPanda is a nonissuer, so only the first two rows can apply. Its online sales leave no evidence outside its systems, so evidence about the amounts exists only if the controls over processing work. That is the second row, and Honeycomb must test those controls.\n\nThe other situations do not create the duty. Preferring a substantive approach for a few large sales is exactly the choice the standard allows. Well-designed, implemented controls are a risk assessment finding. A significant risk calls for a specific substantive response and an evaluation of design and implementation, but its controls are tested only if Honeycomb relies on them. See [When Tests of Controls Are Required](/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required).",
+      "followups": [
+        "Can an auditor ever skip substantive procedures for sales?",
+        "What makes a process \"highly automated\" for this rule?",
+        "Must controls over a significant risk be tested every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00488.mcq-explain-choices": 1,
+    "MCQ-AUD-00488.mcq-concept": 1,
+    "MCQ-AUD-00488.mcq-remember": 1
+  }
+}

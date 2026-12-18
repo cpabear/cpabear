@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01094",
+  "hash": "53e87ef3fc55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming receivable balances directly with customers. Confirmation obtains evidence from outside the entity, which is an audit procedure. A review consists mainly of analytical procedures and inquiries and generally does not obtain external evidence, so this is the procedure the auditor would least likely perform.\n\n**Confirming receivable balances directly with customers.** This is the answer. Confirmations, observation, and inspection of outside documents are the external evidence an audit relies on, and a review of interim information is not designed to gather it.\n\n**Comparing the quarter's results with the same quarter of the prior year.** This is an analytical procedure, a core part of the review. The auditor compares the interim information with the corresponding prior interim period, the immediately preceding period, budgets or forecasts, and expected relationships among accounts, and investigates unexpected results.\n\n**Inquiring of management about significant subsequent events.** Inquiries of the members of management responsible for financial and accounting matters are the other core review procedure, and subsequent events are on the list of topics.\n\n**Reading the minutes of the quarter's board of directors meetings.** Reading the minutes of shareholder, board, and committee meetings, and asking about meetings without minutes yet, is a standard review procedure.\n\nIf the review procedures suggested a material misstatement in receivables, the auditor would perform additional procedures, but confirmation is not part of a normal review.",
+      "followups": [
+        "What other procedures complete the core review procedures?",
+        "What if analytics flagged an unusual jump in receivables?",
+        "Does the review agree the information to the accounting records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what procedures make up a review of interim financial information. The idea is that the auditor works mostly from inside the entity: it asks questions, compares numbers, and reads documents the entity already has, drawing on what it knows from the annual audit.\n\nThe review rests on an understanding of the entity and its environment, including its internal control, largely carried over from the annual audit and updated for changes. The core procedures are:\n\n- **Analytical procedures:** comparing the interim information with the prior-year interim period, the immediately preceding period, budgets or forecasts, and expected relationships among accounts, and investigating unexpected results.\n- **Inquiries** of management responsible for financial and accounting matters, on topics such as accounting changes, unusual transactions, related parties, litigation, subsequent events, going concern, and fraud.\n- **Reading minutes** of shareholder, board, and committee meetings.\n- **Agreeing or reconciling** the interim information to the accounting records.\n- **Obtaining reports** from other auditors who reviewed significant components, if any.\n- **Obtaining written representations** from management.\n\nWhat the list leaves out is external evidence: confirmations, observation, and inspection of outside documents. Those belong to an audit.\n\nFor Polar, comparing the quarter with the prior-year quarter, asking about subsequent events, and reading board minutes are all on the list. Confirming receivables with customers is not, so it is the least likely procedure. See [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
+      "followups": [
+        "Why does the review need an understanding of internal control?",
+        "Which management members does the auditor question?",
+        "Can a review ever include procedures beyond inquiry and analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01094.mcq-explain-choices": 1,
+    "MCQ-AUD-01094.mcq-concept": 1,
+    "MCQ-AUD-01094.mcq-remember": 1
+  }
+}

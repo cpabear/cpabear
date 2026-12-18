@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01304",
+  "hash": "c5541cdf311c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. A change in depreciation method is a change in estimate effected by a change in principle, so Grizzly applies units-of-production prospectively: the remaining book value, less salvage value, is spread over the machine's remaining output.\n\n**$45,000.** This divides the $300,000 remaining depreciable amount by the machine's total output of 200,000 units (80,000 already produced plus 120,000 to come), giving $1.50 a unit. The 80,000 units produced in Years 1 through 3 already carried their depreciation under straight-line, so the remaining amount belongs only to the 120,000 units still to come.\n\n**$72,000.** This computes a rate as if units-of-production had been used from the start: $480,000 ÷ 200,000 = $2.40 a unit, times 30,000 units. That is retrospective application. A change in depreciation method is applied prospectively, and Years 1 through 3 stay as reported.\n\n**$75,000.** Straight-line depreciation was ($500,000 - $20,000) ÷ 8 = $60,000 a year, so book value at January 1, Year 4, is $500,000 - $180,000 = $320,000. Less the $20,000 salvage value, $300,000 ÷ 120,000 units = $2.50 a unit, and 30,000 × $2.50 = $75,000.\n\n**$80,000.** This spreads the full $320,000 book value over the 120,000 remaining units and forgets the salvage value. Depreciation under any method stops at salvage value.\n\nThe $290,000 fair value does not enter the computation: depreciation allocates cost, and fair value plays no part in it.",
+      "followups": [
+        "What if Grizzly also revised the salvage value to $10,000?",
+        "Must Grizzly disclose why units-of-production is preferable?",
+        "How would a change in useful life alone be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to account for a change in depreciation method. In plain English: switching methods usually reflects a new view of how the asset's benefits are being used up. That view is an estimate, so the switch is handled like a change in estimate, even though it is also a change in principle.\n\nThe rule: ASC 250 calls this a change in estimate effected by a change in principle, and it is applied prospectively. Nothing is restated, there is no cumulative-effect adjustment, and the remaining book value, less salvage value, is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable, and the entity discloses why.\n\nApplied to Grizzly:\n\n- Years 1 through 3 stay on straight-line at $60,000 a year, so book value at January 1, Year 4, is $320,000.\n- The remaining depreciable amount is $320,000 - $20,000 = $300,000.\n- Under units-of-production, the remaining life is the 120,000 units still to be produced, so the rate is $300,000 ÷ 120,000 = $2.50 a unit.\n- Year 4 depreciation is 30,000 × $2.50 = $75,000.\n\nThe same logic covers any switch between methods, such as double-declining balance to straight-line: start from book value at the date of the change and apply the new method from there. See [Changes in Accounting Estimate](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate).",
+      "followups": [
+        "Why isn't a change in depreciation method applied retrospectively?",
+        "What journal entry records Year 4 depreciation?",
+        "What would Year 5 depreciation be at 40,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01304.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the change.** A switch in depreciation method is a change in estimate effected by a change in principle, applied prospectively.\n2. **Find book value at the date of the change.** Straight-line: ($500,000 - $20,000) ÷ 8 = $60,000 a year. After three years, $500,000 - $180,000 = $320,000.\n3. **Subtract salvage value.** $320,000 - $20,000 = $300,000 left to depreciate.\n4. **Compute the new rate over the remaining output.** $300,000 ÷ 120,000 units = $2.50 a unit.\n5. **Apply it to Year 4 production.** 30,000 × $2.50 = $75,000.\n6. **Ignore the noise.** The $290,000 fair value does not enter depreciation.\n\nDepreciation expense for Year 4 is $75,000. Exam habit: for any change in method or estimate, start from book value at the date of the change and spread what is left over what is left.",
+      "followups": [
+        "What is the machine's book value at December 31, Year 4?",
+        "Why don't the units already produced affect the rate?",
+        "How would a change to double-declining balance work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01304.mcq-explain-choices": 1,
+    "MCQ-FAR-01304.mcq-concept": 1,
+    "MCQ-FAR-01304.mcq-steps": 1
+  }
+}

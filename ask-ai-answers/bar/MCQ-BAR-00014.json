@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00014",
+  "hash": "fddbd0fab8a0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. ROI is operating margin times asset turnover. The margin stays at $800,000 ÷ $8,000,000 = 10%, and the turnover rises to $8,000,000 ÷ $4,000,000 = 2.0, so ROI = 10% × 2.0 = 20.0%, which is also $800,000 ÷ $4,000,000.\n\n**10.0%.** This is the operating margin alone. It leaves out asset turnover, the very term the plan changes.\n\n**15.0%.** This deducts the $200,000 of interest: ($800,000 - $200,000) ÷ $4,000,000. A division's ROI uses operating income, before interest, because the division manager controls operations but not how Grizzly is financed.\n\n**16.0%.** This is the Year 2 ROI: $800,000 ÷ $5,000,000, a 10% margin times a 1.6 turnover. The question asks about Year 3, after the asset cut.\n\n**20.0%.** This is the answer: $800,000 ÷ $4,000,000 = 20.0%.\n\nThe interest charge is there to distract. The description of how the assets will be cut matters only because reducing inventory and selling idle equipment lower operating assets with no loss of sales or operating income.",
+      "followups": [
+        "How else could the division raise its ROI?",
+        "Why is interest left out of a division's ROI?",
+        "What would residual income be with a 12% required return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests return on investment (ROI) for a division and the two drivers behind it.\n\nThe idea: ROI asks how much operating income a division earns on the assets it uses. Splitting it into margin and turnover, the first two DuPont terms, shows the two ways to raise it: earn more on each dollar of sales, or make the same sales with fewer assets.\n\nThe rule:\n\nROI = (Operating income ÷ Sales) × (Sales ÷ Average operating assets)\n\nROI uses operating income, before interest and taxes, and operating assets, because a division manager controls operations but usually not how the company is financed or taxed. That is why the $200,000 interest charge on corporate debt stays out.\n\n| Driver | Year 2 | Year 3 |\n|---|---:|---:|\n| Operating margin | $800,000 ÷ $8,000,000 = 10% | 10% |\n| Asset turnover | $8,000,000 ÷ $5,000,000 = 1.6 | $8,000,000 ÷ $4,000,000 = 2.0 |\n| ROI | 16.0% | 20.0% |\n\nThe plan leaves the margin alone and works on turnover: holding less inventory and selling idle equipment take $1,000,000 out of operating assets with no loss of sales. Turnover rises from 1.6 to 2.0, and ROI from 16.0% to 20.0%, the answer. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "followups": [
+        "How does residual income differ from ROI?",
+        "Why might a manager reject a project to protect ROI?",
+        "What would ROI be if the margin also rose to 12%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00014.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the operating margin.** $800,000 ÷ $8,000,000 = 10%. Sales and operating income do not change, so it holds in Year 3.\n2. **Compute the Year 3 asset turnover.** $8,000,000 ÷ $4,000,000 = 2.0.\n3. **Multiply.** 10% × 2.0 = 20.0%.\n4. **Check directly.** $800,000 ÷ $4,000,000 = 20.0%.\n5. **Leave out the interest.** The $200,000 charge on corporate debt is financing, not operations.\n6. **Compare with Year 2.** Turnover was $8,000,000 ÷ $5,000,000 = 1.6, so ROI was 10% × 1.6 = 16.0%. Cutting assets alone adds 4 points.\n\nThe answer is 20.0%.\n\nOn the exam, check which year the question asks about. The Year 2 ROI, 16.0%, is one of the choices.",
+      "followups": [
+        "How would a higher margin change the Year 3 ROI?",
+        "How does economic value added relate to residual income?",
+        "Why does holding less inventory raise asset turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00014.mcq-explain-choices": 1,
+    "MCQ-BAR-00014.mcq-concept": 1,
+    "MCQ-BAR-00014.mcq-steps": 1
+  }
+}

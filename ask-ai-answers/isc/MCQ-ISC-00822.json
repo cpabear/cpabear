@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00822",
+  "hash": "622fe8c0d180",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00822.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the firewall that allows or blocks traffic by rule. A firewall's job is to let traffic through or stop it according to predefined rules, so a rule that lets any computer on the internet reach the database server is a firewall set too loosely.\n\n**The router.** A router directs traffic between networks, such as between Bear's internal network and the internet. Bear's traffic does pass through it, but carrying traffic is not the same as deciding which traffic is permitted. The mistake is blaming the device the traffic crosses instead of the device that screens it.\n\n**The switches.** Switches connect devices within the same network, such as the computers in Bear's office. They have nothing to do with whether an outside computer may reach an internal server.\n\n**The firewall.** This is the answer. The firewall allows or blocks traffic according to predefined rules, and the auditor found a rule that allows connections from anywhere on the internet straight to the general ledger database server. A firewall is a key preventive control, and when it is misconfigured, outsiders may reach financial systems directly.\n\n**The load balancer.** A load balancer spreads incoming traffic across several servers so that none is overwhelmed. It decides which server handles a request, not whether the request is allowed in.\n\n| Component | Main job |\n|---|---|\n| Router | Directs traffic between networks |\n| Switch | Connects devices within a network |\n| Firewall | Allows or blocks traffic by predefined rules |\n| Load balancer | Spreads traffic across servers |\n| Wireless access point | Connects wireless devices to the network |",
+      "followups": [
+        "Why is a firewall called a preventive control?",
+        "What does a wireless access point do?",
+        "How does a load balancer help availability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00822.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what each piece of network infrastructure does, so that you can tell which one a control depends on. Network infrastructure is the hardware and software that lets devices communicate. You will not configure any of it on the exam, but you should know each component's job for control purposes:\n\n- **Routers** direct traffic between networks, such as between the internal network and the internet.\n- **Switches** connect devices within the same network.\n- **Firewalls** allow or block traffic according to predefined rules.\n- **Load balancers** spread traffic across several servers so that none is overwhelmed.\n- **Wireless access points** connect wireless devices to the network.\n\nThe firewall is the gatekeeper. It is a key preventive control: its rules decide which traffic may enter, so a rule written too broadly lets outsiders reach systems they should never see.\n\nApplied to Bear: the router carries traffic between Bear's network and the internet, and the switches link devices in the office, but neither decides what is allowed in. The rule that lets any internet computer connect to the general ledger database server is a firewall rule, so the firewall's configuration is at fault. Fixing it means narrowing the rule so that outside computers cannot reach the database directly.\n\nSee [Network Infrastructure](/isc/information-systems/it-infrastructure#network-infrastructure).",
+      "followups": [
+        "Which component would fix an overloaded web server?",
+        "How do routers and switches differ?",
+        "Where does network equipment sit in the technology stack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00822.mcq-explain-choices": 1,
+    "MCQ-ISC-00822.mcq-concept": 1
+  }
+}

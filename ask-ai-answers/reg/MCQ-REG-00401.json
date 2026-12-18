@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00401",
+  "hash": "509f9b9cb1ab",
+  "answers": [
+    {
+      "id": "MCQ-REG-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Rosa is insolvent by $500,000 - $450,000 = $50,000 just before the cancellation, so she excludes $50,000 of the $80,000 canceled and includes $80,000 - $50,000 = $30,000.\n\n**$0.** This excludes the entire $80,000, as a discharge in a Title 11 bankruptcy would be. Outside bankruptcy, the insolvency exclusion reaches only as far as the insolvency: $50,000.\n\n**$30,000.** This is the answer. The exclusion covers the discharge up to the $50,000 by which her liabilities exceed the value of her assets; the $30,000 beyond that is income.\n\n**$50,000.** This is the amount Rosa excludes, not the amount she includes.\n\n**$80,000.** This ignores the insolvency exclusion and taxes the whole discharge. Canceled debt is generally income, but a taxpayer whose liabilities exceed the fair market value of her assets excludes it to the extent of the insolvency.\n\nRosa also reduces tax attributes, such as an NOL or the basis of her property, by the $50,000 she excludes.",
+      "followups": [
+        "What if the loan were discharged in bankruptcy?",
+        "Which tax attributes must Rosa reduce?",
+        "Is a canceled credit card balance taxed the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests income from canceled debt and the insolvency exclusion.\n\nIn plain English, when a lender forgives debt, the borrower is freed of an obligation she would otherwise have had to pay, so the amount forgiven is generally gross income. But a borrower whose debts already exceed her assets is not made better off in the same way, so the law excludes canceled debt in two main cases:\n\n| Situation | Exclusion |\n|---|---|\n| Discharge in a Title 11 bankruptcy | The entire discharge |\n| Insolvency, outside bankruptcy | Up to the amount of the insolvency |\n\nInsolvency is measured immediately before the discharge: liabilities minus the fair market value of assets. Rosa's is $500,000 - $450,000 = $50,000.\n\nShe excludes the lesser of the $80,000 discharged or the $50,000 of insolvency, so $50,000, and includes the other $30,000. The exclusion has a cost: she must reduce tax attributes, such as an NOL or the basis of her property, by the $50,000 excluded.\n\nOther exclusions cover qualified farm debt, qualified real property business debt, and certain principal residence and student loan debt, but the question rules out or does not raise them. See [Other Common Inclusions](/reg/taxation-of-individuals/gross-income#other-common-inclusions).",
+      "followups": [
+        "Is canceled mortgage debt on a home still excluded?",
+        "Are student loans forgiven for disability taxable?",
+        "What other debt discharges are excluded from income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00401.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount canceled.** $200,000 owed - $120,000 paid = $80,000.\n2. **Check the other exclusions.** Rosa is not in a Title 11 bankruptcy, so the exclusion for the full discharge does not apply, and the question rules out qualified farm debt and qualified real property business debt.\n3. **Measure insolvency just before the discharge.** Liabilities, including the full loan, $500,000 - fair market value of assets $450,000 = $50,000.\n4. **Exclude up to the insolvency.** Lesser of $80,000 or $50,000 = $50,000 excluded.\n5. **Include the rest.** $80,000 - $50,000 = $30,000.\n6. **Note the cost of the exclusion.** Rosa reduces tax attributes, such as an NOL or the basis of her property, by the $50,000 excluded.\n\nOn the exam, measure insolvency immediately before the cancellation, with the canceled loan still counted in full among the liabilities, as the question does.",
+      "followups": [
+        "What if Rosa's assets were worth $520,000?",
+        "What if the bank had settled for $160,000 instead?",
+        "What if Rosa's liabilities totaled $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00401.mcq-explain-choices": 1,
+    "MCQ-REG-00401.mcq-concept": 1,
+    "MCQ-REG-00401.mcq-steps": 1
+  }
+}

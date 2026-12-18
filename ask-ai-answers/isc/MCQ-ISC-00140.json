@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00140",
+  "hash": "241dddb787b6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is referential integrity. Referential integrity requires every foreign key value to match an existing record in the parent table. The 14 open invoices still carry a CustomerID, but the customer it points to was deleted, so the invoices are orphaned.\n\n**Domain integrity.** Domain integrity keeps each value within its field's type, format, and allowed range. The orphaned CustomerID values are still well formed; what is wrong is that the customer they point to is gone.\n\n**Entity integrity.** Entity integrity requires each table's primary key to be unique and never NULL. Nothing in the stem suggests duplicate or missing keys in either the Invoices or the Customers table.\n\n**Referential integrity.** This is the answer. CustomerID in the Invoices table is a foreign key to the Customers table, so each invoice's CustomerID must match a customer that exists. A foreign key constraint enforces this, typically by refusing to delete a customer that still has invoices. Without it, Kodiak now has 14 orphaned invoices, and a query that joins Invoices to Customers with an inner join would silently drop them, understating the receivables it reports.\n\n**Normalization to third normal form.** Normalization puts each fact in the right table so that it is stored once. Kodiak's design, with customers in one table and invoices pointing to them, is already the normalized pattern. Normalization does not stop a parent record from being deleted while child records still point to it.\n\nThe invoices being open is what makes the failure costly: real receivables are now tied to a customer who no longer exists in the database.",
+      "followups": [
+        "How does an inner join hide the orphaned invoices?",
+        "What should the constraint do when someone tries the deletion?",
+        "How could an auditor find orphaned invoices with a query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **referential integrity**, the rule that keeps links between tables pointing somewhere real.\n\nThe idea: in a relational database, tables are linked through keys. A **primary key** identifies each record in its own table, such as CustomerID in the Customers table. A **foreign key** in another table, such as CustomerID in the Invoices table, points to that record. If the record pointed to disappears, every row that points to it is left orphaned.\n\nThe rule: every foreign key value must match a record in the parent table. A foreign key constraint enforces it, typically by refusing to delete a parent record that child records still point to.\n\n| Integrity rule | What it requires | Kodiak's facts |\n|---|---|---|\n| Entity | Each table's primary key is unique and never NULL | No duplicate or missing keys |\n| Referential | Each foreign key matches a parent record | 14 invoices point to a deleted customer |\n| Domain | Each value fits its type, format, and range | The CustomerID values are well formed |\n\nThe orphans matter beyond tidiness. A query joining Invoices to Customers with an inner join keeps only rows that match in both tables, so the 14 open invoices would drop out silently and receivables would be understated. Because a user was able to delete a customer with open invoices, the database did not enforce referential integrity, which is the answer. See [Relational Database Structure](/isc/data-management/#relational-database-structure).",
+      "followups": [
+        "Which table is the parent here, Customers or Invoices?",
+        "What does entity integrity require of CustomerID?",
+        "Why would a left join show the orphaned invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00140.mcq-explain-choices": 1,
+    "MCQ-ISC-00140.mcq-concept": 1,
+    "MCQ-ISC-00140.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01027",
+  "hash": "b8736f3e31d9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Each unit of a digital asset keeps its own basis, and a taxpayer who specifically identifies the unit sold uses that unit's basis. A unit received as income has a basis equal to the fair market value included in income.\n\n**$3,000.** This is the answer. Priya identified the staking reward unit, whose basis is the $52,000 she reported as income when she received it: $55,000 - $52,000 = $3,000.\n\n**$4,200.** This averages the basis of all three units: ($40,400 + $52,000 + $60,000) ÷ 3 = $50,800, and $55,000 - $50,800 = $4,200. Digital assets are not averaged. Each unit has its own basis, and the one Priya identified is the one sold.\n\n**$14,600.** This applies first in, first out and treats the unit bought in January 2025, with a basis of $40,000 + $400 = $40,400, as sold. FIFO is only the fallback when the taxpayer does not specifically identify which unit was sold, and Priya did.\n\n**$55,000.** This gives the staking reward a zero basis because Priya paid nothing for it. But she included its $52,000 value in income when she received it. That amount becomes her basis, so the same $52,000 is not taxed a second time when she sells.\n\n| Unit | How acquired | Basis |\n|---|---|---:|\n| January 2025 | Bought, plus $400 fee | $40,400 |\n| March 2026 | Staking reward | $52,000 |\n| May 2026 | Bought, no fee | $60,000 |\n\nThe gain is short-term, since Priya held the staking reward only from March to November.",
+      "followups": [
+        "What if Priya had identified the May 2026 unit instead?",
+        "What if she had not identified any unit?",
+        "Is the staking reward taxed when she receives it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how basis works for **digital assets** such as cryptocurrency. The idea is the same as for any property: basis is what the taxpayer has invested, either in cash paid or in income already taxed.\n\nThe rules:\n\n- A unit bought for cash has a basis equal to the dollars paid plus fees and commissions.\n- A unit received as income, such as a staking reward or payment for services, has a basis equal to the fair market value included in income.\n- Basis is tracked wallet by wallet or account by account. The taxpayer may pick the unit sold by specific identification; if not, the units held longest in that wallet or account are treated as sold first (FIFO).\n\nApplied to Priya: her account holds three units with three different bases, $40,400, $52,000, and $60,000. She specifically identified the staking reward as the unit sold, so FIFO never comes into play. The staking reward's basis is the $52,000 she reported as income, and selling it for $55,000 gives a $3,000 gain. Treating the reward as having no basis would tax the same $52,000 twice, once as income and again on the sale.\n\nThe choice of unit matters: had Priya identified the May 2026 unit instead, she would have had a $5,000 loss ($55,000 - $60,000). See [Digital Assets](/reg/property-transactions/determination-of-basis#digital-assets).",
+      "followups": [
+        "How is the holding period of a staking reward measured?",
+        "Can basis be pooled across two exchange accounts?",
+        "What basis does crypto received for services take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01027.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each unit and its basis.** January 2025: $40,000 + $400 = $40,400. March 2026 staking reward: $52,000, the value included in income. May 2026: $60,000.\n2. **Decide which unit was sold.** Priya specifically identified the staking reward, so FIFO does not apply.\n3. **Compute the gain.** $55,000 - $52,000 = $3,000.\n4. **Classify it.** She held the unit from March to November 2026, less than a year, so the gain is short-term.\n\nPriya's gain is $3,000. On the exam, check for specific identification first; use FIFO within the account only when the facts say the taxpayer did not identify the unit.",
+      "followups": [
+        "What would the gain be under FIFO here?",
+        "Does the $400 fee matter for this sale?",
+        "When does the reward's holding period start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01027.mcq-explain-choices": 1,
+    "MCQ-REG-01027.mcq-concept": 1,
+    "MCQ-REG-01027.mcq-steps": 1
+  }
+}

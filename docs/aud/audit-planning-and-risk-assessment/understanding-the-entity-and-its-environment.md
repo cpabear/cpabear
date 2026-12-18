@@ -1,0 +1,591 @@
+---
+uid: aud-understanding-the-entity-and-its-environment
+---
+
+# Understanding the Entity and Its Environment
+
+An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. AU-C 315 (as revised by SAS 145) and PCAOB AS 2110 require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
+
+---
+
+## Why the Understanding Matters {/* #why-the-understanding-matters */}
+
+The understanding of the entity is the auditor's frame of reference for the whole audit. It is used to:
+
+- **Identify and assess risks** of material misstatement at the financial statement and assertion levels
+- **Design responses** to those risks
+- **Develop expectations** for analytical procedures
+- **Evaluate estimates** and management's judgments
+- **Recognize** conditions that suggest fraud or going concern problems, and exercise professional skepticism
+
+**Example:** Grizzly Inc. sells products in many countries. An auditor who did not know that Grizzly has large foreign currency transactions would never assess the risk of errors in remeasuring and translating them, which could be a material area.
+
+<MultipleChoice id="MCQ-AUD-00197">
+
+Kodiak Corp. raised its prices by 6% on January 1, Year 2, and its sales reports show that it sold about the same number of units in Year 2 as in Year 1. Its payroll costs rose 3%. The auditor uses this knowledge to predict that Year 2 revenue should be about 6% higher than Year 1 revenue and then compares the prediction with recorded revenue. Which use of the understanding of the entity does this illustrate?
+
+- Designing responses to the assessed risks
+  > Responses are the further audit procedures chosen after risks are assessed. Here the auditor is forming a prediction to compare with a recorded amount.
+- Evaluating management's accounting estimates
+  > Revenue from units sold at known prices is not an accounting estimate. The auditor is predicting a recorded amount from business facts.
+- [o] Developing expectations for analytical procedures
+  > Knowing the price increase and the steady volume lets the auditor form an expectation of revenue, the starting point of an analytical procedure.
+- Recognizing conditions that suggest going concern doubts
+  > Nothing in the facts suggests financial difficulty. A price increase with steady volume points to higher revenue, not to doubt about the entity's survival.
+
+The understanding of the entity is the auditor's frame of reference. It is used to identify and assess risks, design responses, develop expectations for analytical procedures, evaluate estimates and judgments, and recognize conditions that suggest fraud or going concern problems. Here the auditor turns two business facts, a 6% price increase and flat volume, into an expectation that revenue should rise about 6%. A large gap between that expectation and recorded revenue would point to a possible misstatement. The 3% rise in payroll does not bear on the revenue expectation.
+
+</MultipleChoice>
+
+---
+
+## External Factors {/* #external-factors */}
+
+The auditor considers the factors outside the entity that could affect its operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. In practice these include:
+
+- **Industry conditions**: competition, demand, seasonality, and industry-specific accounting practices
+- **Regulation**: the regulators with authority over the entity, pending rule changes, and laws such as tax and environmental rules
+- **Economic conditions**: growth or recession, inflation, interest rates, exchange rates, and access to credit
+- **Other factors**: technological change, supply chain disruption, tariffs and trade policy, and climate-related and other environmental events
+
+**Example:** Polar Inc. explores for and produces oil and gas. The auditor's understanding of external factors includes the commodity price environment (which affects revenue and the risk of asset impairment), environmental regulation (which affects cleanup liabilities), and the volatile capital spending tied to drilling.
+
+:::tip[Exam Tip]
+
+Questions often ask which external factor is most relevant to a specific risk. A sharp fall in commodity prices, for example, points first to **impairment** risk for an oil and gas producer.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-00198">
+
+In obtaining an understanding of Polar Inc., an oil and gas producer, the auditor gathers information on several matters. Which of the following is an external factor?
+
+- [o] Proposed environmental rules for Polar's industry
+  > Regulation, including pending rule changes and environmental laws, is a factor outside the entity that can affect its operations and its cleanup liabilities.
+- Polar's plan to finance an acquisition with new debt
+  > Investment and financing plans are internal factors that define the nature of the entity.
+- The composition of Polar's board and audit committee
+  > Ownership and governance structure, including the board and audit committee, is an internal factor.
+- Polar's use of an AI model to estimate its reserves
+  > The entity's own adoption and use of technology, including AI, is an internal factor, even though technological change in the wider world is an external one.
+
+External factors are conditions outside the entity that affect its operations or the inherent risk of misstatement: industry conditions, regulation, economic conditions, and others such as technological change, supply chain disruption, and environmental events. Internal factors define the entity itself: its operations, ownership and governance, investments and financing, accounting policies, objectives and strategies, and its own use of technology, including AI. Proposed environmental rules come from regulators, outside Polar.
+
+</MultipleChoice>
+
+### Economic Concepts the Exam Tests {/* #economic-concepts-the-exam-tests */}
+
+The blueprint expects candidates to understand a few basic economic ideas and to connect them to audit risk.
+
+**Supply and demand.** The market price of a product settles where the quantity buyers want equals the quantity sellers offer. When demand falls (the demand curve shifts left), prices and quantities fall. For the auditor, falling demand raises questions about inventory obsolescence and write-downs to net realizable value, and about whether long-lived assets are impaired.
+
+**Elasticity.** The **price elasticity of demand** measures how strongly the quantity demanded responds to a price change:
+
+$$\text{Price elasticity of demand} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}$$
+
+Demand is **elastic** when the absolute value is greater than 1 (buyers respond strongly) and **inelastic** when it is less than 1. If a 10% price increase causes a 20% drop in units sold, elasticity is 2, and revenue falls by 12% (1.10 × 0.80 = 0.88). An auditor evaluating a forecast that assumes higher prices with no loss of volume should ask whether that is plausible for an elastic product.
+
+**Profit maximization.** A firm maximizes profit by producing up to the point where **marginal revenue** (the revenue from one more unit) equals **marginal cost** (the cost of one more unit). Production beyond that point adds more cost than revenue.
+
+**The business cycle.** Economies move through four phases: **expansion**, **peak**, **recession** (contraction), and **trough**, after which expansion begins again. Recessions raise many audit risks at once: weaker collections, impairments, covenant violations, and going concern doubts.
+
+**Economic indicators.** Indicators are grouped by when they move relative to the economy. **Leading** indicators change before the economy does (examples include stock prices, building permits, new orders, and the gap between long-term bond yields and short-term rates). **Coincident** indicators move with it (gross domestic product, industrial production, personal income, payroll employment). **Lagging** indicators change afterward (the unemployment rate, consumer price inflation, the prime rate). The blueprint names several specific measures:
+
+| Indicator | What It Measures | Why the Auditor Cares |
+|---|---|---|
+| **Consumer price index (CPI)** | Prices paid by consumers for a basket of goods and services; a lagging measure of inflation | Rising costs and wages; pricing pressure; assumptions in estimates |
+| **Producer price index (PPI)** | Prices received by domestic producers; often an early signal of consumer price changes | Input cost increases that squeeze margins and affect inventory costs |
+| **Federal funds rate** | The Federal Reserve's target rate for overnight lending between banks; a policy rate | Changes flow through to borrowing costs, discount rates, and fair values |
+| **Bond yields** | The return investors require on bonds | Rising yields lower the value of bond investments and raise discount rates used in impairment tests and fair value models |
+| **Unemployment rate** | The share of the labor force without jobs; a lagging indicator | Higher unemployment hurts collections for lenders and consumer businesses |
+
+<MultipleChoice id="MCQ-AUD-00199">
+
+Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and its variable cost is \$30 per unit. Management's going concern forecast assumes that Bear will raise the price to \$55 next year with no change in units sold. The auditor obtains an industry study that estimates the price elasticity of demand for the product at 2.0. Using that elasticity, what revenue should the auditor expect for next year?
+
+- \$4,000,000
+  > This applies the 20% drop in units to the old price (80,000 × \$50). The forecast is at the new price of \$55.
+- [o] \$4,400,000
+  > A 10% price increase with an elasticity of 2.0 reduces units sold by 20%, to 80,000, and 80,000 × \$55 = \$4,400,000.
+- \$5,225,000
+  > This divides the price change by the elasticity (10% ÷ 2.0 = 5% fewer units, or 95,000 × \$55). Elasticity is the percentage change in quantity divided by the percentage change in price, so the quantity change is the price change times the elasticity.
+- \$5,500,000
+  > This is management's forecast, which assumes no loss of volume. With an elasticity above 1, demand is elastic, and a price increase cuts units sold by a larger percentage.
+
+Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it. The variable cost is not needed to compute revenue.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00200">
+
+Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which indicator best meets that need?
+
+- [o] Building permits issued
+  > Building permits are a leading indicator: they rise or fall before construction and the wider economy do, and they bear directly on demand for Polar's products.
+- Gross domestic product
+  > GDP is a coincident indicator. It measures the economy's output as it happens, so it confirms a recovery rather than signaling one in advance.
+- The unemployment rate
+  > Unemployment is a lagging indicator. Employers tend to hire only after a recovery is under way, so the rate falls after the economy has already turned.
+- The consumer price index
+  > The CPI measures prices paid by consumers and tends to lag the business cycle. It says little about whether construction demand is about to recover.
+
+Economic indicators are grouped by when they move relative to the economy. Leading indicators, such as building permits, new orders, stock prices, and the gap between long-term and short-term interest rates, change first. Coincident indicators, such as GDP, industrial production, and payroll employment, move with it. Lagging indicators, such as the unemployment rate and consumer price inflation, change afterward. An auditor testing a forecast of recovery looks to leading indicators, preferably ones tied to the entity's own market.
+
+</MultipleChoice>
+
+#### Income and Cross-Price Elasticity {/* #income-and-cross-price-elasticity */}
+
+The blueprint refers to elasticity measures in the plural. Besides price elasticity, two others help the auditor judge how a change outside the entity will affect its sales.
+
+**Income elasticity of demand** measures how the quantity demanded responds to a change in buyers' income:
+
+$$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in income}}$$
+
+It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
+
+**Cross-price elasticity of demand** measures how the quantity demanded of one product responds to a change in the price of another:
+
+$$\text{Cross-price elasticity of demand} = \frac{\%\ \text{change in quantity demanded of product A}}{\%\ \text{change in price of product B}}$$
+
+It is positive for **substitutes**: when a rival's product gets cheaper, buyers switch to it, and demand for the entity's product falls. It is negative for **complements**, products used together, such as printers and ink cartridges: a higher price for one reduces demand for the other.
+
+**Example:** Panda Industries sells high-end bicycles with an income elasticity of 2.5. If a recession cuts household income by 4%, Panda should expect unit sales to fall by about 10% (2.5 × 4%). An auditor evaluating a forecast that assumes flat sales through the recession, or an inventory valuation that assumes the bicycles will sell at full price, has reason to challenge it.
+
+<MultipleChoice id="MCQ-AUD-00201">
+
+Grizzly Inc. sells a budget line of frozen meals, which economists classify as an inferior good. An industry study estimates its income elasticity of demand at -0.5. Grizzly sold 2,000,000 units this year at \$4 per unit, and household income is expected to rise 6% next year. Management's forecast assumes that unit sales will grow 6%, in line with income. Using the elasticity, how many units should the auditor expect Grizzly to sell next year?
+
+- 1,760,000
+  > This divides the income change by the elasticity (6% ÷ 0.5 = 12% fewer units). Income elasticity is the percentage change in quantity divided by the percentage change in income, so the quantity change is the income change times the elasticity.
+- [o] 1,940,000
+  > A 6% rise in income times an elasticity of -0.5 gives a 3% drop in units sold, and 2,000,000 × 97% = 1,940,000.
+- 2,060,000
+  > This ignores the negative sign and treats the meals as a normal good. For an inferior good, higher income reduces the quantity demanded.
+- 2,120,000
+  > This is management's forecast, which assumes that sales rise with income. For an inferior good, rising income lowers sales.
+
+Income elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in income. It is negative for inferior goods, which buyers replace with better products as their income rises. Here the quantity change is -0.5 × 6% = -3%, so expected sales are 2,000,000 × 0.97 = 1,940,000 units. The forecast's 6% growth is not plausible, and the auditor should challenge it. The \$4 price is not needed to forecast units.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00202">
+
+Polar Inc. makes ink cartridges that fit only one brand of printer, made by another company. That company raises its printer prices by 10%. An industry study estimates the cross-price elasticity of demand for Polar's cartridges with respect to the printer price at -0.8, and the price elasticity of demand for the cartridges themselves at 1.2. What change in demand for Polar's cartridges should the auditor expect?
+
+- [o] A decrease of about 8%, because the products are complements
+  > The cross-price elasticity times the price change gives -0.8 × 10% = -8%. The negative sign shows that the products are complements: fewer printers sold means fewer cartridges needed.
+- A decrease of about 12%, because demand for cartridges is elastic
+  > This uses the cartridges' own price elasticity (1.2 × 10%). Polar's price did not change; the printer's price did, which calls for the cross-price elasticity.
+- A decrease of about 12.5%, because the products are complements
+  > This divides the price change by the elasticity (10% ÷ 0.8). The quantity change is the price change times the elasticity.
+- An increase of about 8%, because the products are substitutes
+  > This ignores the negative sign. A negative cross-price elasticity means that the products are complements, so a higher printer price reduces cartridge demand.
+
+Cross-price elasticity of demand equals the percentage change in the quantity demanded of one product divided by the percentage change in the price of another. It is negative for complements and positive for substitutes. Printers and their cartridges are used together, so the 10% increase in printer prices reduces cartridge demand by about 0.8 × 10% = 8%. The cartridges' own price elasticity measures the response to a change in Polar's price, which did not change.
+
+</MultipleChoice>
+
+---
+
+## Internal Factors {/* #internal-factors */}
+
+Next the auditor looks at the entity itself. The blueprint groups the internal factors that define the nature of an entity as its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including artificial intelligence.
+
+- **Operations**: products and services, revenue sources, key customers and suppliers, locations and segments, and related party relationships
+- **Ownership and governance**: public or private, the legal structure, and the composition of the board and audit committee
+- **Investments and financing**: acquisitions and disposals, special-purpose entities, debt and equity financing, and related party financing
+- **Objectives and strategies**: the business risks that come with them, such as rapid expansion or a new product line
+- **Technology, including AI**: new systems, automation, and the use of AI in processes that feed the financial statements. An entity that uses an AI model to approve credit or estimate reserves creates new risks around the model's data, logic, and controls.
+
+**Example:** Kodiak Partners is a private equity fund organized as a limited partnership. The auditor's understanding includes its investment strategy, the valuation methods used for portfolio companies (which involve significant estimation), the management fee and carried interest arrangements, and the division of authority between the general partner and the limited partners.
+
+<MultipleChoice id="MCQ-AUD-00203">
+
+Grizzly Inc.'s strategy for Year 2 is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Grizzly's suppliers have not changed, and its inventory turns over every 30 days. Which risk of material misstatement does this strategy most directly raise?
+
+- Accounts payable overstated for new suppliers
+  > Grizzly's suppliers have not changed. The strategy concerns customers and the payment terms Grizzly offers them.
+- Obsolete inventory carried above its realizable value
+  > Inventory that turns over every 30 days is unlikely to be obsolete, and the strategy concerns sales terms, not inventory.
+- [o] An allowance for credit losses that is too low
+  > Long payment terms for customers with limited credit histories raise the chance that receivables will not be collected, so the allowance may be understated.
+- Receivables due in 120 days classified as noncurrent
+  > Receivables due in 120 days are current assets, and nothing in the strategy points to misclassification. The risk lies in whether they will be collected.
+
+An entity's objectives and strategies bring business risks, and some of them become risks of material misstatement. Growing sales by extending long credit terms to customers with limited credit histories makes collection less certain, which bears on the valuation of receivables through the allowance for credit losses. The facts about suppliers and inventory turnover rule out the other risks.
+
+</MultipleChoice>
+
+### Corporate Governance Under the Sarbanes-Oxley Act {/* #corporate-governance-under-the-sarbanes-oxley-act */}
+
+For issuers, part of the understanding is the entity's responsibilities under the corporate governance provisions of the **Sarbanes-Oxley Act of 2002** (SOX). The key provisions are:
+
+| Section | Requirement |
+|---|---|
+| **301** | The audit committee consists of independent directors, is directly responsible for appointing, compensating, and overseeing the auditor, and sets up procedures for handling complaints, including confidential reports from employees (whistleblowers) |
+| **302** | The CEO and CFO certify each annual and quarterly report: that it contains no material misstatement, that the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee |
+| **402** | Personal loans to directors and executive officers are generally prohibited |
+| **404** | Management reports annually on the effectiveness of internal control over financial reporting (404(a)); for larger public companies, the auditor also attests to it (404(b)) |
+| **406** | The company discloses whether it has a code of ethics for its senior financial officers, and if not, why not |
+| **407** | The company discloses whether its audit committee includes at least one financial expert, and if not, why not |
+
+The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
+
+<MultipleChoice id="MCQ-AUD-00204">
+
+Grizzly Inc. is an issuer. Its auditor is gaining an understanding of how the company meets its governance responsibilities under the Sarbanes-Oxley Act of 2002. Under the Act, which of the following is a responsibility of Grizzly's audit committee?
+
+- Certifying that each quarterly report fairly presents the company's financial position
+  > Section 302 places the certification of annual and quarterly reports on the CEO and CFO, not the audit committee.
+- Reporting annually on the effectiveness of internal control over financial reporting
+  > Section 404(a) requires management to assess and report on internal control over financial reporting. The audit committee oversees the process but does not issue the report.
+- Attesting to the effectiveness of internal control over financial reporting
+  > Under Section 404(b), the external auditor attests to internal control for larger public companies. That is the auditor's report, not the audit committee's.
+- [o] Appointing, compensating, and overseeing the work of the external auditor
+  > Section 301 makes the audit committee, made up of independent directors, directly responsible for appointing, compensating, and overseeing the auditor, and for procedures to handle complaints.
+
+The Sarbanes-Oxley Act divides governance responsibilities among several parties. The audit committee, made up of independent directors, appoints, compensates, and oversees the external auditor and sets up procedures for complaints, including confidential reports from employees (Section 301). The CEO and CFO certify each annual and quarterly report (Section 302). Management reports on internal control over financial reporting (Section 404(a)), and for larger public companies the auditor attests to it (Section 404(b)).
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00205">
+
+Bear Co. is an issuer. Its audit committee has three independent directors, none of whom qualifies as an audit committee financial expert. Under the Sarbanes-Oxley Act of 2002, what must Bear do?
+
+- Appoint a financial expert to the committee before its next filing
+  > The Act does not require a financial expert on the committee. It requires disclosure of whether there is one.
+- [o] Disclose that it has no financial expert, and explain why not
+  > Section 407 requires the company to disclose whether its audit committee includes at least one financial expert, and if not, why not.
+- Have its auditor attest to the committee members' qualifications
+  > The auditor's attestation under Section 404(b) covers internal control over financial reporting, not the qualifications of audit committee members.
+- Have the CEO and CFO certify the committee's membership
+  > Section 302 certifications cover the annual and quarterly reports and the officers' responsibility for controls, not the committee's membership.
+
+Section 407 is a disclosure requirement: the company discloses whether its audit committee includes at least one financial expert, and if not, why not. Section 406 works the same way for a code of ethics for senior financial officers. Section 301 requires the audit committee to consist of independent directors, which Bear's does. Section 302 covers the officers' certifications, and Section 404 covers reporting on internal control.
+
+</MultipleChoice>
+
+### Business Risks and Risks of Material Misstatement {/* #business-risks-and-risks-of-material-misstatement */}
+
+An entity's objectives and strategies bring **business risks**: conditions, events, or actions that could keep the entity from achieving its objectives or carrying out its strategies. Business risk is broader than the risk of material misstatement. It includes that risk, but many business risks never reach the financial statements, so the auditor is not responsible for identifying or assessing all of them. The auditor's interest is in the business risks that could lead to a material misstatement.
+
+Some have an immediate effect on the statements. A shrinking customer base, for example, raises the risk that receivables will not be collected, so the allowance for credit losses may be understated. Others have a longer-term effect: the same shrinking customer base, combined with a weak economy, may eventually raise substantial doubt about the entity's ability to continue as a going concern. Still others, such as the chance that a key engineer will retire in a few years, may matter a great deal to the business without creating any risk of misstatement in this year's statements.
+
+**Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
+
+<MultipleChoice id="MCQ-AUD-00206">
+
+In discussing business risks with Kodiak Corp.'s management, the auditor learns of four matters. Which of them most likely creates a risk of material misstatement in Kodiak's December 31, Year 2, financial statements?
+
+- A competitor may open a store next to Kodiak's largest location in Year 4
+  > A possible future event may matter to the business, but it does not affect any amount or disclosure in the Year 2 statements.
+- Kodiak's founder and chief engineer may retire within the next five years
+  > Losing a key person is a business risk, but it creates no risk of misstatement in the Year 2 statements.
+- [o] A customer owing Kodiak a large balance filed for bankruptcy in Year 2
+  > A customer's bankruptcy bears directly on whether its receivable will be collected, so the allowance for credit losses at December 31, Year 2, may be understated.
+- Kodiak's brand may slowly lose its appeal to younger buyers over time
+  > A gradual shift in tastes is a business risk for Kodiak's strategy, but it does not by itself point to a misstatement in this year's statements.
+
+Business risk is broader than the risk of material misstatement, and the auditor is not responsible for identifying or assessing every business risk. It concentrates on those that could lead to a material misstatement. Some, like a large customer's bankruptcy, affect the current statements immediately, here through the allowance for credit losses. Others, such as a possible competitor years from now, the retirement of a key person, or a slow change in tastes, matter to the business but create no risk of misstatement in the Year 2 statements.
+
+</MultipleChoice>
+
+### Measures Used to Assess Financial Performance {/* #measures-used-to-assess-financial-performance */}
+
+AU-C 315 also requires the auditor to understand the **measures used, internally and externally, to assess the entity's financial performance**. Inside the entity, these include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay. Outside it, analysts' forecasts, credit rating agencies, lenders' debt covenants, and comparisons with competitors all judge the entity by its numbers.
+
+The purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. A measure can also show unexpected results or trends that the auditor should ask about, such as a division that lands exactly on budget every quarter. Understanding the measures therefore helps the auditor identify risks of material misstatement, including risks due to fraud.
+
+**Example:** Polar Inc.'s loan agreement requires it to keep its ratio of debt to EBITDA below 3.0, and its regional managers earn bonuses for beating quarterly sales budgets. Both measures put pressure on the same numbers: revenue and earnings. The auditor plans more work on revenue cutoff at the end of each quarter and on year-end expense accruals that may be understated.
+
+<MultipleChoice id="MCQ-AUD-00207">
+
+Panda Industries' bank loan requires it to keep a current ratio of at least 1.5 at each year-end, or the loan becomes due on demand. Panda's current ratio was 1.52 at the end of Year 1, and its sales fell during Year 2. Panda's plant managers also earn bonuses based on their safety records. Which risk of material misstatement do these performance measures most directly raise for Panda's Year 2 balance sheet?
+
+- Current assets reported as noncurrent
+  > Moving current assets out of the current section would lower the current ratio. The covenant pressures management to raise the ratio, not lower it.
+- Long-term debt reported as current
+  > Reporting more debt as current would lower the current ratio, the opposite of what the covenant pressures management to do.
+- Year 2 sales recorded in Year 3
+  > Pushing sales into Year 3 would leave Year 2 receivables out of current assets, with only the lower cost of the goods remaining in inventory, so the current ratio would fall. The pressure runs the other way.
+- [o] Current debt reported as long-term
+  > Reporting debt that is due within a year as long-term shrinks current liabilities and raises the current ratio, which helps Panda stay above the covenant's 1.5 minimum.
+
+Performance measures, whether internal targets or external ones such as debt covenants, create pressure that may lead management to misstate the statements. With its ratio barely above the 1.5 minimum and sales falling, Panda has an incentive to raise its current ratio, and reporting current debt as long-term does that. The other choices would all lower the ratio. The safety bonuses do not bear on the balance sheet.
+
+</MultipleChoice>
+
+---
+
+## Accounting Policies and the Financial Reporting Framework {/* #accounting-policies-and-the-financial-reporting-framework */}
+
+The auditor understands the **applicable financial reporting framework** (U.S. GAAP, IFRS, or a special-purpose framework) and how the entity selects and applies its accounting policies: revenue recognition, inventory costing, depreciation, significant estimates and their assumptions, changes in policies, and new standards adopted.
+
+| Area | What the Auditor Considers |
+|---|---|
+| **Appropriateness** | Are the policies suitable for the entity's transactions and consistent with the framework? |
+| **Consistency** | Have they been applied consistently from period to period? |
+| **Disclosure** | Are they adequately disclosed? |
+| **Estimates** | Are significant estimates based on supportable assumptions? |
+
+<MultipleChoice id="MCQ-AUD-00208">
+
+For the past five years, Bear Co. has capitalized all routine maintenance on its delivery trucks as part of the trucks' cost, and its notes describe the policy clearly. Maintenance costs were about the same each year. Which of the auditor's considerations about accounting policies does this practice most directly call into question?
+
+- Whether the policy is disclosed adequately
+  > The notes describe the policy clearly, so disclosure is not the problem.
+- Whether it is applied consistently between periods
+  > Bear has followed the same policy for five years, so it has been applied consistently. Consistency does not make an unsuitable policy acceptable.
+- Whether significant estimates rest on supportable assumptions
+  > Maintenance costs are amounts actually incurred, not estimates, so no assumptions are involved.
+- [o] Whether the policy is appropriate under the framework
+  > Routine maintenance keeps an asset in working order without extending its life or capacity, so U.S. GAAP requires it to be expensed. A policy that capitalizes it is not appropriate.
+
+The auditor considers whether the entity's accounting policies are appropriate for its transactions and consistent with the applicable financial reporting framework, whether they are applied consistently from period to period, whether they are adequately disclosed, and whether significant estimates rest on supportable assumptions. Under U.S. GAAP, routine maintenance is expensed as incurred; capitalizing it overstates the carrying amount of the trucks. A policy that is clearly disclosed and applied the same way every year is still inappropriate if the framework does not permit it.
+
+</MultipleChoice>
+
+---
+
+## Internal Control and the IT Environment {/* #internal-control-and-the-it-environment */}
+
+The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
+
+- **Control environment, the entity's risk assessment process, and its process for monitoring controls**: the auditor understands them and evaluates whether they are appropriate for the entity's circumstances. Weaknesses here are often financial statement level risks.
+- **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities, then evaluates whether the system appropriately supports the preparation of the financial statements.
+- **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate. (Before SAS 145, these were called "controls relevant to the audit.") For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
+
+Controls that operate across the whole organization rather than within one process are often called **entity-level controls**. Examples are the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most entity-level controls work indirectly, by making the process-level controls more reliable, so a weakness in them tends to affect many assertions at once. A few, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.
+
+The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well.
+
+:::caution
+
+Understanding internal control is required in **every** audit. **Testing** controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient evidence. Evaluating design and implementation is not the same as testing operating effectiveness.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-00209">
+
+The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and will not rely on any controls. Which of the following must the auditor still do for the controls it identifies as addressing risks at the assertion level, such as controls over journal entries?
+
+- Test their operating effectiveness throughout the period
+  > Testing operating effectiveness is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+- Test them only if they address a significant risk
+  > Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. A significant risk calls for evaluating the related controls' design and implementation, not for testing them.
+- Document them without evaluating them, because no reliance is planned
+  > The understanding of internal control is required on every audit, and for identified controls it includes evaluating their design and implementation whether or not the auditor relies on them.
+- [o] Evaluate their design and determine whether they are implemented
+  > For each identified control, AU-C 315 requires the auditor to evaluate its design and determine whether it has been implemented, on every audit.
+
+Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00210">
+
+In obtaining an understanding of Panda Industries' system of internal control, the auditor identifies the following controls. Which of them is an entity-level control?
+
+- A three-way match performed before vendor invoices are paid
+  > Matching purchase orders, receiving reports, and invoices is a process-level control within purchasing and cash disbursements.
+- A credit check on each new customer before its first order
+  > A credit check is a process-level control within the sales process, aimed at specific transactions.
+- [o] Audit committee oversight of the financial reporting process
+  > Audit committee oversight operates across the whole organization rather than within one process, so it is an entity-level control.
+- A system edit that rejects sales over a customer's credit limit
+  > An automated edit in the sales application is a process-level control, even though its reliability depends on IT general controls.
+
+Entity-level controls operate across the whole organization: the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most work indirectly, by making process-level controls more reliable, so a weakness in them tends to affect many assertions at once. The three-way match, the credit check, and the credit limit edit each address transactions within a single process.
+
+</MultipleChoice>
+
+---
+
+## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
+
+The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows and performing and documenting a walkthrough, and [Controls in Business Processes](../internal-control/controls-in-business-processes.md) covers concluding whether transaction-level controls are effectively designed and placed in operation.
+
+<MultipleChoice id="MCQ-AUD-00211">
+
+As part of obtaining an understanding of Bear Co.'s sales process, the auditor follows one credit sale from the customer's purchase order through shipping, billing, and posting to the general ledger, using Bear's own documents and systems and asking employees about the controls they perform at each step. What does this walkthrough primarily provide evidence about?
+
+- Whether the sales controls operated effectively throughout the year
+  > A single transaction shows how a control worked once. Evidence that a control operated effectively throughout the period requires tests of controls over a sample of transactions or periods.
+- [o] Whether the controls are suitably designed and implemented
+  > A walkthrough confirms the auditor's understanding of how transactions flow and lets it evaluate the design of the controls along the way and determine that they have been placed in operation.
+- Whether the sales recorded during the year actually occurred
+  > Occurrence of recorded sales is tested with substantive procedures, such as vouching a sample of recorded sales to shipping documents. One transaction says little about the whole class.
+- Whether the year-end receivables are stated at the right amount
+  > Valuation of receivables is addressed with substantive procedures, such as reviewing the aging and subsequent collections, not by following one sale through the process.
+
+A walkthrough follows a transaction from initiation to the financial statements, using the entity's documents and systems, to confirm the auditor's understanding of the process and to evaluate the design and implementation of the controls along the way. Evaluating design and implementation is required on every audit; testing operating effectiveness is a separate step that needs evidence across the period.
+
+</MultipleChoice>
+
+---
+
+## Sources of Information and Documentation {/* #sources-of-information-and-documentation */}
+
+The understanding comes from many sources: inquiries of management, accounting staff, internal audit, and legal counsel; prior-year audit documentation; board minutes, budgets, and strategic plans; industry publications and AICPA audit guides; regulatory filings; credit reports and economic data; and observation of operations. The engagement team's discussion of how the statements could be misstated (described in [Risk Assessment Procedures](./risk-assessment-procedures.md)) pulls these together.
+
+The auditor documents the key elements of the understanding, the sources used, the identified and assessed risks at the financial statement and assertion levels, the significant risks, and the controls evaluated. That documentation becomes the basis for the audit strategy and plan.
+
+**Example:** For Panda Industries, a music distributor, the auditor documents a highly competitive and fast-changing industry, complex royalty accounting for digital rights, a change in revenue recognition policy this year, and a small accounting department with limited segregation of duties. These findings lead the auditor to treat revenue recognition and royalty liabilities as significant risks.
+
+<MultipleChoice id="MCQ-AUD-00212">
+
+In gaining an understanding of Polar Inc., the auditor wants to learn which major transactions Polar's board of directors approved during the year, such as a planned acquisition and a new credit facility. Which source is most likely to provide that information?
+
+- [o] Minutes of the board's meetings during the year
+  > Board minutes record the matters the board discussed and approved, including major transactions such as acquisitions and financing.
+- Credit reports on Polar's largest customers
+  > Credit reports describe the creditworthiness of customers. They say nothing about what Polar's board approved.
+- AICPA audit and accounting guides for the industry
+  > Industry guides describe accounting and auditing practices in an industry, not the decisions of a particular entity's board.
+- The prior-year audit documentation for Polar
+  > Last year's documentation records what the auditor learned last year. It cannot show what the board approved this year.
+
+The understanding comes from many sources: inquiries of management and others, prior-year audit documentation, board minutes, budgets and strategic plans, industry publications and AICPA guides, regulatory filings, credit reports and economic data, and observation. Each answers a different question. Board minutes are the primary record of what the board discussed and approved, so they are the place to look for major transactions it authorized during the year.
+
+</MultipleChoice>
+
+### Information From Prior Audits and Other Engagements {/* #information-from-prior-audits-and-other-engagements */}
+
+On a recurring audit, much of what the auditor knows about the client comes from earlier work: prior-year audit documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AU-C 315 lets the auditor draw on this information, with three requirements:
+
+- The auditor considers whether information obtained in the firm's **acceptance or continuance** procedures is relevant to identifying and assessing risks.
+- If the engagement partner has performed **other engagements** for the entity, such as a tax engagement, the partner considers whether information from that work is relevant.
+- When the auditor intends to use information from **previous audits** and its previous experience with the entity, it evaluates whether that information **remains relevant and reliable** as audit evidence for the current audit.
+
+The last requirement is the one candidates miss. Last year's narrative of the purchasing process is a good starting point, but it is evidence about this year only if the process has not changed, and systems, people, and controls do change. The auditor usually confirms that with inquiry combined with other procedures, such as a walkthrough.
+
+**Example:** Last year's documentation for Kodiak Corp. describes a manual payroll process with a supervisor's review of time cards. In its continuance procedures, the firm learned that Kodiak moved payroll to an outside service in March of this year. Last year's understanding no longer describes how payroll works, so the auditor updates it for the new process, including the controls at the service organization and Kodiak's own controls over the data it sends.
+
+<MultipleChoice id="MCQ-AUD-00213">
+
+Honeycomb & Hollow LLP is beginning its third audit of Polar Inc., a nonissuer. Last year's documentation includes a detailed narrative of Polar's sales process and the conclusion that its sales controls were suitably designed and implemented. Polar's controller says nothing in the sales process has changed. How may the auditor use last year's understanding of the sales process?
+
+- Carry it forward unchanged, since the controller says nothing changed
+  > Inquiry alone does not show that last year's understanding still holds. The auditor must evaluate whether it remains relevant and reliable, usually with inquiry combined with other procedures, such as a walkthrough.
+- [o] Use it after evaluating whether it remains relevant and reliable
+  > AU-C 315 allows the auditor to use information from previous audits once it has evaluated whether that information remains relevant and reliable as audit evidence for the current audit.
+- Set it aside, since evidence from a prior audit can never be used
+  > Information from previous audits can be used. It is a good starting point, as long as the auditor evaluates whether it is still relevant and reliable.
+- Use it only if the sales controls are tested for operating effectiveness
+  > Testing operating effectiveness is a separate step, required only if the auditor plans to rely on the controls. It is not a condition for using last year's understanding.
+
+On a recurring audit, the auditor may use information from previous audits and its previous experience with the entity, but AU-C 315 requires it first to evaluate whether that information remains relevant and reliable for the current audit. A controller's statement that nothing changed is a start, but the auditor usually confirms it with other procedures, such as a walkthrough of the current year's process. The auditor also considers information from the firm's continuance procedures and from any other engagements the engagement partner has performed for Polar.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Point |
+|---|---|
+| **Purpose** | The basis for identifying and assessing risks and designing responses |
+| **External factors** | Industry, regulation, economy, technology, supply chain, environment |
+| **Economic concepts** | Supply and demand, elasticity, marginal revenue equals marginal cost, business cycle phases, leading, coincident, and lagging indicators |
+| **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
+| **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
+| **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
+| **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-AUD-00214">
+
+Bear Co. is preparing a production budget that the auditor will use in evaluating Bear's going concern forecast. Bear's analysis shows the marginal revenue and marginal cost of the last unit produced at four levels of annual output:
+
+| Units produced | Marginal revenue | Marginal cost |
+|---:|---:|---:|
+| 8,000 | \$40 | \$26 |
+| 10,000 | 34 | 22 |
+| 12,000 | 28 | 28 |
+| 14,000 | 0 | 36 |
+
+Bear's fixed costs are \$200,000 a year. Management has budgeted 14,000 units because total revenue is highest at that level. At what level of output would Bear maximize its profit?
+
+- 8,000 units
+  > This is where marginal revenue exceeds marginal cost by the most. Each unit beyond it still adds more revenue than cost, so stopping here leaves profit unearned.
+- 10,000 units
+  > This is where marginal cost is lowest. Marginal revenue still exceeds marginal cost at this level, so producing more adds profit.
+- [o] 12,000 units
+  > Profit is maximized where marginal revenue equals marginal cost. At 12,000 units both are \$28.
+- 14,000 units
+  > This maximizes total revenue, not profit. Units beyond 12,000 cost more to make than they bring in, so they reduce profit.
+
+A firm maximizes profit by producing up to the point where marginal revenue equals marginal cost. Below that point, each additional unit adds more revenue than cost; beyond it, each unit adds more cost than revenue. Marginal revenue and marginal cost are both \$28 at 12,000 units. Management's plan to maximize revenue would overproduce, and the auditor should question a forecast built on it. Fixed costs do not change with output, so they do not affect the profit-maximizing level.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00215">
+
+Kodiak Corp. is an issuer. During Year 2, its board approved a personal loan from Kodiak to its chief financial officer to help him buy a house. Kodiak is not a bank or other lender, and the loan carries a market rate of interest. Which provision of the Sarbanes-Oxley Act of 2002 does the loan most directly violate?
+
+- Section 302, on officers' certifications
+  > Section 302 requires the CEO and CFO to certify each annual and quarterly report. It does not address loans.
+- [o] Section 402, on loans to executives
+  > Section 402 generally prohibits an issuer from making personal loans to its directors and executive officers. A market rate of interest does not make the loan acceptable.
+- Section 404, on internal control reports
+  > Section 404 requires management's report on internal control over financial reporting and, for larger public companies, the auditor's attestation. It does not address loans.
+- Section 406, on codes of ethics
+  > Section 406 requires disclosure of whether the company has a code of ethics for its senior financial officers. It does not itself prohibit loans.
+
+Section 402 of the Sarbanes-Oxley Act generally prohibits issuers from making personal loans to directors and executive officers. Its narrow exceptions, such as consumer credit that an issuer extends in the ordinary course of its business on the terms it offers the public, do not apply to Kodiak, and the market rate of interest does not matter. The other provisions cover the officers' certifications (302), reporting on internal control (404), and the code of ethics disclosure (406).
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00216">
+
+Grizzly Inc. tests goodwill for impairment by estimating the fair value of its reporting unit with a discounted cash flow model. Management used the same 8% discount rate as last year, although yields on the bonds of companies with similar risk rose by about 3 percentage points during the year. Grizzly's own debt carries a fixed interest rate of 6%. Which risk of material misstatement do these facts most directly raise?
+
+- [o] Impairment understated, because the discount rate is too low
+  > Rising bond yields raise the return investors require, so the discount rate should rise. A rate that is too low overstates the present value of the cash flows and the unit's fair value, which can hide or reduce an impairment.
+- Impairment overstated, because the discount rate is too low
+  > This gets the direction wrong. A lower discount rate produces a higher present value and a higher fair value, which reduces the impairment rather than increasing it.
+- Interest expense understated on Grizzly's fixed-rate debt
+  > Interest on fixed-rate debt does not change when market yields rise. The rising yields matter here because they affect the discount rate in the impairment model.
+- No added risk, because the discount rate is management's choice
+  > Significant estimates must rest on supportable assumptions. A discount rate that ignores a 3-point rise in market yields is not supportable.
+
+Two parts of the understanding combine here. Bond yields are an economic indicator, and rising yields raise the discount rates used in impairment tests and fair value models. Among accounting policies, the auditor considers whether significant estimates rest on supportable assumptions. Keeping last year's 8% rate after yields rose about 3 points overstates the present value of the reporting unit's cash flows, and so its fair value, which may understate or hide a goodwill impairment.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00217">
+
+The auditor of Bear Co. needs to evaluate the design of the three-way match that Bear performs before paying vendor invoices and to determine whether the match has been implemented. Bear's written policy has required the match for many years. Which procedure would best accomplish both?
+
+- An inquiry of the accounts payable clerk who performs the match
+  > Inquiry alone is not enough to evaluate design and determine implementation. The auditor must also observe, inspect, or follow a transaction through the process.
+- A reading of Bear's written policy that requires the match
+  > A written policy describes how the control is supposed to work, which bears on design. It does not show that the control is actually in use.
+- A review of last year's documentation of the match
+  > Last year's documentation can be a starting point, but the auditor must evaluate whether it remains relevant and reliable this year. It does not show that the control is in place now.
+- [o] A walkthrough of one payment and its documents
+  > Following one payment through the process with Bear's own documents lets the auditor evaluate the match's design and see that it is actually performed.
+
+For each identified control, the auditor evaluates its design and determines whether it has been implemented, which takes more than inquiry. A walkthrough follows a transaction from initiation to the ledger using the entity's own documents and systems, so it shows both how the control is designed and that it is in use. A written policy speaks only to design, and last year's documentation must first be evaluated to see whether it remains relevant and reliable.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00218">
+
+Reading the minutes of Polar Inc.'s December, Year 2, board meeting, the auditor finds that the board approved a plan to close Polar's East plant in March, Year 3, and sell its equipment, carried at \$4,000,000, for scrap. Management had not mentioned the plan in the auditor's inquiries. Which risk of material misstatement does this most directly raise for Polar's Year 2 financial statements?
+
+- [o] Equipment overstated, because an impairment is unrecorded
+  > Expecting to dispose of an asset well before the end of its useful life is an indicator that its carrying amount may not be recoverable. Equipment carried at \$4,000,000 and headed for scrap is likely impaired.
+- Equipment understated, because depreciation has been too high
+  > This gets the direction wrong. A plan to scrap the equipment early shortens its useful life and points to an impairment; nothing suggests past depreciation was excessive.
+- No risk for Year 2, since the plant does not close until Year 3
+  > The plan was approved in Year 2, and the conditions that point to impairment existed at December 31, Year 2. The closing date does not postpone the risk.
+- Revenue overstated, since the plant's sales will stop next year
+  > Sales the plant made in Year 2 really occurred. Lower future sales are a business risk, not a misstatement of Year 2 revenue.
+
+Board minutes are the primary record of what the board approved, and they can reveal plans that management has not mentioned. An approved plan to close a plant and scrap its equipment is a strategic decision with an immediate effect on the statements: disposing of assets well before the end of their useful lives is an indicator that their carrying amount may not be recoverable, so the equipment must be tested for impairment at December 31, Year 2. The closing date in Year 3 does not defer the risk.
+
+</MultipleChoice>

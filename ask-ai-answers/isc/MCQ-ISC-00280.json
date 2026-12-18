@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00280",
+  "hash": "170656140ff4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is relevant; incomplete. Every invoice returned is an Illinois invoice, so nothing extra is added, but the status test drops paid invoice 5001, which the procedure needs.\n\nStart from the objective: every invoice billed to an Illinois customer, whatever its status. The Illinois customers are Polar Inc. and Kodiak Partners, and their invoices are 5001 ($12,000, Paid), 5003 ($18,000, Open), and 5006 ($7,000, Open). The query returns 5003 and 5006.\n\n**Relevant; complete.** Every row returned belongs, but paid invoice 5001 is missing, so the data set is not complete.\n\n**Relevant; incomplete.** This is the answer. Both rows returned are in scope, so the data set is relevant. `i.Status = 'Open'` drops 5001, which the objective (\"whatever its status\") includes, so it is incomplete.\n\n**Not relevant; complete.** The join to Customers is what identifies the Illinois invoices, so it does not make the result irrelevant. And the problem is a missing invoice, not an extra one.\n\n**Not relevant; incomplete.** The result holds no invoice from outside Illinois, so it is relevant. It is incomplete only because of the status test.\n\nRemoving the status condition fixes the query. The inner join does no harm here: the only unmatched invoice, 5007, has no customer record and so nothing to place it in Illinois.",
+      "followups": [
+        "What would the corrected query's control total be?",
+        "Could a left join make this data set more complete?",
+        "How would I reconcile the result to an independent source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests relevance and completeness against an objective written in words, the way the chapter's checklist begins.\n\n- A data set is **relevant** if it is the population the procedure needs, with nothing extra.\n- It is **complete** if nothing that belongs in that population was left out.\n\nThe objective here is every invoice billed to an Illinois customer, whatever its status, so each `WHERE` condition must match that objective exactly. `c.State = 'IL'` does. `i.Status = 'Open'` does not: the objective sets no status condition, so this one can only remove rows that belong.\n\n| Invoice | Customer | Status | Belongs? | Returned? |\n|---:|---|---|---|---|\n| 5001 | Polar Inc. | Paid | Yes | No |\n| 5003 | Polar Inc. | Open | Yes | Yes |\n| 5006 | Kodiak Partners | Open | Yes | Yes |\n\nNothing returned is out of scope, so the data set is relevant. One invoice in scope is missing, so it is incomplete. That is why the answer is relevant; incomplete. The inner join could have been a completeness risk, but the only invoice it drops, 5007, belongs to no known customer, so it cannot be an Illinois invoice. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "followups": [
+        "Why write the objective before reading the SQL?",
+        "When would an inner join make this incomplete?",
+        "What would the query return using a subquery with IN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00280.mcq-explain-choices": 1,
+    "MCQ-ISC-00280.mcq-concept": 1,
+    "MCQ-ISC-00280.mcq-remember": 1
+  }
+}

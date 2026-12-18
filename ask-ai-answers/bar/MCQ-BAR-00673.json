@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00673",
+  "hash": "b23f58e5b6ea",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. A partial sale of an equity method investment in a foreign entity releases a pro rata share of the related translation adjustment into net income. Grizzly sold half of its shares, so half the carrying amount comes off and half the $60,000 is released.\n\n**$20,000.** This subtracts the released amount as if it were a loss: $450,000 - $400,000 - $30,000 = $20,000. A credit balance is an accumulated translation gain, so releasing half of it adds $30,000 to the gain.\n\n**$50,000.** This releases none of the translation adjustment: $450,000 - $400,000 = $50,000. That is the rule for a partial sale of a subsidiary that keeps control. For an equity method investment, a partial sale releases a pro rata share.\n\n**$80,000.** This is the answer: the $450,000 price, less half the $800,000 carrying amount ($400,000), plus half of the $60,000 credit ($30,000). $450,000 - $400,000 + $30,000 = $80,000.\n\n**$110,000.** This releases the entire translation adjustment: $50,000 + $60,000 = $110,000. Grizzly sold half of its investment and keeps significant influence, so only half is released, and the other $30,000 stays in AOCI.\n\n```journal\nOct 1, Year 3\nDr. Cash[a] 450,000\nDr. AOCI (Translation Adjustment)[e] 30,000\nCr. Investment in Kodiak SA[a] 400,000\nCr. Gain on Sale of Investment[g] 80,000\n```",
+      "followups": [
+        "What happens to the remaining $30,000 in AOCI?",
+        "What if Grizzly sold all 40% instead?",
+        "How does Year 3 OCI show the $30,000 release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much of the translation adjustment a partial sale releases, which depends on what kind of investment is sold.\n\nThe idea: the translation adjustment in AOCI belongs to the investment. When part of the investment leaves, the matching part of the adjustment is realized with it. An equity method investment is simply an asset Grizzly holds, so selling half of it realizes half of the adjustment. A subsidiary is different, because the consolidation rules turn on control.\n\n| Sale | Translation adjustment released |\n|---|---|\n| Partial sale of an equity method investment | A pro rata share |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Loss of control, even with an interest kept | All of it |\n| Sale of the entire investment | All of it |\n\nGrizzly holds an equity method investment and sells half of it: 20% of Kodiak out of its 40%. It removes half the $800,000 carrying amount, $400,000, and releases half the $60,000 credit, $30,000: $450,000 - $400,000 + $30,000 = $80,000. The remaining $400,000 investment and $30,000 of translation adjustment stay on the books under the equity method.\n\nThe fraction that matters is the fraction of Grizzly's investment sold, one half, not the 20% of Kodiak's shares.",
+      "followups": [
+        "Why does a subsidiary's partial sale release nothing?",
+        "What if Grizzly sold only a quarter of its shares?",
+        "Is the $30,000 shown as a reclassification adjustment in OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00673.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the fraction of the investment sold.** Grizzly sold 20% of Kodiak out of its 40%: 20% ÷ 40% = one half.\n2. **Remove that share of the carrying amount.** $800,000 × 1/2 = $400,000.\n3. **Release that share of the translation adjustment.** $60,000 × 1/2 = $30,000. It is a credit, an accumulated gain, so it adds to the gain.\n4. **Compute the gain.** $450,000 - $400,000 + $30,000 = $80,000.\n5. **Check what stays.** An investment of $400,000 and $30,000 in AOCI, still under the equity method.\n\nThe answer is $80,000.\n\nOn the exam, apply the fraction of the investor's own holding that was sold, here one half, not the percentage of the investee's shares.",
+      "followups": [
+        "What if the translation adjustment were a $60,000 debit?",
+        "How does Grizzly account for its remaining 20%?",
+        "What if Kodiak were a subsidiary Grizzly controlled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00673.mcq-explain-choices": 1,
+    "MCQ-BAR-00673.mcq-concept": 1,
+    "MCQ-BAR-00673.mcq-steps": 1
+  }
+}

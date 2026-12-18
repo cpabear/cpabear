@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00093",
+  "hash": "1b5ad993fa25",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $223,200. Under FIFO, the 4,000 beginning units keep their May costs and are charged only for the work done on them in June, while the units started and completed are costed at June's full rate.\n\n**$202,200.** This is $27,200 for the beginning units plus $175,000 for the units started and completed, and it leaves out the June cost of finishing the beginning units: 4,000 × 70% = 2,800 equivalent units at $7.50, or $21,000.\n\n**$211,200.** This charges the beginning units for 30% of their conversion, 4,000 × 30% × $7.50 = $9,000. That 30% is the work done in May, already inside the $27,200. The work done on them in June is the remaining 70%.\n\n**$223,200.** This is the answer. The beginning units cost $27,200 + $21,000 = $48,200. The units started and completed are 16,000 - 2,000 = 14,000, at $5.00 + $7.50 = $12.50 each, or $175,000. Total transferred out: $48,200 + $175,000 = $223,200.\n\n**$225,000.** This costs all 18,000 completed units at June's $12.50. Under FIFO, the beginning units keep their May costs, $27,200, instead of being recosted at June's rates, and they need no June materials, since materials go in at the start.",
+      "followups": [
+        "What cost stays in June 30 work in process?",
+        "Why do the beginning units need no June materials?",
+        "What is the cost per unit of the beginning units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how FIFO costs the units transferred out, in two separate layers.\n\nFIFO assumes the beginning units are finished first, and it keeps them apart from everything else. So the units completed in June come in two groups, each costed its own way:\n\n| Layer | Computation | Cost |\n|---|---|---:|\n| Beginning units: costs from May | Given | $27,200 |\n| Beginning units: June work to finish them | 4,000 × 70% × $7.50 | 21,000 |\n| **Beginning units completed** | | **$48,200** |\n| Started and completed in June | 14,000 × ($5.00 + $7.50) | 175,000 |\n| **Transferred out** | | **$223,200** |\n\nThe beginning units need no June materials, because materials go in at the start of the process and they got theirs in May. They need only the last 70% of their conversion. The 14,000 units started and completed (16,000 started - 2,000 still in process) received all their materials and all their conversion in June, at June's costs.\n\nThe trap is to treat the beginning units like the rest, either by recosting them entirely at June's rates or by charging them again for the 30% done in May, which is already inside the $27,200. Ending work in process, (2,000 × $5.00) + (1,000 × $7.50) = $17,500, is costed entirely at June's rates. See [FIFO](/bar/business-analysis-historical/costing-methods#fifo).",
+      "followups": [
+        "Why is ending work in process costed at June's rates?",
+        "How are FIFO equivalent units of conversion computed here?",
+        "Where does the $223,200 go next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the units completed.** 4,000 + 16,000 - 2,000 = 18,000: the 4,000 beginning units and 16,000 - 2,000 = 14,000 started and completed.\n2. **Cost the work to finish the beginning units.** They were 30% converted, so June did the other 70%: 4,000 × 70% = 2,800 equivalent units × $7.50 = $21,000. No materials, since those go in at the start.\n3. **Add their May costs.** $27,200 + $21,000 = $48,200.\n4. **Cost the units started and completed.** 14,000 × ($5.00 + $7.50) = 14,000 × $12.50 = $175,000.\n5. **Add the two layers.** $48,200 + $175,000 = $223,200.\n\nThe answer is $223,200.\n\nAs a check, ending work in process is (2,000 × $5.00) + (2,000 × 50% × $7.50) = $10,000 + $7,500 = $17,500. On the exam, keep the beginning units and the units started and completed on separate lines under FIFO; most errors come from merging them.",
+      "followups": [
+        "What are June's FIFO equivalent units of materials?",
+        "Why aren't the beginning units recosted at June's rates?",
+        "How would the transfer be recorded in the accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00093.mcq-explain-choices": 1,
+    "MCQ-BAR-00093.mcq-concept": 1,
+    "MCQ-BAR-00093.mcq-steps": 1
+  }
+}

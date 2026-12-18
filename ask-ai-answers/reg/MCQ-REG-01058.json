@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01058",
+  "hash": "2acc5d04ab4e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Section 179 must be elected, while bonus depreciation is automatic.\" Section 179 is an election made asset by asset, while bonus depreciation applies to all eligible property unless the taxpayer elects out for an entire class. Each wrong choice reverses one difference between the two.\n\n**No dollar limit for Section 179.** This has the limits backward. Section 179 is capped at a dollar amount ($2,560,000 for 2026), reduced dollar for dollar by the cost of Section 179 property placed in service above an investment threshold ($4,090,000 for 2026). Bonus depreciation has no dollar limit at all.\n\n**Section 179 can create a loss.** This reverses the income rule. Section 179 cannot exceed the taxpayer's taxable income from active trades or businesses, and the excess carries forward. Bonus depreciation has no taxable income limit, so it can create or increase a net operating loss.\n\n**Section 179 covers land improvements.** This reverses the property rule. Land improvements such as parking lots, fences, and sidewalks are 15-year MACRS property, eligible for bonus depreciation, but they are not on the Section 179 list. Section 179 instead reaches certain building improvements that bonus depreciation does not: roofs, HVAC, fire protection and alarm systems, and security systems for nonresidential buildings.\n\n**Section 179 must be elected.** This is the answer. A taxpayer chooses which assets to expense under Section 179 and how much. Bonus depreciation needs no election; to avoid it, the taxpayer must elect out, and the election out covers a whole class of property for the year, such as all 5-year property.\n\n| Feature | Section 179 | Bonus depreciation |\n|---|---|---|\n| How it applies | Elected asset by asset | Automatic; elect out by class |\n| Dollar limit | Yes, with a phase-out | None |\n| Income limit | Yes; the excess carries forward | None; can create a loss |\n| Land improvements | No | Yes |\n| Roofs, HVAC, fire and security systems | Yes | No |",
+      "followups": [
+        "Which provision comes first when both apply?",
+        "Does qualified improvement property qualify for both?",
+        "Can a Section 179 election be revoked?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the differences between Section 179 expensing and bonus depreciation, the two ways to deduct much of an asset's cost in its first year. They reach a similar result by different routes, and the exam likes to test where they part ways.\n\nThe rules:\n\n- **How it applies.** Section 179 is an election the taxpayer makes asset by asset. Bonus depreciation applies automatically; a taxpayer that does not want it must elect out for an entire class of property for the year.\n- **Limits.** Section 179 has a dollar cap that phases out dollar for dollar above an investment threshold, and it cannot exceed taxable income from active trades or businesses, with the excess carried forward. Bonus depreciation has no dollar or income limit, so it can create a net operating loss.\n- **Property.** Section 179 covers tangible personal property used more than 50% in a business, off-the-shelf software, qualified improvement property, and roofs, HVAC, fire protection and alarm, and security systems for nonresidential buildings. Bonus depreciation covers MACRS property of 20 years or less, including land improvements, plus QIP, off-the-shelf software, and qualifying used property.\n\nApplied to Bear: if Bear does nothing, bonus depreciation applies to its new equipment automatically. Section 179 applies only if Bear elects it for the equipment. That is the one true comparison; each other choice swaps a feature of one provision with the other. When both are used on the same asset, Section 179 comes first.\n\nSee [The Election](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-election) in the chapter.",
+      "followups": [
+        "Why is Section 179 still useful with 100% bonus?",
+        "How does the Section 179 phase-out work?",
+        "Do wages count toward the business income limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01058.mcq-explain-choices": 1,
+    "MCQ-REG-01058.mcq-concept": 1
+  }
+}

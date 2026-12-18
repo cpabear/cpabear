@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01297",
+  "hash": "a4ce22de5973",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,300. The deferred tax asset rests on the year-end warranty liability, and the deferred tax benefit for the year is the increase in the asset.\n\n**$6,300.** This is the answer. The liability ends Year 2 at $40,000 + $90,000 - $60,000 = $70,000, so the deferred tax asset is $70,000 × 21% = $14,700. It began at $8,400, and the increase of $6,300 is the benefit.\n\n**$12,600.** This is $60,000 × 21%, the tax effect of the warranty costs Polar paid and deducted in Year 2. Those payments are reversals: they use up part of the future deduction. The benefit comes from the net growth in the liability, expense less payments.\n\n**$14,700.** This is the deferred tax asset at December 31, Year 2. The deferred tax benefit is the change during the year, and $8,400 of the balance was already there on January 1.\n\n**$18,900.** This applies the rate to the $90,000 of warranty expense and stops. The $60,000 paid during the year has been deducted and no longer creates a future deduction, so it comes off before the rate is applied.\n\n| Date or change | Liability | Deferred tax asset at 21% |\n|---|--:|--:|\n| January 1, Year 2 | $40,000 | $8,400 |\n| Expense accrued | 90,000 | |\n| Costs paid | (60,000) | |\n| December 31, Year 2 | $70,000 | $14,700 |\n| Increase (benefit) | $30,000 | $6,300 |\n\nPolar's $500,000 of taxable income gives current tax and has no bearing on the deferred balance.",
+      "followups": [
+        "What journal entry records the deferred tax benefit?",
+        "What if warranty payments exceeded the expense?",
+        "When would Polar need a valuation allowance here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a deferred tax asset from an accrued liability. When an expense is recorded in the books before it is deductible, the company will get the deduction later, so it has a future deductible amount. Its tax effect is a deferred tax asset.\n\nThe rule: warranty costs are expensed in the books when the products are sold but deducted for tax when paid. The deferred tax asset equals the year-end warranty liability, the costs expensed but not yet paid, times the enacted rate. The change in the asset during the year is the deferred tax benefit (or expense). The reasoning is the same as for the allowance for credit losses in the chapter.\n\nPolar's liability started at $40,000. During Year 2 the books added $90,000 of expense, and the payments removed $60,000, which Polar deducted on its Year 2 return. The year-end liability is $70,000, so the deferred tax asset is $70,000 × 21% = $14,700. It was $8,400 on January 1, so Polar records a $6,300 deferred tax benefit, which reduces Year 2 income tax expense.\n\nSee [Deferred Tax Asset](/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset).",
+      "followups": [
+        "How does an allowance for credit losses create a deferred tax asset?",
+        "What is Polar's total income tax expense for Year 2?",
+        "How is a deferred tax asset presented on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01297.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll the liability forward.** $40,000 + $90,000 of expense - $60,000 paid = $70,000.\n2. **Measure the year-end asset.** $70,000 × 21% = $14,700.\n3. **Find the beginning asset.** Given: $8,400 ($40,000 × 21%).\n4. **Take the change.** $14,700 - $8,400 = $6,300 increase.\n5. **Name it.** An increase in a deferred tax asset is a deferred tax benefit, which reduces income tax expense.\n\nThe deferred tax benefit is $6,300. On the exam, roll the balance forward first, then compare the year-end amount with the beginning one.",
+      "followups": [
+        "What is Polar's current tax expense for Year 2?",
+        "How does the asset reverse as warranty costs are paid?",
+        "What if the enacted rate for later years were 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01297.mcq-explain-choices": 1,
+    "MCQ-FAR-01297.mcq-concept": 1,
+    "MCQ-FAR-01297.mcq-steps": 1
+  }
+}

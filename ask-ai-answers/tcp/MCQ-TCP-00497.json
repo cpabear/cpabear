@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00497",
+  "hash": "94ec0640383f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00497.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $119,406. A C corporation that pays out its profit is taxed twice: once in the corporation and again when Pat receives the dividends.\n\n**$56,406.** This is only Pat's tax on the dividends: 23.8% × $237,000 = $56,406. It leaves out the first level of tax, the 21% the corporation pays on its $300,000 of profit before anything is paid out.\n\n**$63,000.** This is only the corporate tax: 21% × $300,000 = $63,000. It would be the whole current cost if the corporation kept its profit, but the stem says it pays out all of its after-tax profit, which adds a second level of tax.\n\n**$88,800.** This is the cost of a pass-through: 37% × ($300,000 - $60,000 QBI deduction) = $88,800. A C corporation gets no QBI deduction, and its profit is taxed twice rather than once at Pat's rate.\n\n**$119,406.** This is the answer. The corporation pays 21% × $300,000 = $63,000 and has $300,000 - $63,000 = $237,000 left to pay out. Pat pays 23.8% × $237,000 = $56,406 on the dividends. The total is $63,000 + $56,406 = $119,406, about 39.8% of the profit.\n\nThe 37% ordinary rate and the 20% QBI deduction are there to distract. Neither applies to a C corporation's profit; they matter only for the pass-through comparison, which shows a pass-through would save $119,406 - $88,800 = $30,606 a year here.",
+      "followups": [
+        "What if the corporation kept all of its profit?",
+        "Why is the dividend rate 23.8% instead of 20%?",
+        "When does a C corporation come out ahead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00497.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annual tax comparison between a C corporation and a pass-through, the schedule at the heart of the choice of entity.\n\nThe idea is simple: a C corporation is a separate taxpayer, so its profit is taxed when it earns it and taxed again when it pays the profit out to its owners. A pass-through (an S corporation or a partnership) pays no entity-level income tax; its profit is taxed once, to the owners, who may also take the 20% QBI deduction.\n\nThe rule for a C corporation that pays out everything:\n\n- The corporation pays 21% on its taxable income.\n- The owner pays up to 23.8% (20% plus the 3.8% net investment income tax) on the after-tax profit received as qualified dividends.\n\nFor Pat's $300,000:\n\n| Structure | Entity tax | Owner's tax | Total |\n|---|---:|---:|---:|\n| C corporation, all profit paid out | $63,000 | 23.8% × $237,000 = $56,406 | $119,406 |\n| C corporation, all profit retained | $63,000 | None for now | $63,000 for now |\n| S corporation or partnership | None | 37% × $240,000 = $88,800 | $88,800 |\n\nThe question asks about the first row, so the answer is $119,406. The combined rate is 21% + (79% × 23.8%) = 39.8%, compared with 29.6% for a pass-through owner in the 37% bracket who takes the full QBI deduction. See [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
+      "followups": [
+        "How does the accumulated earnings tax limit retaining profits?",
+        "Can the QBI deduction be limited for Pat?",
+        "Do payroll taxes change this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00497.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the corporate tax.** 21% × $300,000 = $63,000.\n2. **Find the profit left to pay out.** $300,000 - $63,000 = $237,000, all paid to Pat as dividends.\n3. **Find Pat's tax on the dividends.** 23.8% × $237,000 = $56,406.\n4. **Add the two levels.** $63,000 + $56,406 = $119,406.\n5. **Set aside what does not apply.** The 37% rate and the QBI deduction belong to the pass-through alternative (37% × $240,000 = $88,800), not to a C corporation.\n\nAnswer: $119,406.\n\nOn the exam, a shortcut checks the total: the combined rate on profit paid out is 21% + 79% × 23.8% = 39.802%, and 39.802% × $300,000 = $119,406.",
+      "followups": [
+        "What if Pat's dividend rate were 15%?",
+        "How much does the pass-through save Pat each year?",
+        "What if Pat's ordinary rate were 32%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00497.mcq-explain-choices": 1,
+    "MCQ-TCP-00497.mcq-concept": 1,
+    "MCQ-TCP-00497.mcq-steps": 1
+  }
+}

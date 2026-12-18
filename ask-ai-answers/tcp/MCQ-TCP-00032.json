@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00032",
+  "hash": "fb546ec0734f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,200; $220. Morgan failed the last-month rule's testing period, so the part of the contribution that only that rule allowed is included in 2027 income and bears a 10% additional tax.\n\n**$0; $0.** This treats the 2026 contribution as settled once made. The last-month rule comes with a testing period that runs through December 31, 2027, and Morgan's eligibility ended in April 2027, inside it.\n\n**$2,200; $220.** This is the answer. Without the last-month rule, Morgan could have contributed 6/12 × $4,400 = $2,200 for the months July through December. The other $4,400 - $2,200 = $2,200 is included in 2027 gross income, and the additional tax is 10% × $2,200 = $220.\n\n**$2,200; $440.** This gets the income right but applies the 20% additional tax on distributions not used for medical expenses: 20% × $2,200 = $440. Failing the testing period brings a 10% additional tax, and nothing has been distributed: the money stays in the HSA.\n\n**$4,400; $440.** This includes the whole contribution and taxes it at 10%: 10% × $4,400 = $440. The $2,200 the monthly rule allowed on its own is not affected; only the extra amount the last-month rule allowed comes back into income.\n\nThe stem says Morgan is not disabled because disability, or death, during the testing period would avoid both the income and the additional tax.",
+      "followups": [
+        "What if Morgan had kept HDHP coverage through 2027?",
+        "Does Morgan lose the money still in the HSA?",
+        "What if Morgan had become disabled in April 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bargain behind the last-month rule.\n\nIn plain English: a person who becomes HSA-eligible late in the year can contribute as if eligible all year, but only on the promise to stay eligible through the next full year. Break the promise, and the extra contribution comes back into income with a penalty.\n\nThe rules:\n\n1. **Last-month rule.** Anyone eligible on December 1 is treated as eligible for the whole year and can contribute the full annual amount.\n2. **Testing period.** The person must stay eligible through December 31 of the following year.\n3. **Failure.** If eligibility ends during the testing period for any reason other than death or disability, the contributions that only the last-month rule allowed are included in gross income for the year eligibility ends, and they bear a 10% additional tax. The money itself stays in the HSA.\n\n| Morgan | Amount |\n|---|---:|\n| Contributed for 2026 under the last-month rule | $4,400 |\n| Allowed by the monthly rule: 6/12 × $4,400 | 2,200 |\n| Included in 2027 gross income | $2,200 |\n| Additional tax: 10% × $2,200 | $220 |\n\nMorgan joined a plan that is not an HDHP in April 2027, before the testing period ended, so the extra $2,200 goes into 2027 income and costs $220 more. See [Partial-Year Eligibility and the Last-Month Rule](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#partial-year-eligibility-and-the-last-month-rule).",
+      "followups": [
+        "Can Morgan still spend the HSA money on medical bills?",
+        "What if Morgan's coverage had started on October 1?",
+        "How does this 10% tax differ from the 20% one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months the monthly rule allows.** Coverage began July 1, 2026, so Morgan was eligible on the first day of July through December: 6 months.\n2. **Compute the monthly-rule limit.** 6/12 × $4,400 = $2,200.\n3. **Find the extra the last-month rule allowed.** $4,400 - $2,200 = $2,200.\n4. **Check the testing period.** It runs through December 31, 2027. Morgan lost eligibility in April 2027 by joining a plan that is not an HDHP, and is not disabled, so the testing period is failed.\n5. **Include the extra in income for the year eligibility ended.** $2,200 in 2027.\n6. **Apply the additional tax.** 10% × $2,200 = $220.\n\nAnswer: $2,200; $220.\n\nThe income belongs to the year eligibility ends (2027), not the year of the contribution (2026), and the rate is 10%, not the 20% that applies to nonqualified distributions.",
+      "followups": [
+        "What if Morgan had lost eligibility in January 2028?",
+        "What if Morgan had contributed only $2,200 for 2026?",
+        "How would the answer change for a family HDHP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00032.mcq-explain-choices": 1,
+    "MCQ-TCP-00032.mcq-concept": 1,
+    "MCQ-TCP-00032.mcq-steps": 1
+  }
+}

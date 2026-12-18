@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01124",
+  "hash": "7206481c2552",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is privacy. Sun Bear's commitments concern personal information about individuals, and in particular notice, consent, and individuals' access to their data, which are privacy matters.\n\n**Privacy.** This is the answer. Privacy addresses whether personal information is collected, used, retained, disclosed, and disposed of to meet the entity's objectives. Telling employees how their data will be used is notice, getting their consent before sharing it with insurers is consent, and letting them see and correct it is access.\n\n**Confidentiality.** This is the most common mistake. Confidentiality protects information designated as confidential, such as a customer's business plans or financial records, from people who should not see it. It does not cover notice, consent, or an individual's access to data about them. Sun Bear's data is sensitive, but sensitivity alone does not make a commitment a confidentiality one.\n\n**Availability.** Availability asks whether the system is up and usable. None of the commitments is about uptime.\n\n**Processing integrity.** Processing integrity asks whether processing is complete, valid, accurate, timely, and authorized. Letting employees correct their data touches accuracy, but the commitments as a whole are about how personal information is handled, not how transactions are processed.\n\n| | Confidentiality | Privacy |\n|---|---|---|\n| Information covered | Any information designated as confidential | Personal information about individuals |\n| Typical commitments | Restrict access, dispose of as agreed | Notice, consent, access, use, retention, disposal |",
+      "followups": [
+        "Can an examination include both confidentiality and privacy?",
+        "How many privacy criteria are there?",
+        "Why is security always in a SOC 2® examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the confidentiality and privacy categories of the Trust Services Criteria.\n\nBoth categories protect information, which is why they are easy to mix up. The difference is whose information it is and what the commitments promise. Confidentiality is about keeping designated information away from people who should not have it. Privacy is about how individuals' personal information is handled, from collection to disposal.\n\nThe rule from the chapter: confidentiality addresses whether information designated as confidential is protected to meet the entity's objectives, and it covers any such information, such as a customer's business plans or financial records. Privacy addresses whether personal information is collected, used, retained, disclosed, and disposed of to meet the entity's objectives. It covers only personal information about individuals, and it adds matters such as notice, consent, and individuals' access to their data.\n\nApplied to Sun Bear: it holds names, birth dates, Social Security numbers, and health plan choices, all personal information about individual employees. Its commitments are to give notice of how the data will be used, obtain consent before sharing it, and let employees see and correct it. Those are privacy commitments, so management would add the privacy category to the security that is always in scope.\n\nSee [Matching Categories to Commitments](/isc/soc-engagements/planning-and-performing-soc-engagements#matching-categories-to-commitments).",
+      "followups": [
+        "Which category fits commitments about a client's business plans?",
+        "Who decides which categories to add beyond security?",
+        "What criteria apply when privacy is in scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01124.mcq-explain-choices": 1,
+    "MCQ-ISC-01124.mcq-concept": 1
+  }
+}

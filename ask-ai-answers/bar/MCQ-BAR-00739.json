@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00739",
+  "hash": "efd59b847b91",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00739.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,871. Interest income follows the effective interest method: 6% of the net investment at the start of Year 2, after the Year 1 payment reduced it to $164,521.\n\n**$7,479.** This spreads total interest evenly. Total payments are $47,479 × 5 = $237,395, and total interest is $237,395 - $200,000 = $37,395, so $37,395 ÷ 5 = $7,479 a year. The effective interest method earns more in the early years, when the balance is larger.\n\n**$7,615.** This applies 6% to the balance at the **end** of Year 2, $126,913: $126,913 × 6% = $7,615. That is Year 3's interest. Year 2 interest is earned on the balance at the start of Year 2, before the Year 2 payment.\n\n**$9,871.** This is the answer. Year 1 interest is $200,000 × 6% = $12,000, so the $47,479 payment reduces the net investment by $47,479 - $12,000 = $35,479, to $164,521. Year 2 interest is $164,521 × 6% = $9,871.\n\n**$12,000.** This is Year 1 interest, 6% of the original $200,000. The Year 1 payment reduced the net investment, so Year 2 interest is earned on a smaller balance.\n\nThe $160,000 cost is there to distract. It mattered only for the selling profit at commencement and plays no part in interest income afterward.",
+      "followups": [
+        "What entry does Grizzly record for the Year 2 payment?",
+        "What is the net investment at the end of Year 2?",
+        "How would an unguaranteed residual change the interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00739.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessor earns income after commencement in a sales-type lease.\n\nThe idea: once the asset is derecognized, the lessor holds a receivable, much like a lender holding a loan. Each payment pays interest on the balance outstanding and repays part of it. As the balance shrinks, so does the interest.\n\nThe rule: the lessor recognizes interest income on the net investment using the effective interest method. Each period's interest is the rate implicit in the lease times the net investment at the start of the period; the rest of the payment reduces the net investment.\n\n| Year | Beginning net investment | Interest (6%) | Payment | Reduction | Ending net investment |\n|---|--:|--:|--:|--:|--:|\n| 1 | $200,000 | $12,000 | $47,479 | $35,479 | $164,521 |\n| 2 | $164,521 | $9,871 | $47,479 | $37,608 | $126,913 |\n\nThe Year 2 entry:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 47,479\nCr. Interest Income[r] 9,871\nCr. Net Investment in Lease[a] 37,608\n```\n\nOver the five years, interest totals $37,395, the cash collected less the $200,000 net investment, but it falls each year. Year 2's share is $9,871. See [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
+      "followups": [
+        "Why does interest income decline each year?",
+        "How does the selling profit fit with this interest?",
+        "Is this the same pattern as a lessee's lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00739.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the net investment.** $200,000 at January 1, Year 1. With no expected residual, it is all lease receivable.\n2. **Compute Year 1 interest.** $200,000 × 6% = $12,000.\n3. **Find the Year 1 reduction.** $47,479 - $12,000 = $35,479.\n4. **Find the balance at the start of Year 2.** $200,000 - $35,479 = $164,521.\n5. **Compute Year 2 interest.** $164,521 × 6% = $9,871.\n\nThe answer is $9,871.\n\nOn the exam, a \"Year 2\" interest question almost always needs one row of the amortization table first. Write out Year 1's row, then take the rate times the opening balance for Year 2.",
+      "followups": [
+        "What would Year 3 interest be?",
+        "How would payments at the start of each year change this?",
+        "What did the $160,000 cost affect at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00739.mcq-explain-choices": 1,
+    "MCQ-BAR-00739.mcq-concept": 1,
+    "MCQ-BAR-00739.mcq-steps": 1
+  }
+}

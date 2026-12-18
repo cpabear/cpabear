@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00588",
+  "hash": "b4515a1ce88e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,615. The temporary difference is Grizzly's share of the earnings Kodiak kept, and only the part that will be taxable after the dividends-received deduction is a future taxable amount.\n\n**$6,615.** This is the answer. Grizzly's share of Kodiak's undistributed earnings is 30% × ($500,000 - $200,000) = $90,000. When it comes back as dividends, the 65% deduction leaves 35% taxable: $90,000 × 35% = $31,500. The deferred tax liability is $31,500 × 21% = $6,615.\n\n**$11,025.** This uses Grizzly's whole $150,000 share of Kodiak's income (30% × $500,000): $150,000 × 35% × 21%. The $60,000 of dividends Grizzly received (30% × $200,000) was taxable in Year 1, so it is not a temporary difference. Only the undistributed $90,000 is.\n\n**$18,900.** This ignores the dividends-received deduction: $90,000 × 21%. Grizzly expects to recover the earnings through dividends, so only the taxable 35% of them is a future taxable amount.\n\n**$22,050.** This uses all $300,000 of Kodiak's undistributed earnings: $300,000 × 35% × 21%. Grizzly owns 30%, so its temporary difference is only its share, the amount by which its investment account grew beyond the dividends it received.",
+      "followups": [
+        "Why are only dividends taxable under the equity method?",
+        "When does the indefinite reversal exception apply?",
+        "Is this deferred tax liability current or noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deferred tax on an equity-method investee's undistributed earnings.\n\nUnder the equity method, the investor records its share of the investee's income as book income, and the investment account grows by that share. For tax, only the dividends it receives are income. The earnings the investee keeps are book income now and taxable later, when they come back as dividends, so they are a taxable temporary difference that creates a deferred tax liability.\n\nThe chapter's basic formula is the undistributed earnings times the tax rate. When a dividends-received deduction applies, only the taxable portion of the undistributed earnings goes into it:\n\n| Step | Computation | Amount |\n|---|---|--:|\n| Grizzly's share of Kodiak's income | 30% × $500,000 | $150,000 |\n| Less dividends received (taxed in Year 1) | 30% × $200,000 | (60,000) |\n| Undistributed earnings | | $90,000 |\n| Taxable after the 65% deduction | $90,000 × 35% | $31,500 |\n| Deferred tax liability | $31,500 × 21% | $6,615 |\n\nOne exception does not apply here. The **indefinite reversal** exception lets a company skip this liability when it can show the earnings will be reinvested indefinitely, but only for foreign subsidiaries and foreign corporate joint ventures that are essentially permanent. Kodiak is a domestic equity-method investee, so Grizzly records the liability. See [Investee Undistributed Earnings](/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings).",
+      "followups": [
+        "What entry records this deferred tax liability?",
+        "How would a foreign subsidiary's earnings be treated?",
+        "What happens to the liability when Kodiak pays the dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Grizzly's share of the undistributed earnings.** Kodiak kept $500,000 - $200,000 = $300,000, and Grizzly's 30% share is $90,000. (Equivalently, $150,000 of equity income less $60,000 of dividends received.)\n2. **Apply the dividends-received deduction.** Grizzly expects the earnings back as dividends, and 65% of a dividend is deductible, so 35% is taxable: $90,000 × 35% = $31,500.\n3. **Apply the rate.** $31,500 × 21% = $6,615.\n4. **Check the exception.** The indefinite reversal exception covers only foreign subsidiaries and foreign corporate joint ventures, not a domestic equity-method investee, so the liability is recorded.\n\nOn the exam, cut the numbers down in order: the investee's earnings, then the part kept, then the investor's share, then the taxable part, then the rate. Each wrong choice skips one of those steps.",
+      "followups": [
+        "What if the dividends-received deduction were 50%?",
+        "What if Kodiak had paid no dividends?",
+        "What is Grizzly's equity income from Kodiak for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00588.mcq-explain-choices": 1,
+    "MCQ-FAR-00588.mcq-concept": 1,
+    "MCQ-FAR-00588.mcq-steps": 1
+  }
+}

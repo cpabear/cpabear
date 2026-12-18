@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00521",
+  "hash": "57925e266096",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00521.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to have Kodiak list all sales of that line since August 1 to measure the error. Once the auditor knows the cause is systematic and can see exactly which sales it touched, it measures the full misstatement instead of estimating it.\n\n**Treat the four errors as an anomaly and exclude them from the projection.** An anomaly is a misstatement the auditor is highly certain, through additional procedures, is not representative of the population, and the standards allow that treatment only in extremely rare circumstances. A billing setting applied to every sale of the product line since August 1 is the opposite of a one-time event: the four errors are exactly representative of those sales. Four errors may look few, but the cause, not the count, decides.\n\n**Have Kodiak list all sales of that line since August 1 to measure the error.** This is the answer. For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. Here the cause is known and systematic, and the affected sales can be identified: every sale of that product line from August 1 on. So the auditor asks Kodiak to list them and measures, sale by sale, the difference between the approved 10% discount and the 20% billed, rather than estimating it. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.\n\n**Project the sample's misstatement rate to all sales and take no other action.** Projection estimates a misstatement when the auditor cannot tell which items are affected. Here the cause shows exactly which sales are affected, so the full amount can be measured. A rate drawn from all sales would also mix the affected sales with many that cannot have the error. And \"no other action\" ignores the failed pricing update.\n\n**Increase the sample size for all product lines and vouch a new sample.** A bigger sample spreads effort over product lines and months the error cannot affect, and it still only estimates an amount that can be measured directly.",
+      "followups": [
+        "How would the anomaly treatment change the projected misstatement?",
+        "Does this error say anything about Kodiak's controls?",
+        "What if management simply called it a one-time error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00521.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor responds to an exception once it knows the cause.\n\nAn exception in a test of details is a difference between what was recorded and what the evidence supports. For each one, the auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement**, and its **amount**. The cause then drives the response:\n\n| What the auditor finds | Response |\n|---|---|\n| Misstatements found in a sample, the usual case | Project them to the population |\n| An anomaly: extremely rare, with a high degree of certainty from additional procedures that it is not representative | Exclude it from the projection; add it at its actual amount if uncorrected |\n| A systematic cause whose affected items can be identified | Have the client identify those items and measure the full misstatement |\n\nThe reasoning behind the last row is that an estimate is only needed when the auditor cannot see which items are wrong. When the cause draws a clear line around them, the auditor measures. A systematic error also says something about controls, so the auditor evaluates why the problem was not prevented or caught.\n\nFor Kodiak, the four invoices with a 20% discount instead of the approved 10% trace to a pricing update on August 1 that made the billing system apply the wrong discount to every sale of that product line. The cause is systematic and the affected sales are identifiable, so an anomaly is out of the question and a projection is unnecessary. The auditor has Kodiak list all sales of that line since August 1, measures the full misstatement, and evaluates the failed pricing update as a possible control deficiency. See [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details).",
+      "followups": [
+        "How is a misstatement in a sample projected to the population?",
+        "What evidence would support treating an error as an anomaly?",
+        "Can a timing difference be an exception but not a misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00521.mcq-explain-choices": 2,
+    "MCQ-AUD-00521.mcq-concept": 2,
+    "MCQ-AUD-00521.mcq-remember": 2
+  }
+}

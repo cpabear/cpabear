@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00189",
+  "hash": "b56278e3d308",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $77,600. Under Polar's loan agreement, all the interest is paid with the principal, so June's financing section shows both. The loan ran from March 1 to June 30, four months, so interest is $60,000 × 12% × 4/12 = $2,400. Ending cash is $140,000 - $60,000 - $2,400 = $77,600.\n\n**$72,800.** This deducts a full year of interest, $60,000 × 12% = $7,200: $140,000 - $60,000 - $7,200. The 12% is an annual rate, and the loan was outstanding for only four months.\n\n**$77,600.** This is the answer: $140,000 - $62,400 = $77,600.\n\n**$79,400.** This deducts only one month of interest, $60,000 × 12% × 1/12 = $600, as if each month's interest were paid as it accrued. Under the agreement, all the interest since March 1 is paid in June, with the principal.\n\n**$80,000.** This repays the $60,000 principal but leaves out the interest. The interest that accrued over the life of the loan is a cash payment in June.\n\nThe $25,000 minimum balance does not change the computation. It only confirms that Polar can repay in full, since $77,600 is well above it.",
+      "followups": [
+        "What if interest were paid at the end of each month?",
+        "What if Polar could repay only part of the loan?",
+        "How does the Cub Co. example compute its interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cash budget shows interest on a short-term loan. Interest follows the loan agreement. In the common arrangement this question describes, interest accrues for as long as the loan is outstanding and is paid together with the principal. The cash budget shows it as a disbursement in the month it is paid, not in the months it accrues.\n\nThe interest is simple interest for the time outstanding:\n\nInterest = Principal × Annual rate × Months outstanding / 12\n\nPolar borrowed on March 1 and repays on June 30, so the loan was outstanding for March, April, May, and June:\n\n| June financing section | Amount |\n|---|--:|\n| Cash balance before financing | $140,000 |\n| Repayment of principal | (60,000) |\n| Interest, $60,000 × 12% × 4/12 | (2,400) |\n| Ending cash balance | $77,600 |\n\nInterest expense is still recognized as it accrues, $600 a month, in the budgeted income statement. The cash budget, though, shows nothing until June, when all $2,400 is paid. The answer is $77,600, comfortably above the $25,000 minimum. See [Financing Section of the Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget).",
+      "followups": [
+        "Why isn't interest shown in March, April, and May?",
+        "What if Polar repaid the loan on May 31?",
+        "How does the cash budget decide when to repay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months outstanding.** March 1 to June 30 covers March, April, May, and June: 4 months.\n2. **Compute the interest.** $60,000 × 12% × 4/12 = $2,400.\n3. **Total the June payment.** $60,000 + $2,400 = $62,400.\n4. **Subtract it from cash before financing.** $140,000 - $62,400 = $77,600.\n5. **Check the minimum.** $77,600 is above $25,000, so Polar can repay in full.\n\nThe answer is $77,600.\n\nOn the exam, convert an annual rate to the months the loan was outstanding, counting from the borrowing date to the repayment date. A loan taken at the start of March and repaid at the end of June covers four months.",
+      "followups": [
+        "What if the loan were taken on April 1?",
+        "What if cash before financing were only $70,000?",
+        "How would a 9% rate change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00189.mcq-explain-choices": 1,
+    "MCQ-BAR-00189.mcq-concept": 1,
+    "MCQ-BAR-00189.mcq-steps": 1
+  }
+}

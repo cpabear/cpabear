@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00422",
+  "hash": "f3fca2df26a3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a deficiency in operation, because the performer lacks the needed competence. AU-C 265 defines a deficiency in operation to include a properly designed control performed by someone who lacks the authority or competence to perform it effectively.\n\n**A deficiency in operation, because the performer lacks the needed competence.** This is the answer. The review is well designed: compare each item's recent sales with its quantity on hand and propose write-downs. The newly hired clerk cannot judge which items are obsolete, so the control does not operate effectively, even though it is performed every month.\n\n**A deficiency in design, because the control assigns the review to the wrong person.** The design assigns the review to a reviewer who is expected to judge obsolescence, which is sound. The problem is who actually performs it since the staff change. A performer problem is a design deficiency when the design itself gives the control to someone with incompatible duties.\n\n**No deficiency, because the review is signed each month as designed.** A signature shows that someone looked at the review, not that the review was effective. A performer who cannot judge obsolescence leaves the control ineffective.\n\n**No deficiency, because obsolescence is tested substantively at year-end.** Substantive procedures respond to a deficiency; they do not remove it. The control itself still does not operate effectively.\n\nControl risk for the valuation of inventory stays at the maximum.",
+      "followups": [
+        "How would probing questions expose this kind of gap?",
+        "When is the performer a design problem instead?",
+        "Must this deficiency be communicated to governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of deficiency, and where a performer's competence fits.\n\nAU-C 265 distinguishes them:\n\n| Kind | Definition |\n|---|---|\n| Deficiency in design | A necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed |\n| Deficiency in operation | A properly designed control does not operate as designed, or the person performing it lacks the authority or competence to perform it effectively |\n\nThe performer can show up on either side, and the chapter draws the line carefully. Whether the control is assigned to someone independent of the work it checks is a design question: a control performed by someone with incompatible duties is not effectively designed. Whether the person who actually performs it has the necessary authority and competence is a question of operation.\n\nPanda's slow-moving inventory review is properly designed: the reviewer compares recent sales with quantities on hand and proposes write-downs. Since a staff change, an untrained clerk performs it. She signs each month, but she cannot judge which items are obsolete, so the review does not operate effectively. That is a deficiency in operation. Her signature does not cure it, and year-end substantive testing is a response to it, not a substitute. Control risk for the valuation of inventory stays at the maximum. See [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
+      "followups": [
+        "How did Sloth's cash clerk reconciliation differ from this?",
+        "What does the auditor do after finding a deficiency?",
+        "How is a deficiency's severity evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00422.mcq-explain-choices": 1,
+    "MCQ-AUD-00422.mcq-concept": 1,
+    "MCQ-AUD-00422.mcq-remember": 1
+  }
+}

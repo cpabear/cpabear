@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00504",
+  "hash": "8733533e1802",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is least privilege; changing access when people move jobs. She still holds payroll rights her accounts receivable job does not need, which is more than the minimum access her duties require, and the failure came in March, when her job changed and her old access was not taken away.\n\n**Least privilege; removing access when people leave.** The principle is right, but she has not left Kodiak. Removing access promptly on departure is a different step of the lifecycle. What happened here was a change of job.\n\n**Least privilege; changing access when people move jobs.** This is the answer. Least privilege gives users only the minimum access their duties require. As an accounts receivable accountant, she has no need to change employees' bank details. Identity and access management should have changed her access when she moved jobs, adding the new role and removing the old one. Only half of that happened.\n\n**Least privilege; provisioning access only on approved requests.** Her accounts receivable role was granted on an approved request, so provisioning worked. The problem is the access that was not removed, not the access that was granted.\n\n**Allowlisting; changing access when people move jobs.** The step is right, but the principle is not. Allowlisting permits only approved items, such as programs or network addresses, and denies everything else. It does not set how much access a user holds.\n\nWhat about the December review? Periodic review by managers is the step that would catch this kind of leftover access, but December has not come yet, so the review has not had its chance. The failure is the earlier step that should have prevented the problem.",
+      "followups": [
+        "Would the December review have caught her leftover access?",
+        "What segregation of duties risk does her access create?",
+        "How should privileged accounts be handled differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines a principle, least privilege, with the process that keeps it true over time, identity and access management (IAM).\n\n**Least privilege** means users and systems get only the minimum access needed for their duties. It is easy to set up on day one and easy to lose over time, because access tends to pile up as people change jobs.\n\n**IAM** keeps access right over time through a lifecycle:\n\n| Step | When | What it does |\n|---|---|---|\n| Provision | On an approved request | Grants the access the job needs |\n| Review | Periodically | Managers or system owners confirm access is still needed |\n| Change | When people move jobs | Adjusts access to the new job, removing what the old one needed |\n| Remove | When people leave | Takes all access away promptly |\n\nThese lifecycle steps are the access controls a service auditor most often tests.\n\nIn March, Kodiak moved an accountant from payroll to accounts receivable. She was provisioned the new role, but the payroll role was never removed, so in October she can still change employees' bank details, access no accounts receivable job needs. That violates least privilege, and the step that failed is the change on transfer. She has not left, so the removal step does not apply; her new role was properly provisioned; and Kodiak's December review, which might catch the problem, has not happened yet. So the answer is least privilege; changing access when people move jobs. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "followups": [
+        "How often should managers review their staff's access?",
+        "How does RBAC make job changes easier to handle?",
+        "Why do service auditors test these lifecycle steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00504.mcq-explain-choices": 1,
+    "MCQ-ISC-00504.mcq-concept": 1,
+    "MCQ-ISC-00504.mcq-remember": 1
+  }
+}

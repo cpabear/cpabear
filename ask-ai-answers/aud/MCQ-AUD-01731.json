@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01731",
+  "hash": "32c2e5914782",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01731.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is existence of the receivable from Sun Bear. A customer that tells the auditor directly that it owed $48,250 at year-end is outside evidence that the receivable is real.\n\n**Existence of the receivable from Sun Bear.** This is the answer. The request asked Sun Bear to compare the balance with its records and reply directly to the auditor whatever the result. Its agreement confirms that the amount Bear recorded was owed at December 31, Year 1.\n\n**Completeness of Bear's recorded receivables.** The auditor picked Sun Bear from Bear's own receivables listing. A reply about a recorded balance cannot reveal a receivable that Bear never recorded, so it says little about completeness. Tests for completeness start outside the listing, from documents such as shipping records.\n\n**Valuation of the receivable, net of the allowance.** Agreeing that a debt exists is not the same as paying it. Sun Bear's balance is 75 days past due, which raises a valuation question, but the confirmation does not answer it. The auditor looks to other evidence, such as cash received after year-end and the aging, to judge collectibility and the allowance.\n\n**Presentation of receivables in the balance sheet.** A customer knows what it owes, not how Bear classifies, describes, or discloses its receivables. Presentation is tested by reviewing the financial statements and notes.\n\nThe 75 days past due and the 2% allowance are there to tempt you toward valuation. They matter to the auditor's work on the allowance, not to what this reply proves.",
+      "followups": [
+        "Why is a blank confirmation form stronger evidence?",
+        "What if Sun Bear never returned the request?",
+        "When can negative requests be the only procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01731.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a positive confirmation request actually proves.\n\nThe idea: a confirmation is a letter from Bear to its customer asking the customer to check the balance against its own records and answer the auditor directly. When the customer agrees, an independent outside party has said the debt is real. That is strong evidence about whether the receivable exists, and much weaker evidence about anything else.\n\nThe rule: a positive request asks the customer to reply in every case, whether or not the amount agrees, and the reply goes directly to the auditor, who controls the process from start to finish. A reply that agrees is evidence that the receivable exists. A request that is never returned is not evidence of anything, so the auditor performs alternative procedures. Because the requests are selected from the recorded balances, they cannot find unrecorded receivables, and a customer's acknowledgment of a debt does not show that it will pay.\n\nApplied to Sun Bear: it agreed, directly to Honeycomb & Hollow, that it owed $48,250 at December 31, Year 1. That supports existence. The balance being 75 days past due is a valuation issue that the auditor addresses with other procedures, such as examining cash received after year-end, and the allowance percentage is part of that separate work.\n\nSee [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "followups": [
+        "Who controls the confirmation process from start to finish?",
+        "How does a negative confirmation request differ?",
+        "What does the auditor do when a reply reports a difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01731.mcq-explain-choices": 1,
+    "MCQ-AUD-01731.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00099",
+  "hash": "187b69cf06c2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00099.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,011. A sole proprietor's qualified business income is the business profit less the deductions attributable to the business, including the deductible half of self-employment tax, and below the threshold the deduction is simply 20% of it.\n\n**$12,022.** This subtracts all $9,891 of self-employment tax: 20% × ($70,000 - $9,891) = 20% × $60,109 = $12,022. Only the deductible half, $4,946, is a deduction attributable to the bakery. The other half is not deductible at all, so it does not reduce QBI.\n\n**$13,011.** This is the answer. Half of $9,891 is $4,946 (rounded), QBI is $70,000 - $4,946 = $65,054, and 20% × $65,054 = $13,011 (rounded to the dollar). Their taxable income is below the threshold, so the wage and property limits do not apply, and the stem says the 20%-of-taxable-income limit does not bind.\n\n**$14,000.** This takes 20% of the $70,000 profit without subtracting the deductible part of self-employment tax. That deduction belongs to the business, so it reduces QBI before the 20% is applied.\n\n**$23,011.** This adds Quinn's $50,000 of wages to QBI: 20% × ($65,054 + $50,000) = $23,011. Wages earned as an employee are never qualified business income.\n\nThe stem says Remy makes no retirement contributions and pays no health insurance premiums so that no other deduction attributable to the business reduces QBI. Quinn's wages matter only to taxable income, which the stem already says is high enough not to limit the deduction.",
+      "followups": [
+        "Why does only half the self-employment tax count?",
+        "What if their taxable income were only $60,000?",
+        "Is the self-employment tax deduction taken before AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00099.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as qualified business income for a sole proprietor.\n\nIn plain English, the QBI deduction lets the owner of a pass-through business deduct 20% of the business's income. That income is measured after the deductions that belong to the business, and the deductible half of self-employment tax is one of them, because it is a cost of earning the business income. Income earned as someone's employee is not business income at all.\n\nThe rule, for a taxpayer below the threshold: the deduction is 20% of QBI, limited to 20% of taxable income. The wage and property limits, and the specified service business rules, start only above the threshold. QBI is the business profit less the deductions attributable to the business.\n\n| Remy's bakery | Amount |\n|---|---:|\n| Net profit | $70,000 |\n| Less deductible half of self-employment tax ($9,891 ÷ 2, rounded) | (4,946) |\n| Qualified business income | $65,054 |\n| QBI deduction at 20% (rounded) | $13,011 |\n\nQuinn's $50,000 of wages stay out of QBI. They raise taxable income, which only makes the taxable income limit less likely to bind, and the stem confirms it does not.\n\nThis is the same method the Bruins' projection uses for Den Cabinetry: 20% × ($100,000 - $7,065) = $18,587. Profit less the deductible half of self-employment tax, times 20%, gives $13,011 for Remy and Quinn. See [The Baseline Projection](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-baseline-projection).",
+      "followups": [
+        "How was Remy's $9,891 of self-employment tax figured?",
+        "Where does the QBI deduction appear in the projection?",
+        "Why aren't Quinn's wages qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00099.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check which limits apply.** Taxable income is below the threshold, so the wage and property limits do not apply. The stem says 20% of taxable income exceeds 20% of QBI, so that limit does not bind either. The deduction is 20% of QBI.\n2. **Find the deductible half of self-employment tax.** $9,891 ÷ 2 = $4,945.50, rounded to $4,946.\n3. **Compute QBI.** $70,000 - $4,946 = $65,054. Remy has no retirement contributions or health insurance premiums, so nothing else attributable to the business comes out.\n4. **Leave out Quinn's wages.** Employee wages are never QBI.\n5. **Take 20%.** 20% × $65,054 = $13,010.80, rounded to $13,011.\n\nAnswer: $13,011.\n\nNet profit is not QBI. On the exam, look for the deductions that belong to the business, starting with the deductible half of self-employment tax, before applying the 20%.",
+      "followups": [
+        "How much does $1,000 more profit add to the deduction?",
+        "How does deferring profit to next year affect the deduction?",
+        "What if Remy's profit were $100,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00099.mcq-explain-choices": 2,
+    "MCQ-TCP-00099.mcq-concept": 2,
+    "MCQ-TCP-00099.mcq-steps": 2
+  }
+}

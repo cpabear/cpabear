@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00198",
+  "hash": "624fc9d7f857",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. A cash value withdrawal from a life insurance policy that is not a MEC returns the owner's basis, the premiums paid, before anything is taxed.\n\n**$0.** This taxes the whole withdrawal. Withdrawals from a policy that is not a MEC are tax-free up to the owner's basis.\n\n**$15,000.** This takes the $80,000 - $45,000 = $35,000 of gain in the policy out first, leaving $50,000 - $35,000 = $15,000 as a return of basis. Earnings-first ordering is the rule for annuities and MECs, not for an ordinary life insurance policy.\n\n**$28,125.** This splits the withdrawal pro rata, as for a 529 distribution: $50,000 × $45,000 ÷ $80,000 = $28,125. Life insurance withdrawals are not prorated.\n\n**$45,000.** This is the answer. Basis comes out first, so the first $45,000 of the withdrawal is a tax-free return of Lee's premiums, and the remaining $50,000 - $45,000 = $5,000 is ordinary income.\n\nHad the policy been a MEC, the first $35,000 would have been taxable, along with a 10% additional tax if Lee were under 59½.",
+      "followups": [
+        "What if Lee had taken a policy loan instead?",
+        "What makes a policy a modified endowment contract?",
+        "Is the $5,000 ordinary income or capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how cash value withdrawals from a life insurance policy are taxed, and how that differs from an annuity.\n\nIn plain English, the premiums Lee paid were after-tax money, so getting them back is not income. For an ordinary permanent life policy, the law is generous about the order: the premiums come out first, and only after they are all recovered is anything taxed. That is the reverse of an annuity, where earnings come out first.\n\nThe rules from the chapter:\n\n| Contract | Order of a withdrawal | Tax on the taxable part |\n|---|---|---|\n| Life insurance, not a MEC | Basis (premiums paid) first | Ordinary income on the excess |\n| Modified endowment contract (MEC) | Earnings first, like an annuity | Ordinary income, plus 10% additional tax before 59½ |\n| Nonqualified annuity, before annuitization | Earnings first | Ordinary income, plus 10% additional tax before 59½ |\n\nPolicy loans from a policy that is not a MEC are not taxable unless the policy lapses with a loan outstanding.\n\nLee's policy is not a MEC, and Lee has $45,000 of basis. The $50,000 withdrawal returns the full $45,000 tax-free, and only the $5,000 beyond it is ordinary income. So $45,000 is the tax-free return of investment. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "followups": [
+        "How does a policy become a MEC?",
+        "Is a MEC's death benefit still tax-free?",
+        "When does a policy loan become taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the policy type.** It is not a MEC, so the basis-first rule applies.\n2. **Find Lee's basis.** Premiums paid, $45,000, with no dividends received.\n3. **Apply the withdrawal to basis first.** The first $45,000 of the $50,000 is a tax-free return of investment.\n4. **Tax the rest.** $50,000 - $45,000 = $5,000 is ordinary income.\n5. **Use the cash value only as a check.** The $80,000 cash value shows the policy has gain; it does not prorate anything.\n\nAnswer: $45,000.\n\nExam tip: three numbers are given (basis, cash value, and withdrawal), and each distractor combines them differently. Decide the order first, basis first, earnings first, or pro rata, and only then do the arithmetic.",
+      "followups": [
+        "What if Lee had withdrawn only $40,000?",
+        "How would the answer change if the policy were a MEC?",
+        "How much basis does Lee have left after the withdrawal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00198.mcq-explain-choices": 1,
+    "MCQ-TCP-00198.mcq-concept": 1,
+    "MCQ-TCP-00198.mcq-steps": 1
+  }
+}

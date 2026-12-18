@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01216",
+  "hash": "92c830e98503",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $162,000; $18,000. Under the consumption method, the supplies expenditure is the amount used, $30,000 + $150,000 - $18,000 = $162,000, and the $18,000 on hand is offset by an equal nonspendable fund balance.\n\n**$138,000; $18,000.** The expenditure amount subtracts the $12,000 decrease in inventory from purchases: $150,000 - $12,000 = $138,000. That gets the direction backward. When inventory falls, the fund used more than it bought, so the decrease is added: $150,000 + $12,000 = $162,000.\n\n**$150,000; $18,000.** The expenditure amount is the supplies purchased, which is what the purchase method would report. Under the consumption method, purchases go to inventory, and only the supplies used are expenditures.\n\n**$162,000; $0.** The expenditure is right, but this leaves no fund balance nonspendable. Supplies on hand are not in spendable form, so an equal amount of fund balance is nonspendable under either method.\n\n**$162,000; $18,000.** This is the answer. Supplies used are $162,000, and the $18,000 still on hand is an asset with $18,000 of nonspendable fund balance. The government-wide statements report the same $162,000 as supplies expense, since accrual always uses consumption.",
+      "followups": [
+        "What would the purchase method report as expenditures here?",
+        "What journal entries record purchases and use under this method?",
+        "Why does inventory make fund balance nonspendable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the consumption method for supplies in a governmental fund.\n\nThe idea: under the consumption method, supplies are an asset until they are used, as they would be for a business. So purchases go to inventory, and the expenditure is the amount used during the year, found the familiar way: beginning inventory plus purchases less ending inventory.\n\nThe rule:\n\n| | Consumption method |\n|---|---|\n| At purchase | Debit Inventory of Supplies |\n| When used | Debit Expenditures, credit Inventory of Supplies |\n| Year-end balance sheet | Inventory is an asset; an equal amount of fund balance is nonspendable |\n\nFor Polar, supplies used are $30,000 + $150,000 - $18,000 = $162,000:\n\n```journal\nDr. Expenditures[xp] 162,000\nCr. Inventory of Supplies[a] 162,000\n```\n\nThat leaves $18,000 in inventory, and $18,000 of fund balance is nonspendable because supplies are not in spendable form. The purchase method would report the same balance sheet but $150,000 of expenditures. The government-wide statements always use consumption, so governmental activities report $162,000 of expense. See [Supplies and Prepaid Items: Purchase vs. Consumption Method](/bar/governmental-transactions-and-items/expenditures-and-expenses#supplies-and-prepaid-items-purchase-vs-consumption-method).",
+      "followups": [
+        "Does a falling inventory ever reduce expenditures?",
+        "How does the conversion handle consumption-method supplies?",
+        "What did nonspendable fund balance start the year at?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01216.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Consumption: the expenditure is supplies used.\n2. **Compute supplies used.** Beginning $30,000 + purchases $150,000 - ending $18,000 = $162,000.\n3. **Check the direction.** Inventory fell by $30,000 - $18,000 = $12,000, so the fund used more than it bought: $150,000 + $12,000 = $162,000.\n4. **Find nonspendable fund balance.** It equals the supplies on hand at year-end: $18,000.\n\nThe answer is $162,000; $18,000.\n\nOn the exam, nonspendable fund balance equals ending inventory under both methods. Only the expenditure depends on which method the fund uses.",
+      "followups": [
+        "What if ending inventory had been $45,000 instead?",
+        "What would government-wide supplies expense be here?",
+        "How would the purchase method's year-end entry look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01216.mcq-explain-choices": 1,
+    "MCQ-BAR-01216.mcq-concept": 1,
+    "MCQ-BAR-01216.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00913",
+  "hash": "e8fa26b914ef",
+  "answers": [
+    {
+      "id": "MCQ-REG-00913.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Auditing Kodiak Inc.'s financial statements.\" A firm with no office in a state needs that state's permit to perform audits and certain other attest engagements for clients whose home office is there, but not for work that is not attest work.\n\n**Auditing Kodiak Inc.'s financial statements.** This is the answer. Under the UAA, a firm needs a permit if it has an office in the state and performs attest services or uses the CPA title. Grizzly has no State X office, so that test does not apply. But an out-of-state firm also needs a permit to perform audits and certain other attest engagements for a client whose home office is in the state, and the Kodiak audit is exactly that.\n\n**Preparing Panda Industries' tax returns.** Tax return preparation is not an attest service. It is open to anyone who follows the IRS's rules for paid preparers, and with no office in State X, Grizzly needs no State X permit to do it.\n\n**Designing an inventory costing system for Polar Inc.** Consulting is not attest work either. The mistake behind this choice is thinking that any work for an in-state client calls for a permit.\n\n**Keeping Bruin Co.'s books and payroll records.** Bookkeeping is open to anyone, licensed or not. It needs no permit from a state where the firm has no office.\n\n| Firm | Attest work for an in-state client | Other work |\n|---|---|---|\n| Office in the state | Permit needed | Permit needed if it uses the CPA title |\n| No office in the state | Permit needed for audits and certain other attest engagements | No permit needed |\n\nThe partners' State Y licenses let them serve State X clients under the practice privilege, but the privilege does not replace the firm permit an audit requires. The number of partners does not affect the answer.",
+      "followups": [
+        "Would Grizzly need a permit if it opened a State X office?",
+        "Do Grizzly's partners need State X licenses for the audit?",
+        "Which firms must undergo peer review to renew a permit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00913.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a CPA firm needs a permit from a state's board of accountancy.\n\nThe idea: boards license firms as well as individuals, because the public relies on a firm's audit reports, not just on the person who signs them. A state wants to oversee any firm that audits companies based within its borders, even a firm whose offices are elsewhere.\n\nThe rule: under the UAA approach, a firm needs a permit from a state's board if it has an office in the state and performs attest services or uses the title \"CPA\" or \"CPA firm\". A firm with no office in the state also needs a permit to perform audits and certain other attest engagements for a client whose home office is in the state. To get and keep a permit, the firm must meet ownership rules, and a firm that performs attest or compilation services must undergo peer review.\n\nApplied to Grizzly: its only office is in State Y, so the office test in State X does not reach it. The question is which engagements are audits or similar attest work for State X clients. The Kodiak audit is, so Grizzly needs a State X permit for it. Tax returns for Panda, a costing system for Polar, and bookkeeping for Bruin are not attest services, so Grizzly may do them without a State X permit, with its partners serving those clients under the practice privilege.\n\nThe chapter's permit and ownership rules are in [Firm Permits](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits).",
+      "followups": [
+        "What ownership rules must Grizzly meet for the permit?",
+        "Which kind of peer review would Grizzly's audit practice need?",
+        "Does the practice privilege cover firms or only individuals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00913.mcq-explain-choices": 1,
+    "MCQ-REG-00913.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00035",
+  "hash": "4848cbea8a3f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $248,000. Accrual-basis expense is cash paid, less the increase in prepaid expenses, plus the increase in accrued expenses: $250,000 - $6,000 + $4,000 = $248,000.\n\n**$240,000.** This subtracts the $4,000 increase in accrued expenses: $250,000 - $6,000 - $4,000. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.\n\n**$248,000.** This is the answer. Prepaid expenses rose $18,000 - $12,000 = $6,000, cash Polar paid in Year 2 for costs of later periods, so it is subtracted. Accrued expenses payable rose $9,000 - $5,000 = $4,000, Year 2 costs not yet paid, so it is added.\n\n**$252,000.** This reverses both adjustments: $250,000 + $6,000 - $4,000. Prepayments still unused at year-end are assets, and costs incurred but unpaid are expenses.\n\n**$260,000.** This adds the $6,000 increase in prepaid expenses: $250,000 + $6,000 + $4,000. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.\n\nThe $410,000 collected from customers is there to distract. It relates to revenue, not expenses.",
+      "followups": [
+        "What if prepaid expenses had decreased during the year?",
+        "Is the cash basis ever acceptable under GAAP?",
+        "How do decreases in accrued liabilities affect expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting expenses from the cash basis to the accrual basis.\n\nUnder the accrual basis, which GAAP requires, expenses are recognized when incurred, whenever the cash is paid. Under the cash basis, they are recognized when paid. Two balance sheet accounts capture the difference:\n\n- **Prepaid expenses** hold cash paid for costs of later periods. An increase means some of this year's cash was not this year's expense.\n- **Accrued expenses payable** hold costs incurred but not yet paid. An increase means this year's expense exceeded what was paid for it.\n\nSo expense = cash paid + increase in accrued liabilities - increase in prepaid expenses. A decrease in either balance works the opposite way: a lower accrued balance means some payments settled last year's expenses, and a lower prepaid balance means last year's prepayments were used up this year.\n\nFor Polar:\n\n| | Amount |\n|---|---:|\n| Cash paid for operating expenses | $250,000 |\n| Less increase in prepaid expenses ($18,000 - $12,000) | (6,000) |\n| Add increase in accrued expenses ($9,000 - $5,000) | 4,000 |\n| Accrual-basis operating expenses | $248,000 |\n\nSee [Accrual Basis vs. Cash Basis](/far/introduction-and-conceptual-framework/conceptual-framework#accrual-basis-vs-cash-basis).",
+      "followups": [
+        "How does the revenue conversion mirror this formula?",
+        "Why is a prepaid expense an asset?",
+        "Which basis does the exam assume by default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00035.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash paid.** $250,000 for operating expenses.\n2. **Adjust for prepaid expenses.** They rose from $12,000 to $18,000, a $6,000 increase. That cash paid for costs of later periods, so subtract it: $250,000 - $6,000 = $244,000.\n3. **Adjust for accrued expenses payable.** They rose from $5,000 to $9,000, a $4,000 increase. Those are Year 2 costs not yet paid, so add them: $244,000 + $4,000 = $248,000.\n4. **Leave out the collections.** The $410,000 from customers is a revenue item.\n\nOperating expenses under the accrual basis are $248,000.\n\nOn the exam, think of each balance as the asset or liability it is. A growing prepaid asset absorbed cash that was not yet expense, and a growing accrued liability is expense not yet paid.",
+      "followups": [
+        "What if accrued expenses had fallen from $9,000 to $5,000?",
+        "Can I use T-accounts instead of the formula?",
+        "Does cash paid include last year's accrued expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00035.mcq-explain-choices": 1,
+    "MCQ-FAR-00035.mcq-concept": 1,
+    "MCQ-FAR-00035.mcq-steps": 1
+  }
+}

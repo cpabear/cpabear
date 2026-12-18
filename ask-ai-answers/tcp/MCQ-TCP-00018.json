@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00018",
+  "hash": "7b0d9a732819",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a 17-year-old whose wages exceed half of her support. A child under 18 at year end is covered by the kiddie tax whatever her earned income; the support test applies only from age 18.\n\n**A 17-year-old whose wages exceed half of her support.** This is the answer. She is under 18 at the end of 2026, has two living parents, does not file jointly, and her $6,000 of interest is above the $2,700 threshold. Her wages do not take her out of the kiddie tax; they are simply taxed at her own rates.\n\n**An 18-year-old whose wages exceed half of her support.** At 18, the kiddie tax applies only if her earned income does not exceed half of her own support. Her wages exceed that, so her interest is taxed at her own rates.\n\n**A 20-year-old who attends college part-time.** A child 19 through 23 is covered only as a full-time student whose earned income does not exceed half of her support. A part-time student of 20 is outside the kiddie tax.\n\n**A 16-year-old who files a joint return with her spouse.** She is under 18, but a child who files a joint return is not subject to the kiddie tax.\n\nEvery child has the same $6,000 of interest, above the $2,700 threshold for 2026, so the amount of income never decides this question. Only age, support, student status, and filing status do.",
+      "followups": [
+        "What if the 20-year-old were a full-time student?",
+        "How much of the 17-year-old's interest is taxed at a parent's rate?",
+        "Does the kiddie tax apply if no parent is living?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who is subject to the kiddie tax.\n\nThe idea: the kiddie tax targets children whose investment income is really the family's, the ones still dependent on their parents. A young child is treated as dependent automatically. An older child is covered only while not supporting herself, and past 18, only while a full-time student.\n\nThe rule: the kiddie tax applies to a child who, at the end of the year:\n\n1. Is under 18, or is 18, or a full-time student 19 through 23, whose earned income does not exceed half of the child's own support;\n2. Has at least one living parent;\n3. Does not file a joint return; and\n4. Has unearned income above the threshold, $2,700 for 2026.\n\n| Child | Test that decides | Kiddie tax? |\n|---|---|---|\n| 17, wages over half of support | Under 18, so support does not matter | Yes |\n| 18, wages over half of support | Fails the support test | No |\n| 20, part-time student | Not a full-time student | No |\n| 16, files jointly | Fails the joint return test | No |\n\nThat is why the 17-year-old is the answer. Her wages are taxed at her own rates, but her interest above $2,700 is taxed at a parent's rate. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "followups": [
+        "Could her parent elect to report her interest?",
+        "When does a 23-year-old full-time student escape the tax?",
+        "Which accounts let a child avoid the kiddie tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00018.mcq-explain-choices": 1,
+    "MCQ-TCP-00018.mcq-concept": 1,
+    "MCQ-TCP-00018.mcq-remember": 1
+  }
+}

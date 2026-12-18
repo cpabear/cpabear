@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00178",
+  "hash": "0d823841b90c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the rule is not applied, because the index is not declared `UNIQUE`. A plain index speeds up searches by TIN but refuses nothing.\n\n**The index applies it, so a second vendor with the same TIN is refused.** This confuses an index with a constraint. `CREATE INDEX ix_vendor_tin ON Vendors (TaxID)` builds a sorted lookup structure, like a book's index, so the database can find vendors by TIN without reading the whole table. It still accepts two vendors with the same TIN. Only `CREATE UNIQUE INDEX`, or a `UNIQUE` constraint, refuses the duplicate.\n\n**It is not applied, because the index is not declared `UNIQUE`.** This is the answer. Nothing in the schema keeps two vendors from sharing a TIN. The dictionary calls the field unique, and the word `UNIQUE` appears nowhere in the definition.\n\n**The primary key applies it, because VendorID identifies each vendor.** VendorID is a system-assigned surrogate key: it identifies records, not the supplier behind them. The same supplier entered twice gets two valid VendorIDs, which is how duplicate vendor records lead to duplicate payments.\n\n**`NOT NULL` applies it, because every vendor must have a TIN.** `NOT NULL` applies the first half of the dictionary's rule, that every vendor has a TIN. It does nothing about the second half, that no two vendors share one.\n\nSo the design applies \"required\" but not \"unique.\" The examiner reports the gap between dictionary and schema and runs the duplicate-TIN query, grouping by TaxID with `HAVING COUNT(*) > 1`, to see whether the gap has already been used.",
+      "followups": [
+        "Why do databases build an index for a UNIQUE constraint?",
+        "What would the full duplicate-TIN query look like?",
+        "Should TaxID be the primary key instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an index and a constraint, two things that can look alike in a schema listing.\n\nAn **index** is a sorted lookup structure that lets the database find rows by a field's value without reading the whole table, the way a book's index finds a page. It is about speed, and on its own it enforces nothing. A **constraint** is a rule the database applies on every insert and update. The two meet in one place: a unique index refuses duplicates as a `UNIQUE` constraint would, and databases usually enforce primary keys and `UNIQUE` constraints by building just such an index.\n\n```sql\nCREATE INDEX ix_vendor_tin ON Vendors (TaxID);         -- faster searches only\nCREATE UNIQUE INDEX ux_vendor_tin ON Vendors (TaxID);  -- also refuses duplicates\n```\n\nKodiak's dictionary sets two rules for TaxID. Mapped to the schema:\n\n| Dictionary rule | Constraint needed | In Kodiak's schema? |\n|---|---|---|\n| Every vendor must have a TIN | `NOT NULL` | Yes |\n| No two vendors may share a TIN | `UNIQUE` constraint or unique index | No: the index is plain |\n\nSo the uniqueness rule is not applied, because the index is not declared `UNIQUE`. The primary key on VendorID does not help either: a surrogate key cannot tell that two records describe one supplier. When the dictionary calls a field unique and the schema shows only an index on it, look for the word `UNIQUE`. See [Unique Keys, NULLs, and Indexes](/isc/data-management/relational-databases#unique-keys-nulls-and-indexes).",
+      "followups": [
+        "Why does a surrogate key let duplicate vendors through?",
+        "How could the examiner test whether the gap was used?",
+        "Would a unique index accept vendors with no TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00178.mcq-explain-choices": 1,
+    "MCQ-ISC-00178.mcq-concept": 1,
+    "MCQ-ISC-00178.mcq-remember": 1
+  }
+}

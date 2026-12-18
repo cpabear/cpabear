@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01457",
+  "hash": "6290b90dcd28",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($62,400). Bond prices move inversely to interest rates, and duration estimates how far: the approximate price change is -duration × the change in rates × the bond price.\n\n**($395,200).** This plugs the new yield of 4.75% into the formula: 8.0 × 0.0475 × $1,040,000. The formula needs the change in rates, 4.75% - 4.00% = 0.75 percentage point, not their level.\n\n**($62,400).** This is the answer: -8.0 × 0.0075 × $1,040,000 = -$62,400. Rates rise, so the bonds lose value, and they would be worth about $977,600.\n\n**($60,000).** This applies duration to the $1,000,000 par value. Duration estimates the percentage change in the bonds' price, so it is applied to their current market value, $1,040,000.\n\n**$62,400.** The amount is right, but the sign is wrong. When yields rise, existing bonds with fixed coupons are worth less, so their price falls.\n\nThe 4.5% coupon and the 10-year maturity are already reflected in the modified duration of 8.0, so they do not enter the calculation. They do explain why the duration is shorter than 10 years: the coupons return part of the investment early.",
+      "followups": [
+        "How do I convert Macaulay duration to modified duration?",
+        "How could Kodiak reduce this interest rate risk?",
+        "Would a higher-coupon bond lose less value here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests interest rate risk: how much a bond's value changes when market rates move.\n\nIn plain English, a bond pays fixed amounts. When market rates rise, new bonds pay more, so existing bonds are worth less, and their prices fall. When rates fall, the reverse happens. Duration measures how sensitive the price is: the longer the duration, the bigger the price change for a given move in rates.\n\nThe rule:\n\nApproximate price change = -duration × change in interest rate × bond price\n\nStrictly, this uses modified duration, which is the Macaulay duration divided by one plus the bond's yield. The question gives the modified duration directly.\n\nApplied to Kodiak: yields rise from 4.00% to 4.75%, a change of 0.75 percentage point, or 0.0075. The bonds' market value is $1,040,000. The estimated change is -8.0 × 0.0075 × $1,040,000 = -$62,400, so the bonds would be worth about $977,600. The par value, coupon, and maturity do not enter, because the duration already sums up how the bonds' cash flows respond to rates.\n\nAn entity can reduce this risk by shifting to shorter-maturity bonds or by hedging with derivatives such as interest rate swaps.\n\nSee [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
+      "followups": [
+        "Why does a zero-coupon bond have a longer duration?",
+        "Why is the duration formula only an estimate?",
+        "How does a lower yield change a bond's duration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in rates.** 4.75% - 4.00% = 0.75 percentage point, or 0.0075.\n2. **Pick the price base.** Use the market value, $1,040,000, not the $1,000,000 par value.\n3. **Set up the formula.** Price change ≈ -duration × change in rate × price = -8.0 × 0.0075 × $1,040,000.\n4. **Compute.** 8.0 × 0.0075 = 0.06, and 0.06 × $1,040,000 = $62,400, so the change is -$62,400.\n5. **Check the direction.** Rates rose, so the value falls, to about $1,040,000 - $62,400 = $977,600.\n\nThe change is about ($62,400). On the exam, multiply by the change in rates, not their level, and apply duration to market value.",
+      "followups": [
+        "What if the question gave Macaulay duration instead?",
+        "How much would a 1-point rise cost Kodiak?",
+        "What would the bonds be worth if yields fell instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01457.mcq-explain-choices": 1,
+    "MCQ-BAR-01457.mcq-concept": 1,
+    "MCQ-BAR-01457.mcq-steps": 1
+  }
+}

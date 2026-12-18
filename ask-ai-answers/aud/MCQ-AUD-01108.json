@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01108",
+  "hash": "d792a9cedd89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to issue no report and tell management and those charged with governance why. Two problems arise, but one controls. The unrecorded impairment is a departure from the framework, which alone would lead to a modified report. The CFO's refusal to sign the written representations makes the review incomplete, and an incomplete review is not a basis for any review report.\n\n**Modify the review report to except the unrecorded impairment.** A modified report with an exception would be right if the review were complete. Without the written representations, it is not, and no report can be issued.\n\n**Issue no report and tell management and those charged with governance why.** This is the answer. The auditor communicates the reasons for not issuing a report, along with the unrecorded impairment, and considers what both matters mean for the annual audit.\n\n**Express a qualified conclusion that describes both matters.** A review report has no qualified conclusion for a scope limitation. An incomplete review leads to no report at all.\n\n**Issue an unmodified report with an emphasis-of-matter paragraph on the impairment.** An emphasis-of-matter paragraph points to a matter that is properly accounted for and disclosed. The impairment is not recorded, and the review is incomplete in any case.",
+      "followups": [
+        "What if the CFO signed but the impairment stayed unrecorded?",
+        "What does the refusal mean for the annual audit?",
+        "What if the impairment were immaterial to the quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules about modifying a review report and asks which one wins when both apply.\n\n**A departure from the framework.** If the interim information is materially affected by a departure from the applicable framework and management will not correct it, the auditor modifies the report: a separate paragraph describes the departure, and the conclusion excepts it.\n\n**An incomplete review.** If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the auditor does not issue a review report. It communicates the reasons to management and those charged with governance.\n\nThe order matters. A modified report is still a review report, and any review report, clean or modified, needs a completed review behind it. So the first question is whether the review can be finished, and only then what the report says.\n\n| Panda's problem | On its own, it would lead to | Effect here |\n|---|---|---|\n| Material impairment not recorded | A modified report with an exception | Superseded |\n| CFO refuses to sign written representations | No report | Controls |\n\nSo the auditor issues no report and tells management and those charged with governance why, including the unrecorded impairment. It also considers what both matters mean for the annual audit. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
+      "followups": [
+        "What makes a review incomplete besides missing representations?",
+        "What if Panda recorded the impairment but still refused?",
+        "Does a review report ever describe a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01108.mcq-explain-choices": 1,
+    "MCQ-AUD-01108.mcq-concept": 1,
+    "MCQ-AUD-01108.mcq-remember": 1
+  }
+}

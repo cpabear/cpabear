@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00168",
+  "hash": "1df4ea56de62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is favorable; unfavorable; unfavorable. Cheaper, lower-grade material starts the classic chain of interrelated variances: a saving on price, then extra cost in usage and in labor time.\n\n**Favorable; unfavorable; unfavorable.** This is the answer. The materials price variance compares the price paid with the standard price, and Cub now pays less, so it is favorable. Lower-grade lumber has more knots and defects, so more of it is scrapped, and the quantity variance turns unfavorable. Workers take longer to cut around the defects and redo pieces, so labor efficiency turns unfavorable too.\n\n**Favorable; favorable; unfavorable.** This assumes the lower-grade lumber is used as efficiently as the old grade, or better. Poorer material usually means more waste, which shows up as an unfavorable quantity variance.\n\n**Favorable; unfavorable; favorable.** This assumes the crews work as fast as before, or faster. Poorer material usually takes longer to work, so labor efficiency turns unfavorable.\n\n**Unfavorable; unfavorable; unfavorable.** This gets the price variance backward. The lower grade sells for less than Cub's standard price, so the price variance is favorable, even if the switch costs more overall.\n\nThe fact that Cub applies overhead on direct labor hours is not needed for the three variances asked, but it adds one more link: the extra labor hours also make the variable overhead efficiency variance unfavorable. Management should add up all of these before crediting purchasing with a saving.",
+      "followups": [
+        "Who should answer for the unfavorable quantity variance here?",
+        "How should management judge the switch overall?",
+        "What other favorable variances can be bad news?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests interrelated variances: one decision whose effects show up in several variances at once.\n\nVariances are computed one at a time, but causes do not respect those lines. Buying cheaper material is the classic example. It saves money at purchase, then costs money on the production floor, as more of the material is scrapped and workers spend extra time on it. Each variance on its own tells only part of the story.\n\n| Variance | Effect of lower-grade lumber | Why |\n|---|---|---|\n| Materials price | Favorable | Cub pays less than its standard price |\n| Materials quantity | Unfavorable | Knots and defects mean more scrap |\n| Labor efficiency | Unfavorable | Crews cut around defects and redo pieces |\n| Variable overhead efficiency | Unfavorable | Overhead is applied on the extra labor hours |\n\nThe rule that follows is to evaluate linked variances together and to judge the decision that caused them. A purchasing manager judged only on the price variance would be rewarded for a switch that may cost the company money overall. The pattern asked for, materials price, materials quantity, and labor efficiency, is favorable; unfavorable; unfavorable. See [Interrelated Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances).",
+      "followups": [
+        "How would a cheaper, less experienced crew show up?",
+        "Who should be charged for the extra scrap here?",
+        "When is a favorable price variance genuinely good news?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00168.mcq-explain-choices": 1,
+    "MCQ-BAR-00168.mcq-concept": 1,
+    "MCQ-BAR-00168.mcq-remember": 1
+  }
+}

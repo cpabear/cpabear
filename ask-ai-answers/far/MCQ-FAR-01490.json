@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01490",
+  "hash": "71170516e198",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $62,500. An invoice that arrives before the statements are issued adjusts the year-end accrual; one that arrives after issuance, against a reasonable estimate, is a change in estimate recognized when it arrives.\n\n**$62,500.** This is the answer. The freight invoice arrived January 20, before the March 10 issuance, so the freight accrual becomes $37,500. The legal invoice arrived March 30, after issuance, so the $25,000 estimate stands: $37,500 + $25,000 = $62,500.\n\n**$65,000.** This keeps both estimates, $40,000 + $25,000. The freight invoice is evidence of the amount owed at year-end and arrived in time, so it adjusts the accrual. The rule works in both directions: an invoice below the estimate lowers the accrual.\n\n**$67,000.** This adjusts both accruals to their invoices, $37,500 + $29,500. The legal invoice arrived after the statements were issued, and the $25,000 was a reasonable estimate, so the $4,500 difference goes into Year 3 legal fees with no restatement.\n\n**$69,500.** This swaps the two treatments, keeping the freight estimate ($40,000) and adopting the legal invoice ($29,500). The invoice that arrives before issuance is the one that adjusts the year-end balance.\n\n| Accrual | Invoice arrived | Treatment | Year-end balance |\n|---|---|---|---:|\n| Freight | January 20, before issuance | Recognized subsequent event | $37,500 |\n| Legal | March 30, after issuance | Change in estimate, Year 3 | 25,000 |\n| Total | | | $62,500 |",
+      "followups": [
+        "What if the legal accrual had ignored an invoice on hand?",
+        "How is the $4,500 recorded in Year 3?",
+        "Which date ends the subsequent events period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an accrual is trued up to the invoice that settles it. An accrual is an estimate, and the invoice rarely matches it to the dollar. What to do with the difference depends on when the invoice arrives.\n\nThe rules:\n\n- **Before the statements are issued** (or available to be issued), an invoice shows the amount of a liability that existed at the balance sheet date. It is a recognized subsequent event under ASC 855, and the year-end accrual is adjusted to it, up or down.\n- **After the statements are issued**, if the accrual was a reasonable estimate from the information available, the difference is a change in accounting estimate under ASC 250. It goes into the period in which the invoice arrives, with no restatement.\n\nBear issued its Year 2 statements on March 10, Year 3. The $37,500 freight invoice arrived on January 20, so the freight accrual drops from $40,000 to $37,500, and Year 2 freight expense falls by $2,500. The $29,500 legal invoice arrived on March 30, after issuance. The $25,000 estimate was reasonable, so it stays in the Year 2 balance sheet, and the $4,500 is a Year 3 expense. Accrued liabilities for the two are $62,500.\n\nSee [Truing Up Accruals](/far/accounting-basics/reconciling-inventory-ppe-and-payables#truing-up-accruals).",
+      "followups": [
+        "What if the freight invoice arrived on March 15?",
+        "What makes an accrual an error rather than an estimate?",
+        "Where is the $4,500 legal difference recorded in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the issuance date.** March 10, Year 3.\n2. **Sort each invoice by arrival.** Freight: January 20, before issuance. Legal: March 30, after issuance.\n3. **Adjust the freight accrual.** Before issuance, the invoice sets the year-end amount: $40,000 becomes $37,500, a $2,500 reduction.\n4. **Keep the legal accrual.** After issuance, a reasonable estimate stands at $25,000. The $4,500 difference is a Year 3 expense.\n5. **Add them.** $37,500 + $25,000 = $62,500.\n\nThe answer is $62,500. Exam habit: put the invoice dates and the issuance date on one timeline before touching any amount.",
+      "followups": [
+        "What entry lowers the freight accrual at year-end?",
+        "What if the statements were issued on April 5?",
+        "Does the estimate's reasonableness matter before issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01490.mcq-explain-choices": 1,
+    "MCQ-FAR-01490.mcq-concept": 1,
+    "MCQ-FAR-01490.mcq-steps": 1
+  }
+}

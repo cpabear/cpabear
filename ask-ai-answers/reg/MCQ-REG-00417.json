@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00417",
+  "hash": "932a26e826cb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,050: the $70,000 salary, $750 of student loan payments above the $5,250 educational assistance limit, and the $300 bicycle commuting reimbursement.\n\n**$70,300.** This excludes all $6,000 of student loan payments: $70,000 + $300. Employer payments on an employee's student loans fall within the educational assistance exclusion, but only up to $5,250 a year, so $6,000 - $5,250 = $750 is income.\n\n**$70,750.** This excludes the $300 bicycle commuting reimbursement: $70,000 + $750. OBBBA permanently ended that exclusion, so the reimbursement is income.\n\n**$71,050.** This is the answer. $70,000 + $750 + $300 = $71,050.\n\n**$76,300.** This taxes all $6,000 of student loan payments: $70,000 + $6,000 + $300. Payments on an employee's student loans under a qualified educational assistance program are excluded up to $5,250, a rule OBBBA made permanent.\n\nThe health insurance premiums and the cafeteria meals are fully excluded, the first under §106 and the second under §119, because the meals are furnished on Kodiak's premises for its convenience.",
+      "followups": [
+        "What if Kodiak had paid $5,000 on her student loans?",
+        "Is a transit pass from an employer still excluded?",
+        "Why are the cafeteria meals excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question reviews the fringe benefit rule: a benefit is taxable compensation unless a specific section excludes it, and an exclusion may have a dollar limit or may have ended.\n\n| Benefit | Rule | Included |\n|---|---|---:|\n| Student loan payments, $6,000 | Educational assistance (§127) excluded up to $5,250 a year, student loan payments included | $750 |\n| Bicycle commuting reimbursement, $300 | Exclusion permanently ended by OBBBA | 300 |\n| Health insurance premiums, $9,000 | Fully excluded (§106) | 0 |\n| Cafeteria meals on the premises, $2,000 | Excluded when furnished for the employer's convenience (§119) | 0 |\n\nTwo OBBBA points drive the answer. It made permanent the rule that employer payments on an employee's student loans count as educational assistance, within the same $5,250 limit, which is indexed for inflation starting in 2027. And it permanently ended the exclusion for bicycle commuting reimbursements, so the $300 is wages.\n\nGross income is $70,000 + $750 + $300 = $71,050. See [Fringe Benefits](/reg/taxation-of-individuals/gross-income#fringe-benefits).",
+      "followups": [
+        "What is the educational assistance limit for 2027?",
+        "Which other exclusion did OBBBA end permanently?",
+        "Is employer-paid dependent care ever taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with salary.** $70,000 is compensation.\n2. **Student loan payments.** Employer payments on an employee's student loans count as educational assistance under §127, excluded up to $5,250 a year: $6,000 - $5,250 = $750 included.\n3. **Bicycle commuting reimbursement.** OBBBA permanently ended this exclusion, so the full $300 is included.\n4. **Health insurance premiums.** Employer-paid health coverage is fully excluded under §106: $0.\n5. **Cafeteria meals.** Meals furnished on the employer's premises for the employer's convenience are excluded under §119: $0.\n6. **Add.** $70,000 + $750 + $300 = $71,050.\n\nOn the exam, check each fringe benefit for a dollar limit before excluding it in full, and check whether OBBBA ended its exclusion: bicycle commuting reimbursements, and moving reimbursements outside the Armed Forces and the intelligence community, are now taxable.",
+      "followups": [
+        "What if the student loan payments had been $7,000?",
+        "What if Kodiak also paid $8,000 of dependent care?",
+        "How is group-term life coverage above $50,000 taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00417.mcq-explain-choices": 1,
+    "MCQ-REG-00417.mcq-concept": 1,
+    "MCQ-REG-00417.mcq-steps": 1
+  }
+}

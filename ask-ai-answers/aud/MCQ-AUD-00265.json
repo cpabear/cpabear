@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00265",
+  "hash": "69bf3014c4b5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is boxes of computer chips, each small, valuable, and easy to resell. An asset is more susceptible to misappropriation the more easily it can be carried off and turned into cash, and computer chips are one of the chapter's own examples of an easily convertible asset.\n\n**Steel coils weighing 20 tons each, stored in an open yard.** Bulky, heavy items are hard to remove unnoticed and hard to sell. Their size works against theft, even without a fence.\n\n**Delivery vans painted with Panda's name and fitted with GPS trackers.** Fixed assets that carry observable identification of ownership, and can be tracked, are less susceptible than small, unmarked, marketable items.\n\n**Boxes of computer chips, each small, valuable, and easy to resell.** This is the answer. Inventory that is small in size, high in value, or in high demand invites theft, and the chapter names computer chips among the easily convertible assets. These chips have every one of those features at once.\n\n**A warehouse building that Panda owns and leases to a tenant.** A building cannot be carried off, and its ownership is a matter of public record. It offers little opportunity for misappropriation.\n\nThat all four balances are material is there to distract. Materiality measures how much a misstatement would matter to users; it says nothing about how easily an asset can be stolen.",
+      "followups": [
+        "How do weak controls add to an asset's risk of theft?",
+        "Why were Grizzly's controllers riskier than its steel beams?",
+        "What procedures respond to a risk of inventory theft?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first kind of opportunity for misappropriation: the assets themselves. AU-C 240 describes two sources of opportunity for theft, the assets and weak control over them. On the asset side, the test is simple: the more easily an asset can be carried off and turned into cash, the more susceptible it is to theft.\n\nThe chapter lists the assets that invite theft:\n\n- Large amounts of cash on hand or processed\n- Inventory items that are small in size, high in value, or in high demand\n- Easily convertible assets, such as bearer bonds, diamonds, or computer chips\n- Fixed assets that are small, marketable, or lack observable identification of ownership\n\n| Panda's asset | Easy to carry off? | Easy to turn into cash? |\n|---|---|---|\n| 20-ton steel coils | No | No |\n| Marked vans with GPS trackers | Possible, but traceable | Hard, with Panda's name on them |\n| Computer chips | Yes | Yes |\n| Leased warehouse building | No | No, ownership is public record |\n\nMateriality does not enter into it. All four balances are material, but size on the balance sheet says nothing about how easily something can be stolen.\n\nThe computer chips are small, valuable, and easy to resell, and they are one of the chapter's named examples of easily convertible assets. They are the most susceptible to misappropriation. See [Opportunities for Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#opportunities-for-misappropriation).",
+      "followups": [
+        "What control weaknesses make theft easier?",
+        "Why do ownership markings reduce the risk of theft?",
+        "How would the auditor respond to a chip theft risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00265.mcq-explain-choices": 1,
+    "MCQ-AUD-00265.mcq-concept": 1,
+    "MCQ-AUD-00265.mcq-remember": 1
+  }
+}

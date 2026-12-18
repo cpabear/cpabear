@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00003",
+  "hash": "de116d6951e8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that all 30 applications would share the host's operating system kernel. Sharing the kernel is what makes containers light and fast, and it is also what makes the wall between them thinner than the wall between virtual machines.\n\n**Each application would run its own operating system, patched separately.** This describes virtual machines, not containers. A virtual machine runs its own operating system under a hypervisor. A container packages an application with only the libraries and settings it needs and runs it as an isolated process on the host's shared operating system.\n\n**Each application would have to stay on the host where it was installed.** The opposite is true. A container image runs the same way on a developer's laptop, in testing, and in production, and orchestration software such as Kubernetes starts, stops, and moves containers across many hosts.\n\n**All 30 applications would share the host's operating system kernel.** This is the answer. The kernel is the core of the operating system, and every container on the host runs on the same one. A flaw in that kernel, or a container given more privileges than it needs, can expose the host and every other container on it. As virtual machines, each application would have its own operating system under the hypervisor.\n\n**The applications would need no patching once they were deployed.** Containers still need patching; only the method changes. A running container is normally not patched in place. The fix goes into a new image, and the running containers are replaced with ones built from it.\n\nThe IT director's reasons, faster starts and less memory, are true of containers, but they are benefits, not control considerations, so they do not point to the answer.",
+      "followups": [
+        "How are containers patched if not in place?",
+        "What does orchestration software like Kubernetes do?",
+        "Why does one over-privileged container endanger the others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how containers differ from virtual machines and what that difference means for controls.\n\nBoth let one physical machine run many workloads. A virtual machine gives each workload a whole virtual computer, with its own operating system, under a hypervisor. A container is lighter: it packages an application with only the libraries and settings it needs and runs it as an isolated process on the host's operating system, which all the containers share.\n\n| | Virtual machines | Containers |\n|---|---|---|\n| Operating system | Each runs its own | All share the host's kernel |\n| Speed and memory | Heavier | Start in seconds, use far less memory |\n| Isolation | Separate operating systems under a hypervisor | A thinner wall around one shared kernel |\n| Patching | Patch each operating system | Rebuild the image and replace the containers |\n\nThe chapter draws the control trade-off from the design. Because every container on a host shares the kernel, a flaw in that kernel, or a container with more privileges than it needs, can expose the host and every other container on it. The controls follow from that: keep the host's kernel patched, give each container only the privileges it needs, and build images from trusted sources, scan them for known vulnerabilities, and rebuild them when their components are patched.\n\nFor Grizzly, running 30 applications as containers means all 30 rest on one kernel. That shared kernel is the control consideration that applies to containers rather than to virtual machines. See [Containers](/isc/information-systems/it-infrastructure#containers).",
+      "followups": [
+        "What controls should apply to container images?",
+        "Why do containers start faster than virtual machines?",
+        "What does least privilege mean for a container?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00003.mcq-explain-choices": 1,
+    "MCQ-ISC-00003.mcq-concept": 1,
+    "MCQ-ISC-00003.mcq-remember": 1
+  }
+}

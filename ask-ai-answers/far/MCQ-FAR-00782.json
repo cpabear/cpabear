@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00782",
+  "hash": "d57b4984cf8e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00782.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $1,200,000. The General Fund reports a judgment only as its installments come due, while governmental activities report the whole obligation as an expense when it is incurred.\n\n**$300,000; $300,000.** The General Fund amount is right, but this applies the when-due rule to the government-wide statements too. They use the accrual basis, so the whole $1,200,000 judgment is an expense of Year 1, the year the court ordered the payment and the loss was incurred.\n\n**$300,000; $900,000.** The $900,000 is the liability governmental activities report at December 31, Year 1: $1,200,000 - $300,000 paid. Paying the first installment reduces the liability, not the expense, which is the full $1,200,000.\n\n**$300,000; $1,200,000.** This is the answer. Only the $300,000 installment matured, meaning it came due for payment, in Year 1, and a governmental fund reports a liability and expenditure only to the extent it is paid from current financial resources, which normally means matured amounts. Government-wide, Grizzly County reports a $1,200,000 expense and, after the first payment, a $900,000 liability.\n\n**$1,200,000; $1,200,000.** This puts the General Fund on the accrual basis. The three installments due in Years 2 through 4, 3 × $300,000 = $900,000, are not fund liabilities until they come due, so they are expenditures of those years, not of Year 1.\n\nThe instruction to ignore the time value of money keeps the government-wide expense and liability at the face amount of the installments, with no discounting.",
+      "followups": [
+        "Which statement shows the $900,000 liability?",
+        "Does the same rule apply to compensated absences?",
+        "How are the Year 2 installments reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00782.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund reports a long-term obligation that is paid over several years.\n\nThe when-due rule for bond principal and interest is one case of a broader principle, which the chapter traces to GASB Interpretation 6. A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources. A government normally uses those resources for liabilities that have **matured**, meaning they have come due for payment. So claims and judgments, compensated absences, and similar long-term obligations reach the fund only as they come due. The rest waits for the years it is due.\n\nThe government-wide statements use the economic resources focus and the accrual basis, so they report the whole obligation as an expense and a liability when it is incurred.\n\nFor Grizzly County's judgment:\n\n| | General Fund | Governmental activities |\n|---|---:|---:|\n| Year 1 expenditure or expense | $300,000 | $1,200,000 |\n| Liability at December 31, Year 1 | $0 | $900,000 |\n\nIn the General Fund, the December 15 installment is the only one that matured in Year 1, so it is the only expenditure. Government-wide, the court order in Year 1 created the whole $1,200,000 obligation, so all of it is Year 1 expense, and $1,200,000 - $300,000 = $900,000 remains a liability. Each later installment becomes a General Fund expenditure of the year it comes due. See [Liabilities That Are Not Yet Due](/far/specialized-reporting/governmental-accounting#liabilities-that-are-not-yet-due).",
+      "followups": [
+        "Why does the fund wait until installments mature?",
+        "What is the one exception to the when-due rule?",
+        "What if an enterprise fund owed the judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00782.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total judgment.** 4 installments × $300,000 = $1,200,000, with no interest.\n2. **General Fund: find what matured in Year 1.** Only the installment due December 15, Year 1. The fund reports a $300,000 expenditure.\n3. **General Fund: leave out the rest.** The $900,000 due in Years 2 through 4 has not matured, so it is neither a fund liability nor a Year 1 expenditure.\n4. **Government-wide: recognize the whole loss.** The accrual basis records the obligation when it is incurred, in Year 1 when the court ordered the payment: a $1,200,000 expense.\n5. **Government-wide: find the year-end liability.** $1,200,000 - $300,000 paid = $900,000. This is not asked, but it is the amount behind one of the wrong choices.\n6. **Answer in the order asked.** Fund expenditures first, then government-wide expenses: $300,000; $1,200,000.\n\nOn the exam, remember that the fund reports what came due during the year, including any amount due but still unpaid at year-end. Had the December 15 installment gone unpaid, it would still be a $300,000 expenditure, with a $300,000 fund liability.",
+      "followups": [
+        "What if the first installment were due in Year 2?",
+        "How does this compare with the when-due rule for bonds?",
+        "What if the court allowed two installments instead of four?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00782.mcq-explain-choices": 1,
+    "MCQ-FAR-00782.mcq-concept": 1,
+    "MCQ-FAR-00782.mcq-steps": 1
+  }
+}

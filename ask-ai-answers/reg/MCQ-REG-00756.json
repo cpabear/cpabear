@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00756",
+  "hash": "f80e2e7dab29",
+  "answers": [
+    {
+      "id": "MCQ-REG-00756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. The $15,000 capital loss cannot offset ordinary income, so taxable income before the NOL deduction stays at $200,000. The 2024 NOL arose after 2017, so it may offset only 80% of that: 80% × $200,000 = $160,000, leaving $40,000.\n\n**$0.** This deducts the NOL without limit, using $200,000 of the $250,000 carryforward. That is the rule for NOLs that arose before 2018. An NOL from 2024 may offset only 80% of taxable income.\n\n**$37,000.** This deducts the $15,000 capital loss from ordinary income first: $200,000 - $15,000 = $185,000, and $185,000 - (80% × $185,000) = $37,000. A corporation's capital losses offset only capital gains, so the loss carries back 3 years and forward 5 instead.\n\n**$39,400.** This deducts $3,000 of the capital loss, the allowance an individual gets: $200,000 - $3,000 = $197,000, and $197,000 - (80% × $197,000) = $39,400. A corporation has no such allowance.\n\n**$40,000.** This is the answer. Taxable income before the NOL deduction is $200,000, the NOL deduction is $160,000, and taxable income is $40,000. The other $250,000 - $160,000 = $90,000 of the NOL carries forward indefinitely.",
+      "followups": [
+        "Where does the $15,000 capital loss go?",
+        "What if the NOL had arisen in 2016?",
+        "Can Kodiak carry the 2024 NOL back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the 80% limit on newer NOLs and the bar on using a corporation's capital losses against ordinary income.\n\n**NOLs.** When the NOL arose decides how it is used:\n\n| Feature | NOLs arising before 2018 | NOLs arising after 2017 |\n|---|---|---|\n| Carryback | 2 years | None (with narrow exceptions) |\n| Carryforward | 20 years | Indefinite |\n| Limit when used | 100% of taxable income | 80% of taxable income before the NOL deduction |\n\nThe 80% limit means a corporation using post-2017 NOLs still pays some tax in a profitable year.\n\n**Capital losses.** A corporation's capital losses offset only capital gains. A net capital loss does not reduce ordinary income at all; it is carried back 3 years and forward 5.\n\nFor Kodiak, the $15,000 loss on stock is its only capital transaction, so it is a net capital loss that leaves taxable income before the NOL deduction at $200,000. The NOL from 2024 is a post-2017 NOL, so the deduction is limited to 80% × $200,000 = $160,000. Taxable income is $200,000 - $160,000 = $40,000, and $90,000 of the NOL carries forward. See [Net operating losses](/reg/taxation-of-entities/c-corporation#net-operating-losses).",
+      "followups": [
+        "Why did Congress limit newer NOLs to 80%?",
+        "Does a capital loss ever become part of an NOL?",
+        "How long can the $90,000 be carried forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00756.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the capital loss aside.** A corporation's net capital loss cannot offset ordinary income. The $15,000 carries back 3 years and forward 5 against capital gains.\n2. **Find taxable income before the NOL deduction.** $200,000.\n3. **Identify the NOL's era.** It arose in 2024, after 2017, so the 80% limit applies.\n4. **Compute the limit.** 80% × $200,000 = $160,000.\n5. **Compare with the NOL available.** $250,000 is more than $160,000, so Kodiak deducts $160,000.\n6. **Compute taxable income.** $200,000 - $160,000 = $40,000.\n7. **Track the carryforward.** $250,000 - $160,000 = $90,000 carries forward indefinitely.\n\nOn the exam, apply the 80% limit to taxable income figured without the NOL itself, and keep capital losses out of that figure.",
+      "followups": [
+        "What if Kodiak also had a $15,000 capital gain?",
+        "What if the NOL carryforward were only $100,000?",
+        "What is Kodiak's tax on $40,000 at 21%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00756.mcq-explain-choices": 1,
+    "MCQ-REG-00756.mcq-concept": 1,
+    "MCQ-REG-00756.mcq-steps": 1
+  }
+}

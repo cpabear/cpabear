@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00734",
+  "hash": "9002aa3ea5be",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00734.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a liability; as an asset, its beneficial interest.\" Bear Haven named itself as the beneficiary of the fund, so it has given nothing away. Bruin holds the $400,000 for Bear Haven and reports a liability, and Bear Haven reports its beneficial interest in the fund as an asset.\n\n**As contribution revenue; as contribution expense.** This treats the transfer as a gift from Bear Haven to the foundation. But Bear Haven receives the fund's investment income every year and has kept the benefit of the assets, so neither side has a contribution.\n\n**As contribution revenue; as an asset, its beneficial interest.** Bear Haven's side is right, but the foundation has received no contribution. It holds the assets for the entity that transferred them, so it reports a liability.\n\n**As a liability; as contribution expense.** The foundation's side is right, but Bear Haven still benefits from the assets. A resource provider that names itself as the beneficiary keeps an asset, not an expense.\n\n**As a liability; as an asset, its beneficial interest.** This is the answer. A transfer in which the resource provider names itself as the beneficiary is not a contribution unless the two entities are financially interrelated and the transfer is an equity transaction. Bruin and Bear Haven are not interrelated, so the foundation records cash and a $400,000 liability to Bear Haven, and Bear Haven exchanges $400,000 of cash for its beneficial interest in the fund.\n\nCommunity foundations often call such funds agency endowments.",
+      "followups": [
+        "Would the answer change if the two were financially interrelated?",
+        "What other transfers leave the recipient with a liability?",
+        "Why doesn't Bear Haven report an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00734.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a transfer that looks like a gift but is not one: a resource provider that sends assets to a foundation and names itself as the beneficiary.\n\nThe idea: a contribution means giving something away. Bear Haven sent $400,000 to Bruin, but the fund's investment income comes back to Bear Haven every year. Bear Haven has kept the benefit of the assets, so it has given nothing away. Bruin is holding the money for Bear Haven.\n\nThe rule: when a resource provider names itself or its affiliate as the beneficiary, the transfer is not a contribution unless the two entities are financially interrelated and the transfer is an equity transaction. Otherwise the recipient reports the assets and an equal liability, and the resource provider reports an asset.\n\nBruin's entry:\n\n```journal\nDr. Cash[a] 400,000\nCr. Liability to Bear Haven[l] 400,000\n```\n\nBear Haven's entry:\n\n```journal\nDr. Beneficial interest in assets held by Bruin[a] 400,000\nCr. Cash[a] 400,000\n```\n\nNeither entity reports revenue or expense. Bruin and Bear Haven are not financially interrelated, so the exception does not apply. See [Other Transfers That Are Not Contributions](/far/specialized-reporting/not-for-profit-accounting#other-transfers-that-are-not-contributions).",
+      "followups": [
+        "How is this different from variance power?",
+        "What does Bear Haven's beneficial interest represent?",
+        "What if a donor kept the right to redirect the fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00734.mcq-explain-choices": 1,
+    "MCQ-FAR-00734.mcq-concept": 1,
+    "MCQ-FAR-00734.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00092",
+  "hash": "d7519bf5fcd6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7.80. Weighted average divides all the conversion cost to account for, beginning plus August's, by equivalent units that count all the work in the gallons completed and in ending work in process.\n\n**$6.50.** This divides all $156,000 of conversion cost by 24,000 physical gallons, the 16,000 completed and the 8,000 in process. The ending gallons are only half converted, so they count as 8,000 × 50% = 4,000 equivalent units, not 8,000.\n\n**$7.20.** This divides only August's $144,000 by the weighted average equivalent units of 20,000. Those units include the 2,000 equivalent units of work already in beginning inventory, so the numerator must include the $12,000 of cost that came with that work.\n\n**$7.80.** This is the answer. Gallons completed are 4,000 + 20,000 - 8,000 = 16,000. Equivalent units are 16,000 + (8,000 × 50%) = 20,000. Conversion cost is $12,000 + $144,000 = $156,000, and $156,000 ÷ 20,000 = $7.80.\n\n**$8.00.** This is the FIFO cost: August's $144,000 divided by August's own work, 20,000 - (4,000 × 50%) = 18,000 equivalent units. Weighted average blends in the cost and the work of beginning inventory.",
+      "followups": [
+        "Why is the weighted average cost below FIFO's here?",
+        "What conversion cost goes to ending work in process?",
+        "Why are materials not part of this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the weighted average cost per equivalent unit, and why its numerator and denominator must match.\n\nWeighted average treats beginning work in process as if it belonged to the current month. It counts all the work in the units completed and in ending inventory, including work done last month on the beginning gallons, and it divides all the costs, including the cost that came with that work:\n\nCost per equivalent unit = (beginning work in process cost + current month's cost) ÷ (units completed + equivalent units in ending work in process)\n\nThe numerator and denominator have to cover the same work. If the denominator includes July's work on the beginning gallons, the numerator must include July's cost for it.\n\n| Conversion | Equivalent units | Cost |\n|---|---:|---:|\n| Work done in July on the beginning gallons (4,000 × 50%) | 2,000 | $12,000 |\n| Work done in August | 18,000 | 144,000 |\n| **Weighted average total** | **20,000** | **$156,000** |\n\nSo the cost per equivalent unit is $156,000 ÷ 20,000 = $7.80. It is a blend of July's $6.00 ($12,000 ÷ 2,000) and August's $8.00 ($144,000 ÷ 18,000), weighted by the work done in each month. FIFO would report August's $8.00 alone. See [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
+      "followups": [
+        "How do I find August's 18,000 equivalent units directly?",
+        "When would the two methods give nearly the same cost?",
+        "What conversion cost goes out with the 16,000 gallons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00092.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gallons completed.** 4,000 + 20,000 - 8,000 = 16,000.\n2. **Compute weighted average equivalent units of conversion.** Units completed plus ending work in process: 16,000 + (8,000 × 50%) = 16,000 + 4,000 = 20,000.\n3. **Total the conversion cost to account for.** Beginning $12,000 + August's $144,000 = $156,000.\n4. **Divide.** $156,000 ÷ 20,000 = $7.80.\n\nThe answer is $7.80.\n\nOn the exam, match the method to its pairing: weighted average pairs all the costs with all the work, and FIFO pairs the current month's costs with the current month's work. Each mismatched pairing gives a wrong choice.",
+      "followups": [
+        "Why doesn't the beginning 50% reduce weighted average units?",
+        "What would FIFO equivalent units of conversion be?",
+        "How would rising costs affect the gap between methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00092.mcq-explain-choices": 1,
+    "MCQ-BAR-00092.mcq-concept": 1,
+    "MCQ-BAR-00092.mcq-steps": 1
+  }
+}

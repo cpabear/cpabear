@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01022",
+  "hash": "69940ce80672",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a fire district whose board is elected by the district's voters. A special-purpose government is a primary government only if it meets all three criteria: a separately elected governing body, legal separation, and fiscal independence. The stem makes every district legally separate, so the question turns on the other two.\n\n**A park district whose elected board needs the city's approval of its budget.** The board passes the election test, but the district fails fiscal independence. A primary government must be able to adopt its budget without another government's approval, and this one cannot. It is likely a component unit of the city.\n\n**A water district whose board is appointed by the county commission.** This fails the election test. A primary government's governing body must be elected by the citizens in a general, popular election, and an appointed board is not.\n\n**A fire district whose board is elected by the district's voters.** This is the answer. Its board is elected, it is legally separate, and nothing in the stem limits its power to adopt its budget, levy taxes, or issue debt, so it is fiscally independent. It meets all three criteria.\n\n**A school district whose elected board needs county approval to issue debt.** Like the park district, this one fails fiscal independence. The test covers three powers: adopting the budget, levying taxes or setting rates, and issuing debt. Needing another government's approval for any one of them fails it, even with an elected board.",
+      "followups": [
+        "Could the park district still be outside the city's reporting entity?",
+        "What makes an organization legally separate?",
+        "Is a school district ever a primary government?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a government a **primary government**, the starting point of every financial reporting entity.\n\nThe idea: a reporting entity is built around a government that answers to its own voters and stands on its own financially. States and general-purpose local governments, such as cities and counties, are primary governments. A special-purpose government, such as a fire, park, or school district, is one only if it is just as independent.\n\nThe rule: a special-purpose government is a primary government only if it meets all three criteria:\n\n| Criterion | Test |\n|---|---|\n| Separately elected governing body | Elected by the citizens in a general, popular election |\n| Legally separate | Has corporate powers, such as the right to sue and be sued in its own name |\n| Fiscally independent | Can adopt its budget, levy taxes or set rates, and issue debt without another government's approval |\n\nFailing any one is enough. A district that fails is not a primary government and is likely a component unit of the government it depends on.\n\nApplied here: all four districts are legally separate. The water district's board is appointed, so it fails the election test. The park district needs approval of its budget and the school district needs approval to issue debt, so both fail fiscal independence despite their elected boards. Only the fire district passes all three tests. See [The Primary Government](/bar/governmental-financial-statements/financial-reporting-entity#the-primary-government).",
+      "followups": [
+        "How would the city report the park district as a component unit?",
+        "What does fiscal dependency mean for component unit status?",
+        "Are cities and counties always primary governments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01022.mcq-explain-choices": 1,
+    "MCQ-BAR-01022.mcq-concept": 1,
+    "MCQ-BAR-01022.mcq-remember": 1
+  }
+}

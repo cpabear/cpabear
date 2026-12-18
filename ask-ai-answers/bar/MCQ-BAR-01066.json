@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01066",
+  "hash": "09ff71518716",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,450,000. Restricted net position is the externally or legally restricted assets less the liabilities paid from them: ($800,000 - $150,000) + $500,000 + $300,000 + ($2,000,000 - $2,000,000) = $1,450,000.\n\n**$1,450,000.** This is the answer. The federal grant is restricted by the grantor, net of the $150,000 of accounts payable it will pay: $650,000. The motor fuel tax is restricted by the law of another government, the state: $500,000. The hotel tax is restricted by enabling legislation, because the ordinance that levies it legally requires it to be spent on tourism: $300,000. The unspent bond proceeds are restricted cash, but the debt attributable to them moves into restricted net position with the cash, and the two offset.\n\n**$1,600,000.** This leaves the $150,000 of accounts payable in: $800,000 + $500,000 + $300,000 = $1,600,000. Restricted net position is restricted assets less the liabilities that will be paid from them.\n\n**$2,050,000.** This adds the $600,000 the council committed to a future park: $1,450,000 + $600,000 = $2,050,000. A constraint the government's own governing body imposes and can remove is not a restriction of net position. It is committed fund balance in the general fund, but unrestricted net position in the government-wide statement.\n\n**$3,450,000.** This counts the $2,000,000 of unspent bond proceeds without the related debt: $1,450,000 + $2,000,000 = $3,450,000. The bonds are still outstanding, and the debt attributable to the unspent proceeds goes into restricted net position along with the cash.",
+      "followups": [
+        "Why does the hotel tax ordinance count but the park ordinance not?",
+        "What if the motor fuel tax were imposed by the city?",
+        "What would change once the bond proceeds are spent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes net position restricted, and how restricted net position is measured.\n\nThe idea: net position is restricted only when someone the government cannot overrule limits how it may be used. That someone is an outside party, or the law itself through a constitution or enabling legislation. A limit the council sets and can lift is a plan, not a restriction.\n\nThe rule: net position is restricted when its use is constrained by (1) external parties, meaning creditors, grantors, contributors, or the laws and regulations of other governments, or (2) constitutional provisions or enabling legislation. It is measured as the restricted assets less the liabilities that will be paid from them.\n\n| Item | Source of constraint | Restricted net position |\n|---|---|--:|\n| Federal grant, less $150,000 payable from it | Grantor | $650,000 |\n| Motor fuel tax | State law, another government | 500,000 |\n| Hotel tax | Enabling legislation | 300,000 |\n| Unspent bond proceeds, less the related debt | Bond covenant | 0 |\n| Park money | The council itself | None; unrestricted |\n| Total | | $1,450,000 |\n\nThe park money is the item the chapter warns about: restricted net position is narrower than the combination of restricted, committed, and assigned fund balance. The $600,000 is committed fund balance in the general fund but unrestricted net position. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "followups": [
+        "How do I tell enabling legislation from a council commitment?",
+        "Must the notes disclose the hotel tax restriction separately?",
+        "Which is spent first, restricted or unrestricted resources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01066.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each item's source.** Grantor: restricted. State law: restricted. Ordinance that levies the hotel tax and legally requires its use: restricted, as enabling legislation. Bond covenant: restricted. Council commitment: not restricted.\n2. **Net the grant.** $800,000 - $150,000 of payables = $650,000.\n3. **Add the tax restrictions.** $500,000 + $300,000 = $800,000.\n4. **Net the bond proceeds.** The bonds are outstanding, so the $2,000,000 of debt attributable to the unspent proceeds offsets the $2,000,000 of cash: $0.\n5. **Leave out the park money.** The council can remove its own constraint, so the $600,000 is unrestricted.\n6. **Add up.** $650,000 + $800,000 + $0 = $1,450,000.\n\nThe answer is $1,450,000.\n\nOn the exam, ask \"who imposed this, and can the government undo it alone?\" If the government alone can undo it, the amount is unrestricted.",
+      "followups": [
+        "What if the grant had no related accounts payable?",
+        "Why is the unspent bond debt kept out of net investment?",
+        "How would the park money appear in the general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01066.mcq-explain-choices": 1,
+    "MCQ-BAR-01066.mcq-concept": 1,
+    "MCQ-BAR-01066.mcq-steps": 1
+  }
+}

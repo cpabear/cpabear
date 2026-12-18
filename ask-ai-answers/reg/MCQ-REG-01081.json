@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01081",
+  "hash": "610bb89a4140",
+  "answers": [
+    {
+      "id": "MCQ-REG-01081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50.0%. The 40% test counts only property other than residential rental and nonresidential real property, at its basis after any Section 179 deduction and after removing any personal-use portion, but before bonus depreciation.\n\n**9.7%.** This counts the $500,000 warehouse: $60,000 ÷ ($500,000 + $42,000 + $18,000 + $60,000) = $60,000 ÷ $620,000. Buildings are left out of the test entirely; they always use the mid-month convention.\n\n**43.5%.** This counts the SUV at its full $60,000 cost: $60,000 ÷ ($60,000 + $18,000 + $60,000) = $60,000 ÷ $138,000. The 30% personal-use portion is not depreciable basis, so only $60,000 × 70% = $42,000 counts. The software made the same slip in the Kodiak exercise, where it used the SUV's full $52,000 and reported 82.7% instead of 85.2%.\n\n**50.0%.** This is the answer. The SUV counts at $42,000, the computers at $18,000, and the machinery at $80,000 - $20,000 = $60,000, for $120,000 in all. The fourth quarter holds the machinery's $60,000: $60,000 ÷ $120,000 = 50.0%.\n\n**57.1%.** This counts the machinery at its full $80,000 cost: $80,000 ÷ ($42,000 + $18,000 + $80,000) = $80,000 ÷ $140,000. The amount expensed under Section 179 is left out of the test, so the machinery counts at $60,000.\n\nBecause 50.0% is more than 40%, the mid-quarter convention applies to the SUV, the computers, and the machinery, and the reviewer removes the half-year convention entered by hand. Bonus depreciation is not subtracted in the test, even though it will reduce the basis left for MACRS.",
+      "followups": [
+        "Which assets does the mid-quarter convention apply to here?",
+        "Why is bonus depreciation not subtracted in the test?",
+        "What if the machinery had gone into service in September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 40% test for the mid-quarter convention, and how to rerun it when software flags it.\n\nThe idea: the half-year convention assumes additions are spread through the year. When most of a year's basis arrives in the last three months, that assumption would allow too much depreciation, so the mid-quarter convention treats each asset as placed in service in the middle of its quarter instead.\n\nThe rule: if more than 40% of the depreciable basis of property placed in service during the year, other than residential rental and nonresidential real property, was placed in service in the fourth quarter, the mid-quarter convention applies to all of that property. Basis for the test is measured:\n\n- after any Section 179 deduction,\n- after removing any personal-use portion, and\n- before bonus depreciation.\n\nBuildings, land, intangibles, and assets from earlier years are left out.\n\nApplied to Panda: the warehouse is out. The SUV counts at $60,000 × 70% = $42,000, the computers at $18,000, and the machinery at $80,000 - $20,000 = $60,000. The fourth quarter holds $60,000 of $120,000, or 50.0%, so the mid-quarter convention applies, and the half-year convention entered by hand must go.\n\nKodiak's exercise reruns the same test with the corrected facts: the SUV at its business portion, the roasting line after its Section 179 amount, and the build-out at its full cost before bonus depreciation. See [Messages Raised by the Software](/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software) and message 3 in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "What first-year rate does fourth-quarter 7-year property get?",
+        "Does qualified improvement property count in the 40% test?",
+        "Why is the warehouse never on the mid-quarter convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01081.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop what the test leaves out.** The warehouse is nonresidential real property, so it is excluded.\n2. **Measure each asset's basis.** SUV: $60,000 × 70% = $42,000. Computers: $18,000. Machinery: $80,000 - $20,000 Section 179 = $60,000. Do not subtract bonus depreciation.\n3. **Total the basis.** $42,000 + $18,000 + $60,000 = $120,000.\n4. **Find the fourth-quarter basis.** Only the November machinery: $60,000.\n5. **Divide.** $60,000 ÷ $120,000 = 50.0%.\n6. **Compare with 40%.** 50.0% is more than 40%, so the mid-quarter convention applies to the SUV, the computers, and the machinery.\n\nThe answer is 50.0%. Exam habit: list each asset's test basis in a column before dividing, so excluded items never slip in.",
+      "followups": [
+        "What if Panda had expensed $40,000 of the machinery?",
+        "How does the convention change the computers' first-year rate?",
+        "Does the SUV's personal use also limit its depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01081.mcq-explain-choices": 1,
+    "MCQ-REG-01081.mcq-concept": 1,
+    "MCQ-REG-01081.mcq-steps": 1
+  }
+}

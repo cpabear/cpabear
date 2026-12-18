@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01266",
+  "hash": "b2dbaad6fff4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The fee for consulting work in February, Year 2, not yet billed.\" Independence is impaired if fees for professional services provided more than one year before the date of the current-year report are still unpaid, billed or not, when that report is issued.\n\nStart with the cutoff: one year before the March 20, Year 3, report date is March 20, Year 2. Services performed before that date must be paid for before the report is issued.\n\n**Interim audit work in November, Year 2.** This is current-year audit work, performed about four months before the report date. Its fee can remain unpaid at the report date without impairing independence.\n\n**The Year 1 tax return, prepared in April, Year 2.** The return relates to Year 1, which makes the fee feel old. But the test looks at when the service was performed, and April, Year 2, is after the March 20, Year 2, cutoff.\n\n**Bookkeeping done in June, Year 2, long past due.** How long a bill has been overdue is not the test. The work was performed after the cutoff, so the fee may remain unpaid at the report date.\n\n**Consulting work in February, Year 2, not yet billed.** This is the answer. February, Year 2, is before the cutoff, so the fee must be paid before the report is issued. Not having billed it does not help: the rule covers fees whether billed or not, because a long-unpaid fee starts to look like a loan to the client.\n\n| Service | Performed | Before March 20, Year 2? |\n|---|---|---|\n| Consulting | February, Year 2 | Yes, must be paid |\n| Tax return | April, Year 2 | No |\n| Bookkeeping | June, Year 2 | No |\n| Interim audit | November, Year 2 | No |",
+      "followups": [
+        "Does the rule apply to nonattest fees too?",
+        "What if the report slipped to April 30, Year 3?",
+        "When does fee dependency require safeguards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the unpaid fees rule, one of the Code's rules on fees and the self-interest threats they create.\n\nThe idea: if a client owes its auditor money for old work, the auditor has a stake in the client's ability to pay, and the debt starts to look like a loan. An auditor that wants its money may go easier on the client.\n\nThe rule: independence is impaired if, when the current-year report is issued, fees remain unpaid for professional services provided more than one year before the date of that report. The rule covers fees for all professional services, attest and nonattest alike, and applies whether or not the fees have been billed. The one-year test runs back from the report date, not the balance sheet date, and it looks at when the service was performed, not when it was billed or became past due.\n\nApplied to Kodiak: the report date is March 20, Year 3, so the cutoff is March 20, Year 2. The consulting work in February, Year 2, falls before the cutoff, so its fee must be paid before the report is issued, even though the firm never billed it. The tax return (April, Year 2), the bookkeeping (June, Year 2), and the interim audit work (November, Year 2) all come after the cutoff, so their fees may still be unpaid when the report is issued.\n\nThe unpaid fees rule and the other fee rules, including fee dependency, are in [Fees](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees).",
+      "followups": [
+        "When does fee dependency require safeguards?",
+        "How should the attest fee be set?",
+        "Would billing the consulting fee change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01266.mcq-explain-choices": 1,
+    "MCQ-AUD-01266.mcq-concept": 1
+  }
+}

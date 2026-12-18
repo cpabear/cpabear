@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00037",
+  "hash": "487fd2eca4db",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39 million. Treating the nonrecurring items consistently means removing both of them: subtract the gain and add back the charge.\n\n**$29 million.** This subtracts both items: $40 million - $6 million - $5 million = $29 million. The gain should come out, but the settlement charge was deducted in arriving at operating income, so removing it means adding it back, not subtracting it again.\n\n**$34 million.** This removes the gain but leaves the settlement charge in: $40 million - $6 million = $34 million. It is one-sided in the opposite direction from the usual problem, but it is still inconsistent, because only one of the two nonrecurring items is excluded.\n\n**$39 million.** This is the answer: $40 million - $6 million + $5 million = $39 million. Both nonrecurring items are gone, the one that helped and the one that hurt.\n\n**$45 million.** This adds back the charge but keeps the gain: $40 million + $5 million = $45 million. It removes the item that hurt the result and keeps the one that helped it. The SEC staff's C&DIs say a one-sided measure like this can be misleading even with a full reconciliation.\n\nRevenue of $310 million is there to distract. The question asks for adjusted operating income, not a margin, so revenue is not needed.",
+      "followups": [
+        "Could Panda present $45 million if it reconciled it fully?",
+        "What other adjustments does the SEC staff consider misleading?",
+        "Would the answer change if both items were gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the C&DIs' first kind of misleading adjustment: one that is one-sided or inconsistent.\n\nThe idea is fairness. If management excludes nonrecurring items to show recurring performance, it has to exclude all of them from the period, the gains as well as the charges. A measure that strips out charges but keeps gains tilts every adjustment in management's favor. Regulation G bars a misleading non-GAAP measure anywhere, including an earnings release, and meeting the reconciliation and purpose requirements does not make a one-sided measure acceptable.\n\nRemoving an item means reversing its effect on operating income:\n\n| Item | Effect on operating income | To remove it |\n|---|---|---|\n| Gain on sale of product line, $6 million | Raised it | Subtract $6 million |\n| Lawsuit settlement charge, $5 million | Lowered it | Add back $5 million |\n\nAdjusted operating income is $40 million - $6 million + $5 million = $39 million. The $45 million figure, which adds back the charge but keeps the gain, is exactly the one-sided presentation the staff warns about. That is why $39 million is the answer. See [Adjustments That Can Make a Measure Misleading](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjustments-that-can-make-a-measure-misleading).",
+      "followups": [
+        "What is individually tailored accounting in a non-GAAP measure?",
+        "Can a company stop excluding a type of charge later?",
+        "Does Regulation G apply to earnings releases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00037.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the nonrecurring items.** The $6 million gain on the sale of a product line and the $5 million lawsuit settlement charge. Panda expects neither to recur.\n2. **Decide each item's direction.** The gain raised operating income. The charge lowered it.\n3. **Remove the gain.** $40 million - $6 million = $34 million.\n4. **Add back the charge.** $34 million + $5 million = $39 million.\n5. **Check for consistency.** Both nonrecurring items are excluded, so the measure is not one-sided.\n\nThe answer is $39 million.\n\nOn the exam, set a quick check for direction: excluding a gain makes the adjusted figure smaller, and excluding a charge makes it larger. And when a question says \"consistently,\" look for the choice that removes every nonrecurring item, favorable or not.",
+      "followups": [
+        "What would the adjusted operating margin be?",
+        "Could Panda exclude legal costs it incurs every year?",
+        "How would the answer change if the gain were $5 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00037.mcq-explain-choices": 1,
+    "MCQ-BAR-00037.mcq-concept": 1,
+    "MCQ-BAR-00037.mcq-steps": 1
+  }
+}

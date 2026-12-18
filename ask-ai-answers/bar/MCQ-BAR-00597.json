@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00597",
+  "hash": "0d16b66ac145",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an asset acquisition, with no goodwill and the costs capitalized. The screen test comes first: the building's $19,400,000 is 97% of the $20,000,000 fair value of the gross assets ($19,400,000 + $600,000), so substantially all of the value sits in one identifiable asset, and the set is not a business.\n\n**A business combination, with $500,000 of goodwill and the costs expensed.** This skips the screen and goes straight to the second question, whether the set has an input and a substantive process, treating the property management staff as making it a business. The screen is required and is applied first. Once it is met, the set is not a business, whatever processes come with it. (The $500,000 is the excess of the $20,500,000 price over $20,000,000 of fair value.)\n\n**An asset acquisition, with no goodwill and the costs capitalized.** This is the answer. Kodiak's cost is $20,500,000 + $300,000 = $20,800,000, allocated by relative fair value: 97% × $20,800,000 = $20,176,000 to the building and 3% × $20,800,000 = $624,000 to the furniture.\n\n**An asset acquisition, with no goodwill and the costs expensed.** This gets the type of transaction right but borrows the business combination rule for transaction costs. In an asset acquisition, the $300,000 is part of the cost of the assets.\n\n**An asset acquisition, with $500,000 of goodwill and the costs capitalized.** Goodwill arises only in a business combination. In an asset acquisition, the $500,000 excess of the price over fair value is spread over the building and the furniture with the rest of the cost.\n\nThe staff and their leasing and maintenance processes are there to distract: they would matter only if the set got past the screen.",
+      "followups": [
+        "What if the building were only half the fair value?",
+        "How is the $20,800,000 split between the two assets?",
+        "Why doesn't the $500,000 excess become goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the screen test, the required first step in deciding whether a purchase is a business combination.\n\nThe idea: if nearly all of what the buyer paid for is one asset, the deal is really the purchase of that asset, even if some employees or processes come along with it. So ASC 805 starts with a quick quantitative screen before anyone asks about inputs and processes.\n\nThe rule has two steps:\n\n1. **Screen.** If substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or a group of similar identifiable assets, the set is not a business. The analysis stops.\n2. **Substance.** Only if the screen is not met: the set is a business if it includes, at a minimum, an input and a substantive process that together significantly contribute to the ability to create outputs.\n\nKodiak's gross assets are worth $19,400,000 + $600,000 = $20,000,000, and the building alone is $19,400,000 / $20,000,000 = 97%. The screen is met, so the property management staff are never evaluated. The purchase is an asset acquisition: no goodwill, and the $300,000 of legal and closing costs is added to the cost. The total cost of $20,800,000 is spread by relative fair value, $20,176,000 to the building and $624,000 to the furniture. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "What counts as a group of similar identifiable assets?",
+        "Would a business combination expense the $300,000?",
+        "Would the answer change if Kodiak paid less than fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00597.mcq-explain-choices": 1,
+    "MCQ-BAR-00597.mcq-concept": 1,
+    "MCQ-BAR-00597.mcq-remember": 1
+  }
+}

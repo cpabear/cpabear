@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01042",
+  "hash": "df4b50cdcd80",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,880. Moving income from the trust to a beneficiary in a lower bracket saves the difference between the tax the trust would pay on it and the tax the beneficiary pays.\n\n**$2,500.** This compares the trust's 37% rate with Sam's 12% rate: $10,000 × (37% - 12%) = $2,500. It leaves out the 3.8% net investment income tax, which the trust would owe on the $10,000 if it kept the income and which Sam does not owe.\n\n**$2,880.** This is the answer. The trust saves $10,000 × (37% + 3.8%) = $4,080, Sam pays $10,000 × 12% = $1,200, and the total tax falls by $4,080 - $1,200 = $2,880.\n\n**$3,700.** This counts only the trust's saving at 37%: $10,000 × 37% = $3,700. It misses two things: the net investment income tax the trust also saves, and the tax Sam pays on the income he receives.\n\n**$4,080.** This is the trust's saving alone. A distribution does not make the income disappear: it carries the income out to Sam, who reports it from his Schedule K-1 and pays $1,200 of tax at his 12% rate.\n\n| | Trust keeps the $10,000 | Trust distributes it to Sam |\n|---|---:|---:|\n| Trust's tax at 37% + 3.8% | $4,080 | $0 |\n| Sam's tax at 12% | $0 | $1,200 |\n| Total | $4,080 | $1,200 |",
+      "followups": [
+        "Could the trustee pay Sam in early 2027 instead?",
+        "Where does the 37% bracket start for a trust?",
+        "How does Sam know what to report from the trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the trust as a conduit: a trust that is not a grantor trust is taxed only on the income it keeps, so distributing income moves the tax to the beneficiary.\n\nThe trust deducts what it distributes, and the beneficiary reports that income from Schedule K-1 (Form 1041). Which one pays matters because the trust's brackets are compressed. They use four of the individual rates, 10%, 24%, 35%, and 37%, but for 2026 the 37% rate applies to taxable income over just $16,000, and undistributed net investment income above that same point also bears the 3.8% net investment income tax. A beneficiary in a lower bracket pays far less on the same dollars, so distributing income saves tax.\n\nThe Grizzly Family Trust is already in its 37% bracket, so each extra dollar it keeps is taxed at 37% + 3.8% = 40.8%. Sam pays 12% and no net investment income tax. Moving $10,000 to him saves the trust $4,080 and costs Sam $1,200, a net saving of $2,880. DNI of $90,000 is well above the $30,000 distributed, so the trust can deduct the whole distribution.\n\nThe chapter's section on [The Trust as a Conduit](/tcp/entity-tax-compliance/trusts#the-trust-as-a-conduit) covers the brackets and the 65-day election.",
+      "followups": [
+        "How does the 65-day election help with this planning?",
+        "Why can't the distribution deduction exceed DNI?",
+        "Would a simple trust have this choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the trust's rate on the extra income.** It stays in the 37% bracket and is subject to the 3.8% net investment income tax: 37% + 3.8% = 40.8%.\n2. **Compute the trust's saving.** $10,000 × 40.8% = $4,080.\n3. **Find Sam's rate on the income.** 12%, with no net investment income tax.\n4. **Compute Sam's added tax.** $10,000 × 12% = $1,200.\n5. **Net the two.** $4,080 - $1,200 = $2,880.\n6. **Check the deduction.** Total distributions of $30,000 are below DNI of $90,000, so the trust deducts the full $10,000.\n\nThe total tax falls by $2,880. On the exam, a tax saving question has two sides: the tax one taxpayer saves and the tax the other takes on.",
+      "followups": [
+        "What if Sam were in the 35% bracket?",
+        "Could the trust deduct a distribution above its DNI?",
+        "Does the interest keep its character in Sam's hands?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01042.mcq-explain-choices": 1,
+    "MCQ-TCP-01042.mcq-concept": 1,
+    "MCQ-TCP-01042.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00119",
+  "hash": "08da01bf48ce",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $758,000. Cash received from customers = revenue - increase in accounts receivable + increase in unearned revenue. Unearned revenue decreased, so its change enters as a negative number: $800,000 - $30,000 + (-$12,000) = $758,000.\n\n**$758,000.** This is the answer. The $30,000 increase in receivables is sales not yet collected, and the $12,000 decrease in unearned revenue is revenue earned in Year 2 from cash collected in an earlier year. Both mean less cash came in than the revenue shows.\n\n**$770,000.** This leaves out the change in unearned revenue: $800,000 - $30,000. Part of Year 2 revenue was earned from advances collected in earlier years, so it brought in no cash in Year 2.\n\n**$782,000.** This adds the $12,000 decrease in unearned revenue: $800,000 - $30,000 + $12,000. A decrease means some revenue came from cash collected earlier, so it is subtracted. Only an increase, new advances not yet earned, would be added.\n\n**$818,000.** This adds the $30,000 increase in receivables: $800,000 + $30,000 - $12,000. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.\n\nThe $20,000 increase in inventory is there to distract. It belongs in cash paid to suppliers, not in cash received from customers.",
+      "followups": [
+        "What if unearned revenue had increased by $12,000?",
+        "How would cash paid to suppliers use the inventory change?",
+        "Is a decrease in accounts receivable added or subtracted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the direct method converts revenue to cash received from customers. Revenue measures what was earned, and two balance sheet accounts record the gaps between earning revenue and collecting cash:\n\n- **Accounts receivable** holds revenue earned but not yet collected. When it grows, cash collected is less than revenue.\n- **Unearned revenue** holds cash collected but not yet earned. When it grows, cash collected is more than revenue. When it shrinks, revenue was earned from cash that came in during an earlier year.\n\nThe chapter's formula, with each change as an increase (a decrease enters as a negative number):\n\n$$\\text{Cash from customers} = \\text{Revenue} - \\Delta\\text{Accounts receivable} + \\Delta\\text{Unearned revenue}$$\n\nThe $12,000 decrease in unearned revenue comes from entries like this one, which record revenue without any cash:\n\n```journal\nDr. Unearned revenue[l] 12,000\nCr. Sales revenue[r] 12,000\n```\n\nSo Kodiak collected $800,000 - $30,000 - $12,000 = $758,000 from customers in Year 2. The increase in inventory has nothing to do with customers; it goes into cash paid to suppliers. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "followups": [
+        "Why does unearned revenue enter with a plus sign?",
+        "How does the indirect method treat the same changes?",
+        "What does the direct method's operating section look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00119.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with revenue.** $800,000.\n2. **Adjust for accounts receivable.** Receivables increased, so $30,000 of sales were not collected: $800,000 - $30,000 = $770,000.\n3. **Adjust for unearned revenue.** It decreased, so $12,000 of revenue was earned from cash collected in an earlier year: $770,000 - $12,000 = $758,000.\n4. **Ignore inventory.** The $20,000 increase belongs in cash paid to suppliers.\n\nCash received from customers is $758,000.\n\nOn the exam, ask of each change, \"Did this bring in more cash than revenue, or less?\" A growing receivable and a shrinking unearned revenue both mean less, so both are subtracted.",
+      "followups": [
+        "What if accounts receivable had decreased by $30,000?",
+        "How is cash paid to suppliers computed?",
+        "Where does cash received from customers go in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00119.mcq-explain-choices": 1,
+    "MCQ-FAR-00119.mcq-concept": 1,
+    "MCQ-FAR-00119.mcq-steps": 1
+  }
+}

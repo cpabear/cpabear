@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00737",
+  "hash": "cd95b4e7e099",
+  "answers": [
+    {
+      "id": "MCQ-REG-00737.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $0. With its default classification, the single-member LLC is disregarded, and its whole net profit is Morgan's self-employment income. With a valid S election, Morgan is an employee paid wages, and his share of the remaining income is not self-employment income.\n\n**$0; $0.** This treats Morgan as an investor because the LLC gives him limited liability. Liability protection is a matter of state law. For tax, a disregarded LLC is analyzed under the sole proprietorship rules, so its $90,000 of net profit is self-employment income.\n\n**$40,000; $0.** This counts only the $40,000 Morgan withdraws. A sole proprietor's self-employment income is the business's net profit, whether or not he takes the cash out, so the withdrawals do not change the amount.\n\n**$90,000; $0.** This is the answer. By default, Morgan reports the business on Schedule C and owes self-employment tax on all $90,000 of net profit. With the S election, his $50,000 of reasonable wages are subject to payroll taxes, not self-employment tax, and his share of the rest of the income passes through on a K-1 as income that is not self-employment income.\n\n**$90,000; $40,000.** This treats the S corporation income left after wages ($90,000 - $50,000 = $40,000, before the LLC's share of payroll taxes) as self-employment income. A shareholder's share of S corporation income is not self-employment income, whether or not he also works in the business.\n\nThe $40,000 withdrawal is there to distract. It matters under neither classification, and it happens to equal the profit left after wages, which makes the last choice look plausible.",
+      "followups": [
+        "What if Honey Consulting had a second member?",
+        "Must an S corporation LLC pay its working member wages?",
+        "Does Morgan's $40,000 withdrawal reduce his taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00737.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an LLC's classification decides whether its owner's income is self-employment income.\n\nAn LLC is a legal form, not a tax regime. The same business, with the same $90,000 of profit, gives different self-employment results depending on how the LLC is taxed:\n\n| Classification | How the working owner is paid | Self-employment income |\n|---|---|---|\n| Disregarded entity (default, one member) | No salary; the owner reports the business on Schedule C | The whole net profit |\n| S corporation (by election) | W-2 wages, subject to payroll taxes | None; the share of the remaining income is not self-employment income |\n\nWith no election, a single-member LLC is disregarded, so the sole proprietorship rules apply. Morgan owes self-employment tax on the business's net profit, all $90,000, whether he withdraws $40,000 or nothing. A sole proprietor's withdrawals are not salary and are not deducted; they are just the owner taking cash out.\n\nWith a valid S election, Morgan becomes an employee of his own corporation. His $50,000 of reasonable wages are subject to payroll taxes, which are not self-employment tax, and the rest of the income passes through to him on a K-1 as income that is not self-employment income.\n\nSo the answer is $90,000 by default and $0 with the S election. See [How classification drives the analysis](/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis).",
+      "followups": [
+        "How are a working partner's payments taxed instead?",
+        "Where does Morgan report the S corporation's K-1 income?",
+        "What if the LLC elected C corporation status instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00737.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the LLC by default.** One member and no election: a disregarded entity, analyzed under the sole proprietorship rules.\n2. **Find the default self-employment income.** A sole proprietor's self-employment income is the business's net profit: $90,000. The $40,000 Morgan withdraws does not change it.\n3. **Classify the LLC with the election.** A valid S election makes it an S corporation, and Morgan is its employee.\n4. **Sort the S corporation income.** The $50,000 of reasonable wages are subject to payroll taxes, not self-employment tax. The income left after wages passes through on a K-1 and is not self-employment income.\n5. **Find the self-employment income with the election.** $0.\n6. **Answer in the order asked.** Default first, then the S election: $90,000; $0.\n\nThe question stops before the 92.35% adjustment. Under the default classification, Morgan's net earnings from self-employment would be $90,000 × 92.35% = $83,115, and the self-employment tax applies to that amount.\n\nOn the exam, ignore a sole proprietor's withdrawals when finding self-employment income. The tax follows the profit, not the cash.",
+      "followups": [
+        "What if the LLC's net profit were $120,000?",
+        "What if Morgan withdrew nothing during the year?",
+        "How would Form 2553 change Morgan's tax forms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00737.mcq-explain-choices": 1,
+    "MCQ-REG-00737.mcq-concept": 1,
+    "MCQ-REG-00737.mcq-steps": 1
+  }
+}

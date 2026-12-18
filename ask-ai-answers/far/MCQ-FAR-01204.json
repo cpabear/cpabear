@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01204",
+  "hash": "4baa079bdf0c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $504,000; $150,000. An unconditional purchase obligation is disclosed at its fixed and determinable portion, the remaining minimums at the contract's prices, along with the amounts actually purchased in each year presented.\n\n**$480,000; $150,000.** This prices all four remaining years at the Year 1 price of $30: 4 × 4,000 × $30 = $480,000. The contract itself sets $32 a pack for Year 3 through Year 5, so that price is fixed and determinable and belongs in the computation.\n\n**$504,000; $120,000.** The fixed portion is right, but the purchases are the Year 1 minimum, 4,000 × $30. The note discloses the amounts purchased under the obligation, and Grizzly bought 5,000 packs: 5,000 × $30 = $150,000.\n\n**$504,000; $150,000.** This is the answer. Year 2 is 4,000 × $30 = $120,000, and Year 3 through Year 5 are 3 × 4,000 × $32 = $384,000, for $504,000. Year 1 purchases were $150,000.\n\n**$624,000; $150,000.** This adds the Year 1 minimum of $120,000, which Grizzly has already met. The disclosure covers the obligation remaining at the balance sheet date, Year 2 through Year 5.\n\n| Year | Fixed and determinable amount |\n|---|---:|\n| Year 2 | $120,000 |\n| Year 3 | 128,000 |\n| Year 4 | 128,000 |\n| Year 5 | 128,000 |\n| Total | $504,000 |\n\nNo loss is recorded: the $34 market price is above every contract price.",
+      "followups": [
+        "What if the price were tied to a published index?",
+        "What if the market price fell to $28 a pack?",
+        "Why aren't the expected 5,000 packs a year disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the disclosure of an unconditional purchase obligation. Under a take-or-pay contract, the buyer must pay for a minimum quantity whether or not it takes the goods. Because the supplier used the contract to finance its plant, readers need to know how much the buyer is locked into.\n\nThe rule (ASC 440): disclose an unrecorded obligation that is noncancelable, was negotiated as part of arranging financing for the facilities that will supply the goods, and has more than one year left. The note gives the nature and term, the fixed and determinable portion in total and for each of the next five years, the nature of any variable components, and the amounts purchased under the obligation in each year for which an income statement is presented.\n\nApplied to Grizzly at December 31, Year 1:\n\n- All three features are present, with four years left.\n- The fixed and determinable portion is the minimum quantity at the prices the contract fixes for Year 2 through Year 5: $120,000 + 3 × $128,000 = $504,000. A price increase written into the contract is fixed, not variable.\n- Year 1 purchases are what Grizzly actually bought: 5,000 × $30 = $150,000.\n\nNothing is recorded, because the obligation is unexecuted and the $34 market price is above the contract prices, so there is no loss.\n\nSee [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
+      "followups": [
+        "When would Grizzly record a loss on this contract?",
+        "Which cancellation terms still count as noncancelable?",
+        "How are variable price components described in the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01204.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm it is an unconditional purchase obligation.** It is noncancelable, part of Sun Bear's financing, and has four years left, more than one.\n2. **List the remaining years.** Year 1 is done, so Year 2 through Year 5 remain.\n3. **Price each year's minimum at the contract price.** Year 2: 4,000 × $30 = $120,000. Year 3 through Year 5: 4,000 × $32 = $128,000 each, or $384,000.\n4. **Total the fixed and determinable portion.** $120,000 + $384,000 = $504,000.\n5. **Compute Year 1 purchases.** Use actual purchases, not the minimum: 5,000 × $30 = $150,000.\n6. **Check for a loss.** The $34 market price is above $30 and $32, so there is none.\n\nThe answer is $504,000; $150,000. On the exam, drop the years already fulfilled and use minimums, never expected purchases.",
+      "followups": [
+        "How would the disclosure look at December 31, Year 2?",
+        "Does the note list each year separately or only the total?",
+        "What if the contract had only eight months left?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01204.mcq-explain-choices": 1,
+    "MCQ-FAR-01204.mcq-concept": 1,
+    "MCQ-FAR-01204.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01099",
+  "hash": "4a22a5b269a4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is June 10. Under Article 12(3) of the GDPR, a controller has one month from receipt to act on a request, and it may extend that by two further months for complex or numerous requests if it tells the person, with reasons, within the first month.\n\n**April 10.** This is one month from March 10, the normal limit. It would be the deadline without an extension, but Kingfisher extended the period properly: the request is complex, and Kingfisher told her of the extension and why on March 30, inside the first month.\n\n**May 10.** This reads \"extend by two further months\" as making the total period two months. The GDPR allows two further months on top of the first, so the total is three months from receipt.\n\n**May 30.** This starts the two further months from March 30, the day Kingfisher told her of the extension. The extension adds to the original period, which runs from receipt, not from the date of the notice.\n\n**June 10.** This is the answer. One month from March 10 is April 10, and two further months bring it to June 10.\n\n| Step | Date |\n|---|---|\n| Request received | March 10 |\n| Extension and reasons sent, which must be within the first month | March 30 |\n| End of the first month | April 10 |\n| End of the extension | June 10 |\n\nJune 10 is the latest date, not a target: the controller should still act without undue delay. The 50,000 customers in the European Union do not affect the deadline; the complexity of this one request does.",
+      "followups": [
+        "What if Kingfisher had told her on April 20?",
+        "When may a controller ask for proof of identity?",
+        "Must Kingfisher tell its vendors about an erasure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GDPR's timing rules for requests from data subjects, which a walkthrough of a privacy procedure checks step by step.\n\nIn plain English, when a person asks an organization for their data, the organization has a month to deal with it. If the request is genuinely hard, it can take up to two more months, but it has to say so, and why, before the first month runs out.\n\nThe rule from the chapter, from Article 12(3): the controller acts on a request without undue delay and within one month of receiving it. It may extend that by two further months when requests are complex or numerous, but it must tell the person of the extension, and the reasons, within the first month. The chapter also covers the identity check of Article 12(6) and the duty under Article 19 to tell recipients about corrections and erasures.\n\nApplied to Kingfisher: the request arrived on March 10, so the first month ends on April 10. Her data sits in 14 systems, which makes the request complex, and Kingfisher told her of the extension and its reasons on March 30, within the first month. That earns two further months, to June 10. A walkthrough would compare these dates in the request log with the rule.\n\nSee [Walking Through a Data Subject Request](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walking-through-a-data-subject-request).",
+      "followups": [
+        "Which privacy criterion covers access and correction requests?",
+        "What should a walkthrough of a request trace?",
+        "What if Kingfisher doubted the requester's identity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01099.mcq-explain-choices": 1,
+    "MCQ-ISC-01099.mcq-concept": 1
+  }
+}

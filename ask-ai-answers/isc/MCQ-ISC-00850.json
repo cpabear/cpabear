@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00850",
+  "hash": "79149826c412",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A fire destroys the servers in the primary data center.\" Mirroring protects against losing the hardware or site that holds the data, not against bad changes to the data itself.\n\n**A clerk deletes last month's vendor invoices.** In mirroring, every write goes to both copies at once, and a deletion is a write. The invoices vanish from the mirror at the same moment they vanish from the primary, so failing over would bring up a database missing the same invoices. Kodiak needs a backup taken before the deletion.\n\n**A fire destroys the primary servers.** The mirror sits 30 miles away and holds an exact, real-time copy. The fire does not reach it, so Kodiak can fail over almost at once with essentially no data lost. This is the risk mirroring is built for: the loss of a disk, a server, or a whole site.\n\n**Ransomware encrypts the database files.** Mirroring copies everything, including the encrypted files, so the mirror is damaged too. Only a backup taken before the attack, and kept where the ransomware cannot reach it, gives a clean copy.\n\n**A faulty program change misposts entries for a week.** A week of wrong postings is copied to the mirror as faithfully as correct ones, so failing over just moves the errors to the other site. To get back to good data, Kodiak needs a backup from before the change.\n\nThe common thread: a mirror is a copy of the present, not the past. That is why mirroring supplements backups and never replaces them, and why Kodiak's nightly full backups still matter.",
+      "followups": [
+        "How does synchronous replication differ from mirroring?",
+        "Why does asynchronous replication suit long distances?",
+        "Can replicated copies help handle read requests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Mirroring is like having a twin of the database that copies every move it makes, instantly. That is ideal when the original is lost and useless when the original makes a mistake.\n\nThe rule: mirroring maintains an exact, real-time copy on a separate disk or system, with every write going to both copies at once. It gives near-instant failover with essentially no data loss when the primary disk, server, or site fails. But mirroring and replication copy everything, including mistakes: a deleted table, files encrypted by ransomware, or bad postings reach the copy as faithfully as good data. Only a backup taken before the event lets the organization go back in time, so mirroring supplements backups and never replaces them.\n\nApplied to Kodiak: a fire at the primary data center destroys hardware, not the mirror 30 miles away, so failover recovers the system with essentially nothing lost. The other three events are changes to the data itself: a deletion, encryption, and a week of misposted entries. Each is copied to the mirror as it happens, so failover would bring the problem along. For those, Kodiak turns to its nightly full backups and restores one taken before the damage began.\n\nSee [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "followups": [
+        "Would asynchronous replication have saved the deleted invoices?",
+        "Is RAID 1 also a form of mirroring?",
+        "How much data could Kodiak lose restoring a nightly backup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00850.mcq-explain-choices": 1,
+    "MCQ-ISC-00850.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01200",
+  "hash": "c6609b6f9877",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,980,000. Property taxes and fines are both imposed nonexchange revenues, reported net of estimated uncollectible amounts, and in the general fund each must also be available within 60 days: taxes of $4,500,000 + $200,000 = $4,700,000 and fines of $250,000 + $30,000 = $280,000.\n\n**$4,980,000.** This is the answer: $4,700,000 + $280,000 = $4,980,000. The $200,000 of taxes and $40,000 of fines expected later in Year 3 are deferred inflows of resources (unavailable revenue).\n\n**$5,020,000.** This applies the availability test to the property taxes but not to the fines: $4,700,000 + $320,000. Fines are recognized when the courts impose them, but in the general fund they must also be available, so the $40,000 expected later is a deferred inflow.\n\n**$5,180,000.** This reports the property taxes at the net levy, $5,000,000 × 98% = $4,900,000, plus $280,000 of fines. In the general fund, the $200,000 of taxes to be collected more than 60 days after year-end is not available.\n\n**$5,220,000.** This is the accrual-basis revenue reported in the government-wide statements: $4,900,000 + $320,000. The general fund applies the availability test to both kinds of imposed revenue.",
+      "followups": [
+        "What would each revenue be government-wide?",
+        "When will the deferred $240,000 become fund revenue?",
+        "Do fines also wait for a levy period like property taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of imposed nonexchange revenue side by side on the modified accrual basis.\n\nProperty taxes and fines are both imposed nonexchange revenues, reported net of estimated uncollectible amounts. They differ in their accrual trigger: property taxes belong to the period for which they are levied, and fines to the period in which the government has an enforceable legal claim, when the courts impose them. In the general fund, both must also be available, here within 60 days after year-end.\n\n| | Property taxes | Fines |\n|---|--:|--:|\n| Gross amount | $5,000,000 | $400,000 |\n| Estimated uncollectible | (100,000) | (80,000) |\n| Accrual-basis revenue | 4,900,000 | 320,000 |\n| Expected more than 60 days after year-end | (200,000) | (40,000) |\n| General fund revenue | $4,700,000 | $280,000 |\n\nThe amounts expected after 60 days are deferred inflows of resources (unavailable revenue) in the fund, and revenue now in the government-wide statements. General fund revenue is $4,700,000 + $280,000 = $4,980,000; government-wide, it would be $5,220,000. See [Fines and Penalties](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#fines-and-penalties).",
+      "followups": [
+        "What entry moves the $40,000 of fines out of revenue?",
+        "Why do property taxes wait for the levy period but fines don't?",
+        "What entry records the fines when the courts impose them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the property taxes.** $5,000,000 × 2% = $100,000 uncollectible, so $5,000,000 - $100,000 = $4,900,000.\n2. **Remove property taxes not available.** $4,900,000 - $200,000 = $4,700,000. Check: $4,500,000 + $200,000 = $4,700,000.\n3. **Net the fines.** $400,000 × 20% = $80,000 uncollectible, so $400,000 - $80,000 = $320,000.\n4. **Remove fines not available.** $320,000 - $40,000 = $280,000. Check: $250,000 + $30,000 = $280,000.\n5. **Total.** $4,700,000 + $280,000 = $4,980,000.\n\nThe answer is $4,980,000.\n\nOn the exam, run every imposed revenue through the same two filters in the fund: net of uncollectibles, then available. Skipping the second filter for one item is the usual slip.",
+      "followups": [
+        "What is the government-wide total for these revenues?",
+        "What if all the fines were collected within 60 days?",
+        "How much is reported as deferred inflows at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01200.mcq-explain-choices": 1,
+    "MCQ-BAR-01200.mcq-concept": 1,
+    "MCQ-BAR-01200.mcq-steps": 1
+  }
+}

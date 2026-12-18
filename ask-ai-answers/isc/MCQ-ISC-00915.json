@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00915",
+  "hash": "49e852243236",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a field stored differently from its definition. The catalog and the dictionary agree that Amount exists and is required, but the dictionary defines it as an exact decimal and the database stores it as text.\n\n**A required field that the database does not enforce.** That finding comes from IS_NULLABLE reading YES for a field the dictionary calls required. Here it reads NO, so the database refuses a missing amount, and that part of the definition is applied.\n\n**A field whose meaning nobody has written down.** That finding comes from a field the catalog shows and the dictionary does not describe. The dictionary describes Amount, so its meaning is on record.\n\n**A field stored differently from its definition.** This is the answer. DATA_TYPE reads varchar where the dictionary says decimal, 12 digits, 2 after the point. That is a design finding before any wrong value appears: text compares character by character, so a sort from largest to smallest would put 9500 above 45000, and every total depends on converting the text back to numbers.\n\n**A documented field that the database does not have.** That finding comes from a field the dictionary describes and the catalog does not list. The catalog lists Amount, so the table has it.\n\n| Catalog shows | Dictionary says | Finding |\n|---|---|---|\n| IS_NULLABLE is YES | Required | A required field the database does not enforce |\n| A field | Nothing | A field whose meaning nobody has written down |\n| Nothing | A field | A documented field the database does not have |\n| One data type | Another | A field stored differently from its definition |",
+      "followups": [
+        "Why do amounts stored as text sort wrongly?",
+        "What does SQLite offer instead of INFORMATION_SCHEMA?",
+        "Does the catalog show whether existing rows obey the constraints?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an examiner compares a data dictionary with the database itself. For one table, the comparison can be done by eye. For a whole database, the examiner queries the system catalog, which lists every field the database actually holds. In databases that offer the standard `INFORMATION_SCHEMA` views, a query on `INFORMATION_SCHEMA.COLUMNS` returns each field's name, data type, and whether it may be NULL.\n\nMatched field by field against the dictionary, the result becomes a list of exceptions, and each kind is a different finding:\n\n- A required field whose IS_NULLABLE reads YES is a rule the database does not enforce.\n- A field in the catalog but not the dictionary is one whose meaning nobody has written down.\n- A field in the dictionary but not the catalog is a documented field the database does not have.\n- A field whose type differs is stored differently from its definition.\n\nPanda's Amount appears in both lists and is required in both, so the first three do not apply. Its type does not match: the dictionary says decimal, 12 digits, 2 after the point, and the catalog says varchar. Amounts stored as text compare character by character, so sorts and comparisons go wrong, and every report built on the field inherits the problem. Money belongs in an exact decimal type.\n\nThe catalog shows only what is declared, so the examiner follows up in the data, looking for Amount values that are not valid numbers. See [Querying the System Catalog](/isc/data-management/relational-databases#querying-the-system-catalog).",
+      "followups": [
+        "Which catalog view lists declared keys and constraints?",
+        "Why should money use DECIMAL rather than FLOAT?",
+        "What would IS_NULLABLE reading YES mean for Amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00915.mcq-explain-choices": 1,
+    "MCQ-ISC-00915.mcq-concept": 1
+  }
+}

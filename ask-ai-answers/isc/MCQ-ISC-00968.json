@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00968",
+  "hash": "faa5872ec829",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00968.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.50%. Cycle time efficiency is touch time divided by cycle time, and removing the waits shrinks the cycle time while the touch time stays the same.\n\n**0.83%.** This converts the remaining 2 days to minutes as if each were 24 hours: 2 × 24 × 60 = 2,880 minutes, and 24 ÷ 2,880 = 0.83%. The process is measured in working days of 8 hours, so 2 days are 960 minutes.\n\n**1.00%.** This is the efficiency before the change: 5 days × 8 hours = 40 hours, or 2,400 minutes, and 24 ÷ 2,400 = 1%. It ignores the 3 days of waiting the workflow software removes.\n\n**1.67%.** This divides by the waiting that was removed, 3 days × 8 hours = 24 hours, or 1,440 minutes: 24 ÷ 1,440 = 1.67%. The cycle time after the change is what is left, not what was taken out.\n\n**2.50%.** This is the answer. The new cycle time is 5 - 3 = 2 working days, or 16 hours, or 960 minutes. Touch time is still 24 minutes, so 24 ÷ 960 = 2.5%.\n\nThe change more than doubles the efficiency without anyone working faster. That is the chapter's point about administrative processes: almost all of the cycle is waiting, so removing waits, not speeding up the work, is what shortens it. The 900 invoices a month play no part in the calculation.",
+      "followups": [
+        "What is touch time, and whose work counts toward it?",
+        "Why would faster keying barely change the cycle time?",
+        "How does cycle time differ from capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00968.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cycle time, touch time, and cycle time efficiency, the measures that put numbers on the waiting a diagram shows.\n\n- **Cycle time** is the elapsed time from the start of a process to its end for one item, such as an invoice from receipt to approval for payment.\n- **Touch time** is the time someone, or some system, actually works on the item.\n- **Cycle time efficiency** is touch time divided by cycle time: the share of the cycle spent working rather than waiting.\n\nIn administrative processes the efficiency is usually tiny, because items spend most of their time waiting in queues and inboxes. That leads to the key insight: working faster hardly changes cycle time, while removing waits changes it a lot.\n\nApplied to Kodiak: before the change, an invoice takes 5 working days of 8 hours, or 2,400 minutes, for 24 minutes of work, an efficiency of 1%. Workflow routing removes 3 days of waiting and leaves 2 days, or 960 minutes. Touch time is unchanged, so the efficiency rises to 24 ÷ 960 = 2.5%. Even so, the invoice still spends 97.5% of its cycle waiting, which points to more waits to remove. By contrast, halving the 24 minutes of work would have cut the original cycle by only 12 of its 2,400 minutes.\n\nSee [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).",
+      "followups": [
+        "How do you find the bottleneck in a process?",
+        "Where do waits show on a BPMN diagram?",
+        "Does adding staff improve cycle time efficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00968.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the original cycle time to minutes.** 5 days × 8 hours = 40 hours, and 40 × 60 = 2,400 minutes.\n2. **Convert the waiting removed.** 3 days × 8 hours = 24 hours, and 24 × 60 = 1,440 minutes.\n3. **Find the new cycle time.** 2,400 - 1,440 = 960 minutes, which is 2 working days.\n4. **Confirm the touch time.** It is unchanged at 24 minutes.\n5. **Divide touch time by cycle time.** 24 ÷ 960 = 0.025, or 2.5%.\n\nThe efficiency after the change is 2.50%. On the exam, put both times in the same unit, use the working day the question gives, and divide by the cycle time that remains.",
+      "followups": [
+        "What was the efficiency before the change?",
+        "How many minutes of each cycle are still waiting?",
+        "What if touch time also fell to 12 minutes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00968.mcq-explain-choices": 1,
+    "MCQ-ISC-00968.mcq-concept": 1,
+    "MCQ-ISC-00968.mcq-steps": 1
+  }
+}

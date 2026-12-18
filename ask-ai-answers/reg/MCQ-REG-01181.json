@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01181",
+  "hash": "bf43c01819e7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $495; $0. The threshold for married filing separately is $125,000, but an employer withholds the 0.9% only on wages above $200,000, whatever the employee's filing status.\n\n**$0; $0.** This uses the $200,000 threshold for single filers. Dana is married filing separately, so her threshold is $125,000. Her $180,000 of wages is below the $200,000 withholding line, so Bear correctly withheld nothing, but she still owes the tax.\n\n**$180; $0.** This adds Eli's wages to Dana's and compares the $270,000 total with the $250,000 joint threshold: $20,000 × 0.9% = $180. Spouses' wages are combined only on a joint return. On her separate return, Dana measures her own wages against $125,000.\n\n**$495; $0.** This is the answer. Dana's wages exceed $125,000 by $55,000, and $55,000 × 0.9% = $495. Bear withholds only on wages above $200,000, and hers are below that, so it withheld nothing.\n\n**$495; $495.** The tax is right, but the withholding is not. An employer does not use the employee's filing status for this tax. It withholds the extra 0.9% only on wages above $200,000.\n\nDana pays the $495 with her return on Form 8959. Eli's $90,000 of wages is below his own $125,000 threshold, so he owes none. There is no employer match: Bear pays no additional Medicare tax of its own.",
+      "followups": [
+        "What if Dana and Eli filed jointly instead?",
+        "Does Dana's employer pay a matching 0.9%?",
+        "What if Dana's wages were $210,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the additional Medicare tax: an extra 0.9% on wages and self-employment income above a threshold that depends on filing status. The thresholds are fixed by statute and are not indexed:\n\n| Filing Status | Threshold |\n|---|---:|\n| Married filing jointly | $250,000 |\n| Married filing separately | $125,000 |\n| All others (single, HOH, QSS) | $200,000 |\n\nWithholding follows a different, simpler rule. An employer knows only the wages it pays, so it must withhold the 0.9% on an employee's wages above $200,000, whatever the employee's filing status. The employee then settles any difference on Form 8959. There is no employer match.\n\nBecause the two rules differ, withholding can miss the tax. Dana files separately, so her threshold is $125,000, and her tax is ($180,000 - $125,000) × 0.9% = $495. Her wages are below $200,000, so Bear withheld nothing, and she pays the full $495 with her return. Eli's wages are measured against his own $125,000 threshold and are below it.\n\nThe chapter's [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax) section explains how joint filers combine their wages instead.",
+      "followups": [
+        "How would a joint return change their tax?",
+        "Is the additional Medicare tax deductible?",
+        "Do these thresholds change with inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01181.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Dana's threshold.** Married filing separately: $125,000.\n2. **Measure her own wages against it.** $180,000 - $125,000 = $55,000. Eli's wages do not count on a separate return.\n3. **Compute the tax.** $55,000 × 0.9% = $495.\n4. **Find the required withholding.** An employer withholds only on wages above $200,000. Dana's $180,000 is below that, so Bear withheld $0.\n5. **Settle on the return.** Dana reports $495 on Form 8959 and pays it with her return.\n\nThe answer is $495; $0. On the exam, keep the two lines apart: the filing-status threshold sets the tax, and the $200,000 line sets the withholding.",
+      "followups": [
+        "How much would Bear withhold on $260,000 of wages?",
+        "Would Eli owe any additional Medicare tax?",
+        "What if Dana also had self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01181.mcq-explain-choices": 1,
+    "MCQ-REG-01181.mcq-concept": 1,
+    "MCQ-REG-01181.mcq-steps": 1
+  }
+}

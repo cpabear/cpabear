@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01272",
+  "hash": "17d9de554a4b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $300,000. Billed amounts the customer must now pay are receivables, and the contract balance compares cumulative billings with cumulative revenue.\n\nFirst, revenue to date: costs of $1,200,000 against estimated total costs of $3,000,000 ($1,200,000 + $1,800,000) is 40%, and 40% × $4,000,000 = $1,600,000.\n\n**$0; $300,000.** This gets the contract liability right but leaves out the $400,000 of billings Polar has not collected. Amounts billed and due are receivables, whatever the progress on the work.\n\n**$100,000; $0.** This compares revenue with collections, $1,600,000 - $1,500,000, and reports the difference as a single balance. Collections do not enter the contract balance. The billed but uncollected amount is a receivable, and the excess of billings over revenue is a contract liability.\n\n**$300,000; $400,000.** This swaps the two amounts. The receivable is billings less collections; the contract liability is billings less revenue.\n\n**$400,000; $300,000.** This is the answer. Receivable: $1,900,000 - $1,500,000 = $400,000. Contract liability: $1,900,000 - $1,600,000 = $300,000, because Polar has billed ahead of its work.\n\n| Balance | Computation | Amount |\n|---|---|---:|\n| Accounts receivable | Billings - collections | $400,000 |\n| Contract liability | Billings - revenue | $300,000 |",
+      "followups": [
+        "What if revenue had exceeded billings instead?",
+        "How are two contracts with opposite balances reported?",
+        "How would a revised cost estimate change these balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the balances a long-term contract leaves on the balance sheet. Revenue follows the work, billings follow the contract's schedule, and collections follow the customer's payments. The three rarely match.\n\nThe rule: amounts billed that the customer must now pay are receivables, and they leave the balance sheet as the customer pays. For the rest, each contract is presented net: if cumulative revenue exceeds cumulative billings, the difference is a contract asset (work done but not yet billed); if cumulative billings exceed cumulative revenue, it is a contract liability (billed ahead of the work).\n\nPolar's progress is $1,200,000 ÷ $3,000,000 = 40%, so revenue to date is $1,600,000. It has billed $1,900,000 and collected $1,500,000. The $400,000 billed but not collected is a receivable. Billings exceed revenue by $300,000, so Polar has billed ahead of its work and reports a $300,000 contract liability. The two are separate balances: the receivable is a right to cash, and the contract liability is an obligation to keep working.\n\nSee [Contract Balances on Long-Term Contracts](/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts).",
+      "followups": [
+        "Are contract assets and liabilities on different contracts offset?",
+        "When would this contract show a contract asset instead?",
+        "What is Polar's gross profit on the contract for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01272.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute estimated total costs.** $1,200,000 + $1,800,000 = $3,000,000.\n2. **Measure progress.** $1,200,000 ÷ $3,000,000 = 40%.\n3. **Compute revenue to date.** 40% × $4,000,000 = $1,600,000.\n4. **Compute the receivable.** Billings - collections: $1,900,000 - $1,500,000 = $400,000.\n5. **Compute the contract balance.** Billings - revenue: $1,900,000 - $1,600,000 = $300,000. Billings are higher, so it is a contract liability.\n\nThe answer is $400,000; $300,000. On the exam, use collections only for the receivable, and billings against revenue for the contract balance.",
+      "followups": [
+        "What if collections equaled billings at year-end?",
+        "How would Year 2 revenue be computed on this contract?",
+        "What if the estimated costs to complete rose to $2,800,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01272.mcq-explain-choices": 1,
+    "MCQ-FAR-01272.mcq-concept": 1,
+    "MCQ-FAR-01272.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01582",
+  "hash": "103912b5cfec",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $32,000 gain. Under the temporal method, the remeasurement gain or loss is the balancing figure: equity must equal remeasured net assets, and whatever difference remains after the other equity items is the gain or loss.\n\nFirst the two totals. Net assets are cash and receivables of $200,000 (BRL 1,000,000 × $0.20), inventory of $132,000 (BRL 600,000 × $0.22), and equipment of $500,000 (BRL 2,000,000 × $0.25), less liabilities of $300,000 (BRL 1,500,000 × $0.20): $532,000. Equity before the item is common stock of $300,000, plus beginning retained earnings of $150,000 and income of $70,000, less dividends of $20,000 (BRL 100,000 × $0.20): $500,000.\n\n**$12,000 gain.** This forgets the dividends. Without the $20,000 deduction, equity before the item is $520,000, and the balancing figure shrinks to $12,000. Dividends reduce retained earnings, so they belong on the equity side of the comparison.\n\n**$20,000 gain.** This remeasures inventory at the current rate, $120,000, as if it were monetary. Inventory at cost is nonmonetary and keeps its $0.22 historical rate, $132,000.\n\n**$32,000 gain.** This is the answer: $532,000 - $500,000. It also makes sense. Grizzly Brasil owes BRL 1,500,000 and holds only BRL 1,000,000 of monetary assets, and the real has fallen, so its net debt costs fewer dollars.\n\n**$80,000 loss.** This converts inventory and equipment at the current rate as well, which is the current rate method. Net assets would be $420,000, $80,000 short of equity. Because the functional currency is the dollar, nonmonetary assets keep their historical rates, and the balancing figure is a gain.",
+      "followups": [
+        "How would I compute this gain from the net monetary position?",
+        "At what rate are dividends remeasured?",
+        "Why does the remeasurement gain go to net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the remeasurement gain or loss is found as the balancing figure in a set of remeasured statements.\n\nThe idea: under the temporal method, each balance is remeasured at its own rate, monetary items at the current rate and nonmonetary items at their historical rates. Those rates do not make the balance sheet balance on their own. The difference is the remeasurement gain or loss, and it goes to net income, because a subsidiary whose functional currency is the dollar is in substance part of the parent's dollar business.\n\nThe rule, as in the chapter's Panda example: remeasure the assets and liabilities, compute net assets, then compare them with equity before the remeasurement item (common stock at its historical rate, plus beginning retained earnings, plus income before the item, less dividends). Net assets above that equity mean a gain; below it, a loss.\n\nApplied here: net assets are $200,000 + $132,000 + $500,000 - $300,000 = $532,000. Equity before the item is $300,000 + $150,000 + $70,000 - $20,000 = $500,000. The $32,000 excess is a remeasurement gain, so Year 2 net income is $70,000 + $32,000 = $102,000. A quick check on the sign: Grizzly Brasil has a net monetary liability of BRL 500,000, and the real fell, which produces a gain.\n\nSee [Example: Bear Co. Remeasures Panda Industries](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries).",
+      "followups": [
+        "What are Grizzly Brasil's ending retained earnings in dollars?",
+        "Would a stronger real produce a loss here?",
+        "How does the balancing figure differ under translation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure monetary items at the current rate.** Cash and receivables: BRL 1,000,000 × $0.20 = $200,000. Liabilities: BRL 1,500,000 × $0.20 = $300,000.\n2. **Remeasure nonmonetary assets at historical rates.** Inventory: BRL 600,000 × $0.22 = $132,000. Equipment: BRL 2,000,000 × $0.25 = $500,000.\n3. **Compute net assets.** $200,000 + $132,000 + $500,000 - $300,000 = $532,000.\n4. **Compute equity before the remeasurement item.** Common stock: BRL 1,000,000 × $0.30 = $300,000. Dividends: BRL 100,000 × $0.20 = $20,000. Equity: $300,000 + $150,000 + $70,000 - $20,000 = $500,000.\n5. **Take the difference.** $532,000 - $500,000 = $32,000. Net assets exceed equity, so it is a gain.\n\nThe answer is a $32,000 remeasurement gain in net income. Exam habit: check the sign against the net monetary position and the direction the currency moved.",
+      "followups": [
+        "What is Grizzly Brasil's Year 2 net income in dollars?",
+        "Why is the average rate not used here?",
+        "How would a net monetary asset position change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01582.mcq-explain-choices": 1,
+    "MCQ-BAR-01582.mcq-concept": 1,
+    "MCQ-BAR-01582.mcq-steps": 1
+  }
+}

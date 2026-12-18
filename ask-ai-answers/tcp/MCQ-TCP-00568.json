@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00568",
+  "hash": "b7a29adf31ca",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,900. The floor is 1% × $3,000,000 = $30,000 and the cap is $300,000 in each year, so a $100,000 gift is deductible to the extent of $100,000 - $30,000 = $70,000 whichever year it is made. In 2026 that deduction saves 21% × $70,000 = $14,700; in 2027 it saves 28% × $70,000 = $19,600. Waiting saves $19,600 - $14,700 = $4,900.\n\n**$0.** This looks only at the deduction, which is $70,000 in either year. The rate rise makes the 2027 deduction worth 7 points more.\n\n**$4,900.** This is the answer: 7% × $70,000. With rates rising, deductions belong in the later year.\n\n**$7,000.** This applies the 7-point difference to the whole $100,000 gift. The first $30,000 falls below the 1% floor and is not deducted in either year, and because the cap is not exceeded, it does not carry forward.\n\n**$19,600.** This is the whole saving from the 2027 deduction, 28% × $70,000. The question asks how much more it saves than the 2026 deduction, which saves $14,700.",
+      "followups": [
+        "What if the rate were falling to 15% instead?",
+        "Would splitting the gift over both years help?",
+        "Should Panda also delay discretionary repairs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the corporate charitable floor with the basic rule for timing deductions around a rate change.\n\nIn plain English, a deduction saves tax at the rate of the year it lands in. When the rate is about to rise, a deduction is worth more next year, so a gift that can go either way should wait. The 1% floor shrinks what is deductible, and only the deductible part gains from the higher rate.\n\nThe rules:\n\n- When rates are going up, defer deductions to the later year.\n- A corporation deducts charitable contributions only above 1% of taxable income and up to 10%. Amounts lost to the floor carry forward only from a year in which the cap is also exceeded.\n\n| Panda's $100,000 gift | December 2026 | January 2027 |\n|---|---:|---:|\n| Floor: 1% × $3,000,000 | $30,000 | $30,000 |\n| Deduction | 70,000 | 70,000 |\n| Rate | 21% | 28% |\n| Tax saved | $14,700 | $19,600 |\n\nGiving in January saves $19,600 - $14,700 = $4,900 more. The floor's $30,000 is lost either way, because the $300,000 cap is never reached. See [The Corporate Charitable Floor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-corporate-charitable-floor).",
+      "followups": [
+        "How does bunching gifts reduce the floor's cost?",
+        "What if Panda gave $400,000 in one year?",
+        "When does a floor amount carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00568.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the floor and cap.** Floor: 1% × $3,000,000 = $30,000. Cap: 10% × $3,000,000 = $300,000. Both are the same in each year.\n2. **Find the deduction.** $100,000 - $30,000 = $70,000, under the cap, in either year.\n3. **Value it in 2026.** 21% × $70,000 = $14,700.\n4. **Value it in 2027.** 28% × $70,000 = $19,600.\n5. **Compare.** $19,600 - $14,700 = $4,900. As a shortcut, 7% × $70,000.\n6. **Check for a carryforward.** The gift is far below the $300,000 cap in either year, so the $30,000 under the floor is lost, not carried forward, and plays no part in the comparison.\n\nAnswer: $4,900.\n\nApply the rate difference only to the deductible part of a gift. The part below the floor is lost in either year.",
+      "followups": [
+        "What if Panda's taxable income were $8,000,000?",
+        "What does the gift cost Panda after tax in each year?",
+        "Which other deductions should Panda push into 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00568.mcq-explain-choices": 1,
+    "MCQ-TCP-00568.mcq-concept": 1,
+    "MCQ-TCP-00568.mcq-steps": 1
+  }
+}

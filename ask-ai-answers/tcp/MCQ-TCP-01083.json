@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01083",
+  "hash": "4587aee3b41e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $250,000. Converting a C corporation into a partnership is treated as a complete liquidation followed by a contribution to the new partnership, so both the corporation and its shareholders are taxed on all of the appreciation.\n\n**$0; $0.** This treats the conversion as a change of label or a tax-free §721 contribution. The contribution step is tax-free, but it comes after a deemed liquidation, and the liquidation is taxed at both levels.\n\n**$0; $292,000.** This skips the corporate level, as if Moon Bear were a partnership distributing property, and then gives Alex half of all $784,000 of assets: $392,000 - $100,000 = $292,000. In fact Moon Bear recognizes $400,000 of gain and pays $84,000 of tax, so only the land, worth $700,000, is left to distribute.\n\n**$400,000; $0.** The corporate gain is right, but this stops there, as if the shareholders could move straight into the LLC. Alex is treated as receiving half of the land in liquidation, a taxable exchange under §331, before he contributes it to the LLC.\n\n**$400,000; $250,000.** This is the answer. Moon Bear's gain is $700,000 - $300,000 = $400,000, and its $84,000 of tax uses up the cash. Alex receives half of the land, worth $350,000, for stock with a $100,000 basis, a $250,000 capital gain. He then contributes it to the LLC tax-free, with a $350,000 basis.\n\nThe two-member LLC that files no election is a partnership by default, which is what makes this a conversion from a C corporation to a partnership. An S election would have avoided the immediate tax.",
+      "followups": [
+        "How would an S election have changed the result?",
+        "What if Moon Bear had only one shareholder?",
+        "What is the LLC's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the most expensive conversion between entities: a C corporation becoming a partnership. A change in tax classification is treated as a transaction, not a new label, and a C corporation cannot move its assets out of corporate solution without paying both levels of tax. So a C corporation that becomes a partnership is treated as liquidating, and its assets are then treated as contributed to the partnership.\n\nThe rule: the corporation recognizes gain or loss on its assets as if it sold them at FMV (§336). Each shareholder recognizes capital gain or loss equal to the FMV received less stock basis (§331). The shareholders then contribute the assets to the partnership tax-free under §721, with their FMV basis. By contrast, a partnership that incorporates qualifies under §351, and a C corporation that elects S status pays no immediate tax, though the built-in gains tax applies for 5 years.\n\nApplied here: an LLC with two members and no election is a partnership. Moon Bear recognizes $400,000 of gain on the land and pays $84,000 of tax from its cash. Alex is treated as receiving half of the land, worth $350,000, and recognizes $250,000 of capital gain over his $100,000 stock basis. Dana's result is the same, and all of the appreciation is taxed twice.\n\nSee [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "followups": [
+        "Why is an S election usually the better route?",
+        "How is a partnership's incorporation taxed instead?",
+        "What is Alex's basis in his LLC interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01083.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the new entity.** A two-member LLC with no election is a partnership, so the conversion is a deemed liquidation.\n2. **Corporate gain.** $700,000 - $300,000 = $400,000.\n3. **Corporate tax.** 21% × $400,000 = $84,000, paid from the $84,000 of cash, which leaves only the land.\n4. **Alex's share.** Half of the $700,000 land: $350,000.\n5. **Alex's gain.** $350,000 - $100,000 = $250,000 of capital gain.\n6. **The contribution.** Alex contributes his half to the LLC under §721, with no further gain.\n\nThe answer is $400,000; $250,000. On the exam, read \"C corporation to partnership or LLC\" as \"liquidation\" and compute both levels of tax.",
+      "followups": [
+        "What is Alex's outside basis in the LLC?",
+        "How would Dana's gain differ with a higher stock basis?",
+        "What if the LLC had elected to be taxed as a corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01083.mcq-explain-choices": 1,
+    "MCQ-TCP-01083.mcq-concept": 1,
+    "MCQ-TCP-01083.mcq-steps": 1
+  }
+}

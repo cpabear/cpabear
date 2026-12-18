@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01018",
+  "hash": "c5fa5dfa03f6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000; ordinary income. The year's net increase restores debt basis immediately before the repayment, and income from repaying an open account advance is ordinary because no note is sold or exchanged.\n\n**$7,000; ordinary income.** This restores debt basis with all $5,000 of income, to $9,000, so the repayment shows $16,000 - $9,000 = $7,000. Only the net increase restores debt basis: the year's income minus all of its decreases, including the $2,000 distribution, or $3,000.\n\n**$9,000; capital gain.** The amount is right, but the character is not. Capital gain requires a sale or exchange, and repaying a loan evidenced by a written note counts as one. An open account advance has no such instrument, so its repayment gives ordinary income.\n\n**$9,000; ordinary income.** This is the answer. The $3,000 net increase lifts debt basis from $4,000 to $7,000 before the repayment, Cub repays the whole $16,000, and the $9,000 above Dana's debt basis is ordinary income.\n\n**$12,000; ordinary income.** This uses the $4,000 debt basis from the start of the year. In the year of a repayment, the net increase restores debt basis first, immediately before the repayment is measured, so ignoring it overstates the income by $3,000.\n\nThe rest of the year's income goes to stock basis: $5,000 - $3,000 = $2,000, which the $2,000 distribution reduces to zero, so the distribution is tax-free.",
+      "followups": [
+        "What if Cub had repaid only $8,000?",
+        "Why does a distribution never reduce debt basis?",
+        "What if Dana had taken a written note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests debt basis and what happens when an S corporation repays a shareholder loan whose basis is still reduced. Losses that exceed stock basis reduce debt basis, and unless later income restores it, part of the repayment becomes taxable.\n\nThe rule: once reduced, debt basis is restored only by a net increase, the amount by which the year's income items exceed all of its decreases, including distributions (Reg. §1.1367-2(c)). A net increase restores debt basis first, up to the loan's face, before it increases stock basis, and in the year of a repayment it does so immediately before the repayment. When the loan is repaid while debt basis is still below the balance, the repayment above basis is income: capital gain if the loan is evidenced by a written note, ordinary income if it is an open account advance.\n\nApplied here, the net increase is $5,000 - $2,000 = $3,000, so debt basis rises from $4,000 to $7,000. Cub repays the full $16,000 balance, so Dana recovers $7,000 tax-free and has $9,000 of income. She advanced the money on open account, with no note, so the $9,000 is ordinary income. The reviewer ties the repayment to the K-1 and the loan records, which also decide its character.\n\nSee [S Corporation Debt Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis).",
+      "followups": [
+        "What if the distribution exceeded the year's income?",
+        "How does a partial repayment split basis and income?",
+        "Can a net increase raise debt basis above face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01018.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net increase.** $5,000 of income - $2,000 distribution = $3,000.\n2. **Restore debt basis first.** $4,000 + $3,000 = $7,000, effective immediately before the repayment.\n3. **Send the rest of the income to stock basis.** $5,000 - $3,000 = $2,000; the $2,000 distribution reduces it to $0, tax-free.\n4. **Measure the repayment.** $16,000 repaid - $7,000 of debt basis = $9,000 of income.\n5. **Classify it.** Open account, no written note, so the $9,000 is ordinary income.\n\nThe answer is $9,000; ordinary income. On the exam, compute the year's net increase before measuring a repayment, then check whether a note exists.",
+      "followups": [
+        "What is Dana's debt basis after the repayment?",
+        "What if Cub had a loss in 2026?",
+        "Would a payment on a guarantee create debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01018.mcq-explain-choices": 1,
+    "MCQ-TCP-01018.mcq-concept": 1,
+    "MCQ-TCP-01018.mcq-steps": 1
+  }
+}

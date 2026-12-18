@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00333",
+  "hash": "96ab987d2f27",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the significant decisions from the team's discussion of fraud. The auditor documents the significant decisions reached in the engagement team's discussion of fraud risks, along with the assessed risks, the responses, the results, and communications about fraud.\n\n**The significant decisions from the team's discussion of fraud.** This is the answer. Bear's file already shows the assessed risk of override and some of the results, through the analytics report and the schedule of estimates. The team's discussion of fraud risks is a separate item on the list, and its significant decisions must be documented too.\n\n**A list of every journal entry posted during the year, with its support.** The auditor documents its selection criteria and the results of testing the selected entries, not every entry in the population with its support.\n\n**Management's written assertion on the effectiveness of internal control.** A written assertion on internal control belongs to an integrated audit or an examination of internal control. It is not part of the required fraud documentation.\n\n**A signed code of conduct for every employee in the accounting department.** Codes of conduct are part of the entity's control environment. The auditor may consider them, but collecting them is not a documentation requirement.\n\nThe rest of the list, which the stem does not mention, also applies: the overall responses and specific procedures linked to the assessed risks, the unusual transactions evaluated, and communications about fraud with management, those charged with governance, and others.",
+      "followups": [
+        "What communications about fraud must the auditor document?",
+        "Must the documentation link responses to assessed risks?",
+        "Are override risks documented at both levels?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor documents about fraud.\n\nThe idea: the file should let a reviewer follow the auditor's fraud work from start to finish, from how the team thought about fraud, to the risks it identified, to what it did about them, to what it found and whom it told.\n\nThe chapter's list:\n\n1. the significant decisions reached in the engagement team's discussion of fraud risks;\n2. the identified and assessed risks of material misstatement due to fraud, including management override, at the financial statement and assertion levels;\n3. the overall responses and the specific procedures performed, linked to the assessed risks;\n4. the results of those procedures, including the journal entry selection criteria, the estimates reviewed for bias, and the unusual transactions evaluated;\n5. communications about fraud with management, those charged with governance, and others.\n\nBear's file already holds a memo on the risk of override, which goes to the second item, and the journal entry analytics and the schedule of prior-year estimates against outcomes, which go to the fourth. The team's discussion, the first item, is a separate requirement, and it is the only choice that appears on the list.\n\nThe wrong choices either go too far or wander off: the auditor documents selection criteria and results rather than every entry, a written assertion on internal control belongs to an integrated audit or an examination of internal control, and employees' codes of conduct are the entity's documents, not the auditor's. See [Documenting the Response](/aud/internal-control/limitations-of-controls-and-management-override#documenting-the-response).",
+      "followups": [
+        "Which journal entry results go in the file?",
+        "Why document the estimates reviewed for bias?",
+        "Does fraud documentation include the unusual transactions evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00333.mcq-explain-choices": 1,
+    "MCQ-AUD-00333.mcq-concept": 1,
+    "MCQ-AUD-00333.mcq-remember": 1
+  }
+}

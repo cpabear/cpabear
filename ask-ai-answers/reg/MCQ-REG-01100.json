@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01100",
+  "hash": "a4f174950c88",
+  "answers": [
+    {
+      "id": "MCQ-REG-01100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. Inherited property and HSA distributions for medical expenses are excluded, but income earned on inherited property and a scholarship paid for services are taxable.\n\n**$1,500.** This excludes the $6,000 scholarship because it is applied to tuition. For a degree candidate, a scholarship is excluded only to the extent it is not payment for teaching, research, or other services. Quin's is paid for her work as a laboratory assistant, so it is taxable however it is used.\n\n**$6,000.** This excludes the $1,500 of interest along with the inheritance. The §102 exclusion covers the property received, not the income it later earns.\n\n**$7,500.** This is the answer: $1,500 of interest plus the $6,000 scholarship paid for services.\n\n**$57,500.** This also includes the $50,000 inheritance. Gifts and inheritances are excluded from gross income under §102.\n\n| Item | Included |\n|---|---:|\n| Inherited cash | $0 |\n| Interest on the inherited cash | $1,500 |\n| Scholarship paid for services | $6,000 |\n| HSA distributions for medical expenses | $0 |\n| Total | $7,500 |",
+      "followups": [
+        "What if the scholarship required no services?",
+        "Is a scholarship for room and board taxable?",
+        "Are life insurance proceeds Quin inherits excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the major exclusions and their edges. Each exclusion covers a specific receipt, and what sits just outside it is taxable.\n\n- **Gifts and inheritances (§102).** The property received is excluded; the income it later earns is taxable to the new owner.\n- **Scholarships (§117).** For a degree candidate, amounts for tuition, required fees, books, supplies, and equipment are excluded. Amounts for room and board, or paid for teaching or other services, are taxable.\n- **HSA distributions (§223).** Excluded when used for medical expenses.\n\nFor Quin, the $50,000 inheritance is excluded, but the $1,500 of interest it earns after she deposits it is her income. The $6,000 scholarship is paid for her work as a laboratory assistant, so it is compensation for services and taxable even though it ends up paying tuition. The $2,000 HSA distribution paid medical expenses and is excluded. Gross income is $1,500 + $6,000 = $7,500.\n\nSee [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "followups": [
+        "How are life insurance installments taxed?",
+        "What counts as a qualified 529 plan expense?",
+        "What if Quin were not a degree candidate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Inheritance.** Excluded under §102: $0.\n2. **Interest on the inherited cash.** Income earned after receipt is taxable: $1,500.\n3. **Scholarship.** Paid for her work as a laboratory assistant, so it is payment for services: $6,000.\n4. **HSA distributions.** Used for medical expenses, so excluded under §223: $0.\n5. **Add.** $0 + $1,500 + $6,000 + $0 = $7,500.\n\nThe answer is $7,500. On the exam, ask of each scholarship what it pays for and whether the student must work for it.",
+      "followups": [
+        "What if $2,000 of the scholarship paid for housing?",
+        "Would a later gain on inherited property be taxable?",
+        "What if the $50,000 had been a gift instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01100.mcq-explain-choices": 1,
+    "MCQ-REG-01100.mcq-concept": 1,
+    "MCQ-REG-01100.mcq-steps": 1
+  }
+}

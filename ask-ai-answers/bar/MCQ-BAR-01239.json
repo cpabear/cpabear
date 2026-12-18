@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01239",
+  "hash": "ef25c9acfd82",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $180,000. A liability arises when goods or services are received, so only the supplies are owed. The open purchase orders and the unstarted contract are encumbrances, reported within assigned fund balance: $60,000 + $120,000 = $180,000.\n\n**$0; $280,000.** This keeps the supplies encumbered until the invoices are paid, so all three items land in assigned: $100,000 + $60,000 + $120,000 = $280,000. When goods arrive, the encumbrance is reversed and the expenditure and liability are recorded, whether or not the invoice has been paid.\n\n**$100,000; $180,000.** This is the answer. The supplies have arrived, so the city has reversed their encumbrance and recorded $100,000 of expenditures and vouchers payable. The $60,000 of purchase orders and the $120,000 contract are still encumbrances, never liabilities. Because appropriations lapse, the city closes them at year-end and reports them within fund balance; with no other constraint on the resources, the classification is assigned.\n\n**$220,000; $60,000.** This treats the signed contract as a liability: $100,000 + $120,000 = $220,000. A contract is an encumbrance like a purchase order. Until work is performed, nothing is owed, however binding the signature.\n\n**$280,000; $0.** This treats every open commitment as a liability. An encumbrance is not a liability, because nothing has been received.",
+      "followups": [
+        "What entries recorded the supplies when they arrived?",
+        "What happens to the $180,000 in Year 3?",
+        "What if the contractor had billed $50,000 of work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the line between an encumbrance and a liability, and where each shows up on the balance sheet.\n\nThe idea: a government makes promises before it owes anything. A purchase order or a signed contract is a promise: it sets aside spending authority so the money is not committed twice. It becomes a debt only when the other side delivers. Paying the bill is a third, separate moment, and it does not decide whether a liability exists.\n\nThe rule: an encumbrance is never an expenditure or a liability. When goods or services are received, the encumbrance is reversed and the expenditure and liability are recorded. Outstanding encumbrances are reported within fund balance, in the classification of the resources that will pay them, usually assigned for ordinary general fund resources.\n\n| Item | Received? | Balance sheet |\n|---|---|---|\n| Supplies, invoices unpaid, $100,000 | Yes | Liability (vouchers payable) |\n| Office equipment orders, $60,000 | No | Assigned fund balance |\n| Building repair contract, $120,000 | No | Assigned fund balance |\n\nLiabilities are $100,000, and assigned fund balance for these items is $60,000 + $120,000 = $180,000. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "followups": [
+        "Is a signed contract ever a liability before work begins?",
+        "What if the resources were committed by ordinance?",
+        "Are significant encumbrances disclosed in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01239.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether each item was received.** Supplies: yes. Office equipment: no. Building repairs: no work performed.\n2. **Record the received item as a liability.** The supplies' $100,000 of unpaid invoices are vouchers payable. Payment timing does not matter.\n3. **Treat the rest as encumbrances.** The $60,000 of purchase orders and the $120,000 contract are encumbrances, not liabilities.\n4. **Classify the encumbrances.** Appropriations lapse, so the city closes them at year-end and reports them within fund balance. The resources have no other constraint, so they are assigned: $60,000 + $120,000 = $180,000.\n5. **Answer in the order asked.** Liabilities, then assigned fund balance: $100,000; $180,000.\n\nOn the exam, the trigger for a liability is receipt, not the order and not the payment. Sort every item by \"received or not\" before anything else.",
+      "followups": [
+        "What if half the office equipment had arrived?",
+        "What if appropriations did not lapse?",
+        "How would the city record paying the supplies invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01239.mcq-explain-choices": 1,
+    "MCQ-BAR-01239.mcq-concept": 1,
+    "MCQ-BAR-01239.mcq-steps": 1
+  }
+}

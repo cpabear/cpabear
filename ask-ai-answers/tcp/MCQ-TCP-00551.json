@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00551",
+  "hash": "4bbaebd8b46f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00551.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Panda is a large corporation, so it may base only its first installment on last year's tax: 25% × $400,000 = $100,000. The second installment must be 25% of the current year's tax, 25% × $560,000 = $140,000, plus the $140,000 - $100,000 = $40,000 by which the first installment fell short, for $180,000.\n\n**$100,000.** This bases every installment on last year's tax. Only a corporation that is not large may do that. A large corporation can use the prior-year amount for its first installment only.\n\n**$140,000.** This is 25% of the current year's tax but does not make up the $40,000 by which the first installment fell short of that amount. The shortfall must be made up with the second installment.\n\n**$180,000.** This is the answer. After it, Panda has paid $100,000 + $180,000 = $280,000, which is 50% of $560,000, back on the current-year schedule. The third and fourth installments are $140,000 each.\n\n**$280,000.** This is the cumulative amount due by June 15, 50% × $560,000. The $100,000 paid with the first installment counts toward it, so the second installment is $280,000 - $100,000 = $180,000.",
+      "followups": [
+        "What makes Panda a large corporation?",
+        "What if Panda were not a large corporation?",
+        "What are Panda's third and fourth installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00551.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the estimated tax rules for a large corporation.\n\nIn plain English, most corporations can avoid an underpayment penalty by paying, over the year, as much as last year's tax. A large corporation gets that shortcut only for its first payment. After that, it must pay on this year's tax and catch up whatever the first payment left short.\n\nThe rules:\n\n- The required annual payment is the lesser of 100% of the current year's tax or 100% of the prior year's tax (if the prior year was a full 12-month year with a positive tax), paid in four installments of 25%.\n- A **large corporation** had taxable income of $1 million or more in any of the 3 preceding years. It can use the prior-year amount for its first installment only, must make up the shortfall with the second, and bases the rest on the current year.\n\n| Installment | Amount | Basis |\n|---|---:|---|\n| 1st (April 15) | $100,000 | 25% of last year's $400,000 |\n| 2nd (June 15) | 180,000 | 25% of $560,000 plus the $40,000 shortfall |\n| 3rd (September 15) | 140,000 | 25% of $560,000 |\n| 4th (December 15) | 140,000 | 25% of $560,000 |\n| Total | $560,000 | |\n\nPanda had more than $1,000,000 of taxable income in each of the last 3 years, so it is large, and its second installment is $180,000. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
+      "followups": [
+        "Could Panda use the annualized income method instead?",
+        "What if Panda's 2026 tax were less than $400,000?",
+        "How is the underpayment penalty computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00551.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether Panda is large.** Taxable income over $1,000,000 in the last 3 years: yes. Last year's tax works for the first installment only.\n2. **First installment.** 25% × $400,000 = $100,000, the smallest allowed.\n3. **Current-year installment.** 25% × $560,000 = $140,000.\n4. **Shortfall from the first installment.** $140,000 - $100,000 = $40,000.\n5. **Second installment.** $140,000 + $40,000 = $180,000.\n6. **Check cumulatively.** $100,000 + $180,000 = $280,000 = 50% × $560,000.\n7. **Finish the year.** The third and fourth installments are $140,000 each, so the four total $100,000 + $180,000 + $140,000 + $140,000 = $560,000.\n\nAnswer: $180,000.\n\nFor a large corporation, the prior-year shortcut only delays tax by one quarter. The catch-up lands on the second installment.",
+      "followups": [
+        "What if Panda paid $120,000 with its first installment?",
+        "Is income over $1,000,000 in one year enough to be large?",
+        "When are the four installments due for Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00551.mcq-explain-choices": 1,
+    "MCQ-TCP-00551.mcq-concept": 1,
+    "MCQ-TCP-00551.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01737",
+  "hash": "717fb834be98",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01737.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is within fund balance, not as expenditures. Encumbrances are a budgetary device: the budget charges them against appropriations as if spent, but GAAP treats an open purchase order as neither an expenditure nor a liability.\n\n**As expenditures, as in the budgetary schedule.** This copies the budget's treatment into the GAAP statements. Under the modified accrual basis, the county records an expenditure when it incurs a liability for the salt, which happens when the salt is delivered. Until then there is only a commitment. This is the encumbrance difference that the reconciliation of budgetary amounts to GAAP amounts removes.\n\n**Within fund balance, not as expenditures.** This is the answer. The $140,000 stays in fund balance, reported within restricted, committed, or assigned fund balance as appropriate. Here the resources are ordinary general fund money, neither restricted nor committed, so the amount is part of assigned fund balance.\n\n**As a liability for the goods on order.** A purchase order is a promise to buy, not a debt. Grizzly County owes the supplier nothing until the salt arrives.\n\n**As a deferred outflow of resources.** A deferred outflow is a consumption of resources that applies to a future period. An open purchase order has consumed nothing, so there is nothing to defer.\n\n| | Budgetary basis | GAAP (modified accrual) |\n|---|---|---|\n| Open order at year-end | Charged against the appropriation as if spent | Not an expenditure or a liability; within fund balance |\n| Salt delivered next year | Already charged to this year's budget | Expenditure and liability next year |",
+      "followups": [
+        "How does this item appear in the reconciliation?",
+        "What if the salt money were committed by the commission?",
+        "What happens when the salt arrives next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01737.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the most common difference between budgetary and GAAP reporting: encumbrances.\n\nIn plain English, an encumbrance is money a government has spoken for but not yet spent, such as an open purchase order. Budgets often treat it as spent, so a manager cannot commit the same appropriation twice. GAAP waits until the goods or services arrive.\n\nThe rule: on the budgetary basis, encumbrances are often charged against the appropriation as if spent. Under GAAP (modified accrual), they are not expenditures; the amounts are reported within restricted, committed, or assigned fund balance as appropriate. When the two bases differ, the budgetary schedule must be accompanied by a reconciliation of the budgetary amounts to the GAAP amounts in the governmental fund statements, as a separate schedule or in the notes to RSI.\n\nApplied to Grizzly County: the $140,000 of open orders for road salt is in the budgetary comparison schedule's actual expenditures. In the GAAP-basis statements it is neither an expenditure nor a liability, because the salt has not arrived. It stays in fund balance, and because the resources are neither restricted nor committed, it is assigned. In the reconciliation, the $140,000 of year-end encumbrances is added to the budgetary net change in fund balance to reach the GAAP net change.\n\nThe chapter's [Budgetary Basis and GAAP Basis](/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis) section lists the other common differences.",
+      "followups": [
+        "How do transfers differ between the budget and GAAP?",
+        "How does inventory create a budget-to-GAAP difference?",
+        "Where can the reconciliation be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01737.mcq-explain-choices": 1,
+    "MCQ-BAR-01737.mcq-concept": 1
+  }
+}

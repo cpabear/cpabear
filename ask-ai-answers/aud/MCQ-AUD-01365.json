@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01365",
+  "hash": "244dd4633afc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Material, because it hides a decline in pretax income.\" A misstatement well below overall materiality can still be material because of what it does, and hiding a change in earnings or another trend is one of the standard examples.\n\n**Immaterial, one-fourth of overall materiality.** The arithmetic is right ($50,000 ÷ $200,000 = 25%), but size is only half of the test. Materiality looks at nature as well as size, and this misstatement changes the story the statements tell.\n\n**Material, hides a decline in pretax income.** This is the answer. Corrected pretax income is $4,030,000 - $50,000 = $3,980,000, which is $20,000 below Year 1's $4,000,000. The draft statements show a ninth straight year of growth; the correct figures show a decline. Polar's shareholders and lenders follow that trend closely, so the misstatement would influence their judgment.\n\n**Immaterial, below performance materiality.** Performance materiality ($140,000) is used to plan and perform procedures, not to evaluate the misstatements the auditor finds. And a misstatement that reverses a trend users watch can be material at any size.\n\n**Material, revenue misstatements presumed material.** This borrows a rule from a neighboring topic. Auditors presume a risk of fraud in revenue recognition, but no rule makes every revenue misstatement material. This one is material because of the trend it hides, not because it is in revenue.",
+      "followups": [
+        "What if corrected income still exceeded Year 1's?",
+        "Can a misstatement that raises management's bonus be material?",
+        "How does a debt covenant make a small misstatement material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests qualitative materiality: a misstatement can matter because of what it does, not just how big it is.\n\nIn plain English, users do not read a number in isolation. They compare it with last year, with a covenant, or with a bonus target. A small error that flips one of those comparisons can change their decisions as much as a large one.\n\nThe rule: both size and nature matter. A misstatement below overall materiality can still be material if it turns a profit into a loss or a loss into a profit, causes the entity to violate or appear to comply with a debt covenant, involves fraud or an illegal act, increases management's bonus, or hides a change in earnings or another trend.\n\nApplied to Polar: the $50,000 overstatement is one-fourth of overall materiality of $200,000. But the draft shows pretax income rising from $4,000,000 to $4,030,000, extending a growth streak that shareholders and lenders follow closely. Corrected, pretax income is $3,980,000, a decline. Because the misstatement hides that change in the trend, it is qualitatively material. The $60,000,000 of revenue does not affect the answer.\n\nSee [Qualitative Materiality](/aud/audit-planning-and-risk-assessment/materiality#qualitative-materiality) for the full list and a worked example.",
+      "followups": [
+        "Would a misclassification between two expense lines be material here?",
+        "How does the chapter's profit-to-loss example work?",
+        "Does fraud make even a small misstatement material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01365.mcq-explain-choices": 1,
+    "MCQ-AUD-01365.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00341",
+  "hash": "76e1daab12d6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $190,000. Form 4562, line 22, is all of Bear's tax depreciation, wherever it is deducted. The $120,000 for factory machinery is already deducted through cost of goods sold, so only the rest goes on line 20: $310,000 - $120,000 = $190,000.\n\n**$190,000.** This is the answer. Bear is a manufacturer, so depreciation on its factory machinery is a production cost that flows through cost of goods sold on Form 1125-A. Line 20 takes the Form 4562 depreciation not claimed elsewhere on the return.\n\n**$208,000.** This adds the $18,000 of customer list amortization to the $190,000. Amortization is totaled separately on Form 4562-B and deducted with other deductions on line 26, not with depreciation on line 20.\n\n**$250,000.** This is book depreciation. The return deducts tax depreciation from Form 4562. The $250,000 on Bear's books matters only for the book-tax difference reconciled on Schedule M-1.\n\n**$310,000.** This is the full Form 4562 total. Putting all of it on line 20 would deduct the $120,000 for factory machinery twice: once in cost of goods sold and again as depreciation.\n\nWhen line 22 and line 20 do not tie, look first for depreciation in cost of goods sold and for amortization mixed in with depreciation.",
+      "followups": [
+        "Where does the $18,000 of amortization go on Form 1120?",
+        "Why is factory depreciation part of cost of goods sold?",
+        "Which totals should a reviewer tie to Form 4562?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the last step of the review: agreeing the totals to the forms. The schedule's depreciation and Section 179 total should equal Form 4562, line 22, and line 22 should equal the depreciation deducted on the return, wherever on the return it is deducted.\n\nFor many businesses, all of it goes on Form 1120, line 20. A manufacturer is different. Depreciation on factory machinery is a cost of producing inventory, so it is deducted through cost of goods sold on Form 1125-A, and only the remainder belongs on line 20. Amortization joins neither: it is totaled on Form 4562-B and deducted with other deductions on line 26.\n\n| Bear's amount | Where it is deducted |\n|---|---|\n| $120,000 of factory machinery depreciation | Cost of goods sold (Form 1125-A) |\n| $310,000 - $120,000 = $190,000 of other depreciation | Form 1120, line 20 |\n| $18,000 of customer list amortization | Form 1120, line 26 |\n| $250,000 of book depreciation | Not deducted; a book-tax difference on Schedule M-1 |\n\nLine 20 and cost of goods sold together carry the full $310,000 of tax depreciation, so line 22 ties to the return. That is why Bear reports $190,000 on line 20.",
+      "followups": [
+        "What if Bear were a retailer with no factory?",
+        "Which line of Form 4562 should match the schedule total?",
+        "Why is amortization kept apart from depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from Form 4562, line 22.** That is Bear's total tax depreciation: $310,000.\n2. **Take out what is deducted elsewhere.** The $120,000 for factory machinery is in cost of goods sold on Form 1125-A, so it is already deducted.\n3. **Compute line 20.** $310,000 - $120,000 = $190,000.\n4. **Leave out amortization.** The $18,000 on Form 4562-B goes on line 26 with other deductions.\n5. **Ignore book depreciation.** The $250,000 on Bear's books is not a tax deduction; the difference shows up on Schedule M-1.\n6. **Check the tie.** $190,000 on line 20 + $120,000 in cost of goods sold = $310,000, which equals line 22.\n\nThe answer is $190,000. On the exam, a stem that gives book depreciation next to tax depreciation is usually offering a distractor: the return uses the tax figures.",
+      "followups": [
+        "What would line 20 be with no factory machinery?",
+        "Where does the Section 179 deduction appear on Form 4562?",
+        "What does a validation check compare for depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00341.mcq-explain-choices": 1,
+    "MCQ-REG-00341.mcq-concept": 1,
+    "MCQ-REG-00341.mcq-steps": 1
+  }
+}

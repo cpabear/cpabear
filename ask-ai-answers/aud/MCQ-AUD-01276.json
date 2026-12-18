@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01276",
+  "hash": "a36e40921c51",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is automation bias: over-relying on output from systems, analytics, or AI tools. The senior trusted the tool's selection without checking that it worked on the complete population of journal entries.\n\n**Anchoring bias.** Anchoring is relying too heavily on a starting point, such as last year's allowance, and adjusting too little from it. Nothing in the facts gives the senior a starting number to cling to.\n\n**Automation bias.** This fits. The file loaded into the tool held 41,000 entries while the general ledger recorded 46,500, so 46,500 - 41,000 = 5,500 entries were never in the population the tool searched. The senior tested the 12 flagged entries and called the test complete because the tool produced a clean, precise-looking result.\n\n**Availability bias.** Availability bias is overweighting information that is recent or vivid, such as a fraud in the news. No memorable event shapes the senior's behavior.\n\n**Confirmation bias.** Confirmation bias is favoring evidence that supports what one already believes. The senior had no expectation about the result, so there was no belief to confirm. The problem is trust in the tool, not a preferred conclusion.\n\nThe cure is the skeptical question the chapter asks of all system-generated evidence: how do I know this is complete and accurate? Agreeing the count and total of the entries in the file to the general ledger before relying on the tool would have caught the gap.",
+      "followups": [
+        "How do I test the completeness of client data?",
+        "What safeguards counter unconscious biases on an audit team?",
+        "How is automation bias different from overconfidence bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests automation bias, one of the five unconscious biases the chapter covers.\n\nBiases are systematic errors in thinking that the auditor usually does not notice. Automation bias is over-relying on output from systems, analytics, or AI tools. Output from a tool can look precise and still be incomplete, built on the wrong data, or simply wrong. The 2027 blueprint asks candidates to consider the relevance, reliability, and authenticity of information used as evidence, including information generated using technologies such as artificial intelligence. The skeptical question is the same as for any evidence: how do I know this is complete and accurate?\n\nAt Kodiak, the AI-enabled tool flagged 12 entries, and the senior tested them with no exceptions. But the file loaded into the tool held only 41,000 of the 46,500 entries in the general ledger, so 5,500 entries were never searched. The senior's conclusion rests on the tool's output without any test of its input, which is automation bias. Agreeing the file's count and total to the ledger first would have exposed the gap.\n\nBecause the bias is unconscious, telling the senior to be careful does not work. Structure does, such as a required reconciliation of data loaded into analytics tools and review by someone outside the team.\n\nSee [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
+      "followups": [
+        "What are the other four unconscious biases?",
+        "Why don't reminders to avoid bias work?",
+        "Does automation bias apply to ERP reports too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01276.mcq-explain-choices": 1,
+    "MCQ-AUD-01276.mcq-concept": 1,
+    "MCQ-AUD-01276.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00123",
+  "hash": "0c19f5bf8df8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $637.50. The job cost sheet collects the actual direct costs and the overhead applied at each activity rate, each rate on its own driver. Overhead is (3 × $250) + (10 × $80) + (40 × $30) = $750 + $800 + $1,200 = $2,750. With $6,000 of materials and 200 × $20 = $4,000 of labor, the job costs $12,750, or $12,750 ÷ 20 = $637.50 a table.\n\n**$637.50.** This is the answer, as computed above.\n\n**$650.00.** This applies the old plantwide rate, 200 hours × $15 = $3,000 of overhead, so the job costs $13,000, or $650.00 a table. Bear Co. now applies overhead with activity rates.\n\n**$850.00.** This charges a setup for each of the 20 tables, 20 × $250 = $5,000, as if setups were a unit-level activity. Overhead becomes $5,000 + $800 + $1,200 = $7,000, and ($10,000 + $7,000) ÷ 20 = $850.00. A setup is done once per batch, and Job 512 needed 3.\n\n**$877.50.** This applies the $30 machine hour rate to the job's 200 direct labor hours, $6,000 instead of $1,200. Overhead becomes $750 + $800 + $6,000 = $7,550, and ($10,000 + $7,550) ÷ 20 = $877.50. Each activity rate is applied to its own driver, and the job ran 40 machine hours.",
+      "followups": [
+        "Why did the plantwide rate overcost Job 512?",
+        "What would 6 setups add to the job's cost?",
+        "Do direct labor hours still drive any overhead here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines job order costing with activity-based overhead. A job cost sheet collects a job's direct materials and direct labor at actual cost and adds overhead applied at predetermined rates. Under ABC, there is one rate per activity, each applied to the job's use of that activity's driver, in place of one plantwide rate on labor hours.\n\n| Job 512 | Computation | Amount |\n|---|---|---:|\n| Direct materials | Given | $6,000 |\n| Direct labor | 200 hours × $20 | 4,000 |\n| Setups | 3 × $250 | 750 |\n| Design engineering | 10 hours × $80 | 800 |\n| Machining | 40 machine hours × $30 | 1,200 |\n| Total job cost | | $12,750 |\n| Per table | $12,750 ÷ 20 | $637.50 |\n\nThe old plantwide rate would have charged 200 × $15 = $3,000 of overhead, $250 more than ABC's $2,750. Job 512 uses a lot of labor but needs few setups and little machine time, so a labor hour rate overcharged it. ABC charges it only for the activities it actually used.\n\nThe two arithmetic traps both apply a rate to the wrong driver: a setup per table instead of per batch, or the machine hour rate on labor hours. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "followups": [
+        "Which of the three activities is batch-level here?",
+        "Why does a labor-heavy job lose overhead under ABC?",
+        "How would a job with 10 setups fare under ABC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00123.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Direct materials.** $6,000.\n2. **Direct labor.** 200 hours × $20 = $4,000.\n3. **Apply each activity rate to its own driver.** Setups: 3 × $250 = $750. Design engineering: 10 × $80 = $800. Machining: 40 × $30 = $1,200.\n4. **Total the overhead.** $750 + $800 + $1,200 = $2,750.\n5. **Total the job.** $6,000 + $4,000 + $2,750 = $12,750.\n6. **Find the cost per table.** $12,750 ÷ 20 = $637.50.\n\nThe answer is $637.50.\n\nOn the exam, line up each rate with its driver before multiplying. The job's 200 direct labor hours price the labor but no longer drive any overhead, and setups count per batch, not per table.",
+      "followups": [
+        "What would the job cost under the old $15 rate?",
+        "What if the job had needed 60 machine hours?",
+        "How much overhead did the plantwide rate overcharge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00123.mcq-explain-choices": 1,
+    "MCQ-BAR-00123.mcq-concept": 1,
+    "MCQ-BAR-00123.mcq-steps": 1
+  }
+}

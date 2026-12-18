@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01534",
+  "hash": "1539be242162",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $850,000. How in-process R&D is acquired decides its treatment: in a business combination it is capitalized at fair value regardless of alternative future use, and in an asset acquisition it is capitalized only if it has an alternative future use.\n\n**$150,000.** This applies the alternative future use test to the business combination too and expenses Kodiak's project. That test governs asset acquisitions only. In-process R&D acquired in a business combination is recognized as an intangible asset at fair value whether or not it has an alternative future use.\n\n**$600,000.** This measures Kodiak's project at the $450,000 Kodiak spent on it, plus the $150,000 compound. Kodiak's spending was its own R&D expense and does not measure what Panda bought; in a business combination the project is recognized at its acquisition-date fair value, $700,000.\n\n**$700,000.** This capitalizes only the business combination's project and expenses the compound. In an asset acquisition, in-process R&D with an alternative future use is capitalized and amortized. The compound can serve several other programs, so it is an asset.\n\n**$850,000.** This is the answer: $700,000 for Kodiak's project plus $150,000 for the compound. The $250,000 drug project, bought in an asset acquisition with no alternative future use, is R&D expense at once.\n\n| Acquisition | Alternative future use? | Treatment | Asset |\n|---|---|---|---:|\n| Business combination project | No | Capitalize at fair value | $700,000 |\n| Asset acquisition, compound | Yes | Capitalize and amortize | $150,000 |\n| Asset acquisition, drug project | No | Expense as R&D | $0 |\n| Total | | | $850,000 |",
+      "followups": [
+        "How is Kodiak's project accounted for after the acquisition?",
+        "Over what period is the compound amortized?",
+        "What happens if Kodiak's project is abandoned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the treatment of acquired in-process R&D (IPR&D), a research project that is under way but not finished when it is acquired.\n\n**The idea.** A company's own R&D is expensed because its value is uncertain. When a company buys a whole business, though, a business combination recognizes each identifiable asset at fair value, unfinished projects included. Buying a single project outside a business combination is closer to spending on R&D directly, so the alternative future use test applies again.\n\n**The rule.**\n\n| How IPR&D is acquired | Treatment |\n|---|---|\n| Business combination | Intangible asset at fair value, whether or not it has an alternative future use; indefinite-lived until completed or abandoned |\n| Asset acquisition, no alternative future use | Expense immediately as R&D |\n| Asset acquisition, with an alternative future use | Capitalize and amortize |\n\n**Applied here.** Kodiak's project came with a business combination, so Panda recognizes it at its $700,000 fair value; the $450,000 Kodiak spent does not matter. The compound was bought in an asset acquisition and can serve other programs, so its $150,000 cost is capitalized. The drug project with no alternative future use is $250,000 of R&D expense. Panda recognizes $850,000 of intangible assets.\n\nSee [Acquired In-Process R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd).",
+      "followups": [
+        "Is business combination IPR&D amortized while in process?",
+        "What happens when Kodiak's project is completed?",
+        "What if the drug project could serve other programs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01534.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify how each project was acquired.** One came in a business combination; two came in asset acquisitions.\n2. **Business combination: capitalize at fair value.** Kodiak's project: $700,000, not the $450,000 Kodiak spent.\n3. **Asset acquisition with an alternative future use: capitalize.** The compound: $150,000.\n4. **Asset acquisition with no alternative future use: expense.** The drug project: $250,000 to R&D expense, $0 to assets.\n5. **Add the assets.** $700,000 + $150,000 = $850,000.\n\nThe answer is $850,000. On the exam, ask \"business combination or asset acquisition?\" first, and apply the alternative future use test only to asset acquisitions.",
+      "followups": [
+        "What is Panda's R&D expense from these acquisitions?",
+        "How is the business combination project tested for impairment?",
+        "What if the compound came in the business combination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01534.mcq-explain-choices": 1,
+    "MCQ-BAR-01534.mcq-concept": 1,
+    "MCQ-BAR-01534.mcq-steps": 1
+  }
+}

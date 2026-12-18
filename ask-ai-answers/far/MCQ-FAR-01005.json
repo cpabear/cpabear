@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01005",
+  "hash": "6acd5657b084",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear's prospects for future net cash inflows. General purpose financial reports are meant to help existing and potential investors, lenders, and other creditors decide whether to provide resources to an entity, and to make that decision they need to assess its prospects for future net cash inflows and management's stewardship of its resources.\n\n**The amounts Bear's managers need for next year's budget.** This confuses the reports' audience. Managers can get whatever they need for budgeting from inside the company, so general purpose reports are not directed to them.\n\n**Bear's compliance with its industry's regulations.** Regulators may read the reports, but the reports are not primarily directed to them. Assessing compliance is a regulator's purpose, not a capital provider's.\n\n**The taxable income Bear will report to the IRS.** Taxing authorities are another group the reports are not directed to, and taxable income is measured under tax law, not GAAP.\n\n**Bear's prospects for future net cash inflows.** This is the answer. Polar, deciding whether to buy shares, and the bank, deciding whether to renew the line of credit, both care whether Bear will generate cash: to reward its shareholders, or to pay interest and repay the bank. Information about Bear's economic resources, the claims against them, and the changes in both (its financial position and performance) feeds that assessment, along with how well management has looked after those resources.\n\nThe key ideas for the exam are decision-usefulness and capital providers. When a choice is built around managers, regulators, taxing authorities, or the general public, it is usually a distractor.",
+      "followups": [
+        "What does stewardship mean in the framework?",
+        "Why are managers not primary users of the reports?",
+        "What information about financial position do users need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Financial statements are written for the people who put resources into a business. Investors and lenders have to decide whether to provide resources, and most cannot demand reports tailored to them, so general purpose reports are designed for their needs.\n\nThe rule comes from Chapter 1 of the framework. The objective of general purpose financial reporting is to provide financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity. To make those decisions, users need to assess the entity's prospects for future net cash inflows and how well management has discharged its stewardship of the entity's resources. That requires information about the entity's economic resources and the claims against them (financial position) and about changes in them (financial performance).\n\nApplied here: Polar is a potential investor and the bank is a lender, so both are primary users. Each wants to know whether Bear will produce enough cash to reward the investment or repay the credit. Budgets, regulatory compliance, and taxable income serve managers, regulators, and taxing authorities, groups the reports are not directed to. The $500,000 size of the credit line does not change the analysis.\n\nThe chapter covers this in [Objective of General Purpose Financial Reporting](/far/introduction-and-conceptual-framework/conceptual-framework#objective-of-general-purpose-financial-reporting).",
+      "followups": [
+        "What can general purpose reports not tell users?",
+        "Why doesn't equity equal the market value of shares?",
+        "Are potential investors primary users too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01005.mcq-explain-choices": 1,
+    "MCQ-FAR-01005.mcq-concept": 1,
+    "MCQ-FAR-01005.mcq-remember": 1
+  }
+}

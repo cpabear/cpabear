@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01042",
+  "hash": "f5334cb108ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is data location. Counsel's concern is not how the system is configured or who at the provider can see the data, but which country's laws reach it.\n\n**Data location.** This is the answer. Data stored in another country may be subject to that country's laws, and here those laws let its government demand access to the payroll records, Social Security numbers included. Correct configuration and a clean SOC report do not change where the data sits.\n\n**Multi-tenancy.** Many customers share the provider's infrastructure, so a failure in the provider's isolation could expose one customer's data to another. That is a technical risk among customers. Counsel's concern is a government's legal reach, and nothing suggests any other customer could see Kingfisher's data.\n\n**Misconfiguration.** Misconfiguration means storage left publicly readable or security settings left at insecure defaults. Kingfisher configured user access correctly, so this is not the risk counsel found.\n\n**Provider insiders.** The provider's own staff may have access to customer data, which is a real cloud risk. But counsel's concern is a foreign government, not the provider's employees.\n\n| Cloud risk | What threatens the data |\n|---|---|\n| Misconfiguration | The customer's own settings |\n| Multi-tenancy | Other customers, if isolation fails |\n| Provider insiders | The provider's staff |\n| Data location | The laws of the country where it is stored |\n\nData location is the cloud risk that is legal rather than technical, which is why a lawyer, not the IT staff, spotted it. Kingfisher should know where its data is stored, and a common response is a contract term that limits where the provider may keep it.",
+      "followups": [
+        "Who fixes a misconfigured storage bucket in the cloud?",
+        "What is a shared responsibility gap?",
+        "Why does account hijacking matter so much in the cloud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the risks particular to cloud environments, and the one among them that is legal rather than technical.\n\nThe idea: moving data to the cloud means trusting a provider's infrastructure, staff, and locations. Most cloud risks are about security failures: a setting left open, isolation between customers that breaks, or stolen administrator credentials. One is about law. When the provider stores data in another country, that country's laws can apply to it, whatever the customer's own security.\n\nThe rule: the chapter lists the cloud risks as shared responsibility gaps, misconfiguration, insecure APIs, multi-tenancy, account hijacking, provider insiders, and data location. Data location means data stored in another country may be subject to different laws.\n\nApplied to Kingfisher: the company did its part well. User access is configured correctly, so there is no misconfiguration, and the provider's SOC 2 report shows no exceptions, so the provider's controls appear to work. Even so, the payroll records, with employees' Social Security numbers, sit in a data center in a country whose government can demand access to data held there. That exposure comes from where the data is, not from any failure of controls. Kingfisher needs to know where its data is stored and to decide whether that location is acceptable.\n\nSee [Cloud Environments](/isc/security/threats-and-attacks#cloud-environments).",
+      "followups": [
+        "What is the multi-tenancy risk in cloud computing?",
+        "How do insecure APIs threaten cloud services?",
+        "Who handles backups under infrastructure as a service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01042.mcq-explain-choices": 1,
+    "MCQ-ISC-01042.mcq-concept": 1
+  }
+}

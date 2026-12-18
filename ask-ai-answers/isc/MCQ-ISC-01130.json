@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01130",
+  "hash": "4de4b9ed75a0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In deciding how extensive its own tests need to be.\" Internal audit's work is one of the matters the service auditor considers in assessing risk and planning its tests, but it never takes the place of those tests.\n\n**In place of its own tests.** This overstates what internal audit's work can do. The service auditor still tests Polar's backup controls itself, with samples drawn from the whole of Year 2, because its opinion must rest on its own evidence about operating effectiveness throughout the period.\n\n**As a reason to test more extensively.** This gets the direction wrong. Internal audit found no exceptions in 30 backup jobs, which does not raise the risk that the controls failed. What calls for more testing is a higher assessed risk: deviations reported in prior SOC reports, significant changes during the period, a complex system that leans on IT, or fraud risk.\n\n**Not at all, since internal audit is not independent.** This throws away useful information. Internal audit is part of Polar, but the work of the service organization's internal audit function is one of the matters the service auditor considers in its risk assessment.\n\n**In deciding how extensive its own tests need to be.** This is the answer. Internal audit's clean results can inform the extent of the service auditor's tests of the backup controls, while the tests themselves remain the service auditor's own.",
+      "followups": [
+        "What else does the service auditor consider in assessing risk?",
+        "Would internal audit exceptions change the service auditor's plan?",
+        "How does a significant system change affect testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor's risk assessment works and where the service organization's internal audit function fits into it.\n\nThe idea: the service auditor cannot test everything with equal intensity, so it first works out where the risks are. It obtains an understanding of the system and its environment, then assesses the risks that the description is not presented as required and that controls were not suitably designed or did not operate effectively. Those risks drive the nature, timing, and extent of its tests.\n\nThe rule: among the matters the service auditor considers are how complex the system is and how much it relies on IT, significant changes during the period, deviations reported in prior SOC reports, fraud risk, and the work of the service organization's internal audit function. Internal audit's work can inform the service auditor's plan, but it does not replace the service auditor's own tests.\n\nApplied here: Polar's internal audit function tested the backup controls in June, Year 2, and found no exceptions. Honeycomb & Hollow may consider those results in deciding how extensive its own tests of the backup controls need to be. It still performs those tests itself, across the whole of Year 2, because a Type 2 opinion covers operating effectiveness throughout the period. Clean results are no reason to test more, and the fact that internal audit is part of Polar is no reason to ignore its work.\n\nThe chapter's section on [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment) works a similar example in which Polar moves its database and internal audit tests the backups.",
+      "followups": [
+        "What fraud risks does the service auditor consider?",
+        "How do prior SOC report deviations affect planned tests?",
+        "How is management's own risk assessment evaluated in SOC 2®?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01130.mcq-explain-choices": 1,
+    "MCQ-ISC-01130.mcq-concept": 1
+  }
+}

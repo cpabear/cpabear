@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00492",
+  "hash": "02677d525b69",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is not supported, because the threshold is twice materiality. Testing a review control asks two separate questions: did it operate as designed, and is it precise enough to detect a misstatement that could be material? Polar's review passes the first and fails the second.\n\n**Supported, because the CFO investigated every change over the threshold.** This answers only the first question. The test shows the review operated as designed, not that the design can catch a material misstatement. A review that runs perfectly with too high a threshold still misses what matters.\n\n**Not supported, because the threshold is twice materiality.** This is the answer. $3,000,000 ÷ $1,500,000 = 2. A misstatement of up to $3,000,000 in a region, twice materiality, would not trigger an investigation. A $2,500,000 misstatement, for example, could pass without a question. So the review cannot address the risk that revenue is materially misstated, however consistently the CFO performs it.\n\n**Supported, because the threshold is under 10% of each region's revenue.** The threshold is $3,000,000 ÷ $40,000,000 = 7.5% of a region's quarterly revenue, which sounds tight. But precision is measured against materiality, not against the size of the account. A threshold that is small next to $40,000,000 can still let a material misstatement through.\n\n**Not supported, because the review detects errors instead of preventing them.** Detective and preventive controls can both address a risk of material misstatement, and many key controls are detective reviews. The problem with this review is its precision, not its type.\n\nThe auditor designs substantive procedures for revenue without relying on the review and evaluates the imprecise design as a possible control deficiency.",
+      "followups": [
+        "What threshold would make this review precise enough?",
+        "Is an imprecise review a design deficiency or an operating one?",
+        "How does losing this reliance change the revenue procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the precision of a management review control.\n\nThink of a review as a net. Casting it every quarter, and writing down what it caught, shows that the net is used. It says nothing about whether the holes are small enough to catch the fish that matter. Precision is the size of the hole: the smallest misstatement the review would actually pick up.\n\nThe chapter's rule is that testing a review asks whether it is precise enough to detect a misstatement that could be material, and that precision is measured against materiality, not against the size of the account. A review that investigates only variances larger than materiality cannot address the risk, however carefully it is performed and signed.\n\n| Question | Polar's review |\n|---|---|\n| Did it operate as designed? | Yes: the CFO investigated every change over $3,000,000 and documented the explanations |\n| Is it precise enough? | No: the $3,000,000 threshold is twice the $1,500,000 materiality |\n\nBecause the review fails the second question, the auditor cannot rely on it for the risk that revenue is materially misstated. A misstatement of up to $3,000,000 in a region would pass without investigation. The 7.5% ratio of the threshold to a region's quarterly revenue is the wrong comparison, and whether the review detects or prevents does not matter. The auditor designs its revenue procedures without this reliance and evaluates the design as a possible control deficiency. See [Testing Management Review Controls](/aud/audit-evidence-and-procedures/tests-of-controls#testing-management-review-controls).",
+      "followups": [
+        "How would the auditor test the CFO's documented explanations?",
+        "Why compare the threshold with materiality and not revenue?",
+        "Would a quarterly threshold of $1,000,000 be precise enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00492.mcq-explain-choices": 1,
+    "MCQ-AUD-00492.mcq-concept": 1,
+    "MCQ-AUD-00492.mcq-remember": 1
+  }
+}

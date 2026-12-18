@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01002",
+  "hash": "180db38a8e4e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,000. Current liabilities are the obligations Polar will settle within the next year, measured on the accrual basis, so they include interest that has accrued but has not been paid or recorded.\n\n**$72,000.** This is accounts payable of $60,000 plus $12,000 of accrued interest, with the entire note treated as noncurrent. But $100,000 of the note is due on July 1, Year 3, within a year of the balance sheet date, so that installment is current.\n\n**$160,000.** This includes accounts payable and the first installment, $60,000 + $100,000, but leaves out interest because Polar has neither paid nor recorded any. Interest accrues with the passage of time: from July 1 to December 31, Year 2, Polar owes $400,000 × 6% × 6/12 = $12,000, due July 1, Year 3.\n\n**$172,000.** This is the answer: $60,000 + $100,000 + $12,000. Each piece will be settled within the next year.\n\n**$472,000.** This reports the whole $400,000 note as current, plus $60,000 and $12,000. Only the installment due July 1, Year 3, is current; the remaining $300,000 is due on July 1 of Years 4, 5, and 6 and is noncurrent.\n\nThe bonds are there to test classification: they are due in Year 8, so they are noncurrent, and their interest is paid through December 31, Year 2, so nothing has accrued on them.\n\n| Item | Current | Noncurrent |\n|---|---:|---:|\n| Accounts payable | $60,000 | |\n| Note, installment due Year 3 | 100,000 | |\n| Note, installments due Years 4 to 6 | | $300,000 |\n| Accrued interest on the note | 12,000 | |\n| Bonds payable | | 500,000 |\n| Total | $172,000 | $800,000 |",
+      "followups": [
+        "How much interest will Polar pay on July 1, Year 3?",
+        "How do these current liabilities bear on Polar's liquidity?",
+        "What if the first installment were due in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two presentation ideas the chapter says come up again and again: classification and accrual accounting.\n\nThe idea: the exam often asks not whether a liability exists but where it belongs. A single note can be partly current and partly noncurrent, and an obligation can belong on the balance sheet even though no bill has arrived and no cash has moved.\n\nThe rules:\n\n- **Classification.** A liability is current or noncurrent depending on when it will be settled. The portion due within the next year is current; the rest is noncurrent.\n- **Accrual accounting.** An entity recognizes economic events when they occur, not when cash changes hands. Interest is incurred as time passes, so it is accrued at year-end even if it is paid later.\n\nApplied to Polar: the $400,000 note is split. The $100,000 installment due July 1, Year 3, is current, and the $300,000 due in Years 4 through 6 is noncurrent. Interest for July through December, Year 2, $400,000 × 6% × 6/12 = $12,000, has been incurred and is owed with the first installment, so it is a current liability even though Polar has not recorded it. With accounts payable of $60,000, current liabilities are $172,000. The bonds, due in Year 8, are noncurrent.\n\nThis classification feeds directly into liquidity: lenders compare current liabilities like these with current assets. See [Core Presentation Ideas Tested in FAR](/far/introduction-and-conceptual-framework/introduction#core-presentation-ideas-tested-in-far).",
+      "followups": [
+        "What other accrued expenses commonly appear at year-end?",
+        "How does classification affect the current ratio?",
+        "When is a short-term investment a cash equivalent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01002.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the plainly current item.** Accounts payable: $60,000.\n2. **Split the note by due date.** The installment due July 1, Year 3, falls within a year: $100,000 current. The other $300,000, due in Years 4 to 6, is noncurrent.\n3. **Accrue the interest.** The note was issued July 1, Year 2, so six months have passed: $400,000 × 6% × 6/12 = $12,000, owed July 1, Year 3.\n4. **Check the bonds.** They are due in Year 8, and their interest is paid through December 31: noncurrent, with nothing accrued.\n5. **Add the current items.** $60,000 + $100,000 + $12,000 = $172,000.\n\nThe answer is $172,000. Exam habit: for every note, ask how much is due within a year and how much interest has accrued since the last payment.",
+      "followups": [
+        "What adjusting entry records the accrued interest?",
+        "How much interest expense does Polar report for Year 2?",
+        "Where does the noncurrent part of the note appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01002.mcq-explain-choices": 1,
+    "MCQ-FAR-01002.mcq-concept": 1,
+    "MCQ-FAR-01002.mcq-steps": 1
+  }
+}

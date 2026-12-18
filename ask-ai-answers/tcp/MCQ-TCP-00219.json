@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00219",
+  "hash": "d9977ffa124c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Sloth Security deducts its pre-2018 NOL first, in full, and only then applies the 80% limit to the post-2017 NOL, measured on what is left.\n\n**$0.** This deducts the 2017 NOL in full and then 80% of the whole $500,000, or $400,000, for the 2022 NOL: $500,000 - $100,000 - $400,000 = $0. The 80% limit is measured on taxable income after the pre-2018 deduction, $400,000, not on the starting $500,000.\n\n**$80,000.** This is the answer. The 2017 NOL arose in a tax year beginning before 2018, so it has no 80% limit: Sloth Security deducts all $100,000, leaving $400,000. The 2022 NOL is limited to 80% × $400,000 = $320,000. Taxable income is $500,000 - $100,000 - $320,000 = $80,000.\n\n**$100,000.** This applies one 80% limit to both NOLs together: 80% × $500,000 = $400,000 deducted, leaving $100,000. NOLs from tax years beginning before 2018 are not subject to the 80% limit, so the two are handled separately.\n\n**$320,000.** This is the deduction for the 2022 NOL, not taxable income. Taxable income is what remains after both NOL deductions.\n\nThe rest of the 2022 NOL, $600,000 - $320,000 = $280,000, carries forward to 2027 with no expiration date.",
+      "followups": [
+        "How long can a pre-2018 NOL be carried forward?",
+        "Could the 2022 NOL be carried back instead?",
+        "What tax does Sloth Security owe on $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the two generations of NOL rules work together when a corporation carries both into the same year.\n\nNOLs arising in tax years beginning after 2017 follow new rules, but older NOLs keep the old ones:\n\n| | Pre-2018 NOL | Post-2017 NOL |\n|---|---|---|\n| Carryback | 2 years | None (except farming losses) |\n| Carryforward | 20 years | Indefinite |\n| Annual limit | None | 80% of taxable income before the NOL deduction |\n\nWhen a corporation has both, the order matters. It deducts its pre-2018 NOLs first, in full. The 80% limit then applies to the post-2017 NOLs, measured on taxable income **after** the pre-2018 deduction.\n\nFor Sloth Security:\n\n- The 2017 NOL absorbs $100,000, with no limit, leaving $400,000.\n- The 2022 NOL is limited to 80% × $400,000 = $320,000.\n- Taxable income is $500,000 - $100,000 - $320,000 = $80,000.\n\nThe unused $280,000 of the 2022 NOL carries forward indefinitely, still subject to the 80% limit each year. That is why taxable income is $80,000, not zero, even though Sloth Security's NOLs far exceed its income. See [Carryforward and the 80% Limit](/tcp/entity-tax-compliance/c-corporations#carryforward-and-the-80-limit).",
+      "followups": [
+        "Why do NOL questions on TCP give real dates?",
+        "What if the 2017 NOL were $600,000 instead?",
+        "Can taxable income ever reach zero with only post-2017 NOLs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00219.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the NOLs by when they arose.** The 2017 NOL is from a tax year beginning before 2018: no 80% limit. The 2022 NOL is post-2017: limited to 80%.\n2. **Deduct the pre-2018 NOL first, in full.** $500,000 - $100,000 = $400,000.\n3. **Compute the 80% limit on what remains.** 80% × $400,000 = $320,000.\n4. **Compare the limit with the 2022 NOL.** $320,000 is less than $600,000, so the deduction is $320,000.\n5. **Find taxable income.** $400,000 - $320,000 = $80,000.\n6. **Track the carryforward.** $600,000 - $320,000 = $280,000 of the 2022 NOL carries to 2027.\n\nAnswer: $80,000.\n\nWhen a question gives two NOLs with dates, deduct the older one first and compute the 80% limit only after it.",
+      "followups": [
+        "What if 2026 income before NOLs were $50,000?",
+        "When would the 2017 NOL expire?",
+        "How much of the 2022 NOL could 2027 absorb?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00219.mcq-explain-choices": 1,
+    "MCQ-TCP-00219.mcq-concept": 1,
+    "MCQ-TCP-00219.mcq-steps": 1
+  }
+}

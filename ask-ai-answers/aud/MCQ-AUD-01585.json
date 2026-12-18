@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01585",
+  "hash": "42b566eb9971",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Increasing the sample size from 200 to 300 items.\" The width of a classical variables sampling interval depends on three things: the confidence level, the variability of the sample, and the sample size. Of these changes, only a larger sample narrows it.\n\n**Increasing the sample size.** This is the answer. A larger sample gives a more reliable estimate of the population's audited value, so the interval around the estimate tightens.\n\n**Raising the confidence level to 95%.** Higher confidence widens the interval. To be more sure that the range contains the true value, the auditor has to make the range wider.\n\n**Raising tolerable misstatement.** Tolerable misstatement is not one of the three factors that set the interval's width. It affects how large a sample the auditor plans and how much misstatement it can accept. If anything, a higher tolerable misstatement lets the auditor plan a smaller sample, which would widen the interval.\n\n**Finding greater variability.** A larger standard deviation in the sample's audited values makes the estimate less precise, so the interval widens.\n\n| Change | Effect on the precision range |\n|---|---|\n| Larger sample | Narrower |\n| Higher confidence level | Wider |\n| Greater variability | Wider |\n| Higher tolerable misstatement | No direct effect |",
+      "followups": [
+        "How is the precision range used to accept or reject?",
+        "How does stratification reduce variability?",
+        "What if the recorded amount falls outside the interval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the decision rule in classical variables sampling and what controls the width of its confidence interval.\n\nThe idea: a sample gives a point estimate of the population's audited value, but a different sample would give a different estimate. The auditor wraps the estimate in a range, the precision or allowance for sampling risk, and accepts the recorded amount if it falls inside that range.\n\nThe rule: the width of the interval depends on the confidence level, the variability of the sample, and the sample size. A larger sample or a less variable population gives a tighter interval; a higher confidence level or more variability gives a wider one. A recorded amount inside the interval supports the conclusion that the balance is not materially misstated. One outside means it may be, and the auditor investigates further or proposes an adjustment.\n\nApplied to Cub: the auditor's 200 items at 90% confidence give an interval of some width. Testing 300 items instead narrows it. Raising confidence to 95%, or finding more variable audited values, widens it. Tolerable misstatement does not set the width of the interval a given sample produces.\n\nSee [The Decision Rule](/aud/audit-sampling/sampling-for-substantive-tests#the-decision-rule).",
+      "followups": [
+        "Why does a higher confidence level widen the interval?",
+        "How does stratification affect the precision range?",
+        "What should the auditor do if the recorded amount is outside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01585.mcq-explain-choices": 1,
+    "MCQ-AUD-01585.mcq-concept": 1
+  }
+}

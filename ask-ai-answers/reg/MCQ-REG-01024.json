@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01024",
+  "hash": "e60e8cee1d1d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Ava recovers the ring, because Ben had no rights in it to pass on. Entrusting lets a merchant transfer the entruster's rights, and a thief has none.\n\n**Cara keeps it, she bought from a jewelry dealer in the ordinary course.** Cara does look like a buyer in the ordinary course: she bought in good faith from a merchant that deals in jewelry. But entrusting gives the merchant power to transfer all of the entruster's rights, and no more. The entruster was Ben, who stole the ring and had no title.\n\n**Cara keeps it, Grizzly had voidable title.** Voidable title arises when a buyer gets goods from the owner by fraud or with a bad check. Grizzly did not buy the ring from anyone; it took the ring for repair and never had any title, voidable or otherwise.\n\n**Ava recovers it, Ben had no rights to pass on.** This is the answer. A thief has no title and cannot pass any, even through a good-faith sale by a dealer. Ava never chose to hand her ring to a merchant, so as the owner of stolen goods she can recover them from whoever holds them.\n\n**Ava recovers it, the ring was left only for repair.** Entrusting covers goods handed to a merchant for any reason, including repair. Had Ava herself left the ring with Grizzly, Cara would have taken Ava's title, and Ava's remedy would have been against Grizzly.",
+      "followups": [
+        "What would change if Ava had left the ring herself?",
+        "Who is a buyer in the ordinary course of business?",
+        "Did Grizzly breach the warranty of title to Cara?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the entrusting rule of UCC §2-403, and its built-in limit.\n\n**The idea.** When an owner chooses to hand goods to a merchant who sells goods of that kind, the owner, not an innocent customer, should bear the risk that the merchant sells them. The rule protects buyers because of the owner's choice, so it can give a buyer only what the person who entrusted the goods had.\n\n**The rule.** Entrusting means handing goods to a merchant who deals in goods of that kind, for any reason, such as repair. The merchant then has the power to transfer all of the entruster's rights to a buyer in the ordinary course of business: one who buys in good faith, without knowing the sale violates the owner's rights. Theft is different: a thief has no title at all and cannot pass any, so the owner can recover stolen goods from whoever holds them.\n\n**Applied here.** Grizzly repairs and sells jewelry, and Cara bought in good faith, so the sale looks like a classic entrusting case. But the entruster was Ben, a thief. Grizzly could transfer only Ben's rights, which were none, so Cara took no title. Ava never entrusted the ring to anyone, and she can recover it from Cara. Cara's claim is against Grizzly.\n\nSee [Entrusting](/reg/business-law/sales-article-of-the-ucc#entrusting).",
+      "followups": [
+        "How does voidable title differ from entrusting?",
+        "Does entrusting protect a buyer from a repair-only shop?",
+        "What if Cara had known the ring was not Grizzly's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01024.mcq-explain-choices": 1,
+    "MCQ-REG-01024.mcq-concept": 1
+  }
+}

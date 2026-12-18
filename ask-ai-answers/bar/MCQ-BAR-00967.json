@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00967",
+  "hash": "19a55b295b75",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00967.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Property tax levies and collections for ten years.\" Ten-year trend information belongs in the statistical section. The other three items each belong in one of MD&A's five sections.\n\n**Condensed net position for the current and prior years.** Condensed government-wide information for the current and prior years is MD&A's financial summary, its second section.\n\n**Reasons the general fund's balance fell this year.** Explaining why a major fund's balance changed is part of MD&A's detailed analyses. The general fund is always a major fund.\n\n**A bond rating downgrade that occurred this year.** Changes in credit ratings belong in MD&A's section on significant capital asset and long-term financing activity, even though a downgrade also says something about the city's longer-term condition.\n\n**Property tax levies and collections for ten years.** This is the answer. The statistical section presents detailed information, mostly in ten-year trends, to help readers assess the government's economic condition. A ten-year schedule of property tax levies and collections is revenue capacity information, one of the section's five categories. MD&A, by contrast, compares only the current year with the prior year.",
+      "followups": [
+        "What are the five categories of the statistical section?",
+        "Is the statistical section audited?",
+        "Where would this year's rise in property tax revenue be explained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00967.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between MD&A and the statistical section, two parts of the annual comprehensive financial report that both put the year's results in context.\n\nThe idea: the difference is time span and purpose. MD&A analyzes this year against last year and explains why things changed. The statistical section steps back and shows long trends, mostly ten years, so readers can assess the government's economic condition.\n\n| Feature | MD&A | Statistical section |\n|---|---|---|\n| Place in the ACFR | Front of the financial section | Third section of the ACFR |\n| Classification | RSI | Neither RSI nor part of the basic statements; not audited |\n| Time span | Current year compared with the prior year | Mostly ten-year trends |\n| Purpose | Explain whether financial position improved or worsened, and why | Help readers assess economic condition |\n\nThe statistical section, governed by GASB 44, has five categories: financial trends, revenue capacity, debt capacity, demographic and economic information, and operating information. Property tax levies and collections are revenue capacity information.\n\nApplying the test to Panda City's four items: the two-year condensed net position, the reasons for the general fund's decline, and the rating downgrade are all this-year analysis, so they belong in MD&A. Only the ten-year history of levies and collections is a trend. That is why the answer is property tax levies and collections for ten years. See [The Statistical Section](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-statistical-section).",
+      "followups": [
+        "Which category holds the principal employers schedule?",
+        "What does the debt capacity category include?",
+        "Which MD&A section covers credit rating changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00967.mcq-explain-choices": 1,
+    "MCQ-BAR-00967.mcq-concept": 1,
+    "MCQ-BAR-00967.mcq-remember": 1
+  }
+}

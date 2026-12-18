@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00754",
+  "hash": "c003c235ff89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.35 to 1; current. Recording the $200,000 liability gives $2,700,000 ÷ $2,000,000 = 1.35 to 1, below the 1.5 covenant, and the waiver ends within a year of the balance sheet date, so the note is current.\n\n**1.35 to 1; current.** This is the answer. The consulting services were received in December, so current liabilities rise to $1,800,000 + $200,000 = $2,000,000, while current assets stay at $2,700,000. The ratio falls below 1.5, the lender can demand repayment, and a waiver only to June 30, Year 2, does not run more than a year from December 31, Year 1.\n\n**1.35 to 1; noncurrent.** The ratio is right, but the classification is not. A waiver keeps the note noncurrent only if it runs for more than a year from the balance sheet date. This one lasts six months.\n\n**1.45 to 1; current.** This adds the $200,000 to current assets as well as to current liabilities: $2,900,000 ÷ $2,000,000 = 1.45. But unrecorded consulting services are an expense, so only the liability side changes. The classification is right, but the ratio is not.\n\n**1.50 to 1; noncurrent.** This is the ratio from Polar's unadjusted balance sheet: $2,700,000 ÷ $1,800,000 = 1.50, which just meets the covenant. But the auditor recalculates covenant ratios from the audited figures, which include the unrecorded liability, and those show a violation.\n\nThe auditor would also consider whether the violation bears on the going concern evaluation.",
+      "followups": [
+        "What if the waiver ran to March 31, Year 3?",
+        "How did the auditor find the unrecorded consulting services?",
+        "Must Polar disclose the covenant violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: covenant ratios are recalculated from the audited figures, and after a violation the debt's classification turns on how long any waiver runs.\n\n**The audited ratio.** The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation. That matters here because an audit adjustment moves the ratio across the line. Polar's unadjusted figures give $2,700,000 ÷ $1,800,000 = 1.50, which meets the covenant exactly. Consulting services received in December are a liability and an expense of Year 1, so recording them raises current liabilities to $2,000,000 and leaves current assets unchanged:\n\n| | Before adjustment | After adjustment |\n|---|---|---|\n| Current assets | $2,700,000 | $2,700,000 |\n| Current liabilities | $1,800,000 | $2,000,000 |\n| Current ratio | 1.50 to 1 | 1.35 to 1 |\n\n**The classification.** When a covenant violation lets the lender demand repayment, long-term debt generally must be reclassified as current unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. Polar's waiver runs only to June 30, Year 2, six months, and no grace period is mentioned. So the $3,000,000 note, though it matures in Year 5, is current.\n\nA violation can also signal liquidity problems that bear on the going concern evaluation. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "followups": [
+        "Why can't the auditor rely on management's ratio?",
+        "Would a grace period with a probable cure help Polar?",
+        "What entry records the consulting services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00754.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the audit adjustment.** The $200,000 of December consulting services is an expense and a current liability. Current liabilities: $1,800,000 + $200,000 = $2,000,000. Current assets do not change: $2,700,000.\n2. **Recalculate the ratio.** $2,700,000 ÷ $2,000,000 = 1.35 to 1.\n3. **Compare with the covenant.** 1.35 is below the required 1.5, so Polar violated the covenant and the lender can demand repayment.\n4. **Test the waiver.** It runs to June 30, Year 2, which is not more than a year from December 31, Year 1.\n5. **Classify the note.** Without a qualifying waiver or a grace period, the $3,000,000 note is current, even though it matures in Year 5.\n\nThe answer is 1.35 to 1; current.\n\nOn the exam, a covenant question usually needs a fix to the figures first. Adjust, then compute the ratio, then apply the more-than-a-year test to any waiver.",
+      "followups": [
+        "What if the $200,000 had been inventory received on account?",
+        "Is the whole $3,000,000 note shown as current?",
+        "Does the violation affect the going concern evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00754.mcq-explain-choices": 1,
+    "MCQ-AUD-00754.mcq-concept": 1,
+    "MCQ-AUD-00754.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00361",
+  "hash": "58c7c8848f95",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. The loss is probable, counsel names $400,000 as the most likely amount in the range, and the accrual is not discounted.\n\n**$250,000.** This accrues the minimum of the range. The minimum is used only when no amount in the range is a better estimate than any other. Here counsel singles out $400,000, so the best estimate governs.\n\n**$335,848.** This discounts the best estimate for three years: $400,000 × 0.839619 = $335,848. A litigation accrual is normally not discounted, because the amount and timing of payment are rarely fixed or reliably determinable. Counsel says the timing here is uncertain, so the present value factor does not apply.\n\n**$400,000.** This is the answer. Counsel's best estimate within the $250,000 to $700,000 range is accrued, undiscounted.\n\n**$475,000.** This is the midpoint of the range: ($250,000 + $700,000) / 2 = $475,000. A midpoint is never accrued just because it is in the middle; Grizzly accrues the best estimate.\n\nTwo facts are there to distract. The $1,200,000 the plaintiff seeks is not an estimate of the loss, and the present value factor tempts a discount the rules do not allow. Grizzly also discloses a reasonably possible additional loss of up to $700,000 - $400,000 = $300,000.",
+      "followups": [
+        "When could a litigation accrual be discounted?",
+        "What if counsel had named no most likely amount?",
+        "What does Grizzly's note disclose beyond the $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two measurement rules decide this question.\n\n**Best estimate first.** When a probable loss comes as a range, the accrual is the amount within the range that is a better estimate than any other. Only when no such amount exists does the accrual fall back to the minimum. The midpoint is never used just because it is in the middle.\n\n**No discounting.** A loss contingency is normally accrued at its undiscounted amount. Discounting requires the amount and timing of the payments to be fixed or reliably determinable, which is rarely true of a lawsuit. A case expected to take \"about three years,\" with uncertain timing, does not qualify.\n\nApplying both to Grizzly:\n\n- The loss is probable, and counsel names $400,000 as the most likely amount, so the best estimate is $400,000.\n- The timing is uncertain, so the 0.839619 factor is not used.\n\n```journal\nDec 31, Year 2\nDr. Litigation loss[lo] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nGrizzly then discloses the nature of the suit and the reasonably possible additional loss of up to $300,000, the top of the range less the accrual. The $1,200,000 demand plays no part. That is why the liability is $400,000. See [Measuring a Range of Loss](/far/liabilities/contingencies-and-commitments#measuring-a-range-of-loss).",
+      "followups": [
+        "Why does uncertain timing rule out discounting?",
+        "Is the midpoint of a range ever accrued?",
+        "Does the plaintiff's demand appear anywhere in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00361.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the loss is accrued.** Counsel says it is probable, and a range exists, so it can be reasonably estimated.\n2. **Pick the amount within the range.** Counsel names $400,000 as the most likely amount, so that best estimate is accrued, not the $250,000 minimum or the $475,000 midpoint.\n3. **Decide whether to discount.** Only when the amount and timing of payment are fixed or reliably determinable. Counsel says the timing is uncertain, so the 0.839619 factor is not used. (Using it would give $400,000 × 0.839619 = $335,848.)\n4. **Set aside the demand.** The $1,200,000 the plaintiff seeks is not an estimate.\n5. **Answer.** Litigation liability: $400,000.\n6. **Note the disclosure.** Reasonably possible additional loss: $700,000 - $400,000 = $300,000.\n\nOn the exam, a present value factor in a contingency question is usually a trap. Use it only if the question says both the amount and the timing of payment are fixed.",
+      "followups": [
+        "What if the settlement date and amount were fixed by contract?",
+        "What if the loss were only reasonably possible?",
+        "How is the $300,000 excess presented in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00361.mcq-explain-choices": 1,
+    "MCQ-FAR-00361.mcq-concept": 1,
+    "MCQ-FAR-00361.mcq-steps": 1
+  }
+}

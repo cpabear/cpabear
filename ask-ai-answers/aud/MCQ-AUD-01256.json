@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01256",
+  "hash": "ca7deccef5f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Giving the IT specialist ultimate responsibility for the firm's attest work.\" Non-CPAs may own part of a CPA firm, but a CPA must keep ultimate responsibility for the firm's attest work.\n\n**Giving the IT specialist ultimate responsibility.** This is the answer. Being an active owner lets the specialist hold part of the firm and serve its clients, but not take charge of its attest engagements. That responsibility must rest with a CPA.\n\n**Selling another 15% to a non-CPA who will serve clients full time.** After the sale, non-CPAs would own 10% + 15% = 25% and CPAs 75%, still a majority. The new owner would be actively engaged in serving the firm's clients as a principal occupation, so the sale is permitted. It would be prohibited if the buyer were a passive investor.\n\n**Describing itself as \"Members of the AICPA.\"** The designation requires that all of the firm's CPA owners be AICPA members, and all four CPA partners are. The IT specialist is not a CPA, so whether he belongs to the AICPA does not matter.\n\n**Reorganizing into a professional corporation.** A professional corporation is one of the permitted forms, along with proprietorships, partnerships, limited liability partnerships, and limited liability companies. Changing the form does not affect compliance.\n\n| Condition for non-CPA ownership | Met after the change? |\n|---|---|\n| CPAs own a majority of financial interests and voting rights | Yes, 75% after the sale |\n| Non-CPA owners actively serve the firm's clients | Yes, both work full time |\n| A CPA has ultimate responsibility for attest work | No, if the specialist takes it over |",
+      "followups": [
+        "Can a passive investor own part of a CPA firm?",
+        "May a firm keep a retired partner's name?",
+        "What if non-CPAs held 60% of the voting rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Form of Organization and Name Rule, which governs who may own a CPA firm and what it may call itself.\n\nThe idea: the public trusts a CPA firm because CPAs, who are bound by the Code, control it. Non-CPAs can bring useful skills and share in ownership, but they cannot take control of the firm or of its attest work, and the firm's name must not mislead.\n\nThe rule: a member may practice only in a form of organization permitted by the AICPA Council's resolutions, such as a proprietorship, partnership, limited liability partnership or company, or professional corporation. Non-CPAs may own part of the firm if:\n\n1. CPAs own a majority of the financial interests and voting rights;\n2. each non-CPA owner is actively engaged in providing services to the firm's clients as his or her principal occupation; and\n3. a CPA has ultimate responsibility for the firm's attest work.\n\nA firm may call itself \"Members of the AICPA\" only if all of its CPA owners are members.\n\nApplied to Ursa & Cub: selling 15% more to an active non-CPA leaves CPAs with 75%, so it meets the first two conditions. A professional corporation is a permitted form. All four CPA partners are AICPA members, so the designation is allowed. Giving the IT specialist ultimate responsibility for attest work breaks the third condition, so that change violates the rule.\n\nThe conditions and the Ursa & Cub example are in [Form of Organization and Firm Names](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#form-of-organization-and-firm-names).",
+      "followups": [
+        "Why can't passive investors own part of the firm?",
+        "Can a firm name include a deceased founder?",
+        "What if one CPA partner left the AICPA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01256.mcq-explain-choices": 1,
+    "MCQ-AUD-01256.mcq-concept": 1
+  }
+}

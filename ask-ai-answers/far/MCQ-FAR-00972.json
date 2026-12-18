@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00972",
+  "hash": "029e75d05813",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00972.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000; $0. Two separate questions decide this. Recognition: Grizzly received the machine and took title on December 28, so the asset and the liability belong in Year 2, whenever the invoice arrives. Depreciation: it begins when an asset is placed in service, which was January 15, Year 3.\n\n**$0; $0.** This waits for the invoice. Grizzly took title on December 28, so it owned the machine, and owed for it, at year-end. The January invoice date does not move the asset or the liability into Year 3.\n\n**$48,000; $0.** This is the answer. The machine is a $48,000 asset and liability at December 31, Year 2, but Year 2 has no depreciation on it, because it was not placed in service until January.\n\n**$48,000; $400.** This depreciates the machine for December, the month it arrived: $48,000 ÷ 10 × 1/12 = $400. Arrival is not the start of depreciation; being placed in service is.\n\n**$48,000; $2,400.** This takes a half year of depreciation, $48,000 ÷ 10 × 1/2, as a half-year convention would. Grizzly depreciates from the month an asset is placed in service, which was in Year 3.\n\nWith no invoice at year-end, Grizzly accrues the liability:\n\n```journal\nDec 31, Year 2\nDr. Equipment[a] 48,000\nCr. Accrued liabilities[l] 48,000\n```",
+      "followups": [
+        "What if the machine were placed in service December 30?",
+        "How would the search for unrecorded liabilities find this?",
+        "What is Year 3 depreciation on the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00972.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules that are easy to run together: when an asset and its liability are recognized, and when depreciation starts.\n\n**Recognition follows receipt and title.** Grizzly received the machine on December 28, with title passing on delivery, so it owned the machine and owed for it at December 31. That makes it a Year 2 asset and liability, whenever the invoice arrives. With no invoice by year-end, the liability is accrued, as with goods received but not invoiced. A search for unrecorded liabilities, through invoices received after year-end, is what turns this up.\n\n**Depreciation follows the in-service date.** An asset is depreciated from the month it is placed in service, not the month it is bought or delivered. The machine was installed and placed in service on January 15, Year 3, so it has no depreciation in Year 2.\n\n| Question | Decided by | Date | Year 2 result |\n|---|---|---|---|\n| Is it a Year 2 asset and liability? | Receipt and title | December 28, Year 2 | $48,000 |\n| Is there Year 2 depreciation? | Placed in service | January 15, Year 3 | $0 |\n\nThe same logic appears with construction in progress, where depreciation begins only when a project is placed in service, whatever the paperwork says. See [Construction in Progress](/far/accounting-basics/reconciling-inventory-ppe-and-payables#construction-in-progress).\n\nSo Grizzly adds $48,000 to equipment and no depreciation.",
+      "followups": [
+        "Why doesn't arrival start depreciation?",
+        "What if title passed when the supplier shipped it?",
+        "How are installation costs added to the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00972.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the machine is a Year 2 asset.** Grizzly received it and took title on December 28, Year 2. Yes: $48,000.\n2. **Record the liability.** The invoice had not arrived by year-end, so Grizzly accrues $48,000.\n3. **Find the in-service date.** Installed and placed in service January 15, Year 3.\n4. **Count Year 2 months of depreciation.** Depreciation starts in the month placed in service, so Year 2 has none: $0.\n5. **Answer in the order asked.** Equipment first: $48,000; $0.\n\nOn the exam, separate \"who owns it at year-end?\" from \"when was it put to use?\" Title and receipt answer the first; the in-service date answers the second.",
+      "followups": [
+        "What if the machine sat unused until July, Year 3?",
+        "What if the invoice had arrived December 30?",
+        "How is the accrual cleared when the invoice comes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00972.mcq-explain-choices": 1,
+    "MCQ-FAR-00972.mcq-concept": 1,
+    "MCQ-FAR-00972.mcq-steps": 1
+  }
+}

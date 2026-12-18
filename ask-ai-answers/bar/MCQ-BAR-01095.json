@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01095",
+  "hash": "855ea5958638",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,050,000: the supplies inventory, committed, assigned, and unassigned amounts, $50,000 + $300,000 + $100,000 + $600,000 = $1,050,000. None of them carries a constraint from an outside party or a law.\n\n**$600,000.** This counts only unassigned fund balance, as if every other classification were restricted net position. The committed and assigned amounts and the supplies inventory carry no external restriction either, so they are unrestricted net position too.\n\n**$750,000.** This treats the $300,000 committed by council ordinance as restricted: $1,050,000 - $300,000 = $750,000. A constraint the government imposes on itself, and can remove, is not a restriction of net position. Committed and assigned fund balance have no counterpart in net position and fall into unrestricted.\n\n**$1,000,000.** This treats all nonspendable fund balance as restricted, including the $50,000 of inventory: $1,050,000 - $50,000 = $1,000,000. Inventory is nonspendable only because of its form; no outside party restricts it. Only the permanent fund's principal, which must be kept intact, is restricted.\n\n**$1,050,000.** This is the answer. Restricted net position is the federal grant ($200,000), the permanent fund principal ($500,000, reported as nonexpendable), and the permanent fund's earnings ($30,000), or $730,000. Total fund balance is $1,780,000, so unrestricted is $1,780,000 - $730,000 = $1,050,000.",
+      "followups": [
+        "Why is the permanent fund principal called nonexpendable?",
+        "How would capital assets change net position?",
+        "Is restricted fund balance always restricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how fund balance classifications map to the components of net position in the government-wide statements.\n\nThe idea: fund balance asks how strictly the government is bound to spend resources a certain way, including limits it sets on itself. Net position asks a narrower question: is the use of the resources restricted by someone the government cannot overrule? Limits the council places on itself, and limits that come only from an asset's form, do not count.\n\nThe rule:\n\n| Fund balance classification | Net position component |\n|---|---|\n| Nonspendable: inventory, prepaid items (form only) | Unrestricted |\n| Nonspendable: permanent fund principal (kept intact by a donor or law) | Restricted, nonexpendable |\n| Restricted | Restricted |\n| Committed | Unrestricted |\n| Assigned | Unrestricted |\n| Unassigned | Unrestricted |\n\nCommitted and assigned have no counterpart in net position, because constraints imposed by the government's own governing body are not restrictions.\n\nApplied to Bear City, restricted net position is $200,000 + $500,000 + $30,000 = $730,000, and unrestricted is $50,000 + $300,000 + $100,000 + $600,000 = $1,050,000. Together they equal the $1,780,000 of fund balance, since the question sets aside capital assets, long-term liabilities, and other reconciling items. See [Fund Balance vs. Net Position](/bar/governmental-transactions-and-items/fund-balances-and-components#fund-balance-vs-net-position).",
+      "followups": [
+        "What are the three components of net position?",
+        "Why does fund balance exclude capital assets?",
+        "How are prepaid items treated in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fund balances.** $50,000 + $200,000 + $300,000 + $100,000 + $600,000 + $500,000 + $30,000 = $1,780,000.\n2. **Pick out the outside or legal restrictions.** The federal grant ($200,000) is restricted by the grantor. The permanent fund principal ($500,000) must be kept intact, so it is restricted, nonexpendable. The permanent fund earnings ($30,000) are restricted to cemetery care.\n3. **Total restricted net position.** $200,000 + $500,000 + $30,000 = $730,000.\n4. **Compute unrestricted.** $1,780,000 - $730,000 = $1,050,000.\n5. **Check by adding the pieces.** Inventory $50,000 + committed $300,000 + assigned $100,000 + unassigned $600,000 = $1,050,000.\n\nThe answer is $1,050,000.\n\nOn the exam, split nonspendable fund balance before you map it: inventory and prepaid items go to unrestricted, and only principal that must be kept intact goes to restricted.",
+      "followups": [
+        "What if the council's commitment were required by state law?",
+        "Where is the reconciliation to net position presented?",
+        "How would $40,000 of prepaid insurance be treated here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01095.mcq-explain-choices": 1,
+    "MCQ-BAR-01095.mcq-concept": 1,
+    "MCQ-BAR-01095.mcq-steps": 1
+  }
+}

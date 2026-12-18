@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01065",
+  "hash": "6d900d2146a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $70,000. Both pass-throughs limit an owner's losses to her basis, but an S shareholder gets basis from entity debt only for loans she makes directly, while an LLC member's outside basis includes her share of all of the LLC's debts.\n\n**$30,000; $70,000.** The LLC amount is right, but this gives Kim no basis in the S corporation for her own $10,000 loan. A direct shareholder loan creates debt basis, which absorbs losses once stock basis reaches zero. So she can deduct $30,000 + $10,000 = $40,000.\n\n**$40,000; $40,000.** The S corporation amount is right, but this treats the LLC the same way. An LLC taxed as a partnership follows the partnership rules, so Kim's outside basis includes her $50,000 share of the bank loan and the $10,000 she lent. Her basis is $90,000, more than the $70,000 loss.\n\n**$40,000; $70,000.** This is the answer. In the S corporation, Kim deducts up to $30,000 of stock basis plus $10,000 of debt basis, and the other $30,000 is suspended until she has more basis. In the LLC, $30,000 + $50,000 + $10,000 = $90,000 of outside basis covers the whole $70,000.\n\n**$70,000; $70,000.** This gives Kim basis in the S corporation for half of the bank loan, as a partner would get. An S shareholder gets no basis from the corporation's borrowing from outsiders. Only loans running directly from the shareholder to the corporation count.\n\n| | S corporation | LLC taxed as a partnership |\n|---|---|---|\n| Cash contributed | $30,000 | $30,000 |\n| Kim's direct loan | $10,000 | $10,000 |\n| Share of bank loan | $0 | $50,000 |\n| Basis available | $40,000 | $90,000 |\n| Loss deducted | $40,000 | $70,000 |",
+      "followups": [
+        "Why does an LLC member get basis from the bank loan?",
+        "Which entity suits a startup expecting losses and heavy borrowing?",
+        "What happens to Kim's $30,000 loss that is not deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how each pass-through limits the losses its owners can deduct, and in particular how entity debt counts toward an owner's basis.\n\nThe idea: losses of an S corporation or a partnership pass through to the owners, but an owner can deduct them only up to her investment in the business, measured by basis. The two entities measure that investment differently when the business borrows.\n\nThe rule, from the chapter's comparison of legal characteristics:\n\n- **S corporation.** A shareholder's losses are limited to her stock basis plus her debt basis. Debt basis comes only from loans she makes to the corporation directly. The corporation's borrowing from a bank adds nothing, even though that money funds the losses.\n- **Partnership, including an LLC taxed as one.** A partner's outside basis includes her share of the partnership's liabilities, recourse and nonrecourse alike, plus any loan she makes to it herself.\n\nApplied to Kim: as an S shareholder she has $30,000 of stock basis and $10,000 of debt basis from her own loan, so she deducts $40,000 of her $70,000 loss, and $30,000 waits for more basis. As an LLC member, her outside basis is $30,000 + her $50,000 half of the bank loan + her $10,000 loan = $90,000, enough to deduct the full $70,000.\n\nThis difference is why the chapter points a business expecting early losses and significant borrowing toward a partnership. See [Legal Characteristics](/tcp/entity-tax-planning/formation-and-liquidation#legal-characteristics).",
+      "followups": [
+        "Does guaranteeing the bank loan give an S shareholder basis?",
+        "How is a partner's share of nonrecourse debt figured?",
+        "Do C corporation shareholders ever deduct the corporation's losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01065.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Kim's share of the loss.** $70,000 is allocated to her under either structure.\n2. **S corporation: stock basis.** Her cash contribution gives her $30,000.\n3. **S corporation: debt basis.** Her direct $10,000 loan counts; the bank loan does not. Basis available: $30,000 + $10,000 = $40,000.\n4. **S corporation: deductible loss.** The lesser of $70,000 and $40,000 is $40,000, and $30,000 is suspended.\n5. **LLC: outside basis.** $30,000 contributed + 50% × $100,000 bank loan, or $50,000, + her $10,000 loan = $90,000.\n6. **LLC: deductible loss.** $90,000 exceeds $70,000, so she deducts all $70,000.\n\nThe answer is $40,000; $70,000. On the exam, list each owner's sources of basis side by side, and ask of every debt whether the owner lent the money herself.",
+      "followups": [
+        "What if Kim had lent the business nothing directly?",
+        "How would more stock basis change the S corporation answer?",
+        "What if the business were a C corporation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01065.mcq-explain-choices": 1,
+    "MCQ-TCP-01065.mcq-concept": 1,
+    "MCQ-TCP-01065.mcq-steps": 1
+  }
+}

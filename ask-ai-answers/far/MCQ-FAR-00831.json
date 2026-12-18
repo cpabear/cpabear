@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00831",
+  "hash": "426c67d75dd6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 120,750. Shares issued for cash and treasury shares are weighted by the months they were outstanding, but the stock dividend is applied retroactively, as if it had occurred on January 1.\n\n**115,500.** This weights the stock dividend shares from July 1. The dividend was 10% of the 120,000 shares outstanding then, 12,000 shares, and counting them for six months gives 90,000 + 22,500 + 6,000 - 3,000 = 115,500. A stock dividend brings in no resources, so it restates the shares outstanding before it, as if it had occurred at the beginning of the year.\n\n**120,000.** This is the number of shares outstanding at year-end: 90,000 + 30,000 + 12,000 - 12,000 = 120,000. Basic EPS uses a weighted average, so the April shares count for nine months and the treasury shares are removed only for the last three.\n\n**120,750.** This is the answer. Restate the shares outstanding before the dividend by 110%, then weight each block:\n\n| Block | Shares after the dividend | Months | Weighted |\n|---|---:|---:|---:|\n| Original shares | 99,000 | 12 | 99,000 |\n| Issued April 1 | 33,000 | 9 | 24,750 |\n| Treasury stock, October 1 | (12,000) | 3 | (3,000) |\n| Weighted average | | | 120,750 |\n\n**123,750.** This ignores the treasury stock purchase: 99,000 + 24,750 = 123,750. Reacquired shares are no longer outstanding, so they reduce the weighted average from October 1.",
+      "followups": [
+        "Why don't the treasury shares need the 10% restatement?",
+        "What if the stock dividend came after year-end?",
+        "How would a 2-for-1 split change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the weighted average share count treats two different kinds of share changes.\n\n**Changes that bring in or pay out resources** are weighted by the fraction of the year the shares were outstanding. Shares issued for cash on April 1 count for 9/12 of the year; treasury shares bought on October 1 stop counting for the last 3/12.\n\n**Stock dividends and splits** change the number of shares without bringing in any resources. Each shareholder simply holds more pieces of the same company. So they are treated as if they had occurred at the beginning of the earliest period presented: all shares outstanding before the dividend are restated, and the new shares are not weighted by their issue date.\n\n**Applied to Grizzly.** The 10% stock dividend on July 1 restates the shares outstanding before it:\n\n- Original 90,000 shares × 110% = 99,000, for 12 months: 99,000\n- April shares 30,000 × 110% = 33,000, for 9 months: 33,000 × 9/12 = 24,750\n- Treasury shares bought October 1, after the dividend, so no restatement: 12,000 × 3/12 = 3,000 subtracted\n\n99,000 + 24,750 - 3,000 = 120,750 weighted average shares. The dividend's 12,000 shares never appear as their own block; they are already inside the restated 99,000 and 33,000. See [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
+      "followups": [
+        "Is prior-year EPS restated for the stock dividend?",
+        "What if Grizzly had sold treasury shares instead?",
+        "Would a stock dividend on December 31 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00831.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the events in date order.** January 1: 90,000 shares. April 1: 30,000 issued for cash. July 1: 10% stock dividend. October 1: 12,000 treasury shares bought.\n2. **Restate every block before the stock dividend.** Original shares: 90,000 × 1.10 = 99,000. April shares: 30,000 × 1.10 = 33,000.\n3. **Leave later blocks alone.** The treasury shares were bought after the dividend, so they stay at 12,000.\n4. **Weight each block by the months outstanding.** 99,000 × 12/12 = 99,000. 33,000 × 9/12 = 24,750. 12,000 × 3/12 = 3,000, subtracted.\n5. **Add them up.** 99,000 + 24,750 - 3,000 = 120,750.\n\nGrizzly uses 120,750 weighted average shares for Year 1 basic EPS.\n\nOn the exam, restate only the blocks dated before the stock dividend or split. A block issued or reacquired after it is already counted in post-dividend shares.",
+      "followups": [
+        "What if the treasury purchase had come before July 1?",
+        "How would a 20% stock dividend change the answer?",
+        "What if the April shares were issued on May 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00831.mcq-explain-choices": 1,
+    "MCQ-FAR-00831.mcq-concept": 1,
+    "MCQ-FAR-00831.mcq-steps": 1
+  }
+}

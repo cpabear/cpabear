@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01467",
+  "hash": "aee7a86853fd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to understand them as part of Honey's system of internal control. Controls over outsourced processing that is significant to financial reporting belong to the user entity's internal control wherever they sit, and the user auditor must understand them whether or not it plans to rely on them.\n\n**Nothing, because outside Honey.** This treats the software company as an ordinary vendor. It is not one: it processes Honey's sales and receivables, which end up in the financial statements. The mistake is thinking that controls count only when they sit in the entity's own building.\n\n**Understand them.** This is the answer. Honey outsourced a significant process, so the controls over it sit partly or entirely at the software company. The auditor must understand them, as it would Honey's own controls, to see how they affect the risks of material misstatement in sales and receivables.\n\n**Test their operating effectiveness.** This confuses understanding with reliance. The auditor needs evidence that the controls worked when it plans to rely on them. Honey's auditor plans a substantive approach, so the significance of sales calls for an understanding of the controls, not tests of how they operated.\n\n**Visit the software company.** A visit is one way to gain the understanding, but it is not required, and it would be impractical for a provider with 2,000 customers. That is why service organizations engage a service auditor once and give the SOC report to all their customers and their auditors.\n\n| Step | Required here? |\n|---|---|\n| Understand the software company's controls | Yes, for significant outsourced processing |\n| Test their operating effectiveness | Only if the auditor plans to rely on them |",
+      "followups": [
+        "Where would the auditor get its understanding of these controls?",
+        "When would Honey's auditor need a Type 2 report?",
+        "Is a bank clearing Honey's checks a service organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why a service organization's controls matter to the user entity's audit. In plain English: outsourcing a process does not take the controls over it out of the audit. If a provider processes transactions that end up in the financial statements, its controls are part of the user entity's system of internal control.\n\n**The rule.** When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, just as if they were the entity's own controls, and may need evidence that they worked if it plans to rely on them. Because visiting every provider would be impractical for both sides, service organizations engage a service auditor once and give the resulting SOC report to all their customers and their auditors.\n\n**Applied here.** The software company processes Honey's sales and receivables, which are significant, so its controls are part of Honey's internal control. Honey's auditor must understand them to assess the risks of material misstatement. It plans a substantive approach, so it does not need evidence that the controls operated, and it does not need to visit: the software company's SOC report is the usual way to gain the understanding. The 2,000 customers explain why the provider issues one report rather than hosting visits, but they do not change the requirement.\n\nSee [Why SOC Reports Matter](/aud/internal-control/soc-reports#why-soc-reports-matter).",
+      "followups": [
+        "What makes a provider a service organization for the audit?",
+        "Can a Type 1 report give the auditor this understanding?",
+        "What if Honey's auditor wanted to rely on these controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01467.mcq-explain-choices": 1,
+    "MCQ-AUD-01467.mcq-concept": 1
+  }
+}

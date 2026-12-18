@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00994",
+  "hash": "3702d314b0b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00994.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An entity difference.\" The budget includes the Bear City Housing Commission, an organization outside the city's financial reporting entity, so the budget and the GAAP statements cover different organizations.\n\n**A basis difference.** A basis difference arises when the budget uses a basis of accounting other than the GAAP basis for the fund, such as cash budgeting or charging encumbrances as expenditures. This budget uses modified accrual, the GAAP basis for the general fund, and does not charge encumbrances against appropriations.\n\n**A timing difference.** A timing difference comes from appropriations that cover a period other than the fiscal year, such as biennial budgets or continuing, project-length, or automatically re-appropriated appropriations. This budget covers the city's fiscal year.\n\n**A perspective difference.** A perspective difference comes from organizing the budget differently from the GAAP fund structure, such as by program or organizational unit. The commission raises a different question: which organizations the budget covers, not how it is organized.\n\n**An entity difference.** This is the answer. An entity difference arises when the appropriated budget includes or leaves out organizations, programs, activities, or functions differently from the GAAP reporting entity. The commission is in the budget but not in the reporting entity, so the reconciliation removes its activity from the budgetary amounts.",
+      "followups": [
+        "What if the budget left out a blended component unit?",
+        "How does the reconciliation remove the commission's activity?",
+        "Can one budget have more than one kind of difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00994.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four kinds of difference between budgetary reporting and GAAP reporting.\n\nThe idea: a budget can depart from GAAP in four ways, and each way calls for a different adjustment in the reconciliation. Naming the kind first tells you what to adjust.\n\n| Type | Question it answers | Examples |\n|---|---|---|\n| Basis | How are amounts measured? | Cash or near-cash budgeting; encumbrances charged as expenditures |\n| Timing | What period do appropriations cover? | Biennial budgets; project-length or automatically re-appropriated appropriations |\n| Perspective | How is the budget organized? | A budget adopted by program or organizational unit, with programs that cut across funds |\n| Entity | Which organizations and activities are included? | A budget that leaves out a blended component unit, or includes an organization outside the reporting entity |\n\nThe stem rules out three of the four. Bear City's budget uses modified accrual and does not charge encumbrances, so there is no basis difference. It covers the city's fiscal year, so there is no timing difference. Nothing says it is organized differently from the funds. What remains is the Housing Commission, a legally separate organization that is neither a component unit nor part of the city's reporting entity, yet sits inside the general fund budget. Its activity must be removed from the budgetary amounts to reach the GAAP amounts. That is why the answer is an entity difference. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
+      "followups": [
+        "Which kind of difference does a biennial budget create?",
+        "What happens if perspective differences prevent fund comparisons?",
+        "Are encumbrances a basis or a timing difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00994.mcq-explain-choices": 1,
+    "MCQ-BAR-00994.mcq-concept": 1,
+    "MCQ-BAR-00994.mcq-remember": 1
+  }
+}

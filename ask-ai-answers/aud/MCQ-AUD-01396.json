@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01396",
+  "hash": "0e0e1d0d5aed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the equipment bought at 40% above market from a company in a tax haven. It has two features that AU-C 250 lists as indicators of possible noncompliance: a price well above market and an unusual transaction with a company registered in a tax haven.\n\n**Steel bought at 5% below market in a clearance sale.** The indicator is a price well above or below market. A 5% discount in a supplier's year-end clearance sale is a small difference with an ordinary business explanation, so nothing about it is unusual.\n\n**Customs duties on parts from Kodiak's usual supplier.** Duties are a routine cost of importing. The list includes payments of fines or penalties, which can signal that a regulator has found a violation, but ordinary duties assessed on imports are not fines.\n\n**A $500,000 wire to the account named in the supplier's contract.** Size alone is not an indicator. The list covers unusual payments in cash, purchases by cashier's checks payable to bearer, and transfers to numbered bank accounts. A wire to the account the contract names is an ordinary way to pay a supplier.\n\n**Equipment bought at 40% above market from a company in a tax haven.** This is the answer. An inflated price can disguise a payment for something other than the equipment, and a counterparty registered in a tax haven makes the transaction harder to trace. Both features are on the list.\n\nAn indicator is not proof. Finding one means the auditor obtains an understanding of the purchase and further information to evaluate its possible effect on the statements.",
+      "followups": [
+        "When does a sales commission count as excessive?",
+        "Is a payment of a regulatory fine an indicator?",
+        "What if Kodiak's information system lacked an audit trail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the indicators of possible noncompliance: the signs in ordinary audit work that should make the auditor look closer.\n\nThe idea: for other laws, the auditor's main defense beyond the specified procedures is staying alert. Staying alert means recognizing what noncompliance looks like when it surfaces in the transactions being tested.\n\nThe rule: AU-C 250 lists information that may indicate noncompliance. Some comes from outside the entity: investigations by regulators, payments of fines or penalties, and adverse media comment. Other indicators show up in transactions:\n\n- Payments for unspecified services, or loans to consultants, related parties, employees, or government employees\n- Excessive sales commissions or agent's fees\n- Purchases at prices well above or below market\n- Unusual payments in cash, cashier's checks payable to bearer, or transfers to numbered bank accounts\n- Unusual transactions with companies registered in tax havens\n- Unauthorized or improperly recorded transactions, or an inadequate audit trail\n\nApplied to Kodiak: paying 40% above market for equipment, to a company registered in a tax haven, matches two items on the list. The other three transactions have ordinary explanations: a small clearance-sale discount, routine duties, and a payment to the account named in the supplier's contract.\n\nAn indicator is not proof. It is a reason to understand the matter and gather the information needed to evaluate its possible effect.\n\nSee [Indicators of Possible Noncompliance](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#indicators-of-possible-noncompliance).",
+      "followups": [
+        "What does the auditor do after finding an indicator?",
+        "Do PCAOB standards list similar indicators for issuers?",
+        "How would the auditor follow up on the equipment purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01396.mcq-explain-choices": 1,
+    "MCQ-AUD-01396.mcq-concept": 1
+  }
+}

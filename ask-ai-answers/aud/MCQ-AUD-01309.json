@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01309",
+  "hash": "0afa4a46313f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to revise the engagement letter to clarify the audit's objective and scope. For a recurring engagement, any sign that management misunderstands the objective or scope of the audit usually makes a new or revised letter appropriate.\n\n**Continue under the original letter.** This looks only at structural changes. Panda's management, governance, ownership, business, and framework have not changed, and none of those calls for a new letter. But a sign that management misunderstands the audit is a trigger on its own, and the CFO's comment is one.\n\n**Expand procedures to catch any theft.** An audit is designed to obtain reasonable assurance that the statements are free of material misstatement, and because of the inherent limitations of an audit and of internal control, some material misstatements may go undetected. No amount of extra testing turns an audit into a guarantee against every small theft. The problem is the CFO's expectation, not the audit plan.\n\n**Withdraw.** Withdrawal is far too strong a response to a misunderstanding. Nothing here suggests that a precondition is missing or that management lacks integrity; the CFO simply expects more than an audit delivers. Clarifying the terms fixes that.\n\n**Revise the letter.** This is the answer. Each year, the auditor assesses whether the terms need revising and whether the entity needs a reminder of them. A revised letter restating the objective, the scope, and the inherent limitations corrects the CFO's expectation before the board relies on it.\n\n| Usual triggers for a new or revised letter | Present at Panda? |\n|---|---|\n| Change in senior management or governance | No |\n| Significant change in ownership, nature, or size | No |\n| Change in legal requirements or framework | No |\n| Sign that management misunderstands the audit | Yes |",
+      "followups": [
+        "How often must an issuer's auditor provide an engagement letter?",
+        "Would a new CFO alone call for a revised letter?",
+        "Does a large acquisition call for a revised letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor handles the terms of a recurring engagement. A continuing client does not need a fresh engagement letter every year, but the terms only work if both sides still understand them. When the client's understanding drifts, the auditor brings it back.\n\nThe rule: for a nonissuer, AU-C 210 does not require a new letter each year. Each year, though, the auditor assesses whether circumstances require revising the terms and whether the entity needs to be reminded of the existing terms. A new or revised letter is usually appropriate when there is a change in senior management or in those charged with governance; a significant change in ownership, or in the nature or size of the business; a change in legal or regulatory requirements, or in the financial reporting framework; or any sign that management misunderstands the objective or scope of the audit. Issuer audits differ: under AS 1301, the auditor provides the letter to the audit committee every year.\n\nApplied to Panda: nothing structural has changed, but the CFO has told the board that the audit will catch any employee theft, however small. An audit gives reasonable assurance about material misstatement and has inherent limitations, so the CFO misunderstands its objective and scope. That calls for a revised letter that clarifies them.\n\nSee [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
+      "followups": [
+        "Would a reminder of the existing terms ever be enough?",
+        "How do issuer engagement letters differ for recurring audits?",
+        "What inherent limitations should the revised letter describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01309.mcq-explain-choices": 1,
+    "MCQ-AUD-01309.mcq-concept": 1
+  }
+}

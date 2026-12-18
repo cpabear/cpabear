@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00716",
+  "hash": "f02a93bb2f7e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,250,000. The equipment account is a cost account, so its rollforward uses cost throughout: $3,000,000 beginning balance + $500,000 of additions - $250,000 cost of the equipment sold = $3,250,000.\n\n**$3,250,000.** This is the answer. A disposal removes the asset's full cost from the equipment account, whatever its carrying amount or sale price.\n\n**$3,320,000.** This removes the $180,000 of accumulated depreciation on the equipment sold instead of its cost: $3,500,000 - $180,000. That $180,000 comes out of the accumulated depreciation rollforward; the equipment account loses the full $250,000.\n\n**$3,410,000.** This removes the $90,000 of sale proceeds: $3,500,000 - $90,000. The proceeds measure the gain or loss on the sale. The asset account is reduced by the cost of what was sold.\n\n**$3,500,000.** This ignores the sale: $3,000,000 + $500,000. Equipment that has been sold must come off the books at its cost.\n\nThe $400,000 of depreciation expense does not belong in this rollforward at all; it is the addition in the accumulated depreciation rollforward. The proceeds come back in the gain: $90,000 - ($250,000 - $180,000) = $20,000, which the auditor recalculates separately.",
+      "followups": [
+        "What does the accumulated depreciation rollforward look like?",
+        "How does the auditor test the $20,000 gain?",
+        "Why agree the beginning balance to last year's audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the PP&E rollforward, the backbone of the PP&E audit. Most of the assets on this year's balance sheet were there last year and were audited then, so instead of re-auditing the whole balance, the auditor starts from the prior year's audited figures and tests what changed.\n\nThe client's schedule rolls each asset class forward:\n\n**Beginning balance + additions - disposals = ending balance**\n\nThe auditor agrees the beginning balances to the prior year's audited figures, agrees the ending balances to the general ledger, and tests the two moving parts by vouching additions and reviewing disposals. Accumulated depreciation gets its own rollforward, with depreciation expense as the addition and the accumulated depreciation on disposed assets as the reduction.\n\nThe two rollforwards must not be mixed:\n\n| Rollforward | Adds | Removes |\n|---|---|---|\n| Equipment, at cost | Additions, at cost | Cost of equipment disposed of |\n| Accumulated depreciation | Depreciation expense | Accumulated depreciation on equipment disposed of |\n\nKodiak's schedule lists items from both, plus the sale proceeds. Only the cost figures belong in the equipment account: $3,000,000 + $500,000 - $250,000 = $3,250,000. The $400,000 of expense and the $180,000 belong to accumulated depreciation, and the $90,000 of proceeds is used to recalculate the gain. See [Starting with the Rollforward](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#starting-with-the-rollforward).",
+      "followups": [
+        "How does the auditor test the year's disposals?",
+        "What if the ending balance disagreed with the general ledger?",
+        "Why not re-audit the whole PP&E balance each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00716.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the account.** The question asks for equipment at cost, so use only cost figures.\n2. **Start with the audited beginning balance.** $3,000,000, already agreed to the prior year's audited figures.\n3. **Add the additions.** $3,000,000 + $500,000 = $3,500,000.\n4. **Subtract the cost of the equipment sold.** $3,500,000 - $250,000 = $3,250,000.\n5. **Set aside the rest.** Depreciation expense ($400,000) and the accumulated depreciation on the equipment sold ($180,000) belong to the accumulated depreciation rollforward. The $90,000 of proceeds is used for the gain: $90,000 - ($250,000 - $180,000) = $20,000.\n\nThe auditor should expect equipment of $3,250,000 at December 31, Year 1.\n\nOn the exam, label each figure in a rollforward table as cost, accumulated depreciation, or proceeds before adding anything. Only one group belongs in each account.",
+      "followups": [
+        "What was the carrying amount of the equipment sold?",
+        "What if Kodiak had scrapped the equipment for nothing?",
+        "How are the year's additions vouched?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00716.mcq-explain-choices": 1,
+    "MCQ-AUD-00716.mcq-concept": 1,
+    "MCQ-AUD-00716.mcq-steps": 1
+  }
+}

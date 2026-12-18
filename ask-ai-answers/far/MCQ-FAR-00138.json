@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00138",
+  "hash": "3a7a310b8a93",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. In comparative statements, the opening balance of the earliest period presented is adjusted, net of tax, only for the effect on the periods before it. Here that is the Year 1 error: $80,000 × (1 - 25%) = $60,000.\n\n**$60,000.** This is the answer. January 1, Year 2, is the opening balance of the earliest period presented, and the only effect before that date is the Year 1 error, $60,000 net of tax.\n\n**$72,000.** This also includes the change in useful life, net of tax: $60,000 + ($16,000 × 75%). A change in estimate is accounted for prospectively, in Year 3 net income, and never adjusts an opening balance.\n\n**$80,000.** This uses the Year 1 error before tax. The understated depreciation also overstated income tax expense, so the correction is net of the $80,000 × 25% = $20,000 tax effect.\n\n**$90,000.** This also includes the Year 2 error: $60,000 + ($40,000 × 75%) = $60,000 + $30,000. Year 2 is presented, so its effect is corrected by restating Year 2 net income, not by adjusting the January 1, Year 2, balance.\n\nAs a check, the January 1, Year 3, balance reflects both errors, $90,000 in all: $60,000 through the opening adjustment and $30,000 through restated Year 2 net income. Had Grizzly presented Year 3 alone, its opening adjustment would have been the full $90,000.",
+      "followups": [
+        "How is Year 2 net income restated?",
+        "Why doesn't the useful life change adjust retained earnings?",
+        "What does the January 1, Year 3, balance reflect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a prior period adjustment goes when statements are comparative. Correcting an error in statements already issued restates the opening balance of retained earnings, net of tax. With comparative statements, the opening balance adjusted is that of the **earliest period presented**, and only for the effect on the periods before it. Each period presented is corrected within that period, by restating its own net income.\n\nFor Grizzly, presenting Year 2 and Year 3:\n\n| Item | Before tax | Net of tax (75%) | Where it is corrected |\n|---|---:|---:|---|\n| Year 1 depreciation error | $80,000 | $60,000 | January 1, Year 2, retained earnings |\n| Year 2 depreciation error | 40,000 | 30,000 | Restated Year 2 net income |\n| Shorter useful life | 16,000 | 12,000 | Year 3 net income, prospectively |\n\nThe useful life change is a change in accounting estimate. It never adjusts an opening balance; it simply adds depreciation in Year 3 and later years.\n\nSo the January 1, Year 2, balance falls by $60,000. The January 1, Year 3, balance is the restated December 31, Year 2, balance, which reflects both errors, so no second adjustment appears at the start of Year 3. See [Opening Balance Adjustments in Comparative Statements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#opening-balance-adjustments-in-comparative-statements).",
+      "followups": [
+        "How is a change in accounting principle handled here?",
+        "Is a change in depreciation method an estimate change?",
+        "What if Grizzly presented Year 3 alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the earliest period presented.** Year 2 and Year 3 are presented, so the opening balance adjusted is January 1, Year 2.\n2. **Find the effects that fall before that date.** Only the Year 1 error, $80,000 of understated depreciation.\n3. **Take it net of tax.** $80,000 × (1 - 25%) = $60,000. The understatement also overstated tax expense by $80,000 × 25% = $20,000.\n4. **Route the Year 2 error.** $40,000 × 75% = $30,000 reduces restated Year 2 net income, not the opening balance.\n5. **Route the change in useful life.** It is a change in estimate, so its $16,000 goes in Year 3 depreciation, prospectively.\n\nGrizzly reduces the January 1, Year 2, retained earnings balance by $60,000.\n\nOn the exam, find the first year the comparative statements show before deciding which errors adjust the opening balance.",
+      "followups": [
+        "What if the Year 1 error had overstated depreciation?",
+        "What if the tax rate were 21%?",
+        "Does the Year 2 correction appear as its own row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00138.mcq-explain-choices": 1,
+    "MCQ-FAR-00138.mcq-concept": 1,
+    "MCQ-FAR-00138.mcq-steps": 1
+  }
+}

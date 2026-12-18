@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00374",
+  "hash": "c59626ffdcfe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A guarantee of a bank loan made to an unrelated dealer, for a fee.\" A guarantee of an unrelated party's debt falls under ASC 460's recognition rule, so Panda records its stand-ready obligation at fair value even though default is remote.\n\n**A guarantee of a bank loan made to Panda's wholly owned subsidiary.** A parent's guarantee of its subsidiary's debt is excepted from the recognition rule. Panda discloses it, including the maximum potential amount of future payments, but records no liability.\n\n**A guarantee of bonds issued by the parent company that controls Panda.** A subsidiary's guarantee of its parent's debt is also excepted from recognition, though it too must be disclosed.\n\n**A guarantee of a bank loan made to an unrelated dealer, for a fee.** This is the answer. Panda recognizes a liability at inception for the fair value of its obligation to stand ready to perform. The arm's-length fee is used as that fair value, and the liability is reduced, with a credit to income, as Panda is released from risk over the term.\n\n**A one-year warranty that Panda's products will work as specified.** Product warranties are a kind of guarantee, but they follow the warranty rules: Panda accrues the expected cost of claims when it makes the sale. They are not measured as a stand-ready obligation at fair value.\n\nThe question's \"remote\" is meant to tempt \"no liability anywhere.\" For the dealer guarantee, the stand-ready obligation exists from the first day, however unlikely payment is.",
+      "followups": [
+        "How does Panda measure the dealer guarantee liability?",
+        "What must Panda disclose about the subsidiary guarantee?",
+        "Why are parent-subsidiary guarantees excepted from recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A guarantee carries two obligations at once. The guarantor must **stand ready** to pay for the whole term, the noncontingent part, and must **actually pay** if the borrower defaults, the contingent part. Default may be remote, but standing ready is a real obligation from the first day.\n\nASC 460 therefore requires the guarantor to recognize a liability at inception for the **fair value** of the stand-ready obligation, even when payment is remote. When the guarantee is issued for a fee in a standalone, arm's-length transaction with an unrelated party, the fee is used as the fair value. The liability is then reduced, with a credit to income, as the guarantor is released from risk.\n\nSome guarantees are excepted from recognition but not from disclosure:\n\n| Guarantee | Recognize at fair value? | Disclose? |\n|---|---|---|\n| Of an unrelated party's debt | Yes | Yes |\n| Parent of subsidiary's debt | No | Yes |\n| Subsidiary of parent's debt | No | Yes |\n| Between companies under common control | No | Yes |\n| Product warranty | Warranty rules instead | Under those rules |\n\nOf Panda's four guarantees, the two within its corporate family are disclosed only, and the warranty follows its own rules. Only the fee-based guarantee of the unrelated dealer's loan is recognized at fair value, which is why it is the answer. See [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
+      "followups": [
+        "What does the guarantee disclosure have to include?",
+        "How is the guarantee liability reduced over time?",
+        "What if the dealer guarantee came with no fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00374.mcq-explain-choices": 1,
+    "MCQ-FAR-00374.mcq-concept": 1,
+    "MCQ-FAR-00374.mcq-remember": 1
+  }
+}

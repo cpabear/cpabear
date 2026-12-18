@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00187",
+  "hash": "78a195349b1e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000. Before the adjustment the allowance has a $2,000 debit balance, so bringing it to the required $25,000 credit balance takes $27,000 of expense.\n\n**$22,000.** This is the direct write-off method: write-offs less recoveries, $26,000 - $4,000 = $22,000. GAAP requires the allowance method, under which expense is the amount needed to bring the allowance to its required balance, whatever was written off during the year.\n\n**$25,000.** This is the required ending balance of the allowance, not the expense. It would be the expense only if the allowance stood at zero before adjustment. Here the write-offs more than used up the beginning balance and left a $2,000 debit, so the expense must cover that shortfall too.\n\n**$27,000.** This is the answer. The unadjusted allowance is $20,000 - $26,000 + $4,000 = $2,000 debit. Bringing it to a $25,000 credit takes $25,000 + $2,000 = $27,000.\n\n**$31,000.** This leaves out the $4,000 recovery, so the allowance looks like a $6,000 debit ($20,000 - $26,000) and the expense $25,000 + $6,000 = $31,000. Reinstating an account written off earlier credits the allowance, which reduces the expense needed at year-end.\n\nThe $640,000 of gross receivables is not needed for the expense. With the $25,000 allowance, Grizzly reports net receivables of $640,000 - $25,000 = $615,000.",
+      "followups": [
+        "What entries record the $4,000 recovery?",
+        "What if the allowance had a credit balance before adjustment?",
+        "Why doesn't a write-off create credit loss expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how write-offs and recoveries flow through the allowance, and why credit loss expense is a plug to the required balance.\n\nUnder the allowance method, expense is recognized when the allowance is built, not when an account goes bad. So during the year:\n\n- A **write-off** removes a specific account from receivables and from the allowance. It creates no expense.\n- A **recovery** first reinstates the account, crediting the allowance, and then records the cash collected.\n\nAt year-end, the aging schedule gives the **required ending balance**. Credit loss expense is whatever adjustment brings the allowance there.\n\nGrizzly's allowance, in order:\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning credit balance | $20,000 |\n| Less: write-offs | (26,000) |\n| Add: recoveries | 4,000 |\n| Unadjusted balance (debit) | (2,000) |\n| Add: credit loss expense | 27,000 |\n| **Required ending balance** | **$25,000** |\n\nThe write-offs exceeded the beginning balance plus recoveries, so the allowance went into a $2,000 debit before the adjustment. The year-end entry has to cover that and still reach $25,000:\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 27,000\nCr. Allowance for credit losses[ca] 27,000\n```\n\nSee [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
+      "followups": [
+        "Does a write-off change net receivables?",
+        "How would the receivables rollforward show these items?",
+        "What if the aging required only $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00187.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning allowance.** $20,000 credit.\n2. **Subtract the write-offs.** $20,000 - $26,000 = $6,000 debit.\n3. **Add the recoveries.** Reinstating the $4,000 credits the allowance: $6,000 debit - $4,000 = $2,000 debit.\n4. **Find the required balance.** The aging schedule calls for $25,000 credit.\n5. **Compute the expense.** Moving from a $2,000 debit to a $25,000 credit takes $2,000 + $25,000 = $27,000.\n6. **Check the rollforward.** $20,000 - $26,000 + $4,000 + $27,000 = $25,000, the required balance.\n\nOn the exam, sketch the allowance as a T-account: beginning balance and recoveries on the credit side, write-offs on the debit side. If the debits win, the unadjusted balance is a debit, and the expense is the required balance plus that debit.",
+      "followups": [
+        "What if the beginning balance had been $30,000?",
+        "What are Grizzly's net receivables at year-end?",
+        "How would the direct write-off method differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00187.mcq-explain-choices": 1,
+    "MCQ-FAR-00187.mcq-concept": 1,
+    "MCQ-FAR-00187.mcq-steps": 1
+  }
+}

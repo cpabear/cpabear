@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01039",
+  "hash": "bda3e8ae227e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the vacant lot she holds as an investment. Every asset is a capital asset unless §1221 excludes it, and land held for investment is not on the list of exclusions.\n\n**The copyright on her novel.** Copyrights and artistic works held by the person who created them are excluded from capital assets. Hazel's income from her own creative work is ordinary, so selling the copyright produces ordinary income rather than capital gain.\n\n**The bakery's oven.** Depreciable property used in a trade or business is excluded. The oven is §1231 property. If Hazel's §1231 gains for the year exceed her §1231 losses, the net gain is taxed as a long-term capital gain, and a net §1231 loss is fully deductible as an ordinary loss, but the oven itself is not a capital asset.\n\n**The catering receivables.** Accounts and notes receivable from sales or services are excluded. They stand for income from the business's ordinary operations, so collecting or selling them cannot turn that income into capital gain.\n\n**The vacant lot.** This is the answer. Land is excluded only when it is real property used in a trade or business. A lot Hazel holds as an investment fits none of the exclusions, so it is a capital asset, and selling it produces a capital gain or loss, long-term if she held it more than one year.\n\n| Asset | Excluded as | Capital asset? |\n|---|---|---|\n| Copyright on her own novel | Artistic work held by its creator | No |\n| Bakery oven | Depreciable business property (§1231) | No |\n| Catering receivables | Receivables from sales or services | No |\n| Vacant lot held for investment | Not excluded | Yes |",
+      "followups": [
+        "Would a patent Hazel invented be a capital asset?",
+        "Are the bakery's packaging supplies capital assets?",
+        "How is a net §1231 loss treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a capital asset. The idea is that capital gain treatment is meant for investments and personal property, not for the everyday income of a business or the product of a person's own creative work.\n\nThe rule in §1221 works by exclusion: every asset a taxpayer holds is a capital asset unless it falls into one of the excluded categories. The main exclusions are:\n\n- Inventory and property held for sale to customers\n- Accounts and notes receivable from sales or services\n- Depreciable property and real property used in a trade or business (§1231 assets)\n- Copyrights, artistic works, and patents and inventions held by the person who created them\n- Supplies used in a trade or business\n\nApplied to Hazel, the copyright on her own novel, the bakery's oven, and the catering receivables each fit an exclusion, so none of them is a capital asset. The vacant lot fits none: it is not used in her business and not held for sale to customers, so it is a capital asset. A good habit is to ask which exclusion an asset fits. If none fits, it is capital.\n\nThe chapter's table in [Assets That Are Not Capital](/reg/property-transactions/gains-and-losses#assets-that-are-not-capital) lists each exclusion with an example.",
+      "followups": [
+        "Is Hazel's personal car a capital asset?",
+        "How is a net §1231 gain taxed?",
+        "Does a long holding period make inventory a capital asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01039.mcq-explain-choices": 1,
+    "MCQ-REG-01039.mcq-concept": 1
+  }
+}

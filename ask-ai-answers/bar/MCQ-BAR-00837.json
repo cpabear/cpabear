@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00837",
+  "hash": "ce397e68dcaa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is both go in restricted net position, which they leave unchanged. Debt whose proceeds have not been spent on capital assets is excluded from net investment in capital assets and included in the same component as the unspent proceeds. The bond covenants restrict the $3,000,000 of cash, so the cash and the $3,000,000 of debt both go in restricted net position and offset.\n\n**Both go in restricted net position, which they leave unchanged.** This is the answer. The restricted cash adds $3,000,000 to the component, and the debt attributable to it subtracts $3,000,000. While the cash sits unspent, the jail bonds add nothing to restricted net position.\n\n**The proceeds are restricted, and the debt reduces net investment in capital assets.** Nothing has been invested in the jail yet, so there is no capital asset for the debt to offset. Debt whose proceeds are unspent is left out of net investment in capital assets. Putting it there would reduce that component by $3,000,000 while raising restricted net position by $3,000,000.\n\n**The proceeds are restricted, and the debt reduces unrestricted net position.** This separates the debt from the proceeds it produced. Restricted net position would be overstated by $3,000,000 and unrestricted net position understated by the same amount, though total net position would not change. The debt follows the proceeds into their component.\n\n**Both go in net investment in capital assets, which they leave unchanged.** The proceeds are cash, not capital assets. Until Grizzly County spends them on the jail, neither the cash nor the debt attributable to it belongs in net investment in capital assets. As the proceeds are spent, the jail and the related debt move into that component.",
+      "followups": [
+        "What happens as the county spends the proceeds?",
+        "What if the proceeds were not restricted?",
+        "Does the bond issue change total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where debt goes in net position when its proceeds have not yet been spent.\n\nThe idea: net investment in capital assets pairs capital assets with the debt that paid for them. Until bond proceeds are spent, there is no capital asset to pair with, only cash. So the debt is paired with the cash instead, in whatever component the cash falls in. The two offset, and the bond issue by itself does not move any component.\n\nThe rule: debt attributable to unspent proceeds is excluded from net investment in capital assets and included in the same component as the unspent proceeds. If the proceeds are restricted, that is restricted net position; if they are not, unrestricted net position.\n\n| Stage | Cash and debt go in | Effect |\n|---|---|---|\n| Proceeds unspent, restricted by covenants | Restricted net position | $3,000,000 - $3,000,000 = $0 |\n| Proceeds spent on the jail | Net investment in capital assets | The jail less the related debt |\n\nGrizzly County's covenants restrict the $3,000,000 to building the jail, and none of it has been spent. So both the cash and the debt are in restricted net position, which they leave unchanged. See [Liabilities Related to Restricted Assets](/bar/governmental-financial-statements/government-wide-financial-statements#liabilities-related-to-restricted-assets).",
+      "followups": [
+        "What if $1,000,000 had been spent on the jail?",
+        "Do related deferred inflows reduce restricted net position too?",
+        "How are vendor payables from restricted cash treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00837.mcq-explain-choices": 1,
+    "MCQ-BAR-00837.mcq-concept": 1,
+    "MCQ-BAR-00837.mcq-remember": 1
+  }
+}

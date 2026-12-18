@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01784",
+  "hash": "25f92809206b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A qualified opinion. The misstatements are material because of the bonus target, management will not correct them, and their effect is confined to a few accounts rather than pervasive.\n\n**A qualified opinion.** This is the answer. The $210,000 is 70% of the $300,000 materiality, but it lets Panda's CEO reach her bonus target, a management compensation factor that makes it material. The misstatements affect installation revenue, the related receivables, and the pretax income they flow into, so they are material but not pervasive.\n\n**An adverse opinion.** This treats the misstatements as pervasive. An adverse opinion is for material misstatements that reach most of the statements. Panda's are confined to one class of transactions and its receivables.\n\n**An unmodified opinion.** This judges the misstatements by size alone, since $210,000 is below materiality. The bonus target makes them material by their nature, and management will not correct them, so the opinion must be modified.\n\n**A disclaimer of opinion.** A disclaimer is for an inability to obtain sufficient appropriate evidence. The auditor here has the evidence; the problem is that the statements are misstated.\n\n| Situation | Opinion |\n|---|---|\n| Uncorrected misstatements immaterial | Unmodified |\n| Material, confined to a few accounts | Qualified |\n| Material and pervasive | Adverse |\n| Evidence cannot be obtained, possible effects pervasive | Disclaimer |",
+      "followups": [
+        "What would make these misstatements pervasive?",
+        "How should these misstatements be communicated to governance?",
+        "What if management corrects the misstatements before the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how uncorrected misstatements affect the auditor's opinion.\n\nThe idea: the opinion tells users whether they can rely on the statements. If the misstatements the auditor found are material and stay uncorrected, the statements are materially misstated, and the opinion has to say so. How strongly it says so depends on how far the misstatements reach.\n\nThe rule: if uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. When the effect is confined to a few accounts, the opinion is qualified; when it is pervasive, the opinion is adverse. Materiality includes qualitative factors, so misstatements below the quantitative threshold can still lead to a modification.\n\nApplied to Panda: the $210,000 is below the $300,000 materiality, but without it the CEO would have missed her bonus target. That management compensation factor makes the misstatements material. Management declines to correct them, so the opinion is modified. They affect only installation revenue, the related receivables, and the resulting pretax income, so their effect is not pervasive, and the auditor expresses a qualified opinion.\n\nSee [The Effect on the Opinion](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#the-effect-on-the-opinion) and [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
+      "followups": [
+        "When are misstatements pervasive rather than confined?",
+        "What if the CEO's bonus were not tied to earnings?",
+        "Why is a disclaimer wrong when the evidence is sufficient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01784.mcq-explain-choices": 1,
+    "MCQ-AUD-01784.mcq-concept": 1
+  }
+}

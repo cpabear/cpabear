@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01718",
+  "hash": "17260ebea4b3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01718.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the departure and its quantified effects. Under AU-C 705, when a misstatement relates to specific amounts, the basis section describes it and quantifies its financial effects, unless that is not practicable.\n\n**A list of the procedures applied to inventories.** The basis section explains why the opinion is modified, not what the auditor did. The report's general description of an audit stays in the section on the auditor's responsibilities, which does not change in a qualified report.\n\n**Management's reasons for declining the write-downs.** The report describes the departure from GAAP, not management's side of the disagreement. Whatever management's reasoning, GAAP requires inventories measured using FIFO to be stated at the lower of cost and net realizable value, and the report says so.\n\n**A description of the departure and its quantified effects.** This is the answer. Bear's effects can be computed from its records, so the section states them. The sample report says Bear stated inventories at cost, that GAAP requires the lower of cost and net realizable value, the write-downs needed at each year-end, and the resulting changes in cost of sales, net income, income taxes, and stockholders' equity for each year.\n\n**Restated financial statements.** The auditor reports on management's statements; it does not prepare corrected ones. Quantifying the effects in the report gives users what they need without making the auditor the preparer.\n\nIf the effects could not practicably be determined, the section would say so instead, as the adverse sample does for the unconsolidated subsidiary.",
+      "followups": [
+        "How does the issuer version present the same explanation?",
+        "What does the opinion sentence say in the qualified report?",
+        "When is quantifying the effects not practicable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01718.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the Basis for Qualified Opinion section of a nonissuer report must say when the auditor qualifies for a misstatement. The idea is that a qualification is only useful if users can see what is wrong and how much it matters, so the report does not just announce an exception; it explains and measures it.\n\nThe rule in AU-C 705: when there is a material misstatement relating to specific amounts, the basis section includes a description and quantification of its financial effects, unless that is not practicable, in which case it says so. The rest of the report changes only as the modification requires. The first section is renamed Qualified Opinion, the opinion adds \"except for the effects of the matter described in the Basis for Qualified Opinion section of our report,\" and the GAAS paragraph ends \"our qualified audit opinion.\" The responsibility sections stay the same.\n\nApplied to Bear: the departure is stating FIFO inventories at cost instead of the lower of cost and net realizable value. The effects can be computed from Bear's records, so the section gives the write-downs needed at each year-end and their effects on cost of sales, net income, income taxes, and stockholders' equity. Management's reasons, the procedures performed, and corrected statements do not belong there.\n\nSee [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement) for the full sample.",
+      "followups": [
+        "Why is Bear's misstatement not pervasive?",
+        "How would the report change if the effects were pervasive?",
+        "Does the qualified report change the auditor's responsibilities section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01718.mcq-explain-choices": 1,
+    "MCQ-AUD-01718.mcq-concept": 1
+  }
+}

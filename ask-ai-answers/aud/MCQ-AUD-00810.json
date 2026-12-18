@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00810",
+  "hash": "e3f500e9efc0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $840,000; disclosed. Deferred taxes are measured at the rates enacted by the balance sheet date, so the February law does not change the Year 1 liability, but its material effect must be disclosed.\n\n**$840,000; disclosed.** This is the answer. At December 31, Year 1, the enacted rate for Year 3 and Year 4 was 21%: $4,000,000 × 21% = $840,000. The effect of a change in tax law is recognized in the period that includes the enactment date, which is Year 2. For Year 1, the new law is a nonrecognized subsequent event, and because its effect is material, Polar discloses it.\n\n**$840,000; not disclosed.** The measurement is right, but a nonrecognized event is not ignored. When its effect is material, leaving it out would make the statements misleading, so Polar must disclose it. The effect here is $4,000,000 × (25% - 21%) = $160,000.\n\n**$1,000,000; disclosed.** This applies the new 25% rate: $4,000,000 × 25% = $1,000,000. The law was enacted on February 10, Year 2, after the balance sheet date. A tax rate enacted after year-end is a new condition, not better evidence about the old one, so it is reflected in Year 2, not in Year 1.\n\n**$1,000,000; not disclosed.** This makes both mistakes at once: it treats the law as a recognized event by measuring at 25%, and, having put the change in the numbers, sees nothing left to disclose. The liability stays at the rate enacted at year-end, and the new law goes in the notes.\n\nPolar's $1,500,000 of pretax income is there to distract. The deferred tax liability depends only on the temporary difference and the enacted rate.",
+      "followups": [
+        "When does Polar record the $160,000 increase?",
+        "Would a February exchange rate change work the same way?",
+        "What must Polar's note on the new law include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a rate that changes after year-end is handled. Some balances are measured at a price or rate on the balance sheet date: equity securities at fair value, foreign currency items at the exchange rate, and deferred taxes at the tax rates enacted by that date. When the rate moves after year-end, the move is a new condition, not better evidence about the old one, so it is a nonrecognized subsequent event: no adjustment, and disclosure if material.\n\nFor deferred taxes, the rule is specific: a tax rate enacted after year-end is reflected in the year that includes the enactment date, not in the year just ended.\n\n| | Year 1 (ended December 31, Year 1) | Year 2 (includes February 10, Year 2) |\n|---|---|---|\n| Rate used for the deferred tax liability | 21%, enacted at year-end | 25%, once enacted |\n| Liability | $4,000,000 × 21% = $840,000 | $4,000,000 × 25% = $1,000,000, if the difference is unchanged |\n| The new law | Disclosed, because its effect is material | Its $160,000 effect is recognized |\n\nSo Polar reports $840,000 at December 31, Year 1, and discloses the new law, since the $160,000 effect is material. Pretax income has nothing to do with the measurement. See [Prices and Rates That Change After Year-End](/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end).",
+      "followups": [
+        "Why isn't a new tax law better evidence about year-end?",
+        "Is a February market decline on investments treated the same?",
+        "What if the law had been enacted on December 20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate enacted at the balance sheet date.** On December 31, Year 1, the enacted rate for the years of reversal, Year 3 and Year 4, was 21%.\n2. **Measure the liability.** $4,000,000 × 21% = $840,000.\n3. **Classify the new law.** It was enacted February 10, Year 2, after year-end and before the report date. A rate enacted after year-end is a nonrecognized subsequent event, reflected in Year 2.\n4. **Measure its effect.** $4,000,000 × 25% = $1,000,000, and $1,000,000 - $840,000 = $160,000.\n5. **Decide on disclosure.** The stem says the effect is material, so Polar discloses the new law.\n6. **Ignore the extra fact.** Pretax income of $1,500,000 plays no part in the deferred tax liability.\n7. **Answer in the order asked.** $840,000; disclosed.\n\nOn the exam, \"enacted\" is the word to watch. A rate counts for year-end measurement only if it was enacted by the balance sheet date.",
+      "followups": [
+        "How is the new law's effect reported in Year 2?",
+        "Would a law enacted after the report date be disclosed?",
+        "Which procedure would bring a new tax law to light?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00810.mcq-explain-choices": 1,
+    "MCQ-AUD-00810.mcq-concept": 1,
+    "MCQ-AUD-00810.mcq-steps": 1
+  }
+}

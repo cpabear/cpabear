@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00409",
+  "hash": "aa0ecc004046",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00409.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $0. The liability is measured on its own at counsel's best estimate, and an insurance recovery is a separate asset recognized only when it is probable, which it is not here.\n\n**$50,000; $0.** This nets an expected recovery against the liability and reports only the $50,000 deductible. A recovery is never netted against the liability: Kodiak owes the plaintiff, and the insurer would owe Kodiak. And with coverage denied, this recovery is not even probable.\n\n**$200,000; $0.** This accrues the minimum of the $200,000 to $500,000 range. The minimum is used only when no amount in the range is a better estimate than any other; counsel names $300,000 as the most likely amount.\n\n**$300,000; $0.** This is the answer. The loss is probable with a best estimate of $300,000, so that is accrued. The insurer has denied coverage, and counsel expects the denial to stand, so a recovery is not probable and no receivable is recognized.\n\n**$300,000; $250,000.** This recognizes a recovery under the policy, $300,000 - $50,000 deductible = $250,000, as if the policy alone made it probable. The insurer has denied the claim, and counsel believes the denial will stand.\n\nThe insurer's letter arrived in January, Year 2, before Kodiak issues its statements on March 5, Year 2, and it bears on a claim from a Year 1 accident, so Kodiak uses it for the December 31, Year 1, balance sheet. Kodiak also discloses a reasonably possible additional loss of up to $500,000 - $300,000 = $200,000. The $2,000,000 policy limit is there to distract.",
+      "followups": [
+        "What if the insurer later accepts the claim?",
+        "Why can't the recovery be netted against the liability?",
+        "When does an insurance recovery become probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00409.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules applied to documents: measuring a probable loss from a range, and recognizing an insurance recovery.\n\n**Measuring the loss.** A loss contingency is accrued when it is probable and can be reasonably estimated. If one amount in a range is a better estimate than any other, it is accrued; the minimum is accrued only when no amount is better. Counsel calls the loss probable and names $300,000 as most likely, so Kodiak accrues $300,000.\n\n**The recovery.** An insurance policy does not make the liability smaller. The liability is measured on its own, and a recovery is a separate asset, recognized only when it is probable, and only up to the loss recognized. On the balance sheet the two are reported gross.\n\nHere the documents decide the recovery:\n\n| Document | What it shows |\n|---|---|\n| Insurance policy | Coverage above a $50,000 deductible, up to $2,000,000 |\n| Insurer's letter, January, Year 2 | Coverage denied under an exclusion; counsel expects the denial to stand |\n\nA policy on paper is not enough; the insurer's response matters. The letter came before the March 5, Year 2, issue date and concerns a Year 1 accident, so it is evidence for the year-end balance sheet. It shows that a recovery is not probable, so the receivable is $0. If the insurer later accepts the claim, Kodiak recognizes the receivable then, reported separately from the liability.\n\nSo the answer is $300,000; $0. See [Reviewing Supporting Documentation](/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
+      "followups": [
+        "What would Kodiak report if the insurer had accepted?",
+        "What does Kodiak disclose about the suit?",
+        "What if counsel thought the denial might be reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00409.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loss.** The suit is over a Year 1 accident, and counsel calls a loss probable: accrue it.\n2. **Measure the loss.** Counsel names $300,000 as the most likely amount in the $200,000 to $500,000 range. Accrue the best estimate, not the minimum: $300,000.\n3. **Test the recovery.** The policy covers losses above $50,000, which would suggest $300,000 - $50,000 = $250,000. But the insurer has denied coverage, and counsel expects the denial to stand. A recovery is not probable.\n4. **Check the letter's date.** It arrived in January, Year 2, before Kodiak issues its statements on March 5, Year 2, and it concerns a Year 1 claim, so it counts.\n5. **Report gross.** Litigation liability $300,000; insurance receivable $0.\n\nThe answer is $300,000; $0. The note discloses a reasonably possible additional loss of up to $500,000 - $300,000 = $200,000.\n\nOn the exam, read every insurance document to the end. Coverage on paper is not a probable recovery until the insurer's own words support it.",
+      "followups": [
+        "What if counsel gave no best estimate?",
+        "What entry records the litigation loss?",
+        "What if the insurer had accepted the claim in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00409.mcq-explain-choices": 2,
+    "MCQ-FAR-00409.mcq-concept": 2,
+    "MCQ-FAR-00409.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00606",
+  "hash": "c61da59a1d4e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00606.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. The land lost value after Jordan contributed it, so Kodiak's tax gain is smaller than his built-in gain, and under the traditional method the ceiling rule limits Jordan's allocation to the tax gain that actually exists.\n\n**$30,000.** This splits the $90,000 tax gain equally among the three partners: $90,000 ÷ 3 = $30,000. All of that gain is gain Jordan brought in with the land, so §704(c) sends it to him. Dana and Sam each paid $210,000 for interests that lost value on this sale; giving them gain would make no sense.\n\n**$90,000.** This is the answer. Kodiak's tax gain is $180,000 - $90,000 = $90,000, and its book loss is $210,000 - $180,000 = $30,000, or $10,000 for each partner. Ideally Dana and Sam would each get a $10,000 tax loss to match their book loss. But the sale produced no tax loss, only a $90,000 tax gain, and the traditional method can allocate only real tax items. So Dana and Sam get nothing, and all $90,000 goes to Jordan.\n\n**$110,000.** This is Jordan's gain under the remedial method: his $120,000 built-in gain less his $10,000 share of the later decline. The remedial method reaches it by creating notional items, an extra $20,000 of gain for Jordan and a $10,000 loss each for Dana and Sam. Kodiak uses the traditional method, which cannot create items.\n\n**$120,000.** This allocates the full built-in gain at contribution, $210,000 - $90,000. Kodiak has only $90,000 of tax gain to allocate, and the ceiling rule caps Jordan's allocation there.\n\nThe ceiling rule works in Jordan's favor: $20,000 of the gain he brought in goes untaxed for now, and Dana and Sam wait for their $10,000 losses until they sell their interests or the partnership liquidates.",
+      "followups": [
+        "How would a curative allocation fix the shortfall here?",
+        "Why would Dana and Sam want the remedial method?",
+        "What if Kodiak had sold the land for $240,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00606.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the **ceiling rule** under the traditional §704(c) method.\n\nA partnership keeps two sets of numbers for contributed property. **Book** amounts start from FMV at contribution, $210,000, and **tax** amounts start from the carryover basis, $90,000. The aim of §704(c) is to give the noncontributing partners tax results that match their book results, with the contributor absorbing the difference. When the property loses value after the contribution, there may not be enough tax items to do that.\n\nThe rule: the traditional method allocates tax items to close the book-tax gap, but never more tax items than actually exist. That limit is the ceiling rule. The other methods deal with the shortfall: curative allocations use other real tax items of the same character, and the remedial method creates offsetting notional items.\n\n| Kodiak's sale for $180,000 | Jordan | Dana | Sam |\n|---|---:|---:|---:|\n| Book loss ($210,000 - $180,000), split equally | ($10,000) | ($10,000) | ($10,000) |\n| Tax result the book figures call for | $110,000 gain | ($10,000) | ($10,000) |\n| Traditional method | $90,000 gain | $0 | $0 |\n| Remedial method | $110,000 gain | ($10,000) | ($10,000) |\n\nKodiak has one real tax item, a $90,000 gain, and no loss to give Dana and Sam. Under the traditional method, every dollar of that gain goes to Jordan, and the $20,000 gap stays in the partners' outside bases until they sell or the partnership liquidates. See [Section 704(c) Methods](/tcp/entity-tax-planning/tax-planning-for-partnerships#section-704c-methods).",
+      "followups": [
+        "Which method should the cash partners ask for at formation?",
+        "How does the ceiling rule affect depreciation on equipment?",
+        "What would Dana's outside basis be after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00606.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the tax gain.** Kodiak's basis is Jordan's $90,000: $180,000 - $90,000 = $90,000.\n2. **Compute the built-in gain at contribution.** $210,000 - $90,000 = $120,000.\n3. **Compute the book result.** The book basis is the $210,000 FMV at contribution: $180,000 - $210,000 = a $30,000 book loss, or $10,000 for each partner.\n4. **Compare the tax gain with the built-in gain.** $90,000 is less than $120,000, so the ceiling rule may bind.\n5. **Try to match the noncontributing partners.** Dana and Sam should each get a $10,000 tax loss. The sale produced no tax loss, so under the traditional method they get none.\n6. **Allocate the tax gain that exists.** None of it can go to Dana or Sam, whose book results are losses, so all $90,000 goes to Jordan.\n\nAnswer: $90,000.\n\nWhen a sale price falls below the FMV at contribution, expect the ceiling rule. Then read which method the stem names: the traditional method stops at the real tax gain, and the remedial method adds notional items.",
+      "followups": [
+        "What does Jordan report under the remedial method?",
+        "What if the land had sold for $100,000?",
+        "Would a curative allocation need other Kodiak gains or losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00606.mcq-explain-choices": 2,
+    "MCQ-TCP-00606.mcq-concept": 2,
+    "MCQ-TCP-00606.mcq-steps": 2
+  }
+}

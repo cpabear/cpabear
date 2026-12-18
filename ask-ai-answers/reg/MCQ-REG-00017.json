@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00017",
+  "hash": "3d2e71400772",
+  "answers": [
+    {
+      "id": "MCQ-REG-00017.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,590. Section 6695 penalizes compliance failures whether or not any tax is understated: 4 unsigned client returns × $65 = $260, plus 2 endorsed refund checks × $665 = $1,330, for $1,590.\n\n**$390.** This charges the $65 rate on all six failures: 6 × $65 = $390. Endorsing a client's refund check is penalized per check at the higher $665 amount, not at the per-failure rate for signing.\n\n**$1,330.** This counts only the two refund checks, 2 × $665 = $1,330, and drops the unsigned returns. Failing to sign a return is a penalty of its own under §6695(b), even though no tax was understated.\n\n**$1,590.** This is the answer. The unsigned client returns cost 4 × $65 = $260, and the endorsed checks cost 2 × $665 = $1,330, so $260 + $1,330 = $1,590. The $260 is far below the $33,000 annual cap, so the cap does not matter.\n\n**$1,655.** This also charges $65 for her brother's unsigned return: $1,590 + $65 = $1,655. Jamie prepared that return without compensation, and someone who prepares a return for free is not a tax return preparer for it, so no preparer penalty applies.\n\nThe 300 returns Jamie filed during the season are there to distract. They do not enter the computation.",
+      "followups": [
+        "Could Jamie deposit refund checks into a client trust account?",
+        "When would the $33,000 annual cap come into play?",
+        "What if Jamie also left her PTIN off returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00017.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the §6695 penalties for compliance failures. In plain English, these penalties enforce the paperwork side of being a preparer. They apply whether or not any tax is understated: a preparer who forgets to sign a perfectly accurate return is still penalized.\n\n| Failure | How the penalty works |\n|---|---|\n| Not giving the taxpayer a copy of the return, §6695(a) | Per failure, with an annual cap |\n| Not signing the return, §6695(b) | Per failure, with an annual cap |\n| Not including the PTIN, §6695(c) | Per failure, with an annual cap |\n| Not keeping a copy or list of returns for 3 years, §6695(d) | Per failure, with an annual cap |\n| Not filing information about the preparers a firm employs, §6695(e) | Per failure, with an annual cap |\n| Endorsing or negotiating a client's refund check, §6695(f) | Per check |\n| Failing due diligence for certain credits or head of household status, §6695(g) | Per failure |\n\nThe amounts are indexed for inflation, and the question gives the ones to use: $65 per failure to sign, capped at $33,000 a year, and $665 per check. A preparer must never endorse or cash a client's refund check, even to deposit it in a trust account.\n\nThe penalties apply only to a tax return preparer, someone who prepares a return for compensation. Jamie's four unsigned client returns and two endorsed checks are penalized; her brother's free return is not. The total is 4 × $65 + 2 × $665 = $1,590. See [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
+      "followups": [
+        "How should a client's refund reach the client instead?",
+        "How long must a preparer keep a copy of each return?",
+        "Which credits carry the due diligence penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00017.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **List the failures.** Four client returns not signed, two clients' refund checks endorsed and deposited, and her brother's return not signed.\n2. **Drop the free return.** Jamie prepared her brother's return without compensation, so she is not a tax return preparer for it, and §6695 does not reach it.\n3. **Price the unsigned returns.** 4 × $65 = $260.\n4. **Price the endorsed checks.** 2 × $665 = $1,330.\n5. **Check the cap.** The $33,000 annual cap applies to the $65 failures; $260 is far below it.\n6. **Add.** $260 + $1,330 = $1,590.\n\nOn the exam, sort each failure into its rate before multiplying, and ask whether every return in the stem was prepared for pay. The number of returns filed matters only if a cap might bind.",
+      "followups": [
+        "What if she had endorsed 5 refund checks instead?",
+        "Is the §6695 penalty owed if no tax was understated?",
+        "What if her brother had paid her a small fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00017.mcq-explain-choices": 2,
+    "MCQ-REG-00017.mcq-concept": 2,
+    "MCQ-REG-00017.mcq-steps": 2
+  }
+}

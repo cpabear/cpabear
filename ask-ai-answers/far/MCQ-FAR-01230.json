@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01230",
+  "hash": "2a5f145556fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds, and allocates nothing to the conversion feature.\n\n**$840,000.** This measures the bonds at the market value of the shares they convert into: 1,000 × 20 × $42. The conversion value matters to holders deciding whether to convert, but the bonds are recorded at what Panda received for them.\n\n**$955,224.** This splits the $1,000,000 by relative fair values, $960,000 for the bonds alone and $45,000 for the feature: $1,000,000 × ($960,000 ÷ $1,005,000). That is the treatment for bonds with detachable warrants, which can be traded on their own. A conversion feature cannot be held apart from the bond.\n\n**$960,000.** This records the bonds at their value without the conversion feature and assigns the other $40,000 to equity. For most convertible debt, nothing is separated, so the whole $1,000,000 is debt.\n\n**$1,000,000.** This is the answer. The feature need not be accounted for as a derivative, and the bonds sold at par, not at a substantial premium, so neither exception applies. Panda records $1,000,000 of bonds payable with no discount or premium.\n\n| Feature | Treatment at issuance |\n|---|---|\n| Detachable warrants | Split by relative fair values; warrants to equity |\n| Nondetachable warrants | All proceeds to debt |\n| Conversion feature (most cases) | All proceeds to debt |",
+      "followups": [
+        "How does Panda record a conversion under the original terms?",
+        "What is an induced conversion?",
+        "Why is a conversion feature not split out like warrants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an issuer records convertible bonds when they are issued.\n\nThe idea: a convertible bond lets the holder swap it for a fixed number of shares. That option has value, which is why investors accept a lower coupon. But unlike a detachable warrant, the option cannot be sold separately: a holder who converts gives up the bond. So for most convertible debt, the bond and its conversion feature are accounted for as one instrument, a liability.\n\nThe rule: record the entire proceeds as a single liability, exactly like ordinary bonds. The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium. When holders later convert under the original terms, the carrying amount moves into equity with no gain or loss.\n\nFor Panda:\n\n- The feature does not have to be accounted for as a derivative.\n- The bonds sold at par, not at a premium.\n- So the $1,000,000 of proceeds is all debt: debit cash and credit bonds payable for $1,000,000.\n\nThe banker's estimates and the $42 stock price do not enter the entry. Estimates like these are used to split the proceeds of bonds with detachable warrants, not convertible bonds.\n\nSee [Convertible Bonds and Induced Conversions](/far/liabilities/long-term-liabilities-and-bonds#convertible-bonds-and-induced-conversions).",
+      "followups": [
+        "What entry does Panda make if holders convert later?",
+        "How do nondetachable warrants compare with a conversion feature?",
+        "When does an issuer recognize induced conversion expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the instrument.** Convertible bonds, issued at par, with a conversion feature that need not be separated as a derivative.\n2. **Check the exceptions.** There is no derivative to separate and no substantial premium.\n3. **Apply the rule.** Record all of the proceeds as a single liability.\n4. **Carrying amount.** $1,000,000, with no discount or premium.\n5. **Set aside the extra facts.** The banker's estimates ($960,000 and $45,000) and the $42 stock price are not used.\n\nThe carrying amount is $1,000,000. On the exam, split proceeds only for detachable warrants; convertible bonds usually stay whole.",
+      "followups": [
+        "How would detachable warrants change the answer?",
+        "What happens to the carrying amount at conversion?",
+        "When would Panda separate the conversion feature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01230.mcq-explain-choices": 1,
+    "MCQ-FAR-01230.mcq-concept": 1,
+    "MCQ-FAR-01230.mcq-steps": 1
+  }
+}

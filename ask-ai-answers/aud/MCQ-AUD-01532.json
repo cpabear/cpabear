@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01532",
+  "hash": "5e757bf46281",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The cap explains the result, so it is not evidence of misstatement. Benford's Law describes amounts that arise naturally, and amounts with a built-in limit do not.\n\n**The claims show signs of fabrication and need expanded testing.** This treats every departure from Benford's Law as a red flag. A departure means something only in data that would otherwise follow the law. Polar's policy pushes most claims into the $200 to $250 range, so most begin with 2 whether they are accurate or not.\n\n**The cap explains the result, so it is not evidence of misstatement.** This is the answer. Amounts with built-in limits pile up at or just under the cap, and their leading digits reflect the policy. The 63% result is a false alarm, and the test gives the auditor no evidence about the claims either way.\n\n**The population is too small for the analysis to be meaningful.** Small populations are one of the four kinds of data that do not fit, but 14,000 claims is far above the thousand or so records the test usually needs. Size is not the problem here.\n\n**The claims are incomplete, so the auditor should request a new extract.** Benford's Law looks at the pattern of leading digits. It says nothing about whether records are missing, which the auditor checks by agreeing record counts and totals to the source.\n\nA useful contrast: an approval threshold, such as a $5,000 sign-off level, does not limit amounts, so a pile-up just under it is a warning sign. A cap limits every amount, so a pile-up under it is expected.",
+      "followups": [
+        "Which other kinds of data do not fit Benford's Law?",
+        "How large should a population be for a Benford test?",
+        "What would a Benford departure in vendor payments suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a Benford's Law analysis gives meaningful evidence.\n\nThe idea: in many naturally occurring sets of amounts, small leading digits are more common than large ones. About 30% of amounts begin with 1, and the share falls steadily to about 5% for 9. Fabricated amounts often break that pattern, which is why auditors use the test in risk assessment. But the test only works on data that would follow the pattern if nothing were wrong.\n\nThe rule: Benford's Law generally fits amounts that come from ordinary business activity, span several orders of magnitude, and are numerous, usually a thousand or more records. Four kinds of data do not fit: assigned numbers (check or invoice numbers), amounts with built-in limits (capped claims), amounts set by policy or price (fixed fees), and small populations. In those, a departure is not a sign of misstatement.\n\nPolar's claims are capped at $250 a day, and most fall between $200 and $250. They are numerous, but they span a narrow range shaped by the cap, so most begin with 2. The 63% share, against about 18% predicted, reflects the policy. The auditor should neither treat it as a red flag nor read it as evidence that the claims are fine; the test simply does not apply, and any risk in the claims needs another procedure.\n\nSee [When Benford's Law Fits](/aud/audit-evidence-and-procedures/audit-data-analytics#when-benfords-law-fits).",
+      "followups": [
+        "Why does a $5,000 approval limit differ from a cap?",
+        "Would vendor payments from $20 to $400,000 suit the test?",
+        "Why don't check numbers follow Benford's Law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01532.mcq-explain-choices": 1,
+    "MCQ-AUD-01532.mcq-concept": 1
+  }
+}

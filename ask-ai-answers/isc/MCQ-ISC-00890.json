@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00890",
+  "hash": "b1f81aa7de40",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00890.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a due date of February 30. A `DATE` field accepts only values that are real dates, so it refuses an impossible date, but it does not judge whether a valid date makes business sense.\n\n**A due date that falls on a Sunday.** Every Sunday is a real date, so the type accepts it. Whether a due date may fall on a weekend is a business rule, and a data type cannot express it.\n\n**A due date earlier than the invoice date.** Taken on its own, the value is a valid date. Comparing DueDate with InvoiceDate needs a rule that looks at two fields of the row, such as a `CHECK`, and Grizzly's table has none.\n\n**A due date of February 30.** This is the answer. February never has 30 days, so the value is not a date at all, and the `DATE` type refuses it. The same entry in a text field would be saved without complaint.\n\n**A due date ten years after the invoice date.** Unusual, but a valid date, so the type accepts it. A limit on how far ahead a due date may fall needs a `CHECK` or an edit check in the program that enters invoices, and Grizzly has neither.\n\nThe pattern to remember: the data type tests the kind of value. Whether a value of the right kind is reasonable is a job for other constraints or for application edit checks.",
+      "followups": [
+        "What would change if DueDate were stored as text?",
+        "What constraint stops a due date before the invoice date?",
+        "Which data type should hold amounts in dollars and cents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00890.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the data type as the first data integrity rule.\n\nEvery field in a relational table has a data type, such as `INTEGER` for whole numbers, `DECIMAL(12, 2)` for exact amounts, `VARCHAR(60)` for text, or `DATE` for dates. The type decides what the field will accept and how its values behave, and a value of the wrong type behaves wrongly: amounts stored as text compare character by character, and dates stored as text in month/day/year form sort by month.\n\nThe rule: a field's type refuses any value that is not of its kind. A `DATE` field accepts only real dates, so it refuses February 30, as it would refuse an entry such as \"TBD\". What the type cannot do is judge a valid value. A Sunday, a date before the invoice date, and a date ten years out are all real dates, so all of them pass. Rules like those need further constraints, such as a `CHECK`, or edit checks in the application.\n\nApplied to Grizzly: with `DATE` as the only rule on DueDate, the database refuses only the impossible date. Had an examiner found DueDate declared as text, that would be a design finding before any wrong value appeared, because nothing would stop February 30 or \"TBD\" from being saved, and any aging report would sort the dates wrongly.\n\nSee [Data Types](/isc/data-management/relational-databases#data-types).",
+      "followups": [
+        "Why do dates stored as text sort by month?",
+        "Why is FLOAT a poor type for money?",
+        "How does a CHECK differ from a data type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00890.mcq-explain-choices": 1,
+    "MCQ-ISC-00890.mcq-concept": 1
+  }
+}

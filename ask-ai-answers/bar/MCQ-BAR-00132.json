@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00132",
+  "hash": "fe511c94473f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Persistent unfavorable variances that managers stop heeding.\" Ideal standards assume perfect conditions, so normal operations miss them every period, and a variance that always appears stops carrying information.\n\n**Favorable variances that overstate how well the crews perform.** This has the direction backward. Ideal standards are harder to meet than attainable ones, so actual hours exceed them, which pushes the labor variances toward unfavorable.\n\n**Small variances that are easy to explain at each month-end.** Ideal standards allow nothing for normal breaks and machine downtime, so even an ordinary month produces large unfavorable variances. They are large, not small, and they appear whether or not anything went wrong.\n\n**Standards that match actual costs under normal conditions.** This describes attainable (practical) standards, which allow for normal waste, breaks, and machine downtime. Grizzly's competitors use those; Grizzly does not.\n\n**Persistent unfavorable variances that managers stop heeding.** This is the answer. Only perfect conditions could meet an ideal standard, so the labor variances are unfavorable every month. Because they are always there, managers stop treating them as signals, which defeats the purpose of setting standards. That is why most companies set standards at attainable levels.\n\nThe competitors' attainable standards are there for contrast; they do not change what happens at Grizzly.",
+      "followups": [
+        "Why do most companies prefer attainable standards?",
+        "Can an ideal standard ever produce a favorable variance?",
+        "How do attainable standards make variances useful signals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the level at which standards are set, and why it decides what variances can tell managers.\n\nA **standard cost** is what one unit should cost: how much of each input it should use and what each input should cost. A variance is useful only if it signals something out of the ordinary, pointing management to the cost drivers that need attention. Standards can be set at two levels:\n\n| Level | Assumes | Variances under normal operations |\n|---|---|---|\n| Ideal | Perfect conditions: no breaks, downtime, or waste | Unfavorable every period |\n| Attainable (practical) | Normal waste, breaks, and machine downtime | Small; a variance flags a real problem |\n\nUnder an ideal labor standard, Grizzly's crews would have to work without a single break or stoppage to avoid an unfavorable variance. That never happens, so the variance shows up every month. Once managers see that it is always there, they stop investigating it, and the standard no longer points them anywhere.\n\nThat is why the answer is persistent unfavorable variances that managers stop heeding, and why most companies, like Grizzly's competitors, set standards at attainable levels. See [Standard Costs](/bar/business-analysis-historical/variance-analysis#standard-costs).",
+      "followups": [
+        "What is the difference between price and quantity effects?",
+        "How is a variance labeled favorable or unfavorable?",
+        "How do standards connect to the flexible budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00132.mcq-explain-choices": 1,
+    "MCQ-BAR-00132.mcq-concept": 1,
+    "MCQ-BAR-00132.mcq-remember": 1
+  }
+}

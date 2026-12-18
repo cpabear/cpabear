@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00379",
+  "hash": "ab6dec1eb3be",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $114,375. Each change cuts interest; add the two savings before tax, then apply the tax rate once.\n\n**$30,000.** This counts only the refinancing: $2,000,000 × (7.5% - 5.5%) = $40,000 before tax, or $40,000 × 75% = $30,000 after tax. Repaying $1,500,000 of 7.5% debt saves another $112,500 before tax.\n\n**$84,375.** This counts only the repayment: $1,500,000 × 7.5% = $112,500, and $112,500 × 75% = $84,375. Refinancing $2,000,000 at 2 percentage points less saves another $40,000 before tax.\n\n**$114,375.** This is the answer. The repayment saves $1,500,000 × 7.5% = $112,500, and the cash it uses earned nothing, so no income is lost on that side. The refinancing saves $2,000,000 × 2% = $40,000. Together that is $152,500 before tax, and $152,500 × (1 - 25%) = $114,375 after tax.\n\n**$152,500.** This is the interest saved before tax. Interest is deductible, so lower interest also means more taxable income, and net income rises by only 75% of the saving.\n\nThe current ratio of 1.8 is there to distract. It does not enter the computation, though both changes would lower it.",
+      "followups": [
+        "Why does the idle cash's zero return matter here?",
+        "How do these changes affect Polar's current ratio?",
+        "What risks does Polar take on with the refinancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two decisions behind a working capital strategy, and the after-tax gain from moving toward the aggressive end.\n\nPolar's plan has one change of each kind:\n\n| Change | Decision | Interest saved before tax |\n|---|---|---:|\n| Use $1,500,000 of idle cash to repay 7.5% debt | Investment: hold less in current assets | $1,500,000 × 7.5% = $112,500 |\n| Refinance $2,000,000 of 7.5% debt with 5.5% notes | Financing: fund permanent needs short term | $2,000,000 × 2% = $40,000 |\n| Total | | $152,500 |\n\nThe repayment gives up nothing, because the cash sat in an account that paid no interest. Interest is deductible, so net income rises by $152,500 × (1 - 25%) = $114,375.\n\nBoth changes move Polar toward the aggressive strategy, which earns more in exchange for less liquidity and more risk. The repayment lowers current assets and the refinancing raises current liabilities, so both lower the current ratio from 1.8. The $2,000,000 of notes must be renewed each time they mature, which is refinancing risk, and their cost will follow short-term rates, which is interest rate risk.\n\nThat is why the answer is $114,375. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "followups": [
+        "What if the idle cash had earned 4%?",
+        "How would Polar's working capital change?",
+        "What if short-term rates rose above 7.5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00379.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Repayment saving.** $1,500,000 × 7.5% = $112,500. The cash used earned no interest, so there is no lost income to subtract.\n2. **Refinancing saving.** The rate falls 7.5% - 5.5% = 2 percentage points, and $2,000,000 × 2% = $40,000.\n3. **Total saving before tax.** $112,500 + $40,000 = $152,500.\n4. **After tax.** $152,500 × (1 - 25%) = $114,375.\n\nThe answer is $114,375.\n\nThe current ratio of 1.8 does not enter the computation, though both changes lower it: the repayment takes $1,500,000 out of current assets, and the refinancing adds $2,000,000 to current liabilities. On the exam, when idle cash repays debt, check what the cash was earning: if it earned interest, subtract that from the interest saved.",
+      "followups": [
+        "What if Polar's tax rate were 21%?",
+        "What if the refinanced notes cost 6.5%?",
+        "How much would the repayment alone add to net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00379.mcq-explain-choices": 1,
+    "MCQ-BAR-00379.mcq-concept": 1,
+    "MCQ-BAR-00379.mcq-steps": 1
+  }
+}

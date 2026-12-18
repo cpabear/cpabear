@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00084",
+  "hash": "a320b7c6652b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the firewall change needed to go through the same change process as a code change. Change management governs every change that can affect the systems behind financial reporting, and a firewall rule protecting the accounting servers is one of them.\n\n**It falls outside change management, because it changed no program code.** This is the administrator's own reasoning, and it is the mistake the question is built around. The chapter says the risks apply to hardware as much as to software: replacing a server or reconfiguring a firewall needs the same discipline as changing application code. SOC 2 criterion CC8.1 describes the scope the same way, as changes \"to infrastructure, data, software, and procedures.\" A bad firewall rule can expose the accounting servers to outsiders as surely as bad code can corrupt their data.\n\n**It needed approval but no testing, because no software was modified.** Testing is not only for programs. A firewall rule can block legitimate traffic, so users cannot reach the accounting servers, or it can let the wrong traffic through. Either way the change has to be tested or validated, not just approved.\n\n**It needed to go through the same change process as a code change.** This is the answer. The change needed a ticket, approval by someone other than the administrator, testing, documentation, and a way to roll it back. With no ticket, it was unauthorized, untested, and undocumented, and it touched a control that protects the financial systems.\n\n**It needed only to be logged, because network staff are independent of developers.** Being separate from the developers does not authorize a change or test it. Segregation means the person who makes a change is not the one who approves it, and here the administrator decided on the change and made it himself. A log entry records the change after the fact; it does not replace approval and testing.",
+      "followups": [
+        "Who should approve a firewall rule change?",
+        "How would an auditor find network changes made without a ticket?",
+        "What would a rollback look like for a firewall rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of change management: which changes it covers.\n\nThe idea is simple. Change management exists because any change to a system is a chance to introduce an error, open a security hole, or knock a critical system offline. That risk does not depend on whether the change is written in code. A changed firewall rule, a replaced server, or an edited configuration setting can do as much damage as a bad program change.\n\nThe rule: a sound process makes every change to a system authorized, tested, documented, segregated, and reversible, and it applies to infrastructure as well as software. The chapter says reconfiguring a firewall needs the same discipline as changing application code. SOC 2 criterion CC8.1 puts the same scope in its wording: the entity manages changes \"to infrastructure, data, software, and procedures.\"\n\n| Kind of change | Example | Goes through change management? |\n|---|---|---|\n| Software | A fix to the billing calculation | Yes |\n| Infrastructure | A new firewall rule, a replaced server | Yes |\n| Configuration | A changed match tolerance | Yes |\n\nApplied to Bear Co., the administrator changed a rule on the firewall that protects the accounting servers, with no ticket. The policy covers the systems that support financial reporting, and the firewall is part of how those systems are protected. So the change needed the same request, approval, testing, documentation, and rollback plan as a code change. His view that the policy is only for program code is exactly the gap change management is meant to close. See [Purpose of Change Management](/isc/information-systems/change-management#purpose-of-change-management).",
+      "followups": [
+        "Why does segregation matter for a network administrator's changes?",
+        "How does the SDLC relate to change management?",
+        "Are configuration parameters covered by the same process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00084.mcq-explain-choices": 1,
+    "MCQ-ISC-00084.mcq-concept": 1,
+    "MCQ-ISC-00084.mcq-remember": 1
+  }
+}

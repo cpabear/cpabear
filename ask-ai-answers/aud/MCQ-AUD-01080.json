@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01080",
+  "hash": "397f5b2ec298",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a table breaking total revenue down by geographic region. The auditor compares with the financial statements the amounts or other items in the other information that are intended to be the same as, to summarize, or to provide greater detail about amounts or items in the statements. A regional breakdown of revenue provides greater detail about revenue.\n\n**A table breaking total revenue down by geographic region.** This is the answer. The auditor checks that the regions add up to the revenue in the income statement and agree with the revenue disclosures in the notes.\n\n**A five-year trend of the number of customers Grizzly serves.** A customer count has no counterpart in the financial statements, so there is nothing to compare it with. The auditor considers it against what it knows from the audit and stays alert for signs that it is misstated.\n\n**The CEO's forecast of revenue growth for the next year.** The audited statements cover past periods, not next year, so the forecast has nothing in them to agree to. The auditor reads it and watches for anything that conflicts with its knowledge.\n\n**A statement that Grizzly ranks second in its industry by sales.** A ranking depends on other companies' sales, which are not in Grizzly's statements. The auditor considers the claim against its knowledge but does not compare it with the statements or seek outside evidence to support it.",
+      "followups": [
+        "Must the auditor compare every amount in the annual report?",
+        "What would the auditor do if the ranking seemed wrong?",
+        "How does the auditor check a gross margin percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how targeted the auditor's comparison with the financial statements is. The auditor does not tie out the whole annual report. It selects the items that are meant to match the statements and compares those.\n\nThe rule: the auditor selects amounts or other items in the other information that are intended to be the same as, to summarize, or to provide greater detail about amounts or other items in the financial statements, and compares them with the statements. Which items to select is a matter of professional judgment, and the auditor gives the most attention to items that matter most to users, such as revenue, net income, and debt.\n\n| Item in Grizzly's annual report | Counterpart in the statements? | What the auditor does |\n|---|---|---|\n| Revenue by geographic region | Yes: greater detail about revenue | Compares it with the income statement and the revenue disclosures |\n| Five-year customer count | No | Considers it against its knowledge from the audit |\n| Next year's revenue forecast | No: a future period | Reads it and stays alert for conflicts with its knowledge |\n| Industry ranking by sales | No: depends on other companies | Considers it against its knowledge; seeks no outside evidence |\n\nItems with no counterpart are not ignored, but they are not compared with the statements, and the auditor does not audit them. So the regional revenue table is the item the auditor is expected to compare. See [Selecting Amounts to Compare](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#selecting-amounts-to-compare).",
+      "followups": [
+        "Is the auditor responsible for the completeness of other information?",
+        "Which amounts deserve the most attention when selecting?",
+        "Would a five-year sales table be compared with the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01080.mcq-explain-choices": 1,
+    "MCQ-AUD-01080.mcq-concept": 1,
+    "MCQ-AUD-01080.mcq-remember": 1
+  }
+}

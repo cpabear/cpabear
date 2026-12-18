@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00175",
+  "hash": "f8a3fd1a7532",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $2,500. The education exception waives the 10% additional tax on the part of the withdrawal that pays qualified expenses, but it does not change the income tax.\n\n**$25,000; $2,500.** This leaves the $15,000 spent on education out of income. The exception reaches only the additional tax. Pat's IRA was funded only with deductible contributions, so Pat has no basis, and every dollar withdrawn is ordinary income, whatever it pays for.\n\n**$40,000; $0.** This gets the income right but waives the additional tax on the whole withdrawal. An exception covers only the amount that meets it: the $15,000 of qualified expenses, not the $25,000 spent on a car.\n\n**$40,000; $2,500.** This is the answer. All $40,000 is ordinary income because there is no basis to recover. Pat is 52, under 59½, so the 10% additional tax applies to the part no exception covers: $40,000 - $15,000 = $25,000, and $25,000 × 10% = $2,500.\n\n**$40,000; $4,000.** This charges 10% on the whole $40,000 and ignores the education exception. The $15,000 Pat paid for the daughter's qualified higher education expenses in the same year is exempt from the additional tax.",
+      "followups": [
+        "What if Pat had $10,000 of nondeductible basis?",
+        "Would the first-home exception work the same way?",
+        "Does the education exception cover a grandchild's tuition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an exception to the 10% additional tax works on a traditional IRA withdrawal: it is partial, and it touches only the additional tax.\n\nIn plain English, a withdrawal from a traditional IRA before 59½ can cost two taxes. The first is regular income tax, because deductible contributions and earnings were never taxed. The second is a 10% additional tax, which the law waives for certain uses of the money. The waiver is a carve-out from the second tax only, and only for the dollars that qualify.\n\nThe rules from the chapter:\n\n1. A distribution is ordinary income, except the part that returns nondeductible basis.\n2. Before 59½, the 10% additional tax applies unless an exception covers the withdrawal.\n3. An exception covers only the amount that meets it. The education exception reaches the qualified higher education expenses the owner pays that year for the owner, a spouse, a child, or a grandchild.\n\n| Pat's $40,000 | Income tax | 10% additional tax |\n|---|---|---|\n| $15,000 for the daughter's qualified expenses | Ordinary income | Exempt |\n| $25,000 for a car | Ordinary income | $2,500 |\n| Total | $40,000 | $2,500 |\n\nPat has no basis, so the whole $40,000 is income, and only the $25,000 spent on the car bears the additional tax. That is why the answer is $40,000; $2,500. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "followups": [
+        "Which other exceptions waive the 10% additional tax?",
+        "How is a traditional IRA with basis taxed on withdrawal?",
+        "Would a Roth IRA withdrawal be taxed differently here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00175.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Pat's basis.** The IRA was funded only with deductible contributions, so basis is $0.\n2. **Compute the amount included in income.** With no basis, the whole withdrawal is ordinary income: $40,000.\n3. **Check the age.** Pat is 52, under 59½, so the 10% additional tax applies unless an exception covers the money.\n4. **Apply the education exception to the part that qualifies.** Pat paid $15,000 of qualified higher education expenses for a child in 2026, the year of the withdrawal, so $15,000 is exempt.\n5. **Find the part the additional tax reaches.** $40,000 - $15,000 = $25,000 spent on the car.\n6. **Compute the additional tax.** $25,000 × 10% = $2,500.\n\nAnswer: $40,000; $2,500.\n\nOn the exam, keep two columns for an early withdrawal, income tax and additional tax, and fill each one separately. Exceptions change only the second.",
+      "followups": [
+        "What if Pat had spent all $40,000 on tuition?",
+        "How would the answer change if Pat were 60?",
+        "What if Pat used the money for a first home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00175.mcq-explain-choices": 1,
+    "MCQ-TCP-00175.mcq-concept": 1,
+    "MCQ-TCP-00175.mcq-steps": 1
+  }
+}

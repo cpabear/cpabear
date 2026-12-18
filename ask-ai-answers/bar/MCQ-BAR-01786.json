@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01786",
+  "hash": "8167c96320da",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,000. Assigned fund balance reflects intent expressed by the governing body or by a body or official it has authorized to assign amounts, and it includes encumbrances of ordinary general fund resources.\n\n**$140,000.** This counts the finance director's earmark but leaves out the $25,000 of open purchase orders. GASB 54 has no separate encumbrance classification. Encumbered amounts are reported within the classification that already applies to the resources that will pay them, and for ordinary general fund money that is usually assigned.\n\n**$165,000.** This is the answer: the finance director's $140,000 earmark plus the $25,000 of open purchase orders.\n\n**$210,000.** This adds the county administrator's $45,000 memo. Assigning fund balance takes authority: the governing body itself, or a body or official it has delegated that authority to. The board delegated it only to the finance director, so the administrator's memo does not change the classification, and the $45,000 stays in unassigned fund balance.\n\n**$465,000.** This adds the $300,000 for the jail renovation. A board ordinance is formal action of the highest level of decision-making authority, which makes the amount committed, a stronger classification than assigned.\n\nThe supplies inventory ($60,000) is nonspendable and plays no part in assigned fund balance.",
+      "followups": [
+        "Could the board itself assign amounts without an ordinance?",
+        "What if the purchase orders were paid from restricted grants?",
+        "How is fund balance used in next year's budget classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests assigned fund balance, and especially who can assign it. The idea: an assignment records the government's intent to use money for a purpose, a constraint weaker than a commitment because no formal action is needed.\n\nThe rule:\n\n- Intent can be expressed by the **governing body itself** or by a **body or official it has delegated the authority to**, such as a finance committee or the finance director. No one else can assign.\n- Encumbrances are reported within the classification that already applies to the resources; for ordinary general fund money that is usually assigned.\n- Fund balance appropriated in next year's budget to cover a projected deficit is assigned, up to the deficit.\n- An assignment can never push unassigned fund balance below zero.\n\nApplied to Polar County: the board delegated the authority to assign only to the finance director. Her $140,000 earmark is assigned, and the $25,000 of open orders for general supplies is assigned too, for $165,000. The county administrator has no such authority, so the $45,000 memo leaves that money unassigned. The jail amount is committed by ordinance, and the inventory is nonspendable.\n\nThe chapter covers these sources in [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "followups": [
+        "What does Polar disclose about its assignment authority?",
+        "Can assigned amounts exceed the available fund balance?",
+        "How is a canceled earmark recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01786.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who has authority to assign.** The board delegated it only to the finance director.\n2. **Classify each earmark by who made it.** The finance director's $140,000 is assigned. The administrator's $45,000 is not; it stays unassigned.\n3. **Place the encumbrances.** The $25,000 of open orders for general supplies will be paid from ordinary general fund resources, so it is assigned.\n4. **Exclude the other classifications.** The $300,000 jail amount is committed (board ordinance), and the $60,000 inventory is nonspendable.\n5. **Add the assigned items.** $140,000 + $25,000 = $165,000.\n\nAssigned fund balance is $165,000. On the exam, check every earmark against the authority the question describes before you assign it.",
+      "followups": [
+        "Where does the administrator's $45,000 end up?",
+        "What if the board also authorized the administrator?",
+        "How are encumbrances of committed money classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01786.mcq-explain-choices": 1,
+    "MCQ-BAR-01786.mcq-concept": 1,
+    "MCQ-BAR-01786.mcq-steps": 1
+  }
+}

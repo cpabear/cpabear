@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00473",
+  "hash": "82a3b49ff1a5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00473.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Hal and Ines take the standard deduction, so they may deduct up to $2,000, the limit on a joint return, of cash gifts to public charities. Only the $1,500 of cash to their church qualifies, and it is under the limit.\n\n**$1,000.** This applies the $1,000 limit for other filers. On a joint return the limit for non-itemizers is $2,000, and the $1,500 fits under it.\n\n**$1,500.** This is the answer. The church gift is cash to a public charity. The other two gifts fail for different reasons: one went to a donor-advised fund, and the other was property.\n\n**$1,800.** This adds the $300 of used clothing: $1,500 + $300. The deduction for non-itemizers covers only cash gifts, not gifts of property, even to a public charity.\n\n**$2,000.** This adds the $800 gift to the donor-advised fund, which brings the total to $1,500 + $800 = $2,300, capped at $2,000. Gifts to donor-advised funds and supporting organizations do not qualify.\n\nThe written acknowledgments show that the gifts are documented; they do not make a gift qualify.",
+      "followups": [
+        "Does the 0.5% floor reduce this deduction?",
+        "What if they gave $3,000 of cash to the church?",
+        "What if they gave the church $1,500 of stock instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00473.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the charitable deduction for taxpayers who do not itemize, new for 2026.\n\nNormally a charitable contribution is deductible only as an itemized deduction. Starting in 2026, OBBBA lets a taxpayer who takes the standard deduction deduct a limited amount too:\n\n- up to $1,000, or $2,000 on a joint return,\n- of cash gifts, not property,\n- to public charities, but not to donor-advised funds or supporting organizations.\n\n| Gift | Amount | Qualifies? |\n|---|---:|---|\n| Cash to their church | $1,500 | Yes |\n| Cash to a donor-advised fund | 800 | No, donor-advised funds are excluded |\n| Used clothing to a public charity's thrift store | 300 | No, property rather than cash |\n\nOnly the $1,500 qualifies, and it is under the $2,000 joint limit, so they deduct $1,500. The clothing fails even though it went to a public charity, because the rule covers only cash. See [Charitable Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions).",
+      "followups": [
+        "What counts as a public charity?",
+        "What records does a gift of $250 or more need?",
+        "Should Hal and Ines itemize instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00473.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the deduction applies.** Hal and Ines take the standard deduction, so the non-itemizer deduction for cash gifts is available.\n2. **Find the limit.** Joint return: $2,000.\n3. **Screen each gift.** Cash to the church qualifies: $1,500. Cash to a donor-advised fund is excluded. Used clothing is property, so it is excluded.\n4. **Total the qualifying gifts.** $1,500.\n5. **Apply the limit.** The lesser of $1,500 or $2,000: $1,500.\n\nThe answer is $1,500. On the exam, screen the gifts before you apply the cap; a total that happens to hit the cap, like $2,300 capped at $2,000, is a sign a gift slipped through.",
+      "followups": [
+        "What if the church gift were only $500?",
+        "Would a gift to a private foundation qualify?",
+        "Could they deduct the clothing if they itemized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00473.mcq-explain-choices": 1,
+    "MCQ-REG-00473.mcq-concept": 1,
+    "MCQ-REG-00473.mcq-steps": 1
+  }
+}

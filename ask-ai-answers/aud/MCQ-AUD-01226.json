@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01226",
+  "hash": "cd0ea10d71a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the report on compliance for each major program. Apart from the opinion on the financial statements, with its in-relation-to opinion on the SEFA, it is the only single audit report that expresses an opinion: a separate one for each major program, which may be unmodified, qualified, adverse, or a disclaimer.\n\n**The GAGAS report on internal control and compliance.** This report describes the scope of the testing of internal control over financial reporting and of compliance, and the findings, but it gives no opinion, because the testing was done as part of the financial statement audit.\n\n**The report on internal control over compliance.** This report, usually combined with the major program report, describes the scope of the testing and reports significant deficiencies and material weaknesses, such as Bear County's significant deficiency. It gives no opinion on internal control.\n\n**The schedule of findings and questioned costs.** The schedule summarizes the auditor's results and presents the findings, including the significant deficiency, but it is not an opinion. Its summary section states the type of compliance opinion for each major program; it does not give one.\n\n**The report on compliance for each major program.** This is the answer. The auditor tests compliance with each major program's direct and material requirements and gives each program its own opinion.",
+      "followups": [
+        "How does the auditor choose between qualified and adverse compliance opinions?",
+        "Why doesn't the significant deficiency modify the compliance opinion?",
+        "Who prepares the schedule of findings and questioned costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which single audit reports express an opinion. A single audit produces four auditor's reports, and only two of them carry opinions.\n\n| Report | Opinion? |\n|---|---|\n| Opinion on the financial statements, with an in-relation-to opinion on the SEFA | Yes |\n| GAGAS report on internal control over financial reporting and on compliance | No: scope of testing and findings |\n| Report on compliance for each major program | Yes: one for each major program |\n| Report on internal control over compliance (usually combined with the major program report) | No: scope of testing and any significant deficiencies or material weaknesses |\n\nThe schedule of findings and questioned costs is not an opinion either. It summarizes the auditor's results and presents the findings.\n\nThe pattern to learn: opinions go on the financial statements, the SEFA, and compliance with each major program. The reports on internal control, whether over financial reporting or over compliance, describe the scope of testing and the findings without an opinion. That holds even though the Uniform Guidance requires the auditor to test internal control over compliance for each major program.\n\nBear County's significant deficiency in internal control over compliance therefore appears in the report on internal control over compliance and in the schedule of findings, with no opinion on control. The report that expresses an opinion is the report on compliance for each major program. See [The Auditor's Reports](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports).",
+      "followups": [
+        "What opinions can a major program receive?",
+        "Is the GAGAS report issued even without a single audit?",
+        "What goes in the summary of the auditor's results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01226.mcq-explain-choices": 1,
+    "MCQ-AUD-01226.mcq-concept": 1,
+    "MCQ-AUD-01226.mcq-remember": 1
+  }
+}

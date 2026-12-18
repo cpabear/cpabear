@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01867",
+  "hash": "7b9530399246",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01867.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the clinic is exempt from federal audit requirements for the year but must keep its records available. A single audit is triggered by federal awards expended during the fiscal year, and Panda expended only $960,000, below the $1,000,000 threshold.\n\n**Received more than $1,000,000 of federal cash.** This uses cash received as the test. Part of the $1,150,000 is advances for costs the clinic will incur next year, and an advance is not an expenditure. The Uniform Guidance looks at what the entity expends, not what it receives.\n\n**Awards total more than $1,000,000.** This uses the size of the awards. Panda holds $2,400,000 of awards, but the test counts only the $960,000 actually expended this year. The unspent part will count in the years it is spent.\n\n**Expends awards under 14 programs.** The number of programs plays no part in deciding whether a single audit is required. One program with $1,000,000 of expenditures triggers a single audit; 14 programs with $960,000 in total do not.\n\n**Exempt but must keep its records available.** This is the answer. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available for review by federal agencies, pass-through entities, and the GAO.\n\n| Measure | Amount | Used for the test? |\n|---|---|---|\n| Federal awards held | $2,400,000 | No |\n| Federal cash received | $1,150,000 | No |\n| Federal awards expended | $960,000 | Yes |\n| Number of programs | 14 | No |",
+      "followups": [
+        "What if the clinic expends $1,000,000 next year?",
+        "Do donated food commodities count as federal awards expended?",
+        "Can a pass-through entity still review the clinic's records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01867.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what triggers a single audit. The Single Audit Act replaces many separate grant audits with one audit of the whole entity, but only for entities with enough federal activity to justify it.\n\nThe rule: under the current Uniform Guidance, a non-federal entity (a state, local government, Indian tribe, institution of higher education, or nonprofit) needs a single audit when it expends $1,000,000 or more of federal awards in its fiscal year. The measure is federal awards expended, which includes awards received directly and through pass-through entities, noncash assistance at fair market value when received, and certain loan balances. It is not the amount awarded, the cash received, or the number of programs. An entity below the threshold is exempt from federal audit requirements for the year, but its records must remain available to federal agencies, pass-through entities, and the GAO.\n\nApplied to Panda: its awards total $2,400,000 and it received $1,150,000 of cash, but it expended only $960,000. That is below $1,000,000, so no single audit is required this year. If it spends more of its awards next year and its expenditures reach $1,000,000, it will need a single audit for that year.\n\nSee [When Is a Single Audit Required?](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required).",
+      "followups": [
+        "Which entities does Subpart F not apply to?",
+        "How are loan programs counted toward the threshold?",
+        "What was the threshold before the current revision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01867.mcq-explain-choices": 1,
+    "MCQ-AUD-01867.mcq-concept": 1
+  }
+}

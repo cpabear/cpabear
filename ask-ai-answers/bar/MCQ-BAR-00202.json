@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00202",
+  "hash": "4f172fe8dd3e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is customer emails describing planned changes in orders. Emails are free text with no fixed fields, so they are unstructured data. Before their information can feed a sales forecast, it has to be read, coded, and organized into a consistent format.\n\n**General ledger balances.** The general ledger stores data in defined fields, such as account, period, and amount, so it is structured data, ready to analyze once it is cleaned and validated.\n\n**Monthly unit sales from the sales database.** A sales database organizes data in tables with defined fields, which makes it structured data.\n\n**Purchase order lines from the ERP order table.** An ERP table holds records in fixed fields such as item, quantity, and date, so it is structured data.\n\n**Customer emails describing planned changes in orders.** This is the answer. The emails may hold valuable planning information, here customers' expected order volumes, but a budget model cannot use prose. The information has to be collected, cleaned, and structured into an analyzable form first.",
+      "followups": [
+        "How would the email information be turned into data?",
+        "Are contracts structured or unstructured data?",
+        "Which transformation step adds CPI data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between structured and unstructured data, the starting point of data transformation for budgeting.\n\n**Structured data** sits in defined fields and tables: general ledger balances, ERP tables, and sales databases. Each record has the same parts, such as account, period, and amount, so it can feed a model once it is cleaned and validated.\n\n**Unstructured data** has no fixed format: emails, contracts, and customer feedback. It can hold information a budget needs, sometimes information the structured systems do not have yet, such as a customer's plan to order more next quarter. But it has to go through the transformation steps before a budget model can use it. The structuring step does the key work here: the planned order changes must be pulled out of the text and put into consistent fields, such as customer, product, month, and units.\n\nThree of the choices come from systems built around fields and tables. Only the customer emails are free text, so they are the unstructured source. See [Data Transformation for Budgeting](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#data-transformation-for-budgeting).",
+      "followups": [
+        "Why use unstructured data in a budget at all?",
+        "What does scrubbing check in structured data?",
+        "What does garbage in, garbage out mean for budgets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00202.mcq-explain-choices": 1,
+    "MCQ-BAR-00202.mcq-concept": 1,
+    "MCQ-BAR-00202.mcq-remember": 1
+  }
+}

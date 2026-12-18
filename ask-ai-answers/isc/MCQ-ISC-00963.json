@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00963",
+  "hash": "d2aada1ff030",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00963.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a timer on the activity's edge with a solid double border. That is an interrupting boundary timer: if the selection is still under way after 10 days, it stops, and the flow leaving the timer sends the request back to the department.\n\n**Timer on the edge, dashed double border.** A dashed double border makes a boundary event non-interrupting. The timer would fire after 10 days and start the return, but the buyer's selection would carry on alongside it, so the buyer could still pick a winner. The policy cancels the selection, so this does not fit.\n\n**Timer on the edge, solid double border.** This is the answer. Sitting on the edge of \"Buyer selects winning bid,\" the timer fires only if the activity is still running when 10 days are up. Its solid double border makes it interrupting, so the selection stops and gives way to \"Return request to department,\" as the policy says.\n\n**Timer on the sequence flow before the activity.** A timer drawn on the sequence flow is an intermediate event, a wait built into the process. Every request would wait 10 days before the buyer could even start selecting. It does not limit how long the selection takes.\n\n**Message event on the sequence flow.** An envelope marks a message event, which waits for, or sends, a message to or from another pool. It measures no time, so it cannot express a 10-day limit.\n\n| Element | What it does |\n|---|---|\n| Intermediate timer on the flow | Waits for a period before the next activity |\n| Boundary timer, solid border | Stops a stalled activity and takes the new path |\n| Boundary timer, dashed border | Starts the new path while the activity carries on |\n\nThe number of bid requests a quarter plays no part in the drawing.",
+      "followups": [
+        "When would a non-interrupting timer fit better?",
+        "How would a built-in 30-day wait be drawn?",
+        "How do timer events show waiting on a BPMN diagram?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00963.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests intermediate and boundary events, the BPMN elements that show waiting and what happens when work stalls.\n\nAn **intermediate event** is a circle with a double thin border drawn on the sequence flow between two activities. The symbol inside says what kind it is: a clock for a **timer** event, which waits for a period or until a date, and an envelope for a **message** event, which waits for, or sends, a message to or from another pool. A timer there is a wait built into the process.\n\nA **boundary event** sits on the edge of an activity. A **boundary timer** fires if the activity is still under way when the time runs out, and the flow leaving it shows what happens then, usually an escalation. The border decides what happens to the activity:\n\n- A **solid** double border means **interrupting**: the activity stops and gives way to the new path.\n- A **dashed** double border means **non-interrupting**: the activity carries on, and the new path runs alongside it.\n\nApplied to Polar: the policy limits how long the buyer's selection may run and, once the limit passes, ends the selection and sends the request back. That calls for a 10-day timer on the edge of \"Buyer selects winning bid,\" with a solid double border and a flow to \"Return request to department.\" A dashed border would let the buyer keep selecting, and a timer on the flow would delay every selection by 10 days instead of limiting it.\n\nSee [Intermediate and Boundary Events](/isc/data-management/business-process-models#intermediate-and-boundary-events).",
+      "followups": [
+        "Why do boundary timers matter to a process reviewer?",
+        "What does a message intermediate event wait for?",
+        "How could a timer help with stalled invoice approvals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00963.mcq-explain-choices": 1,
+    "MCQ-ISC-00963.mcq-concept": 1
+  }
+}

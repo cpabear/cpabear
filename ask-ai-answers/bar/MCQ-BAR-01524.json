@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01524",
+  "hash": "69093e2d6a83",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $168,000. A modification is treated as an exchange of the old award for a new one. The incremental cost is the fair value after the modification less the fair value immediately before it, and it is added to the original grant-date cost, which is still recognized in full.\n\n**$96,000.** This keeps the $60,000 recognized in Years 1 and 2 but measures the remaining half of the service at the modified fair value: 12,000 × $6 × 2/4 = $36,000. That replaces the original cost instead of adding to it. When an award was expected to vest, the full $120,000 grant-date cost stays.\n\n**$120,000.** This compares the $6 fair value after the repricing with the $10 grant-date fair value, sees a decrease, and adds nothing. The comparison is with the value immediately before the repricing, $2. The repricing raised each option's value by $4, and that added value is extra compensation.\n\n**$168,000.** This is the answer. Original cost: 12,000 × $10 = $120,000. Incremental cost: ($6 - $2) × 12,000 = $48,000. Total: $168,000.\n\n**$192,000.** This treats the whole $72,000 fair value of the repriced options as new cost on top of the original $120,000. Only the value the repricing added counts; the $2 the options were still worth just before it was already part of what the employees had.\n\n| Year | Original cost | Incremental cost | Total |\n|---|--:|--:|--:|\n| 1 | $30,000 | | $30,000 |\n| 2 | $30,000 | | $30,000 |\n| 3 | $30,000 | $24,000 | $54,000 |\n| 4 | $30,000 | $24,000 | $54,000 |\n| Total | $120,000 | $48,000 | $168,000 |",
+      "followups": [
+        "What if the options had already vested when repriced?",
+        "What if the modification lowered the options' value instead?",
+        "How is canceling options without a replacement recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a modification of an award, here a repricing, changes its cost.\n\nThe idea: when a company lowers the exercise price of underwater options, it hands employees extra value. ASC 718 treats the change as swapping the old options for new ones and charges the value added as extra compensation. It never lets the change wipe out cost the company had already committed to.\n\nThe rules:\n\n- Incremental cost = fair value of the modified award - fair value of the original award immediately before the modification.\n- For an unvested award, the incremental cost is added to the grant-date cost not yet recognized, and the total is spread over the remaining service period. For a vested award, it is expensed at once.\n- The original grant-date cost is still recognized in full, as long as the award was expected to vest, so a modification can add cost but never reduce it.\n\nThe comparison point is the value just before the change, not the grant-date value. Panda's options had fallen to $2 and were worth $6 after the repricing, so the repricing added $4 an option, or $48,000, even though $6 is below the $10 grant-date value. The original $120,000 stays. Total cost is $168,000: $30,000 in each of Years 1 and 2, then the remaining $60,000 of original cost plus the $48,000 of incremental cost, spread over Years 3 and 4 at $54,000 a year.\n\nSee [Modifications](/bar/technical-accounting-assets-and-revenue/stock-compensation#modifications) and [Example: Bear Co. Reprices Its Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-reprices-its-options).",
+      "followups": [
+        "What is Panda's compensation expense for Year 3?",
+        "Does a change leaving fair value unchanged need modification accounting?",
+        "How would the repricing affect APIC on exercise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01524.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Original grant-date cost.** 12,000 × $10 = $120,000. The options were expected to vest, so all of it is recognized.\n2. **Incremental cost.** Fair value after minus fair value immediately before: ($6 - $2) × 12,000 = $48,000.\n3. **Ignore the grant-date comparison.** That $6 is below $10 does not matter; the test is against $2.\n4. **Total cost.** $120,000 + $48,000 = $168,000.\n5. **Check the timing.** Years 1 and 2: $30,000 each. Years 3 and 4: ($60,000 + $48,000) / 2 = $54,000 each. $30,000 + $30,000 + $54,000 + $54,000 = $168,000.\n\nTotal cost is $168,000. On the exam, measure incremental cost against the value immediately before the change, and keep the original cost whole.",
+      "followups": [
+        "What if the options were worth $1 after the repricing?",
+        "How would incremental cost on vested options be recognized?",
+        "What is the Year 3 journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01524.mcq-explain-choices": 1,
+    "MCQ-BAR-01524.mcq-concept": 1,
+    "MCQ-BAR-01524.mcq-steps": 1
+  }
+}

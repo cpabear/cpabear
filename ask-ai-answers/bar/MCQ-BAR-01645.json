@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01645",
+  "hash": "4a97f27d393d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01645.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is understated; no effect. A contribution the board committed to before year-end is a receivable and an addition for the year, so leaving it out understates net assets. The benefit obligation is measured from participants' service, not from contributions, so it is unaffected.\n\n**Understated; no effect.** This is the answer. The December 18 resolution was a formal commitment at December 31, Year 2, so the plan should report a $300,000 employer contribution receivable. Without it, assets and net assets available for benefits are $300,000 too low. Accumulated plan benefits do not change, because a contribution funds the benefits but does not change what is owed.\n\n**Understated; understated.** The first half is right. The mistake is treating a contribution as something that adds to the obligation. Accumulated plan benefits grow with benefits accumulated through service, interest as payments come closer, and plan or assumption changes, not with what the sponsor pays in.\n\n**Understated; overstated.** The first half is right again. The mistake is thinking a contribution pays down the obligation, as paying a debt would. Only paying benefits to participants reduces accumulated plan benefits. A contribution raises the assets set aside to pay them.\n\n**No effect; no effect.** This treats the contribution as belonging to Year 3, when Grizzly paid the cash. Plan statements are on the accrual basis, and the board's December resolution made the contribution due to the plan at year-end.\n\nThe omission also understates the plan's overfunding by $300,000, since the funded status compares net assets with accumulated plan benefits at the same date.",
+      "followups": [
+        "What reduces accumulated plan benefits during the year?",
+        "How would the omission affect Year 2 employer contributions?",
+        "Why isn't the benefit obligation a liability on this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01645.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the statement of net assets available for benefits includes, and why the benefit obligation stays apart from it.\n\nThe idea: the statement works like a balance sheet for the plan's resources. It lists what the plan has, such as investments, receivables, and cash, and subtracts what it owes to others, such as accrued expenses and amounts due to brokers. The benefits owed to participants are reported separately, so the reader can compare the two at the same date and see the funded status.\n\nThe rule: plan statements are on the accrual basis, so a contribution committed to by year-end, for example by a board resolution, is a receivable and an addition for the year. The actuarial present value of accumulated plan benefits is not a liability on the statement. It is measured from the benefits attributable to participants' service to date, and it changes with benefits accumulated, interest, plan amendments, changes in assumptions, and benefits paid. Contributions are not among those factors.\n\nApplied here: Grizzly's board approved the $300,000 on December 18, Year 2, so it was a receivable at year-end. Omitting it understates assets and net assets available for benefits by $300,000. The obligation is measured the same either way, so it has no effect, and the overfunding is understated by $300,000.\n\nThe chapter shows the statement in [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
+      "followups": [
+        "What liabilities appear on the statement of net assets?",
+        "How is the plan's funded status computed?",
+        "What if the board approved the contribution in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01645.mcq-explain-choices": 1,
+    "MCQ-BAR-01645.mcq-concept": 1
+  }
+}

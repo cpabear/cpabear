@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00671",
+  "hash": "1ecce6b2ad58",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $407,000. The equipment is recorded at the transaction date rate and never remeasured: €400,000 × $1.10 = $440,000, less nine months of depreciation, $440,000 ÷ 10 × 9/12 = $33,000.\n\n**$396,000.** This takes a full year of depreciation: $440,000 - $44,000. The equipment was bought on April 1, and depreciation begins in the month of purchase, so Year 2 has nine months: $44,000 × 9/12 = $33,000.\n\n**$407,000.** This is the answer: $440,000 - $33,000.\n\n**$414,400.** This records the equipment at the rate on the payment date, €400,000 × $1.12 = $448,000, less $448,000 ÷ 10 × 9/12 = $33,600. The equipment's cost is fixed on the transaction date; the extra $8,000 paid is a transaction loss in net income, not part of the equipment's cost.\n\n**$425,500.** This remeasures the equipment to the year-end rate, €400,000 × $1.15 = $460,000, less $460,000 ÷ 10 × 9/12 = $34,500. Equipment is a nonmonetary item and stays at its historical dollar cost.\n\nThe December 31 rate is there to distract: the payable was settled in May, and the equipment never uses that rate.",
+      "followups": [
+        "What transaction loss does Grizzly report in Year 2?",
+        "Why isn't the $8,000 added to the equipment's cost?",
+        "What if Grizzly had not paid until January, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the transaction date rule with ordinary depreciation.\n\nA foreign currency purchase records both the asset and the payable at the spot rate on the transaction date. After that, the two part ways. The payable is a monetary item, so its changes until settlement are transaction gains or losses. The equipment is nonmonetary, so it stays at its historical dollar cost, and depreciation is based on that cost.\n\nFor Grizzly:\n\n```journal\nApr 1, Year 2\nDr. Equipment[a] 440,000\nCr. Accounts payable[l] 440,000\n```\n\nOn May 1, the euro has risen to $1.12, so paying costs €400,000 × $1.12 = $448,000. The extra $8,000 is a loss, not added cost:\n\n```journal\nMay 1, Year 2\nDr. Accounts payable[l] 440,000\nDr. Foreign currency loss[lo] 8,000\nCr. Cash[a] 448,000\n```\n\nDepreciation runs from April, the month of purchase, through December, nine months: $440,000 ÷ 10 = $44,000 a year, and $44,000 × 9/12 = $33,000. The carrying amount is $440,000 - $33,000 = $407,000. See [When the Transaction Is Recorded](/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
+      "followups": [
+        "What if the equipment had been shipped FOB destination?",
+        "Does depreciation expense change when the euro moves?",
+        "How would inventory bought in euros be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00671.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the cost at the transaction date rate.** Bought and received April 1: €400,000 × $1.10 = $440,000.\n2. **Settle the payable separately.** On May 1, €400,000 × $1.12 = $448,000 is paid; the $8,000 difference is a transaction loss, not part of cost.\n3. **Compute annual depreciation.** $440,000 ÷ 10 = $44,000.\n4. **Prorate for Year 2.** April through December is 9 months: $44,000 × 9/12 = $33,000.\n5. **Carrying amount.** $440,000 - $33,000 = $407,000.\n\nThe year-end rate of $1.15 plays no part: equipment is nonmonetary, and the payable was gone by May.\n\nOn the exam, a nonmonetary asset uses one rate for its whole life, the rate on the day it was recorded.",
+      "followups": [
+        "What if Grizzly had paid when the rate was $1.05?",
+        "What would Year 3 depreciation expense be?",
+        "What if depreciation began the month after purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00671.mcq-explain-choices": 1,
+    "MCQ-FAR-00671.mcq-concept": 1,
+    "MCQ-FAR-00671.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01772",
+  "hash": "c080206e5d13",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to explain that the audit does not relieve the committee of its oversight. Among the responsibilities the auditor communicates is that the audit does not relieve management or those charged with governance of their own responsibilities.\n\n**Agree, because the auditor is responsible for preparing the statements.** This confuses the auditor's job with management's. Management prepares the financial statements. The auditor is responsible for forming and expressing an opinion on them, which is a separate job.\n\n**Agree, but only for the accounts the auditor tests substantively.** This treats the audit as a replacement for oversight in the areas it covers. Substantive tests give the auditor evidence for its opinion on the statements as a whole. They are not a review on the committee's behalf, and no part of the committee's responsibility passes to the auditor, account by account or otherwise.\n\n**Explain that the audit does not relieve the committee of its oversight.** This is the answer. Management prepares the statements, the committee oversees the financial reporting process, and the auditor gives an independent opinion. The audit adds a check on that process; it does not take anyone's place in it.\n\n**Explain that its review may stop once the controls are found effective.** This mixes up two points. In a financial statement audit, the auditor considers internal control to design its procedures, not to express an opinion on it, unless it is performing an integrated audit. And even a conclusion that controls are effective would leave the committee's oversight where it was.\n\nSetting these expectations early is the purpose of this communication. The committee should know that the audit provides reasonable, not absolute, assurance and does not replace its own work. The committee's makeup and the firm's tenure do not change that.",
+      "followups": [
+        "Who is responsible for preparing the financial statements?",
+        "What does reasonable assurance mean for the committee?",
+        "Can the engagement letter cover these responsibilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor describes its own role to those charged with governance, and especially what the audit does not do.\n\nThe idea: three parties each have a job. Management prepares the financial statements and maintains internal control. Those charged with governance, here the audit committee, oversee management and the financial reporting process. The auditor gives an independent opinion on the statements. The audit adds a check on the first two; it does not do their work for them.\n\nThe rule: under AU-C 260, the auditor communicates its responsibilities, including that:\n\n- It is responsible for forming and expressing an opinion on the financial statements\n- The audit is designed to provide reasonable, not absolute, assurance\n- The audit does not relieve management or those charged with governance of their responsibilities\n- It considers internal control to design its procedures, not to express an opinion on it, unless it is performing an integrated audit\n\nThese points are usually in the engagement letter, which can be shared with the committee.\n\nApplied here: the committee member assumes that the audit makes the committee's own review unnecessary. The partner should correct that at once, explaining that reviewing the draft statements remains part of the committee's oversight whatever the auditor does. The committee's three outside members and the firm's second year as auditor do not matter.\n\nSee [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#the-auditors-responsibilities).",
+      "followups": [
+        "Does the auditor ever express an opinion on internal control?",
+        "Why can an audit not provide absolute assurance?",
+        "What else does the auditor tell the committee at planning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01772.mcq-explain-choices": 1,
+    "MCQ-AUD-01772.mcq-concept": 1
+  }
+}

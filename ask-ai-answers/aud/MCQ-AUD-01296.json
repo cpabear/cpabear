@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01296",
+  "hash": "d6c0ce4990eb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that many amounts are estimates that cannot be known precisely. That is one of the inherent limitations that keep an audit from giving absolute assurance. The other choices either misstate the auditor's responsibility or describe something GAAS do not allow.\n\n**Not responsible for fraud.** This is a common misconception. The auditor obtains reasonable assurance that the statements are free from material misstatement, whether caused by error or fraud, so fraud is inside the audit's scope. What limits the assurance is that fraud can be concealed through collusion, forgery, or management override of controls, not that auditors ignore it.\n\n**Estimates that cannot be known precisely.** This is the answer. Financial reporting involves judgment, and many amounts depend on assumptions about the future. The auditor can obtain evidence that an estimate is reasonable, but no amount of work makes it exact, so the opinion cannot be a guarantee.\n\n**Skip a needed procedure when it is too costly.** This twists a real limitation. An audit must be completed in a reasonable time and at a reasonable cost, which explains why the auditor focuses on the areas where misstatement is most likely. It never excuses skipping a necessary procedure.\n\n**Opinion covers only the accounts tested.** Testing samples rather than every transaction is an inherent limitation, but the opinion is on the financial statements as a whole, not just the items examined. Sampling limits the assurance; it does not shrink what the opinion covers.\n\nThe board member's arrival in Year 2 is background. The answer is the same for any reader of the report.",
+      "followups": [
+        "How can collusion defeat a properly performed audit?",
+        "Does a misstatement found later mean the audit failed?",
+        "Why does the auditor test samples instead of everything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why an audit gives reasonable assurance rather than absolute assurance.\n\nThe idea: an audit can be done well and still miss something, because some amounts cannot be known with certainty and some misstatements are designed to be hidden. The auditor is not a guarantor.\n\nThe rule: several inherent limitations keep an audit from providing absolute assurance.\n\n- **The nature of financial reporting.** It involves judgment, and many amounts are estimates that cannot be known precisely.\n- **The nature of audit procedures.** The auditor tests samples rather than every transaction, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls.\n- **Time and cost.** An audit must be completed in a reasonable time and at a reasonable cost. That explains why the auditor focuses on the areas where misstatement is most likely, but it is never an excuse to skip a necessary procedure.\n\nWhether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.\n\nApplied here: of the four statements, only the one about estimates describes a genuine inherent limitation. Fraud is within the audit's scope, cost never justifies skipping needed work, and the opinion covers Ursa's statements as a whole, not only the items tested.\n\nSee [Why Assurance Is Reasonable, Not Absolute](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#why-assurance-is-reasonable-not-absolute).",
+      "followups": [
+        "What does it mean to perform an audit with due care?",
+        "Why is collusion so hard for auditors to detect?",
+        "How does reasonable assurance differ from a review's limited assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01296.mcq-explain-choices": 1,
+    "MCQ-AUD-01296.mcq-concept": 1
+  }
+}

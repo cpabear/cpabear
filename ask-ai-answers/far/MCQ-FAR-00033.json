@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00033",
+  "hash": "aa2dd5cfc415",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000; $54,000. Cub collected $72,000 (600 × $120) on October 1, Year 1, and earns it evenly as it provides the service, $72,000 / 12 = $6,000 a month.\n\n**$0; $72,000.** This recognizes no revenue until the subscriptions end. Cub satisfies its performance obligation as it provides the service each month, so revenue is recognized over time.\n\n**$18,000; $54,000.** This is the answer. Three of the twelve months, October through December, have passed: $72,000 × 3/12 = $18,000 of revenue. The other nine months, $72,000 × 9/12 = $54,000, are service Cub still owes, so that amount is unearned revenue, a liability.\n\n**$54,000; $18,000.** This reverses the two amounts, recognizing the nine months still to come as revenue. Only the months of service already provided are earned.\n\n**$72,000; $0.** This recognizes revenue when the cash is collected. Under ASC 606, revenue is recognized as the performance obligation is satisfied, not when the customer pays.\n\nThe $9,000 of marketing costs is there to distract. It is an expense, and it does not change either the revenue or the unearned revenue.",
+      "followups": [
+        "Why isn't the $9,000 marketing cost deferred?",
+        "How much revenue will Cub recognize in Year 2?",
+        "Is the $54,000 a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the revenue recognition principle in ASC 606: revenue is recognized when (or as) the entity satisfies a performance obligation by transferring a promised good or service to a customer. When the cash arrives does not decide it.\n\nA streaming subscription is a service Cub provides evenly over 12 months, so it satisfies the performance obligation over time and recognizes revenue month by month. Cash collected up front is first a liability, because Cub owes the service:\n\n```journal\nOct 1, Year 1\nDr. Cash[a] 72,000\nCr. Unearned revenue[l] 72,000\n```\n\nEach month Cub earns $72,000 / 12 = $6,000. By December 31, Year 1, three months have passed:\n\n```journal\nDec 31, Year 1\nDr. Unearned revenue[l] 18,000\nCr. Subscription revenue[r] 18,000\n```\n\nThat leaves $72,000 - $18,000 = $54,000 of unearned revenue for the nine months of service still owed. The marketing campaign is a separate cost of selling the subscriptions; it is expensed and does not affect when the subscription revenue is earned. So the answer is $18,000 of revenue and $54,000 of unearned revenue. See [Revenue Recognition (ASC 606)](/far/introduction-and-conceptual-framework/conceptual-framework#revenue-recognition-asc-606).",
+      "followups": [
+        "What if subscribers paid monthly instead of up front?",
+        "How would cash-basis revenue differ here?",
+        "What are the five steps of the ASC 606 model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00033.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total cash collected.** 600 × $120 = $72,000, recorded as unearned revenue on October 1, Year 1.\n2. **Monthly revenue.** The service is provided evenly over 12 months: $72,000 / 12 = $6,000 a month.\n3. **Months earned in Year 1.** October, November, and December: 3 months. Revenue is 3 × $6,000 = $18,000.\n4. **Unearned revenue at year-end.** $72,000 - $18,000 = $54,000, for the 9 months still to come.\n5. **Set aside the marketing.** The $9,000 campaign is an expense and changes neither amount.\n6. **Answer in the order asked.** Revenue first, then unearned revenue: $18,000; $54,000.\n\nOn a \"respectively\" question, check the order of the two amounts against the question before choosing, because a pair with the amounts swapped is a common distractor.",
+      "followups": [
+        "What if the subscriptions were sold on September 1?",
+        "What adjusting entry does Cub record at year-end?",
+        "Where does the $54,000 appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00033.mcq-explain-choices": 1,
+    "MCQ-FAR-00033.mcq-concept": 1,
+    "MCQ-FAR-00033.mcq-steps": 1
+  }
+}

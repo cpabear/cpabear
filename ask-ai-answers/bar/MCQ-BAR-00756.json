@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00756",
+  "hash": "f61496322b85",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,486: the four payments at the CPI level at commencement, $40,000 × 3.465106 = $138,604.24, plus the $15,000 exercise price discounted four periods, $15,000 × 0.792094 = $11,881.41, for $150,485.65, or $150,486 rounded.\n\n**$138,604.** This leaves out the purchase option. Bear is reasonably certain to buy the equipment for $15,000, so the exercise price is a lease payment and belongs in the liability at its present value.\n\n**$150,486.** This is the answer. The CPI-linked payments are measured at the index level at commencement, $40,000 a year, and the exercise price is added at its present value. The rate is Bear's 6% incremental borrowing rate, because the implicit rate is not readily determinable.\n\n**$153,604.** This adds the $15,000 exercise price without discounting it: $138,604 + $15,000. Bear pays it at the end of Year 4, so it is included at its present value, $11,881.\n\n**$158,802.** This uses the annuity due factor for the payments: $40,000 × 3.673012 = $146,920, plus $11,881. Bear pays at the end of each year, so the ordinary annuity factor applies.\n\nTwo facts are there to distract. The expected 3% yearly rise in the CPI is left out: later changes in an index are recognized as they occur, not forecast. The $60,000 expected fair value does not enter the liability; it only explains why Bear is reasonably certain to exercise the option.",
+      "followups": [
+        "How is the CPI increase recognized in Year 2?",
+        "Why is this lease a finance lease?",
+        "Over what period is the right-of-use asset amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as a lease payment when a lessee measures its lease liability.\n\nThe idea: the lease liability is the present value of what the lessee is committed to pay, or is reasonably certain to pay, measured with what is known on day one. Future index changes are not known, so they wait. A bargain purchase price that the lessee is almost sure to pay is, in substance, one more payment.\n\nThe rule: lease payments include fixed payments (less incentives), variable payments that depend on an **index or rate** (measured at the index or rate at commencement), the exercise price of a purchase option the lessee is reasonably certain to exercise, termination penalties if the term reflects termination, and amounts probable of being owed under a residual value guarantee. The liability is discounted at the implicit rate if readily determinable, otherwise the incremental borrowing rate.\n\n| Item | In the liability? | Present value |\n|---|---|--:|\n| $40,000 a year at the commencement CPI | Yes | $138,604.24 |\n| Expected CPI increases of 3% a year | No, recognized as they occur | |\n| $15,000 purchase price, reasonably certain | Yes | $11,881.41 |\n| Lease liability | | $150,485.65 |\n\nRounded, the liability is $150,486. Because Bear is reasonably certain to buy the equipment, the lease is also a finance lease, and the right-of-use asset is amortized over the equipment's useful life rather than the four-year term. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "followups": [
+        "What if Bear were not reasonably certain to buy?",
+        "How would a sales-based payment be treated?",
+        "What if Grizzly's implicit rate were known to Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00756.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the rate.** The implicit rate is not readily determinable, so use the 6% incremental borrowing rate.\n2. **Set the payment amount.** Use the CPI at commencement: $40,000 a year. Ignore the expected 3% increases.\n3. **Discount the payments.** They are paid at year-end, so use the ordinary annuity factor: $40,000 × 3.465106 = $138,604.24.\n4. **Add the purchase option.** Bear is reasonably certain to exercise it, so the $15,000 is a lease payment: $15,000 × 0.792094 = $11,881.41.\n5. **Total.** $138,604.24 + $11,881.41 = $150,485.65, or $150,486.\n\nThe answer is $150,486.\n\nOn the exam, \"reasonably certain\" in front of an option is a signal to add its price, discounted from the date it would be paid.",
+      "followups": [
+        "What interest expense does Bear report in Year 1?",
+        "What if the payments were due at the start of each year?",
+        "How would a termination penalty be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00756.mcq-explain-choices": 1,
+    "MCQ-BAR-00756.mcq-concept": 1,
+    "MCQ-BAR-00756.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00828",
+  "hash": "a78316e44d08",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is disclose only; adjust. Each event the minutes reveal is sorted by whether its condition existed at the balance sheet date. The bond issuance is new in Year 2, while the settlement is evidence about a receivable that was already impaired at December 31, Year 1.\n\n**Adjust; adjust.** The settlement half is right, but the bonds were issued on January 20, Year 2. Issuing debt after year-end is a condition that arose after the balance sheet date, so Panda does not record the $5,000,000 in Year 1. It is a standard nonrecognized event.\n\n**Adjust; disclose only.** This reverses the two. The bond issuance is new after year-end and is disclosed. The settlement reflects a customer whose payments had been past due since September, Year 1, so it tells Panda what the receivable was worth at year-end and is adjusted.\n\n**Disclose only; adjust.** This is the answer. The material bond issuance is a nonrecognized event that Panda discloses. Accepting $100,000 in full settlement of a $300,000 receivable from a customer already in financial difficulty at year-end shows a year-end impairment of $300,000 - $100,000 = $200,000, a recognized event that Panda adjusts for in its Year 1 statements.\n\n**Disclose only; disclose only.** The settlement happened in February, Year 2, but the date of the event is not the test. The condition behind it, the customer's financial difficulty, existed at the balance sheet date, which makes the settlement a recognized event.",
+      "followups": [
+        "What if the customer had been healthy until a February fire?",
+        "Where does the $200,000 adjustment go?",
+        "What else does reading minutes help the auditor find?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines a subsequent events procedure with the test for sorting what it finds.\n\n**The procedure.** Reading the minutes of meetings of owners, management, and those charged with governance held after the balance sheet date is one of the auditor's procedures under AU-C 560 for identifying subsequent events, along with inquiries of management and reading the latest interim statements. It turned up two material matters.\n\n**The test.** Each event is sorted by one question: did the condition exist at the balance sheet date?\n\n| Event | Condition at December 31, Year 1? | Type | Treatment |\n|---|---|---|---|\n| $5,000,000 of bonds issued January 20, Year 2 | No, the debt is new | Nonrecognized | Disclose |\n| $300,000 receivable settled for $100,000 on February 14, Year 2 | Yes, the customer was in difficulty, past due since September, Year 1 | Recognized | Adjust |\n\nIssuing stock or debt after year-end is on the chapter's list of nonrecognized events. The settlement is like the chapter's example of a customer already in trouble at year-end: the event happens in Year 2, but it gives better evidence about the receivable's value on December 31. The impairment is $300,000 - $100,000 = $200,000, and Panda reflects it in its Year 1 allowance.\n\nSo the bond issuance is disclosed only, and the settlement is adjusted. See [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
+      "followups": [
+        "What other procedures identify subsequent events?",
+        "Why is a February settlement evidence about December 31?",
+        "What must the note on the bond issuance include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00828.mcq-explain-choices": 1,
+    "MCQ-AUD-00828.mcq-concept": 1,
+    "MCQ-AUD-00828.mcq-remember": 1
+  }
+}

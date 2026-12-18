@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00928",
+  "hash": "29b9abc99b12",
+  "answers": [
+    {
+      "id": "MCQ-REG-00928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,300. The failure-to-file penalty stops at 25%, which it reaches after 5 months, and in those months it is reduced by the failure-to-pay penalty. The failure-to-pay penalty keeps running for all 8 months.\n\n**$5,000.** This stops both penalties after 5 months, when the combined 5% a month reaches 25%. Only the failure-to-file penalty is capped there. The failure-to-pay penalty has its own 25% limit, which takes 50 months to reach, so it keeps running through months 6, 7, and 8, adding 0.5% × 3 × $20,000 = $300.\n\n**$5,300.** This is the answer. Failure to pay: 0.5% × 8 × $20,000 = $800. Failure to file: (5% - 0.5%) × 5 × $20,000 = $4,500. Total: $5,300.\n\n**$5,800.** This takes the full 25% failure-to-file penalty, $5,000, and adds the $800 failure-to-pay penalty. In each month both penalties apply, the failure-to-file penalty is reduced by the failure-to-pay penalty, which takes $500 off for the first 5 months.\n\n**$8,000.** This charges the combined 5% for all 8 months: 4.5% × 8 × $20,000 = $7,200, plus $800. The failure-to-file penalty cannot exceed 25% of the unpaid tax, so it stops after month 5.\n\n| Months | Failure to file | Failure to pay | Combined |\n|---|---:|---:|---:|\n| 1 to 5 | 4.5% a month | 0.5% a month | 5% a month |\n| 6 to 8 | None | 0.5% a month | 0.5% a month |\n\nThe minimum penalty for a return more than 60 days late does not matter, because the computed penalty far exceeds it.",
+      "followups": [
+        "What if Bear filed on time but paid late?",
+        "When does the failure-to-pay rate rise to 1%?",
+        "How does the minimum late-filing penalty work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the failure-to-file and failure-to-pay penalties combine over a long delay.\n\nThe idea: the Code penalizes two separate failures, not filing on time and not paying on time, but it does not charge the full amount of both for the same month. The filing penalty is much steeper, and it stops growing sooner.\n\nThe rule: the failure-to-file penalty is 5% of the unpaid tax for each month or partial month, up to 25%. The failure-to-pay penalty is 0.5% for each month or partial month, also up to 25%. When both apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty, so the combined rate for that month is 5%. A return more than 60 days late owes at least the lesser of an indexed minimum or 100% of the tax due.\n\nApplied to Bear: $20,000 was unpaid for 8 months. The failure-to-file penalty runs for 5 months, reaching 25%, and at 4.5% a month net of the failure-to-pay penalty it comes to 22.5% × $20,000 = $4,500. The failure-to-pay penalty runs all 8 months: 4% × $20,000 = $800. The total is $5,300. The minimum for a late return is far below the computed penalty, so it does not apply.\n\nThe chapter's section on [Filing and Payment Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties) works a 3-month example.",
+      "followups": [
+        "Does an extension to file stop the failure-to-pay penalty?",
+        "Does interest also run on Bear's unpaid tax?",
+        "What rate applies under an installment agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00928.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** Both penalties apply to the tax unpaid at the due date: $20,000.\n2. **Count the months.** The return and the payment were each 8 months late.\n3. **Compute the failure-to-pay penalty.** 0.5% × 8 × $20,000 = $800.\n4. **Cap the failure-to-file penalty.** At 5% a month, it reaches 25% after 5 months, so it runs for 5 months only: 25% × $20,000 = $5,000.\n5. **Reduce it for the overlap.** Both penalties apply in months 1 to 5: 0.5% × 5 × $20,000 = $500, and $5,000 - $500 = $4,500.\n6. **Check the minimum.** The return is more than 60 days late, but the minimum (the lesser of the indexed amount or 100% of the tax) is far below $4,500, so it changes nothing.\n7. **Add.** $4,500 + $800 = $5,300.\n\nThe answer is $5,300. On the exam, cap the failure-to-file penalty at 5 months before you combine the two.",
+      "followups": [
+        "What would the total be after 12 months?",
+        "How does a partial month count?",
+        "What if $5,000 had been paid by the due date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00928.mcq-explain-choices": 1,
+    "MCQ-REG-00928.mcq-concept": 1,
+    "MCQ-REG-00928.mcq-steps": 1
+  }
+}

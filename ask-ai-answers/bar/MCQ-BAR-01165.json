@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01165",
+  "hash": "9a7df94e7e69",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,250,000. Transfers out are the flows the general fund sent with nothing received in return and no repayment required: the transit subsidy, the payment to the debt service fund, and the part of the loan that will not be repaid.\n\n**$600,000.** This leaves out the $650,000 sent to the debt service fund, treating it as a debt service expenditure: $400,000 + $200,000 = $600,000. The debt service fund pays the bondholders and records the principal and interest as its own expenditures. The general fund's payment to it, with no repayment required, is a transfer.\n\n**$850,000.** This leaves out the $400,000 transit subsidy, treating it as an expenditure: $650,000 + $200,000 = $850,000. A subsidy sent to another fund, with nothing received in return and no repayment required, is a transfer, even when the receiving fund is an enterprise fund.\n\n**$1,050,000.** This reports the whole $300,000 as a loan and counts only the subsidy and the debt service payment: $400,000 + $650,000 = $1,050,000. A loan that will not be repaid is not really a loan, so the $200,000 the council has determined will not be repaid is reported as a transfer.\n\n**$1,250,000.** This is the answer: $400,000 + $650,000 + $200,000 = $1,250,000, all reported as other financing uses. The other $100,000 of the loan stays a receivable from the transit fund.\n\nThe last two items are not transfers. The $80,000 water bill is an interfund service at standard rates, so it is an expenditure, and the $30,000 repayment is a reimbursement that reduces the general fund's expenditures.",
+      "followups": [
+        "How does the debt service fund report the $650,000?",
+        "How does the transit fund report the $200,000 forgiven?",
+        "What is the general fund's expenditure for water?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of an interfund transfer and the flows most often confused with it.\n\nA **transfer** is a flow of assets from one fund to another with no equivalent flow in return and no requirement for repayment. It is a deliberate shift of resources, usually authorized in the budget, such as an annual subsidy to a transit system or a payment to the debt service fund. In a governmental fund, a transfer out is an other financing use, reported after the excess of revenues over expenditures.\n\nThe other kinds of interfund activity each fail one part of that definition:\n\n| Item | Why it is or is not a transfer | Reported as |\n|---|---|---|\n| Transit subsidy, $400,000 | Nothing in return, no repayment | Transfer out |\n| Cash to the debt service fund, $650,000 | Nothing in return, no repayment | Transfer out |\n| Loan, $300,000 | $200,000 will not be repaid; $100,000 will | $200,000 transfer out; $100,000 receivable |\n| Water bill, $80,000 | Water received at standard rates | Expenditure |\n| Repayment from special revenue fund, $30,000 | Repays a cost that was not the general fund's | Reduction of expenditures |\n\nThe loan is the subtle one. A loan that will not be repaid within a reasonable time is not really a loan, so the part not expected to be repaid comes out of the receivable and becomes a transfer:\n\n```journal\nDr. Transfer Out to Transit Fund[ofu] 200,000\nCr. Due from Transit Fund[a] 200,000\n```\n\nTransfers out total $400,000 + $650,000 + $200,000 = $1,250,000. See [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity).",
+      "followups": [
+        "Why isn't the debt service payment an expenditure of the general fund?",
+        "How do these transfers appear in the government-wide statements?",
+        "What entry does the special revenue fund make for its repayment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each transaction.**\n   - Transit subsidy, $400,000: nothing in return, no repayment, so a transfer.\n   - Cash to the debt service fund, $650,000: nothing in return, no repayment, so a transfer.\n   - Loan to the transit fund, $300,000: the $200,000 that will not be repaid is a transfer.\n   - Water bill, $80,000: an interfund service, so an expenditure.\n   - Repayment from the special revenue fund, $30,000: a reimbursement, which reduces expenditures.\n2. **Split the loan.** $300,000 - $200,000 = $100,000 remains a receivable from the transit fund.\n3. **Add the transfers out.** $400,000 + $650,000 + $200,000 = $1,250,000.\n\nThe answer is $1,250,000, reported among other financing uses.\n\nOn the exam, ask of every outflow whether the general fund gets anything back: goods, services, or its money. If it gets nothing, it is a transfer, whatever the receiving fund does with the cash.",
+      "followups": [
+        "Where does the $100,000 receivable appear on the balance sheet?",
+        "How does the transit fund report the subsidy it received?",
+        "What would the transfers out be if the whole loan were forgiven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01165.mcq-explain-choices": 1,
+    "MCQ-BAR-01165.mcq-concept": 1,
+    "MCQ-BAR-01165.mcq-steps": 1
+  }
+}

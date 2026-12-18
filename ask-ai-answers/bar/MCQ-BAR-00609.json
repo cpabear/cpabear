@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00609",
+  "hash": "db4205619074",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as compensation for the founders' postcombination services. A payment that the sellers forfeit if they leave is earned by staying, so it pays for work after the acquisition, not for the business.\n\n**As compensation for the founders' postcombination services.** This is the answer. ASC 805 separates from the business combination any transaction that mainly benefits the acquirer or the combined entity. A contingent payment that is automatically forfeited when a seller's employment ends is compensation for postcombination services, whatever the agreement calls it. Kodiak leaves the payments out of the consideration transferred, measures goodwill from the $2,000,000 it paid, and recognizes compensation cost after the acquisition.\n\n**As contingent consideration, at its acquisition-date fair value.** This is the right treatment for an earn-out that pays the sellers for the business. These payments depend on a revenue target, which makes them look like an earn-out, but the forfeiture on leaving makes them pay for staying.\n\n**As contingent consideration, recognized once payment is probable.** Waiting until payment is probable is how an asset acquisition generally treats contingent consideration. In a business combination, contingent consideration is recognized at fair value on the acquisition date. And these payments are not consideration at all.\n\n**As an adjustment to goodwill when the revenue target is met.** Goodwill is measured at the acquisition date. Even for true contingent consideration, changes after the acquisition date go to earnings, not goodwill, apart from measurement period adjustments.\n\nThe founders' salaries, comparable to other executives', are a distractor. Whether the sellers' pay is otherwise reasonable matters only when a payment is not tied to continued employment. Here the automatic forfeiture decides the question on its own.",
+      "followups": [
+        "What if the founders kept the payments after leaving?",
+        "When does Kodiak recognize the compensation cost?",
+        "How would true contingent consideration affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to separate payments for the business from payments for something else.\n\nThe idea: when owners sell a company and stay on as employees, money promised to them later can be a deferred part of the price or a reward for working. ASC 805 looks past the label to what the payment is for. A transaction that mainly benefits the acquirer or the combined entity, rather than the acquiree or its former owners, is accounted for separately, under the standard that would apply to it on its own.\n\nThe rule for payments to sellers who stay on:\n\n- **Automatically forfeited if employment ends:** compensation for postcombination services, expensed after the combination, not contingent consideration.\n- **Not tied to employment:** other factors decide, such as whether the sellers' pay is otherwise reasonable.\n\n| | Contingent consideration | Compensation |\n|---|---|---|\n| Pays for | The business | Services after the deal |\n| In the consideration transferred? | Yes, at acquisition-date fair value | No |\n| Part of the goodwill computation? | Yes | No |\n| Effect on earnings | Later changes in fair value, if a liability | Compensation cost after the acquisition |\n\nEach Cub founder gets $150,000 at the end of Year 2 only if still employed by Kodiak, so the payments are compensation. Kodiak's consideration transferred is the $2,000,000 of cash, and goodwill is measured from that amount. See [Transactions Separate from the Business Combination](/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination).",
+      "followups": [
+        "What other transactions are separated from a business combination?",
+        "How are replacement stock options split?",
+        "Would below-market salaries change the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00609.mcq-explain-choices": 1,
+    "MCQ-BAR-00609.mcq-concept": 1,
+    "MCQ-BAR-00609.mcq-remember": 1
+  }
+}

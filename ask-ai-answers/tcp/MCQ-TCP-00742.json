@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00742",
+  "hash": "7faa58eb2432",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00742.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($8,000); Part II. Property placed in service and disposed of in the same year gets no depreciation of any kind, and a loss on business property held one year or less is ordinary.\n\n**($8,000); Part II.** This is the answer. With no bonus or MACRS depreciation allowed, the truck's basis stays at its $60,000 cost, and the $52,000 sale produces a $52,000 - $60,000 = ($8,000) loss. Bear held the truck from February to November, one year or less, so it is not §1231 property, and the loss is an ordinary loss entered directly in Part II.\n\n**($8,000); Part I.** This gets the loss right but reports it as a §1231 loss. Part I takes depreciable property held more than one year and sold at a loss. Bear held the truck about nine months.\n\n**$4,000; Part II.** This replaces the bonus with a year of regular MACRS, 20% of cost under the half-year convention: $60,000 × 20% = $12,000, a basis of $48,000, and a $52,000 - $48,000 = $4,000 gain. Property disposed of in the year it is placed in service gets no MACRS either.\n\n**$52,000; Part II.** This keeps the draft's $60,000 of bonus depreciation, which leaves zero basis and a $52,000 gain. The diagnostic is right: no bonus depreciation is allowed on an asset disposed of in the year it is placed in service.\n\nBear's taxable income comes out the same under the draft, since a $60,000 deduction less a $52,000 gain also nets to $8,000. The correction still matters: it removes depreciation that was never allowed and a gain that never happened.",
+      "followups": [
+        "Would the answer change if Bear held the truck 13 months?",
+        "What other diagnostics flag Form 4797 inputs?",
+        "Is the result different for an individual's truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00742.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a diagnostic that software raises for good reason: depreciation on property placed in service and disposed of in the same tax year.\n\nThe first rule is about depreciation. An asset sold in a later year still gets depreciation for the months it was held, under its convention. But property placed in service and disposed of in the same year gets no MACRS depreciation and no bonus depreciation at all, so its basis at sale is its full cost.\n\nThe second rule is the holding period. Business property held one year or less is not §1231 property, so its gain or loss is ordinary and goes directly in Part II of Form 4797. Part I is for §1231 property held more than one year.\n\n| Bear's truck | Draft | Corrected |\n|---|---:|---:|\n| Cost | $60,000 | $60,000 |\n| Depreciation | (60,000) | 0 |\n| Basis at sale | 0 | 60,000 |\n| Sale price | 52,000 | 52,000 |\n| Gain (loss) | $52,000 | ($8,000) |\n\nThe net effect on income happens to match, a $60,000 deduction less a $52,000 gain against an $8,000 loss, but only the corrected return shows what happened. The reviewer works the diagnostic the usual way: trace it to the purchase and sale documents, apply the rule, and correct the input rather than override the result. The answer is ($8,000); Part II. See [Validation Checks and Diagnostics](/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics).",
+      "followups": [
+        "Where does Part II's total go on Form 1120?",
+        "What if the truck had been placed in service in 2025?",
+        "When should a reviewer clear a diagnostic with a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00742.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the diagnostic.** The truck was bought in February 2026 and sold in November 2026: placed in service and disposed of in the same tax year.\n2. **Remove the depreciation.** Such property gets no bonus and no MACRS depreciation, so its 2026 depreciation is $0.\n3. **Set the basis.** Its full cost: $60,000.\n4. **Compute the gain or loss.** $52,000 - $60,000 = ($8,000).\n5. **Check the holding period.** February to November is one year or less, so the truck is not §1231 property.\n6. **Place it on Form 4797.** An ordinary loss on property held one year or less goes directly in Part II.\n7. **Answer in the order asked.** ($8,000); Part II.\n\nOn the exam, compare the placed-in-service date with the sale date before computing depreciation. If both fall in the same tax year, depreciation is zero and the holding period is short.",
+      "followups": [
+        "What if the truck had sold for $66,000?",
+        "Why does the draft's taxable income match the corrected one?",
+        "Would a sale in January 2027 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00742.mcq-explain-choices": 1,
+    "MCQ-TCP-00742.mcq-concept": 1,
+    "MCQ-TCP-00742.mcq-steps": 1
+  }
+}

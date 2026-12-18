@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01180",
+  "hash": "4f9966f09b50",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $35,000 gain and $0 of cancellation of debt income. A repossession is a sale to the lender, and because the loan is recourse, the transaction splits at the crane's FMV: a sale for that value, and cancellation of debt income only for debt the lender actually forgives.\n\n**$35,000; $0.** The crane is treated as sold for its $85,000 FMV. Its adjusted basis is $200,000 - $150,000 = $50,000, so the gain is $35,000, all §1245 recapture. Cub still owes the $25,000 deficiency, so it is not income.\n\n**$35,000; $25,000.** This gets the gain right but treats the deficiency as canceled debt. Debt the client still owes is not income until the lender forgives it, and this lender is still pursuing Cub.\n\n**$60,000; $0.** This applies the nonrecourse rule, under which the whole $110,000 balance is the amount realized: $110,000 - $50,000 = $60,000. That rule applies only when the lender can look to the property alone. Cub is liable on the loan, so the amount realized is the FMV.\n\n**$60,000; $25,000.** This counts the $25,000 twice: once inside a $110,000 amount realized and again as cancellation of debt income. Under either kind of debt, each dollar of the balance is counted once.\n\n| Debt | Amount realized | Cancellation of debt income |\n|---|---|---|\n| Nonrecourse | Whole debt, $110,000 | None |\n| Recourse | FMV, $85,000 | Only debt forgiven, $0 so far |",
+      "followups": [
+        "What if the lender forgives the deficiency in 2027?",
+        "Where is cancellation of debt income reported?",
+        "How would insolvency change the result if debt were forgiven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to treat a foreclosure or repossession, a disposition that the fixed-asset system often never records.\n\nThe idea: when a lender takes back property, the client has disposed of it to the lender, even though no buyer paid anything. The lender's Form 1099-A (or Form 1099-C, if it also cancels debt) is often the only document that shows it. When the property is worth less than the debt, the kind of debt decides the result.\n\nThe rule:\n\n- **Nonrecourse debt.** The amount realized is the whole debt the property secured, and there is no cancellation of debt income.\n- **Recourse debt.** The transaction splits in two: a sale of the property for its FMV, and cancellation of debt income for debt the lender forgives above that value. Debt the client still owes is not income until the lender forgives it.\n\nApplied to Cub: the loan is recourse, so the crane is sold for its $85,000 FMV. With an adjusted basis of $50,000, the gain is $35,000, and because it is less than the $150,000 of depreciation, all of it is §1245 ordinary income. The $25,000 deficiency is still owed, so Cub has no cancellation of debt income in 2026. If the lender later forgives it, the income arises then, reported apart from Form 4797.\n\nSee [Foreclosures and Repossessions](/tcp/property-transactions/how-to-review-asset-disposition-schedules#foreclosures-and-repossessions).",
+      "followups": [
+        "What does Form 1099-C tell the reviewer that Form 1099-A does not?",
+        "Is a deed in lieu of foreclosure treated the same way?",
+        "Why does nonrecourse debt produce no cancellation of debt income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01180.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize the disposition.** The repossession is a sale of the crane to the lender, shown on Form 1099-A.\n2. **Identify the debt.** The loan is recourse, so the amount realized is the crane's FMV, $85,000, not the $110,000 balance.\n3. **Find the adjusted basis.** $200,000 - $150,000 = $50,000.\n4. **Compute the gain.** $85,000 - $50,000 = $35,000. It is less than the $150,000 of depreciation, so all of it is §1245 ordinary income.\n5. **Test for cancellation of debt income.** The deficiency is $110,000 - $85,000 = $25,000, but the lender has not forgiven it, so the income is $0.\n\nGain $35,000; cancellation of debt income $0. On the exam, ask first whether the debt is recourse, then whether any of it was actually forgiven.",
+      "followups": [
+        "What if the loan had been nonrecourse?",
+        "What if the crane had been worth only $40,000?",
+        "How would Cub report the deficiency if it were forgiven later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01180.mcq-explain-choices": 1,
+    "MCQ-TCP-01180.mcq-concept": 1,
+    "MCQ-TCP-01180.mcq-steps": 1
+  }
+}

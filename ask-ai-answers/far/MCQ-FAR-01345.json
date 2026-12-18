@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01345",
+  "hash": "2f9ce57b330d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. A subsequent event adjusts the year-end statements when its cause existed at the balance sheet date. When the suit was filed or the claim was settled does not decide it.\n\n**$40,000.** This records the bankruptcy but treats the store injury as a Year 2 matter because the customer sued in January. The injury happened on December 22, Year 1, so Grizzly had an obligation at year-end, even though no claim had been made yet. The February settlement tells Grizzly its amount: $90,000.\n\n**$90,000.** This records the settlement but treats the bankruptcy as a new event because it happened in February. The customer's financial difficulties began in Year 1, so the receivable was already impaired at December 31. The bankruptcy confirms it, and since Grizzly expects to collect nothing, the allowance needs the full $40,000.\n\n**$130,000.** This is the answer: $90,000 for the settlement plus $40,000 for the credit loss. Both events give better evidence about conditions that existed at year-end.\n\n**$165,000.** This also records the $35,000 truck accident because it was settled before the statements were issued. The accident itself happened on January 8, Year 2, after the balance sheet date, so it is a nonrecognized event: Grizzly discloses it if material and records the loss in Year 2.\n\n| Event | When the cause arose | Year 1 effect |\n|---|---|---|\n| Store injury, suit filed in January | December 22, Year 1 | $90,000 loss |\n| Customer bankruptcy | Difficulties began in Year 1 | $40,000 credit loss |\n| Truck accident | January 8, Year 2 | None; disclose if material |",
+      "followups": [
+        "What if the customer failed because of a January fire?",
+        "What if Grizzly had accrued $60,000 for the injury?",
+        "How should Grizzly disclose the truck accident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a subsequent event: by when its cause arose. A recognized (Type I) event gives more evidence about a condition that existed at the balance sheet date, so the statements are adjusted. A nonrecognized (Type II) event reflects a condition that arose after that date, so the statements are not adjusted, and the event is disclosed if leaving it out would mislead.\n\nThe rule is easy to misapply when the paperwork comes later than the event. For a lawsuit, what matters is when the event behind the claim happened, not when the suit was filed. For a customer's bankruptcy, what matters is why the customer failed.\n\nApplied to Grizzly:\n\n- The customer was injured on December 22, Year 1. The suit came in January and the settlement in February, but the obligation existed at year-end, so Grizzly accrues $90,000 in Year 1.\n- The bankrupt customer's difficulties began in Year 1, so the receivable was already impaired. Grizzly records a $40,000 credit loss.\n- The truck accident happened on January 8, Year 2, a new event, so it is disclosed if material, not recognized.\n\nPretax income falls by $130,000. The chapter's section on [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events) covers the accident before year-end with a suit filed after it.",
+      "followups": [
+        "Is a December accident with a January suit always Type I?",
+        "How does the warehouse fire example differ from these events?",
+        "What if the settlement were less than the accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01345.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date each event's cause.** Store injury: December 22, Year 1. Customer's financial difficulties: Year 1. Truck accident: January 8, Year 2.\n2. **Sort them.** Causes in Year 1 are recognized; the Year 2 cause is only disclosed. The January filing date does not move the injury into Year 2.\n3. **Measure the store injury.** Nothing was accrued, and the settlement is $90,000: $90,000 - $0 = $90,000 of loss.\n4. **Measure the credit loss.** The receivable is $40,000, Grizzly expects to collect nothing, and the allowance holds nothing for it: $40,000 - $0 = $40,000.\n5. **Add the recognized amounts.** $90,000 + $40,000 = $130,000.\n6. **Leave out the truck accident.** Its $35,000 goes in a note if material and in Year 2 income.\n\nPretax income falls by $130,000. Exam habit: for every event after year-end, ask when the cause arose, and ignore when the suit was filed.",
+      "followups": [
+        "What journal entries record these two adjustments?",
+        "What if Grizzly expected to collect 25% from the customer?",
+        "When does the truck accident reach income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01345.mcq-explain-choices": 1,
+    "MCQ-FAR-01345.mcq-concept": 1,
+    "MCQ-FAR-01345.mcq-steps": 1
+  }
+}

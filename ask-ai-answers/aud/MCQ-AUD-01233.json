@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01233",
+  "hash": "6fe29a86b25f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000; $20,000,000. The Type A threshold for $50,000,000 of total federal awards expended is 3% × $50,000,000 = $1,500,000, and an auditee that is not low risk needs major programs covering 40% × $50,000,000 = $20,000,000.\n\n**$1,000,000; $20,000,000.** The coverage is right, but the threshold comes from the wrong tier. $1,000,000 applies to total expenditures of $1,000,000 to $34 million. Polar's $50,000,000 falls in the over $34 million to $100 million tier, where the threshold is 3% of the total.\n\n**$1,500,000; $10,000,000.** The threshold is right, but this applies 20% coverage: 20% × $50,000,000 = $10,000,000. Only a low-risk auditee gets 20%. Last year's qualified in-relation-to opinion on the SEFA breaks the condition that the SEFA opinion be unmodified in each of the two preceding periods, so Polar needs 40%.\n\n**$1,500,000; $20,000,000.** This is the answer: 3% × $50,000,000 = $1,500,000, and 40% × $50,000,000 = $20,000,000.\n\n**$3,000,000; $20,000,000.** The coverage is right, but $3,000,000 is the flat threshold for total expenditures over $100 million to $1 billion. Polar's total is lower.",
+      "followups": [
+        "Which other conditions decide low-risk auditee status?",
+        "Which Type B programs would the auditor risk-assess here?",
+        "Do clusters count as one program at this threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from major program determination: the Type A threshold from Step 1 and the percentage-of-coverage rule from Step 4. Each depends on a different fact about the auditee.\n\n- **The Type A threshold depends on total federal awards expended.** For totals over $34 million up to $100 million, it is 3% of total expenditures.\n- **The coverage percentage depends on low-risk auditee status.** Major programs must cover at least 40% of total federal awards expended, or 20% for a low-risk auditee.\n\nLow-risk auditee status requires, among other conditions, that the opinions on the financial statements and the in-relation-to opinion on the SEFA were unmodified in each of the two preceding audit periods. Polar's SEFA opinion last year was qualified, so it is not low risk.\n\n| Item | Rule | Polar |\n|---|---|---|\n| Type A threshold | 3% of total, for over $34 million to $100 million | 3% × $50,000,000 = $1,500,000 |\n| Minimum coverage | 40%, since Polar is not low risk | 40% × $50,000,000 = $20,000,000 |\n\nKeep the two facts apart: low-risk status never changes the Type A threshold, and the size of the total never changes the coverage percentage. So the answer is $1,500,000; $20,000,000. See [Identifying Major Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#identifying-major-programs).",
+      "followups": [
+        "What would the threshold be at $120 million?",
+        "When could Polar become a low-risk auditee again?",
+        "Do the high-risk programs count toward the 40%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tier for the Type A threshold.** Total federal awards expended are $50,000,000, which is over $34 million and not over $100 million.\n2. **Compute the threshold.** 3% × $50,000,000 = $1,500,000.\n3. **Decide whether Polar is a low-risk auditee.** It needs unmodified opinions on its financial statements and SEFA in each of the two preceding audit periods. Last year's SEFA opinion was qualified, so it is not low risk.\n4. **Pick the coverage percentage.** An auditee that is not low risk needs 40%.\n5. **Compute the minimum coverage.** 40% × $50,000,000 = $20,000,000.\n6. **Answer in the order asked.** Threshold first, then coverage: $1,500,000; $20,000,000.\n\nOn the exam, a \"respectively\" question like this one usually tests two separate rules, and each distractor gets one of them wrong. Check each half on its own.",
+      "followups": [
+        "What if Polar had expended $30 million instead?",
+        "Does one qualified SEFA opinion bar low risk for two years?",
+        "How are Type A programs found to be low risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01233.mcq-explain-choices": 1,
+    "MCQ-AUD-01233.mcq-concept": 1,
+    "MCQ-AUD-01233.mcq-steps": 1
+  }
+}

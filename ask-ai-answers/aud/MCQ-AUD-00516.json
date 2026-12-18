@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00516",
+  "hash": "4e4aba5e9d12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is perform substantive procedures covering November 1 through December 31. When substantive procedures are performed at an interim date, the auditor covers the remaining period with further substantive procedures, alone or combined with tests of controls, so the interim conclusions can reasonably be extended to year-end.\n\n**Nothing more, since the October confirmations found no exceptions.** Clean results at October 31 speak only to the October 31 balances. They say nothing about the sales, collections, and adjustments recorded in November and December, and the audit opinion covers the December 31 balance.\n\n**Confirm every customer's balance again as of December 31.** Reconfirming everything at year-end would make the interim work pointless. The standards require covering the remaining period, not repeating the test. With a low assessed risk, the October confirmations plus procedures for the last two months can support the year-end balance.\n\n**Test controls over receivables for November and December, with no further substantive work.** Tests of controls alone cannot extend substantive conclusions. Controls evidence can be combined with substantive procedures for the remaining period, but the remaining period still needs substantive procedures.\n\n**Perform substantive procedures covering November 1 through December 31.** This is the answer. The auditor might compare the year-end balances with the October balances and examine unusual activity in between, alone or together with tests of controls over the intervening period. That bridges October 31 to December 31.",
+      "followups": [
+        "What if the confirmations had found unexpected exceptions?",
+        "When is year-end testing better than interim testing?",
+        "Which roll-forward procedures suit receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing of substantive procedures and what interim testing requires.\n\nTesting at the balance sheet date gives the most direct evidence about the year-end balance. Testing earlier, at an **interim date**, spreads the work out and is acceptable when risk is lower. But it leaves a gap: the transactions between the interim date and year-end. So the auditor must cover the **remaining period**, either with further substantive procedures alone or with substantive procedures combined with tests of controls, so that the interim conclusions can reasonably be extended to year-end.\n\n| Factor | Interim testing more appropriate | Year-end testing more appropriate |\n|---|---|---|\n| Assessed risk | Lower | Higher |\n| Internal controls | Effective over the remaining period | Weak or untested |\n| Nature of the account | Predictable, stable balances | Volatile or judgmental balances |\n\nPolar's receivables carry a low assessed risk, so confirming them at October 31 is acceptable, and the confirmations found no exceptions. To reach December 31, the auditor performs substantive procedures for November 1 through December 31, such as comparing the year-end balances with October's and examining unusual activity, alone or with tests of controls over the period. Tests of controls alone would not do it, and the standards do not require repeating the confirmations. See [Nature, Timing, and Extent](/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent).",
+      "followups": [
+        "Why can't tests of controls alone cover the remaining period?",
+        "What makes a balance too volatile for interim testing?",
+        "What if Polar's receivables controls were untested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00516.mcq-explain-choices": 1,
+    "MCQ-AUD-00516.mcq-concept": 1,
+    "MCQ-AUD-00516.mcq-remember": 1
+  }
+}

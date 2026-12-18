@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01119",
+  "hash": "2abd50f449e8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the factors that drive Grizzly's inherent cybersecurity risks. A SOC for Cybersecurity description is measured against the AICPA's description criteria for a cybersecurity risk management program, and those factors are one of the matters the criteria ask about.\n\n**The control objectives for the services Grizzly provides to user entities.** Control objectives belong to a SOC 1® engagement, where management specifies them for a service organization's system. A SOC for Cybersecurity examination covers an entity's whole program, and the entity need not serve anyone. The mistake is carrying a SOC 1® concept into a different examination.\n\n**The complementary controls that Grizzly's user entities must perform.** Complementary user entity controls appear in SOC 1® and SOC 2® descriptions of a system that serves customers. The cybersecurity description criteria do not ask for them. The mistake is assuming every SOC description has the same parts.\n\n**The factors that drive Grizzly's inherent cybersecurity risks.** This is the answer. The description criteria cover the nature of the business and the information at risk, the program's objectives, the factors that drive inherent cybersecurity risks, and how the entity governs, assesses, communicates about, monitors, and controls those risks.\n\n**The practitioner's tests of controls and the results of those tests.** The report has three parts: management's description, management's assertion, and the practitioner's report. Tests are the practitioner's work. The mistake is treating the description as if it held the practitioner's findings.\n\nKeep the two sets of criteria apart: the description criteria measure the description, and the control criteria, such as the Trust Services Criteria or another suitable framework, measure the controls.",
+      "followups": [
+        "What does management assert in a SOC for Cybersecurity examination?",
+        "Can Grizzly use the NIST framework as its control criteria?",
+        "How do the cybersecurity description criteria differ from DC 200?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a SOC for Cybersecurity description covers and which criteria measure it.\n\nA SOC 2® report looks at one system a service organization uses to serve customers. A SOC for Cybersecurity report asks a broader question: how does an entity of any kind manage cybersecurity risk across the whole organization? Because the subject is different, the description is different too.\n\nThe rule: the report has three parts. Management's description of the cybersecurity risk management program is prepared under the AICPA's description criteria for such a program, which are separate from the SOC 2® description criteria in DC section 200. Those criteria ask about the nature of the business and the information at risk, the program's objectives, the factors that drive inherent cybersecurity risks, and how the entity governs, assesses, communicates about, monitors, and controls those risks. Management's assertion covers the description and whether the controls were effective based on the control criteria, and the practitioner's report gives an opinion on the same two matters.\n\nApplied to Grizzly: its description is of its whole program, not of a system that serves user entities, so control objectives and complementary user entity controls have no place in it. The description explains what drives Grizzly's risks, such as the product designs and payment data it keeps. The report is general use, so the board can give it to investors and lenders.\n\nSee [SOC for Cybersecurity Examinations](/isc/soc-engagements/planning-and-performing-soc-engagements#soc-for-cybersecurity-examinations).",
+      "followups": [
+        "Why would a SOC 2® report not fit Grizzly?",
+        "What control criteria can management choose for this examination?",
+        "Who may read a SOC for Cybersecurity report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01119.mcq-explain-choices": 1,
+    "MCQ-ISC-01119.mcq-concept": 1
+  }
+}

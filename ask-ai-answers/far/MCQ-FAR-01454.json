@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01454",
+  "hash": "49aed4bdef15",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $593,000. Each adjustment touches one balance sheet account, and only the adjustments whose balance sheet side is an asset or a contra-asset change total assets.\n\n**$585,000.** This leaves out the $8,000 of accrued consulting revenue: $600,000 - $12,000 - $3,000. No cash has moved and the client has not been billed, but Kodiak performed the services in Year 1, so it has a receivable at December 31.\n\n**$590,500.** This subtracts the $2,500 of utilities along with the asset adjustments. Accruing an unpaid expense debits utilities expense and credits utilities payable. It increases a liability and leaves assets alone.\n\n**$593,000.** This is the answer: $600,000 + $8,000 - $12,000 - $3,000. The receivable adds to assets, and the depreciation and the supplies used reduce them. The $4,000 of earned fees reduces unearned fees, a liability; it adds no asset, because the cash came in when the clients paid their advances.\n\n**$605,000.** This leaves out the depreciation, perhaps because the equipment account still shows its original cost. The credit goes to accumulated depreciation, a contra-asset that is subtracted from equipment on the balance sheet, so total assets fall by $12,000.\n\n| Item | Balance sheet account | Effect on total assets |\n|---|---|---:|\n| Consulting services | Accounts receivable | +$8,000 |\n| Depreciation | Accumulated depreciation | -12,000 |\n| Supplies used | Supplies on hand | -3,000 |\n| Utilities | Utilities payable | None |\n| Fees earned | Unearned fees | None |",
+      "followups": [
+        "What do these adjustments do to Kodiak's net income?",
+        "Which of these adjustments change total liabilities?",
+        "What if Kodiak debited supply purchases to supplies expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the balance sheet side of the four types of adjustment. Every adjusting entry pairs one income statement account with one balance sheet account, so the type of adjustment tells you which part of the balance sheet moves.\n\nThe rule, from the chapter's summary:\n\n| Situation at year-end | Balance sheet effect |\n|---|---|\n| Earned but not yet collected | Asset increases (receivable) |\n| Incurred but not yet paid | Liability increases (payable) |\n| Collected before earned | Liability decreases (unearned revenue) |\n| Paid before incurred | Asset decreases (prepaid) |\n\nSupplies and depreciation belong in the last row. Depreciation is a deferral on a larger scale, and its credit goes to accumulated depreciation, a contra-asset, so the carrying amount of the equipment, and total assets, go down even though the equipment account keeps its cost.\n\nApplied to Kodiak: the consulting services are accrued revenue (+$8,000), and the depreciation (-$12,000) and supplies used (-$3,000) are deferred expenses. The utilities are an accrued expense and the earned fees a deferred revenue; both change liabilities only. Total assets are $600,000 + $8,000 - $12,000 - $3,000 = $593,000.\n\nSee [Summary of Effects](/far/accounting-basics/adjusting-journal-entries#summary-of-effects) for the table, and [Depreciation](/far/accounting-basics/adjusting-journal-entries#depreciation) for why the credit goes to a contra-asset.",
+      "followups": [
+        "How does a contra-asset appear on the balance sheet?",
+        "By how much do these adjustments change total liabilities?",
+        "What is the journal entry for the supplies used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** Consulting services: accrued revenue. Depreciation and supplies used: deferred expenses. Utilities: accrued expense. Earned fees: deferred revenue.\n2. **Keep only the items with an asset side.** Accrued revenue raises a receivable; deferred expenses reduce an asset or raise a contra-asset. Accrued expenses and earned advances change liabilities.\n3. **Add the receivable.** $600,000 + $8,000 = $608,000.\n4. **Subtract the depreciation.** $608,000 - $12,000 = $596,000.\n5. **Subtract the supplies used.** $596,000 - $3,000 = $593,000.\n\nTotal assets are $593,000. On the exam, write the balance sheet account beside each item before you add anything; the items that land in liabilities drop out at once.",
+      "followups": [
+        "By how much do these adjustments change pretax income?",
+        "Why does depreciation reduce assets if equipment keeps its cost?",
+        "What if the consulting services had been billed in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01454.mcq-explain-choices": 1,
+    "MCQ-FAR-01454.mcq-concept": 1,
+    "MCQ-FAR-01454.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00709",
+  "hash": "44ef28360920",
+  "answers": [
+    {
+      "id": "MCQ-REG-00709.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,623: Taylor's consulting profit less the partnership loss, $30,000 - $12,000 = $18,000, times 92.35%.\n\n**$16,623.** This is the answer. Self-employment income combines every trade or business Taylor carries on. A general partner's share of an ordinary business loss reduces self-employment income, so it offsets the $30,000 of sole proprietorship profit: $30,000 - $12,000 = $18,000. Net earnings from self-employment are 92.35% of that: $18,000 × 92.35% = $16,623.\n\n**$18,000.** This is self-employment income before the 92.35% adjustment. The question asks for net earnings from self-employment, which are 92.35% of it, the same adjustment a sole proprietor makes.\n\n**$20,317.** This adds the $4,000 long-term capital gain: ($18,000 + $4,000) × 92.35% = $20,317. Capital gains are gains on property other than inventory, which are excluded from self-employment income for every partner.\n\n**$27,705.** This ignores the partnership loss: $30,000 × 92.35% = $27,705. A general partner's share of an ordinary business loss is not kept apart from other self-employment income; it reduces it.\n\nThe facts that Taylor materially participates and has enough basis and amount at risk mean the loss is also fully deductible for income tax. What makes it count against self-employment income is that Taylor is a general partner.",
+      "followups": [
+        "What if Taylor were a limited partner in Panda?",
+        "How would a $5,000 guaranteed payment change it?",
+        "Why does a partnership loss offset consulting profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00709.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a general partner's share of an ordinary business loss interacts with other self-employment income.\n\nThe idea: self-employment tax is figured on the net earnings from all the trades or businesses a person carries on, not one business at a time. A general partner's share of ordinary business income is self-employment income, so a share of an ordinary business loss is negative self-employment income, and it offsets profit from another business, such as a sole proprietorship. Items that do not come from carrying on the business, such as capital gains, stay out.\n\nThe rule:\n\n1. Combine the self-employment income and losses from every trade or business.\n2. Leave out the §1402(a) exclusions, including gains on property other than inventory.\n3. Multiply the net by 92.35% to find net earnings from self-employment.\n\nFor Taylor:\n\n| Item | Amount |\n|---|---:|\n| Consulting profit, sole proprietorship | $30,000 |\n| Share of Panda's ordinary business loss | (12,000) |\n| Share of long-term capital gain | Excluded |\n| Self-employment income | $18,000 |\n| Net earnings from self-employment, × 92.35% | $16,623 |\n\nThat is why the answer is $16,623. See [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
+      "followups": [
+        "What if Taylor's share of Panda's loss were $40,000?",
+        "Would Taylor's share of Panda's rental income count?",
+        "Does Panda's §1245 recapture count as self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00709.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each trade or business.** Consulting profit: $30,000. Panda: a $12,000 share of ordinary business loss.\n2. **Combine them.** A general partner's share of an ordinary business loss reduces self-employment income: $30,000 - $12,000 = $18,000.\n3. **Exclude the capital gain.** The $4,000 long-term capital gain is gain on property other than inventory, so it is not self-employment income.\n4. **Apply the 92.35% adjustment.** $18,000 × 92.35% = $16,623.\n\nTaylor's net earnings from self-employment are $16,623.\n\nOn the exam, check whether the question asks for self-employment income or net earnings from self-employment. The 92.35% step is the whole difference between two of the choices.",
+      "followups": [
+        "What if Taylor also received a $6,000 guaranteed payment?",
+        "Would a short-term capital gain be treated the same way?",
+        "Where does Taylor compute self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00709.mcq-explain-choices": 1,
+    "MCQ-REG-00709.mcq-concept": 1,
+    "MCQ-REG-00709.mcq-steps": 1
+  }
+}

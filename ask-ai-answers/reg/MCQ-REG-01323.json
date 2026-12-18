@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01323",
+  "hash": "6c3e1f958f78",
+  "answers": [
+    {
+      "id": "MCQ-REG-01323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is office furniture built at Panda's plant in State A. P.L. 86-272 protects only one activity: soliciting orders for tangible personal property, with the orders approved and filled from outside the state.\n\n**Office furniture.** Furniture is tangible personal property. Panda's salespeople only solicit orders, and every order is approved in State A and shipped from State A, so the activity fits the statute exactly. State W has economic nexus because of Panda's sales, but P.L. 86-272 still bars its net income tax.\n\n**Patent licenses.** A license to use a patented process is an intangible, not tangible personal property. The statute does not cover it, so Panda's economic nexus lets State W impose its net income tax. The mistake is assuming that any solicitation from outside the state is protected.\n\n**Lots in a subdivision.** Land is real property. It does not matter that the lots sit in State A; P.L. 86-272 looks at what is being sold, and real property is outside its protection.\n\n**Design consulting.** Consulting is a service. Even though the work is done at Panda's office in State A, the statute does not protect sales of services, so State W may tax the income. Where the work is performed matters for sourcing receipts in the sales factor, not for whether P.L. 86-272 applies.\n\n| Product | Kind of property | Protected by P.L. 86-272? |\n|---|---|---|\n| Office furniture | Tangible personal property | Yes |\n| Patent licenses | Intangible | No |\n| Lots of land | Real property | No |\n| Design consulting | Service | No |",
+      "followups": [
+        "What if Panda's salespeople also approved orders in State W?",
+        "Does P.L. 86-272 limit a state's gross receipts tax?",
+        "What if Panda stored inventory in a State W warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reach of P.L. 86-272, the federal statute that limits a state's power to impose a net income tax.\n\nThe idea: a state may usually tax a business that has nexus with it, and economic nexus means sales into the state can be enough. Congress carved out a narrow safe harbor for businesses that do nothing in a state but ask for orders of goods. It covers one kind of sale and one kind of activity.\n\nThe rule: a state may not impose a net income tax on a company whose only activity in the state is soliciting orders for tangible personal property, if the orders are approved and filled from outside the state. The protection does not cover sales of services, intangibles, or real property, and it does not limit sales taxes or taxes measured by gross receipts.\n\nApplied to Panda: its sales exceed State W's economic nexus threshold, so State W has nexus. Its activity, salespeople soliciting orders that are approved and shipped from State A, fits the protected pattern. What decides the answer is the product. Office furniture is tangible personal property, so P.L. 86-272 bars State W's net income tax. Patent licenses (intangibles), lots of land (real property), and design consulting (a service) fall outside the statute, so for any of them State W could tax Panda's income.\n\nThe chapter's section on [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus) lists the activities that create nexus and explains the statute.",
+      "followups": [
+        "Which activities besides solicitation would cost Panda its protection?",
+        "Does economic nexus override P.L. 86-272?",
+        "Would advertising in State W newspapers keep the protection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01323.mcq-explain-choices": 1,
+    "MCQ-REG-01323.mcq-concept": 1
+  }
+}

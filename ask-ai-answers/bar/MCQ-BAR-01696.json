@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01696",
+  "hash": "6599b4bade43",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $480,000. Investing activities include buying investments that are not cash equivalents and receiving interest, while buying a cash equivalent or moving cash into a restricted account is not a cash flow at all.\n\n**$480,000.** This is the answer: the $500,000 certificate of deposit, an investing outflow, less the $20,000 of interest received, an investing inflow.\n\n**$500,000.** This leaves out the interest received, as FASB would by classifying it as operating. In a proprietary fund, interest and dividends received are investing inflows.\n\n**$780,000.** This adds the $300,000 Treasury bill as an investment. Its original maturity when the fund bought it was 60 days, within three months, so it is a cash equivalent. Buying it swaps one form of cash for another and is not reported as a cash flow.\n\n**$880,000.** This adds the $400,000 moved into the debt service reserve, as if it were invested. The statement of cash flows includes cash and cash equivalents whether or not their use is restricted, so moving money between the operating account and the reserve leaves total cash unchanged.\n\n| Transaction | Treatment |\n|---|---|\n| Six-month certificate of deposit | Investing outflow, $500,000 |\n| 60-day Treasury bill | Cash equivalent, no cash flow |\n| Deposit into debt service reserve | No cash flow |\n| Interest received | Investing inflow, $20,000 |",
+      "followups": [
+        "Would a 90-day certificate of deposit be a cash equivalent?",
+        "How does restricted cash appear in the statement of net position?",
+        "What if the Treasury bill had a four-month maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as cash and cash equivalents in a proprietary fund's statement of cash flows, and how that shapes investing activities.\n\nThe idea: the statement explains the change in cash and cash equivalents, so anything that moves inside that total creates no cash flow, and anything outside it creates one when it is bought or sold.\n\nThe rule: under GASB 9, cash equivalents are short-term, highly liquid investments readily convertible to known amounts of cash and so near maturity that changes in interest rates pose an insignificant risk to their value. Generally, only investments with an original maturity of three months or less, measured from the date the fund acquired them, qualify. The totals include cash and cash equivalents whether or not their use is restricted, so a debt service reserve or cash held by a bond trustee is in them. Buying and selling other investments are investing activities, and moving cash between restricted and unrestricted accounts is not a cash flow.\n\nApplied to the water utility: the six-month certificate of deposit is an investment, so buying it is a $500,000 investing outflow. The 60-day Treasury bill is a cash equivalent, and the deposit into the debt service reserve stays inside cash. The $20,000 of interest received is an investing inflow. Net cash used by investing activities is $500,000 - $20,000 = $480,000.\n\nSee [Cash and Cash Equivalents](/bar/governmental-financial-statements/proprietary-funds-financial-statements#cash-and-cash-equivalents).",
+      "followups": [
+        "Is a one-year CD bought 11 months ago a cash equivalent?",
+        "How does ending cash tie to the statement of net position?",
+        "Where do program loans go for a housing loan fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01696.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each purchase for cash-equivalent status.** The certificate of deposit had a six-month original maturity: an investment. The Treasury bill had a 60-day original maturity: a cash equivalent.\n2. **Record the investing outflow.** Buying the certificate of deposit: $500,000.\n3. **Drop the moves inside cash.** The Treasury bill purchase and the $400,000 deposit into the restricted reserve stay inside cash and cash equivalents.\n4. **Add investing inflows.** Interest received: $20,000.\n5. **Net them.** $500,000 - $20,000 = $480,000 used.\n\nThe answer is $480,000. On the exam, measure maturity from the purchase date, not from year-end.",
+      "followups": [
+        "What if the certificate of deposit had matured during Year 2?",
+        "How would the reserve show on the statement of net position?",
+        "What would FASB report as net cash used by investing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01696.mcq-explain-choices": 1,
+    "MCQ-BAR-01696.mcq-concept": 1,
+    "MCQ-BAR-01696.mcq-steps": 1
+  }
+}

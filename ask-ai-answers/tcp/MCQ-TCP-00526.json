@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00526",
+  "hash": "9257961c014f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a class of nonvoting preferred stock. An S corporation may have only one class of stock, and preferred stock is a second class because its rights to distributions and liquidation proceeds differ from the common stock's.\n\n**Voting and nonvoting common stock.** This does not prevent the election. Shares that differ only in voting rights count as one class of stock, so voting and nonvoting common shares are allowed.\n\n**An estate as one of its shareholders.** This does not prevent it. Estates are eligible S shareholders, along with individuals who are U.S. citizens or residents, certain trusts, and certain exempt organizations.\n\n**Ninety shareholders, all U.S. citizens.** This does not prevent it. An S corporation may have up to 100 shareholders, so ninety eligible shareholders are within the limit.\n\n**A class of nonvoting preferred stock.** This is the answer. Preferred stock carries different rights to distributions or liquidation proceeds than common stock, so it is a second class of stock, and its existence rules out the election. That its shares do not vote is beside the point: voting rights are the one difference the one-class rule ignores, so \"nonvoting\" neither helps nor hurts.",
+      "followups": [
+        "What if the preferred stock were redeemed before electing?",
+        "What if Panda had 101 shareholders?",
+        "What if one shareholder were a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the eligibility rules for an S election, and especially the one-class-of-stock rule.\n\nThe idea: an S corporation's income is divided among its shareholders by their stock ownership, share for share. That only works if every share has the same economic rights, so the law allows only one class of stock, and it keeps the shareholder group small and simple.\n\nThe requirements:\n\n| Requirement | Rule |\n|---|---|\n| Number of shareholders | No more than 100 |\n| Eligible shareholders | Individuals who are U.S. citizens or residents, estates, certain trusts, and certain exempt organizations |\n| Classes of stock | One class; differences in voting rights alone are allowed |\n\nPanda's four facts against the table:\n\n- Voting and nonvoting common stock differ only in voting rights, so they count as one class.\n- An estate is an eligible shareholder.\n- Ninety shareholders are within the 100 limit, and U.S. citizens are eligible.\n- Preferred stock has different rights to distributions and liquidation proceeds, so it is a second class of stock.\n\nOnly the preferred stock prevents the election. See [Legal Characteristics](/tcp/entity-tax-planning/formation-and-liquidation#legal-characteristics).",
+      "followups": [
+        "How does the one-class rule affect profit splits?",
+        "Why would an investor group prefer a partnership instead?",
+        "When must Panda file Form 2553 for next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00526.mcq-explain-choices": 1,
+    "MCQ-TCP-00526.mcq-concept": 1,
+    "MCQ-TCP-00526.mcq-remember": 1
+  }
+}

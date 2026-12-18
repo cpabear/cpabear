@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01204",
+  "hash": "d11bf3ad04ac",
+  "answers": [
+    {
+      "id": "MCQ-REG-01204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report the sale on Form 8949 and exclude all of the gain. Lia qualifies for the full exclusion, but a taxpayer who receives a Form 1099-S reports the sale even when none of the gain is taxable, so that the return accounts for the form.\n\n**Report on Form 8949 and exclude the gain.** This is the answer. Lia owned and lived in the home as her main home for at least 2 of the 5 years before the sale, and she has never used the exclusion, so up to $250,000 of gain is excluded. Her $140,000 gain is well within that, so none of it is taxable, but the sale still appears on Form 8949 with the exclusion shown.\n\n**Report $140,000 of gain on Schedule D.** This ignores the exclusion. Receiving a Form 1099-S does not take the exclusion away; it only means the sale must be reported. Gain becomes taxable only to the extent it exceeds the exclusion.\n\n**Report $420,000 as other income.** Gross proceeds are not income. The amount realized is the proceeds less selling expenses, and the gain is the amount realized less adjusted basis, worked out on Form 8949 rather than entered on Schedule 1.\n\n**Leave the sale off the return.** This is the draft's treatment. It reaches the right tax for the year, but the IRS has its copy of the Form 1099-S, and a return that does not account for the form invites a mismatch notice. Reporting the sale and showing the exclusion answers the form on the face of the return.",
+      "followups": [
+        "What if Lia's gain had been $300,000?",
+        "Could Lia deduct a loss on the sale of her home?",
+        "What costs are added to a home's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a home sale reported on Form 1099-S is handled when the gain is fully excluded.\n\nThe idea: the exclusion for gain on a principal residence decides how much of the gain is taxed, but it does not decide whether the sale appears on the return. The IRS matches information returns against the returns filed, so a sale reported on Form 1099-S needs an entry on the return even when it produces no tax.\n\nThe rule: gain on a principal residence is excluded up to $250,000, or $500,000 on a joint return, if the taxpayer owned and lived in the home as a main home for at least 2 of the 5 years before the sale and has not used the exclusion in the past 2 years. Gain above the exclusion is long-term capital gain if the home was owned more than a year. A taxpayer who received a Form 1099-S reports the sale on Form 8949 even when all of the gain is excluded. A loss on a personal residence is not deductible.\n\nApplied to Lia: she has owned and lived in the home since 2017, far more than 2 of the last 5 years, and has never used the exclusion, so her full $250,000 exclusion covers her $140,000 gain. Because the closing agent issued a Form 1099-S, the reviewer adds the sale to Form 8949 and shows the exclusion there, rather than leaving the sale off.\n\nSee [Home Sales on Form 1099-S](/reg/taxation-of-individuals/how-to-review-form-1040#home-sales-on-form-1099-s).",
+      "followups": [
+        "How is the amount realized on a home sale computed?",
+        "What if Lia had excluded gain on another home last year?",
+        "What exclusion applies to a married couple filing jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01204.mcq-explain-choices": 1,
+    "MCQ-REG-01204.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00475",
+  "hash": "862b0b7dfecb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $983,000. Three of the four transactions create APIC: the cash issuance net of its costs, the shares issued for legal services, and the treasury shares reissued above cost.\n\n**$977,000.** This leaves out the $6,000 from reissuing 2,000 treasury shares at $28 against a $25 cost: $935,000 + $42,000 = $977,000, as if the excess were a gain in income. No gain is recognized on transactions in a company's own shares, so the excess is credited to APIC (Treasury Stock).\n\n**$979,000.** This records the legal services at the $40,000 billed, so their APIC is $40,000 - $2,000 par = $38,000, and the total $935,000 + $38,000 + $6,000 = $979,000. Stock issued to a nonemployee for services is measured at the fair value of the shares issued: 2,000 × $22 = $44,000.\n\n**$983,000.** This is the answer:\n\n| Source of APIC | Amount |\n|---|---:|\n| Cash issuance: 50,000 × ($20 - $1) = $950,000, less $15,000 of issuance costs | $935,000 |\n| Legal services: 2,000 × ($22 - $1) | 42,000 |\n| Treasury shares reissued: 2,000 × ($28 - $25) | 6,000 |\n| **Additional paid-in capital** | **$983,000** |\n\n**$998,000.** This ignores the $15,000 of issuance costs: $983,000 + $15,000 = $998,000. Direct costs of issuing stock reduce the proceeds, so they are debited to APIC.\n\nTwo facts do not affect APIC. The August reacquisition, under the cost method, is debited to Treasury Stock at 5,000 × $25 = $125,000 and leaves APIC alone. The $120,000 of net income goes to retained earnings.",
+      "followups": [
+        "How are the 3,000 shares still in treasury reported?",
+        "What is Bear's legal expense for the attorney's services?",
+        "What would the par value method do to APIC here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter that each add to additional paid-in capital, and one that does not.\n\n**Issuing stock for cash.** Par goes to Common Stock and the excess to APIC. Direct costs of issuing the stock, such as underwriting and legal fees for the offering, reduce the proceeds, so they are debited to APIC: 50,000 × ($20 - $1) - $15,000 = $935,000.\n\n**Issuing stock for services.** Stock issued to a nonemployee for goods or services is a share-based payment measured at the grant-date fair value of the shares issued, not the amount billed. The attorney received 2,000 shares worth $22 each, so Bear records $44,000 of legal expense, $2,000 of common stock, and $42,000 of APIC.\n\n**Treasury stock under the cost method.** Reacquisition debits Treasury Stock at cost and leaves APIC alone. A reissuance above cost credits APIC (Treasury Stock) for the excess, because no gain is recognized on transactions with owners: 2,000 × ($28 - $25) = $6,000.\n\n**Net income** closes to retained earnings, which is earned capital, not paid-in capital.\n\nAdding the three sources: $935,000 + $42,000 + $6,000 = $983,000. The 3,000 shares left in treasury are a $75,000 deduction at the end of equity. See [Cost Method](/far/equity/stockholders-equity#cost-method).",
+      "followups": [
+        "Why is stock for services measured at the shares' value?",
+        "Would a reissuance below cost reduce APIC here?",
+        "What is Bear's total stockholders' equity at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00475.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **February 1 cash issuance.** APIC before costs: 50,000 × ($20 - $1) = $950,000. Less the $15,000 of issuance costs: $935,000.\n2. **May 1 shares for legal services.** Measure at the shares' fair value: 2,000 × $22 = $44,000. Par: 2,000 × $1 = $2,000. APIC: $44,000 - $2,000 = $42,000.\n3. **August 1 reacquisition.** Cost method: debit Treasury Stock 5,000 × $25 = $125,000. No effect on APIC.\n4. **November 1 reissuance.** Proceeds: 2,000 × $28 = $56,000. Cost: 2,000 × $25 = $50,000. APIC (Treasury Stock): $6,000.\n5. **Net income.** Goes to retained earnings; no effect on APIC.\n6. **Add up APIC.** $935,000 + $42,000 + $6,000 = $983,000.\n\nBear reports APIC of $983,000.\n\nOn the exam, work a multi-transaction equity question one date at a time and ask which account each transaction touches. Many of the facts given, like net income here, belong to a different line of equity.",
+      "followups": [
+        "What is Bear's common stock balance at year-end?",
+        "How many shares are outstanding at December 31, Year 1?",
+        "What if the treasury shares were reissued at $23?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00475.mcq-explain-choices": 1,
+    "MCQ-FAR-00475.mcq-concept": 1,
+    "MCQ-FAR-00475.mcq-steps": 1
+  }
+}

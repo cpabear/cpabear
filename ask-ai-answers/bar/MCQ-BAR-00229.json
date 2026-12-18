@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00229",
+  "hash": "7db98c7d4e36",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 25,000 tents. Cash breakeven covers only the fixed costs paid in cash. Depreciation uses no cash, so the cash fixed costs are $900,000 - $300,000 = $600,000, and with a contribution margin of $60 - $36 = $24 a tent, $600,000 ÷ $24 = 25,000 tents.\n\n**12,500 tents.** This divides the $300,000 of depreciation by the margin: $300,000 ÷ $24. Depreciation is the part of fixed costs to remove. Cash breakeven covers the other $600,000.\n\n**25,000 tents.** This is the answer, as computed above.\n\n**33,333 tents.** This applies the 25% tax rate to the margin, dividing by $24 × 75% = $18: $600,000 ÷ $18 = 33,333. At 25,000 tents, Kodiak is below its accounting breakeven of 37,500 tents and has an operating loss, so it owes no income tax.\n\n**37,500 tents.** This is the accounting breakeven point, $900,000 ÷ $24. It includes depreciation, which uses no cash.\n\nThe 25% tax rate is there to distract. Below accounting breakeven, there is no operating income to tax.",
+      "followups": [
+        "What happens between 25,000 and 37,500 tents?",
+        "Would amortization also come out of cash fixed costs?",
+        "Is cash breakeven a good sales target?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cash breakeven, which asks a narrower question than ordinary breakeven.\n\nThe idea: ordinary (accounting) breakeven is the volume at which operating income is zero, after all fixed costs, including depreciation. But depreciation spreads out a cost paid in the past; it uses no cash this year. A company worried about running short of cash, rather than about reporting a loss, can ask what volume covers just the fixed costs it must pay in cash.\n\nThe rule:\n\nCash breakeven units = (Fixed costs - Noncash fixed costs) ÷ Contribution margin per unit\n\n| Measure | Fixed costs covered | Units |\n|---|---:|---:|\n| Accounting breakeven | $900,000 | $900,000 ÷ $24 = 37,500 |\n| Cash breakeven | $900,000 - $300,000 = $600,000 | $600,000 ÷ $24 = 25,000 |\n\nBetween 25,000 and 37,500 tents, Kodiak would report an operating loss but still bring in more cash than it pays out. Income taxes do not enter: below accounting breakeven there is no operating income to tax, so the 25% rate is irrelevant.\n\nThe chapter adds a caution: cash breakeven measures liquidity, not profitability. A business that only breaks even in cash is not earning back what it spent on the assets being depreciated, so cash breakeven is a floor for surviving a bad year, not a target. See [Cash Breakeven](/bar/business-analysis-prospective/planning-techniques#cash-breakeven).",
+      "followups": [
+        "Why isn't cash breakeven a long-run target?",
+        "What noncash fixed costs besides depreciation drop out?",
+        "How does automation change cash breakeven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution margin.** $60 - $36 = $24 a tent.\n2. **Remove the noncash fixed costs.** $900,000 - $300,000 of depreciation = $600,000 of cash fixed costs.\n3. **Divide.** $600,000 ÷ $24 = 25,000 tents.\n4. **Set aside the tax rate.** Accounting breakeven is $900,000 ÷ $24 = 37,500 tents. At 25,000 tents Kodiak has an operating loss, so there is no tax to pay.\n\nThe answer is 25,000 tents.\n\nOn the exam, cash breakeven is always below accounting breakeven when there is depreciation. If an answer comes out higher, a tax adjustment or a misplaced amount has crept in.",
+      "followups": [
+        "What is the cash breakeven in sales dollars?",
+        "What if depreciation were $420,000?",
+        "What operating loss does Kodiak report at 25,000 tents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00229.mcq-explain-choices": 1,
+    "MCQ-BAR-00229.mcq-concept": 1,
+    "MCQ-BAR-00229.mcq-steps": 1
+  }
+}

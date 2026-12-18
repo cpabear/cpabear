@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01142",
+  "hash": "8d9b441d2230",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,700,000. Deferred outflows of resources hold the parts of the experience loss and the earnings shortfall not yet recognized in pension expense. The assumption change decreased the liability, so it is a deferred inflow instead.\n\n**$1,700,000.** This is the answer. The experience loss is recognized over the four-year average remaining service life of all employees: $1,200,000 ÷ 4 = $300,000 in Year 2, leaving $900,000. The earnings shortfall is recognized over a closed five-year period: $1,000,000 ÷ 5 = $200,000 in Year 2, leaving $800,000. $900,000 + $800,000 = $1,700,000.\n\n**$1,850,000.** This amortizes the experience loss over the eight-year service life of active employees alone: $1,200,000 ÷ 8 = $150,000, leaving $1,050,000, plus $800,000. GASB 68 uses the average remaining service life of all employees in the plan, active and inactive, which is four years here.\n\n**$2,200,000.** This leaves both amounts unamortized: $1,200,000 + $1,000,000. Recognition in pension expense begins in the year a difference arises, so one-fourth of the experience loss and one-fifth of the earnings shortfall are already expense in Year 2.\n\n**$2,300,000.** This adds the unrecognized assumption change: $1,700,000 + $600,000. The assumption change decreased the total pension liability, so its unrecognized $800,000 - $200,000 = $600,000 is a deferred inflow of resources, reported separately from the deferred outflows.",
+      "followups": [
+        "What amount does Kodiak report as deferred inflows?",
+        "How much do these three items add to Year 2 pension expense?",
+        "What if actual earnings had exceeded projected earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 68 defers some changes in the net pension liability, and on which side of the statement of net position the deferrals land.\n\nThe idea: the net pension liability reflects every change at once, but three kinds of change reach pension expense only gradually, which smooths one year's revised estimates and market swings over several years. Until each is recognized, its unrecognized balance sits outside the liability, as a deferred outflow or deferred inflow of resources.\n\nThe rules:\n\n- **Experience differences and assumption changes** are recognized over the average expected remaining service lives of **all** employees in the plan, active and inactive.\n- **Differences between projected and actual earnings** are recognized over a closed **five-year** period.\n- Recognition starts in the year the difference arises.\n- Items that increase the net pension liability (an experience loss, an assumption change that raises the total pension liability, an earnings shortfall) are **deferred outflows**; items that decrease it are **deferred inflows**.\n\n| Item | Side | Period | Recognized in Year 2 | Deferred at December 31 |\n|---|---|---|--:|--:|\n| Experience loss, $1,200,000 | Outflow | 4 years | $300,000 | $900,000 |\n| Earnings shortfall, $1,000,000 | Outflow | 5 years | 200,000 | 800,000 |\n| Assumption change, ($800,000) | Inflow | 4 years | (200,000) | 600,000 |\n\nDeferred outflows are $900,000 + $800,000 = $1,700,000, and the $600,000 is reported separately as a deferred inflow. See [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "followups": [
+        "Are employer contributions ever a deferred outflow?",
+        "How are earnings differences from several years combined?",
+        "Does the experience loss raise the net pension liability immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01142.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right service life.** GASB 68 uses all employees, active and inactive: four years. The eight-year figure for active employees alone is a distractor.\n2. **Experience loss.** $1,200,000 ÷ 4 = $300,000 recognized in Year 2; $1,200,000 - $300,000 = $900,000 deferred.\n3. **Earnings shortfall.** $1,000,000 ÷ 5 = $200,000 recognized in Year 2; $1,000,000 - $200,000 = $800,000 deferred.\n4. **Assumption change.** It decreased the liability, so it is a deferred inflow: $800,000 ÷ 4 = $200,000 recognized, $600,000 deferred. It stays out of the outflows.\n5. **Add the deferred outflows.** $900,000 + $800,000 = $1,700,000.\n\nThe answer is $1,700,000.\n\nOn the exam, sort each difference by direction before you amortize: anything that made the net pension liability bigger is an outflow, and anything that made it smaller is an inflow.",
+      "followups": [
+        "What will the deferred outflows be at the end of Year 3?",
+        "How would an assumption change that increased the liability differ?",
+        "How do these deferrals affect net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01142.mcq-explain-choices": 1,
+    "MCQ-BAR-01142.mcq-concept": 1,
+    "MCQ-BAR-01142.mcq-steps": 1
+  }
+}

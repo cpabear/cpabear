@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01321",
+  "hash": "6089cc7a8f74",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000 F; $5,000 U. The mix variance prices the change in proportions at standard prices, and the yield variance prices the change in total input at the weighted-average standard price.\n\n**$7,000 F; $5,000 U.** This is the answer. At the standard 80% and 20% mix, the 31,000 gallons Panda used would have been 24,800 gallons of base and 6,200 of concentrate. Panda used 700 more gallons of base, (25,500 - 24,800) × $3.00 = $2,100 U, and 700 fewer of concentrate, (5,500 - 6,200) × $13.00 = $9,100 F, a $7,000 favorable mix variance. The 27,000 gallons of output allow 30,000 gallons of input, so the 1,000 extra gallons at $5.00 give a $5,000 unfavorable yield variance.\n\n**$7,000 F; $8,000 U.** The mix variance is right, but the yield variance uses a simple average of the two prices, ($3.00 + $13.00) ÷ 2 = $8.00. The standard recipe is mostly the cheap base, so the weighted average is 80% × $3.00 + 20% × $13.00 = $5.00.\n\n**$7,000 F; $20,000 U.** The mix variance is right, but the yield variance compares 31,000 gallons of input with 27,000 gallons of output. The standard expects only 9 gallons out for every 10 in, so it allows 27,000 ÷ 90% = 30,000 gallons.\n\n**$7,000 U; $5,000 U.** The yield variance is right, but the mix variance has the wrong sign. Panda shifted toward the cheaper base, which lowers cost at standard prices, so the mix variance is favorable.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Mix | $2,100 U + $9,100 F | $7,000 F |\n| Yield | (31,000 - 30,000) × $5.00 | $5,000 U |\n| Quantity (total) | $4,500 U + $6,500 F | $2,000 F |\n\nThe $3.10 Panda paid for the base belongs in the materials price variance. Neither mix nor yield uses actual prices.",
+      "followups": [
+        "Did the new blend save Panda money overall?",
+        "Why are mix and yield priced at standard prices?",
+        "How does the labor mix variance compare to this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the materials quantity variance splits into mix and yield when inputs can substitute for each other.\n\nIn plain English, a recipe can go off standard in two ways. You can blend the inputs in different proportions than the recipe calls for, which is the mix. Or you can use more or less total input than the output should need, which is the yield. The mix variance measures the first, and the yield variance the second.\n\nThe rules:\n\n- **Mix variance** = sum over inputs of (actual quantity - total actual quantity × standard mix %) × standard price.\n- **Yield variance** = (total actual quantity - total standard quantity allowed) × standard weighted-average price per unit of input.\n\nBoth use standard prices, so neither picks up what Panda actually paid; that is the price variance's job. Together they equal the materials quantity variance.\n\nApplied to Panda: 31,000 gallons at the standard mix would be 24,800 gallons of base and 6,200 of concentrate. Panda leaned toward the cheaper base, a mix variance of $7,000 favorable. But the 27,000 gallons of cleaner allow only 30,000 gallons of input, so the extra 1,000 gallons cost $5,000 at the $5.00 weighted-average price. Net, the quantity variance is $2,000 favorable: the cheaper blend saved more than the extra input it took, before asking whether customers notice a weaker cleaner.\n\nThe chapter works the same split for Sun Bear Foods' granola in [Materials Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances).",
+      "followups": [
+        "Why is the weighted-average price used for yield?",
+        "What if Panda had used exactly the standard mix?",
+        "Who usually answers for the materials quantity variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01321.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total input used.** 25,500 + 5,500 = 31,000 gallons.\n2. **Restate it at the standard mix.** Base 31,000 × 80% = 24,800 gallons; concentrate 31,000 × 20% = 6,200 gallons.\n3. **Compute the mix variance at standard prices.** Base (25,500 - 24,800) × $3.00 = $2,100 U. Concentrate (5,500 - 6,200) × $13.00 = $9,100 F. Net $7,000 F.\n4. **Find the standard input allowed.** 27,000 ÷ 0.9 = 30,000 gallons.\n5. **Find the weighted-average standard price.** 80% × $3.00 + 20% × $13.00 = $2.40 + $2.60 = $5.00.\n6. **Compute the yield variance.** (31,000 - 30,000) × $5.00 = $5,000 U.\n7. **Check.** Quantity variance: base (25,500 - 24,000) × $3.00 = $4,500 U; concentrate (5,500 - 6,000) × $13.00 = $6,500 F; net $2,000 F, which equals $7,000 F - $5,000 U.\n\nThe answer is $7,000 F; $5,000 U. On the exam, check that mix plus yield equals the quantity variance before you pick.",
+      "followups": [
+        "Where does the $3.10 actual base price show up?",
+        "What if Panda had made 28,000 gallons instead?",
+        "Why do mix and yield add up to the quantity variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01321.mcq-explain-choices": 1,
+    "MCQ-BAR-01321.mcq-concept": 1,
+    "MCQ-BAR-01321.mcq-steps": 1
+  }
+}

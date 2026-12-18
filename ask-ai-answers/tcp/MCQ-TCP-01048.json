@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01048",
+  "hash": "6f265bd52fcc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. When distributions exceed DNI, income required to be distributed currently carries out DNI first, and every share of DNI carries a proportionate part of each class of income.\n\n**$15,000.** This gives Dana all taxable interest first, so only $45,000 - $30,000 = $15,000 of taxable interest is left for Sam. Classes of income do not come out in an order. Each distribution carries out its share of each class, so a quarter of Dana's DNI is tax-exempt too.\n\n**$22,500.** This is the answer. Dana's required $30,000 is first tier and uses $30,000 of the $60,000 of DNI. The other $30,000 goes to Sam, and 75% of it is taxable interest: $30,000 × 75% = $22,500.\n\n**$28,125.** This shares DNI among all $80,000 of distributions: $50,000 / $80,000 × $60,000 = $37,500 of DNI, 75% of it taxable. The tier rules come first: Dana's required income absorbs DNI before any discretionary distribution does.\n\n**$30,000.** This gets the tiers right but treats all of the DNI left for Sam as taxable. Tax-exempt interest is $15,000 / $60,000 = 25% of DNI, and Sam's share keeps that character, so $7,500 of his $30,000 is tax-exempt.\n\n| Beneficiary | Distribution | DNI carried out | Taxable interest | Tax-exempt interest | Corpus |\n|---|---:|---:|---:|---:|---:|\n| Dana (first tier) | $30,000 | $30,000 | $22,500 | $7,500 | $0 |\n| Sam (second tier) | $50,000 | $30,000 | $22,500 | $7,500 | $20,000 |",
+      "followups": [
+        "What if Dana's required amount were $70,000?",
+        "How much is the trust's distribution deduction?",
+        "Would two second-tier beneficiaries share DNI equally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the character of distributions, combined with the tier rules for a trust whose distributions exceed DNI.\n\nDNI does two jobs here. It caps what the beneficiaries report, so when the trust pays out more than DNI, part of what someone receives is a tax-free distribution of corpus. And it sets the character: each distribution carries out a proportionate share of each class of income in DNI, so a beneficiary who receives part of the trust's tax-exempt interest keeps the exemption.\n\nThe tier rules decide who gets DNI first. Income that must be distributed currently is the first tier and carries out DNI before anything else. Any DNI left is shared pro rata among all other distributions, the second tier.\n\nDana's required $30,000 is first tier and carries out $30,000 of the $60,000 of DNI. Sam's $50,000 is second tier, and only $30,000 of DNI is left for it. Each share is 75% taxable interest and 25% tax-exempt interest, the proportions in DNI. So Sam reports $22,500 of taxable interest, excludes $7,500, and receives $20,000 of corpus tax-free.\n\nThe chapter's section on [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions) works through both rules with examples.",
+      "followups": [
+        "What if the first tier used up all of DNI?",
+        "How does the trust compute its distribution deduction here?",
+        "Is Sam's $20,000 of corpus taxable to him?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01048.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare distributions with DNI.** $30,000 + $50,000 = $80,000, more than $60,000 of DNI, so the tier rules apply.\n2. **First tier.** Dana's required $30,000 carries out $30,000 of DNI.\n3. **Second tier.** DNI left: $60,000 - $30,000 = $30,000, all to Sam, the only second-tier beneficiary.\n4. **Character.** Taxable interest is $45,000 / $60,000 = 75% of DNI.\n5. **Sam's taxable interest.** $30,000 × 75% = $22,500. He also excludes $30,000 × 25% = $7,500 of tax-exempt interest.\n6. **The rest.** $50,000 - $30,000 = $20,000 of corpus, tax-free.\n\nSam reports $22,500 of taxable interest. On the exam, allocate DNI by tier first, then split each share by class.",
+      "followups": [
+        "How much taxable interest does Dana report?",
+        "What is the trust's income distribution deduction?",
+        "What if Sam and Pat shared the second tier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01048.mcq-explain-choices": 1,
+    "MCQ-TCP-01048.mcq-concept": 1,
+    "MCQ-TCP-01048.mcq-steps": 1
+  }
+}

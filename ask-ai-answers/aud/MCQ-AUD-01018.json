@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01018",
+  "hash": "8d3b79e941de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to match evidence to each control's risk, using others' work in lower-risk areas. AS 2201 is risk-based: the evidence the auditor needs for each control depends on the risk associated with it.\n\n**Obtain the same amount of evidence for every control.** This ignores the risk-based design of AS 2201. Higher-risk controls need more evidence and lower-risk controls less, so a uniform amount would over-test some controls and under-test others.\n\n**Test every control the company has.** The top-down approach tests the controls that address the risk of misstatement for each relevant assertion, not every control the company has. The opinion is on whether ICFR is effective, not a certificate for each control.\n\n**Match evidence to each control's risk, using others' work in lower-risk areas.** This is the answer. Higher-risk controls get more testing by the auditor, and the work of others, such as Polar's internal auditors, fits best where risk is lower.\n\n**Rely on internal auditors' work mainly for the highest-risk controls.** This reverses the approach. As risk rises, the auditor should do more of the work itself. The stem's high assessment of internal audit's competence and objectivity is the bait here: even a strong internal audit function is used mainly in lower-risk areas.",
+      "followups": [
+        "Which entity-level controls monitor other controls?",
+        "Can strong entity-level controls reduce process-level testing?",
+        "How does testing timing affect the evidence for a control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two linked ideas in AS 2201's top-down, risk-based approach: how much evidence each control needs, and where the work of others fits.\n\nThe idea is to spend audit effort where the risk is. The auditor does not test every control. It selects the controls that address the risk of misstatement for each relevant assertion, and for each one, the amount of evidence it needs depends on the risk associated with that control. Higher-risk controls get more testing.\n\nThe work of others, such as internal auditors, follows the same logic in reverse. The auditor can use it, but the higher the risk, the more of the work the auditor should do itself. So others' work fits best in lower-risk areas.\n\n| Control risk | Evidence needed | Who does the work |\n|---|---|---|\n| Higher | More | Mostly the auditor |\n| Lower | Less | Others' work, such as internal audit, can be used more |\n\nPolar's internal audit function is highly competent and objective, which makes its work usable. It does not change where that work belongs. The auditor matches its evidence to each control's risk and uses internal audit mainly for the lower-risk areas. See [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
+      "followups": [
+        "Which controls does the top-down approach select for testing?",
+        "How do walkthroughs fit before selecting controls?",
+        "Does interim testing need more roll-forward for risky controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01018.mcq-explain-choices": 1,
+    "MCQ-AUD-01018.mcq-concept": 1,
+    "MCQ-AUD-01018.mcq-remember": 1
+  }
+}

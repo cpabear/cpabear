@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00961",
+  "hash": "00433b076b9d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to send the letter, because representations do not replace corroboration. Item 15 confirms in writing what management has told the auditor, but the letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, claims, and assessments.\n\n**Send the letter; representations do not replace corroboration.** This is the answer. Written representations are audit evidence, but they complement other evidence and never replace evidence the auditor can obtain another way. With a pending lawsuit that Thicket & Den is handling, the auditor can get evidence directly from the lawyer, so it seeks that direct communication through the letter of audit inquiry.\n\n**Skip the letter, because the representation covers all litigation and claims.** This treats management's word as enough to corroborate itself. Item 15 says management has disclosed everything; the lawyer's response is how the auditor checks that. A representation cannot substitute for evidence the auditor could obtain from the lawyer.\n\n**Skip the letter, if Bear's legal expense invoices show no new matters.** Reviewing legal invoices is a useful procedure for identifying matters the auditor might not know about. But Bear already has a pending lawsuit, and the auditor still needs the view of the lawyer handling it. The invoices supplement the letter; they do not replace it.\n\n**Ask the chief financial officer to report the lawyer's views orally instead.** The lawyer's views must come directly from the lawyer to the auditor. A secondhand report through management is management's information again, not corroboration of it, and an oral one is weaker still.",
+      "followups": [
+        "What if Bear refused to send the audit inquiry letter?",
+        "What does the lawyer's response add to item 15?",
+        "When should the lawyer's response be dated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the relationship between written representations and other audit evidence.\n\nManagement's written representations confirm, in writing, what management has already told the auditor. They are audit evidence, and they matter, but they come from the same people whose statements are under audit. So the standards treat them as a complement to other evidence: they never replace evidence the auditor could obtain another way.\n\nLitigation shows the point clearly. Management's description and evaluation of lawsuits and claims is exactly the kind of information that needs an outside check. The audit inquiry letter, which the client signs and the auditor sends, asks the client's lawyers to comment on management's list and say whether it is complete, with the reply going directly to the auditor. That letter is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Reviewing legal invoices helps identify matters but does not take its place.\n\n| Source | Role |\n|---|---|\n| Item 15 of the representation letter | Management's written confirmation that it disclosed all litigation and claims |\n| Lawyer's response to the audit inquiry letter | Direct, outside corroboration of management's description and evaluation |\n\nBear has one pending lawsuit, and Thicket & Den is handling it. Evidence from the lawyer is available, so item 15 cannot stand in for it, and the lawyer's views cannot be relayed through the CFO. The auditor should send the letter. See [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "followups": [
+        "Are written representations ever enough by themselves?",
+        "Why does the lawyer's reply go straight to the auditor?",
+        "Which representation covers litigation's accounting effects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00961.mcq-explain-choices": 1,
+    "MCQ-AUD-00961.mcq-concept": 1,
+    "MCQ-AUD-00961.mcq-remember": 1
+  }
+}

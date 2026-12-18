@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00950",
+  "hash": "2868cf2bdb33",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00950.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a schedule of the year's short-term debt activity and its purpose. GASB 38 requires the schedule even if no short-term debt is outstanding at year-end.\n\n**Nothing, since no short-term debt is outstanding at year-end.** GASB 38 requires the schedule of short-term debt activity even when the year begins and ends with none, so that borrowing within the year is not hidden. Without it, a city that borrows every fall and repays every spring would look as if it never borrowed at all.\n\n**The notes, at a zero balance, in the long-term liability rollforward.** Tax anticipation notes are short-term debt. The long-term liability rollforward covers long-term liabilities only, and short-term debt gets its own schedule.\n\n**Only their interest, as part of the debt service requirements.** The schedule of debt service requirements to maturity covers future payments on debt still outstanding. These notes were repaid in March, Year 2, so nothing is left to schedule, and the required disclosure is the activity schedule.\n\n**A schedule of the year's short-term debt activity and its purpose.** This is the answer. Bear City's schedule shows a $0 beginning balance, $4,000,000 of increases, $4,000,000 of decreases, and a $0 ending balance, and explains that the notes financed general fund operations until property taxes were collected.",
+      "followups": [
+        "Would a draw on a line of credit need the same schedule?",
+        "What if $1,000,000 were still outstanding at June 30?",
+        "Why would hidden in-year borrowing mislead readers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00950.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GASB 38 disclosure of **short-term debt activity**.\n\nThe idea: a government that borrows in the fall and repays in the spring has no short-term debt on either year-end balance sheet. A reader looking only at balances would never know it relied on borrowing to get through the year. The note makes that borrowing visible.\n\nThe rule: short-term debt, such as tax anticipation notes, bond anticipation notes that do not qualify as long-term, and draws on lines of credit, never appears in the long-term liability rollforward. GASB 38 requires a separate schedule of short-term debt activity for the year and the purpose for which the debt was issued, **even if no short-term debt is outstanding at year-end**.\n\n| Short-term debt activity, year ended June 30, Year 2 | Amount |\n|---|--:|\n| Beginning balance | $0 |\n| Increases: tax anticipation notes issued in September, Year 1 | 4,000,000 |\n| Decreases: notes repaid in March, Year 2 | (4,000,000) |\n| Ending balance | $0 |\n\nApplied here: Bear City's notes include this schedule and explain that the notes paid general fund operating costs until property taxes were collected, even though the notes were issued and repaid within the year. The section's Bear City example does the same with $5,000,000 of tax anticipation notes issued in October and repaid in April. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "followups": [
+        "Why isn't short-term debt in the long-term rollforward?",
+        "What disclosures does variable-rate debt need?",
+        "Are unused lines of credit disclosed too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00950.mcq-explain-choices": 1,
+    "MCQ-BAR-00950.mcq-concept": 1,
+    "MCQ-BAR-00950.mcq-remember": 1
+  }
+}

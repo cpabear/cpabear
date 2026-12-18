@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01214",
+  "hash": "5930de2fa78c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. A probable loss from a condition that existed at year-end is accrued at the best estimate, and an environmental liability whose timing is not fixed is not discounted.\n\n**$0.** This treats the January notice as a subsequent event to disclose only. The contamination happened while Panda ran the plant, before December 31, Year 1, so the notice is evidence about a year-end condition, received before the statements are available to be issued.\n\n**$500,000.** This accrues the minimum of the range. The minimum is used only when no amount in the range is a better estimate than any other. The engineers name $650,000 as the most likely cost, so that is the best estimate.\n\n**$590,000.** This discounts the best estimate at 5%. The payments are spread over Year 2 through Year 4 on a schedule not yet fixed, and an environmental liability is not discounted when its timing is not fixed.\n\n**$650,000.** This is the answer. Being named a responsible party for a plant it operated makes the loss probable, the most likely cost is the best estimate, and the amount is undiscounted.\n\nThe note also discloses a reasonably possible additional cost of up to $800,000 - $650,000 = $150,000. The pollution exclusion means no insurance recovery is recognized.\n\n```journal\nDec 31, Year 1\nDr. Environmental remediation expense[x] 650,000\n    Cr. Environmental remediation liability[l] 650,000\n```",
+      "followups": [
+        "What if the engineers gave no most likely cost?",
+        "What if the payment schedule were fixed and reliable?",
+        "What if the contamination had begun after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests three judgments the chapter's exercise makes about Grizzly's environmental notice: the date of the condition, the amount within a range, and discounting.\n\n- **Date.** What counts is when the contamination happened, not when the notice arrived. The site was contaminated while Panda operated the plant, before December 31, Year 1, and the notice came before the statements are available to be issued, so it is evidence about a year-end condition.\n- **Likelihood and amount.** Being named a responsible party for a site it operated makes an unfavorable outcome probable. Within a range, the best estimate is accrued, and the minimum is used only when no amount is better. The engineers' $650,000 most likely cost is the best estimate.\n- **Discounting.** An environmental liability is not discounted when the timing of the payments is not fixed. Panda's payments run over three years on a schedule not yet set, so the $590,000 present value plays no part.\n\nPut together: accrue a probable, estimable loss from a condition that existed at the balance sheet date, at the best estimate, undiscounted when the timing is not fixed, and disclose the reasonably possible excess. Panda accrues $650,000 and discloses up to $150,000 more. The pollution exclusion rules out a recovery.\n\nSee [Solution](/far/liabilities/commitments-and-warranties#solution).",
+      "followups": [
+        "How would an insurance recovery be reported if covered?",
+        "What goes in the note about this environmental matter?",
+        "How does the exercise's jury award differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date the condition.** The contamination happened while Panda ran the plant, before December 31, Year 1. The January notice arrived before the statements are available to be issued, so it is used.\n2. **Judge the likelihood.** Panda was named a responsible party for a site it operated: probable.\n3. **Pick the amount.** The range is $500,000 to $800,000, with $650,000 most likely. A best estimate exists, so accrue $650,000, not the minimum.\n4. **Decide on discounting.** The schedule is not fixed, so do not discount; the $590,000 plays no part.\n5. **Check for a recovery.** The policy excludes pollution, so there is none.\n6. **Note the excess.** $800,000 - $650,000 = $150,000 is reasonably possible and disclosed.\n\nThe answer is $650,000. On the exam, settle the date first, then the likelihood, then the amount.",
+      "followups": [
+        "What if no amount in the range were better?",
+        "Where does the $150,000 excess appear?",
+        "What if the notice arrived after the statements were issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01214.mcq-explain-choices": 1,
+    "MCQ-FAR-01214.mcq-concept": 1,
+    "MCQ-FAR-01214.mcq-steps": 1
+  }
+}

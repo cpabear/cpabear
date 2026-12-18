@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01301",
+  "hash": "4aa7f6eab0fc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A tax position that did not meet the more-likely-than-not threshold is recognized in the first period in which it is effectively settled, and the change goes through income tax expense in that period.\n\n**$0.** This keeps the liability until the statute of limitations expires in Year 5. Expiration of the statute is one trigger, but effective settlement through examination is another, and the settlement came first, in Year 3.\n\n**$20,000.** This is the tax Kodiak paid under the settlement. The payment settles $20,000 of the liability in cash; it is not a benefit. The benefit is the part of the liability Kodiak will never pay.\n\n**$30,000.** This is the answer. Kodiak removes the $50,000 liability, pays $20,000, and the remaining $30,000 is a benefit it keeps, which reduces Year 3 income tax expense.\n\n**$50,000.** This removes the whole liability as if the tax authority had allowed the deduction in full. Kodiak gave up $20,000 to settle, so only $30,000 of the $50,000 claimed is realized.\n\n```journal\nYear 3\nDr. Liability for unrecognized tax benefits[l] 50,000\n    Cr. Cash[a] 20,000\n    Cr. Income tax expense[x] 30,000\n```\n\nThe Year 1 statements are not restated: they measured the position on the information available at their balance sheet date.",
+      "followups": [
+        "What if the statute had expired before any examination?",
+        "How would accrued interest on the liability be handled?",
+        "What if the settlement had required paying all $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an uncertain tax position changes after it is first measured. Every position is reassessed at each reporting date, and certain events let a company recognize a benefit it held back.\n\nThe rule: a position that did not meet the more-likely-than-not threshold is recognized in the first period in which it meets the threshold because of new information, is effectively settled through examination, negotiation, or litigation, or the statute of limitations expires. The change is recorded in that period, through income tax expense, with any related interest and penalties. Earlier statements are not restated.\n\nKodiak recognized none of its $50,000 benefit in Year 1 and recorded a $50,000 liability. In Year 3 the examination ended in a settlement: Kodiak paid $20,000, and the tax authority accepted the rest. The position is now effectively settled, so Kodiak removes the liability. Of the $50,000, $20,000 is paid in cash, and $30,000 is a benefit Kodiak keeps, recorded as a reduction of Year 3 income tax expense. The Year 5 statute date no longer matters.\n\nSee [Later Changes in Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions).",
+      "followups": [
+        "How is the benefit measured when a position passes recognition?",
+        "What happens when a recognized position later fails the threshold?",
+        "How are interest and penalties on unrecognized benefits classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01301.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the liability.** Kodiak recognized none of the benefit, so the liability is the full $50,000.\n2. **Identify the trigger.** The Year 3 examination and settlement is an effective settlement, so the position is resolved in Year 3.\n3. **Remove the liability.** Debit the liability for $50,000.\n4. **Record the payment.** Credit cash for the $20,000 paid.\n5. **Recognize the rest.** $50,000 - $20,000 = $30,000, credited to income tax expense.\n\nThe settlement reduces Year 3 income tax expense by $30,000. On the exam, the benefit is the liability removed less whatever is paid to settle it.",
+      "followups": [
+        "What if Kodiak had recognized $30,000 of the benefit originally?",
+        "Are the Year 1 financial statements restated?",
+        "What if the settlement came after year-end but before issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01301.mcq-explain-choices": 1,
+    "MCQ-FAR-01301.mcq-concept": 1,
+    "MCQ-FAR-01301.mcq-steps": 1
+  }
+}

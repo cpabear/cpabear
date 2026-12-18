@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01433",
+  "hash": "51f4c0bb92a4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,750. A tighter collection policy is a credit policy change like any other: weigh the carrying cost and bad debts it saves against what it costs, here the agency's fee.\n\n**($5,250).** This sets the $54,750 of bad debts saved against the $60,000 fee but leaves out the carrying cost saved. Collecting 10 days sooner cuts receivables by $300,000 and Polar's investment in them by $180,000, which is worth $18,000 a year at 10%.\n\n**$12,750.** This is the answer: $18,000 of carrying cost saved plus $54,750 of bad debts saved, less the $60,000 fee.\n\n**$24,750.** This applies the 10% return to the full $300,000 drop in receivables, $30,000. Polar's investment in receivables is only the variable cost of the goods sold on credit, 60% of the balance, so the saving is $180,000 × 10% = $18,000.\n\n**$72,750.** This adds up the savings and forgets the cost that buys them. The agency's $60,000 fee belongs on the \"other costs\" line of the analysis.\n\n| Item | Amount |\n|---|---:|\n| Carrying cost saved | $18,000 |\n| Bad debts saved | 54,750 |\n| Collection agency fee | (60,000) |\n| Change in pretax income | $12,750 |\n\nSales do not change, so there is no contribution margin line. The margin is thin: if the bad debt saving fell more than $12,750 short of the estimate, the agency would not pay.",
+      "followups": [
+        "What if the agency also drove away some customers?",
+        "Why is the investment only 60% of the receivables?",
+        "What would the result be at a 12% required return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the analysis of a change in collection policy, one of the four parts of credit policy along with credit standards, credit terms, and credit limits. Pursuing late payers harder costs money, but it brings cash in sooner and turns fewer receivables into bad debts.\n\nThe rule is the chapter's incremental analysis: a change is worth making only if what it saves or adds exceeds what it costs. The lines that change here are the carrying cost of receivables (the change in the investment in receivables, measured at variable cost, times the required return), the bad debts, and other costs, here the agency's fee. Sales do not change, so there is no change in contribution margin.\n\nApplied to Polar: sales are $30,000 a day, so cutting DSO from 50 to 40 days cuts receivables by $300,000 and the investment in them by $180,000 at the 60% variable cost ratio, saving $18,000 a year at 10%. Bad debts fall from 2% to 1.5% of $10,950,000, from $219,000 to $164,250, saving $54,750. The savings of $72,750 exceed the $60,000 fee by $12,750, so hiring the agency pays.\n\nFor the full framework, see [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "What are the four parts of credit policy?",
+        "How would an aging schedule reveal slow payers?",
+        "What if sales fell because of stricter collections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01433.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily sales.** $10,950,000 ÷ 365 = $30,000.\n2. **Change in receivables.** (50 - 40) × $30,000 = $300,000 decrease.\n3. **Change in investment.** $300,000 × 60% = $180,000.\n4. **Carrying cost saved.** $180,000 × 10% = $18,000.\n5. **Bad debts saved.** 2% × $10,950,000 = $219,000; 1.5% × $10,950,000 = $164,250; saving $54,750.\n6. **Subtract the fee.** $18,000 + $54,750 - $60,000 = $12,750.\n\nThe answer is a $12,750 increase. On the exam, list every line that changes, savings and costs alike, before netting them.",
+      "followups": [
+        "What fee would make the agency break even?",
+        "How would a 360-day year change the result?",
+        "What if bad debts fell only to 1.8%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01433.mcq-explain-choices": 1,
+    "MCQ-BAR-01433.mcq-concept": 1,
+    "MCQ-BAR-01433.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00025",
+  "hash": "2ca4aa35b145",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It is measurable and has a relevant measurement attribute.\" That is the measurability criterion, one of the three recognition criteria in Chapter 5 of SFAC No. 8.\n\n**It is relevant to the decisions of investors and creditors.** Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.\n\n**It is probable that economic benefits will flow to or from the entity.** Probability is not one of the Chapter 5 criteria. The word \"probable\" came from the old SFAC No. 6 definitions of assets and liabilities, which Chapter 4 replaced.\n\n**It is verifiable by independent observers.** Verifiability is an enhancing qualitative characteristic, not a recognition criterion. Enhancing characteristics make useful information more useful; an item does not need them to be recognized.\n\n**It is measurable and has a relevant measurement attribute.** This is the answer. The full list is that the item meets the definition of an element, it is measurable and has a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality.",
+      "followups": [
+        "Why did Chapter 5 drop relevance as a criterion?",
+        "When is an item derecognized?",
+        "Can a note disclosure replace recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the recognition criteria in Chapter 5 of SFAC No. 8, issued in August 2023.\n\nRecognition means depicting an item in the financial statements in both words and numbers, with the amount included in the statement totals. Disclosing an amount in the notes is not a substitute for recognizing it.\n\nAn item is recognized when it meets three criteria:\n\n1. **Definitions:** it meets the definition of an element of financial statements, such as an asset or a liability.\n2. **Measurability:** it is measurable and has a relevant measurement attribute.\n3. **Faithful representation:** it can be depicted and measured with faithful representation.\n\nAll three are subject to the cost constraint and to materiality. Derecognition is the reverse: an item comes off the statements when it no longer meets any one of the criteria, as a receivable that has been collected no longer meets the definition of an asset.\n\nThe older SFAC No. 5 list had four criteria, with relevance as a separate one. Chapter 5 drops it, because an item that meets the three criteria is already relevant. Of the four choices, only measurability appears in the current list; the others borrow terms from the superseded criteria, the old element definitions, and the enhancing characteristics. See [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
+      "followups": [
+        "How do the criteria apply to a lawsuit that cannot be estimated?",
+        "What counts as a relevant measurement attribute?",
+        "Why doesn't probability appear in the criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00025.mcq-explain-choices": 1,
+    "MCQ-FAR-00025.mcq-concept": 1,
+    "MCQ-FAR-00025.mcq-remember": 1
+  }
+}

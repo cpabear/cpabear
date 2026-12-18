@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00932",
+  "hash": "e58f4c61cc26",
+  "answers": [
+    {
+      "id": "MCQ-REG-00932.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is for Polar, following the Sixth Circuit's decision. The Tax Court follows the law of the circuit to which a case would be appealed, and Polar's case would be appealed to the Sixth Circuit.\n\n**For the IRS, following its own earlier regular opinion.** A regular Tax Court opinion carries the most weight of the Tax Court's decisions, but when the Court of Appeals that would hear the case has decided the issue, the Tax Court follows that circuit's law. Its earlier view gives way for a taxpayer in the Sixth Circuit.\n\n**For the IRS, following the Ninth Circuit's decision.** A Court of Appeals decision binds only the trial courts in its own circuit. Polar is in the Sixth Circuit, so the Ninth Circuit's view does not control its case.\n\n**As it sees fit, because only the Supreme Court binds it.** A Supreme Court decision does bind every court, and there is none here. But the Tax Court is not free to ignore the circuits: it follows the law of the circuit to which the case would be appealed.\n\n**For Polar, following the Sixth Circuit's decision.** This is the answer. Appeals from the Tax Court go to the U.S. Court of Appeals for the taxpayer's circuit. Polar's principal place of business is in the Sixth Circuit, which has decided the issue for taxpayers, so the Tax Court decides for Polar.\n\nThe same rule means a Ninth Circuit taxpayer litigating the same issue in the Tax Court would lose, even though the Code is the same for both.",
+      "followups": [
+        "Would a Sixth Circuit district court rule the same way?",
+        "Where do appeals from the Court of Federal Claims go?",
+        "How much weight does a memorandum opinion carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00932.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how court decisions rank in the authoritative hierarchy, and which ones bind the Tax Court.\n\nThe idea: judicial authority is layered. The Supreme Court sits at the top and binds everyone. Each Court of Appeals binds the trial courts in its own region. The Tax Court is a national court that hears cases from taxpayers in every circuit, so it needs a rule for which circuit's law to apply when the circuits disagree.\n\nThe rule: a Supreme Court decision binds every court. A Court of Appeals decision binds the trial courts in its circuit, and the Tax Court follows the law of the circuit to which a case would be appealed. Appeals from the Tax Court and the district courts go to the U.S. Court of Appeals for the taxpayer's circuit.\n\nApplied to Polar: there is no Supreme Court decision, and the circuits are split. Polar's principal place of business is in the Sixth Circuit, so an appeal would go there. The Sixth Circuit has decided for taxpayers, so the Tax Court follows it and decides for Polar. The Ninth Circuit's decision and the Tax Court's own earlier opinion, both for the IRS, do not control a case that would be appealed to the Sixth Circuit.\n\nThe chapter's section on [Authoritative Hierarchy](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy) ranks the statutory, administrative, and judicial sources, and [Appellate Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts) explains where each appeal goes.",
+      "followups": [
+        "Do revenue rulings bind the courts?",
+        "What changed for Treasury regulations after Loper Bright?",
+        "Does a private letter ruling bind the IRS for other taxpayers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00932.mcq-explain-choices": 1,
+    "MCQ-REG-00932.mcq-concept": 1
+  }
+}

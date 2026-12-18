@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00495",
+  "hash": "f466896d58f9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,950. For a married taxpayer filing separately, every dollar amount in the SALT cap is halved: a $20,200 cap, a $252,500 threshold, and a $5,000 floor. Dan's MAGI is $47,500 over the threshold, so the cap falls by 30% × $47,500 = $14,250, to $5,950.\n\n**$5,950.** This is the answer. $20,200 - $14,250 = $5,950 is above the $5,000 MFS floor, so it is Dan's cap, and he deducts $5,950 of his $27,000 of taxes.\n\n**$10,000.** This applies the $10,000 floor that other filers get. The reduced cap of $5,950 is below $10,000, but an MFS filer's floor is half, $5,000, so the $5,950 stands.\n\n**$20,200.** This halves the cap but not the threshold. Against the full $505,000 threshold, Dan's $300,000 of MAGI produces no reduction. An MFS filer's cap begins to shrink at $252,500, half of $505,000.\n\n**$27,000.** This deducts all of the taxes. State income tax and real property tax on a home are both deductible, but only up to the SALT cap, and for an MFS filer the cap is half the regular amount.",
+      "followups": [
+        "What if Dan filed jointly with the same MAGI?",
+        "Do property taxes on a rental count against the cap?",
+        "At what MAGI would Dan's cap reach the $5,000 floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The SALT cap limits the combined itemized deduction for state and local income (or sales), real property, and personal property taxes. OBBBA raised it to $40,400 for 2026, with a phase-down for high-income taxpayers, and every dollar amount in it is halved for a married taxpayer filing separately. The amounts are written into the statute rather than indexed.\n\n| 2026 SALT cap | Most filers | MFS |\n|---|---:|---:|\n| Cap | $40,400 | $20,200 |\n| Phase-down begins at MAGI of | $505,000 | $252,500 |\n| Reduction | 30% of MAGI over the threshold | 30% of MAGI over the threshold |\n| Cap never falls below | $10,000 | $5,000 |\n\nFor Dan:\n\n- Excess MAGI: $300,000 - $252,500 = $47,500\n- Reduction: 30% × $47,500 = $14,250\n- Reduced cap: $20,200 - $14,250 = $5,950, above the $5,000 floor\n\nHe paid $27,000 of qualifying taxes, so he deducts $5,950. The key is to halve every amount, not just the cap: an MFS filer reaches the phase-down at half the income and stops at half the floor. See [The SALT Cap](/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap).",
+      "followups": [
+        "Why doesn't a PTET payment count against the cap?",
+        "What happens to the SALT cap after 2029?",
+        "When does a state tax count as paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00495.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Halve the cap.** $40,400 ÷ 2 = $20,200.\n2. **Halve the threshold.** $505,000 ÷ 2 = $252,500.\n3. **Find the excess MAGI.** $300,000 - $252,500 = $47,500.\n4. **Compute the reduction.** 30% × $47,500 = $14,250.\n5. **Reduce the cap.** $20,200 - $14,250 = $5,950.\n6. **Check the floor.** The MFS floor is $10,000 ÷ 2 = $5,000, and $5,950 is above it, so the cap is $5,950.\n7. **Compare with the taxes paid.** Dan paid $27,000, more than the cap, so he deducts $5,950.\n\nThe answer is $5,950. On the exam, write down all three MFS amounts (cap, threshold, and floor) before computing anything. Two of the wrong choices here come from halving only some of them.",
+      "followups": [
+        "What if Dan's MAGI were $350,000?",
+        "What if Dan's MAGI were $250,000?",
+        "What if Dan's taxes totaled only $4,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00495.mcq-explain-choices": 1,
+    "MCQ-REG-00495.mcq-concept": 1,
+    "MCQ-REG-00495.mcq-steps": 1
+  }
+}

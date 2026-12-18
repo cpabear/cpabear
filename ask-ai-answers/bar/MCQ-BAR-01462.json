@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01462",
+  "hash": "9f26337c247e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. When a special order is larger than the idle capacity, only the units beyond idle capacity displace regular sales, and the contribution margin lost on those units is the order's opportunity cost.\n\n**($56,000).** This treats all 8,000 lamps as replacing regular sales: $40,000 - 8,000 × $12 = -$56,000. Panda has 50,000 - 45,000 = 5,000 lamps of idle capacity, so only 3,000 regular sales are lost.\n\n**($44,000).** This charges each lamp in the order $6 of fixed overhead, so the order looks like a loss of 8,000 × ($23 - $24) = $8,000 before the $36,000 of lost margin. Fixed overhead is incurred whether or not Panda accepts the order, so it is irrelevant.\n\n**$4,000.** This is the answer. The order earns 8,000 × ($23 - $18) = $40,000 of contribution margin. The 3,000 displaced regular sales would have earned 3,000 × ($30 - $18) = $36,000. Operating income rises by $40,000 - $36,000 = $4,000.\n\n**$40,000.** This is the order's own contribution margin, as if Panda had room for all 8,000 lamps. It leaves out the $36,000 of margin given up on the 3,000 regular sales the order displaces.\n\n| | Units | Margin per unit | Total |\n|---|---|---|---|\n| Special order | 8,000 | $5 | $40,000 |\n| Regular sales lost | 3,000 | $12 | ($36,000) |\n| Net effect | | | $4,000 |\n\nThe order passes by a thin margin. The 5,000 lamps made in idle capacity earn $25,000, while the other 3,000 earn $15,000 but replace regular sales that would have earned $36,000, a net cost of $21,000.",
+      "followups": [
+        "What is the lowest price Panda could accept for this order?",
+        "What if Panda could fill only 5,000 lamps?",
+        "How would full capacity change the minimum price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how capacity decides whether a special order has an opportunity cost.\n\nIn plain English, a special order is a one-time request, usually at a lower price. If the plant has room to spare, the order takes nothing away from regular customers, so it only has to cover its own added costs. If the plant is full, every unit of the order replaces a unit that would have sold at the regular price, and the margin lost on those regular sales is a cost of the order.\n\nThe rule: with idle capacity, the relevant costs are the variable costs the order adds and any costs specific to it; fixed overhead is irrelevant. At full capacity, add the contribution margin lost on displaced regular sales. When idle capacity covers only part of an order, apply each rule to its part: only the units beyond idle capacity displace regular sales.\n\nApplied to Panda: capacity is 50,000 lamps and regular sales are 45,000, so 5,000 lamps of idle capacity are available. The 8,000-lamp order displaces 8,000 - 5,000 = 3,000 regular sales. The order earns 8,000 × ($23 - $18) = $40,000. The displaced sales would have earned 3,000 × ($30 - $18) = $36,000. The net effect is $4,000 more operating income. The $6 of fixed overhead per lamp is incurred either way, so it plays no part.\n\nSee [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
+      "followups": [
+        "Why is fixed overhead irrelevant to a special order?",
+        "How would 10,000 lamps of idle capacity change this?",
+        "What minimum price applies when the plant is completely full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01462.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the idle capacity.** 50,000 - 45,000 = 5,000 lamps.\n2. **Find the displaced regular sales.** 8,000 - 5,000 = 3,000 lamps.\n3. **Compute the order's contribution margin.** 8,000 × ($23 - $18) = 8,000 × $5 = $40,000.\n4. **Compute the margin lost on regular sales.** 3,000 × ($30 - $18) = 3,000 × $12 = $36,000.\n5. **Net them.** $40,000 - $36,000 = $4,000.\n6. **Leave out fixed overhead.** The $6 a lamp is incurred either way.\n\nOperating income rises by $4,000. On the exam, compare the order with the idle capacity first; only the units beyond it carry an opportunity cost.",
+      "followups": [
+        "At what order price would Panda break even?",
+        "What if the retailer would take any quantity?",
+        "What if regular sales were only 40,000 lamps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01462.mcq-explain-choices": 1,
+    "MCQ-BAR-01462.mcq-concept": 1,
+    "MCQ-BAR-01462.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00418",
+  "hash": "63d719804d8c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $118,000. A note that bears no interest is recorded at the fair value of the property received or the market value of the note, whichever is more clearly determinable, and here the machine's cash price gives its fair value.\n\n**$115,827.** This imputes Bear's 9% incremental borrowing rate: $150,000 × 0.772183 = $115,827. Imputing a rate is the last resort, used only when neither the fair value of the property nor the market value of the note can be determined. The machine's cash price is known, so the 9% rate and its factor are there to distract.\n\n**$118,000.** This is the answer. The cash price is what Bear would have paid to buy the machine outright, so it is the machine's fair value and the clearest measure of the exchange. Bear records both the machine and the note at $118,000.\n\n**$125,000.** This uses the seller's list price. A list price is an asking price, not necessarily what buyers actually pay, so it is a weaker measure of fair value than the $118,000 cash price.\n\n**$150,000.** This records the machine at the note's face amount. Because the note bears no interest, its face includes three years of interest. That $150,000 - $118,000 = $32,000 is recorded as a discount on the note and amortized to interest expense over the three years by the effective interest method.\n\n```journal\nJan 1, Year 1\nDr. Machine[a] 118,000\nDr. Discount on notes payable[cl] 32,000\nCr. Notes payable[l] 150,000\n```",
+      "followups": [
+        "How is the $32,000 discount amortized each year?",
+        "What if the machine had no established cash price?",
+        "Where does the discount appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure a note given in exchange for property when the note bears no interest. No seller gives three years of credit for free. If Bear could have paid $118,000 in cash today but signs a $150,000 note due in three years, the extra $32,000 is interest, not part of the machine's cost.\n\nThe rule sets an order of evidence:\n\n1. Record the note and the asset at the **fair value of the property, goods, or services** or the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearest.\n2. Only when neither can be determined, **impute** an interest rate close to what an independent lender would charge the buyer, and record the present value of the note.\n\nBear has a cash price, so the first step settles it: the machine and the note are recorded at $118,000. The note still goes on the books at its $150,000 face, with the $32,000 difference as a discount, a contra-liability. Bear amortizes the discount to interest expense by the effective interest method, at the rate implicit in the exchange, about 8.3% a year, so the note's carrying amount grows to $150,000 by December 31, Year 3.\n\nThe 9% incremental borrowing rate would matter only if the cash price were unknown. The chapter's Grizzly truck example in [Noninterest-Bearing Notes](/far/liabilities/long-term-liabilities-and-bonds#noninterest-bearing-notes) follows the same pattern. That is why the answer is $118,000.",
+      "followups": [
+        "What if the note carried a reasonable interest rate?",
+        "Why isn't the seller's list price the fair value?",
+        "Is the discount an asset or a contra-liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00418.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Look for the most clearly determinable value.** The note bears no interest, so its face amount includes interest and cannot be the machine's cost. Check the fair value of the machine and the market value of the note.\n2. **Find the machine's fair value.** The cash price, $118,000, is what Bear would pay to buy the machine outright, so it is fair value. The $125,000 list price is only an asking price.\n3. **Skip the imputed rate.** A rate is imputed only when neither the machine's fair value nor the note's market value is known. So the 9% rate and its factor, which would give $150,000 × 0.772183 = $115,827, are not used.\n4. **Record the machine and the note at $118,000.** The note's face goes to notes payable, and the difference is a discount: $150,000 - $118,000 = $32,000.\n5. **Plan the amortization.** Bear amortizes the $32,000 to interest expense by the effective interest method over the three years, at the rate implicit in the exchange, about 8.3%.\n\nBear records the machine at $118,000.\n\nOn the exam, when a stem gives both a cash price and a borrowing rate with a present value factor, check the cash price first. The factor is often there to tempt you into imputing.",
+      "followups": [
+        "When would the 9% borrowing rate be the right one?",
+        "Would the answer change if the note bore 2% interest?",
+        "Why does the note's face amount include interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00418.mcq-explain-choices": 1,
+    "MCQ-FAR-00418.mcq-concept": 1,
+    "MCQ-FAR-00418.mcq-steps": 1
+  }
+}

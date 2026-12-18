@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01209",
+  "hash": "273a93008af9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inclusive, since Sun Bear will be tested and users want one report.\" The inclusive method depends on the subservice organization's cooperation, and Sun Bear has agreed to everything the method requires.\n\n**Carve-out, since it is the more common method.** The carve-out method is more common in practice for a reason that does not apply here: many subservice organizations, especially large cloud providers, will not take part in their customers' examinations. Sun Bear will, and Bear Co.'s customers want one report.\n\n**Carve-out, since the two share a parent.** Common ownership points toward the inclusive method, not away from it. The inclusive method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate.\n\n**Neither, since a fellow subsidiary cannot be a subservice organization.** Ownership has nothing to do with it. Sun Bear prints and mails paychecks as part of Bear Co.'s system, and its controls are needed with Bear Co.'s to achieve the control objectives, so it is a subservice organization and must be presented by one of the two methods.\n\n**Inclusive, since Sun Bear will be tested and users want one report.** This is the answer. Under the inclusive method, the description covers Sun Bear's relevant services, components, and controls, Sun Bear's management provides its own written assertion, the service auditor tests Sun Bear's controls, and the opinion covers them directly. Bear Co.'s customers can then rely on one report for the whole chain instead of obtaining separate assurance about Sun Bear.",
+      "followups": [
+        "What does Sun Bear's management assert under the inclusive method?",
+        "What would users need if Bear Co. carved out Sun Bear?",
+        "Are CSOCs listed under the inclusive method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the practical choice between the inclusive and carve-out methods for presenting a subservice organization.\n\nThe idea: the two methods differ in how much of the subservice organization's work the report covers. The carve-out method draws the line at the service organization and leaves users to look elsewhere for assurance about the subservice organization. The inclusive method brings the subservice organization inside the report, which gives users one complete report but needs the subservice organization to take part.\n\nThe rule: under the inclusive method, the description covers the subservice organization's relevant services, components, and controls and identifies which parts of the system belong to it; both managements provide assertions; the service auditor tests the subservice organization's controls; and the opinion covers them directly. Users rely on one report for the whole chain. Because this requires cooperation, the inclusive method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate. The carve-out method is the more common because many subservice organizations, especially large cloud providers, will not take part.\n\nApplied here: Sun Bear shares a parent with Bear Co., agrees to be tested, and will provide its own assertion, and Bear Co.'s customers want a single report. Every condition that makes the inclusive method practical is present.\n\nSee [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods) for the full comparison.",
+      "followups": [
+        "How does the opinion differ under each method?",
+        "Why do large cloud providers usually get carved out?",
+        "What must users do under the carve-out method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01209.mcq-explain-choices": 1,
+    "MCQ-ISC-01209.mcq-concept": 1
+  }
+}

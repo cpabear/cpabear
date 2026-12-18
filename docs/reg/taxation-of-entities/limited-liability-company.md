@@ -1,0 +1,335 @@
+---
+uid: reg-limited-liability-company
+---
+
+# Limited Liability Company
+
+A **limited liability company (LLC)** is a business entity created under state law that gives its owners, called **members**, corporate-style protection from the entity's debts. For federal income tax, though, an LLC is not a tax system of its own. It is taxed as a sole proprietorship, a partnership, a C corporation, or an S corporation, depending on how many members it has and what it elects.
+
+The REG blueprint asks candidates to recall these classification options, so this chapter is short: the default rules, the elections, and what each choice means for the rest of the analysis.
+
+## Core legal and tax profile {/* #core-legal-and-tax-profile */}
+
+- **Owners:** Members (one or more).
+- **Liability:** Members generally are not personally liable for the LLC's debts.
+- **Federal return:** Depends on the tax classification.
+- **Tax character:** Disregarded entity, partnership, C corporation, or S corporation.
+
+## Default classification rules {/* #default-classification-rules */}
+
+Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that makes no election is classified by its number of members:
+
+| Members | Default Classification | Federal Reporting |
+|---|---|---|
+| One | **Disregarded entity** | On the owner's return (Schedule C, E, or F for an individual owner) |
+| Two or more | **Partnership** | Form 1065, with a K-1 for each member |
+
+A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
+
+<MultipleChoice id="MCQ-REG-00729">
+
+Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC, with Bear as its only member. Cub never files Form 8832 or Form 2553, and in its first year it earns \$200,000 of net income from trucking services. How is Cub's income reported for federal income tax purposes?
+
+- [o] On Bear's own Form 1120
+  > A single-member LLC that makes no election is disregarded, so its income is reported on its owner's return. Its owner is a corporation, so the income goes on Bear's Form 1120.
+- On Schedule C of a Form 1040
+  > Schedule C is where a disregarded LLC's income goes when its single owner is an individual. Cub's owner is a corporation.
+- On a Form 1065 filed by Cub
+  > Partnership treatment is the default for an LLC with two or more members. Cub has only one.
+- On a separate Form 1120 filed by Cub
+  > A corporate owner does not make the LLC a corporation. Cub would be taxed as a corporation only if it elected to be on Form 8832; with a C corporation as its only member, it could not elect S status on Form 2553.
+
+Classification depends on the number of members, not on who they are. A domestic LLC with one member that makes no election is a disregarded entity, so its activity is reported on the owner's return as if the owner had earned it directly. Because Bear is a C corporation, the \$200,000 is part of Bear's own taxable income on its Form 1120, and Cub files no income tax return of its own.
+
+</MultipleChoice>
+
+### When the number of members changes {/* #when-the-number-of-members-changes */}
+
+Because the default classification turns on the number of members, it changes by itself when that number changes. A single-member LLC that admits a second member becomes a partnership on that date, and an LLC taxed as a partnership becomes a disregarded entity when it is left with one member. No election or form is needed (Reg. §301.7701-3(f)).
+
+How the new member comes in decides whether anyone is taxed on the change (Rev. Rul. 99-5). If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither recognizes gain or loss under §721. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
+
+Elected classification works differently. An LLC that has elected to be taxed as a corporation stays a corporation however many members it has, so a corporate LLC that drops to one member does not become disregarded.
+
+> **Example:** Cub Logistics LLC, owned by Bear Co. alone, is disregarded. On July 1, 2026, Polar Inc. contributes \$300,000 of cash to Cub for a 40% interest. From July 1, Cub is a partnership and files Form 1065 for the rest of 2026, while its results before July 1 stay on Bear's Form 1120. Neither Bear nor Polar recognizes gain on the change.
+
+<MultipleChoice id="MCQ-REG-00730">
+
+Taylor is the only member of Cub Catering LLC, a domestic LLC that has never filed Form 8832 or Form 2553. On April 1, 2026, Riley contributes \$50,000 of cash to Cub Catering for a 25% interest, and Taylor keeps the other 75%. How is Cub Catering's 2026 income reported?
+
+- [o] On Taylor's Schedule C through March 31, then on a Form 1065
+  > Cub Catering becomes a partnership on April 1, when it gains a second member. Its results before then belong to Taylor as the owner of a disregarded entity, and its results from April 1 go on its first Form 1065.
+- On Taylor's Schedule C for all of 2026, as Taylor still owns 75%
+  > Default classification depends on the number of members, not on how much the largest member owns. With two members, Cub Catering is a partnership.
+- On Taylor's Schedule C for all of 2026, as no Form 8832 was filed
+  > No election is needed. A change in the number of members changes the default classification automatically, without Form 8832.
+- On a Form 1065 for all of 2026, as it has two members at year-end
+  > Classification changes on the date the second member joins, not for the whole year. Before April 1, Cub Catering was disregarded.
+
+A domestic LLC's default classification follows its number of members, and it changes when that number changes. Cub Catering was disregarded until April 1, so its income through March 31 is reported on Taylor's Schedule C. From April 1 it is a partnership and files Form 1065, with K-1s for Taylor and Riley. Because Riley contributed cash to the LLC rather than buying part of Taylor's interest, Taylor is treated as contributing the LLC's assets to the new partnership, and neither member recognizes gain under §721.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00731">
+
+Kodiak Holdings LLC, a domestic LLC with three members, was formed in 2020 and taxed as a partnership by default until its Form 8832 election to be taxed as a C corporation took effect on January 1, 2024. On June 1, 2026, two of the members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
+
+- It becomes a disregarded entity on June 1.
+  > Only a default classification follows the number of members. An LLC that has elected to be taxed as a corporation keeps that classification when it drops to one member.
+- [o] It remains a C corporation and files Form 1120.
+  > An elected corporate classification is not affected by a change in the number of members, so Kodiak Holdings stays a C corporation.
+- It must file Form 8832 to stay a C corporation.
+  > No new filing is needed. The earlier election stays in effect after the change in membership.
+- It becomes an S corporation with one shareholder.
+  > S status requires a Form 2553 election. Having one shareholder does not by itself make a corporation an S corporation.
+
+Default classification depends on the number of members, but elected classification does not. Kodiak Holdings elected to be taxed as a C corporation, and an LLC classified as a corporation stays one however many members it has, so it continues to file Form 1120 after June 1. To become a disregarded entity, it would have to elect that status on Form 8832, which the 60-month rule generally bars until January 1, 2029.
+
+</MultipleChoice>
+
+## Elections {/* #elections */}
+
+An LLC that wants a different result can elect it:
+
+- **Corporate classification.** The LLC files **Form 8832** to be taxed as a C corporation. It then files Form 1120 and pays corporate tax, and its members are shareholders for tax purposes.
+- **S corporation status.** An LLC that meets the S corporation requirements (domestic, no more than 100 eligible shareholders, one class of stock) can file **Form 2553**. Filing Form 2553 is treated as also electing corporate classification, so no separate Form 8832 is needed.
+
+After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.
+
+> **Example:** Cub Entertainment LLC has two members and makes no election, so it files Form 1065 as a partnership. After a few profitable years, it files Form 2553 to be taxed as an S corporation. From then on it files Form 1120-S, and a member who works in the business must be paid reasonable W-2 compensation.
+
+<MultipleChoice id="MCQ-REG-00732">
+
+Grizzly Design LLC is a domestic LLC with one member, an individual who is a U.S. citizen. It has never filed Form 8832. Early in the current year, it filed a timely Form 2553, and it meets every S corporation requirement. Which return should Grizzly Design file for the current year?
+
+- Schedule C of the member's Form 1040
+  > A single-member LLC is disregarded and reported on its owner's return only by default. The valid Form 2553 overrides the default.
+- Form 1065
+  > Form 1065 is the default return for an LLC with two or more members. Grizzly Design has one member and has elected S status.
+- Form 1120
+  > An LLC files Form 1120 when it elects to be taxed as a C corporation. Filing Form 2553 is treated as electing corporate classification and S status together, so the LLC is an S corporation, not a C corporation.
+- [o] Form 1120-S
+  > An eligible LLC that files a timely Form 2553 is taxed as an S corporation. It needs no separate Form 8832, because the S election is treated as also electing corporate classification.
+
+By default, a single-member LLC is a disregarded entity reported on its owner's return. An LLC can change that by election: Form 8832 to be taxed as a C corporation, or Form 2553 to be taxed as an S corporation, which is treated as electing corporate classification at the same time. Grizzly Design filed a timely Form 2553 and meets the S corporation requirements, so it files Form 1120-S, and its member reports the K-1 items on his or her own return.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00733">
+
+Polar Ventures LLC, a domestic LLC with three members, was formed in 2019 and was taxed as a partnership by default. It filed Form 8832 to be taxed as a C corporation, effective January 1, 2025. In 2027, the members decide they want the LLC taxed as a partnership again. Its ownership has not changed, and it has not asked the IRS for permission to change sooner. Which of the following describes when Polar Ventures can change its classification?
+
+- It can elect partnership status for 2028 by filing a new Form 8832.
+  > This ignores the 60-month rule. After an LLC changes its classification by election, it generally cannot change again for 60 months.
+- [o] It cannot elect a new classification effective before January 1, 2030.
+  > The 60 months run from January 1, 2025, the effective date of the election to be taxed as a C corporation, so the earliest effective date for a new election is January 1, 2030.
+- It cannot elect a new classification effective before January 1, 2032.
+  > This counts 60 months from 2027, when the members decided to change. The 60 months run from the effective date of the earlier election.
+- It can never be taxed as a partnership again, because the election is permanent.
+  > A classification election is not permanent. The 60-month rule only delays the next change.
+
+An LLC that changes its classification by election generally cannot change it again for 60 months after the election takes effect. Polar Ventures' election to be taxed as a C corporation took effect on January 1, 2025, so it may not elect another classification effective before January 1, 2030. Until then it files Form 1120 and pays corporate tax.
+
+</MultipleChoice>
+
+### LLCs that cannot elect S status {/* #llcs-that-cannot-elect-s-status */}
+
+An LLC can elect S status only if it could qualify as an S corporation, and two features common in LLCs can stand in the way.
+
+The first is its members. Each member is treated as a shareholder, and every shareholder must be eligible: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. An LLC with a member that is a corporation, a partnership (including an LLC taxed as one), or a nonresident alien cannot elect S status.
+
+The second is its operating agreement. An S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. Operating agreements written for partnership taxation often give one member a preferred return, special allocations, or liquidation rights based on capital accounts, and provisions like these can create a second class of stock. An LLC planning an S election usually amends its agreement first so that distributions follow ownership. Differences in voting or management rights alone are allowed.
+
+An LLC that elects S status and later admits an ineligible member loses its S election on that date. Its election of corporate classification stays in effect, so from then on it is taxed as a C corporation, not as a partnership.
+
+<MultipleChoice id="MCQ-REG-00734">
+
+Each LLC described below is a domestic LLC with fewer than 100 members, and none of them has filed Form 8832. Which of them may elect S corporation status by filing Form 2553?
+
+- An LLC whose members are Bear Co. and two U.S. citizens
+  > Bear Co. is a corporation, and a corporation is not an eligible shareholder, so this LLC cannot be an S corporation.
+- An LLC whose operating agreement gives one member a preferred return
+  > A preferred return gives one member different rights to distributions, which creates a second class of stock. An S corporation may have only one.
+- An LLC whose members include a nonresident alien individual
+  > A nonresident alien is not an eligible shareholder, so an LLC with one as a member cannot elect S status.
+- [o] An LLC whose members are U.S. citizens with different voting rights
+  > U.S. citizens are eligible shareholders, and differences in voting rights alone do not create a second class of stock.
+
+An LLC that elects S status must meet every S corporation requirement, with its members treated as shareholders. Every member must be an eligible shareholder, which rules out a corporation such as Bear Co. and a nonresident alien, and the members' interests must carry identical rights to distributions and liquidation proceeds, which a preferred return for one member violates. Different voting rights are allowed, so the LLC owned by U.S. citizens with different voting rights may elect S status.
+
+</MultipleChoice>
+
+### Tax effect of changing classification {/* #tax-effect-of-changing-classification */}
+
+An election to change classification is more than new paperwork. The regulations treat the LLC as carrying out a set of transactions on the day the election takes effect, and those deemed transactions decide whether anyone is taxed (Reg. §301.7701-3(g)):
+
+| Change | Deemed transactions | Usual result |
+|---|---|---|
+| Partnership to corporation | The partnership contributes all its assets and liabilities to the corporation for stock, then distributes the stock to its members in liquidation | Generally tax free (§§351 and 731) |
+| Disregarded entity to corporation | The owner contributes all of the LLC's assets and liabilities to the corporation for stock | Generally tax free (§351) |
+| Corporation to partnership | The corporation distributes all its assets and liabilities to its members in complete liquidation, and they contribute them to a new partnership | Taxable liquidation |
+| Corporation to disregarded entity | The corporation distributes all its assets and liabilities to its single member in complete liquidation | Taxable liquidation if the member is an individual |
+
+Moving into corporate status is usually tax free, because the members control the corporation they are treated as forming. Moving out is expensive. In a complete liquidation, the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests, so the appreciation is taxed twice.
+
+> **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free under §721.
+
+<MultipleChoice id="MCQ-REG-00735">
+
+Which of the following changes in classification is generally a taxable event for the LLC and its members?
+
+- A two-member LLC taxed as a partnership elects C corporation status
+  > The partnership is treated as contributing its assets to a corporation for stock and distributing the stock to its members, which is generally tax free under §351 and §731.
+- A single-member LLC owned by an individual elects C corporation status
+  > The owner is treated as contributing the LLC's assets to a corporation for all of its stock, which is generally tax free under §351.
+- [o] A two-member LLC taxed as a C corporation elects partnership status
+  > The corporation is treated as distributing all of its assets to its members in complete liquidation, which is taxable to both the corporation and the members.
+- A two-member LLC taxed as a partnership files Form 2553 for S status
+  > Filing Form 2553 is treated as electing corporate classification, so the deemed transactions are the tax-free ones for a partnership that becomes a corporation.
+
+The regulations treat a classification election as a set of deemed transactions. Becoming a corporation is treated as a contribution of assets for stock, generally tax free under §351 because the owners control the corporation, followed, for a partnership, by a tax-free liquidating distribution of the stock. Leaving corporate status is treated as a complete liquidation: the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests. That is why an LLC taxed as a C corporation that elects partnership status generally pays tax on the change.
+
+</MultipleChoice>
+
+## Why LLCs are popular {/* #why-llcs-are-popular */}
+
+LLCs combine **limited liability**, which a partnership's general partners lack, with **tax flexibility**: the default pass-through treatment of a partnership or sole proprietorship, plus the option to elect corporate or S corporation status later. That combination makes LLCs common for closely held businesses, real estate ventures, and professional practices.
+
+## How classification drives the analysis {/* #how-classification-drives-the-analysis */}
+
+Always identify how the LLC is taxed before analyzing basis, distributions, or owner compensation.
+
+- **Disregarded entity:** use the sole proprietorship rules. The owner pays self-employment tax on net profit.
+- **Partnership:** use the partnership rules for basis (including shares of LLC debt), distributions, and guaranteed payments. A member who works in the business is not an employee; payments for services are guaranteed payments, generally subject to self-employment tax.
+- **C corporation:** use the corporate rules, including double taxation of distributed profits.
+- **S corporation:** use the S corporation rules. Member-employees receive W-2 wages subject to payroll taxes, and their share of the remaining income is not self-employment income.
+
+> **Example:** Two members each contribute \$30,000 to an LLC, which borrows \$80,000 from a bank that neither member guarantees. Taxed as a partnership, the LLC's debt is nonrecourse to the members and is shared between them, so each member's outside basis is \$30,000 + \$40,000 = \$70,000. Taxed as an S corporation, the same LLC gives each member a stock basis of only \$30,000, because entity-level debt never adds to a shareholder's basis.
+
+<MultipleChoice id="MCQ-REG-00736">
+
+Kodiak Ventures LLC is a domestic LLC with two equal members, Jamie and Sarah. It filed a timely Form 2553, effective from its formation on January 1, 2026, and meets every S corporation requirement. Each member contributed \$30,000 of cash. During 2026, the LLC borrowed \$80,000 from a bank, which neither member guaranteed, and it reported a \$10,000 ordinary loss. It made no distributions. What is Jamie's basis in her LLC interest, her stock basis for tax purposes, at December 31, 2026?
+
+- \$20,000
+  > This charges Jamie with the LLC's entire \$10,000 loss. Each shareholder takes a pro rata share, so Jamie's share is \$5,000.
+- [o] \$25,000
+  > The LLC is taxed as an S corporation, so Jamie's basis is her \$30,000 contribution less her \$5,000 share of the loss. Entity-level debt is not part of a shareholder's basis.
+- \$30,000
+  > This leaves out Jamie's share of the loss. A shareholder's stock basis is reduced by her pro rata share of the corporation's losses.
+- \$65,000
+  > This adds half of the bank loan, the rule for an LLC taxed as a partnership. Under S corporation rules, debt of the entity never adds to a shareholder's basis.
+
+Find the classification first. Kodiak Ventures elected S status, so it is analyzed as an S corporation, and each member's basis is stock basis: \$30,000 contributed, less a 50% share of the \$10,000 loss, or \$25,000. The bank loan does not count, because an S corporation shareholder gets debt basis only for loans the shareholder makes to the corporation, not for the entity's own borrowing. Had the LLC kept its default partnership status, Jamie's basis would have been \$30,000 + \$40,000 - \$5,000 = \$65,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00737">
+
+Morgan is the sole member of Honey Consulting LLC, a domestic LLC. In 2026, the LLC's net profit is \$90,000 before any payment to Morgan, and Morgan withdraws \$40,000 of cash during the year. What amounts of the LLC's income are self-employment income to Morgan, before the 92.35% adjustment, if the LLC keeps its default classification, and if it instead has a valid S election and pays Morgan \$50,000 of reasonable W-2 wages, respectively?
+
+- \$0; \$0
+  > This treats the owner of a disregarded LLC as an investor because the LLC gives limited liability. A disregarded LLC is analyzed under the sole proprietorship rules, so its net profit is self-employment income.
+- \$40,000; \$0
+  > This counts only the cash Morgan withdraws. A sole proprietor's self-employment income is the business's net profit, whether or not it is withdrawn.
+- [o] \$90,000; \$0
+  > By default the LLC is disregarded, and Morgan pays self-employment tax on its whole \$90,000 net profit. As an S corporation, it pays him wages subject to payroll taxes, and his share of the rest is not self-employment income.
+- \$90,000; \$40,000
+  > This treats the S corporation's income beyond Morgan's wages as self-employment income. A shareholder's share of S corporation income is not self-employment income.
+
+Identify the classification first. With no election, a single-member LLC is a disregarded entity, so Morgan reports the business on Schedule C and all \$90,000 of net profit is self-employment income; the \$40,000 he withdraws does not matter. With a valid S election, Morgan is an employee: his \$50,000 of wages are subject to payroll taxes rather than self-employment tax, and the remaining income passes through to him on a K-1 as income that is not self-employment income.
+
+</MultipleChoice>
+
+## Advantages and disadvantages {/* #advantages-and-disadvantages */}
+
+| Topic | LLC |
+| --- | --- |
+| Liability protection | Generally strong |
+| Tax flexibility | Very high |
+| Administrative burden | Usually lower than a corporation |
+| Investor preferences | Some institutional investors prefer corporations |
+| Exam complexity | Must identify the tax classification first |
+
+## REG quick hits {/* #reg-quick-hits */}
+
+- An LLC is a **legal form**, not a federal tax regime.
+- One member: disregarded by default. Two or more: partnership by default.
+- Form 8832 elects corporate classification; Form 2553 elects S status (and is treated as electing corporate classification too).
+- A classification change by election generally cannot be changed again for 60 months.
+- Analyze the LLC under the rules for its classification.
+
+## Bottom line {/* #bottom-line */}
+
+An LLC is often the most flexible choice for a closely held business. The exam trap is assuming every LLC is taxed the same way. Find the classification first, and the rest of the question follows the rules for that classification.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-REG-00738">
+
+Grizzly Inc., a C corporation, is the only member of Grizzly Freight LLC, a domestic LLC that has never filed Form 8832 or Form 2553. Grizzly Freight has 20 employees and its own employer identification number. Which of the following is true of Grizzly Freight for federal tax purposes?
+
+- [o] It is the employer for its employees' payroll taxes.
+  > A disregarded entity is treated as a separate entity for employment taxes, so Grizzly Freight reports and pays payroll taxes on its employees under its own name and number.
+- It files its own Form 1120 and pays corporate tax.
+  > A single-member LLC is taxed as a corporation only if it elects to be. With a C corporation as its only member, Grizzly Freight could elect only on Form 8832, not Form 2553, and it has made no election, so it is disregarded for income tax.
+- It files Form 1065 and gives Grizzly Inc. a K-1.
+  > Partnership treatment is the default only for an LLC with two or more members. Grizzly Freight has one.
+- It is ignored for every federal tax, including payroll taxes.
+  > A disregarded entity is ignored for federal income tax, but it is treated as a separate entity for some employment and excise taxes.
+
+With one member and no election, Grizzly Freight is a disregarded entity: it files no income tax return, and its income and deductions go on Grizzly Inc.'s Form 1120. For employment taxes, though, it is treated as a separate entity, so it is the employer of its 20 workers and reports their payroll taxes under its own employer identification number. Under state law it also keeps its liability protection.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00739">
+
+Panda Studio LLC, a domestic LLC owned equally by Jamie and Sarah, filed a timely Form 2553 effective January 1, 2025, and qualified as an S corporation. On September 1, 2026, it admits Grizzly Partners, a general partnership, as a third member. How is Panda Studio taxed beginning September 1, 2026?
+
+- As a partnership, its default classification as an LLC
+  > Losing S status does not undo the election of corporate classification that the Form 2553 made at the same time. The LLC stays a corporation and does not return to its default classification.
+- [o] As a C corporation, because its S election has ended
+  > A partnership is not an eligible shareholder, so the S election terminates on September 1, and the LLC remains a corporation.
+- As an S corporation, because it has only three owners
+  > The 100-shareholder limit is met, but every shareholder must also be eligible, and a partnership is not.
+- As an S corporation until December 31, then a C corporation
+  > A termination caused by an ineligible shareholder takes effect on the date of the event, not at the end of the year.
+
+Filing Form 2553 made Panda Studio both a corporation and an S corporation. When it admits a partnership, an ineligible shareholder, the S election terminates on that date, September 1, 2026. Its election of corporate classification remains in effect, so from September 1 it is a C corporation. Its 2026 tax year is split into an S short year ending August 31 and a C short year beginning September 1.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00740">
+
+Polar Ventures LLC is a domestic LLC with three members, taxed as a C corporation under a Form 8832 election. For 2026, it has \$100,000 of taxable income and pays federal income tax at the 21% corporate rate. It distributes all of its after-tax income to its members as qualified dividends, which are taxed to them at a 15% rate. None of the members works in the business. What is the total federal income tax that Polar Ventures and its members pay on the \$100,000 of income?
+
+- \$11,850
+  > This counts only the members' tax on the dividends. A C corporation also pays tax on its income before it distributes anything.
+- \$21,000
+  > This counts only the corporate tax. The members are taxed again when the after-tax income is distributed to them as dividends.
+- [o] \$32,850
+  > The corporation pays 21% × \$100,000 = \$21,000, and the members pay 15% on the \$79,000 they receive, \$11,850.
+- \$36,000
+  > This taxes dividends of the full \$100,000. The members receive only what is left after the \$21,000 of corporate tax, \$79,000.
+
+Because Polar Ventures elected to be taxed as a C corporation, it pays tax at the entity level: 21% × \$100,000 = \$21,000. The \$79,000 left is distributed as dividends, and the members pay 15% × \$79,000 = \$11,850, for a total of \$32,850. Had the LLC kept its default partnership classification, the \$100,000 would have passed through and been taxed once, on the members' own returns.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00741">
+
+Grizzly Outfitters LLC is a domestic LLC with two members, Sarah and Pat, and it has never filed Form 8832 or Form 2553. In 2026 it pays Sarah \$50,000 for managing the business full time, an amount set without regard to its income. How should Grizzly Outfitters report the \$50,000?
+
+- As W-2 wages, with income tax and FICA withheld
+  > Wages are the rule for a member who works for an LLC taxed as an S or C corporation. A member who works for an LLC taxed as a partnership is a partner, not an employee.
+- As a distribution that reduces Sarah's basis
+  > A distribution is a withdrawal of profits and is not deductible. A payment for services fixed without regard to income is compensation, so it is a guaranteed payment.
+- As a dividend paid out of its earnings and profits
+  > Dividends come from corporations. With two members and no election, Grizzly Outfitters is taxed as a partnership.
+- [o] As a guaranteed payment deducted from its income
+  > With two members and no election, the LLC is a partnership, and a payment to a member for services, set without regard to income, is a guaranteed payment.
+
+Identify the classification first: a domestic LLC with two members and no election is taxed as a partnership, so the partnership rules apply. A member who works in the business is not an employee, and a fixed payment for services is a guaranteed payment. Grizzly Outfitters deducts the \$50,000 in computing ordinary business income and reports it on Sarah's K-1, and Sarah reports it as ordinary income, generally subject to self-employment tax.
+
+</MultipleChoice>

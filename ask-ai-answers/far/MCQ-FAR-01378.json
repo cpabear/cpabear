@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01378",
+  "hash": "65aa9ace9098",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $6,000. A special event payment is part exchange and part contribution: the fair value of the benefit is exchange revenue, and the rest is a contribution. The cost of the benefit is a cost of direct benefits to donors, while the cost of promoting the event is fundraising.\n\n**$30,000; $6,000.** This reports the exchange part, 200 × $150 = $30,000, as the contribution. That amount is special event revenue: what the players bought. The contribution is what they paid above it.\n\n**$50,000; $6,000.** This is the answer. Each player paid $400 for benefits worth $150, so $250 is a contribution: 200 × $250 = $50,000. Only the $6,000 of flyers and mailings promoting the tournament is fundraising expense.\n\n**$50,000; $28,000.** The contribution is right, but this adds the $22,000 cost of the golf and lunch (200 × $110) to fundraising. That cost buys what the donors received, so it is reported as costs of direct benefits to donors, not as a cost of raising contributions.\n\n**$58,000; $6,000.** This subtracts Grizzly's $110 cost instead of the $150 fair value: 200 × ($400 - $110) = $58,000. The split depends on the value of what the donor receives, not on what it cost Grizzly.\n\n| Amount | Reported as |\n|---|---|\n| $30,000 (200 × $150) | Special event revenue |\n| $50,000 (200 × $250) | Contribution revenue |\n| $22,000 (200 × $110) | Costs of direct benefits to donors |\n| $6,000 | Fundraising expense |",
+      "followups": [
+        "What journal entry records one player's $400?",
+        "Are gala invitations fundraising or direct benefit costs?",
+        "Is the $22,000 netted against special event revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP splits payments for fundraising events and classifies their costs.\n\n**The idea.** A player who pays $400 to play in a charity golf tournament is doing two things: buying a round of golf and lunch, and giving the rest to the cause. The NFP reports each part for what it is, and it keeps the cost of the golf and lunch separate from the cost of raising gifts.\n\n**The rule.**\n\n- The fair value of the benefit the donor receives is exchange (special event) revenue.\n- The payment above that fair value is contribution revenue.\n- The cost of the benefit provided is an expense reported as costs of direct benefits to donors, not as fundraising.\n- Costs of promoting the event, such as invitations, are fundraising expenses.\n\n**Applied here.** Each player paid $250 more than the $150 value of what they received, so contribution revenue is 200 × $250 = $50,000, and special event revenue is $30,000. The $22,000 cost of the golf and lunch is costs of direct benefits to donors, and the $6,000 spent on flyers and mailings is fundraising expense.\n\nSee [Fundraising Events](/far/specialized-reporting/not-for-profit-accounting#fundraising-events).",
+      "followups": [
+        "Why does Grizzly's cost not set the contribution amount?",
+        "Where are costs of direct benefits shown on the statement?",
+        "What if the benefits were worth the full $400?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01378.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution per player.** $400 paid - $150 fair value received = $250.\n2. **Total contribution revenue.** 200 × $250 = $50,000.\n3. **Total special event revenue.** 200 × $150 = $30,000. Check: $50,000 + $30,000 = $80,000 = 200 × $400.\n4. **Classify the cost of the benefits.** 200 × $110 = $22,000, reported as costs of direct benefits to donors.\n5. **Classify the promotion costs.** Flyers and mailings, $6,000: fundraising expense.\n\nThe answer is $50,000; $6,000. On the exam, split the ticket price at fair value, never at cost, and keep the cost of the benefit out of fundraising.",
+      "followups": [
+        "What entry records the cash from all 200 players?",
+        "What if the benefits' fair value were $400?",
+        "Where are the gala's printed invitations classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01378.mcq-explain-choices": 1,
+    "MCQ-FAR-01378.mcq-concept": 1,
+    "MCQ-FAR-01378.mcq-steps": 1
+  }
+}

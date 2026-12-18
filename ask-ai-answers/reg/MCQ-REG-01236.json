@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01236",
+  "hash": "2d2e6eb9a4e5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. QBI is Schedule C net profit reduced by the business-related deductions taken elsewhere on the return, and it leaves out wages and investment income; the deduction is 20% of QBI, limited to 20% of taxable income.\n\n**$10,000.** This is the answer. QBI is $60,000 - $4,239 - $5,761 = $50,000, and 20% × $50,000 = $10,000. That is less than 20% × $150,000 = $30,000, so the taxable income limit does not bind.\n\n**$10,400.** This adds the $2,000 of interest on Iris's personal savings account: 20% × $52,000 = $10,400. QBI leaves out investment items, such as interest not earned in the business. The interest is taxable, but it does not support a QBI deduction.\n\n**$12,000.** This is 20% of the $60,000 of Schedule C net profit. For a sole proprietor, QBI is not simply net profit. The deductible half of SE tax and the SEP contribution are attributable to the business, so they reduce QBI even though they are taken as adjustments to income rather than on Schedule C.\n\n**$14,000.** This adds Iris's $20,000 of wages from Polar Inc.: 20% × $70,000 = $14,000. Wages earned as someone else's employee are not qualified business income, however much they add to taxable income.\n\n| Item | Amount |\n|---|---:|\n| Schedule C net profit | $60,000 |\n| Less half of SE tax | -$4,239 |\n| Less SEP contribution | -$5,761 |\n| QBI | $50,000 |\n| Deduction: 20% of QBI | $10,000 |",
+      "followups": [
+        "What if Iris also deducted self-employed health insurance?",
+        "When would the taxable income limit bind?",
+        "Does the QBI deduction reduce Iris's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a sole proprietor figures qualified business income. The idea: QBI should measure what the business itself earns, after every cost the business causes. Some of those costs, such as half of SE tax and retirement plan contributions, are deducted outside Schedule C, so they have to be taken out of QBI separately. Income from outside the business never belongs in QBI.\n\nThe rule: QBI is Schedule C net profit reduced by the deductions attributable to the business that are taken elsewhere on the return: the deductible half of SE tax, the self-employed health insurance deduction, and contributions to a self-employed retirement plan such as a SEP. QBI leaves out investment items, such as interest not earned in the business, and wages the owner earns as someone else's employee. Below the threshold where the SSTB and W-2 wage limits begin, the deduction is the lesser of 20% of QBI or 20% of taxable income before the deduction, minus net capital gain.\n\nApplied to Iris: $60,000 - $4,239 - $5,761 = $50,000 of QBI. The Polar Inc. wages and the savings interest stay out. The deduction is the lesser of 20% × $50,000 = $10,000 or 20% × $150,000 = $30,000, so $10,000.\n\nThe chapter works an example in [Figuring QBI from Schedule C](/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c).",
+      "followups": [
+        "How does net capital gain affect the limit?",
+        "Does the QBI deduction reduce self-employment tax?",
+        "What if their taxable income were only $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01236.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net profit.** $60,000.\n2. **Subtract the business-related adjustments.** $60,000 - $4,239 (half of SE tax) - $5,761 (SEP) = $50,000 of QBI.\n3. **Leave out nonbusiness income.** The $20,000 of wages and $2,000 of interest are not QBI.\n4. **Take 20% of QBI.** 20% × $50,000 = $10,000.\n5. **Compute the taxable income limit.** 20% × ($150,000 - $0 of net capital gain) = $30,000.\n6. **Take the lesser.** $10,000.\n\nIris's QBI deduction is $10,000. On the exam, reduce net profit by every business-related adjustment before taking 20%, then check the taxable income limit.",
+      "followups": [
+        "What if they had a $40,000 net capital gain?",
+        "Would a larger SEP contribution lower the deduction?",
+        "Is the QBI deduction an adjustment to income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01236.mcq-explain-choices": 1,
+    "MCQ-REG-01236.mcq-concept": 1,
+    "MCQ-REG-01236.mcq-steps": 1
+  }
+}

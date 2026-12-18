@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00544",
+  "hash": "6cc88c329b05",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00544.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,800. The points give a material right, so they are a separate performance obligation. They receive part of the $180,000 price by relative standalone selling price, $18,000, which is recognized as points are redeemed, measured against the points Polar expects to be redeemed.\n\n**$10,800.** This is the answer. Points: $180,000 × $20,000 ÷ ($180,000 + $20,000) = $18,000. Redemptions are 40% of the points expected to be redeemed, so $18,000 × 40% = $7,200 is revenue, and $18,000 - $7,200 = $10,800 remains.\n\n**$12,000.** This starts from the points' $20,000 standalone selling price: $20,000 × 60%. The $180,000 transaction price is allocated between the goods and the points in proportion to their standalone selling prices, so the points get only $18,000.\n\n**$12,600.** This measures redemptions against all the points awarded, 30%: $18,000 × 70%. The points' standalone selling price already reflects the points expected never to be redeemed, so progress is measured against the points expected to be redeemed, 40%.\n\n**$18,000.** This recognizes no revenue for the points redeemed so far. The amount allocated to the points is recognized as customers redeem them.\n\nThe goods get $180,000 - $18,000 = $162,000, recognized at the sale.",
+      "followups": [
+        "When is a customer option a material right?",
+        "What happens to the liability when points expire?",
+        "How is this like breakage on gift cards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00544.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A customer option, such as loyalty points, is a separate performance obligation only if it gives a **material right**: a benefit the customer would not get without the purchase, such as a discount larger than other customers receive. When it does, the customer is really paying in advance for future goods, so part of the transaction price belongs to the option:\n\n1. **Allocate** the price between the goods and the points by relative standalone selling price. The points' standalone selling price takes into account the points expected never to be redeemed.\n2. **Recognize** the points' share as customers use the option or it expires. Because the standalone selling price already reflects expected non-redemption, progress is measured against the points **expected** to be redeemed.\n\nFor Polar:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Points' allocation | $180,000 × $20,000 ÷ $200,000 | $18,000 |\n| Goods' allocation | $180,000 × $180,000 ÷ $200,000 | $162,000 |\n| Points revenue in Year 1 | $18,000 × 40% | $7,200 |\n| Contract liability | $18,000 - $7,200 | $10,800 |\n\nThe 30% figure, redemptions against all points awarded, is the wrong base. The Bear Co. loyalty example in [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards) works the same way.",
+      "followups": [
+        "What journal entry records the goods and points at the sale?",
+        "Why does the points' price reflect expected non-redemption?",
+        "What if the points gave no material right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00544.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the standalone selling prices.** Goods $180,000 + points $20,000 = $200,000.\n2. **Allocate to the points.** $180,000 × $20,000 ÷ $200,000 = $18,000. The goods get $162,000, recognized at the sale.\n3. **Choose the right measure of progress.** The points' standalone selling price already reflects expected non-redemption, so use 40% of expected redemptions, not 30% of all points awarded.\n4. **Recognize points revenue.** $18,000 × 40% = $7,200.\n5. **Compute the contract liability.** $18,000 - $7,200 = $10,800.\n\nOn the exam, when a question gives two redemption percentages, use the one measured against the points expected to be redeemed whenever the standalone selling price already accounts for points that will never be used.",
+      "followups": [
+        "What total revenue does Polar recognize for Year 1?",
+        "When will the rest of the $18,000 be recognized?",
+        "What if redemptions reached all of the expected points?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00544.mcq-explain-choices": 1,
+    "MCQ-FAR-00544.mcq-concept": 1,
+    "MCQ-FAR-00544.mcq-steps": 1
+  }
+}

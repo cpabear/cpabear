@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01016",
+  "hash": "9f189fce03c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000; $239,000. The business is accounted for apart from Logan, so his personal costs and withdrawals reduce his capital but not net income, and the equipment he contributes increases his capital but is not income.\n\n**$124,000; $239,000.** This deducts the $6,000 of car loan payments as a business expense. The car loan is Logan's, so paying it from the business account is a withdrawal. Net income is understated by $6,000, though capital still ends at $239,000 because the payments reduce it either way.\n\n**$130,000; $224,000.** Net income is right, but capital leaves out the $15,000 of equipment Logan moved into the business. An asset the owner contributes is an investment by the owner, which increases capital.\n\n**$130,000; $239,000.** This is the answer. Net income is $320,000 - $190,000 = $130,000. Capital is $150,000 + $130,000 + $15,000 - $6,000 - $50,000 = $239,000.\n\n**$145,000; $239,000.** This counts the $15,000 of equipment as revenue or a gain. A contribution by the owner is an investment, not income. Capital again comes out at $239,000, because the $15,000 increases it whichever way it is labeled.\n\n| Item | Net income | Capital |\n|---|---:|---:|\n| Opening balance | | $150,000 |\n| Revenue less business expenses | $130,000 | 130,000 |\n| Equipment invested | | 15,000 |\n| Car loan payments (withdrawal) | | (6,000) |\n| Cash withdrawn | | (50,000) |\n| Total | $130,000 | $239,000 |\n\nThree of the four choices show the right capital. Misclassifying a transaction with the owner distorts net income even when the ending balance comes out the same.",
+      "followups": [
+        "How are withdrawals recorded in a drawing account?",
+        "What if Logan paid a business bill from personal funds?",
+        "Why is a sole proprietorship a separate accounting entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "For accounting, a business is its own entity, even when the law says it is not. A sole proprietorship has no legal existence apart from its owner, who is personally liable for its debts, yet its books track only the business. Anything that is really the owner's personal affair is a transaction between the owner and the business.\n\nThe rule: under the economic entity assumption, the activities of the business are separate from those of its owners. When the owner uses business cash for personal costs, the payment is a withdrawal, a distribution to the owner that reduces capital, not an expense that reduces net income. An asset the owner moves into the business is an investment by the owner, which increases capital, not revenue or a gain.\n\nApplied here: Brown Bear Landscaping's net income is its revenue less its business expenses: $320,000 - $190,000 = $130,000. The car loan payments ($6,000) and the cash Logan withdrew ($50,000) are withdrawals. The mowing equipment ($15,000) is an investment by the owner. Logan's capital at December 31, Year 3, is $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n\nSee [Economic Entity Versus Legal Entity](/far/introduction-and-conceptual-framework/conceptual-framework#economic-entity-versus-legal-entity).",
+      "followups": [
+        "How does the economic entity assumption apply to consolidations?",
+        "Why are intercompany balances eliminated in consolidation?",
+        "Is Logan personally liable for the business's debts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01016.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item: business or owner?** Revenue and business expenses belong to the business. The car loan payments and the cash withdrawn are withdrawals. The equipment is an investment by the owner.\n2. **Net income.** $320,000 - $190,000 = $130,000.\n3. **Withdrawals.** $6,000 + $50,000 = $56,000.\n4. **Ending capital.** $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n\nThe answer is $130,000; $239,000. Exam habit: compute net income from business items only, then roll capital forward with net income, investments by the owner, and withdrawals.",
+      "followups": [
+        "How would the business record the contributed equipment?",
+        "What if Logan had withdrawn $80,000 instead?",
+        "Does the opening capital balance affect net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01016.mcq-explain-choices": 1,
+    "MCQ-FAR-01016.mcq-concept": 1,
+    "MCQ-FAR-01016.mcq-steps": 1
+  }
+}

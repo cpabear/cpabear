@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00948",
+  "hash": "f494a3959722",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00948.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to credit $80,000 and carry $25,000 to other years. Each year a corporation either credits all of its creditable foreign income taxes or deducts all of them, and the credit is capped by the limitation, with any excess carried back 1 year and forward 10.\n\n**Credit $80,000 and carry $25,000.** This is the answer. Bear Co. chooses the credit, so it credits up to the $80,000 limitation. The other $105,000 - $80,000 = $25,000 is not lost: it carries back 1 year and then forward 10, usable in any of those years with room under that year's limitation.\n\n**Credit $80,000 and deduct $25,000.** This tries to use the excess as a deduction in the same year. Section 275(a)(4) denies a deduction for foreign income taxes in any year the corporation chooses the credit, so the excess can only be carried.\n\n**Credit Country X's tax, deduct Country Y's.** This splits the election by country. The choice is all or nothing for the year: Bear Co. credits all of its creditable foreign income taxes, from every country, or deducts all of them.\n\n**Credit all $105,000.** This compares the foreign taxes with the total U.S. tax of $400,000. The cap is the U.S. tax on foreign-source income, the $80,000 limitation. If the credit could exceed it, foreign taxes would reduce U.S. tax on U.S. income.\n\nBear Co. could also deduct all $105,000. That is allowed, but it saves only 21% × $105,000 = $22,050, far less than the $80,000 credit.",
+      "followups": [
+        "Which foreign taxes cannot be credited at all?",
+        "How is the $80,000 limitation computed?",
+        "When might deducting all foreign taxes make sense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00948.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the choice between crediting and deducting foreign income taxes.\n\nThe idea: a corporation that pays foreign income taxes can treat them in one of two ways on its U.S. return. A credit reduces U.S. tax dollar for dollar, up to the limitation. A deduction reduces taxable income, so at a 21% rate it saves only 21 cents per dollar. The credit is nearly always better, even when part of it must be carried to other years.\n\nThe rule: the choice is made each year, and it is all or nothing. For each year, a corporation either credits all of its creditable foreign income taxes or deducts all of them; it cannot credit some and deduct others, by country or by amount. Section 275(a)(4) denies a deduction for foreign income taxes in any year the credit is chosen. A credited tax above the limitation carries back 1 year and forward 10 instead.\n\nApplied to Bear Co.: it pays $105,000 of foreign income tax against an $80,000 limitation. If it credits, it credits $80,000 now and carries the other $25,000 back and forward. It cannot deduct the $25,000, and it cannot split the treatment between Country X and Country Y. Its other choice, deducting all $105,000, would save only $22,050.\n\nSee [Credit or Deduction for Foreign Taxes](/tcp/entity-tax-compliance/c-corporations#credit-or-deduction-for-foreign-taxes).",
+      "followups": [
+        "Is a foreign value-added tax creditable?",
+        "Can Bear Co. credit tax withheld on a §245A dividend?",
+        "How would the carryback of the $25,000 work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00948.mcq-explain-choices": 1,
+    "MCQ-TCP-00948.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00134",
+  "hash": "38b379006431",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28.00. The standard cost card carries four inputs per chair, and the fixed overhead rate comes from the denominator level, not from March's output.\n\n**$18.40.** This totals materials ($8.00), labor ($8.00), and variable overhead ($2.40) but leaves out fixed overhead. The standard cost card also carries fixed overhead: 0.4 hours × $24 = $9.60 per chair.\n\n**$28.00.** This is the answer. The fixed overhead rate is $48,000 ÷ 2,000 hours = $24 per direct labor hour. Per chair: materials 2 × $4.00 = $8.00, labor 0.4 × $20.00 = $8.00, variable overhead 0.4 × $6.00 = $2.40, and fixed overhead 0.4 × $24.00 = $9.60, a total of $28.00.\n\n**$29.07.** This sets the fixed overhead rate from the 1,800 hours that March's 4,500 chairs allow: $48,000 ÷ 1,800 = $26.67 an hour, and 0.4 × $26.67 = $10.67 a chair. The rate comes from the denominator level of 2,000 hours, set before the month began.\n\n**$46.00.** This adds the overhead rates of $6 and $24 as if they were per chair: $8 + $8 + $6 + $24. They are per direct labor hour, and each chair uses 0.4 hours.\n\nMarch's 4,500 chairs are there to distract from the card itself. They set the standard cost allowed for March, 4,500 × $28.00 = $126,000, and a production volume variance of (2,000 - 1,800) × $24 = $4,800 unfavorable, but not the cost of one chair.",
+      "followups": [
+        "Why does the fixed overhead rate use the denominator level?",
+        "What is Moon Bear's production volume variance for March?",
+        "How would variable costing change the standard cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a standard cost card is built, especially its fixed overhead line.\n\nA standard cost card lists, for one unit of output, the standard quantity of each input and its standard price. Materials and labor come straight from the usage and wage standards. Overhead is applied on a base, here direct labor hours, so each overhead line is the hours per unit times a rate per hour:\n\n- The **variable overhead rate** is given: $6 per hour.\n- The **fixed overhead rate** is the monthly budget divided by the **denominator level**: $48,000 ÷ 2,000 hours = $24 per hour. It is set before the period begins, so it does not move with actual output.\n\n| Input | Standard quantity | Standard price | Standard cost |\n|---|---:|---:|---:|\n| Direct materials | 2 lbs | $4.00 per lb | $8.00 |\n| Direct labor | 0.4 hours | $20.00 per hour | $8.00 |\n| Variable overhead | 0.4 hours | $6.00 per hour | $2.40 |\n| Fixed overhead | 0.4 hours | $24.00 per hour | $9.60 |\n| Total | | | $28.00 |\n\nMarch's output does not change the card. It decides only how much standard cost is allowed for the month and how much fixed overhead goes unapplied when output falls short of the 5,000 chairs the rate assumed. See [The Standard Cost Card: Panda Industries](/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries).",
+      "followups": [
+        "What if the denominator level had been 2,500 hours?",
+        "How much fixed overhead did March's output absorb?",
+        "Is $9.60 what each chair's fixed overhead actually costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Materials.** 2 pounds × $4.00 = $8.00.\n2. **Labor.** 0.4 hours × $20.00 = $8.00.\n3. **Variable overhead.** 0.4 hours × $6.00 = $2.40.\n4. **Fixed overhead rate.** $48,000 ÷ 2,000 denominator hours = $24 per hour. (2,000 hours ÷ 5,000 chairs = 0.4 hours a chair, which matches the card.)\n5. **Fixed overhead per chair.** 0.4 hours × $24 = $9.60.\n6. **Add.** $8.00 + $8.00 + $2.40 + $9.60 = $28.00.\n\nThe answer is $28.00.\n\nOn the exam, overhead rates are usually per hour, not per unit. Multiply each by the hours per unit, and set the fixed rate from the denominator level, never from the period's actual output.",
+      "followups": [
+        "What standard cost does March's output allow?",
+        "How is the production volume variance computed here?",
+        "What if Moon Bear made 5,000 chairs in March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00134.mcq-explain-choices": 1,
+    "MCQ-BAR-00134.mcq-concept": 1,
+    "MCQ-BAR-00134.mcq-steps": 1
+  }
+}

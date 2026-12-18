@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00812",
+  "hash": "2213736734af",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00812.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Prices barely moved, and the trades are small relative to the plan.\" Trade-date accounting is the rule. Settlement-date accounting for trades that settle after year-end is acceptable only when both conditions are met: the securities' fair value does not change significantly between the trade date and the reporting date, and the trades do not significantly affect the composition of the plan's assets.\n\n**Prices barely moved, and the trades are small relative to the plan.** This is the answer. Prices that barely moved meet the first condition, and small trades leave the plan's asset mix about the same, which meets the second. With both met, the settlement date makes no real difference to the statements, so it is acceptable.\n\n**The trades settle within a few business days after year-end.** Nearly every trade settles within a few business days, so prompt settlement cannot be the test. The conditions are about the change in price and the effect on the asset mix.\n\n**The plan's custodian reports all holdings on a settlement-date basis.** The custodian's recordkeeping does not decide the plan's accounting. A plan whose custodian reports on the settlement date adjusts the custodian's figures to the trade date unless both conditions are met.\n\n**The mutual funds are Level 1 investments with daily quoted prices.** The fair value level describes how investments are measured, not when trades are recorded. Even Level 1 investments go on the trade date unless both conditions are met.",
+      "followups": [
+        "What does the plan report for a sale awaiting settlement?",
+        "What if prices moved sharply after the trade date?",
+        "Does this rule differ for defined benefit plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00812.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a plan may skip trade-date accounting.\n\nThe idea: recording trades on the trade date makes the year-end statement show what the plan actually owns and owes. Recording them on the settlement date would leave the last few days of trades out of the year-end figures. That is acceptable only when it makes no real difference to what a reader sees.\n\nThe rule: purchases and sales are recorded on the trade date. For trades that settle after the reporting date, settlement-date accounting is acceptable only if **both** are true:\n\n1. The fair value of the securities does not change significantly from the trade date to the reporting date.\n2. The trades do not significantly affect the composition of the plan's assets.\n\nThe first condition protects the amounts: if prices barely moved, the values are about the same on either basis. The second protects the mix: if the trades are small, investments and receivables look about the same on either basis.\n\n| Fact | Part of the test? |\n|---|---|\n| Change in price from trade date to year-end | Yes, it must not be significant |\n| Effect on the plan's asset mix | Yes, it must not be significant |\n| How soon the trades settle | No |\n| The custodian's basis | No |\n| The fair value hierarchy level | No |\n\nFor the Kodiak Corp. 401(k) Plan, only small trades in securities whose prices barely moved meet both conditions. See [Trade-Date Accounting](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#trade-date-accounting).",
+      "followups": [
+        "What adjustments does trade-date accounting require at year-end?",
+        "How does a sale just before year-end affect the statement?",
+        "Does trade-date accounting change net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00812.mcq-explain-choices": 1,
+    "MCQ-BAR-00812.mcq-concept": 1,
+    "MCQ-BAR-00812.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00619",
+  "hash": "b0c7c594e14a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00619.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. A liability-classified earn-out is remeasured to fair value at each reporting date until it is settled, with the changes in earnings. Polar carried it at $65,000 at the end of Year 1. When Panda misses the target in Year 2, the liability's fair value falls to zero, and the whole $65,000 decrease is a gain.\n\n**$0.** This takes the unpaid earn-out out of goodwill. Changes in contingent consideration after the acquisition date go to earnings and never adjust goodwill.\n\n**$15,000.** This reverses only the Year 1 increase through earnings and takes the $50,000 acquisition-date amount out of goodwill. Goodwill stays as it was measured on the acquisition date, so the whole liability is released to earnings.\n\n**$50,000.** This releases only the acquisition-date fair value, as if the Year 1 remeasurement never happened. The liability was $65,000 at the end of Year 1, and that is the amount that goes away.\n\n**$65,000.** This is the answer.\n\nOver the two years, Polar's earnings show a $15,000 loss in Year 1 and a $65,000 gain in Year 2, a net gain of $50,000: the acquisition-date amount it never had to pay. The $90,000 payment amount is not used.",
+      "followups": [
+        "What if Panda had met the target in Year 2?",
+        "Why doesn't the missed target reduce goodwill?",
+        "What if the earn-out were payable in a fixed number of shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00619.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how liability-classified contingent consideration runs through earnings until it is settled.\n\nThe idea: once the acquisition date passes, the earn-out is a liability Polar owes, and its value moves with Panda's progress toward the target. Those moves reflect events after the deal, so they go to earnings, never back to goodwill.\n\nThe rule: contingent consideration is recognized at its acquisition-date fair value as part of the consideration transferred. A liability-classified earn-out is then remeasured to fair value at each reporting date until it is settled, with the changes in earnings. Only measurement period adjustments adjust goodwill.\n\n| Date | Fair value | Change | Effect |\n|---|---:|---:|---|\n| Jan 1, Year 1 | $50,000 | | Part of the consideration; goodwill measured |\n| Dec 31, Year 1 | 65,000 | 15,000 increase | $15,000 loss in earnings |\n| Year 2, target missed | 0 | 65,000 decrease | $65,000 gain in earnings |\n\n```journal\nYear 2\nDr. Contingent consideration liability[l] 65,000\nCr. Gain on contingent consideration[g] 65,000\n```\n\nThe two years net to a $50,000 gain, the acquisition-date amount that ends up unpaid. Goodwill is unchanged from January 1, Year 1, when the $50,000 entered the consideration transferred. See [Contingent Consideration](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration).",
+      "followups": [
+        "What entry recorded the Year 1 increase?",
+        "When could an earn-out change adjust goodwill?",
+        "How is equity-classified contingent consideration treated later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00619.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Track the liability.** January 1, Year 1: $50,000. December 31, Year 1: $65,000, after a $15,000 loss in Year 1.\n2. **Find its value when the target is missed.** Polar pays nothing, so the fair value falls to $0.\n3. **Compute the change.** $65,000 - $0 = a $65,000 decrease.\n4. **Send it to earnings.** A smaller liability is a gain: $65,000.\n5. **Leave goodwill alone.** Missing the target is an event after the acquisition date.\n\nThe answer is $65,000.\n\nOn the exam, measure the year's gain or loss from the liability's carrying amount at the start of that year, not from the acquisition-date amount.",
+      "followups": [
+        "What if the Year 1 fair value had fallen to $40,000?",
+        "What if Polar settled the earn-out for $30,000?",
+        "How does this differ from a measurement period adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00619.mcq-explain-choices": 1,
+    "MCQ-BAR-00619.mcq-concept": 1,
+    "MCQ-BAR-00619.mcq-steps": 1
+  }
+}

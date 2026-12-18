@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00637",
+  "hash": "f59d381bc3d0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00637.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $340,000. The $200,000 gain on the land is deferred, but the truck is not real property, so handing it over is a taxable sale of the truck.\n\n**$0; $310,000.** This stretches the rule that giving boot never triggers gain. That rule protects the land, and giving cash as boot costs nothing in tax. But the truck is appreciated personal property, and transferring it is a sale of the truck for its $40,000 FMV, so its gain is taxed.\n\n**$0; $340,000.** This gives the building the truck's full $40,000 value as basis without taxing the truck's $40,000 - $10,000 = $30,000 of appreciation. The building can take that higher basis only because the gain is recognized.\n\n**$30,000; $310,000.** This taxes the truck's gain but leaves it out of the building's basis: $300,000 + $10,000 = $310,000. The gain recognized is added to basis; otherwise the same $30,000 would be taxed again when Bear sells the building.\n\n**$30,000; $340,000.** This is the answer. The truck's gain is $40,000 - $10,000 = $30,000, and all of it is §1245 recapture because it is less than the $50,000 of depreciation taken. The building's basis is the $310,000 basis of what Bear gave, plus the $30,000 gain recognized: $340,000. Check: the building's $540,000 FMV less the $500,000 - $300,000 = $200,000 gain deferred on the land is $340,000.",
+      "followups": [
+        "What if Bear had given $40,000 of cash instead?",
+        "Why is all of the truck's gain §1245 recapture?",
+        "When does Bear's holding period in the building begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00637.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when the taxpayer gives boot rather than receives it, and the one case where giving boot is taxed.\n\nSection 1031 defers gain only on the like-kind property. Paying cash to even up an exchange costs nothing in tax, because cash has no built-in gain. But when the boot given is property worth more than its basis, handing it over is a sale of that property, and its gain is taxed like the gain on any other sale.\n\nThe rules:\n\n- Giving boot never triggers gain on the like-kind property given up.\n- Giving appreciated non-like-kind property as boot is a taxable sale of that property at its FMV.\n- The new property's basis includes the basis of everything given plus the gain recognized.\n\n| Property Bear gives | Basis | FMV | Gain | Treatment |\n|---|---:|---:|---:|---|\n| Land (like kind) | $300,000 | $500,000 | $200,000 | Deferred |\n| Truck (boot given) | 10,000 | 40,000 | 30,000 | Recognized |\n| Total | $310,000 | $540,000 | $230,000 | |\n\nThe building's basis is $310,000 + $30,000 = $340,000, which equals its $540,000 FMV less the $200,000 deferred gain. So Bear recognizes $30,000 and takes a $340,000 basis. See [Boot](/tcp/property-transactions/nontaxable-disposition-of-assets#boot).",
+      "followups": [
+        "Does Grizzly treat the truck it receives as boot?",
+        "How does giving boot differ from receiving boot?",
+        "What is Bear's total realized gain on the exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00637.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort what Bear gives.** The land is real property held for investment, exchanged for a business building: like kind. The truck is personal property: boot given.\n2. **Find the gain on the land.** $500,000 - $300,000 = $200,000. Bear receives nothing but the building, so it receives no boot, and all $200,000 is deferred.\n3. **Find the gain on the truck.** Transferring it is a sale at its FMV: $40,000 - $10,000 = $30,000, recognized. It is less than the $50,000 of depreciation, so it is all §1245 recapture.\n4. **Add up the basis of what Bear gave.** $300,000 + $10,000 = $310,000.\n5. **Add the gain recognized.** $310,000 + $30,000 = $340,000.\n6. **Check.** $540,000 FMV - $200,000 deferred gain = $340,000.\n\nAnswer: $30,000; $340,000.\n\nWhen a question has the taxpayer giving boot, ask what kind. Cash never triggers gain; appreciated property is treated as sold.",
+      "followups": [
+        "What if the truck's adjusted basis had been $40,000?",
+        "Would giving the truck change the land's deferred gain?",
+        "How is the building's basis split with the land under it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00637.mcq-explain-choices": 1,
+    "MCQ-TCP-00637.mcq-concept": 1,
+    "MCQ-TCP-00637.mcq-steps": 1
+  }
+}

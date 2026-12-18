@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01588",
+  "hash": "c5a5924b61e4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to send separate letters to the bank officers responsible for Bear's accounts. The standard bank confirmation covers deposit balances and direct loans, and it does not ask the bank to search its records comprehensively, so other arrangements need confirmations of their own.\n\n**Send separate letters.** This is how the auditor confirms lines of credit, compensating balance arrangements, and guarantees. A letter addressed to the officer who manages the relationship asks about the specific arrangement, such as the amount available under Second Bank's line of credit or the balance Bear must keep at First Bank, and the reply comes straight from the bank to the auditor.\n\n**Rely on the standard form.** This assumes the form asks for everything Bear has with each bank. It asks for each deposit balance and each direct loan, with its interest rate, due date, and collateral. An unused line of credit is not a loan balance, and a compensating balance requirement is a term of an agreement, so neither may appear on the reply.\n\n**Inspect the bank statements.** Statements show balances and activity, not the terms of a line of credit or a requirement to keep a minimum balance. They also come to the auditor through the client, which makes them weaker evidence than a reply the bank sends to the auditor directly.\n\n**Obtain a written representation.** A representation puts management's word in writing. It is useful alongside evidence from the banks, but it is internal evidence and cannot replace a confirmation from the party on the other side of the arrangement.\n\nThe $3,400,000 of balances does not change the procedure: the separate letters go out whatever the size of the deposits.",
+      "followups": [
+        "Which banks should receive the standard confirmation form?",
+        "Does the standard form ask the bank about guarantees?",
+        "Are electronic bank confirmations acceptable evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the standard bank confirmation covers, and what it leaves out.\n\nThe idea: a bank confirmation is strong evidence because it comes from an outside party straight to the auditor. But a reply is only as broad as the request. If the request asks about balances, the bank answers about balances, and an arrangement the request does not mention can go unreported.\n\nThe rule: the AICPA's Standard Form to Confirm Account Balance Information with Financial Institutions asks each bank to report the client's deposit balances and direct loans, with each loan's interest rate, due date, and collateral. It does not ask the bank to search its records comprehensively. So the auditor confirms lines of credit, compensating balance arrangements, and guarantees separately, usually with letters addressed to the bank officer responsible for the client's relationship. Requests also go to every bank the client did business with during the year.\n\nApplied to Bear: the standard form sent to all three banks covers Bear's deposits and any direct loans. The compensating balance required by the First Bank loan agreement and the unused line of credit at Second Bank are arrangements, not balances, so the auditor sends separate letters to the officers who handle Bear's relationships at those banks. Bank statements and management's representation would not give the same outside evidence of the terms.\n\nSee [Confirming Cash](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#confirming-cash).",
+      "followups": [
+        "How does PCAOB AS 2310 change cash confirmation for issuers?",
+        "Must the auditor confirm cash for a nonissuer?",
+        "Why confirm with a bank where an account was closed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01588.mcq-explain-choices": 1,
+    "MCQ-AUD-01588.mcq-concept": 1
+  }
+}

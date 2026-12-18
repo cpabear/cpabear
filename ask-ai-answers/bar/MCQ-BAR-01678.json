@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01678",
+  "hash": "840b3af639e9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01678.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000; $200,000. Each kind of interfund activity is reported by its substance: services as revenue, transfers as other financing sources, and loans and reimbursements as neither.\n\n**$0; $320,000.** This treats the parking fund's $120,000 as a transfer because it came from another fund. The general fund sold police patrols at the rates it charges private businesses. That is an interfund service provided and used, reported as revenue in the selling fund and an expense in the buying fund, as if they were outside parties.\n\n**$120,000; $200,000.** This is the answer. The patrol charges are revenue. The completed capital projects fund's remaining resources came with no repayment and no exchange, so they are a transfer in, an other financing source.\n\n**$120,000; $250,000.** This adds the $50,000 loan repayment to other financing sources. An interfund loan is a receivable (due from other funds) in the lending fund, and collecting it just turns the receivable into cash. It is not a transfer, because it was always expected to be repaid.\n\n**$135,000; $200,000.** This counts the $15,000 reimbursement as revenue. A reimbursement moves a cost to the fund responsible for it: the general fund reduces its supplies expenditures by $15,000, and the road fund reports the expenditure.\n\n| Receipt | Type | General fund reports |\n|---|---|---|\n| Police patrols, $120,000 | Interfund service | Revenue |\n| Completed project's resources, $200,000 | Transfer | Other financing source |\n| Loan repayment, $50,000 | Interfund loan | Lower due from other funds |\n| Supplies repayment, $15,000 | Reimbursement | Lower expenditures |",
+      "followups": [
+        "How would the parking fund report the $120,000?",
+        "When is part of an interfund loan reported as a transfer?",
+        "How is a subsidy to a discretely presented component unit reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01678.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the four kinds of interfund activity appear in a governmental fund's operating statement.\n\nThe idea: money moving between funds is not all alike. Some is a sale, some is a gift, some is a loan, and some corrects which fund paid a bill. Each is reported by what it really is, and only one kind, the transfer, is an other financing source.\n\nThe rule:\n\n- **Interfund loan:** a receivable in the lending fund and a payable in the borrowing fund. A part not expected to be repaid within a reasonable time is a transfer.\n- **Interfund services provided and used:** revenue in the selling fund and an expenditure or expense in the buying fund, as if they were outside parties.\n- **Reimbursement:** the paying fund reduces its expenditure, and the responsible fund reports it.\n- **Transfer:** no repayment and no exchange; an other financing use in the paying fund and an other financing source in the receiving fund.\n\nApplied to Bear City's general fund:\n\n- Police patrols billed to the parking fund at normal rates: revenue, $120,000.\n- Remaining resources of a completed capital projects fund: transfer in, $200,000.\n- Loan repayment from the road fund: reduces the receivable.\n- Repayment for the road fund's supplies: reduces expenditures.\n\nSo revenues are $120,000 and other financing sources $200,000.\n\nSee [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
+      "followups": [
+        "How are transfers shown in the total column?",
+        "How is a subsidy to a blended component unit reported?",
+        "What if the road fund were not expected to repay the loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01678.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the patrol charges.** Services sold to another fund at normal rates: an interfund service, revenue of $120,000.\n2. **Classify the completed project's resources.** No repayment and no exchange: a transfer in, an other financing source of $200,000.\n3. **Classify the loan repayment.** Collection of an interfund receivable: neither revenue nor a financing source.\n4. **Classify the supplies repayment.** A reimbursement: general fund expenditures fall by $15,000.\n5. **Pair the answers.** Revenues $120,000; other financing sources $200,000.\n\nOn the exam, name the type of each interfund flow first: loan, service, reimbursement, or transfer.",
+      "followups": [
+        "How would the road fund report the $15,000?",
+        "What would the capital projects fund report for the $200,000?",
+        "How do these receipts change the general fund's fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01678.mcq-explain-choices": 1,
+    "MCQ-BAR-01678.mcq-concept": 1,
+    "MCQ-BAR-01678.mcq-steps": 1
+  }
+}

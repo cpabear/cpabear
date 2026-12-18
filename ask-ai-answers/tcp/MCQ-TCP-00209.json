@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00209",
+  "hash": "aba94b54bf0a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000; $0. Mia's withdrawal is not qualified, because her five-year period has not run, so the ordering rules apply; but she is over 59½, so the additional tax does not.\n\n**$0; $0.** This treats the withdrawal as qualified because Mia is over 59½. A qualified distribution also requires five years since her first Roth IRA contribution. Her period began January 1, 2023, and ends December 31, 2027, so she will not meet the test until 2028.\n\n**$2,000; $0.** This is the answer. Contributions come out first, so $18,000 is tax-free. The rest, $20,000 - $18,000 = $2,000, is earnings and ordinary income. Mia is 61, over 59½, so no 10% additional tax applies.\n\n**$2,000; $200.** This taxes the earnings correctly but charges the additional tax: $2,000 × 10% = $200. The additional tax applies only before 59½, and Mia is 61.\n\n**$5,000; $0.** This treats one-quarter of the withdrawal as earnings, the account's overall mix. Earnings are $24,000 - $18,000 = $6,000, one-quarter of $24,000, and one-quarter of $20,000 is $5,000. Roth withdrawals come out contributions first, not pro rata.\n\nWaiting until 2028 would have made the whole withdrawal tax-free.",
+      "followups": [
+        "Why does the five-year period start on January 1, 2023?",
+        "What if Mia had withdrawn only $18,000?",
+        "What if Mia had been 55 instead of 61?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-part test for a qualified Roth IRA distribution, and what happens when only the age part is met.\n\nIn plain English, a Roth IRA's earnings come out tax-free only if the account has been open long enough and the owner has reached a qualifying event, most often age 59½. Meeting one test is not enough. When a withdrawal is not qualified, the ordering rules decide what is taxed, and the 10% additional tax is a separate question that turns on age.\n\nThe rules from the chapter:\n\n1. **Qualified distribution:** the owner's first Roth IRA was opened at least 5 years earlier, **and** the owner is 59½ or older, disabled, or deceased, or uses up to $10,000 for a first home. The five-year period begins January 1 of the year of the first contribution.\n2. **Nonqualified withdrawal:** contributions come out first (tax-free), then conversions, then earnings (ordinary income).\n3. **Additional tax:** 10% on taxable earnings, but only before 59½ and without an exception.\n\n| Test or step | Mia | Result |\n|---|---|---|\n| Five years | Period runs January 1, 2023, through December 31, 2027 | Not met in 2026 |\n| Age 59½ | 61 | Met |\n| Qualified? | | No |\n| Contributions out first | $18,000 | Tax-free |\n| Earnings next | $2,000 | Ordinary income |\n| Additional tax | Over 59½ | $0 |\n\nSo the answer is $2,000; $0. See [Roth IRA](/tcp/personal-financial-planning/#roth-ira).",
+      "followups": [
+        "How does the first-home exception fit the two-part test?",
+        "Would a 2028 withdrawal be entirely tax-free?",
+        "Where do conversions fall in the withdrawal order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the start of the five-year period.** Mia's first contribution was for 2023, so the period begins January 1, 2023.\n2. **Find its end.** It runs through December 31, 2027. A 2026 withdrawal falls inside it.\n3. **Decide whether the withdrawal is qualified.** Mia is over 59½, but the five-year test fails, so it is not qualified.\n4. **Take contributions out first.** $18,000 of the $20,000 is tax-free.\n5. **Take the rest from earnings.** $20,000 - $18,000 = $2,000 of ordinary income.\n6. **Test the additional tax.** Mia is 61, over 59½, so none applies.\n\nAnswer: $2,000; $0.\n\nExam tip: being over 59½ removes the additional tax, but it does not by itself make a Roth distribution qualified. Check the five-year clock separately.",
+      "followups": [
+        "What if Mia's first contribution had been for 2021?",
+        "How much would be taxable if she withdrew $24,000?",
+        "What if Mia had been 58 at the withdrawal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00209.mcq-explain-choices": 1,
+    "MCQ-TCP-00209.mcq-concept": 1,
+    "MCQ-TCP-00209.mcq-steps": 1
+  }
+}

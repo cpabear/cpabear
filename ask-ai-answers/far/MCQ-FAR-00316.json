@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00316",
+  "hash": "b09b0186b6bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00316.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000: accounts payable of $120,000, the $50,000 of the bank note that was not refinanced, the $100,000 of commercial paper, and the $50,000 term loan installment due in Year 3.\n\n**$220,000.** This also excludes the commercial paper, because Bear borrowed $100,000 on a five-year loan. But Bear repaid the paper from operating cash on February 15 and took out the loan on February 20, only to rebuild its cash. The paper was settled with current assets, not replaced by long-term debt, so it stays current: $320,000 - $100,000 = $220,000 understates current liabilities.\n\n**$270,000.** This excludes all $300,000 of the bank note: $120,000 + $100,000 + $50,000. The amount excluded cannot exceed the amount actually refinanced. The bonds raised $250,000, and the other $50,000 of the note is paid with Bear's own cash, so $50,000 stays current.\n\n**$320,000.** This is the answer. Bear intended to refinance the bank note and showed the ability to do so by issuing $250,000 of 10-year bonds on January 20, before it issued its statements on February 28. That $250,000 is noncurrent. Everything else due within a year is current: $120,000 + $50,000 + $100,000 + $50,000 = $320,000.\n\n**$570,000.** This makes no exclusion for the refinancing: $120,000 + $300,000 + $100,000 + $50,000. Issuing long-term bonds after year-end but before the statements are issued demonstrates the ability to refinance, so the $250,000 refinanced is reported as noncurrent at December 31, Year 2.\n\nEvery choice treats the term loan the same way: only the $50,000 installment due June 30, Year 3, is current, and the other $150,000, due in Years 4 through 6, is noncurrent.",
+      "followups": [
+        "Could Bear show ability with a financing agreement instead?",
+        "What if Bear issued its statements before January 20?",
+        "Would issuing stock instead of bonds also count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00316.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a short-term obligation can be reported as noncurrent because it will be refinanced.\n\nThe idea: an obligation that will be replaced by long-term financing will not use current assets, so it does not belong in current liabilities. The rule lets a company exclude a short-term obligation from current liabilities when it both **intends** to refinance it on a long-term basis and shows the **ability** to do so before the statements are issued, either by actually refinancing or by entering into a qualifying financing agreement.\n\nTwo limits are tested often:\n\n1. **Only the amount refinanced.** The exclusion cannot exceed the proceeds of the new long-term debt or equity. Any excess stays current.\n2. **The new financing must replace the old debt.** If the company pays the obligation with current assets and borrows long-term afterward, the obligation was settled with current assets and stays current.\n\nApplied to Bear:\n\n| Liability | Current | Why |\n|---|---:|---|\n| Accounts payable | $120,000 | Due within the year |\n| Bank note | 50,000 | $250,000 replaced by bonds; $50,000 paid with cash |\n| Commercial paper | 100,000 | Paid with cash before the five-year loan |\n| Term loan | 50,000 | Only the installment due June 30, Year 3 |\n| Total | $320,000 | |\n\nThe answer is $320,000. See [Current vs. Non-Current Classification](/far/liabilities/current-liabilities-and-contingencies#current-vs-non-current-classification).",
+      "followups": [
+        "What makes a financing agreement qualify?",
+        "How does a covenant violation affect classification?",
+        "Is the refinanced $250,000 reported in long-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00316.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Accounts payable.** Due within the year: $120,000 current.\n2. **Bank note, $300,000.** Bear intended to refinance it and issued $250,000 of 10-year bonds on January 20, Year 3, before the statements were issued on February 28. That demonstrates the ability to refinance, up to the amount raised. Noncurrent: $250,000. Current: $300,000 - $250,000 = $50,000.\n3. **Commercial paper, $100,000.** Bear paid it from operating cash on February 15. The five-year loan on February 20 came after, so it replenished cash rather than replacing the paper. Current: $100,000.\n4. **Term loan, $200,000.** Only the installment due June 30, Year 3, falls within one year. Current: $50,000. The other $150,000 is noncurrent.\n5. **Add the current amounts.** $120,000 + $50,000 + $100,000 + $50,000 = $320,000.\n\nOn the exam, line up the dates: the long-term financing must come before the short-term debt is paid and before the statements are issued. Paying first and borrowing later keeps the debt current.",
+      "followups": [
+        "What if the bonds had raised $350,000?",
+        "What if Bear borrowed on February 10 to pay the paper?",
+        "What if Bear's operating cycle were 15 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00316.mcq-explain-choices": 1,
+    "MCQ-FAR-00316.mcq-concept": 1,
+    "MCQ-FAR-00316.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00209",
+  "hash": "1d299b44f2fc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $620,000; $153,000. Bear must buy the goods back at more than it received, so the transfer is a financing, not a sale: the goods stay in Bear's inventory, and the cash received is a liability that accrues interest.\n\n**$500,000; $0.** This treats the transfer as a sale. Because Bear must repurchase the goods, Polar cannot direct their use and never obtains control. With a repurchase price of $159,000, at least the $150,000 original selling price, the arrangement is a financing, so the $120,000 of goods stays in inventory and the $150,000 received is a liability.\n\n**$620,000; $150,000.** This gets the inventory right and records the liability at the cash received, but accrues no interest. The $9,000 excess of the repurchase price over the cash received is interest, recognized over the six months from November 1 to April 30 at $1,500 a month.\n\n**$620,000; $153,000.** This is the answer. Inventory is the $500,000 count plus the $120,000 of goods at Polar's warehouse, at Bear's cost, not the $150,000 transfer price. The liability is $150,000 + 2 months × $1,500 = $153,000.\n\n**$620,000; $159,000.** This records the full repurchase price as the liability at once. The $9,000 difference is interest that accrues over time, and by December 31 only two of the six months, $3,000, have passed.\n\nWhere the goods sit does not matter: they are in Polar's warehouse but still in Bear's inventory.",
+      "followups": [
+        "What if the repurchase price were below $150,000?",
+        "What if Bear only had an option to repurchase?",
+        "How does the liability reach $159,000 by April 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests repurchase agreements, one of the exceptions to the rule that inventory follows title. Under ASC 606, the question is whether the buyer has obtained control. A buyer that must give the goods back cannot direct their use, so control has not passed and no sale occurs, even though the goods were moved and paid for.\n\nThe rule: when a company sells inventory and must buy it back (a forward) or has the right to (a call option), and the repurchase price is at least the original selling price, the arrangement is a financing. The seller keeps the goods in inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. A repurchase price below the original selling price would make it a lease.\n\nBear's entries:\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 150,000\nCr. Liability to Polar[l] 150,000\n```\n\nThe interest is $159,000 - $150,000 = $9,000 over six months, $1,500 a month. Two months have passed by year-end:\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 3,000\nCr. Liability to Polar[l] 3,000\n```\n\nThe inventory never leaves Bear's books, so it is $500,000 + $120,000 = $620,000, and the liability is $153,000. See [Repurchase Agreements and Bill-and-Hold Sales](/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales).",
+      "followups": [
+        "Why does a required repurchase block a sale?",
+        "What entry does Bear make on April 30, Year 3?",
+        "Does Bear recognize any revenue on the transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether a sale occurred.** Bear must buy the goods back, so Polar never obtains control. The $159,000 repurchase price is at least the $150,000 received, so the transfer is a financing.\n2. **Compute inventory.** The goods stay on Bear's books at their $120,000 cost: $500,000 + $120,000 = $620,000.\n3. **Compute the total interest.** $159,000 - $150,000 = $9,000, over November 1, Year 2, to April 30, Year 3, six months: $9,000 ÷ 6 = $1,500 a month.\n4. **Accrue to year-end.** November and December are 2 months: 2 × $1,500 = $3,000.\n5. **Compute the liability.** $150,000 + $3,000 = $153,000.\n6. **Answer in the order asked.** Inventory first, then the liability: $620,000; $153,000.\n\nOn the exam, compare the repurchase price with the original selling price first. If it is at least equal, the deal is a financing, and the goods never leave inventory.",
+      "followups": [
+        "What would the liability be at March 31, Year 3?",
+        "Why is inventory at cost, not $150,000?",
+        "How is a bill-and-hold arrangement different from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00209.mcq-explain-choices": 1,
+    "MCQ-FAR-00209.mcq-concept": 1,
+    "MCQ-FAR-00209.mcq-steps": 1
+  }
+}

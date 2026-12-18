@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01405",
+  "hash": "887c39aa7781",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Specifying suitable objectives.\" Polar is defining its reporting objective clearly enough to tell which risks matter, which is Principle 6, the first step of risk assessment.\n\n**Considering the potential for fraud.** Principle 8 asks management to consider how fraud could occur, such as through the incentives a bonus plan creates, when it assesses risks. Polar has not identified any risk yet, fraud or otherwise. It is still deciding what it is trying to achieve.\n\n**Identifying and analyzing risks.** Principle 7 comes next in the sequence. Once the objectives are clear, management identifies the risks to achieving them and analyzes each one's likelihood and impact. Polar's step comes before that: without a sense of what is material, it could not tell a risk that matters from one that does not.\n\n**Assessing significant changes.** Principle 9 concerns changes that could significantly affect internal control, such as a new billing system or a new sales channel. Nothing in the facts describes a change.\n\n**Specifying suitable objectives.** Principle 6 requires objectives specified with enough clarity to identify and assess the related risks. For external financial reporting, that means naming the framework the statements must follow, here U.S. GAAP, and deciding what size of misstatement would be material.\n\n| Principle | What it asks |\n|---|---|\n| 6 | Specify objectives clearly |\n| 7 | Identify and analyze risks |\n| 8 | Consider the potential for fraud |\n| 9 | Identify and assess significant changes |\n\nPolar's size and its status as a nonissuer do not affect which principle applies.",
+      "followups": [
+        "How does management decide which risks need a response?",
+        "What does Principle 8 ask management to consider?",
+        "What kinds of changes fall under Principle 9?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first principle of risk assessment: an entity cannot assess risks until it knows what it is trying to achieve.\n\nThe idea in plain English: a risk is always a risk to something. \"Our statements might be wrong\" means little until management says what right looks like: which framework the statements follow, and how big an error would matter.\n\nThe rule: risk assessment is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. It has four principles. The organization specifies objectives with enough clarity to identify and assess related risks (Principle 6), identifies and analyzes risks (Principle 7), considers the potential for fraud (Principle 8), and identifies and assesses changes that could significantly affect internal control (Principle 9).\n\nApplied to Polar: management states that the statements must follow U.S. GAAP and decides how large a misstatement would be material. That defines the reporting objective clearly enough to sort risks into those that could cause a material misstatement and those that could not. It comes before Polar identifies any specific risk, so it is Principle 6, not Principle 7.\n\nThe chapter sets out the four principles, with an example, in [Risk Assessment](/aud/internal-control/coso-framework#risk-assessment).",
+      "followups": [
+        "How does Principle 7 analyze likelihood and impact?",
+        "Why must risk assessment be an ongoing process?",
+        "What risks might Polar identify once its objectives are set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01405.mcq-explain-choices": 1,
+    "MCQ-AUD-01405.mcq-concept": 1
+  }
+}

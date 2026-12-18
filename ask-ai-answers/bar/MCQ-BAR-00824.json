@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00824",
+  "hash": "d7a1e9b24022",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00824.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,050,000. Plan statements are prepared on the accrual basis, so employer contributions for Year 2 are the amounts that became due to the plan during Year 2, paid or not: $1,000,000 - $150,000 + $200,000 = $1,050,000.\n\n**$850,000.** This removes the $150,000 that belonged to Year 1 but leaves out the $200,000 owed for Year 2: $1,000,000 - $150,000. A contribution Grizzly's board approved before year-end is a Year 2 addition, even though the cash arrives later.\n\n**$1,000,000.** This is the cash received during Year 2. It includes the $150,000 Year 1 contribution, already recognized as a Year 1 addition and receivable, and misses the $200,000 Year 2 contribution not yet paid.\n\n**$1,050,000.** This is the answer. Of the $1,000,000 received, $150,000 settled the Year 1 receivable, so $850,000 was for Year 2. Add the $200,000 still owed for Year 2 at year-end: $850,000 + $200,000 = $1,050,000.\n\n**$1,300,000.** This is Grizzly's net periodic pension cost in its own statements. The sponsor's expense under ASC 715 does not measure what it contributes to the plan, and by itself it does not support a receivable.",
+      "followups": [
+        "What evidence supports a contribution receivable at year-end?",
+        "How is the $200,000 shown at December 31, Year 2?",
+        "Why doesn't pension cost create a receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00824.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the accrual basis applied to employer contributions.\n\nThe idea: a plan's statement of changes reports the contributions that became due to the plan during the year, not just the cash that arrived. A contribution is an addition in the year it becomes due under a legal or contractual requirement or a formal commitment, such as a board resolution approving it. The cash may come later, and a receivable bridges the gap.\n\nThe rule works like any conversion from cash to accrual:\n\nContributions for the year = cash received - opening receivable + closing receivable\n\n| Grizzly Inc. Pension Plan, Year 2 | Amount |\n|---|---:|\n| Cash received from Grizzly | $1,000,000 |\n| Less: receivable at December 31, Year 1, collected in Year 2 | (150,000) |\n| Add: receivable at December 31, Year 2 | 200,000 |\n| Employer contributions | $1,050,000 |\n\nThe $150,000 was a Year 1 addition, recognized when the board approved it before the end of Year 1, so counting it again in Year 2 would count it twice. The $200,000 was approved before the end of Year 2, so it is a Year 2 addition, though unpaid.\n\nGrizzly's $1,300,000 of net periodic pension cost is the sponsor's expense under ASC 715. It measures neither the cash paid nor an amount committed to the plan. See [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
+      "followups": [
+        "What if the board had approved the $200,000 in January?",
+        "Do participant contributions follow the same accrual rule?",
+        "Where does the receivable appear on the statement of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00824.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the cash.** Grizzly paid the plan $1,000,000 during Year 2.\n2. **Remove the Year 1 contribution.** $150,000 of the cash settled the receivable at December 31, Year 1. It was a Year 1 addition: $1,000,000 - $150,000 = $850,000.\n3. **Add the Year 2 contribution still owed.** The board approved it before year-end, so the $200,000 is a Year 2 addition: $850,000 + $200,000 = $1,050,000.\n4. **Ignore the pension cost.** Grizzly's $1,300,000 is the sponsor's expense, not a contribution to the plan.\n\nThe answer is $1,050,000.\n\nOn the exam, convert cash to accrual the same way as for revenue: subtract the opening receivable and add the closing one.",
+      "followups": [
+        "What if Grizzly had paid the $200,000 in December?",
+        "Where is the sponsor's pension cost reported?",
+        "Is the employer contribution an addition or an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00824.mcq-explain-choices": 1,
+    "MCQ-BAR-00824.mcq-concept": 1,
+    "MCQ-BAR-00824.mcq-steps": 1
+  }
+}

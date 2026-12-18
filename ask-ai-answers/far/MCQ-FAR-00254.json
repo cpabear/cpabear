@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00254",
+  "hash": "a10b15e3f7aa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. Roll both columns forward: the cost column gives the cost of the equipment sold, the sale gives its book value, and the accumulated depreciation column then gives the year's depreciation.\n\nFirst, the equipment sold. Cost: $900,000 + $150,000 - disposals = $980,000, so the equipment sold cost $70,000. Book value: the proceeds plus the loss, $20,000 + $6,000 = $26,000. Accumulated depreciation removed: $70,000 - $26,000 = $44,000.\n\n**$40,000.** This is only the net increase in accumulated depreciation, $340,000 - $300,000. The sale removed $44,000 from the account, so the year's depreciation had to replace that amount as well as add the net $40,000.\n\n**$84,000.** This is the answer. Accumulated depreciation: $300,000 + depreciation - $44,000 = $340,000, so depreciation is $340,000 - $300,000 + $44,000 = $84,000.\n\n**$90,000.** This treats the $20,000 of proceeds as the book value of the equipment sold, so the accumulated depreciation removed becomes $70,000 - $20,000 = $50,000, and depreciation becomes $40,000 + $50,000. Book value is the proceeds plus the loss: a loss means Kodiak received less than book value.\n\n**$96,000.** This treats the $6,000 loss as a gain, giving a book value of $20,000 - $6,000 = $14,000, accumulated depreciation removed of $56,000, and depreciation of $40,000 + $56,000. With a loss, book value is above the proceeds, not below.",
+      "followups": [
+        "What journal entry records the equipment sale?",
+        "What is Kodiak's net equipment at December 31?",
+        "What does a fixed asset subledger reconciliation check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **PP&E rollforward**. The idea: gross cost and accumulated depreciation each move from a beginning to an ending balance in the same pattern, beginning balance plus additions less disposals, and when one item is missing, the pattern solves for it.\n\n| | Gross cost | Accumulated depreciation |\n|---|---:|---:|\n| Beginning balance | $900,000 | $300,000 |\n| Additions (purchases) | 150,000 | |\n| Depreciation expense | | ? |\n| Disposals | (?) | (?) |\n| Ending balance | $980,000 | $340,000 |\n\nA disposal removes the asset's **full cost** from the cost column and its **accumulated depreciation** from the other, so the net effect is its book value. The proceeds and the gain or loss are not in the rollforward. They tie to book value instead: book value equals the proceeds plus a loss, or the proceeds less a gain.\n\nSolving in order:\n\n1. Cost column: $900,000 + $150,000 - disposals = $980,000, so the equipment sold cost $70,000.\n2. Book value of the equipment sold: $20,000 + $6,000 loss = $26,000.\n3. Its accumulated depreciation: $70,000 - $26,000 = $44,000.\n4. Accumulated depreciation column: $300,000 + depreciation - $44,000 = $340,000, so depreciation is $84,000.\n\nThe rollforward is a common simulation format, and solving backward for a missing item is how it is usually tested. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
+      "followups": [
+        "What would the net column of this rollforward show?",
+        "What if Kodiak had also scrapped fully depreciated equipment?",
+        "What causes a subledger to disagree with the general ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00254.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Solve the cost column for disposals.** $900,000 + $150,000 - disposals = $980,000, so the equipment sold cost $70,000.\n2. **Find the book value sold.** A loss means the proceeds were below book value: $20,000 + $6,000 = $26,000.\n3. **Find the accumulated depreciation removed.** $70,000 - $26,000 = $44,000.\n4. **Solve the accumulated depreciation column.** $300,000 + depreciation - $44,000 = $340,000, so depreciation is $340,000 - $300,000 + $44,000 = $84,000.\n\nThe answer is $84,000.\n\nSet up each column as its own T-account before looking at the choices. The net change in accumulated depreciation, $40,000 here, is usually among the choices, and it is wrong whenever the assets disposed of carried accumulated depreciation.",
+      "followups": [
+        "What if the sale had produced a $6,000 gain?",
+        "What journal entry records Kodiak's depreciation for Year 2?",
+        "Where do the sale's proceeds and loss appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00254.mcq-explain-choices": 1,
+    "MCQ-FAR-00254.mcq-concept": 1,
+    "MCQ-FAR-00254.mcq-steps": 1
+  }
+}

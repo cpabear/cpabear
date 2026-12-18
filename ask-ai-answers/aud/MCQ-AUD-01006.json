@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01006",
+  "hash": "206b7ab14c32",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to determine what additional evidence it needs about the remaining period. The ICFR opinion speaks as of December 31, so evidence from tests as of September 30 has to be carried forward to year-end.\n\n**Determine what additional evidence it needs about the remaining period.** This is the answer. When the auditor tests controls at an interim date, AS 2201 requires it to determine what additional evidence it needs about how they operated during the remaining period, here October 1 to December 31. That depends on the specific control and its risks, the results of the interim tests, how much evidence they provided, the length of the remaining period, and the possibility of significant changes in ICFR since September 30.\n\n**Nothing, because effective controls are presumed to stay so.** There is no such presumption. The opinion is about December 31, not September 30, and a control can change or break down in three months. Evidence that stops at the interim date does not reach the date of the opinion.\n\n**Retest every revenue control as of December 31.** This overcorrects. The September tests still count, and the auditor obtains only the additional evidence the remaining period calls for. Repeating all the testing would ignore the evidence already in hand.\n\n**Rely only on management's representation that the controls did not change.** A representation by itself does not show how the controls operated. The auditor decides what evidence the remaining period needs based on risk and the other factors, and a statement from management is not a substitute for that judgment.",
+      "followups": [
+        "Why does testing closer to year-end give more evidence?",
+        "What if Polar changed a revenue control in November?",
+        "Does a short remaining period always mean little extra work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor handles controls tested before year-end when the opinion on ICFR speaks as of year-end.\n\nThe idea is a trade-off. Testing a control over a longer period gives more evidence than testing it over a short one, and testing closer to year-end gives more evidence than testing earlier. The auditor balances the two: close enough to year-end to support an opinion as of that date, over a period long enough to show that the control works.\n\nWhen the auditor does test at an interim date, AS 2201 requires it to determine what **additional evidence** it needs about the **remaining period**. That roll-forward depends on:\n\n- the specific control and the risks associated with it;\n- the results of the interim tests and how much evidence they provided;\n- the length of the remaining period; and\n- the possibility of significant changes in ICFR since the interim date.\n\nA low-risk control with clean interim results and a short remaining period needs less additional evidence than a high-risk control tested months before year-end.\n\nHoneycomb tested Polar's revenue controls as of September 30 and found them effective, leaving three months to cover. The interim tests count, so there is no need to repeat them, but they stop at September 30, so the auditor cannot simply assume the controls held, or rest on management's word. It determines, from these factors, what roll-forward evidence October through December requires. See [Timing of Tests and Changes in Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#timing-of-tests-and-changes-in-controls).",
+      "followups": [
+        "How would a high-risk revenue control change the roll-forward?",
+        "Why not just test every control in December?",
+        "Would testing as of June 30 need more roll-forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01006.mcq-explain-choices": 1,
+    "MCQ-AUD-01006.mcq-concept": 1,
+    "MCQ-AUD-01006.mcq-remember": 1
+  }
+}

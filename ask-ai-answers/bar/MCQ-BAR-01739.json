@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01739",
+  "hash": "d279210ba7c0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01739.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is adopting a biennial budget for two fiscal years. Timing differences arise when appropriations cover a period other than the fiscal year, and a biennial budget appropriates for two years at once.\n\n**Charging encumbrances against appropriations.** This is a basis difference. The budget uses a basis of accounting other than the GAAP basis for the fund: it treats open orders as if spent, while modified accrual does not treat them as expenditures. Cash or near-cash budgeting is the other common basis difference.\n\n**Adopting the budget by program across funds.** This is a perspective difference. The budget is organized differently from the GAAP fund structure, with programs that cut across funds. When perspective differences are large enough, the government presents its schedules on the program structure of its legally adopted budget.\n\n**Adopting a biennial budget for two fiscal years.** This is the answer. The appropriations cover two years rather than the fiscal year the GAAP statements report, which makes it a timing difference. Continuing, project-length, and automatically re-appropriated appropriations are timing differences for the same reason.\n\n**Leaving a blended component unit out of the budget.** This is an entity difference. The budget covers different organizations or activities than the GAAP reporting entity. A budget that includes an organization outside the reporting entity is an entity difference too.\n\n| Type | How the budget differs from GAAP |\n|---|---|\n| Basis | Its basis of accounting |\n| Timing | The period its appropriations cover |\n| Perspective | How it is organized |\n| Entity | Which organizations or activities it covers |",
+      "followups": [
+        "What if perspective differences prevent fund-level comparisons?",
+        "Is cash-basis budgeting a basis or timing difference?",
+        "Why does naming the type help with the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01739.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four kinds of difference between budgetary reporting and GAAP reporting.\n\nThe idea: a budget and the GAAP statements can disagree for different reasons, and the reason decides how the reconciliation handles the gap. Asking what makes them differ sorts each item into one of four kinds.\n\nThe rule:\n\n- **Basis differences:** the budget uses a basis of accounting other than the GAAP basis for the fund, such as cash or near-cash budgeting or encumbrances charged as expenditures.\n- **Timing differences:** appropriations cover a period other than the fiscal year, such as biennial budgets and continuing, project-length, or automatically re-appropriated appropriations.\n- **Perspective differences:** the budget is organized differently from the GAAP fund structure, such as by program across funds.\n- **Entity differences:** the budget covers different organizations or activities than the GAAP reporting entity, such as a budget that leaves out a blended component unit.\n\nApplied to Grizzly County: only the biennial budget concerns the period the appropriations cover, so it is the timing difference. Charging encumbrances is a basis difference, a program budget is a perspective difference, and a budget without a blended component unit is an entity difference.\n\nThe chapter's [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences) section has the full table and GASB's rule for perspective differences too large for fund-level schedules.",
+      "followups": [
+        "How does an entity difference show up in the reconciliation?",
+        "Is a continuing appropriation a timing difference?",
+        "Which budget-to-GAAP difference is most common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01739.mcq-explain-choices": 1,
+    "MCQ-BAR-01739.mcq-concept": 1
+  }
+}

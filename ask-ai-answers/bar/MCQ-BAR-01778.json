@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01778",
+  "hash": "239c94c22153",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01778.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; ($800,000). Principal on capital-related debt moves resources between components; interest is an expense that reduces only unrestricted net position.\n\n**$0; ($200,000).** This records only the interest expense, as if paying principal changed no component. Paying principal reduces the debt against the courthouse, so net investment in capital assets rises by $600,000, and the $600,000 of cash that left reduces unrestricted net position.\n\n**$600,000; ($800,000).** This is the answer. Net investment in capital assets rises by the $600,000 of principal. Unrestricted net position loses all $800,000 of cash paid: $600,000 for principal and $200,000 for interest.\n\n**$600,000; ($600,000).** This handles the principal correctly but leaves out the interest. The $200,000 of interest is a Year 2 expense paid from unrestricted cash, so it reduces unrestricted net position and total net position.\n\n**$800,000; ($800,000).** This treats the whole payment as a reduction of the bonds. Interest does not reduce the debt; it is the cost of carrying it, so it has no effect on net investment in capital assets.\n\n```journal\nDr. Bonds Payable[l] 600,000\nDr. Interest Expense[x] 200,000\nCr. Cash[a] 800,000\n```\n\nTotal net position falls by $200,000, the interest expense: net investment in capital assets up $600,000 and unrestricted down $800,000. The bonds' $5,000,000 original amount does not enter the calculation.",
+      "followups": [
+        "What if the county paid pension obligation bonds instead?",
+        "How does depreciation on the courthouse change the components?",
+        "Does paying principal ever change total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01778.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how paying a capital-related bond changes the components of net position, and how interest differs from principal.\n\nThe idea: net investment in capital assets is capital assets less the debt still owed on them. Paying down that debt means the government owns more of its assets outright, so the component grows. The cash for the payment came from unrestricted resources, so unrestricted net position shrinks by the same amount. Nothing is lost; resources just move from one component to another. Interest is different. It does not reduce the debt; it is an expense, and an expense paid from unrestricted cash reduces unrestricted net position and total net position.\n\nThe rule: paying principal on capital-related debt from unrestricted cash raises net investment in capital assets and lowers unrestricted net position by the same amount, with no change in total net position. Interest expense reduces unrestricted and total net position.\n\nApplied to Kodiak County:\n\n- Principal of $600,000: net investment in capital assets up $600,000, unrestricted down $600,000.\n- Interest of $200,000: unrestricted down $200,000.\n- Net: net investment in capital assets up $600,000, unrestricted down $800,000, total down $200,000.\n\nSee [Paying Down Capital Debt](/bar/governmental-transactions-and-items/net-position-and-components#paying-down-capital-debt).",
+      "followups": [
+        "How does buying equipment with unrestricted cash change the components?",
+        "What happens to the components when Kodiak records depreciation?",
+        "What if the bonds had financed a pension contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01778.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the payment.** $800,000 in total: $600,000 of principal and $200,000 of interest.\n2. **Principal.** Bonds payable fall by $600,000. The bonds are capital-related, so net investment in capital assets rises by $600,000.\n3. **Interest.** The $200,000 is an expense. It does not touch the bonds, so it has no effect on net investment in capital assets.\n4. **Cash.** All $800,000 came from unrestricted cash, so unrestricted net position falls by $600,000 + $200,000 = $800,000.\n5. **Check total net position.** $600,000 - $800,000 = ($200,000), the interest expense.\n\nThe changes are $600,000; ($800,000). On the exam, separate principal from interest before classifying anything, and check that the component changes sum to the change in total net position.",
+      "followups": [
+        "What if Kodiak later sold the debt-free courthouse?",
+        "How does spending a restricted grant on bridges move components?",
+        "Does borrowing for the courthouse change total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01778.mcq-explain-choices": 1,
+    "MCQ-BAR-01778.mcq-concept": 1,
+    "MCQ-BAR-01778.mcq-steps": 1
+  }
+}

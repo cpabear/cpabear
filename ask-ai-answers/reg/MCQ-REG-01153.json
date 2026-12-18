@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01153",
+  "hash": "1f952ac0cdb4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000; $5,000. A capital loss carryforward keeps its character and joins the next year's netting in full, so Ravi's $5,000 short-term carryforward sits in the short-term group beside his 2026 short-term gain.\n\n**$2,000; $5,000.** This is the answer. Short-term: $7,000 - $5,000 = a $2,000 net gain. Long-term: $6,000 - $1,000 = a $5,000 net gain. Both groups end with gains, so nothing is offset across them.\n\n**$4,000; $5,000.** This uses only $3,000 of the carryforward, as if the annual limit capped it. The $3,000 limit applies only to a net capital loss deducted against ordinary income such as wages. A carryforward offsets capital gains without that limit.\n\n**$7,000; $0.** This puts the carryforward in the long-term group, where it wipes out the $5,000 net long-term gain. A carryforward keeps the character it had when it arose, so a short-term carryforward joins the short-term group.\n\n**$7,000; $5,000.** This leaves the carryforward out of the netting altogether, as if it could be used only against ordinary income. In a later year, the carryforward simply joins that year's netting along with the year's own gains and losses.\n\nThe wages do not affect the netting. With no net capital loss for 2026, the $3,000 limit never comes into play, and the carryforward is fully used.",
+      "followups": [
+        "What if the carryforward had been long-term instead?",
+        "What if the carryforward had been $15,000?",
+        "Would the answer change if Ravi filed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to a capital loss carryforward in a later year. The idea is that an unused capital loss is not a separate deduction waiting for ordinary income. It is a loss that moves into the next year and joins that year's capital gains and losses as if it had happened then.\n\nThe rule: an individual may deduct up to $3,000 of net capital loss against ordinary income each year ($1,500 for married filing separately). Any excess carries forward indefinitely and keeps its short-term or long-term character. In the later year, the carryforward joins the netting: a short-term carryforward goes into the short-term group, and a long-term carryforward into the long-term group. The $3,000 limit applies only to whatever net capital loss remains after that netting.\n\nApplied to Ravi: his $5,000 short-term carryforward joins his $7,000 short-term gain, leaving a $2,000 net short-term gain. His long-term items net to $6,000 - $1,000 = a $5,000 net long-term gain. Both groups end with gains, so the carryforward is used up in full against the short-term gain, and the $3,000 limit does not apply because there is no net loss.\n\nThe chapter covers this in [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
+      "followups": [
+        "Can an individual carry capital losses back to earlier years?",
+        "Which loss does the $3,000 deduction use up first?",
+        "How long can a capital loss carryforward last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place the carryforward by its character.** The $5,000 carryforward is short-term, so it goes into the 2026 short-term group.\n2. **Net the short-term group.** $7,000 gain - $5,000 carryforward = a $2,000 net short-term gain.\n3. **Net the long-term group.** $6,000 gain - $1,000 loss = a $5,000 net long-term gain.\n4. **Check for an offset across groups.** Both groups end with gains, so there is nothing to offset.\n5. **Check the $3,000 limit.** It applies only to a net capital loss, and Ravi has none, so the carryforward is used in full.\n\nThe answer is $2,000; $5,000. On the exam, write the carryforward into the right group first, then net as usual.",
+      "followups": [
+        "What would Ravi carry forward to 2027?",
+        "How would a $9,000 short-term carryforward change the result?",
+        "What if Ravi's long-term loss had been $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01153.mcq-explain-choices": 1,
+    "MCQ-REG-01153.mcq-concept": 1,
+    "MCQ-REG-01153.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01519",
+  "hash": "5438bb3b03f4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($5,000), a credit to compensation expense. A cash-settled SAR is a liability, remeasured at fair value at each reporting date, and the period's expense is whatever brings the liability to its new balance, up or down.\n\n**($5,000).** This is the answer. At December 31, Year 1, the liability is $12 × 10,000 × 1/4 = $30,000. At December 31, Year 2, it is $5 × 10,000 × 2/4 = $25,000. The liability falls by $5,000, so Year 2 brings a $5,000 benefit.\n\n**$0.** This assumes the expense cannot go below zero. For a liability award, cumulative cost follows the fair value down as well as up, so a drop in fair value produces a credit to compensation expense. Total cost for a liability award is not known until settlement.\n\n**$12,500.** This applies the new $5 fair value only to Year 2's quarter of the service period: $5 × 10,000 × 1/4. The remeasurement covers all service completed to date, including Year 1's quarter, so the whole liability is restated to $25,000.\n\n**$22,500.** This spreads the $9 grant-date fair value over four years, $90,000 / 4, the way an equity-classified award is treated. The SARs will be paid in cash, so they are remeasured each year, and the grant-date value plays no role.\n\n| Date | Fair value | Service done | Liability | Expense (benefit) |\n|---|--:|--:|--:|--:|\n| Dec 31, Year 1 | $12 | 1/4 | $30,000 | $30,000 |\n| Dec 31, Year 2 | $5 | 2/4 | $25,000 | ($5,000) |",
+      "followups": [
+        "What if the fair value rose to $8 at Year 3's end?",
+        "How would a nonpublic entity measure these SARs?",
+        "What happens to the liability after the SARs vest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting for a cash-settled award, which is classified as a liability.\n\nThe idea: the company will pay employees cash equal to the gain in the share price when they exercise, so its obligation rises and falls with the share price. The accounting tracks that obligation at every reporting date instead of fixing the cost at the grant date.\n\nThe rules:\n\n- A liability award is remeasured at fair value at each reporting date until it is settled.\n- Cumulative cost = fair value per award × number of awards × (service completed / total service period).\n- Each period's expense is the change in that cumulative amount. If fair value falls, the cumulative cost falls with it, and the entity records a credit to compensation expense.\n\nApplied to Grizzly: the $9 grant-date value never enters the accounting. At the end of Year 1, a quarter of the service is complete and each SAR is worth $12, so the liability is $30,000. At the end of Year 2, half the service is complete but each SAR is worth only $5, so the liability is $25,000. The $5,000 drop is recorded by debiting the SAR liability and crediting compensation expense. The cost will rise again if the share price recovers, and the final total will equal the cash Grizzly pays.\n\nSee [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars) for a full three-year schedule.",
+      "followups": [
+        "What entry records the Year 2 benefit?",
+        "How is the liability settled when employees exercise?",
+        "Would SARs settled in shares be remeasured too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01519.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the award.** Cash-settled SARs are liabilities, remeasured at fair value at each reporting date. Ignore the $9 grant-date value.\n2. **Liability at the end of Year 1.** $12 × 10,000 × 1/4 = $30,000.\n3. **Liability at the end of Year 2.** $5 × 10,000 × 2/4 = $25,000.\n4. **Year 2 expense is the change.** $25,000 - $30,000 = ($5,000).\n5. **Record it.** Debit the SAR liability and credit compensation expense for $5,000.\n\n```journal\nDec 31, Year 2\nDr. SAR Liability[l] 5,000\nCr. Compensation Expense[x] 5,000\n```\n\nYear 2 shows a $5,000 benefit. On the exam, compute the cumulative liability at each date first, then subtract; never apply the new fair value to just the current year's slice of service.",
+      "followups": [
+        "What would Year 3 expense be at a $10 fair value?",
+        "How does the entry change if fair value rises instead?",
+        "When does Grizzly stop remeasuring the SAR liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01519.mcq-explain-choices": 1,
+    "MCQ-BAR-01519.mcq-concept": 1,
+    "MCQ-BAR-01519.mcq-steps": 1
+  }
+}

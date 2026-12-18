@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00922",
+  "hash": "76fb943d46fd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Polar's claim is timely only under the 2-year rule, and a claim that relies on that rule can recover only the tax paid in the 2 years before the claim.\n\n**$0.** This treats the claim as too late because more than 3 years passed between the April 15, 2024, filing and the September 1, 2027, claim. But a refund claim is timely if it is filed within 3 years of filing or 2 years of payment, whichever is later. Polar paid $15,000 on June 1, 2026, so it has until June 1, 2028.\n\n**$10,000.** This subtracts the $15,000 from the $25,000 overpayment, as if the original $70,000 payment were the part still recoverable. The limit works the other way: the recent payment is inside the 2-year look-back, and the original payment is outside it.\n\n**$15,000.** This is the answer. The look-back runs from September 1, 2025, to September 1, 2027. The only payment in that window is the $15,000 paid on June 1, 2026, so Polar recovers $15,000 of its overpayment.\n\n**$25,000.** This refunds the whole overpayment, which would be right if the claim had been filed within 3 years of the return. Because Polar relies on the 2-year rule, the $70,000 paid with the return in April 2024 is outside the look-back and cannot come back.\n\n| Payment | Date | Within 2 years before the claim? |\n|---|---|---|\n| Tax shown on the return, $70,000 | April 15, 2024 | No |\n| Additional tax after the examination, $15,000 | June 1, 2026 | Yes |",
+      "followups": [
+        "What if Polar had filed its claim by April 15, 2027?",
+        "When does the 7-year refund period apply?",
+        "When does the IRS pay interest on a refund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the time limits on a refund claim and the cap on what a late claim can recover.\n\nThe idea: a taxpayer who overpaid can get the money back, but only for a limited time. The Code gives two windows, one tied to the return and one tied to each payment, and the later one controls. Because the payment window can stay open long after the return window closes, the Code limits a claim filed under it to the payments it covers.\n\nThe rule: a refund claim must be filed within 3 years of the date the return was filed or 2 years of the date the tax was paid, whichever is later. A claim that relies on the 2-year rule can recover only the tax paid in the 2 years before the claim. For bad debts and worthless securities, the period is 7 years.\n\nApplied to Polar: the return was filed April 15, 2024, so the 3-year window closed April 15, 2027. The $15,000 was paid June 1, 2026, so the 2-year window runs to June 1, 2028, and the September 1, 2027, claim falls within it. The look-back covers only payments made after September 1, 2025, which means the $15,000. The $70,000 paid with the return is outside it. So Polar recovers $15,000, not the full $25,000 overpayment.\n\nThe chapter's section on the [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations) covers both the assessment and refund periods.",
+      "followups": [
+        "How long does the IRS have to assess more tax?",
+        "Does an early return count as filed on the due date?",
+        "What if Polar's claim involved a worthless security?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00922.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the 3-year deadline.** Polar filed on April 15, 2024, so the 3-year period ended April 15, 2027. The September 1, 2027, claim is after it.\n2. **Find the 2-year deadline.** The additional tax was paid June 1, 2026, so the 2-year period ends June 1, 2028. The claim is timely under this rule.\n3. **Set the look-back window.** A claim that relies on the 2-year rule recovers only tax paid in the 2 years before the claim: September 1, 2025, to September 1, 2027.\n4. **Sort the payments.** The $70,000 paid April 15, 2024, is outside the window. The $15,000 paid June 1, 2026, is inside it.\n5. **Cap the refund.** The overpayment is $25,000, but only $15,000 was paid within the look-back. Polar recovers the lesser amount, $15,000.\n\nThe answer is $15,000. On the exam, decide first which rule makes the claim timely; if it is the 2-year rule, list the payments by date and keep only those in the look-back.",
+      "followups": [
+        "What if Polar had paid the $15,000 in July 2025?",
+        "What if the claim were filed on April 1, 2027?",
+        "Does the 2-year rule run from each separate payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00922.mcq-explain-choices": 1,
+    "MCQ-REG-00922.mcq-concept": 1,
+    "MCQ-REG-00922.mcq-steps": 1
+  }
+}

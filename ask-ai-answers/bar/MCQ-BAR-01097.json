@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01097",
+  "hash": "f0c177345974",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000: the finance director's $100,000 earmark plus the budget's use of fund balance, limited to the projected deficit of $350,000, $100,000 + $350,000 = $450,000.\n\n**$100,000.** This counts only the earmark and leaves out the Year 3 budget's use of existing fund balance. When next year's budget appropriates existing fund balance to eliminate a projected deficit, that amount is assigned, because the board has shown its intent to spend it in Year 3.\n\n**$450,000.** This is the answer. The budget appropriates $500,000 of fund balance, but budgeted expenditures exceed budgeted revenues by only $350,000, so only $350,000 is needed to cover the deficit. That $350,000 is assigned, and the $100,000 earmark by the finance director, under delegated authority, is assigned too.\n\n**$600,000.** This assigns the full $500,000 appropriated: $100,000 + $500,000 = $600,000. The assignment from next year's budget is limited to the projected excess of expenditures over revenues, $350,000. The other $150,000 remains unassigned.\n\n**$850,000.** This adds the $400,000 set aside by board ordinance for the jail renovation: $450,000 + $400,000 = $850,000. An ordinance of the board, the highest level of decision-making authority, is formal action, which makes that amount committed, not assigned.",
+      "followups": [
+        "Why is the assignment capped at the projected deficit?",
+        "Can an assignment push unassigned fund balance below zero?",
+        "Why is the jail renovation not assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the budget source of assigned fund balance, and the limit on it.\n\nThe idea: when a government plans to spend more next year than it expects to collect, it often balances the budget by drawing on fund balance it already has. That plan signals intent to use part of today's fund balance for next year's operations, so that part is assigned. But only the amount actually needed to close the gap reflects that intent. Appropriating more than the deficit does not make the extra spoken for.\n\nThe rule: if next year's budget uses part of existing fund balance to cover a projected deficit, the amount, up to the projected excess of expenditures over revenues, is assigned. Intent expressed by the governing body or an authorized official, short of formal action, is assigned; formal action of the highest level of decision-making authority is committed.\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Year 3 budget's use of fund balance, limited to the $350,000 deficit | Assigned | $350,000 |\n| Finance director's earmark for park equipment | Assigned | 100,000 |\n| Jail renovation, board ordinance | Committed | 400,000 |\n| Rest of the $500,000 appropriated | Unassigned | 150,000 |\n\nAssigned fund balance is $350,000 + $100,000 = $450,000. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "followups": [
+        "What other common source of assigned fund balance exists?",
+        "Who can assign fund balance besides the board?",
+        "How do encumbrances fit into assigned fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the projected deficit.** Budgeted expenditures exceed budgeted revenues by $350,000.\n2. **Cap the budget assignment.** The budget appropriates $500,000 of fund balance, but the assignment is limited to the deficit: the lesser of $500,000 and $350,000 is $350,000.\n3. **Classify the earmark.** The finance director acted under authority delegated by the board: assigned $100,000.\n4. **Classify the jail amount.** Set aside by board ordinance, so committed. Leave it out.\n5. **Add the assigned amounts.** $350,000 + $100,000 = $450,000.\n\nThe answer is $450,000.\n\nOn the exam, whenever a stem gives both the fund balance appropriated and the projected deficit, use the smaller number.",
+      "followups": [
+        "What if the projected deficit were $600,000?",
+        "Where does the extra $150,000 appropriated end up?",
+        "How does the board's ordinance differ from its budget adoption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01097.mcq-explain-choices": 1,
+    "MCQ-BAR-01097.mcq-concept": 1,
+    "MCQ-BAR-01097.mcq-steps": 1
+  }
+}

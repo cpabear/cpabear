@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01305",
+  "hash": "bcf73bb6569c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01305.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. An estimate revised for new information is a change in estimate, reported in current income; a mistake made with facts that existed when the statements were prepared is an error, corrected through opening retained earnings.\n\n**$0.** This treats both matters as changes in estimate because both involve estimates. Being an estimate does not keep an amount from being an error. The warranty liability was computed with the wrong sales figure, which is a mathematical mistake, and mathematical mistakes are errors.\n\n**$20,000.** The liability should have been 2% × $2,500,000 = $50,000, but the clerk recorded 2% × $1,500,000 = $30,000. Year 1 warranty expense and the liability were understated by $20,000, so Year 1 income and retained earnings were overstated. Polar reduces retained earnings at January 1, Year 2, by $20,000.\n\n**$45,000.** This reverses the two treatments. The allowance was based on the information available at December 31, Year 1, and the customer's bankruptcy came in May, Year 2, after the statements were issued. That is new information, so the $45,000 loss goes into Year 2 income. Meanwhile the warranty mistake, the real error, is left uncorrected.\n\n**$65,000.** This corrects both matters through retained earnings. Only the warranty shortfall is an error; the bankruptcy is a change in estimate.\n\n| Matter | Cause | Treatment |\n|---|---|---|\n| Customer bankruptcy | New information in Year 2 | Change in estimate, Year 2 income |\n| Warranty shortfall | Wrong sales figure used in Year 1 | Error, prior period adjustment |\n\nThe $60,000 allowance balance does not enter the answer.",
+      "followups": [
+        "What entry corrects the warranty liability?",
+        "How would a 25% tax rate change the adjustment?",
+        "Is a lawsuit settled above its accrual an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01305.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a change in estimate and an error. Estimates often settle at amounts different from what was recorded, but that alone does not make the earlier statements wrong.\n\nThe rule: if the original amount was a good-faith estimate based on the information available when the statements were prepared, a later revision is a change in estimate. It goes into income in the period the new information arrives, and nothing is restated. An error comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed at the time. It is corrected by restatement, with a prior period adjustment to opening retained earnings. So the test is not whether the outcome differed, but whether the earlier statements used the facts available then.\n\nApplied to Polar:\n\n- The customer's bankruptcy happened in May, Year 2. At December 31, Year 1, the balance looked collectible on the facts then known, so the $45,000 loss is a change in estimate, recognized in Year 2.\n- Year 1 sales of $2,500,000 were known when the warranty liability was computed. Using $1,500,000 instead was a mathematical mistake, so the $20,000 understatement (2% × $1,000,000) is an error, and retained earnings at January 1, Year 2, falls by $20,000.\n\nThe chapter's clerk who dropped a zero from the attorneys' estimate is the same kind of case. See [Change in Estimate or Error?](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#change-in-estimate-or-error).",
+      "followups": [
+        "Is inventory overlooked in the year-end count an error?",
+        "Does a change in estimate ever need a disclosure?",
+        "What if the clerk had overstated the warranty liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01305.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each matter.** Ask whether the Year 1 statements used the facts available when they were prepared.\n2. **The bankruptcy.** It occurred in May, Year 2, after the statements were issued, and the balance looked collectible at year-end. That is new information: a change in estimate, reported in Year 2 income, with no adjustment to retained earnings.\n3. **The warranty liability.** Year 1 sales were known, and the clerk used the wrong figure. That is a mathematical mistake: an error.\n4. **Measure the error.** Correct liability: 2% × $2,500,000 = $50,000. Recorded: 2% × $1,500,000 = $30,000. Understatement: $50,000 - $30,000 = $20,000.\n5. **Apply the correction.** Year 1 expense was too low, so retained earnings was too high. Reduce it by $20,000.\n\nThe answer is $20,000. Exam habit: for each item, ask \"new information, or old facts misused?\" before computing anything.",
+      "followups": [
+        "Where does the $45,000 credit loss appear?",
+        "Would Polar restate Year 1 if it presents comparatives?",
+        "How is the prior period adjustment shown in retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01305.mcq-explain-choices": 1,
+    "MCQ-FAR-01305.mcq-concept": 1,
+    "MCQ-FAR-01305.mcq-steps": 1
+  }
+}

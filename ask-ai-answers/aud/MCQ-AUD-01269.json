@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01269",
+  "hash": "1ceef6cf7470",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Consider documenting the matter and whether to stay at Grizzly.\" Under the subordination of judgment interpretation, once discussion with the supervisor and escalation to higher levels have failed, the member considers documenting the matter, whether to continue the relationship with the employer, whether to communicate with third parties, and whether to consult legal counsel.\n\n**Accept the accounting, since the audit committee has approved it.** Going along with accounting she believes is materially misstated would subordinate her judgment, which the Integrity and Objectivity Rule forbids. Approval by those charged with governance does not make a material misstatement acceptable.\n\n**Consider documenting the matter and whether to stay at Grizzly.** This is the answer. She has already concluded that the position is not an acceptable alternative, discussed it with the controller, and taken it to the CFO and the audit committee. The last step is to weigh documentation, her continued employment, any responsibility to communicate with third parties such as regulators or the external auditor, and legal advice.\n\n**Resign at once, since the Code requires her to leave Grizzly.** The interpretation asks her to consider whether to continue her relationship with Grizzly. Leaving may turn out to be the right choice, but the Code does not require it, and it does not replace the other considerations.\n\n**Record the correcting entry herself, without anyone's approval.** The interpretation's steps are discussion, escalation, and then the considerations at the last step. Overriding her employer's approvals on her own is not one of them.\n\nThe $9,000,000 of pretax income is background. The question already tells you she concluded the misstatement is material, which is what moves her past the first step.",
+      "followups": [
+        "What if the controller's approach were an acceptable alternative?",
+        "Must she tell Grizzly's external auditor?",
+        "Whom should she go to after the controller refuses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the subordination of judgment interpretation of the Integrity and Objectivity Rule, which applies to members in business.\n\nThe idea: an accountant inside a company may be told by a boss to record something the accountant believes is wrong. Going along would mean subordinating professional judgment to someone else's, which the rule forbids. The interpretation gives a sequence for pushing back.\n\nThe rule: when a supervisor or another person in the organization disagrees about how something should be recorded or reported, the member:\n\n1. considers whether the supervisor's position is an acceptable alternative that does not materially misrepresent the facts; if it is, nothing further is required;\n2. if it would result in a material misrepresentation, discusses the concerns with the supervisor;\n3. if the difference is not resolved, takes it to the appropriate higher levels, such as the supervisor's superior, senior management, or those charged with governance; and\n4. if it is still not resolved, considers documenting the matter, whether to continue the relationship with the employer, whether there is any responsibility to communicate with third parties such as regulators or the external accountant, and whether to consult legal counsel.\n\nApplied to Grizzly: recording revenue for goods shipped after year-end is not an acceptable alternative, because it would materially misstate the statements. The assistant controller has discussed it with the controller and taken it to the CFO and the audit committee, with no change. She is at step 4. She should not accept the accounting, and the Code does not require her to resign at once or to make entries on her own.\n\nThe steps and the Bear Co. example are in [Members in Business: Disagreeing With a Supervisor](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#members-in-business-disagreeing-with-a-supervisor).",
+      "followups": [
+        "When is a supervisor's position an acceptable alternative?",
+        "Could she have to contact a regulator?",
+        "Which rule forbids subordinating her judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01269.mcq-explain-choices": 1,
+    "MCQ-AUD-01269.mcq-concept": 1
+  }
+}

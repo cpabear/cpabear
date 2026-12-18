@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01821",
+  "hash": "9232bc75d35c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a Basis of Accounting paragraph and no restricted-use alert. FRF for SMEs is a special-purpose framework in the other-basis category, so its report follows AU-C 800 like any other-basis report.\n\n**An opinion under GAAP.** FRF for SMEs is not GAAP, even though the AICPA issued it. It is a set of simplified accrual-basis principles that a privately held company may choose instead of GAAP. The opinion states that the statements are fairly presented in accordance with FRF for SMEs.\n\n**Basis of Accounting paragraph and a restricted-use alert.** The first half is right, but the alert is required only for contractual-basis statements and for regulatory-basis statements not intended for general use. FRF for SMEs is neither; it is in the other-basis category, and other-basis reports carry no alert.\n\n**Basis of Accounting paragraph and no restricted-use alert.** This is the answer. The report includes the emphasis-of-matter paragraph stating that the framework is a basis of accounting other than GAAP, and with no contractual or regulatory basis involved, no alert is needed. The bank's receipt of the statements does not change that.\n\n**Neither paragraph, as for IFRS.** This treats FRF for SMEs as a general-purpose framework. IFRS as issued by the IASB is general-purpose, so its report follows AU-C 700 with no Basis of Accounting paragraph and no alert. FRF for SMEs is not GAAP and not a general-purpose framework, so it is reported on under AU-C 800.\n\n| Framework | Standard | Basis of Accounting paragraph | Restricted-use alert |\n|---|---|---|---|\n| IFRS as issued by the IASB | AU-C 700 | No | No |\n| FRF for SMEs | AU-C 800 | Yes | No |\n| Contractual basis | AU-C 800 | Yes | Yes |",
+      "followups": [
+        "What is FRF for SMEs, and who may use it?",
+        "How does the opinion on FRF for SMEs statements read?",
+        "Are GASB-basis statements reported on under AU-C 800?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between general-purpose and special-purpose frameworks, and what that line does to the report.\n\nThe idea: \"special-purpose\" does not mean \"anything other than U.S. GAAP,\" and a framework written by a respected body can still be special-purpose. What matters is whether the framework is a general-purpose one or one of AU-C 800's five bases.\n\nThe rule: frameworks set by the bodies the AICPA's Council designates, such as U.S. GAAP from the FASB, the GASB's standards, and IFRS as issued by the IASB, are general-purpose, and their statements are reported on under AU-C 700 with no Basis of Accounting paragraph and no alert. The AICPA's FRF for SMEs is a set of simplified accrual-basis principles that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited under AU-C 800, and the report includes a Basis of Accounting paragraph but no alert.\n\nFor Panda, the opinion refers to FRF for SMEs, a Basis of Accounting paragraph states that the framework is a basis of accounting other than GAAP, and no alert restricts the report's use. The bank's receipt of the statements does not call for one, since only contractual and some regulatory bases need it.\n\nThe chapter's section on [Frameworks That Are Not Special-Purpose](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#frameworks-that-are-not-special-purpose) compares an IFRS report with an FRF for SMEs report.",
+      "followups": [
+        "Are GAAP statements with private company alternatives special-purpose?",
+        "What does the Basis of Accounting paragraph say here?",
+        "Which frameworks require a restricted-use alert?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01821.mcq-explain-choices": 1,
+    "MCQ-AUD-01821.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01452",
+  "hash": "ef021df6e497",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is review of the master file's change log by someone outside payroll. The clerk changed a rate in the master file without HR's approval, and the change log is where that change is recorded.\n\n**Supervisors' approval of hours.** Pay is hours times rate, and this control addresses only the hours. The friend worked every hour recorded, so the supervisor has nothing to reject. Choosing it means treating any payroll control as if it covered the whole calculation.\n\n**Comparison of the payroll register with HR's list of active employees.** This comparison finds people paid who should not be: fictitious employees and terminated employees left on the payroll. The friend is a real, active employee, so the name appears on both lists. The control addresses who is paid, not how much.\n\n**Review of the master file's change log by someone outside payroll.** This is the answer. Every change to the master file appears in the log. A reviewer independent of payroll, comparing the logged changes with HR's approvals, finds a rate increase from $24 to $31 that HR never approved.\n\n**Treasury's reconciliation of the payroll bank account.** The bank paid exactly the amounts payroll sent. A reconciliation shows whether those amounts were recorded correctly, not whether they were right in the first place.\n\nThe underlying problem is a design weakness: payroll clerks should not be able to change the master file at all. HR's exclusive control of the file would prevent the change; the change-log review detects it when that preventive control is missing or bypassed.",
+      "followups": [
+        "Who should control the employee master file?",
+        "How would a manager's register review catch this?",
+        "What controls address fictitious employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls in the payroll process, and which risk each one addresses.\n\nThe idea: payroll can go wrong in two ways. Pay can go to people who do not work for the entity, or it can be the wrong amount. A wrong amount comes from wrong hours or a wrong rate. Each control watches one of these, so the first step is to name which one went wrong.\n\nThe rule: payroll's four functions, personnel, timekeeping, payroll preparation, and payment, are kept apart. HR approves hires, rates, and terminations and alone can change the employee master file. Supervisors approve hours. Payroll calculates pay from approved hours and master-file rates and cannot change the file. Treasury releases pay and reconciles the payroll bank account. For wrong amounts, supervisors' approval addresses hours, and review of the master file's change log by someone outside payroll addresses rates. For people who do not work there, a comparison of the payroll register with HR's list of active employees is the detective control.\n\nApplied to Grizzly: the hours are right and the employee is real, so the problem is the rate. Grizzly's design already fails one control, because payroll clerks can edit the master file. The change-log review is what catches a rate change that went around HR, here from $24 to $31.\n\nSee [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
+      "followups": [
+        "Why should payroll have read-only access to the file?",
+        "What risk does the bank reconciliation address?",
+        "How are terminated employees kept off the payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01452.mcq-explain-choices": 1,
+    "MCQ-AUD-01452.mcq-concept": 1
+  }
+}

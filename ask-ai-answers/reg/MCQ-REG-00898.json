@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00898",
+  "hash": "21f2f14d4ed8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nothing more, since the CPA may rely on Bear's schedule in good faith. Circular 230 lets a practitioner rely in good faith on information the client provides without verifying it, unless the information appears incorrect, inconsistent, or incomplete.\n\n**Examine every receipt.** Due diligence as to accuracy does not turn a return engagement into an audit. The CPA must use care, but she need not vouch each item to a receipt when nothing in the client's information raises a question. The mistake is reading \"due diligence\" as \"verify everything.\"\n\n**Test a sample, as an auditor would.** Sampling is an audit technique, and Circular 230 sets no sampling requirement for preparing a return. The duty to dig further is triggered by what the information shows, not by a fixed test.\n\n**Nothing more, rely in good faith.** This is the answer. Bear's schedule lists the date, destination, and business purpose of each trip, agrees with the general ledger, and is close to the prior year's $79,000. The CPA has no reason to doubt any item, so she may use it as provided.\n\n**Written consent within 30 days.** Informed consent confirmed in writing within 30 days is how a client waives a conflict of interest. It has nothing to do with relying on client information, which needs no consent at all.\n\nThe limit on reliance is worth remembering. A practitioner may not ignore what the information implies. In the chapter's Grizzly example, a list of business expenses that includes family vacations and clothing looks incorrect, so the CPA must ask about those items rather than accept the client's labels.",
+      "followups": [
+        "What if the schedule included a family vacation?",
+        "Must the CPA tell Bear about errors on prior returns?",
+        "What does the competence duty require of a practitioner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the duty of diligence as to accuracy and its limit: good-faith reliance on client information.\n\nIn plain English, a tax practitioner is not the client's auditor. The practitioner must be careful in preparing returns and in everything it tells the IRS and clients, but it may take the client's information at face value unless something about it looks wrong.\n\nThe rule under Circular 230: a practitioner must use due diligence in preparing and filing returns, and may generally rely in good faith on information the client provides without verifying it. The practitioner may not ignore what the information implies, and must ask further questions when it appears incorrect, inconsistent, or incomplete.\n\nApplied here, Bear's schedule is detailed, agrees with the general ledger, and is in line with the prior year. The CPA has no reason to doubt any item, so she may use it as provided. Examining receipts or testing a sample would be allowed, but the rule does not require either. If the schedule had included items that looked personal, such as family vacations, she would have to ask about them before deducting them.\n\nSee [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner) for the other affirmative duties, including furnishing information to the IRS and advising a client of an omission.",
+      "followups": [
+        "What must a CPA do on finding a client's omission?",
+        "When must a practitioner give records to the IRS?",
+        "Does the due diligence rule for credits work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00898.mcq-explain-choices": 1,
+    "MCQ-REG-00898.mcq-concept": 1
+  }
+}

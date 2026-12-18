@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01726",
+  "hash": "3ad6a783b524",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the reasons business-type net position rose. The government-wide analysis must summarize the significant changes in both governmental and business-type activities and explain why they happened.\n\n**The reasons business-type net position rose.** This is the answer. A 12% rise is significant, and the draft says nothing about it. The county must add the cause, the airport's higher landing fees, and explain the change rather than only state its size.\n\n**An analysis of each nonmajor special revenue fund.** Nonmajor funds need no analysis in MD&A, even when their balances change, and these barely changed. GASB proposed an analysis of nonmajor funds in the aggregate but dropped it from the final standard. Fund-level analysis, for major funds only, is the second part of the detailed analyses, not part of the government-wide analysis.\n\n**A ten-year history of business-type net position.** Ten-year trends belong in the statistical section, under financial trends. MD&A compares the current year with the prior year.\n\n**A projection of next year's landing fee revenue.** A projection that depends on how much air traffic the airport will have is a forecast built on conditions not yet known, and MD&A does not present forecasts. If the higher fees carry into next year, the section on currently known facts, decisions, or conditions could describe that known decision, but a revenue projection does not belong in the government-wide analysis.\n\nFor each type of activity, the government-wide analysis covers what changed significantly, by how much, and why, including facts a reader may not know, policy changes, and economic factors.",
+      "followups": [
+        "Would the airport also need a major fund analysis?",
+        "What economic factors should the analysis mention?",
+        "Can the analysis just restate the percentage changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the government-wide analysis, the first part of MD&A's detailed analyses. The idea: the financial summary shows how the numbers changed, and the detailed analyses explain why. A reader should come away knowing what moved the government's financial position, for all of its activities, not just some of them.\n\nThe rule, under GASB 103: management summarizes the significant changes in the financial position and results of both governmental and business-type activities and explains their causes. The discussion should include facts a reader may not know, significant policy changes such as new tax rates or a hiring freeze, and important economic factors such as changes in the tax or employment base. It should explain why balances changed, and by how much, not merely restate amounts or percentages. The second part, the major fund analysis, then covers each major fund.\n\nApplied to Grizzly County: the draft explains the $600,000 drop in governmental activities' net position, which covers that type of activity. But business-type net position rose 12%, a significant change, and the draft is silent about it. The county must add the cause, the airport's higher landing fees. The nonmajor special revenue funds need nothing, a ten-year history belongs in the statistical section, and a projection is a forecast.\n\nThe chapter's section [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses) gives a sample paragraph of a government-wide analysis.",
+      "followups": [
+        "What should the major fund analysis explain?",
+        "How does MD&A treat commitments of a major fund?",
+        "Can the major fund analysis refer back to this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01726.mcq-explain-choices": 1,
+    "MCQ-BAR-01726.mcq-concept": 1
+  }
+}

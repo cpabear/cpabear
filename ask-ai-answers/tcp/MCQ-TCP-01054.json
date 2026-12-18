@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01054",
+  "hash": "4d859f8414b1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01054.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is selling a used van to the treasurer at half its value. Private inurement means part of the organization's net earnings benefits an insider, and a bargain sale to an officer does exactly that.\n\n**Buys books from an unrelated printer at its usual price.** No insider is involved, and the fund pays the going price, so nobody receives the fund's earnings. Ordinary purchases at fair prices are how a charity carries out its programs.\n\n**Pays its executive director what comparable charities pay.** The director is an insider, but reasonable pay for services the fund needs is not inurement. Only pay above what comparable organizations pay would benefit the director at the fund's expense.\n\n**Spends 1% of its budget lobbying for a literacy bill.** Lobbying is a separate rule from private inurement, and this lobbying benefits no insider. A §501(c)(3) organization may lobby as long as lobbying is not a substantial part of its activities, and 1% of its budget is not substantial.\n\n**Sells a used van to its treasurer at half its value.** This is the answer. The treasurer is an officer, so an insider, and a bargain sale moves half the van's value out of the fund's assets to the treasurer. That is private inurement, which can cost Bruin its exemption. Because Bruin is a public charity, the treasurer also faces the excise taxes on excess benefit transactions under §4958, which apply without revoking the exemption.\n\nThe test to apply in each case: is an insider involved, and does the insider receive more than the fund gets back?",
+      "followups": [
+        "How does private inurement differ from private benefit?",
+        "What excise tax would the treasurer owe on the van?",
+        "Would selling the van at full value be allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01054.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests private inurement, one of the problems that can cost a §501(c)(3) organization its exemption.\n\nThe idea: an exempt organization holds its assets for its exempt purposes and the public. It cannot be a vehicle for enriching the people who control it. Insiders may be paid fairly for real work, but they may not take the organization's earnings or assets on the side.\n\nThe rule: no part of the net earnings may benefit an insider, such as a founder, officer, or director. The chapter lists the common forms: excessive pay, bargain sales or rentals, and personal use of the organization's assets. A related rule, private benefit, requires the organization to serve public rather than private interests, even private interests of outsiders. At a public charity, an insider who receives an excess benefit also owes the §4958 excise taxes.\n\nApplied to Bruin: the treasurer is an officer, so an insider. Selling the van at half its value is a bargain sale that hands the treasurer the other half of its value, which is private inurement. The book purchase involves no insider and a fair price. The director's pay matches what comparable charities pay, so it is reasonable. The lobbying is a separate issue, and because it is insubstantial, it is allowed.\n\nThe chapter lists each problem that can cost an organization its exemption in [What Can Cost an Organization Its Exemption](/tcp/entity-tax-compliance/tax-exempt-organizations#what-can-cost-an-organization-its-exemption).",
+      "followups": [
+        "Can one political endorsement cost a charity its exemption?",
+        "What happens if a charity stops filing annual returns?",
+        "Who counts as a disqualified person under §4958?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01054.mcq-explain-choices": 2,
+    "MCQ-TCP-01054.mcq-concept": 2
+  }
+}

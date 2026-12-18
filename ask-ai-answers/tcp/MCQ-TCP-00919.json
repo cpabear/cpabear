@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00919",
+  "hash": "3c2d81a1ffa8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00919.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the balance forgiven at the end of an income-driven repayment plan. Forgiven debt is generally income, and student loans have only a few exclusions; the broad exclusion that covered this kind of forgiveness applied only to discharges in 2021 through 2025.\n\n**Disability discharge.** A student loan discharged because of the borrower's death or total and permanent disability is permanently excluded from income, so this discharge is tax-free in 2026.\n\n**Public service loan forgiveness.** Public service loan forgiveness has its own exclusion, separate from the one that expired, so a balance forgiven after 10 years of qualifying work at a city agency is tax-free.\n\n**Employer pays $4,000 of principal.** An employer's educational assistance program under §127 can pay up to $5,250 of an employee's student loan principal or interest tax-free for 2026. OBBBA made this permanent and indexes the limit after 2026 ($5,400 for 2027). The $4,000 payment is under the limit, and the borrower received no other assistance, so it is excluded.\n\n**Income-driven repayment forgiveness.** This is the one that is taxable. From 2021 through 2025, a broader exclusion covered most student loan discharges, including this one. That exclusion has expired, so a balance forgiven in 2026 is income unless another exclusion applies. The borrower is not insolvent, which rules out the insolvency exclusion.\n\n| Event in 2026 | Taxable? |\n|---|---|\n| Discharge for total and permanent disability | No |\n| Public service loan forgiveness | No |\n| $4,000 paid by the employer's §127 program | No |\n| Income-driven repayment forgiveness, solvent borrower | Yes |",
+      "followups": [
+        "What if the employer paid $6,000 of principal instead?",
+        "Who cannot take the student loan interest deduction?",
+        "Is the $5,250 employer limit indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00919.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which kinds of student loan relief are still tax-free after 2025. In plain English: when a lender forgives a debt, the borrower is normally treated as having income, because the borrower keeps money that no longer has to be repaid. Student loans get a few specific exceptions, and one broad exception has just ended.\n\nThe rules:\n\n- Discharges because of the student's death or total and permanent disability are permanently excluded.\n- An employer's educational assistance program can pay up to $5,250 a year of student loan principal or interest tax-free ($5,400 for 2027), now a permanent rule.\n- The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.\n\nApplied to the four borrowers: the disability discharge, the public service loan forgiveness, and the $4,000 employer payment each fit an exclusion that still exists. Forgiveness at the end of an income-driven repayment plan fit only the expired 2021 through 2025 exclusion, and the borrower is solvent, so the forgiven balance is income in 2026.\n\nSee [Student Loans](/tcp/personal-financial-planning#student-loans).",
+      "followups": [
+        "How much student loan interest can I deduct each year?",
+        "Does the employer exclusion cover interest as well as principal?",
+        "Would a death discharge be taxable after 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00919.mcq-explain-choices": 1,
+    "MCQ-TCP-00919.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01553",
+  "hash": "2533beeba7a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the specialist is employed by Honeycomb and subject to its quality management. AU-C 620 lists the matters that decide how much work the auditor does on its specialist's work, and this is the only choice that points toward less.\n\n**Employed by Honeycomb, subject to its quality management.** This is the answer. A specialist the firm employs is usually subject to its quality management policies, which the auditor considers in setting the extent of its work, so Honeycomb can usually do less.\n\n**Higher risk of material misstatement.** The risks of material misstatement in the matter are one of the factors, and higher risk calls for more work on the specialist's work, not less.\n\n**Most of the evidence on fair value.** The significance of the specialist's work to the audit is another factor. The more the audit rests on the specialist, the more closely Honeycomb examines the work.\n\n**No experience with the specialist.** The auditor's experience with the specialist's earlier work can reduce the work needed. With no history to draw on, Honeycomb does more.\n\n| Factor | Effect on the work |\n|---|---|\n| Higher risks of material misstatement | More |\n| Greater significance of the specialist's work | More |\n| Experience with the specialist's earlier work | Less |\n| Specialist subject to the firm's quality management | Usually less |\n\nWhatever the extent, Honeycomb still agrees with the specialist on the work and evaluates whether its findings, assumptions, methods, and source data are adequate.",
+      "followups": [
+        "What matters must Honeycomb agree on with its specialist?",
+        "What if the specialist's source data is out of date?",
+        "Does an outside specialist need a confidentiality agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor decides the extent of its procedures on an auditor's specialist's work.\n\nThe idea: using a specialist is not a matter of checking credentials and accepting the report. The auditor scales its work on the specialist's work to the situation, doing more where the risk and reliance are greater and less where it has reason for comfort.\n\nThe rule in AU-C 620: the auditor decides how much work to do on the specialist's work by considering\n\n1. the nature of the matter the specialist works on,\n2. the risks of material misstatement in that matter,\n3. the significance of the specialist's work to the audit,\n4. the auditor's experience with the specialist's earlier work, and\n5. whether the specialist is subject to the firm's quality management policies (a specialist employed by the firm usually is).\n\nThe auditor then agrees with the specialist on the work and evaluates whether the findings, significant assumptions and methods, and significant source data are adequate.\n\nApplied to Grizzly: higher risk, heavy reliance, and no history with the specialist each call for more work. A specialist employed by Honeycomb and covered by its quality management policies gives the firm a basis for doing less, so that is the circumstance most likely to reduce the work.\n\nSee [Working With an Auditor's Specialist](/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist).",
+      "followups": [
+        "What if the specialist's findings conflict with other evidence?",
+        "How is an auditor's specialist different from an IT auditor?",
+        "When does a problem with a specialist become a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01553.mcq-explain-choices": 1,
+    "MCQ-AUD-01553.mcq-concept": 1
+  }
+}

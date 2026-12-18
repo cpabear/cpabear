@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00310",
+  "hash": "c865ae7aaffb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00310.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reporting. COSO's reporting objectives cover reliable internal and external reporting, both financial and nonfinancial, so they include a published report on greenhouse gas emissions. Reconciling the figures to meter readings makes that report reliable.\n\n**Compliance.** Compliance objectives concern adherence to laws and regulations. No law requires Grizzly's report, so the reconciliation does not serve a compliance objective. If a law did require the report, the same control would also serve compliance.\n\n**Operations.** Operations objectives concern effective and efficient operations, including financial performance goals and safeguarding assets. The reconciliation does not make the plants run better or protect any asset; it checks the accuracy of a published report.\n\n**Reporting.** This is the answer. Reporting is broader than the financial statements. An external report on emissions is nonfinancial, but it is still reporting, and the reconciliation is there to make it reliable.\n\n**Safeguarding of assets.** This is not one of COSO's categories. Safeguarding assets against loss sits within the operations objectives rather than in a category of its own, and the reconciliation protects no asset in any case.\n\nThe word \"voluntary\" in the stem is what rules out compliance. It does not take the report out of the reporting category.",
+      "followups": [
+        "Would a legally required emissions report change the category?",
+        "Does internal reporting count under COSO's reporting objectives?",
+        "Which objective category does a financial statement auditor focus on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00310.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reach of COSO's reporting objectives, and how to place a control by asking what it is for.\n\nCOSO groups an entity's objectives into three categories:\n\n| Category | What it covers |\n|---|---|\n| Operations | Effective and efficient operations, including financial performance goals and safeguarding assets against loss |\n| Reporting | Reliable internal and external reporting, both financial and nonfinancial |\n| Compliance | Adherence to laws and regulations that apply to the entity |\n\nTwo details in the table decide this question. First, reporting is broader than the financial statements: it covers internal and external reports, financial and nonfinancial, so a sustainability report is within it. Second, safeguarding of assets is not a separate category; it is part of operations.\n\nGrizzly's emissions report is voluntary, external, and nonfinancial. Reconciling its figures to plant meter readings before publication makes the report reliable, which is a reporting objective. Because no law requires the report, the control serves no compliance objective, though it would if a law did. It does not improve operations or protect an asset either.\n\nSo the reconciliation mainly serves reporting. See [What Internal Control Is](/aud/internal-control/coso-framework#what-internal-control-is).",
+      "followups": [
+        "How does COSO define internal control?",
+        "Can one control serve two objective categories at once?",
+        "Where does safeguarding assets fit in COSO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00310.mcq-explain-choices": 1,
+    "MCQ-AUD-00310.mcq-concept": 1,
+    "MCQ-AUD-00310.mcq-remember": 1
+  }
+}

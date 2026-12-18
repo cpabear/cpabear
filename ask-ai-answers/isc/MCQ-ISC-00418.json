@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00418",
+  "hash": "a287f4dd8e4e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00418.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that its controls also address disasters, failures, and human errors. SP 800-53 states its purpose broadly: its security and privacy controls protect organizational operations and assets, individuals, other organizations, and the nation from a wide range of threats and risks, including hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks.\n\n**Its controls address hostile cyberattacks and nothing else.** This agrees with the director, and the director is wrong. Hostile attacks are one item on the catalog's list of threats, not the whole list.\n\n**Its controls also address disasters, failures, and human errors.** This is the answer. Floods are natural disasters, power failures are structural failures, and employee mistakes are human errors, so Kodiak can draw controls for all three from the same catalog: the Physical and Environmental Protection family, whose controls include emergency power and water damage protection; Contingency Planning, which restores operations after a disruption; and Awareness and Training, which reduces mistakes.\n\n**Its controls address only threats to federal information systems.** This mixes up applicability with purpose. The controls are required for federal information systems, but Revision 5 wrote them as outcomes so that any organization can use them, and the threats they address are not limited to federal systems.\n\n**Its controls address only privacy risks from processing personal data.** Revision 5 did integrate privacy controls into the catalog, but it remains a catalog of security and privacy controls against a wide range of threats.\n\nKodiak's being a private company with no government contracts is there to tempt the federal-only choice. It means only that Kodiak uses the catalog voluntarily.",
+      "followups": [
+        "Who is the target audience for SP 800-53?",
+        "What are an organization's responsibilities under SP 800-53?",
+        "Which family covers backups and alternate processing sites?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00418.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the purpose of NIST SP 800-53, Revision 5, one of the four things the blueprint asks you to recall about it, along with its applicability, target audience, and organizational responsibilities.\n\nSP 800-53 is a catalog of security and privacy controls. Its purpose is to give organizations controls that protect their operations and assets, individuals, other organizations, and the nation from a wide range of threats and risks: hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks. Deliberate attacks are only part of that list.\n\nThe breadth shows in its 20 control families. Several deal with exactly the threats the director thinks need another source:\n\n| Threat in the stem | Where the catalog addresses it |\n|---|---|\n| Floods and power failures | Physical and Environmental Protection, with controls such as emergency power and water damage protection |\n| Any disruption to operations | Contingency Planning, which restores operations afterward |\n| Employee mistakes | Awareness and Training |\n\nApplicability is a separate point from purpose. The controls are required for federal information systems, and Revision 5 wrote them as outcomes, without naming who must implement them, so that any organization can use them voluntarily. Kodiak, a private company with no government contracts, is in the second group. Like any user, it selects and tailors the controls it needs based on risk.\n\nSo the director is wrong about the catalog's purpose, and Kodiak needs no separate source: its controls also address disasters, failures, and human errors. See [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
+      "followups": [
+        "How does SP 800-53 differ from the NIST CSF?",
+        "What are common, system-specific, and hybrid controls?",
+        "What are organization-defined parameters in a control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00418.mcq-explain-choices": 2,
+    "MCQ-ISC-00418.mcq-concept": 2,
+    "MCQ-ISC-00418.mcq-remember": 2
+  }
+}

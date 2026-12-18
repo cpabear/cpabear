@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01787",
+  "hash": "d0bab83e07c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01787.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A $15,000 fraud committed by Polar's chief financial officer. Fraud of any size by senior management is one of the indicators of a material weakness.\n\n**A $40,000 theft by a warehouse clerk.** The indicator is fraud by senior management, not fraud by any employee. A clerk's theft that Polar's own controls detected is not an indicator, although the auditor still considers what it says about the controls over inventory.\n\n**A $90,000 misstatement found by the auditor that Polar's controls missed.** This mixes up the indicator. A material misstatement found by the auditor that the entity's controls would not have caught is an indicator. At $90,000 against $350,000 of materiality, this one is not material. The auditor still evaluates the deficiency behind it.\n\n**A $15,000 fraud committed by Polar's chief financial officer.** This is the answer. The amount is far below materiality, but this indicator does not depend on size. Fraud by senior management calls into question the integrity of the people at the top of the control system.\n\n**Missed second approvals that a monthly supervisory review would catch.** A compensating control, the supervisor's review of every purchase, makes a material misstatement unlikely. This is a deficiency, and at most a significant deficiency.\n\nThe four indicators of a material weakness:\n\n1. Fraud of any size by senior management.\n2. A restatement of previously issued statements to correct a material misstatement.\n3. A material misstatement found by the auditor that the entity's controls would not have caught.\n4. Ineffective oversight of financial reporting by those charged with governance.",
+      "followups": [
+        "Is a restatement of prior statements always an indicator?",
+        "How does a compensating control reduce a deficiency's severity?",
+        "Does a material weakness require an actual misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01787.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the indicators of a material weakness.\n\nThe idea: judging severity usually takes judgment about how likely a misstatement is and how large it could be. Some findings, though, point so strongly to a serious control problem that the auditor treats them as signs of a material weakness, whatever amount is involved.\n\nThe rule: a material weakness is a deficiency, or combination of deficiencies, such that there is a reasonable possibility that a material misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis. Indicators of a material weakness are fraud of any size by senior management, a restatement of previously issued statements to correct a material misstatement, a material misstatement found by the auditor that the entity's controls would not have caught, and ineffective oversight of financial reporting by those charged with governance.\n\nApplied to Polar: the CFO's $15,000 fraud is tiny next to the $350,000 materiality, but it is fraud by senior management, so it is an indicator. The other findings fall short. The clerk is not senior management. The $90,000 misstatement the auditor found is not material. The missed approvals are covered by a compensating review, which makes a material misstatement unlikely.\n\nSee [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity) for the two questions that decide severity and the chapter's examples.",
+      "followups": [
+        "What two questions decide a deficiency's severity?",
+        "How must a material weakness be communicated?",
+        "Can lesser deficiencies together become a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01787.mcq-explain-choices": 1,
+    "MCQ-AUD-01787.mcq-concept": 1
+  }
+}

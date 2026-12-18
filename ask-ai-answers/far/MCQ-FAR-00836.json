@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00836",
+  "hash": "a0f858f80a39",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.05. Basic EPS already counts the conversion shares from July 1. Diluted EPS treats the bonds as converted on January 1, so it adds the shares and the after-tax interest for the six months before conversion.\n\n**$2.81.** This adds all 60,000 conversion shares on top of the 30,000 weighted shares already in basic EPS: $1,097,500 ÷ (330,000 + 60,000) = $2.81. That counts the last six months twice. Diluted EPS adds the shares only for the period before conversion: 60,000 × 6/12 = 30,000.\n\n**$3.05.** This is the answer. Basic EPS uses 300,000 + 60,000 × 6/12 = 330,000 weighted shares. Diluted EPS adds 60,000 × 6/12 = 30,000 shares for January through June, and adds back the after-tax interest recognized in those months: $2,000,000 × 5% × 6/12 × (1 - 0.25) = $37,500. ($1,060,000 + $37,500) ÷ (330,000 + 30,000) = $1,097,500 ÷ 360,000 = $3.05.\n\n**$3.15.** This adds back a full year of after-tax interest, $2,000,000 × 5% × (1 - 0.25) = $75,000: $1,135,000 ÷ 360,000 = $3.15. The bonds were converted on July 1, so net income includes interest expense only for the first six months. Only that $37,500 would have been avoided.\n\n**$3.21.** This is basic EPS, $1,060,000 ÷ 330,000 = $3.21, which counts the new shares only from July 1. Diluted EPS also assumes conversion for the six months before July 1, and the bonds are dilutive: their incremental EPS is $37,500 ÷ 30,000 = $1.25, below $3.21.",
+      "followups": [
+        "What if the conversion had happened on October 1?",
+        "Why add back only six months of interest?",
+        "How would an option exercise during the year work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests diluted EPS when convertible bonds are **actually converted** during the year.\n\n**The idea.** Once the bonds convert, the new shares are real and go into basic EPS from the conversion date. But diluted EPS still asks what EPS would have been if conversion had happened at the start of the year. So diluted EPS fills in the part of the year before the actual conversion.\n\n**The rule.** For a conversion during the year, diluted EPS:\n\n- adds the conversion shares, weighted for the period **before** conversion, and\n- adds back the after-tax interest recognized in that period.\n\nTogether with the shares already in basic EPS, the conversion shares count for the whole year. The bonds are included only if they are dilutive.\n\n**Applied to Kodiak:**\n\n| | Basic EPS | Diluted EPS |\n|---|---:|---:|\n| Original shares | 300,000 | 300,000 |\n| Conversion shares, July to December (60,000 × 6/12) | 30,000 | 30,000 |\n| Conversion shares, January to June (60,000 × 6/12) | | 30,000 |\n| Denominator | 330,000 | 360,000 |\n| Numerator | $1,060,000 | $1,097,500 |\n| EPS | $3.21 | $3.05 |\n\nThe numerator adds $2,000,000 × 5% × 6/12 × (1 - 0.25) = $37,500, the after-tax interest for January through June. Incremental EPS of $1.25 is below $3.21, so the bonds are dilutive, and diluted EPS is $3.05. See [Securities Converted or Exercised During the Year](/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year).",
+      "followups": [
+        "What if the bonds had been antidilutive?",
+        "What happens to diluted EPS in the year after conversion?",
+        "Does basic EPS include any interest add-back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00836.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the basic denominator.** 300,000 shares all year, plus 60,000 shares from July 1: 300,000 + 60,000 × 6/12 = 330,000.\n2. **Compute basic EPS.** $1,060,000 ÷ 330,000 = $3.21.\n3. **Find the period before conversion.** January 1 to July 1: six months.\n4. **Compute the interest add-back.** Interest recognized before conversion: $2,000,000 × 5% × 6/12 = $50,000. After tax: $50,000 × (1 - 0.25) = $37,500.\n5. **Compute the added shares.** 60,000 × 6/12 = 30,000.\n6. **Test for dilution.** $37,500 ÷ 30,000 = $1.25, below $3.21, so dilutive.\n7. **Compute diluted EPS.** ($1,060,000 + $37,500) ÷ (330,000 + 30,000) = $1,097,500 ÷ 360,000 = $3.05.\n\nKodiak reports diluted EPS of $3.05.\n\nOn the exam, a quick check: in diluted EPS, the conversion shares should count as their full 60,000 for the year, split between basic (30,000) and the diluted add-on (30,000).",
+      "followups": [
+        "What if only half the bonds had converted?",
+        "What if the bonds had been issued at a discount?",
+        "How would a 21% tax rate change diluted EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00836.mcq-explain-choices": 1,
+    "MCQ-FAR-00836.mcq-concept": 1,
+    "MCQ-FAR-00836.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01578",
+  "hash": "03c7c1fe33de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 135. The guide's formula sizes the sample from the part of the population actually sampled, and the balances tested in full are added on top.\n\n**55.** This divides the $3,000,000 sampled population by $75,000 to get 40 and adds the 15 large balances, but it skips the assurance factor. The factor reflects the assessed risk of material misstatement and the risk that other substantive procedures miss a misstatement. With both at the maximum it is 3.0, which triples the sample.\n\n**120.** This is the right sample size: ($4,500,000 - $1,500,000) ÷ $75,000 × 3.0 = 120. But the question asks how many balances the auditor confirms in all, and the 15 balances over $100,000 are confirmed too.\n\n**135.** This is the answer: 120 sampled balances plus the 15 balances tested in full.\n\n**180.** This leaves the $1,500,000 of large balances in the population amount: $4,500,000 ÷ $75,000 × 3.0 = 180. Items tested in full are not part of the sample, so they come out of the population before the formula is applied and are counted separately.\n\nOverall materiality of $250,000 plays no part. The formula uses tolerable misstatement, which is set at or below performance materiality.",
+      "followups": [
+        "What assurance factor applies when both risks are low?",
+        "Can the auditor adjust the formula's result with judgment?",
+        "How would the sample change if tolerable misstatement were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to size a nonstatistical sample for a test of details with the AICPA's audit sampling guide.\n\nThe idea: a nonstatistical sample still needs a size, and it should be about as large as a well-designed statistical sample for the same test. The guide's formula ties the size to the same factors that drive a statistical sample.\n\nThe rule: sample size = population recorded amount ÷ tolerable misstatement × assurance factor. Two details matter. The population amount excludes the items the auditor will test in full, because those are not part of the sample. The assurance factor reflects two judgments: the assessed risk of material misstatement, and the risk that other substantive procedures aimed at the same assertion will fail to detect a material misstatement. It is 3.0 when both are at the maximum and falls to 1.0 when both are low.\n\nApplied to Panda: the population to sample is $4,500,000 - $1,500,000 = $3,000,000. Dividing by tolerable misstatement gives $3,000,000 ÷ $75,000 = 40, and with both risks at the maximum the factor is 3.0, so the sample is 120 balances. The auditor also confirms the 15 balances over $100,000, for 135 confirmations in all. The result is a guide, and the auditor can adjust it with judgment.\n\nSee [Sizing a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#sizing-a-nonstatistical-sample).",
+      "followups": [
+        "Why should a nonstatistical sample match a statistical one's size?",
+        "Why are items tested in full left out of the population?",
+        "How are misstatements in the large balances evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take out the items tested in full.** The 15 balances over $100,000 are confirmed in full, so the sampled population is $4,500,000 - $1,500,000 = $3,000,000.\n2. **Divide by tolerable misstatement.** $3,000,000 ÷ $75,000 = 40.\n3. **Apply the assurance factor.** Both risks are at the maximum, so the factor is 3.0: 40 × 3.0 = 120 balances in the sample.\n4. **Add the balances tested in full.** 120 + 15 = 135 balances confirmed in all.\n\nThe auditor confirms 135 balances. On the exam, read whether the question asks for the sample alone or for every item tested, and never put overall materiality in the formula.",
+      "followups": [
+        "What if the assurance factor were 2.0 instead?",
+        "Would the large balances still be tested if PPS were used?",
+        "How is the sample's misstatement projected afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01578.mcq-explain-choices": 1,
+    "MCQ-AUD-01578.mcq-concept": 1,
+    "MCQ-AUD-01578.mcq-steps": 1
+  }
+}

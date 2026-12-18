@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00964",
+  "hash": "a399dc1d9e50",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00964.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Discuss it apart from the county and refer to its own report.\" Whether MD&A discusses a discretely presented component unit is a matter of professional judgment based on its significance and its relationship with the primary government, and both point toward discussing the airport authority.\n\n**Discuss it apart from the county and refer to its own report.** This is the answer. The airport authority holds 80% of the component units' total assets, so it is significant compared with all of them together, and it depends on the county for operating subsidies, so it is closely related. MD&A should discuss it, keep its information distinct from the primary government's, and refer readers to its separately issued statements for detail.\n\n**Combine its results with the county's governmental activities.** MD&A focuses on the primary government and must keep information about discretely presented component units distinct from it. Blending the authority's results into governmental activities would blur exactly the line MD&A has to keep.\n\n**Leave it out, because MD&A covers only the primary government.** MD&A focuses on the primary government, but it does not exclude component units. A unit as large and as dependent on the county as the airport authority is one a reader would expect to see discussed.\n\n**Present its complete financial statements within the MD&A.** MD&A is an analysis, not a place for another entity's financial statements. Because the authority issues its own audited statements, MD&A can refer readers to them.\n\nThe library foundation and the housing corporation are small, so the county may judge that they need no discussion.",
+      "followups": [
+        "What if the airport authority were small and independent?",
+        "Does the airport authority prepare its own MD&A?",
+        "How does MD&A keep component unit information distinct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00964.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how MD&A treats discretely presented component units.\n\nThe idea: MD&A is about the primary government, the county itself. But some component units are big enough, or tied closely enough to the county, that a reader would be misled if MD&A said nothing about them. So GASB leaves the choice to judgment, with two guides, and requires that whatever is said about a component unit stay separate from the county's own analysis.\n\nThe rule: whether to discuss a particular discretely presented component unit depends on two things:\n\n1. Its significance compared with all of the government's discretely presented component units together.\n2. Its relationship with the primary government.\n\nWhen MD&A discusses a component unit, it keeps that information distinct from the primary government's. When the unit issues its own financial statements, MD&A can refer readers to them rather than analyze the unit in detail.\n\n| Component unit | Significance | Relationship | Approach |\n|---|---|---|---|\n| Airport authority | 80% of component unit assets | Depends on county subsidies | Discuss separately, refer to its report |\n| Library foundation, housing corporation | Small | Not described | May be left out, by judgment |\n\nThat is why the answer is to discuss the airport authority apart from the county and refer to its own report. See [Component Units and Special-Purpose Governments](/bar/governmental-financial-statements/managements-discussion-and-analysis#component-units-and-special-purpose-governments).",
+      "followups": [
+        "What does a special-purpose government's report include?",
+        "Is discussing a component unit ever required?",
+        "Why does MD&A focus on the primary government?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00964.mcq-explain-choices": 1,
+    "MCQ-BAR-00964.mcq-concept": 1,
+    "MCQ-BAR-00964.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01117",
+  "hash": "c64fadf85f30",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000 of interest income and a $12,000 distribution. Under §7872, a below-market loan from a corporation to a shareholder is treated as if the corporation distributed the interest not charged and the shareholder paid it back as interest.\n\n**$0; $0.** This takes the note at face value: no interest charged, so nothing to report. The loan is bona fide, so the $300,000 itself is not a distribution, but the missing interest is not ignored. Section 7872 imputes it at the applicable federal rate.\n\n**$0; $12,000.** This applies only the first half of the rule. Alex is treated as receiving the $12,000 from Polar, and then as paying it back as interest, which is income to Polar.\n\n**$12,000; $0.** This applies only the second half. Polar has interest income because Alex is treated as paying interest, and he pays it with the $12,000 Polar is treated as distributing to him first.\n\n**$12,000; $12,000.** This is the answer. Polar is treated as distributing $12,000 to Alex, and Alex as paying $12,000 of interest back. Polar reports the interest income.\n\n| Deemed step | Polar | Alex |\n|---|---|---|\n| Distribution of the interest not charged | Distributes $12,000 | Receives $12,000 |\n| Payment of interest | Reports $12,000 of interest income | Pays $12,000 of interest |\n\nPolar's interest income passes through by ownership, $6,000 to Alex and $6,000 to Dana, so Dana is taxed on half of the interest Alex is treated as paying. Because Polar has never had AE&P, the deemed distribution is tax-free to Alex to the extent of his stock basis.",
+      "followups": [
+        "What if the note charged interest at the federal rate?",
+        "What if the loan had no note or due date?",
+        "Why is Dana taxed on interest she never received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the tax treatment of a below-market loan from an S corporation to a shareholder. The idea: a corporation that lends money to an owner interest-free gives the owner the use of the money, which is worth something. Section 7872 makes that benefit visible for tax purposes.\n\nThe rules:\n\n- **Bona fide loan.** A real debt that both sides intend to be repaid, with features such as a written note, security, and repayment terms, is neither income nor a distribution when made.\n- **Below-market interest.** If the note charges less than the applicable federal rate, §7872 treats the interest not charged as distributed by the corporation to the shareholder and paid back by the shareholder as interest.\n- **Pass-through.** The interest income belongs to the corporation and passes through to all shareholders by ownership.\n\nApplied to Polar: the $300,000 loan is bona fide, so it is not a distribution. The note charges no interest, so the $12,000 of interest at the federal rate is treated as distributed to Alex and paid back to Polar. Polar reports $12,000 of interest income, $6,000 of which passes through to Dana. The deemed distribution to Alex is tax-free to the extent of his stock basis, since Polar has no AE&P.\n\nThe chapter covers both sides in [Loans From the Corporation to a Shareholder](/tcp/entity-tax-planning/tax-planning-for-s-corporations#loans-from-the-corporation-to-a-shareholder).",
+      "followups": [
+        "When is an advance treated as a distribution instead?",
+        "How would AE&P change the deemed distribution's tax?",
+        "What features show that a loan is bona fide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01117.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the loan.** A written note, security, and an intent to repay: the $300,000 is a bona fide loan, not a distribution.\n2. **Check the interest.** The note charges none, below the applicable federal rate, so §7872 applies.\n3. **Measure the interest not charged.** Interest at the federal rate: $12,000.\n4. **Apply the first deemed step.** Polar distributes $12,000 to Alex.\n5. **Apply the second deemed step.** Alex pays $12,000 of interest back, and Polar reports $12,000 of interest income.\n\nThe answer is $12,000 and $12,000. On the exam, a below-market loan to a shareholder produces two equal deemed amounts moving in opposite directions.",
+      "followups": [
+        "How much of the interest income does Alex report?",
+        "What if Polar charged 2% when the federal rate was 4%?",
+        "Does the deemed distribution reduce Polar's AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01117.mcq-explain-choices": 1,
+    "MCQ-TCP-01117.mcq-concept": 1,
+    "MCQ-TCP-01117.mcq-steps": 1
+  }
+}

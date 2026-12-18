@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01875",
+  "hash": "460d409d7f70",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01875.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is subrecipient monitoring. Telling a subrecipient the award's requirements, reviewing its performance, and following up on its audit findings are the duties of a pass-through entity toward its subrecipients.\n\n**Eligibility.** Eligibility asks whether only eligible individuals or entities received the program's benefits, tested by comparing participant files with the program's rules. Bruin selects the trainees, so eligibility testing would look at its selections. The procedure here looks at the county's oversight of Bruin instead.\n\n**Procurement and suspension and debarment.** This requirement covers purchases: following federal procurement standards and not contracting with suspended or debarred parties. It would apply to the $90,000 of scheduling software bought from Polar Inc., a contractor. Bruin is a subrecipient carrying out part of the program, not a vendor.\n\n**Reporting.** Reporting asks whether the financial and performance reports the county itself must file are accurate and timely. Reviewing Bruin's performance reports is a monitoring step, not a test of the county's own reports.\n\n**Subrecipient monitoring.** This is the answer. A pass-through entity must monitor its subrecipients. The auditor tests that the county told Bruin the award's requirements, oversaw its performance during the year, and followed up on the findings in Bruin's single audit.\n\nThe OMB Compliance Supplement identifies which of the 12 types of compliance requirements apply to each program it covers, and the auditor tests those that could have a direct and material effect on the major program.",
+      "followups": [
+        "How would the auditor test the Polar software purchase?",
+        "Does the $800,000 to Bruin count as Bear County's expenditure?",
+        "What if the Compliance Supplement does not cover the program?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01875.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the types of compliance requirements in the OMB Compliance Supplement, and in particular subrecipient monitoring.\n\nThe idea: a federal program comes with rules, and the Compliance Supplement sorts them into 12 types so the auditor can test each with suitable procedures. To recognize which type a procedure tests, ask what the procedure looks at.\n\nThe rule: for each major program, the auditor tests compliance with the requirements that could have a direct and material effect on the program. The 12 types are activities allowed or unallowed; allowable costs/cost principles; cash management; eligibility; equipment and real property management; matching, level of effort, earmarking; period of performance; procurement and suspension and debarment; program income; reporting; subrecipient monitoring; and special tests and provisions. Subrecipient monitoring requires pass-through entities to monitor their subrecipients.\n\nApplied to Bear County: the county passes $800,000 to Bruin Community Foundation, a subrecipient that selects the trainees, so the county is a pass-through entity with monitoring duties. The procedure looks at whether the county told Bruin the award's requirements, reviewed its performance reports, and followed up on its audit findings. All three are monitoring steps. The $90,000 paid to Polar for software is a purchase from a contractor, which falls under procurement, not monitoring.\n\nSee [Compliance Requirements and the Compliance Supplement](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement).",
+      "followups": [
+        "How would the auditor test cash management for this grant?",
+        "Which requirement covers costs charged after the grant ended?",
+        "How does a subrecipient differ from a contractor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01875.mcq-explain-choices": 1,
+    "MCQ-AUD-01875.mcq-concept": 1
+  }
+}

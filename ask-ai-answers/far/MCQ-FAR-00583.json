@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00583",
+  "hash": "5b911422383a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. A credit carryforward will reduce future tax dollar for dollar, so its deferred tax asset is the amount of the credit itself, with no rate applied.\n\n**$7,350.** This multiplies the $35,000 carryforward by the tax rate: $35,000 × 21%. That is how an NOL carryforward is measured, because a loss reduces taxable income. A credit reduces the tax itself, so applying the rate would understate it.\n\n**$35,000.** This is the answer. Panda earned $80,000 of credits and used $45,000 in Year 2, so $80,000 - $45,000 = $35,000 carries forward. Panda expects to have enough tax later to use it all, so no valuation allowance is needed and the deferred tax asset is $35,000.\n\n**$45,000.** This is the credit Panda used in Year 2. It reduced Year 2 current tax from $300,000 × 21% = $63,000 to $63,000 - $45,000 = $18,000, so it is already spent. The deferred tax asset is for the part still to be used.\n\n**$80,000.** This records the whole credit as a deferred tax asset. Panda already used $45,000 of it against its Year 2 tax.\n\nThe $300,000 of taxable income and the 21% rate are there for current tax only. Neither enters the measurement of the credit carryforward.",
+      "followups": [
+        "What entry records the credit carryforward's deferred tax asset?",
+        "What if Panda doubted it could use the carryforward?",
+        "Does a credit used this year create a temporary difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a tax credit carryforward is measured, and how that differs from an NOL carryforward.\n\nA tax credit, such as the research credit or a general business credit, reduces the tax itself, dollar for dollar, rather than taxable income. A credit used this year simply lowers current tax expense. When a credit cannot all be used this year, because the company owes too little tax or a limitation applies, the unused part carries forward. Like an NOL carryforward, it is a future tax benefit, so it creates a deferred tax asset, subject to the same valuation allowance assessment.\n\nThe difference is in measurement:\n\n| Carryforward | What it reduces later | Deferred tax asset |\n|---|---|---|\n| Net operating loss | Future taxable income | Loss × tax rate |\n| Tax credit | Future tax itself | The credit, no rate applied |\n\nPanda's tax before credits is $300,000 × 21% = $63,000. The limitation lets it use $45,000, so current tax expense is $18,000. The other $80,000 - $45,000 = $35,000 will cut future tax by exactly $35,000, so that is the deferred tax asset. Panda expects to use it, so no allowance is needed:\n\n```journal\nDec 31, Year 2\nDr. Deferred tax asset[a] 35,000\nCr. Income tax expense[x] 35,000\n```\n\nSee [Tax Credit Carryforwards](/far/special-topics-and-transactions/accounting-for-income-taxes#tax-credit-carryforwards).",
+      "followups": [
+        "Why doesn't the tax rate apply to a credit carryforward?",
+        "What is Panda's total income tax expense for Year 2?",
+        "How is a credit different from a deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00583.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the credit left over.** $80,000 earned - $45,000 used in Year 2 = $35,000 carried forward.\n2. **Decide how to measure it.** A credit reduces future tax dollar for dollar, so the deferred tax asset equals the credit, with no rate applied.\n3. **Check for a valuation allowance.** Panda expects enough tax in later years to use it all, so none is needed.\n4. **Report the asset.** $35,000.\n5. **Place the rest of the facts.** Tax before credits is $300,000 × 21% = $63,000; after the $45,000 credit used, current tax is $63,000 - $45,000 = $18,000.\n\nOn the exam, ask whether the carryforward reduces income or reduces tax. A loss reduces income, so multiply by the rate; a credit reduces tax, so take it as is.",
+      "followups": [
+        "What if Panda could use only $30,000 of the credits?",
+        "What would the deferred tax asset be for a $35,000 NOL?",
+        "How does the credit affect Panda's effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00583.mcq-explain-choices": 1,
+    "MCQ-FAR-00583.mcq-concept": 1,
+    "MCQ-FAR-00583.mcq-steps": 1
+  }
+}

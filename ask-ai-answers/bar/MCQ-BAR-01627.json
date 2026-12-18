@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01627",
+  "hash": "a4f147ac0a31",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01627.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the three and nine months ended March 31, Year 3 and Year 2. Under Article 10, an interim income statement covers both the latest quarter and the year to date, each compared with the same period of the preceding year.\n\n**The three months ended March 31, Year 3 and Year 2.** This gives the quarter but drops the year to date. Polar's fiscal year began on July 1, Year 2, so by March 31, Year 3, it has nine months of results, and the 10-Q must show them.\n\n**The nine months ended March 31, Year 3 and Year 2.** These are the periods for the statement of cash flows, which has no quarter-only column. The income statement shows the quarter as well as the year to date.\n\n**The three and nine months ended March 31, Year 3 and Year 2.** This is the answer. The quarter runs from January 1 to March 31, Year 3; the year to date runs from July 1, Year 2, to March 31, Year 3; and each is compared with the same period a year earlier.\n\n**The three and nine months, with the year ended June 30, Year 2.** This borrows the balance sheet's rule. The comparative balance sheet is at the end of the preceding fiscal year, June 30, Year 2, but the income statement compares like periods: a quarter with a quarter, nine months with nine months.\n\n| Statement | Periods in Polar's third-quarter 10-Q |\n|---|---|\n| Balance sheet | March 31, Year 3, and June 30, Year 2 |\n| Income statement | Three and nine months ended March 31, Year 3 and Year 2 |\n| Statement of cash flows | Nine months ended March 31, Year 3 and Year 2 |",
+      "followups": [
+        "Must the interim statements in a 10-Q be audited?",
+        "When does a 10-Q add a prior-year quarter-end balance sheet?",
+        "May interim financial statements be condensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01627.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the periods Article 10 of Regulation S-X requires in a Form 10-Q. The idea is that each statement shows the periods a reader needs to judge it: a balance sheet is a snapshot, so it is compared with the last audited one, while an income statement measures performance over time, so it is compared with the same stretch of time a year earlier.\n\nThe rule for each statement:\n\n- **Balance sheet:** the end of the most recent quarter and the end of the preceding fiscal year.\n- **Income statement (and comprehensive income):** the most recent quarter and the year to date, each with the same period of the preceding year.\n- **Statement of cash flows:** the year to date, with the same period of the preceding year.\n\nPolar's fiscal year ends June 30, so the year to date at March 31, Year 3, runs from July 1, Year 2: nine months. Its income statements therefore cover the three months and the nine months ended March 31, Year 3, each beside the same period ended March 31, Year 2. A fiscal year that does not end in December changes the dates, not the rule. Interim statements may be condensed, and an independent accountant reviews them, rather than audits them, before the company files.\n\nSee [Interim Financial Statements (Article 10)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10).",
+      "followups": [
+        "Why is the comparative balance sheet the last annual one?",
+        "Which balance sheets would Polar's March 31 10-Q show?",
+        "Does Article 10 decide how interim amounts are measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01627.mcq-explain-choices": 1,
+    "MCQ-BAR-01627.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00641",
+  "hash": "3b62fe1d6381",
+  "answers": [
+    {
+      "id": "MCQ-REG-00641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. An S corporation shareholder deducts losses only up to her stock basis plus her debt basis, and debt basis comes only from loans she makes to the corporation herself.\n\n**$12,000.** This stops at stock basis. Once stock basis reaches zero, losses reduce debt basis, the basis in loans the shareholder made directly to the corporation. Mara's $8,000 note gives her $8,000 more room.\n\n**$20,000.** This is the answer. Stock basis of $12,000 plus debt basis of $8,000 is $20,000. Mara deducts $20,000, which takes her stock basis and then her debt basis to zero, and the other $60,000 - $20,000 = $40,000 is suspended until she has basis again. She works full time in the business, so the loss is nonpassive, and the $20,000 she invested and lent is at risk, so the later hurdles cut nothing more.\n\n**$50,000.** This adds 30% of the bank loan, $100,000 × 30% = $30,000, to the $20,000 of basis, the way a partner adds a share of partnership liabilities. An S corporation shareholder gets no basis from the corporation's debts. A guarantee is not a loan from Mara: she has made no economic outlay unless she actually pays on it.\n\n**$60,000.** This is the draft's figure, the whole K-1 loss. It skips the basis limit, the first hurdle a pass-through loss must clear. The reviewer attaches Form 7203 and reports $20,000 on Schedule E.\n\nMara's 30% ownership matters only to the $50,000 trap. The K-1 already reports her share of the loss.",
+      "followups": [
+        "What happens if Grizzly repays Mara's $8,000 loan?",
+        "Would Mara get basis if she paid on the guarantee?",
+        "How does the suspended $40,000 get used later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first hurdle for a loss from an S corporation: basis.\n\nIn plain English, a shareholder can deduct losses only up to what she has put into the corporation, as stock or as money she lent it. When that runs out, the rest of the loss waits.\n\nBasis comes in two layers:\n\n| Basis | Comes from | Absorbs losses |\n|---|---|---|\n| Stock basis | Her investment in the stock, adjusted each year for her share of the corporation's items | First |\n| Debt basis | Loans she makes directly to the corporation | After stock basis reaches zero |\n\nA guarantee of the corporation's bank loan creates no basis, because the shareholder has made no economic outlay unless she actually pays on it. This is the key difference from a partnership, where a partner's basis includes her share of partnership liabilities.\n\nFor Mara: $12,000 of stock basis plus $8,000 of debt basis from her own note is $20,000. She deducts $20,000 of the $60,000 loss, both bases drop to zero, and $40,000 is suspended until she has basis again. The other hurdles do not cut further: she works full time, so the loss is nonpassive, and the $20,000 is at risk.\n\nThe answer is $20,000, reported on Schedule E with Form 7203 attached. The chapter's Exercise 2 has the same pattern on Avery's return: $20,000 of stock basis, a $10,000 loan that adds debt basis, and a guarantee of the bank line that adds nothing. See Message 6 of the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution-1).",
+      "followups": [
+        "What are the four hurdles for a pass-through loss?",
+        "What if Mara worked only 300 hours a year?",
+        "What does Form 7203 show for an S corporation shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00641.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with stock basis.** $12,000 at January 1, 2026. The K-1 reports no other items, so nothing adjusts it before the loss.\n2. **Add debt basis.** Mara lent Grizzly $8,000 under a written note, so she has $8,000 of debt basis.\n3. **Ignore the guarantee.** Guaranteeing the $100,000 Kodiak Bank loan adds nothing, because she has paid nothing on it. Her 30% ownership does not bring in a share of the bank debt, as it would for a partner.\n4. **Find the limit.** $12,000 + $8,000 = $20,000.\n5. **Apply the loss.** The K-1 loss is $60,000. She deducts $20,000: $12,000 against stock basis, then $8,000 against debt basis, leaving both at zero.\n6. **Suspend the rest.** $60,000 - $20,000 = $40,000 waits until she has basis again.\n7. **Run the later hurdles.** She works full time in the business, so the loss is nonpassive, and the $20,000 is at risk.\n\nThe answer is $20,000, reported on Schedule E with Form 7203 attached.\n\nOn the exam, a guarantee is the classic distractor in S corporation basis questions. Only money the shareholder actually lends to the corporation counts.",
+      "followups": [
+        "What if Mara had lent Grizzly $50,000 instead?",
+        "Where does the $20,000 go on Schedule E?",
+        "What if Mara's stock basis had been $70,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00641.mcq-explain-choices": 1,
+    "MCQ-REG-00641.mcq-concept": 1,
+    "MCQ-REG-00641.mcq-steps": 1
+  }
+}

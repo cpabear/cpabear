@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00234",
+  "hash": "eebf00f25baf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $735,000. In a basket purchase, the total cost, closing costs included, is allocated to the assets by their relative fair values.\n\n**$630,000.** This allocates the $1,260,000 by Grizzly's carrying amounts: $400,000 / $800,000 × $1,260,000. The seller's book values reflect Grizzly's old costs and depreciation, not what the assets are worth today, so they play no part in the allocation.\n\n**$660,000.** This records the land at $360,000 and the equipment at $240,000 and gives the building what is left: $1,260,000 - $360,000 - $240,000. When the total cost ($1,260,000) differs from the total fair value ($1,440,000), every asset shares the difference in proportion to its fair value, not the building alone.\n\n**$700,000.** This allocates only the $1,200,000 price: $840,000 / $1,440,000 × $1,200,000. The $60,000 of closing costs were paid to acquire all three assets, so they are part of the total cost being allocated.\n\n**$735,000.** This is the answer. Total cost is $1,200,000 + $60,000 = $1,260,000. The building's fair value is $840,000 of $1,440,000, or 7/12, so it receives 7/12 × $1,260,000 = $735,000. The land receives $315,000 and the equipment $210,000, and the three together make up the $1,260,000.",
+      "followups": [
+        "Why does the land's share of the cost matter?",
+        "What journal entry records this purchase?",
+        "How does the allocation affect future depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record a basket, or lump-sum, purchase. When one price buys several assets, the price has to be split among them, because each asset is accounted for differently afterward: land is not depreciated, and buildings and equipment are depreciated over different lives.\n\nThe rule: allocate the total cost of the purchase by the assets' **relative fair values**. Total cost means everything paid to acquire the group, so closing costs on the whole purchase are included. The seller's carrying amounts play no part; they record the seller's history, not what the assets are worth.\n\nFor Polar:\n\n| Asset | Fair value | Share | Allocated cost |\n|---|---:|---:|---:|\n| Land | $360,000 | 3/12 | $315,000 |\n| Building | $840,000 | 7/12 | $735,000 |\n| Equipment | $240,000 | 2/12 | $210,000 |\n| Total | $1,440,000 | | $1,260,000 |\n\nPolar paid $1,260,000 for assets worth $1,440,000, so each asset is recorded below its fair value, in proportion. The building's share is 7/12 of $1,260,000, or $735,000.\n\n```journal\nDr. Land[a] 315,000\nDr. Building[a] 735,000\nDr. Equipment[a] 210,000\nCr. Cash[a] 1,260,000\n```\n\nSee [Basket (Lump-Sum) Purchases](/far/assets/property-plant-and-equipment#basket-lump-sum-purchases).",
+      "followups": [
+        "Why not use Grizzly's carrying amounts at all?",
+        "Which of these three assets is never depreciated?",
+        "What if the appraisals totaled exactly $1,260,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total cost.** $1,200,000 price + $60,000 closing costs = $1,260,000. The closing costs were paid to acquire all three assets, so they are allocated with the price.\n2. **Total the fair values.** $360,000 + $840,000 + $240,000 = $1,440,000.\n3. **Find the building's share.** $840,000 / $1,440,000 = 7/12.\n4. **Allocate.** 7/12 × $1,260,000 = $735,000.\n5. **Check the total.** Land: 3/12 × $1,260,000 = $315,000. Equipment: 2/12 × $1,260,000 = $210,000. $315,000 + $735,000 + $210,000 = $1,260,000.\n\nThe answer is $735,000.\n\nWhen a basket question gives two columns of values, cross out the seller's carrying amounts first: only fair values drive the allocation.",
+      "followups": [
+        "Why are the closing costs included in the allocation?",
+        "What if Polar had paid exactly $1,440,000?",
+        "How is the land's allocated cost treated afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00234.mcq-explain-choices": 1,
+    "MCQ-FAR-00234.mcq-concept": 1,
+    "MCQ-FAR-00234.mcq-steps": 1
+  }
+}

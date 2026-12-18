@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01693",
+  "hash": "4acd9298b95f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01693.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honeycomb complied with both sets of standards in their entirety. A report may say the audit followed GAAS and another set of auditing standards only when every requirement of both sets was met.\n\n**Prepared under IFRS rather than U.S. GAAP.** This confuses auditing standards with a financial reporting framework. U.S. GAAP and IFRS describe how Kodiak prepares its statements; GAAS and the ISAs describe how Honeycomb audits them. An audit of statements prepared under U.S. GAAP can comply with the ISAs, so the framework is not the condition.\n\n**Complied with GAAS, which is converged with the ISAs.** Converged is not identical. The SASs largely track the ISAs, but meeting every GAAS requirement does not by itself meet every ISA requirement. Compliance with GAAS alone supports a reference to GAAS only.\n\n**Complied with both sets in their entirety.** This is the condition. If Honeycomb plans and performs the audit to meet every requirement of GAAS and every requirement of the ISAs, its report may say the audit was conducted in accordance with both. If it falls short of even one ISA requirement, the report refers to GAAS alone.\n\n**Investor agrees in writing.** The reference to both sets is a statement of fact about how the audit was performed. Who asks for it, and whether a user consents to it, cannot make it true. Only compliance can.\n\nKodiak's $45 million of revenue has no bearing on the answer.",
+      "followups": [
+        "What should the report say if one ISA requirement was missed?",
+        "Why might a nonissuer want an audit under the ISAs?",
+        "Which nonissuers must be audited under PCAOB standards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01693.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an auditor's report may say that the audit followed more than one set of auditing standards.\n\nThe idea is simple: the report's description of the standards followed is a factual claim, and it has to be true. A nonissuer with foreign lenders or owners may want an audit that also follows the International Standards on Auditing, so that readers abroad can rely on it. The SASs and the ISAs are largely converged, but they are not identical, so an audit that meets every GAAS requirement may still miss an ISA requirement.\n\nThe rule: the report may say the audit was conducted in accordance with both GAAS and another set of auditing standards only if the auditor complied with both sets in their entirety. If the audit fell short of any requirement of the other set, the report refers to GAAS alone.\n\nApplied to Kodiak: the foreign investor's request is the usual reason for such an audit, but the request does not satisfy the condition. Neither does Kodiak's choice of U.S. GAAP, which is a reporting framework rather than a set of auditing standards. What matters is whether Honeycomb met every requirement of both GAAS and the ISAs. If it did, the report may refer to both. If it met GAAS alone, the report refers to GAAS.\n\nSee [Reporting Under More Than One Set of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-under-more-than-one-set-of-standards) for the chapter's example of a nonissuer with a German lender.",
+      "followups": [
+        "Does a privately held broker-dealer's audit follow GAAS?",
+        "How should Honeycomb plan an audit to meet both sets?",
+        "Who sets the auditing standards for nonissuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01693.mcq-explain-choices": 1,
+    "MCQ-AUD-01693.mcq-concept": 1
+  }
+}

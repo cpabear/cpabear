@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01153",
+  "hash": "ca5f2aa0a71e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include a statement on each page that no assurance is provided. A preparation engagement under AR-C 70 has no report, so each page of the statements must carry a statement such as \"No assurance is provided on these financial statements.\"\n\n**Disclose in the statements that the CPA is not independent of Polar.** Independence is not required for a preparation engagement, and because there is no report, a lack of independence is not disclosed anywhere. The CPA's 5% ownership does not matter here.\n\n**Include a statement on each page that no assurance is provided.** This is the answer. With no report to carry the message, the legend on each page is how users learn that the CPA verified nothing and gives no assurance.\n\n**Issue a brief report disclaiming any opinion or assurance on the statements.** A preparation engagement has no report; the legend on each page takes its place. A disclaimer is used only when the legend cannot be included on each page.\n\n**Decline the engagement, because the notes will be omitted.** Statements prepared under AR-C 70 may omit substantially all disclosures, as long as the omission is clearly indicated and is not intended to mislead. The CPA can indicate it by adding a sentence to the legend.",
+      "followups": [
+        "What if the CPA cannot put the legend on each page?",
+        "Could the same CPA compile Polar's statements instead?",
+        "How should the omitted notes be indicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a preparation engagement protects users without a report. In a preparation engagement under AR-C 70, the accountant prepares financial statements from the entity's records but does not verify the information, issue a report, or provide assurance. Since no report goes out, the standard puts the warning on the statements themselves:\n\n- **Each page** carries a statement such as \"No assurance is provided on these financial statements.\"\n- If that statement cannot go on each page, the accountant issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws.\n\nTwo other rules make preparation the lightest rung of the ladder:\n\n- **Independence** is not required, and because there is no report, a lack of independence is never disclosed.\n- **Disclosures** may be omitted, substantially all of them, as long as the omission is clearly indicated on the face of the statements and is not intended to mislead.\n\nPolar's CPA owns 5% of Polar. That would rule out a review and would have to be stated in a compilation report, but it does not matter in a preparation engagement. The owner's wish to leave out the notes is allowed if the omission is clearly indicated, for example in the legend. What the CPA must do is include the statement on each page that no assurance is provided. See [Preparation Engagements (AR-C 70)](/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70).",
+      "followups": [
+        "What known departures must prepared statements disclose?",
+        "Does a preparation engagement require an engagement letter?",
+        "How does a compilation report disclose a lack of independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01153.mcq-explain-choices": 1,
+    "MCQ-AUD-01153.mcq-concept": 1,
+    "MCQ-AUD-01153.mcq-remember": 1
+  }
+}

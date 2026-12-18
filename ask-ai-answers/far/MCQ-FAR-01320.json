@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01320",
+  "hash": "de71c54ac55d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,440,000. On the acquisition date, consolidated assets are the parent's own assets after paying for the subsidiary, less the investment, plus all of the subsidiary's assets at fair value and goodwill.\n\n**$3,210,000.** This adds Polar's assets at fair value but leaves out goodwill. Bear's $750,000 price plus the $240,000 noncontrolling interest is $990,000, which exceeds Polar's $760,000 of identifiable net assets by $230,000. That residual is an asset in the consolidated balance sheet.\n\n**$3,240,000.** This adds Polar's $760,000 of net assets instead of its $960,000 of assets. Consolidation brings in assets and liabilities separately, each in full, so the $200,000 of liabilities belongs on the other side of the balance sheet rather than netted against the assets.\n\n**$3,440,000.** Bear's $3,000,000, less the $750,000 of cash paid, is $2,250,000. Adding Polar's assets at their $960,000 fair value (including the $60,000 customer list) and $230,000 of goodwill gives $3,440,000.\n\n**$4,190,000.** This starts from Bear's $3,000,000 without taking out the $750,000 of cash Bear paid. The figures given are from before the acquisition, so Bear's cash has to drop. Put another way, once Bear records the payment its assets include a $750,000 investment, which the elimination entry replaces with Polar's assets and goodwill; keeping it counts Polar twice.\n\nA balance check confirms the answer: liabilities of $1,100,000 + $200,000 = $1,300,000, plus equity of $1,900,000 + $240,000 = $2,140,000, total $3,440,000.",
+      "followups": [
+        "Does leaving out the customer list change total assets?",
+        "What would total assets be if Bear issued shares instead?",
+        "Why is the noncontrolling interest not a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to build the consolidated balance sheet on the acquisition date.\n\nThe idea: on the acquisition date nothing has happened yet inside the group. Polar has earned nothing for Bear, and there are no intercompany sales to remove. So the consolidated balance sheet is Bear's own balance sheet with its investment swapped for what the investment bought.\n\nThe rule: start from the parent's balance sheet after it has recorded the acquisition, with the cash paid gone and any shares issued in equity. Remove the investment. Add all of the subsidiary's assets and liabilities at fair value, including identifiable intangibles the subsidiary never recorded, add goodwill, and add the noncontrolling interest to equity. The parent's own assets and liabilities stay at their carrying amounts.\n\nApplied here, the twist is that Bear's figures are from before the acquisition. Paying $750,000 turns cash into an investment, so Bear's assets stay at $3,000,000, and removing the investment leaves $2,250,000. Polar's assets at fair value are $900,000 + $60,000 = $960,000. Goodwill is ($750,000 + $240,000) - ($960,000 - $200,000) = $230,000. Total assets are $2,250,000 + $960,000 + $230,000 = $3,440,000, and liabilities plus equity balance at the same amount.\n\nThe chapter works the same steps in [The Consolidated Balance Sheet on the Acquisition Date](/far/special-topics-and-transactions/business-combinations#the-consolidated-balance-sheet-on-the-acquisition-date).",
+      "followups": [
+        "What would consolidated liabilities be here?",
+        "Is Polar's customer list amortized after the acquisition?",
+        "Why is consolidated retained earnings Bear's alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01320.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the payment on Bear's books.** Cash falls $750,000 and an investment of $750,000 appears, so Bear's total assets stay at $3,000,000.\n2. **Remove the investment.** $3,000,000 - $750,000 = $2,250,000.\n3. **Add Polar's assets at fair value.** $900,000 of recorded assets + $60,000 customer list = $960,000.\n4. **Compute goodwill.** Identifiable net assets: $960,000 - $200,000 = $760,000. Goodwill: ($750,000 + $240,000) - $760,000 = $230,000.\n5. **Total the assets.** $2,250,000 + $960,000 + $230,000 = $3,440,000.\n6. **Check the balance.** Liabilities: $1,100,000 + $200,000 = $1,300,000. Equity: Bear's $3,000,000 - $1,100,000 = $1,900,000, plus the $240,000 noncontrolling interest, $2,140,000. Total: $3,440,000.\n\nTotal assets are $3,440,000. On the exam, note whether the parent's figures are before or after it recorded the acquisition, and take out the cash only once.",
+      "followups": [
+        "What if Bear's figures were after recording the acquisition?",
+        "How would a smaller customer list change goodwill?",
+        "What is consolidated equity here, in total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01320.mcq-explain-choices": 1,
+    "MCQ-FAR-01320.mcq-concept": 1,
+    "MCQ-FAR-01320.mcq-steps": 1
+  }
+}

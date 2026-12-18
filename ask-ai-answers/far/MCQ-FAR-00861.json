@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00861",
+  "hash": "ee6aab951a0a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00861.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 30.0%. DuPont analysis breaks ROE into net profit margin × total asset turnover × equity multiplier. The question gives the first two, and the third comes from the leverage figure: because assets equal liabilities plus equity, liabilities of 1.5 times equity mean assets of 1 + 1.5 = 2.5 times equity. So ROE = 8% × 1.5 × 2.5 = 30.0%.\n\n**12.0%.** This is margin times turnover, 8% × 1.5, which is return on assets. ROE also multiplies by the equity multiplier to capture leverage.\n\n**18.0%.** This uses the debt-to-equity ratio of 1.5 as the equity multiplier: 8% × 1.5 × 1.5. The multiplier is assets divided by equity, which is 1 plus the debt-to-equity ratio, or 2.5.\n\n**20.0%.** This multiplies margin by the equity multiplier, 8% × 2.5, and leaves out total asset turnover.\n\n**30.0%.** This is the answer: 8% × 1.5 × 2.5.\n\nEach wrong choice drops or misreads one of the three levers. Return on assets of 12% is the return on everything Kodiak uses, and leverage of 2.5 multiplies it into the 30% return on equity.",
+      "followups": [
+        "Why is the equity multiplier 1 plus debt-to-equity?",
+        "What would Kodiak's ROE be with no debt at all?",
+        "How would more debt change Kodiak's ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00861.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "DuPont analysis explains return on equity by splitting it into three levers:\n\nROE = net profit margin × total asset turnover × equity multiplier\n\n- **Net profit margin** (net income ÷ net sales): how much profit each sales dollar earns.\n- **Total asset turnover** (net sales ÷ average total assets): how many sales dollars each dollar of assets produces.\n- **Equity multiplier** (average total assets ÷ average total equity): how many dollars of assets each dollar of equity supports, a measure of leverage.\n\nEach fraction's denominator cancels the next one's numerator, so the product is simply net income ÷ average equity. Margin times turnover alone is return on assets.\n\nThe one extra step here is finding the equity multiplier from the debt-to-equity ratio. Because assets equal liabilities plus equity, dividing both sides by equity gives assets ÷ equity = (liabilities ÷ equity) + 1. Kodiak's liabilities are 1.5 times its equity, so its equity multiplier is 1.5 + 1 = 2.5.\n\n| Lever | Kodiak |\n|---|---:|\n| Net profit margin | 8% |\n| Total asset turnover | 1.5 |\n| Equity multiplier | 2.5 |\n| ROE: 8% × 1.5 × 2.5 | 30.0% |\n\nKodiak earns 12% on its assets (8% × 1.5), and holding $2.50 of assets for each $1.00 of equity lifts the return to its shareholders to 30.0%. See [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
+      "followups": [
+        "Can two companies with equal ROE differ in DuPont terms?",
+        "Which lever does a debt-funded stock buyback change?",
+        "Why does more leverage add risk even as ROE rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00861.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the DuPont formula.** ROE = net profit margin × total asset turnover × equity multiplier.\n2. **Fill in the given levers.** Net profit margin is 8%, and total asset turnover is 1.5.\n3. **Convert debt-to-equity into the equity multiplier.** Assets = liabilities + equity, so assets ÷ equity = 1.5 + 1 = 2.5.\n4. **Multiply.** 8% × 1.5 = 12.0%, which is return on assets, and 12.0% × 2.5 = 30.0%.\n\nOn the exam, read the leverage figure carefully. A question may state debt-to-equity, debt-to-assets, or the equity multiplier itself, and only the multiplier goes into DuPont. Had Kodiak's debt-to-assets ratio been given instead (0.60 here), the multiplier would be 1 ÷ (1 - 0.60) = 2.5.",
+      "followups": [
+        "What if debt-to-equity were 1.0 instead?",
+        "What net profit margin would give a 36% ROE?",
+        "Is a higher equity multiplier good or bad?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00861.mcq-explain-choices": 1,
+    "MCQ-FAR-00861.mcq-concept": 1,
+    "MCQ-FAR-00861.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01352",
+  "hash": "0c0a6a8a8d26",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Fair value is an exit price in an orderly transaction, so a price paid to a seller under duress does not set it, and transaction costs never enter it.\n\n**$460,000.** This is the price Polar paid, an entry price. The bank had been ordered to sell within one week, so it was a forced seller, one of the four situations in which the transaction price may not equal fair value. A forced seller's discount does not lower the fair value of what the buyer bought.\n\n**$465,000.** This adds the $5,000 broker fees to the price paid. It makes two mistakes: it starts from the forced-sale price, and it treats transaction costs as part of the asset. Fees belong to the transaction, not to the loans.\n\n**$495,000.** This starts from the right price, $500,000, but deducts the $5,000 fees. Transaction costs are not deducted in measuring fair value, because they are a cost of the transaction, not a characteristic of the loans.\n\n**$500,000.** This is the answer. Market participants would pay $500,000 for the loans in an orderly transaction in their principal market, and that exit price is the amount at which the fair value option measures the loans from the start.\n\nThe difference between fair value and the price paid, $500,000 - $460,000 = $40,000, is recognized in earnings at initial recognition, because no other standard says otherwise. The bank's $520,000 carrying amount is the seller's accounting number and plays no part.",
+      "followups": [
+        "What are the other situations where price and fair value differ?",
+        "Could a related-party purchase price ever be used?",
+        "What if the loans had been bought in an orderly sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a transaction price and fair value at initial recognition.\n\nWhen Polar buys an asset, the price it pays is an entry price. Fair value is an exit price: what Polar would receive to sell the asset in an orderly transaction between market participants. Usually the two match, because an asset bought in an orderly deal with an independent party, in the market where it would be sold, is worth what was just paid for it. ASC 820 names four situations in which they may not match: a related-party transaction, a transaction under duress or a forced sale, a price that covers a different unit of account (other items, or transaction costs), and a purchase in a market other than the principal market.\n\nThe rule: when a standard requires or permits an item to be measured at fair value at initial recognition and the transaction price differs, the item is measured at fair value, and the difference is recognized in earnings unless that standard says otherwise.\n\nApplied here: the bank had to sell within a week, so Polar's $460,000 price reflects duress, not an orderly sale. Polar elected the fair value option, so the loans are measured at the orderly price, $500,000, and the $40,000 difference is recognized in earnings. The $5,000 broker fees are transaction costs, which are never part of fair value.\n\nSee [Transaction Price and Fair Value](/far/special-topics-and-transactions/fair-value-measurement#transaction-price-and-fair-value).",
+      "followups": [
+        "Why is fair value an exit price rather than an entry price?",
+        "How can a different unit of account make price differ?",
+        "Are transport costs treated like transaction costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01352.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the situation.** The bank was ordered to sell within one week, so it was a forced seller. The $460,000 price may not be fair value.\n2. **Find the exit price.** Market participants would pay $500,000 in an orderly transaction in the principal market. That is fair value.\n3. **Set aside the costs.** The $5,000 broker fees are transaction costs. They are neither added to nor deducted from fair value.\n4. **Ignore the seller's books.** The bank's $520,000 carrying amount does not matter.\n5. **Measure the loans.** Polar records the loans at $500,000. The $40,000 difference from the price paid ($500,000 - $460,000) is recognized in earnings.\n\nThe loans are initially measured at $500,000. On the exam, when a question gives both a price paid and an orderly market price, check first whether one of the four situations applies.",
+      "followups": [
+        "What if the seller had been a related party?",
+        "Is a forced liquidation price ever fair value?",
+        "Where does the $40,000 difference get reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01352.mcq-explain-choices": 1,
+    "MCQ-FAR-01352.mcq-concept": 1,
+    "MCQ-FAR-01352.mcq-steps": 1
+  }
+}

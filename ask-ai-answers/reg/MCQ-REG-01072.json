@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01072",
+  "hash": "7dd949ca17a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. For an individual, the business income limit is the taxable income from all active trades or businesses plus wages earned as an employee, combined for both spouses on a joint return, and figured before Section 179, the deduction for one-half of self-employment tax, and any net operating loss carryover.\n\n**$30,000.** This uses only Ana's bakery, the business that bought the ovens. Wages count, because working as an employee is treated as a trade or business, and on a joint return Ben's wages are combined with Ana's business income.\n\n**$70,000.** This subtracts the $10,000 net operating loss carryover from $80,000. The limit is figured before any net operating loss carryover, so the carryover does not reduce it.\n\n**$77,900.** This subtracts the $2,100 deduction for one-half of self-employment tax. That deduction is also left out in figuring the limit.\n\n**$80,000.** Ana's $30,000 of bakery profit plus Ben's $50,000 of wages. The $4,000 of interest is investment income and does not count. The deduction is $80,000, and $100,000 - $80,000 = $20,000 carries forward.\n\n| Item | Counts toward the limit? |\n|---|---|\n| Ana's bakery profit before Section 179 | Yes, $30,000 |\n| Ben's wages | Yes, $50,000 |\n| Interest on savings | No |\n| Net operating loss carryover | No |\n| One-half of self-employment tax | No |",
+      "followups": [
+        "What if Ana's bakery had a $5,000 loss instead?",
+        "Do dividends ever count toward the limit?",
+        "How is the $20,000 carryover used in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Section 179 business income limit as it applies to individuals.\n\nThe idea: Section 179 cannot be used to create a loss from business activity. For a corporation, the limit is its taxable income from the business. For an individual, it draws on a broader set of income than its name suggests, and drafts often get it wrong.\n\nThe rule: the limit is the taxable income from all the trades or businesses the individual actively conducts during the year, added together, so a loss from one reduces income from another. Wages, salaries, and tips count, because working as an employee is treated as a trade or business. Investment income, such as interest, dividends, and brokerage gains, does not. The total is figured before the Section 179 deduction itself, the deduction for one-half of self-employment tax, and any net operating loss carryover. On a joint return, both spouses' amounts are combined. Any amount elected above the limit carries forward.\n\nApplied here: Ana's bakery earned $30,000 before Section 179, and Ben earned $50,000 of wages, for a limit of $80,000. The interest is investment income, and the net operating loss carryover and the self-employment tax deduction are ignored. They deduct $80,000 of the $100,000 elected and carry $20,000 forward.\n\nSee [The Business Income Limit for Individuals](/reg/property-transactions/how-to-review-a-depreciation-schedule#the-business-income-limit-for-individuals).",
+      "followups": [
+        "How does a corporation's business income limit differ?",
+        "Would a loss from Ben's side business reduce the limit?",
+        "Why fix Section 179 last in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each item and decide whether it counts.** Active business income and wages count; investment income does not.\n2. **Add the active business income.** Ana's bakery: $30,000, figured before Section 179.\n3. **Add wages, for both spouses on a joint return.** Ben's wages: $50,000. Running total: $30,000 + $50,000 = $80,000.\n4. **Leave out the rest.** The $4,000 of interest is investment income. The $10,000 net operating loss carryover and the $2,100 self-employment tax deduction do not reduce the limit.\n5. **Apply the limit.** Elected $100,000, limit $80,000: deduct $80,000 and carry $100,000 - $80,000 = $20,000 forward.\n\nThe deduction is $80,000. On the exam, mark every income item yes or no before adding, so investment income and the ignored deductions stay out.",
+      "followups": [
+        "What if Ben also ran a business with a loss?",
+        "How would $6,000 of dividends change the limit?",
+        "Is the Section 179 dollar limit applied first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01072.mcq-explain-choices": 1,
+    "MCQ-REG-01072.mcq-concept": 1,
+    "MCQ-REG-01072.mcq-steps": 1
+  }
+}

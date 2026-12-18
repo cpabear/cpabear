@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00860",
+  "hash": "5738339c195b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Documentation. A sound change process makes every change authorized, tested, documented, segregated, and reversible, and Kodiak's process has every element except a record of what each change actually did.\n\n**Authorization.** The IT manager approved each change request by email before work began, so the changes were authorized. An approval says a change may be made. It does not record what was actually altered, by whom, or when it went live.\n\n**Testing.** The QA team tested each change in staging before it reached production. Nothing in the facts suggests the testing failed, and test results alone would not show which change went live when.\n\n**Documentation.** This is the gap. Documentation is the record of what changed, who changed it, and when. Kodiak has none, so when overtime started going wrong in March, IT could not match the error to a change. An undocumented change makes problems impossible to trace, and it also leaves IT unsure what to roll back.\n\n**Segregation of duties.** A release manager, not the programmers, moved each change into production, so the person who wrote a change did not deploy it. Segregation is in place.\n\nIn practice, a ticketing record that follows each change from request through approval, testing, and deployment, together with the version control history of the code, gives Kodiak the trail it is missing.",
+      "followups": [
+        "What should a change ticket record for each change?",
+        "How does version control help trace a bad change?",
+        "Why does reversing a change depend on documentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what change management is for. Every change to a system is a chance to introduce an error, so the process has to control each change from request to deployment and leave a record behind.\n\nThe chapter lists five things a sound process makes every change:\n\n- **Authorized**, so only approved changes are made.\n- **Tested**, so it works and breaks nothing else before it reaches users.\n- **Documented**, so there is a record of what changed, who changed it, and when.\n- **Segregated**, so the person who writes a change is not the one who approves it and moves it into production.\n- **Reversible**, so a failed change can be rolled back.\n\nEach one guards against a different failure. An unauthorized change can slip in malicious code or errors, an untested change can corrupt data, and an undocumented change makes problems impossible to trace.\n\nKodiak's facts line up against the list: approval by email (authorized), QA testing in staging (tested), and a release manager deploying (segregated). What is missing is any record of what each change altered, who made it, or when it went live. That is exactly the failure the chapter describes: the overtime error appeared, and IT cannot trace it to the change that caused it. Without that record, Kodiak also cannot be sure what to reverse.\n\nSee [Purpose of Change Management](/isc/information-systems/change-management#purpose-of-change-management).",
+      "followups": [
+        "Does change management apply to hardware changes too?",
+        "How does change management relate to the SDLC?",
+        "Which SOC 2 criterion covers change management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00860.mcq-explain-choices": 1,
+    "MCQ-ISC-00860.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00016",
+  "hash": "9dd997945f67",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a bridge letter from the provider covering July to December. The Type 2 report ends June 30, Year 2, six months before Panda's December 31 year-end, and a bridge letter is how the provider speaks to that gap.\n\n**A Type 1 report on the provider's controls as of June 30, Year 2.** A Type 1 report addresses the design of controls at a single date, and June 30 is the last day the Type 2 report already covers. It says nothing about July through December, the months Panda is missing.\n\n**A bridge letter from the provider covering July to December.** This is the answer. A bridge letter, also called a gap letter, is a statement by the provider's management about whether the system or its controls changed materially between the end of the report period and a later date, here Panda's year-end. Because it is management's own statement and is not examined by the service auditor, it is weaker evidence than the report, so Panda may add its own procedures for the gap, such as reviewing the provider's incident notices.\n\n**The service auditor's working papers supporting the June 30 report.** The service auditor's working papers are not distributed to customers, and even if they were, they would cover the same period as the report, ending June 30.\n\n**The list of complementary user entity controls in the current report.** Complementary user entity controls are controls Panda itself must perform. They tell Panda nothing about the provider's controls after June 30.\n\nThe report's clean result, with no exceptions, does not reach past its own period. A Type 2 report speaks only to the period it covers.",
+      "followups": [
+        "Why is a bridge letter weaker evidence than the report?",
+        "How does a Type 1 report differ from a Type 2?",
+        "Would a bridge letter cover controls the provider carved out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing gap in a provider's SOC report and the bridge letter that fills it.\n\nA Type 2 report covers a stated period, often 12 months, and that period seldom ends on the customer's year-end. Panda's report runs July 1, Year 1, through June 30, Year 2, while Panda's fiscal year runs through December 31, Year 2. So the report covers the first six months of Panda's year and leaves the last six uncovered:\n\n| Part of Panda's Year 2 | Evidence about the provider's controls |\n|---|---|\n| January 1 to June 30 | The Type 2 report |\n| July 1 to December 31 | A bridge letter, plus Panda's own procedures |\n\nA bridge letter, also called a gap letter, is a statement from the provider's management saying whether the system or its controls changed materially between the end of the report period and a later date. It has a built-in weakness: it is management's own statement, not examined by the service auditor, so it is weaker evidence than the report itself. That is why the customer may add procedures of its own for the gap, such as reviewing the provider's incident notices for those months, and will use the next Type 2 report when it is issued.\n\nSo Panda should request a bridge letter covering July to December. The chapter's Bear Co. example does the same for a payroll provider whose report ends September 30. See [Reading a Provider's SOC Report](/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
+      "followups": [
+        "What incident notices should a provider send customers?",
+        "Does a SOC 2 report cover financial reporting controls?",
+        "What are complementary user entity controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00016.mcq-explain-choices": 1,
+    "MCQ-ISC-00016.mcq-concept": 1,
+    "MCQ-ISC-00016.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00634",
+  "hash": "a0697660ef4a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00634.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $960,000. The legal and advisory fees are expensed, and the bond issue costs reduce the bonds' carrying amount.\n\n**$0; $960,000.** The bonds are right, but this adds the $25,000 of legal and advisory fees to the cost of the investment, where they would end up in goodwill. Acquisition-related costs are expensed as incurred.\n\n**$0; $1,000,000.** This adds both the fees and the $40,000 of bond issue costs to the investment. Neither is part of the consideration: the fees are expensed, and the issue costs reduce the bonds' carrying amount.\n\n**$25,000; $960,000.** This is the answer. The fees are acquisition expense, and the bonds are reported at $1,000,000 - $40,000 = $960,000, as for any debt issue. The $40,000 is amortized to interest expense over the bonds' 10-year term.\n\n**$25,000; $1,000,000.** The expense is right, but this adds the $40,000 of issue costs to the investment and leaves the bonds at face. Debt issue costs reduce the carrying amount of the debt.\n\nBear's entry:\n\n```journal\nJan 1, Year 1\nDr. Investment in Polar[a] 1,000,000\nDr. Debt issue costs[cl] 40,000\nDr. Acquisition expense[x] 25,000\nCr. Bonds payable[l] 1,000,000\nCr. Cash[a] 65,000\n```",
+      "followups": [
+        "How is the $40,000 of issue costs amortized?",
+        "What consideration is used to measure goodwill here?",
+        "How would stock issue costs be treated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00634.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules about the costs of an acquisition.\n\n**Acquisition-related costs are expensed.** Finder's fees, advisory, legal, and accounting fees, and due diligence costs are paid to others to complete the deal. They are not part of what the sellers receive, so they are expensed as incurred and never reach goodwill.\n\n**Costs of issuing the securities follow their own standard.** When the acquirer pays with its own debt or equity, the costs of issuing those securities are treated as in any other issue: debt issue costs reduce the carrying amount of the debt, and stock issue costs reduce additional paid-in capital.\n\n| Cost | Amount | Treatment |\n|---|---:|---|\n| Legal and advisory fees | $25,000 | Acquisition expense |\n| Registering and issuing the bonds | 40,000 | Reduces the bonds to $960,000 |\n\nThe consideration is the bonds' $1,000,000 fair value, so the investment, and the amount used to measure goodwill, is $1,000,000. Neither cost changes it. The bonds start at $1,000,000 - $40,000 = $960,000, and the $40,000 is amortized to interest expense over the 10-year term, bringing the carrying amount up to face by maturity. See [Acquisition-Related Costs](/far/special-topics-and-transactions/business-combinations#acquisition-related-costs).",
+      "followups": [
+        "Why aren't the legal fees part of the consideration?",
+        "Do due diligence costs follow the same rule?",
+        "How are the issue costs shown in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00634.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the consideration.** The bonds were issued at a fair value equal to face: $1,000,000. That is the investment.\n2. **Classify the legal and advisory fees.** They are acquisition-related costs, expensed as incurred: $25,000 of acquisition expense.\n3. **Classify the registration and issue costs.** Costs of issuing the bonds reduce their carrying amount: $1,000,000 - $40,000 = $960,000.\n4. **Answer in the order asked.** Acquisition expense first, then the bonds' carrying amount: $25,000; $960,000.\n\nOn the exam, the only costs of an acquisition that are not expensed are those for issuing the securities, and they reduce the securities themselves, never the investment or goodwill.",
+      "followups": [
+        "What if Bear had paid with shares instead of bonds?",
+        "Does the bond issue change the goodwill computation?",
+        "What carrying amount will the bonds have at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00634.mcq-explain-choices": 1,
+    "MCQ-FAR-00634.mcq-concept": 1,
+    "MCQ-FAR-00634.mcq-steps": 1
+  }
+}

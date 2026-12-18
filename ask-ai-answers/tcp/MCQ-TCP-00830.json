@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00830",
+  "hash": "ab498ef9d8e8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Under §7872, the lender on a below-market loan reports interest at the applicable federal rate and is treated as transferring the forgone interest to the borrower. Whether the lender can deduct that transfer depends on the relationship: compensation is deductible, a dividend is not.\n\n**$0.** This deducts both deemed transfers, as if both borrowers were employees. Lane is a shareholder who does not work for Grizzly, so the transfer to Lane is a dividend, and a corporation cannot deduct dividends.\n\n**$4,000.** This switches the two deductions. It deducts the $6,000 deemed dividend to Lane and not the $4,000 of deemed compensation to Kai, so it takes $10,000 of interest less $6,000. The deduction belongs to the compensation, not the dividend.\n\n**$6,000.** This is the answer. Kai's loan gives Grizzly $4,000 of interest income and a $4,000 compensation deduction, which cancel. Lane's loan gives $6,000 of interest income with no deduction.\n\n**$10,000.** This counts the interest income on both loans but forgets the deduction for the compensation to Kai. A deemed payment of compensation is deductible like any other wages.\n\n| Loan | Deemed transfer | Interest income | Deduction | Net effect |\n|---|---|---|---|---|\n| Kai, $100,000 | Compensation | $4,000 | $4,000 | $0 |\n| Lane, $150,000 | Dividend | $6,000 | $0 | $6,000 |\n| Total | | $10,000 | $4,000 | $6,000 |\n\nThe borrowers' use of the money does not affect Grizzly. It decides only whether Kai and Lane can deduct the deemed interest they pay, and personal interest is not deductible.",
+      "followups": [
+        "How do Kai and Lane report the imputed amounts?",
+        "What if Grizzly charged 2% interest instead?",
+        "How would a parent's loan to a child differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §7872 recasts a below-market loan, and why the relationship between lender and borrower decides the lender's tax result.\n\nThe idea: an interest-free loan quietly gives the borrower something of value, the use of money for free. Section 7872 makes that visible by treating the lender as charging interest at the applicable federal rate, paying the borrower enough to cover it, and getting it back as interest.\n\nThe rule: the lender reports the forgone interest as interest income. The deemed payment to the borrower takes its character from the relationship. Between an employer and an employee, it is compensation, which the employer deducts. Between a corporation and a shareholder, it is a dividend to the extent of earnings and profits, which the corporation cannot deduct. In a gift loan, it is a gift.\n\nApplied to Grizzly: Kai's $100,000 loan creates $4,000 of interest income and $4,000 of deductible compensation, with no net effect. Lane's $150,000 loan creates $6,000 of interest income and a $6,000 nondeductible dividend. Grizzly's taxable income rises by $6,000.\n\nSee [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning#imputed-interest-on-below-market-loans).",
+      "followups": [
+        "Can Kai deduct the deemed interest Kai pays?",
+        "What does Lane report as a result of the loan?",
+        "How is a below-market gift loan treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00830.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the forgone interest on each loan.** Kai: 4% × $100,000 = $4,000. Lane: 4% × $150,000 = $6,000.\n2. **Record Grizzly's interest income.** $4,000 + $6,000 = $10,000.\n3. **Classify each deemed transfer.** Kai is an employee, so compensation. Lane is a shareholder, so a dividend.\n4. **Take the deductions.** Compensation to Kai is deductible: $4,000. The dividend to Lane is not: $0.\n5. **Net the effect.** $10,000 - $4,000 = $6,000.\n\nThe answer is $6,000. On the exam, name the relationship first, because it decides whether the lender gets a deduction.",
+      "followups": [
+        "What if both loans were to employees?",
+        "How does each borrower's AGI change?",
+        "What if the applicable federal rate were 5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00830.mcq-explain-choices": 1,
+    "MCQ-TCP-00830.mcq-concept": 1,
+    "MCQ-TCP-00830.mcq-steps": 1
+  }
+}

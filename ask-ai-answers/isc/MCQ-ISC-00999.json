@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00999",
+  "hash": "82d405fedc73",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00999.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Ursa remains fully liable to Sun Bear for Den's failure. Under Article 28, a processor that engages another processor stays fully liable to the controller when that other processor fails to meet its data protection obligations.\n\n**Ursa is not liable, because Sun Bear did not object.** The chance to object answers a different question: whether Ursa may use Den at all. Under a general written authorization, Ursa must tell Sun Bear of an intended new processor, and Sun Bear may object. Sun Bear's silence let Ursa use Den, but it did not move responsibility for Den's performance away from Ursa.\n\n**Ursa is not liable, because its contract binds Den.** Binding Den to the same obligations is something Ursa had to do. It is a condition of engaging another processor, not a release from liability. If Den fails to meet those obligations, Ursa remains fully liable to Sun Bear.\n\n**Sun Bear should have signed its own contract with Den.** The chain of contracts runs downstream. The initial processor binds the other processor by contract, and the controller's part is to give its authorization and have the chance to object. Sun Bear needed no direct contract with Den.\n\n**Ursa remains fully liable to Sun Bear for Den's failure.** This is the answer. Article 28 says so directly: if the other processor fails to fulfill its data protection obligations, the initial processor remains fully liable to the controller for the other processor's performance.\n\nUrsa followed every step for engaging Den, so the engagement itself was proper. That does not shield it once Den fails. HIPAA builds a similar chain, where a business associate signs the agreement with its own subcontractor, but HIPAA does not require the covered entity to approve the subcontractor in advance.",
+      "followups": [
+        "What changes if Sun Bear gave only specific authorization?",
+        "What could Sun Bear do if it objected to Den?",
+        "Is Den a business associate if the backups held PHI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00999.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the GDPR handles a chain of processors: what a processor must do before hiring another one, and who answers to the controller when the second one fails.\n\nThe idea: a controller picks a processor it trusts and binds it by contract. If that processor quietly handed the data to someone else, the controller would lose control. So the GDPR lets the chain grow only with the controller's say-so, and it keeps the first processor on the hook for whoever it brings in.\n\nThe rule, from Article 28:\n\n1. A processor may not engage another processor without the controller's prior written authorization, specific or general.\n2. Under a general authorization, the processor must tell the controller of any intended addition or replacement, giving it the chance to object.\n3. The processor must bind the other processor by contract to the same data protection obligations.\n4. If the other processor fails to meet those obligations, the initial processor remains fully liable to the controller.\n\nApplied here: Sun Bear gave general written authorization, Ursa told Sun Bear about Den, Sun Bear did not object, and Ursa bound Den to the same obligations. Steps 1 through 3 were met, so the engagement was proper. When Den failed to apply the required security measures, step 4 applied: Ursa answers to Sun Bear for Den's failure.\n\nThe chapter covers this chain in [When a Processor Hires Another Processor](/isc/regulations-standards-and-frameworks#when-a-processor-hires-another-processor).",
+      "followups": [
+        "When is a processor treated as a controller?",
+        "What must the Article 28 contract between Sun Bear and Ursa include?",
+        "How does HIPAA handle a business associate's subcontractor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00999.mcq-explain-choices": 1,
+    "MCQ-ISC-00999.mcq-concept": 1
+  }
+}

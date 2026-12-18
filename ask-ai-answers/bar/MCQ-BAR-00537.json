@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00537",
+  "hash": "9ac87c87b218",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,400. The added units are distinct and priced at $19, their standalone selling price for Grizzly's larger volumes, so the modification is a separate contract, and the original contract continues unchanged: 500 × $25 + 100 × $19 = $12,500 + $1,900 = $14,400.\n\n**$11,400.** This prices all 600 Year 2 units at $19: 600 × $19. The 500 original units still belong to the original contract at $25.\n\n**$13,200.** This applies the prospective approach: remaining consideration of 500 × $25 + 500 × $19 = $22,000 spread over 1,000 remaining units is $22 a unit, and 600 × $22 = $13,200. That treatment is for added units priced below their standalone selling price. These are priced at it.\n\n**$14,400.** This is the answer: the 500 original units at $25 and the 100 added units at $19.\n\n**$15,000.** This prices all 600 units at the original $25: 600 × $25. The added units carry their own $19 price under the separate contract.\n\nThe $19 is lower than $25, but it is not a discount. The stem says $19 is Panda's standalone selling price for the added units at Grizzly's new volumes, and that is the price the separate-contract test compares with.",
+      "followups": [
+        "What if the added units' standalone selling price were $25?",
+        "How is the new contract's revenue recognized later?",
+        "What if the added units were not distinct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first branch of the contract modification rules: when a modification is a separate contract.\n\nThe idea: if the parties add goods at what those goods would sell for anyway, the change is really a new deal. Nothing about the old one needs to move. The seller finishes the original contract at the original price and accounts for the new goods at the new price.\n\nThe rule: a modification is a separate contract only if it adds distinct goods or services and the added price reflects their standalone selling price. Otherwise, it is accounted for prospectively, if the remaining goods are distinct from those already transferred, or with a cumulative catch-up, if they are not.\n\n| Test | Panda's modification |\n|---|---|\n| Adds distinct goods? | Yes, each unit is distinct |\n| Priced at standalone selling price? | Yes, $19 is the price for the added volume |\n| Treatment | Separate contract |\n\nYear 2 deliveries:\n\n- Original contract: 500 × $25 = $12,500\n- New contract: 100 × $19 = $1,900\n- Total: $14,400\n\nThe standalone selling price that matters is the one for the added goods in the circumstances of the modification. A price lower than the original can still be the standalone selling price, as here, where it reflects Grizzly's much larger volumes. That is why the answer is $14,400. See [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
+      "followups": [
+        "How would the prospective approach handle a $19 discount price?",
+        "When is a cumulative catch-up used instead?",
+        "Does a separate contract change Year 1's revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the added units.** Distinct: yes. Priced at standalone selling price: yes, $19 is Panda's standalone selling price for them. The modification is a separate contract.\n2. **Price the original units.** The original contract continues unchanged: 500 remaining units × $25 = $12,500.\n3. **Price the added units delivered.** 100 × $19 = $1,900.\n4. **Add.** $12,500 + $1,900 = $14,400.\n\nThe answer is $14,400.\n\nOn the exam, read the standalone selling price sentence carefully. Added goods at their standalone selling price form a separate contract; added goods below it mean a prospective or catch-up treatment. A low price alone tells you nothing until you compare it with the right standalone selling price.",
+      "followups": [
+        "What revenue remains on the new contract after Year 2?",
+        "What if Panda had delivered added units first?",
+        "How much did Panda recognize in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00537.mcq-explain-choices": 1,
+    "MCQ-BAR-00537.mcq-concept": 1,
+    "MCQ-BAR-00537.mcq-steps": 1
+  }
+}

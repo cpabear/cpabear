@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00242",
+  "hash": "a1a9c82f2220",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is customer 102, with $75,000. `ORDER BY` runs last, after `SELECT` has computed and named each total, so it can sort on the alias `Total`, and `DESC` puts the largest first.\n\n**Customer 102, with $75,000.** This is the answer. `GROUP BY` gives one row per customer, and the totals sorted from largest to smallest are 102 ($75,000), 101 ($30,000), 103 ($15,500), 104 ($7,000), and 199 ($4,000). Grizzly Inc.'s $45,000 + $30,000 is the largest.\n\n**Customer 199, with $4,000.** This is the smallest total, which would come first in an ascending sort, the default when no direction is stated. `DESC` reverses that and puts the largest first.\n\n**Customer 101, with $30,000.** This is the lowest customer number, the order the rows might come back in without any sort. `ORDER BY Total DESC` sorts on the totals, not the IDs.\n\n**An error, because the alias `Total` does not exist yet.** That would be true in a `WHERE` clause, which runs at step 2, before `SELECT` creates the alias at step 5. `ORDER BY` is step 7, the last, so the alias exists by then.\n\nA filter on the total would go in `HAVING`, written with the aggregate itself, such as `HAVING SUM(Amount) > 20000`, because `HAVING` also runs before `SELECT` names anything.",
+      "followups": [
+        "Why can WHERE not use the alias Total?",
+        "What would the first row be without DESC?",
+        "Does ORDER BY ever change which rows are returned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where `ORDER BY` sits in the processing order, and what that lets it see.\n\nThe idea: each clause can use only what exists by the time it runs. A column alias, such as `Total` for `SUM(Amount)`, is created when `SELECT` computes the output columns. Clauses that run before `SELECT` cannot use it; `ORDER BY`, which runs after, can.\n\n| Step | Clause | Refers to the total as |\n|---:|---|---|\n| 2 | `WHERE` | Cannot test a total at all |\n| 4 | `HAVING` | `SUM(Amount)`, the aggregate itself |\n| 5 | `SELECT` | Computes the total and names it `Total` |\n| 7 | `ORDER BY` | `Total`, the alias, since it runs last |\n\nIn this query, `GROUP BY CustomerID` gives five groups, `SELECT` names each sum `Total`, and `ORDER BY Total DESC` sorts them from largest to smallest: 102 ($75,000), 101 ($30,000), 103 ($15,500), 104 ($7,000), and 199 ($4,000). So the first row is customer 102, with $75,000.\n\nTwo more rules from the chapter settle the other choices. `ORDER BY` sorts ascending unless `DESC` is stated, so without `DESC` the first row would be customer 199. And a sort never adds or removes rows, so all five customers appear, including the orphan 199, only in a different order. See [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).",
+      "followups": [
+        "Where does the orphan customer 199 appear in this result?",
+        "How would I keep only totals over $20,000?",
+        "Why does WHERE run before GROUP BY?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00242.mcq-explain-choices": 1,
+    "MCQ-ISC-00242.mcq-concept": 1,
+    "MCQ-ISC-00242.mcq-remember": 1
+  }
+}

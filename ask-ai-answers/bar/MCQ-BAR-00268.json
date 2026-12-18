@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00268",
+  "hash": "2215608075fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4,454 units. With the per-unit contract, each unit saves $40 - $8 = $32 before tax, or $24 after tax, and the NPV is zero when the annual after-tax cash flow reaches $500,000 ÷ 3.790787 = $131,899.\n\n**4,122 units.** This ignores income taxes: $131,899 ÷ $32 = 4,122. The savings are taxed at 25%, and depreciation saves $25,000 of tax a year; both belong in the cash flow.\n\n**4,454 units.** This is the answer. Depreciation is $500,000 ÷ 5 = $100,000, which saves $100,000 × 25% = $25,000 of tax. The after-tax savings must supply $131,899 - $25,000 = $106,899, and at $32 × 75% = $24 a unit, that takes $106,899 ÷ $24 = 4,454 units.\n\n**5,496 units.** This leaves out the $25,000 depreciation tax shield, so it asks the after-tax savings to cover all $131,899: $131,899 ÷ $24 = 5,496.\n\n**5,563 units.** This uses the fixed price of $80,000 a year: ($106,899 ÷ 75% + $80,000) ÷ $40 = ($142,532 + $80,000) ÷ $40 = 5,563. Kodiak plans to take the per-unit price, which makes the contract a variable cost of $8 a unit.\n\nThe 7,000-unit budget does not enter the computation. It shows the cushion: volume could fall about 36% before the decision flips.",
+      "followups": [
+        "Why does the per-unit contract lower the flip point?",
+        "What is the machine's NPV at the budgeted 7,000 units?",
+        "At what volume do the two contract prices cost the same?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the flip value, the volume at which the NPV is exactly zero, and the effect of turning a fixed cost into a variable one.\n\nThe idea: the flip value tells management how far volume can fall before the machine stops earning its 10% return. The cost structure decides where that point sits. A fixed service contract must be paid even when volume is low; a per-unit contract shrinks with volume, so the machine needs fewer units to pay its way.\n\nThe rule: set the annual after-tax cash flow equal to the investment divided by the annuity factor, and solve for volume.\n\n| | Per-unit contract | Fixed contract |\n|---|---|---|\n| Annual cash flow needed | $500,000 ÷ 3.790787 = $131,899 | $131,899 |\n| Depreciation tax shield | $100,000 × 25% = $25,000 | $25,000 |\n| After-tax savings needed | $106,899 | $106,899 |\n| Equation | $32 × Q × 75% = $106,899 | ($40 × Q - $80,000) × 75% = $106,899 |\n| Flip volume | 4,454 units | 5,563 units |\n\nKodiak plans to take the per-unit price, so the flip point is 4,454 units, about 36% below the 7,000-unit budget. Under the fixed price it would be 5,563. The chapter's integrated case shows the same effect for Bear Co.: pricing its service contract per cooler lowers the flip point from 8,701 to 8,145 coolers, so the decision survives a deeper fall in sales. The answer is 4,454 units. See [Where the Decision Flips](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips).",
+      "followups": [
+        "How does a per-unit contract change operating leverage?",
+        "Which contract gives the higher NPV at 7,000 units?",
+        "Why must volume stay above the flip point for five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the annual cash flow needed.** $500,000 ÷ 3.790787 = $131,899 after tax.\n2. **Take out the depreciation tax shield.** $500,000 ÷ 5 = $100,000 of depreciation, which saves $100,000 × 25% = $25,000. The savings must supply $131,899 - $25,000 = $106,899.\n3. **Find the after-tax saving per unit.** With the per-unit contract, $40 - $8 = $32 before tax, and $32 × 75% = $24 after tax.\n4. **Divide.** $106,899 ÷ $24 = 4,454 units.\n5. **Compare with the budget.** (7,000 - 4,454) ÷ 7,000 = 36%, so volume can fall about 36% before the NPV turns negative.\n\nThe answer is 4,454 units.\n\nOn the exam, when a cost is priced per unit, take it out of the per-unit saving before the tax step. There is then no fixed cost to add back.",
+      "followups": [
+        "How would the flip volume change under the fixed price?",
+        "What if the per-unit price were $10?",
+        "Why isn't the 7,000-unit budget used in the calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00268.mcq-explain-choices": 1,
+    "MCQ-BAR-00268.mcq-concept": 1,
+    "MCQ-BAR-00268.mcq-steps": 1
+  }
+}

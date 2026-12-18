@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01225",
+  "hash": "3e5ad09b99f5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($35,000) in column (c) and $15,000 in column (d). Schedule M-3 reconciles each line as column (a) + column (b) + column (c) = column (d), with temporary differences in column (b) and permanent ones in column (c), signed by their effect on taxable income.\n\n**($35,000); $15,000.** This is the answer. Column (a) holds the $50,000 of interest income on the income statement. The $35,000 of municipal bond interest is never taxable, a permanent difference that reduces income, so it is a negative amount in column (c). Column (d) is the $15,000 of taxable corporate bond interest: $50,000 + $0 - $35,000 = $15,000.\n\n**$0; $15,000.** Column (d) is right, but the $35,000 difference has gone to column (b) as a temporary difference. Tax-exempt interest never becomes taxable in any year, so nothing reverses. It belongs in column (c).\n\n**$0; $50,000.** This treats all of the interest as taxable, as if municipal bond interest were like corporate bond interest. Interest on state and local bonds is excluded from taxable income, so there is a $35,000 permanent difference.\n\n**$35,000; $85,000.** This finds the right difference but gives it the wrong sign, so column (d) becomes $50,000 + $35,000. A difference that makes taxable income smaller than book income is negative.\n\n| Column | Amount |\n|---|---:|\n| (a) Income per income statement | $50,000 |\n| (b) Temporary difference | 0 |\n| (c) Permanent difference | (35,000) |\n| (d) Income per tax return | $15,000 |\n\nHow long Polar has held the bonds does not matter: tax-exempt interest is excluded whenever it is earned.",
+      "followups": [
+        "How would interest on debt carrying these bonds appear?",
+        "Where would a temporary difference on this line go?",
+        "Which corporations must file Schedule M-3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Schedule M-3 reports a permanent difference on an income line. The idea: Schedule M-3 does the same job as Schedule M-1, line by line, and labels each difference as temporary or permanent.\n\nEach line has four columns: (a) income or loss per the income statement, (b) temporary difference, (c) permanent difference, and (d) income or loss per the tax return, with (a) + (b) + (c) = (d). A difference that makes the tax amount smaller than the book amount is negative, and one that makes it larger is positive. A difference that will reverse goes in column (b); one that never will goes in column (c).\n\nPolar's income statement shows $50,000 of interest income, so column (a) is $50,000. Of that, $35,000 is municipal bond interest, which the tax law excludes from income permanently. It reduces the tax amount, so it goes in column (c) as ($35,000). Column (b) is $0, because nothing reverses, and column (d) is the $15,000 of taxable interest on the corporate bonds.\n\nOn Schedule M-1, the same $35,000 would be subtracted as income on the books that is not taxable.\n\nThe chapter's section on [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format) shows the columns with depreciation and a fine as examples.",
+      "followups": [
+        "How would bad debt expense over write-offs appear?",
+        "Why does the IRS want the two kinds of differences separated?",
+        "Is a nondeductible fine reported the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01225.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fill in column (a).** Interest income per the income statement: $50,000.\n2. **Find the tax amount.** Only the corporate bond interest is taxable: column (d) = $15,000.\n3. **Measure the difference.** $15,000 - $50,000 = ($35,000). It is negative because it reduces income.\n4. **Classify it.** Tax-exempt interest never becomes taxable, so the difference is permanent: column (c) = ($35,000), and column (b) = $0.\n5. **Check the line.** $50,000 + $0 - $35,000 = $15,000.\n\nThe answer is ($35,000) in column (c) and $15,000 in column (d). On the exam, fill in columns (a) and (d) first; the difference then needs only a sign and a column.",
+      "followups": [
+        "What if the difference reversed in a later year?",
+        "How would excess tax depreciation be entered?",
+        "What does Schedule M-1 show for the same interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01225.mcq-explain-choices": 1,
+    "MCQ-REG-01225.mcq-concept": 1,
+    "MCQ-REG-01225.mcq-steps": 1
+  }
+}

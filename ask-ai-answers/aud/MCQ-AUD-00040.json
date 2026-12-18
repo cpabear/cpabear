@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00040",
+  "hash": "7ddd81dba162",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the team competently applied the principles to the facts known by March 3. GAAS evaluate a professional judgment on whether it reflects a competent application of auditing and accounting principles and is consistent with the facts and circumstances known to the auditor up to the date of the auditor's report.\n\n**Whether the allowance proved adequate once the customer's bankruptcy was known.** That is hindsight. The fire and the bankruptcy happened in September, Year 2, six months after the March 3 report date. An estimate can turn out wrong because of events no one could have known about at the report date, and that alone does not make the judgment unsound.\n\n**Whether the inspectors would have reached the same conclusion.** Two competent auditors can weigh the same facts and reach different, equally supportable conclusions. The test is whether the team's judgment was a competent application of the principles, not whether the evaluator agrees with it.\n\n**Whether Panda's management agreed with the team's conclusion.** The allowance is management's estimate, and the auditor's job is to evaluate it. Management's agreement says nothing about the quality of the auditor's judgment.\n\n**Whether it competently applied the principles to the facts known by March 3.** This is the answer. The inspectors look at the documentation to see which facts the team had, its customers' payment histories and current credit reports, and how it weighed them under the guidance on estimates.\n\nThe September bankruptcy is there to distract. It may matter for Panda's Year 2 statements, but it cannot be used to fault a judgment made on March 3.",
+      "followups": [
+        "How does documentation help inspectors evaluate a judgment?",
+        "Who else second-guesses an auditor's judgments?",
+        "What facts would have made the allowance judgment unsound?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the yardstick for evaluating a professional judgment after the fact.\n\nJudgments get second-guessed by engagement quality reviewers, the firm's inspectors, regulators, and, after something goes wrong, plaintiffs. GAAS give all of them the same test. A professional judgment is evaluated on whether it:\n\n- reflects a **competent application of auditing and accounting principles**; and\n- is appropriate in light of, and consistent with, the **facts and circumstances known to the auditor up to the date of the auditor's report**.\n\nTwo things fall outside that test. The first is hindsight: an estimate that turns out wrong because of later events is not, for that reason alone, an unsound judgment. The second is the evaluator's own preference: two competent auditors can reach different, equally supportable conclusions on the same facts.\n\n| Counts | Does not count |\n|---|---|\n| What the team knew by March 3, Year 2 | The September bankruptcy |\n| How competently it applied the principles | Whether the inspectors would have agreed |\n| What the documentation shows | Whether management agreed |\n\nApplied here, the team based its conclusion on customers' payment histories and current credit reports, the facts available at the report date. The fire and bankruptcy came six months later. The inspectors evaluate the team against the principles and the facts known by March 3, which is why the documentation of those facts matters so much. See [How Judgments Are Evaluated](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-judgments-are-evaluated).",
+      "followups": [
+        "Can two competent auditors reach different conclusions?",
+        "What did the team need to document about the allowance?",
+        "Is an engagement quality reviewer held to the same test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00040.mcq-explain-choices": 1,
+    "MCQ-AUD-00040.mcq-concept": 1,
+    "MCQ-AUD-00040.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00273",
+  "hash": "37e358cf4340",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8.70%. The cost of preferred stock is the annual dividend divided by the net proceeds of issuing a share: 8% × $100 = $8, and $8 ÷ ($96 - $4) = $8 ÷ $92 = 8.70%.\n\n**6.52%.** This takes the cost after tax: 8.70% × (1 - 25%) = 6.52%. Preferred dividends are paid from after-tax income and are not deductible, so there is no tax adjustment.\n\n**8.00%.** This is the dividend rate on par value. Par only sets the size of the dividend, $8. The cost is that dividend divided by what Panda actually receives for each share, which is less than par.\n\n**8.33%.** This divides the $8 dividend by the $96 selling price, but ignores the $4 of flotation costs. Panda nets only $92 a share.\n\n**8.70%.** This is the answer: $8 ÷ $92 = 8.70%.\n\nThe 25% tax rate is there to distract. It would matter for the cost of debt, but preferred dividends get no deduction.",
+      "followups": [
+        "Why are flotation costs subtracted from the price?",
+        "How does preferred stock enter WACC?",
+        "Why is preferred usually cheaper than common equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost of preferred stock.\n\nPreferred stock usually pays a fixed dividend with no maturity date. Its cost to the company is the return that fixed dividend represents on the money the company actually raises by selling a share. Two details shape it. The par value only sets the dividend amount. And flotation costs reduce what the company receives, which raises the cost.\n\n$$k_p = \\frac{D_p}{P_p}$$\n\nThe numerator is the annual preferred dividend, and the denominator is the net issuance price: the selling price less flotation costs. Preferred dividends are not tax-deductible, so, unlike the cost of debt, there is no (1 - T) adjustment.\n\n| Item | Panda |\n|---|--:|\n| Annual dividend: 8% × $100 par | $8 |\n| Selling price | $96 |\n| Less flotation costs | (4) |\n| Net proceeds | $92 |\n| Cost: $8 ÷ $92 | 8.70% |\n\nThe cost is above the 8% stated rate because each share raises less than its par value. See [Cost of Preferred Stock](/bar/business-analysis-prospective/capital-structure#cost-of-preferred-stock).",
+      "followups": [
+        "What if the shares sold at par with no costs?",
+        "How is preferred stock different from debt for taxes?",
+        "Does preferred stock add financial leverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the annual dividend.** The rate applies to par: 8% × $100 = $8.\n2. **Compute the net proceeds.** $96 selling price - $4 flotation costs = $92.\n3. **Divide.** $8 ÷ $92 = 0.0870, or 8.70%.\n4. **Skip the tax step.** Preferred dividends are not deductible, so the 25% tax rate does not apply.\n5. **Compare with the stated rate.** 8.70% is above the 8% dividend rate because Panda nets only $92 for each $100 of par.\n\nThe answer is 8.70%.\n\nOn the exam, apply (1 - T) only to the cost of debt. Preferred and common dividends come out of after-tax income, so their costs need no adjustment.",
+      "followups": [
+        "What if flotation costs were 5% of the price?",
+        "How would a $7 dividend on $100 net proceeds compare?",
+        "Why does the par value not go in the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00273.mcq-explain-choices": 1,
+    "MCQ-BAR-00273.mcq-concept": 1,
+    "MCQ-BAR-00273.mcq-steps": 1
+  }
+}

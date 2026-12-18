@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01280",
+  "hash": "4a5916565372",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Denver partner who evaluates the lead partner's performance. The SEC's investment rules reach the firm and its covered persons, and a covered person's immediate family, including a spouse, may hold no direct investment in the audit client, however small.\n\n**Chicago tax senior manager.** The office category covers only partners, principals, and shareholders in the office where the lead audit engagement partner primarily practices. A senior manager in that office who has never served Polar is not a covered person, so the spouse's shares do not matter. The mistake is reading the office test as reaching everyone in the office.\n\n**Denver partner who evaluates the lead partner.** This is the answer. The chain of command includes anyone who supervises the audit, evaluates the audit engagement partner's performance or recommends his or her pay, or provides quality control or other oversight of the audit, up to the firm's chief executive. Location does not matter for this group. Because the partner is a covered person, the partner's spouse may own no Polar shares.\n\n**Denver tax senior associate with 25 hours.** The nonaudit services group covers partners, principals, shareholders, and managerial employees who provide ten or more hours of nonaudit services. The hours are over ten, but a senior associate holds none of those ranks. The mistake is applying the hours test without checking the rank.\n\n**Denver audit manager on other clients.** This person has no role on Polar's audit, no place in its chain of command, and no nonaudit work for Polar, and works outside the lead partner's office. None of the four groups applies.\n\n| Person | Group that could apply | Covered? |\n|---|---|---|\n| Chicago tax senior manager | Lead partner's office | No, partners only |\n| Denver partner who evaluates the lead partner | Chain of command | Yes |\n| Denver tax senior associate | Ten or more hours of nonaudit services | No, not managerial |\n| Denver audit manager | None | No |",
+      "followups": [
+        "Who counts as immediate family under the SEC's rules?",
+        "Would a tax manager with 12 hours of Polar work count?",
+        "Are specialists who consult with the audit team covered persons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who the SEC's investment rules reach. A large firm has thousands of people, and the SEC does not bar all of them from owning an audit client's stock. Most of its investment rules apply to the firm and to a defined group of **covered persons in the firm**, along with their immediate families.\n\nThe rule names four groups:\n\n1. the audit engagement team, including everyone who consults with it on technical or industry issues;\n2. the chain of command: people who supervise the audit or have direct management responsibility for it, evaluate the audit engagement partner's performance or recommend his or her pay, or provide quality control or other oversight of the audit, up to the firm's chief executive;\n3. other partners, principals, shareholders, and managerial employees who provide ten or more hours of nonaudit services to the client; and\n4. other partners, principals, and shareholders in the office where the lead audit engagement partner primarily practices.\n\nA covered person and his or her immediate family (spouse, spousal equivalent, and dependents) may hold no direct investment in the audit client, however small.\n\nApplied to Polar: the Denver partner who evaluates the lead partner is in the chain of command, wherever that partner works, so the spouse's shares impair independence even though they are immaterial. The Chicago senior manager fails the office test, which reaches partners only; the senior associate fails the nonaudit test, which reaches managerial employees and above; and the Denver manager fits no group.\n\nThe chapter's section on [Covered Persons and Their Families](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#covered-persons-and-their-families) also covers close family members who work at the client.",
+      "followups": [
+        "What roles count as financial reporting oversight roles?",
+        "When does a close family member's job impair independence?",
+        "Does the chain of command include the firm's chief executive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01280.mcq-explain-choices": 1,
+    "MCQ-AUD-01280.mcq-concept": 1
+  }
+}

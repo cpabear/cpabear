@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01858",
+  "hash": "b2a108719b31",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is all five differences, since no threshold was agreed in advance. An agreed-upon procedures report lists every exception the procedures find, unless the engaging party and the practitioner agreed beforehand on a threshold, which the report then describes.\n\n**All five.** This is the answer. The engagement letter sets no threshold, so the report lists $35, $90, $240, $1,800, and $3,100. Materiality plays no part in deciding which findings to report, because the engagement draws no conclusions; the bank decides for itself what the differences mean.\n\n**The $1,800 and $3,100 differences, with the $500 threshold described.** Describing the threshold would be required if one had been agreed in advance. But this threshold is the partner's own idea, proposed after the work, and the practitioner cannot set a threshold on its own view of what matters to the user.\n\n**The $1,800 and $3,100 differences, with no threshold described.** This compounds the error: it applies a threshold no one agreed to and hides it, so readers would assume the two listed differences are the only ones found.\n\n**None.** Calling the differences immaterial to a $2,000,000 line of credit is a conclusion, which an agreed-upon procedures report never gives. Every exception is a finding to report.\n\nThe partner may be right that small differences would not interest the bank. The way to act on that view is to agree on a threshold with the bank before the work starts, which First Den Bank and Honeycomb & Hollow could have done in the engagement letter.",
+      "followups": [
+        "What if the bank had agreed to a $500 threshold?",
+        "How does materiality differ between an audit and these engagements?",
+        "How are exceptions described in the findings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the role of materiality, and of an agreed threshold, in an agreed-upon procedures report.\n\nThe idea: in an audit, materiality decides which misstatements matter, because the auditor draws a conclusion about the statements as a whole. An agreed-upon procedures engagement draws no conclusions. The practitioner reports what the procedures found, and users decide what matters to them. So the practitioner has no basis for screening out small findings on its own.\n\nThe rule: the report lists every exception the procedures turn up, however small. The one exception is a threshold agreed in advance: the engaging party and the practitioner may agree that exceptions below a stated amount need not be reported, and the report must then describe the threshold so readers know smaller exceptions may exist. The threshold has to come from that agreement; the practitioner cannot set one on its own view of what matters to the user.\n\nApplied to Sun Bear: First Den Bank's engagement letter sets no threshold. The partner's $500 cutoff is her own, proposed after the work, so it cannot be applied. The report lists all five differences: $35, $90, $240, $1,800, and $3,100. Had the bank agreed to a $500 threshold in advance, the report would list only the $1,800 and $3,100 differences and describe the threshold.\n\nThe chapter's example with invoices 3318 and 3402 is in [Materiality Limits for Reporting Findings](/aud/attestation-and-review-engagements/sample-accountant-reports#materiality-limits-for-reporting-findings).",
+      "followups": [
+        "Who must agree to a reporting threshold?",
+        "Does the report say whether differences are material?",
+        "What if a threshold was agreed but not described?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01858.mcq-explain-choices": 1,
+    "MCQ-AUD-01858.mcq-concept": 1
+  }
+}

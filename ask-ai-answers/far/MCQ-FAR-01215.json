@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01215",
+  "hash": "e3f1a8fdc7a5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the maximum potential payments under a loan guarantee whose default is remote. The commitments and contingencies note describes conditions that exist at year-end and gives the amounts a reader needs, but it leaves out general business risks and never overstates gains.\n\n**Maximum payments under a remote guarantee.** This is the answer. A guarantee is disclosed with its terms, the maximum potential amount of future payments, any recourse, and the carrying amount of the liability, even when default is remote. In the chapter's exercise, Grizzly's corrected note gives the $2,000,000 maximum on Cub Cycles' loan though default is remote.\n\n**Possible rise in import tariffs.** Higher tariffs next year are a general business risk. No condition at year-end obligates Kodiak to anyone, so nothing is accrued, and the matter does not belong in the note, whatever reserve the board directs. If the board wants the risk visible, it can appropriate retained earnings within equity.\n\n**Present value of a cleanup accrual.** A remediation liability whose timing is not fixed is not discounted, so there is no present value to report. The note gives the undiscounted accrual and states that it is not discounted.\n\n**Statement that an appealed award will be collected.** A jury award under appeal is a gain contingency. The note describes it without implying that it will be collected, and nothing is recognized until the matter is resolved.",
+      "followups": [
+        "What does the note say about a reasonably possible loss?",
+        "Is a guarantee liability recognized when default is remote?",
+        "How is a purchase obligation presented in the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what belongs in the commitments and contingencies note. The note tells readers about conditions that exist at year-end and could cost or benefit the company, with the amounts they need to judge them. It is not a place for general worries or for optimism.\n\nThe rules, from the chapter's corrected note for Grizzly:\n\n- **Guarantees** are disclosed with the maximum potential future payments, any recourse, and the carrying amount, even when default is remote. The remote-guarantee rule exists for exactly this case.\n- **Environmental accruals** are disclosed at the undiscounted amount when timing is not fixed, with the reasonably possible excess.\n- **General business risks**, such as next year's tariffs, are not contingencies: no accrual and no paragraph in the note.\n- **Gain contingencies**, such as an award under appeal, are described without implying that they will be realized.\n\nApplied to Kodiak: only the guarantee's maximum potential payments belong in the note. The tariff item is a business risk, the cleanup is reported undiscounted rather than at present value, and the jury award cannot be presented as collectible.\n\nSee [Corrected Accruals and Note](/far/liabilities/commitments-and-warranties#corrected-accruals-and-note).",
+      "followups": [
+        "What does the corrected note say about the Hollis suit?",
+        "How is the guarantee's $50,000 carrying amount computed?",
+        "Why does the tariff paragraph disappear from the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01215.mcq-explain-choices": 1,
+    "MCQ-FAR-01215.mcq-concept": 1,
+    "MCQ-FAR-01215.mcq-remember": 1
+  }
+}

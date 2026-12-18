@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00212",
+  "hash": "5825934b21d4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that each PO line's quantity times unit cost is under $100,000. A `CHECK` tests a condition on the row being saved, and this rule uses only Quantity and UnitCost from that same row.\n\n**Each customer's open invoices total no more than its credit limit.** This adds up a customer's invoices, which are many rows, and compares the total with a field in Customers, another table. A `CHECK` sees only the row being saved, so a trigger or the application must apply this rule.\n\n**Each invoice's Amount equals the total of the invoice's lines.** The lines are rows in another table, InvoiceLines. Keeping the total equal to them takes a trigger, or a reconciliation that tests it after the fact.\n\n**Each payment is dated on or after the invoice it pays.** This compares a payment with a row in Invoices, where the invoice's date sits. A `CHECK` on Payments cannot read it.\n\n**Each PO line's quantity times unit cost is under $100,000.** This is the answer. Quantity and UnitCost are fields of the same POLines row, and a `CHECK` can do arithmetic with them:\n\n```sql\nCHECK (Quantity * UnitCost < 100000)\n```\n\nAll four are sound business rules. What separates them is where each rule's data sits, and only the PO line limit fits on one row.",
+      "followups": [
+        "How would Panda apply the credit limit rule instead?",
+        "Can a CHECK compare two fields in the same row?",
+        "How does an examiner test a rule a trigger applies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a `CHECK` constraint can and cannot do.\n\nThe idea: each kind of constraint looks at a fixed amount of data. A `CHECK` looks at one row, the row being saved. Inside that row it can compare fields and do arithmetic, but in most databases it cannot reach other rows or other tables, and many business rules need exactly that reach.\n\n| Constraint | What it can see |\n|---|---|\n| `CHECK` | The fields of the row being saved |\n| `UNIQUE` and the primary key | One value compared across rows |\n| Foreign key | One matching row in another table |\n\nNone of them adds anything up. Rules that total rows or compare a row with another table are applied by the application or by a trigger, which can query other tables and refuse the change. The examiner tests those rules with queries, because applications can be bypassed and triggers switched off.\n\nApplied to Panda's four rules:\n\n- **Credit limit:** totals many invoices and reads Customers. Needs a trigger or the application.\n- **Amount equals its lines:** totals rows in InvoiceLines. Needs a trigger or a reconciliation.\n- **Payment dated on or after its invoice:** reads a row in Invoices. Needs a trigger or the application.\n- **Line extended cost under $100,000:** uses Quantity and UnitCost in the same row. A `CHECK` works.\n\nSo the rule Panda could apply with a `CHECK` is that each PO line's quantity times unit cost is under $100,000. See [Rules That Span Rows or Tables](/isc/data-management/normalization-and-database-review#rules-that-span-rows-or-tables).",
+      "followups": [
+        "Why can't a CHECK enforce Polar's $15,000 approval rule?",
+        "What can a trigger do that a CHECK cannot?",
+        "How can a trigger's protection be lost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00212.mcq-explain-choices": 1,
+    "MCQ-ISC-00212.mcq-concept": 1,
+    "MCQ-ISC-00212.mcq-remember": 1
+  }
+}

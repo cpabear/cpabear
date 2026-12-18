@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00940",
+  "hash": "ebd711b70702",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00940.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. A corporation deducts a worthless loan as an ordinary bad debt, because the nonbusiness bad debt rule of §166(d) applies only to taxpayers other than corporations. Worthless stock, though, is a capital loss for any holder.\n\n**$0.** This treats the loan as a nonbusiness bad debt, the rule for an individual shareholder who lends to protect an investment. A nonbusiness bad debt is a short-term capital loss, and Bear Co., with no capital gains, could not use it this year. But §166(d) does not apply to corporations, so Bear Co.'s loan is an ordinary deduction.\n\n**$150,000.** This is the answer. The loan is real debt (a written agreement, a fixed maturity date, a market rate, and interest paid on time), so Bear Co. deducts the full $150,000 as an ordinary bad debt when it becomes wholly worthless. The $90,000 stock loss is a capital loss, and a corporation's capital losses offset only capital gains.\n\n**$153,000.** This deducts the loan correctly and then $3,000 of the stock loss against ordinary income. The $3,000 allowance is for individuals. A corporation gets none: its net capital loss carries back 3 years and forward 5 instead.\n\n**$240,000.** This treats the stock loss as ordinary too. Worthless stock is treated as sold on the last day of the tax year, a capital loss (§165(g)). Section 1244 can make part of a loss on small business stock ordinary, but only for individuals, so it does not help Bear Co.\n\nTaxable income falls from $600,000 to $450,000, and the $90,000 capital loss waits for capital gains in the carryback or carryforward years.",
+      "followups": [
+        "How would an individual shareholder treat the same worthless loan?",
+        "When is a shareholder's loan a business bad debt?",
+        "What if Cub's debt were a bond in registered form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00940.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a worthless shareholder loan and worthless stock are treated when the shareholder is a corporation.\n\nWhen a corporation fails, its shareholders often lose twice: on the stock they own and on the money they lent. The character of each loss decides whether it reduces ordinary income now.\n\nFor an individual, a loan to the corporation is usually a nonbusiness bad debt under §166(d): deductible only when wholly worthless and treated as a short-term capital loss. But §166(d) does not apply to a corporation, so a corporate shareholder's worthless loan is an ordinary deduction. For either kind of lender, debt issued as a bond in registered form or with interest coupons is a security instead, and its worthlessness is a capital loss under §165(g).\n\nStock that becomes worthless is a capital loss, treated as a sale on the last day of the tax year. For a corporation, a capital loss offsets only capital gains; any excess carries back 3 years and forward 5.\n\nBear Co. lent Cub $150,000 under a written loan agreement, not a bond, so the loan is an ordinary bad debt and reduces 2026 taxable income by $150,000. The $90,000 stock loss is a long-term capital loss, and with no capital gains in 2026, none of it is deductible this year.\n\nSee [When a Shareholder Loan Goes Bad](/tcp/entity-tax-compliance/c-corporations#when-a-shareholder-loan-goes-bad) and [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "followups": [
+        "Where does Bear Co.'s $90,000 capital loss go?",
+        "Why does §1244 never apply to a loan?",
+        "What facts would make Bear Co.'s loan look like equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00940.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** A written agreement, a fixed maturity date, a market rate, and timely interest make it real debt, not equity.\n2. **Apply the bad debt rule for a corporation.** Section 166(d) applies only to noncorporate taxpayers, so the $150,000 is an ordinary bad debt deduction in 2026.\n3. **Classify the stock loss.** Worthless stock is treated as sold for nothing on the last day of 2026: $0 - $90,000 = a $90,000 long-term capital loss.\n4. **Apply the corporate capital loss limit.** Bear Co. has no capital gains in 2026, so it deducts none of the $90,000 now; the loss carries back 3 years and forward 5.\n5. **Total the reduction.** $150,000 + $0 = $150,000, leaving taxable income of $600,000 - $150,000 = $450,000.\n\nThe answer is $150,000. On the exam, first ask who the lender is: an individual or a corporation.",
+      "followups": [
+        "How would an individual lender treat this loan?",
+        "When does a corporation's capital loss carryforward expire?",
+        "Would the answer change if Bear Co. had capital gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00940.mcq-explain-choices": 1,
+    "MCQ-TCP-00940.mcq-concept": 1,
+    "MCQ-TCP-00940.mcq-steps": 1
+  }
+}

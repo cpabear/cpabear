@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00776",
+  "hash": "feb8da5acc7d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00776.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A1.1; operating deviation. Capacity monitoring falls under A1.1, the design leaves enough time, and the 2 alerts that sat for 4 days are failures to operate the control as designed.\n\n**A1.1; design deficiency.** The criterion is right, but the design is suitable. The control allows up to 1 day (24 hours) before work begins, and adding storage takes 3 days, so storage is added within 1 + 3 = 4 days of the alert. The alert gives 5 days of warning at peak growth, so a response that follows the control finishes a day early. A design deficiency would exist only if the warning period were shorter than the time the control allows, as it would be if adding storage took 7 days.\n\n**A1.2; operating deviation.** The classification is right, but the criterion is wrong. A1.2 covers backup and recovery infrastructure, such as a review of failed backup jobs. Monitoring and managing processing capacity is A1.1.\n\n**A1.1; operating deviation.** This is the answer. A1.1 asks the entity to monitor and manage capacity so it can meet demand. With a suitable design, the remaining question is operation, and 2 of the 25 alerts tested went 4 days without action, well past the 24-hour requirement. Each is an instance in which the control did not operate as designed. Had usage been growing at peak, 4 days of delay plus 3 days to add storage would have taken 7 days, past the 5 days of warning.\n\n**A1.3; design deficiency.** A1.3 requires the entity to test its recovery plan procedures, such as restore tests and a disaster recovery exercise. That is not what an alert on storage use does, and the design here is suitable anyway.\n\nThat storage never reached 100% is there to distract. It is good fortune, not a control, and it does not erase the deviations. The service auditor reports them in the results with the 25 alerts tested and evaluates them against the tolerable rate and the qualitative factors in concluding on A1.1.",
+      "followups": [
+        "How should the results entry for these alerts read?",
+        "Would the second engineer's catch count as another control?",
+        "What threshold would a 7-day lead time require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00776.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a service auditor tells a design deficiency from an operating deviation in a capacity monitoring control under A1.1.\n\nThe idea: an alert at a usage threshold buys a warning period, the time between the alert and full use. A capacity control is suitably designed only if that warning period is longer than the time the team needs to add capacity, counting any time the control allows before work begins. If the design passes, the service auditor turns to operation and tests a sample of alerts for a timely response.\n\n| Question | Test | Polar Inc. |\n|---|---|---|\n| Design | Warning period longer than time allowed to begin plus time to add capacity? | 5 days of warning against 1 + 3 = 4 days: suitable |\n| Operation | Was each alert in the sample acted on within the time the control requires? | 2 of 25 alerts sat 4 days against a 24-hour requirement: deviations |\n\nThe order matters. If the arithmetic had failed, even an alert answered the moment it arrived would leave the storage full before new capacity was ready, and the finding would be a design deficiency whatever the alerts' operating record. Because the arithmetic works, the problem is people not doing what the design requires: operating deviations.\n\nThe outcome, storage never filling up, does not enter either test. A control is judged on whether it was designed to meet the criterion and whether it operated that way, not on whether harm happened to occur. So the classification is A1.1; operating deviation. See [Testing Capacity Monitoring](/isc/soc-engagements/soc-2-control-cases#testing-capacity-monitoring).",
+      "followups": [
+        "How is the warning period computed from a growth rate?",
+        "What would make this control a design deficiency?",
+        "How does the tolerable rate affect the A1.1 conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00776.mcq-explain-choices": 2,
+    "MCQ-ISC-00776.mcq-concept": 2,
+    "MCQ-ISC-00776.mcq-remember": 2
+  }
+}

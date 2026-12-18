@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00253",
+  "hash": "a9c215d42821",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The 80% purchase is an ownership change, so Polar's pre-change NOL would normally be limited to $3,000,000 × 3.5% = $105,000 a year. But the new owners shut down the old business and stopped using its assets within 2 years of the change, and when that happens the §382 limitation drops to zero.\n\n**$0.** This is the answer. Section 382 lets pre-change NOLs survive an ownership change only if the business that produced them carries on. Closing the historic business in March 2027, and no longer using its assets, fails the 2-year test, so none of the $1,200,000 NOL can be deducted.\n\n**$105,000.** This is the annual §382 limitation, the stock's value just before the change times the long-term tax-exempt rate: $3,000,000 × 3.5%. It would be the answer if Polar continued its old business, or used a significant part of its assets, for 2 years after the change.\n\n**$320,000.** This applies only the 80% limit: 80% × $400,000. The 80% limit applies to every post-2017 NOL, but after an ownership change §382 also caps the use of pre-change NOLs, and here that cap is zero.\n\n**$400,000.** This applies no limit at all, letting the NOL wipe out all of 2027's income. Even without an ownership change, a post-2017 NOL cannot offset more than 80% of taxable income, and §382 limits it further here.\n\nPolar pays tax on all $400,000 of its 2027 income: 21% × $400,000 = $84,000.",
+      "followups": [
+        "What if Polar had kept the old business running?",
+        "What counts as an ownership change under §382?",
+        "Does unused §382 limitation carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the 80% NOL limit with §382, the rule that stops a buyer from purchasing a loss corporation just to use its losses.\n\nEvery post-2017 NOL deduction is capped at 80% of taxable income before the NOL. Section 382 adds a second cap after an **ownership change**, an increase of more than 50 percentage points in the stock owned by 5% shareholders over a 3-year testing period. After the change, pre-change NOLs can be used each year only up to:\n\n$$\\S 382 \\text{ limitation} = \\text{Value of the loss corporation's stock just before the change} \\times \\text{Long-term tax-exempt rate}$$\n\nThe limitation assumes the loss business continues, so the NOL is used at roughly the rate the old business could have earned. If the new owners do not continue the old business, or use a significant part of its assets, for 2 years after the change, the limitation drops to zero.\n\n| Limit | Amount for 2027 |\n|---|---:|\n| 80% of taxable income | $320,000 |\n| §382 limitation if the business continues | $105,000 |\n| §382 limitation with the business discontinued | $0 |\n\nThe deduction is the smallest that applies, so Polar deducts nothing. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
+      "followups": [
+        "Does a 50% purchase cause an ownership change?",
+        "How long is the §382 testing period?",
+        "How does §382 interact with the 80% limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00253.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ownership change?** The investor's stake rose 80 percentage points, more than 50, so yes.\n2. **Normal §382 limitation.** $3,000,000 × 3.5% = $105,000 a year.\n3. **Continuity test.** The new owners closed the old business and stopped using its assets in March 2027, within 2 years of the change. The limitation drops to $0.\n4. **80% limit.** 80% × $400,000 = $320,000, but the deduction is the smallest limit that applies.\n5. **NOL deduction.** The smaller of $320,000 and $0: $0.\n\nAnswer: $0.\n\nIn a §382 question, check the continuity facts before computing anything. When the stem says the new owners end the old business or stop using its assets within 2 years, the stock value and tax-exempt rate are there as distractors.",
+      "followups": [
+        "What if the investor had bought only 45%?",
+        "What if Polar's 2027 income were only $100,000?",
+        "Does the 3.5% rate come from the IRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00253.mcq-explain-choices": 1,
+    "MCQ-TCP-00253.mcq-concept": 1,
+    "MCQ-TCP-00253.mcq-steps": 1
+  }
+}

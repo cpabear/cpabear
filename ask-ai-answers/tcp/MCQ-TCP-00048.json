@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00048",
+  "hash": "aed38a1ef6af",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300. For the temporary deductions, MAGI adds excluded foreign earned income back to AGI, and the senior deduction falls by 6% of MAGI over $75,000.\n\n**$0.** This uses the car loan interest phase-out, $200 for each $1,000 over the threshold: 45 × $200 = $9,000, which wipes out the $6,000. The senior deduction falls by 6% of the excess instead.\n\n**$1,500.** This uses the tips and overtime phase-out, $100 for each $1,000: 45 × $100 = $4,500, leaving $1,500. Again, the senior deduction's phase-out is 6% of the excess.\n\n**$3,300.** This is the answer. MAGI is $90,000 + $30,000 = $120,000, which is $45,000 over $75,000. The reduction is 6% × $45,000 = $2,700, and $6,000 - $2,700 = $3,300.\n\n**$5,100.** This measures the phase-out from AGI alone: 6% × ($90,000 - $75,000) = 6% × $15,000 = $900, leaving $5,100. MAGI for these deductions adds back the foreign wages excluded from AGI.\n\nLee qualifies in the first place because Lee is 65 or older and has a valid Social Security number on the return.",
+      "followups": [
+        "Does the senior deduction reduce Lee's AGI?",
+        "At what MAGI would Lee's senior deduction disappear?",
+        "Could Lee claim it if married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the senior deduction and the MAGI that measures its phase-out.\n\nThe idea: for 2025 through 2028, each taxpayer age 65 or older gets an extra $6,000 deduction, claimed whether or not the taxpayer itemizes, that phases out as income rises. Because the phase-out uses MAGI, income kept out of AGI by the foreign earned income exclusion still counts. This is the link the chapter flags at the start between excluded foreign income and the temporary deductions.\n\nThe rules:\n\n- $6,000 per person age 65 or older; each qualifying spouse on a joint return gets one.\n- Reduced by 6% of MAGI over $75,000 ($150,000 MFJ).\n- MAGI is AGI plus excluded foreign and possessions income.\n- A Social Security number on the return, and married taxpayers must file jointly. Taken after AGI.\n\n| Lee | Amount |\n|---|---:|\n| AGI after the exclusion | $90,000 |\n| Add back excluded foreign wages | 30,000 |\n| MAGI | $120,000 |\n| Excess over $75,000 | $45,000 |\n| Reduction: 6% × $45,000 | $2,700 |\n| Senior deduction: $6,000 - $2,700 | $3,300 |\n\nThe deduction lowers Lee's taxable income, not AGI. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "followups": [
+        "Do the tips and overtime phase-outs use the same MAGI?",
+        "How much would a married couple both over 65 get?",
+        "How do the four deductions' phase-out rates differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00048.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm eligibility.** Lee is 67, so 65 or older, and has a valid Social Security number on the return. Lee files as single, so the joint-filing requirement for married taxpayers does not come into play.\n2. **Start from AGI.** $90,000, after the $30,000 foreign earned income exclusion.\n3. **Convert to MAGI.** For the temporary deductions, MAGI adds back excluded foreign income: $90,000 + $30,000 = $120,000.\n4. **Measure the excess.** The single threshold is $75,000: $120,000 - $75,000 = $45,000.\n5. **Compute the reduction.** The senior deduction uses a percentage, not a step per $1,000: 6% × $45,000 = $2,700.\n6. **Subtract from $6,000.** $6,000 - $2,700 = $3,300.\n7. **Place it on the return.** The deduction is taken after AGI, so Lee's AGI stays $90,000 and taxable income falls by $3,300.\n\nAnswer: $3,300.\n\nWhenever a temporary deduction question mentions excluded foreign income, add it back before you measure the phase-out.",
+      "followups": [
+        "What if Lee had not claimed the foreign earned income exclusion?",
+        "What if Lee were 64 instead of 67?",
+        "What if Lee's MAGI were $70,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00048.mcq-explain-choices": 1,
+    "MCQ-TCP-00048.mcq-concept": 1,
+    "MCQ-TCP-00048.mcq-steps": 1
+  }
+}

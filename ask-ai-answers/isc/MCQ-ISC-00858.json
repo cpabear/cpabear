@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00858",
+  "hash": "9d3cded786fa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The weekly backup on tape in the vault.\" Ransomware encrypts every file it can reach, so only a copy it cannot reach, offline or immutable, stays clean.\n\n**The replica at the second data center.** Asynchronous replication copies each change to the secondary site shortly after it occurs. The encryption is a change, so it is copied too. Replication protects against losing a site, not against damage to the data, which reaches the copy as faithfully as good transactions.\n\n**The nightly backup on the disk appliance.** The appliance is connected to the headquarters network, and ransomware looks for backups it can reach and encrypts them too. Being a separate backup device does not help if the attacker can reach it.\n\n**The weekly backup on tape in the vault.** The tape is offline in an off-site vault, so nothing on the network can reach it. It is the clean copy: Kodiak restores from it, then re-enters the work done since the tape was made.\n\n**The production database, once the ransomware is removed.** Removing the ransomware stops further damage, but the files it already encrypted stay encrypted. Production is the copy that was attacked, so it is the one that needs restoring.\n\n| Copy | Reachable by the ransomware? | Clean? |\n|---|---|---|\n| Production database | Yes | No |\n| Replica at the second data center | Yes, through replication | No |\n| Nightly backup on the disk appliance | Yes, on the network | No |\n| Weekly tape in the off-site vault | No | Yes |\n\nThis is why many organizations keep one copy offline or immutable in addition to following the 3-2-1 rule. Kodiak's design works, but it may cost up to a week of work; more frequent offline or immutable copies would narrow that gap.",
+      "followups": [
+        "Does Kodiak's design meet the 3-2-1 rule?",
+        "What does immutable storage mean for backups?",
+        "How long should Kodiak keep its weekly tapes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Ransomware turns copies of data into targets: if a copy can be reached, it gets encrypted along with production. The question tests which kinds of copies survive.\n\nThe rule: the 3-2-1 rule calls for at least three copies of important data (the production data and two backups), on at least two types of storage, with at least one copy off site. Each number guards against a different failure. Many organizations now also keep one copy offline or immutable, meaning it cannot be changed or deleted for a set period, because ransomware looks for backups it can reach and encrypts them too. Separately, mirroring and replication copy everything, including mistakes and encrypted files, so they are not substitutes for backups.\n\nApplied to Kodiak: the ransomware encrypts every file it can reach. Production is encrypted directly. The replica receives each change shortly after it happens, so the encryption reaches the second data center too. The disk appliance is on the network, so it is reachable. Only the weekly tape, stored offline in an off-site vault, is out of reach, so it is the copy Kodiak restores from. The cost is the work done since that tape was made, which must be entered again.\n\nSee [Backup Retention and the 3-2-1 Rule](/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule).",
+      "followups": [
+        "What is grandfather-father-son rotation?",
+        "Why must retention outlast the time to detect corruption?",
+        "Does replication still have value against ransomware?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00858.mcq-explain-choices": 1,
+    "MCQ-ISC-00858.mcq-concept": 1
+  }
+}

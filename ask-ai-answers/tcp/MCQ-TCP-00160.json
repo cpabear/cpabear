@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00160",
+  "hash": "b17da1bdd9b2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $208,000. The gift tax is cumulative, and the credit for 2027 is based on the 2027 basic exclusion amount.\n\n**$0.** This tests the $4,000,000 of 2027 gifts alone against the exclusion. Each year's tax is figured on all taxable gifts made during the donor's life, and the $12,000,000 of 2026 gifts already used most of the credit. Only $15,480,000 - $12,000,000 = $3,480,000 of exclusion is left.\n\n**$208,000.** This is the answer. Cumulative taxable gifts are $12,000,000 + $4,000,000 = $16,000,000, which exceed the 2027 basic exclusion amount of $15,480,000 by $520,000. That excess is taxed at 40%: $520,000 × 40% = $208,000.\n\n**$400,000.** This measures the excess against the 2026 exclusion: ($16,000,000 - $15,000,000) × 40%. The credit for a year is based on that year's basic exclusion amount, so the increase to $15,480,000 is available against the 2027 gifts.\n\n**$1,600,000.** This taxes all $4,000,000 of 2027 gifts at 40%, as if the earlier gifts had used up the whole credit. Dana still had $3,480,000 of exclusion to shelter part of them.\n\nThe formal computation reaches the same result: the tentative tax on $16,000,000 ($6,345,800) less the tentative tax on $12,000,000 ($4,745,800) is $1,600,000, and the credit left, $6,137,800 - $4,745,800 = $1,392,000, reduces it to $208,000.",
+      "followups": [
+        "What if Dana's 2027 gifts had been $3,000,000?",
+        "How much exclusion is left for Dana's estate?",
+        "Why does the 2027 exclusion apply instead of 2026's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how gift tax is computed once a donor's lifetime gifts pass the basic exclusion amount.\n\nThe gift tax is **cumulative**: each year's tax is figured on every taxable gift made during the donor's life, so credit used on earlier gifts is not available again. The unified credit is the tax on the current year's basic exclusion amount, so an inflation increase gives the donor a little more room.\n\nThe computation:\n\n1. Tentative tax on **all** taxable gifts, this year's and earlier years'.\n2. Less tentative tax on **earlier** years' taxable gifts.\n3. Less the unified credit not already used.\n\n| Step | Amount |\n|---|---:|\n| Tentative tax on $16,000,000 ($345,800 + 40% × $15,000,000) | $6,345,800 |\n| Less tentative tax on the prior $12,000,000 ($345,800 + 40% × $11,000,000) | (4,745,800) |\n| Tax on 2027 gifts before credit | $1,600,000 |\n| Less credit left ($6,137,800 - $4,745,800 used) | (1,392,000) |\n| Gift tax due | $208,000 |\n\nBecause both totals are far above $1,000,000, where every dollar is taxed at 40%, the shortcut gives the same answer: ($16,000,000 - $15,480,000) × 40% = $208,000. See [Gift Tax Owed](/tcp/gift-taxation/#gift-tax-owed).",
+      "followups": [
+        "Who pays the gift tax, Dana or her donees?",
+        "When does the 40% shortcut not work?",
+        "Will Dana's 2026 gifts be taxed again at her death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add cumulative taxable gifts.** $12,000,000 (2026) + $4,000,000 (2027) = $16,000,000.\n2. **Use the current year's exclusion.** The 2027 basic exclusion amount is $15,480,000.\n3. **Find the excess.** $16,000,000 - $15,480,000 = $520,000.\n4. **Apply 40%.** Cumulative transfers are well above $1,000,000, so every dollar of the excess is taxed at 40%: $520,000 × 40% = $208,000.\n5. **Check with the formal method.** $6,345,800 - $4,745,800 = $1,600,000 before credit; credit left $6,137,800 - $4,745,800 = $1,392,000; $1,600,000 - $1,392,000 = $208,000.\n\nAnswer: $208,000.\n\nOn the exam, the shortcut (cumulative gifts less the current year's exclusion, times 40%) is fast and safe once both figures are above $1,000,000.",
+      "followups": [
+        "What is the tentative tax on $12,000,000?",
+        "How much more could Dana have given tax-free in 2027?",
+        "What if Dana gave the $4,000,000 in 2026 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00160.mcq-explain-choices": 1,
+    "MCQ-TCP-00160.mcq-concept": 1,
+    "MCQ-TCP-00160.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01122",
+  "hash": "b11e6b763bb0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. To approximate average cost, the retail method includes both net markups and net markdowns in the cost-to-retail ratio.\n\n**$44,087.** This leaves the net markups out entirely: out of the ratio ($234,000 ÷ $345,000 = 67.83%) and out of ending inventory at retail ($65,000). Markups raise the selling prices of the goods available, so they belong in the retail column under either version of the method.\n\n**$49,263.** This is the conventional method, which leaves markdowns out of the ratio: $234,000 ÷ $380,000 = 61.58%, times $80,000. The larger denominator gives a lower ratio and approximates lower of cost or market. Polar approximates average cost, so the markdowns go into the denominator too.\n\n**$52,000.** This is the answer. Goods available at retail, after markups and markdowns, are $75,000 + $290,000 + $15,000 - $20,000 = $360,000. The ratio is $234,000 ÷ $360,000 = 65%. Ending inventory at retail is $360,000 - $280,000 = $80,000, and at cost it is $80,000 × 65% = $52,000.\n\n**$65,000.** This does not subtract the markdowns from retail when computing ending inventory: $380,000 - $280,000 = $100,000, times 65%. Markdowns reduce the selling prices of the goods on hand, so they lower ending inventory at retail under either version.\n\n| Version | Ratio denominator | Ratio | Ending inventory at cost |\n|---|---:|---:|---:|\n| Average cost | $360,000 | 65.00% | $52,000 |\n| Conventional | $380,000 | 61.58% | $49,263 |",
+      "followups": [
+        "Why does the conventional method approximate lower of cost or market?",
+        "Where does freight-in go in the retail method?",
+        "How are employee discounts handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the retail inventory method, and the difference between its average cost and conventional versions.\n\nThe idea: a retailer knows the selling price of everything on its shelves but not easily the cost of each item. The retail method tracks goods available at both cost and retail and uses the cost-to-retail ratio to convert ending inventory at retail to cost. Ending inventory at retail is goods available at retail, after markups and markdowns, less net sales.\n\nWhat goes into the ratio's denominator decides what the result approximates. The conventional method includes net markups but excludes net markdowns, which makes the denominator larger, the ratio lower, and the inventory more conservative, approximating lower of cost or market. Including both markups and markdowns gives an average cost result.\n\nPolar wants average cost. Goods available are $234,000 at cost and $75,000 + $290,000 + $15,000 - $20,000 = $360,000 at retail, a ratio of 65%. Ending inventory at retail is $360,000 - $280,000 = $80,000, and at cost $80,000 × 65% = $52,000. The conventional version would use $380,000 as the denominator and give $49,263.\n\nSee [Retail Inventory Method](/far/assets/inventory#retail-inventory-method).",
+      "followups": [
+        "How do purchase returns affect the retail method?",
+        "How is normal shrinkage treated at retail?",
+        "Why exclude markdowns to approximate lower of cost or market?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up goods available at cost.** $45,000 + $189,000 = $234,000.\n2. **Add up goods available at retail, with markups and markdowns.** $75,000 + $290,000 + $15,000 - $20,000 = $360,000.\n3. **Compute the average cost ratio.** $234,000 ÷ $360,000 = 65%.\n4. **Find ending inventory at retail.** $360,000 - $280,000 = $80,000.\n5. **Convert to cost.** $80,000 × 65% = $52,000.\n\nInventory at cost is $52,000. On the exam, read whether the method approximates average cost or lower of cost or market before deciding where the markdowns go.",
+      "followups": [
+        "What would the conventional ratio be here?",
+        "How would $5,000 of normal shrinkage change the answer?",
+        "Do sales discounts reduce ending inventory at retail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01122.mcq-explain-choices": 1,
+    "MCQ-FAR-01122.mcq-concept": 1,
+    "MCQ-FAR-01122.mcq-steps": 1
+  }
+}

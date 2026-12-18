@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01018",
+  "hash": "6da6078fa35e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control is not met, because the lockout differs from Bear's selection. Once an organization fills in an SP 800-53 control's organization-defined parameters, its values become part of the control statement, and the control is assessed against that completed statement.\n\n**Met, because NIST sets no lockout period.** True as far as it goes: NIST leaves the values blank so that one catalog can fit many organizations. But the blank does not stay blank. Bear filled it in, and from then on the control requires what Bear chose. Assessing against the empty template would make the parameters meaningless.\n\n**Met, because a timed lockout is a listed action.** AC-7's selection does offer a lockout for an organization-defined time period, and Grizzly chose one. Bear did not. Bear selected a lockout that lasts until an administrator releases the account. A selection asks the organization to choose among the options; the system must then do what was chosen, not whatever appears on the list.\n\n**Not met, because the lockout differs from Bear's selection.** This is the answer. The system enforces Bear's limit of five attempts in 15 minutes and notifies the administrator, but it releases accounts on its own after 30 minutes instead of waiting for an administrator. That departs from Bear's completed control statement.\n\n**Cannot be assessed until Bear adds an enhancement.** Setting parameters is part of tailoring: it adapts a control without changing the base control or adding an enhancement. Enhancements are optional additions that strengthen a control, and AC-7 can be assessed without one.\n\nBear and Grizzly implement the same control with different values, and each is assessed against its own.",
+      "followups": [
+        "What is the difference between an assignment and a selection?",
+        "Does setting parameters count as tailoring a control?",
+        "How do common controls differ from system-specific controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests organization-defined parameters in NIST SP 800-53.\n\nThe idea: a catalog written for federal agencies, state governments, and private companies alike cannot fix every number in advance. So many controls leave blanks that each organization fills in to fit its own risks and the requirements it must meet.\n\nThe rule: the blanks appear in brackets in two forms.\n\n- An **assignment** asks the organization to supply a value, such as a number, a time period, or a frequency.\n- A **selection** asks it to choose one or more options from a list the control provides.\n\nOnce the organization sets the values, they become part of the control statement, and the control is assessed against the completed statement. Setting them is part of tailoring: it adapts the control without changing the base control or adding an enhancement.\n\nApplied to Bear: AC-7's assignments became five attempts in 15 minutes, and from the selection Bear chose two actions, a lockout until an administrator releases the account and a notice to the administrator. The assessor tests the system against that statement. The limit and the notice work, but the system unlocks accounts after 30 minutes, which is not what Bear selected, so the control is not met. Grizzly's 30-minute lockout shows that another organization can implement the same control with different values; it sets no standard for Bear.\n\nSee [Organization-Defined Parameters](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organization-defined-parameters).",
+      "followups": [
+        "Why does SP 800-53 leave values for organizations to set?",
+        "What are control enhancements in SP 800-53?",
+        "Where are the SP 800-53 control baselines published?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01018.mcq-explain-choices": 1,
+    "MCQ-ISC-01018.mcq-concept": 1
+  }
+}

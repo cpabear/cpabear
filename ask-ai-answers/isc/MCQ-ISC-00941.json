@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00941",
+  "hash": "30db43762b02",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00941.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 28. When tables are listed in `FROM` with commas, every table needs a condition linking it to the others; a table with none multiplies the result.\n\n**7.** This is the count of Invoices matched to Customers, as if Periods were not in the query. But Periods is in `FROM`, and with no condition tying it to the other tables, every matched row is paired with each of its four rows.\n\n**28.** This is the answer. `i.CustomerID = c.CustomerID` leaves the 7 invoices that have a customer, since invoice 5007's customer 199 does not exist. Each of those 7 rows is then paired with all four quarters: 7 × 4 = 28.\n\n**32.** This is 8 × 4, which keeps invoice 5007. The matching condition in `WHERE` works as an inner join does: an invoice with no matching customer fails it and drops out before the quarters multiply anything.\n\n**160.** This is 8 × 5 × 4, the full Cartesian product of the three tables. It would be right only with no condition at all. The query does match invoices to customers; only Periods is left unconnected.\n\n| Tables combined | Condition | Rows |\n|---|---|---:|\n| Invoices and Customers | `i.CustomerID = c.CustomerID` | 7 |\n| That result and Periods | None | 7 × 4 = 28 |\n\nThe quick check the chapter recommends catches this: reconcile the record count to the source. A list of invoices should have no more than 8 rows, not 28, and every amount in the result would be counted four times.",
+      "followups": [
+        "What condition would place each invoice in its quarter?",
+        "How does CROSS JOIN relate to this result?",
+        "Why does invoice 5007 drop out of a comma join?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00941.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Cartesian product that a missing join condition creates. In the older style of join, tables are listed in `FROM` separated by commas, and the matching conditions go in `WHERE`. With no condition relating two tables, the database pairs every row of one with every row of the other.\n\nThe rule: comma-separated tables form every combination of their rows, and `WHERE` then keeps the combinations that pass. A condition linking two of the tables acts like an inner join between them. A table with no linking condition multiplies the result by its own row count. As the chapter puts it, when a query joins three tables and connects only two of them, every row of the result is repeated once for each row of the unconnected table.\n\nHere Invoices and Customers are linked on CustomerID, which leaves the 7 invoices that have a customer; invoice 5007 drops out, as it would in an inner join. Periods, with four rows, is linked to nothing, so each of the 7 rows appears four times: 28 rows.\n\nThe analyst meant to place each invoice in one quarter, which takes a condition comparing InvoiceDate with each quarter's start and end dates. Reconciling the record count, 28 against 8 invoices, exposes the error immediately. See [Missing Join Conditions](/isc/data-management/sql-joins-and-query-review#missing-join-conditions).",
+      "followups": [
+        "How does explicit JOIN syntax help prevent this?",
+        "What would the count be with no conditions at all?",
+        "Do other WHERE filters undo the multiplication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00941.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the rows in each table.** Invoices has 8, Customers 5, Periods 4.\n2. **Find the links.** `WHERE` has one condition, `i.CustomerID = c.CustomerID`. It links Invoices and Customers. Nothing links Periods.\n3. **Apply the linked pair.** Matching on CustomerID works like an inner join: 7 invoices have a customer, and invoice 5007 (customer 199) drops out.\n4. **Multiply by the unlinked table.** Each of the 7 rows pairs with every Periods row: 7 × 4 = 28.\n5. **Sanity check.** 28 rows for an 8-invoice list means something multiplied the rows.\n\nThe answer is 28. On the exam, list every table in `FROM` and check that each has a condition tying it to the rest.",
+      "followups": [
+        "What if Periods had twelve monthly rows instead?",
+        "What would SUM(i.Amount) return here?",
+        "Which reconciliation would catch this fastest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00941.mcq-explain-choices": 1,
+    "MCQ-ISC-00941.mcq-concept": 1,
+    "MCQ-ISC-00941.mcq-steps": 1
+  }
+}

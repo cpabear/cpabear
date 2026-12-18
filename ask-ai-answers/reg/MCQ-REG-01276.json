@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01276",
+  "hash": "723d821f9b7f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; June 15, 2027. A corporation's installments are due on the 15th day of the 4th, 6th, 9th, and 12th months of its own tax year, and a corporation that is not large may base each one on 25% of the lesser of the current year's tax and the prior year's tax.\n\n**$20,000; June 15, 2027.** This is the answer. The lesser of $120,000 and $80,000 is $80,000, and 25% × $80,000 = $20,000. Grizzly's year begins July 1, so the 12th month is June, and the fourth installment is due June 15, 2027.\n\n**$20,000; July 15, 2027.** The amount is right, but the date follows the schedule for individuals, whose final installment comes in the month after the year ends (January 15 for a calendar-year individual). A corporation pays its fourth installment within the year, on the 15th day of the 12th month.\n\n**$27,000; June 15, 2027.** This uses 90% of the current year's tax, $108,000, divided by 4. The 90% safe harbor is for individuals. A corporation uses 100% of the current year's tax or 100% of the prior year's, whichever is less.\n\n**$30,000; June 15, 2027.** This uses 25% of the current year's $120,000 tax. A corporation must use the current year's tax only when it is the lesser amount, when the prior year was short or had no tax, or, for a large corporation, after the first installment. Grizzly has never had taxable income of $1 million or more, so it may use the prior year's $80,000 for every installment.\n\n| Installment | Month of the year | Due date | Minimum |\n|---|---|---|---:|\n| First | 4th | October 15, 2026 | $20,000 |\n| Second | 6th | December 15, 2026 | 20,000 |\n| Third | 9th | March 15, 2027 | 20,000 |\n| Fourth | 12th | June 15, 2027 | 20,000 |\n\nThe other $40,000 of tax is paid by the return's due date without penalty.",
+      "followups": [
+        "What changes if Grizzly were a large corporation?",
+        "What if Grizzly's prior year was a short year?",
+        "Must Grizzly pay estimated tax if it owes under $500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a corporation's estimated tax installments: when they are due and how much each must be to avoid a penalty.\n\nThe idea: a corporation pays its tax as the year goes along, in four equal installments. To avoid a penalty, it can pay based on either this year's tax or last year's, whichever is smaller, as long as last year is a fair benchmark. Large corporations get less of that choice.\n\nThe rules, from the chapter:\n\n- A corporation that expects to owe **$500 or more** pays four installments, due on the 15th day of the **4th, 6th, 9th, and 12th months** of its tax year.\n- Each installment must be at least 25% of the **lesser** of 100% of the current year's tax and 100% of the prior year's tax, if the prior year was a full 12-month year with a positive tax.\n- A **large corporation**, with taxable income of $1 million or more in any of the three preceding years, may use the prior-year amount only for its first installment.\n\nApplied to Grizzly: its year runs from July 1, 2026, through June 30, 2027, so the installments are due October 15, December 15, March 15, and June 15, and the fourth is due June 15, 2027. The prior year was a full year with an $80,000 tax, and Grizzly is not large, so each installment may be 25% × $80,000 = $20,000.\n\nSee [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments) for the rules and the large corporation catch-up.",
+      "followups": [
+        "How does a large corporation's second installment work?",
+        "What if the prior year's tax were zero?",
+        "Why can't Grizzly use 90% of the current year's tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01276.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the due date.** The year begins July 1, 2026. The 12th month is June, so the fourth installment is due June 15, 2027.\n2. **Check the prior-year option.** The prior year was a full 12-month year with an $80,000 tax, so it can serve as the benchmark.\n3. **Check large corporation status.** Grizzly has never had taxable income of $1 million or more, so it may use the prior year for every installment.\n4. **Take the lesser tax.** The lesser of $120,000 and $80,000 is $80,000.\n5. **Compute the installment.** 25% × $80,000 = $20,000.\n\nThe answer is $20,000; June 15, 2027. On the exam, count months from the first month of the corporation's own year, not from January.",
+      "followups": [
+        "When is Grizzly's first installment due?",
+        "What if Grizzly had $1.2 million of income in 2024?",
+        "When must Grizzly pay the rest of its tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01276.mcq-explain-choices": 1,
+    "MCQ-REG-01276.mcq-concept": 1,
+    "MCQ-REG-01276.mcq-steps": 1
+  }
+}

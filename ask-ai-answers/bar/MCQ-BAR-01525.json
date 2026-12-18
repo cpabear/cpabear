@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01525",
+  "hash": "ff12869a9b21",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The Class C units are a share-based payment, but they vest only on a sale of Kodiak, which is a performance condition. Cost is recognized only once the sale is probable, and a sale is generally not considered probable until it happens.\n\n**$0.** This is the answer. The units are equity-classified awards measured at their $90,000 grant-date fair value, but none of that cost is recognized while the sale that triggers vesting is still being negotiated. If the sale closes while the manager is still employed, Kodiak recognizes the $90,000 then.\n\n**$45,000.** This spreads the grant-date fair value over the two years until the sale is expected to close. That treats the expected sale like the end of a service period that is sure to come. A sale is a performance condition, so no cost is recognized until it is probable, and a sale generally is not probable before it happens, however far the negotiations have gone.\n\n**$90,000.** This recognizes the whole grant-date fair value at the grant, as if the units were already vested. They vest only on a sale, so there is nothing to recognize until the sale is probable.\n\n**$120,000.** This remeasures the units at their year-end fair value. Kodiak can never be required to settle the units in cash, so they are equity-classified and measured once, at the grant date. The $120,000 value is never used, and even the $90,000 waits for the sale.\n\n| Question | Kodiak's Class C units |\n|---|---|\n| In Topic 718? | Yes: an equity interest issued for service |\n| Classification | Equity: never settled in cash |\n| Measurement | $90,000 grant-date fair value |\n| Recognition | When the sale is probable, generally when it closes |",
+      "followups": [
+        "What if the units paid cash at the sale instead?",
+        "How would phantom units based on net income be treated?",
+        "Why isn't an expected sale considered probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests profits interests: whether they fall under the share-based payment rules, and how a sale-contingent award is recognized once they do.\n\nThe idea: partnerships and LLCs often pay key people with a slice of future growth. If the slice is an equity interest, or its payout depends on the value of the equity, it is stock compensation under Topic 718, with the usual steps of classifying, measuring, and recognizing it. Whether cost is recognized now depends on the vesting conditions, as for any other award.\n\nThe rules:\n\n- An award is in Topic 718 if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.\n- An in-scope award that can never be settled in cash is equity-classified and measured at its grant-date fair value.\n- A sale of the company that an award needs in order to vest is a performance condition, so cost is recognized only once the sale is probable. A sale, like an IPO, is generally not considered probable until it happens.\n\nKodiak's Class C units give an equity interest and settle only in units, so they are an equity award measured at the $90,000 grant-date fair value; the $120,000 year-end value is irrelevant. They vest only on a sale. At December 31, Year 1, the sale is still being negotiated, so it is not yet probable, and Year 1 cost is $0. The $90,000 will be recognized when the sale closes, if the manager is still employed then.\n\nSee [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests) for the four cases.",
+      "followups": [
+        "How would cash-settled phantom units be measured?",
+        "What if the units vested after four years of service instead?",
+        "Which payouts keep an award outside Topic 718?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01525.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check scope.** The units give the manager an equity interest, so they are in Topic 718.\n2. **Classify.** Kodiak can never be required to pay cash, so the units are equity-classified.\n3. **Measure.** Use the grant-date fair value, $90,000. Ignore the $120,000 year-end value.\n4. **Identify the vesting condition.** Vesting depends on a sale of the company, a performance condition.\n5. **Test probability.** A sale is generally not considered probable until it happens, and at December 31, Year 1, it is still being negotiated.\n6. **Recognize.** No cost in Year 1. The $90,000 is recognized when the sale closes.\n\nYear 1 cost is $0. On the exam, once you decide an award is in scope, still ask what triggers vesting; a sale or IPO trigger usually means no cost until it occurs.",
+      "followups": [
+        "How much cost is recognized when the sale closes?",
+        "What if the units were cash-settled at the sale?",
+        "How would service-based vesting change the Year 1 cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01525.mcq-explain-choices": 1,
+    "MCQ-BAR-01525.mcq-concept": 1,
+    "MCQ-BAR-01525.mcq-steps": 1
+  }
+}

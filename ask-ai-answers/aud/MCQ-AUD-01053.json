@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01053",
+  "hash": "cbe5a7aa293f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. The summary includes all three types of misstatement: the factual $45,000 duplicate invoice, the judgmental $60,000 in the obsolescence reserve, and the projected $35,000 in receivables and revenue. The warranty liability is inside the auditor's range, so it is not misstated.\n\n**$140,000.** This is the answer: $45,000 + $60,000 + $35,000 = $140,000. The reserve of $100,000 is below the range of $160,000 to $220,000, so the misstatement runs to the nearest end: $160,000 - $100,000 = $60,000. An understated reserve overstates inventory and pretax income.\n\n**$147,000.** This adds the $7,000 found in the sample on top of the projection: $140,000 + $7,000. The $35,000 projection is the auditor's estimate for the whole population, sample items included, so the $7,000 is already in it.\n\n**$150,000.** This treats the warranty liability as misstated by $10,000, measured to the midpoint of its range: ($280,000 + $340,000) ÷ 2 = $310,000, and $310,000 - $300,000 = $10,000. An estimate inside the auditor's range of reasonable amounts is not a misstatement, so the warranty adds nothing.\n\n**$170,000.** This measures the obsolescence reserve to the midpoint of its range, ($160,000 + $220,000) ÷ 2 = $190,000, for a $90,000 misstatement: $45,000 + $90,000 + $35,000 = $170,000. Any amount in the range is reasonable, so the misstatement runs only to $160,000.\n\nThe $140,000 is below the $300,000 materiality, so the auditor turns to qualitative factors before concluding. Because the projection carries sampling risk, the true amount could be larger.",
+      "followups": [
+        "What if the warranty liability were recorded at $260,000?",
+        "Why does the projection already include the sample errors?",
+        "Which qualitative factors could make $140,000 material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the three types of misstatement, and how each is measured for the summary of uncorrected misstatements.\n\nThe summary lists every uncorrected misstatement that is not clearly trivial, whatever its type:\n\n| Type | What it is | How it is measured |\n|---|---|---|\n| Factual | No doubt exists about it | The actual amount of the error |\n| Judgmental | An estimate the auditor considers unreasonable | From management's estimate to the nearest end of the auditor's range; nothing if the estimate is inside the range |\n| Projected | The auditor's best estimate for a population, from a sample | The projection, which already includes the errors found in the sample |\n\nApplied to Polar's findings:\n\n- **Duplicate sales invoice:** factual, $45,000. Revenue and receivables are overstated.\n- **Obsolescence reserve:** $100,000 recorded, below the range of $160,000 to $220,000. Judgmental, $160,000 - $100,000 = $60,000. An understated reserve overstates inventory and pretax income.\n- **Warranty liability:** $300,000 recorded, inside the range of $280,000 to $340,000. Not misstated.\n- **Receivables sample:** projected, $35,000. The $7,000 found in the sample is part of that estimate, not an addition to it.\n\nThe total overstatement of pretax income is $45,000 + $60,000 + $35,000 = $140,000. It is below the $300,000 materiality, so the auditor considers qualitative factors before concluding, remembering that the projection carries sampling risk and the true amount could be larger. See [Types of Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements).",
+      "followups": [
+        "Is the summary attached to management's representations?",
+        "Why does a misstatement carry sampling risk?",
+        "Does the auditor ignore estimates inside the range entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01053.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **The duplicate invoice (factual).** No doubt exists about it: $45,000 of overstated revenue and receivables, so pretax income is overstated by $45,000.\n2. **The obsolescence reserve (judgmental).** $100,000 is below the range of $160,000 to $220,000, so measure to the nearest end: $160,000 - $100,000 = $60,000. The reserve is understated, so inventory and pretax income are overstated by $60,000.\n3. **The warranty liability (judgmental).** $300,000 is inside the range of $280,000 to $340,000. It is reasonable, so the misstatement is $0.\n4. **The receivables sample (projected).** Use the projection for the population, $35,000. Do not add the $7,000 found in the sample, which is already part of it.\n5. **Add them.** $45,000 + $60,000 + $0 + $35,000 = $140,000.\n6. **Compare with materiality.** $140,000 is below $300,000, so the auditor next weighs qualitative factors and keeps in mind the sampling risk in the projection.\n\nThe total overstatement is $140,000.\n\nOn the exam, test each estimate against its range before doing any arithmetic. An estimate inside its range contributes nothing, however far it is from the midpoint.",
+      "followups": [
+        "What if the obsolescence reserve were above the range instead?",
+        "How are these misstatements communicated to governance?",
+        "Would a pattern of low estimates suggest management bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01053.mcq-explain-choices": 1,
+    "MCQ-AUD-01053.mcq-concept": 1,
+    "MCQ-AUD-01053.mcq-steps": 1
+  }
+}

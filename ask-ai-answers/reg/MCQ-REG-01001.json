@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01001",
+  "hash": "01f5710dfbb0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No; yes.\" In a manager-managed LLC, only the designated managers manage and can bind the LLC. Cub's operating agreement chose that structure and named Jo, so Jo can bind Cub and Ivy cannot.\n\n**Yes; yes.** This treats Cub as member-managed, in which every member manages and can bind the LLC. Member-managed is the usual default, which is why the mistake is tempting, but the operating agreement governs an LLC's internal affairs, and Cub's made it manager-managed.\n\n**Yes; no.** This reverses the roles. It gives binding power to Ivy, a member who is not a manager, and denies it to Jo, the one person the operating agreement put in charge.\n\n**No; yes.** This is the answer. Ivy is only a member of a manager-managed LLC, so her contract to buy parts does not bind Cub, even though parts are part of its business. Jo is the manager, and leasing storage space for Cub's inventory is part of running its ordinary business, so the lease binds Cub.\n\n**No; no.** This overcorrects. A manager-managed LLC still acts through someone: its managers. Choosing that structure takes binding power away from members who are not managers, not from the managers.\n\nThe members' equal $40,000 contributions and the $12,000 size of the contract do not matter. The question is only who manages under the operating agreement.",
+      "followups": [
+        "Who owes Cub fiduciary duties in a manager-managed LLC?",
+        "What if the operating agreement said nothing about management?",
+        "Can Ivy transfer her interest in Cub without consent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how management works in an LLC. The idea is that an LLC's owners choose how it is run. They can run it together, like partners, or hand the running of it to designated managers, more like a corporation's officers, while all of them keep limited liability.\n\nThe rules:\n\n- In a **member-managed** LLC, every member manages and can bind the LLC. This is the usual default.\n- In a **manager-managed** LLC, only the designated managers manage, and only they can bind it.\n- Fiduciary duties follow management: they are owed by the members in a member-managed LLC and by the managers in a manager-managed LLC.\n- Either way, the members are not personally liable for the LLC's debts.\n\nCub's operating agreement made it manager-managed and named Jo as its only manager. Ivy's contract with Polar is a member acting without a manager's power, so it does not bind Cub. Jo's lease of storage space is the manager acting in Cub's ordinary business, so it does. Ivy and Kai keep their limited liability and their economic rights, but they have no role in running Cub.\n\nThe chapter's example of Salmon Entertainment LLC makes the same point: once the operating agreement names managers, only they can bind the LLC. See [LLC](/reg/business-law/business-structures#llc).",
+      "followups": [
+        "How is a multi-member LLC taxed by default?",
+        "Would Ivy owe Cub a duty not to compete?",
+        "How does an LLC differ from a limited partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01001.mcq-explain-choices": 1,
+    "MCQ-REG-01001.mcq-concept": 1
+  }
+}

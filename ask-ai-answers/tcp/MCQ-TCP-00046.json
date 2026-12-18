@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00046",
+  "hash": "3f948eeb0b58",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00046.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an employer's general-purpose health FSA. An HSA requires HDHP coverage and no other health coverage that pays benefits before the deductible, apart from a few listed exceptions, and the other three choices are all on that list.\n\n**A limited-purpose dental and vision FSA.** This is allowed. It pays only dental and vision costs, so it does not cover the general medical expenses the HDHP's deductible is meant to apply to.\n\n**Telehealth coverage before the deductible.** This is allowed. Coverage of telehealth before the deductible is now permanently permitted and does not affect HSA eligibility.\n\n**A direct primary care plan at $100 a month.** This is allowed starting in 2026. A direct primary care arrangement, primary care for a fixed periodic fee, does not disqualify the account if its fees are no more than $150 a month for one person ($300 if it covers more than one). Avery's coverage is self-only, and $100 is within the $150 limit.\n\n**An employer's general-purpose health FSA.** This is the answer. A general-purpose health FSA reimburses medical costs from the first dollar, before the HDHP deductible is met, so it is other health coverage that ends HSA eligibility. Avery would have to choose between the two accounts, or ask whether the employer offers a limited-purpose FSA instead.",
+      "followups": [
+        "What if the direct primary care fee were $175 a month?",
+        "Does enrolling in Medicare also end HSA eligibility?",
+        "Can Avery keep using an HSA after losing eligibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00046.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the \"no other coverage\" requirement for contributing to an HSA.\n\nThe idea behind an HSA is that the account holder carries a high deductible and pays the first medical bills from the account. Coverage that pays those bills before the deductible is met defeats that design, so in general it ends eligibility. The law then carves out a short list of coverage that is allowed anyway.\n\n| Requirement | Rule |\n|---|---|\n| HDHP coverage | Required |\n| No other coverage | No Medicare and no general-purpose health FSA |\n| Allowed anyway | A limited-purpose dental and vision FSA; telehealth before the deductible; starting in 2026, direct primary care with fees of no more than $150 a month ($300 for more than one person) |\n| Not a dependent | The account holder cannot be claimed as someone else's dependent |\n\nApplied to Avery, the limited-purpose FSA, the telehealth coverage, and the $100-a-month direct primary care plan for one person all fall within the exceptions. A general-purpose health FSA pays ordinary medical costs before the HDHP deductible, which makes it disqualifying other coverage. That is why it is the choice that would stop Avery from contributing. See [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "followups": [
+        "How much could Avery contribute for 2026 with self-only coverage?",
+        "Do employer HSA contributions count toward Avery's limit?",
+        "What if Avery had the general-purpose FSA for only half the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00046.mcq-explain-choices": 2,
+    "MCQ-TCP-00046.mcq-concept": 2,
+    "MCQ-TCP-00046.mcq-remember": 2
+  }
+}

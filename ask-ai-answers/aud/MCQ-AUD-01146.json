@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01146",
+  "hash": "0f0f9bfce31d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a SOC 1 examination of its controls. A SOC 1 engagement under AT-C 320 is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion, which is what the employers' auditors need.\n\n**A SOC 2 examination against the trust services criteria.** A SOC 2 engagement is also an examination with an opinion, but it covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria. The user auditors need controls relevant to financial reporting.\n\n**A SOC 1 examination of its controls.** This is the answer. Kodiak's payroll processing feeds its clients' financial statements, the clients' auditors want an opinion on the design and operating effectiveness of the controls, and Kodiak's management will provide a written assertion.\n\n**A review of its controls.** The SSAEs do not permit a review of internal control, and a review would give only limited assurance and a negative-form conclusion, not an opinion.\n\n**Agreed-upon procedures on its controls.** An agreed-upon procedures report presents procedures and findings with no opinion, and the user auditors have said they want an opinion, not just findings.",
+      "followups": [
+        "When would Kodiak want a SOC 2 report instead?",
+        "What does the SOC 1 opinion cover?",
+        "Which subject matters can never be reviewed under the SSAEs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the assurance ladder and the SOC engagements on a service organization's controls.\n\nFirst, the level of service. The employers' auditors want an opinion, so only an examination will do. A review would give a negative-form conclusion, and the SSAEs do not permit a review of internal control anyway. Agreed-upon procedures give only findings.\n\nSecond, which examination. A service organization's controls can be examined in two ways, and the difference is what the controls matter to:\n\n| Engagement | Controls it covers |\n|---|---|\n| SOC 1 (AT-C 320) | Controls relevant to user entities' internal control over financial reporting |\n| SOC 2 | Controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria |\n\nKodiak processes payroll, which flows into its clients' financial statements, and the users of the report are those clients' auditors. They need an opinion on Kodiak's description of its system and on the design and operating effectiveness of the controls relevant to financial reporting. That is a SOC 1 examination of Kodiak's controls. See [Examination Engagements](/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements).",
+      "followups": [
+        "Does a SOC 1 opinion cover the description of the system?",
+        "Can Kodiak's controls be the subject of agreed-upon procedures?",
+        "Who are the user entities in Kodiak's case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01146.mcq-explain-choices": 1,
+    "MCQ-AUD-01146.mcq-concept": 1,
+    "MCQ-AUD-01146.mcq-remember": 1
+  }
+}

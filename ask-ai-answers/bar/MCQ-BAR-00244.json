@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00244",
+  "hash": "db9d376c6588",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is North; 0.80. The coefficient of variation divides the standard deviation by the expected NPV, and the project with the lower CV carries less risk for each dollar of expected NPV.\n\n**North; 0.80.** This is the answer. North's CV is $160,000 ÷ $200,000 = 0.80, and South's is $96,000 ÷ $80,000 = 1.20. North swings more in dollars, but it is a much larger project, and per dollar of expected NPV it is the less risky one.\n\n**North; 1.25.** This picks the right project but inverts the ratio: $200,000 ÷ $160,000 = 1.25. The standard deviation goes on top and the expected NPV on the bottom.\n\n**South; 0.83.** This inverts the ratio for both projects, North $200,000 ÷ $160,000 = 1.25 and South $80,000 ÷ $96,000 = 0.83, and then picks the lower. Inverted, a lower number marks more risk per dollar, not less, so it points to the wrong project.\n\n**South; 1.20.** South has the smaller standard deviation, $96,000 against $160,000, but only because it is the smaller project. Its CV of 1.20 is higher than North's 0.80, so it carries more risk for each dollar of expected NPV.\n\nNorth also has the higher expected NPV, so it comes out ahead on both measures.",
+      "followups": [
+        "When is comparing standard deviations alone good enough?",
+        "Would North still win with an expected NPV of $150,000?",
+        "Why does the ratio put the standard deviation on top?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the coefficient of variation, the chapter's tool for comparing the risk of projects of different sizes.\n\nThe idea: a standard deviation measures spread in dollars, and a large project naturally swings more in dollars than a small one. Comparing standard deviations alone would make almost every large project look riskier. The CV scales the spread by the size of the expected payoff, so it measures the risk carried for each dollar of expected NPV.\n\nThe rule: CV = standard deviation ÷ expected NPV. The lower the CV, the less risk per dollar.\n\n| Project | Expected NPV | Standard deviation | CV |\n|---|---:|---:|---:|\n| North | $200,000 | $160,000 | 0.80 |\n| South | $80,000 | $96,000 | 1.20 |\n\nSouth looks safer on standard deviation alone, $96,000 against $160,000. But South's spread is larger than its whole expected NPV, while North's is 80% of its expected NPV. Per dollar, North is less risky, and it also offers the higher expected NPV. That is why the answer is North; 0.80.\n\nThe chapter's Bear Co. example makes the same comparison: automation's CV is 1.68, while a smaller project with an expected NPV of $40,000 and a standard deviation of $50,000 swings less in dollars and also has the lower CV, 1.25. See [Measuring Dispersion: Standard Deviation and the Coefficient of Variation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#measuring-dispersion-standard-deviation-and-the-coefficient-of-variation).",
+      "followups": [
+        "How is the standard deviation itself computed?",
+        "Does a lower CV always mean the better project?",
+        "What standard deviation would give South a CV of 0.80?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00244.mcq-explain-choices": 1,
+    "MCQ-BAR-00244.mcq-concept": 1,
+    "MCQ-BAR-00244.mcq-remember": 1
+  }
+}

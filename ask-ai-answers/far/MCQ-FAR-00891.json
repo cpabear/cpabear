@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00891",
+  "hash": "a8583bc2c80e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00891.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $347,000. The debit column holds assets, expenses, dividends, and the contra accounts that reduce credit-balance accounts: $20,000 + $50,000 + $100,000 + $8,000 + $4,000 + $6,000 + $120,000 + $39,000 = $347,000.\n\n**$339,000.** This puts the $8,000 of treasury stock in the credit column with the other equity accounts: $347,000 - $8,000. Treasury stock is contra-equity. It reduces equity, which has credit balances, so its own normal balance is a debit.\n\n**$341,000.** This puts the $6,000 of sales returns and allowances in the credit column with sales revenue: $347,000 - $6,000. It is a contra-revenue account. It reduces sales, which have a credit balance, so its normal balance is a debit.\n\n**$343,000.** This puts the $4,000 of dividends in the credit column, perhaps as part of equity: $347,000 - $4,000. Dividends reduce retained earnings, so they normally have a debit balance.\n\n**$347,000.** This is the answer: cash, accounts receivable, equipment, treasury stock, dividends, sales returns and allowances, cost of goods sold, and wages expense.\n\nThe credit column confirms it: allowance $2,000 + accumulated depreciation $30,000 + accounts payable $25,000 + common stock $60,000 + retained earnings $30,000 + sales revenue $200,000 = $347,000. Each wrong total would leave the two columns unequal.",
+      "followups": [
+        "Why does a trial balance have to balance?",
+        "Which of these accounts close at year-end?",
+        "What would the post-closing trial balance total be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00891.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests normal balances: which side each type of account sits on in a trial balance.\n\nEach account type has a normal balance, the side that increases it. DEALER gives the basic types: dividends, expenses, and assets are debits; liabilities, equity, and revenues are credits. Contra accounts take the opposite side of the account they reduce.\n\nSorting Bear's trial balance:\n\n| Debit column | Amount | Credit column | Amount |\n|---|---:|---|---:|\n| Cash | $20,000 | Allowance for credit losses (contra-asset) | $2,000 |\n| Accounts receivable | 50,000 | Accumulated depreciation (contra-asset) | 30,000 |\n| Equipment | 100,000 | Accounts payable | 25,000 |\n| Treasury stock (contra-equity) | 8,000 | Common stock | 60,000 |\n| Dividends | 4,000 | Retained earnings | 30,000 |\n| Sales returns and allowances (contra-revenue) | 6,000 | Sales revenue | 200,000 |\n| Cost of goods sold | 120,000 | | |\n| Wages expense | 39,000 | | |\n| Total | $347,000 | Total | $347,000 |\n\nThe contra accounts are what the question tests. Treasury stock and sales returns and allowances sit next to credit-balance accounts but reduce them, so they are debits. The two contra-assets reduce debit-balance assets, so they are credits. Dividends reduce retained earnings, so they are a debit too, the D in DEALER.\n\nBoth columns total $347,000, which confirms the sort. See [Normal Balances at a Glance](/far/accounting-basics/types-of-accounts#normal-balances-at-a-glance).",
+      "followups": [
+        "Do all contra accounts have debit balances?",
+        "Why are dividends a debit in the trial balance?",
+        "How are gains and losses placed in a trial balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00891.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark each account debit or credit by its type.**\n   - Debits: cash, accounts receivable, and equipment (assets); cost of goods sold and wages expense (expenses); dividends; treasury stock (contra-equity); sales returns and allowances (contra-revenue).\n   - Credits: allowance for credit losses and accumulated depreciation (contra-assets); accounts payable; common stock; retained earnings; sales revenue.\n2. **Add the debits.** $20,000 + $50,000 + $100,000 + $8,000 + $4,000 + $6,000 + $120,000 + $39,000 = $347,000.\n3. **Check against the credits.** $2,000 + $30,000 + $25,000 + $60,000 + $30,000 + $200,000 = $347,000. The columns agree.\n4. **Answer.** The debit column totals $347,000.\n\nOn the exam, total the other column as a check. Each wrong total here would leave the trial balance out of balance, which catches the mistake.",
+      "followups": [
+        "What is Bear's net income from these accounts?",
+        "Where would a premium on bonds payable go?",
+        "Why do contra-assets have credit balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00891.mcq-explain-choices": 1,
+    "MCQ-FAR-00891.mcq-concept": 1,
+    "MCQ-FAR-00891.mcq-steps": 1
+  }
+}

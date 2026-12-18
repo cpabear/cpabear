@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00666",
+  "hash": "0375fc967f66",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00666.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.75 to 1. Recording checks that were not mailed until January understated both cash and accounts payable by $200,000, so the correction adds $200,000 back to each: ($1,200,000 + $200,000) ÷ ($600,000 + $200,000) = $1,400,000 ÷ $800,000 = 1.75 to 1.\n\n**1.50 to 1.** This restores the $200,000 to accounts payable but not to cash: $1,200,000 ÷ $800,000 = 1.50 to 1. The checks were never released, so the cash was still Bear's at year-end and goes back into current assets too.\n\n**1.75 to 1.** This is the answer. With both sides restored, the true ratio is below the 1.8 to 1 that the loan agreement requires.\n\n**2.00 to 1.** This is the ratio as Bear reported it: $1,200,000 ÷ $600,000 = 2.00 to 1. Taking the same $200,000 out of current assets and current liabilities raised a ratio that was above 1 to 1, which is the point of the scheme.\n\n**2.33 to 1.** This adds the $200,000 back to cash but leaves accounts payable understated: $1,400,000 ÷ $600,000 = 2.33 to 1. Bear still owed the vendors at December 31, so the payables are restored as well.\n\nAt 1.75 to 1, Bear has violated its covenant, and the auditor would then consider the effect on the classification of the loan.",
+      "followups": [
+        "How does the covenant violation affect the loan's classification?",
+        "How did the auditor spot the held checks?",
+        "Would holding checks help a ratio below 1 to 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00666.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a year-end scheme that involves no theft: holding checks to improve the current ratio. A company writes checks to its vendors in late December, records them as paid, and keeps them in a drawer until January. The books show less cash and fewer payables, but the vendors have not been paid.\n\nThe arithmetic is what makes it attractive. When current assets and current liabilities fall by the same amount, the current ratio rises whenever it is above 1 to 1, and a loan covenant that requires a minimum ratio gives management a reason to try it. The correction reverses the December entries, restoring both cash and payables at year-end, and records the payments in January, when the checks were released:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 200,000\nCr. Accounts payable[l] 200,000\n```\n\nFor Bear Co.:\n\n| | As reported | Corrected |\n|---|---:|---:|\n| Current assets | $1,200,000 | $1,400,000 |\n| Current liabilities | $600,000 | $800,000 |\n| Current ratio | 2.00 to 1 | 1.75 to 1 |\n\nThe reported 2.00 to 1 clears the covenant's 1.8 to 1; the true 1.75 to 1 does not. That is why the auditor then considers whether the covenant violation affects the classification of the loan. The cutoff bank statement is how the scheme comes to light: checks mailed promptly clear within a week or so, while held checks clear late. See [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
+      "followups": [
+        "Why does the ratio rise only when it is above 1?",
+        "What does the cutoff statement show for held checks?",
+        "When are the payments recorded after the correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00666.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **See what the scheme did.** Bear recorded $200,000 of checks on December 30 but mailed them on January 14, Year 2. The entry reduced cash and accounts payable by $200,000 each, though the cash had not left and the vendors had not been paid.\n2. **Restore current assets.** $1,200,000 + $200,000 = $1,400,000.\n3. **Restore current liabilities.** $600,000 + $200,000 = $800,000.\n4. **Compute the corrected ratio.** $1,400,000 ÷ $800,000 = 1.75 to 1.\n5. **Compare with the covenant.** 1.75 is below the required 1.8, so Bear is in violation. As reported, $1,200,000 ÷ $600,000 = 2.00 to 1 appeared to comply.\n\nBear's current ratio after the correction is 1.75 to 1.\n\nOn the exam, an error that hits cash and payables by the same amount changes both sides of the ratio. Two of the wrong choices here, 1.50 and 2.33, each fix only one side.",
+      "followups": [
+        "What if Bear had held $100,000 of checks instead?",
+        "Does the auditor ask vendors when payments arrived?",
+        "Is holding checks a fraud if nothing was stolen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00666.mcq-explain-choices": 1,
+    "MCQ-AUD-00666.mcq-concept": 1,
+    "MCQ-AUD-00666.mcq-steps": 1
+  }
+}

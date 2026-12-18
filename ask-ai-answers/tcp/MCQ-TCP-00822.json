@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00822",
+  "hash": "41d53c312775",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00822.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000; $36,000. A nonqualified option produces wages at exercise equal to the bargain element on every share exercised, and each share's basis becomes its value at exercise.\n\n**$21,600; $36,000.** This counts compensation only on the 1,200 shares Jordan keeps, 1,200 × $18. Jordan exercised the options on all 2,000 shares. Selling 800 of them the same day to pay the price is a separate sale of shares Jordan already owns; it does not undo the exercise.\n\n**$36,000; $14,400.** This gets the income right but uses only the $12 exercise price as the basis of the kept shares, 1,200 × $12. The $18 per share taxed as wages is also part of basis, or it would be taxed again when the shares are sold.\n\n**$36,000; $21,600.** This uses only the compensation on the kept shares, 1,200 × $18, as basis and leaves out the $12 per share Jordan paid. Basis is the price paid plus the income reported.\n\n**$36,000; $36,000.** This is the answer. Wages are ($30 - $12) × 2,000 = $36,000, and each share's basis is $12 + $18 = $30, its value at exercise, so the 1,200 kept shares have a basis of $36,000.\n\nThe same-day sale of 800 shares for $24,000 has a $24,000 basis, so it produces no gain or loss. Panda deducts the $36,000 of wages in 2026.",
+      "followups": [
+        "When does the holding period for the kept shares start?",
+        "What if Jordan sold the 800 shares for $28 each?",
+        "Would an ISO exercised this way be a disqualifying disposition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00822.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a nonqualified stock option is taxed, including when some shares are sold right away to pay for the exercise.\n\nThe idea: when an NQSO has no readily ascertainable value at grant, the tax waits for exercise. At that point the employee receives compensation: shares worth more than the price paid. That bargain is taxed like salary, and once it is taxed, the shares are treated as if bought at their full value.\n\nThe rule: at exercise, the bargain element (value minus exercise price) is ordinary compensation income, reported as wages, subject to withholding and FICA, and deductible by the employer. The employee's basis in the shares is their value at exercise, and the holding period starts then, so later gain or loss is capital.\n\nApplied to Jordan: the options on all 2,000 shares were exercised when the stock was $30, so the bargain element is 2,000 × $18 = $36,000 of wages. Every share takes a $30 basis. The 800 shares sold that day for $30 each produce no gain, and the 1,200 kept shares have a $36,000 basis, with a holding period starting September 1, 2026.\n\nSee [Nonqualified Stock Options (NQSOs)](/tcp/individual-compliance-and-tax-planning#nonqualified-stock-options-nqsos).",
+      "followups": [
+        "Is there an AMT adjustment for an NQSO exercise?",
+        "When does Panda deduct the $36,000?",
+        "How is a later sale of the 1,200 shares taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00822.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares exercised.** Jordan exercised the options on all 2,000 shares.\n2. **Compute the bargain element per share.** $30 - $12 = $18.\n3. **Compute compensation income.** 2,000 × $18 = $36,000 of wages for 2026.\n4. **Find the basis per share.** $12 paid + $18 taxed = $30, the value at exercise.\n5. **Check the same-day sale.** 800 × $30 = $24,000 realized, less 800 × $30 = $24,000 of basis, so no gain or loss.\n6. **Compute the basis of the kept shares.** 1,200 × $30 = $36,000.\n\nThe answer is $36,000; $36,000. On the exam, tax the bargain element on every share exercised, then give each share a basis equal to its value at exercise.",
+      "followups": [
+        "What if the stock fell to $25 before the sale?",
+        "Would Jordan owe FICA on the $36,000?",
+        "What gain results if Jordan sells the 1,200 shares at $35?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00822.mcq-explain-choices": 1,
+    "MCQ-TCP-00822.mcq-concept": 1,
+    "MCQ-TCP-00822.mcq-steps": 1
+  }
+}

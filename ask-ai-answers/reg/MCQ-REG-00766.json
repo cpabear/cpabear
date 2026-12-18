@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00766",
+  "hash": "39c7a40bdcd6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Business interest disallowed in an earlier year carries forward and is treated as business interest expense of the next year, so Panda's 2026 business interest is $200,000 + $150,000 = $350,000. Its limit is 30% of ATI, computed before depreciation: 30% × $1,000,000 = $300,000. $350,000 - $300,000 = $50,000 carries forward.\n\n**$0.** This tests only the 2026 interest against the limit: $200,000 is under $300,000, so nothing would carry forward. But the $150,000 disallowed in 2025 joins the 2026 interest and is tested against the same limit.\n\n**$50,000.** This is the answer. Panda deducts $300,000 in 2026 and carries $50,000 to 2027, where it is again treated as business interest expense. Disallowed interest carries forward indefinitely.\n\n**$110,000.** This computes ATI after depreciation: 30% × ($1,000,000 - $200,000) = $240,000, and $350,000 - $240,000 = $110,000. That was the rule for 2022 through 2024. For tax years beginning after 2024, ATI is computed before depreciation, amortization, and depletion.\n\n**$150,000.** This deducts only the current interest and holds the whole 2025 carryforward back. A carryforward is deductible in any later year in which the limit leaves room for it, and in 2026 the limit leaves $300,000 - $200,000 = $100,000 of room.\n\nPanda has no business interest income, so the limit is simply 30% of ATI.",
+      "followups": [
+        "What if Panda had $20,000 of business interest income?",
+        "How long can disallowed interest be carried forward?",
+        "What if Panda met the small business gross receipts test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a business interest carryforward works under §163(j).\n\nThe limit caps a corporation's deduction for business interest at its business interest income plus 30% of adjusted taxable income (ATI). ATI is taxable income computed without business interest expense and income, NOL deductions, and, for tax years beginning after 2024, depreciation, amortization, and depletion. Interest disallowed in one year is not lost: it carries forward indefinitely and is treated as business interest expense of the next year, so it competes for the same limit as that year's own interest.\n\n| Step | Amount |\n|---|---:|\n| 2026 business interest expense | $200,000 |\n| Carryforward from 2025 | 150,000 |\n| Total business interest for 2026 | 350,000 |\n| Limit: $0 + 30% × $1,000,000 ATI | 300,000 |\n| Deducted in 2026 | 300,000 |\n| Carried forward to 2027 | $50,000 |\n\nPanda's ATI is already stated before its $200,000 of depreciation, the rule for 2026, so no further adjustment is needed. It deducts $300,000 and carries $50,000 to 2027. See [Business interest expense limitation](/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation).",
+      "followups": [
+        "What is adjusted taxable income, roughly?",
+        "Does an NOL deduction reduce ATI?",
+        "Which corporations are exempt from the interest limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00766.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the limit applies.** Panda's average gross receipts are well above the small business threshold.\n2. **Add the carryforward to this year's interest.** $200,000 + $150,000 = $350,000.\n3. **Use ATI before depreciation.** For 2026, ATI is the stated $1,000,000; the $200,000 of depreciation is not subtracted.\n4. **Compute the limit.** Panda has no business interest income: $0 + (30% × $1,000,000) = $300,000.\n5. **Deduct up to the limit.** $300,000 of the $350,000.\n6. **Carry the rest forward.** $350,000 - $300,000 = $50,000 to 2027, with no time limit.\n\nOn the exam, treat a disallowed interest carryforward as part of the current year's interest before comparing it with the limit.",
+      "followups": [
+        "What if ATI were $1,200,000?",
+        "What if the 2025 carryforward were $50,000?",
+        "What would the 2024 rule have produced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00766.mcq-explain-choices": 1,
+    "MCQ-REG-00766.mcq-concept": 1,
+    "MCQ-REG-00766.mcq-steps": 1
+  }
+}

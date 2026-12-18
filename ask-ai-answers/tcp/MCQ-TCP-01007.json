@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01007",
+  "hash": "1704ba035643",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. In a liquidation, the basis left after cash must all go to the distributed properties. When it exceeds the partnership's total basis in them, §732(c) adds the increase first to properties with unrealized appreciation, up to FMV, and spreads any rest in proportion to FMV.\n\n**$50,000.** This gives Parcel B Kodiak's basis and stops there, leaving $60,000 of Alex's $120,000 unassigned. In a liquidating distribution that includes property other than cash, receivables, and inventory, the whole remaining basis is used, so the parcels must take an increase.\n\n**$60,000.** This applies the first step and stops: Parcel A rises by $30,000 and Parcel B by $10,000, bringing each to FMV. That uses only $40,000 of the $60,000 increase. The last $20,000 is spread by FMV, so the parcels end above their FMVs.\n\n**$65,000.** This spreads the last $20,000 by unrealized appreciation, as the first step does, giving Parcel B $10,000 / $40,000 of it, $5,000. Once appreciation is used up, the rest of an increase goes by FMV: Parcel B's $60,000 of the parcels' $100,000.\n\n**$72,000.** This is the answer: Kodiak's $50,000 basis, plus $10,000 of appreciation, plus 60% of the last $20,000, $12,000.\n\n| Step | Parcel A | Parcel B | Total |\n|---|---|---|---|\n| Kodiak's basis | $10,000 | $50,000 | $60,000 |\n| Up to FMV (appreciation) | +$30,000 | +$10,000 | +$40,000 |\n| Rest by FMV (40% and 60%) | +$8,000 | +$12,000 | +$20,000 |\n| **Alex's basis** | **$48,000** | **$72,000** | **$120,000** |",
+      "followups": [
+        "What if Alex's basis after cash were only $40,000?",
+        "Does this increase ever happen in a nonliquidating distribution?",
+        "How would inventory in the distribution change the allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §732(c) spreads a partner's basis over several distributed properties. The idea: when the basis a partner has left does not match the partnership's total basis in the properties, the difference is spread so that each property's basis moves toward its value. Properties with built-in appreciation are stepped up first, and only then is any extra spread by value.\n\nThe rule for an increase, which happens only in a liquidation:\n\n1. Each property first takes the partnership's basis in it.\n2. Increase properties with unrealized appreciation (FMV above basis), in proportion to that appreciation, but not above FMV.\n3. Spread any rest of the increase in proportion to the properties' FMVs.\n\nFor a decrease, the mirror rule applies: first reduce properties with unrealized depreciation, then spread the rest by the bases as reduced.\n\nAlex has $150,000 - $30,000 = $120,000 to assign, and Kodiak's bases total $60,000, so the increase is $60,000. Step 2 uses $40,000: $30,000 to Parcel A and $10,000 to Parcel B, bringing them to their $40,000 and $60,000 FMVs. Step 3 spreads the last $20,000 by FMV: 40% to Parcel A, $8,000, and 60% to Parcel B, $12,000. Parcel B ends at $72,000 and Parcel A at $48,000.\n\nSee [Allocating Basis Among Several Properties](/tcp/entity-tax-compliance/partnerships#allocating-basis-among-several-properties).",
+      "followups": [
+        "How does the decrease rule use unrealized depreciation?",
+        "Does Alex recognize gain when a parcel exceeds FMV?",
+        "What if Parcel B had no unrealized appreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01007.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take out the cash.** $150,000 - $30,000 = $120,000 to assign.\n2. **Start with Kodiak's bases.** $10,000 + $50,000 = $60,000. Increase needed: $120,000 - $60,000 = $60,000.\n3. **Step up to FMV first.** Parcel A: $40,000 - $10,000 = $30,000. Parcel B: $60,000 - $50,000 = $10,000. The total, $40,000, is less than $60,000, so both reach FMV.\n4. **Spread the rest by FMV.** $60,000 - $40,000 = $20,000. Parcel B: $20,000 × $60,000 / $100,000 = $12,000.\n5. **Add.** $60,000 + $12,000 = $72,000.\n\nParcel B's basis is $72,000. On the exam, check that the parcels' bases add up to the basis you started with.",
+      "followups": [
+        "What is Alex's basis in Parcel A?",
+        "What if the increase needed were only $20,000?",
+        "What happens if Alex later sells Parcel B?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01007.mcq-explain-choices": 1,
+    "MCQ-TCP-01007.mcq-concept": 1,
+    "MCQ-TCP-01007.mcq-steps": 1
+  }
+}

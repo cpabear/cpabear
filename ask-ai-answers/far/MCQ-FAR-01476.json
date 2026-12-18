@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01476",
+  "hash": "77b8699a2bd8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes; No.\" A perpetual system has to record shrinkage in its own entry, because its records still show the missing goods. A periodic system never records it separately, because cost of goods sold, as a residual of the count, already includes it.\n\n**Yes; Yes.** Kodiak's half is right, but Panda's is not. Panda's count sets its ending inventory, and cost of goods sold is goods available for sale less that count, so the stolen goods are already in cost of goods sold. The $6,000 gap between the gross profit estimate and the count sizes the likely loss for investigation; recording it would charge the same goods twice.\n\n**Yes; No.** This is the answer. Kodiak's perpetual records relieve inventory only when goods are sold, so stolen goods stay in the records until the count shows them missing. After adjusting the count to owned goods and correcting recording errors, Kodiak writes off the residual. Panda's shrinkage is already in its cost of goods sold.\n\n**No; Yes.** This reverses the two systems. Only a perpetual system has records that say what should be on hand, so only Kodiak has a balance to correct.\n\n**No; No.** Panda's half is right, but Kodiak's is not. Without an entry, Kodiak's records and ledger would keep carrying goods that are no longer on hand, and inventory would be overstated.\n\n| | Kodiak (perpetual) | Panda (periodic) |\n|---|---|---|\n| What sets ending inventory | Records, corrected to the count | The count |\n| How cost of goods sold is found | Recorded sale by sale | Residual of the identity |\n| Shrinkage | Separate entry for the residual | Already in cost of goods sold |",
+      "followups": [
+        "How does Panda estimate the shrinkage with the gross profit method?",
+        "What entry does Kodiak use to write off shrinkage?",
+        "Could Panda's $6,000 gap be a cutoff error instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how shrinkage shows up under the two inventory systems.\n\nThe idea: shrinkage is goods that are lost or stolen. A company can only record a loss it can see, and what it can see depends on its records.\n\nThe rule: under a perpetual system, the records show what should be on hand, and the count shows what is there. After the count is adjusted to owned goods and the records are corrected, the residual is shrinkage, and the company records it in its own entry, a debit to cost of goods sold and a credit to inventory. Under a periodic system, there are no such records. The count sets ending inventory, and cost of goods sold equals beginning inventory plus net purchases less ending inventory. Whatever the count does not find is already inside cost of goods sold, so shrinkage is never recorded on its own.\n\nApplied here: Kodiak's records still carry the shoplifted goods until the count reveals the gap, so it needs the entry. Panda's cost of goods sold already absorbs the missing goods. Its gross profit estimate, $6,000 above the count, is a test that tells Panda roughly how much went missing so it can investigate; the financial statements still use the count.\n\nThe chapter draws this contrast in [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
+      "followups": [
+        "How is the gross profit estimate of ending inventory computed?",
+        "Why does freight-out stay out of a periodic rollforward?",
+        "What else besides shrinkage could explain Panda's gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01476.mcq-explain-choices": 1,
+    "MCQ-FAR-01476.mcq-concept": 1,
+    "MCQ-FAR-01476.mcq-remember": 1
+  }
+}

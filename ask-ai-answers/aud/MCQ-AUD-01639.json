@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01639",
+  "hash": "fe685af528bd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the control's operating effectiveness in the current period. When the auditor plans to rely on controls over a significant risk, evidence from earlier audits is not enough, even for a control that has not changed.\n\n**Confirm the control is unchanged and use last year's results.** This borrows a rule that applies to other controls. For some controls, the auditor may use evidence from an earlier audit after confirming that the control has not changed. Controls over a significant risk are the exception: if the auditor relies on them, it tests them in the current period.\n\n**Evaluate design and implementation, without more.** Evaluating design and implementation is required for controls over a significant risk whether or not the auditor relies on them. It is the floor, not enough for reliance. Relying on a control requires evidence that it operated effectively.\n\n**Test operating effectiveness in the current period.** This is the answer. Panda's valuation is a significant risk, and the auditor plans to rely on the chief financial officer's review to reduce its substantive work, so it tests the review this year.\n\n**Obtain the CFO's written representation.** Written representations support other evidence but never replace it. Management's statement that its own control worked is not a test of the control.\n\n| Significant risk requirement | Applies when |\n|---|---|\n| Evaluate the controls' design and implementation | Always |\n| Test operating effectiveness in the current period | The auditor relies on the controls |\n| Include tests of details | The response is substantive only |",
+      "followups": [
+        "What if the auditor decided not to rely on the review?",
+        "Why can't analytical procedures alone answer a significant risk?",
+        "How does the auditor evaluate a control's design and implementation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the extra requirements that come with an estimate the auditor treats as a significant risk.\n\nThe idea: inherent risk is a spectrum, and an estimate near the top of it, where estimation uncertainty, complexity, or subjectivity is severe, may be a significant risk. Because the stakes are higher, the standards take away shortcuts that are allowed for ordinary risks.\n\nThe rule has three parts:\n\n1. The auditor identifies the controls that address the risk, evaluates their design, and determines whether they have been implemented, even if it will not rely on them.\n2. If the auditor plans to rely on those controls, it tests their operating effectiveness in the current period. Evidence from earlier audits is not enough.\n3. If the response consists only of substantive procedures, it must include tests of details. Substantive analytical procedures alone cannot answer a significant risk.\n\nPanda's Level 3 valuation is a significant risk, and the auditor wants to rely on the chief financial officer's monthly review of the model. Last year's clean results, and the fact that the control has not changed, do not carry over to this year. The auditor tests the review's operating effectiveness in the current audit. The investment's $6,400,000 carrying amount does not change the rule.\n\nSee [Estimates That Are Significant Risks](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#estimates-that-are-significant-risks).",
+      "followups": [
+        "What tests of details suit a Level 3 valuation?",
+        "Which estimates are most likely to be significant risks?",
+        "Must the auditor evaluate controls it will not rely on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01639.mcq-explain-choices": 1,
+    "MCQ-AUD-01639.mcq-concept": 1
+  }
+}

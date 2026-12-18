@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00826",
+  "hash": "8847a84ee95e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00826.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is less patching work, but less control over the operating system. Moving from IaaS to SaaS hands more of the stack to the provider, which trades control for convenience.\n\n**Responsibility for protecting the ledger data passes to the provider.** Choosing a service model shifts operating work, not accountability. Under every model, including SaaS, Bear stays responsible for its data, its users' access, and its configuration. The mistake is assuming that handing over the technology hands over the data's protection too.\n\n**Bear can tailor the application's code.** Under SaaS the customer configures the application but cannot change its code or anything beneath it. A packaged application suits a standard need, which is why the stem says this product meets Bear's needs without changes. If Bear needed to change the code, SaaS would be the wrong choice.\n\n**Less patching work, but less control over the operating system.** This is the answer. Under IaaS, Bear's staff install, patch, and configure the operating system and the database software. Under SaaS, the provider runs those layers and the application, so Bear has less to patch and staff, and no say over how those layers are set up.\n\n**Bear must now harden the operating system.** This reverses the models. Hardening the operating system is the customer's job under IaaS, where Bear is today. Under SaaS, the provider runs the operating system.\n\n| Layer | Under IaaS (today) | Under SaaS (proposed) |\n|---|---|---|\n| Operating system and database software | Bear runs and patches | Provider runs and patches |\n| Application | Bear runs it | Provider runs it; Bear configures it |\n| Data, users' access, configuration | Bear | Bear |",
+      "followups": [
+        "When would PaaS suit Bear better than SaaS?",
+        "Why might a company choose IaaS for a legacy system?",
+        "What can Bear still configure in a SaaS product?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00826.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an organization chooses among the cloud service models. The idea: the models trade control for convenience. Each step from IaaS toward SaaS hands more of the technology stack to the provider. The customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up.\n\nThe chapter's guide to choosing:\n\n- **IaaS** suits a company that must control the operating system and middleware, for example to install database software it already licenses, apply a hardened configuration, or move an existing application without rewriting it. It brings the most work.\n- **PaaS** suits a company that writes its own applications and wants to stop managing servers, operating systems, and databases.\n- **SaaS** suits a standard business need, such as payroll, email, or a general ledger, that a packaged application meets. The company configures it and manages its users and data but cannot change the code.\n\nOne rule holds under every model: choosing a model shifts operating work, not accountability. The customer stays responsible for its data, its users' access, and its configuration.\n\nApplied to Bear: today, under IaaS, its staff patch and configure the operating system and database software. A SaaS ledger that meets its needs without changes would move those layers and the application to the provider. Bear would patch less but control less, and it would still own its data, access, and configuration.\n\nSee [Choosing a Service Model](/isc/information-systems/it-infrastructure#choosing-a-service-model).",
+      "followups": [
+        "Who patches the operating system under PaaS?",
+        "What if Bear needed an older version of its database?",
+        "Does SaaS change who decides user access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00826.mcq-explain-choices": 1,
+    "MCQ-ISC-00826.mcq-concept": 1
+  }
+}

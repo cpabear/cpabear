@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01808",
+  "hash": "8c3f4d8e3a5d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01808.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. Debt service expenditures are normally recognized when due, but a government may report a payment due early next year in the year it provides the resources, if the payment is due within one month after year-end.\n\n**$150,000.** This records only the interest that came due during Year 1, on July 15: $6,000,000 × 5% × 6/12. That is the usual rule, but Bear City uses the option whenever the conditions are met, and they are met here: the general fund provided the $650,000 in December, and the payment is due January 15, within one month.\n\n**$287,500.** This accrues interest from July 15 to December 31, $6,000,000 × 5% × 5.5/12 = $137,500, and adds it to the July payment. Accruing interest is a government-wide practice. A governmental fund does not accrue interest; under the option, it reports the whole January 15 payment, principal and interest.\n\n**$300,000.** This adds the January 15 interest ($150,000) to the July interest but leaves out the $500,000 principal installment. The option covers principal and interest due early in the next year, so both parts of the payment move into Year 1.\n\n**$800,000.** This is the answer: the July 15 interest of $150,000 plus the January 15 payment of $500,000 + $150,000 = $650,000. The debt service fund also reports a $650,000 fund liability at December 31, Year 1.\n\nWithout resources provided in Year 1, or with a payment due more than one month after year-end, the answer would be $150,000.",
+      "followups": [
+        "What if the payment were due March 1 instead?",
+        "What is government-wide interest expense for Year 1?",
+        "Is the option required, or may Bear skip it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01808.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a governmental fund recognizes debt service. Governmental funds use the current financial resources measurement focus, so they do not report the bonds or accrue interest. Principal and interest are expenditures when due.\n\nThere is one optional exception. If a government has provided resources to its debt service fund during the year for principal and interest due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources. Both conditions are needed: the resources must already be in the debt service fund, and the payment must be due within a month. Without them, interest that has accrued but is not yet due is recorded only government-wide.\n\nApplied to Bear City: the July 15 interest of $150,000 is due in Year 1. The January 15, Year 2, payment of $650,000 ($500,000 of principal and $150,000 of interest) qualifies, because the general fund transferred the resources in December and the payment is due 15 days after year-end. Bear uses the option, so Year 1 expenditures are $800,000.\n\nSee [Bonds: Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-governmental-fund-entries).",
+      "followups": [
+        "What if no resources were transferred before year-end?",
+        "How does the government-wide statement treat the January payment?",
+        "Does the option apply to interest due in mid-February?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01808.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find payments due during Year 1.** Interest on July 15: $6,000,000 × 5% × 6/12 = $150,000. The first principal installment is not due until Year 2.\n2. **Test the January 15 payment for the option.** Resources provided in Year 1: yes, $650,000 transferred in December. Due within one month after year-end: yes, January 15.\n3. **Measure the January 15 payment.** Principal $500,000 + interest $6,000,000 × 5% × 6/12 = $150,000, for $650,000.\n4. **Add.** $150,000 + $650,000 = $800,000.\n\nYear 1 expenditures are $800,000. On the exam, check both conditions before moving any payment into the earlier year.",
+      "followups": [
+        "What liability does the debt service fund report at December 31?",
+        "How much interest is accrued government-wide at year-end?",
+        "What would the answer be without the option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01808.mcq-explain-choices": 1,
+    "MCQ-BAR-01808.mcq-concept": 1,
+    "MCQ-BAR-01808.mcq-steps": 1
+  }
+}

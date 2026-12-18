@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00299",
+  "hash": "5dd89b91c98f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is individual accountability. Principle 5 calls for holding individuals accountable for their internal control responsibilities, and Panda does it with performance reviews, bonuses tied to control performance, and discipline for managers who ignore their control duties.\n\n**Integrity and ethical values.** Principle 1 concerns standards of conduct and the tone at the top, such as a code of conduct and leaders who follow it. Panda's practice does not define what conduct is expected; it makes managers answer for how their controls operated.\n\n**Board independence and oversight.** Principle 2 concerns the board's independence from management and its oversight of internal control. Panda's practice concerns how managers are evaluated and rewarded, not how the board is made up or what it oversees.\n\n**Competence of personnel.** Principle 4 concerns attracting, developing, and retaining people with the skills they need, through hiring, training, and keeping skilled staff. Rating and rewarding control performance after the fact is accountability, not competence.\n\n**Individual accountability.** This is the answer. Performance measures, incentives, and discipline are the tools of accountability, and Panda uses all three.",
+      "followups": [
+        "How does accountability differ from competence?",
+        "Could bonuses tied to results ever create a fraud risk?",
+        "What evidence of accountability would an auditor look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five control environment principles, and in particular how accountability differs from the others.\n\nThe control environment is the tone at the top: the standards, processes, and structures on which the rest of internal control rests. Each of its five principles answers a different question about the people in the organization:\n\n| # | Principle | The question it answers |\n|---|---|---|\n| 1 | Integrity and ethical values | What standards of conduct are expected? |\n| 2 | Board independence and oversight | Who watches management? |\n| 3 | Structures, reporting lines, authorities | Who reports to whom, and who can approve what? |\n| 4 | Competence | Do people have the skills for their roles? |\n| 5 | Accountability | What happens to people depending on how they carry out their control duties? |\n\nAccountability turns control responsibilities into consequences. Its usual tools are performance measures, incentives, and discipline. The chapter's Bear Co. example, performance reviews that include control responsibilities, is evidence of this principle.\n\nPanda Records rates each manager's controls in the annual review, ties part of the bonus to that rating, and disciplines managers who ignore their control duties. All three are aimed at holding individuals answerable for their control responsibilities. So the practice most directly supports individual accountability. See [Control Environment](/aud/internal-control/coso-framework#control-environment).",
+      "followups": [
+        "What does Principle 1 look like in practice?",
+        "How do reporting lines under Principle 3 support accountability?",
+        "Why is the control environment called the tone at the top?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00299.mcq-explain-choices": 1,
+    "MCQ-AUD-00299.mcq-concept": 1,
+    "MCQ-AUD-00299.mcq-remember": 1
+  }
+}

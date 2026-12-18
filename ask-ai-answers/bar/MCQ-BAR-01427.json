@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01427",
+  "hash": "72bd86c3237e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270,000. When sales grow, each balance changes with both its days figure and its daily amount, so compute each balance before and after and take the difference.\n\n**$222,000.** This measures receivables at cost of goods sold per day: 36 × $30,000 = $1,080,000 now and 32 × $36,000 = $1,152,000 next year, an increase of $72,000. Receivables are carried at selling price, so they convert at sales per day, and the increase is $120,000.\n\n**$270,000.** This is the answer. Receivables go from 36 × $50,000 = $1,800,000 to 32 × $60,000 = $1,920,000, up $120,000. Inventory goes from 50 × $30,000 = $1,500,000 to 50 × $36,000 = $1,800,000, up $300,000. Payables go from 25 × $30,000 = $750,000 to 25 × $36,000 = $900,000, up $150,000. Net: $120,000 + $300,000 - $150,000 = $270,000.\n\n**$420,000.** This adds the increases in receivables and inventory but leaves out payables. Buying 20% more on the same 25-day terms gives Grizzly $150,000 more supplier credit, which funds part of the growth.\n\n**$510,000.** This is the growth effect with the days unchanged: 36 × $10,000 + 50 × $6,000 - 25 × $6,000 = $360,000 + $300,000 - $150,000. It leaves out the planned cut in DSO, which keeps 4 × $60,000 = $240,000 out of receivables next year.\n\nThe cut in DSO is valued at next year's sales per day, $60,000, because it applies to next year's receivables. Growth alone would use $510,000 of cash; faster collection cuts that to $270,000.",
+      "followups": [
+        "How should Grizzly finance the added investment?",
+        "What if Grizzly's cash conversion cycle were negative?",
+        "What DSO would offset all of the growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why sales growth uses cash even when every sale is profitable, and how a change in a days figure interacts with growth.\n\nThe idea: if the days figures stay the same, receivables, inventory, and payables all grow in proportion to sales, and so does the net investment the company must finance. A growing company therefore needs more cash just to carry its larger operation. Shortening a days figure at the same time offsets part of that need.\n\nThe rule: each balance is its days figure times its daily amount, with DSO at sales per day and DIO and DPO at cost of goods sold per day. With unchanged days, the added investment is DSO × the increase in sales per day, plus (DIO - DPO) × the increase in cost of goods sold per day. When a days figure changes too, compute each balance before and after.\n\nApplied to Grizzly: sales per day rise from $50,000 to $60,000, and cost of goods sold per day from $30,000 to $36,000. Growth alone would add 36 × $10,000 + 50 × $6,000 - 25 × $6,000 = $510,000. Cutting DSO to 32 days on next year's sales keeps 4 × $60,000 = $240,000 out of receivables, so the net investment rises by $270,000, from $2,550,000 to $2,820,000. Because the need lasts as long as the higher sales do, the matching principle calls for long-term money to finance it.\n\nSee [Sales Growth and the Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle).",
+      "followups": [
+        "Why does a negative cycle release cash as sales grow?",
+        "Should Grizzly finance growth on its bank line?",
+        "How do supplier terms affect the cash growth needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01427.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily amounts now and next year.** Sales: $18,250,000 ÷ 365 = $50,000, rising 20% to $60,000. Cost of goods sold: $10,950,000 ÷ 365 = $30,000, rising to $36,000.\n2. **Receivables.** Now 36 × $50,000 = $1,800,000; next year 32 × $60,000 = $1,920,000.\n3. **Inventory.** Now 50 × $30,000 = $1,500,000; next year 50 × $36,000 = $1,800,000.\n4. **Payables.** Now 25 × $30,000 = $750,000; next year 25 × $36,000 = $900,000.\n5. **Net investment.** Now $1,800,000 + $1,500,000 - $750,000 = $2,550,000; next year $1,920,000 + $1,800,000 - $900,000 = $2,820,000.\n6. **Increase.** $2,820,000 - $2,550,000 = $270,000.\n\nThe net investment rises by $270,000. On the exam, when days and volume both change, build each balance before and after rather than adjusting the cycle.",
+      "followups": [
+        "What would the increase be with DSO unchanged?",
+        "How much interest would the $270,000 cost at 7%?",
+        "What if DPO rose to 30 days next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01427.mcq-explain-choices": 1,
+    "MCQ-BAR-01427.mcq-concept": 1,
+    "MCQ-BAR-01427.mcq-steps": 1
+  }
+}

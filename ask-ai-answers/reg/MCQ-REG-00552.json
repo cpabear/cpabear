@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00552",
+  "hash": "f4c0ca3068cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200. Long-term capital gain is stacked on top of ordinary income, so Hal's $44,050 of ordinary income uses up most of the 0% range before the gain gets there.\n\n**$0.** This puts the gain at the bottom of taxable income, so all $15,000 lands under the $51,050 breakpoint. Ordinary income fills the lower brackets first. With the gain on top, only $51,050 - $44,050 = $7,000 of it falls in the 0% range.\n\n**$1,050.** This reverses the two layers of the gain. It taxes the $7,000 that falls in the 0% range at 15% ($7,000 × 15% = $1,050) and the $8,000 above the breakpoint at 0%. The part of the gain below $51,050 is the part taxed at 0%.\n\n**$1,200.** This is the answer. Ordinary income is $59,050 - $15,000 = $44,050, which leaves $51,050 - $44,050 = $7,000 of room at 0%. The other $15,000 - $7,000 = $8,000 is taxed at 15%: $8,000 × 15% = $1,200.\n\n**$2,250.** This taxes all $15,000 at 15% because Hal's taxable income is above $51,050. The breakpoint is not a cliff: the part of the gain that fits under it is still taxed at 0%.\n\nThe $563,200 top of the 15% range only confirms that none of the gain reaches the 20% rate; Hal is nowhere near it.",
+      "followups": [
+        "What if Hal's ordinary income were $55,000?",
+        "Do qualified dividends stack the same way?",
+        "How is Hal's $44,050 of ordinary income taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the lower rates on net capital gain fit with the ordinary rate schedule. Net capital gain and qualified dividends are not taxed in a separate box. They are stacked on top of ordinary income, so ordinary income fills the lower brackets first, and the gain takes whatever room is left in each rate range.\n\nFor a single filer in 2027, the gain is taxed at:\n\n- 0% on the part that falls below taxable income of $51,050,\n- 15% on the part between $51,050 and $563,200, and\n- 20% on any part above $563,200.\n\nApply it to Hal's $59,050 of taxable income:\n\n| Layer | Range of taxable income | Amount | Rate | Tax |\n|---|---|---:|---:|---:|\n| Ordinary income | $0 to $44,050 | $44,050 | Regular schedule | Computed separately |\n| Gain in the 0% range | $44,050 to $51,050 | 7,000 | 0% | $0 |\n| Gain in the 15% range | $51,050 to $59,050 | 8,000 | 15% | 1,200 |\n\nThe tax on the gain is $1,200, and the ordinary income is taxed under the regular schedule apart from it. The more ordinary income Hal has, the less of the 0% range is left for his gain. See [Net Capital Gain and Qualified Dividends](/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends).",
+      "followups": [
+        "What if the stock had been held only ten months?",
+        "Where does unrecaptured §1250 gain fit in the stack?",
+        "What is net capital gain, exactly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split taxable income into its layers.** Ordinary income: $59,050 - $15,000 = $44,050. Long-term gain: $15,000, stacked on top.\n2. **Find the room left in the 0% range.** $51,050 - $44,050 = $7,000.\n3. **Tax that part of the gain at 0%.** $7,000 × 0% = $0.\n4. **Tax the rest at 15%.** $15,000 - $7,000 = $8,000, and $8,000 × 15% = $1,200. Taxable income of $59,050 is far below $563,200, so none of the gain reaches 20%.\n5. **Answer.** The tax on the gain is $0 + $1,200 = $1,200.\n\nOn the exam, sketch a bar: ordinary income at the bottom, the gain on top, and a line across it at each breakpoint. The split between rates falls out of the picture.",
+      "followups": [
+        "What if Hal's gain were $5,000 instead?",
+        "How would a net short-term loss change the gain taxed?",
+        "Which breakpoints apply to a joint return in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00552.mcq-explain-choices": 1,
+    "MCQ-REG-00552.mcq-concept": 1,
+    "MCQ-REG-00552.mcq-steps": 1
+  }
+}

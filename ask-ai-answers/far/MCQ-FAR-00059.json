@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00059",
+  "hash": "1611389cf72a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $52,000. The inventory is a nonmonetary item that stays at the historical rate, and the payable is a monetary item remeasured at the year-end spot rate.\n\n**$50,000; $50,000.** This gets the inventory right but leaves the payable at the rate on the purchase date. A payable denominated in pounds is remeasured at each balance sheet date: 40,000 pounds × $1.30 = $52,000.\n\n**$50,000; $52,000.** This is the answer. The inventory stays at its historical cost, 40,000 pounds × $1.25 = $50,000. The payable is remeasured at 40,000 pounds × $1.30 = $52,000, and the $2,000 increase is a transaction loss in Year 2 net income.\n\n**$52,000; $50,000.** This swaps the two treatments, remeasuring the inventory and leaving the payable. The inventory is nonmonetary and stays at $50,000; the payable is monetary and moves to $52,000.\n\n**$52,000; $52,000.** This remeasures the inventory too. Inventory is nonmonetary, so its cost was fixed on December 1. The exchange rate change affects only the payable, as a transaction loss.\n\nThe net realizable value fact rules out a write-down: with net realizable value above cost, the inventory stays at $50,000. The February 1, Year 3, rate belongs to Year 3, when Grizzly pays $51,200 and reports an $800 gain.",
+      "followups": [
+        "What entry does Grizzly make when it pays the supplier?",
+        "Why doesn't the inventory's cost change with the rate?",
+        "What if the pound had weakened to $1.20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which foreign-currency items are remeasured at year-end.\n\nThe split is between monetary and nonmonetary items. A **monetary item** is a fixed number of currency units to be received or paid, such as a receivable or a payable. Its dollar value changes as the exchange rate moves, so it is remeasured at the current spot rate at each balance sheet date. A **nonmonetary item**, such as inventory, is not a claim to currency. Its cost was measured once, at the spot rate on the purchase date, and stays there.\n\nGrizzly's purchase:\n\n```journal\nDec 1, Year 2\nDr. Inventory[a] 50,000\nCr. Accounts payable[l] 50,000\n```\n\nBy December 31, the pound has strengthened from $1.25 to $1.30, so the 40,000 pounds Grizzly owes cost more dollars:\n\n```journal\nDec 31, Year 2\nDr. Foreign currency transaction loss[lo] 2,000\nCr. Accounts payable[l] 2,000\n```\n\nThe balance sheet shows the inventory at $50,000 (its net realizable value is above cost, so there is no write-down) and the payable at $52,000. The $2,000 loss is in Year 2 net income. See [Foreign Currency Transactions](/far/financial-statement-presentation/income-statement#foreign-currency-transactions).",
+      "followups": [
+        "Is cash a monetary or nonmonetary item?",
+        "What if the supplier had invoiced in U.S. dollars?",
+        "How does a stronger dollar affect a foreign payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00059.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase.** 40,000 pounds × $1.25 = $50,000, for both the inventory and the payable.\n2. **Classify each item.** The payable is a fixed number of pounds owed, a monetary item. The inventory is nonmonetary.\n3. **Remeasure the payable.** 40,000 pounds × $1.30 = $52,000. The $2,000 increase is a transaction loss in Year 2.\n4. **Leave the inventory at cost.** It stays at $50,000, and its net realizable value exceeds cost, so there is no write-down either.\n5. **Answer in the order asked.** Inventory first, then the payable: $50,000; $52,000.\n\nOn the exam, rates after year-end belong to the next year. The $1.28 rate on February 1, Year 3, gives Year 3's $800 gain ($52,000 - $51,200) and plays no part in the Year 2 balance sheet.",
+      "followups": [
+        "What is the total exchange loss over both years?",
+        "What if the payable were due on December 31?",
+        "How would the loss appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00059.mcq-explain-choices": 1,
+    "MCQ-FAR-00059.mcq-concept": 1,
+    "MCQ-FAR-00059.mcq-steps": 1
+  }
+}

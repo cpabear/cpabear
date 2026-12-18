@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00147",
+  "hash": "00c567838d92",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 21507380, a number with eight digits. An `INTEGER` field stores a number's value, and a leading zero adds nothing to the value, so 021507380 is saved as 21507380.\n\n**21507380, a number with eight digits.** This is the answer. The clerk typed nine characters, but the database kept only the number they spell, and 021507380 and 21507380 are the same number. Nothing warns anyone, because 21507380 is a perfectly good integer. The damage shows up later: every payment instruction the program builds from the field carries an eight-digit routing number, which no longer identifies the vendor's bank.\n\n**021507380, the nine digits as the clerk keyed them.** This treats the field as text. A text field such as `CHAR(9)` keeps the characters typed, leading zero included. A numeric field keeps the value, not the characters.\n\n**NULL, because a value with a leading zero is not an integer.** A leading zero does not make the value invalid; it is simply dropped. And had the database refused the value, the record would not have saved, but the stem says it saved without an error.\n\n**21507000, rounded because whole-number types are approximate.** Integer types store whole numbers exactly. Approximation belongs to floating-point types such as `FLOAT`, and a nine-digit number is well within an integer's range.\n\nThe lesson is about the design: a routing number is a code, not a quantity (nobody adds two of them), so it belongs in a text field such as `CHAR(9)`, with a `CHECK` that it holds exactly nine digits.",
+      "followups": [
+        "Why can CustomerID safely use INTEGER?",
+        "What happens to a TIN's hyphen in a numeric field?",
+        "Which other identifiers should be stored as text?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a number and a code made of digits.\n\nIn plain English: some fields are made of digits without being numbers. ZIP codes, telephone numbers, bank routing and account numbers, taxpayer identification numbers, and account codes such as 0450 are labels. The chapter's test is whether anyone will ever add, average, or compare the values as quantities. Nobody adds two routing numbers, so a routing number is a code, and codes belong in a text type.\n\nThe rule: a numeric type stores a value, not the characters typed. Stored as a number, a code loses what makes it a code:\n\n- Leading zeros disappear, because 021507380 and 21507380 are the same number.\n- Formatting characters cannot be stored, so a TIN of 36-1234567 loses its hyphen.\n- The field invites arithmetic that means nothing, such as a total of account codes.\n\nSystem-assigned keys such as CustomerID are the exception: the database generates them as whole numbers with no leading zeros, so an `INTEGER` loses nothing.\n\nApplied to Grizzly, the routing number 021507380 goes into an `INTEGER` field, which saves its value, 21507380, without any error. The field now holds a number with eight digits, and every payment instruction built from it carries a routing number that no longer identifies the vendor's bank. The right design is `CHAR(9)` with a `CHECK` that the value is exactly nine digits. See [Codes That Look Like Numbers](/isc/data-management/relational-databases#codes-that-look-like-numbers).",
+      "followups": [
+        "Is an account code like 0450 a number or a code?",
+        "What test tells a code from a number?",
+        "Why does a format check still matter for text fields?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the field's type.** The routing number is stored in a field declared `INTEGER`, a whole-number type. A numeric type stores a value, not the characters typed.\n\n2. **Find the value the clerk keyed.** The characters 021507380 spell the number 21,507,380. A leading zero adds nothing to a number's value, so 021507380 = 21507380.\n\n3. **Check whether the database refuses it.** 21507380 is a valid whole number, and nine digits are well within an integer's range, so there is no error and nothing to round. The record saves, as the stem says.\n\n4. **Count what is stored.** The field holds 21507380: eight digits, one fewer than a routing number needs.\n\n5. **Follow it downstream.** The payment program builds instructions from the field, so every payment to this vendor carries an eight-digit routing number that no longer identifies the vendor's bank.\n\nThe answer is 21507380, a number with eight digits.\n\nExam tip: when a stem stores an identifier made of digits in a numeric field, look for a lost leading zero or hyphen. Ask whether anyone would ever add the values; if not, the field should be text.",
+      "followups": [
+        "What type should the routing number field use instead?",
+        "Would a TIN like 36-1234567 save in an INTEGER field?",
+        "Does the same problem affect ZIP codes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00147.mcq-explain-choices": 1,
+    "MCQ-ISC-00147.mcq-concept": 1,
+    "MCQ-ISC-00147.mcq-steps": 1
+  }
+}

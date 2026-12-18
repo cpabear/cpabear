@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01270",
+  "hash": "5d149d3b10d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The staff accountant must check the summary against the leases.\" The firm's contract and its notice to Bear deal with confidentiality, so the tool may be used. But due care and supervision apply to work produced with technology just as they do to work produced by people, so the member remains responsible for the output.\n\n**The staff accountant must check the summary.** This is the answer. A summary from an AI tool can be wrong or incomplete, and the member who relies on it is responsible for it. Checking it is part of due care.\n\n**Bear's specific consent is needed each time the tool is used.** Before disclosing confidential information to a third-party provider, the member should inform the client and either have a contract requiring the provider to keep it confidential, with reasonable assurance that the provider has procedures to do so, or obtain the client's specific consent. The firm has the contract and has told Bear, so consent is not required.\n\n**The tool may not be used, because AI tools may not process client data.** The Code does not ban AI tools. It applies its existing confidentiality rules to them, treating a provider that can retain, view, or train on the data as a third party. Here the contract bars the provider from retaining or using Bear's data.\n\n**The provider is responsible for any errors in the summary.** The contract addresses confidentiality, not the quality of the output. Responsibility for the work stays with the firm and its staff.\n\n| Question | Answer here |\n|---|---|\n| May Bear's data go into the tool? | Yes: a confidentiality contract with reasonable assurance, and Bear informed |\n| Who is responsible for the output? | The member, through due care and supervision |",
+      "followups": [
+        "What if the tool were a free public chatbot?",
+        "When would the firm need Bear's specific consent?",
+        "Can the firm share Bear's data with a peer reviewer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the Confidential Client Information Rule, and the duty of due care, apply when a member uses automated or third-party tools, including artificial intelligence.\n\nThe idea: the Code has no separate rulebook for AI. Its existing rules answer two different questions. Confidentiality asks whether client data may go to the tool's provider. Due care asks whether the member can rely on what the tool produces.\n\nThe rule: before using a third-party service provider that will have access to confidential client information, the member should inform the client. Before disclosing confidential information to the provider, the member should either have a contract requiring the provider to keep the information confidential, and be reasonably assured the provider has procedures to do so, or obtain the client's specific consent. A cloud-based or generative AI tool whose provider can retain, view, or train on the data is a third party for this purpose. Separately, the member remains responsible for checking the tool's output, because due care and supervision apply to work produced with technology just as to work produced by people.\n\nApplied to Bear: the firm's contract bars the provider from retaining or using client data, the firm is reasonably assured the provider complies, and Bear has been told. Confidentiality is satisfied without Bear's specific consent. Due care is a separate duty, so the staff accountant must check the lease summary before anyone relies on it.\n\nThe rule, its exceptions, and the chatbot example are in [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
+      "followups": [
+        "Why is a free public chatbot a problem?",
+        "What exceptions allow disclosure without client consent?",
+        "Must Bear be told before the tool is used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01270.mcq-explain-choices": 1,
+    "MCQ-AUD-01270.mcq-concept": 1
+  }
+}

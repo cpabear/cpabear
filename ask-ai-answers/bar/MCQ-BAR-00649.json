@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00649",
+  "hash": "1eefa36e1bcb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,060,000. Consolidation combines 100% of Polar's assets with Bear's, then removes the two items that exist only between the two companies, Bear's investment in Polar and its receivable from Polar: $5,000,000 + $2,000,000 - $840,000 - $100,000 = $6,060,000.\n\n**$5,460,000.** This brings in only 70% of Polar's assets: $5,000,000 + 70% × $2,000,000 - $840,000 - $100,000 = $5,460,000. Consolidation combines 100% of the subsidiary's assets, even when the parent owns 70%. The outside owners' 30% shows up as a noncontrolling interest in equity, not as missing assets.\n\n**$6,060,000.** This is the answer. Bear's $840,000 investment, which equals 70% × $1,200,000 of Polar's equity, is eliminated against that equity, and the $100,000 receivable is eliminated against Polar's matching payable to Bear. The NCI, 30% × $1,200,000 = $360,000, is presented in equity.\n\n**$6,160,000.** This leaves in the $100,000 receivable from Polar: $7,000,000 - $840,000 = $6,160,000. Intercompany balances are eliminated in full, because the group cannot owe money to itself.\n\n**$6,900,000.** This eliminates the receivable but keeps Bear's investment in Polar: $7,000,000 - $100,000 = $6,900,000. The investment stands for Polar's net assets, which are already in the total line by line, so keeping it would count them twice.",
+      "followups": [
+        "Where does the $360,000 NCI appear?",
+        "What if Polar owed Bear $250,000 instead?",
+        "Is the receivable eliminated even though Bear owns only 70%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first two things consolidating means, combining and eliminating, on a balance sheet with a noncontrolling interest.\n\nThe idea: the consolidated balance sheet shows Bear and Polar as one company. That company reports all of Polar's assets, not 70% of them, because Bear controls them all. But two items on the separate balance sheets are claims of one company on the other, and they disappear when the two are viewed as one:\n\n- **The investment in Polar.** It stands for Polar's net assets, which are now shown line by line, so it is eliminated against Polar's equity.\n- **The intercompany receivable.** The group cannot owe money to itself, so it is eliminated against Polar's matching payable.\n\nThe rule: combine 100% of the subsidiary's assets and liabilities, eliminate 100% of intercompany balances, and present the NCI as a separate component of equity.\n\n| | Amount |\n|---|--:|\n| Bear's total assets | $5,000,000 |\n| Polar's total assets | 2,000,000 |\n| Less: investment in Polar | (840,000) |\n| Less: intercompany receivable | (100,000) |\n| Consolidated total assets | $6,060,000 |\n\nThe 30% that Bear does not own appears on the other side of the balance sheet, as an NCI of 30% × $1,200,000 = $360,000 in equity. With no goodwill or fair value adjustment, Bear's $840,000 investment equals exactly 70% of Polar's $1,200,000 of equity, so the elimination leaves nothing over. See [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
+      "followups": [
+        "Does consolidated equity include Polar's $1,200,000 of equity?",
+        "Why isn't the NCI shown as a liability?",
+        "Are intercompany sales eliminated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00649.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add 100% of both companies' assets.** $5,000,000 + $2,000,000 = $7,000,000. Use all of Polar's assets, not 70%.\n2. **Eliminate the investment.** Bear's $840,000 investment is eliminated against Polar's equity: $7,000,000 - $840,000 = $6,160,000. It equals 70% × $1,200,000 = $840,000, so with no goodwill or fair value adjustment, nothing is left over.\n3. **Eliminate the intercompany receivable.** Bear's $100,000 receivable from Polar comes out against Polar's matching payable: $6,160,000 - $100,000 = $6,060,000.\n4. **Put the NCI in equity.** 30% × $1,200,000 = $360,000 is presented as a separate component of equity. It does not reduce assets.\n\nThe answer is $6,060,000.\n\nOn a consolidated total assets question, look for two eliminations: the parent's investment account and any intercompany receivable. Each wrong choice here skips or shrinks one step.",
+      "followups": [
+        "How is Polar's equity eliminated in consolidation?",
+        "What would change if Bear owned 100% of Polar?",
+        "Would consolidated liabilities also drop by $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00649.mcq-explain-choices": 1,
+    "MCQ-BAR-00649.mcq-concept": 1,
+    "MCQ-BAR-00649.mcq-steps": 1
+  }
+}

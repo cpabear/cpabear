@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00988",
+  "hash": "99b14ee3c04a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00988.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000. AAA follows the taxable items and nondeductible expenses that move stock basis, but tax-exempt income and contributions stay out of it.\n\n**$44,000.** This is the answer: $30,000 + $50,000 of ordinary income + $6,000 of capital gain - $2,000 penalty - $40,000 distribution. The distribution does not exceed AAA, so none of it is a dividend.\n\n**$46,000.** This leaves out the $2,000 penalty. A nondeductible expense that is not related to tax-exempt income reduces stock basis, and AAA moves with it. Only expenses related to tax-exempt income stay out of AAA, along with that income.\n\n**$48,000.** This adds the $4,000 of tax-exempt interest. Tax-exempt income increases Jordan's stock basis, but the corporation tracks it in the other adjustments account (OAA), so it cannot carry a distribution out ahead of AE&P.\n\n**$64,000.** This adds Jordan's $20,000 cash contribution. A contribution is not income, so it raises stock basis but not AAA.\n\n| Item | AAA | Stock basis |\n|---|---|---|\n| Ordinary income, capital gain | Increase | Increase |\n| Tax-exempt interest | No effect (OAA) | Increase |\n| Contribution | No effect | Increase |\n| Nondeductible penalty | Decrease | Decrease |\n| Distribution | Decrease | Decrease |",
+      "followups": [
+        "How would a $90,000 distribution be taxed here?",
+        "Can AAA ever go below zero?",
+        "Where does Bear Co. report AAA on its return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00988.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what AAA measures and what it leaves out. AAA looks like stock basis, but it is a corporate account, reported on Schedule M-2 of Form 1120-S, and it is narrower: roughly, the taxable income the shareholders have already been taxed on and not yet taken out. It matters when the corporation has AE&P, because distributions come out of AAA tax-free before they reach AE&P as dividends.\n\nThe rule (§1368(e)(1)): AAA moves with most of the items that move stock basis, with three differences. Tax-exempt income and the expenses related to it never enter AAA; they go to the other adjustments account. Contributions increase stock basis but not AAA, because they are not income. And AAA can go below zero from losses, though distributions cannot push it below zero.\n\nApplied to Bear Co.: AAA starts at $30,000, rises by the $50,000 of ordinary income and the $6,000 capital gain to $86,000, falls by the $2,000 nondeductible penalty to $84,000, and falls by the $40,000 distribution to $44,000. The $4,000 of tax-exempt interest goes to OAA, and Jordan's $20,000 contribution goes only to his stock basis. AAA covers the whole distribution, so the $15,000 of AE&P is untouched.\n\nSee [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
+      "followups": [
+        "Why does AAA matter only when there is AE&P?",
+        "When can OAA amounts come out tax-free?",
+        "Why does a contribution not increase AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00988.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning AAA.** $30,000.\n2. **Add taxable income items.** $50,000 of ordinary income + $6,000 of long-term capital gain = $56,000. AAA: $30,000 + $56,000 = $86,000.\n3. **Leave out tax-exempt interest.** The $4,000 goes to OAA, not AAA.\n4. **Leave out the contribution.** Jordan's $20,000 raises his stock basis only.\n5. **Subtract the nondeductible penalty.** $86,000 - $2,000 = $84,000.\n6. **Subtract the distribution.** $84,000 - $40,000 = $44,000. The distribution is within AAA, so none of it comes from AE&P.\n\nBear Co.'s AAA at December 31, 2026, is $44,000. On the exam, sort every item into AAA, OAA, or basis only before you add anything.",
+      "followups": [
+        "How much of the distribution is a dividend?",
+        "What if Bear Co. had a $100,000 loss instead?",
+        "Where would expenses related to tax-exempt income go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00988.mcq-explain-choices": 1,
+    "MCQ-TCP-00988.mcq-concept": 1,
+    "MCQ-TCP-00988.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00422",
+  "hash": "23939b80d041",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000; $2,000. The 2026 loss cleared the basis limit, so it already reduced stock basis to zero. In 2027, Cub's passive income frees part of the suspended loss, and basis is rebuilt only by the year's own items.\n\n**$0; $2,000.** This gets basis right but holds the passive loss until Taylor disposes of his stock. Suspended passive losses are also allowed against passive income in a later year, and Cub's $4,000 of ordinary income is passive to Taylor.\n\n**$4,000; $0.** This reduces stock basis a second time when the passive loss is deducted: $2,000 - $4,000, stopped at zero. The loss already reduced basis in 2026, when it cleared the basis limit.\n\n**$4,000; $2,000.** This is the answer. Cub's $4,000 of passive income frees $4,000 of the $18,000 suspended loss, leaving $18,000 - $4,000 = $14,000 for 2028. Stock basis starts 2027 at zero and rises by $4,000 + $1,000 = $5,000; the $3,000 distribution, which is tax-free, brings it to $5,000 - $3,000 = $2,000.\n\n**$4,000; $20,000.** This treats the suspended passive loss as never having reduced basis: $18,000 + $5,000 - $3,000 = $20,000. Basis falls by every loss that clears the basis limit, even when a later limit suspends it.\n\nThe $1,000 of tax-exempt interest increases stock basis, but it is not passive income, so it frees none of the suspended loss.",
+      "followups": [
+        "What if Cub's 2027 income were $25,000?",
+        "What if Taylor sold his stock in 2028?",
+        "Does the at-risk amount also fall in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how basis and the passive activity rules interact when a loss clears basis but is suspended as passive.\n\nThe limits work in order: basis, at-risk, passive, excess business loss. A key rule ties them together: basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it. So a passive loss carried forward has already used its basis. When it is finally deducted, it does not reduce basis again.\n\nA passive loss comes back against passive income in a later year, or in full on a fully taxable disposition of the entire interest to an unrelated party.\n\n| Taylor | Stock basis | Suspended passive loss |\n|---|---:|---:|\n| Start of 2026 | $18,000 | $0 |\n| 2026 loss clears basis, suspended as passive | (18,000) | 18,000 |\n| 2027 ordinary income (passive) | 4,000 | (4,000) |\n| 2027 tax-exempt interest | 1,000 | |\n| 2027 distribution | (3,000) | |\n| End of 2027 | $2,000 | $14,000 |\n\nTwo items in 2027 look alike but differ. The ordinary income is passive because Taylor does not materially participate, so it frees passive losses. The tax-exempt interest raises basis but is not passive income.\n\nSo Taylor deducts $4,000 and ends with $2,000 of stock basis. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "followups": [
+        "How does a basis-limited carryforward differ from this one?",
+        "Would a gift of the stock free the $14,000?",
+        "Which form tracks Taylor's passive carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Close out 2026.** The $18,000 loss cleared basis, so stock basis fell from $18,000 to zero. The passive rules suspended the deduction, and $18,000 carries forward.\n2. **Add the 2027 increases to stock basis.** $0 + $4,000 + $1,000 = $5,000.\n3. **Apply the distribution.** $5,000 - $3,000 = $2,000. It is tax-free.\n4. **Measure passive income.** Cub's $4,000 of ordinary income is passive; the tax-exempt interest is not.\n5. **Free the suspended loss.** $4,000 of the $18,000 is deductible; $18,000 - $4,000 = $14,000 carries to 2028.\n6. **Leave basis alone for the freed loss.** It reduced basis in 2026 already.\n7. **Answer in the order asked.** $4,000; $2,000.\n\nAnswer: $4,000; $2,000.\n\nOn the exam, keep a separate column for each limit's carryforward. A passive carryforward lives only in the passive column, never in basis.",
+      "followups": [
+        "What if the distribution were $6,000?",
+        "What if Taylor had $10,000 of other passive income?",
+        "What if Cub also had $1,000 of nondeductible expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00422.mcq-explain-choices": 1,
+    "MCQ-TCP-00422.mcq-concept": 1,
+    "MCQ-TCP-00422.mcq-steps": 1
+  }
+}

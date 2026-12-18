@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01217",
+  "hash": "4c594a0bf3e1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decline, since the common criteria still apply in full.\" Additional criteria are added to a SOC 2® examination; they never replace the Trust Services Criteria.\n\n**Agree, since additional criteria replace the criteria they overlap.** This misreads how a SOC 2+ report works. The expansion runs through the whole report, but it is an addition: the common criteria and the criteria for each category in scope still apply in full, however much the HIPAA requirements overlap with them.\n\n**Agree, provided the health care customer consents in writing.** A user's consent does not change the criteria of a SOC 2® examination. Every SOC 2® examination uses the common criteria, and Polar's other customers rely on them too.\n\n**Decline, and move the HIPAA requirements to Section V.** This solves the wrong problem. The HIPAA requirements can stay as additional criteria, with the description, assertion, tests, and opinion covering them, which is what the health care customer wants. Section V is outside the opinion and would give the customer no assurance about HIPAA.\n\n**Decline, since the common criteria still apply in full.** This is the answer. Polar's controls are mapped to both sets of criteria: the Trust Services Criteria for security and confidentiality, and the requirements of the HIPAA Security Rule. Where the two overlap, one control can address both, but neither set of criteria drops out.\n\nThe additional criteria must also be suitable and available to users, like any criteria.",
+      "followups": [
+        "What other additional criteria might customers ask for?",
+        "Does the opinion cover the HIPAA requirements too?",
+        "Must additional criteria be available to all report users?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a SOC 2® examination can be expanded to address additional subject matter or criteria, a report often called SOC 2+.\n\nThe idea: some users want assurance on more than the Trust Services Criteria cover, such as how a service organization's controls address the HIPAA Security Rule or the Cloud Security Alliance's Cloud Controls Matrix. Rather than arrange a separate engagement, the service organization can add those requirements to its SOC 2® examination.\n\nThe rule: the expansion runs through the whole report. Management's description covers the additional subject matter or shows how the controls relate to the additional criteria, management's assertion addresses them, the service auditor's procedures and opinion extend to them, and the tests and results reflect them. The additional criteria must be suitable and available to users. The Trust Services Criteria themselves do not change: the common criteria and the criteria for each category in scope still apply in full.\n\nApplied here: Polar's examination covers security and confidentiality, with the HIPAA Security Rule added. Dropping the common criteria that management thinks HIPAA already covers would change the Trust Services Criteria, which an expansion cannot do. Polar's controls are mapped to both sets of criteria, and the opinion covers both, so the report serves the health care customer and every other user.\n\nSee [Additional Subject Matter and Criteria](/isc/soc-engagements/reporting-on-soc-engagements#additional-subject-matter-and-criteria) for Polar's HIPAA example.",
+      "followups": [
+        "What makes additional criteria suitable for a SOC 2+ report?",
+        "Does management's assertion address the HIPAA requirements?",
+        "How are Polar's controls mapped to two sets of criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01217.mcq-explain-choices": 1,
+    "MCQ-ISC-01217.mcq-concept": 1
+  }
+}

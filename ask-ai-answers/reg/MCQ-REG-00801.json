@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00801",
+  "hash": "2a7d17fa043f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00801.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000; $102,000. Honey Security deducts all of the wages, all of the health insurance premiums, and the depreciation, and Jamie's box 1 wages include her $12,000 of premiums because she owns more than 2% of the stock.\n\n**$80,000; $102,000.** This gets the wages right but also deducts the $50,000 of distributions: $130,000 - $50,000 = $80,000. Distributions to a shareholder are not deductible. They reduce Jamie's stock basis.\n\n**$125,000; $102,000.** This deducts the $5,000 of charitable contributions on page 1: $130,000 - $5,000 = $125,000. An S corporation's contributions are separately stated, so Jamie applies her own AGI limits to them on her return.\n\n**$130,000; $90,000.** This gets ordinary business income right but treats Jamie's premiums as a tax-free fringe benefit. She owns 100% of the stock, far more than 2%, so she is treated like a partner for fringe benefits, and the $12,000 goes into her W-2 wages. Honey Security deducts the premiums either way, so the income figure does not change.\n\n**$130,000; $102,000.** This is the answer. Ordinary business income is $400,000 - $120,000 - $90,000 - $12,000 - $18,000 - $30,000 = $130,000. Jamie's box 1 wages are $90,000 + $12,000 = $102,000. She may then deduct the $12,000 as self-employed health insurance if she qualifies.\n\nThe other employees' $18,000 of premiums is deductible by Honey Security and excluded from their income, as for any employee who owns 2% or less.",
+      "followups": [
+        "Where does Jamie report the $5,000 of contributions?",
+        "How do the $50,000 of distributions affect Jamie's basis?",
+        "Can Jamie deduct the $12,000 if her spouse has coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00801.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: what goes into ordinary business income on Form 1120-S, and how a more-than-2% shareholder's health insurance is reported.\n\n**Ordinary business income.** It nets the items that need no special treatment at the shareholder level: gross profit, all wages (including reasonable compensation to the owner), fringe benefit costs, and regular depreciation. Items with shareholder-level limits, such as charitable contributions, are separately stated. Distributions are never deductible.\n\n**More-than-2% shareholders.** A shareholder who owns more than 2% of the stock is treated like a partner for fringe benefits. Health insurance premiums the corporation pays for that shareholder are still deducted by the corporation, but they are included in the shareholder's W-2 wages, and the shareholder may then deduct them as self-employed health insurance.\n\n| Item | Ordinary business income | Jamie's box 1 |\n|---|---|---|\n| Wages to other employees, $120,000 | Deducted | |\n| Jamie's salary, $90,000 | Deducted | $90,000 |\n| Jamie's premiums, $12,000 | Deducted | 12,000 |\n| Other employees' premiums, $18,000 | Deducted | |\n| MACRS depreciation, $30,000 | Deducted | |\n| Contributions, $5,000 | Separately stated | |\n| Distributions, $50,000 | Not deductible | |\n| Result | $130,000 | $102,000 |\n\nSo the answer is $130,000; $102,000. The two rules work together: the premiums lower ordinary business income no matter who owns stock, and only where they land on the W-2 depends on ownership. See [Fringe benefits for more-than-2% shareholders](/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders).",
+      "followups": [
+        "Is Jamie's $130,000 share of income subject to payroll taxes?",
+        "Would an employee owning 2% get the premiums tax free?",
+        "What if Jamie's salary were unreasonably low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00801.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross profit.** $400,000.\n2. **Subtract all wages.** Employees' $120,000 and Jamie's $90,000: $400,000 - $120,000 - $90,000 = $190,000.\n3. **Subtract all health insurance premiums.** Jamie's $12,000 and the others' $18,000: $190,000 - $30,000 = $160,000.\n4. **Subtract depreciation.** $160,000 - $30,000 = $130,000.\n5. **Set aside the rest.** The $5,000 of contributions is separately stated, and the $50,000 of distributions is not deductible.\n6. **Compute Jamie's box 1 wages.** She owns more than 2% of the stock, so her premiums are wages: $90,000 + $12,000 = $102,000.\n7. **Answer in the order asked.** $130,000; $102,000.\n\nOn the exam, keep the corporation's deduction and the employee's W-2 separate. The more-than-2% rule changes where the premiums show up for Jamie, not whether Honey Security deducts them.",
+      "followups": [
+        "What if Honey Security also paid a $3,000 penalty?",
+        "What if the depreciation were §179 expense instead?",
+        "How would a $10,000 capital gain be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00801.mcq-explain-choices": 1,
+    "MCQ-REG-00801.mcq-concept": 1,
+    "MCQ-REG-00801.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01116",
+  "hash": "a4e8fc710707",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is running the annual tabletop exercise of the response plan. A tabletop exercise happens on a schedule whether or not an incident occurs, so it operated during the period and can be tested.\n\n**Containing each critical incident within two hours of its declaration.** This control operates only when a critical incident is declared. Kodiak had none, so the control had no occasion to operate. The auditor cannot test its operating effectiveness, and that is not a deviation, because the control did not fail.\n\n**Notifying affected customers within 72 hours of a critical incident.** Customer notice is triggered by an incident, and there was none. The description of tests and results says that no incidents occurred and that the control was therefore not tested.\n\n**Holding a lessons-learned review within 30 days after each incident.** A post-incident review follows an incident, so with no incidents there is no review to inspect.\n\n**Running the annual tabletop exercise of the response plan.** This is the answer. The exercise runs on a schedule regardless of incidents, so the auditor can inspect the year's exercise and what came of it. The chapter names it, with daily monitoring of alerts and the annual review and approval of the plan, as a related control that operates in a period with no incidents.\n\n| Control | Triggered by | Testable this period? |\n|---|---|---|\n| Containment within two hours | A critical incident | No |\n| Customer notice within 72 hours | A critical incident | No |\n| Lessons-learned review | A closed incident | No |\n| Annual tabletop exercise | The calendar | Yes |",
+      "followups": [
+        "How does the auditor confirm that no incidents really occurred?",
+        "Could Year 1 incidents let the auditor test containment?",
+        "Is an untested control reported as a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a service auditor can and cannot test in a SOC 2® Type 2 examination when no security incident occurred during the period.\n\nThe idea: testing a response requires incidents to test. A control that acts only when an incident happens cannot show how it operates in a period without one.\n\nThe rules from the chapter:\n\n- When no incidents occurred, the auditor cannot test the operating effectiveness of controls that operate only when an incident occurs, such as containment within two hours after a critical incident is declared.\n- That is not a deviation, since the control did not fail. The description of tests and results says that no incidents occurred and that the control was not tested.\n- The auditor still has two jobs. First, it confirms that no incidents really occurred, by starting from the source, such as SIEM alerts that met the incident criteria, because an empty log may mean incidents went unrecognized or unrecorded. Second, it tests the related controls that did operate, such as daily monitoring of alerts, the annual review and approval of the plan, and the tabletop exercise.\n\nApplied to Kodiak: the auditor has already done the first job by tracing qualifying alerts to closed tickets. Containment, customer notice, and the lessons-learned review are all triggered by incidents, so none can be tested. The annual tabletop exercise runs on a schedule, so it operated during Year 2 and can be tested.\n\nSee [When No Incident Occurred](/isc/confidentiality-privacy-and-incident-response/incident-response#when-no-incident-occurred) in the chapter.",
+      "followups": [
+        "Why can't the auditor rely on an empty incident log?",
+        "What does the description of tests and results say here?",
+        "Which other controls operate when no incident occurs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01116.mcq-explain-choices": 1,
+    "MCQ-ISC-01116.mcq-concept": 1
+  }
+}

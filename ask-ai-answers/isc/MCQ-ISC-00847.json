@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00847",
+  "hash": "6a66d8c6a805",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The ability to anticipate, absorb, respond to, and recover from disruptions.\" Business resiliency is the broad goal; the plans and the analysis around it are the tools that put it into practice.\n\n**A plan that restores IT systems and data.** This is the disaster recovery plan (DRP). It restores technology, such as servers, networks, databases, and applications, after a disruption. It is one of the two plans that carry out resiliency, and it is usually a component of the business continuity plan, but it is not the goal itself. The mistake is taking one plan for the whole.\n\n**The ability to anticipate, absorb, respond to, and recover from disruptions.** This is the definition of business resiliency. It covers any cause, whether a cyberattack, a storm like the one that closed Bear's office, an equipment failure, or a pandemic, and it is broader than any single plan.\n\n**A plan that keeps critical business functions running.** This is the business continuity plan (BCP). It covers the whole organization, its people, processes, and facilities, which makes it the closest of the wrong choices to resiliency. Still, it is a plan that puts the goal into practice, not the ability itself.\n\n**An analysis of what a disruption would cost.** This is the business impact analysis (BIA). It identifies critical functions, estimates the cost of disrupting each, and sets recovery objectives. It drives the plans, but it is not resiliency.\n\n| Term | What it is |\n|---|---|\n| Business resiliency | The broad goal: the ability to withstand and recover from disruption |\n| Business continuity plan | Keeps critical business functions running |\n| Disaster recovery plan | Restores IT systems and data |\n| Business impact analysis | Decides what to protect first and how fast |",
+      "followups": [
+        "How often should a business continuity plan be tested?",
+        "How does a tabletop exercise differ from a parallel test?",
+        "Who should be named in a disaster recovery plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Business resiliency is about whether an organization can take a hit and keep going. The question tests whether you can tell that broad goal apart from the plans and the analysis that serve it.\n\nThe rule: business resiliency is an organization's ability to anticipate, absorb, respond to, and recover from disruptions, whatever the cause. Two plans put it into practice:\n\n- The **business continuity plan (BCP)** covers the whole organization and keeps critical business functions running during and after a disruption: people, processes, and facilities.\n- The **disaster recovery plan (DRP)** covers IT systems and data and restores the technology behind those functions. It is usually a component of the BCP.\n\nThe **business impact analysis (BIA)** sits underneath both. It identifies critical functions, estimates what a disruption to each would cost, and sets recovery objectives, which decide what the plans protect first and how fast.\n\nApplied to Bear: a storm that closes the main office for two days is exactly the kind of disruption resiliency is meant to handle. When the board asks management to strengthen resiliency, it is asking for the ability itself. Management might respond by improving the BCP (where staff work when the office is closed), the DRP (how systems come back), or the BIA (what matters most), but none of them alone is the term. Whatever it improves, the plans need testing, because an untested plan gives false comfort.\n\nThe chapter's section on [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery) covers the two plans and how to evaluate them.",
+      "followups": [
+        "Is the disaster recovery plan part of the continuity plan?",
+        "What should an evaluator look for in a recovery plan?",
+        "Why does an untested plan give false comfort?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00847.mcq-explain-choices": 1,
+    "MCQ-ISC-00847.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00553",
+  "hash": "73ab3b788480",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,750. For the third installment, the first 6 months' income is annualized: $250,000 × 12/6 = $500,000, with a tax of 21% × $500,000 = $105,000. By the third installment, 75% of that, $78,750, must be paid. The first two installments paid $42,000, so the third is $78,750 - $42,000 = $36,750.\n\n**$10,500.** This pays the tax on the income actually earned so far, without annualizing it: 21% × $250,000 = $52,500, less $42,000. The method annualizes the income and requires a cumulative share of the tax on the annualized amount.\n\n**$21,000.** This annualizes the first 3 months' income again: $100,000 × 12/3 = $400,000, tax $84,000, 75% = $63,000, less $42,000. The 3-month period is used only for the first two installments; the third uses the first 6 months.\n\n**$26,250.** This is 25% of the $105,000 annualized tax. The shares are cumulative: 75% of the annualized tax is due by the third installment, less what has already been paid.\n\n**$36,750.** This is the answer. It is less than the regular installment based on last year's tax, 25% × $240,000 = $60,000, so Panda may pay the smaller amount.",
+      "followups": [
+        "How would the fourth installment be computed?",
+        "Why may Panda use last year's tax for the regular amount?",
+        "Could Panda simply pay $60,000 each quarter instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annualized income installment method, which lets a corporation whose income comes late in the year pay less early on.\n\nIn plain English, regular installments assume income arrives evenly. A corporation that earns most of its income later can instead pay based on what it has actually earned so far, projected to a full year. Each installment brings the total paid up to a set share of the tax on that projection.\n\nThe rules, with the standard periods:\n\n| Installment | Income period | Annualize by | Cumulative share of annualized tax |\n|---|---|---|---|\n| 1st | First 3 months | × 12/3 | 25% |\n| 2nd | First 3 months | × 12/3 | 50% |\n| 3rd | First 6 months | × 12/6 | 75% |\n| 4th | First 9 months | × 12/9 | 100% |\n\nEach installment is the lesser of the annualized amount or the regular 25% installment.\n\nFor Panda's third installment: $250,000 × 12/6 = $500,000 of annualized income; tax of 21% × $500,000 = $105,000; 75% × $105,000 = $78,750 due by September 15; less the $42,000 already paid, $36,750. The regular installment is 25% × $240,000 = $60,000, since Panda is not large and last year's tax is the lower one. $36,750 is smaller, so it is the answer. See [Annualized Income Installment Method](/tcp/entity-tax-planning/tax-planning-for-c-corporations#annualized-income-installment-method).",
+      "followups": [
+        "Can a corporation choose periods other than the standard ones?",
+        "What happens once annualized amounts exceed the regular installment?",
+        "How were Panda's first two installments computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00553.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the income period.** Third installment, standard periods: the first 6 months, $250,000.\n2. **Annualize.** $250,000 × 12/6 = $500,000.\n3. **Compute the annualized tax.** 21% × $500,000 = $105,000.\n4. **Apply the cumulative share.** 75% × $105,000 = $78,750 due by September 15.\n5. **Subtract what was paid.** $21,000 + $21,000 = $42,000; $78,750 - $42,000 = $36,750.\n6. **Compare with the regular installment.** 25% × $240,000 = $60,000. The smaller is $36,750.\n7. **Look ahead.** The fourth installment will annualize the first 9 months' income and require 100% of the tax on it, less the $78,750 paid by then.\n\nAnswer: $36,750.\n\nThe percentages in the method are cumulative. Multiply the annualized tax by the cumulative share, then subtract everything paid so far.",
+      "followups": [
+        "What if the first 6 months' income were $400,000?",
+        "How does the fourth installment use 9 months' income?",
+        "What has Panda paid in total by September 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00553.mcq-explain-choices": 1,
+    "MCQ-TCP-00553.mcq-concept": 1,
+    "MCQ-TCP-00553.mcq-steps": 1
+  }
+}

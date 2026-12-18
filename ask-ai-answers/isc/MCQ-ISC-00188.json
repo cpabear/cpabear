@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00188",
+  "hash": "78f4d9849bdc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3; 2. VendorID, TaxID, and DUNSNumber could each identify every vendor, so all three are candidate keys, and the two not chosen as the primary key are alternate keys.\n\n**1; 2.** This treats \"candidate key\" as another name for the primary key. A candidate key is any field, or minimal set of fields, that could be the primary key, and the one chosen is still a candidate. The choice's own count of 2 alternate keys shows the problem: an alternate key is a candidate that was not chosen, so there must be at least 3 candidates.\n\n**3; 2.** This is the answer. Each candidate must be unique and never NULL. VendorID passes, as the system-assigned primary key. TaxID passes: every vendor has one, and no two share one. DUNSNumber passes the same way. VendorName fails, because two unrelated vendors could share a name. VendorID was chosen, so 3 - 1 = 2 alternate keys: TaxID and DUNSNumber.\n\n**3; 3.** This gets the candidates right but counts the primary key as an alternate key too. An alternate key is a candidate key that was not chosen.\n\n**4; 3.** This counts VendorName as a candidate. A candidate key must identify exactly one record, and a name two vendors could share cannot.\n\nEach alternate key should be declared `NOT NULL UNIQUE`, so the database keeps it required and unique as it does the primary key.",
+      "followups": [
+        "Why should TaxID be declared NOT NULL UNIQUE?",
+        "Why choose VendorID over TaxID as the primary key?",
+        "What happens if the same vendor is set up twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the family of key terms: candidate, primary, and alternate.\n\nSome tables have more than one field that could identify each record. Each of those is a candidate for the job. The designer picks one as the primary key; the rest are alternate keys, still able to identify records and still worth protecting.\n\n- A **candidate key** is any field, or minimal set of fields, that could be the primary key: unique and never NULL.\n- The **primary key** is the candidate chosen.\n- An **alternate key** is a candidate key not chosen. It should be declared `UNIQUE`, and here `NOT NULL` too, so the database keeps it unique and required.\n\n| Field | Unique? | Never missing? | Candidate key? | Role |\n|---|---|---|---|---|\n| VendorID | Yes | Yes | Yes | Primary key |\n| TaxID | Yes | Yes | Yes | Alternate key |\n| DUNSNumber | Yes | Yes | Yes | Alternate key |\n| VendorName | No | Not needed to decide | No | Ordinary field |\n\nSo Polar's table has 3 candidate keys and 2 alternate keys. The primary key is counted among the candidates but never among the alternates. Choosing the system-assigned VendorID is the usual design, because natural keys such as a TIN can change and can be missing when a vendor is first set up. Declaring TaxID `UNIQUE` then keeps the same vendor from being set up twice. See [Primary and Candidate Keys](/isc/data-management/relational-databases#primary-and-candidate-keys).",
+      "followups": [
+        "Which sample table has two candidate keys?",
+        "Can a composite key be a candidate key?",
+        "Does a primary key need its own UNIQUE constraint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00188.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each field as a candidate key.** It must be unique and never NULL.\n   - VendorID: assigned by the system and declared the primary key. Passes.\n   - TaxID: every vendor has one, and no two share one. Passes.\n   - DUNSNumber: every vendor has one, and no two share one. Passes.\n   - VendorName: two unrelated vendors could share it. Fails.\n2. **Count the candidates.** VendorID, TaxID, and DUNSNumber: 3.\n3. **Remove the one chosen as the primary key.** VendorID was chosen: 3 - 1 = 2.\n4. **Name the alternates.** TaxID and DUNSNumber: 2 alternate keys.\n5. **Answer in the order asked.** Candidate keys, then alternate keys, \"respectively\": 3; 2.\n\nWhen a table has a primary key, its alternate keys always number one fewer than its candidate keys, because the primary key is the one candidate that is not an alternate.",
+      "followups": [
+        "What if VendorName were guaranteed unique?",
+        "How would the count change without a DUNSNumber field?",
+        "Should DUNSNumber be declared NOT NULL UNIQUE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00188.mcq-explain-choices": 1,
+    "MCQ-ISC-00188.mcq-concept": 1,
+    "MCQ-ISC-00188.mcq-steps": 1
+  }
+}

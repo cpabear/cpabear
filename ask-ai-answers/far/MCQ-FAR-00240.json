@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00240",
+  "hash": "9f277fe12888",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00240.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $174,343. With no established cash price, a machine bought with a noninterest-bearing note is recorded at the cash paid plus the present value of the note's payments, discounted at the market rate for a similar loan.\n\n**$124,343.** This is the present value of the note alone: $50,000 × 2.486852 = $124,343. Grizzly also paid $50,000 in cash on January 1, and that is part of the machine's cost too.\n\n**$174,343.** This is the answer. The down payment is already in present-value terms: $50,000. The three note payments fall on December 31 of Years 2, 3, and 4, an ordinary annuity: $50,000 × 2.486852 = $124,343. Cost is $50,000 + $124,343 = $174,343.\n\n**$186,777.** This uses the annuity due factor: $50,000 × 2.735537 = $136,777, plus $50,000. An annuity due assumes the first payment is made at the start, on January 1. The note's first payment is due December 31, Year 2, one period later, so the payments form an ordinary annuity. The only amount paid on January 1 is the down payment, which is already counted.\n\n**$200,000.** This adds up the payments without discounting: $50,000 + 3 × $50,000. Part of the $150,000 owed on the note is interest, $150,000 - $124,343 = $25,657, which becomes interest expense over the three years rather than part of the machine's cost.\n\nKodiak's $120,000 cost to build the machine is there to distract. What the seller spent says nothing about what Grizzly paid.",
+      "followups": [
+        "What journal entry records the purchase on January 1?",
+        "What if the machine had a known cash price?",
+        "How is the $25,657 discount recognized over the note's term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00240.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record an asset bought on **deferred payment terms**. The idea: a seller who lets the buyer pay over three years without interest is not giving the money away. The stated payments include interest, so only part of them pays for the machine.\n\nThe rule: when a company buys PP&E with a note that carries no interest, or a rate well below market, it records the asset at the **present value** of the payments, using the market rate for a similar loan. The difference between the payments and their present value is a discount on the note, recognized as interest expense over the note's term by the effective interest method. If the asset's cash price, or the note's market value, is more clearly determinable, that amount is used instead; here there is neither.\n\nFor Grizzly:\n\n- Cash down: $50,000, already at present value.\n- Note: three year-end payments of $50,000, an ordinary annuity: $50,000 × 2.486852 = $124,343.\n\n```journal\nJan 1, Year 2\nDr. Machine[a] 174,343\nDr. Discount on notes payable[cl] 25,657\nCr. Cash[a] 50,000\nCr. Notes payable[l] 150,000\n```\n\nThe $25,657 discount becomes interest expense over Years 2 through 4, and Grizzly depreciates the machine's $174,343 cost. See [Assets Bought on Deferred Payment Terms](/far/assets/property-plant-and-equipment#assets-bought-on-deferred-payment-terms).",
+      "followups": [
+        "How much interest expense does Grizzly record for Year 2?",
+        "Why is a market rate used for a noninterest-bearing note?",
+        "How is the discount on notes payable presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00240.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the payments.** $50,000 cash on January 1, Year 2, and three $50,000 note payments on December 31 of Years 2, 3, and 4.\n2. **Value the down payment.** Cash paid today is already at present value: $50,000.\n3. **Pick the right factor.** The note's payments fall at the end of each period, so they are an ordinary annuity: use 2.486852, not the annuity due factor.\n4. **Discount the note.** $50,000 × 2.486852 = $124,343.\n5. **Add.** $50,000 + $124,343 = $174,343.\n6. **Ignore the seller's cost.** Kodiak's $120,000 cost to build the machine does not enter the computation.\n\nThe answer is $174,343. The discount on the note, $150,000 - $124,343 = $25,657, becomes interest expense over the three years.\n\nOn the exam, sketch a quick timeline. If the first payment in a stream falls one period after the purchase date, it is an ordinary annuity; if it falls on the purchase date, it is an annuity due.",
+      "followups": [
+        "What is the note's carrying amount at December 31, Year 2?",
+        "What if the first note payment were due January 1?",
+        "Why doesn't Kodiak's cost matter to Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00240.mcq-explain-choices": 1,
+    "MCQ-FAR-00240.mcq-concept": 1,
+    "MCQ-FAR-00240.mcq-steps": 1
+  }
+}

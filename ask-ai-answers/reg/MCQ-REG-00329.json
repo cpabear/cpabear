@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00329",
+  "hash": "26797cffb30c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,210. Bonus depreciation on the business portion would be $60,000 × 70% = $42,000, but the first-year cap for a passenger automobile is multiplied by the business-use percentage: $20,300 × 70% = $14,210. Dana deducts the smaller amount.\n\n**$8,610.** This uses the cap for a car without bonus depreciation: $12,300 × 70%. Dana neither elected out of bonus depreciation nor used the car 50% or less for business, so bonus depreciation is claimed and the higher $20,300 cap applies.\n\n**$14,210.** This is the answer. The cap assumes 100% business use, so it shrinks with Dana's business use: $20,300 × 70% = $14,210, which is less than the $42,000 of depreciation figured on the business portion.\n\n**$20,300.** This is the full cap. It applies to a car used entirely for business. Dana uses hers 70% for business, so the cap is 70% of $20,300.\n\n**$42,000.** This is 100% bonus depreciation on the business portion, $60,000 × 70%, with no cap. A passenger automobile's depreciation cannot exceed the annual cap, even when bonus depreciation would otherwise cover the whole business portion.\n\nThe rest of the business portion, $42,000 - $14,210 = $27,790, is recovered in later years, subject to the caps for those years.",
+      "followups": [
+        "What if Dana used the car only 45% for business?",
+        "Why does the cap shrink with personal use?",
+        "Would an SUV over 6,000 pounds face the same cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the passenger automobile caps work for a car used partly for personal purposes.\n\nIn plain English, a passenger automobile's depreciation is limited twice. First, only the business portion of its cost can be depreciated. Second, each year's depreciation cannot exceed a dollar cap, often called the luxury auto limit. The cap is set for a car used 100% for business, so it is cut by the same business-use percentage.\n\nThe rule: the deduction is the **smaller** of the depreciation figured on the business portion of the cost and the cap times the business-use percentage. The first-year cap is higher when bonus depreciation is claimed.\n\n| Measure | Computation | Amount |\n|---|---|---:|\n| Depreciation on the business portion (100% bonus) | $60,000 × 70% | $42,000 |\n| Cap with bonus, reduced for personal use | $20,300 × 70% | 14,210 |\n| Deduction: the smaller | | $14,210 |\n\nDana's business use is more than 50%, so bonus depreciation is available, and she did not elect out, so the $20,300 cap is the one to use. The caps are indexed each year, so the exam gives them; here, $20,300 with bonus and $12,300 without. See [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture).",
+      "followups": [
+        "When does the lower $12,300 cap apply?",
+        "How is the rest of the $42,000 recovered?",
+        "What happens if business use falls below 50% later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test business use.** 70% is more than 50%, so bonus depreciation is available. Dana did not elect out, so it is claimed.\n2. **Find the business portion.** $60,000 × 70% = $42,000.\n3. **Figure depreciation before the cap.** 100% bonus depreciation on the business portion is $42,000.\n4. **Pick the cap.** Bonus depreciation is claimed, so the first-year cap is $20,300, not $12,300.\n5. **Reduce the cap for personal use.** $20,300 × 70% = $14,210.\n6. **Take the smaller.** $14,210 is less than $42,000, so Dana deducts $14,210.\n\nThe answer is $14,210. On the exam, multiply both the cost and the cap by the business-use percentage. Choices are often built by forgetting one of the two.",
+      "followups": [
+        "What if the car had cost only $18,000?",
+        "What if Dana had elected out of bonus depreciation?",
+        "How much of the business portion is left after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00329.mcq-explain-choices": 1,
+    "MCQ-REG-00329.mcq-concept": 1,
+    "MCQ-REG-00329.mcq-steps": 1
+  }
+}

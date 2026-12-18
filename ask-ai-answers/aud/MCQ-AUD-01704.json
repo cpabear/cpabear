@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01704",
+  "hash": "2018236abb4f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01704.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the title. An issuer report under AS 3101 must be titled \"Report of Independent Registered Public Accounting Firm.\" \"Independent Auditor's Report\" is the usual title of a nonissuer report under AU-C 700.\n\n**Addressed to Grizzly's shareholders and board of directors.** This is right as drafted. AS 3101 addresses the issuer report to the shareholders and the board of directors, so nothing needs to change.\n\n**Opinion on the Financial Statements before Basis for Opinion.** Also right. Both report models put the opinion first. The issuer report opens with the Opinion on the Financial Statements, then Basis for Opinion, then critical audit matters.\n\n**Titled \"Independent Auditor's Report.\"** This is the answer. The title is one of the clearest differences between the two models. The issuer title names the firm as a registered public accounting firm, in line with the statement in Basis for Opinion that the firm is registered with the PCAOB.\n\n**States the year the firm began serving as Grizzly's auditor.** This is required, not a mistake. AS 3101 calls for a statement of auditor tenure, the year the firm began serving consecutively as the company's auditor, with the firm's signature, the city and state, and the date. A reader used to AICPA reports might expect to delete it, because nonissuer reports have no such requirement.\n\n| Element | Nonissuer (AICPA) | Issuer (PCAOB) |\n|---|---|---|\n| Title | Independent Auditor's Report | Report of Independent Registered Public Accounting Firm |\n| Opinion comes first | Yes | Yes |\n| Registration with PCAOB | Not applicable | Stated in Basis for Opinion |\n| Auditor tenure | Not required | Required |",
+      "followups": [
+        "What does the issuer's Basis for Opinion section state?",
+        "Where do management's responsibilities appear in the issuer report?",
+        "When must the issuer report include critical audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01704.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the required elements of an issuer's audit report under PCAOB AS 3101 and how they differ from the AICPA's nonissuer report. The two models share the same backbone, an opinion first and then its basis, but the issuer report has its own title and a few features the nonissuer report lacks.\n\nThe rule: the issuer report is titled \"Report of Independent Registered Public Accounting Firm\" and is addressed to the shareholders and the board of directors. Its sections are:\n\n1. Opinion on the Financial Statements\n2. Basis for Opinion, which states that the statements are management's responsibility, that the firm is registered with the PCAOB and required to be independent, and that the audit followed PCAOB standards to obtain reasonable assurance, with a brief description of the procedures\n3. Critical Audit Matters\n4. The firm's signature, a statement of auditor tenure, the city and state, and the date\n\nApplied to the draft: the addressee, the opinion-first order, and the tenure statement all match AS 3101. The firm's eight consecutive years with Grizzly simply go into the tenure statement. The title \"Independent Auditor's Report,\" though, is the nonissuer title, so it must become \"Report of Independent Registered Public Accounting Firm.\"\n\nThe chapter's section [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report) compares the two models element by element.",
+      "followups": [
+        "Why does the issuer report state PCAOB registration?",
+        "What standards does the issuer report say the audit followed?",
+        "Does a nonissuer report ever include auditor tenure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01704.mcq-explain-choices": 1,
+    "MCQ-AUD-01704.mcq-concept": 1
+  }
+}

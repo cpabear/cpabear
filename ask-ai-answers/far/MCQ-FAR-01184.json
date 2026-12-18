@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01184",
+  "hash": "bb39ec6c9366",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01184.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the sales tax assessment that a state has proposed and Panda disputes. A contingency is a condition that already exists at the balance sheet date, with an outcome that depends on a future event.\n\n**Sales tax assessment.** The state has already proposed the assessment, so the condition exists at year-end. Whether Panda pays, and how much, depends on future events: the state's final ruling, an appeal, or a settlement. Actual or possible claims and assessments are among the typical loss contingencies, so Panda evaluates this one for accrual or disclosure.\n\n**Vacation pay.** Employees earned the vacation by working in Year 1, so Panda has received the services and owes for them. The amount may be estimated, but the obligation is present, not contingent. It is an ordinary accrued liability.\n\n**Residual value.** Depreciation uses estimates such as useful life and residual value, but these only allocate a known cost over the periods that benefit. Nothing about the equipment wearing out awaits an uncertain future event, so an accounting estimate like this is not a contingency.\n\n**Future fire.** The chance that a fire destroys a warehouse next year is a general business risk. No fire has happened, and no condition exists at year-end that could produce the loss, so nothing is accrued or disclosed under ASC 450.\n\nA quick test: ask whether something has already happened that might cost Panda money, with only the outcome unknown. Only the disputed assessment passes.",
+      "followups": [
+        "How would Panda report the assessment if a loss is probable?",
+        "Are product warranties loss contingencies too?",
+        "Can a board signal a general business risk some other way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-FAR-01184.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what a contingency is. A contingency is an existing condition, situation, or set of circumstances involving uncertainty about a possible gain or loss, which will be resolved when one or more future events occur or fail to occur. Two parts matter: the condition must already exist at the balance sheet date, and only the outcome is uncertain.\n\nTypical loss contingencies include pending or threatened litigation, actual or possible claims and assessments, product warranties and defects, guarantees of others' debts, and threats of expropriation. Three things look similar but are not contingencies:\n\n- **Accounting estimates** that allocate a known cost, such as useful lives and residual values.\n- **Accrued liabilities** for goods or services already received, even when the amount is estimated, such as utilities or vacation pay.\n- **General business risks**, such as a recession or a future fire, where no condition exists yet.\n\nApplied to Panda: the state's proposed sales tax assessment exists at December 31, Year 1, and its outcome depends on the state's final ruling or a settlement, so it is a loss contingency. Panda then asks how likely a loss is and whether it can be estimated. The vacation pay is an ordinary accrual, the residual value is a depreciation estimate, and the future fire is a general business risk.\n\nThe chapter covers this in [Contingencies Defined](/far/liabilities/contingencies-and-commitments#contingencies-defined).",
+      "followups": [
+        "Is a threatened lawsuit treated like one already filed?",
+        "Why is a possible recession not disclosed?",
+        "How is a gain contingency different from a loss contingency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01184.mcq-explain-choices": 2,
+    "MCQ-FAR-01184.mcq-concept": 2,
+    "MCQ-FAR-01184.mcq-remember": 1
+  }
+}

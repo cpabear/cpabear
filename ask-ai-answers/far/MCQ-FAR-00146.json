@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00146",
+  "hash": "229005df9f56",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. Financing activities include the cash transactions with owners: stock issued for cash, $80,000, less dividends paid, $38,000, less the treasury stock purchase, $25,000.\n\n**$5,000.** This subtracts the $50,000 of dividends declared: $80,000 - $50,000 - $25,000. Only the cash paid is an outflow. Dividends payable rose by $22,000 - $10,000 = $12,000, so $12,000 of the year's declarations is still unpaid, and dividends paid are $50,000 - $12,000 = $38,000.\n\n**$17,000.** This is the answer: $80,000 - $38,000 - $25,000 = $17,000.\n\n**$42,000.** This leaves out the treasury stock purchase: $80,000 - $38,000. Buying back shares is a cash payment to owners, a financing outflow.\n\n**$77,000.** This adds the $60,000 of stock issued for land: $17,000 + $60,000. No cash changed hands, so the exchange is disclosed as a noncash investing and financing activity rather than reported as a cash flow.\n\nNet income of $180,000 is there to distract: it belongs in operating activities, not financing.",
+      "followups": [
+        "How is the stock-for-land exchange disclosed?",
+        "Are dividends paid always financing activities?",
+        "Why does the payable increase reduce dividends paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tie between the statement of changes in stockholders' equity and the statement of cash flows. The equity statement records owner transactions when they happen, cash or not. The statement of cash flows reports only the cash, so each equity row has to be checked for cash.\n\n| Equity row | Amount | Financing cash flow |\n|---|---:|---|\n| Common stock issued for cash | $80,000 | $80,000 inflow |\n| Common stock issued for land | 60,000 | None: a noncash investing and financing activity, disclosed |\n| Cash dividends declared | (50,000) | $38,000 outflow, the amount paid |\n| Treasury stock purchased for cash | (25,000) | $25,000 outflow |\n| Net income | 180,000 | None: operating activities |\n\nDividends need one adjustment. Retained earnings falls when a dividend is declared, but cash leaves only when it is paid. Dividends payable rose from $10,000 to $22,000, so $12,000 of the year's declarations was not yet paid: $50,000 - $12,000 = $38,000 paid.\n\nNet cash provided by financing activities is $80,000 - $38,000 - $25,000 = $17,000. See [Connections to the Other Statements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#connections-to-the-other-statements).",
+      "followups": [
+        "What other ties connect the equity statement to the others?",
+        "Would reissuing treasury stock be a financing inflow?",
+        "How does net income reach the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the equity rows that involve cash.** Stock issued for cash, cash dividends, and treasury stock purchased for cash. Set aside net income (operating) and the stock issued for land (noncash).\n2. **Stock issued for cash.** An inflow of $80,000.\n3. **Dividends paid.** Beginning payable + declared - paid = ending payable: $10,000 + $50,000 - paid = $22,000, so paid = $38,000. An outflow of $38,000.\n4. **Treasury stock purchased.** An outflow of $25,000.\n5. **Net the flows.** $80,000 - $38,000 - $25,000 = $17,000.\n\nNet cash provided by financing activities is $17,000.\n\nOn the exam, whenever the payable balances are given, convert dividends declared to dividends paid with the change in dividends payable.",
+      "followups": [
+        "What if dividends payable had fallen to $4,000?",
+        "How would reissuing treasury stock for cash change this?",
+        "Which equity rows have no cash effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00146.mcq-explain-choices": 1,
+    "MCQ-FAR-00146.mcq-concept": 1,
+    "MCQ-FAR-00146.mcq-steps": 1
+  }
+}

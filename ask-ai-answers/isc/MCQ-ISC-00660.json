@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00660",
+  "hash": "9ba1e01ccaa1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to act on its own, with legal advice, to stop reliance on the report. The service auditor has already done the earlier steps: it learned of the missed firewall reviews after the March 6 report date, discussed them with management, and concluded that its opinion on operating effectiveness would have been qualified. When management then refuses to inform users, the service auditor takes its own steps, usually with legal advice, to keep users from continuing to rely on the report.\n\n**Act on its own, with legal advice, to stop reliance on the report.** This is the answer. These are subsequently discovered facts: they existed at the report date and became known only after it. The report would have been different, so users relying on it need to know, and management's refusal leaves that to the service auditor.\n\n**Do nothing further, since informing users is management's responsibility.** The service auditor does first work with management to inform users, but management's refusal does not end the matter. Users would go on relying on an unmodified opinion the service auditor now knows should have been qualified.\n\n**Wait and address the matter in its report on Bear Co.'s Year 2 controls.** The Year 2 report covers a different period. The missed reviews were in the second half of Year 1, so users of the Year 1 report would keep relying on it in the meantime, and a Year 2 report would not correct it.\n\n**Inform only the customers that ask about the Year 1 report.** Waiting for questions would leave every other user relying on the report. The aim is to prevent further reliance by anyone who is relying on it.\n\nThe steps run in order: discuss with management, determine the effect, work with management to inform users and consider revising the report, and, only if management refuses, act alone.",
+      "followups": [
+        "Does the service auditor have to search for such facts?",
+        "What if Bear Co.'s management had agreed to inform users?",
+        "Would the facts be handled differently if found before March 6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the last step in handling subsequently discovered facts: what the service auditor does when management will not cooperate.\n\nThe idea: a report users rely on should not keep saying something the service auditor now knows is wrong. Normally the service organization tells its users, since they are its customers. But if it will not, the service auditor cannot leave its report standing as if nothing had happened.\n\nThe rule: subsequently discovered facts become known after the report date and existed at that date. The service auditor has no duty to look for them, but when they come to light it:\n\n1. Discusses them with management and determines whether the report would have been affected.\n2. If so, works with management to inform users who may rely on the report, and considers revising it.\n3. If management will not cooperate, takes action, often with legal advice, to keep users from continuing to rely on the report.\n\nApplied to Bear Co.: the report was issued March 6, Year 2. In June, the service auditor learned that the monthly firewall reviews were never performed in the second half of Year 1, discussed the matter with management, and concluded that its opinion on operating effectiveness would have been qualified. Step 1 is done, step 2 has failed because management refuses to tell its customers, and that leaves step 3: the service auditor acts on its own, with legal advice, to stop reliance on the report. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "followups": [
+        "What if the firewall reviews were skipped only in Year 2?",
+        "How do I tell a subsequent event from a discovered fact?",
+        "When should the service auditor consider revising the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00660.mcq-explain-choices": 1,
+    "MCQ-ISC-00660.mcq-concept": 1,
+    "MCQ-ISC-00660.mcq-remember": 1
+  }
+}

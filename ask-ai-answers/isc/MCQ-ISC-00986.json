@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00986",
+  "hash": "49fdbe9f56a3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00986.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Health plan; health care clearinghouse.\" HIPAA covers three kinds of entities, health plans, health care clearinghouses, and health care providers that transmit health information electronically in standard transactions, and the plan and Bruin each fit one of them.\n\n**Health plan; health care clearinghouse.** This is the answer. Polar's group health plan pays the cost of its employees' medical care, which is what a health plan does; employer group health plans sit beside health insurers, HMOs, Medicare, and Medicaid in that category. Bruin converts the doctors' nonstandard claim data into a standard format, which is what a health care clearinghouse does. Billing services and repricing companies are the usual examples.\n\n**Health plan; not a covered entity.** This gets the plan right but treats Bruin as a mere vendor. The mistake is thinking that only organizations that treat patients or pay for care are covered. A clearinghouse is a covered entity in its own right, because of what it does with health information.\n\n**Not a covered entity; health care clearinghouse.** This gets Bruin right but looks at the wrong party. Polar makes furniture, but the question is about the plan, and a group health plan that pays for medical care is a health plan no matter what business its sponsor is in.\n\n**Not a covered entity; not a covered entity.** This makes both mistakes at once: it judges the plan by its sponsor's business, and it puts a company that converts claim data outside HIPAA because it treats no one.\n\nBruin's lack of patients and of public customers does not change its classification. Only the third kind of covered entity, the provider, treats patients.",
+      "followups": [
+        "When is a physician practice outside HIPAA?",
+        "Does HIPAA reach a fitness app that stores heart rates?",
+        "Is a cloud host that stores claims a covered entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00986.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "HIPAA does not regulate health information wherever it is found. It regulates particular organizations, called covered entities, and the vendors that work for them. So the first question in any HIPAA problem is who the organization is and what it does.\n\nThe rule: there are three kinds of covered entities.\n\n| Covered entity | What it does | Examples |\n|---|---|---|\n| Health plan | Provides or pays the cost of medical care | Health insurers, HMOs, employer group health plans, Medicare, Medicaid |\n| Health care clearinghouse | Converts nonstandard health information into standard formats, or the reverse | Billing services, repricing companies |\n| Health care provider | Transmits health information electronically in standard transactions, such as claims | Hospitals, physicians, dentists, pharmacies |\n\nOnly the third kind treats patients. A health plan is covered because it pays for care, and a clearinghouse because it converts health information into or out of standard formats.\n\nApplied here: Polar's group health plan pays the cost of its employees' medical care, so it is a health plan. What Polar itself makes is beside the point. Bruin Repricing converts nonstandard claim data into the standard format the plan accepts, which is exactly what a clearinghouse does, so it is a covered entity even though it has no patients and no public customers. Each of them, in turn, must have a business associate agreement with any vendor that handles PHI on its behalf.\n\nThe chapter's section on [Who HIPAA Covers](/isc/regulations-standards-and-frameworks#who-hipaa-covers) sets out the three kinds and how business associates fit around them.",
+      "followups": [
+        "What makes a vendor a business associate instead?",
+        "Who signs the agreement with a business associate's subcontractor?",
+        "Are Medicare and Medicaid covered entities too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00986.mcq-explain-choices": 1,
+    "MCQ-ISC-00986.mcq-concept": 1
+  }
+}

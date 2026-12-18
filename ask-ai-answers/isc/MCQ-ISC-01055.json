@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01055",
+  "hash": "675c827788da",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Least privilege.\" Panda cut the service account's level of access to the minimum the dashboard needs, and least privilege applies to systems as well as to users.\n\n**Need to know.** Need to know limits which information a person can see. Before and after the change, the account reaches the same two summary tables, so which information it can reach did not change. What changed is the level of access, from read, change, and delete to read only. The mistake is mixing up the two close cousins: need to know is about which information, least privilege about how much access.\n\n**Zero trust.** Zero trust means no user, device, or network location is trusted by default, and every request is verified. Least privilege is one of its three ideas, so a zero trust design would include this change. But the principle Panda applies here is narrower: it trims one account's rights to fit its job, without changing how requests are checked. The mistake is naming the broader architecture instead of the principle itself.\n\n**Least privilege.** Users and systems get only the minimum access needed for their duties. The dashboard's duty is to display figures, so reading is the minimum. The rights to change and delete served no purpose and would let anyone who compromised the dashboard or its account alter the general ledger.\n\n**Defense in depth.** Defense in depth uses several layers of different controls so that if one fails, others still protect the asset. Panda has not added a layer; it has reduced what one account can do. The mistake is calling any security improvement defense in depth.\n\nThe 25 sales managers do not affect the answer: they use the dashboard, but what Panda changed is the account's rights.",
+      "followups": [
+        "How does least privilege differ from need to know?",
+        "What are the three ideas behind zero trust?",
+        "Does least privilege apply to administrator accounts too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Least privilege is the simplest of the access principles: give each user or system only what it needs to do its job, and nothing more. Extra rights add no value and add risk, because anyone who takes over the account inherits them.\n\nThe rule: users and systems get only the minimum access needed for their duties. A typical example is an accounts payable clerk who can enter and process invoices but cannot approve payments or see payroll. Least privilege limits the level of access (read, change, approve). Its close cousin, need to know, limits which information a person can see.\n\nApplied to Panda: the dashboard is a system, and its service account is how it reaches the general ledger. Its duty is to display figures from two summary tables, so the minimum access is read-only on those tables. The account could also change and delete data there, rights the dashboard never used. If an attacker took over the dashboard or stole the account's credentials, those rights would let them alter the ledger. Cutting the account to read-only removes that exposure without affecting what the 25 sales managers see.\n\nBecause the tables did not change, only the level of access, the principle is least privilege rather than need to know.\n\nThe chapter's section on [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know) compares the four principles.",
+      "followups": [
+        "How does an allowlist differ from a denylist?",
+        "Which principle limits which files an employee can see?",
+        "How does zero trust use least privilege?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01055.mcq-explain-choices": 1,
+    "MCQ-ISC-01055.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01086",
+  "hash": "42bf59639c5a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is encryption of each backup as it is written. A backup tape is backup media, so the data on it is data at rest, even while the tape rides in a van, and data at rest is protected by encrypting it where it is stored.\n\n**Encryption of each backup as it is written.** This is the answer. Encrypted backups are one of the chapter's controls for data at rest. If a tape is lost or stolen, its contents are unreadable to anyone without the key, provided Bear keeps the keys apart from the tapes.\n\n**Full-disk encryption on the database server's drives.** Full-disk encryption protects the drives it is set up on. When the backup software reads the database, it gets the data in readable form and writes it to tape that way, so the tapes leave unprotected. Encrypting one copy of the data does not encrypt the other copies.\n\n**A hash of each backup, checked when it is restored.** A hash checks integrity: it would show whether a backup changed. It hides nothing, so a thief could read the tape as easily as before.\n\n**A TLS connection between Bear and the offsite vault.** This treats the tapes as data in transit. TLS protects data moving across a network, but these tapes move by road, and nothing about the courier's trip passes through a TLS session.\n\n| State | What it covers | Controls |\n|---|---|---|\n| At rest | Disks, databases, backup media | Full-disk and database encryption, encrypted backups |\n| In transit | Data moving across a network | TLS, VPNs, secure file transfer |\n\nThe vault's guards and cameras matter too, but they protect the tapes only after they arrive.",
+      "followups": [
+        "What protects backups sent to the vault over the internet?",
+        "How does TLS protect data in transit?",
+        "Where should Bear keep the backup encryption keys?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two states of data, at rest and in transit, and which controls protect each.\n\nIn plain English, data is either sitting somewhere or traveling across a network, and each state needs its own lock. Encrypting a network connection protects nothing once the data lands on a disk, and encrypting a disk protects nothing once the data is copied somewhere else.\n\nThe rule from the chapter:\n\n- **At rest** means data stored on disks, in databases, or on backup media. Controls include full-disk encryption, database encryption, and encrypted backups.\n- **In transit** means data moving across a network. Controls include TLS (as in HTTPS), VPNs, and secure file transfer.\n\nApplied to Bear: the tapes are backup media, so their data is at rest. That the tapes are physically moving does not make them data in transit in the chapter's sense, because no network is involved, and TLS or a VPN would never touch them. The right control is to encrypt the backups themselves, so that a tape lost from the van is unreadable. Full-disk encryption on the server would not help, because it protects only the server's drives, not copies written elsewhere. Hashing checks integrity, not confidentiality.\n\nSee [Data at Rest and Data in Transit](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-at-rest-and-data-in-transit) for the controls in each state.",
+      "followups": [
+        "Does TLS protect a file after it reaches the server?",
+        "What replaced the older SSL protocol?",
+        "Why must encryption keys be stored apart from the data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01086.mcq-explain-choices": 1,
+    "MCQ-ISC-01086.mcq-concept": 1
+  }
+}

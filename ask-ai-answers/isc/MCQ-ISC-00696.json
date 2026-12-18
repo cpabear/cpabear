@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00696",
+  "hash": "0938dc150e93",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the firm that runs and secures the nightly backups. A vendor is a subservice organization when it performs services that are part of the system and its controls are necessary, with Polar's, to meet the commitments and requirements. Contract size has nothing to do with it.\n\n**The advertising agency that runs Polar's campaigns.** The $2 million contract is the largest, which is what makes this choice tempting. But marketing is not part of the system that provides the service, and no security or availability commitment depends on the agency's controls.\n\n**The law firm that drafts Polar's customer contracts.** The contracts set out Polar's commitments, but drafting them is not part of the system that delivers the service. The law firm's controls are not needed to meet those commitments.\n\n**The firm that runs and secures the nightly backups.** This is the answer. Backups are part of the system, and the firm's controls over them are needed to meet Polar's availability commitments and to protect customer data. DC7 requires the description to present the firm by the inclusive or carve-out method and to cover Polar's monitoring of it. The $40,000 contract is small, but that does not change what the firm does.\n\n**The company that hosts Polar's marketing website.** The marketing website can lie outside the system's boundaries, so the company hosting it is not needed to provide the service or meet the commitments.\n\nBoth dollar amounts are there to distract. The test is what the vendor does for the system, not what Polar pays it.",
+      "followups": [
+        "What must DC7 disclose under the carve-out method?",
+        "How should Polar monitor the backup firm?",
+        "Would the backup firm's absence from the vendor list be caught?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a vendor is a subservice organization that DC7 requires the description to present.\n\nThe idea: a service organization uses many vendors, but only some of them are part of the system the report covers. The ones that matter are those whose controls the service organization's commitments depend on. If such a vendor's controls fail, the service organization fails its customers, so users need to know the vendor exists and how it is treated in the report.\n\nThe rule: DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. The description then presents it by the inclusive or carve-out method and covers the service organization's own monitoring of it. The chapter's common trap puts it plainly: a vendor is a subservice organization when its controls are necessary, not because its contract is large.\n\n| Vendor | Part of the system? | Controls needed for Polar's commitments? | Subservice organization? |\n|---|---|---|---|\n| Advertising agency ($2 million) | No | No | No |\n| Law firm | No | No | No |\n| Backup firm ($40,000) | Yes | Yes, for availability and data protection | Yes |\n| Marketing website host | No | No | No |\n\nPolar's examination covers security and availability. Backups of customer data serve both, and the backup firm runs and secures them, so it is the vendor DC7 requires the description to present. See [Common Traps](/isc/soc-engagements/the-system-description#common-traps).",
+      "followups": [
+        "What does DC7 add under the inclusive method?",
+        "Is a cloud hosting provider usually a subservice organization?",
+        "What records reveal vendors missing from the list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00696.mcq-explain-choices": 1,
+    "MCQ-ISC-00696.mcq-concept": 1,
+    "MCQ-ISC-00696.mcq-remember": 1
+  }
+}

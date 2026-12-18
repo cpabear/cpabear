@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01453",
+  "hash": "ebd2376956fc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. When cash comes before the service, the receipt is a liability, and each month of service moves part of it to revenue. What remains at year-end is the service still owed.\n\n**$8,000.** This spreads the $48,000 over 12 months instead of 24, so each month seems to earn $4,000 and ten months seem to earn $40,000. The subscription runs 24 months, so Cub earns only $2,000 a month.\n\n**$20,000.** This is the revenue Cub earned in Year 1: $2,000 × 10 months. The year-end adjustment moves that amount out of unearned revenue and into subscription revenue. The question asks for the liability left behind, not the amount moved.\n\n**$28,000.** This is the answer. At December 31, Year 1, Cub still owes the customer 14 months of service, January, Year 2, through February, Year 3: $48,000 × 14/24 = $28,000.\n\n**$30,000.** This counts nine months as earned, April through December, which gives $18,000 earned and $30,000 left. The subscription began on March 1, so March is the first month earned, and ten months have passed.\n\nThe renewal option at $45,000 does not affect Year 1. Nothing is recorded for it unless the customer renews.",
+      "followups": [
+        "What if Cub had credited subscription revenue on March 1?",
+        "How much subscription revenue will Cub report in Year 2?",
+        "Why is unearned revenue a liability rather than revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests deferred revenue: cash received before the revenue is earned. Collecting in advance does not earn anything. It creates an obligation to provide the service, so the receipt is recorded as a liability, unearned revenue. As the company performs, the obligation shrinks and revenue grows.\n\nThe rule: at each period-end, an adjusting entry moves the earned portion from unearned revenue to revenue. For a service provided evenly over time, the earned portion is the amount received times the fraction of the term that has passed. The balance left in unearned revenue is the part of the term still to come.\n\nApplied to Cub: the $48,000 covers 24 months, or $2,000 a month. From March 1 to December 31, Year 1, ten months have passed, so Cub has earned $20,000:\n\n```journal\nDec 31, Year 1\nDr. Unearned revenue[l] 20,000\n    Cr. Subscription revenue[r] 20,000\n```\n\nThat leaves $48,000 - $20,000 = $28,000 of unearned revenue, the 14 months Cub still owes. Like every adjustment, the entry touches one balance sheet account and one income statement account and involves no cash.\n\nThe chapter's section on [Deferred Revenue](/far/accounting-basics/adjusting-journal-entries#deferred-revenue) uses the same kind of subscription example.",
+      "followups": [
+        "What if Cub missed this adjustment at year-end?",
+        "How is deferred revenue different from accrued revenue?",
+        "What entry did Cub make on March 1, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly amount.** $48,000 ÷ 24 months = $2,000 a month.\n2. **Count the months earned in Year 1.** March 1 to December 31 is ten months.\n3. **Compute the revenue earned.** $2,000 × 10 = $20,000. Debit unearned revenue and credit subscription revenue for $20,000.\n4. **Compute what is left.** $48,000 - $20,000 = $28,000, which is also $2,000 × 14 months still owed.\n5. **Set aside the renewal.** The $45,000 renewal price affects nothing until the customer renews.\n\nUnearned revenue is $28,000. On the exam, check the answer both ways: the months earned plus the months remaining must equal the full term.",
+      "followups": [
+        "How much of the $48,000 will Cub earn in Year 2?",
+        "What if the subscription had started on April 1?",
+        "Would the entry differ for a one-year subscription?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01453.mcq-explain-choices": 1,
+    "MCQ-FAR-01453.mcq-concept": 1,
+    "MCQ-FAR-01453.mcq-steps": 1
+  }
+}

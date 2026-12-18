@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00911",
+  "hash": "ca4272564b67",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the order is saved as an orphan pointing to no vendor. SQLite enforces foreign keys only on connections that turn enforcement on, so a declared `REFERENCES` clause does nothing when the application never does.\n\n**Refused, because the schema declares the foreign key.** A declaration shows what the designer intended, not what the database applies. SQLite ignores foreign keys unless each connection runs `PRAGMA foreign_keys = ON`, and Polar's application never does. The mistake is reading the schema as proof of enforcement.\n\n**Saved with a NULL VendorID in place of 880.** A database does not replace a value it cannot match. It either accepts the value as given or refuses the row. And VendorID is `NOT NULL`, which SQLite does enforce, so a NULL would be refused in any case.\n\n**Refused, because `NOT NULL` requires a valid vendor.** `NOT NULL` requires a value, and 880 is a value. Whether vendor 880 exists is a question for the foreign key, which is not being enforced.\n\n**Saved, an orphan pointing to no vendor.** This is the answer. With enforcement off, nothing checks the value against Vendors, so the purchase order is saved for a vendor the system does not know: no address, no approval, and nothing to match it to.\n\nThe examiner's response is to test the data as well as the design. The orphan check, a left join from PurchaseOrders to Vendors that keeps the rows with no matching vendor, should return nothing; here it would return this order. Polar should also turn enforcement on in every connection.",
+      "followups": [
+        "How does the orphan check query work?",
+        "Can other databases switch off foreign key checks too?",
+        "Why do application-only checks fail to protect the data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gap between a rule declared in the schema and a rule actually applied. Reading the table definitions is not enough, because a declared rule may not be enforced.\n\nThere are several ways that happens:\n\n- Administrators disable foreign key and check constraints, usually to speed up a bulk load or a migration.\n- Some databases let a constraint be added or re-enabled without checking the rows already in the table.\n- SQLite, the database built into many applications, does not enforce foreign keys at all unless each connection turns enforcement on with `PRAGMA foreign_keys = ON`.\n- Some systems enforce rules only in the application, which imports, interfaces, and direct inserts bypass.\n\nPolar's case is the third. The `REFERENCES` clause on PurchaseOrders.VendorID is there, but the connections never turn enforcement on, so a purchase order for vendor 880, who is not in Vendors, is saved. `NOT NULL` is still enforced, but 880 is a value, so it passes. The result is an orphan: a child record with no parent.\n\nThat is why the examiner tests the data as well as the design. A left join from PurchaseOrders to Vendors, keeping the rows where the vendor side is NULL, lists the orphans and should return nothing in a database that applies referential integrity. Similar short queries test the other rules: `GROUP BY` the key with `HAVING COUNT(*) > 1` for duplicate keys, and `IS NULL` for missing required values. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
+      "followups": [
+        "What query finds duplicate primary key values?",
+        "Why would an administrator disable constraints during a migration?",
+        "Does the system catalog show what the rows obey?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00911.mcq-explain-choices": 1,
+    "MCQ-ISC-00911.mcq-concept": 1
+  }
+}

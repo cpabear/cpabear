@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01450",
+  "hash": "29749c39af9f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $78,500. Comprehensive income is net income plus other comprehensive income, and when Bear sells available-for-sale debt securities, a reclassification adjustment takes their gain out of OCI so it is counted only once.\n\n**$76,000.** This subtracts the $4,000 reclassification adjustment but leaves out the $2,500 unrealized holding gain on the securities Bear still holds. That gain is Year 2 OCI, so it belongs in comprehensive income.\n\n**$78,500.** Year 2 OCI is the $2,500 unrealized holding gain less the $4,000 reclassification adjustment, a net reduction of $1,500. Comprehensive income is $80,000 - $1,500 = $78,500.\n\n**$79,500.** This also puts the $1,000 gain on the listed equity securities in OCI. Changes in the fair value of equity securities with readily determinable fair values go to net income, and this one is already in the $80,000. Adding it to OCI counts it twice.\n\n**$82,500.** This adds the $2,500 unrealized gain but skips the reclassification adjustment. The $4,000 gain was reported in Year 1 OCI and is in Year 2 net income; without the adjustment, it would be in comprehensive income twice over the two years.\n\n| Year 2 item | Net income | OCI |\n|---|---:|---:|\n| Net income as reported | $80,000 | |\n| Unrealized gain, AFS securities still held | | $2,500 |\n| Reclassification of gain on AFS securities sold | | (4,000) |\n| Total | $80,000 | ($1,500) |\n\nComprehensive income is $80,000 - $1,500 = $78,500.",
+      "followups": [
+        "Where does accumulated other comprehensive income appear?",
+        "Would trading debt securities change the answer?",
+        "Which other items does GAAP report in OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests other comprehensive income and the reclassification adjustment. A few unrealized gains and losses bypass net income: GAAP reports them in OCI, adds OCI to net income to get comprehensive income, and keeps the running total in accumulated other comprehensive income (AOCI), an equity account. When such a gain is later realized, it moves into net income, and the same amount comes out of OCI so it is never counted twice.\n\nThe rule: unrealized holding gains and losses on available-for-sale debt securities go to OCI. Changes in the fair value of equity securities with readily determinable fair values go to net income. When available-for-sale debt securities are sold, the gain accumulated in AOCI is moved into net income as a reclassification adjustment, which reduces OCI in the year of the sale.\n\nApplied to Bear: the securities it sold had a $4,000 gain in Year 1 OCI. In Year 2 that $4,000 is in net income, so OCI has a $4,000 reclassification adjustment. The securities Bear still holds rose $2,500, which is Year 2 OCI. The $1,000 equity gain is already in net income. Comprehensive income is $80,000 + $2,500 - $4,000 = $78,500.\n\nThe chapter's section on [Other Comprehensive Income](/far/accounting-basics/types-of-accounts#other-comprehensive-income) lists the items that go to OCI.",
+      "followups": [
+        "How does the sale change Bear's AOCI balance?",
+        "Why do equity securities' gains skip OCI?",
+        "What entry recorded the Year 1 unrealized gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $80,000, which already includes the $4,000 realized gain and the $1,000 gain on the equity securities.\n2. **Add the year's unrealized gain on available-for-sale securities.** The securities Bear still holds rose $2,500, so OCI includes a $2,500 gain.\n3. **Subtract the reclassification adjustment.** The $4,000 gain on the securities sold was in Year 1 OCI and is now in net income, so OCI includes a $4,000 reduction.\n4. **Total OCI.** $2,500 - $4,000 = a net reduction of $1,500.\n5. **Compute comprehensive income.** $80,000 - $1,500 = $78,500.\n6. **Leave the equity securities alone.** Their $1,000 gain is already in net income, not OCI.\n\nThe answer is $78,500. On the exam, whenever available-for-sale securities are sold, look for the reclassification adjustment in OCI.",
+      "followups": [
+        "What if Bear had sold the securities at a loss?",
+        "What if Bear still held all its debt securities?",
+        "How would AOCI change during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01450.mcq-explain-choices": 1,
+    "MCQ-FAR-01450.mcq-concept": 1,
+    "MCQ-FAR-01450.mcq-steps": 1
+  }
+}

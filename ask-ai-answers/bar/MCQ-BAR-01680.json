@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01680",
+  "hash": "1f462d0d650e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Expenditures. A governmental fund other than the general fund is major when the same element is at least 10% of the total for all governmental funds and at least 5% of the total for governmental and enterprise funds combined.\n\n**Revenues.** The Street Fund's revenues are $6,600,000 ÷ $60,000,000 = 11% of governmental fund revenues, which passes the 10% test. But they are only $6,600,000 ÷ $150,000,000 = 4.4% of governmental and enterprise fund revenues, short of 5%.\n\n**Assets and deferred outflows.** These are $4,400,000 ÷ $80,000,000 = 5.5% of the combined total, which passes the 5% test, but only $4,400,000 ÷ $48,000,000 = 9.2% of the governmental fund total, short of 10%. Passing the 5% test with assets and the 10% test with revenues does not count: one element must pass both.\n\n**Liabilities and deferred inflows.** These are $2,000,000 ÷ $16,000,000 = 12.5% of the governmental fund total but only $2,000,000 ÷ $60,000,000 = 3.3% of the combined total, so they pass only the 10% test.\n\n**Expenditures.** This is the answer. Expenditures are $7,000,000 ÷ $56,000,000 = 12.5% of governmental fund expenditures and $7,000,000 ÷ $135,000,000 = 5.2% of governmental expenditures and enterprise expenses combined. One element passing both tests is enough.\n\n| Element | 10% test | 5% test |\n|---|---|---|\n| Revenues | 11%, passes | 4.4%, fails |\n| Assets and deferred outflows | 9.2%, fails | 5.5%, passes |\n| Liabilities and deferred inflows | 12.5%, passes | 3.3%, fails |\n| Expenditures | 12.5%, passes | 5.2%, passes |",
+      "followups": [
+        "Can management report a fund as major without passing the tests?",
+        "Where is detail for nonmajor funds presented?",
+        "Does the general fund need to pass the size tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the size tests that decide which governmental funds get their own column.\n\nThe idea: the fund statements cannot show every fund separately, so they show the ones big enough to matter and combine the rest. Size is measured twice, against the other governmental funds and against governmental and enterprise funds together, and a fund must be large in both comparisons on the same measure.\n\nThe rule: a fund is major if\n\n- it is the general fund, which is always major; or\n- the same element (total assets and deferred outflows, total liabilities and deferred inflows, revenues, or expenditures) is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds combined; or\n- management believes it is particularly important to users and chooses to report it as major.\n\nEach major fund gets its own column; the rest share one nonmajor column, with their detail in combining statements.\n\nApplied to the Street Fund:\n\n- Revenues: 11% and 4.4%. Fails the 5% test.\n- Assets and deferred outflows: 9.2% and 5.5%. Fails the 10% test.\n- Liabilities and deferred inflows: 12.5% and 3.3%. Fails the 5% test.\n- Expenditures: 12.5% and 5.2%. Passes both.\n\nBecause expenditures pass both tests, the Street Fund is major and gets its own column.\n\nSee [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting), including its decision flowchart.",
+      "followups": [
+        "What are combining statements, and are they basic statements?",
+        "How are nonmajor funds shown in the fund statements?",
+        "What if no element had passed both tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01680.mcq-explain-choices": 1,
+    "MCQ-BAR-01680.mcq-concept": 1
+  }
+}

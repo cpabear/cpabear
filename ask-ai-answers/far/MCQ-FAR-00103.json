@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00103",
+  "hash": "b0d571f55c8f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $595,000: the equity method investment, the held-to-maturity bonds, the sinking fund, and the cash surrender value of life insurance.\n\n**$595,000.** This is the answer: $300,000 + $200,000 + $80,000 + $15,000 = $595,000. The investment in Polar and the bonds maturing in Year 6 are long-term investments, the sinking fund is cash set aside to retire debt, and the cash surrender value of officers' life insurance also belongs in this group.\n\n**$620,000.** This adds the deferred tax asset: $595,000 + $25,000. Deferred tax assets are always noncurrent, but they are reported with other noncurrent assets, not with investments and funds. Being noncurrent is not enough to belong in this group.\n\n**$635,000.** This adds the trading securities: $595,000 + $40,000. Trading securities are held for short-term profit, so they are current assets, reported as short-term investments.\n\n**$645,000.** This adds the available-for-sale securities: $595,000 + $50,000. An AFS debt security is classified by when management expects to turn it into cash, whatever its maturity. Bear plans to sell these in February, Year 3, within the year, so they are current.",
+      "followups": [
+        "When would the held-to-maturity bonds become current?",
+        "What else is reported with other noncurrent assets?",
+        "What if Bear planned to hold the AFS securities for years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the makeup of investments and funds, one of the groups within noncurrent assets.\n\nNoncurrent assets are divided into investments and funds; property, plant, and equipment; intangible assets; and other noncurrent assets. Investments and funds hold long-term investments and money set aside for long-term purposes: equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance.\n\nTwo rules decide the harder items. An AFS debt security is current or noncurrent depending on when management expects to turn it into cash, not on its original term. And deferred tax assets are always noncurrent, but they go in other noncurrent assets, alongside long-term prepayments and operating lease right-of-use assets.\n\n| Item | Amount | Classification |\n|---|---:|---|\n| Equity method investment in Polar | $300,000 | Investments and funds |\n| Held-to-maturity bonds, Year 6 | 200,000 | Investments and funds |\n| Bond sinking fund | 80,000 | Investments and funds |\n| Cash surrender value of life insurance | 15,000 | Investments and funds |\n| AFS securities to be sold February, Year 3 | 50,000 | Current assets |\n| Trading securities | 40,000 | Current assets |\n| Deferred tax asset | 25,000 | Other noncurrent assets |\n\nInvestments and funds total $300,000 + $200,000 + $80,000 + $15,000 = $595,000. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
+      "followups": [
+        "Why is a sinking fund not a current asset?",
+        "How is property, plant, and equipment presented?",
+        "Are trading securities ever noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00103.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall what the group holds.** Investments and funds: equity method investments, held-to-maturity securities, AFS securities not expected to be sold within a year, sinking funds, and cash surrender value.\n2. **Include the equity method investment.** $300,000.\n3. **Include the held-to-maturity bonds.** They mature in Year 6: $300,000 + $200,000 = $500,000.\n4. **Include the sinking fund.** $500,000 + $80,000 = $580,000.\n5. **Include the cash surrender value.** $580,000 + $15,000 = $595,000.\n6. **Exclude the current items.** The AFS securities, $50,000, will be sold in February, Year 3, and the trading securities, $40,000, are held for short-term profit. Both are current assets.\n7. **Exclude the deferred tax asset.** It is noncurrent, but its $25,000 goes in other noncurrent assets.\n8. **Investments and funds: $595,000.**\n\nOn the exam, a question about one group of noncurrent assets tests two things: what is current, and which noncurrent group each remaining item belongs in.",
+      "followups": [
+        "What would Bear's current assets include from this list?",
+        "Where would a patent or goodwill be reported?",
+        "What is the cash surrender value of life insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00103.mcq-explain-choices": 1,
+    "MCQ-FAR-00103.mcq-concept": 1,
+    "MCQ-FAR-00103.mcq-steps": 1
+  }
+}

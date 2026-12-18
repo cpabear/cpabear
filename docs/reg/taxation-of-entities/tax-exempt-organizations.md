@@ -1,0 +1,499 @@
+---
+uid: reg-tax-exempt-organizations
+---
+
+# Tax-Exempt Organizations
+
+The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the 29 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
+
+The REG blueprint asks candidates to recall the different types of tax-exempt organizations, so this chapter is organized by type. It starts with the most important one, the §501(c)(3) charity and its split into public charities and private foundations, then covers the other common §501(c) organizations and §527 political organizations. The detailed rules for obtaining exemption and for unrelated business income are TCP topics.
+
+:::info
+
+Exempt status does not mean exempt from **every** tax. An exempt organization owes tax on **unrelated business taxable income (UBTI)**: income from a trade or business it regularly carries on that is not substantially related to its exempt purpose. UBTI is taxed at the corporate rate (or the trust rates, for an organization set up as a trust) and reported on Form 990-T. The full rules are covered in TCP's [Tax-Exempt Organizations](../../tcp/entity-tax-compliance/tax-exempt-organizations.md#unrelated-business-income).
+
+:::
+
+---
+
+## Section 501(c)(3) Organizations {/* #section-501c3-organizations */}
+
+### Exempt purposes {/* #exempt-purposes */}
+
+A §501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals.
+
+### Key characteristics {/* #key-characteristics */}
+
+| Feature | Rule |
+|---------|------|
+| **Donor deductibility** | Contributions **are** deductible as charitable contributions |
+| **Political campaigns** | Participation in any political campaign for or against a candidate is **prohibited** |
+| **Lobbying** | Allowed only if it is not a **substantial part** of the organization's activities |
+| **Private benefit** | No part of net earnings may benefit any private individual (no private inurement) |
+| **Annual filing** | Most public charities file **Form 990**; smaller ones file Form 990-EZ or the Form 990-N e-postcard; churches are exempt from filing. Every private foundation files **Form 990-PF**, whatever its size |
+
+These limits differ in how strictly they apply. The ban on campaign activity is absolute: endorsing or opposing a candidate, even once, can cost the organization its exemption, and the political spending is also subject to an excise tax (§4955). Lobbying is allowed as long as it stays an insubstantial part of the organization's activities. Unrelated business income is taxed, but it threatens exemption only if the business grows so large that the organization is no longer operated primarily for its exempt purpose.
+
+Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
+
+<MultipleChoice id="MCQ-REG-00846">
+
+Bruin Community Foundation is a Section 501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
+
+- Lobbying for a state literacy bill as a small part of its work
+  > Lobbying is allowed as long as it is not a substantial part of a §501(c)(3) organization's activities. A small amount does not threaten exemption.
+- Earning a small amount of unrelated income from a gift shop
+  > Unrelated business income is taxed and reported on Form 990-T, but a small business does not cost the organization its exemption.
+- Paying its director a salary in line with similar charities
+  > Reasonable pay for services is not private inurement. Inurement arises when net earnings benefit an insider beyond the fair value of what the insider provides.
+- [o] Endorsing a candidate for mayor in a newsletter to the public
+  > The ban on participating in political campaigns has no exception for small amounts. A single endorsement of a candidate can cost a §501(c)(3) organization its exemption.
+
+A §501(c)(3) organization may not participate in any political campaign for or against a candidate, and the ban has no threshold: an endorsement can cost the organization its exemption and triggers an excise tax on the political spending. Lobbying, by contrast, is allowed if it is not substantial; unrelated business income is taxed but does not by itself end exemption; and reasonable pay is not private inurement.
+
+</MultipleChoice>
+
+### Public charities {/* #public-charities */}
+
+A **public charity** either receives broad support from the public or government, or directly carries on charitable activity. Churches, schools, hospitals and medical research organizations, organizations that support government units, and organizations that receive a substantial part of their support from the general public all qualify.
+
+Compared with a private foundation, a public charity is **not** subject to the excise tax on net investment income, the minimum distribution requirement, or the strict self-dealing rules, and its donors get **higher deduction limits**.
+
+<MultipleChoice id="MCQ-REG-00847">
+
+Each of the following organizations is exempt under Section 501(c)(3). Which one is most likely a private foundation rather than a public charity?
+
+- A church supported by weekly gifts from its many members
+  > Churches qualify as public charities by the nature of their activity, whatever their sources of support.
+- [o] A fund one family set up to make grants to schools
+  > A fund controlled and financed by one family whose main activity is making grants to other organizations is the typical private foundation.
+- A food bank supported by gifts from many donors
+  > An organization that receives a substantial part of its support from the general public is a public charity.
+- A university with a faculty and enrolled students
+  > Schools that carry on their own educational activity qualify as public charities.
+
+Every §501(c)(3) organization is a private foundation unless it shows that it qualifies as a public charity. Churches, schools, hospitals, and organizations with broad public support all qualify, because the public either funds them or benefits directly from programs they run. A grant-making fund financed and controlled by one family has neither feature, so it is a private foundation, subject to the excise tax on net investment income and the other private foundation rules.
+
+</MultipleChoice>
+
+#### Donor-advised funds {/* #donor-advised-funds */}
+
+A **donor-advised fund (DAF)** gives a donor some of the flexibility of a private foundation without the cost of creating one. The donor contributes cash or property to a fund held by a **sponsoring organization**, usually a community foundation or a charity set up by a financial firm, which is a public charity. The sponsoring organization owns the assets and has legal control over them; the donor keeps only the right to **advise** it on which charities should receive grants and when.
+
+Because the gift is complete when it is made, the donor deducts it in that year, under the higher limits for gifts to public charities, even if the fund makes its grants in later years. The trade-off is control. A donor who wants to direct the grants, not just recommend them, needs a private foundation, with its lower deduction limits, excise taxes, and minimum distributions. Gifts to a DAF also do not count toward the deduction for taxpayers who take the standard deduction (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions)).
+
+> **Example:** In December 2026, Marcus, whose AGI is \$400,000, gives \$100,000 of cash to a donor-advised fund at Bruin Community Foundation. At his advice, the fund makes \$20,000 of grants in 2027 and the rest in later years. Marcus deducts the gift in 2026, within the 60% limit for cash given to a public charity: \$100,000 less the 0.5%-of-AGI floor of \$2,000, or \$98,000.
+
+<MultipleChoice id="MCQ-REG-00848">
+
+In December 2026, Sarah, whose AGI is \$150,000, contributes \$50,000 of cash to a donor-advised fund held by Bruin Community Foundation, a public charity. At her advice, the fund grants \$10,000 to a food bank in December 2026 and \$40,000 to Ursa University in 2027. Sarah itemizes her deductions and makes no other gifts in 2026. What is Sarah's charitable contribution deduction for 2026?
+
+- \$9,250
+  > This deducts only the grant the fund made in 2026, less the floor. Sarah's gift was complete when she made it, so she deducts all \$50,000 in 2026, whenever the fund makes its grants.
+- \$44,250
+  > This applies the 30% limit for cash given to a private nonoperating foundation: \$45,000 less the \$750 floor. The sponsoring organization is a public charity, so the 60% limit applies.
+- [o] \$49,250
+  > The \$50,000 gift is deductible in 2026, well within 60% of AGI (\$90,000), less the 0.5%-of-AGI floor of \$750.
+- \$50,000
+  > This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here \$750.
+
+A gift to a donor-advised fund is a completed gift to the sponsoring organization, a public charity, so Sarah deducts it in 2026 even though the fund spreads its grants over two years. Cash given to a public charity is deductible up to 60% of AGI, or \$90,000, which the \$50,000 gift does not reach. After the floor of 0.5% × \$150,000 = \$750, her deduction is \$50,000 - \$750 = \$49,250.
+
+</MultipleChoice>
+
+### Private foundations {/* #private-foundations */}
+
+A **private foundation** is a §501(c)(3) organization that is not a public charity. It is typically funded by one individual, family, or company, and its main activity is **making grants** to other organizations rather than running programs itself. Because a small group controls it, the Code surrounds it with excise taxes that police how it uses its money:
+
+| Rule | Description |
+|------|-------------|
+| **Excise tax on net investment income** (§4940) | **1.39%** of net investment income |
+| **Self-dealing** (§4941) | Most transactions between the foundation and disqualified persons (substantial contributors, managers, and their families) are prohibited |
+| **Minimum distributions** (§4942) | Must distribute about **5%** of the value of its investment assets each year for charitable purposes |
+| **Excess business holdings** (§4943) | Limits on how much of a business the foundation and its insiders can own |
+| **Jeopardizing investments** (§4944) | Investments may not jeopardize the foundation's exempt purposes |
+| **Taxable expenditures** (§4945) | Lobbying, political spending, and certain grants are penalized |
+
+Donors to a private nonoperating foundation face **lower deduction limits**: generally **30%** of AGI for cash (versus 60% for a public charity) and **20%** for capital gain property (versus 30%), and gifts of appreciated property other than publicly traded stock are generally deductible only at basis.
+
+> **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
+
+<MultipleChoice id="MCQ-REG-00849">
+
+Which of the following requirements applies to a private foundation but not to a public charity?
+
+- An annual information return filed with the IRS
+  > Both file one. Most public charities file Form 990, 990-EZ, or 990-N (churches are excused), and every private foundation files Form 990-PF.
+- A tax on its unrelated business taxable income
+  > Every exempt organization, public charity or private foundation, is subject to the tax on unrelated business taxable income and reports it on Form 990-T.
+- A ban on intervening in political campaigns
+  > The ban on campaign activity applies to every §501(c)(3) organization, so public charities are bound by it too.
+- [o] A minimum annual charitable distribution
+  > Section 4942 requires a private foundation to distribute about 5% of the value of its investment assets each year. Public charities have no payout requirement.
+
+Every §501(c)(3) organization must stay out of political campaigns, is taxed on unrelated business income, and, with few exceptions, files an annual return. Because a private foundation is controlled by a small group, the Code adds excise taxes that public charities do not face: the tax on net investment income, the self-dealing rules, the minimum distribution requirement, and the rules on excess business holdings, jeopardizing investments, and taxable expenditures.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00850">
+
+The Bear Family Foundation, a private nonoperating foundation, reports the following for 2026:
+
+| Item | Amount |
+|---|---:|
+| Contributions received from the Bear family | \$500,000 |
+| Interest and dividends | 300,000 |
+| Net capital gains on sales of investments | 100,000 |
+| Expenses of managing its investments | 40,000 |
+| Grants paid to local schools | 250,000 |
+
+What is the foundation's excise tax on net investment income for 2026?
+
+- [o] \$5,004
+  > Net investment income is \$300,000 + \$100,000 - \$40,000 = \$360,000, and the tax is 1.39% of it.
+- \$5,560
+  > This leaves out the investment expenses. Net investment income is gross investment income and capital gains less the expenses of producing them, so the base is \$360,000, not \$400,000.
+- \$11,954
+  > This counts the contributions as investment income. Gifts the foundation receives are not investment income, so they are not part of the \$360,000 base.
+- \$75,600
+  > This applies the 21% corporate rate. The §4940 excise tax on a private foundation's net investment income is 1.39%.
+
+Net investment income is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income: \$300,000 + \$100,000 - \$40,000 = \$360,000. Contributions received are not investment income, and grants paid are charitable distributions, not investment expenses, so neither affects the base. The tax is 1.39% × \$360,000 = \$5,004.
+
+</MultipleChoice>
+
+#### Private operating foundations {/* #private-operating-foundations */}
+
+Not every private foundation makes grants. A **private operating foundation** is a private foundation that spends its income running its own charitable programs, such as a museum, library, research center, or historic site. To qualify, it must spend substantially all (85%) of its adjusted net income, or of its minimum investment return if that is less, directly on the active conduct of those programs, and it must also meet one of three tests based on its assets, endowment, or support. A foundation that mostly writes checks to other charities is a **nonoperating** foundation, the kind described above.
+
+The label matters most to donors. Gifts to a private operating foundation are deductible under the same rules as gifts to a public charity: up to 60% of AGI for cash, and long-term capital gain property at its fair market value, up to 30% of AGI, rather than at its basis. The foundation itself is still a private foundation, so most of the rules in the table above, such as the self-dealing rules, still apply. The minimum distribution requirement does not, because the 85% spending test takes its place.
+
+> **Example:** Marcus gives land he has held for ten years, with a basis of \$40,000 and a fair market value of \$100,000, to the Kodiak Wildlife Museum, a private operating foundation that runs a museum open to the public. Before the 0.5%-of-AGI floor, he may deduct the land's \$100,000 value, subject to the 30% limit. Had he given the land to the Bear Family Foundation, a nonoperating foundation, his deduction would be limited to the \$40,000 basis.
+
+<MultipleChoice id="MCQ-REG-00851">
+
+Each of the following Section 501(c)(3) organizations is funded and controlled by one family. Which one is most likely a private operating foundation?
+
+- [o] A foundation that owns and runs a public art museum with its own staff
+  > Spending its income directly on a program it runs itself, the museum, is what makes a private foundation an operating foundation.
+- A foundation that makes grants each year to local food banks and shelters
+  > Making grants to other charities is the typical activity of a nonoperating foundation, even when the grantees run worthy programs.
+- A foundation that funds scholarships through grants to a state university
+  > The university runs the scholarship program; the foundation only pays for it, so it conducts no charitable activity itself and is a nonoperating foundation.
+- A foundation that invests its endowment and pays 5% of it to other charities
+  > Paying out about 5% of its investment assets to other charities is the minimum distribution of a nonoperating foundation, not the direct spending of an operating one.
+
+Every private foundation is funded and controlled by a small group, so its funding cannot tell the two kinds apart. What makes a private foundation an operating foundation is that it spends substantially all of its income directly on charitable programs it runs itself. The museum foundation does. The other three fund other organizations' work, which makes them nonoperating foundations, and their donors face the lower deduction limits.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00852">
+
+In 2026, Sarah, whose AGI is \$500,000, gives shares of a closely held corporation to the Kodiak Wildlife Museum, a private operating foundation. She has held the shares for six years. Her basis in them is \$30,000, and their fair market value is \$120,000; they are not publicly traded. Sarah itemizes and makes no other gifts in 2026. What is Sarah's charitable contribution deduction for 2026?
+
+- \$27,500
+  > This values the shares at their \$30,000 basis, the rule for appreciated property other than publicly traded stock given to a nonoperating foundation. Donors to an operating foundation deduct fair market value.
+- \$97,500
+  > This applies the 20% limit for capital gain property given to a nonoperating foundation: \$100,000 less the \$2,500 floor. Gifts to an operating foundation follow the 30% limit, which does not bind here.
+- [o] \$117,500
+  > The shares count at their \$120,000 fair market value, within 30% of AGI (\$150,000), less the 0.5%-of-AGI floor of \$2,500.
+- \$120,000
+  > This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here \$2,500.
+
+Donors to a private operating foundation are treated as if they gave to a public charity. Long-term capital gain property is deductible at its fair market value, up to 30% of AGI, and \$120,000 is less than 30% × \$500,000 = \$150,000. The floor of 0.5% × \$500,000 = \$2,500 leaves \$117,500. Had Sarah given the shares to a nonoperating foundation, they would count only at their \$30,000 basis, because they are not publicly traded.
+
+</MultipleChoice>
+
+### Excise taxes on large organizations {/* #excise-taxes-on-large-organizations */}
+
+Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
+
+- **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. Pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services does not count. Before 2026, a covered employee was one of the organization's five highest-paid employees for the year or anyone who had been a covered employee in an earlier year after 2016. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016.
+- **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
+
+<MultipleChoice id="MCQ-REG-00853">
+
+Each of the following is a private college. Unless stated otherwise, more than half of its tuition-paying students are in the United States. Which college is subject to the excise tax on the net investment income of private colleges and universities for 2026?
+
+- 2,000 tuition-paying students and \$1,000,000 of endowment per student
+  > This applies the threshold before 2026, when 500 tuition-paying students was enough. A college now needs at least 3,000.
+- 4,000 tuition-paying students and \$400,000 of endowment per student
+  > This overlooks the endowment test. A college is covered only if its endowment is at least \$500,000 per student.
+- [o] 5,000 tuition-paying students and \$600,000 of endowment per student
+  > The college has at least 3,000 tuition-paying students, most of them in the U.S., and at least \$500,000 of endowment per student, so it meets every test.
+- 8,000 tuition-paying students, 70% of them abroad, and \$900,000 of endowment per student
+  > This overlooks the location test. More than half of a college's tuition-paying students must be in the United States for the tax to apply.
+
+Starting in 2026, the §4968 tax applies to a private college with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Only the college with 5,000 students and \$600,000 per student meets all three tests. The rate it pays, 1.4%, 4%, or 8%, depends on how large its endowment is per student.
+
+</MultipleChoice>
+
+---
+
+## Other Section 501(c) Organizations {/* #other-section-501c-organizations */}
+
+| Code Section | Organization Type | Examples |
+|---|---|---|
+| §501(c)(1) | Corporations organized under an Act of Congress | Federal credit unions |
+| §501(c)(2) | Title-holding corporations | Corporations that hold title to property for an exempt organization |
+| §501(c)(4) | Civic leagues and social welfare organizations | Community associations, social welfare advocacy groups |
+| §501(c)(5) | Labor, agricultural, and horticultural organizations | Labor unions, farm bureaus |
+| §501(c)(6) | Business leagues | Chambers of commerce, trade and professional associations |
+| §501(c)(7) | Social and recreational clubs | Country clubs, hobby clubs |
+| §501(c)(19) | Veterans' organizations | Veterans' posts |
+
+Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit as long as its primary activity is promoting social welfare.
+
+:::warning[Donor Deductibility]
+
+Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **not** deductible as charitable contributions. The charitable deduction is available for gifts to §501(c)(3) organizations and to a few others, such as governmental units and veterans' organizations.
+
+:::
+
+> **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
+
+<MultipleChoice id="MCQ-REG-00854">
+
+Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a Section 501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
+
+- \$0
+  > This treats both payments as nondeductible because neither recipient is a §501(c)(3) charity. That rule governs charitable contributions; dues to a business league can still be a business expense.
+- [o] \$15,000
+  > The dues are an ordinary and necessary business expense except for the 25% spent on lobbying: 75% × \$20,000 = \$15,000. The political contribution is not deductible.
+- \$20,000
+  > This deducts all of the dues. The part of business league dues that pays for lobbying is not deductible (§162(e)).
+- \$25,000
+  > This also deducts the contribution to the political action committee. Political contributions are never deductible, as a charitable contribution or as a business expense.
+
+Dues to a §501(c)(6) business league are not charitable contributions, but they are deductible as a business expense, except for the share the league spends on lobbying: \$20,000 - \$5,000 = \$15,000. A contribution to a §527 political organization is not deductible at all. Grizzly deducts \$15,000.
+
+</MultipleChoice>
+
+### Other recipients of deductible gifts {/* #other-recipients-of-deductible-gifts */}
+
+The charitable deduction follows §170(c), not §501(c), so the list of organizations that can receive deductible gifts is not the same as the list of exempt organizations. Besides §501(c)(3) organizations, the Code allows a deduction for gifts to:
+
+- The United States, a state, or a political subdivision, such as a city or school district, if the gift is for exclusively public purposes
+- Veterans' organizations
+- Domestic fraternal societies operating under the lodge system, but only for gifts to be used for charitable, religious, educational, scientific, or literary purposes
+- Nonprofit cemetery companies
+
+Two limits catch candidates. The organization must be domestic: a gift made directly to a foreign charity is generally not deductible, even if the charity would qualify had it been organized in the United States. And the gift must go to the organization rather than benefit a particular person: a payment for the care of one's own family's burial plot, or a gift earmarked for one needy family, is not a charitable contribution.
+
+> **Example:** Derek gives \$5,000 to Bear City for a new wing of its public library and \$1,000 to the local lodge of a fraternal society for its scholarship fund. Both gifts are deductible. A \$1,000 payment to the same lodge for its members' annual dinner would not be.
+
+<MultipleChoice id="MCQ-REG-00855">
+
+Sarah itemizes her deductions for 2026. Which of the following payments is deductible as a charitable contribution?
+
+- A gift to a children's hospital organized and operating in France
+  > A gift made directly to a foreign organization is generally not deductible, even if the organization would qualify had it been organized in the United States.
+- A gift to a fraternal lodge to pay for its members' annual banquet
+  > Gifts to a fraternal lodge are deductible only if they are used for charitable or similar purposes. A members' banquet is a social expense.
+- A payment to a nonprofit cemetery for the care of her family's plot
+  > A payment for the care of a particular plot benefits Sarah's family, not the cemetery as a whole, so it is not a charitable contribution.
+- [o] A gift to her city for building a public playground in a park
+  > Gifts to a state or local government are deductible when they are made for exclusively public purposes, such as a public park.
+
+The charitable deduction covers gifts to the organizations listed in §170(c): §501(c)(3) organizations, governmental units for public purposes, veterans' organizations, fraternal lodges for charitable uses, and nonprofit cemetery companies. The playground gift serves a public purpose of Sarah's city, so it qualifies. The French hospital is not a domestic organization, a banquet is not a charitable use of a gift to a lodge, and care of one family's plot benefits that family.
+
+</MultipleChoice>
+
+---
+
+## Section 527 Political Organizations {/* #section-527-political-organizations */}
+
+A **§527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
+
+- Its **exempt function** income (contributions, membership dues, and political fundraising proceeds) is not taxed.
+- Its other income, such as investment income, **is** taxed at the highest corporate rate.
+- Contributions to it are **not** deductible as charitable contributions, and they are not subject to gift tax.
+
+> **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a §527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.
+
+<MultipleChoice id="MCQ-REG-00856">
+
+The Ursa Political Action Committee is a political organization that supports candidates for local office. During the current year, it receives the following:
+
+| Item | Amount |
+|---|---:|
+| Contributions from individuals | \$150,000 |
+| Membership dues | 12,000 |
+| Proceeds from a political fundraising dinner | 20,000 |
+| Interest on its bank account | 4,000 |
+| Dividends on stock it holds | 2,000 |
+
+Before any deductions, what amount of these receipts is subject to federal income tax?
+
+- [o] \$6,000
+  > Only the interest and dividends are taxable. Contributions, membership dues, and proceeds from political fundraising events are exempt function income.
+- \$26,000
+  > This also taxes the fundraising dinner proceeds. Proceeds from a political fundraising event are exempt function income, like contributions.
+- \$38,000
+  > This also taxes the membership dues and the dinner proceeds, exempting only contributions. Dues are exempt function income too.
+- \$188,000
+  > This taxes every receipt, as if Ursa were an ordinary corporation. A §527 organization is taxed only on income other than exempt function income.
+
+A political organization pays no tax on its exempt function income: contributions, membership dues, and proceeds from political fundraising events, here \$182,000. Its other income, such as the \$4,000 of interest and \$2,000 of dividends, is taxed at the highest corporate rate, so \$6,000 is subject to tax before deductions. The individuals who contributed cannot deduct their gifts.
+
+</MultipleChoice>
+
+### Political spending by other exempt organizations {/* #political-spending-by-other-exempt-organizations */}
+
+A §501(c)(3) organization may not intervene in political campaigns at all, but other exempt organizations, such as a §501(c)(4) social welfare organization, a §501(c)(5) labor union, or a §501(c)(6) business league, may spend some of their money supporting or opposing candidates without losing their exemption, as long as that is not their primary activity. The spending carries a tax, though. Under §527(f), a §501(c) organization that spends money to influence the selection or election of candidates for public office includes in income the **lesser** of those political expenditures or its net investment income for the year, and that amount is taxed at the highest corporate rate, 21%. Lobbying for or against legislation is not a political expenditure for this purpose. The rule keeps an exempt organization from paying for campaigns with investment income that would have been taxed had a §527 organization earned it.
+
+> **Example:** The Bear Valley Civic League, a §501(c)(4) organization whose primary activity is promoting social welfare, spends \$40,000 on advertisements supporting a candidate for mayor. Its net investment income for the year is \$25,000. It includes \$25,000, the lesser of the two amounts, in income taxed at 21%, and it keeps its exemption.
+
+<MultipleChoice id="MCQ-REG-00857">
+
+During the current year, the Ursa Valley Taxpayers Association, a Section 501(c)(4) social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in taxable income for the current year?
+
+- \$0
+  > This treats the political spending as untaxed because the association keeps its exemption. A §501(c) organization that spends on campaigns is taxed on the lesser of that spending or its net investment income.
+- [o] \$30,000
+  > The political expenditures of \$30,000 are less than the \$50,000 of net investment income, so \$30,000 is included and taxed at 21%.
+- \$45,000
+  > This counts the lobbying as a political expenditure. Lobbying for a bill does not try to influence the election of a candidate, so it is not part of the base.
+- \$50,000
+  > This uses the net investment income. The amount included is the lesser of the political expenditures or the net investment income.
+
+Under §527(f), a §501(c) organization that spends money on political campaigns includes in income the lesser of its political expenditures or its net investment income, taxed at 21%. The association's political expenditures are the \$30,000 of advertisements supporting a candidate; the \$15,000 spent lobbying for a bill is not campaign activity. The lesser of \$30,000 and \$50,000 is \$30,000. The membership dues are not investment income, and the association keeps its exemption because social welfare remains its primary activity.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Organization Type | Exempt From Income Tax? | Contributions Deductible by Donor? |
+|---|---|---|
+| §501(c)(3) public charity | Yes, except on UBTI | **Yes** (60% of AGI for cash) |
+| §501(c)(3) private foundation | Yes, except on UBTI; pays excise taxes | **Yes**, with lower limits (30% of AGI for cash) |
+| §501(c)(4) social welfare | Yes, except on UBTI | **No** (generally) |
+| §501(c)(6) business league | Yes, except on UBTI | **No**, but dues may be a business expense |
+| §501(c)(7) social club | Yes, on member income | **No** |
+| §527 political organization | Yes, on exempt-function income | **No** |
+
+:::tip[CPA Exam Takeaway]
+
+The most tested distinction is **donor deductibility**. Only contributions to §501(c)(3) organizations (and a few others, such as governmental units and veterans' organizations) are charitable contributions. Payments to other exempt organizations may be deductible as business expenses if they are ordinary and necessary, but they are never charitable contributions.
+
+:::
+
+<MultipleChoice id="MCQ-REG-00858">
+
+Sarah itemizes her deductions. During the current year, she makes each of the following payments to an organization that is exempt from federal income tax. Which payment is deductible as a charitable contribution?
+
+- A gift to a Section 501(c)(4) social welfare group
+  > A §501(c)(4) organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
+- A gift to a political action committee
+  > Contributions to political organizations are never deductible, as charitable contributions or otherwise.
+- [o] A gift to a Section 501(c)(19) veterans' post
+  > Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only §501(c)(3) organizations receive deductible contributions.
+- Dues paid to a Section 501(c)(7) country club
+  > Social clubs are exempt on income from their members, but dues paid to them are personal expenses, not charitable contributions.
+
+Exempt status and donor deductibility are separate questions. Contributions are deductible when made to §501(c)(3) organizations and to a few other recipients the Code lists, such as governmental units and veterans' organizations. Payments to social welfare organizations, social clubs, and political organizations are not charitable contributions, and dues to a business league are at most a business expense.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-REG-00859">
+
+Which of the following organizations most likely qualifies for exemption under Section 501(c)(3)?
+
+- [o] A group that tests consumer products for public safety
+  > Testing for public safety is one of the purposes listed in §501(c)(3), along with religious, charitable, scientific, literary, and educational purposes.
+- A trade association that promotes its members' industry
+  > A trade association serves its members' business interests. It is a business league exempt under §501(c)(6), and gifts to it are not charitable contributions.
+- A civic group whose main activity is lobbying on local issues
+  > Lobbying may be only an insubstantial part of a §501(c)(3) organization's activities. A group whose main activity is lobbying can qualify under §501(c)(4) instead.
+- A country club that provides golf and dining to its members
+  > A club that provides recreation for its own members is a social club exempt under §501(c)(7), not a charity.
+
+A §501(c)(3) organization must be organized and operated exclusively for a listed purpose: religious, charitable, scientific, testing for public safety, literary, educational, fostering amateur sports competition, or preventing cruelty to children or animals. Product safety testing is on the list. The other three organizations are exempt under other paragraphs, the trade association under §501(c)(6), the lobbying group under §501(c)(4), and the country club under §501(c)(7), and gifts to them are not charitable contributions.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00860">
+
+Bruin Food Pantry, a Section 501(c)(3) public charity, normally has gross receipts of about \$30,000 a year, small enough to file the Form 990-N e-postcard. The Cub Family Foundation, a Section 501(c)(3) private foundation, also has gross receipts of about \$30,000 a year. Neither organization has unrelated business income. Which annual information returns must Bruin and Cub file, respectively?
+
+- Form 990-N; Form 990-N
+  > This applies the small-organization rule to the foundation. Every private foundation files Form 990-PF, whatever its size.
+- [o] Form 990-N; Form 990-PF
+  > A small public charity may file the e-postcard, but a private foundation files Form 990-PF regardless of its receipts.
+- Form 990; Form 990-PF
+  > This requires the full Form 990 of every public charity. Smaller public charities may file Form 990-EZ or, like Bruin, the Form 990-N e-postcard.
+- Form 990-T; Form 990-PF
+  > Form 990-T reports unrelated business taxable income, which Bruin does not have. It is not the annual information return.
+
+Public charities file an annual information return whose form depends on their size: Form 990, Form 990-EZ, or, for the smallest, the Form 990-N e-postcard. Private foundations have no size exception, so every one files Form 990-PF. Bruin files the e-postcard, and Cub files Form 990-PF. Form 990-T is needed only by an organization with unrelated business income, and neither has any.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00861">
+
+Marcus founded the Bear Family Foundation, a private nonoperating foundation, and is its largest contributor. Which of the following transactions is an act of self-dealing?
+
+- The foundation buys publicly traded stock through a broker
+  > Buying stock on the market from unrelated sellers is an ordinary investment. No disqualified person is a party to it.
+- The foundation grants \$50,000 to Ursa University, a public charity
+  > Grants to public charities are how a nonoperating foundation carries out its purpose and meets its minimum distribution requirement.
+- The foundation rents office space from an unrelated landlord
+  > A lease with an unrelated party is not self-dealing. The rules reach transactions with disqualified persons, such as substantial contributors and their families.
+- [o] The foundation buys land from Marcus's daughter at full value
+  > Marcus's daughter is a disqualified person as a family member of a substantial contributor, so a sale between her and the foundation is self-dealing even at a fair price.
+
+Self-dealing is a transaction between a private foundation and a disqualified person: a substantial contributor, a foundation manager, or a member of their families. Marcus is a substantial contributor, so his daughter is a disqualified person, and a sale of land between her and the foundation is prohibited whatever the price. The other transactions are with unrelated parties or a public charity, so the self-dealing rules do not reach them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00862">
+
+Polar University, a private university exempt under Section 501(c)(3), pays the following compensation for 2026 to its seven highest-paid employees. None of the pay is for medical services.
+
+| Employee | Compensation |
+|---|---:|
+| President | \$1,500,000 |
+| Football coach | 1,400,000 |
+| Chief investment officer | 1,300,000 |
+| Basketball coach | 1,200,000 |
+| Provost | 1,200,000 |
+| General counsel | 1,100,000 |
+| Dean of the business school | 1,100,000 |
+
+What is Polar's excise tax on excess executive compensation for 2026?
+
+- \$336,000
+  > This taxes only this year's five highest-paid employees, as the rule before 2026 did for anyone not covered in an earlier year: 21% × \$1,600,000. Starting in 2026, a covered employee includes any employee.
+- [o] \$378,000
+  > Pay above \$1,000,000 totals \$1,800,000 across all seven employees, and 21% of it is \$378,000.
+- \$1,638,000
+  > This treats \$1,000,000 as a single threshold for the whole group: 21% × (\$8,800,000 - \$1,000,000). The threshold applies to each employee's pay.
+- \$1,848,000
+  > This applies the 21% tax to all of the pay. The tax reaches only the part of each employee's pay above \$1,000,000.
+
+Starting in 2026, every employee is a covered employee for §4960, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid and those covered in earlier years. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00863">
+
+Each of the following organizations earns \$5,000 of interest on its bank account during the current year. None of them carries on an unrelated business, and none except the political action committee spends money on political campaigns. Which organization owes federal income tax on the interest?
+
+- A Section 501(c)(3) public charity
+  > Interest is investment income, not income from an unrelated trade or business, so a charity owes no tax on it.
+- A Section 501(c)(4) social welfare organization
+  > Interest is not unrelated business income, and because the organization spends nothing on campaigns, §527(f) does not tax its investment income either.
+- A Section 501(c)(6) business league
+  > A business league is taxed only on unrelated business income, and interest on its bank account is not unrelated business income.
+- [o] A political action committee
+  > A political organization is exempt only on its exempt function income, such as contributions and dues. Its investment income is taxed at the highest corporate rate.
+
+Most exempt organizations are taxed only on unrelated business taxable income, and interest on a bank account is investment income rather than income from a trade or business, so the charity, the social welfare organization, and the business league owe nothing on it. A §527 political organization is different: only its exempt function income is exempt, so its interest is taxed at the highest corporate rate. The §501(c)(4) organization would be taxed on its investment income too, up to the amount of its political expenditures, if it spent money on campaigns.
+
+</MultipleChoice>

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01436",
+  "hash": "f8272c3c5ce8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.50. The equity multiplier is average total assets divided by average total equity, and when liabilities finance 60% of the assets, equity finances the other 40%.\n\n**0.40.** This is average equity divided by average total assets, $800,000 ÷ $2,000,000: the share of the assets that owners finance. The equity multiplier turns that fraction over, asking how many dollars of assets each dollar of equity supports.\n\n**1.50.** This is average liabilities divided by average equity, $1,200,000 ÷ $800,000, which is the debt-to-equity ratio. The equity multiplier is always 1 plus the debt-to-equity ratio, because assets equal liabilities plus equity: 1 + 1.50 = 2.50.\n\n**1.67.** This divides average total assets by average liabilities, $2,000,000 ÷ $1,200,000. The multiplier's denominator is equity, not liabilities.\n\n**2.50.** Average liabilities are 60% × $2,000,000 = $1,200,000, so average equity is $2,000,000 - $1,200,000 = $800,000. $2,000,000 ÷ $800,000 = 2.50: Cub holds $2.50 of assets for every $1.00 of equity, and debt finances the other $1.50.\n\nThe net income of $150,000 is not needed here. It becomes useful in a DuPont analysis, where the multiplier links return on assets to return on equity: $150,000 ÷ $2,000,000 = 7.5% ROA, and 7.5% × 2.50 = 18.75% ROE.",
+      "followups": [
+        "What would the multiplier be if liabilities were 50% of assets?",
+        "How does a stock buyback affect the equity multiplier?",
+        "Why is a lower equity multiplier considered safer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the equity multiplier, the leverage measure in the DuPont framework. It answers a simple question: how many dollars of assets does each dollar of equity support? The more of the assets that debt finances, the higher the multiplier.\n\nThe rule: equity multiplier = average total assets ÷ average total equity. Because assets equal liabilities plus equity, two shortcuts follow:\n\n- Equity multiplier = 1 + debt-to-equity ratio.\n- Equity multiplier = 1 ÷ equity's share of assets, and equity's share is 1 minus the debt-to-assets ratio.\n\nApplied to Cub: liabilities are 60% of assets, so equity is 40%, or $2,000,000 × 40% = $800,000. The multiplier is $2,000,000 ÷ $800,000 = 2.50, which matches 1 ÷ 0.40 = 2.50 and 1 + ($1,200,000 ÷ $800,000) = 1 + 1.50 = 2.50.\n\nA multiplier of 2.50 means debt finances $1.50 of every $2.50 of assets. In DuPont terms, it turns Cub's 7.5% return on assets into an 18.75% return on equity. Higher leverage raises ROE, but it also raises risk, which is why the summary table treats a lower multiplier as the safer direction.\n\nThe chapter's section on the [Equity Multiplier](/far/specialized-reporting/financial-ratio-analysis#equity-multiplier) shows the link to debt-to-equity.",
+      "followups": [
+        "How does the equity multiplier fit into DuPont analysis?",
+        "What if Cub had no liabilities at all?",
+        "How would issuing stock to repay debt change it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find average liabilities.** 60% × $2,000,000 = $1,200,000.\n2. **Find average equity.** $2,000,000 - $1,200,000 = $800,000.\n3. **Divide assets by equity.** $2,000,000 ÷ $800,000 = 2.50.\n4. **Check.** Debt-to-equity is $1,200,000 ÷ $800,000 = 1.50, and 1 + 1.50 = 2.50.\n5. **Read the result.** Cub holds $2.50 of assets for each $1.00 of equity, and debt finances the other $1.50.\n\nThe equity multiplier is 2.50. On the exam, when a question gives leverage as a share of assets, convert it to equity's share first: 1 - 0.60 = 0.40, and 1 ÷ 0.40 = 2.50.",
+      "followups": [
+        "What is Cub's return on equity for Year 2?",
+        "What if liabilities were 75% of assets?",
+        "How does the multiplier relate to debt-to-assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01436.mcq-explain-choices": 1,
+    "MCQ-FAR-01436.mcq-concept": 1,
+    "MCQ-FAR-01436.mcq-steps": 1
+  }
+}

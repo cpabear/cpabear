@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01809",
+  "hash": "82be5f6c0170",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,651,000. Net general long-term debt for the issue, as the question defines it, is the bonds still outstanding plus the premium not yet amortized.\n\n**$3,651,000.** This is the answer: $3,600,000 of bonds after the July 1, Year 2, installment, plus $60,000 - (3 × $3,000) = $51,000 of unamortized premium.\n\n**$3,654,000.** This amortizes the premium for only the two periods that end in Year 2. Because the bonds were issued on July 1, Year 1, the first six-month period ended on December 31, Year 1, when the county accrued interest and amortized $3,000 of premium. Count three periods, not two.\n\n**$3,660,000.** This adds the whole $60,000 premium, as if none had been amortized. Each period's amortization reduces both the premium and interest expense, so the carrying amount falls toward face over the life of the bonds.\n\n**$4,051,000.** This counts the amortization correctly but forgets the $400,000 principal installment paid on July 1, Year 2. After that payment, $3,600,000 of bonds is outstanding.\n\nThe $108,000 in the debt service fund is the next interest payment, $3,600,000 × 6% × 6/12. It does not reduce the measure the question asks for. Some older questions use \"net\" in a different sense, general bonded debt less the resources set aside in debt service funds, so read each question for the meaning it intends; this one defines it as bonds plus unamortized premium.",
+      "followups": [
+        "What would Year 2 interest expense be for this issue?",
+        "Which reconciling items does this issue create in Year 2?",
+        "How would a discount change the calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to calculate net general long-term debt for a bond issue, one of the blueprint's own tasks. Government-wide, bonds are reported at their carrying amount: face plus unamortized premium, or less unamortized discount. For a serial issue, the face falls with each principal installment, and the premium falls with each period's amortization.\n\nWith straight-line amortization, the same amount is amortized each interest period. For an issue dated July 1 with interest on January 1 and July 1, the first period ends on December 31 of the issue year. Interest is accrued and one period of premium amortized then, even though no cash is paid until January 1.\n\nApplied to Grizzly: the premium is $4,000,000 × 1.5% = $60,000, or $3,000 per period over 20 periods. By December 31, Year 2, three periods have been amortized (December 31, Year 1; July 1, Year 2; and December 31, Year 2), leaving $51,000. The July 1, Year 2, installment reduced the bonds to $3,600,000. Net general long-term debt for the issue is $3,651,000.\n\nThe $108,000 in the debt service fund matters only under the older meaning of \"net\" that the chapter warns about. See [Complete Worked Example](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#complete-worked-example).",
+      "followups": [
+        "What does the debt service fund record on July 1?",
+        "How is the January 1 interest recorded government-wide?",
+        "What does net general long-term debt mean in older questions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01809.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the premium.** $4,000,000 × 1.5% = $60,000.\n2. **Find the amortization per period.** $60,000 ÷ 20 = $3,000.\n3. **Count the periods amortized by December 31, Year 2.** December 31, Year 1; July 1, Year 2; December 31, Year 2: three periods, $9,000.\n4. **Unamortized premium.** $60,000 - $9,000 = $51,000.\n5. **Bonds outstanding.** $4,000,000 - $400,000 = $3,600,000.\n6. **Add.** $3,600,000 + $51,000 = $3,651,000.\n\nThe answer is $3,651,000. On the exam, list the period-end dates from the issue date to the statement date before you multiply.",
+      "followups": [
+        "What would the amount be at December 31, Year 3?",
+        "How much interest expense is reported for Year 2?",
+        "What if the bonds had been issued on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01809.mcq-explain-choices": 1,
+    "MCQ-BAR-01809.mcq-concept": 1,
+    "MCQ-BAR-01809.mcq-steps": 1
+  }
+}

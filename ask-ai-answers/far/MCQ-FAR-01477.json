@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01477",
+  "hash": "4df111b96dcf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. The gross profit method estimates what should be on hand, and the gap between that estimate and the count is the likely shrinkage.\n\nThe estimate needs goods available for sale built from net purchases: $75,000 + $600,000 + $15,000 - $9,000 - $6,000 = $675,000. Estimated cost of goods sold is $840,000 × 70% = $588,000, so estimated ending inventory is $87,000.\n\n**$7,000.** This is the answer: the $87,000 estimate less the $80,000 count. The $7,000 is a figure to investigate, not an entry, because it is already inside reported cost of goods sold.\n\n**$13,000.** This leaves the purchase discounts in goods available for sale ($681,000). Discounts taken reduce what Panda paid for the goods, so they reduce net purchases. Leaving them in inflates the estimate by $6,000.\n\n**$16,000.** This leaves out the purchase returns ($684,000 available). Goods sent back to suppliers were never available for sale.\n\n**$18,000.** This adds freight-out to goods available ($686,000). Freight-out is the cost of delivering goods to customers, a selling expense; only freight-in, the cost of bringing goods in, belongs in inventory.\n\n| Mistake | Goods available | Estimated ending inventory | Gap |\n|---|---:|---:|---:|\n| None | $675,000 | $87,000 | $7,000 |\n| Discounts left in | 681,000 | 93,000 | 13,000 |\n| Returns left out | 684,000 | 96,000 | 16,000 |\n| Freight-out added | 686,000 | 98,000 | 18,000 |\n\nEach mistake changes goods available dollar for dollar, so it changes the suggested shrinkage by the same amount.",
+      "followups": [
+        "What cost of goods sold does Panda report for Year 2?",
+        "What if the gross profit rate had dropped this year?",
+        "Can the estimate replace the count in the annual statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gross profit method as a check on a periodic count.\n\nThe idea: a company on a periodic system has no records that say what should be on hand. Its count sets ending inventory, and cost of goods sold is whatever is left over, so lost or stolen goods disappear into cost of goods sold without a trace. To see whether that happened, the company builds an independent estimate of what should be on hand and compares it with the count.\n\nThe rule: net purchases are purchases plus freight-in, less purchase returns and allowances, less purchase discounts taken. Freight-out is a selling expense and stays out. Under the gross profit method, estimated cost of goods sold is net sales times (1 - the gross profit rate), and estimated ending inventory is goods available for sale less that amount. An estimate well above the count points to shrinkage, or to a count or cutoff error, to investigate.\n\nApplied here: net purchases are $600,000, and goods available are $675,000. Estimated cost of goods sold is $840,000 × 70% = $588,000, so the estimate of ending inventory is $87,000. The count is $80,000, so about $7,000 of goods are unaccounted for. Panda still reports the count, and cost of goods sold of $595,000, which already includes the $7,000.\n\nSee [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system) for the chapter's own Panda example.",
+      "followups": [
+        "Why does a steady gross profit rate matter for this test?",
+        "How would a count error change the suggested shrinkage?",
+        "Where does freight-out appear in Panda's income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01477.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net purchases.** $600,000 + $15,000 freight-in - $9,000 returns - $6,000 discounts = $600,000. Leave freight-out aside.\n2. **Compute goods available for sale.** $75,000 + $600,000 = $675,000.\n3. **Estimate cost of goods sold.** The cost ratio is 100% - 30% = 70%: $840,000 × 70% = $588,000.\n4. **Estimate ending inventory.** $675,000 - $588,000 = $87,000.\n5. **Compare with the count.** $87,000 - $80,000 = $7,000.\n\nThe gross profit method suggests $7,000 of shrinkage. On the exam, convert the gross profit rate to a cost ratio before multiplying, and list each purchase account with its sign before adding.",
+      "followups": [
+        "Is the $7,000 recorded in a separate entry?",
+        "Should Panda adjust its statements to the estimate?",
+        "How would an unrecorded purchase return change the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01477.mcq-explain-choices": 1,
+    "MCQ-FAR-01477.mcq-concept": 1,
+    "MCQ-FAR-01477.mcq-steps": 1
+  }
+}

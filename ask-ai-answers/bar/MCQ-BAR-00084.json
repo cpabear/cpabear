@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00084",
+  "hash": "a606c7a1c05b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,579,000. Overhead was overapplied by $30,000, and prorated on applied overhead, cost of goods sold takes 70% of it, a $21,000 reduction.\n\n**$1,570,000.** This closes the whole $30,000 to cost of goods sold: $1,600,000 - $30,000. That is the treatment for an immaterial balance. Panda considers its balance material, so it shares it with work in process and finished goods, which hold 30% of the applied overhead.\n\n**$1,576,000.** This prorates on the total ending balances: cost of goods sold holds $1,600,000 of the $2,000,000, or 80%, so it falls by 80% × $30,000 = $24,000. Panda prorates on the applied overhead in each balance, and cost of goods sold holds $420,000 of the $600,000, or 70%.\n\n**$1,579,000.** This is the answer. Applied overhead of $600,000 exceeds actual overhead of $570,000, so the balance is $30,000 overapplied. Cost of goods sold's share is $420,000 ÷ $600,000 = 70%, or $21,000, and $1,600,000 - $21,000 = $1,579,000.\n\n**$1,621,000.** This finds the right $21,000 share but adds it. Applied overhead exceeded actual overhead, so jobs were overcosted, and the adjustment reduces cost of goods sold.",
+      "followups": [
+        "How much of the $30,000 goes to work in process?",
+        "Why is applied overhead the better proration basis?",
+        "How does the overapplied balance affect Year 2 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a material over- or underapplied overhead balance is prorated, and which way the adjustment runs.\n\nUnder normal costing, a predetermined rate charges jobs with an estimate, so at year-end Manufacturing Overhead holds a balance. When it is immaterial, it is closed to cost of goods sold. When it is material, it is prorated among work in process, finished goods, and cost of goods sold, because all three hold jobs that were mis-costed. The most accurate basis is the applied overhead in each account's ending balance, since that is the cost the rate put there.\n\nPanda applied $600,000 and incurred $570,000, so overhead is overapplied by $30,000, a credit balance. Jobs were charged too much, and the adjustment takes cost out of all three accounts:\n\n| Account | Applied overhead | Share | Reduction |\n|---|---:|---:|---:|\n| Work in process | $120,000 | 20% | $6,000 |\n| Finished goods | 60,000 | 10% | 3,000 |\n| Cost of goods sold | 420,000 | 70% | 21,000 |\n| **Total** | **$600,000** | **100%** | **$30,000** |\n\n```journal\nDec 31, Year 2\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 6,000\nCr. Finished Goods[a] 3,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nCost of goods sold becomes $1,600,000 - $21,000 = $1,579,000. Some questions prorate on total ending balances instead, which here would give cost of goods sold 80% of the adjustment, but Panda names applied overhead. See [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
+      "followups": [
+        "What if Panda's balance had been immaterial?",
+        "Would underapplied overhead flip the journal entry?",
+        "Why do inventory accounts share in the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00084.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the balance and its direction.** Applied $600,000 - actual $570,000 = $30,000. Applied exceeds actual, so overhead is overapplied, and the adjustment reduces the accounts.\n2. **Choose the basis.** Panda prorates on the applied overhead in each balance: $120,000 + $60,000 + $420,000 = $600,000.\n3. **Compute cost of goods sold's share.** $420,000 ÷ $600,000 = 70%, and 70% × $30,000 = $21,000.\n4. **Adjust cost of goods sold.** $1,600,000 - $21,000 = $1,579,000.\n5. **Check the rest.** Work in process falls by 20% × $30,000 = $6,000 and finished goods by 10% × $30,000 = $3,000, and $6,000 + $3,000 + $21,000 = $30,000.\n\nThe answer is $1,579,000.\n\nOn the exam, the table often gives two columns that could serve as a basis. Use the one the question names; here, the applied overhead in each account.",
+      "followups": [
+        "What would cost of goods sold be if closed entirely?",
+        "How would prorating on total balances change work in process?",
+        "What if actual overhead had been $630,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00084.mcq-explain-choices": 1,
+    "MCQ-BAR-00084.mcq-concept": 1,
+    "MCQ-BAR-00084.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01833",
+  "hash": "f4a1aa458aea",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. In a governmental fund, revenue must meet the accrual rules and also be available, here collected within 60 days after year-end.\n\n**$1,000,000.** This is the answer. The unrestricted aid met all eligibility requirements in Year 2, and $700,000 arrived during the year and $300,000 on February 10, Year 3, within the 60-day period. Both are available, so both are Year 2 fund revenue.\n\n**$1,100,000.** This adds the $100,000 that may be spent only in Year 3. That aid is missing a time requirement, so it is a deferred inflow of resources on both bases until Year 3 arrives.\n\n**$1,150,000.** This adds the $150,000 advance on the federal grant. The grant reimburses costs the city has not yet incurred, so its reimbursement requirement is unmet and the advance is a liability (unearned revenue), not revenue.\n\n**$1,200,000.** This is the government-wide amount, which uses the accrual basis with no availability test. In the general fund, the $200,000 paid on August 15 is far outside the 60-day period, so it is a receivable offset by a deferred inflow of resources (unavailable revenue).\n\n| Item | Government-wide | General fund |\n|---|--:|--:|\n| Aid received in Year 2 | $700,000 | $700,000 |\n| Aid received February 10 | 300,000 | 300,000 |\n| Aid received August 15 | 200,000 | Deferred inflow |\n| Aid for Year 3 | Deferred inflow | Deferred inflow |\n| Federal advance | Liability | Liability |\n| Revenue | $1,200,000 | $1,000,000 |",
+      "followups": [
+        "When does the August payment become general fund revenue?",
+        "Can a grant availability period be longer than 60 days?",
+        "How would the general fund record the $200,000 receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the modified accrual basis that governmental funds use for nonexchange revenue. A fund wants revenue it can spend to pay this year's bills, so it adds one test to the accrual rules: the resources must be available.\n\nThe rule: for government-mandated and voluntary transactions, modified accrual revenue is recognized when all eligibility requirements are met and the resources are available, meaning collected within the period or soon enough afterward to pay the period's liabilities. Each government sets and discloses its availability period. A receivable that meets the accrual criteria but will be collected later is recorded with a deferred inflow of resources (unavailable revenue), and it becomes revenue when the resources become available. Cash that arrives before revenue can be recognized at all is still a deferred inflow (only time missing) or a liability (another requirement missing), on both bases.\n\nApplied to Panda City: the $1,200,000 of unrestricted aid met its eligibility requirements in Year 2. The $700,000 received during the year and the $300,000 received February 10 are available, so fund revenue is $1,000,000. The $200,000 received in August is unavailable. The Year 3 aid is a deferred inflow, and the federal advance is a liability.\n\nSee [Recognition on the Modified Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-modified-accrual-basis).",
+      "followups": [
+        "Why is the property tax availability period usually 60 days?",
+        "What does government-wide revenue include here?",
+        "How is unavailable revenue shown on the fund balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01833.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the accrual rules first.** The unrestricted aid met all eligibility requirements in Year 2, so $1,200,000 qualifies. The Year 3 aid (time missing) and the federal advance (costs not incurred) do not.\n2. **Set the availability cutoff.** Year-end is December 31, so the 60-day period runs to about March 1, Year 3.\n3. **Test each receipt.** During Year 2: $700,000, available. February 10: $300,000, available. August 15: $200,000, not available.\n4. **Add the available amounts.** $700,000 + $300,000 = $1,000,000.\n5. **Place the rest.** The $200,000 is a deferred inflow (unavailable revenue), the $100,000 a deferred inflow, and the $150,000 a liability.\n\nGeneral fund revenue is $1,000,000. On the exam, run the accrual test before the availability test, so early cash never slips into revenue.",
+      "followups": [
+        "What would the government-wide statement of activities report?",
+        "What entry records the August payment in Year 3?",
+        "What if the availability period were 90 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01833.mcq-explain-choices": 1,
+    "MCQ-BAR-01833.mcq-concept": 1,
+    "MCQ-BAR-01833.mcq-steps": 1
+  }
+}

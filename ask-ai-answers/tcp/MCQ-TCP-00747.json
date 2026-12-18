@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00747",
+  "hash": "c3481685c8af",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Liability relief is boot received, exchange expenses reduce it, and the gain recognized is the lesser of the realized gain or the net boot.\n\n**$90,000.** This is the answer. The other party took the warehouse subject to Bear's $120,000 mortgage, which is boot received. Form 8824 subtracts the $30,000 of exchange expenses from the net boot received, leaving $90,000. The realized gain is ($780,000 + $120,000 - $30,000) - $350,000 = $520,000, so the gain recognized is the lesser of the two, $90,000.\n\n**$120,000.** This is the draft's figure, the liability relief alone. Exchange expenses reduce the net boot received, though not below zero, so the $30,000 comes off.\n\n**$150,000.** This adds the exchange expenses to the boot: $120,000 + $30,000. Expenses Bear pays reduce the boot it receives; they are not more boot.\n\n**$520,000.** This is the whole realized gain, as if the exchange were a sale. In a like-kind exchange, gain is recognized only to the extent of boot.\n\nThe deferred gain is $520,000 - $90,000 = $430,000, so the office building goes on the depreciation schedule at $780,000 - $430,000 = $350,000, not at its $780,000 value.",
+      "followups": [
+        "How is the office building's $350,000 basis built up?",
+        "What if the exchange expenses had been $150,000?",
+        "What if Bear had also assumed a mortgage on the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how boot is measured on Form 8824 when liabilities and exchange expenses are involved.\n\nIn a like-kind exchange, realized gain is recognized only to the extent of boot received. Boot includes cash, other property, and liabilities the other party assumed or paid off at closing, netted against liabilities the client assumed and cash it paid. Exchange expenses, such as commissions and closing costs, reduce the realized gain, and Form 8824 also subtracts them from the net boot received, though not below zero.\n\n| Bear's exchange | Amount |\n|---|---:|\n| FMV of office building received | $780,000 |\n| Mortgage relief | 120,000 |\n| Exchange expenses | (30,000) |\n| Amount realized | $870,000 |\n| Adjusted basis of warehouse | (350,000) |\n| Realized gain | $520,000 |\n| Net boot received: $120,000 - $30,000 | $90,000 |\n| Gain recognized: lesser of the two | $90,000 |\n\nThe other $430,000 is deferred, so the new building's basis is its FMV less the deferred gain, $780,000 - $430,000 = $350,000. The reviewer ties the boot and the expenses to the closing statements for both properties and checks that the depreciation schedule shows the carryover basis rather than the price. The answer is $90,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
+      "followups": [
+        "What deadlines apply in a deferred exchange?",
+        "What extra filing does a related-party exchange need?",
+        "Why does the new building's basis ignore its price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00747.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** Building received $780,000 + mortgage relief $120,000 - exchange expenses $30,000 = $870,000.\n2. **Compute the realized gain.** $870,000 - $350,000 = $520,000.\n3. **Find the boot received.** The other party took the warehouse subject to Bear's $120,000 mortgage. Bear assumed no debt and paid no cash, so net liability relief is $120,000.\n4. **Reduce the boot by exchange expenses.** $120,000 - $30,000 = $90,000.\n5. **Recognize the lesser.** Lesser of the $520,000 realized or the $90,000 net boot: $90,000.\n6. **Check the new basis.** $780,000 - ($520,000 - $90,000) = $350,000.\n\nAnswer: $90,000.\n\nOn the exam, net the boot before comparing it with the realized gain: liabilities given up, less liabilities taken on and cash paid, less exchange expenses.",
+      "followups": [
+        "What if Bear had also paid $50,000 in cash?",
+        "Which documents support the boot on Form 8824?",
+        "Where does the recognized gain go after Form 8824?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00747.mcq-explain-choices": 1,
+    "MCQ-TCP-00747.mcq-concept": 1,
+    "MCQ-TCP-00747.mcq-steps": 1
+  }
+}

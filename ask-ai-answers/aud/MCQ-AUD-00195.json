@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00195",
+  "hash": "82b43f764cba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is February 27, Year 9. Grizzly is an issuer, so PCAOB standards apply, and they require audit documentation to be retained for 7 years from the report release date, the date the auditor grants permission to use its report. February 27, Year 2, plus 7 years is February 27, Year 9.\n\n**February 27, Year 7.** This is 5 years from the report release date, the AICPA's minimum for nonissuer audits. The starting date is right, but Grizzly is an issuer, so the PCAOB's 7-year period applies.\n\n**December 31, Year 8.** This counts 7 years from the end of the year audited, December 31, Year 1. The period is right, but the retention period runs from the report release date, not the balance sheet date.\n\n**February 20, Year 9.** This counts 7 years from the report date, February 20, Year 2. The report date and the release date are different: the release date is when Honeycomb granted Grizzly permission to use the report, a week later.\n\n**February 27, Year 9.** This is the answer: the right period (7 years, for an issuer) from the right starting date (the report release date).\n\nEach wrong choice gets exactly one of the two parts wrong, either the period or the starting date. The stem gives three dates, the year-end, the report date, and the release date, to test which one starts the clock.",
+      "followups": [
+        "How soon after release must Grizzly's file be assembled?",
+        "Can anything be removed from the file during retention?",
+        "Does the 14-day period apply to every issuer audit firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the retention period for audit documentation. After the report is released, the auditor assembles the final audit file within a set period and then keeps it for a set number of years. The two sets of standards differ:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Documentation completion date | No later than 60 days after the report release date | No later than 14 days after the report release date |\n| Retention | At least 5 years from the report release date | 7 years from the report release date |\n\nBoth periods start at the **report release date**, the date the auditor grants the client permission to use its report. That is neither the end of the year audited nor the date of the report. After the completion date, nothing may be deleted or discarded before the end of the retention period.\n\nThe 14-day assembly period came with AS 1000, which replaced the former 45-day period for audits of fiscal years beginning on or after December 15, 2024.\n\nGrizzly Industries is an issuer. Its year ended December 31, Year 1, the report is dated February 20, Year 2, and Honeycomb granted permission to use it on February 27, Year 2. The release date starts the clock, and the PCAOB's 7 years apply: February 27, Year 2, plus 7 years is February 27, Year 9. See [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
+      "followups": [
+        "What would the retention date be for a nonissuer?",
+        "What must the documentation let an experienced auditor understand?",
+        "Is the representation letter kept in the current file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00195.mcq-explain-choices": 1,
+    "MCQ-AUD-00195.mcq-concept": 1,
+    "MCQ-AUD-00195.mcq-remember": 1
+  }
+}

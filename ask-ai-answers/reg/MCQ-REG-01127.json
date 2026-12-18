@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01127",
+  "hash": "a2501bd1e393",
+  "answers": [
+    {
+      "id": "MCQ-REG-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Theo deducts state and local general sales tax in place of income tax, real property tax, personal property tax based on value, and foreign income tax he did not claim as a credit. Penalties and federal income tax are not deductible.\n\n**$5,800.** This leaves out the $3,200 of general sales tax. A taxpayer may elect to deduct general sales taxes instead of income taxes, and in a state with no income tax that election is the obvious choice.\n\n**$7,500.** This leaves out the $1,500 of foreign income tax. Foreign income taxes not claimed as a credit are deductible.\n\n**$8,700.** This leaves out the $300 tax on the boat. A state or local personal property tax based on value is deductible.\n\n**$9,000.** This is the answer: $3,200 + $4,000 + $300 + $1,500.\n\n| Tax | Deductible? | Amount |\n|---|---|---:|\n| General sales tax | Yes, in place of income tax | $3,200 |\n| Real property tax on the home | Yes | $4,000 |\n| Value-based tax on the boat | Yes | $300 |\n| Foreign income tax, no credit claimed | Yes | $1,500 |\n| Late-payment penalty | No | |\n| Federal income tax | No | |\n| Total | | $9,000 |",
+      "followups": [
+        "What if his state also had an income tax?",
+        "Would a flat boat registration fee be deductible?",
+        "Does the SALT cap limit Theo's deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which taxes an individual may deduct as an itemized deduction. The deduction is for certain state, local, and foreign taxes, not for federal taxes or penalties.\n\nThe rule: deductible taxes are state and local income taxes, or general sales taxes instead (not both); state and local real property taxes; state and local personal property taxes based on value; and foreign income taxes not claimed as a credit. Federal income, Social Security, and excise taxes; estate, inheritance, and gift taxes; and fines and penalties are not deductible. The combined deduction for state and local taxes is subject to the SALT cap.\n\nApplied to Theo: he pays no state income tax, so he deducts his $3,200 of general sales tax. He adds the $4,000 of real property tax, the $300 county tax on his boat (it is based on value), and the $1,500 of foreign income tax he did not take as a credit, for $9,000. The late-payment penalty and the federal income tax are not deductible. His total is far below the 2026 cap of $40,400.\n\nSee [State and Local Taxes (SALT)](/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt).",
+      "followups": [
+        "In which year is a state tax payment deducted?",
+        "How does the SALT cap phase down at high MAGI?",
+        "Are taxes on a rental property subject to the cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose income or sales tax.** No state income tax, so take the general sales tax: $3,200.\n2. **Add real property tax on the home.** $4,000.\n3. **Add personal property tax based on value.** The boat tax: $300.\n4. **Add foreign income tax not claimed as a credit.** $1,500.\n5. **Drop what is not a deductible tax.** The $200 penalty and the $11,000 of federal income tax.\n6. **Total and check the cap.** $3,200 + $4,000 + $300 + $1,500 = $9,000, well under the $40,400 cap.\n\nThe answer is $9,000. On the exam, sort each item into deductible or not before adding, and check the cap last.",
+      "followups": [
+        "What if Theo also paid $2,000 of state income tax?",
+        "Would an inheritance tax be deductible here?",
+        "What happens if the taxes exceed the cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01127.mcq-explain-choices": 1,
+    "MCQ-REG-01127.mcq-concept": 1,
+    "MCQ-REG-01127.mcq-steps": 1
+  }
+}

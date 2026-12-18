@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01187",
+  "hash": "49482f1ebaa7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report the 2 grants with the sample results, saying how they were found. A deviation the service auditor learns of outside its sample counts even though the sample came back clean, and it is reported like one found in testing.\n\n**Leave them out, since neither was among the items sampled.** A clean sample estimates the rate of failures the service auditor has not seen. It cannot cancel failures the service auditor already knows about, and it has confirmed these 2 by inspecting the grants.\n\n**Report them with the sample results, saying how they were found.** This is the answer. The results state the deviations the service auditor knows of, with the extent of testing. Here that means the clean sample of 25 grants and the 2 grants found through internal audit's report, with how they came to light.\n\n**Report them only if the service auditor concludes CC6.3 was not met.** Every deviation is reported, even when the criterion is still met. Whether the criterion is met decides the opinion, not whether a deviation is disclosed, because a deviation that does not change the opinion may still matter to a particular user.\n\n**Refer readers to internal audit's report, which found them.** The results in the SOC 2® report are the service auditor's own statement of what it found. Users may never see Bear's internal audit report, so pointing to it would leave the deviations out of the report they do read.\n\nBefore reporting, the service auditor also investigates the cause and tests further: the grants happened while a new administrator was being trained, so it would examine every grant made during that training.",
+      "followups": [
+        "What other sources might reveal deviations outside the sample?",
+        "Should the service auditor examine all grants made in August?",
+        "How do these deviations affect the conclusion on CC6.3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the service auditor does with deviations it learns of outside its sample.\n\n**The idea.** A sample is a way to estimate failures you have not seen. Once you know of an actual failure, the estimate cannot make it go away. A deviation the service auditor knows about is evidence about the control, wherever it came from.\n\n**The rule.** The service auditor reads what the service organization has found for itself: internal audit reports, monitoring results, the incident log, customer complaints, and reports from regulators. A failure found there is a known deviation, and it counts even though it fell outside the items sampled and the sample came back clean. The service auditor treats it like one found in testing: it investigates the nature and cause, decides whether the cause is isolated or systematic, tests further where needed, weighs the deviation in the conclusion on the criterion, and reports it in the results with how it was found.\n\n**Applied here.** Bear's sample of 25 grants of administrator rights was clean, but internal audit's report showed 2 grants made without approval in August, which the service auditor confirmed. Because they happened while a new administrator was being trained, the service auditor would examine every grant from that training. It then weighs the deviations in concluding on CC6.3 and reports them in the results, with how they were found, alongside the sample.\n\nSee [Deviations Found Outside the Sample](/isc/soc-engagements/evaluating-soc-2-controls#deviations-found-outside-the-sample).",
+      "followups": [
+        "Does a clean sample ever outweigh a known deviation?",
+        "How is a systematic cause tested after it is found?",
+        "Would these 2 grants change the opinion on CC6.3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01187.mcq-explain-choices": 1,
+    "MCQ-ISC-01187.mcq-concept": 1
+  }
+}

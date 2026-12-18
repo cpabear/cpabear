@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00784",
+  "hash": "2f53bf67133b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,350,000. An enterprise fund uses the economic resources focus and the accrual basis, so its expenses are figured as a business's would be: $1,200,000 of operating costs + $100,000 of depreciation + $50,000 of accrued interest.\n\n**$1,300,000.** This is $1,200,000 + $100,000, leaving out the interest on the revenue bonds from July 1 to December 31: $2,000,000 × 5% × 6/12 = $50,000. The first payment is not due until January 1, Year 2, but recognizing interest when due is a governmental fund rule. An enterprise fund accrues interest as it is incurred.\n\n**$1,350,000.** This is the answer. Operating costs of $1,200,000, depreciation of $600,000 ÷ 6 = $100,000 for a full year on equipment bought January 2, and accrued interest of $50,000: $1,200,000 + $100,000 + $50,000 = $1,350,000.\n\n**$1,650,000.** This adds the $300,000 repayment of the General Fund's advance to the $1,350,000. Repaying a liability reduces cash and the liability to the General Fund; it is not an expense.\n\n**$1,850,000.** This is $1,200,000 + $600,000 + $50,000: it expenses the full cost of the equipment instead of depreciating it, much as a governmental fund reports a capital outlay expenditure. An enterprise fund capitalizes the equipment and expenses only the $100,000 of depreciation.\n\nThe $3,000,000 of water bills is operating revenue, and the $2,000,000 of bond proceeds is a liability. Neither enters total expenses.",
+      "followups": [
+        "How would a governmental fund report the equipment purchase?",
+        "Is the advance from the General Fund a liability?",
+        "Where does the accrued interest appear at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the accrual accounting that proprietary funds use. An enterprise fund operates like a business within the government, so it uses the **economic resources** measurement focus and the **accrual** basis. Its statement of revenues, expenses, and changes in fund net position looks much like a company's income statement: expenses are recognized when incurred, capital assets are depreciated, and interest accrues.\n\nEach of the utility's transactions gets the treatment a business would give it:\n\n| Transaction | Enterprise fund treatment | Year 1 expense |\n|---|---|---:|\n| Water bills, $3,000,000 | Operating revenue | $0 |\n| Salaries, power, and chemicals | Expenses when incurred | $1,200,000 |\n| Equipment, $600,000 | Capital asset, depreciated over six years | $100,000 |\n| Revenue bonds, $2,000,000 | Liability, with interest accrued for six months | $50,000 |\n| Repayment of the advance, $300,000 | Reduces the liability to the General Fund | $0 |\n| Total | | $1,350,000 |\n\nThe interest is accrued at year-end even though it is not paid until January 1, Year 2:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 50,000\nCr. Interest payable[l] 50,000\n```\n\nTwo of the wrong choices borrow governmental fund rules: a governmental fund would report the equipment as a capital outlay expenditure and the interest only when due. Neither applies to an enterprise fund. The third treats repaying a liability as an expense, which no accrual-basis statement does. See [Accrual Accounting in Proprietary and Fiduciary Funds](/far/specialized-reporting/governmental-accounting#accrual-accounting-in-proprietary-and-fiduciary-funds).",
+      "followups": [
+        "What does an enterprise fund report as operating revenue?",
+        "Do fiduciary funds also accrue interest and depreciation?",
+        "Would an internal service fund account for this the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00784.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** An enterprise fund uses the economic resources focus and the accrual basis, so treat each transaction as a business would.\n2. **Operating costs.** Salaries, power, and chemicals incurred in Year 1: $1,200,000.\n3. **Depreciation.** The equipment is capitalized, not expensed. Bought January 2, it gets a full year: $600,000 ÷ 6 = $100,000.\n4. **Interest.** The bonds were issued July 1, so interest accrues for six months, even though the first payment is due January 1, Year 2: $2,000,000 × 5% × 6/12 = $50,000.\n5. **Set aside the rest.** The $3,000,000 of water bills is revenue. The $2,000,000 of bond proceeds is a liability. The $300,000 repayment of the advance reduces a liability.\n6. **Add the expenses.** $1,200,000 + $100,000 + $50,000 = $1,350,000.\n\nThe answer is $1,350,000.\n\nOn the exam, when a question gives a table of mixed transactions, sort each one into revenue, expense, asset, or liability before adding anything. Here only three of the five rows are expenses.",
+      "followups": [
+        "What if the equipment had been bought on July 1?",
+        "Why isn't the bond issue reported as revenue?",
+        "How would the bond proceeds appear in a governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00784.mcq-explain-choices": 1,
+    "MCQ-FAR-00784.mcq-concept": 1,
+    "MCQ-FAR-00784.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00719",
+  "hash": "998a78a3bc22",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00719.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reviewing miscellaneous income for proceeds from sales of scrap. Scrapped machines are often sold for their scrap value, and the proceeds tend to land in miscellaneous income. A scrap sale with no recorded disposal points to an asset still on the books.\n\n**Reviewing miscellaneous income for scrap proceeds.** This is the answer. Because the disposal was never recorded, the PP&E accounts hold no trace of it, so the auditor looks where its effects would show up elsewhere. Scrap proceeds are one such trace.\n\n**Vouching recorded equipment additions.** This tests the cost and existence of the new machines. It says nothing about whether the old ones came off the books. The replacement itself is a useful clue, but only when the auditor follows it to the old machines still listed.\n\n**Recalculating depreciation for a sample of equipment.** Recalculation checks the arithmetic for assets in the register. A scrapped machine still in the register would be depreciated correctly on paper, so the error would not show.\n\n**Tracing equipment on the plant floor to the asset register.** This direction tests completeness: are the assets on hand recorded? A scrapped machine is no longer on the floor, so a test that starts there cannot find it. The opposite direction, from the register to the floor, would work.",
+      "followups": [
+        "What other procedures find unrecorded retirements?",
+        "Why does an unrecorded disposal overstate PP&E?",
+        "How does register-to-floor inspection catch scrapped machines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00719.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor finds disposals nobody recorded. When assets are sold, scrapped, or retired, their cost and accumulated depreciation must come off the books and any gain or loss must be measured. Recorded disposals are straightforward to test: the auditor reviews the schedule of disposals and the authorization for each, recalculates the gain or loss, and checks that depreciation was recorded up to the date of disposal.\n\nThe harder problem is the disposal that never reached the records. Assets that were scrapped, abandoned, or idled may still be on the register, overstating PP&E, which is an existence problem. Since nothing in the PP&E accounts points to them, the auditor looks for traces elsewhere:\n\n- **Inquiries** of plant and operations personnel about retirements\n- **Proceeds from scrap sales** in miscellaneous income\n- **New assets that clearly replaced old ones** still listed in the register\n\nA test that starts from the recorded assets, selecting items from the register and looking for them on the premises, also works, because it starts with the assets that may no longer exist.\n\nGrizzly replaced several production machines during the year, which is exactly when old machines get scrapped and forgotten. Reviewing miscellaneous income for scrap proceeds follows the money from a disposal that never reached the books. Vouching additions, recalculating depreciation, and tracing from the floor to the register all start in the wrong place. See [Reviewing Disposals](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals).",
+      "followups": [
+        "How does the auditor test disposals that were recorded?",
+        "What if depreciation stopped short of the disposal date?",
+        "Why is an unrecorded disposal an existence problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00719.mcq-explain-choices": 1,
+    "MCQ-AUD-00719.mcq-concept": 1,
+    "MCQ-AUD-00719.mcq-remember": 1
+  }
+}

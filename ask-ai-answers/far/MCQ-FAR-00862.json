@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00862",
+  "hash": "f01ba0ef6d34",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00862.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A higher equity multiplier.\" DuPont analysis splits ROE into net profit margin × total asset turnover × equity multiplier, so the way to find what drove the change is to compute each lever in both years:\n\n| Lever | Year 1 | Year 2 |\n|---|---:|---:|\n| Net profit margin | $60,000 ÷ $1,000,000 = 6.0% | $72,000 ÷ $1,200,000 = 6.0% |\n| Total asset turnover | $1,000,000 ÷ $800,000 = 1.25 | $1,200,000 ÷ $960,000 = 1.25 |\n| Equity multiplier | $800,000 ÷ $400,000 = 2.00 | $960,000 ÷ $400,000 = 2.40 |\n| ROE | 15.0% | 18.0% |\n\n**A higher equity multiplier.** This is the answer. It is the only lever that moved, from 2.00 to 2.40: Polar's average assets grew by $160,000 while its average equity stayed at $400,000, so liabilities financed the growth. Year 2 ROE is 6.0% × 1.25 × 2.40 = 18.0%.\n\n**A higher net profit margin.** Net income grew by 20%, but so did sales, so the margin was 6.0% in both years.\n\n**A higher return on assets.** ROA is margin times turnover, or net income ÷ average assets: $60,000 ÷ $800,000 = 7.5% in Year 1 and $72,000 ÷ $960,000 = 7.5% in Year 2. It did not change. The increase came from leverage, which ROA leaves out.\n\n**A higher total asset turnover.** Sales rose by 20%, but average total assets rose by 20% too, so turnover was 1.25 times in both years.\n\nThe rising net income is the tempting clue, but growth in a dollar amount says nothing about a ratio until you divide. The higher return to shareholders came from financing more assets with debt, which also adds to Polar's risk.",
+      "followups": [
+        "Is a higher ROE from leverage a good sign?",
+        "How could Polar raise ROE through operations instead?",
+        "What would ROE be if equity had risen to $480,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00862.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "DuPont analysis answers the question \"why did ROE change?\" by splitting it into three levers that multiply together:\n\n| Lever | Formula | What it measures |\n|---|---|---|\n| Net profit margin | Net income ÷ net sales | Profitability |\n| Total asset turnover | Net sales ÷ average total assets | Asset efficiency |\n| Equity multiplier | Average total assets ÷ average total equity | Leverage |\n\nMargin times turnover is return on assets, the return on everything the company uses. The equity multiplier then scales that up to the return on the owners' smaller investment. A rise in ROE can come from any of the three, and they mean very different things: more profit per sale, more sales from the same assets, or simply more debt.\n\nTo find the driver, compute each lever in both years and see which one moved. Polar's margin was 6.0% in both years ($60,000 ÷ $1,000,000 and $72,000 ÷ $1,200,000), and its turnover was 1.25 in both years ($1,000,000 ÷ $800,000 and $1,200,000 ÷ $960,000), so ROA held at 7.5%. The equity multiplier rose from $800,000 ÷ $400,000 = 2.00 to $960,000 ÷ $400,000 = 2.40, and 7.5% × 2.40 = 18.0%.\n\nPolar grew its assets without new equity, so liabilities financed the growth. The answer is a higher equity multiplier: the improvement came from leverage, not from better operations, and it brings more financial risk. See [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
+      "followups": [
+        "What kind of transaction raises only the equity multiplier?",
+        "Why does debt-financed growth raise the multiplier?",
+        "How do I check a DuPont ROE against direct ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00862.mcq-explain-choices": 1,
+    "MCQ-FAR-00862.mcq-concept": 1,
+    "MCQ-FAR-00862.mcq-remember": 1
+  }
+}

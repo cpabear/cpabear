@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00809",
+  "hash": "b5f063c73402",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to check its own CUECs and obtain assurance about the host. Polar's unmodified opinion is conditioned on both the CUECs and the carved-out host's controls, and it covers neither, so Grizzly has two gaps to fill.\n\n**Rely on the unmodified opinion for both the CUECs and the host.** The opinion is conditioned on these controls; it does not cover them. Neither the CUECs, which operate at customers like Grizzly, nor the host's controls, which were excluded from the examination, were evaluated. An unmodified opinion is clean only on the assumption that both are in place.\n\n**Ask Polar's service auditor to test its CUECs and the host.** Polar's service auditor tests neither. CUECs operate at user entities, outside Polar's system, and carved-out controls are excluded from the examination by the method Polar's management chose. The work falls to Grizzly.\n\n**Check its own CUECs and obtain assurance about the host.** This is the answer. Two parts of the chapter combine. Every user must check that it performs the CUECs the opinion assumes, such as removing access for its own employees who leave. And under the carve-out method, users need separate assurance about the subservice organization, usually from its own SOC report.\n\n**Check its own CUECs only, since the opinion covers the host.** The first half is right, the reason is wrong. Under the carve-out method, the host's controls are excluded from Polar's examination, and the opinion is conditioned on the complementary subservice organization controls (CSOCs) assumed there. An opinion that covered the host would come from the inclusive method.",
+      "followups": [
+        "Where would Grizzly find the host's CSOCs listed?",
+        "What would change if Polar used the inclusive method?",
+        "Does Polar test its own monitoring of the host?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two ideas: complementary user entity controls (CUECs) and the carve-out method for a subservice organization. Both leave work for the reader of the report.\n\nThe idea: Polar's report covers Polar's controls, and Polar's controls work only alongside controls that others perform. Some are performed by Polar's customers (CUECs). Some are performed by Polar's cloud host, which Polar carved out of the examination (CSOCs). The opinion is conditioned on both, which means it assumes they work rather than proving it.\n\nThe rule for each:\n\n| Gap | Why it exists | What Grizzly must do |\n|---|---|---|\n| CUECs | The opinion is conditioned on user entities applying the complementary controls assumed in the design | Check that Grizzly performs them, such as removing departed employees' access |\n| The carved-out host | Its controls were excluded from the examination; the opinion is conditioned on the CSOCs | Obtain separate assurance, usually from the host's own SOC report |\n\nNeither gap modifies Polar's opinion; both are part of reading it correctly.\n\nGrizzly uses Polar Ledger and wants to rely on Polar's SOC 2® Type 2 report in assessing the risks of using Polar. The report lists CUECs, including the access-removal control, and carves out the cloud host. So Grizzly must check that it performs its own CUECs and obtain assurance about the host before it relies on the report. See [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods).",
+      "followups": [
+        "Why don't the two gaps modify Polar's opinion?",
+        "How do CSOCs work like CUECs one level over?",
+        "What does the scope section say about the host?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00809.mcq-explain-choices": 1,
+    "MCQ-ISC-00809.mcq-concept": 1,
+    "MCQ-ISC-00809.mcq-remember": 1
+  }
+}

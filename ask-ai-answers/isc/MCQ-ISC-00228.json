@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00228",
+  "hash": "a2fd63c24356",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `WHERE NOT (Source = 'AP' OR Source = 'AR')`. The parentheses make `NOT` apply to the whole condition, so an entry is kept only when it is neither AP nor AR, which leaves the Payroll and Manual entries.\n\n**`WHERE Source <> 'AP' OR Source <> 'AR'`.** This sounds right in English but is true for every entry. An AP entry is not AR, so the second test passes; an AR entry is not AP, so the first passes; Payroll and Manual entries pass both. The clause returns the whole table. To exclude several values, the conditions must be joined with `AND`.\n\n**`WHERE NOT (Source = 'AP' AND Source = 'AR')`.** No entry comes from both interfaces at once, so the condition inside the parentheses is false for every row, and `NOT` makes it true for every row. This also returns the whole table. Negating two conditions joined by `AND` keeps any row that fails either one.\n\n**`WHERE NOT Source = 'AP' OR Source = 'AR'`.** `NOT` binds more tightly than `AND` or `OR` and applies only to the condition right after it, so this means `(NOT Source = 'AP') OR Source = 'AR'`. It keeps every entry that is not from AP, including the AR entries the auditor wants to leave out.\n\n**`WHERE NOT (Source = 'AP' OR Source = 'AR')`.** This is the answer. By De Morgan's law, `NOT (A OR B)` means `NOT A AND NOT B`, so the clause is the same as `Source <> 'AP' AND Source <> 'AR'`, or more briefly `Source NOT IN ('AP', 'AR')`. Only Payroll and Manual entries pass.\n\nThe stem says no Source is NULL, so no row's test comes out unknown, and each clause can be judged on the four values alone. A test of manual entries drawn from either of the first two clauses would be diluted with every routine interface posting.",
+      "followups": [
+        "Why does a chain of <> joined by OR keep everything?",
+        "How does NOT IN ('AP', 'AR') compare with this clause?",
+        "What would happen to entries with a NULL Source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to exclude more than one value, and why the everyday way of saying it leads SQL astray.\n\nThe idea: SQL tests each row against each condition separately. To leave out two values, a row must pass both exclusion tests at the same time: not AP **and** not AR. Saying \"not AP or not AR\" sounds the same in English, but in SQL it lets through any row that passes just one of the tests, and every row passes at least one.\n\nThe rule comes from logic, De Morgan's law:\n\n| Written | Means | Result for Kodiak's entries |\n|---|---|---|\n| `NOT (A OR B)` | `NOT A AND NOT B` | Neither AP nor AR: Payroll and Manual |\n| `NOT (A AND B)` | `NOT A OR NOT B` | Every entry, since none is both AP and AR |\n\nTwo more points complete it. `NOT` binds more tightly than `AND` and `OR`, so without parentheses it reverses only the condition right after it. And a list of `<>` conditions joined by `OR` is almost always a mistake, because it is true for every row that has a value.\n\nThe auditor's population is entries whose Source is neither AP nor AR. `WHERE NOT (Source = 'AP' OR Source = 'AR')` says exactly that, and so do `Source <> 'AP' AND Source <> 'AR'` and `Source NOT IN ('AP', 'AR')`. That is why it is the answer. Of the other clauses, two return the whole table and one lets the AR entries back in. See [Excluding Several Values](/isc/data-management/sql-queries#excluding-several-values).",
+      "followups": [
+        "What does NOT Status = 'Paid' OR Status = 'Disputed' return?",
+        "How many invoices does Status <> 'Paid' AND Status <> 'Disputed' return?",
+        "Why does the stem say no Source is NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00228.mcq-explain-choices": 1,
+    "MCQ-ISC-00228.mcq-concept": 1,
+    "MCQ-ISC-00228.mcq-remember": 1
+  }
+}

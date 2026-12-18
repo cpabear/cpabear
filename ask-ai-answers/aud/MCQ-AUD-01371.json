@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01371",
+  "hash": "b84f8b12a7da",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Set a lower materiality level for related party transactions.\" The auditor revises materiality whenever information comes to light that would have led to a different amount had it been known at the start, and that includes the levels for particular items.\n\n**Set a lower level for related party transactions.** This is the answer. Sloth's shareholders pay close attention to dealings with its officers, so misstatements of related party transactions smaller than $500,000 could influence them. Had Honeycomb known of the CEO's company in planning, it would have set a lower level for these transactions and their disclosure, with a performance materiality lower still. Previously unknown related party transactions are one of the chapter's examples of new information that calls for revision.\n\n**Keep the planned amounts.** Materiality is set early, often from estimates, and the standards expect it to change when the facts do. Treating it as fixed at planning ignores the rule that it is revised when new information would have changed it.\n\n**Lower overall materiality.** The new information concerns one kind of transaction, not the statements as a whole. Cutting overall materiality would lower the threshold for every account, when the users' heightened interest is only in related party dealings. A separate level for those transactions targets the concern.\n\n**Ask management to approve revised amounts.** Materiality is the auditor's judgment. Nothing in the standards asks management to approve the amounts, before or after a revision.\n\nThe $240,000 annual rent is below overall materiality of $500,000. That is exactly why a separate, lower level is needed: without one, misstatements of these transactions would be judged against a yardstick far larger than the one users apply.",
+      "followups": [
+        "What other events call for revising materiality?",
+        "What happens to performance materiality when materiality is lowered?",
+        "How must a revision of materiality be documented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests revising materiality during the audit, applied to materiality for particular items.\n\nIn plain English, materiality is set early, from what the auditor knows in planning. If the auditor later learns something that would have changed the amounts had it been known then, the amounts change. Materiality follows the facts, not the calendar.\n\nThe rule: the auditor revises materiality whenever information comes to light that would have led to a different amount had it been known at the start. Common reasons are actual results that differ significantly from the estimates used in planning, new information such as previously unknown related party transactions, and changed circumstances such as a major acquisition, disposal, or restructuring. Separately, when users would be influenced by smaller misstatements of particular items, the auditor sets a lower materiality level for those items, with a performance materiality lower still.\n\nApplied to Sloth: in planning, Honeycomb knew of no related party dealings and set no particular-item levels. During fieldwork it learns that Sloth leases its headquarters from a company the CEO owns, and Sloth's shareholders pay close attention to dealings with officers. Had Honeycomb known this at the start, it would have set a lower level for related party transactions, so it sets one now. The news concerns one kind of transaction, so overall materiality of $500,000 does not need to change because of it.\n\nSee [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit) for the reasons and an example.",
+      "followups": [
+        "Does a lower materiality mean more audit work?",
+        "What if actual pretax income came in far below the estimate?",
+        "Who decides the materiality level for related party transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01371.mcq-explain-choices": 1,
+    "MCQ-AUD-01371.mcq-concept": 1
+  }
+}

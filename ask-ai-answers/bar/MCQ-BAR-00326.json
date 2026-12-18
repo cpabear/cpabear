@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00326",
+  "hash": "f493d3cb381e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00326.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,171. The net initial outlay is $100,000 - $12,000 - ($20,000 - $12,000) × 25% = $100,000 - $12,000 - $2,000 = $86,000. Each year's incremental cash flow is $30,000 × 75% + ($25,000 - $5,000) × 25% = $22,500 + $5,000 = $27,500. NPV = $27,500 × 3.169865 - $86,000 = $87,171 - $86,000 = $1,171.\n\n**($14,678).** This discounts only the after-tax savings: $22,500 × 3.169865 - $86,000. It leaves out the tax saved on the higher depreciation. The new machine's $100,000 ÷ 4 = $25,000 a year replaces the old machine's $5,000, and the $20,000 increase saves $5,000 of tax a year.\n\n**($12,829).** This ignores the sale of the old machine, using the full $100,000 as the outlay: $87,171 - $100,000. Replacing lets Sun Bear sell the old machine today for $12,000, plus $2,000 of tax saved on the loss, so the net outlay is $86,000.\n\n**($829).** This counts the $12,000 sale price but ignores the tax saved on the loss: $87,171 - $88,000. The old machine sells $8,000 below its $20,000 book value, a deductible loss that saves $8,000 × 25% = $2,000 of tax.\n\n**$1,171.** This is the answer. Every piece is incremental and after tax: the sale proceeds and tax saving at the start, and the savings plus the added depreciation shield each year. The replacement adds a little value.",
+      "followups": [
+        "Why only the increase in depreciation, not the full $25,000?",
+        "What if the old machine sold for $25,000 instead?",
+        "Would a salvage value at Year 4 change the NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00326.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question puts together the three parts of a replacement decision: the initial outlay, the annual flows, and the NPV.\n\nThe idea running through all of it: count only what changes if Sun Bear replaces the machine rather than keeping it, after tax.\n\n- **Initial outlay.** The new machine's cost, less the after-tax proceeds from selling the old one. The old machine's book value is sunk, but selling below it creates a deductible loss, which saves tax.\n- **Annual cash flows.** The cost savings, after tax, plus the tax saved on the **increase** in depreciation. Keeping the old machine would have gone on producing its own $5,000 a year of deductions, which Sun Bear gives up.\n- **Terminal flows.** Neither machine has salvage value in Year 4, so there are none here.\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| New machine | | $100,000 |\n| Less: sale of old machine | | (12,000) |\n| Less: tax saved on the $8,000 loss | $8,000 × 25% | (2,000) |\n| Net initial outlay | | $86,000 |\n| Annual cash flow | $30,000 × 75% + $20,000 × 25% | $27,500 |\n| PV of annual flows | $27,500 × 3.169865 | $87,171 |\n| NPV | $87,171 - $86,000 | $1,171 |\n\nThe NPV is positive, so the replacement adds a little value. The old machine's book value enters only through the tax effect of selling it and through the depreciation Sun Bear gives up. See [Annual and Terminal Cash Flows in a Replacement Decision](/bar/business-analysis-prospective/investment-alternatives#annual-and-terminal-cash-flows-in-a-replacement-decision).",
+      "followups": [
+        "How would a gain on the old machine's sale change things?",
+        "Why is the old machine's book value called sunk?",
+        "What qualitative factors could still matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00326.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loss on the old machine.** $20,000 book value - $12,000 sale price = $8,000 loss.\n2. **Find the tax it saves.** $8,000 × 25% = $2,000.\n3. **Find the net initial outlay.** $100,000 - $12,000 - $2,000 = $86,000.\n4. **Find the increase in depreciation.** New: $100,000 ÷ 4 = $25,000. Old: $5,000. Increase: $20,000.\n5. **Find the annual cash flow.** $30,000 × (1 - 25%) + $20,000 × 25% = $22,500 + $5,000 = $27,500.\n6. **Discount the annual flows.** $27,500 × 3.169865 = $87,171.\n7. **Net them.** $87,171 - $86,000 = $1,171.\n\nThe answer is $1,171.\n\nOn the exam, a replacement NPV has three places to slip: the tax on the old machine's sale, the old machine's depreciation, and any terminal salvage. Check each one off.",
+      "followups": [
+        "What is the replacement's profitability index?",
+        "What if the savings were only $28,000 a year?",
+        "How would a 30% tax rate change the outlay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00326.mcq-explain-choices": 1,
+    "MCQ-BAR-00326.mcq-concept": 1,
+    "MCQ-BAR-00326.mcq-steps": 1
+  }
+}

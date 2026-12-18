@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01588",
+  "hash": "9a08c6083d94",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $724,500. Under the equity method, Bear records Grizzly's translated net income, the dividend, and the translation adjustment, which goes to Bear's own OCI. So the investment ends the year equal to Grizzly's translated equity, which is its net assets at the year-end rate: (£560,000 + £90,000 - £20,000) × $1.15 = £630,000 × $1.15 = $724,500.\n\n**$724,500.** This is the answer. Built up: $672,000 + income of £90,000 × $1.18 = $106,200, less the dividend of £20,000 × $1.19 = $23,800, less a translation loss of $29,900, gives $724,500.\n\n**$726,400.** This computes the translation loss only on the opening net assets: £560,000 × ($1.15 - $1.20) = -$28,000. The income earned during the year also lost value, £90,000 × ($1.15 - $1.18) = -$2,700, while the dividend left before the pound fell further, saving £20,000 × ($1.19 - $1.15) = $800. The full loss is $29,900, not $28,000.\n\n**$743,400.** This translates the ending net assets of £630,000 at the $1.18 average rate. The average rate is for income; the investment tracks net assets, which are translated at the year-end rate.\n\n**$754,400.** This records income and the dividend but skips the translation adjustment: $672,000 + $106,200 - $23,800. Under the equity method, Bear also records its share of Grizzly's OCI, here a $29,900 translation loss, debited to Bear's own OCI and credited to the investment.\n\nIn consolidation, the investment is eliminated against Grizzly's equity, including its AOCI, so the CTA survives once, through Bear's own AOCI.",
+      "followups": [
+        "What is the elimination entry for Grizzly at year-end?",
+        "How would 80% ownership change the investment?",
+        "Why is the dividend translated at the September 30 rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where translation fits in consolidation, and how a parent using the equity method in its own books picks up a foreign subsidiary's translation adjustment.\n\nThe idea: translation is a step in preparing the consolidated statements, done before the eliminations. When the parent carries the investment by the equity method, it records the subsidiary's results in dollars: translated net income, the dividend, and the translation adjustment, which goes to the parent's own OCI. The investment then stays equal to the subsidiary's translated equity, so the elimination removes it cleanly.\n\nThe rule: investment at year-end = beginning investment + translated net income - translated dividends, plus or minus the translation adjustment. Because translated equity equals net assets at the current rate, the shortcut is net assets × year-end rate, as long as the investment began the year equal to the subsidiary's translated equity.\n\nApplied here: Grizzly's net assets grow from £560,000 to £630,000. At the $1.15 year-end rate, that is $724,500. Built up: $672,000 + $106,200 (income at the $1.18 average) - $23,800 (dividend at the $1.19 rate on September 30) - $29,900 (translation loss) = $724,500. In consolidation, the investment is eliminated against Grizzly's common stock, retained earnings, and AOCI, and the CTA stays in consolidated equity once, through Bear's AOCI.\n\nSee [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "followups": [
+        "In what order are the consolidation steps done?",
+        "How is goodwill from buying Grizzly translated?",
+        "Are intercompany exchange losses eliminated in consolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Grizzly's ending net assets in pounds.** £560,000 + £90,000 - £20,000 = £630,000.\n2. **Translate at the year-end rate.** £630,000 × $1.15 = $724,500. This is Grizzly's translated equity, and the equity method investment equals it.\n3. **Check by building it up.** Income: £90,000 × $1.18 = $106,200. Dividend: £20,000 × $1.19 = $23,800. Translation loss: £560,000 × $0.05 = $28,000, plus £90,000 × $0.03 = $2,700, less £20,000 × $0.04 = $800, or $29,900.\n4. **Combine.** $672,000 + $106,200 - $23,800 - $29,900 = $724,500.\n\nThe investment is $724,500. Exam habit: when the investment starts the year equal to the subsidiary's translated equity, it ends the year equal to its translated net assets, so use the shortcut and check it with the build-up.",
+      "followups": [
+        "Where does Bear record the $29,900 translation loss?",
+        "What if the dividend were declared on December 31?",
+        "How does the elimination entry treat Grizzly's AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01588.mcq-explain-choices": 1,
+    "MCQ-BAR-01588.mcq-concept": 1,
+    "MCQ-BAR-01588.mcq-steps": 1
+  }
+}

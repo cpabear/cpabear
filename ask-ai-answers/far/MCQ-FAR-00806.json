@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00806",
+  "hash": "6867c51e5bac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00806.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $517,000. Accrual revenue is the cash collected, adjusted for the change in gross receivables, plus the accounts written off: $520,000 + $48,000 - $60,000 + $9,000 = $517,000.\n\n**$508,000.** This leaves out the $9,000 written off: $520,000 + $48,000 - $60,000. Those accounts were revenue when Kodiak billed them, but they never became cash and are no longer in ending receivables, so neither the cash collected nor the change in receivables picks them up. They must be added back.\n\n**$515,000.** This uses receivables net of the allowance: $60,000 - $5,000 = $55,000 at the start and $48,000 - $7,000 = $41,000 at the end, so $520,000 + $41,000 - $55,000 + $9,000 = $515,000. The write-offs come out of gross receivables, so the formula uses gross balances; the allowance measures credit loss expense, not revenue.\n\n**$517,000.** This is the answer: cash collected of $520,000, less the $12,000 decrease in gross receivables, plus the $9,000 written off.\n\n**$541,000.** This adds the $12,000 decrease in receivables instead of subtracting it: $520,000 + $12,000 + $9,000. When receivables fall, part of the cash collected was for revenue earned in Year 1.\n\nThe allowance balances are there to distract from revenue. On the accrual basis they set credit loss expense: $9,000 + $7,000 - $5,000 = $11,000.",
+      "followups": [
+        "How is accrual credit loss expense computed here?",
+        "Would an unearned revenue change still apply with write-offs?",
+        "What if Kodiak had written off nothing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00806.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the revenue conversion when some receivables are written off.\n\nThe basic formula assumes every receivable either is collected or is still on the books at year-end. A write-off is a third path: the account was revenue when Kodiak billed it, but it never became cash, and it has left the receivables balance. Neither the cash collected nor the change in receivables captures it, so it must be added back:\n\nAccrual revenue = cash collected + ending gross receivables - beginning gross receivables + accounts written off\n\nThe receivables T-account proves it. Beginning gross receivables of $60,000, plus Year 2 revenue billed, less $520,000 collected and $9,000 written off, must leave the ending $48,000. So revenue billed is $48,000 + $520,000 + $9,000 - $60,000 = $517,000.\n\nTwo details matter. The formula uses receivables **before** the allowance, because write-offs come out of the gross balance. And the write-offs are not credit loss expense. That expense is the amount needed to bring the allowance to its required ending balance: the write-offs plus the increase in the allowance, $9,000 + ($7,000 - $5,000) = $11,000. The allowance never touches revenue. See [Receivables Written Off](/far/specialized-reporting/modified-cash-basis#receivables-written-off).",
+      "followups": [
+        "Why aren't write-offs the same as credit loss expense?",
+        "What if gross receivables had risen instead?",
+        "How does a write-off affect cash basis revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00806.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash collected.** $520,000.\n2. **Adjust for gross receivables.** They fell from $60,000 to $48,000, a $12,000 decrease, so part of the cash collected was for Year 1 revenue. Subtract: $520,000 - $12,000 = $508,000.\n3. **Add back the write-offs.** The $9,000 written off was billed as revenue but never collected and is no longer in receivables: $508,000 + $9,000 = $517,000.\n4. **Set the allowance aside.** It affects credit loss expense, $9,000 + $7,000 - $5,000 = $11,000, not revenue.\n5. **Check with the T-account.** $60,000 + $517,000 - $520,000 - $9,000 = $48,000, the ending balance.\n\nOn the exam, when a question gives an allowance, check whether receivables are stated gross or net. The write-off add-back works with gross balances.",
+      "followups": [
+        "What if the allowance had decreased during the year?",
+        "How would a $5,000 rise in unearned revenue change this?",
+        "What would credit loss expense be on the income tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00806.mcq-explain-choices": 1,
+    "MCQ-FAR-00806.mcq-concept": 1,
+    "MCQ-FAR-00806.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00928",
+  "hash": "deac1d6ff07a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Of the $800,000 held at year-end, the $500,000 the districts have requested is a liability, and the $300,000 still waiting on their requests is net position restricted for other governments.\n\n**$0.** This treats the custodial fund like the old agency fund, which reported only assets and offsetting liabilities. Under GASB 84, a liability arises only when an event compels the county to pay, and nothing has yet compelled it to pay the $300,000.\n\n**$300,000.** This is the answer. The $300,000 will be released only when each district files a disbursement request, and neither has, so a condition remains and the amount is net position. The $500,000 already requested is due to the districts, a liability.\n\n**$500,000.** This reverses the two amounts. The districts' request for the $500,000 is the event that makes it a liability; the $300,000 still waits on their requests.\n\n**$800,000.** This reports everything held as net position. The districts have demanded $500,000, so the county must report it as a liability, due to other governments.",
+      "followups": [
+        "What totals go in the statement of changes here?",
+        "What if neither district had requested anything?",
+        "When may a custodial fund report additions in one line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a custodial fund reports a liability to its beneficiaries and when it reports net position.\n\nThe idea: agency funds treated everything they held as owed to someone, so they showed only assets and matching liabilities. GASB 84 asks a sharper question: has anything happened yet that **compels** the government to pay? Until it has, what the fund holds is net position, restricted for the beneficiaries.\n\nThe rule: a fiduciary fund recognizes a liability to its beneficiaries when an event has occurred that compels the government to disburse the resources, such as a demand for payment, or the absence of any further action, approval, or condition the beneficiary must meet.\n\nFor Grizzly County's custodial fund:\n\n| Amount held | Event that compels payment? | Reported as |\n|---|---|---|\n| $500,000 the districts requested | Yes: their request | Liability, due to other governments |\n| $300,000 awaiting disbursement requests | No: no request filed yet | Net position restricted for other governments |\n\nThe statement of changes in fiduciary net position shows additions of $9,000,000 and deductions of $8,200,000 + $500,000 = $8,700,000, so net position rises from $0 to $300,000. See [Custodial Fund Example](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#custodial-fund-example).",
+      "followups": [
+        "How did agency funds report these balances?",
+        "What entry records the $500,000 now due?",
+        "Could the county report additions as one total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00928.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the fund holds.** Collections $9,000,000 - remittances $8,200,000 = $800,000.\n2. **Test each piece for an event that compels payment.** The districts requested $500,000, which is due to them: a liability. The other $300,000 is released only when a district files a request, and none has: no liability yet.\n3. **Compute net position.** $800,000 - $500,000 = $300,000.\n4. **Check through the statement of changes.** Additions of $9,000,000 less deductions of $8,700,000 ($8,200,000 paid + $500,000 now due) = $300,000, starting from $0.\n\nThe answer is $300,000.\n\nOn the exam, ask whether the beneficiary has already demanded the money or has nothing left to do. If so, it is a liability; if not, it is net position.",
+      "followups": [
+        "What if the districts had requested all $800,000?",
+        "How would the $500,000 liability be labeled?",
+        "What entry records the year's collections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00928.mcq-explain-choices": 1,
+    "MCQ-BAR-00928.mcq-concept": 1,
+    "MCQ-BAR-00928.mcq-steps": 1
+  }
+}

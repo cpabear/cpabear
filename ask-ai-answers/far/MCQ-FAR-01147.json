@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01147",
+  "hash": "e4f8c75350ea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. Owning 20% to 50% creates only a rebuttable presumption of significant influence. Here the evidence rebuts it, so Bear does not use the equity method and measures the shares at fair value through net income.\n\n**$500,000.** This leaves the shares at cost. With no significant influence, Bear's shares are equity securities with a readily determinable fair value (Polar is listed), and those are measured at fair value through net income, not cost.\n\n**$540,000.** This is the answer. A single owner controls Polar and ignores Bear, Bear was refused a board seat, and Bear cannot get more information than any other shareholder. Bear lacks significant influence despite its 25%, so it reports the shares at their $540,000 fair value.\n\n**$575,000.** This applies the equity method because Bear owns 25%: $500,000 + $100,000 (25% × $400,000) - $25,000 (25% × $100,000). The arithmetic is right for the equity method, but the 20% to 50% range only creates a presumption, and the facts overcome it.\n\n**$600,000.** This applies the equity method and adds Bear's $100,000 share of Polar's income without subtracting its $25,000 share of the dividends. It makes two mistakes: the equity method does not apply, and even under it, dividends would reduce the investment.\n\nUnder fair value through net income, Bear's Year 2 net income includes the $40,000 rise in fair value and $25,000 of dividend income.",
+      "followups": [
+        "What evidence can show significant influence below 20%?",
+        "How would the answer change if Bear had a board seat?",
+        "Could Bear elect the fair value option instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when significant influence exists, the trigger for the equity method. The idea: the equity method is for an investor that can actually shape the investee's operating and financial policies. Owning a quarter of the shares usually gives that power, but not always: if someone else controls the company and shuts the investor out, the investor's shares are just a large passive holding.\n\nThe rule: ownership of 20% to 50% of the voting stock creates a rebuttable presumption of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence. Indicators of influence include board representation, participation in policy-making, material transactions between the companies, interchange of managers, and technological dependency. Without significant influence, stock is measured at fair value through net income under ASC 321.\n\nApplied to Bear: Bear owns 25%, so the presumption starts in place. But Polar's founder owns 75% and ignores Bear's views, Polar's board turned Bear away, and management refused Bear extra information. Bear has none of the indicators and faces active opposition. The presumption is rebutted, so Bear carries the shares at their $540,000 fair value, with the $40,000 increase and its $25,000 of dividends in net income.\n\nThe chapter's section on [Equity Method Investments](/far/assets/investments#equity-method-investments) lists the indicators.",
+      "followups": [
+        "Would the answer change if Bear won a board seat?",
+        "How are Polar's dividends reported in Bear's income?",
+        "What if Bear owned only 15% but had influence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the ownership test.** 25% falls in the 20% to 50% range, so significant influence is presumed.\n2. **Look for evidence against it.** A 75% owner runs Polar without regard to Bear, Polar rejected Bear's board request, and Bear was refused extra information. The presumption is rebutted.\n3. **Pick the method.** No significant influence: fair value through net income.\n4. **Measure at year-end.** Fair value at December 31, Year 2: $540,000.\n5. **Note the income effects.** $540,000 - $500,000 = $40,000 unrealized gain, plus 25% × $100,000 = $25,000 of dividend income, both in net income.\n\nThe answer is $540,000. On the exam, treat the 20% line as a starting point and read the facts before choosing a method.",
+      "followups": [
+        "What would the equity method carrying amount have been?",
+        "How should Bear report the $25,000 of dividends?",
+        "What if Polar's founder sold his shares next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01147.mcq-explain-choices": 1,
+    "MCQ-FAR-01147.mcq-concept": 1,
+    "MCQ-FAR-01147.mcq-steps": 1
+  }
+}

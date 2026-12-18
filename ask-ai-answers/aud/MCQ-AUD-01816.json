@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01816",
+  "hash": "aa0ddf88fcee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No, because the review must be finished before filing.\" The SEC requires the interim statements in each Form 10-Q to be reviewed by an independent accountant before the 10-Q is filed.\n\n**Yes, because the statements will be labeled unaudited.** Every 10-Q labels its interim statements unaudited. The label says the statements were not audited; it does not excuse the review, which must still come before filing.\n\n**Yes, if finished before the next 10-Q.** Each quarter's statements must be reviewed before that quarter's 10-Q is filed. Finishing the June 30 review later, even well before the next quarter's filing, does not meet the requirement.\n\n**No, because every 10-Q must include the review report.** The conclusion is right but the reason is wrong. The review report is filed only when the 10-Q states that the accountant reviewed the statements. Grizzly's 10-Q will not, so the report need not be included.\n\n**No, because the review must be finished before filing.** This is the answer. Filing on August 9 with the review finished on August 20 breaks the rule that the review comes first.\n\n| Requirement | Rule |\n|---|---|\n| Review of the 10-Q interim statements | Always, before filing |\n| Review report in the 10-Q | Only if the filing says the statements were reviewed |",
+      "followups": [
+        "What does the auditor read besides the interim statements?",
+        "How does an issuer's review differ from an AU-C 930 review?",
+        "Is an engagement quality review required for an issuer's review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the SEC's requirements for issuers' quarterly reviews. The idea: an issuer's quarterly statements are not audited, but an independent accountant reviews them before the numbers reach investors.\n\nThe rule: the review supports the quarterly report on Form 10-Q. The interim statements in a 10-Q are condensed and labeled unaudited, and they must be reviewed by an independent accountant under AS 4105 before the 10-Q is filed. The review report itself does not have to be filed, unless the company states in the filing that the statements were reviewed by its independent accountant, in which case the report must be included.\n\nApplied to Grizzly: the auditor will not finish until August 20, eleven days after the August 9 deadline. Filing on time with the review unfinished would break the requirement, whatever label the statements carry. Because the 10-Q will not mention the review, Grizzly would not need to include the report, but that does not change when the review must be done. The two rules answer different questions: whether a review is needed before filing (always) and whether its report goes into the filing (only when the filing mentions the review).\n\nSee [Interim Reviews for Issuers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#interim-reviews-for-issuers).",
+      "followups": [
+        "What does the auditor do if the MD&A contradicts the statements?",
+        "Whom does the auditor communicate with in an issuer's review?",
+        "What is the report title under AS 4105?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01816.mcq-explain-choices": 1,
+    "MCQ-AUD-01816.mcq-concept": 1
+  }
+}

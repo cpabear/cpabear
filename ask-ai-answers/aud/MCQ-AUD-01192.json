@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01192",
+  "hash": "cda74d951f72",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement on each page that no CPA provides any assurance. A preparation engagement under AR-C 70 has no report. Instead, each page of the financial statements carries a legend such as \"No CPA provides any assurance on these financial statements.\"\n\n**A statement on each page that no CPA provides any assurance.** This is the answer. Birch & Burrow prepares the statements and can include the usual statement on each page, so the legend is all that accompanies them.\n\n**A compilation report stating that the firm is not independent.** A compilation report belongs to an AR-C 80 engagement, and the independence paragraph is a compilation rule. A preparation engagement issues no report, does not require independence, and does not call for disclosing its absence.\n\n**A one-paragraph report with no title, signed by the firm.** That describes a compilation report, which is one step above a preparation engagement. A preparation engagement replaces the report with the legend on each page.\n\n**A disclaimer of opinion with a paragraph on independence.** AR-C 70 calls for a disclaimer only when the accountant cannot include the legend on each page, and then the disclaimer makes the same point the legend would: no assurance is provided. Birch & Burrow can include the legend, so no disclaimer is needed, and independence plays no part in a preparation engagement in any case.\n\nBirch & Burrow's lack of independence is there to pull toward the compilation choices. In a preparation engagement it changes nothing.",
+      "followups": [
+        "What if Birch & Burrow could not include the legend?",
+        "How does a compilation differ from a preparation engagement?",
+        "Does a preparation engagement have a report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lowest rung of the SSARS ladder: the preparation engagement. Here the accountant's job is to prepare the financial statements, not to report on them. With no report, the only way to tell readers that no CPA vouches for the numbers is on the statements themselves.\n\nThe rules under AR-C 70, as the chapter gives them:\n\n- There is no report. Each page of the statements carries a legend such as \"No CPA provides any assurance on these financial statements.\"\n- Independence is not required, and its absence is not disclosed.\n- If the accountant cannot include the legend, it must issue a disclaimer that makes the same point, perform a compilation instead, or withdraw.\n\nCompared with the next step up:\n\n| | Preparation (AR-C 70) | Compilation (AR-C 80) |\n|---|---|---|\n| Report | None; legend on each page | One paragraph, no title |\n| Assurance | None | None |\n| Independence | Not required, not disclosed | Not required; lack of it disclosed |\n\nPanda wants statements prepared for its insurer with no assurance, Birch & Burrow is not independent, and it can include the legend. So the legend on each page, stating that no CPA provides any assurance, is all that accompanies the statements. See [Omitted Disclosures and Lack of Independence](/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence).",
+      "followups": [
+        "Why isn't independence disclosed in a preparation engagement?",
+        "When would Birch & Burrow have to withdraw?",
+        "Why does a preparation engagement need no report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01192.mcq-explain-choices": 1,
+    "MCQ-AUD-01192.mcq-concept": 1,
+    "MCQ-AUD-01192.mcq-remember": 1
+  }
+}

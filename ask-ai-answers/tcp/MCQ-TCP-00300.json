@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00300",
+  "hash": "05d7eb9100fa",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Cub Supply reports its own $6,000 gain on the outside sale, and Bear Co. takes into account the $24,000 of its intercompany gain still deferred.\n\n**$6,000.** This is only Cub Supply's gain. Its depreciation is $10,000 + $32,000 ÷ 8 = $14,000 a year, so after 2026 and 2027 its basis is $92,000 - $28,000 = $64,000, and $70,000 - $64,000 = $6,000. But Bear Co.'s remaining deferred gain also comes in when the equipment leaves the group.\n\n**$24,000.** This is only Bear Co.'s remaining deferred gain. Bear Co.'s gain was $92,000 - $60,000 = $32,000, and it took $4,000 into account in each of 2026 and 2027, leaving $32,000 - $8,000 = $24,000. Cub Supply's own $6,000 gain is reported in 2028 too.\n\n**$30,000.** This is the answer: $6,000 + $24,000. It equals the gain a single corporation would have had. Bear Co.'s own depreciation of $10,000 a year for four years (2024 through 2027) would leave a basis of $80,000 - $40,000 = $40,000, and $70,000 - $40,000 = $30,000.\n\n**$38,000.** This adds Bear Co.'s whole $32,000 gain to Cub Supply's $6,000. It forgets that $4,000 of the gain was taken into account in each of 2026 and 2027, as ordinary income matching Cub Supply's extra depreciation. Only the $24,000 still deferred comes in now.",
+      "followups": [
+        "What was Bear Co.'s income from the gain in 2026?",
+        "Why is the matched gain ordinary income?",
+        "What if Cub Supply had kept the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule for depreciable property, and what happens when the property later leaves the group.\n\nIn plain English, the buying member depreciates its higher cost, so the group would get extra depreciation it never paid for as one company. The matching rule fixes that by bringing the seller's gain in a little at a time, exactly as fast as the extra depreciation, so the two offset. Whatever gain is still deferred when the property is sold outside the group comes in then.\n\nThe rule from the chapter: S takes its gain into account each year in an amount equal to B's extra depreciation, as ordinary income. When B sells the property outside the group, S takes in the rest, and B reports its own gain or loss.\n\n| Year | Cub Supply's depreciation | Single corporation's | Bear Co.'s gain taken in |\n|---|---:|---:|---:|\n| 2026 | $14,000 | $10,000 | $4,000 |\n| 2027 | $14,000 | $10,000 | $4,000 |\n| 2028 sale | Gain $6,000 | | $24,000 |\n\nIn 2028 the group reports Cub Supply's $6,000 plus Bear Co.'s remaining $24,000, a total of $30,000. Over the whole period, Bear Co.'s $32,000 gain has been taken in completely, and the group's result matches a single corporation that held the equipment at a $40,000 basis and sold it for $70,000. See [Depreciable Property](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#depreciable-property).",
+      "followups": [
+        "How would the acceleration rule apply here instead?",
+        "What if Cub Supply sold the equipment for $60,000?",
+        "Does the matching amount change if the excess life differs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Bear Co.'s intercompany gain.** $92,000 - $60,000 = $32,000.\n2. **Compute Cub Supply's yearly depreciation.** $10,000 continuing on $60,000, plus $32,000 ÷ 8 = $4,000 on the excess: $14,000.\n3. **Compute Cub Supply's basis on January 1, 2028.** Two years of depreciation: $92,000 - 2 × $14,000 = $64,000.\n4. **Compute Cub Supply's gain.** $70,000 - $64,000 = $6,000.\n5. **Compute Bear Co.'s gain already taken in.** The extra depreciation, $4,000 a year for 2026 and 2027: $8,000.\n6. **Compute Bear Co.'s remaining gain.** $32,000 - $8,000 = $24,000, taken into account in 2028 when the equipment leaves the group.\n7. **Add.** $6,000 + $24,000 = $30,000.\n8. **Check against one corporation.** Basis after four years: $80,000 - 4 × $10,000 = $40,000. Gain: $70,000 - $40,000 = $30,000.\n\nAnswer: $30,000.\n\nStep 8 alone gives the group's total, and it is quicker under time pressure. Use the full steps when the question asks for one member's figure.",
+      "followups": [
+        "How much of Bear Co.'s gain is taken in each year?",
+        "What if the outside sale were on January 1, 2029?",
+        "What if Bear Co. sold the Cub Supply stock instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00300.mcq-explain-choices": 1,
+    "MCQ-TCP-00300.mcq-concept": 1,
+    "MCQ-TCP-00300.mcq-steps": 1
+  }
+}

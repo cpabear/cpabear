@@ -1,0 +1,54 @@
+[
+  {
+    "file": "logo-02-monoline.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Minimal monoline logo: one continuous line of even weight drawing a bear walking in profile, rounded line caps, charcoal gray stroke only, no fills. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378184,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 110,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 110
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 934
+      }
+    }
+  },
+  {
+    "file": "logo-05-swiss-silhouette.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Swiss minimalist logo: solid black silhouette of a bear standing on all fours in side profile, smooth simplified curves, perfectly balanced proportions. The subject is a bear only: no books, no props, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Transparent background: no background color and no backdrop square, circle, or frame behind the mark. Centered with even padding, clean shapes that read well at small sizes.",
+    "response": {
+      "created": 1796378174,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 106,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 106
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 930
+      }
+    }
+  }
+]

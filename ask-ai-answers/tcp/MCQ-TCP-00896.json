@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00896",
+  "hash": "97d0fae6821e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00896.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The 5-year election spreads the 529 contribution evenly, $19,000 a year, and each year's share is a gift in that year, sharing that year's annual exclusion with any other gifts to the same donee.\n\n**$5,000.** This leaves out the 529 share for 2027. The election treats $95,000 ÷ 5 = $19,000 as given in each of 2026 through 2030, so the grandson receives a $19,000 gift in 2027 before the cash. Leaving it out gives $25,000 - $20,000 = $5,000.\n\n**$24,000.** This is the answer. The 2027 gifts are the $19,000 529 share and the $25,000 of cash, $44,000 in all, and the $20,000 exclusion for 2027 leaves $24,000.\n\n**$25,000.** This assumes the 529 election takes the grandson's whole 2027 exclusion, so the cash is fully taxable. The yearly share was fixed at $19,000 when Dana made the election. The 2027 exclusion is $20,000, so $1,000 of it is left over for the cash.\n\n**$54,000.** This counts the $30,000 of tuition as a gift: $19,000 + $25,000 + $30,000 - $20,000. Tuition paid directly to the university is not a gift at all and does not use the exclusion.\n\n| 2027 item | Amount |\n|---|---:|\n| 529 share ($95,000 ÷ 5) | $19,000 |\n| Cash | 25,000 |\n| Tuition paid directly | Not a gift |\n| Total gifts to the grandson | $44,000 |\n| Less: annual exclusion | (20,000) |\n| Taxable gifts | $24,000 |",
+      "followups": [
+        "What if Dana had not made the 5-year election?",
+        "Would room and board paid to his university be excluded?",
+        "How much could Dana put in with gift splitting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00896.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 5-year election for 529 plan contributions and how it interacts with a later year's annual exclusion.\n\nThe idea: a 529 contribution qualifies for the annual exclusion, but a large one would exceed a single year's exclusion. The election lets the donor treat the contribution as made evenly over 5 years, so 5 years of exclusions shelter it at once. The catch is that each year's share is a real gift in that year, so it uses that year's exclusion for the same donee.\n\nThe rules: the annual exclusion is per donee, per year ($19,000 for 2026 and $20,000 for 2027), for present interests. With the election, one-fifth of the contribution is a gift in each of the 5 years. Tuition paid directly to a school is not a gift at all.\n\nApplied to Dana: $95,000 ÷ 5 = $19,000 is treated as given to the grandson in each of 2026 through 2030. In 2027, that $19,000 and the $25,000 of cash total $44,000, and the 2027 exclusion of $20,000 leaves $24,000 taxable. Because the exclusion rose by $1,000 while the yearly share stayed at $19,000, $1,000 of the 2027 exclusion was free to shelter part of the cash. The tuition does not enter the computation.\n\nSee [The Annual Exclusion](/tcp/gift-taxation#the-annual-exclusion) and [Tuition and Medical Payments](/tcp/gift-taxation#tuition-and-medical-payments).",
+      "followups": [
+        "What makes a gift a future interest instead?",
+        "How does a Crummey power create a present interest?",
+        "Would paying his dorm fees directly also be excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00896.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spread the 529 contribution.** $95,000 ÷ 5 = $19,000 is treated as given in each year from 2026 through 2030, including 2027.\n2. **Set aside the tuition.** The $30,000 was paid directly to the university, so it is not a gift.\n3. **Total the 2027 gifts to the grandson.** $19,000 + $25,000 = $44,000.\n4. **Subtract the 2027 annual exclusion.** $44,000 - $20,000 = $24,000.\n\nDana's taxable gifts to her grandson for 2027 are $24,000. On the exam, list every gift to one donee for the year, including a 529 share from an earlier election, before applying that year's exclusion once.",
+      "followups": [
+        "How much cash could Dana give him in 2027 tax free?",
+        "What if Dana's husband consented to split gifts?",
+        "Would a gift to his sister share this exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00896.mcq-explain-choices": 1,
+    "MCQ-TCP-00896.mcq-concept": 1,
+    "MCQ-TCP-00896.mcq-steps": 1
+  }
+}

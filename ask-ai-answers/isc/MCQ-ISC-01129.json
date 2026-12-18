@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01129",
+  "hash": "f68599db5e42",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by whether leaving the incident out could mislead the report's users. In a SOC engagement, materiality relates to the description and the controls, and in SOC 2® qualitative factors carry great weight.\n\n**By the dollar losses that customers reported from the incident.** Much of a SOC 2® subject matter cannot be measured in dollars. An attacker reading confidential files matters to users whether or not anyone has reported a loss. The mistake is treating materiality as a dollar threshold, as in a financial statement audit.\n\n**By the share of customers affected, 12 of 1,850, or 0.6%.** A small percentage makes the incident look minor, but no such percentage sets materiality in SOC 2®. The quantitative factor the chapter names for SOC 2® is the tolerable rate of deviation in tests of operating effectiveness. The nature of the incident and the sensitivity of the data outweigh the count.\n\n**By comparing it with Polar's revenue from the affected customers.** Materiality does not relate to the service organization's financial statements or results. Revenue says nothing about whether the description misleads users.\n\n**By whether leaving it out could mislead the report's users.** This is the answer. Among the qualitative factors in SOC 2® is whether an omitted item, such as a system incident, would mislead. An unauthorized reading of confidential financial files goes to the heart of the security and confidentiality categories in scope.\n\nQualitative judgment can make a small number decisive. One incident affecting 12 customers can be material when the data is sensitive and the categories in scope are the ones it breached.",
+      "followups": [
+        "What quantitative factors apply in a SOC 1® engagement?",
+        "Does materiality relate to user entities' financial statements?",
+        "Can a single deviation in a test be material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how materiality works in a SOC 2® engagement, where much of the subject matter cannot be measured in dollars.\n\nIn a financial statement audit, materiality starts from a number. In a SOC engagement, the subject matter is the system description and the controls, and the question is whether a misstatement, omission, deficiency, or deviation would matter to the decisions of the report's users. When the subject is security or confidentiality, judgment about the nature of a matter usually counts for more than any count or amount.\n\nThe rule from the chapter: materiality relates to the subject matter, not to the financial statements of any user entity. In SOC 2®, the qualitative factors are the nature of the criterion, the sensitivity of the data, the effect on users, whether a deviation was intentional, and whether an omitted item, such as a system incident, would mislead. The quantitative factor is tolerable rates of deviation in tests of operating effectiveness.\n\nApplied to Polar: an attacker read the confidential financial files of 12 customers during the period, and the description leaves the incident out. The examination covers security and confidentiality, and the data is sensitive. The service auditor judges the omission by whether it could mislead users, and it may well be material although only 0.6% of customers were affected and none reported a loss.\n\nSee [Materiality](/isc/soc-engagements/planning-and-performing-soc-engagements#materiality).",
+      "followups": [
+        "How does materiality differ between SOC 1® and SOC 2®?",
+        "Is whether a deviation was intentional a qualitative factor?",
+        "Why can't a user entity's financial statements set materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01129.mcq-explain-choices": 1,
+    "MCQ-ISC-01129.mcq-concept": 1
+  }
+}

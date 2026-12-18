@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00571",
+  "hash": "23203248b1e7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00571.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Total grant-date cost is 12,000 × $5 = $60,000, of which $30,000 was recognized in Years 1 and 2. Canceling an award without a replacement or any payment does not undo the cost; the $30,000 not yet recognized is recognized at once, on the cancellation date.\n\n**($30,000).** This treats the cancellation as a forfeiture and reverses the cost already recognized. A forfeiture happens when an employee fails to provide the service. Here the employees all stayed, and it was Grizzly that canceled the award, so the cost is not reversed.\n\n**$0.** This simply stops recognizing cost when the options are canceled. That would leave $30,000 of the grant-date cost never recognized. Canceling without a replacement accelerates the remaining cost instead.\n\n**$15,000.** This recognizes Year 3's quarter of the cost as if nothing had happened: $60,000 / 4 = $15,000. With the options gone, there is no remaining service period to spread the cost over, so all of it is recognized now.\n\n**$30,000.** This is the answer: $60,000 - $30,000 = $30,000, recognized on January 1, Year 3.\n\n```journal\nJan 1, Year 3\nDr. Compensation Expense[x] 30,000\nCr. Additional Paid-In Capital (Stock Options)[e] 30,000\n```\n\nHad Grizzly granted replacement options, the cancellation would have been a modification, measured by comparing the replacement's fair value with that of the canceled options.",
+      "followups": [
+        "What if Grizzly had granted replacement options?",
+        "Why isn't the drop in share price relevant?",
+        "What if the employees had all left instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00571.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an employer canceling an award and an employee forfeiting it.\n\nThe idea: compensation cost reflects service the employer received in exchange for the award. When an employee leaves before vesting, the service was never fully given, so the cost is reversed. When the employer cancels the award while the employees keep working, the service is still being provided; the employer has just taken back the pay. ASC 718 does not let that erase the cost. Instead, the cost not yet recognized is recognized immediately.\n\n| Event | Who ends the award | Effect on cost |\n|---|---|---|\n| Forfeiture | Employee fails the service condition | Cost recognized is reversed |\n| Cancellation, no replacement | Employer | Unrecognized cost is recognized at once |\n| Cancellation with replacement | Employer | Modification: incremental cost added |\n\nGrizzly's award: 12,000 × $5 = $60,000, with $15,000 recognized in each of Years 1 and 2. When Grizzly cancels the options on January 1, Year 3, with nothing in their place and all the employees still there, the remaining $60,000 - $30,000 = $30,000 is recognized at once. Year 3 cost is $30,000, and total cost stays at the full $60,000. See [Example: Bear Co. Reprices Its Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-reprices-its-options).",
+      "followups": [
+        "Why can't an employer avoid cost by canceling?",
+        "How is a replacement award measured?",
+        "What if Grizzly canceled the options after they vested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00571.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure total cost.** 12,000 × $5 = $60,000.\n2. **Find cost recognized so far.** $15,000 in each of Years 1 and 2: $30,000.\n3. **Name the event.** Grizzly canceled the options with no replacement and no payment, and the employees stayed. That is a cancellation, not a forfeiture.\n4. **Apply the rule.** The cost not yet recognized is recognized immediately at the cancellation date.\n5. **Compute Year 3 cost.** $60,000 - $30,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, ask who ended the award. If the employee did, by leaving, reverse; if the employer did, without a replacement, accelerate.",
+      "followups": [
+        "What if the cancellation came on January 1, Year 2?",
+        "How does a cancellation differ from a repricing?",
+        "What if 2,000 options had been forfeited earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00571.mcq-explain-choices": 1,
+    "MCQ-BAR-00571.mcq-concept": 1,
+    "MCQ-BAR-00571.mcq-steps": 1
+  }
+}

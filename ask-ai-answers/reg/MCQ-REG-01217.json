@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01217",
+  "hash": "1dcb9c6dde8e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $346,000. Permanent differences are items the books count and the return never will, or the reverse, and each one moves taxable income away from book income for good.\n\n**$334,000.** This deducts half of the $24,000 spent on free meals in the on-site cafeteria, the rule that applied through 2025. Starting in 2026, meals an employer provides at an on-site eating facility are not deductible at all, so all $24,000 is added back. Deducting half understates taxable income by $12,000.\n\n**$346,000.** This is the answer. Add federal income tax of $110,000, the cafeteria meals of $24,000, the nondeductible half of the customer meals, $5,000, and the political contribution of $5,000. Subtract the $200,000 of life insurance proceeds and the $18,000 of municipal bond interest. $420,000 + $144,000 - $218,000 = $346,000.\n\n**$351,000.** This adds back all $10,000 of the customer meals, as if they were entertainment. Business meals with customers are still 50% deductible, so only $5,000 is added back.\n\n**$546,000.** This leaves the $200,000 of life insurance proceeds in taxable income. Proceeds paid because the insured officer died are excluded under §101, so they are subtracted on Schedule M-1.\n\nThe state income tax needs no adjustment: the books expense it and the return deducts it.\n\n| Item | Adjustment |\n|---|---:|\n| Net income per books | $420,000 |\n| Federal income tax expense | +110,000 |\n| On-site cafeteria meals | +24,000 |\n| Half of customer meals | +5,000 |\n| Political contribution | +5,000 |\n| Life insurance proceeds | -200,000 |\n| Municipal bond interest | -18,000 |\n| Taxable income | $346,000 |",
+      "followups": [
+        "Is lobbying treated like the political contribution?",
+        "Why does federal income tax get added back?",
+        "Do permanent differences create deferred tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests permanent differences: items that enter book income or taxable income but never both. Because they never reverse, they change taxable income for good and create no deferred tax.\n\nOn Schedule M-1, start with net income per books, add back expenses the return never deducts, and subtract income the books include but the return never taxes. Federal income tax, nondeductible meals, political contributions, fines, and premiums on officer life insurance are added back; tax-exempt interest and life insurance proceeds are subtracted.\n\nPolar's facts include one item that changed in 2026. Meals an employer provides to employees at an on-site eating facility, or for its own convenience, are no longer deductible at all, so the full $24,000 for the cafeteria is added back. Meals with customers stay 50% deductible, so half of the $10,000 is added back. The political contribution is never deductible, and the federal income tax is added back because Schedule M-1 starts after it. On the other side, the life insurance proceeds and the municipal bond interest are excluded from income, so they come out. State income tax is deductible on both sides and needs nothing.\n\nThe result: $420,000 + $144,000 - $218,000 = $346,000.\n\nThe chapter's table of [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences) lists each item with its book treatment, tax treatment, and adjustment.",
+      "followups": [
+        "Is interest on debt carrying municipal bonds deductible?",
+        "How does the dividends-received deduction fit into Schedule M-1?",
+        "Why do permanent differences change the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** Net income per books of $420,000 is after federal income tax, so the tax must be added back.\n2. **Add back federal income tax.** $420,000 + $110,000 = $530,000.\n3. **Add back the nondeductible meals.** All of the cafeteria meals, $24,000, and half of the customer meals, $10,000 × 50% = $5,000: $530,000 + $29,000 = $559,000.\n4. **Add back the political contribution.** $559,000 + $5,000 = $564,000.\n5. **Subtract income that is never taxed.** Life insurance proceeds of $200,000 and municipal bond interest of $18,000: $564,000 - $218,000 = $346,000.\n6. **Leave state income tax alone.** It is deductible for both book and tax.\n\nTaxable income before the NOL deduction and special deductions is $346,000. On the exam, check each meal item against its 2026 rule: 50% for customers, nothing for on-site employee meals.",
+      "followups": [
+        "What if the starting point were income before federal tax?",
+        "How would entertainment for customers be treated?",
+        "Where does the dividends-received deduction come in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01217.mcq-explain-choices": 1,
+    "MCQ-REG-01217.mcq-concept": 1,
+    "MCQ-REG-01217.mcq-steps": 1
+  }
+}

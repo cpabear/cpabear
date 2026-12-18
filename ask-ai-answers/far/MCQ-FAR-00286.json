@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00286",
+  "hash": "e262ee6ff4e1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Bear elected the fair value option, so the equity method does not apply: the investment is measured at fair value with every change in net income, and dividends are income.\n\n**$40,000.** This includes only the $640,000 - $600,000 = $40,000 rise in fair value and treats the dividends as a return of the investment, as the equity method would. Under the fair value option, Bear's 30% × $50,000 = $15,000 of dividends is income.\n\n**$55,000.** This is the answer: the $40,000 increase in fair value plus $15,000 of dividend income, both in net income.\n\n**$60,000.** This applies the equity method, 30% × $200,000 = $60,000. Bear's significant influence would ordinarily call for the equity method, but the fair value option replaces it for this investment.\n\n**$100,000.** This adds Bear's $60,000 share of Polar's net income to the $40,000 change in fair value, mixing the two methods. Under the fair value option, Bear records no share of Polar's income; Polar's results reach Bear only through the investment's fair value and its dividends.\n\nBear reports the investment at its $640,000 fair value, and the election cannot be reversed.",
+      "followups": [
+        "Can Bear switch back to the equity method later?",
+        "How would the equity method report this investment?",
+        "At what amount is the investment reported at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fair value option applied to an investment that would otherwise use the equity method.\n\nAn investor with significant influence normally uses the equity method: it recognizes its share of the investee's income, and dividends reduce the investment. But an investor that qualifies for the equity method may instead elect the fair value option (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. Once it is made:\n\n- The investment is measured at fair value, and every change in fair value goes to net income.\n- The equity method is not applied, so the investor records no share of the investee's income.\n- Dividends are income, as for any investment measured at fair value.\n\n| Year 2 net income from Polar | Equity method | Fair value option |\n|---|---:|---:|\n| Share of Polar's income (30% × $200,000) | $60,000 | $0 |\n| Change in fair value ($640,000 - $600,000) | 0 | 40,000 |\n| Dividends (30% × $50,000) | 0 | 15,000 |\n| Total | $60,000 | $55,000 |\n\nUnder the equity method, the $15,000 of dividends would reduce the investment instead. Bear elected the fair value option when it bought the shares, so the right-hand column applies. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
+      "followups": [
+        "When must the fair value option be elected?",
+        "What would the carrying amount be under the equity method?",
+        "Can Bear elect fair value for only this investee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Bear has significant influence but elected the fair value option, so it uses fair value through net income, not the equity method.\n2. **Measure the change in fair value.** $640,000 - $600,000 = $40,000, a gain in net income.\n3. **Add dividends as income.** 30% × $50,000 = $15,000.\n4. **Leave out Polar's net income.** Under the fair value option, Bear records no share of it.\n5. **Add them.** $40,000 + $15,000 = $55,000.\n6. **Report the investment at fair value.** It is $640,000 on the December 31, Year 2, balance sheet; the dividends do not reduce it.\n\nBear reports $55,000 in Year 2 net income from Polar.\n\nOn the exam, check for a fair value option election before applying the equity method. Significant influence alone does not settle the method.",
+      "followups": [
+        "What if fair value had fallen to $570,000?",
+        "What entry records the $40,000 gain?",
+        "How are dividends recorded under the fair value option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00286.mcq-explain-choices": 1,
+    "MCQ-FAR-00286.mcq-concept": 1,
+    "MCQ-FAR-00286.mcq-steps": 1
+  }
+}

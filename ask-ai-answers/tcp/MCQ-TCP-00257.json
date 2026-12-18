@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00257",
+  "hash": "e5397fc420b0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $123,200. Distributing appreciated land is treated as a sale at FMV, so Grizzly recognizes an $80,000 gain and owes $16,800 of tax on it. Both enter current E&P, which becomes $60,000 + $80,000 - $16,800 = $123,200. With no accumulated E&P, that is the most of the $200,000 distribution that can be a dividend.\n\n**$60,000.** This leaves out the gain on the land. The §311(b) gain is part of current E&P, and current E&P is measured at year end before the distribution is charged against it, so the gain raises the dividend the same distribution carries.\n\n**$123,200.** This is the answer: $60,000 + $80,000 gain - $16,800 tax (21% × $80,000). The rest of the $200,000, or $76,800, is a return of Morgan's stock basis and then capital gain.\n\n**$140,000.** This adds the gain but not the tax on it. Federal income tax is not deductible, but it is a real outlay, so it reduces E&P, including the $16,800 Grizzly owes on the land.\n\n**$200,000.** This treats the land's full FMV as a dividend. The amount distributed is $200,000, but a distribution is a dividend only to the extent of E&P, and Grizzly has only $123,200 of current E&P and no accumulated E&P.\n\nWhatever part is a dividend, Morgan takes the land with a $200,000 basis, its FMV.",
+      "followups": [
+        "What if the land's basis were $250,000?",
+        "How does the distribution change Grizzly's E&P afterward?",
+        "What if Morgan assumed a mortgage on the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules about property distributions: the corporation's gain, and how that gain feeds current E&P.\n\nWhen a corporation distributes appreciated property, it is treated as if it sold the property at FMV and recognizes the gain (§311(b)), though never a loss. The gain is part of the year's taxable income, and so part of current E&P, along with the federal income tax on it, which reduces E&P. Current E&P is figured for the whole year before distributions are charged against it, so a property distribution can create the very E&P that makes it a dividend.\n\nFor Grizzly:\n\n| Current E&P item | Amount |\n|---|---:|\n| E&P apart from the distribution | $60,000 |\n| Gain on the land ($200,000 - $120,000) | 80,000 |\n| Federal income tax on the gain (21%) | (16,800) |\n| Current E&P | $123,200 |\n\nMorgan receives a distribution equal to the land's $200,000 FMV. It is a dividend to the extent of E&P, $123,200; the remaining $76,800 reduces Morgan's stock basis, and any excess over basis is capital gain. Morgan's basis in the land is its $200,000 FMV. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "Why does a corporation recognize gain but not loss?",
+        "What other items adjust taxable income to reach E&P?",
+        "Can Grizzly deduct the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gain on the distribution.** $200,000 FMV - $120,000 basis = $80,000.\n2. **Tax on the gain.** 21% × $80,000 = $16,800.\n3. **Current E&P.** $60,000 + $80,000 - $16,800 = $123,200.\n4. **Accumulated E&P.** $0, so current E&P is the only source.\n5. **Dividend.** The smaller of the $200,000 distribution and $123,200: $123,200.\n6. **The rest.** $200,000 - $123,200 = $76,800, a return of capital to the extent of Morgan's stock basis and capital gain after that.\n\nAnswer: $123,200.\n\nIn a property distribution question, put the corporation's gain and the tax on it into current E&P before you test the distribution. The wrong choices here each skip one of those two adjustments or skip the E&P limit altogether.",
+      "followups": [
+        "What if Morgan's stock basis were $50,000?",
+        "What if Grizzly had $40,000 of accumulated E&P?",
+        "What if Grizzly's other current E&P were a $30,000 deficit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00257.mcq-explain-choices": 1,
+    "MCQ-TCP-00257.mcq-concept": 1,
+    "MCQ-TCP-00257.mcq-steps": 1
+  }
+}

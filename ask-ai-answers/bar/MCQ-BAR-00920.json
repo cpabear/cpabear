@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00920",
+  "hash": "d77c28c1249f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00920.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Accrual; excluded.\" All fiduciary funds use the economic resources measurement focus and the accrual basis, and because their resources belong to others, they are left out of the government-wide statements.\n\n**Accrual; excluded.** This is the answer. The pension trust fund and the custodial fund both recognize additions when earned and deductions when incurred, and generally report investments at fair value. Their balances appear only in the statement of fiduciary net position and the statement of changes in fiduciary net position.\n\n**Accrual; shown in a separate fiduciary column.** The basis is right, but fiduciary balances never appear in the government-wide statements, not even in a column of their own. They are reported only in the fiduciary fund statements.\n\n**Accrual; reported with business-type activities.** Fiduciary funds share the accrual basis with proprietary funds, but they are not business-type activities. Their resources cannot be used for the county's own programs.\n\n**Modified accrual; excluded.** The government-wide treatment is right, but modified accrual is the basis of governmental funds. Fiduciary funds use the accrual basis.",
+      "followups": [
+        "Why are fiduciary funds left out of government-wide statements?",
+        "Which two statements do fiduciary funds present?",
+        "Are fiduciary investments reported at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00920.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two features every fiduciary fund shares: its basis of accounting, and where it does not appear.\n\nThe idea: fiduciary funds account for resources the government holds for others, such as retirees or school districts. They measure those resources fully, so they use the **economic resources measurement focus** and the **accrual basis**, the same as proprietary funds and the government-wide statements. Additions are recognized when earned and deductions when incurred, and investments are generally reported at fair value.\n\nBut because the resources are not the government's to spend, fiduciary funds are **never** included in the government-wide statements: not in a separate column and not with business-type activities. They appear only in the two fiduciary fund statements.\n\n| Fund category | Basis | In government-wide statements? |\n|---|---|---|\n| Governmental funds | Modified accrual | Yes, converted to accrual |\n| Proprietary funds | Accrual | Yes |\n| Fiduciary funds | Accrual | No |\n\nGrizzly's pension trust fund and its custodial fund for school district taxes are both fiduciary funds, so both use the accrual basis and both are excluded from the county's government-wide statement of net position. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "What are inflows called in fiduciary funds?",
+        "Where do fiduciary component units appear?",
+        "Do custodial funds report net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00920.mcq-explain-choices": 1,
+    "MCQ-BAR-00920.mcq-concept": 1,
+    "MCQ-BAR-00920.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00522",
+  "hash": "39e7b0c7d5d2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an S corporation. Active owners, a profitable business, profits paid out each year, and a wish to keep payroll and self-employment taxes down are the planning table's case for an S corporation.\n\n**An S corporation.** This is the answer. Alex and Dana would pay payroll tax only on reasonable salaries for their work, and the rest of the profit would pass through to them once, free of payroll and self-employment tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. Little borrowing means the S corporation's main drawback, no basis from entity debt, costs them little.\n\n**A C corporation.** A C corporation also limits payroll tax to salaries, and it gives limited liability. But profit paid out each year is taxed twice: at 21% in the corporation and again as dividends. A C corporation fits a business that reinvests its profits for years, not one that pays them out.\n\n**A general partnership.** General partners who work in the business pay self-employment tax on their whole distributive share, and each is personally liable for the partnership's debts. It fails both of the owners' stated goals.\n\n**An LLC taxed as a partnership.** This solves the liability problem but not the tax one. Members who work full time in the business pay self-employment tax on their entire share of the profit, and limited liability does not change that. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little.",
+      "followups": [
+        "What makes an owner's salary reasonable?",
+        "What if the business expected losses in its first years?",
+        "Could the LLC elect to be taxed as an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests matching a client's facts to the entity that fits them, using the book's planning table.\n\nThe idea: each entity has one or two situations where it clearly wins, and the facts usually point to one of them.\n\n| Situation | Usual choice | Reason |\n|---|---|---|\n| Startup expecting early losses and significant borrowing | Partnership or LLC | Losses pass through, and entity debt adds to partner basis |\n| Profitable service business with active owners | S corporation | Payroll tax applies only to a reasonable salary |\n| Business reinvesting most profits for years | C corporation | The 21% rate applies while the second tax is deferred |\n| Business with foreign or corporate investors | C corporation or partnership | An S corporation is not available |\n\nAlex and Dana's facts line up with the second row. They will work full time, the business will be profitable from the start, and they will pay out most of the profit. In an S corporation, they pay payroll tax only on reasonable salaries, and the profit left after salaries passes through once, with no payroll or self-employment tax and no entity-level income tax. As partners or LLC members, they would pay self-employment tax on their whole share. A C corporation would tax the profit twice when it is paid out. And because they borrow little, giving up debt basis costs nothing. They are both U.S. citizens, so the S election is available. See [When to Choose Each Entity](/tcp/entity-tax-planning/formation-and-liquidation#when-to-choose-each-entity).",
+      "followups": [
+        "How much payroll tax could an S corporation save?",
+        "When does a C corporation beat an S corporation?",
+        "What if one owner were a nonresident alien?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00522.mcq-explain-choices": 1,
+    "MCQ-TCP-00522.mcq-concept": 1,
+    "MCQ-TCP-00522.mcq-remember": 1
+  }
+}

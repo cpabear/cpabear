@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00696",
+  "hash": "34d1989af120",
+  "answers": [
+    {
+      "id": "MCQ-REG-00696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000: service revenue of $500,000 less wages, the guaranteed payment, rent, and regular depreciation. Everything else on the list is either separately stated or not deductible at all.\n\n**$140,000.** This also deducts the $60,000 of cash distributions: $200,000 - $60,000. A distribution is a partner's withdrawal of profits he or she is already taxed on, so it is never a deduction. It reduces the partners' outside bases instead.\n\n**$180,000.** This deducts the $20,000 of §179 expense on page 1: $200,000 - $20,000. Section 179 expense is separately stated, because its dollar limit and business income limit apply again at each partner's level.\n\n**$200,000.** This is the answer. $500,000 - $180,000 wages - $50,000 guaranteed payment - $40,000 rent - $30,000 regular MACRS depreciation = $200,000. The $3,000 of interest is portfolio income, and the $6,000 of contributions depends on each partner's own AGI limits, so both go to Schedule K as separately stated items.\n\n**$250,000.** This leaves out the $50,000 guaranteed payment to Sarah: $200,000 + $50,000. A guaranteed payment for services is deductible by the partnership in computing ordinary business income, and it is ordinary income to Sarah, reported on her K-1.",
+      "followups": [
+        "Why is §179 expense separately stated but MACRS depreciation is not?",
+        "How does the guaranteed payment appear on Sarah's K-1?",
+        "What do the distributions do to the partners' bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the split between ordinary business income and separately stated items on Form 1065.\n\nThe idea: a partnership pays no income tax, so every item ends up on a partner's return. Items that every partner treats the same way are netted into one number, ordinary business income, on page 1. Items whose tax result depends on the partner's own situation (his or her AGI, other capital or §1231 items, investment income, or business income limits) must reach the partner one by one, on Schedule K and the K-1s. Distributions are neither: they are withdrawals, never deducted.\n\n| Polar's item | Treatment |\n|---|---|\n| Service revenue, wages, rent, regular MACRS depreciation | Ordinary business income |\n| Guaranteed payment to Sarah | Deducted in ordinary business income; ordinary income on Sarah's K-1 |\n| §179 expense | Separately stated: dollar and business income limits at the partner level |\n| Interest income | Separately stated: portfolio income |\n| Charitable contributions | Separately stated: the partner's own AGI limits |\n| Cash distributions | Not deductible; they reduce outside basis |\n\nNetting only the first two rows gives $500,000 - $180,000 - $50,000 - $40,000 - $30,000 = $200,000. That is why the answer is $200,000. See [Ordinary business income vs. separately stated items](/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items).",
+      "followups": [
+        "What other items does Form 1065 separately state?",
+        "Which nondeductible items should I look for on Form 1065?",
+        "Why does a partnership file if it pays no tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00696.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the items every partner treats the same way.** Service revenue, wages, the guaranteed payment, rent, and regular MACRS depreciation.\n2. **Net them.** $500,000 - $180,000 - $50,000 - $40,000 - $30,000 = $200,000.\n3. **Pull out the separately stated items.** The $20,000 of §179 expense, the $3,000 of interest income, and the $6,000 of charitable contributions go to Schedule K, not page 1.\n4. **Drop the distributions.** The $60,000 paid to partners is not deductible by anyone. It reduces the partners' bases.\n5. **Answer.** Ordinary business income is $200,000.\n\nOn the exam, guaranteed payments are the one payment to a partner that is deducted on page 1. Distributions never are. When both appear in the same list, deduct the first and skip the second.",
+      "followups": [
+        "What if the §179 expense had been regular depreciation?",
+        "What would Sarah's K-1 show with a 50% share?",
+        "Where does the $3,000 of interest go on the K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00696.mcq-explain-choices": 1,
+    "MCQ-REG-00696.mcq-concept": 1,
+    "MCQ-REG-00696.mcq-steps": 1
+  }
+}

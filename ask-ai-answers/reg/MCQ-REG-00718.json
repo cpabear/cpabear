@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00718",
+  "hash": "7c650341a0b9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00718.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Morgan's basis rises to $16,000 with his share of income, and his actual and deemed cash distributions, $10,000 + $9,000 = $19,000, exceed it by $3,000.\n\n**$0.** This ignores the repayment of the loan. When Polar repays the $36,000 loan, Morgan's $9,000 share of it disappears, and that decrease in his share of liabilities is treated as a cash distribution, added to the $10,000 he actually received.\n\n**$3,000.** This is the answer. Basis first goes up by income: $12,000 + $4,000 = $16,000. Then come the distributions: $10,000 of cash plus the $9,000 deemed distribution, $19,000. Cash distributed in excess of basis is gain: $19,000 - $16,000 = $3,000, treated as gain from the sale of his partnership interest. His basis falls to zero.\n\n**$7,000.** This applies the distributions before the year's income: $19,000 - $12,000 = $7,000. Within the year, income items increase basis first, and distributions are measured against the higher basis.\n\n**$30,000.** This treats the whole $36,000 repayment as a deemed distribution to Morgan: $10,000 + $36,000 - $16,000 = $30,000. Only the decrease in his own share of the loan, $9,000, is a deemed distribution to him; the rest was the other partners' share.",
+      "followups": [
+        "What if Polar had repaid only half the loan?",
+        "What if Morgan's K-1 had shown a $4,000 loss instead?",
+        "How does the repayment affect the other partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00718.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests deemed distributions: how a decrease in a partner's share of partnership liabilities is taxed.\n\nIn plain English, a partner's share of partnership debt is part of outside basis, as if the partner had contributed that much cash. When the share goes down, for example because the partnership repays the loan, the partner is treated as receiving that much cash. A deemed cash distribution works exactly like a real one: it reduces basis, and to the extent it exceeds basis, it is gain.\n\nThe order within the year: income items first, then distributions, actual and deemed together.\n\n| Step | Amount |\n|---|---:|\n| Beginning basis, including the $9,000 loan share | $12,000 |\n| Share of ordinary business income | 4,000 |\n| Basis before distributions | $16,000 |\n| Cash distribution | 10,000 |\n| Deemed distribution: loan share falls from $9,000 to $0 | 9,000 |\n| Total distributions | $19,000 |\n| Gain: $19,000 - $16,000 | $3,000 |\n\nMorgan's basis falls to zero, and the $3,000 is treated as gain from the sale of his partnership interest. That is why the answer is $3,000. See [The BASE mnemonic](/reg/taxation-of-entities/general-partnership#the-base-mnemonic).",
+      "followups": [
+        "Why is a share of partnership debt part of basis?",
+        "What if Polar had borrowed more instead of repaying?",
+        "How does this differ for an S corporation shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00718.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $12,000, which includes Morgan's $9,000 share of the bank loan.\n2. **Add the year's income.** $12,000 + $4,000 = $16,000.\n3. **Find the deemed distribution.** Polar repays the whole loan, so Morgan's share falls from $9,000 to $0, a $9,000 deemed cash distribution.\n4. **Total the distributions.** $10,000 of cash + $9,000 deemed = $19,000.\n5. **Compare with basis.** $19,000 - $16,000 = $3,000 of gain. His basis falls to zero.\n\nMorgan recognizes $3,000 of gain.\n\nOn the exam, when a partnership pays off debt, look for the partner's share of it in his beginning basis. It comes back out as a deemed cash distribution.",
+      "followups": [
+        "What if Morgan's income share had been $7,000?",
+        "Would $5,000 of tax-exempt interest change the gain?",
+        "What is Morgan's outside basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00718.mcq-explain-choices": 1,
+    "MCQ-REG-00718.mcq-concept": 1,
+    "MCQ-REG-00718.mcq-steps": 1
+  }
+}

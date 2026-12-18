@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00886",
+  "hash": "6d9d6e919a62",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00886.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is data virtualization. It leaves the data in place in its source systems and presents a combined view, which is exactly what IT has proposed.\n\n**ETL into a central repository.** ETL, the most common approach, extracts data from the sources, transforms it, and loads a copy into a central repository such as a data warehouse. IT's proposal copies nothing into a repository.\n\n**API integration between the systems.** In API integration, systems exchange data with one another in real time, for example one system passing each transaction to another as it happens. Here none of the three inventory systems sends data to another; a separate layer reads all three when the dashboard opens.\n\n**Manual consolidation in spreadsheets.** Manual consolidation has people copy data from each system into spreadsheets and combine it by hand. It carries the highest risk of error of the four methods. IT's layer is automated.\n\n**Data virtualization.** This is the answer. The data stays in each regional system, and the software layer presents it as one combined view each time the dashboard is opened, so the dashboard shows current inventory without a stored copy.\n\n| Method | Where the combined data lives |\n|---|---|\n| ETL | A copy in a central repository |\n| Data virtualization | No new copy: a combined view over the sources |\n| API integration | Passed between systems in real time |\n| Manual consolidation | A spreadsheet built by hand |\n\nWhatever the method, the combined view should still be reconciled to the sources, for example by agreeing each system's item count and inventory total.",
+      "followups": [
+        "What integration challenges might the three systems still have?",
+        "Why does manual consolidation carry the most risk?",
+        "How should Panda reconcile the dashboard to the sources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00886.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the methods of data integration, the work of combining data from different sources into one consistent view for analysis and decisions.\n\nThe chapter names four methods:\n\n- **ETL** into a central repository, the most common approach: data is extracted, transformed, and loaded as a copy into a target such as a data warehouse.\n- **Data virtualization:** the data is left in place, and a combined view is presented over the sources.\n- **API integration:** systems exchange data with one another in real time.\n- **Manual consolidation** in spreadsheets, which carries the highest risk of error.\n\nWhatever the method, the integrated result is reconciled back to the sources, for example by comparing record counts and control totals, and the usual integration challenges still have to be resolved: format differences, duplicate records, data quality, timing, and differences in meaning.\n\nApplied to Panda: IT would leave each regional system's inventory data where it is, copy nothing to a central repository, and use a layer that reads all three systems when the dashboard opens and presents them as one view. No system sends data to another, and no one builds a spreadsheet. That is data virtualization. Panda should still confirm that the dashboard's item counts and inventory totals agree with each system, and that the three systems record inventory the same way, such as in the same units and with the same item codes.\n\nSee [Data Integration](/isc/data-management#data-integration).",
+      "followups": [
+        "When is ETL a better choice than virtualization?",
+        "How do timing differences affect a combined view?",
+        "What does a mapping table do in integration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00886.mcq-explain-choices": 1,
+    "MCQ-ISC-00886.mcq-concept": 1
+  }
+}

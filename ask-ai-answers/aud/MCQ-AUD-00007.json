@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00007",
+  "hash": "ee543b4270d1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes, because a rule prohibits the interest and safeguards cannot cure it. A spouse is immediate family of the engagement partner, and a direct financial interest of immediate family in an attest client impairs independence no matter how small.\n\n**No, because the shares are immaterial to the partner's wife.** Materiality matters only for an indirect financial interest, such as one held through a diversified mutual fund. Fifty shares owned outright are a direct interest, which impairs independence at any amount.\n\n**Yes, because a rule prohibits the interest and safeguards cannot cure it.** This is the answer. The engagement partner is a covered member, his wife is immediate family and generally subject to the same rules, and a specific interpretation prohibits a direct financial interest in an attest client. When a rule or interpretation addresses the situation, the firm follows it, and the conceptual framework's safeguards do not come into play.\n\n**No, if the second-partner review reduces the threat to an acceptable level.** A second-partner review is a real safeguard, and in a situation no rule addresses it might reduce a threat to an acceptable level. But the conceptual framework only fills the gaps between the rules. It cannot rescue a relationship a rule prohibits.\n\n**Yes, unless Grizzly's board of directors approves the arrangement in advance.** Client approval does not change the independence rules. The prohibition on direct financial interests applies whatever the client thinks of the arrangement.\n\nThe trap is the second-partner review. It sounds like a sensible fix, and in a framework case it might be, which is why the first step in any independence question is to look for a specific rule.",
+      "followups": [
+        "What if the wife held Grizzly through a mutual fund?",
+        "What if she had inherited the shares instead?",
+        "When does the conceptual framework apply instead of a rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of operations in the Code: specific rules first, the conceptual framework second.\n\nThe conceptual framework is the Code's tool for situations no rule anticipates. The member identifies threats, evaluates their significance against what a reasonable and informed third party would conclude, applies safeguards to eliminate them or reduce them to an acceptable level, and declines or ends the service if nothing works. But the framework fills the gaps between the rules. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship it prohibits.\n\nHere a specific rule applies, and two questions settle it:\n\n1. **Who holds the interest?** The engagement partner is a covered member, and his wife is immediate family (spouse, spousal equivalent, or dependent), who is generally subject to the same rules as the covered member.\n2. **What kind of interest is it?** Fifty shares owned outright are a direct financial interest, which impairs independence no matter how small. Only an indirect interest is judged by materiality.\n\nBecause a rule decides the case, there is no threat to weigh and no safeguard to apply. The second-partner review and the board's approval are both beside the point. The firm's independence is impaired. See [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
+      "followups": [
+        "Who counts as immediate family under the Code?",
+        "Who can create or apply safeguards under the framework?",
+        "How is an indirect financial interest treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00007.mcq-explain-choices": 1,
+    "MCQ-AUD-00007.mcq-concept": 1,
+    "MCQ-AUD-00007.mcq-remember": 1
+  }
+}

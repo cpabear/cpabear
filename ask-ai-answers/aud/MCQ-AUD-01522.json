@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01522",
+  "hash": "81933fa1f4b2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. The expectation applies each rate only to the sales it covers: 4% to the first half's licensed sales and 5% to the second half's.\n\n**$280,000.** This applies the old 4% rate to all $7,000,000 of licensed sales: 4% × $7,000,000 = $280,000. It misses the new agreement that took effect on July 1, so the second half is priced at the wrong rate.\n\n**$310,000.** This swaps the rates: 5% × $3,000,000 = $150,000 and 4% × $4,000,000 = $160,000. The 5% rate applies only from July 1, so it belongs on the July through December sales.\n\n**$320,000.** This is the answer: 4% × $3,000,000 = $120,000 plus 5% × $4,000,000 = $200,000.\n\n**$350,000.** This applies the new 5% rate to the whole year: 5% × $7,000,000 = $350,000. The new agreement covered only the second half.\n\n| Period | Licensed sales | Rate | Royalty |\n|---|---:|---:|---:|\n| January to June | $3,000,000 | 4% | $120,000 |\n| July to December | $4,000,000 | 5% | $200,000 |\n| Total | $7,000,000 | | $320,000 |\n\nTwo facts in the question are not part of the expectation. Total sales of $20,000,000 include products that carry no royalty. Recorded royalty expense of $334,000 is what the expectation is compared with: the $14,000 difference then goes against the auditor's threshold.",
+      "followups": [
+        "How would the auditor judge the $14,000 difference?",
+        "Why does splitting the year make the expectation more precise?",
+        "What if the auditor had not tested sales by product line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor develops an expectation for a substantive analytical procedure, and what makes it precise.\n\nThe idea: the auditor forms an independent estimate of what the recorded amount should be, then compares. The closer the estimate is likely to be to the correct amount, the smaller the misstatement it can catch.\n\nThe rule: precision depends on disaggregation (breaking the data down by period, product line, or location), the predictability of the relationship, the reliability of the data, and the type of procedure (a reasonableness test or regression is more precise than a simple trend).\n\nApplied to Bear: royalty expense is a fixed percentage of one product line's sales, a highly predictable relationship. The auditor agreed both rates to the license agreements and tested the controls over sales by product line, so the data are reliable. The rate changed on July 1, so the auditor disaggregates by period:\n\n- January to June: 4% × $3,000,000 = $120,000\n- July to December: 5% × $4,000,000 = $200,000\n- Expectation: $120,000 + $200,000 = $320,000\n\nA single rate for the whole year would land $30,000 to $40,000 off. Recorded expense of $334,000 exceeds the expectation by $14,000, which the auditor compares with the threshold set before the comparison.\n\nSee [Step 3: Develop an Expectation](/aud/audit-evidence-and-procedures/analytical-procedures#step-3-develop-an-expectation).",
+      "followups": [
+        "Which type of analytical procedure is this?",
+        "How is the threshold for differences set?",
+        "What if the expectation used management's budget instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01522.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the driver.** Royalties are a percentage of the licensed line's sales only, not of total sales.\n2. **Split the year at the rate change.** The 4% rate applies through June 30 and the 5% rate from July 1.\n3. **Price the first half.** 4% × $3,000,000 = $120,000.\n4. **Price the second half.** 5% × $4,000,000 = $200,000.\n5. **Add.** $120,000 + $200,000 = $320,000.\n6. **Compare, the next step of the procedure.** $334,000 - $320,000 = $14,000, which the auditor compares with the threshold.\n\nThe expectation is $320,000. On the exam, when a rate or price changes during the year, split the year at the change and price each part separately.",
+      "followups": [
+        "Should the auditor investigate the $14,000 difference?",
+        "What makes royalty expense suitable for an analytical procedure?",
+        "How would monthly data change the expectation's precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01522.mcq-explain-choices": 1,
+    "MCQ-AUD-01522.mcq-concept": 1,
+    "MCQ-AUD-01522.mcq-steps": 1
+  }
+}

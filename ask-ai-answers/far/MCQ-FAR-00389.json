@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00389",
+  "hash": "56f6e0ae5a2e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Only the dealer guarantee is recognized, and it has been reduced for 6 of its 36 months; the subsidiary guarantee is disclosed only.\n\n**$0.** This skips both guarantees because default is remote. The dealer guarantee falls under the recognition rule, so Bear records the $24,000 fee as a liability at inception, however unlikely payment is.\n\n**$16,000.** This reduces the dealer guarantee for a full year: $24,000 ÷ 3 = $8,000, and $24,000 - $8,000 = $16,000. The guarantee began on July 1, Year 1, so only 6 of its 36 months have passed.\n\n**$20,000.** This is the answer. Bear reduces the dealer guarantee by $24,000 × 6/36 = $4,000, leaving $24,000 - $4,000 = $20,000. The guarantee of the subsidiary's loan is excepted from recognition.\n\n**$35,000.** This adds the subsidiary guarantee at its $15,000 standalone value: $20,000 + $15,000. A parent's guarantee of its subsidiary's debt is excepted from the recognition rule, though it must be disclosed.\n\nThe $15,000 standalone price is there to distract: it would matter only if the subsidiary guarantee were recognized. Bear discloses both guarantees, with maximum potential future payments of $2,000,000 and $900,000.",
+      "followups": [
+        "What if the dealer guarantee had been issued with no fee?",
+        "What must Bear disclose about the subsidiary guarantee?",
+        "What would the liability be at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the recognition rule for guarantees, its exceptions, and the release of the liability over time.\n\n**Recognition at inception.** A guarantor recognizes a liability for the fair value of its obligation to stand ready to perform, even when payment is remote. An arm's-length fee from an unrelated party is used as that fair value.\n\n**Release from risk.** The liability is then reduced, with a credit to income, as the guarantor is released from risk, here on a straight-line basis over the term.\n\n**Exceptions.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized.\n\n| Guarantee | Recognized? | December 31, Year 1, liability |\n|---|---|---|\n| Subsidiary's $2,000,000 loan | No, excepted | $0 |\n| Unrelated dealer's $900,000 loan | Yes, at the $24,000 fee | $24,000 - $4,000 = $20,000 |\n\nThe dealer liability is reduced by $24,000 × 6/36 = $4,000 for July through December:\n\n```journal\nDec 31, Year 1\nDr. Guarantee liability[l] 4,000\nCr. Guarantee fee income[r] 4,000\n```\n\nBoth guarantees are disclosed, even though default is remote. Total guarantee liabilities: $20,000. See [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
+      "followups": [
+        "Why are guarantees within a corporate group not recognized?",
+        "What does \"stand ready to perform\" mean in practice?",
+        "What if default on the dealer loan became probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the guarantees.** The subsidiary guarantee is a parent's guarantee of its subsidiary's debt: excepted from recognition, disclosed only. The dealer guarantee is to an unrelated party: recognized.\n2. **Record the dealer guarantee.** The arm's-length fee is the fair value: $24,000.\n3. **Count the months.** The term is 3 years, or 36 months. July 1 to December 31, Year 1, is 6 months.\n4. **Reduce the liability.** $24,000 × 6/36 = $4,000, leaving $24,000 - $4,000 = $20,000.\n5. **Add the subsidiary guarantee.** $0, because it is not recognized.\n6. **Answer.** $20,000 + $0 = $20,000.\n\nBoth guarantees still go in the notes, with maximum potential payments of $2,000,000 and $900,000. On the exam, decide whether each guarantee is recognized before computing anything; the standalone price of an excepted guarantee is never recorded.",
+      "followups": [
+        "What if the dealer guarantee began on April 1?",
+        "What if the subsidiary were not wholly owned?",
+        "How would a free guarantee to the dealer be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00389.mcq-explain-choices": 1,
+    "MCQ-FAR-00389.mcq-concept": 1,
+    "MCQ-FAR-00389.mcq-steps": 1
+  }
+}

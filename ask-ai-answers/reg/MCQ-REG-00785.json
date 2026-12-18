@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00785",
+  "hash": "9ee0b58f7505",
+  "answers": [
+    {
+      "id": "MCQ-REG-00785.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,000; $12,000. Maya owns more than 2% of Cub's stock, so she is treated like a partner for fringe benefits: the premiums go into her W-2 wages, and she then deducts them as self-employed health insurance.\n\n**$80,000; $0.** This treats the $12,000 of premiums as a tax-free fringe benefit, which is right for an employee who owns 2% or less. Maya owns 30%, far more than 2%, so the premiums Cub pays for her are wages, not an excludable benefit.\n\n**$80,000; $12,000.** This leaves the premiums out of wages but still deducts them, a double benefit. The self-employed health insurance deduction is available because the premiums were included in Maya's wages first. She cannot both exclude them and deduct them.\n\n**$92,000; $0.** This includes the premiums in wages but denies the offsetting deduction. A more-than-2% shareholder whose premiums are included in her wages may deduct them as self-employed health insurance, as long as she is not eligible for another employer's plan. The stem says Maya is not.\n\n**$92,000; $12,000.** This is the answer. Box 1 is $80,000 of salary + $12,000 of premiums = $92,000. Maya then deducts the $12,000 as an adjustment to income on her own return, so for income tax the two entries offset.\n\nCub deducts the premiums either way, as compensation; what changes for a more-than-2% shareholder is how they reach her return.",
+      "followups": [
+        "What if Maya owned exactly 2% of Cub's stock?",
+        "Would Maya's son be treated the same way?",
+        "Is group-term life insurance tax free to Maya?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00785.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation treats fringe benefits for a shareholder who owns more than 2% of its stock. An ordinary employee excludes employer-paid health insurance from income. But a significant owner of a pass-through business is treated more like an owner than an employee, so the Code treats a more-than-2% shareholder like a **partner** for fringe benefit purposes.\n\nFor health insurance, that has two steps that offset:\n\n| Step | Who | Effect |\n|---|---|---|\n| 1. Include the premiums in W-2 wages | Cub | Box 1 rises by the premiums; Cub deducts them as compensation |\n| 2. Deduct the premiums as self-employed health insurance | Maya | An adjustment to income, if she is not eligible for another employer's plan |\n\nOther benefits, such as group-term life insurance and on-premises meals and lodging, are not tax free to a more-than-2% shareholder either.\n\nApplied to Maya: she owns 30%, so she is a more-than-2% shareholder. Her box 1 wages are $80,000 + $12,000 = $92,000. She is not eligible for another employer's plan, so she deducts the $12,000. The answer is $92,000; $12,000. An employee who owned 2% or less would show $80,000 in box 1 and simply exclude the premiums. See [Fringe benefits for more-than-2% shareholders](/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders).",
+      "followups": [
+        "Does Cub deduct the $12,000 in either case?",
+        "What if Maya sold down to 1% in June?",
+        "Would Maya's father count as a more-than-2% shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00785.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test Maya's ownership.** She owns 30% of the stock, which is more than 2%, so she is treated like a partner for fringe benefits.\n2. **Start with her salary.** $80,000.\n3. **Add the premiums Cub paid for her.** For a more-than-2% shareholder, health insurance premiums go into W-2 wages: $80,000 + $12,000 = $92,000 in box 1.\n4. **Check her eligibility for the deduction.** She is not eligible for any other employer's health plan, so she may deduct the premiums as self-employed health insurance.\n5. **Compute the deduction.** The full $12,000 included in her wages.\n6. **Answer in the order asked.** Box 1 wages first, then the deduction: $92,000; $12,000.\n\nOn the exam, the more-than-2% rule moves the premiums twice: into wages and back out as a deduction. A choice that does only one of the two is the trap.",
+      "followups": [
+        "What if Maya could join her spouse's employer's plan?",
+        "Where does Maya take the $12,000 deduction on her return?",
+        "Would Maya's sister be a more-than-2% shareholder too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00785.mcq-explain-choices": 1,
+    "MCQ-REG-00785.mcq-concept": 1,
+    "MCQ-REG-00785.mcq-steps": 1
+  }
+}

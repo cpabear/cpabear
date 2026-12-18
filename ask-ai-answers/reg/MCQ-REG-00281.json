@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00281",
+  "hash": "9f0ad4873095",
+  "answers": [
+    {
+      "id": "MCQ-REG-00281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,560. Start-up costs of $53,600 exceed $50,000 by $3,600, which cuts the $5,000 immediate deduction to $5,000 - $3,600 = $1,400. The remaining $53,600 - $1,400 = $52,200 is amortized over 180 months, $290 a month, starting with September, the month business began: 4 × $290 = $1,160. Total: $1,400 + $1,160 = $2,560.\n\n**$1,400.** This is only the reduced first-year deduction. The remaining $52,200 starts amortizing in September, so 2026 also gets 4 months of amortization, $1,160.\n\n**$2,560.** This is the answer, as computed above.\n\n**$4,880.** This takes 12 months of amortization: $1,400 + 12 × $290. Amortization begins with the month the business begins, and Cub Bakery began in September, so 2026 has only September through December, 4 months.\n\n**$6,080.** This takes the full $5,000 deduction and amortizes the rest: $5,000 + ($53,600 - $5,000) ÷ 180 × 4 = $5,000 + $1,080. The $5,000 is reduced dollar for dollar by the costs above $50,000, here by $3,600.\n\nThe $3,000 of legal fees to organize the LLC is there to distract. Those are organizational costs, a separate category with its own $5,000 deduction and phase-out, and the question asks only about start-up costs.",
+      "followups": [
+        "How much may Cub Bakery deduct for the legal fees?",
+        "What if start-up costs had been $56,000?",
+        "What kinds of costs count as start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deduction for start-up costs: the costs of investigating or getting ready to operate a business before it opens, such as market research and training employees.\n\nThese costs benefit the business for as long as it runs, so they are not simply deducted when paid. Instead, a small amount is deducted right away and the rest is spread over 15 years. Start-up costs and organizational costs each follow the same three steps, separately:\n\n1. Deduct up to $5,000 in the year the business begins.\n2. Reduce the $5,000 dollar for dollar by the amount by which the category's costs exceed $50,000, so it disappears at $55,000.\n3. Amortize the rest ratably over 180 months, beginning with the month the business begins.\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Immediate deduction | $5,000 - ($53,600 - $50,000) | $1,400 |\n| Amount to amortize | $53,600 - $1,400 | $52,200 |\n| Monthly amortization | $52,200 ÷ 180 | $290 |\n| 2026 amortization | $290 × 4 (September to December) | $1,160 |\n| 2026 deduction | $1,400 + $1,160 | $2,560 |\n\nThe $3,000 of legal fees to organize the LLC are organizational costs, with their own $5,000 deduction, so they do not touch this computation. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "followups": [
+        "What counts as an organizational cost?",
+        "What if Cub Bakery had begun business on January 1?",
+        "Are costs of selling ownership interests deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00281.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the categories.** The $53,600 of market research and training are start-up costs. The $3,000 of legal fees to organize the LLC are organizational costs, computed separately and not asked about.\n2. **Find the excess over $50,000.** $53,600 - $50,000 = $3,600.\n3. **Reduce the $5,000 deduction.** $5,000 - $3,600 = $1,400.\n4. **Find the amount to amortize.** $53,600 - $1,400 = $52,200.\n5. **Compute the monthly amortization.** $52,200 ÷ 180 = $290.\n6. **Count the months in 2026.** Business began September 1, so September through December is 4 months: 4 × $290 = $1,160.\n7. **Add.** $1,400 + $1,160 = $2,560.\n\nOn the exam, amortize what is left after the immediate deduction, not the full cost, and start counting with the month business begins.",
+      "followups": [
+        "What will the start-up cost deduction be for 2027?",
+        "What if business had begun on November 1?",
+        "What if start-up costs had been $48,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00281.mcq-explain-choices": 1,
+    "MCQ-REG-00281.mcq-concept": 1,
+    "MCQ-REG-00281.mcq-steps": 1
+  }
+}

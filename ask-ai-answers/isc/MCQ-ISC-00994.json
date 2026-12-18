@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00994",
+  "hash": "cce96adb27e0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00994.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"She may go to the representative and may still sue Cub directly.\" A representative gives people in the EU someone local to deal with, in addition to or instead of the organization, but it does not stand between them and the organization.\n\n**She must act against the representative.** The mistake is treating the representative as a shield. Designating one does not stop legal action against the controller or processor itself.\n\n**She must write to Cub, because the representative serves only regulators.** Supervisory authorities can address the representative, but so can data subjects, on any issue related to the processing. She does not have to write to the United States.\n\n**Only if Cub fails to respond.** The representative is not a fallback. It can be addressed in addition to or instead of Cub from the start.\n\n**She may go to the representative and may still sue Cub directly.** This is the answer. She can raise her complaint with the representative in Madrid, and Cub remains answerable to her directly.\n\n| Point | Rule |\n|---|---|\n| Who must designate one | A controller or processor the GDPR reaches with no EU establishment, unless exempt |\n| How | In writing |\n| Where | A member state where the data subjects are |\n| Who can address it | Supervisory authorities and data subjects, in addition to or instead of the organization |\n| Effect on liability | None: legal action can still be brought against the organization |",
+      "followups": [
+        "Which organizations are exempt from designating a representative?",
+        "Could Cub's representative be established in Germany?",
+        "Does a company established in the EU need a representative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00994.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When the GDPR reaches an organization that has no office in the EU, the people it protects and the authorities that enforce it need someone in the EU they can reach. Article 27 supplies that contact without letting the organization hide behind it.\n\nThe rule: a controller or processor that the GDPR reaches only because it offers goods or services to people in the EU or monitors them there must designate a representative in the EU in writing. The representative must be established in a member state where the data subjects are. Supervisory authorities and data subjects can address it, in addition to or instead of the organization, on any issue related to the processing. Designating one does not shield the organization: legal action can still be brought against the controller or processor directly.\n\nTwo kinds of organizations are exempt: public authorities or bodies, and organizations whose processing is occasional, does not include large-scale processing of special categories or criminal data, and is unlikely to put people's rights and freedoms at risk. An organization established in the EU never needs a representative.\n\nApplied to Cub: it sells euro-priced subscriptions to people in Spain continuously, so it is covered and not exempt, and it has properly designated a representative in Madrid. The subscriber in Seville may take her complaint to that representative without first going to Cub, and she can still bring legal action against Cub itself.\n\nSee [Representatives of Organizations Outside the EU](/isc/regulations-standards-and-frameworks#representatives-of-organizations-outside-the-eu) for the exemption's three conditions.",
+      "followups": [
+        "Must the representative be designated in writing?",
+        "What if Cub also sold to people in Portugal?",
+        "Must a public authority designate a representative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00994.mcq-explain-choices": 1,
+    "MCQ-ISC-00994.mcq-concept": 1
+  }
+}

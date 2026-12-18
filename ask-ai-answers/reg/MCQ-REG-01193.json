@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01193",
+  "hash": "5001a9c8b6c6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000; $0. The reviewer decides the taxable part of each distribution from the facts, not from box 1, and a code 1 in box 7 does not settle whether the 10% additional tax applies.\n\n**$12,000; $0.** This is the answer. The $30,000 paid directly from the 401(k) plan to the IRA is a direct rollover, code G, and is not taxable. The $12,000 IRA withdrawal is taxable because Kai has no basis, but his disability is an exception to the additional tax.\n\n**$12,000; $1,200.** This gets the taxable amount right but follows code 1 for the additional tax. Code 1 means only that Kai is under 59½ and the payer knows of no exception. The payer does not know about his disability; the reviewer does.\n\n**$42,000; $0.** This applies the disability exception but taxes the direct rollover. A distribution paid by the plan straight to a traditional IRA is reported as a gross distribution with none of it taxable.\n\n**$42,000; $4,200.** This is the draft's treatment: both gross distributions copied to the taxable lines, and 10% of the total. It makes both mistakes at once.\n\n| Distribution | Gross | Taxable | Additional tax |\n|---|---:|---:|---:|\n| 401(k) direct rollover, code G | $30,000 | $0 | $0 |\n| IRA withdrawal, code 1 | $12,000 | $12,000 | $0 (disability) |\n| Total | $42,000 | $12,000 | $0 |",
+      "followups": [
+        "How does Kai claim the disability exception?",
+        "What if the plan had paid Kai instead of the IRA?",
+        "Which other exceptions avoid the 10% additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two checks a reviewer runs on every Form 1099-R: whether the distribution was rolled over, and whether an exception to the 10% additional tax applies.\n\nForm 1099-R reports the gross distribution in box 1, the taxable amount in box 2a, and a distribution code in box 7. Form 1040 shows each gross distribution and its taxable part on separate lines, so the reviewer's job is to decide the taxable part, not to copy box 1. A direct rollover from an employer plan to a traditional IRA, shown with code G, is not taxable. A distribution before age 59½ bears the 10% additional tax unless an exception applies, such as disability, separation from service in or after the year the employee turns 55 (for an employer plan only), or a series of substantially equal periodic payments. Code 1 means the payer knows of no exception; it does not mean none exists.\n\nApplied to Kai: the $30,000 plan-to-IRA transfer is a direct rollover, so it is reported as a gross distribution with none of it taxable. The $12,000 he withdrew from the IRA is taxable because he has no basis. He is 48, but he is totally and permanently disabled, so the disability exception removes the additional tax. The result is $12,000 of taxable distributions and no additional tax.\n\nSee [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
+      "followups": [
+        "What does code G mean on Form 1099-R?",
+        "What if Kai had basis from nondeductible contributions?",
+        "Is a 60-day rollover treated like a direct rollover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01193.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the forms by code.** The plan's Form 1099-R shows code G, a direct rollover; the IRA's shows code 1, an early distribution with no known exception.\n2. **Find the taxable amount of each.** Direct rollover: $0 taxable. IRA withdrawal with no basis: $12,000 taxable. Total: $0 + $12,000 = $12,000.\n3. **Test the additional tax.** Kai is 48, under 59½, so the 10% tax applies unless an exception does. He is totally and permanently disabled, which is an exception: $0.\n4. **Compare with the draft.** The draft taxed $42,000 and charged 10% × $42,000 = $4,200; both figures come down.\n\nThe answer is $12,000; $0. On the exam, read code 1 as a prompt to look for an exception, not as a verdict.",
+      "followups": [
+        "Would the answer change if Kai were not disabled?",
+        "How is a direct rollover shown on Form 1040?",
+        "What if the IRA held nondeductible contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01193.mcq-explain-choices": 1,
+    "MCQ-REG-01193.mcq-concept": 1,
+    "MCQ-REG-01193.mcq-steps": 1
+  }
+}

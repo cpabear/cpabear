@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01727",
+  "hash": "8c12b15d5510",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01727.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to explain it in the government-wide analysis of the decrease. The detailed analyses explain why results changed, and they should include facts a reader may not know.\n\n**Omit it, because local readers already know.** This assumes every reader lives in Panda City. Many do not: bondholders, rating agencies, state officials, and researchers read the statements too. GASB 103 calls for facts a reader may not know precisely because not every reader lives in the area.\n\n**Describe it in the letter of transmittal.** The letter of transmittal is for information that does not relate to MD&A's sections. The closure is the cause of a significant change in this year's results, which is a topic of the detailed analyses, so it belongs in MD&A. GASB also encourages governments not to repeat MD&A information in the letter.\n\n**Explain it in the government-wide analysis.** This is the answer. The closure caused the $900,000 drop in sales tax revenue, so the government-wide analysis states the decrease and its cause, objectively and with the amount.\n\n**Present it among the currently known facts for next year.** The final section covers facts, decisions, or conditions expected to affect future financial position or results. The center reopened before year-end, so the closure explains this year's decrease rather than a difference expected in next year's results.\n\nThe test for any item is which of the five sections it serves. A cause of this year's change goes in the detailed analyses; a known fact that will change next year's results goes in the final section.",
+      "followups": [
+        "What policy changes should the government-wide analysis mention?",
+        "What if the center were still closed at issuance?",
+        "Is the letter of transmittal audited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01727.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the government-wide analysis must include. The idea: MD&A is written for readers who may know nothing about the government's community or about governmental accounting. A fact that every resident knows can still be news to a bondholder in another state.\n\nThe rule, under GASB 103: the detailed analyses must explain why the government's financial position and results changed, not merely by how much. The government-wide analysis should include:\n\n- Facts a reader may not know, because not every reader lives in the area.\n- Significant policy changes, such as new tax rates or a hiring freeze.\n- Important economic factors, such as changes in the tax or employment base.\n\nThe analysis should be objective and factual, giving the cause and the amount.\n\nApplied to Panda City: sales tax revenue fell $900,000 because the largest shopping center was closed for five months after a flood. That is the cause of a significant change in this year's results, so the government-wide analysis explains it. The finance director's argument that residents already know fails because MD&A is not written only for residents. And because the center reopened before year-end, the closure explains this year's drop rather than a condition expected to change next year's results.\n\nThe chapter's section [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses) shows a sample paragraph that explains changes with facts like these.",
+      "followups": [
+        "How does MD&A stay objective when the news is bad?",
+        "Should the major fund analysis repeat this explanation?",
+        "What does the final section of MD&A cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01727.mcq-explain-choices": 1,
+    "MCQ-BAR-01727.mcq-concept": 1
+  }
+}

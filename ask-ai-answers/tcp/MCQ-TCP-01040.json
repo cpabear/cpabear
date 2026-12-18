@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01040",
+  "hash": "963435d26e2f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the trust's income is taxed to Sam until his death. A revocable trust is the most common grantor trust: because Sam can revoke it, the Code treats him as owning its assets.\n\n**Taxed to the trust until Sam's death.** This treats the trust as a separate taxpayer from the start. The power to revoke makes it a grantor trust under §676, so while Sam is alive the Code ignores it, and he reports the dividends on his own return. The trust becomes a separate taxpayer only when it becomes irrevocable at his death.\n\n**Kept out of Sam's gross estate.** This confuses probate with the estate tax. The trust does keep the account out of probate, which is Sam's goal, but because he can revoke it until he dies, its assets stay in his gross estate.\n\n**Taxed to Sam until his death.** This is the answer. All of a grantor trust's income, deductions, and credits are taxed to the grantor, and Sam is the grantor. It does not matter whether he withdraws the dividends or leaves them in the account.\n\n**Assets keep Sam's basis after his death.** A carryover basis is the rule for gifts, not for property included in a decedent's gross estate. Because the trust's assets are in Sam's gross estate, their basis becomes their fair market value at his death.\n\n| Stage | Treatment |\n|---|---|\n| While Sam is alive | Grantor trust: its income is taxed to Sam |\n| At Sam's death | Becomes irrevocable and a separate taxpayer; its assets take a basis equal to fair market value |\n| Estate planning | Avoids probate, but the assets stay in the gross estate |",
+      "followups": [
+        "How is the trust taxed after Sam dies?",
+        "Can the trust use a fiscal year after Sam's death?",
+        "Will the trust be simple or complex after his death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a revocable trust is treated during the grantor's life and at death.\n\nA revocable trust, often called a living trust, is a way to hold property so that it passes at death without going through probate. Because the grantor can amend or revoke it at any time, the grantor has not really given anything up, and the tax law treats the trust that way.\n\nThe rule has three parts. During the grantor's life, the trust is a grantor trust under §676, and all of its income is taxed to the grantor. At the grantor's death, it becomes irrevocable and a separate taxpayer, simple or complex under its terms. And because the grantor could revoke it until death, its assets are included in the gross estate, so they take a basis equal to their fair market value at death. The trust avoids probate, but not the estate tax.\n\nFor Sam, that means the dividends of about $25,000 a year are taxed to him while he lives, whether or not he withdraws them. The trust keeps the account out of probate but not out of his gross estate, and at his death the trust's assets take a basis equal to their value then.\n\nThe chapter's section on [Revocable Trusts](/tcp/entity-tax-compliance/trusts#revocable-trusts) summarizes the stages in a table.",
+      "followups": [
+        "What does the §645 election do after Sam's death?",
+        "Which other powers make a trust a grantor trust?",
+        "Who reports the trust's income in the year Sam dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01040.mcq-explain-choices": 1,
+    "MCQ-TCP-01040.mcq-concept": 1
+  }
+}

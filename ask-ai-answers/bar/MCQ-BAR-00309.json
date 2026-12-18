@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00309",
+  "hash": "e43bad654312",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. EVA = NOPAT - (WACC × invested capital). NOPAT is $1,200,000 × (1 - 25%) = $900,000, the capital charge is 11% × $6,000,000 = $660,000, and $900,000 - $660,000 = $240,000.\n\n**$90,000.** This starts from net income instead of NOPAT: ($1,200,000 - $200,000) × 75% = $750,000, and $750,000 - $660,000 = $90,000. Net income has already been charged for interest. The capital charge at the WACC covers the return lenders require as well as shareholders, so subtracting interest too would charge the lenders' return twice.\n\n**$130,000.** This charges the WACC on total assets: $900,000 - 11% × $7,000,000 = $900,000 - $770,000. The capital charge applies to invested capital, the debt and equity that lenders and shareholders supply to finance the division, $6,000,000, not to total assets.\n\n**$150,000.** This uses the 12.5% cost of equity: $900,000 - 12.5% × $6,000,000 = $900,000 - $750,000. The invested capital includes debt, which costs less than equity, so the charge uses the weighted average cost of capital.\n\n**$240,000.** This is the answer. The division earns $240,000 more than its capital costs, so it is creating value.\n\nThe interest expense, total assets, and cost of equity are all there to distract. EVA needs only operating income, the tax rate, invested capital, and the WACC.",
+      "followups": [
+        "Why is NOPAT measured before interest?",
+        "What does a negative EVA tell management?",
+        "How is EVA different from return on investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **economic value added**, a measure of whether a business earns more than the cost of the capital it uses.\n\nThe idea: accounting profit charges for debt through interest, but it charges nothing for the shareholders' money. EVA charges for all of the capital, debt and equity alike, at the rate investors require. What is left is residual income, the profit beyond what investors expect.\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\nEach piece has a precise meaning:\n\n| Piece | Meaning | Northern division |\n|---|---|---:|\n| NOPAT | Operating income × (1 - tax rate), before interest | $1,200,000 × 75% = $900,000 |\n| Invested capital | Debt plus equity supplied by investors | $6,000,000 |\n| WACC | Blended required return of lenders and shareholders | 11% |\n| Capital charge | WACC × invested capital | $660,000 |\n| EVA | NOPAT less the capital charge | $240,000 |\n\nNOPAT is before interest because the capital charge already includes the lenders' required return. The charge uses the WACC because invested capital mixes debt and equity. And it applies to invested capital, not total assets, because only investors' money carries that required return.\n\nA positive EVA means the division creates value. EVA is used mainly to judge existing operations like this one, while NPV is used to choose new projects. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
+      "followups": [
+        "Why does EVA use WACC instead of the cost of equity?",
+        "Can a division with positive net income have negative EVA?",
+        "What makes EVA a form of residual income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00309.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute NOPAT.** Operating income after tax, before interest: $1,200,000 × (1 - 25%) = $900,000. The $200,000 of interest is ignored.\n2. **Identify invested capital.** Debt plus equity: $6,000,000. Total assets of $7,000,000 are not the base.\n3. **Pick the rate.** The weighted average cost of capital, 11%, not the 12.5% cost of equity.\n4. **Compute the capital charge.** 11% × $6,000,000 = $660,000.\n5. **Subtract.** $900,000 - $660,000 = $240,000.\n\nThe answer is $240,000.\n\nOn the exam, EVA questions pack in extra figures. Pick out four: operating income, the tax rate, invested capital, and the WACC. Everything else is noise.",
+      "followups": [
+        "What EBIT would give the division zero EVA?",
+        "What if invested capital were $7,000,000?",
+        "How would a lower WACC change the EVA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00309.mcq-explain-choices": 1,
+    "MCQ-BAR-00309.mcq-concept": 1,
+    "MCQ-BAR-00309.mcq-steps": 1
+  }
+}

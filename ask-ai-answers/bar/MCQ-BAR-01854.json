@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01854",
+  "hash": "82bc0e49bac3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is debit Encumbrances and credit Reserve for Encumbrances. A signed contract for services not yet received is a commitment, and a commitment is recorded only in budgetary accounts.\n\n**Debit Encumbrances; credit Reserve for Encumbrances.** This is the answer. On March 1, Bear City has committed $35,000 of its appropriation to Polar, but Polar has done no work. The entry sets that amount aside so it cannot be committed twice. The credit account, Budgetary Fund Balance Reserved for Encumbrances, goes by several names, but whatever the name, it is a budgetary account.\n\n**Debit Reserve for Encumbrances; credit Encumbrances.** This is the right pair of accounts in the wrong direction. It is the entry the city makes in April, when Polar performs the work and the encumbrance is reversed. On March 1, the encumbrance is being set up.\n\n**Debit Encumbrances; credit Vouchers Payable.** This treats the contract as a liability. A liability arises when goods or services are received. On March 1 nothing has been received, so nothing is owed, and the credit goes to a budgetary reserve.\n\n**Debit Expenditures; credit Vouchers Payable.** This records the expenditure a month early. An encumbrance is not an expenditure. The expenditure is recorded in April, when the services are received, at the amount Polar bills.\n\nThe full life of this contract:\n\n| When | Debit | Credit |\n|---|---|---|\n| March 1: contract signed (estimate) | Encumbrances | Reserve for Encumbrances |\n| April: work done, reverse (estimate) | Reserve for Encumbrances | Encumbrances |\n| April: record expenditure (actual) | Expenditures | Vouchers Payable |",
+      "followups": [
+        "What if Polar bills $36,000 instead of $35,000?",
+        "How does this encumbrance affect the available appropriation?",
+        "Is a contract still open at year-end a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an encumbrance is and how it is first recorded.\n\n**The idea.** A government may not spend more than its appropriations, and the danger comes before any money goes out: two departments could sign contracts against the same remaining authority. Encumbrance accounting prevents that by recording each commitment, such as a purchase order or a signed contract, the moment it is made, so the committed amount is no longer available to anyone else.\n\n**The rule.** An encumbrance is a commitment for goods or services not yet received. It is not an expenditure and not a liability, because nothing has been received and nothing is owed. Its life has three steps:\n\n1. When the order or contract is made, debit Encumbrances and credit Budgetary Fund Balance (Reserve for Encumbrances) at the estimated amount.\n2. When the goods or services arrive, reverse that entry at the estimated amount.\n3. Record the expenditure and the payable at the actual amount.\n\nMeanwhile, the available appropriation is appropriations minus expenditures minus outstanding encumbrances.\n\n**Applied here.** On March 1, Bear City signs the contract, but Polar has done nothing yet. The city records only the budgetary entry, debiting Encumbrances and crediting Reserve for Encumbrances $35,000, which cuts its available appropriation by $35,000. The expenditure and the voucher payable wait until April, when Polar performs the work.\n\nSee [Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances).",
+      "followups": [
+        "What entries does the city make in April?",
+        "What other names does the reserve account go by?",
+        "Does an encumbrance reduce reported fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01854.mcq-explain-choices": 1,
+    "MCQ-BAR-01854.mcq-concept": 1
+  }
+}

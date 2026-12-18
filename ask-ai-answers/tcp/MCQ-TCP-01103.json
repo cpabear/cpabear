@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01103",
+  "hash": "684428d9730e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,700. The built-in gains tax applies three limits in turn: each asset's built-in gain at conversion, NUBIG over the recognition period, and, each year, taxable income computed as if the corporation were a C corporation.\n\n**$10,500.** This taxes the wrong part of the gain. The land rose $110,000 in value before conversion ($210,000 - $100,000) and $50,000 after it ($260,000 - $210,000). The tax reaches only the built-in part, but 21% × $50,000 = $10,500 taxes the appreciation after conversion instead.\n\n**$14,700.** This is the answer. The land's recognized built-in gain is $110,000, well under the $300,000 of NUBIG, but Grizzly's taxable income computed as if it were a C corporation is only $70,000. The gain taxed this year is capped at $70,000, and 21% × $70,000 = $14,700.\n\n**$23,100.** This stops after the first two limits: 21% × $110,000. It skips the annual taxable income limit, which holds the gain taxed in 2026 to $70,000.\n\n**$33,600.** This taxes the whole $160,000 gain at 21%, as if Grizzly were still a C corporation. It ignores both the built-in gain limit and the taxable income limit.\n\n| Limit | Amount |\n|---|---:|\n| Gain on the sale | $160,000 |\n| Built-in gain at conversion | 110,000 |\n| NUBIG available | 300,000 |\n| Taxable income as if a C corporation | 70,000 |\n| Gain taxed in 2026 (the smallest) | $70,000 |\n\nThe $40,000 that the taxable income limit holds back is not forgiven. It carries to 2027, which is still within the recognition period (2024 through 2028), and is treated as recognized built-in gain then.",
+      "followups": [
+        "What happens to the $40,000 carried to 2027?",
+        "Does Grizzly's shareholder still report the full $160,000 gain?",
+        "What if Grizzly sold the land in 2029 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the built-in gains tax limits the gain it taxes. The idea: a C corporation that elects S status should not escape the corporate tax on appreciation that built up while it was a C corporation. So §1374 taxes that appreciation, at 21%, when the S corporation recognizes it during the 5-year recognition period.\n\nThe rule has three ceilings:\n\n- **Each asset.** Recognized built-in gain on a sale is the lesser of the gain or the asset's built-in gain on the conversion date.\n- **NUBIG.** Total recognized built-in gain over the period cannot exceed net unrealized built-in gain.\n- **Taxable income.** In any year, the gain taxed cannot exceed the corporation's taxable income computed as if it were a C corporation. Any excess carries to later years in the period.\n\nApplied to Grizzly: the land's gain is $160,000, but only $110,000 of it is built-in gain, which fits within the $300,000 of NUBIG. Grizzly's operating losses bring its taxable income, computed as if it were a C corporation, down to $70,000, so only $70,000 is taxed in 2026: 21% × $70,000 = $14,700. The other $40,000 carries to 2027. The shareholders still report the full $160,000 gain, and the tax passes through to them as a loss.\n\nThe chapter's table of these elements is in [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "followups": [
+        "Why is the rate the highest corporate rate?",
+        "How is NUBIG measured on the conversion date?",
+        "Can a C year NOL also reduce this tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01103.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Grizzly converted on January 1, 2024, so the period runs through December 31, 2028. The 2026 sale is inside it.\n2. **Find the gain.** $260,000 - $100,000 = $160,000.\n3. **Find the land's built-in gain at conversion.** $210,000 - $100,000 = $110,000. Recognized built-in gain is the lesser of $160,000 or $110,000: $110,000.\n4. **Apply the NUBIG ceiling.** $300,000 of NUBIG is available, so all $110,000 still counts.\n5. **Apply the taxable income limit.** Taxable income as if a C corporation is $70,000, so only $70,000 is taxed this year.\n6. **Compute the tax.** 21% × $70,000 = $14,700. The other $40,000 carries to 2027.\n\nThe tax is $14,700. On the exam, line up all three limits before you multiply by 21%.",
+      "followups": [
+        "What if taxable income were $150,000 instead?",
+        "How would a C year NOL change the tax?",
+        "How do C year business credits reduce the tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01103.mcq-explain-choices": 1,
+    "MCQ-TCP-01103.mcq-concept": 1,
+    "MCQ-TCP-01103.mcq-steps": 1
+  }
+}

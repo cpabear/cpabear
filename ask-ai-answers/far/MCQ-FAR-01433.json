@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01433",
+  "hash": "9f29422f94b2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 69.5 days. The cash conversion cycle is days in inventory plus days sales outstanding minus days payables outstanding, so all three pieces have to be computed first.\n\n**69.5 days.** Days in inventory are 365 ÷ 5.0 = 73.0. Days sales outstanding are 365 ÷ 10.0 = 36.5. DPO is ending accounts payable divided by cost of goods sold per day: $1,095,000 ÷ 365 = $3,000, and $120,000 ÷ $3,000 = 40.0. The cycle is 73.0 + 36.5 - 40.0 = 69.5 days.\n\n**85.5 days.** This divides payables by net sales per day, $1,825,000 ÷ 365 = $5,000, which gives a DPO of 24.0 days and a cycle of 73.0 + 36.5 - 24.0 = 85.5. Payables come from buying inventory at cost, so they are compared with cost of goods sold, not sales.\n\n**109.5 days.** This is 73.0 + 36.5, the operating cycle: the time from acquiring inventory to collecting cash from the sale. The cash conversion cycle goes one step further and subtracts the days Panda takes to pay its suppliers, because the suppliers finance that part of the cycle.\n\n**149.5 days.** This adds DPO: 73.0 + 36.5 + 40.0. Paying suppliers later shortens the time Panda's own cash is tied up, so DPO is subtracted, not added.\n\n| Piece | Computation | Days |\n|---|---|---:|\n| Days in inventory | 365 ÷ 5.0 | 73.0 |\n| Days sales outstanding | 365 ÷ 10.0 | 36.5 |\n| Less DPO | $120,000 ÷ ($1,095,000 ÷ 365) | (40.0) |\n| Cash conversion cycle | | 69.5 |",
+      "followups": [
+        "How could Panda shorten its cash conversion cycle?",
+        "What if DPO used purchases instead of cost of goods sold?",
+        "Is a very high DPO always a good sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cash conversion cycle (CCC): the number of days between paying suppliers for inventory and collecting cash from customers. A shorter cycle means the company's own cash is tied up in operations for less time.\n\nThe rule: CCC = days in inventory + days sales outstanding - days payables outstanding.\n\n- **Days in inventory** = 365 ÷ inventory turnover: how long goods sit before they sell.\n- **Days sales outstanding** = 365 ÷ A/R turnover: how long customers take to pay.\n- **Days payables outstanding** = ending accounts payable ÷ (cost of goods sold ÷ 365): how long the company takes to pay its suppliers. These days are subtracted, because during them the supplier, not the company, is financing the inventory.\n\nApplied to Panda: days in inventory are 365 ÷ 5.0 = 73.0, and days sales outstanding are 365 ÷ 10.0 = 36.5. Cost of goods sold per day is $1,095,000 ÷ 365 = $3,000, so DPO is $120,000 ÷ $3,000 = 40.0 days. The cycle is 73.0 + 36.5 - 40.0 = 69.5 days. Net sales are not needed: the turnovers already reflect them, and DPO uses cost of goods sold.\n\nThe chapter works a full example in [Cash Conversion Cycle (CCC)](/far/specialized-reporting/financial-ratio-analysis#cash-conversion-cycle-ccc).",
+      "followups": [
+        "How does the operating cycle differ from the CCC?",
+        "Why are inventory and payables compared with cost of goods sold?",
+        "How does faster collection change the cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01433.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Days in inventory.** 365 ÷ 5.0 = 73.0 days.\n2. **Days sales outstanding.** 365 ÷ 10.0 = 36.5 days.\n3. **Cost of goods sold per day.** $1,095,000 ÷ 365 = $3,000.\n4. **Days payables outstanding.** $120,000 ÷ $3,000 = 40.0 days.\n5. **Combine.** 73.0 + 36.5 - 40.0 = 69.5 days.\n\nThe cash conversion cycle is 69.5 days. On the exam, compute each of the three pieces on its own line, then add the first two and subtract DPO.",
+      "followups": [
+        "What if Panda's A/R turnover rose to 12.0?",
+        "How would paying suppliers in 30 days change the cycle?",
+        "What is Panda's operating cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01433.mcq-explain-choices": 1,
+    "MCQ-FAR-01433.mcq-concept": 1,
+    "MCQ-FAR-01433.mcq-steps": 1
+  }
+}

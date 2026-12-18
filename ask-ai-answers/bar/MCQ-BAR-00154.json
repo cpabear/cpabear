@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00154",
+  "hash": "f66f14486e75",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,150 unfavorable. Work backward from the quantity variance to the pounds used, then compare what they cost with their standard cost.\n\n**$850 favorable.** This is the total materials variance: $47,150 actual against the $48,000 standard cost allowed (12,000 × $4.00). It combines the $1,150 unfavorable price variance with the $2,000 favorable quantity variance.\n\n**$1,150 unfavorable.** This is the answer. A $2,000 favorable quantity variance at $4.00 means $2,000 ÷ $4.00 = 500 pounds fewer than allowed, or 11,500 pounds. Sun Bear bought exactly what it used, so it bought 11,500 pounds. At standard they would cost 11,500 × $4.00 = $46,000, and Sun Bear paid $47,150, which is $1,150 over standard, or $4.10 a pound.\n\n**$1,200 unfavorable.** This applies the $0.10 price difference to the 12,000 pounds allowed: 12,000 × $0.10. The price variance applies to the pounds actually bought, 11,500.\n\n**$2,850 favorable.** This adds the 500 pounds to the standard quantity instead of subtracting them: 12,500 × $4.00 = $50,000, and $47,150 - $50,000 = -$2,850. A favorable quantity variance means less material was used than allowed.\n\nBecause purchases equaled usage, the price variance is the same whether it is measured at purchase or at use.",
+      "followups": [
+        "Why does buying exactly what was used simplify this?",
+        "What actual price per pound did Sun Bear pay?",
+        "How do the two variances net to $850 favorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the materials variances worked backward.\n\nTwo variances connect three amounts:\n\n| Actual cost (AQ × AP) | Actual quantity at standard price (AQ × SP) | Standard cost allowed (SQ × SP) |\n|---:|---:|---:|\n| $47,150 | 11,500 × $4.00 = $46,000 | 12,000 × $4.00 = $48,000 |\n\n- **Price variance** = AQ × (AP - SP), the step from the first amount to the second.\n- **Quantity variance** = (AQ - SQ) × SP, the step from the second to the third.\n\nThe stem gives the first and third amounts and the second step, so the middle amount is the key. The quantity variance is priced at standard, so it converts straight into pounds: -$2,000 ÷ $4.00 = -500 pounds, and AQ = 12,000 - 500 = 11,500. The price variance is then $47,150 - $46,000 = $1,150 unfavorable.\n\nSun Bear used less material than allowed but paid $4.10 a pound against a $4.00 standard. The two variances net to $850 favorable, the full gap between actual cost and the standard cost allowed. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "followups": [
+        "When must the price variance use pounds purchased instead?",
+        "Why is the quantity variance priced at standard?",
+        "What if the quantity variance had been $2,000 unfavorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Turn the quantity variance into pounds.** (AQ - 12,000) × $4.00 = -$2,000, so AQ - 12,000 = -500, and AQ = 11,500 pounds.\n2. **Price the actual pounds at standard.** 11,500 × $4.00 = $46,000.\n3. **Compare with actual cost.** $47,150 - $46,000 = $1,150. Sun Bear paid more than standard, so unfavorable.\n4. **Check the price.** $47,150 ÷ 11,500 = $4.10, and 11,500 × ($4.10 - $4.00) = $1,150.\n5. **Check the total.** Standard cost allowed: 12,000 × $4.00 = $48,000. $47,150 - $48,000 = -$850, which equals $1,150 U less $2,000 F.\n\nThe answer is $1,150 unfavorable.\n\nOn the exam, enter a favorable variance as a negative number. Keeping the sign makes the backward step come out as fewer pounds, not more.",
+      "followups": [
+        "What if the material had cost $45,000 in total?",
+        "Who would answer for the price variance?",
+        "What if Sun Bear had bought more than it used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00154.mcq-explain-choices": 1,
+    "MCQ-BAR-00154.mcq-concept": 1,
+    "MCQ-BAR-00154.mcq-steps": 1
+  }
+}

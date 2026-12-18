@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01738",
+  "hash": "c24e92161e05",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $383,000. To go from GAAP back to the budgetary basis, reverse each budgetary-to-GAAP adjustment: subtract year-end encumbrances, add the goods received against beginning encumbrances, and add back the inventory decrease.\n\n**$313,000.** This leaves out the beginning encumbrances: $410,000 - $115,000 + $18,000. The $70,000 of goods ordered last year and received this year are GAAP expenditures this year, but they were charged to last year's budget, so this year's budgetary expenditures are $70,000 lower and the budgetary net change is $70,000 higher.\n\n**$347,000.** This handles the encumbrances correctly but subtracts the inventory decrease: $410,000 - $115,000 + $70,000 - $18,000. When inventory falls, the consumption method charges more to expenditures than was bought this year. The budget charges supplies only when bought, so budgetary expenditures are $18,000 lower and the budgetary net change is $18,000 higher.\n\n**$383,000.** This is the answer: $410,000 - $115,000 + $70,000 + $18,000 = $383,000.\n\n**$437,000.** This applies the adjustments in the direction that goes from budgetary to GAAP, as in the chapter's example reconciliation: $410,000 + $115,000 - $70,000 - $18,000. Starting from GAAP, every sign flips.\n\n| Item | Budgetary to GAAP | GAAP to budgetary |\n|---|---|---|\n| Year-end encumbrances | Add | Subtract |\n| Goods received against beginning encumbrances | Subtract | Add |\n| Inventory decrease (consumption method) | Subtract | Add |\n\nThe $350,000 final budget figure is not needed for the actual column; it is used only for the variance.",
+      "followups": [
+        "How would an inventory increase change the answer?",
+        "Is the reconciliation posted to the general ledger?",
+        "What if there were no beginning encumbrances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of budgetary amounts to GAAP amounts, worked in reverse.\n\nThe idea: the budgetary comparison schedule and the GAAP fund statements describe the same year under different rules. The reconciliation lists each difference so a reader can walk from one number to the other. Each item has a direction, and walking the other way reverses it.\n\nThe rule, going from the budgetary to the GAAP net change in fund balance:\n\n- Add encumbrances outstanding at year-end (budgetary expenditures, not GAAP expenditures).\n- Subtract the goods received this year against beginning encumbrances (GAAP expenditures this year, charged to last year's budget).\n- Add an increase in inventory, or subtract a decrease, when GAAP uses the consumption method and the budget charges supplies when bought.\n\nThe reconciliation is a schedule, not a set of journal entries; nothing is posted to the ledger.\n\nApplied to Bear City, starting from GAAP and reversing each item: $410,000 - $115,000 (year-end encumbrances) + $70,000 (beginning encumbrances) + $18,000 (inventory decrease) = $383,000. The $350,000 final budget figure matters only for the variance column: $383,000 - $350,000 = $33,000 favorable.\n\nThe chapter's [Example Reconciliation](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-reconciliation) shows the same items going from budgetary to GAAP.",
+      "followups": [
+        "Where is the reconciliation presented?",
+        "How would a transfer budgeted as an expenditure be reconciled?",
+        "What type of difference are encumbrances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01738.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the GAAP net change.** $410,000.\n2. **Subtract year-end encumbrances.** The budget charged them; GAAP did not. $410,000 - $115,000 = $295,000.\n3. **Add the goods received against beginning encumbrances.** GAAP charged them this year; the budget charged them last year. $295,000 + $70,000 = $365,000.\n4. **Add back the inventory decrease.** GAAP charged $18,000 more than was bought; the budget charges purchases only. $365,000 + $18,000 = $383,000.\n5. **Leave out the final budget.** The $350,000 projection belongs to the variance column.\n\nThe budgetary net change is $383,000. On the exam, write each adjustment in its usual direction, from budgetary to GAAP, then flip every sign when the question starts from GAAP.",
+      "followups": [
+        "What is the final-to-actual variance for the net change?",
+        "How would the answer change under the purchases method?",
+        "Why do beginning encumbrances raise the budgetary result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01738.mcq-explain-choices": 1,
+    "MCQ-BAR-01738.mcq-concept": 1,
+    "MCQ-BAR-01738.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00793",
+  "hash": "17f06d779f36",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00793.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,150,000. In a governmental fund, the face amount of bonds issued is an other financing source, a premium is an additional other financing source, and issuance costs are reported separately as debt service expenditures.\n\n**$0.** This treats the bonds as a liability of the fund, as the government-wide statements do. A governmental fund uses the current financial resources focus and reports no long-term debt, so the proceeds are an other financing source rather than a liability.\n\n**$5,000,000.** This reports only the face amount. The bonds sold at 103, so the premium is $5,000,000 × 3% = $150,000. In a governmental fund the premium is also an other financing source; it is not deferred and amortized, because the fund reports no debt to attach it to.\n\n**$5,075,000.** This is the cash the city kept, $5,150,000 - $75,000: it nets the issuance costs against the proceeds. Issuance costs are reported separately as debt service expenditures, whether the city pays them itself or pays them from the proceeds.\n\n**$5,150,000.** This is the answer: $5,000,000 × 103% = $5,150,000, made up of the $5,000,000 face amount and the $150,000 premium, both other financing sources. The fund also reports $75,000 of expenditures for the issuance costs.\n\nThe 4% interest rate and the 20-year term do not affect the proceeds. They matter only later, for interest payments and, government-wide, for amortizing the premium.",
+      "followups": [
+        "What if the bonds had sold at 98?",
+        "How do the government-wide statements report the issuance costs?",
+        "When does the fund report interest on these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00793.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund reports a bond issue, which shows how differently the two views treat the same cash.\n\nA governmental fund reports no long-term debt. So it reports the cash a bond issue brings in as a flow, an **other financing source**, and records each piece separately:\n\n| Piece | Governmental fund | Government-wide statements |\n|---|---|---|\n| Face amount | Other financing source | Liability |\n| Premium | Other financing source | Added to the liability, then amortized |\n| Discount | Other financing use | Deducted from the liability, then amortized |\n| Issuance costs | Debt service expenditures | Expensed when incurred (other than prepaid bond insurance) |\n\nNothing is deferred or amortized in the fund, because there is no debt there to carry it.\n\nFor Bear City's library bonds, the capital projects fund records:\n\n```journal\nJul 1, Year 1\nDr. Cash[a] 5,075,000\nDr. Expenditures (bond issuance costs)[xp] 75,000\nCr. Other financing sources (bonds issued)[ofs] 5,000,000\nCr. Other financing sources (premium on bonds)[ofs] 150,000\n```\n\nOther financing sources total $5,000,000 + $150,000 = $5,150,000. Government-wide, Bear City reports a liability of $5,150,000 at issuance on July 1, the bonds plus the unamortized premium, and amortizes the premium over the 20 years, so by December 31, Year 1, the liability is a little lower. It also expenses the $75,000 of issuance costs. See [Bond Premiums and Issuance Costs](/far/specialized-reporting/governmental-accounting#bond-premiums-and-issuance-costs).",
+      "followups": [
+        "Why isn't the premium amortized in the capital projects fund?",
+        "What if the underwriter withheld the issuance costs?",
+        "How is prepaid bond insurance treated government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00793.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Translate the price.** \"At 103\" means 103% of face: $5,000,000 × 103% = $5,150,000 of proceeds before costs.\n2. **Split the proceeds.** Face amount: $5,000,000. Premium: $5,150,000 - $5,000,000 = $150,000. In a governmental fund, both are other financing sources.\n3. **Keep the issuance costs separate.** The $75,000 is a debt service expenditure, even though it was paid from the proceeds. It does not reduce the other financing sources. The cash the fund keeps is $5,150,000 - $75,000 = $5,075,000.\n4. **Set aside the rest.** The 4% interest rate and the 20-year term do not change the proceeds.\n5. **Add the other financing sources.** $5,000,000 + $150,000 = $5,150,000.\n\nThe answer is $5,150,000.\n\nOn the exam, think gross in a governmental fund: face, premium, discount, and issuance costs each get their own line. Dropping the premium or netting the issuance costs produces two of the wrong choices.",
+      "followups": [
+        "What would the fund report as expenditures from the issue?",
+        "How does the fund report spending on the library itself?",
+        "What liability do governmental activities report at issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00793.mcq-explain-choices": 2,
+    "MCQ-FAR-00793.mcq-concept": 2,
+    "MCQ-FAR-00793.mcq-steps": 2
+  }
+}

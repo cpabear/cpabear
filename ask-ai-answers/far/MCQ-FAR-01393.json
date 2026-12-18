@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01393",
+  "hash": "419602644d60",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is investments the board has designated as a quasi-endowment. The liquidity note starts from financial assets and subtracts those that donors or the board have put out of reach or that will not turn into cash within a year, and a board designation is one of them.\n\n**Prepaid insurance.** Prepaid expenses are not financial assets. They will be used up, not turned into cash, so they never enter the computation, and there is nothing to subtract. Grizzly's note leaves out its $15,000 of prepaid expenses and its property for the same reason.\n\n**Program fees receivable due in 30 days.** These are financial assets that will become cash well within the year, with no limit on their use. They stay in the total, like Grizzly's $30,000 of accounts receivable.\n\n**Pledge for general operations due March 31, Year 2.** The pledge is with donor restrictions only because of time, and that time runs out within the year. Once collected, the cash is available for general expenditures, so the pledge stays in. Grizzly's pledge, by contrast, is subtracted because it is restricted to the bear enclosure and mostly due in later years.\n\n**Board-designated quasi-endowment.** This is the answer. A designation stays in net assets without donor restrictions, but it is an internal limit on spending, so the note subtracts it, as Grizzly subtracts its $150,000 land reserve. The qualitative part can explain that the board could undo the designation by a vote if needed.\n\n| Item | Financial asset? | Available within a year? |\n|---|---|---|\n| Prepaid insurance | No | Not in the computation |\n| Program fees receivable | Yes | Yes |\n| Pledge for general operations due in March | Yes | Yes |\n| Quasi-endowment | Yes | No, subtracted |",
+      "followups": [
+        "Is cash restricted to a program subtracted too?",
+        "Where does an unused line of credit go?",
+        "Why is a perpetual endowment always subtracted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the quantitative part of an NFP's liquidity and availability note is built.\n\nThe idea: readers want to know how much money the NFP could actually use for its general needs over the next year. So the note starts with assets that are cash or will become cash, then takes out anything that cannot be used freely in that time.\n\nThe rule (ASC 958-210-50): the note discloses the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date. It:\n\n1. Starts with **financial assets**: cash, receivables, pledges, and investments. Prepaid expenses and property never enter it.\n2. Subtracts financial assets that donors or the board have put out of reach, such as perpetual endowments, donor-restricted cash, and board designations.\n3. Subtracts financial assets that will not become cash within the year, such as a pledge installment due later.\n\nA board designation is subtracted even though it stays in net assets without donor restrictions, because it is an internal limit on spending.\n\nApplied to Bruin: the prepaid insurance is not a financial asset. The program fees receivable and the pledge for general operations due in March become cash within the year with no purpose limit, so they stay. The quasi-endowment is board-designated, so Bruin subtracts it, just as Grizzly subtracts its $150,000 land reserve to reach $1,194,000.\n\nSee [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "followups": [
+        "What goes in the qualitative part of the note?",
+        "Would a pledge due in Year 3 be subtracted?",
+        "How did Grizzly reach $1,194,000 available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01393.mcq-explain-choices": 1,
+    "MCQ-FAR-01393.mcq-concept": 1,
+    "MCQ-FAR-01393.mcq-remember": 1
+  }
+}

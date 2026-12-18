@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00445",
+  "hash": "5422c113456f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The stock was in a trust Sam could revoke, so it is included in his gross estate, and its basis steps up to its $100,000 fair market value at his death. The trust then sells it for $110,000.\n\n**$0.** This treats assets in a revocable trust as passing free of any further income tax. The trust avoids probate, but that does not exempt a later sale. After Sam's death the trust is a separate taxpayer with a $100,000 basis, and the $10,000 of appreciation after his death is taxed.\n\n**$10,000.** This is the answer: $110,000 - $100,000 = $10,000. The gain is long-term even though the trust sold the stock within a year of Sam's death, because property acquired from a decedent is treated as held for more than one year.\n\n**$60,000.** This is the appreciation during Sam's life: $100,000 - $40,000. The step-up in basis at his death means that gain is never taxed, to Sam or to the trust.\n\n**$70,000.** This uses Sam's $40,000 cost as a carryover basis, as for a gift: $110,000 - $40,000. Putting the stock in the trust in 2018 did not take it out of Sam's estate. Because he could revoke the trust, the stock is included in his gross estate, and property included in a decedent's gross estate takes a basis equal to its fair market value at death.\n\nBecause no alternate valuation election is made, the basis is the value on the date of death, $100,000.",
+      "followups": [
+        "Who was taxed on the trust's income before Sam died?",
+        "Is the trust simple or complex after Sam's death?",
+        "Could the trust use a fiscal year after Sam's death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a revocable trust when its grantor dies.\n\nDuring Sam's life, the trust was a grantor trust: he could revoke it, so he was treated as owning the stock, and its income was taxed to him. At his death the trust became irrevocable and a separate taxpayer.\n\nTwo results follow from the fact that Sam could revoke the trust until he died:\n\n- **The stock stays in his gross estate.** A revocable trust avoids probate, but it does not remove assets from the gross estate.\n- **The stock's basis steps up.** Property included in a decedent's gross estate takes a basis equal to its fair market value at death. With no alternate valuation election, that is the $100,000 value on March 1, 2026.\n\n| Item | Amount |\n|---|---:|\n| Amount realized, November 2026 | $110,000 |\n| Basis, fair market value at Sam's death | (100,000) |\n| Gain recognized by the trust | $10,000 |\n\nThe $60,000 of appreciation while Sam was alive is never taxed. Only the $10,000 that built up after his death is, and it is long-term because property acquired from a decedent is treated as held for more than one year. See [Revocable Trusts](/tcp/entity-tax-compliance/trusts#revocable-trusts).",
+      "followups": [
+        "Why doesn't a revocable trust keep assets out of the estate?",
+        "What would the §645 election change for this trust?",
+        "Who reports the trust's income for January and February 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00445.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the trust's status at the sale.** Sam died on March 1, 2026, so when the trust sells in November it is irrevocable and a separate taxpayer.\n2. **Decide whether the stock is in Sam's gross estate.** He could revoke the trust until he died, so it is. Avoiding probate does not change that.\n3. **Find the basis.** Property included in the gross estate takes its fair market value at death. No alternate valuation election is made, so the basis is $100,000.\n4. **Compute the gain.** $110,000 - $100,000 = $10,000.\n5. **Check the holding period.** Property acquired from a decedent is treated as held for more than one year, so the gain is long-term.\n\nThe answer is $10,000.\n\nOnce the facts show the property was in the decedent's gross estate, set his original cost aside. Cost carries over for a gift during life, not for property included in the estate.",
+      "followups": [
+        "What if the stock had sold for $95,000 instead?",
+        "Why is the gain long-term after only eight months?",
+        "Is the $10,000 gain part of the trust's DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00445.mcq-explain-choices": 1,
+    "MCQ-TCP-00445.mcq-concept": 1,
+    "MCQ-TCP-00445.mcq-steps": 1
+  }
+}

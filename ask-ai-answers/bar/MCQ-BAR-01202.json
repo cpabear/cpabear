@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01202",
+  "hash": "89b68370e09c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $960,000. Current expenditures are the costs of running departments day to day: the police salaries and the parks supplies, $900,000 + $60,000 = $960,000.\n\n**$960,000.** This is the answer. Classification by character sorts spending by what kind it was. Salaries and supplies are current. The other items each belong to a different character: the $250,000 street sweeper is capital outlay, the note's $100,000 of principal and $20,000 of interest are debt service, and the $80,000 grant to Grizzly County is intergovernmental.\n\n**$980,000.** This counts the $20,000 of interest as current: $960,000 + $20,000 = $980,000. Interest on long-term debt is debt service, the same character as the principal it is paid with. It is not an operating cost of a department.\n\n**$1,040,000.** This counts the grant as current: $960,000 + $80,000 = $1,040,000. A payment to another government is its own character, intergovernmental, even though the money supports an ordinary service like a library.\n\n**$1,210,000.** This counts the street sweeper as current: $960,000 + $250,000 = $1,210,000. Spending to acquire a capital asset is capital outlay, however routine the asset seems.\n\nAll four characters together account for the fund's $1,410,000 of expenditures: $960,000 current + $80,000 intergovernmental + $250,000 capital outlay + $120,000 debt service.",
+      "followups": [
+        "How would these expenditures be classified by function instead?",
+        "Is the street sweeper ever an expense in the fund?",
+        "What if the grant went to a nonprofit instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund classifies its expenditures. The statement of revenues, expenditures, and changes in fund balances sorts them two ways.\n\n**Character** says what kind of spending it was. There are four:\n\n| Character | What it covers | Bear City, Year 2 |\n|---|---|--:|\n| Current | Salaries, supplies, services | $960,000 |\n| Intergovernmental | Payments to other governments | 80,000 |\n| Capital outlay | Acquiring capital assets | 250,000 |\n| Debt service | Principal and interest | 120,000 |\n| Total | | $1,410,000 |\n\n**Function** says what the spending was for: general government, public safety, public works, health and welfare, culture and recreation, and so on. The two classifications cut across each other. The police salaries are current by character and public safety by function; the parks supplies are current by character and culture and recreation by function.\n\nThe question asks only for the current character, so it comes down to sorting each item. Salaries and supplies are the ordinary costs of operating departments, which is what current means. The sweeper buys a capital asset, the note payments repay borrowing, and the grant goes to another government, so each falls into another character. That leaves $900,000 + $60,000 = $960,000. See [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
+      "followups": [
+        "Why is interest grouped with principal rather than current?",
+        "How do the government-wide statements report the street sweeper?",
+        "Which function would the street sweeper fall under?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by character.** Police salaries, $900,000: current. Parks supplies, $60,000: current. Street sweeper, $250,000: capital outlay. Note principal, $100,000, and interest, $20,000: debt service. Grant to Grizzly County, $80,000: intergovernmental.\n2. **Add the current items.** $900,000 + $60,000 = $960,000.\n3. **Check the total.** $960,000 + $80,000 + $250,000 + $120,000 = $1,410,000, which equals the six items listed: $900,000 + $60,000 + $250,000 + $100,000 + $20,000 + $80,000 = $1,410,000.\n\nThe answer is $960,000.\n\nOn the exam, read whether the question asks for character (what kind of spending) or function (what it was for). Each wrong choice here adds one item from another character to the current total.",
+      "followups": [
+        "What would debt service expenditures total here?",
+        "Would a payment to a school district be intergovernmental?",
+        "Does character classification apply to proprietary funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01202.mcq-explain-choices": 1,
+    "MCQ-BAR-01202.mcq-concept": 1,
+    "MCQ-BAR-01202.mcq-steps": 1
+  }
+}

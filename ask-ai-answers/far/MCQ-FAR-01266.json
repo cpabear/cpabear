@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01266",
+  "hash": "dd427f9a7a27",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. Noncash consideration is measured at fair value, and when that cannot be reasonably estimated, the consideration is measured by reference to the standalone selling price of what the seller promised.\n\n**$20,000.** This counts only the cash Panda paid. The 1,000 shares are also consideration for the machine, so they belong in the transaction price. Leaving them out understates revenue.\n\n**$70,000.** This values the shares at Panda's book value, 1,000 × $50 = $50,000, and adds the $20,000 of cash. Book value is an accounting number for Panda's equity, not a fair value, and the rule does not fall back on it.\n\n**$95,000.** This is the answer. Bear cannot estimate the shares' fair value, so it measures the total consideration by the machine's standalone selling price, $95,000. That amount covers the cash and the shares together: $20,000 of cash and shares measured at $75,000.\n\n**$115,000.** This values the shares at the full $95,000 standalone selling price and then adds the cash. The standalone selling price measures what Bear receives for the machine as a whole, so adding the cash counts it twice.\n\nThe machine's $60,000 cost is cost of goods sold, recognized when control passed on July 1. It does not affect revenue.",
+      "followups": [
+        "What if the shares had a quoted market price?",
+        "How does Bear account for the shares after receiving them?",
+        "Would a later change in the shares' value change revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure noncash consideration. Sometimes a customer pays with something other than cash, such as goods, services, or shares. The seller still needs a dollar amount for the transaction price.\n\nThe rule: noncash consideration is measured at its fair value at contract inception. If that fair value cannot be reasonably estimated, the seller measures it indirectly, by reference to the standalone selling price of the goods or services it promised. Later changes in fair value that come only from the form of the consideration, such as a share price moving, do not change the transaction price.\n\nBear received $20,000 of cash and 1,000 shares of a privately held company whose fair value it cannot reasonably estimate. So it falls back on the machine's standalone selling price, the $95,000 it charges other customers. The transaction price is $95,000, made up of the $20,000 of cash and shares measured at $75,000. Bear recognizes $95,000 of revenue when control passes on July 1. Panda's $50 book value per share is not a measure of fair value and plays no part.\n\nSee [Noncash Consideration](/far/special-topics-and-transactions/revenue-recognition#noncash-consideration).",
+      "followups": [
+        "Does the shares' value at year-end matter for revenue?",
+        "When does Bear account for the shares as an investment?",
+        "How would payment in goods instead of shares be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the consideration.** $20,000 of cash plus 1,000 Panda shares.\n2. **Try fair value first.** Bear cannot reasonably estimate the shares' fair value, so it cannot use it.\n3. **Fall back on standalone selling price.** The machine sells for $95,000 on its own, so the total consideration is measured at $95,000.\n4. **Split it, if asked.** Shares = $95,000 - $20,000 of cash = $75,000.\n5. **Recognize revenue when control passes.** July 1, Year 1: $95,000.\n6. **Set aside the distractors.** Book value of $50 a share and the $60,000 cost do not measure revenue.\n\nRevenue is $95,000. On the exam, when fair value is unavailable, the standalone selling price measures the whole package, cash included.",
+      "followups": [
+        "What is Bear's gross profit on the machine?",
+        "What entry records the machine sale?",
+        "What if the shares were worth $80,000 at inception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01266.mcq-explain-choices": 1,
+    "MCQ-FAR-01266.mcq-concept": 1,
+    "MCQ-FAR-01266.mcq-steps": 1
+  }
+}

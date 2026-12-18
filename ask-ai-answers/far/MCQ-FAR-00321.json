@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00321",
+  "hash": "2cdcd5c0507f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $576,000. Correct the control account for what it missed, then add what neither record has: $530,000 + $15,000 + $22,000 + $9,000 = $576,000. Starting from the subledger gives the same total: $545,000 + $22,000 + $9,000 = $576,000.\n\n**$545,000.** This takes the subledger as correct. The subledger does include the $15,000 invoice the control account missed, but it still lacks the $22,000 of goods received without an invoice and the $9,000 of held checks.\n\n**$554,000.** This leaves out the $22,000 of goods received on December 29: $530,000 + $15,000 + $9,000. Grizzly owes for goods once it receives them, whether or not the invoice has arrived. This is an unrecorded liability that a reconciliation between the two records cannot find, because it is in neither.\n\n**$567,000.** This leaves the held checks as payments: $530,000 + $15,000 + $22,000. Checks written and recorded on December 30 but not mailed until January 8 paid no one in Year 1. The $9,000 is added back to accounts payable, and to cash.\n\n**$576,000.** This is the answer: the control account of $530,000, plus the $15,000 invoice it missed, the $22,000 of unbilled goods received, and the $9,000 of held checks.\n\nThe $18,000 purchase order is there to distract. Goods ordered but not yet shipped or received are a commitment, not a liability, so it is in no choice's total.",
+      "followups": [
+        "What entry corrects the control account for the invoice?",
+        "What entry adds back the held checks?",
+        "What else does a search for unrecorded liabilities look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what it takes to report accounts payable correctly at year-end: reconciling the two records, and then looking past them.\n\n**Reconcile the subledger and the control account.** The subledger total should equal the general ledger's control account. When they differ, trace each difference and correct the record that is wrong. Here the $15,000 invoice was posted to the subledger but not the ledger, so the ledger is wrong and is corrected. That explains the whole $15,000 difference ($545,000 - $530,000).\n\n**Agreement does not prove completeness.** An invoice that has not arrived is in neither record. At year-end, look for unrecorded liabilities: goods received with no recorded invoice, like the $22,000 received on December 29, and services received but not yet billed. Both are accrued.\n\n**Two cut-off items work in opposite directions:**\n\n| Item | Treatment | Effect |\n|---|---|---|\n| Checks recorded but held until after year-end | Add back to cash and accounts payable | +$9,000 |\n| Purchase order for goods not yet received | A commitment, not a liability | $0 |\n\nPutting it together: $530,000 + $15,000 + $22,000 + $9,000 = $576,000. See [Reconciling Payables to the General Ledger](/far/liabilities/current-liabilities-and-contingencies#reconciling-payables-to-the-general-ledger).",
+      "followups": [
+        "What if the subledger had been the wrong record?",
+        "Why does a held check still count as owed?",
+        "When would goods in transit be added to payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00321.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Explain the difference between the records.** $545,000 - $530,000 = $15,000, exactly the invoice posted to the subledger but not the control account. Correct the control account: $530,000 + $15,000 = $545,000. Both records now agree.\n2. **Add unrecorded liabilities.** The $22,000 of goods received on December 29 is owed even without an invoice: $545,000 + $22,000 = $567,000.\n3. **Reverse the held checks.** Checks not mailed until January 8 did not pay anyone in Year 1. Add the $9,000 back: $567,000 + $9,000 = $576,000.\n4. **Leave out commitments.** The $18,000 purchase order is for goods not yet shipped or received. No liability.\n5. **Answer.** Accounts payable at December 31, Year 1: $576,000.\n\nOn the exam, work in this order: first make the two records agree, then add what neither one has, then fix cut-off items like held checks.",
+      "followups": [
+        "How does the $9,000 add-back affect cash?",
+        "What if the goods arrived on January 2?",
+        "Would unbilled services be added the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00321.mcq-explain-choices": 1,
+    "MCQ-FAR-00321.mcq-concept": 1,
+    "MCQ-FAR-00321.mcq-steps": 1
+  }
+}

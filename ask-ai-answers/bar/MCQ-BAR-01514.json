@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01514",
+  "hash": "d57d18863165",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. An employee stock purchase plan is noncompensatory only if it meets all three conditions. Polar's plan is open only to officers, so it fails the broad-participation condition, and the whole discount the participants receive is compensation cost.\n\n**$0.** This sees the 4% discount, which is inside the 5% safe harbor, and stops there. The safe harbor satisfies only the first condition, about the plan's terms. The second condition requires that substantially all employees who meet limited employment qualifications may participate on an equitable basis. A plan for officers alone fails it, so the plan is compensatory.\n\n**$3,000.** This subtracts the 3% of avoided issuance costs from the 4% discount and costs only the 1% left: 1% × $60 × 5,000. Avoided issuance costs can help a plan meet the first condition, but they do not shrink the cost of a plan that is compensatory for another reason. The discount participants receive is compensation in full.\n\n**$12,000.** This is the answer: 4% × $60 = $2.40 a share, times the 5,000 shares bought. It is recognized over the January 1 to June 30 offering period, all in Year 1.\n\n**$14,400.** This counts 6,000 shares, including the 1,000 for officers who withdrew. They took their withholdings back and bought nothing, so they received no discount, and no cost arises for them.\n\n| Condition | Polar's plan | Met? |\n|---|---|---|\n| Discount of 5% or less, or justified by avoided costs | 4% | Yes |\n| Substantially all employees may participate | Officers only | No |\n| No option features beyond those allowed | No look-back, refund right | Yes |",
+      "followups": [
+        "How does a look-back feature affect a plan?",
+        "What if the plan offered all employees a 15% discount?",
+        "When do avoided issuance costs justify a larger discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an employee stock purchase plan (ESPP) creates compensation cost.\n\nThe idea: if a plan only lets employees buy shares on terms any shareholder could get, it gives them nothing extra, so there is nothing to expense. A plan that gives some employees a deal others cannot get is pay, and pay is expensed.\n\nThe rule: an ESPP is noncompensatory only if it meets all three conditions:\n\n1. Its terms are no more favorable than those available to all holders of the same class of shares, or any discount is no larger than the per-share issuance costs avoided. A discount of 5% or less meets this automatically.\n2. Substantially all employees who meet limited employment qualifications may participate on an equitable basis.\n3. It has no option features, except a short enrollment window, a price based solely on the purchase-date market price, and a right to cancel for a refund.\n\nA plan that fails any condition is compensatory, and the discount is compensation cost.\n\nPolar's 4% discount passes the first condition, and its features, with no look-back and a refund right, pass the third. But a plan open only to officers is not broad-based, so it fails the second, and the plan is compensatory. The officers bought 5,000 shares at a $2.40 discount (4% × $60), so Polar recognizes $12,000 over the offering period, all in Year 1.\n\nSee [Employee Stock Purchase Plans](/bar/technical-accounting-assets-and-revenue/stock-compensation#employee-stock-purchase-plans) for the conditions and the chapter's example.",
+      "followups": [
+        "Would opening the plan to all employees change the answer?",
+        "Why does a look-back make a plan compensatory?",
+        "What if the discount were 10% for all employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01514.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the three conditions.** Discount: 4% is within the 5% safe harbor, so it passes. Participation: officers only, so it fails. Option features: no look-back and a refund right, so it passes.\n2. **Conclude.** One failed condition makes the plan compensatory.\n3. **Find the discount per share.** 4% × $60 = $2.40.\n4. **Count the shares bought.** 5,000. The 1,000 shares of officers who withdrew were never bought.\n5. **Compute the cost.** 5,000 × $2.40 = $12,000.\n6. **Assign it to periods.** The offering period runs from January 1 to June 30, Year 1, so all $12,000 belongs to Year 1.\n\nCompensation cost is $12,000. On the exam, check all three conditions before you look at the size of the discount: any single failure makes the plan compensatory.",
+      "followups": [
+        "What if the plan also had a look-back feature?",
+        "How is the cost spread across the offering period?",
+        "Would a 5% discount for all employees create any cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01514.mcq-explain-choices": 1,
+    "MCQ-BAR-01514.mcq-concept": 1,
+    "MCQ-BAR-01514.mcq-steps": 1
+  }
+}

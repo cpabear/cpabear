@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00733",
+  "hash": "106866045787",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00733.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is regular vendors, including those with small or zero balances. The auditor suspects held-back invoices, so the risk is understatement and the confirmations must test completeness.\n\n**Vendors with the largest recorded balances at year-end.** This is the selection rule for receivables, where the risk is overstatement and the auditor tests existence. Here the risk runs the other way. A held-back invoice can leave a large supplier with a small or zero recorded balance, so the largest recorded balances may be exactly where the problem is not.\n\n**Regular vendors, including those with small or zero balances.** This is the answer. The auditor selects the vendors Bear buys from regularly, whatever their recorded balance, from a list of every vendor Bear used during the year, such as the vendor master file or the cash disbursement records. A regular vendor that shows a zero balance at year-end is where an unrecorded invoice would hide. The requests usually leave the amount blank and ask the vendor to state what Bear owes.\n\n**Vendors whose year-end balances were paid in full in January.** These balances were recorded, and the January payments already support them. Confirming them adds little evidence about liabilities that were never recorded.\n\n**Vendors chosen at random from the year-end payables listing.** The listing includes only vendors with a recorded balance, so a vendor whose invoices were all held back is not on it. A sample drawn from the recorded population cannot reveal what was left out of that population.",
+      "followups": [
+        "Why does a payables confirmation usually leave the amount blank?",
+        "When is confirming payables worth doing at all?",
+        "Is a vendor statement as good as a confirmation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00733.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the design of a payables confirmation follows from the risk it addresses. For receivables, the worry is that management recorded too much. For payables, a company that wants to look healthier leaves bills unrecorded, which understates liabilities and expenses. So payables confirmations are the mirror image of receivable confirmations:\n\n| | Receivables | Payables |\n|---|---|---|\n| Main risk | Overstatement | Understatement |\n| Assertion | Existence | Completeness |\n| Whom to ask | Customers with large recorded balances | Major vendors, including those with small or zero recorded balances |\n| Form | Often states the balance | Usually a blank form the vendor fills in |\n\nTwo choices follow from completeness. First, the population: the auditor selects from a list of every vendor used during the year, such as the vendor master file or the cash disbursement records, not from the year-end payables listing, which leaves out every vendor with no recorded balance. Second, the focus: a vendor the client buys from every month that shows a zero balance at year-end is exactly where an unrecorded invoice would hide.\n\nBear's auditor suspects held-back invoices, which is one of the situations in which confirming payables is most useful. The selection that fits is regular vendors, including those with small or zero balances. See [Confirming Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable).",
+      "followups": [
+        "Why not select from the year-end payables listing?",
+        "What other procedures test the completeness of payables?",
+        "What if the auditor had no suspicion of held-back invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00733.mcq-explain-choices": 1,
+    "MCQ-AUD-00733.mcq-concept": 1,
+    "MCQ-AUD-00733.mcq-remember": 1
+  }
+}

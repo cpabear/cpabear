@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01253",
+  "hash": "4bea208e46c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $100,000. Under the bonus method, total capital after admission is the old capital plus the new partner's contribution, and the new partner's capital is its agreed percentage of that total.\n\n**$400,000; $67,500.** The total is right, but Grizzly's capital is taken as 25% of the existing partners' $270,000. Grizzly's 25% is a share of the partnership after admission, which includes Grizzly's own $130,000.\n\n**$400,000; $100,000.** This is the answer. Total capital is $270,000 + $130,000 = $400,000, and Grizzly's 25% is $100,000. Grizzly paid $30,000 more than the book value it received, and that $30,000 is a bonus to Bear and Polar, $15,000 each in their equal ratio.\n\n**$400,000; $130,000.** This credits Grizzly with the cash it paid. Grizzly would then hold $130,000 ÷ $400,000 = 32.5% of capital, not the 25% agreed. The excess over book value belongs to the existing partners.\n\n**$520,000; $130,000.** This is the goodwill method. Grizzly's $130,000 for 25% implies a $520,000 business, so $120,000 of goodwill would be credited to Bear and Polar, and Grizzly would keep its $130,000. The partners chose the bonus method, which records no goodwill: total capital rises only by the cash that comes in.\n\n| Method | Total capital | Grizzly's capital | Goodwill recorded |\n|---|---:|---:|---:|\n| Bonus | $400,000 | $100,000 | $0 |\n| Goodwill | 520,000 | 130,000 | 120,000 |",
+      "followups": [
+        "What would Bear's capital be under the goodwill method?",
+        "What if Grizzly paid only $80,000 for 25%?",
+        "How do I know which partners get the bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bonus method for admitting a new partner by contribution. When a new partner puts assets into the partnership, total assets and capital grow. If the price the new partner pays differs from the book value of the interest it receives, someone gets a bonus.\n\nThe rule: under the bonus method, total capital after admission equals the prior capital plus the contribution, with nothing else added. The new partner's capital is its agreed percentage of that total. The difference between what the new partner paid and that capital is a bonus. If the new partner paid more, the bonus goes to the existing partners in their profit-and-loss ratio; if it paid less, the existing partners give the bonus to the new partner in that ratio.\n\nHere prior capital is $150,000 + $120,000 = $270,000. Adding Grizzly's $130,000 gives $400,000 of total capital, and Grizzly's 25% is $100,000. Grizzly paid $30,000 more than that, so Bear and Polar each receive $15,000. The goodwill method would instead value the whole business at $130,000 ÷ 25% = $520,000 and record $120,000 of goodwill, but the question specifies the bonus method.\n\nThe chapter covers both directions in [Bonus Method](/far/equity/partnerships#bonus-method), and the alternative in [Goodwill Method](/far/equity/partnerships#goodwill-method).",
+      "followups": [
+        "What journal entry records Grizzly's admission?",
+        "What if Grizzly bought Polar's interest directly?",
+        "Why do many accountants prefer the bonus method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01253.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the existing capital.** $150,000 + $120,000 = $270,000.\n2. **Add the contribution.** $270,000 + $130,000 = $400,000 of total capital under the bonus method.\n3. **Apply Grizzly's interest.** 25% × $400,000 = $100,000.\n4. **Measure the bonus.** $130,000 paid - $100,000 credited = $30,000, a bonus from Grizzly to the existing partners.\n5. **Split the bonus.** Equal ratio: $15,000 each to Bear and Polar.\n\nThe answer is $400,000; $100,000. Exam habit: under the bonus method, total capital always equals old capital plus the cash that comes in, so compute it first and take the new partner's percentage of that.",
+      "followups": [
+        "What are Bear's and Polar's balances after admission?",
+        "How would the entry look if Grizzly got the bonus?",
+        "What if the partners shared profits 60:40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01253.mcq-explain-choices": 1,
+    "MCQ-FAR-01253.mcq-concept": 1,
+    "MCQ-FAR-01253.mcq-steps": 1
+  }
+}

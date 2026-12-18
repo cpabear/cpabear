@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01074",
+  "hash": "3ade2172a434",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01074.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The server holds the payroll records of every Bear employee. A risk rating combines likelihood, how probable it is that the weakness is exploited or causes harm, with impact, how much harm would follow. Only one fact describes what is at stake.\n\n**The server can be reached by anyone on the internet.** Exposure to the internet means more potential attackers can try the default password, so it raises likelihood. It says nothing about what the server holds.\n\n**Monitoring would alert the security team to any sign-in within minutes.** This is a compensating control. Monitoring that would catch misuse quickly lowers likelihood. It does not shrink the data an attacker could reach.\n\n**The server holds the payroll records of every Bear employee.** Impact depends on the data, systems, and processes the weakness exposes. Every employee's payroll records are sensitive personal and financial data, so this fact drives the impact score up.\n\n**Default passwords for this product are published on the vendor's website.** A published password makes the weakness easy to exploit, which raises likelihood.\n\n| Fact | Bears on |\n|---|---|\n| Internet exposure | Likelihood (raises it) |\n| Monitoring | Likelihood (lowers it) |\n| Payroll records | Impact |\n| Published password | Likelihood (raises it) |",
+      "followups": [
+        "How does Bear turn the two scores into a rating?",
+        "Why can the same weakness rate critical on only one server?",
+        "What other compensating controls would lower likelihood?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01074.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a risk rating is built from likelihood and impact.\n\nThe idea: a weakness matters to the extent that it is likely to be exploited and harmful if it is. A default password on a server no one can reach, holding nothing important, is a small problem; the same password on an exposed server holding sensitive data is a large one.\n\nThe rule: many organizations score likelihood and impact each on a scale of 1 to 5, multiply them, and map the product to a rating band; others plot the two on a grid called a heat map. Likelihood depends on the facts around the weakness, including other controls. A system anyone on the internet can reach is more likely to be attacked than an isolated one, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood. Impact depends on what is at stake: the data, systems, and processes the weakness exposes.\n\nApplied to Bear's default password: internet exposure and a published password raise likelihood, and fast monitoring lowers it. The payroll records of every employee are what an attacker would reach, so that fact sets the impact score. Because a rating measures risk, the same condition can carry different ratings in different places.\n\nSee [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
+      "followups": [
+        "What rating would likelihood 4 and impact 5 get?",
+        "What is a heat map in risk rating?",
+        "Should the report state the rating scale it uses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01074.mcq-explain-choices": 1,
+    "MCQ-ISC-01074.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01774",
+  "hash": "c48d53f8cea4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01774.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to explain why the depreciation method is not the best fit, and to communicate the allowance as an uncorrected misstatement. One matter is a concern about the quality of an acceptable practice; the other is an amount outside the auditor's range.\n\n**Explain why it is not the best fit; communicate it as an uncorrected misstatement.** This is the answer. Straight-line depreciation is acceptable and depreciation expense is not misstated, but the auditor believes units-of-production would better fit trucks whose use swings with the seasons, so it explains why to the committee. The allowance of $120,000 is below the auditor's range of $160,000 to $200,000, so the difference to the nearest end, $40,000, is a misstatement that management declined to correct.\n\n**Communicate it as an uncorrected misstatement; explain why it is not the best fit.** This reverses the two categories. A method that GAAP permits and that produces an amount that is not misstated is not a misstatement. An estimate outside the auditor's range is, so the allowance is more than a matter of quality.\n\n**Explain why it is not the best fit; leave it out, since it is not material.** The first half is right. The second applies the wrong cutoff: uncorrected misstatements are communicated unless they are clearly trivial. The $40,000 is below the $300,000 materiality but well above the $10,000 clearly trivial threshold.\n\n**Leave it out, since GAAP permits the method; communicate it as an uncorrected misstatement.** The second half is right. The first stops at acceptability. AU-C 260 asks for the auditor's views on the quality of a significant accounting practice, not only on whether it is allowed.\n\n| Matter | Misstated? | Communication |\n|---|---|---|\n| Straight-line depreciation | No | Why the practice is not the most appropriate |\n| Allowance of $120,000 | Yes, by $40,000 | Uncorrected misstatement, with a request to correct it |",
+      "followups": [
+        "Would a material allowance misstatement change the auditor's opinion?",
+        "Can the committee direct management to correct immaterial misstatements?",
+        "What must the uncorrected misstatement communication include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01774.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between two communications: the auditor's view that an acceptable practice is not the most appropriate, and an uncorrected misstatement.\n\nThe idea: GAAP often allows more than one method, and an allowed method, correctly applied, does not misstate the statements. The auditor can still think another method would fit the entity better, and the audit committee should hear that candid view of quality. A misstatement is different: an amount that is wrong, which the auditor asks management to correct and, if management declines, reports to the committee.\n\nThe rules:\n\n- When the auditor considers a significant accounting practice acceptable but not the most appropriate for the entity, AU-C 260 has it explain why to those charged with governance. The auditor proposes no adjustment and does not modify its opinion.\n- The auditor accumulates misstatements other than clearly trivial ones. Those management declines to correct are communicated, material or not, with their effect and a request that they be corrected.\n\nApplied here: straight-line depreciation is acceptable and depreciation is not misstated, so the auditor explains why units-of-production would better fit trucks whose use swings with the seasons. The allowance is $120,000 against a range of $160,000 to $200,000, a misstatement of $160,000 - $120,000 = $40,000. That is above the $10,000 clearly trivial threshold, so it goes to the committee as an uncorrected misstatement even though it is below the $300,000 materiality.\n\nSee [Practices That Are Acceptable but Not Most Appropriate](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#practices-that-are-acceptable-but-not-most-appropriate) and [Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#uncorrected-misstatements).",
+      "followups": [
+        "How would an issuer's auditor communicate accounting alternatives?",
+        "Why does the auditor comment on quality, not just acceptability?",
+        "Do prior-period uncorrected misstatements enter the communication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01774.mcq-explain-choices": 1,
+    "MCQ-AUD-01774.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01328",
+  "hash": "6211696b0136",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,800 unfavorable. One decision, the switch to cheaper canvas, shows up in four variances, and they have to be added together to judge it.\n\n**$1,600 unfavorable.** This nets the materials price variance ($8,000 F), the materials quantity variance ($6,000 U), and the labor efficiency variance ($3,600 U), but it stops there. Bear applies variable overhead on direct labor hours, so the 150 extra hours also drove 150 × $8 = $1,200 of unfavorable variable overhead efficiency variance.\n\n**$2,000 favorable.** This nets only the two materials variances, $8,000 F - $6,000 U. The thinner canvas also slowed the sewing crews, and the extra hours carry both labor and overhead cost.\n\n**$2,800 unfavorable.** This is the answer: $6,000 + $3,600 + $1,200 - $8,000. The switch cost more in extra canvas, labor, and overhead than it saved on price.\n\n**$8,000 favorable.** This is the materials price variance alone, 20,000 × ($4.60 - $5.00). It is the figure a purchasing manager judged only on price would point to, but it ignores the costs the decision caused further down the line.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Materials price | 20,000 × ($4.60 - $5.00) | $8,000 F |\n| Materials quantity | (20,000 - 18,800) × $5.00 | $6,000 U |\n| Labor efficiency | 150 × $24 | $3,600 U |\n| Variable overhead efficiency | 150 × $8 | $1,200 U |\n| Net | | $2,800 U |\n\nFixed overhead does not change with labor hours, and it was as budgeted, so it adds nothing here.",
+      "followups": [
+        "Who should answer for the labor efficiency variance here?",
+        "What if Bear applied overhead on machine hours?",
+        "Should Bear switch back to the original canvas?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests interrelated variances: one cause that shows up in several variances at once.\n\nThe idea: a favorable variance in one place can create unfavorable variances elsewhere, and judging each variance alone can reward a bad decision. The chapter's classic chain starts in purchasing: cheap, lower-grade materials give a favorable price variance, then an unfavorable quantity variance as more material is scrapped, then an unfavorable labor efficiency variance as workers struggle with it or rework it. When overhead is applied on labor hours, the variable overhead efficiency variance turns unfavorable too.\n\nThe rule: evaluate linked variances together, and judge the decision that caused them.\n\nApplied to Bear: the cheaper canvas saved $0.40 a yard on 20,000 yards, an $8,000 favorable price variance. But Bear used 1,200 yards more than the 18,800 allowed, $6,000 unfavorable at the $5.00 standard price. The crews took 150 extra hours, $3,600 unfavorable at $24, and those hours drove $1,200 of variable overhead at $8 an hour. Added up, the switch cost $2,800 more than standard. A purchasing manager judged on the price variance alone would look good for a decision that cost Bear money, which is why the chain should be judged as a whole.\n\nSee [Interrelated Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances).",
+      "followups": [
+        "How should Bear evaluate its purchasing manager?",
+        "Can a favorable variance ever be bad news?",
+        "What if the extra canvas had been only 600 yards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the materials price variance.** 20,000 yards × ($4.60 - $5.00) = $8,000 F.\n2. **Compute the materials quantity variance.** (20,000 - 18,800) × $5.00 = 1,200 yards × $5.00 = $6,000 U.\n3. **Compute the labor efficiency variance.** 150 extra hours × $24 = $3,600 U.\n4. **Compute the variable overhead efficiency variance.** Overhead is applied on labor hours, so 150 extra hours × $8 = $1,200 U.\n5. **Net them.** $6,000 + $3,600 + $1,200 = $10,800 U, less the $8,000 F price variance = $2,800 U.\n\nThe answer is $2,800 unfavorable. On the exam, when overhead is applied on labor hours, remember that every extra labor hour carries overhead too.",
+      "followups": [
+        "What was Bear's total materials variance for May?",
+        "Would fixed overhead change with the extra hours?",
+        "What if the crews had been paid $26 an hour?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01328.mcq-explain-choices": 1,
+    "MCQ-BAR-01328.mcq-concept": 1,
+    "MCQ-BAR-01328.mcq-steps": 1
+  }
+}

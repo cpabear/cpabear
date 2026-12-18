@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00464",
+  "hash": "7ad9d5372944",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. A cash dividend becomes a liability on the declaration date, it is paid only on shares outstanding, and a stock dividend never creates a liability.\n\n**$0.** This waits for the record date or the payment date, both in Year 3. The liability arises when the board declares the dividend, December 15, Year 2. The record date only identifies who will be paid.\n\n**$120,000.** This is the answer. Shares outstanding are 90,000 issued - 10,000 in treasury = 80,000, and 80,000 × $1.50 = $120,000, owed from the declaration date.\n\n**$128,000.** This adds the $8,000 par value of the stock dividend shares (10% × 80,000 = 8,000 shares × $1): $120,000 + $8,000 = $128,000. Common Stock Dividend Distributable is reported in equity, because the stock dividend will be settled in shares, never with assets.\n\n**$135,000.** This pays the dividend on all 90,000 issued shares: 90,000 × $1.50 = $135,000. Treasury shares are not outstanding and receive no dividends.\n\n```journal\nDec 15, Year 2\nDr. Retained Earnings[e] 120,000\nCr. Dividends Payable[l] 120,000\n```",
+      "followups": [
+        "What entry does Bear make on the January 5 record date?",
+        "How is the 10% stock dividend recorded in Year 2?",
+        "Why doesn't the stock dividend create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a cash dividend becomes a liability and on which shares it is paid.\n\nIn plain English, a board's declaration is a binding promise to pay the stockholders, so the company owes the money from that day. Before the declaration, nothing is owed, however profitable the year.\n\nThree dates matter:\n\n| Date | What happens | Journal entry? |\n|---|---|---|\n| Declaration date | Board declares the dividend; a liability is created | Yes |\n| Record date | Determines which stockholders receive it | No |\n| Payment date | Cash is paid | Yes |\n\nThe dividend is computed on **shares outstanding**. Treasury shares are issued but not outstanding, and they have no dividend rights.\n\nA stock dividend is different. It will be settled by issuing shares, so the company never gives up assets for it. Common Stock Dividend Distributable is reported in **equity** between declaration and distribution, not as a liability.\n\nBear's board declared on December 15, Year 2, so at December 31 Bear owes $1.50 on each of its 90,000 - 10,000 = 80,000 outstanding shares, $120,000. The record and payment dates in Year 3 do not delay the liability, and the stock dividend adds nothing to it. See [Cash Dividends](/far/equity/stockholders-equity#cash-dividends).",
+      "followups": [
+        "How does total equity change on the declaration date?",
+        "What entry does Bear make on January 20, Year 3?",
+        "Do the stock dividend shares get the cash dividend too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shares outstanding.** 90,000 issued - 10,000 in treasury = 80,000.\n2. **Compute the cash dividend.** 80,000 × $1.50 = $120,000.\n3. **Check the timing.** The board declared on December 15, Year 2, so the liability exists at December 31, Year 2. The record and payment dates in Year 3 do not matter for the balance sheet.\n4. **Check the stock dividend.** 10% × 80,000 = 8,000 shares, recorded within equity as Common Stock Dividend Distributable. It adds nothing to dividends payable.\n\nBear reports dividends payable of $120,000.\n\nOn the exam, the declaration date decides whether a dividend is a liability, and shares outstanding decide its amount. When a cash dividend and a stock dividend are declared together, only the cash dividend is a liability.",
+      "followups": [
+        "What if the board declared on January 2, Year 3?",
+        "Is the dividend payable a current liability?",
+        "How would a property dividend be measured instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00464.mcq-explain-choices": 1,
+    "MCQ-FAR-00464.mcq-concept": 1,
+    "MCQ-FAR-00464.mcq-steps": 1
+  }
+}

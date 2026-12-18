@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00263",
+  "hash": "0be7f1abc80d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. The contract's description of the desks as solid oak created an express warranty, and Bear, which accepted the desks and promptly notified Polar, may keep them and recover damages for accepted goods: their value as warranted minus their value as delivered, $22,000 - $19,000 = $3,000.\n\n**$0.** Accepting goods does not end the buyer's remedies. A buyer that accepts goods and notifies the seller of the breach within a reasonable time can still recover damages, and Bear notified Polar promptly.\n\n**$1,000.** This measures the loss from the $20,000 price: $20,000 - $19,000. Damages for accepted goods compare the desks' value as warranted, $22,000, with their value as delivered, $19,000. The price does not enter the calculation.\n\n**$3,000.** This is the answer: $22,000 - $19,000. It gives Bear what it bargained for, desks worth $22,000, rather than what it paid.\n\n**$20,000.** This refunds the whole price, as if Bear had rejected the desks or revoked its acceptance. Bear chose to keep them, so it recovers only the difference in value.",
+      "followups": [
+        "Could Bear have revoked its acceptance instead?",
+        "What if Bear had not notified Polar of the breach?",
+        "Was \"solid oak\" an express warranty or puffery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how an express warranty arises, and how a buyer that keeps defective goods measures its damages.\n\n**The warranty.** A description of the goods that is part of the basis of the bargain creates an express warranty. The seller need not say \"warrant\" or \"guarantee,\" and the buyer need not prove reliance. \"Solid oak\" is a description, and oak veneer over particleboard breaches it.\n\n**The remedy.** A buyer that discovers a defect can reject the goods, revoke its acceptance in narrow cases, or keep them and recover damages for accepted goods. Bear kept the desks and promptly notified Polar, so it takes the last route. Those damages are the loss resulting in the ordinary course from the breach, measured here as the difference between the goods' value as warranted and their value as delivered.\n\nThe measure aims to put Bear where it would have been had the warranty been true. Had the desks been solid oak, Bear would own desks worth $22,000. It owns desks worth $19,000 instead.\n\n| Item | Amount |\n|---|---|\n| Value as warranted | $22,000 |\n| Value as delivered | $19,000 |\n| Damages | $3,000 |\n\nThe $20,000 price does not appear. Bear struck a good bargain, and the damages give it the full benefit of that bargain. See [Buyer's Remedies](/reg/business-law/sales-article-of-the-ucc#buyers-remedies).",
+      "followups": [
+        "How do damages for accepted goods differ from cover?",
+        "What makes a description part of the basis of the bargain?",
+        "Would an \"as is\" clause have changed the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00263.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the warranty.** The contract describes the desks as solid oak, so there is an express warranty that they are.\n2. **Confirm the breach.** The tops are oak veneer over particleboard, so the warranty is breached.\n3. **Pick the remedy.** Bear accepted the desks, promptly notified Polar, and chose to keep them, so it recovers damages for accepted goods.\n4. **Find the value as warranted.** Solid oak desks: $22,000.\n5. **Find the value as delivered.** The veneer desks: $19,000.\n6. **Subtract.** $22,000 - $19,000 = $3,000.\n\nOn the exam, a warranty damages question for kept goods usually gives a contract price alongside the two values. The measure compares the two values; the price is there to distract.",
+      "followups": [
+        "What if the veneer desks were worth only $15,000?",
+        "What if Bear had rejected the desks on delivery?",
+        "What if solid oak desks were worth only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00263.mcq-explain-choices": 1,
+    "MCQ-REG-00263.mcq-concept": 1,
+    "MCQ-REG-00263.mcq-steps": 1
+  }
+}

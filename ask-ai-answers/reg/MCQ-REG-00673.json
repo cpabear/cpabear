@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00673",
+  "hash": "036277cbb3a1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,700: supplies of $3,000, airfare and hotel of $2,000, half of the $400 of travel meals, and the $1,500 home office.\n\n**$5,200.** This leaves out the home office: $6,700 - $1,500. Space in the home used regularly and exclusively as the principal place of business qualifies, so its $1,500 of expenses is deductible on Schedule C.\n\n**$6,500.** This disallows the travel meals entirely: $3,000 + $2,000 + $1,500. Meals while traveling away from home on business are 50% deductible, so $200 of the $400 counts. Transportation and lodging on the trip are fully deductible.\n\n**$6,700.** This is the answer: $3,000 + $2,000 + (50% × $400) + $1,500.\n\n**$12,700.** This puts the owner's health insurance on Schedule C: $6,700 + $6,000. A self-employed owner deducts her own health insurance premiums as an adjustment to income on Schedule 1, not on Schedule C.\n\nThe health insurance is still deductible, just in a different place. Because it is an adjustment to income, it reduces Jamie's AGI without reducing her Schedule C net profit, and so without reducing her self-employment tax.",
+      "followups": [
+        "What if Jamie used the home office only occasionally?",
+        "Is driving from home to a regular office deductible?",
+        "Does the home office deduction reduce self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which expenses go on Schedule C, and in what amount.\n\nThe rule is that expenses ordinary and necessary for the business are deductible on Schedule C, with a few limits and one important exception for the owner's own health insurance:\n\n| Jamie's expense | Schedule C treatment | Deducted |\n|---|---|---:|\n| Office supplies | Fully deductible | $3,000 |\n| Airfare and hotel for an out-of-town trade show | Transportation and lodging fully deductible | 2,000 |\n| Her meals on the trip | 50% deductible | 200 |\n| Home office used regularly and exclusively as her principal place of business | Deductible | 1,500 |\n| Health insurance for herself | Not on Schedule C; an adjustment to income | 0 |\n| Total | | $6,700 |\n\nThe health insurance line is the trap. It is deductible, but on Schedule 1 as an adjustment to income, not on Schedule C. That placement matters: Schedule C net profit is the starting point for self-employment tax, and adjustments to income do not reduce it. So the $6,000 lowers Jamie's AGI but not her self-employment tax. See [Deductible Business Expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
+      "followups": [
+        "How does the simplified home office method work?",
+        "Are meals with clients also 50% deductible?",
+        "Does health insurance reduce Jamie's QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00673.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Office supplies.** Ordinary and necessary: $3,000.\n2. **Airfare and hotel.** Business travel away from home; transportation and lodging are fully deductible: $2,000.\n3. **Travel meals.** 50% deductible: 50% × $400 = $200.\n4. **Home office.** Used regularly and exclusively as her principal place of business: $1,500.\n5. **Health insurance.** Not a Schedule C expense; it is an adjustment to income: $0 here.\n6. **Total.** $3,000 + $2,000 + $200 + $1,500 = $6,700.\n\nOn the exam, watch where a deduction goes, not just whether it is allowed. A deduction on Schedule C also lowers self-employment tax; an adjustment to income does not.",
+      "followups": [
+        "What if Jamie's meals had been with a client?",
+        "What if Jamie paid $1,000 of employee wages too?",
+        "Where does half of Jamie's self-employment tax go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00673.mcq-explain-choices": 1,
+    "MCQ-REG-00673.mcq-concept": 1,
+    "MCQ-REG-00673.mcq-steps": 1
+  }
+}

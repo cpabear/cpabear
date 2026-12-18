@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00212",
+  "hash": "e77c3925d3d9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,320. A moving average is recomputed after each purchase, and each sale is costed at the average on its date.\n\n**$4,800.** This prices the 400 units on hand at a simple average of the three unit costs, ($10 + $12 + $14) ÷ 3 = $12, so 400 × $12 = $4,800. An average weights each cost by its units, and a moving average also follows the order of the transactions.\n\n**$4,900.** This is the periodic weighted average: goods available of $2,000 + $3,600 + $4,200 = $9,800 for 800 units, $12.25 a unit, times 400 units. It lets the January 15 sale share in the $14 units that were not bought until January 20.\n\n**$5,200.** This is perpetual LIFO: the January 15 sale takes the 300 units at $12 and 100 at $10, leaving 100 units at $10 ($1,000), and the January 20 purchase adds $4,200. Bear uses the moving-average method.\n\n**$5,320.** This is the answer. After the January 10 purchase, 500 units cost $2,000 + $3,600 = $5,600, or $11.20 each. The sale removes 400 × $11.20 = $4,480, leaving 100 units at $1,120. The January 20 purchase adds 300 × $14 = $4,200, so ending inventory is $1,120 + $4,200 = $5,320 for 400 units, $13.30 each.",
+      "followups": [
+        "What is Bear's cost of goods sold for January?",
+        "What would FIFO give for ending inventory here?",
+        "Does a sale ever change the moving average?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the moving-average method, the perpetual version of average cost. Instead of one average for the whole period, the company keeps a running average that changes each time it buys at a new price. Each sale takes the average in effect on its date, and the units left keep that average until the next purchase mixes in new costs.\n\nThe rule: after each purchase, the new average is total cost on hand ÷ units on hand. Each sale is costed at the current average.\n\n| Date | Units on hand | Cost on hand | Average |\n|---|---:|---:|---:|\n| Jan. 1 | 200 | $2,000 | $10.00 |\n| Jan. 10, after the purchase | 500 | 5,600 | 11.20 |\n| Jan. 15, after selling 400 | 100 | 1,120 | 11.20 |\n| Jan. 20, after the purchase | 400 | 5,320 | 13.30 |\n\nThe sale costs 400 × $11.20 = $4,480 and leaves the average unchanged. Ending inventory is $5,320.\n\nCompare the periodic weighted average, which pools the whole month into one $12.25 average and gives $4,900. The difference comes from the January 20 units at $14: under the moving average, the sale happened before they arrived, so all of their cost stays in ending inventory. See [Comparing the Methods](/far/assets/inventory#comparing-the-methods).",
+      "followups": [
+        "Why is moving average used only with perpetual systems?",
+        "Why is ending inventory $13.30 a unit, not $14?",
+        "How does FIFO compare with moving average here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the average after the January 10 purchase.** 200 × $10 = $2,000 plus 300 × $12 = $3,600, so $5,600 for 500 units: $5,600 ÷ 500 = $11.20.\n2. **Cost the January 15 sale.** 400 × $11.20 = $4,480 goes to cost of goods sold.\n3. **Find what is left.** 100 units × $11.20 = $1,120, or $5,600 - $4,480.\n4. **Add the January 20 purchase.** 300 × $14 = $4,200, so $1,120 + $4,200 = $5,320 for 400 units ($13.30 each).\n5. **Answer.** Inventory at January 31 is $5,320.\n\nOn the exam, if a result equals goods available ÷ total units × units on hand, you have computed the periodic weighted average, not the moving average.",
+      "followups": [
+        "What if another sale of 100 units followed January 20?",
+        "How do I compute periodic weighted average for this data?",
+        "What would perpetual LIFO give for cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00212.mcq-explain-choices": 1,
+    "MCQ-FAR-00212.mcq-concept": 1,
+    "MCQ-FAR-00212.mcq-steps": 1
+  }
+}

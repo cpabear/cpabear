@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00380",
+  "hash": "5b1d9224b04d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Requirement 7, restrict access by business need to know. Requirement 7 limits access to system components and cardholder data to people whose jobs need it, and no warehouse job requires access to the server that stores card numbers.\n\n**Requirement 3, protect stored account data.** The card numbers on the server are encrypted, which is how Requirement 3 protects stored data. The problem is not how the data is protected at rest but who can reach the server that holds it.\n\n**Requirement 7, restrict access by business need to know.** This is the answer. Kodiak gave every warehouse employee an account on the server, although none of their jobs requires it. Requirement 7 asks what a user may reach, and the answer should be only what the job needs. Warehouse staff need nothing on a server of encrypted card numbers.\n\n**Requirement 8, identify users and authenticate access.** Each user has a unique ID and multi-factor authentication, so identification and authentication are in place. Requirement 8 confirms who a user is; it does not decide what the user may reach. Kodiak knows exactly who each warehouse worker is, which does not make the access appropriate.\n\n**Requirement 9, restrict physical access to cardholder data.** The accounts give logical access to a server over the network. Requirement 9 covers physical access, such as entry to the room where the server sits.\n\nThe unique IDs and multi-factor authentication are there to distract. They show Requirement 8 is met, which can make the practice look secure. Strong authentication of the wrong people is still the wrong people having access.",
+      "followups": [
+        "Which goal do Requirements 7, 8, and 9 share?",
+        "What does Requirement 8 require for shared accounts?",
+        "Would locking the server room satisfy Requirement 7?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how PCI DSS divides access control among three requirements, all under the goal \"Implement strong access control measures.\"\n\nThe idea: controlling access means answering three separate questions. Who are you? What may you reach? Can you get into the room? A system can answer one perfectly and fail another, so PCI DSS gives each its own requirement.\n\n| Requirement | The question it answers | Example controls |\n|---|---|---|\n| 7. Restrict access to system components and cardholder data by business need to know | What may this user reach? | Granting access only to people whose jobs need it |\n| 8. Identify users and authenticate access to system components | Who is this user? | Unique user IDs, strong authentication such as multi-factor authentication |\n| 9. Restrict physical access to cardholder data | Who can get to the hardware and media? | Locked rooms, controlled entry |\n\nKodiak answers the second question well: every warehouse employee has a unique ID and multi-factor authentication. But it answers the first question badly: every one of them can reach a server that stores card numbers, though no warehouse job requires that access. Strong authentication only makes sure the right person logs in; it cannot make an unnecessary account necessary.\n\nSo the practice fails Requirement 7, however strong the authentication. See [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks/#the-12-requirements-grouped-by-six-goals).",
+      "followups": [
+        "What should Kodiak do with the warehouse accounts?",
+        "Which requirement covers logging access to cardholder data?",
+        "Does encryption reduce the need to restrict access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00380.mcq-explain-choices": 1,
+    "MCQ-ISC-00380.mcq-concept": 1,
+    "MCQ-ISC-00380.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01087",
+  "hash": "bef9b735f912",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $0: assigned fund balance of $20,000 and committed fund balance of $0 remain for park improvements. The city's policy spends the grant first, and with no policy for unrestricted amounts, the GASB 54 default spends committed, then assigned, then unassigned.\n\n**$0; $0.** This spends the committed and assigned amounts before the grant: $120,000 + $50,000 = $170,000, then $20,000 of the grant, leaving $20,000 of the grant unspent. The city's policy is to use restricted resources first, so the full $40,000 grant goes before any unrestricted amount.\n\n**$0; $20,000.** This spends the grant first but then takes assigned before committed: $40,000 + $50,000 + $100,000 = $190,000, leaving $20,000 committed. The city has no policy for unrestricted amounts, so the GASB 54 default applies, and it spends committed first.\n\n**$20,000; $0.** This is the answer. The grant takes $40,000, leaving $190,000 - $40,000 = $150,000. Committed fund balance covers $120,000 of that, leaving $30,000, which comes from the $50,000 assigned. Assigned is left with $50,000 - $30,000 = $20,000, and committed with $0.\n\n**$50,000; $120,000.** This spends the grant and then charges the other $150,000 to unassigned fund balance, leaving the committed and assigned amounts untouched. The default spends the more constrained unrestricted amounts first, so unassigned is reached last, and here not at all. Unassigned fund balance stays at $900,000.\n\nThe question asks for assigned first and committed second, so keep the order straight when matching the pair to the choices.",
+      "followups": [
+        "What if the city's policy spent unrestricted amounts first?",
+        "Where is the spending order policy disclosed?",
+        "How does the year-end entry move the committed amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a government is treated as spending resources when more than one classification is available for the same purpose.\n\nThe idea: Bear City has money for parks in four places, from tightly constrained to free. When it spends on parks, someone has to decide which pots the spending came from, because what is left in each pot is what the balance sheet reports.\n\nThe rule comes in two steps:\n\n1. **Restricted or unrestricted first?** GASB 54 leaves this to the government's policy. Most spend restricted amounts first, and Bear City does.\n2. **Within unrestricted amounts**, the government may set its own order. With no policy, the GASB 54 default applies: **committed, then assigned, then unassigned**. The more constrained money goes first.\n\nApplying it to the $190,000 of park spending:\n\n| Source | Available | Used | Left |\n|---|--:|--:|--:|\n| Restricted grant | $40,000 | $40,000 | $0 |\n| Committed | 120,000 | 120,000 | 0 |\n| Assigned | 50,000 | 30,000 | 20,000 |\n| Unassigned | 900,000 | 0 | 900,000 |\n| Total | | $190,000 | |\n\nAt December 31, Year 2, assigned fund balance for parks is $20,000 and committed is $0, which is $20,000; $0 in the order the question asks. See [Spending Order](/bar/governmental-transactions-and-items/fund-balances-and-components#spending-order).",
+      "followups": [
+        "What if the city had no restricted-first policy either?",
+        "Why does the default spend committed before assigned?",
+        "What must the notes say about the spending order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the city's policy for restricted amounts.** The policy spends restricted first, so the $40,000 grant is used first. Remaining spending: $190,000 - $40,000 = $150,000.\n2. **Apply the default to unrestricted amounts.** The city has no policy here, so GASB 54's order applies: committed, then assigned, then unassigned.\n3. **Use committed.** All $120,000 of committed fund balance goes. Remaining spending: $150,000 - $120,000 = $30,000.\n4. **Use assigned.** $30,000 of the $50,000 assigned amount goes. Assigned left: $50,000 - $30,000 = $20,000.\n5. **Check unassigned.** Nothing is left to spend, so unassigned fund balance stays at $900,000.\n6. **Answer in the order asked.** Assigned, then committed: $20,000; $0.\n\nOn the exam, read the stem for two policies, one for restricted versus unrestricted and one among unrestricted amounts. Follow any policy stated, and fill each gap with restricted first and the GASB 54 default.",
+      "followups": [
+        "What if the city spent $230,000 on parks instead?",
+        "How would the answer change under an assigned-first policy?",
+        "Does the spending order affect total fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01087.mcq-explain-choices": 1,
+    "MCQ-BAR-01087.mcq-concept": 1,
+    "MCQ-BAR-01087.mcq-steps": 1
+  }
+}

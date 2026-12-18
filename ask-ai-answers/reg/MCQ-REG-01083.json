@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01083",
+  "hash": "2563417a4f1d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. A corporation's Section 179 deduction is limited to its taxable income before the Section 179 deduction itself, figured after every other deduction, so Section 179 can bring taxable income down to zero but never below it.\n\n**$0.** This reads the draft's ($20,000) as the business income limit, as if any loss barred Section 179. But the draft's loss already has the $150,000 Section 179 deduction taken out of it. Add it back and the limit is $130,000, not a loss.\n\n**$20,000.** This is the amount by which the draft's deduction exceeds the limit: $150,000 - $130,000. It is the carryover to 2027 on Form 4562, line 13, not the deduction.\n\n**$130,000.** This is the answer. Taxable income before Section 179 is the draft's loss with the deduction added back: -$20,000 + $150,000 = $130,000. That is the business income limit on line 11, and the $150,000 elected is limited to it on line 12.\n\n**$150,000.** This leaves the draft as it is, or measures business income before bonus depreciation ($130,000 + $210,000 = $340,000). The limit is figured after bonus depreciation and every other deduction, and Section 179 cannot create a loss.\n\nThe loss on the draft was the clue. Bonus depreciation can push taxable income below zero, but a Section 179 deduction that does so is always too large. After the correction, taxable income before the net operating loss deduction is exactly $0, just as Kodiak's corrected return is in the exercise.\n\n| Form 4562 line | Amount |\n|---|---:|\n| 9, Section 179 elected | $150,000 |\n| 10, carryover from 2025 | $0 |\n| 11, business income limit | $130,000 |\n| 12, Section 179 deduction | $130,000 |\n| 13, carryover to 2027 | $20,000 |",
+      "followups": [
+        "When can Panda deduct the $20,000 carryover?",
+        "Does the full $150,000 still reduce the equipment's basis?",
+        "Why can bonus depreciation create a loss but Section 179 cannot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the business income limit on Section 179, and why a reviewer works it last.\n\nThe idea: Section 179 lets a business expense equipment it would otherwise depreciate, but only out of income from the business. It cannot create or deepen a loss. Bonus depreciation has no such limit, which is why the order of the review matters.\n\nThe rule: for a corporation, the Section 179 deduction cannot exceed taxable income before the Section 179 deduction, the net operating loss deduction, and special deductions. That figure is computed after every other deduction, including bonus depreciation and regular MACRS. Any amount elected above the limit goes on Form 4562, line 13, and carries forward. Because the limit depends on every other deduction, the reviewer fixes Section 179 only after every other correction is made.\n\nApplied to Panda: every other deduction is confirmed, so the draft's taxable income of ($20,000) is final except for Section 179. Adding back the $150,000 deducted gives the limit: -$20,000 + $150,000 = $130,000. Panda deducts $130,000 and carries $20,000 to 2027, and corrected taxable income before the NOL deduction is $0.\n\nThat zero is the signature of a binding limit. In the exercise, Kodiak's draft showed a ($31,677) loss after a $300,000 Section 179 deduction, and the corrected return deducts $264,182 and lands at exactly zero. See message 8 in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "What if Panda also had a carryover from 2025?",
+        "What happens to the carryover if the equipment is sold?",
+        "Why did Kodiak's message use the wrong business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01083.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm everything else.** The reviewer has checked every other deduction, so only Section 179 can change.\n2. **Add Section 179 back.** Taxable income before Section 179 = -$20,000 + $150,000 = $130,000. This is the business income limit on Form 4562, line 11.\n3. **Find the amount available.** $150,000 elected plus no carryover = $150,000.\n4. **Apply the limit.** The deduction is the smaller of $150,000 and $130,000, or $130,000.\n5. **Carry the rest forward.** $150,000 - $130,000 = $20,000 goes on line 13 and carries to 2027.\n6. **Check the result.** Taxable income rises by the $20,000 cut: -$20,000 + $20,000 = $0.\n\nThe deduction is $130,000. Exam habit: whenever Section 179 sits beside a loss, add it back and test the limit.",
+      "followups": [
+        "What if Panda had a $30,000 carryover from 2025?",
+        "Does the $20,000 carryover reduce the equipment's basis?",
+        "What would line 13 show if income were higher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01083.mcq-explain-choices": 1,
+    "MCQ-REG-01083.mcq-concept": 1,
+    "MCQ-REG-01083.mcq-steps": 1
+  }
+}

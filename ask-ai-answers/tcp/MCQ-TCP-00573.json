@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00573",
+  "hash": "bd205782a57f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. Three limits apply in turn: the land's built-in gain, then the NUBIG ceiling, then the C year NOL, which leaves $60,000 taxed at 21%.\n\n**$12,600.** This is the answer. NUBIG is total FMV of $340,000 less total basis of $240,000, or $100,000, because the equipment's $30,000 built-in loss offsets part of the land's built-in gain. The land's recognized built-in gain is the lesser of its $160,000 gain or its $130,000 built-in gain, but net recognized built-in gain cannot exceed the $100,000 of NUBIG. The $40,000 NOL carryforward reduces that to $60,000, and 21% × $60,000 = $12,600.\n\n**$18,900.** This is 21% × ($130,000 - $40,000) = 21% × $90,000. It uses the land's full built-in gain and forgets the NUBIG ceiling. NUBIG nets every asset held at conversion, so the equipment's built-in loss holds it to $100,000 even though the equipment is never sold.\n\n**$21,000.** This is 21% × $100,000. It applies the NUBIG ceiling correctly but leaves out the NOL carryforward. A net operating loss from C corporation years reduces the net recognized built-in gain that is taxed, and since it cannot pass through to the shareholders, this is often its only use.\n\n**$25,200.** This is 21% × ($160,000 - $40,000) = 21% × $120,000. It treats the land's whole gain as built-in gain. The $30,000 by which the sale price exceeds the $230,000 FMV at conversion is appreciation after January 1, 2024, and in any case the total taxed cannot exceed NUBIG.\n\nThe cash, worth exactly its basis, adds nothing to NUBIG, and the $250,000 of taxable income is above $100,000, so it does not limit the tax. The March 2027 sale falls within the recognition period, which runs through December 31, 2028.",
+      "followups": [
+        "Why does unsold equipment reduce the tax on the land?",
+        "What if Kodiak had also sold the equipment in 2027?",
+        "Do the shareholders report the full $160,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how NUBIG and C year carryforwards limit the built-in gains tax.\n\nIn plain English, the tax is meant to collect the corporate tax on the net appreciation a C corporation carried into S status, no more. So it looks at the whole balance sheet on the conversion date, not one asset at a time. If some assets were worth less than their basis that day, the corporation's net built-in gain is smaller, and the total ever taxed is smaller too.\n\nThe rules:\n\n1. Each asset's recognized built-in gain is the lesser of its gain on sale or its built-in gain at conversion.\n2. Total net recognized built-in gain over the 5-year period cannot exceed **NUBIG**: total FMV less total basis on the first day of the first S year.\n3. NOL and capital loss carryforwards from C years reduce the gain taxed.\n\n| Kodiak, January 1, 2024 | FMV | Basis | Built-in gain (loss) |\n|---|---:|---:|---:|\n| Land | $230,000 | $100,000 | $130,000 |\n| Equipment | 50,000 | 80,000 | (30,000) |\n| Cash | 60,000 | 60,000 | 0 |\n| NUBIG | $340,000 | $240,000 | $100,000 |\n\nThe land's $130,000 of built-in gain runs into the $100,000 ceiling. The $40,000 NOL brings the taxed amount to $60,000, and 21% × $60,000 = $12,600. See [Minimizing the Tax](/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax).",
+      "followups": [
+        "Can a C year NOL pass through to the shareholders?",
+        "How much NUBIG is left after the 2027 sale?",
+        "How would a C year business credit carryforward work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00573.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** The election took effect January 1, 2024, so the period runs through December 31, 2028. The March 2027 sale is inside it.\n2. **Compute NUBIG.** Total FMV $230,000 + $50,000 + $60,000 = $340,000. Total basis $100,000 + $80,000 + $60,000 = $240,000. NUBIG = $340,000 - $240,000 = $100,000.\n3. **Compute the land's gain.** $260,000 - $100,000 = $160,000.\n4. **Compute the land's built-in gain at conversion.** $230,000 - $100,000 = $130,000. The other $30,000 is appreciation after conversion.\n5. **Apply the NUBIG ceiling.** Net recognized built-in gain is the lesser of $130,000 or the $100,000 of NUBIG: $100,000. Nothing was recognized in 2024 through 2026, so the full ceiling is available.\n6. **Check taxable income.** $250,000 is more than $100,000, so it does not bind.\n7. **Subtract the C year NOL.** $100,000 - $40,000 = $60,000.\n8. **Apply the rate.** 21% × $60,000 = $12,600.\n\nAnswer: $12,600.\n\nWhen a question gives you a full asset list at conversion, compute NUBIG first. A built-in loss asset that is never sold still shrinks the ceiling.",
+      "followups": [
+        "What if the equipment's FMV had equaled its basis?",
+        "What if the NOL carryforward had been $120,000?",
+        "What if Kodiak waited until 2029 to sell the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00573.mcq-explain-choices": 1,
+    "MCQ-TCP-00573.mcq-concept": 1,
+    "MCQ-TCP-00573.mcq-steps": 1
+  }
+}

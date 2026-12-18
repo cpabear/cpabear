@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00799",
+  "hash": "e1d747e170ce",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Depreciating the fire trucks by $90,000.\" The government-wide statements use the economic resources focus and the accrual basis, and they exclude fiduciary funds. Of the four transactions, only depreciation is an expense of governmental activities.\n\n**Repaying $200,000 of general obligation bond principal.** Government-wide, the bonds are a liability of governmental activities, so repaying principal reduces bonds payable and cash. It is not an expense. In the General Fund it would be an expenditure, which is the confusion this choice plays on.\n\n**Paying $900,000 for new fire trucks on January 2.** Government-wide, the trucks are capital assets, so buying them exchanges cash for another asset. Only the depreciation that follows is an expense. In a governmental fund the purchase would be a capital outlay expenditure.\n\n**Remitting $500,000 of taxes it collected for the school district.** These taxes belong to the school district and pass through a custodial fund, a fiduciary fund that the government-wide statements exclude. They are never Bear City's revenue or expense.\n\n**Depreciating the fire trucks by $90,000.** This is the answer. The government-wide statements capitalize the trucks and depreciate them, and depreciation is an expense of governmental activities. The General Fund, by contrast, reports no depreciation at all.",
+      "followups": [
+        "Which of these would the General Fund report as expenditures?",
+        "How would the trucks appear on the statement of net position?",
+        "Why is the school district's tax not Bear City's revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an **expense**, which the government-wide statements report, and an **expenditure**, which a governmental fund reports.\n\nThe government-wide statements use the economic resources focus and the accrual basis, as a business does. An expense is the cost of resources used up in providing services. Buying an asset or repaying a loan is not an expense; each only swaps one balance sheet item for another. A governmental fund uses the current financial resources focus, so an expenditure is any use of spendable resources, including buying capital assets and repaying debt. Fiduciary funds hold others' resources, so neither the General Fund nor the statement of activities reports them.\n\n| Transaction | General Fund | Statement of activities |\n|---|---|---|\n| Repay $200,000 of bond principal | Expenditure | Reduces bonds payable; not an expense |\n| Pay $900,000 for fire trucks | Capital outlay expenditure | Capital asset; not an expense |\n| Remit $500,000 of school district taxes | Not reported; custodial fund | Excluded; fiduciary fund |\n| Depreciate the trucks by $90,000 | Not reported | Expense |\n\nThe two views reverse each other on the trucks: the fund reports $900,000 up front and no depreciation, while governmental activities report $90,000 a year over the trucks' life. Bond principal follows the same pattern, an expenditure in the fund and only a reduction of the liability government-wide. Of the four transactions, the depreciation is the only one that is an expense of governmental activities. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "followups": [
+        "How do the two views reconcile the fire trucks?",
+        "Is interest on the bonds an expense government-wide?",
+        "Which funds are left out of the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00799.mcq-explain-choices": 1,
+    "MCQ-FAR-00799.mcq-concept": 1,
+    "MCQ-FAR-00799.mcq-remember": 1
+  }
+}

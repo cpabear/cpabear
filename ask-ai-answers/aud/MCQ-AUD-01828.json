@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01828",
+  "hash": "bbf7572378a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is limited assurance from mainly inquiry and analytical procedures. The quoted sentence is a negative-form conclusion (\"we are not aware of any material modifications\"), and that conclusion belongs to a review.\n\n**None; procedures the engaging party agreed to.** This describes an agreed-upon procedures engagement. Its report lists each procedure and its findings and gives no opinion or conclusion, because users draw their own. The quoted sentence is a conclusion, so the report is not an agreed-upon procedures report.\n\n**Limited; extensive procedures similar to an audit.** The first half is right, but extensive, audit-like procedures are what an examination uses to reach reasonable assurance. Pairing them with limited assurance mixes up the two engagements.\n\n**Limited; inquiry and analytical procedures.** This is the answer. A review gives limited assurance, and the practitioner gets there mainly by asking questions and comparing amounts and relationships. The report then says the practitioner is not aware of any material modifications that should be made, the negative-form conclusion in the quote.\n\n**Reasonable; inquiry and analytical procedures.** Reasonable assurance is the level of an examination, and an examination report says \"In our opinion, ...\" rather than \"we are not aware of ...\". The second half does not fit either: inquiry and analytical procedures support only limited assurance.\n\n| Engagement | Assurance | Main procedures | Report expression |\n|---|---|---|---|\n| Examination | Reasonable | Extensive, similar to an audit | Opinion |\n| Review | Limited | Inquiry and analytical procedures | Negative-form conclusion |\n| Agreed-upon procedures | None | Procedures the engaging party agrees to | Procedures and findings |",
+      "followups": [
+        "How does a review report differ from an examination report?",
+        "Which subject matters can a CPA not review?",
+        "Why does an agreed-upon procedures report give no conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the assurance ladder for attestation engagements and how to read a report's wording to find its place on that ladder.\n\nIn plain English, the SSAEs offer three levels of service, and each says something different in its report. The more the practitioner does, the more the report can say.\n\nThe rule:\n\n- An **examination** gives reasonable (high) assurance through extensive procedures, similar to an audit, and expresses an opinion: \"In our opinion, ... is presented, in all material respects, in accordance with ...\".\n- A **review** gives limited assurance, primarily through inquiry and analytical procedures, and expresses a negative-form conclusion: \"We are not aware of any material modifications that should be made ...\".\n- An **agreed-upon procedures** engagement gives no assurance. It reports the procedures performed and the findings, with no opinion or conclusion.\n\nThe ladder mirrors the one for financial statements: an examination is like an audit, and a review is like a review of financial statements.\n\nApplied here: the report on Polar's water usage ends by saying the CPA is not aware of any material modifications. That is a review's negative-form conclusion, so the engagement gives limited assurance and rests mainly on inquiry and analytical procedures. Who asked for the report, Polar's lenders, does not change the level.\n\nSee [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements) for the chapter's comparison table.",
+      "followups": [
+        "Why would users accept limited assurance instead of reasonable assurance?",
+        "Must the CPA be independent of Polar for a review?",
+        "What does an examination report's opinion say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01828.mcq-explain-choices": 1,
+    "MCQ-AUD-01828.mcq-concept": 1
+  }
+}

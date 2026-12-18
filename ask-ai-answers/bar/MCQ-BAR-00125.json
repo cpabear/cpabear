@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00125",
+  "hash": "66a3d4f8ff9f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Under U.S. GAAP, fixed overhead is allocated at the normal-capacity rate, $400,000 ÷ 20,000 = $20 a unit, even in a year of abnormally low production. Inventory grew by 16,000 - 13,000 = 3,000 units, so absorption costing defers 3,000 × $20 = $60,000 that variable costing expenses: $300,000 + $60,000 = $360,000.\n\n**$240,000.** This subtracts the $60,000 deferred in ending inventory instead of adding it. Inventory grew, so absorption costing expenses less fixed overhead than variable costing, and its income is higher.\n\n**$280,000.** This also deducts the $80,000 of unallocated overhead: $360,000 - $80,000. Variable costing income already reflects all $400,000 of fixed overhead, and absorption costing expenses the $80,000 as well, so only the amount deferred in inventory separates the two incomes.\n\n**$360,000.** This is the answer. In total, absorption costing expenses 13,000 × $20 = $260,000 in cost of goods sold plus the $80,000 of unallocated overhead, $340,000, against variable costing's $400,000.\n\n**$375,000.** This spreads the fixed overhead over the 16,000 units actually produced, $25 each, and defers 3,000 × $25 = $75,000. When production is abnormally low, the rate stays at the normal-capacity rate of $20.",
+      "followups": [
+        "What if production had been a normal 20,000 units?",
+        "Why isn't the rate raised to $25 a unit?",
+        "How much fixed overhead reaches cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter: the reconciliation of absorption and variable costing income, and the GAAP rule for abnormally low production.\n\n**Normal capacity.** Under U.S. GAAP, fixed overhead is allocated on normal capacity, and the rate is not raised when production is abnormally low. Grizzly's rate is $400,000 ÷ 20,000 = $20 a unit. The 16,000 units produced absorb $320,000, and the other $80,000 is unallocated overhead, expensed in Year 2.\n\n**Reconciliation.** Variable costing expenses all $400,000 of fixed overhead. Absorption costing expenses what flows through cost of goods sold plus the unallocated amount, and defers the rest in ending inventory:\n\n| Fixed overhead, Year 2 | Absorption | Variable |\n|---|---:|---:|\n| In cost of goods sold, 13,000 × $20 | $260,000 | |\n| Unallocated, expensed | 80,000 | |\n| Expensed as incurred | | $400,000 |\n| Total expensed | $340,000 | $400,000 |\n| Deferred in ending inventory, 3,000 × $20 | $60,000 | $0 |\n\nAbsorption costing expenses $60,000 less, so its income is $300,000 + $60,000 = $360,000. The unallocated $80,000 creates no difference, because both methods expense it in Year 2. Only the overhead deferred in inventory separates the two incomes, priced at the normal-capacity rate rather than at $400,000 ÷ 16,000 = $25. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "followups": [
+        "What fixed overhead sits in ending inventory?",
+        "How does variable costing treat the strike's idle cost?",
+        "What would actual costing have reported here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the normal-capacity rate.** $400,000 ÷ 20,000 = $20 a unit. Production was abnormally low, so the rate is not raised.\n2. **Find the change in inventory.** No beginning inventory, and 16,000 produced - 13,000 sold = 3,000 units in ending inventory.\n3. **Find the fixed overhead deferred.** 3,000 × $20 = $60,000.\n4. **Adjust variable costing income.** Inventory grew, so absorption income is higher: $300,000 + $60,000 = $360,000.\n5. **Check the unallocated overhead.** 4,000 units short of normal capacity × $20 = $80,000, expensed under absorption costing and already expensed under variable costing, so it does not affect the difference.\n\nThe answer is $360,000.\n\nOn the exam, a strike or breakdown that cuts production below normal capacity does not change the rate per unit. Use the normal-capacity rate for both the inventory deferral and the unallocated overhead.",
+      "followups": [
+        "What if Grizzly had sold all 16,000 units?",
+        "Where does the $80,000 of unallocated overhead go?",
+        "Is any of the $80,000 carried into Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00125.mcq-explain-choices": 1,
+    "MCQ-BAR-00125.mcq-concept": 1,
+    "MCQ-BAR-00125.mcq-steps": 1
+  }
+}

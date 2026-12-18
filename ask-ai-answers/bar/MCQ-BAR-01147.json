@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01147",
+  "hash": "cc1e6d033656",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $371,000. Under GASB 101, the vacation and the floating holidays meet the general model, while parental leave waits until it begins and a fixed-date holiday is recognized when it is used: (10,000 + 600) × $35 = $371,000.\n\n**$371,000.** This is the answer. Vacation and floating holidays are attributable to services already rendered, they carry forward, and the county's history shows they are more likely than not to be used or paid. Floating holidays that employees schedule themselves follow the general model, just like vacation.\n\n**$399,000.** This adds the 800 hours of parental leave: (10,600 + 800) × $35. Parental leave, like military and jury duty leave, is not recognized until it commences. This leave begins in February, Year 3, so it is not a liability at December 31, Year 2, even though it has been approved.\n\n**$455,000.** This adds the 2,400 hours for the January 1 holiday: (10,600 + 2,400) × $35. Holiday leave taken on a specific date is recognized only when it is used. Only holidays that employees schedule themselves, the floating ones, are accrued.\n\n**$483,000.** This includes every hour in the table: (10,000 + 600 + 800 + 2,400) × $35 = 13,800 × $35. Parental leave and fixed-date holidays both fall outside the general model, so neither is a liability at year-end.",
+      "followups": [
+        "How would jury duty leave be treated here?",
+        "What if the parental leave had begun in December?",
+        "Would unlimited leave be accrued at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GASB 101's recognition model for compensated absences and the types of leave it treats differently.\n\nThe idea: a government owes its employees for leave they have already earned by working and will use or be paid for later. GASB 101 uses one model for all types of leave. A liability is recognized for leave that has been used but not yet paid, and for unused leave that meets three tests:\n\n1. It is **attributable to services already rendered**.\n2. It **accumulates**, carrying forward to future periods.\n3. It is **more likely than not** to be used for time off or otherwise paid or settled.\n\nSome leave is handled differently because of how it arises:\n\n| Leave | Recognized | Polar's hours in the liability |\n|---|---|--:|\n| Vacation | General model | 10,000 |\n| Floating holidays employees schedule | General model | 600 |\n| Parental, military, jury duty | When the leave commences | None (begins February, Year 3) |\n| Holiday on a specific date | When used | None |\n| Unlimited leave | When used | Not in this question |\n\nParental, military, and jury duty leave each depend on a sporadic event that affects only a few employees in any period, so they wait until the leave begins. Unlimited leave and holiday leave taken on a specific date, such as January 1, are recognized only when used.\n\nPolar's liability is 10,600 hours × $35 = $371,000. See [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1).",
+      "followups": [
+        "What pay rate measures the leave liability?",
+        "How would salary-related payments change the amount?",
+        "Is sick leave used as time off recognized under GASB 101?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each type of leave.** Vacation and floating holidays follow the general model and pass all three tests: earned by past service, carried forward, and more likely than not to be used or paid. Parental leave is recognized when it begins, in February, Year 3. The January 1 holiday is recognized when used.\n2. **Add the qualifying hours.** 10,000 + 600 = 10,600 hours.\n3. **Measure at the year-end rate.** 10,600 × $35 = $371,000.\n4. **Leave out salary-related payments.** The stem says to ignore them.\n\nThe answer is $371,000.\n\nOn the exam, \"floating\" and \"fixed\" decide holiday leave: floating holidays are accrued like vacation, and fixed-date holidays wait until the day arrives. \"Approved\" parental or military leave still waits until it begins.",
+      "followups": [
+        "What if Polar's floating holidays did not carry forward?",
+        "How much would the general fund report for this leave?",
+        "How is leave used but not yet paid measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01147.mcq-explain-choices": 1,
+    "MCQ-BAR-01147.mcq-concept": 1,
+    "MCQ-BAR-01147.mcq-steps": 1
+  }
+}

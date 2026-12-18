@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01838",
+  "hash": "d1e82710d46c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01838.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000 of revenue and a $150,000 liability. On a cost-reimbursement grant, the eligibility requirement is met only as the county incurs allowable costs, so revenue tracks costs, and any advance not yet used up stays a liability.\n\n**$0; $600,000.** This keeps the whole advance as a liability, as if the grant were earned only when the program is finished. The reimbursement requirement is met cost by cost, so the $450,000 of allowable costs incurred in fiscal Year 2 turned that much of the advance into revenue.\n\n**$450,000; $0.** This gets the revenue right but reports the unused $150,000 as a deferred inflow of resources. A deferred inflow is used only when time is all that is missing. Here the county still has to incur costs, an eligibility requirement other than time, so the unused advance is a liability.\n\n**$450,000; $150,000.** This is the answer. Revenue equals the allowable costs incurred, $450,000, and $600,000 - $450,000 = $150,000 of the advance remains unearned.\n\n**$600,000; $0.** This recognizes the whole advance once the county starts incurring costs. Revenue is limited to the allowable costs incurred, so $150,000 of the advance is not yet earned.\n\n```journal\nFY Year 2\nDr. Unearned Revenue (Grant Advance)[l] 450,000\nCr. Grant Revenue[r] 450,000\n```\n\nThe rest of the $1,500,000 award is not recorded until costs are incurred.",
+      "followups": [
+        "What if costs in fiscal Year 2 exceeded the advance?",
+        "Would the special revenue fund report the same revenue?",
+        "How did Kodiak record the advance in fiscal Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01838.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reimbursement requirement in a cost-reimbursement grant. The grantor pays only for allowable costs the recipient actually incurs, so the recipient earns the grant one cost at a time, no matter how much cash it has received up front.\n\nThe rule: a reimbursement requirement is an eligibility requirement. Revenue is recognized when all eligibility requirements are met, so on a cost-reimbursement grant, revenue equals the allowable costs incurred. An advance received before costs are incurred is a liability (unearned revenue), not a deferred inflow, because something other than time is still missing. As costs are incurred, the liability is debited and revenue credited; any costs beyond the advance are billed to the grantor as a receivable.\n\nApplied to Kodiak County: the $600,000 advance in fiscal Year 1 was a liability. In fiscal Year 2, the county incurred $450,000 of allowable costs, so it moves $450,000 from the liability to revenue. The other $150,000 of the advance stays a liability until more costs are incurred. The rest of the $1,500,000 award is not recorded at all, because the county has not yet met the requirement for it.\n\nThe chapter's Kodiak County example in [Example: A Cost-Reimbursement Grant](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-cost-reimbursement-grant) walks through the same entries.",
+      "followups": [
+        "How would a time requirement change these entries?",
+        "What does the federal government report for the unused advance?",
+        "When does the special revenue fund apply an availability test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01838.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the requirement.** The grant reimburses allowable costs, so revenue is earned only as costs are incurred.\n2. **Fiscal Year 1.** The $600,000 advance came with no costs incurred, so it is a liability (unearned revenue).\n3. **Fiscal Year 2 revenue.** Allowable costs incurred: $450,000. Revenue is $450,000, all of it covered by the advance.\n4. **Remaining liability.** $600,000 - $450,000 = $150,000 still unearned.\n5. **Leave the rest of the award out.** The other $1,500,000 - $600,000 = $900,000 of the award is not recorded until costs are incurred.\n\nRevenue is $450,000 and the liability is $150,000. On the exam, set revenue equal to the allowable costs incurred first, then compare it with the cash received to find any liability or receivable.",
+      "followups": [
+        "What if the county had incurred $700,000 of costs?",
+        "How would the special revenue fund report this?",
+        "Why is the advance not a deferred inflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01838.mcq-explain-choices": 1,
+    "MCQ-BAR-01838.mcq-concept": 1,
+    "MCQ-BAR-01838.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01347",
+  "hash": "0c07360fe7e2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,900,000; $13,900,000. The settlement is a recognized event that changes the historical balance sheet, and the bond issue is a nonrecognized event that appears only in the pro forma data, which start from that adjusted balance sheet.\n\n**$8,900,000; $13,900,000.** This is the answer. The lawsuit came from a November, Year 1, injury, so the February settlement fixes a year-end obligation: the $250,000 accrual falls to $150,000, and total liabilities fall to $8,900,000. The pro forma data then add the $5,000,000 of bonds as if they had been issued on December 31, Year 1.\n\n**$9,000,000; $13,900,000.** This gives the settlement pro forma effect instead of recognizing it, as if every event after year-end belonged in the pro forma data. The settlement is evidence about a Year 1 condition, so it adjusts the historical balance sheet itself. Pro forma data are for the significant nonrecognized event, the bond issue.\n\n**$9,000,000; $14,000,000.** This leaves the accrual at $250,000, as if the $100,000 reduction were a gain contingency that must wait until realized. The gain contingency rule applies to suits the company brings as plaintiff. Panda is the defendant, and the settlement gives a better estimate of its loss, whether higher or lower.\n\n**$13,900,000; $13,900,000.** This records the bonds in the historical balance sheet. The bonds did not exist at December 31, Year 1, so they are a nonrecognized event, and the historical statements leave them out. Pro forma data are presented alongside the historical statements, not in place of them.\n\n| | Historical | Pro forma |\n|---|---:|---:|\n| Draft total liabilities | $9,000,000 | $9,000,000 |\n| Lawsuit settlement | (100,000) | (100,000) |\n| Bond issue | - | 5,000,000 |\n| Total liabilities | $8,900,000 | $13,900,000 |",
+      "followups": [
+        "What else would Panda's pro forma data change?",
+        "When is an event significant enough for pro forma data?",
+        "Why not record the bonds at December 31, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how pro forma financial data relate to the historical statements. Some events after year-end are so significant that a note in words is not enough, such as a bond issue that greatly increases the company's debt. For those, ASC 855 says the disclosure may best be made with pro forma data.\n\nThe rule: pro forma data give effect to the nonrecognized event as if it had occurred on the balance sheet date. They are presented alongside the historical statements, not in place of them. The historical statements still report the company as it was at year-end, including any adjustments for recognized events.\n\nApplied to Panda, the two events go to different places:\n\n- The lawsuit settlement concerns a November, Year 1, injury, so it is recognized. Panda lowers its accrual from $250,000 to $150,000, and the historical balance sheet reports total liabilities of $9,000,000 - $100,000 = $8,900,000.\n- The bond issue is a new Year 2 transaction, so it is not recognized. The pro forma data start from the historical balance sheet and add the bonds as if issued on December 31, Year 1: $8,900,000 + $5,000,000 = $13,900,000.\n\nThe bonds' 6% rate and 10-year term change neither amount. See [Pro Forma Financial Data](/far/special-topics-and-transactions/subsequent-events#pro-forma-financial-data) for the chapter's bond example.",
+      "followups": [
+        "Could Panda present a full pro forma balance sheet column?",
+        "What if the lawsuit had settled for $300,000 instead?",
+        "Is an acquisition after year-end handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01347.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each event.** The settlement relates to a Year 1 injury, so it is recognized. The bond issue is a new Year 2 transaction, so it is nonrecognized and shown in the pro forma data.\n2. **Adjust the historical balance sheet.** The accrual drops from $250,000 to $150,000: $9,000,000 - $100,000 = $8,900,000.\n3. **Build the pro forma amount from the adjusted figure.** Treat the bonds as issued on December 31, Year 1: $8,900,000 + $5,000,000 = $13,900,000.\n4. **Set aside the bond terms.** The 6% rate and 10-year term do not change the liability on the date of issue.\n\nTotal liabilities are $8,900,000 in the balance sheet and $13,900,000 in the pro forma data. Exam habit: fix the historical numbers for recognized events first, then layer the pro forma event on top.",
+      "followups": [
+        "What journal entry records the lower settlement?",
+        "How would the pro forma cash balance change?",
+        "Would Panda's historical balance sheet mention the bonds at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01347.mcq-explain-choices": 1,
+    "MCQ-FAR-01347.mcq-concept": 1,
+    "MCQ-FAR-01347.mcq-steps": 1
+  }
+}

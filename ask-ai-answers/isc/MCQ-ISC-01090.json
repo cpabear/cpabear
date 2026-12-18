@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01090",
+  "hash": "1fbc45e6e7b5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes, because Grizzly can decrypt the card numbers. An encrypted card number is still cardholder data for an entity that holds the key, so a system that stores it stays in PCI DSS scope.\n\n**No, because AES-256 makes the stored numbers unreadable.** The numbers are unreadable only to someone without the key. Grizzly has the key, so it can turn any stored value back into a card number. Strong encryption protects the data from outsiders; it does not take it out of scope.\n\n**No, because the keys are kept on a separate network segment.** Keeping keys apart from data is good key management, but it does not change what the order system stores. Grizzly administers the module and can decrypt, so the stored values remain card data.\n\n**Yes, because Grizzly can decrypt the card numbers.** This is the answer. PCI DSS applies to the systems that store, process, or transmit card data. Because anyone with the key can recover an encrypted card number, the encrypted value is still cardholder data, and the order system that stores it stays in scope.\n\n**Yes, because every system that stores tokens is in scope.** This gets tokenization backward. A token is random and has no mathematical link to the card number, so a segmented system that holds only tokens, and cannot exchange them for card numbers, can fall outside scope. Tokenization is how Grizzly could take the order system out.\n\n| Stored value | Can it be turned back? | Effect on scope |\n|---|---|---|\n| Encrypted card number | Yes, with the key | Stays in scope |\n| Random token | Only through the vault | Can fall outside, once segmented |\n\nThe 2 million payments a year do not affect whether the system is in scope.",
+      "followups": [
+        "Which systems stay in scope after tokenization?",
+        "Why does a token have no mathematical link to the card?",
+        "What does segmentation do for PCI DSS scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why tokenization can shrink PCI DSS scope and encryption cannot.\n\nIn plain English, PCI DSS cares about any system that holds card numbers in a form someone could turn back into a card number. An encrypted number is a card number in a locked box, and the entity with the key can open the box. A token is a stand-in with no connection to the card number except a lookup kept in a secured vault.\n\nThe rule from the chapter:\n\n- PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to systems that could affect its security.\n- A token is generated at random, so no key or calculation turns it back into a card number; only the token vault can. A system that holds only tokens, cannot retrieve card numbers, and is segmented can fall outside scope.\n- An encrypted card number is still cardholder data, because anyone with the key can recover it, so a system that stores it stays in scope for an entity that can decrypt it.\n\nApplied to Grizzly: the order system stores card numbers encrypted with AES-256, and Grizzly administers the hardware security module that holds the keys. Grizzly can decrypt, so the stored values are cardholder data and the order system is in scope. If Grizzly replaced the stored numbers with tokens from a vault, the order system could be segmented and taken out of scope.\n\nSee [Tokenization and PCI DSS Scope](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#tokenization-and-pci-dss-scope).",
+      "followups": [
+        "Does the token vault itself stay in PCI DSS scope?",
+        "What if a payment processor ran the tokenization service?",
+        "Can a tokens-only system stay in scope without segmentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01090.mcq-explain-choices": 1,
+    "MCQ-ISC-01090.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00858",
+  "hash": "f7fbf686bc24",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 35.0%. Gross profit margin is (net sales - cost of goods sold) ÷ net sales. Net sales are gross sales less returns, allowances, and discounts: $2,100,000 - $70,000 - $30,000 = $2,000,000. Gross profit is $2,000,000 - $1,300,000 = $700,000, and $700,000 ÷ $2,000,000 = 35.0%.\n\n**35.0%.** This is the answer.\n\n**38.1%.** This uses gross sales: ($2,100,000 - $1,300,000) ÷ $2,100,000 = $800,000 ÷ $2,100,000. Returns, allowances, and discounts reduce the revenue Kodiak keeps, so the margin is measured on net sales.\n\n**53.8%.** This divides gross profit by cost of goods sold: $700,000 ÷ $1,300,000. That is the markup on cost. The gross profit margin divides gross profit by net sales.\n\n**65.0%.** This divides cost of goods sold by net sales: $1,300,000 ÷ $2,000,000, the cost ratio. The gross profit margin is what remains of each sales dollar after that cost: 100% - 65.0% = 35.0%.\n\nThe $460,000 of operating expenses is there to distract. Operating expenses come after gross profit, so they affect the net profit margin, not this one.",
+      "followups": [
+        "How is a markup on cost different from gross margin?",
+        "Why are sales discounts subtracted from sales?",
+        "How does LIFO affect the gross profit margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Gross profit margin shows how much of each sales dollar is left after paying for the goods sold, before any operating expenses. It reflects pricing and product costs, and it is the first of the profitability ratios.\n\nGross profit margin = (net sales - cost of goods sold) ÷ net sales\n\nThe base is **net** sales, the revenue the company keeps: gross sales less sales returns and allowances and sales discounts. Both reduce revenue, so they come out before the margin is measured.\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Gross sales | $2,100,000 |\n| Less: sales returns and allowances | (70,000) |\n| Less: sales discounts | (30,000) |\n| Net sales | $2,000,000 |\n| Less: cost of goods sold | (1,300,000) |\n| Gross profit | $700,000 |\n\nGross profit margin = $700,000 ÷ $2,000,000 = 35.0%. Kodiak keeps 35 cents of each net sales dollar to cover its operating expenses and provide a profit. The $460,000 of operating expenses comes below gross profit, so it enters the net profit margin instead. See [Gross Profit Margin](/far/specialized-reporting/financial-ratio-analysis#gross-profit-margin).",
+      "followups": [
+        "How does the net profit margin differ from gross margin?",
+        "What does a falling gross margin usually signal?",
+        "Can I find COGS from a given gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00858.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net sales.** $2,100,000 - $70,000 - $30,000 = $2,000,000.\n2. **Compute gross profit.** $2,000,000 - $1,300,000 = $700,000.\n3. **Divide by net sales.** $700,000 ÷ $2,000,000 = 35.0%.\n4. **Leave out operating expenses.** The $460,000 comes after gross profit, so it affects the net profit margin instead.\n5. **Check with the cost ratio.** $1,300,000 ÷ $2,000,000 = 65.0% of net sales went to cost of goods sold, and 100% - 65.0% = 35.0%.\n\nOn the exam, a margin is always a profit measure divided by net sales. A choice that divides by cost of goods sold or by gross sales is a trap.",
+      "followups": [
+        "What if sales discounts were $130,000?",
+        "Why don't operating expenses affect gross profit?",
+        "How would a 10% price increase change the margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00858.mcq-explain-choices": 1,
+    "MCQ-FAR-00858.mcq-concept": 1,
+    "MCQ-FAR-00858.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00105",
+  "hash": "a79e212bad23",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,780. The conversion is ordinary income taxed at 22%, $4,400. It is not net investment income, but it lifts MAGI from $240,000 to $260,000, and the NIIT becomes 3.8% of the lesser of $30,000 of investment income or $10,000 of MAGI over $250,000: $380.\n\n**$4,400.** This leaves out the NIIT. IRA income is not investment income, but it raises MAGI above $250,000, which exposes $10,000 of the dividends and gains to the 3.8% tax.\n\n**$4,780.** This is the answer: 22% × $20,000 = $4,400, plus 3.8% × $10,000 = $380, for $4,780, an effective rate of $4,780 ÷ $20,000 = 23.9%.\n\n**$5,160.** This charges the NIIT on the whole $20,000 conversion: $4,400 + 3.8% × $20,000 = $4,400 + $760. The conversion is not investment income, and the NIIT base becomes only the $10,000 of MAGI over the threshold.\n\n**$5,540.** This charges the NIIT on all $30,000 of investment income: $4,400 + $1,140. MAGI exceeds the threshold by only $10,000, the smaller amount.",
+      "followups": [
+        "What if their MAGI were $270,000 before converting?",
+        "Is a Roth conversion ever net investment income?",
+        "Would converting in a lower-income year cost less?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how IRA income interacts with the NIIT.\n\nThe idea: IRA distributions and Roth conversions are not net investment income, so the NIIT never taxes them directly. But they are part of MAGI, and MAGI is one of the two amounts in the NIIT base. Pushing MAGI above $250,000 on a joint return exposes investment income that the threshold had sheltered.\n\nThe rule: NIIT = 3.8% × the lesser of net investment income or MAGI above $250,000.\n\n| | Before | After converting $20,000 |\n|---|---:|---:|\n| MAGI | $240,000 | $260,000 |\n| MAGI over $250,000 | $0 | $10,000 |\n| Net investment income | 30,000 | 30,000 |\n| NIIT base (the lesser) | 0 | 10,000 |\n| NIIT | $0 | $380 |\n\nAdd the income tax on the conversion, 22% × $20,000 = $4,400, and the total cost is $4,780, or 23.9% of the amount converted, more than the 22% bracket rate. The Bruins' case shows the same thing: a 2026 conversion costs them 22% plus the NIIT, because IRA income raises MAGI. It is one reason conversions belong in low-income years, such as the years between retirement and required minimum distributions. See [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
+      "followups": [
+        "What else can a higher MAGI cost a client?",
+        "Can the conversion be reversed if the NIIT hits?",
+        "What if Toby converted in a year with no investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00105.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price the income tax.** The conversion is ordinary income at 22%: 22% × $20,000 = $4,400.\n2. **Find the new MAGI.** $240,000 + $20,000 = $260,000.\n3. **Find MAGI over the threshold.** $260,000 - $250,000 = $10,000.\n4. **Find net investment income.** $30,000 of dividends and gains. The conversion is not investment income.\n5. **Compute the NIIT.** 3.8% × the lesser of $30,000 or $10,000 = $380. Before the conversion MAGI was below the threshold, so all $380 is added by it.\n6. **Add.** $4,400 + $380 = $4,780.\n\nAnswer: $4,780.\n\nWhen income that is not investment income pushes MAGI over the threshold, the NIIT applies to the smaller of the investment income or the excess, never to the new income itself.",
+      "followups": [
+        "What if Toby converted only $10,000?",
+        "What if their investment income were $5,000?",
+        "What effective rate does the conversion carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00105.mcq-explain-choices": 1,
+    "MCQ-TCP-00105.mcq-concept": 1,
+    "MCQ-TCP-00105.mcq-steps": 1
+  }
+}

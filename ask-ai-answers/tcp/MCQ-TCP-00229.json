@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00229",
+  "hash": "d158e06060a2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $407,000. Current E&P starts with taxable income, adds back items that were excluded from income or deducted without a real outlay, and subtracts real outlays that were not deducted.\n\n**$347,000.** This leaves out the depreciation add-back. E&P allows only straight-line (ADS) depreciation, so the $90,000 - $30,000 = $60,000 of bonus depreciation above ADS is added back: $407,000 - $60,000 = $347,000.\n\n**$381,000.** This leaves out the $26,000 DRD: $407,000 - $26,000 = $381,000. The DRD is a deduction for tax, not an outlay. The dividends it shelters are still available to pay out, so E&P adds it back.\n\n**$403,000.** This subtracts all $8,000 of meals. Bear Co. already deducted $4,000 in reaching taxable income, so only the nondeductible $4,000 is subtracted. Subtracting all $8,000 counts the deducted half twice.\n\n**$407,000.** This is the answer: $400,000 + $26,000 DRD + $60,000 excess depreciation + $12,000 tax-exempt interest - $3,000 fine - $4,000 nondeductible meals - $84,000 federal income tax = $407,000.",
+      "followups": [
+        "What if Bear Co. had a net capital loss?",
+        "Do these E&P adjustments change Bear Co.'s tax bill?",
+        "Why is federal income tax subtracted for E&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compute current earnings and profits. Taxable income is a poor measure of what a corporation can pay out: it leaves out some real income, includes deductions that cost nothing, and ignores some real costs. Current E&P corrects for those differences, starting from taxable income.\n\n| Adjustment | Bear Co.'s item | Amount |\n|---|---|---:|\n| Taxable income | | $400,000 |\n| Add back deductions that are not outlays | DRD | 26,000 |\n| Add back accelerated cost recovery | Bonus depreciation over ADS, $90,000 - $30,000 | 60,000 |\n| Add excluded income | Tax-exempt interest | 12,000 |\n| Subtract nondeductible outlays | Fine | (3,000) |\n| | Nondeductible half of meals | (4,000) |\n| | Federal income tax | (84,000) |\n| Current E&P | | $407,000 |\n\nEach adjustment asks one question: does this item change what Bear Co. actually has available to distribute? The tax-exempt interest is real cash, so it goes in. The DRD cost nothing, and E&P allows only ADS depreciation, so both come back. The fine, the disallowed meals, and the federal income tax were all paid, so they come out, even though none of them was deducted. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "How does a deferred installment sale gain affect E&P?",
+        "How is a charitable contribution carryover handled for E&P?",
+        "What if Bear Co. used straight-line depreciation for tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with taxable income.** $400,000.\n2. **Add back the DRD.** It is not an outlay: $400,000 + $26,000 = $426,000.\n3. **Add back depreciation over ADS.** $90,000 - $30,000 = $60,000, so $426,000 + $60,000 = $486,000.\n4. **Add tax-exempt interest.** It is real income left out of taxable income: $486,000 + $12,000 = $498,000.\n5. **Subtract the fine.** Paid but not deductible: $498,000 - $3,000 = $495,000.\n6. **Subtract the nondeductible meals.** Only the half not already deducted, $8,000 - $4,000 = $4,000: $495,000 - $4,000 = $491,000.\n7. **Subtract federal income tax.** $491,000 - $84,000 = $407,000.\n\nAnswer: $407,000.\n\nFor each item, ask whether taxable income already reflects it. Add what was excluded or deducted without an outlay; subtract what was paid but not deducted.",
+      "followups": [
+        "What if Bear Co. received $5,000 of life insurance proceeds?",
+        "How would a $10,000 §179 expense change this?",
+        "How is current E&P allocated among distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00229.mcq-explain-choices": 1,
+    "MCQ-TCP-00229.mcq-concept": 1,
+    "MCQ-TCP-00229.mcq-steps": 1
+  }
+}

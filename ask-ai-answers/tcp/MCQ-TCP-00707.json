@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00707",
+  "hash": "034d7c0f11ab",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The $100,000 by which the mortgage exceeds Jordan's basis is a payment in the year of sale, and it pushes the gross profit percentage to 100%, so every dollar Jordan receives in 2027 is gain.\n\n**$35,000.** This ignores the mortgage in excess of basis and divides the $350,000 gross profit by the $500,000 selling price: 70% × $50,000 = $35,000. The excess of the mortgage over basis is a payment, and the contract price includes it.\n\n**$50,000.** This applies the 100% gross profit percentage to the cash but leaves out the $100,000 of mortgage in excess of basis, which is treated as a payment received in the year of sale.\n\n**$100,000.** This counts the deemed payment but leaves out the $50,000 of cash received at closing. Both are 2027 payments.\n\n**$150,000.** This is the answer. Gross profit is $500,000 - $150,000 = $350,000. The $250,000 mortgage exceeds the $150,000 basis by $100,000, a deemed payment in 2027. The contract price is $500,000 - $250,000 + $100,000 = $350,000, so the gross profit percentage is $350,000 ÷ $350,000 = 100%. Jordan recognizes 100% × ($50,000 + $100,000) = $150,000 in 2027.\n\nEach of the four later $50,000 installments is all gain too: $150,000 + 4 × $50,000 = $350,000, the full gross profit.",
+      "followups": [
+        "Why is mortgage relief above basis treated as cash?",
+        "What if the mortgage had been exactly $150,000?",
+        "What if Jordan had $20,000 of selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens in an installment sale when the buyer assumes a mortgage larger than the seller's basis.\n\nIn plain English, mortgage relief up to basis is treated as getting basis back. But once the mortgage passes basis, the seller has been relieved of debt beyond the seller's whole investment, which is economically like receiving cash. So the excess is treated as a payment in the year of sale, and with all basis used up, every later dollar is pure gain.\n\nThe rules:\n\n1. A mortgage the buyer assumes is **not a payment**, except for any part that **exceeds the seller's basis** (plus selling expenses).\n2. That excess is a **payment received in the year of sale**.\n3. Contract price = selling price - mortgage assumed + excess of mortgage over basis.\n4. When the mortgage exceeds basis, the gross profit percentage is **100%**.\n\nJordan's sale:\n\n| Item | Amount |\n|---|---:|\n| Gross profit ($500,000 - $150,000) | $350,000 |\n| Excess of mortgage over basis ($250,000 - $150,000) | 100,000 |\n| Contract price ($500,000 - $250,000 + $100,000) | 350,000 |\n| Gross profit percentage | 100% |\n| 2027 payments ($50,000 cash + $100,000 deemed) | 150,000 |\n| 2027 gain | $150,000 |\n\nThat is why the answer is $150,000. See [Mortgage Exceeding Basis](/tcp/property-transactions/gains-and-losses-on-asset-disposition#mortgage-exceeding-basis).",
+      "followups": [
+        "Is the gross profit percentage always 100% in this case?",
+        "Do later installments include any basis recovery?",
+        "How does this differ when the mortgage is below basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00707.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit.** $500,000 - $150,000 = $350,000.\n2. **Compare the mortgage with basis.** $250,000 - $150,000 = $100,000 of excess, treated as a 2027 payment.\n3. **Compute the contract price.** $500,000 - $250,000 + $100,000 = $350,000.\n4. **Compute the gross profit percentage.** $350,000 ÷ $350,000 = 100%.\n5. **Total the 2027 payments.** $50,000 cash + $100,000 deemed payment = $150,000.\n6. **Compute the 2027 gain.** 100% × $150,000 = $150,000.\n\nAnswer: $150,000.\n\nWhenever the assumed mortgage is larger than basis, expect a 100% gross profit percentage and a deemed payment in the year of sale. The 2027 gain is then the cash plus the excess.",
+      "followups": [
+        "How much gain does Jordan recognize in 2028?",
+        "What if Jordan's basis had been $300,000?",
+        "What if the buyer paid no cash at closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00707.mcq-explain-choices": 1,
+    "MCQ-TCP-00707.mcq-concept": 1,
+    "MCQ-TCP-00707.mcq-steps": 1
+  }
+}

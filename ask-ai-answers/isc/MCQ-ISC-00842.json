@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00842",
+  "hash": "37c5f1038ef7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is PI1.5. The processing integrity criteria follow data through the system, and PI1.5 is the criterion for storing inputs, items in processing, and outputs completely and accurately, which is what Kingfisher's nightly comparison protects.\n\n**PI1.2, completeness and accuracy of inputs.** PI1.2 is met by controls that check inputs as they come in, such as edit checks and batch totals. Kingfisher's job runs every night on files already in storage, long after they were received, so it is not an input control.\n\n**PI1.3, processing that produces the intended results.** PI1.3 is met by controls over the processing itself, such as run-to-run totals between processing steps. The nightly job does not test how the files were processed; it tests whether they stay intact while kept.\n\n**PI1.4, delivering output completely and on time.** PI1.4 is met by controls over output before and as it is delivered, such as reconciling a register to control totals before release. The registers in storage were already delivered; the job checks the copies Kingfisher keeps.\n\n**PI1.5, storing data completely and accurately.** This is the answer. The stored files span all three kinds PI1.5 names: client input files, files from runs in progress, and returned output. Comparing each stored file's count and total with the figures logged when it was created shows whether anything was lost or altered in storage.\n\n| Criterion | Covers |\n|---|---|\n| PI1.1 | Defining and communicating specifications |\n| PI1.2 | Inputs |\n| PI1.3 | Processing |\n| PI1.4 | Output |\n| PI1.5 | Storage |",
+      "followups": [
+        "Which criteria apply to every SOC 2 engagement?",
+        "How do design deficiencies differ from operating deviations?",
+        "Which criterion covers publishing file layout specifications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a service auditor maps controls to the processing integrity criteria in a SOC 2® engagement. Processing integrity means that system processing is complete, valid, accurate, timely, and authorized. When it is in scope, the service auditor evaluates the controls against five criteria on top of the common criteria:\n\n- **PI1.1:** the entity defines and communicates data definitions and product and service specifications.\n- **PI1.2:** controls over inputs make them complete and accurate.\n- **PI1.3:** controls over processing produce the intended results.\n- **PI1.4:** output is delivered completely, accurately, and on time, in line with specifications.\n- **PI1.5:** inputs, items in processing, and outputs are stored completely and accurately.\n\nThe criteria follow the life of the data, so the way to map a control is to ask where in that life it acts. Kingfisher's nightly job does not act on data arriving, being processed, or being delivered. It acts on data at rest: the input files, the files from runs in progress, and the registers kept after delivery. Comparing each stored file's record count and control total with the figures logged when the file was made shows whether storage kept it complete and accurate. That places it under PI1.5.\n\nSee [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
+      "followups": [
+        "Which criterion would a run-to-run total support?",
+        "What makes a SOC 2 finding a design deficiency?",
+        "Where would an edit check on client files map?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00842.mcq-explain-choices": 1,
+    "MCQ-ISC-00842.mcq-concept": 1
+  }
+}

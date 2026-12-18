@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01172",
+  "hash": "7b81ec89f790",
+  "answers": [
+    {
+      "id": "MCQ-REG-01172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,400. Once the nonrefundable part of the child tax credit has reduced the tax to zero, only the refundable portion can be paid out, and it is capped at $1,700 per child and at 15% of earned income above $2,500.\n\n**$3,400.** This is the answer. The tax uses $585 of the $4,400 credit, leaving $3,815. The refundable portion is limited to 2 × $1,700 = $3,400, which is less than the earned income limit of 15% × ($30,000 - $2,500) = $4,125, so $3,400 is refundable.\n\n**$3,815.** This refunds everything left after the tax, $4,400 - $585. It skips the per-child cap: however much credit is left over, no more than $1,700 per child can be refunded.\n\n**$4,125.** This applies only the earned income limit. That limit controls for a low earner, but with $30,000 of wages it is higher than the per-child cap. The refundable portion is the lower of the two.\n\n**$4,400.** This treats the entire child tax credit as refundable. Only part of it is; the rest can reduce tax but cannot be paid out.\n\n| Limit | Amount |\n|---|---:|\n| Credit left after the $585 tax | $3,815 |\n| Per-child cap, 2 × $1,700 | $3,400 |\n| 15% × ($30,000 - $2,500) | $4,125 |\n| Refundable portion (smallest) | $3,400 |\n\nIn total, the credit is worth $585 + $3,400 = $3,985 to Wren, and $415 is lost. Her $900 of withholding is refunded separately, as a tax payment.",
+      "followups": [
+        "What if Wren's wages were only $12,500?",
+        "How does the credit phase out at higher income?",
+        "Who qualifies for the $500 credit for other dependents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the refundable portion of the child tax credit, often called the additional child tax credit.\n\nIn plain English, the child tax credit is mostly nonrefundable: it can wipe out tax but not create a refund. Part of it, though, can be paid out to families whose tax is too small to use the whole credit. That part is limited in two ways, so that it goes to working families and stays below the full credit.\n\nThe rules for 2026:\n\n- The credit is $2,200 per qualifying child under age 17 at year-end.\n- It first reduces the tax. Any part left over can be refunded only up to the refundable portion: up to $1,700 per child, limited to 15% of earned income above $2,500.\n- Whatever exceeds both the tax and the refundable portion is lost.\n\nApplied to Wren: her two children give a $4,400 credit. Her $585 tax is wiped out, leaving $3,815. The per-child cap is 2 × $1,700 = $3,400, and the earned income limit is 15% × ($30,000 - $2,500) = $4,125. The lower figure, $3,400, is refundable, and the remaining $415 of credit is lost. Her $900 of withholding is a separate payment and is refunded too.\n\nThe chapter's table of the credit's amount, refundable portion, phase-out, and SSN rules is in [Child Tax Credit and Credit for Other Dependents](/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents).",
+      "followups": [
+        "Is the credit for other dependents refundable too?",
+        "What SSN rules apply to the child tax credit?",
+        "How does a 17-year-old child change the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01172.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the tentative credit.** 2 children × $2,200 = $4,400.\n2. **Apply it against the tax.** The $585 tax drops to zero, leaving $4,400 - $585 = $3,815 of credit.\n3. **Compute the per-child cap.** 2 × $1,700 = $3,400.\n4. **Compute the earned income limit.** 15% × ($30,000 - $2,500) = 15% × $27,500 = $4,125.\n5. **Take the smallest.** The lesser of $3,815, $3,400, and $4,125 is $3,400.\n6. **Note what is lost.** $3,815 - $3,400 = $415 of credit goes unused.\n\nThe refundable portion is $3,400. On the exam, compute both limits on the refundable portion every time; either one can control.",
+      "followups": [
+        "What would her total refund be with the withholding?",
+        "What if Wren had three qualifying children?",
+        "How would MAGI above $200,000 affect the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01172.mcq-explain-choices": 1,
+    "MCQ-REG-01172.mcq-concept": 1,
+    "MCQ-REG-01172.mcq-steps": 1
+  }
+}

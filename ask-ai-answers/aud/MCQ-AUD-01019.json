@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01019",
+  "hash": "983fe711c600",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is material weakness; adverse. A reasonable possibility, meaning more than remote, of a material misstatement makes a deficiency a material weakness, and any material weakness at year-end leads to an adverse opinion on ICFR.\n\n**Significant deficiency; unqualified.** This reads \"reasonable possibility\" as \"probable.\" A reasonable possibility exists when the likelihood is either reasonably possible or probable, as those terms are used in ASC 450. A misstatement that is reasonably possible but not probable still meets the test. The stem's \"though not probable\" is there to pull candidates toward this choice.\n\n**Material weakness; qualified.** The classification is right, but there is no qualified opinion on ICFR. A material weakness makes ICFR ineffective, so the opinion is adverse.\n\n**Material weakness; disclaimer.** A disclaimer responds to a restriction on the scope of the engagement. Nothing kept the auditor from getting evidence here: it has the evidence, and the evidence shows a material weakness.\n\n**Material weakness; adverse.** This is the answer. Inventory is material, no compensating control exists, and a material misstatement from the deficiency is reasonably possible. That is a material weakness, and a material weakness calls for an adverse opinion on ICFR.",
+      "followups": [
+        "What would make this only a significant deficiency?",
+        "Would a precise compensating control change the classification?",
+        "Does this weakness force a modified financial statement opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how a deficiency is classified, and what opinion each classification leads to.\n\n**Classification.** AS 2201 defines a material weakness as a deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a material misstatement of the annual or interim financial statements will not be prevented or detected on a timely basis. A reasonable possibility exists when the likelihood is either \"reasonably possible\" or \"probable,\" as ASC 450 uses those terms. Put simply, the bar is more than remote.\n\n| Likelihood of a material misstatement | Reasonable possibility? |\n|---|---|\n| Remote | No |\n| Reasonably possible | Yes |\n| Probable | Yes |\n\nSeverity depends on what could go wrong, and a compensating control helps only if it is precise enough to catch a material misstatement.\n\n**Opinion.** The ICFR opinion has only three forms: unqualified when no material weakness exists, adverse when one or more do, and a disclaimer when a scope restriction keeps the auditor from obtaining sufficient evidence. There is no qualified opinion.\n\nKodiak's deficiency affects inventory, which is material, no compensating control exists, and a material misstatement is reasonably possible though not probable. That lands in the middle row: a reasonable possibility, so a material weakness. With a material weakness at year-end, the opinion on ICFR is adverse. See [Classifying Control Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#classifying-control-deficiencies).",
+      "followups": [
+        "Does the auditor have to estimate likelihood as a percentage?",
+        "What makes a deficiency significant rather than material?",
+        "What are the indicators of a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01019.mcq-explain-choices": 1,
+    "MCQ-AUD-01019.mcq-concept": 1,
+    "MCQ-AUD-01019.mcq-remember": 1
+  }
+}

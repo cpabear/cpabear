@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01206",
+  "hash": "f8ebf18ddbc9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 45 days. The commitment covers backups, and the last backup holding the data expires 30 days after the script removes the data from production, so the script must run by 75 - 30 = 45 days.\n\n**30 days.** This takes the backup retention period itself as the deadline. Retention tells you how long copies outlast the production deletion, not when deletion must happen. A script on day 30 would meet the commitment, but it is not the latest day that does.\n\n**45 days.** This is the answer. Each nightly backup is a full copy of every customer's data kept for 30 days, so the backups taken up to the day of deletion keep the data until 30 days after the script runs. For every copy to be gone by day 75, the script must run by day 45.\n\n**75 days.** This meets the deadline for production only. The commitment says all systems, backups included, and a script on day 75 would leave copies in backups until day 105.\n\n**105 days.** This adds the retention period to the deadline instead of subtracting it. A script on day 105 would be 30 days late for production alone, and backups would hold copies until day 135.\n\nThe single encryption key matters to the design: with one key for all 1,400 customers, Grizzly cannot destroy one customer's key to make that customer's backup copies unreadable, so the timing of the script is what has to work. The replicas, deleted with production, add nothing to the deadline.",
+      "followups": [
+        "How would per-customer encryption keys change this answer?",
+        "What if Grizzly committed only to deleting production data?",
+        "Is a script that skipped one customer a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how backup retention limits a deletion commitment.\n\nThe idea: a deletion commitment is tested against its own words. If a service organization promises to delete a customer's data from all systems, production is only part of the job: backups, replicas, and exported files hold copies too. Backups are the hard part, because each one is kept whole until it expires and cannot easily be edited to remove one customer.\n\nThe rule: when the commitment covers backups, the deletion must happen early enough that the last backup holding the data expires by the deadline. The alternatives are to state the commitment to match what is done, to encrypt each customer's data with its own key and destroy the key at deletion, or to keep backups for a short enough time. If none of these is in place and the script runs too late, the control cannot meet the commitment even if every script runs perfectly: a design deficiency for C1.2 and P4.3.\n\nApplied to Grizzly: every copy must be gone by day 75. Nightly backups are kept 30 days, so data deleted from production on a given day survives in backups for 30 more days. The script must therefore run by day 75 - 30 = 45. Grizzly's single encryption key rules out crypto-shredding as a way around the timing, and replicas deleted with production add nothing.\n\nSee [Deletion and Backup Copies](/isc/soc-engagements/soc-2-control-cases#deletion-and-backup-copies).",
+      "followups": [
+        "What is crypto-shredding, and when does it help?",
+        "How could Grizzly restate its commitment to match its backups?",
+        "Why is a script never meant to reach backups a design gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01206.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the commitment.** Grizzly must delete the data from all systems, backups included, within 75 days after the contract ends.\n2. **Find the longest-lived copy.** Replicas go with production, so the backups set the limit. Each nightly backup is kept 30 days.\n3. **Link the copies to the script.** The last backup holding the data is taken just before the script runs and expires 30 days later, so copies last until the script's day + 30.\n4. **Solve for the script's day.** Script day + 30 must be no later than day 75, so the script runs by day 75 - 30 = 45.\n5. **Check the key.** A single key for all customers means encryption cannot shred one customer's copies, so timing must do the work.\n\nThe answer is 45 days. On the exam, work backward from the commitment's deadline by the retention of the longest-kept copy.",
+      "followups": [
+        "What if backups were kept 60 days instead?",
+        "Would weekly backups kept longer change the deadline?",
+        "How would a script scheduled for day 75 be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01206.mcq-explain-choices": 1,
+    "MCQ-ISC-01206.mcq-concept": 1,
+    "MCQ-ISC-01206.mcq-steps": 1
+  }
+}

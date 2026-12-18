@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00040",
+  "hash": "76af8bf323ae",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,400. Under the annualized method, the first installment is 22.5% of the tax on the first quarter's income annualized, and Blake pays that or the regular installment, whichever is less.\n\n**$5,400.** This is the answer. Annualized taxable income is $30,000 × 4 = $120,000, the tax on it is 20% × $120,000 = $24,000, and 22.5% × $24,000 = $5,400. That is less than the $16,500 regular installment, so the required installment is $5,400.\n\n**$6,000.** This takes 25% of the annualized tax, 25% × $24,000 = $6,000, which is also the tax on the quarter's actual income, 20% × $30,000. The method aims at 90% of the year's tax, so the first installment is a quarter of 90%, or 22.5%.\n\n**$16,500.** This is the regular installment. The required annual payment is the lesser of 90% × $100,000 = $90,000 or 110% × $60,000 = $66,000 (Blake's 2026 AGI exceeded $150,000), and $66,000 ÷ 4 = $16,500. The annualized method lets Blake pay the lesser amount.\n\n**$21,600.** This applies 90% to the annualized tax: 90% × $24,000 = $21,600. That is the percentage for the last installment; the first uses 22.5%.\n\nThe $16,500 - $5,400 = $11,100 that Blake does not pay in April is added to the June 15 regular installment, which Blake can reduce again if the annualized amount for the first 5 months is lower.",
+      "followups": [
+        "How is the June 15 installment figured?",
+        "What if Blake took the standard deduction instead?",
+        "Which form shows the annualized computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annualized income installment method, the relief for taxpayers whose income arrives late in the year.\n\nThe idea: regular installments assume income comes in evenly, so a taxpayer with a big November gain would otherwise pay April's installment on income not yet earned. The annualized method bases each installment on the income actually earned before its due date.\n\nThe rule (Form 2210, Schedule AI):\n\n| Installment | Months of income | Factor | Share of annualized tax |\n|---|---:|---:|---:|\n| April 15 | 3 | 4 | 22.5% |\n| June 15 | 5 | 2.4 | 45% |\n| September 15 | 8 | 1.5 | 67.5% |\n| January 15 | 12 | 1 | 90% |\n\nThe percentages build up to 90% of the year's tax, and each installment subtracts the installments already required. The tax includes any AMT and self-employment tax. Each required installment is the lesser of the annualized amount or the regular installment, 25% of the required annual payment. When the annualized amount is lower, the difference is added to the next regular installment, so the method helps only while income lags behind.\n\nFor Blake, the regular installment is 25% × $66,000 = $16,500, the required annual payment being the lesser of 90% × $100,000 and 110% × $60,000. Annualized, the first quarter's $30,000 becomes $120,000, taxed at $24,000, and 22.5% × $24,000 = $5,400. The April installment is the lesser, $5,400. See [The Annualized Income Installment Method](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#the-annualized-income-installment-method).",
+      "followups": [
+        "What if Blake's first-quarter taxable income were $90,000?",
+        "What happens to the $11,100 Blake does not pay in April?",
+        "Why does the method stop helping once income catches up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00040.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the required annual payment.** The lesser of 90% × $100,000 = $90,000 or 110% × $60,000 = $66,000 (2026 AGI of $180,000 exceeded $150,000): $66,000.\n2. **Find the regular installment.** 25% × $66,000 = $16,500.\n3. **Annualize the first quarter's income.** January through March is 3 months, factor 4. Blake itemizes, so the deductions are annualized along with the income: $30,000 × 4 = $120,000.\n4. **Compute the tax on annualized income.** 20% × $120,000 = $24,000.\n5. **Apply the first installment's percentage.** 22.5% × $24,000 = $5,400.\n6. **Take the lesser.** $5,400 versus $16,500: $5,400.\n\nAnswer: $5,400. The $16,500 - $5,400 = $11,100 shortfall is added to the June 15 installment.\n\nLearn the two rows together: factors 4, 2.4, 1.5, and 1, and percentages 22.5%, 45%, 67.5%, and 90%. The percentages are quarters of 90%, not of 100%.",
+      "followups": [
+        "What if January-March taxable income were $80,000?",
+        "Would the method help if Blake's income came evenly?",
+        "Does the annualized tax include self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00040.mcq-explain-choices": 1,
+    "MCQ-TCP-00040.mcq-concept": 1,
+    "MCQ-TCP-00040.mcq-steps": 1
+  }
+}

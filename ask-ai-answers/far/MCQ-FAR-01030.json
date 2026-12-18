@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01030",
+  "hash": "63a464a28de8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $25,000 loss. A foreign-currency payable is remeasured at each balance sheet date, so each year reports only the change since the last remeasurement. Year 2 picks up from the December 31, Year 1, rate.\n\n**$10,000 gain.** This is the Year 1 change: 500,000 francs × ($1.12 - $1.10). The franc weakened in Year 1, so the payable cost fewer dollars, and Bear reported that gain in its Year 1 income statement. It belongs to the wrong period.\n\n**$15,000 loss.** This measures from the purchase date: 500,000 francs × ($1.15 - $1.12). That is the net result over the life of the transaction, $575,000 paid less $560,000 originally recorded. But $10,000 of the change, a gain, was already reported in Year 1, so Year 2 reports only what happened after December 31.\n\n**$25,000 gain.** This has the right amount but the wrong direction. The franc strengthened from $1.10 to $1.15, so the payable in francs cost Bear more dollars to settle. For a payable, a stronger foreign currency means a loss.\n\n**$25,000 loss.** This is the answer. The payable was carried at $550,000 (500,000 francs × $1.10) after the Year 1 remeasurement, and Bear paid $575,000 (500,000 francs × $1.15), a $25,000 loss.\n\n| Date | Rate | Payable | Gain (loss) |\n|---|---:|---:|---:|\n| November 15, Year 1 | $1.12 | $560,000 | |\n| December 31, Year 1 | 1.10 | 550,000 | $10,000 |\n| February 15, Year 2 | 1.15 | 575,000 | (25,000) |\n\nThe equipment stays at $560,000 throughout, because it is a nonmonetary item.",
+      "followups": [
+        "Why isn't the equipment remeasured at year-end?",
+        "What if Bear had been billed in U.S. dollars?",
+        "How would a receivable in francs have been affected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests foreign currency transaction gains and losses on a payable that spans a year-end.\n\nThe idea: when Bear owes a fixed number of Swiss francs, the dollar cost of settling the debt changes as the exchange rate moves. Those changes are transaction gains and losses, recognized in net income in the period the rate moves, not all at settlement.\n\nThe rules:\n\n- The transaction is first recorded at the spot rate on the transaction date.\n- At each balance sheet date, monetary items denominated in a foreign currency, such as payables, are remeasured at the current spot rate. Nonmonetary items, such as the equipment, stay at the historical rate.\n- At settlement, any further change since the last balance sheet date is recognized.\n- A weakening dollar (more dollars per franc) makes a foreign-currency payable cost more, which is a loss.\n\nApplied to Bear: the payable was recorded at $560,000 on November 15, Year 1, and remeasured at $550,000 on December 31, a $10,000 gain in Year 1. In Year 2 the franc rose to $1.15, and Bear paid $575,000, a $25,000 loss in Year 2. Over the whole transaction, the net loss is $15,000.\n\nSee [Foreign Currency Transactions](/far/financial-statement-presentation/income-statement#foreign-currency-transactions).",
+      "followups": [
+        "What entry did Bear record on December 31, Year 1?",
+        "Where are transaction gains and losses reported?",
+        "What if Bear had paid in December instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01030.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase.** 500,000 francs × $1.12 = $560,000 for the equipment and the payable.\n2. **Remeasure at year-end.** 500,000 francs × $1.10 = $550,000. The payable fell by $10,000, a Year 1 gain.\n3. **Settle in Year 2.** 500,000 francs × $1.15 = $575,000 paid.\n4. **Measure from the last carrying amount.** $575,000 - $550,000 = $25,000 more than the payable's carrying amount.\n5. **Check the direction.** The franc strengthened while Bear owed it, so the change is a loss.\n\nBear reports a $25,000 loss in Year 2. On the exam, measure each year's gain or loss from the rate at the last balance sheet date, not the transaction date.",
+      "followups": [
+        "What is the net effect over both years?",
+        "Why does the equipment stay at $560,000?",
+        "What if the rate on February 15 were $1.08?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01030.mcq-explain-choices": 1,
+    "MCQ-FAR-01030.mcq-concept": 1,
+    "MCQ-FAR-01030.mcq-steps": 1
+  }
+}

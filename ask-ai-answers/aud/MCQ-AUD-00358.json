@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00358",
+  "hash": "492de261d4d1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the aged receivables report is complete and accurate. The credit manager's review is a manual control, but it works from a system-generated report, and the review is only as good as that report.\n\n**The credit manager's initials on each month's report.** Initials show that someone looked at the report. They are evidence that the review happened, which belongs to how the manager performs the review. They do not show that the report lists every customer or ages each balance correctly.\n\n**Whether the aged receivables report is complete and accurate.** This is the answer. When a control uses information produced by the entity, the auditor obtains evidence that the information is complete and accurate. If the report leaves out customers or ages a long-overdue balance as current, the credit manager will never follow up on it, however carefully the review is performed. The auditor might test the logic that ages the balances and the general IT controls over the application that produces the report.\n\n**Whether the review could be replaced by an automated control.** Whether an automated control would work better is a question for management. The auditor evaluates and tests the control Kodiak actually has.\n\n**Whether each customer agrees with its balance at year-end.** Confirming balances is a substantive test, aimed mainly at existence. It provides evidence about the receivables themselves, not about whether the report the credit manager relies on is reliable, so it does not support reliance on the review.\n\nThe phrase \"besides how the credit manager performs the review\" removes the most familiar part of testing a manual control. What remains is the report underneath it.",
+      "followups": [
+        "How would the auditor test the aging report's logic?",
+        "Does this apply when the auditor uses the report directly?",
+        "Which general IT controls support the aging report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a point the chapter makes about manual controls: they depend on IT more often than they seem to.\n\nA manager reviewing a report is performing a manual control. The person does the thinking, so it looks like an IT-free control. But the manager can only follow up on what the report shows. If the report is incomplete or wrong, the review misses the problem no matter how carefully it is done. That is why the chapter's comparison of the two kinds of controls notes that automated controls depend directly on general IT controls, while manual controls often depend on system-generated reports.\n\nThe rule: when a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate. Ways to get that evidence include:\n\n- testing the report's logic, such as how it ages each balance, and\n- testing the general IT controls over the application that produces it.\n\nSo relying on a manual control that uses a report takes evidence about two things: how the person performs the review, and the report itself.\n\nKodiak's credit manager reviews a system-generated aged receivables report and follows up on balances more than 90 days past due. If the report left out a customer or aged a balance too young, that balance would never reach the 90-day list. Before relying on the review for the allowance for credit losses, the auditor needs evidence that the report is complete and accurate. See [Automated and Manual Controls](/aud/internal-control/information-technology-controls#automated-and-manual-controls).",
+      "followups": [
+        "Could an automated control replace the credit manager's review?",
+        "What if general IT controls over the ERP were weak?",
+        "What evidence does a manual review usually leave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00358.mcq-explain-choices": 1,
+    "MCQ-AUD-00358.mcq-concept": 1,
+    "MCQ-AUD-00358.mcq-remember": 1
+  }
+}

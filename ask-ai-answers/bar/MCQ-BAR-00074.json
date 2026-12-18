@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00074",
+  "hash": "49cc7025c905",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00074.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Sales above breakeven are the margin of safety, 25% × $800,000 = $200,000. Fixed costs are already covered by then, so the contribution margin on those sales, 40% × $200,000 = $80,000, is operating income.\n\n**$80,000.** This is the answer. The long way agrees: breakeven sales are $800,000 - $200,000 = $600,000, so fixed costs equal the contribution margin at breakeven, 40% × $600,000 = $240,000. Total contribution margin is 40% × $800,000 = $320,000, and $320,000 - $240,000 = $80,000.\n\n**$200,000.** This is the margin of safety in sales dollars. Sales above breakeven still carry their variable costs, 60% of each dollar, so only 40% of them is operating income.\n\n**$240,000.** This is total fixed costs, the contribution margin at breakeven sales of $600,000. Operating income is what remains after them.\n\n**$320,000.** This is the total contribution margin, 40% × $800,000. It stops before subtracting the $240,000 of fixed costs.",
+      "followups": [
+        "What are Bear's variable costs at budgeted sales?",
+        "How do I get fixed costs from the margin of safety?",
+        "What would income be if sales fell 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00074.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a shortcut that ties the margin of safety to operating income.\n\nThe idea: at breakeven, the contribution margin exactly covers fixed costs, so operating income is zero. Every sales dollar beyond breakeven adds its contribution margin straight to operating income, because fixed costs are already paid for. The sales beyond breakeven are the margin of safety. So:\n\nOperating income = Margin of safety × CM ratio\n\nFor Bear:\n\n| Budget | Amount |\n|---|---:|\n| Budgeted sales | $800,000 |\n| Margin of safety, 25% | $200,000 |\n| Breakeven sales, 75% | $600,000 |\n| Fixed costs, 40% × $600,000 | $240,000 |\n| Contribution margin, 40% × $800,000 | $320,000 |\n| Operating income, $320,000 - $240,000 | $80,000 |\n\nThe shortcut gets there in one step: $200,000 × 40% = $80,000. Both routes work because fixed costs are, by definition, the contribution margin at breakeven. Each wrong choice is a figure from the table that stops short of operating income: the margin of safety, the fixed costs, or the total contribution margin. See [Cost-Volume-Profit (CVP) Analysis](/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis).",
+      "followups": [
+        "Does the shortcut work with units instead of dollars?",
+        "What does a 25% margin of safety tell management?",
+        "How would a 50% CM ratio change operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00074.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the margin of safety in dollars.** 25% × $800,000 = $200,000.\n2. **Apply the shortcut.** Sales above breakeven earn only their contribution margin: $200,000 × 40% = $80,000.\n3. **Check the long way.** Breakeven sales: $800,000 - $200,000 = $600,000. Fixed costs: 40% × $600,000 = $240,000. Total contribution margin: 40% × $800,000 = $320,000. Operating income: $320,000 - $240,000 = $80,000.\n\nThe answer is $80,000.\n\nOn the exam, when a question gives the margin of safety and the CM ratio but not fixed costs, multiply the two. It is faster than rebuilding fixed costs, and the long way makes a good check.",
+      "followups": [
+        "What sales would earn $120,000 of operating income?",
+        "What is Bear's breakeven point in sales dollars?",
+        "What margin of safety percentage gives $100,000 of income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00074.mcq-explain-choices": 1,
+    "MCQ-BAR-00074.mcq-concept": 1,
+    "MCQ-BAR-00074.mcq-steps": 1
+  }
+}

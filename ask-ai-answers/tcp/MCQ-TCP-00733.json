@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00733",
+  "hash": "2f799331448b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00733.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; long-term. An heir takes a basis equal to the property's FMV at the date of death and is treated as having held it for more than one year.\n\n**$20,000; long-term.** This is the answer. Ellis's basis is the $600,000 value at his mother's death, not her $150,000 cost. His gain is $640,000 - $20,000 of commissions - $600,000 = $20,000. Because his basis is the value at death, he is treated as having held the land for more than one year, so the gain is long-term capital gain on Form 8949, even though he owned the land for only four months.\n\n**$20,000; short-term.** This uses the right basis but counts the holding period from the death in March or the distribution in June. Inherited property is long-term however briefly the heir holds it.\n\n**$470,000; long-term.** This carries over the mother's $150,000 basis, the rule for a gift: $640,000 - $20,000 - $150,000 = $470,000. Property acquired from a decedent takes its value at death instead, so the $450,000 of appreciation during her life is never taxed.\n\n**$470,000; short-term.** This is the draft's result, with the mother's basis and a holding period that starts in June. Both inputs are wrong for inherited property.",
+      "followups": [
+        "What if the estate had elected the alternate valuation date?",
+        "How would the answer change if the land were a gift?",
+        "Where does the reviewer find the date-of-death value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00733.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests basis and holding period for inherited property, and why a draft that keeps the decedent's history is wrong.\n\nProperty received at death starts fresh. Its basis is the FMV at the date of death (or the alternate valuation date, if the estate elected it), whatever the decedent paid. The appreciation during the decedent's life is never taxed. And because the basis is reset at death, the heir is treated as having held the property for more than one year, even if the heir sells it a week after the death.\n\nA gift works the other way:\n\n| | Inherited | Gift |\n|---|---|---|\n| Basis | FMV at the date of death | Donor's adjusted basis (with the dual basis rule for a loss) |\n| Holding period | Always more than one year | The donor's holding period carries over |\n\nEllis inherited, so his basis is $600,000, and his gain is $640,000 - $20,000 - $600,000 = $20,000, long-term capital gain on Form 8949. The draft's $150,000 basis and June start date both come from the wrong rule. The reviewer takes the $600,000 from the estate tax return or an appraisal as of the date of death.\n\nThe answer is $20,000; long-term. See [Inherited and Gifted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#inherited-and-gifted-property).",
+      "followups": [
+        "What if Ellis had sold the land at a loss?",
+        "Does the stepped-up basis apply to depreciable property too?",
+        "What happens to the decedent's depreciation at death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00733.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify how Ellis acquired the land.** From his mother's estate, so it is inherited property.\n2. **Set the basis.** FMV at the date of death, with no alternate valuation date elected: $600,000. Her $150,000 basis drops out.\n3. **Find the amount realized.** $640,000 price - $20,000 of commissions = $620,000.\n4. **Compute the gain.** $620,000 - $600,000 = $20,000.\n5. **Set the holding period.** An heir is treated as having held inherited property for more than one year, whatever the dates of death, distribution, and sale: long-term.\n6. **Answer in the order asked.** $20,000; long-term.\n\nWhen a question gives both the original owner's basis and the value at death, the original basis is a distractor for inherited property. It would matter only for a gift.",
+      "followups": [
+        "What if Ellis had sold the land for $590,000?",
+        "Does it matter that the estate distributed the land in June?",
+        "Is a gain on inherited property ever short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00733.mcq-explain-choices": 1,
+    "MCQ-TCP-00733.mcq-concept": 1,
+    "MCQ-TCP-00733.mcq-steps": 1
+  }
+}

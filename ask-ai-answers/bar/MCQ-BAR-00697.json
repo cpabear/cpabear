@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00697",
+  "hash": "a882ced4effd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. Only income earned after October 1 enters consolidated net income, translated at the average rate for those months: A$100,000 × $0.64 = $64,000.\n\n**$64,000.** This is the answer. Kodiak Australia earned A$400,000 evenly, so a quarter of it, A$100,000, came in October through December. Income is translated at the rates when it was earned, here the $0.64 average for that quarter.\n\n**$65,000.** This uses the $0.65 October 1 spot rate: A$100,000 × $0.65. The acquisition-date rate is for the net assets acquired and the equity eliminated against Bear's investment, not for income earned after that date.\n\n**$66,000.** This uses the $0.66 full-year average: A$100,000 × $0.66. That rate reflects January through September as well, months when the income was not Bear's.\n\n**$264,000.** This includes the whole year's income at the full-year average: A$400,000 × $0.66. The A$300,000 earned before October 1 is part of the net assets Bear acquired, not part of consolidated net income.\n\nThe $0.62 December 31 rate is there to distract. It is for the year-end balance sheet, where Kodiak Australia's assets and liabilities are translated.",
+      "followups": [
+        "What rate translates the net assets Bear acquired?",
+        "How would the Year 2 translation adjustment be computed?",
+        "What if the income had not been earned evenly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which income of a subsidiary bought during the year enters consolidated net income, and at what rate.\n\nThe idea: Bear's consolidated statements report what happened to Bear's group. Before October 1, Kodiak Australia belonged to someone else, and its earnings built up the net assets Bear paid for. So only income from the acquisition date on is consolidated.\n\nThe rule gives three rates three jobs:\n\n| Rate | Used for |\n|---|---|\n| October 1 spot, $0.65 | Net assets acquired, fair value adjustments, goodwill, and the equity eliminated against Bear's investment |\n| October to December average, $0.64 | Income earned after the acquisition |\n| December 31, $0.62 | Year-end assets and liabilities |\n\nKodiak Australia earned A$400,000 evenly over the year, so a quarter of it, A$100,000, is post-acquisition. At the average for those three months: A$100,000 × $0.64 = $64,000. The full-year average of $0.66 covers months Bear did not own the company, so it does not fit. The consolidated CTA for Kodiak Australia also starts at zero on October 1. See [A Subsidiary Acquired During the Year](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
+      "followups": [
+        "What happens to the A$300,000 earned before October 1?",
+        "How would goodwill from this acquisition be translated?",
+        "Why does the CTA start at zero on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00697.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the post-acquisition period.** Bear owns Kodiak Australia from October 1: October through December, 3 of 12 months.\n2. **Find the income earned in that period.** Income was earned evenly: A$400,000 × 3/12 = A$100,000.\n3. **Pick the rate.** Income takes the average rate for the period it was earned: $0.64 for October through December.\n4. **Translate.** A$100,000 × $0.64 = $64,000.\n\nThe answer is $64,000.\n\nOn the exam, match the average rate to the period being consolidated. A question about an acquisition during the year usually lists the full-year average too, as a trap.",
+      "followups": [
+        "What rate does Kodiak Australia's equity take at acquisition?",
+        "Why isn't the October 1 rate used for income?",
+        "How would a dividend in November be translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00697.mcq-explain-choices": 1,
+    "MCQ-BAR-00697.mcq-concept": 1,
+    "MCQ-BAR-00697.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01779",
+  "hash": "c55f47bb1c02",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($50,000); ($120,000). When a government sells a capital asset with no related debt, the carrying amount leaves net investment in capital assets, the cash joins unrestricted net position, and total net position changes only by the gain or loss.\n\n**($120,000); ($120,000).** The change in net investment in capital assets is right, but this treats the whole carrying amount as the change in total net position. It leaves out the $70,000 of cash received, which raises unrestricted net position. Total net position falls only by the difference, $120,000 - $70,000 = $50,000.\n\n**($50,000); ($500,000).** Total net position is right, but this removes the equipment's $500,000 cost from net investment in capital assets. The component held the equipment at its carrying amount, cost less accumulated depreciation, so $500,000 - $380,000 = $120,000 leaves.\n\n**($50,000); ($120,000).** This is the answer. The carrying amount is $120,000, the sale brings in $70,000, and the loss is $50,000. Net investment in capital assets falls by $120,000, unrestricted net position rises by $70,000, and total net position falls by $50,000.\n\n**($50,000); ($50,000).** This moves only the loss out of net investment in capital assets. The equipment is gone, so its whole carrying amount leaves the component, whether the sale produces a gain or a loss.\n\n| Component | Change |\n|---|--:|\n| Net investment in capital assets | ($120,000) |\n| Restricted | $0 |\n| Unrestricted | $70,000 |\n| Total net position | ($50,000) |",
+      "followups": [
+        "What if the equipment sold for $150,000 instead?",
+        "How does depreciation on the equipment affect the components?",
+        "What if a grantor restricted the sale proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the sale of a capital asset moves amounts among the components of net position.\n\nThe idea: net investment in capital assets holds each capital asset at its carrying amount, less any debt on it. When the asset is sold, it leaves the component in full. The cash that comes in is a different kind of resource and joins the component where the proceeds belong, usually unrestricted. Total net position changes only by the difference between what left and what came in, which is the gain or loss.\n\nThe rule: when a capital asset with no related debt is sold, net investment in capital assets falls by the asset's carrying amount (for a depreciable asset, cost less accumulated depreciation), the component that receives the proceeds rises by the cash received, and total net position changes by the gain or loss.\n\nApplied to Grizzly County's equipment:\n\n- Carrying amount: $500,000 - $380,000 = $120,000, which leaves net investment in capital assets.\n- Cash of $70,000 joins unrestricted net position, since no restriction applies.\n- Loss: $120,000 - $70,000 = $50,000, the decrease in total net position.\n\n```journal\nDr. Cash[a] 70,000\nDr. Accumulated Depreciation[ca] 380,000\nDr. Loss on Sale of Equipment[lo] 50,000\nCr. Equipment[a] 500,000\n```\n\nSee [Selling a Capital Asset](/bar/governmental-transactions-and-items/net-position-and-components#selling-a-capital-asset).",
+      "followups": [
+        "What if the sale produced a gain instead?",
+        "Would land be handled differently from equipment?",
+        "Where do restricted sale proceeds go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01779.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Carrying amount.** Cost less accumulated depreciation: $500,000 - $380,000 = $120,000.\n2. **Gain or loss.** Proceeds less carrying amount: $70,000 - $120,000 = ($50,000), a loss.\n3. **Net investment in capital assets.** No debt relates to the equipment, so the component falls by the full carrying amount: ($120,000).\n4. **Unrestricted net position.** The unrestricted cash raises it by $70,000.\n5. **Total net position.** ($120,000) + $70,000 = ($50,000), which matches the loss.\n\nThe changes are ($50,000); ($120,000). On the exam, move the asset out at its carrying amount, move the cash in where it belongs, and let the gain or loss tie the two together.",
+      "followups": [
+        "What if the equipment sold for $130,000?",
+        "How would a sale of land at a gain differ?",
+        "What if a grant restricted the sale proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01779.mcq-explain-choices": 1,
+    "MCQ-BAR-01779.mcq-concept": 1,
+    "MCQ-BAR-01779.mcq-steps": 1
+  }
+}

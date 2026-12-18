@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00908",
+  "hash": "0931a718d7aa",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00908.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,600. The tax-free part of a conversion is figured pro rata over all of the owner's traditional, SEP, and SIMPLE IRAs, so Avery's $7,000 of basis is spread over $35,000, not traced to the IRA she converted.\n\n**$0.** This traces the basis to the converted IRA: Avery contributed $7,000 after tax and converted the same $7,000, so it looks tax-free. That is the catch in a backdoor Roth. The law treats all of Avery's IRAs as one, and her SEP IRA holds $28,000 of pretax money.\n\n**$1,400.** This is the tax-free part, not the taxable part. Basis is 20% of the total, so 20% of the conversion, $1,400, comes back tax-free, and the other 80% is income.\n\n**$5,600.** This is the answer. The total is the SEP IRA's $28,000 year-end value plus the $7,000 converted, or $35,000. Basis of $7,000 is 20% of it, so $1,400 is tax-free and $5,600 is ordinary income.\n\n**$6,650.** This puts the 401(k) balance into the total: $7,000 ÷ ($28,000 + $7,000 + $105,000) = 5%, so 95% of $7,000, or $6,650, would be taxable. The pro rata rule combines IRAs only. A balance in an employer plan such as a 401(k) is left out.\n\n| Account | In the pro rata total? | Amount counted |\n|---|---|---:|\n| SEP IRA, year-end value | Yes | $28,000 |\n| Amount converted in 2026 | Yes | $7,000 |\n| Current employer's 401(k) | No | $0 |\n| Total | | $35,000 |\n\nThe conversion itself bears no 10% additional tax, whatever Avery's age.",
+      "followups": [
+        "What if Avery's SEP IRA were empty at year-end?",
+        "How is Avery's remaining basis tracked?",
+        "Would a SIMPLE IRA count in the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00908.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a Roth conversion is taxed when the owner has both basis and pretax IRA money.\n\nThe idea: converting moves money from a traditional IRA into a Roth IRA, and the owner pays income tax on it now so that it can later come out tax-free. Money that was already taxed, the owner's nondeductible basis, is not taxed again. The question is how much of the conversion counts as that basis.\n\nThe rule: the tax-free part of a conversion is figured **pro rata**, not by tracing. Basis is spread over the combined value of all of the owner's traditional, SEP, and SIMPLE IRAs at the end of the year, plus what was converted or distributed during the year. Employer plans such as a 401(k) are not IRAs and stay out. The conversion never bears the 10% additional tax, and anyone can convert, whatever their income.\n\nApplied to Avery: the total is $28,000 (the SEP IRA at year-end) + $7,000 (converted) = $35,000. Her $7,000 of basis is 20% of that, so 20% of the $7,000 conversion, $1,400, is tax-free, and $5,600 is ordinary income. Her $105,000 in the 401(k) has no effect. This is why a backdoor Roth works cleanly only for someone with no other pretax IRA money.\n\nThe chapter's [Roth Conversions](/tcp/personal-financial-planning#roth-conversions) section works through a similar example.",
+      "followups": [
+        "Why can't Avery contribute to a Roth IRA directly?",
+        "When can Avery withdraw the converted money penalty-free?",
+        "Can Avery undo the conversion later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00908.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the accounts that count.** Traditional, SEP, and SIMPLE IRAs count; the 401(k) does not. Avery's traditional IRA is empty at year-end, and her SEP IRA is worth $28,000.\n2. **Add back the conversion.** $28,000 + $7,000 = $35,000.\n3. **Find the basis percentage.** $7,000 ÷ $35,000 = 20%.\n4. **Find the tax-free part.** 20% × $7,000 = $1,400.\n5. **Find the taxable part.** $7,000 - $1,400 = $5,600.\n\nThe answer is $5,600. On the exam, list every IRA the owner has, SEP and SIMPLE IRAs included, and cross out employer plans before computing the ratio.",
+      "followups": [
+        "What if Avery converted only $3,500?",
+        "What if the SEP IRA were worth $63,000?",
+        "Does the 401(k) ever affect the pro rata rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00908.mcq-explain-choices": 1,
+    "MCQ-TCP-00908.mcq-concept": 1,
+    "MCQ-TCP-00908.mcq-steps": 1
+  }
+}

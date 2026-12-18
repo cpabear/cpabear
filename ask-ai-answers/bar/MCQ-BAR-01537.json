@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01537",
+  "hash": "a89ce387ac48",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000; $0. An asset acquisition is measured at cost, transaction costs included, and the cost is allocated to the assets by relative fair value; the share allocated to a project with no alternative future use is R&D expense at once.\n\n**$0; $0.** This allocates the cost correctly but capitalizes the project's $900,000 share, as for in-process R&D acquired in a business combination. The group is not a business, so the asset acquisition rule applies: a project with no alternative future use is expensed at once.\n\n**$850,000; $0.** This leaves out the $100,000 of legal and appraisal fees, so the cost is $1,700,000, 85% of the $2,000,000 total fair value, and the project gets $850,000. Transaction costs are part of the cost of an asset acquisition.\n\n**$900,000; $0.** This is the answer. Cost is $1,700,000 + $100,000 = $1,800,000, which is 90% of the $2,000,000 total fair value. The project receives $1,000,000 × 90% = $900,000, all of it R&D expense.\n\n**$1,000,000; $200,000.** This records each asset at fair value and treats the $200,000 by which fair value exceeds cost as a gain. In an asset acquisition, the assets are recorded at their shares of cost, not at fair value, so a price below fair value lowers the amounts recorded rather than producing a gain.\n\n| Asset | Fair value | Allocated cost (90%) |\n|---|---:|---:|\n| Laboratory equipment | $600,000 | $540,000 |\n| Patent | $400,000 | $360,000 |\n| In-process project (R&D expense) | $1,000,000 | $900,000 |\n| Total | $2,000,000 | $1,800,000 |",
+      "followups": [
+        "What if Panda paid more than the total fair value?",
+        "How would the answer change if the group were a business?",
+        "What if the project had an alternative future use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests in-process R&D bought together with other assets in an asset acquisition.\n\n**The idea.** When a group of assets that is not a business is bought for one price, the buyer has to split that price among the assets. Each asset then follows its own rules, and the in-process R&D share follows the asset acquisition rule for R&D.\n\n**The rule.** An asset acquisition is measured at cost: the consideration paid plus transaction costs, such as legal and appraisal fees. The cost is allocated to the assets in proportion to their relative fair values, and no goodwill arises. The cost allocated to in-process R&D with no alternative future use is R&D expense at once; with an alternative future use, it is capitalized and amortized.\n\n**Applied here.** Panda's cost is $1,700,000 + $100,000 = $1,800,000, which is 90% of the $2,000,000 total fair value. Every asset receives 90% of its fair value: $540,000 for the equipment, $360,000 for the patent, and $900,000 for the project. The project has no alternative future use, so its $900,000 is R&D expense. Because the assets are recorded at their shares of cost, the price below fair value creates no gain, just as a price above fair value would create no goodwill.\n\nSee [In-Process R&D Bought with Other Assets](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets) for a worked example with a price above fair value.",
+      "followups": [
+        "How are the equipment and patent accounted for afterward?",
+        "What if the legal fees were $300,000 instead?",
+        "Why does an asset acquisition create no goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the cost.** $1,700,000 cash + $100,000 legal and appraisal fees = $1,800,000.\n2. **Total the fair values.** $600,000 + $400,000 + $1,000,000 = $2,000,000.\n3. **Find the allocation rate.** $1,800,000 ÷ $2,000,000 = 90%.\n4. **Allocate to the project.** $1,000,000 × 90% = $900,000.\n5. **Apply the R&D rule.** The project has no alternative future use, so its $900,000 is R&D expense.\n6. **Check for a gain.** The assets are recorded at their $1,800,000 cost, so there is no gain.\n\nThe answer is $900,000; $0. On the exam, add transaction costs to the price first, then allocate by relative fair value, whether the price is above or below total fair value.",
+      "followups": [
+        "What journal entry records this acquisition?",
+        "At what amount is the patent recorded?",
+        "What if the project could serve Panda's other programs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01537.mcq-explain-choices": 1,
+    "MCQ-BAR-01537.mcq-concept": 1,
+    "MCQ-BAR-01537.mcq-steps": 1
+  }
+}

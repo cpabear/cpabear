@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00256",
+  "hash": "13ff576c1c3b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. When current E&P is a deficit and accumulated E&P is positive, the two are netted as of the distribution date, with the current deficit prorated through the year. By June 30, half of the $40,000 deficit, $20,000, has arisen, leaving $50,000 - $20,000 = $30,000 of E&P to make the distribution a dividend.\n\n**$0.** This treats a current deficit as ruling out any dividend, as if there were no current E&P to draw on and nothing else counted. Accumulated E&P is still a source. Only when both balances are deficits is there no dividend.\n\n**$10,000.** This nets the whole year's $40,000 deficit against accumulated E&P: $50,000 - $40,000. On June 30 only half of the year has passed, so only $20,000 of a deficit that arises evenly is netted.\n\n**$30,000.** This is the answer. The other $15,000 of the $45,000 distribution is a tax-free return of capital that reduces Dana's stock basis from $100,000 to $85,000.\n\n**$45,000.** This ignores the current deficit and uses accumulated E&P alone, which would cover the whole $45,000. When current E&P is a deficit, the part that has arisen by the distribution date reduces the accumulated balance first.\n\nThe date of the distribution matters here. The same $45,000 paid on December 31 would be a dividend of only $10,000, because the whole deficit would have arisen by then.",
+      "followups": [
+        "What if current E&P were positive and accumulated negative?",
+        "How is the actual deficit used if it is known?",
+        "What if Dana's stock basis had been $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find the dividend portion of a distribution when one E&P balance is a deficit.\n\nThe basic layers are the same as always: a distribution is a dividend to the extent of E&P, then a tax-free return of basis, then capital gain. What changes is how much E&P there is to draw on:\n\n| Current E&P | Accumulated E&P | Dividend |\n|---|---|---|\n| Positive | Deficit | Up to current E&P; the accumulated deficit is ignored |\n| Deficit | Positive | Net the two as of the distribution date; dividend up to any positive balance |\n| Deficit | Deficit | None |\n\nThe middle row applies here. A current deficit accrues over the year, so the netting is done as of the distribution date. Unless the actual deficit to that date is known, it is prorated: half a year, half the deficit.\n\nFor Bear Co. on June 30:\n\n- Deficit to date: 50% × $40,000 = $20,000.\n- E&P available: $50,000 - $20,000 = $30,000.\n- Dividend: $30,000. Return of capital: $45,000 - $30,000 = $15,000.\n\nDana's basis falls to $100,000 - $15,000 = $85,000, and none of the distribution is capital gain. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "How is positive current E&P allocated among distributions?",
+        "What if both E&P balances were deficits?",
+        "Is Dana's dividend taxed at qualified dividend rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00256.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the case.** Current E&P is a deficit and accumulated E&P is positive, so net the two as of the distribution date.\n2. **Prorate the current deficit.** It arises evenly, and June 30 is halfway through the year: $40,000 × 1/2 = $20,000.\n3. **E&P available on June 30.** $50,000 - $20,000 = $30,000.\n4. **Dividend.** The smaller of the $45,000 distribution and $30,000: $30,000.\n5. **Return of capital.** $45,000 - $30,000 = $15,000, which reduces Dana's basis to $85,000.\n\nAnswer: $30,000.\n\nOn the exam, when the current year is a deficit, look for the distribution date first. The prorated deficit, not the year's full deficit, is netted against accumulated E&P.",
+      "followups": [
+        "What if the distribution were on December 31?",
+        "What if the distribution were $25,000?",
+        "Would Dana have capital gain on a larger distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00256.mcq-explain-choices": 1,
+    "MCQ-TCP-00256.mcq-concept": 1,
+    "MCQ-TCP-00256.mcq-steps": 1
+  }
+}

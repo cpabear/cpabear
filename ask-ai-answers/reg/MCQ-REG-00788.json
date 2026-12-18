@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00788",
+  "hash": "71d545057731",
+  "answers": [
+    {
+      "id": "MCQ-REG-00788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. AAA before the year-end distribution is $30,000 + $50,000 = $80,000, so the first $80,000 is tax free, and the next $20,000 comes from accumulated E&P as a dividend.\n\n**$0.** This treats the distribution as tax free up to stock basis, the rule for an S corporation with no accumulated E&P. Polar still has $25,000 of E&P from its C corporation years, so once AAA is used up, the next layer is a dividend.\n\n**$14,000.** This counts the $6,000 of tax-exempt interest in AAA: $30,000 + $50,000 + $6,000 = $86,000, leaving $100,000 - $86,000 = $14,000 for the E&P layer. Tax-exempt income increases stock basis but not AAA.\n\n**$20,000.** This is the answer. AAA is $80,000, and the remaining $100,000 - $80,000 = $20,000 comes from accumulated E&P, which has $25,000 available. The dividend does not reduce Sarah's basis.\n\n**$25,000.** This uses only the $30,000 of AAA at the start of the year: $100,000 - $30,000 = $70,000 beyond AAA, of which the $25,000 of E&P is a dividend. AAA is increased by the year's $50,000 of income before the year-end distribution is applied to it.\n\nSarah's stock basis before the distribution is $40,000 + $50,000 + $6,000 = $96,000. The $80,000 from AAA reduces it to $16,000, and the $20,000 dividend leaves it there. Nothing reaches the return-of-capital or capital gain layers.",
+      "followups": [
+        "What happens to Polar's remaining $5,000 of E&P?",
+        "What if the distribution had been $120,000?",
+        "Why does the dividend not reduce Sarah's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the distribution ordering rules for an S corporation that still has accumulated E&P from its C corporation years. Income an S corporation earns is taxed to the shareholders as it is earned, so distributing it later should be tax free. But E&P left over from C years was never taxed to shareholders, so distributing it should produce a dividend. The ordering rules sort a distribution between those two sources.\n\n| Order | Source | Treatment |\n|---|---|---|\n| 1st | AAA | Tax free to the extent of stock basis; reduces basis |\n| 2nd | Accumulated E&P | Dividend; does not reduce basis |\n| 3rd | Remaining stock basis | Tax-free return of capital; reduces basis |\n| 4th | Excess | Capital gain |\n\nAAA is measured at year end, after the year's income, and it ignores tax-exempt income.\n\nApply it to Polar:\n\n- AAA: $30,000 + $50,000 = $80,000 (the $6,000 of tax-exempt interest is left out).\n- The first $80,000 of the $100,000 distribution comes from AAA, tax free.\n- The next $20,000 comes from the $25,000 of E&P: a dividend.\n\nSarah reports $20,000 of dividend income, and $5,000 of E&P remains for future distributions. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "followups": [
+        "How would this distribution be taxed with no E&P?",
+        "What is Sarah's stock basis after the distribution?",
+        "Why does AAA exclude tax-exempt interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00788.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute AAA at year end, before the distribution.** Start with $30,000, add the $50,000 of ordinary business income, and ignore the tax-exempt interest: $80,000.\n2. **Compute stock basis before the distribution.** $40,000 + $50,000 + $6,000 = $96,000.\n3. **Apply the AAA layer.** The first $80,000 is tax free and reduces basis: $96,000 - $80,000 = $16,000.\n4. **Apply the E&P layer.** $100,000 - $80,000 = $20,000 remains, and E&P is $25,000, so all $20,000 is a dividend. It does not reduce basis.\n5. **Check for later layers.** Nothing of the distribution is left, so there is no return of capital or capital gain.\n6. **Answer.** Dividend income is $20,000.\n\nOn the exam, always update AAA for the year's income before you apply a year-end distribution, and leave tax-exempt income out of AAA even though it goes into basis.",
+      "followups": [
+        "What if the E&P had been only $15,000?",
+        "What if Polar's AAA had started the year at zero?",
+        "What is Polar's AAA after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00788.mcq-explain-choices": 1,
+    "MCQ-REG-00788.mcq-concept": 1,
+    "MCQ-REG-00788.mcq-steps": 1
+  }
+}

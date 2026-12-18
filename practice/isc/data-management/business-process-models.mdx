@@ -1,0 +1,282 @@
+---
+uid: isc-business-process-models-practice
+chapter: isc-business-process-models
+title: Business Process Models Practice Set
+sidebar_label: Business Process Models
+description: Practice questions on business process models for the ISC section of the CPA exam, grouped by the sections of the Business Process Models chapter.
+---
+
+These questions practice the [Business Process Models](/isc/data-management/business-process-models) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## The Running Case {/* #the-running-case */}
+
+These questions test [The Running Case](/isc/data-management/business-process-models#the-running-case).
+
+<MultipleChoice id="MCQ-ISC-00957">
+
+Polar Inc.'s ERP system performs a three-way match on every vendor invoice before the invoice can be paid. A vendor's invoice bills 400 cases at \$26.00 each. Polar's purchase order for the goods calls for 400 cases at \$25.00 each, and Receiving recorded 400 cases against the order. The invoice arrived by email, and its payment terms are net 30. Which comparison in the match identifies the problem with this invoice?
+
+- The receiving record compared with the purchase order
+  > This comparison shows whether Polar received the quantity it ordered. Receiving recorded all 400 cases ordered, and the receiving record carries no price, so this comparison finds nothing wrong.
+- [o] The invoice compared with the purchase order
+  > The purchase order holds the agreed price of \$25.00 a case. The invoice bills \$26.00, so comparing the two shows that Polar is being billed \$400 more than it agreed to pay.
+- The invoice compared with the receiving record
+  > This comparison checks the quantity billed against the quantity received. Both are 400 cases, so it passes. The receiving record shows what arrived, not what it should cost.
+- The invoice compared with the vendor master file
+  > The vendor master file holds vendor data such as addresses and bank accounts, not the price agreed for an order, and the three-way match does not read it.
+
+The three-way match compares the vendor's invoice (what the vendor bills) with the purchase order (what Polar ordered, and at what price) and with the receiving record (what actually arrived), so that Polar pays only for goods it ordered and received, at the agreed price. Here the quantities agree across all three documents at 400 cases, so the quantity comparisons pass. The price does not: the invoice bills \$26.00 a case against the purchase order's \$25.00, or \$10,400 against \$10,000, an overbilling of \$400. The invoice fails the match and goes to the buyer as an exception to resolve before payment. How the invoice arrived and its payment terms do not affect the match.
+
+</MultipleChoice>
+
+## Flowcharts {/* #flowcharts */}
+
+These questions test [Flowcharts](/isc/data-management/business-process-models#flowcharts).
+
+<MultipleChoice id="MCQ-ISC-00958">
+
+Grizzly Inc.'s internal auditor drew two flowcharts of its payroll process. The first is laid out in three columns headed Human Resources, Payroll, and Treasury, and follows each copy of the time card and the payroll register from column to column until it is filed. The second shows the time data entered at terminals, the payroll program that computes pay, the employee master and payroll files the program reads and updates, and the paychecks and reports it prints. Grizzly pays 600 employees every two weeks. What kinds of flowcharts are these, respectively?
+
+- System flowchart; document flowchart
+  > This reverses the two. Department columns with copies moving among them mark a document flowchart, and inputs, computer processing, files, and outputs mark a system flowchart.
+- Document flowchart; document flowchart
+  > The second flowchart does end in printed paychecks and reports, but it is built around the payroll program and the files it uses, not around documents moving among departments.
+- [o] Document flowchart; system flowchart
+  > The first follows documents among departments, one column each, which makes it a document flowchart. The second shows inputs, computer processing, files, and outputs, which makes it a system flowchart.
+- System flowchart; system flowchart
+  > The first flowchart shows no computer processing or files at all. Following paper copies from department to department is what a document flowchart does.
+
+A flowchart shows a process as steps connected by arrows, with the documents, records, and decisions along the way, and it comes in two main kinds. A document flowchart follows documents as they move among departments, usually drawn with one column per department, until each copy is filed. A system flowchart shows the inputs, the computer processing, the files, and the outputs of a system. Grizzly's first flowchart, with its department columns and its copies of the time card and payroll register, is a document flowchart. Its second, built around the payroll program and the files it reads and updates, is a system flowchart. Most flowcharts in audit files mix the two. The number of employees and how often they are paid do not affect the answer.
+
+</MultipleChoice>
+
+## Data Flow Diagrams {/* #data-flow-diagrams */}
+
+These questions test [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).
+
+<MultipleChoice id="MCQ-ISC-00959">
+
+Kodiak Corp.'s consultant drew the level 0 data flow diagram of its billing process in the Yourdon and DeMarco style. One element is a circle labeled "2 Prepare invoice." An arrow labeled "Shipment data" runs into the circle from "D1 Shipments," and an arrow labeled "Invoice" runs out of it to "Customer." Kodiak issues about 2,500 invoices a month. What does the circle represent?
+
+- [o] A process that transforms data
+  > Yourdon and DeMarco draw processes as circles. The element is numbered, named for the work it does, and turns shipment data into an invoice, which is what a process does.
+- An external entity that receives the invoice
+  > The external entity here is the customer, outside the process, which a DFD draws as a rectangle. The circle sends the invoice to it.
+- A data store where invoices are kept
+  > A data store is data at rest, drawn as two parallel lines and labeled with a D number. Here the data store is D1 Shipments, which feeds the circle.
+- An on-page connector to another part of the diagram
+  > A small circle with a letter is a flowchart's on-page connector. A DFD has only four elements, and a numbered circle named for work is a process.
+
+A DFD has only four elements: external entities, processes, data stores, and data flows. Drawing styles differ only in shapes: Gane and Sarson draw a process as a rounded rectangle, as the chapter's diagrams do, and Yourdon and DeMarco draw it as a circle. In either style, a process is numbered, named for the work it does, and transforms the data flowing into it into the data flowing out. Kodiak's "2 Prepare invoice" reads shipment data from data store D1 and sends an invoice to the customer, an external entity, so each of its flows starts or ends at a process, as every data flow must. The monthly volume of invoices does not affect the answer.
+
+</MultipleChoice>
+
+## Logical and Physical DFDs {/* #logical-and-physical-dfds */}
+
+These questions test [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).
+
+<MultipleChoice id="MCQ-ISC-00960">
+
+Panda Industries' internal auditor will walk through the accounts payable process next week, observing how each invoice actually arrives, who handles it, and which files are used, including any workarounds. Panda's analysts are redesigning the process and have drawn four models of it. Which model should the auditor compare with what she observes?
+
+- [o] A physical DFD of the current process
+  > A physical DFD records the current implementation, with the people, documents, media, and files that carry out each process, workarounds included, so it is the one to compare with a walkthrough.
+- A logical DFD of accounts payable
+  > A logical DFD shows what the process must do, with nothing about who does the work or with what technology, so it gives the auditor nothing to compare her observations of people and files against.
+- A context diagram of accounts payable
+  > A context diagram shows the whole process as one process with the external entities around it. It is far too coarse to show who handles each invoice or which files are used.
+- A physical DFD of the planned new process
+  > This shows how the redesigned process will be carried out, not how the process runs today, which is what the walkthrough observes.
+
+A DFD can describe a process at two levels. A logical DFD shows what the process does, naming each process for the business activity it performs and each data store for the data it holds. A physical DFD shows how the process is carried out today, naming the people, departments, programs, documents, media, and files involved. Because the current physical DFD records the implementation as it is, workarounds included, it is the one to compare with what a walkthrough observes. The logical DFD is the starting point for the redesign: analysts draw the current physical DFD, strip it down to the logical one, improve the logical design, and only then decide how each process will be performed, which gives the new physical DFD.
+
+</MultipleChoice>
+
+## BPMN Diagrams {/* #bpmn-diagrams */}
+
+These questions test [BPMN Diagrams](/isc/data-management/business-process-models#bpmn-diagrams).
+
+<MultipleChoice id="MCQ-ISC-00961">
+
+Bear Co.'s BPMN diagram of order to cash has one pool for Bear, with lanes for sales, the warehouse, and billing, and a separate pool for the customer. In the sales lane, a dashed arrow from the customer's pool points to a circle with a thin border, which leads to "Enter order." In the billing lane, a circle with a thick border follows "Send invoice." Bear fills about 1,200 orders a month. What do the two circles represent, respectively?
+
+- End event; start event
+  > This reverses the borders. A thin border marks a start event, and a thick border marks an end event.
+- Intermediate event; end event
+  > An intermediate event has a double thin border and sits on the flow between two activities. The first circle has a single thin border and comes before the first activity.
+- Start event; intermediate event
+  > A thick border marks an end event. An intermediate event has a double thin border.
+- [o] Start event; end event
+  > A circle with a thin border is a start event, here triggered by the customer's order arriving by message flow, and a circle with a thick border is an end event.
+
+In BPMN, an event is something that happens, drawn as a circle: a thin border for a start event, a thick border for an end event, and a double thin border for an intermediate event on the flow between activities. Bear's process starts when the customer's order arrives by message flow, the dashed arrow from the customer's pool, which triggers the start event in the sales lane. Sequence flows then carry the work through the lanes to "Send invoice," and the end event with the thick border closes the process. The work itself is drawn as activities, rounded rectangles, and the points where the flow splits or merges as gateways, diamonds. The order volume does not affect the answer.
+
+</MultipleChoice>
+
+## Gateway Types {/* #gateway-types */}
+
+These questions test [Gateway Types](/isc/data-management/business-process-models#gateway-types).
+
+<MultipleChoice id="MCQ-ISC-00962">
+
+Kodiak Corp.'s policy requires both the purchasing manager and the controller to approve every purchase order over \$50,000. Its BPMN diagram of purchasing shows, after "Flag large order," a gateway marked X with one path to "Purchasing manager approves" and another to "Controller approves," and a second gateway marked X that merges the two paths before "Release order." Kodiak issues about 40 such orders a month. As drawn, what happens to each large order?
+
+- It gets both approvals, at the same time
+  > Both approvals at once is what a parallel gateway, marked +, would show. A gateway marked X takes exactly one path.
+- It gets both approvals, one after the other
+  > Approvals in sequence would be drawn as two activities joined by a sequence flow, with no gateway between them. A gateway marked X splits the flow into alternatives.
+- [o] It gets only one of the two approvals
+  > A gateway marked X is exclusive: exactly one path is taken, so each order goes to the manager or to the controller, not to both. The model does not show the policy.
+- It gets whichever approvals its conditions call for
+  > Taking every path whose condition is true is what an inclusive gateway, marked O, does. An exclusive gateway takes exactly one path, chosen by its condition.
+
+The marker in a gateway's diamond says how the flow splits and merges. An exclusive gateway (X) takes exactly one path, chosen by its condition. A parallel gateway (+) takes every path, and its merge waits until all of them arrive. An inclusive gateway (O) takes every path whose condition is true. Kodiak's diagram, with an X before the two approvals, means each large order gets one approval or the other, so either the model is wrong or the process does not enforce the policy, and the reviewer should find out which. Drawn with parallel gateways, both approvals would run at the same time, and the merge would hold the order until both were done, which is what the policy requires.
+
+</MultipleChoice>
+
+## Intermediate and Boundary Events {/* #intermediate-and-boundary-events */}
+
+These questions test [Intermediate and Boundary Events](/isc/data-management/business-process-models#intermediate-and-boundary-events).
+
+<MultipleChoice id="MCQ-ISC-00963">
+
+Polar Inc. sends each large purchase out for bids. Its policy is that if the buyer has not selected a winning bid within 10 days after the bids are opened, the selection is canceled and the request goes back to the requesting department to be resubmitted. Polar's analyst is adding the policy to the BPMN activity "Buyer selects winning bid," which starts when the bids are opened, with a flow to "Return request to department." Polar sends out about 25 bid requests a quarter. Which element should the analyst draw?
+
+- A timer on the activity's edge with a dashed double border
+  > A dashed double border makes the timer non-interrupting: the request would start back to the department, but the buyer's selection would carry on alongside it, which the policy does not allow.
+- [o] A timer on the activity's edge with a solid double border
+  > A boundary timer fires if the selection is still under way after 10 days, and its solid double border makes it interrupting, so the selection stops and the flow goes to the return.
+- A timer on the sequence flow before the activity
+  > A timer on the sequence flow is an intermediate event that builds a wait into the process: every request would wait 10 days before the buyer could start selecting.
+- A message event, an envelope, on the sequence flow
+  > A message event waits for, or sends, a message to or from another pool. It does not measure time, so it cannot express a 10-day limit.
+
+An intermediate event sits on the sequence flow between two activities, and a timer there is a wait built into the process. A boundary event sits on the edge of an activity and fires if the activity is still under way when its time runs out, and the flow leaving it shows what happens then. A solid double border makes it interrupting: the activity stops and gives way to the new path. A dashed double border makes it non-interrupting: the activity carries on, and the new path runs alongside it. Polar's policy cancels the selection after 10 days and sends the request back, so it is an interrupting boundary timer on "Buyer selects winning bid." The number of bid requests does not affect the drawing.
+
+</MultipleChoice>
+
+## Which Notation Answers Which Question {/* #which-notation-answers-which-question */}
+
+These questions test [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).
+
+<MultipleChoice id="MCQ-ISC-00964">
+
+Grizzly Inc.'s auditor is reviewing the vendor payment process. She wants one model that shows the order of the steps, where the approval of each payment falls in that order, and which role performs each step, so she can judge whether the person who approves payments also releases them. Grizzly pays about 3,000 invoices a month. Which model fits best?
+
+- A level 0 data flow diagram
+  > A DFD shows what data each process reads and writes, not the order of the steps or any decisions, so it cannot show where the approval falls or who performs it.
+- A context diagram of the process
+  > A context diagram shows the whole process as one process with the external entities around it. It shows none of the internal steps.
+- A system flowchart of the payment program
+  > A system flowchart shows inputs, computer processing, files, and outputs in order, but it does not place each step with the role that performs it.
+- [o] A BPMN diagram with a lane per role
+  > Sequence flows show the order of the activities, including the approval, and lanes put each activity in the role that performs it, so a conflict of duties shows at a glance.
+
+Each notation answers its own question. The order of the steps and the decisions are shown by a flowchart or a BPMN diagram, and who performs each step, and whether incompatible duties are separated, by BPMN lanes or a flowchart drawn in department columns. Grizzly's auditor needs both in one model, and a BPMN diagram with a lane for each role gives her that: the approval activity sits in the approver's lane at its place in the sequence, and if the release of payments sits in the same lane, the conflict shows at once. A DFD shows data, not sequence, its context diagram shows only the boundary, and a system flowchart follows the computer's processing rather than the people. The payment volume does not affect the choice.
+
+</MultipleChoice>
+
+## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
+
+These questions test [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).
+
+<MultipleChoice id="MCQ-ISC-00965">
+
+Panda Industries' flowchart of purchasing shows the ERP system printing a daily listing of all open purchase orders, about 40 pages long, which a clerk files in a binder in the purchasing office. No arrow leaves the binder. The buyers look up purchase orders on screen in the ERP system, and each order over \$25,000 is approved in the system before it is issued. Which improvement does the model point to?
+
+- [o] Stop producing the printed listing
+  > A document with no arrow leaving it is never used. The buyers already work from the live data in the ERP system, so the printing and filing can stop.
+- Have a supervisor review and initial the listing daily
+  > Adding a review invents a use for a document no one needs. The model shows no missing control here: large orders are approved in the system before they are issued.
+- Email the listing to the buyers instead of printing it
+  > Changing how the listing is delivered does not make it useful. The buyers already see the same data on screen.
+- Assign an owner who is responsible for the binder
+  > Assigning an owner is the fix for a data store that several roles use with no one responsible. The problem here is that no one uses the binder at all.
+
+Reading a model means asking of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. On a diagram, a document or report with no arrow leaving it is a document never used, and the typical improvement is to stop producing it. Panda's daily listing is printed and filed, but no one reads it: the buyers look up orders on screen, and the approval of large orders already happens in the system. Stopping the listing saves the paper and the clerk's time and loses nothing. Delivering it differently, reviewing it for its own sake, or giving it an owner keeps a step that serves no one.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-00966">
+
+Grizzly Inc.'s BPMN diagram of accounts payable shows every invoice, from the lanes of three AP clerks, flowing into a single activity in the controller's lane, "Approve invoice," whatever the invoice's amount. About 2,000 invoices a month reach the controller, 70% of them under \$1,000, and they wait an average of six days for approval, which has cost Grizzly early-payment discounts. Which improvement does the model point to?
+
+- Drop the approval of invoices under \$1,000
+  > Approval is a control, and dropping a control to save time trades a small cost for a large risk. The bottleneck can be relieved without removing it.
+- Add a fourth AP clerk to record invoices faster
+  > The clerks are not the bottleneck. Recording more invoices sooner would only lengthen the queue waiting for the controller.
+- [o] Set approval limits so managers approve small invoices
+  > Many flows converging on one person is a bottleneck. Routing invoices by rules, with the smaller ones going to managers within their limits, relieves the controller and keeps every invoice approved.
+- Have the controller approve invoices in a weekly batch
+  > A batch step is itself a source of waiting. Holding invoices for a weekly batch would lengthen the wait, not shorten it.
+
+On a diagram, bottlenecks and waiting show where many flows converge on one step or person, or where work queues for a batch, and the typical improvements are to add capacity, automate, or route work by rules. Every Grizzly invoice, large or small, converges on the controller, and invoices wait six days. Approval limits that send the 70% of invoices under \$1,000 to managers, and only the larger ones to the controller, route the work by rules: the controller's queue falls from about 2,000 invoices a month to about 600, and every invoice is still approved. Dropping the approval removes a control, a fourth clerk feeds the queue faster, and a weekly batch adds to the wait.
+
+</MultipleChoice>
+
+## Value-Added Analysis {/* #value-added-analysis */}
+
+These questions test [Value-Added Analysis](/isc/data-management/business-process-models#value-added-analysis).
+
+<MultipleChoice id="MCQ-ISC-00967">
+
+Polar Inc.'s documented accounts payable process includes the following staff steps for each invoice:
+
+| Step | Minutes |
+|---|---:|
+| Clerk types invoice data that already exists in the vendor's PDF | 4 |
+| Clerk walks the printed invoice to the AP manager's office | 2 |
+| AP manager approves the invoice | 3 |
+
+Polar processes 1,500 invoices a month, worth about \$7.8 million, and staff time costs \$40 an hour. In a value-added analysis, what is the annual cost of the staff time spent on non-value-adding steps?
+
+- \$6,000
+  > This is one month's cost: 1,500 invoices at 6 minutes is 150 hours, or \$6,000. The question asks for a year.
+- \$48,000
+  > This counts only the typing. Walking the invoice from desk to desk is moving documents, which is also non-value-adding.
+- [o] \$72,000
+  > Typing data that already exists electronically (4 minutes) and walking the invoice (2 minutes) are non-value-adding: 18,000 invoices at 6 minutes is 1,800 hours, or \$72,000.
+- \$108,000
+  > This also counts the manager's approval. An approval is a control, so it is business value-adding: it stays in the process, though it may be made cheaper.
+
+Value-added analysis sorts each step by whom it serves. Non-value-adding steps, such as keying data that already exists electronically, moving documents from desk to desk, waiting, and rework, serve no one and are the ones to eliminate. Business value-adding steps, such as an approval, are needed to control the business and stay. Polar's typing (4 minutes) and walking (2 minutes) are non-value-adding, 6 minutes an invoice, and the approval is business value-adding. Polar handles 1,500 × 12 = 18,000 invoices a year, so the non-value-adding time is 18,000 × 6 = 108,000 minutes, or 1,800 hours, which at \$40 an hour costs \$72,000 a year. The \$7.8 million of invoices does not enter the calculation.
+
+</MultipleChoice>
+
+## Cycle Time and Capacity {/* #cycle-time-and-capacity */}
+
+These questions test [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).
+
+<MultipleChoice id="MCQ-ISC-00968">
+
+Kodiak Corp. measured its invoice approval process. An invoice takes 5 working days of 8 hours from receipt to approval for payment, and staff work on it for a total of 24 minutes. Kodiak installs workflow software that routes each invoice to its approver at once, which removes 3 working days of waiting. Touch time stays at 24 minutes, and Kodiak processes about 900 invoices a month. What is the process's cycle time efficiency after the change?
+
+- 0.83%
+  > This converts the remaining 2 days to minutes as if they were 24-hour days (2,880 minutes). The process is measured in working days of 8 hours.
+- 1.00%
+  > This is the efficiency before the change, 24 ÷ 2,400 minutes. Removing the waits shortens the cycle time.
+- 1.67%
+  > This divides by the 3 days of waiting removed (1,440 minutes) rather than by the 2 days the cycle still takes.
+- [o] 2.50%
+  > The cycle time falls to 2 working days, or 960 minutes, and touch time is still 24 minutes: 24 ÷ 960 = 2.5%.
+
+Cycle time efficiency is touch time divided by cycle time. Before the change, the cycle is 5 × 8 = 40 hours, or 2,400 minutes, and the efficiency is 24 ÷ 2,400 = 1%. Removing 3 days of waiting leaves 2 working days: 2 × 8 = 16 hours, or 960 minutes. Touch time is unchanged at 24 minutes, so the efficiency is 24 ÷ 960 = 2.5%. Removing waits, not working faster, is what moves cycle time: halving the 24 minutes of work would have saved only 12 minutes of a 2,400-minute cycle. The monthly volume does not enter the calculation.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-00969">
+
+Bear Co.'s invoice process has three steps in sequence, each staffed by its own team: capture handles 150 invoices an hour, matching 80 an hour, and approval 100 an hour. At month-end, about 95 invoices arrive an hour. Bear is choosing among four changes of about the same cost. Which change would increase the number of invoices the process can handle each hour?
+
+- Raising capture's capacity to 300 an hour
+  > The process can handle no more than its slowest step, matching at 80 an hour. Faster capture only lengthens the queue in front of matching.
+- [o] Raising matching's capacity to 110 an hour
+  > Matching is the bottleneck at 80 an hour. Raising it to 110 lifts the process to 100 an hour, where approval becomes the new limit.
+- Raising approval's capacity to 140 an hour
+  > Approval is not the bottleneck. With matching still at 80 an hour, the process still handles only 80.
+- Shifting staff so approval falls to 75 and matching rises to 105
+  > Approval at 75 becomes the new bottleneck, so the process falls from 80 to 75 an hour. After any change, the slowest step sets the limit.
+
+Capacity is how many items a step can handle in a period. The step with the lowest capacity is the bottleneck, and the process as a whole can handle no more than its bottleneck. Bear's process handles 80 invoices an hour, set by matching, below the month-end arrivals of 95. Adding capacity anywhere else adds nothing to the output. Raising matching to 110 lifts the process to its next slowest step, approval at 100, enough for the 95 arriving. Shifting staff from approval to matching relieves matching but makes approval, at 75, the slowest step, so the process handles fewer invoices than before.
+
+</MultipleChoice>

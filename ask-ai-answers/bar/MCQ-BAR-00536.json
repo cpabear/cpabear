@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00536",
+  "hash": "22d7d5566cfc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00536.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Carrying a customer's freight across the country.\" If Kodiak stopped partway, another carrier would pick up the freight where it is and carry it the rest of the way, without redoing the distance already covered. The customer receives and consumes the benefit of the transport as Kodiak performs.\n\n**Preparing a tax return delivered only when finished.** If Kodiak stopped halfway, another preparer would have to substantially redo the work, because the customer has received nothing until the finished return is delivered. The first criterion fails.\n\n**Building a custom machine in Kodiak's own plant.** The customer receives nothing while the machine is built in Kodiak's plant. A contract like this can still be satisfied over time, but only under the third criterion, if the machine has no alternative use and Kodiak has an enforceable right to payment for work to date. It does not meet the first.\n\n**Licensing finished software for one year.** Software is functional IP. A license to it is a right to use the software as it exists when the license is granted, recognized at the point in time the customer can first use it. The customer is not consuming an ongoing performance by Kodiak.\n\n**Carrying a customer's freight across the country.** This is the answer. The work already done keeps its value to the customer whoever finishes the job, which is the mark of simultaneous receipt and consumption.\n\nThe question asks about the first criterion only, so a contract that might be over time for another reason, as the custom machine might be, is still not the answer.",
+      "followups": [
+        "What if the freight could only be unloaded at the destination?",
+        "Which criterion covers construction on the customer's land?",
+        "How would Kodiak measure progress on the freight contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00536.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first of the three over-time criteria: the customer simultaneously receives and consumes the benefits as the seller performs.\n\nThe idea: some services are used up as they happen. Cleaning, monthly IT support, and transport give the customer value each day, and that value does not wait for the job to end. For these, revenue follows the work.\n\nThe rule: an obligation is satisfied over time if any one of three criteria is met. For the first, the practical test is whether another provider taking over the remaining work would have to substantially redo the work done so far. If not, the customer has been receiving and consuming the benefits all along.\n\n| Service | Would a replacement have to redo the work? | First criterion met? |\n|---|---|---|\n| Tax return delivered when finished | Yes: nothing has reached the customer | No |\n| Custom machine in Kodiak's plant | Yes: the partial machine stays with Kodiak | No; only the third criterion could apply |\n| One-year license of finished software | Not an ongoing service: a right to use, at a point in time | No |\n| Freight across the country | No: the next carrier starts where the freight is | Yes |\n\nWork whose benefit reaches the customer only at the end, such as a finished return or a machine built in the seller's plant, fails this criterion. Transport passes it, which is why the freight contract is the answer. See [Over Time or at a Point in Time](/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time).",
+      "followups": [
+        "What are the other two over-time criteria?",
+        "Is monthly IT support recognized the same way?",
+        "What happens if no over-time criterion is met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00536.mcq-explain-choices": 1,
+    "MCQ-BAR-00536.mcq-concept": 1,
+    "MCQ-BAR-00536.mcq-remember": 1
+  }
+}

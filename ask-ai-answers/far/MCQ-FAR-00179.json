@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00179",
+  "hash": "1303849d2927",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00179.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,700. Polar works from its ledger balance and adjusts only for the book-side items: what the bank knew and Polar did not, plus Polar's own error. $65,210 - $100 - $1,800 + $300 + $90 = $63,700.\n\n**$58,500.** This also applies the deposit in transit and the outstanding checks to the book balance: $63,700 + $7,400 - $12,600 = $58,500. Polar already recorded that deposit and those checks in its ledger. They are bank-side items, adjusting the bank's balance, not the books.\n\n**$63,400.** This leaves out the $300 of interest ($63,700 - $300). The bank credited the interest, but Polar learned of it only from the statement, so it is a book-side addition.\n\n**$63,520.** This corrects the check error in the wrong direction, subtracting $90 instead of adding it: $63,700 - $90 - $90 = $63,520. Polar recorded a $2,450 payment as $2,540, so it took $90 too much out of cash. The correction puts $90 back.\n\n**$63,700.** This is the answer: the $65,210 ledger balance, less the $100 service charge and the $1,800 NSF check, plus the $300 of interest and the $90 overstatement of the supplier check.\n\nAs a check, the bank's balance must have been $68,900, because $68,900 + $7,400 - $12,600 = $63,700. Polar records the book-side items in one entry, with the NSF check going back to accounts receivable because the customer still owes it:\n\n```journal\nDec 31, Year 2\nDr. Accounts receivable[a] 1,800\nDr. Bank service charge expense[x] 100\nCr. Interest income[r] 300\nCr. Accounts payable[l] 90\nCr. Cash[a] 1,510\n```",
+      "followups": [
+        "Why does the NSF check go back to accounts receivable?",
+        "What if Polar had recorded the check as $2,360?",
+        "How did the $68,900 bank balance come out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00179.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bank reconciliation: bringing the bank's balance and the ledger's balance to the same true cash balance, which is what the balance sheet reports.\n\nThe trick is to sort each reconciling item by who does not yet know about it:\n\n| Balance per bank (the bank does not know yet) | Balance per books (Polar does not know yet) |\n|---|---|\n| Deposits in transit (add) | Collections and interest earned (add) |\n| Outstanding checks (subtract) | Service charges and NSF checks (subtract) |\n| Bank errors | Errors in the company's books |\n\nPolar's items sort this way:\n\n- **Bank side:** the $7,400 deposit in transit and the $12,600 of outstanding checks. Polar recorded both already, so they adjust the bank's figure.\n- **Book side:** the $100 service charge and $1,800 NSF check (subtract), the $300 of interest (add), and the $90 check error. Polar recorded a $2,450 check as $2,540, taking $90 too much out of cash, so the correction adds $90.\n\nStarting from the ledger: $65,210 - $100 - $1,800 + $300 + $90 = $63,700. Working from the other side gives the same figure: the bank balance must have been $68,900, and $68,900 + $7,400 - $12,600 = $63,700.\n\nOnly the book-side items need journal entries. The bank-side items clear on their own when the bank catches up. See [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
+      "followups": [
+        "Which reconciling items need journal entries?",
+        "How would a bank error be handled?",
+        "What if the two adjusted balances do not agree?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00179.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick a side.** The question gives the ledger balance, $65,210, so work the book side.\n2. **Set aside the bank-side items.** The deposit in transit and the outstanding checks are already in Polar's ledger. Leave them out.\n3. **Subtract what the bank charged.** Service charge and NSF check: $65,210 - $100 - $1,800 = $63,310.\n4. **Add what the bank credited.** Interest: $63,310 + $300 = $63,610.\n5. **Correct Polar's error.** The check was recorded at $2,540 instead of $2,450, overstating the payment by $2,540 - $2,450 = $90. Add it back: $63,610 + $90 = $63,700.\n6. **Answer.** Polar reports cash of $63,700.\n\nOn the exam, for every book error ask which way it moved cash. Recording a payment too high took too much out of cash, so the correction adds; recording it too low does the reverse.",
+      "followups": [
+        "What was the balance per bank at year-end?",
+        "What if a deposit had been recorded too high?",
+        "What journal entry records these book-side items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00179.mcq-explain-choices": 1,
+    "MCQ-FAR-00179.mcq-concept": 1,
+    "MCQ-FAR-00179.mcq-steps": 1
+  }
+}

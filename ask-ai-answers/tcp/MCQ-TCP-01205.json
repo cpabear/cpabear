@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01205",
+  "hash": "30451c304524",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. An individual is related to a corporation under §267 only when the individual owns more than 50% of the value of its stock, and the family list covers siblings, a spouse, ancestors, and lineal descendants, but not in-laws.\n\n**$8,000.** This disallows the loss on the sale to Bear because Ellis holds all of the voting stock. Section 267 measures ownership by value, not votes. Ellis's common stock is worth $360,000 of the $800,000 total, or 45%, which is not more than 50%, so his $40,000 loss on the land is recognized.\n\n**$40,000.** This disallows the $8,000 loss on the sale to Ellis's wife's brother. A brother-in-law is an in-law, and in-laws are not family under §267, so that loss is recognized.\n\n**$48,000.** This is the answer. The $40,000 loss on the sale to Bear and the $8,000 loss on the sale to the brother-in-law are recognized, and only the $12,000 loss on the sale to the granddaughter is disallowed: $40,000 + $8,000 = $48,000.\n\n**$60,000.** This recognizes every loss, including the $12,000 loss on the sale to the granddaughter. A grandchild is a lineal descendant, and lineal descendants are family under §267, so that loss is disallowed.\n\n| Buyer | Related under §267? | Loss recognized |\n|---|---|---:|\n| Bear Co. (45% by value) | No | $40,000 |\n| Granddaughter | Yes, lineal descendant | $0 |\n| Wife's brother | No, in-law | $8,000 |\n| **Total** | | **$48,000** |\n\nThe $90,000 of other capital gains does not change the answer. It only means Ellis can use his recognized capital losses in full this year.",
+      "followups": [
+        "What if Ellis's wife owned some of the preferred stock?",
+        "Would a loss on a sale to Ellis's niece be disallowed?",
+        "Can the granddaughter use Ellis's disallowed $12,000 loss later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a related party under §267(b). People who share a family or control a company can set prices between themselves to suit their tax returns, so the Code disallows a loss on a sale between them, even at fair market value.\n\nThe section lists the relationships. Two matter here:\n\n- **Family members:** brothers and sisters (whole or half blood), a spouse, ancestors, and lineal descendants. Aunts, uncles, nieces, nephews, cousins, and in-laws are not on the list.\n- **An individual and a corporation:** related when the individual owns more than 50% of the value of the corporation's stock, directly or constructively.\n\nThe corporation test is about value, not votes. Ellis holds every vote in Bear, but his common stock is worth $360,000 of the $800,000 of Bear stock outstanding, or 45%. That is not more than 50%, so the sale to Bear is not a related party sale, and the $40,000 loss is recognized. The granddaughter is a lineal descendant, so the $12,000 loss on the sale to her is disallowed. The wife's brother is an in-law, so the $8,000 loss is recognized. Ellis recognizes $48,000 in all.\n\nThe chapter's table in [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b) lists every relationship, including trusts, estates, and controlled groups.",
+      "followups": [
+        "Which trust relationships make parties related under §267?",
+        "Are two corporations in a controlled group related?",
+        "Does constructive ownership count toward the value test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each buyer separately.** A loss is disallowed only on a sale to a related party.\n2. **Bear Co.: measure ownership by value.** Total value is $360,000 + $440,000 = $800,000. Ellis owns $360,000 ÷ $800,000 = 45%. That is not more than 50%, so Bear is not related, and the $40,000 loss is recognized.\n3. **Granddaughter: check the family list.** A grandchild is a lineal descendant, so she is related, and the $12,000 loss is disallowed.\n4. **Wife's brother: check the family list.** In-laws are not family under §267, so the $8,000 loss is recognized.\n5. **Add the recognized losses.** $40,000 + $8,000 = $48,000.\n\nThe answer is $48,000. On the exam, mark every buyer related or not before you add any amounts.",
+      "followups": [
+        "What if the preferred stock were worth only $300,000?",
+        "Would the answer change if Ellis sold to his half-brother?",
+        "What is Bear's basis in the land it bought?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01205.mcq-explain-choices": 1,
+    "MCQ-TCP-01205.mcq-concept": 1,
+    "MCQ-TCP-01205.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01320",
+  "hash": "e8fd43a747e9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000 unfavorable. The setup efficiency variance splits into the hours caused by running more batches than the budgeted batch size requires and the hours from setups that took longer than standard.\n\n**$600 unfavorable.** This is the other part of the efficiency variance. For the 40 batches actually run, the standard is 40 × 4 = 160 hours; Grizzly used 172, so 12 hours × $50 = $600 came from setups taking longer than standard. The question asks about the extra batches.\n\n**$2,000 unfavorable.** This is the answer. At 500 units a batch, 15,000 units should have needed 30 batches. Grizzly ran 40, and each of the 10 extra batches takes 4 standard hours: 40 hours × $50 = $2,000.\n\n**$2,080 unfavorable.** This prices the 40 hours from the extra batches at the actual rate, $8,944 ÷ 172 = $52 an hour. Efficiency variances use the budgeted rate; the $2 difference per hour belongs in the spending variance.\n\n**$2,600 unfavorable.** This is the whole setup efficiency variance: 172 hours used less the 120 allowed (30 batches × 4), × $50. It includes the $600 from slower setups as well as the $2,000 from extra batches.\n\n| Piece | Hours | At $50 |\n|---|---:|---:|\n| Extra batches (10 × 4) | 40 | $2,000 U |\n| Longer setups (172 - 160) | 12 | 600 U |\n| **Setup efficiency variance** | **52** | **$2,600 U** |\n\nThe split points managers to the cause: most of the variance comes from running smaller batches, usually a scheduling decision, not from a slow setup crew.",
+      "followups": [
+        "What is the setup spending variance for September?",
+        "Why build the flexible budget on batches instead of units?",
+        "Who should answer for the smaller batch size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests variances for batch-level costs. Setup costs are driven by the number of batches, not by units or labor hours, so a company that uses activity-based costing builds their flexible budget on batches. Output divided by the budgeted batch size gives the batches the output should have needed, and the setup hours allowed follow from that.\n\nThe rules mirror the variable overhead variances:\n\n- **Setup efficiency variance** = (actual setup hours - setup hours allowed) × budgeted rate\n- **Setup spending variance** = actual setup cost - (actual setup hours × budgeted rate)\n\nThe efficiency variance can be split further: hours from running extra batches at the standard hours per batch, and hours from setups that took longer than standard.\n\nApplied to Grizzly: 15,000 units ÷ 500 = 30 batches allowed, × 4 = 120 setup hours. Grizzly used 172, an efficiency variance of 52 × $50 = $2,600 unfavorable. Running 40 batches at the standard 4 hours would have taken 160 hours, so 40 of the 52 extra hours ($2,000) came from the 10 extra batches, and 12 hours ($600) from slower setups. Before asking whether the setup crew worked well, a manager should ask why production ran smaller batches, which is usually a scheduling decision.\n\nSee [Variances for Batch-Level Costs](/bar/business-analysis-historical/variance-analysis#variances-for-batch-level-costs).",
+      "followups": [
+        "How is the setup spending variance computed here?",
+        "Why do smaller batches raise setup costs?",
+        "How does this compare with Panda's March setup example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01320.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Batches allowed.** 15,000 ÷ 500 = 30 batches.\n2. **Extra batches.** 40 run - 30 allowed = 10 batches.\n3. **Hours from the extra batches.** 10 × 4 standard hours = 40 hours.\n4. **Price them at the budgeted rate.** 40 × $50 = $2,000 unfavorable.\n5. **Check against the whole variance.** Hours allowed: 30 × 4 = 120, so the efficiency variance is (172 - 120) × $50 = $2,600 U. The other $600 is the 12 hours above the standard for the 40 batches run, (172 - 160) × $50.\n\nRunning more batches accounts for $2,000 of the efficiency variance. On the exam, compare actual setup hours with the standard hours for the batches actually run: the excess is slow setups, and the rest of the gap is extra batches.",
+      "followups": [
+        "What was the setup spending variance?",
+        "What if Grizzly had run 30 batches in 150 hours?",
+        "How is a flexible budget for batch-level costs built?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01320.mcq-explain-choices": 1,
+    "MCQ-BAR-01320.mcq-concept": 1,
+    "MCQ-BAR-01320.mcq-steps": 1
+  }
+}

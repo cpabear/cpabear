@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01281",
+  "hash": "404b5ecfe729",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $930. Regular pay for hours spent on a job is direct labor, idle time is overhead, and an overtime premium is overhead unless one customer's rush order caused the overtime, in which case it goes to that customer's job.\n\n**$880.** This charges Job 517 only its 44 hours at $20 and sends the $50 overtime premium (5 hours × $10) to overhead. That is the usual treatment, when overtime comes from the general volume of work. Here the overtime was worked only to meet this customer's early delivery date, so the job that caused it bears the premium.\n\n**$900.** This charges the job all 45 paid hours at $20, so it counts the idle hour as direct labor and leaves out the premium. No job caused the hour she spent waiting for oak, so it is overhead, while the rush order's premium belongs on the job.\n\n**$930.** This is the answer: 44 × $20 = $880 of direct labor plus the $50 premium caused by the rush order.\n\n**$950.** This is all of her pay for the week, $900 + $50. It wrongly includes the $20 idle hour, which goes to manufacturing overhead.\n\n| Part of her pay | Amount | Charged to |\n|---|---:|---|\n| 44 hours on Job 517 at $20 | $880 | Job 517 |\n| Overtime premium, 5 × $10 | $50 | Job 517 (rush order) |\n| 1 idle hour at $20 | $20 | Manufacturing overhead |\n| Total pay | $950 | |\n\nThe $15 overhead rate decides how much overhead is applied to the job, not how her pay is classified.",
+      "followups": [
+        "What if the overtime came from Bear's general backlog?",
+        "How much overhead is applied to Job 517 for her hours?",
+        "Why isn't idle time charged to the job she was building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a factory worker's pay is split between direct labor and overhead.\n\nThe idea: a job should bear the labor cost it caused. Hours a worker spends building a job, at the regular rate, are direct labor on that job. Costs that no single job caused are overhead, spread over all jobs through the overhead rate.\n\nThe rules from the chapter:\n\n- **Overtime premium**, the extra half of time and a half, is usually overhead. Jobs are scheduled more or less at random, and the overtime comes from the total volume of work, so every job should share it.\n- **The rush-order exception.** When one customer's demand for early delivery causes the overtime, the premium is charged to that customer's job.\n- **Idle time**, paid hours spent waiting for materials, a repair, or the next order, is overhead because no job caused it.\n\nApplied to Bear: she worked 44 hours on Job 517 at $20, or $880 of direct labor. The 5 overtime hours were worked only to meet Job 517's early delivery date, so the $50 premium goes to Job 517 too, for $930. The idle hour, $20, goes to manufacturing overhead. That accounts for all $950 of her pay.\n\nThe chapter's [Overtime Premium and Idle Time](/bar/business-analysis-historical/costing-methods#overtime-premium-and-idle-time) section works a similar week in which the overtime came from the general volume of work.",
+      "followups": [
+        "Is the overtime premium ever part of direct labor?",
+        "How does idle time reach the jobs through overhead?",
+        "What if she had worked the overtime on several jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01281.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute her total pay.** 45 hours × $20 = $900 at the regular rate, plus a premium of 5 × ($30 - $20) = $50, for $950.\n2. **Charge the job its hours at the regular rate.** 44 hours on Job 517 × $20 = $880.\n3. **Decide where the premium goes.** Only this customer's early delivery date caused the overtime, so the $50 goes to Job 517: $880 + $50 = $930.\n4. **Send idle time to overhead.** 1 hour × $20 = $20 to manufacturing overhead.\n5. **Check the total.** $930 + $20 = $950.\n\nBear charges $930 of her pay to Job 517. On the exam, split pay into regular hours on jobs, the overtime premium, and idle time, then ask who caused each piece.",
+      "followups": [
+        "What would Job 517 get if the overtime were routine?",
+        "With overhead, what do her hours add to Job 517?",
+        "How is idle time recorded in the factory labor entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01281.mcq-explain-choices": 1,
+    "MCQ-BAR-01281.mcq-concept": 1,
+    "MCQ-BAR-01281.mcq-steps": 1
+  }
+}

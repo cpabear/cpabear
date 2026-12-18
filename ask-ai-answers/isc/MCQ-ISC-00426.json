@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00426",
+  "hash": "0395a87ca7ba",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is aligned to major standards. This governance framework principle says COBIT aligns with related standards, frameworks, and regulations, so it is designed to be used alongside frameworks such as the CSF, SP 800-53, and the CIS Controls, not to replace them.\n\n**Open and flexible.** This is a governance framework principle too, which makes it the closest distractor. But it says COBIT can take in new content and adapt to new issues. It is about COBIT changing over time, not about working alongside other frameworks.\n\n**Aligned to major standards.** This is the answer. It directly answers the director's question: COBIT is built to sit alongside related standards and frameworks. Polar's board can govern I&T with COBIT while its CISO uses the CSF for outcomes and SP 800-53 and the CIS Controls for controls.\n\n**Based on a conceptual model.** The third framework principle says COBIT rests on a consistent model of key components and their relationships. It describes how COBIT is built internally and does not address other frameworks.\n\n**End-to-end governance system.** This is a governance system principle, about the scope of the enterprise's governance system: it covers all of the enterprise's information and technology. It describes the system Polar builds, not how COBIT relates to other frameworks.\n\nThe chapter adds where the fit happens: COBIT's governance objectives meet the CSF where the CSF's Govern Function sets strategy, roles, policy, and oversight.",
+      "followups": [
+        "Where do COBIT and the CSF overlap?",
+        "What makes COBIT open and flexible?",
+        "Which framework is a comprehensive control catalog?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COBIT 2019's governance framework principles, and how COBIT fits with the other frameworks in the chapter.\n\nThe idea: the five frameworks do not compete. Each answers a different question, and organizations often use several at once. COBIT works at the level of enterprise governance of I&T, of which cybersecurity is one part. The CSF and the Privacy Framework work at the level of outcomes, and SP 800-53 and the CIS Controls at the level of controls.\n\nThe rule: COBIT has three governance framework principles, which describe the framework itself:\n\n| Principle | Meaning |\n|---|---|\n| Based on a conceptual model | Rests on a consistent model of key components and relationships |\n| Open and flexible | Can take in new content and adapt to new issues |\n| **Aligned to major standards** | **Aligns with related standards, frameworks, and regulations** |\n\nBeing aligned to major standards means COBIT is designed to sit alongside the others. The chapter says where they meet: COBIT's governance objectives meet the CSF where the CSF's Govern Function sets strategy, roles, policy, and oversight.\n\nPolar's director wants to know whether COBIT works with the CSF, SP 800-53, and the CIS Controls or replaces them. The principle that answers that question is aligned to major standards. The chapter's Polar example shows the result: the board uses COBIT's governance domain to set direction, and the CISO turns it into a CSF Target Profile and closes gaps with CIS safeguards. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
+      "followups": [
+        "What level does each of the five frameworks work at?",
+        "What are the six governance system principles?",
+        "How do the CIS Controls connect to the CSF?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00426.mcq-explain-choices": 1,
+    "MCQ-ISC-00426.mcq-concept": 1,
+    "MCQ-ISC-00426.mcq-remember": 1
+  }
+}

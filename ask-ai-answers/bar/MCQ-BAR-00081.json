@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00081",
+  "hash": "6e4d27a541ea",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. Work in process is the cost of the jobs still unfinished, Jobs 17 and 18, each with overhead at 150% of its direct labor cost.\n\n**$28,000.** This is the answer. Jobs 17 and 18 hold $8,000 + $5,000 = $13,000 of direct materials and $4,000 + $2,000 = $6,000 of direct labor. Overhead is 150% × $6,000 = $9,000. Total: $13,000 + $6,000 + $9,000 = $28,000.\n\n**$38,500.** This applies the 150% rate to the $13,000 of direct materials, 150% × $13,000 = $19,500 of overhead, and adds the $19,000 of materials and labor. The rate was set as a percentage of direct labor cost, so it is applied to direct labor cost.\n\n**$47,500.** This applies the 150% rate to prime cost, the $19,000 of materials and labor together: $19,000 + $28,500. The base is direct labor cost alone, $6,000.\n\n**$49,000.** This adds Job 16's $21,000 ($9,000 + $4,800 + $7,200 of overhead) to the $28,000. Job 16 is finished and awaiting delivery, so it is reported in finished goods until the boat is delivered, when its cost moves to cost of goods sold.",
+      "followups": [
+        "What amount does Cub report as finished goods?",
+        "What entry moves Job 16 to cost of goods sold?",
+        "How is a percentage-of-labor-cost rate set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how job cost sheets support the inventory accounts. Each job's cost sheet collects its own costs, and the job's status decides which account holds them.\n\n| Job status | Account |\n|---|---|\n| Unfinished | Work in process |\n| Finished, not yet delivered | Finished goods |\n| Delivered to the customer | Cost of goods sold |\n\nEach sheet carries the job's direct materials, its direct labor, and overhead applied at the predetermined rate. When the rate is a percentage of direct labor cost, applied overhead is that percentage times the job's actual direct labor dollars, the same base the rate was built on.\n\nFor Cub:\n\n| Job | Direct materials | Direct labor | Overhead at 150% of labor | Total |\n|---|---:|---:|---:|---:|\n| 17 | $8,000 | $4,000 | $6,000 | $18,000 |\n| 18 | 5,000 | 2,000 | 3,000 | 10,000 |\n| **Work in process** | | | | **$28,000** |\n| 16 (finished goods) | $9,000 | $4,800 | $7,200 | $21,000 |\n\nOnly Jobs 17 and 18 are unfinished, so work in process is $28,000. Job 16 is finished, and its cost waits in finished goods until the boat is delivered. See [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
+      "followups": [
+        "How does a job's cost move into finished goods?",
+        "Why would Cub base overhead on labor cost?",
+        "What if Job 17 were finished by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00081.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the unfinished jobs.** Jobs 17 and 18 are in process. Job 16 is finished, so it belongs in finished goods.\n2. **Add their direct materials.** $8,000 + $5,000 = $13,000.\n3. **Add their direct labor.** $4,000 + $2,000 = $6,000.\n4. **Apply overhead to direct labor cost.** 150% × $6,000 = $9,000.\n5. **Total work in process.** $13,000 + $6,000 + $9,000 = $28,000.\n\nThe answer is $28,000.\n\nAs a check, job by job: Job 17 is $8,000 + $4,000 + $6,000 = $18,000, and Job 18 is $5,000 + $2,000 + $3,000 = $10,000. When a rate is a percentage, ask \"percentage of what?\" before you multiply. Here it is direct labor cost, never materials or prime cost.",
+      "followups": [
+        "How would a labor hour rate change this computation?",
+        "What if overhead were underapplied at year-end?",
+        "Which entry records the overhead applied to these jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00081.mcq-explain-choices": 1,
+    "MCQ-BAR-00081.mcq-concept": 1,
+    "MCQ-BAR-00081.mcq-steps": 1
+  }
+}

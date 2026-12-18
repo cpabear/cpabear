@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00265",
+  "hash": "3187fe3aa1a6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $175,000. Grizzly Inc.'s change was committed in the first transaction and stands; `ROLLBACK` undoes both changes in the second.\n\n**$160,000.** This assumes `ROLLBACK` also undoes Grizzly's change, returning the table to where it started: $50,000 + $60,000 + $30,000 + $20,000. But Grizzly's change was committed in an earlier transaction, and a rollback reaches back only to the start of its own transaction.\n\n**$175,000.** This is the answer. After the first `COMMIT`, Grizzly's limit is $75,000 for good. The second transaction raises Kodiak Partners to $40,000 and Sun Bear Sporting to $25,000, but `ROLLBACK` undoes both, so `SUM` adds $50,000 + $75,000 + $30,000 + $20,000 = $175,000 and skips Sun Bear's NULL.\n\n**$195,000.** This keeps Kodiak Partners' increase, as if `ROLLBACK` undid only the last statement: $175,000 - $20,000 + $40,000. A rollback undoes every change since its `BEGIN TRANSACTION`.\n\n**$220,000.** This keeps all three changes, as if each `UPDATE` were saved the moment it ran: $195,000 + $25,000. Inside an explicit transaction, nothing is permanent until `COMMIT`. This total is what committing both transactions would give.",
+      "followups": [
+        "How could Grizzly's committed change be undone now?",
+        "What is autocommit mode, and why does it matter?",
+        "What happens to an uncommitted transaction if the system fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `COMMIT` and `ROLLBACK` mark the boundaries of a transaction.\n\nA transaction groups statements so that they succeed or fail as a unit, a property called atomicity. Until `COMMIT`, its changes are provisional. `COMMIT` makes them permanent. `ROLLBACK` undoes every change since the transaction began, and nothing before that: a committed change can be undone only by another change, or by restoring a backup and replaying the database log.\n\n| Transaction | Changes | Ends with | Survives? |\n|---|---|---|---|\n| First | Grizzly Inc. to $75,000 | `COMMIT` | Yes |\n| Second | Kodiak Partners to $40,000; Sun Bear Sporting to $25,000 | `ROLLBACK` | No |\n\nAfterward the limits are Polar Inc. $50,000, Grizzly Inc. $75,000, Panda Industries $30,000, Kodiak Partners $20,000, and Sun Bear Sporting NULL. `SUM` skips the NULL: $175,000.\n\nThe control point: a rollback is the easiest recovery from a mistaken statement, but only before `COMMIT`. Many query tools run in autocommit mode, committing each statement as it runs, so running direct changes inside an explicit transaction, and checking how many rows each statement changed before committing, is a simple safeguard. See [Transactions: COMMIT and ROLLBACK](/isc/data-management/sql-joins-and-query-review#transactions-commit-and-rollback).",
+      "followups": [
+        "Why does moving money between accounts need a transaction?",
+        "Do other users see changes before COMMIT?",
+        "How does a backup and log replay undo a committed change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00265.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the original limits.** $50,000 + $60,000 + $30,000 + $20,000 = $160,000; `SUM` skips Sun Bear's NULL.\n2. **First transaction.** Grizzly goes from $60,000 to $75,000, and `COMMIT` makes it permanent: $160,000 - $60,000 + $75,000 = $175,000.\n3. **Second transaction.** Kodiak goes to $40,000 and Sun Bear to $25,000, both provisional.\n4. **Apply the `ROLLBACK`.** It undoes every change since the second `BEGIN TRANSACTION`: Kodiak returns to $20,000 and Sun Bear to NULL. Grizzly's committed change is out of its reach.\n5. **Sum.** $50,000 + $75,000 + $30,000 + $20,000 = $175,000.\n\nOn the exam, draw a line at each `COMMIT`. A `ROLLBACK` reaches back only to its own `BEGIN TRANSACTION`, never across a committed change.",
+      "followups": [
+        "What if the second transaction ended with COMMIT?",
+        "What if the first transaction ended with ROLLBACK?",
+        "Would a system crash before COMMIT change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00265.mcq-explain-choices": 1,
+    "MCQ-ISC-00265.mcq-concept": 1,
+    "MCQ-ISC-00265.mcq-steps": 1
+  }
+}

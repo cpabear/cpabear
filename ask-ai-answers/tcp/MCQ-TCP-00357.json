@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00357",
+  "hash": "13aaf6fa8a82",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Blake's interest has a divided holding period, split by value: the part received for the lot includes the lot's holding period, and the part received for cash is new.\n\n**$0.** This treats the whole interest as held only from April 2026, seven months before the sale. The part of an interest received for a capital asset takes the asset's holding period, because the interest takes its basis from the asset. Blake has held the lot since 2019.\n\n**$24,000.** This splits the $40,000 gain by the bases contributed: $30,000 / $50,000 × $40,000 = $24,000. The division is made by value, the FMV of what Blake contributed over the FMV of the interest he received.\n\n**$30,000.** This is the answer. Blake's outside basis is $20,000 + $30,000 = $50,000, so his gain is $90,000 - $50,000 = $40,000, all capital because Kodiak has no hot assets. The lot bought $60,000 / $80,000 = 3/4 of the interest, and that part is long-term: 3/4 × $40,000 = $30,000. The other $10,000 is short-term.\n\n**$40,000.** This lets the lot's holding period cover the whole interest. The quarter Blake received for cash has its own holding period, which began on April 2, 2026, the day after the contribution, so it is short-term at the November 1 sale.\n\nThe facts that Kodiak has no liabilities and no unrealized receivables or inventory keep the problem clean: no liability share changes Blake's basis, and no part of the gain is made ordinary by §751.",
+      "followups": [
+        "What if Blake had contributed inventory instead of cash?",
+        "How would §751 ordinary income fit into the split?",
+        "When does the cash part become long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the divided holding period of a partnership interest.\n\nA partnership interest is one asset, but its holding period can come in pieces. The part received for capital assets or §1231 property includes the time the partner held that property, because the interest takes its basis from the property. The part received for cash, inventory, or other ordinary income property starts fresh the day after the contribution.\n\nThe rule:\n\n1. Measure each part by value: the FMV of the part received for each item over the FMV of the whole interest right after the contribution.\n2. Give each part the holding period of what was given for it.\n3. On a sale of the whole interest, split the capital gain or loss between long-term and short-term in the same proportions. Any §751 ordinary income is figured first and does not depend on the holding period.\n\n| Blake contributed | FMV | Share of interest | Holding period at sale | Gain |\n|---|---:|---:|---|---:|\n| Lot held since 2019 | $60,000 | 3/4 | Long-term | $30,000 |\n| Cash | 20,000 | 1/4 | Seven months | 10,000 |\n| Total | $80,000 | | | $40,000 |\n\nBlake's gain is $90,000 - $50,000 = $40,000, and three-quarters of it, $30,000, is long-term capital gain. The split uses values, not the $30,000 and $20,000 bases. See [The Partner's Holding Period](/tcp/entity-tax-compliance/partnerships#the-partners-holding-period).",
+      "followups": [
+        "Why does the lot's holding period carry over to the interest?",
+        "Does Kodiak tack Blake's holding period in the lot?",
+        "What if the lot had been Blake's inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00357.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Blake's outside basis.** Cash $20,000 + the lot's adjusted basis $30,000 = $50,000. Kodiak has no liabilities, and his basis does not change before the sale.\n2. **Compute the gain.** $90,000 - $50,000 = $40,000. Kodiak has no hot assets, so all of it is capital gain.\n3. **Find each part of the interest by value.** The interest was worth $80,000. The lot bought $60,000 / $80,000 = 3/4; the cash bought $20,000 / $80,000 = 1/4.\n4. **Give each part its holding period.** The 3/4 for the lot includes the lot's holding period from 2019: long-term. The 1/4 for cash began April 2, 2026, seven months before the November 1 sale: short-term.\n5. **Split the gain.** Long-term: 3/4 × $40,000 = $30,000. Short-term: 1/4 × $40,000 = $10,000.\n\nAnswer: $30,000.\n\nWhen a partner contributed cash and property together, divide by FMV, not by basis. The basis split is the trap choice on this question.",
+      "followups": [
+        "What if Blake had contributed $40,000 of cash instead?",
+        "What if Blake sold the interest in May 2027?",
+        "What if Kodiak held inventory with built-in gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00357.mcq-explain-choices": 1,
+    "MCQ-TCP-00357.mcq-concept": 1,
+    "MCQ-TCP-00357.mcq-steps": 1
+  }
+}

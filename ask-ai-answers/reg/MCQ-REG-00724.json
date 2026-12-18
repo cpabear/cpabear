@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00724",
+  "hash": "c242efd21b69",
+  "answers": [
+    {
+      "id": "MCQ-REG-00724.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000: only the guaranteed payment for consulting services Pat actually performed.\n\n**$0.** This applies the limited partner exclusion to everything. Section 1402(a)(13) excludes a limited partner's distributive share, but guaranteed payments for services actually performed are still self-employment income. The $10,000 counts.\n\n**$10,000.** This is the answer. Pat's $30,000 distributive share of ordinary business income is excluded, because Pat is a limited partner who takes no part in management, a limited partner in substance as well as in name. The $10,000 guaranteed payment is for consulting services Pat actually performed, so it is self-employment income. The $4,000 capital gain is excluded for any partner.\n\n**$40,000.** This treats Pat like a general partner: $30,000 + $10,000. A general partner's distributive share of ordinary business income is self-employment income, but §1402(a)(13) excludes a limited partner's.\n\n**$44,000.** This counts everything on the K-1: $30,000 + $10,000 + $4,000. Besides treating Pat as a general partner, it includes the capital gain, which is not self-employment income for any partner, general or limited.",
+      "followups": [
+        "What if Pat played a significant role in managing Kodiak?",
+        "Is Pat's $30,000 share passive income?",
+        "Would a general partner's $30,000 share count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00724.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests self-employment income for a limited partner, which the Code treats differently from a general partner's.\n\nIn plain English, self-employment tax falls on earnings from work. A general partner runs the business, so his share of its operating income is treated as earned. A limited partner is generally a passive investor, so the distributive share is treated as a return on capital, but a payment for work the limited partner actually does is still earnings from work.\n\nThe rule, from §1402(a)(13):\n\n| Item | General partner | Limited partner |\n|---|---|---|\n| Distributive share of ordinary business income | Self-employment income | Generally excluded |\n| Guaranteed payment for services actually performed | Self-employment income | Self-employment income |\n| Capital gain | Excluded | Excluded |\n\nThe exclusion is for limited partners in substance, not just in name. The Tax Court and the Fifth Circuit have held that a partner with state-law limited liability who plays a significant role in running the business is not a limited partner for this purpose. Pat takes no part in managing Kodiak, so Pat fits the exclusion.\n\nSo Pat's $30,000 share and the $4,000 capital gain are excluded, and the $10,000 guaranteed payment for consulting counts. That is why the answer is $10,000. See [Self-employment tax](/reg/taxation-of-entities/limited-partnership#self-employment-tax).",
+      "followups": [
+        "How would the answer change if Pat were the general partner?",
+        "Why does the consulting payment count but the share not?",
+        "Should I ever treat a limited partner as active?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00724.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Pat's status.** Pat is a limited partner who takes no part in managing Kodiak, so the §1402(a)(13) exclusion applies.\n2. **Exclude the distributive share.** The $30,000 share of ordinary business income is not self-employment income.\n3. **Include the guaranteed payment for services.** The $10,000 was for consulting services Pat actually performed, so it is self-employment income.\n4. **Exclude the capital gain.** The $4,000 is not self-employment income for any partner.\n5. **Add what is left.** $10,000.\n\nPat's self-employment income from Kodiak is $10,000.\n\nOn the exam, treat a limited partner as a passive investor unless the facts say otherwise. A stem that says the partner \"takes no part in managing\" is confirming the exclusion.",
+      "followups": [
+        "What if Pat's guaranteed payment were $25,000?",
+        "What if Pat were also Kodiak's general manager?",
+        "Does Kodiak deduct Pat's guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00724.mcq-explain-choices": 1,
+    "MCQ-REG-00724.mcq-concept": 1,
+    "MCQ-REG-00724.mcq-steps": 1
+  }
+}

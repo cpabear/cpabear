@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01206",
+  "hash": "e04787dc7a96",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. Under GASB 101, a governmental fund reports the part of the compensated absences liability that would normally be liquidated with expendable available financial resources, which in practice is leave that has matured: the $30,000 owed to retirees plus the $18,000 of leave used but not yet paid.\n\n**$0.** This reports the whole liability only in the government-wide statements. The matured portion is due and payable now and will be paid from the fund's current resources in January, so it belongs on the fund's balance sheet.\n\n**$30,000.** This counts only the vacation owed to the employees who retired. The $18,000 of leave that employees used in late December has matured too: the time off has been taken, and only the payment, with the first January payroll, is left.\n\n**$48,000.** This is the answer: $30,000 + $18,000 = $48,000. Both amounts are owed now and will be paid soon from current resources.\n\n**$900,000.** This reports the full liability in the fund. The other $900,000 - $48,000 = $852,000 is leave expected to be used in future years. It is a general long-term liability, reported only in the government-wide statements.\n\nThe $400,000 of leave used and paid during Year 2 is there to distract. It was a Year 2 expenditure, but it has been paid, so it is not part of any liability at December 31.",
+      "followups": [
+        "What expenditure does the fund report for compensated absences?",
+        "Where does the $852,000 appear in the financial statements?",
+        "Would leave owed to a resigned employee count as matured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much of the compensated absences liability a governmental fund reports.\n\nThe idea: a governmental fund reports only obligations it will pay from current financial resources. Most accumulated leave will be used or paid years from now, so it stays out of the fund. Leave that is owed right now is different.\n\nThe rule, under GASB 101: the fund recognizes compensated absences for the amount that would normally be **liquidated with expendable available financial resources**. In practice, that is leave that has **matured**: accumulated leave owed to employees who resigned or retired before year-end but have not been paid, plus leave that has been used but not yet paid. The rest of the liability is reported only in the government-wide statements.\n\n| Part of Polar's $900,000 liability | General Fund | Government-wide only |\n|---|--:|--:|\n| Vacation owed to December retirees | $30,000 | |\n| Leave used in late December, paid in January | 18,000 | |\n| Leave expected to be used in future years | | $852,000 |\n| Total | $48,000 | $852,000 |\n\nThe government-wide statements report the full $900,000. The General Fund reports $48,000, the part that is due and payable at year-end. See [Compensated Absences](/bar/governmental-transactions-and-items/expenditures-and-expenses#compensated-absences).",
+      "followups": [
+        "How is compensated absences expense measured government-wide?",
+        "Is the $48,000 also a Year 2 expenditure of the fund?",
+        "How does this rule compare with pensions in a governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01206.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the total liability.** $900,000 at December 31, Year 2.\n2. **Pick out what has matured.** Vacation owed to employees who retired in December and have not been paid: $30,000. Leave used in late December, to be paid with the first January payroll: $18,000.\n3. **Add the matured amounts.** $30,000 + $18,000 = $48,000. This is the General Fund's liability.\n4. **Assign the rest.** $900,000 - $48,000 = $852,000 is leave expected to be used in future years, reported only in the government-wide statements.\n5. **Set aside the leave already paid.** The $400,000 used and paid during the year is not owed at year-end.\n\nThe answer is $48,000.\n\nOn the exam, ask of each piece of leave whether it is owed now. If the employee has left or the time off has already been taken, it has matured and belongs in the fund.",
+      "followups": [
+        "What if the retirees had been paid on December 31?",
+        "How much of the liability is general long-term debt?",
+        "Does an enterprise fund split the liability this way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01206.mcq-explain-choices": 1,
+    "MCQ-BAR-01206.mcq-concept": 1,
+    "MCQ-BAR-01206.mcq-steps": 1
+  }
+}

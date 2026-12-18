@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01123",
+  "hash": "bc7a71119aeb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is processing integrity. That category asks whether system processing is complete, valid, accurate, timely, and authorized, which is exactly what Kodiak promised about paying claims.\n\n**Privacy.** Claims carry personal information about patients, which makes privacy tempting. But privacy addresses how personal information is collected, used, retained, disclosed, and disposed of. A claim paid twice is not a misuse of anyone's personal information; it is a processing error.\n\n**Processing integrity.** This is the answer. Kodiak committed that each approved claim would be paid once (valid, with no duplicates), in the approved amount (accurate), within five business days (timely). Duplicate payments break that commitment, and processing integrity is the category that addresses it.\n\n**Confidentiality.** Confidentiality asks whether information designated as confidential is protected. A duplicate payment discloses nothing to anyone, so it is not a confidentiality matter.\n\n**Availability, which is already in scope.** Availability asks whether the system is up and usable. Kodiak's platform was up 99.97% of the time, above its 99.9% commitment, and still paid claims twice. The mistake is treating a system that runs as a system that processes correctly.\n\n| Category | Question it asks |\n|---|---|\n| Availability | Is the system up and usable? |\n| Processing integrity | Is processing complete, valid, accurate, timely, and authorized? |\n\nThe two can fail separately: a system can be available all year and still post a payment twice.",
+      "followups": [
+        "How many processing integrity criteria are there?",
+        "Who decides which categories a SOC 2® examination covers?",
+        "How do confidentiality and privacy differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests matching a service organization's commitments to the Trust Services categories, and the difference between availability and processing integrity.\n\nSecurity is in every SOC 2® examination. Management decides which of the other four categories to add, and the guide is its commitments: it usually adds a category when it has made commitments to users about it and users want assurance on them. Each category asks its own question.\n\nThe rule from the chapter:\n\n- **Availability:** information and systems are available for operation and use to meet the entity's objectives.\n- **Processing integrity:** system processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives.\n\nAvailability is about whether the system is up; processing integrity is about whether what it processes comes out right. A system can be available all year and still pay a claim twice.\n\nApplied to Kodiak: the uptime commitment points to availability, which is already in scope, and the platform met it. The commitment to pay each approved claim once, in the approved amount, within five business days is about the processing itself, so it points to processing integrity. The duplicate payments are the kind of failure that category addresses.\n\nSee [Matching Categories to Commitments](/isc/soc-engagements/planning-and-performing-soc-engagements#matching-categories-to-commitments).",
+      "followups": [
+        "Can a SOC 2® examination leave out security?",
+        "What commitments would point to the confidentiality category?",
+        "Which criteria apply when availability is in scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01123.mcq-explain-choices": 1,
+    "MCQ-ISC-01123.mcq-concept": 1
+  }
+}

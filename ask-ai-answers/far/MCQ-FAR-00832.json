@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00832",
+  "hash": "94fdb7a6c6ec",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00832.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2.83. Under the if-converted method, conversion is assumed at the beginning of the year or the issue date, whichever is later. Polar's bonds were issued July 1, so both adjustments cover six months.\n\n**$2.69.** This adds back a full year of after-tax interest, $2,000,000 × 6% × (1 - 0.25) = $90,000, and all 80,000 shares: $1,290,000 ÷ 480,000 = $2.69. The bonds did not exist before July 1, so there was no interest to avoid in the first half of the year and no shares to assume. Conversion is assumed at the issue date.\n\n**$2.83.** This is the answer. Six months of interest is $2,000,000 × 6% × 6/12 = $60,000, or $60,000 × (1 - 0.25) = $45,000 after tax. The conversion shares count for six months: 80,000 × 6/12 = 40,000. Diluted EPS is ($1,200,000 + $45,000) ÷ (400,000 + 40,000) = $1,245,000 ÷ 440,000 = $2.83.\n\n**$2.86.** This adds back the $60,000 of interest before tax: $1,260,000 ÷ 440,000 = $2.86. The interest was deductible, so without it Polar would have paid $15,000 more tax. Only the $45,000 after-tax amount is added back.\n\n**$3.00.** This is basic EPS, $1,200,000 ÷ 400,000, which leaves the bonds out. The bonds' incremental EPS is $45,000 ÷ 40,000 = $1.125, less than $3.00, so they are dilutive and must be included.",
+      "followups": [
+        "What if the bonds had been issued on October 1?",
+        "What if the bonds had been issued at a discount?",
+        "How is the dilution test done with several securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00832.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **if-converted method** for convertible bonds, with a timing twist.\n\n**The idea.** Diluted EPS asks, \"What would EPS have been if these bonds had been common stock?\" If they had been converted, Polar would have had more shares but no interest expense on the bonds. So the method makes two adjustments: it adds back the interest that would not have been incurred, net of tax, and it adds the conversion shares.\n\n**The rule.** Conversion is assumed at the **beginning of the period, or at the issue date if later**. The numerator adds back the after-tax interest expense for the period the bonds were outstanding, and the denominator adds the conversion shares weighted for the same period. The bonds are included only if they are dilutive, meaning their incremental EPS is below EPS without them.\n\n**Applied to Polar.** The bonds were issued July 1, so both adjustments cover six months:\n\n| Adjustment | Computation | Amount |\n|---|---|---:|\n| Numerator | $2,000,000 × 6% × 6/12 × (1 - 0.25) | +$45,000 |\n| Denominator | 80,000 × 6/12 | +40,000 shares |\n\nIncremental EPS is $45,000 ÷ 40,000 = $1.125, below basic EPS of $3.00, so the bonds are dilutive. Diluted EPS is $1,245,000 ÷ 440,000 = $2.83. See [If-Converted Method (Convertible Securities)](/far/specialized-reporting/public-company-reporting#if-converted-method-convertible-securities).",
+      "followups": [
+        "Why is the interest add-back net of tax?",
+        "How does the if-converted method treat convertible preferred stock?",
+        "What if the bonds had been converted on December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00832.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basic EPS.** $1,200,000 ÷ 400,000 = $3.00.\n2. **Find the period to assume conversion.** The later of the beginning of the year and the issue date: July 1, so six months.\n3. **Compute the numerator add-back.** Interest for six months: $2,000,000 × 6% × 6/12 = $60,000. After tax: $60,000 × (1 - 0.25) = $45,000.\n4. **Compute the denominator add-on.** 80,000 shares × 6/12 = 40,000 weighted shares.\n5. **Test for dilution.** Incremental EPS = $45,000 ÷ 40,000 = $1.125. That is below $3.00, so the bonds are dilutive.\n6. **Compute diluted EPS.** ($1,200,000 + $45,000) ÷ (400,000 + 40,000) = $1,245,000 ÷ 440,000 = $2.83.\n\nPolar reports diluted EPS of $2.83.\n\nOn the exam, when a convertible was issued during the year, weight both the interest add-back and the shares by the same fraction of the year.",
+      "followups": [
+        "What if Polar's tax rate were 21%?",
+        "What would diluted EPS be if the bonds paid 4%?",
+        "Does the if-converted method change basic EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00832.mcq-explain-choices": 1,
+    "MCQ-FAR-00832.mcq-concept": 1,
+    "MCQ-FAR-00832.mcq-steps": 1
+  }
+}

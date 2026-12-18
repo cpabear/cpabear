@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01360",
+  "hash": "07891a81d453",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the valuation technique and the inputs used. Fair value disclosures grow with the judgment behind a measurement, and the swap is a recurring Level 2 measurement.\n\n**Quantitative information about unobservable inputs.** This applies only to Level 3 measurements, where unobservable inputs drive the value. The swap's significant inputs, the SOFR yield curve and credit spreads, are observable, so it is Level 2.\n\n**A reconciliation of balances.** This is required only for recurring Level 3 measurements, showing purchases, sales, gains and losses, and transfers into or out of Level 3. Panda is a public business entity, but the swap is Level 2, so no reconciliation is required.\n\n**The reason for measuring at fair value.** This applies to a nonrecurring measurement, such as an impaired asset written down to fair value once. Panda remeasures the swap at the end of every period, so its measurement is recurring.\n\n**A description of the technique and inputs.** This is the answer. For every Level 2 and Level 3 measurement, the entity describes the valuation techniques and inputs it used, along with any change in technique.\n\n| Disclosure | Level 1 | Level 2 | Level 3 |\n|---|---|---|---|\n| Fair value and level | Yes | Yes | Yes |\n| Techniques and inputs | No | Yes | Yes |\n| Quantitative unobservable inputs | No | No | Yes |\n| Reconciliation (recurring, public) | No | No | Yes |",
+      "followups": [
+        "What extra disclosure does a nonrecurring measurement need?",
+        "What transfers appear in the Level 3 reconciliation?",
+        "What would make the swap a Level 3 measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the disclosures required for fair value measurements.\n\nThe idea: users cannot redo a fair value measurement themselves, so disclosures tell them how much judgment sits behind each number. The more judgment, the more the entity must explain.\n\nThe rule: for each class of assets and liabilities measured at fair value, the entity discloses the fair value and its level in the hierarchy. For Level 2 and Level 3 measurements, it describes the valuation techniques and inputs used, and any change in technique. Level 3 measurements add quantitative information about the significant unobservable inputs, and for recurring Level 3 measurements, public entities also reconcile the beginning and ending balances. A nonrecurring measurement, such as an impaired asset written down to fair value, also discloses the reason for the measurement.\n\nApplied here: Panda's swap is remeasured every period, so it is recurring, and its significant inputs, the SOFR yield curve and credit spreads, are observable, so it is Level 2. Beyond its fair value and level, Panda describes the technique and inputs. The quantitative input information and the reconciliation are Level 3 disclosures, and the reason for the measurement is for nonrecurring measurements.\n\nSee [Disclosures](/far/special-topics-and-transactions/fair-value-measurement#disclosures).",
+      "followups": [
+        "What would change if the swap became a Level 3 measurement?",
+        "Does a Level 1 measurement need a technique description?",
+        "Why do nonrecurring measurements disclose a reason?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01360.mcq-explain-choices": 1,
+    "MCQ-FAR-01360.mcq-concept": 1,
+    "MCQ-FAR-01360.mcq-remember": 1
+  }
+}

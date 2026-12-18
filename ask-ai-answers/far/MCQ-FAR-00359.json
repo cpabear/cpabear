@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00359",
+  "hash": "04a961ba019d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $400,000. A loss contingency is accrued in the period in which it first becomes both probable and reasonably estimable, and for Bear that was Year 2.\n\n**$0; $400,000.** This is the answer. At December 31, Year 1, the loss was only reasonably possible, so Bear disclosed the suit and its $200,000 to $600,000 range and recorded nothing. In September, Year 2, the loss became probable with a best estimate of $400,000, so Bear accrued a $400,000 litigation loss in Year 2.\n\n**$0; $450,000.** This uses the Year 3 settlement to measure the Year 2 loss. Bear settled in April, Year 3, after it issued its Year 2 statements, so the settlement could not inform them. Year 2 reports the $400,000 best estimate, and the $450,000 - $400,000 = $50,000 excess is a change in estimate reported in Year 3.\n\n**$200,000; $200,000.** This accrues the $200,000 minimum of the range in Year 1, then the rest of the estimate, $400,000 - $200,000 = $200,000, in Year 2. The minimum-of-the-range rule applies only to a probable loss. A reasonably possible loss is disclosed with its range, not accrued, even when a range is available.\n\n**$400,000; $0.** This reaches back to Year 1 with information from September, Year 2. The Year 1 statements were issued on March 1, Year 2, before the loss became probable. Their treatment was right on the information then available, so it was not an error and is not restated.",
+      "followups": [
+        "What if the new evidence had come before March 1, Year 2?",
+        "How would Bear record the extra $50,000 in Year 3?",
+        "What did Bear's Year 1 note need to say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A contingency is not judged once and frozen. At each balance sheet date, the company asks again whether a loss is probable and can be reasonably estimated, using what it knows before the statements are issued. The accrual is recorded in the period when both answers first become yes.\n\nBear's suit moves through three stages:\n\n| Date | Status | Accounting |\n|---|---|---|\n| December 31, Year 1 | Reasonably possible, $200,000 to $600,000 | Disclose; no entry |\n| September, Year 2 | Probable, best estimate $400,000 | Accrue $400,000 in Year 2 |\n| April, Year 3 | Settled for $450,000 | $50,000 more loss in Year 3 |\n\nThe Year 2 entry:\n\n```journal\nYear 2\nDr. Litigation loss[lo] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nTwo rules keep the earlier years in place. New evidence that arrives after a period's statements are issued is accounted for when it arrives, not by restating. And the difference between an accrual and a later settlement is a change in accounting estimate, recognized in the period of the settlement. So Year 1 shows $0, Year 2 shows $400,000, and Year 3 absorbs the extra $50,000. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "followups": [
+        "When would restating Year 1 be required instead?",
+        "Why not accrue the $200,000 minimum in Year 1?",
+        "How does the issuance date affect which year gets the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00359.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loss at December 31, Year 1.** Counsel called it reasonably possible, not probable. A reasonably possible loss is disclosed with its $200,000 to $600,000 range and not accrued. Year 1 loss: $0.\n2. **Check the window before the Year 1 statements were issued.** They were issued March 1, Year 2. The new evidence came in September, Year 2, after that, so it does not change Year 1.\n3. **Reassess in Year 2.** In September the loss became probable, and counsel named $400,000 as the best estimate. Both accrual tests are met, so Bear accrues the best estimate. Year 2 loss: $400,000.\n4. **Place the settlement.** The $450,000 settlement came in April, Year 3, after the Year 2 statements were issued. The difference, $450,000 - $400,000 = $50,000, is a change in estimate reported in Year 3.\n5. **Answer in the order asked.** Year 1, then Year 2: $0; $400,000.\n\nOn the exam, draw a timeline with each balance sheet date, each issuance date, and the date each piece of evidence arrived. Each fact then falls into exactly one year.",
+      "followups": [
+        "What if the September estimate had been a range instead?",
+        "What journal entry records the September accrual?",
+        "Is the $50,000 in Year 3 an error correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00359.mcq-explain-choices": 1,
+    "MCQ-FAR-00359.mcq-concept": 1,
+    "MCQ-FAR-00359.mcq-steps": 1
+  }
+}

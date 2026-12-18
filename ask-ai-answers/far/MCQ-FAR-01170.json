@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01170",
+  "hash": "1010a987c21d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.88. Accounts payable are reported at the total of the vendors' credit balances, debit balances are a separate current asset, and goods shipped FOB shipping point belong to the buyer, and are owed for, from the moment they are shipped.\n\n**1.83.** This also records the $18,000 of goods shipped FOB destination, giving $660,000 ÷ $360,000. Under FOB destination, title passes when the goods arrive, here on January 3, Year 2. At year-end they still belong to the seller, and Bear owes nothing for them.\n\n**1.88.** This is the answer. Reporting the debit balances separately adds $12,000 to current assets (a receivable from the vendors) and to accounts payable. Recording the FOB shipping point goods adds $30,000 to inventory and to accounts payable. Current assets are $642,000 and current liabilities $342,000, so the ratio is $642,000 ÷ $342,000 = 1.88.\n\n**1.91.** This records the goods in transit but leaves the debit balances netted against accounts payable, giving $630,000 ÷ $330,000. A vendor that owes Bear a refund is not a creditor, and one vendor's debit balance cannot offset what Bear owes other vendors.\n\n**1.96.** This reports the debit balances separately but leaves out the goods shipped FOB shipping point, giving $612,000 ÷ $312,000. Title passed to Bear on December 29, when the seller shipped them, so Bear owned them and owed for them at year-end, though they had not arrived.\n\nBoth corrections add the same amount to current assets and current liabilities, so working capital stays $300,000. The ratio still falls, because adding equal amounts to both parts of a ratio above 1 moves it toward 1. That is why netting debit balances against payables, or leaving out goods in transit, flatters the current ratio.",
+      "followups": [
+        "How do these corrections affect working capital?",
+        "What if the FOB destination goods arrived December 31?",
+        "Can one vendor's debit balance offset another's credit balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two year-end items that change reported accounts payable even when the subledger agrees with the ledger.\n\n**Goods in transit.** The buyer owes for goods once title passes, and the shipping terms say when that happens. Under FOB shipping point, title passes when the seller hands the goods to the carrier, so goods on the way at year-end are the buyer's, along with the payable. Under FOB destination, title passes on arrival, so goods still in transit belong to the seller.\n\n**Vendor debit balances.** A vendor the company paid twice owes the company money and is not a creditor. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables.\n\nApplied to Bear: the $30,000 shipped FOB shipping point on December 29 is Bear's, so inventory and accounts payable each rise by $30,000. The $18,000 shipped FOB destination is still the seller's at year-end. The $12,000 of debit balances should not be netted, so accounts payable rise by $12,000 and a $12,000 receivable appears. Current assets become $642,000 and current liabilities $342,000, for a current ratio of 1.88 instead of the 2.00 reported.\n\nThe chapter's section on [Goods in Transit and Vendor Debit Balances](/far/liabilities/current-liabilities-and-contingencies#goods-in-transit-and-vendor-debit-balances) walks through the same two adjustments for Polar Co.",
+      "followups": [
+        "What if the debit balance came from returned goods?",
+        "Would the corrections change working capital?",
+        "How is a check held past year-end treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01170.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the reported totals.** Current assets $600,000; current liabilities $300,000.\n2. **Separate the debit balances.** Add the $12,000 to current assets as a receivable and to accounts payable: $612,000 and $312,000.\n3. **Record the FOB shipping point goods.** Title passed on December 29, so add $30,000 to inventory and to accounts payable: $642,000 and $342,000.\n4. **Leave out the FOB destination goods.** Title passes on arrival in January, so they are not Bear's at year-end.\n5. **Compute the ratio.** $642,000 ÷ $342,000 = 1.877, or 1.88.\n\nThe current ratio is 1.88. On the exam, make each adjustment to both sides of the ratio before dividing, and decide goods in transit by the shipping terms, not by where the goods are.",
+      "followups": [
+        "What was the current ratio before the adjustments?",
+        "What if all the goods were shipped FOB destination?",
+        "Which account holds the $12,000 receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01170.mcq-explain-choices": 1,
+    "MCQ-FAR-01170.mcq-concept": 1,
+    "MCQ-FAR-01170.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01335",
+  "hash": "dac899a643d9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is selected workpapers related to significant judgments. An engagement quality review is an objective evaluation of the significant judgments the engagement team made and the conclusions it reached, not a second audit.\n\n**Every workpaper in the file.** This treats the review as a second audit. Reviewing all 400 workpapers would duplicate the team's own review rather than evaluate its judgments, and the reviewer is not expected to reperform audit procedures. The timing in this choice is real (under SQMS 2 and AU-C 220, the report may not be released until the review is complete), but it does not change the scope.\n\n**Selected workpapers related to significant judgments.** Under SQMS 2, the reviewer reviews selected engagement documentation related to the significant judgments the team made and the conclusions reached on them. For Panda, those judgments concern going concern and inventory valuation, so those are the workpapers to review.\n\n**The workpapers the engagement partner did not review.** This makes the reviewer a backstop for the partner's review. Reviewing the team's work is the engagement partner's responsibility under AU-C 220. The reviewer stays outside the team and evaluates its significant judgments.\n\n**A random sample from each audit area.** Sampling across every area spreads the review over routine work such as cash and prepaid expenses. The review is aimed at the significant judgments, not at coverage of the whole file.\n\nAlongside the workpapers, the reviewer discusses significant matters with the engagement partner and team, considers whether difficult or contentious matters were consulted on, evaluates the basis for the team's independence conclusions, and reads the financial statements and the proposed report.",
+      "followups": [
+        "When can the report be released after the review?",
+        "Does the reviewer ever reperform audit procedures?",
+        "Why does Panda's audit need a review at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the scope of an engagement quality review: what the reviewer looks at and what the reviewer leaves to the team.\n\n**The idea.** The reviewer is a fresh, objective set of eyes on the hardest calls in the audit. The value comes from focusing on those calls, not from going over the whole file again. If the reviewer redid the audit, the review would take as long as the audit, and the reviewer would become part of the team.\n\n**The rule.** An engagement quality review is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by someone outside the team and completed before the report is released. Under SQMS 2, the reviewer:\n\n1. discusses significant matters and judgments with the engagement partner and team;\n2. reviews selected workpapers related to those judgments;\n3. considers whether difficult or contentious matters were properly consulted on;\n4. evaluates the basis for the team's conclusions on independence; and\n5. reads the financial statements and the proposed report.\n\nThe reviewer is not expected to reperform audit procedures.\n\n**Applied here.** Panda's audit has two significant judgments: going concern and the valuation of inventory. The reviewer selects workpapers on those judgments and evaluates the conclusions the team reached on them. The rest of the 400 workpapers are the team's and the engagement partner's to review.\n\nSee [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
+      "followups": [
+        "How does AS 1220's timing differ from SQMS 2's?",
+        "What must the reviewer evaluate about independence?",
+        "What if the reviewer disagrees with the going concern conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01335.mcq-explain-choices": 1,
+    "MCQ-AUD-01335.mcq-concept": 1
+  }
+}

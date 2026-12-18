@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00190",
+  "hash": "5baa762012f4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $296,000. A flexible budget applies the budgeted cost behavior to the 10,000 units actually made: variable costs rise with volume, fixed costs stay put, and a mixed cost moves only by its variable part.\n\n**$252,000.** This is the static budget for 8,000 units. It was the right plan for the volume expected, but it is not the benchmark for the 10,000 units Cub actually made.\n\n**$296,000.** This is the answer. Materials are $96,000 ÷ 8,000 = $12 a unit, so $120,000; labor is $64,000 ÷ 8,000 = $8 a unit, so $80,000; utilities are $6,000 + $2 × 10,000 = $26,000; supervision and depreciation stay at $40,000 and $30,000. In total, $120,000 + $80,000 + $26,000 + $70,000 = $296,000.\n\n**$297,500.** This treats utilities as wholly variable, raising the full $22,000 by 25% to $27,500. Only the $2 per unit part of a mixed cost changes with volume; the $6,000 a month stays.\n\n**$315,000.** This raises every cost by 25%: $252,000 × 10,000/8,000 = $315,000. Supervision and depreciation are fixed, so they stay at $70,000 in total whatever the volume.",
+      "followups": [
+        "What if March's actual costs were $300,000?",
+        "Why is the static budget a poor benchmark here?",
+        "How does regression give a cost formula for budgeting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a static and a flexible budget, the pair most often confused. A static budget is prepared for a single activity level, here 8,000 units. A flexible budget restates the budgeted costs for the activity actually achieved. Comparing actual costs with a static budget mixes the effect of volume with the effect of efficiency, which is why variance analysis uses the flexible budget.\n\nTo flex a budget, keep each cost's behavior and change only the volume:\n\n| Cost | Behavior | Static, 8,000 units | Flexible, 10,000 units |\n|---|---|--:|--:|\n| Direct materials | $12 a unit | $96,000 | $120,000 |\n| Direct labor | $8 a unit | 64,000 | 80,000 |\n| Utilities | $6,000 + $2 a unit | 22,000 | 26,000 |\n| Supervision | Fixed | 40,000 | 40,000 |\n| Depreciation | Fixed | 30,000 | 30,000 |\n| Total | | $252,000 | $296,000 |\n\nVolume rose 25%, but total cost rose less, because the fixed costs and the fixed part of utilities do not move. The flexible budget of $296,000 is the benchmark against which March's actual costs should be judged. See [Budget Approaches](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budget-approaches).",
+      "followups": [
+        "What variance compares actual cost with this budget?",
+        "What does a flexible budget need to be reliable?",
+        "What if Cub had made only 6,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each variable cost per unit.** Materials: $96,000 ÷ 8,000 = $12. Labor: $64,000 ÷ 8,000 = $8.\n2. **Flex the variable costs to 10,000 units.** Materials: 10,000 × $12 = $120,000. Labor: 10,000 × $8 = $80,000.\n3. **Flex the mixed cost by its variable part only.** Utilities: $6,000 + $2 × 10,000 = $26,000.\n4. **Keep the fixed costs at their budgeted totals.** Supervision $40,000 and depreciation $30,000.\n5. **Add.** $120,000 + $80,000 + $26,000 + $40,000 + $30,000 = $296,000.\n\nThe answer is $296,000.\n\nOn the exam, sort each cost into variable, fixed, or mixed before flexing anything. A shortcut that scales the whole budget by the change in volume treats fixed costs as variable.",
+      "followups": [
+        "What would the flexible budget be at 9,000 units?",
+        "How do I compute the flexible budget variance next?",
+        "Why does total cost rise less than 25% here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00190.mcq-explain-choices": 1,
+    "MCQ-BAR-00190.mcq-concept": 1,
+    "MCQ-BAR-00190.mcq-steps": 1
+  }
+}

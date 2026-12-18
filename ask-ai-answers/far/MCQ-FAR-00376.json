@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00376",
+  "hash": "a4333c2bbbc3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000; $22,500. The guarantee takes $25,000 of the sale proceeds, which reduces the gain, and the liability is reduced for the 6 months that have passed.\n\n**$55,000; $22,500.** This is the answer. The gain is $600,000 - $25,000 - $520,000 = $55,000. The liability starts at $25,000 and is reduced by $25,000 × 6/60 = $2,500 by December 31, leaving $22,500.\n\n**$55,000; $25,000.** The gain is right, but this does not reduce the liability for the six months from July 1 to December 31. Polar reduces it straight-line over the 60-month term, so $2,500 is released in Year 1.\n\n**$80,000; $0.** This records no guarantee because default is remote and no fee was charged: $600,000 - $520,000 = $80,000 of gain and no liability. A guarantor recognizes its stand-ready obligation at fair value at inception either way, and with no separate fee, it estimates that fair value, here $25,000.\n\n**$80,000; $22,500.** The liability is right, but the gain is not. This treats the guarantee as issued for no consideration, with the debit to expense, so the gain stays at $80,000. A guarantee given to complete a sale takes part of the sale proceeds, so it reduces the gain instead.\n\nThe $1,500,000 loan amount does not enter either figure; Polar discloses it as the maximum potential amount of future payments.",
+      "followups": [
+        "What would the guarantee liability be after Year 2?",
+        "What if Polar had charged Kodiak a $25,000 fee?",
+        "Where is the $1,500,000 reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Every guarantee within ASC 460's recognition rule is recorded at inception at the fair value of the obligation to stand ready, even with no fee. With no fee to use, the guarantor estimates the fair value, such as the premium it would charge for the same guarantee in a standalone, arm's-length transaction.\n\nThe credit is always to the guarantee liability. The debit depends on how the guarantee arose:\n\n| How the guarantee arose | Debit |\n|---|---|\n| Standalone, for a fee | Cash or a receivable for the fee |\n| As part of a sale of assets, a product line, or a business | Part of the sale proceeds, which reduces the gain |\n| Standalone, to an unrelated party, for no consideration | Expense |\n\nPolar's guarantee was given to complete the sale, so $25,000 of the $600,000 belongs to the guarantee:\n\n```journal\nJul 1, Year 1\nDr. Cash[a] 600,000\nCr. Net assets of product line[a] 520,000\nCr. Guarantee liability[l] 25,000\nCr. Gain on sale of product line[g] 55,000\n```\n\nThe gain is $55,000, not $80,000. Polar then reduces the liability as it is released from risk, $25,000 × 6/60 = $2,500 in Year 1, leaving $22,500, and discloses the $1,500,000 maximum potential payment. See [Guarantees Issued Without a Separate Fee](/far/liabilities/contingencies-and-commitments#guarantees-issued-without-a-separate-fee).",
+      "followups": [
+        "Why does the guarantee reduce the gain instead of creating an expense?",
+        "How is the $25,000 fair value estimated without a fee?",
+        "Would a guarantee of a subsidiary's loan be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00376.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the guarantee.** No fee was charged, so use the estimated standalone price: $25,000.\n2. **Decide where the debit goes.** The guarantee was given to complete the sale, so it takes part of the proceeds.\n3. **Compute the gain.** Proceeds $600,000 - guarantee $25,000 - carrying amount $520,000 = $55,000.\n4. **Count the months released.** The loan term is 5 years, or 60 months. From July 1 to December 31, Year 1, is 6 months.\n5. **Reduce the liability.** $25,000 × 6/60 = $2,500, so $25,000 - $2,500 = $22,500.\n6. **Answer in the order asked.** Gain $55,000; liability $22,500.\n\nOn the exam, check the gain by asking what would change without the guarantee: the $80,000 gain falls by exactly the $25,000 allocated to the guarantee.",
+      "followups": [
+        "What if the guarantee had been issued on October 1?",
+        "What if Polar had issued it alone for no consideration?",
+        "What would Polar disclose about this guarantee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00376.mcq-explain-choices": 1,
+    "MCQ-FAR-00376.mcq-concept": 1,
+    "MCQ-FAR-00376.mcq-steps": 1
+  }
+}

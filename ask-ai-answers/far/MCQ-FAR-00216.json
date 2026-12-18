@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00216",
+  "hash": "67bc8ff2ed2f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $89,000. Panda uses FIFO, so it carries each product at the lower of its cost and its NRV, the estimated selling price less the costs to complete and sell.\n\n**$80,500.** This subtracts the normal profit margin from each NRV and uses the result: $37,000 + $24,000 + $19,500 = $80,500. NRV less a normal profit is the floor in the lower of cost or market rule, which applies only to LIFO and the retail method. Lower of cost and NRV has no floor and no use for the margin.\n\n**$89,000.** This is the answer. NRVs are Tents $46,000 - $4,000 = $42,000, Sleeping bags $32,000 - $5,000 = $27,000, and Stoves $24,000 - $2,000 = $22,000. Taking the lower of cost and NRV for each: Tents at cost, $40,000; Sleeping bags at NRV, $27,000; Stoves at NRV, $22,000. Total: $89,000.\n\n**$91,000.** This compares total cost of $95,000 with total NRV of $91,000. Panda applies the test to each product separately, so the $2,000 by which Tents' NRV exceeds cost cannot absorb the $3,000 declines on each of the other two.\n\n**$95,000.** This is total cost with no write-down. Sleeping bags and Stoves both have NRVs below cost.\n\nThe normal profit margin column is there to distract: it matters only under lower of cost or market. The write-down is $95,000 - $89,000 = $6,000.",
+      "followups": [
+        "What journal entry records the $6,000 write-down?",
+        "What if Panda applied the test to total inventory?",
+        "Can the write-down be reversed if prices recover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lower of cost and net realizable value rule. Inventory should not be carried at more than the company expects to get back from selling it, and NRV measures that: the estimated selling price in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation.\n\nThe rule: for inventory measured with FIFO, average cost, or any method other than LIFO and retail, compare cost with NRV and carry the lower. Panda applies the test to each product separately, so each product's result stands on its own.\n\n| Product | Cost | NRV | Lower |\n|---|---:|---:|---:|\n| Tents | $40,000 | $42,000 | $40,000 |\n| Sleeping bags | 30,000 | 27,000 | 27,000 |\n| Stoves | 25,000 | 22,000 | 22,000 |\n| Total | $95,000 | $91,000 | $89,000 |\n\nThe $6,000 write-down is a loss of the period:\n\n```journal\nDec 31, Year 2\nDr. Loss on inventory write-down[lo] 6,000\nCr. Inventory[a] 6,000\n```\n\nTwo features of the rule decide this question. It has no floor, so the normal profit margin plays no part. And applied product by product, the Tents' NRV above cost cannot offset the declines on the other products. See [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).",
+      "followups": [
+        "What if the NRV of Tents were $38,000?",
+        "What costs are subtracted in computing NRV?",
+        "Which cost flow methods use lower of cost and NRV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00216.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute NRV for each product.** Selling price less the costs to complete and sell: Tents $46,000 - $4,000 = $42,000; Sleeping bags $32,000 - $5,000 = $27,000; Stoves $24,000 - $2,000 = $22,000.\n2. **Compare with cost, product by product.** Tents: cost of $40,000 is below NRV of $42,000, so $40,000. Sleeping bags: NRV of $27,000 is below cost of $30,000, so $27,000. Stoves: NRV of $22,000 is below cost of $25,000, so $22,000.\n3. **Add.** $40,000 + $27,000 + $22,000 = $89,000.\n4. **Leave out the normal profit margin.** Panda uses FIFO, so it applies the lower of cost and NRV, which has no floor.\n\nOn the exam, check the cost flow method before you use a normal profit margin: it belongs only to lower of cost or market, for LIFO and the retail method.",
+      "followups": [
+        "What would the write-down be on Sleeping bags alone?",
+        "What if the Stoves had no costs to sell?",
+        "Where is the inventory write-down reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00216.mcq-explain-choices": 1,
+    "MCQ-FAR-00216.mcq-concept": 1,
+    "MCQ-FAR-00216.mcq-steps": 1
+  }
+}

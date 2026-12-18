@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00165",
+  "hash": "4818e81bbab7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. Ben's discharge releases only Ben, so his co-sureties remain liable, and Polar Bank may collect the whole unpaid balance, $40,000 - $12,000 = $28,000, from either co-surety within its limit.\n\n**$0.** This treats Ben's discharge as releasing his sureties. A discharge releases the debtor from personal liability, but it does not affect anyone else liable on the same debt. The debtor's bankruptcy is also on the list of defenses a surety cannot raise.\n\n**$14,000.** This is Grizzly's share of the balance as between the two co-sureties: they guaranteed equal amounts, so each bears half of $28,000. But that split governs only contribution between the sureties. Against the creditor, each co-surety is liable up to its own limit.\n\n**$28,000.** This is the answer. The trustee paid $12,000, so $28,000 remains unpaid. Grizzly guaranteed up to $40,000, so Polar Bank may collect all $28,000 from it. Grizzly can then recover Panda's $14,000 share through contribution.\n\n**$40,000.** This ignores the $12,000 Polar Bank received from the bankruptcy estate. A surety is liable only for what remains unpaid on the debt.\n\nThat Polar Bank demanded payment from Grizzly alone is no defense either. A creditor may collect the whole unpaid debt from any one co-surety, up to its limit, and leave the sureties to sort out their shares.",
+      "followups": [
+        "Why isn't Ben's bankruptcy a defense for Grizzly?",
+        "What if Grizzly's limit had been only $20,000?",
+        "What if Polar Bank had released Panda first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: what a bankruptcy discharge does, and how co-sureties are liable to the creditor.\n\n**The discharge protects only the debtor.** A discharge releases the debtor from personal liability for most debts that arose before the case. It does not release anyone else who is liable on the same debt. The surety's defenses say the same thing from the other side: the debtor's bankruptcy or insolvency is personal to the debtor, so a surety cannot raise it. A debtor who cannot pay is the very risk a surety takes on.\n\n**Each co-surety is liable to the creditor up to its own limit.** Co-sureties share a loss among themselves in proportion to the maximums they guaranteed, but the creditor may collect the whole unpaid debt from any one of them, up to that surety's limit, and leave it to recover the excess through contribution.\n\n| | Amount |\n|---|---:|\n| Loan | $40,000 |\n| Less paid by the trustee | $12,000 |\n| Unpaid balance Polar Bank can collect from Grizzly | $28,000 |\n| Grizzly's own share (equal limits, so half) | $14,000 |\n| Recoverable from Panda through contribution | $14,000 |\n\nPolar Bank may collect all $28,000 from Grizzly, well within its $40,000 limit, and Grizzly then recovers $14,000 from Panda. See [Release of a Co-Surety](/reg/business-law/debtor-creditor-relationships#release-of-a-co-surety).",
+      "followups": [
+        "Does a corporation get a discharge in Chapter 7?",
+        "Which debts survive an individual's discharge?",
+        "How do co-sureties with unequal limits split a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unpaid balance.** The loan was $40,000, and the trustee paid Polar Bank $12,000: $40,000 - $12,000 = $28,000.\n2. **Test Ben's discharge as a defense.** A discharge releases only the debtor. The debtor's bankruptcy is not a defense a surety can raise, so Grizzly and Panda remain liable.\n3. **Apply the co-surety rule.** The creditor may collect the whole unpaid debt from any one co-surety, up to that surety's limit.\n4. **Check Grizzly's limit.** Grizzly guaranteed up to $40,000, and $28,000 is within it. Polar Bank may collect $28,000 from Grizzly.\n5. **Settle up between the sureties.** Their limits are equal, so each bears half: $28,000 / 2 = $14,000. Grizzly recovers $14,000 from Panda through contribution.\n\nThe answer is $28,000.\n\nOn the exam, keep two questions apart: what the creditor can collect from one surety (up to its limit), and how the sureties share the loss among themselves (in proportion to their limits).",
+      "followups": [
+        "What if the trustee had paid nothing?",
+        "Could Polar Bank collect $14,000 from each instead?",
+        "What if Polar Bank had released Ben before his bankruptcy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00165.mcq-explain-choices": 1,
+    "MCQ-REG-00165.mcq-concept": 1,
+    "MCQ-REG-00165.mcq-steps": 1
+  }
+}

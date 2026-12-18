@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01099",
+  "hash": "69600d06212d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cash overstated by $360 and expenses understated by $360. A fund is replenished at year-end so the expenses paid from it fall in the right year and the petty cash reported is the currency actually on hand.\n\n**Correctly stated; correctly stated.** This leans on the imprest rule that no entry is made when the custodian pays a bill. That rule only postpones the entry until the fund is replenished. Because Bear did not replenish at year-end, the Year 2 expenses never reached Year 2, and the ledger still shows $500 of petty cash.\n\n**Correctly stated; understated by $360.** This sees that the expenses are missing but trusts the $500 balance in the Petty Cash account. The account stays at the fixed amount, but only $140 of currency is on hand, so the reported cash is too high by the same $360.\n\n**Overstated by $355; understated by $355.** This counts only the receipts. The receipts and currency total $495, so $5 is also missing from the fund. That shortage is an expense, charged to cash over and short, and it is part of the gap between the $500 reported and the $140 on hand.\n\n**Overstated by $360; understated by $360.** This is the answer. Cash is reported at $500 against $140 on hand, an overstatement of $360. Expenses leave out the $215 of office supplies, the $140 of postage, and the $5 shortage, also $360 in all.\n\nThe two misstatements are equal because the missing entry would have debited expenses and credited cash for the same $360.",
+      "followups": [
+        "What entry would Bear make at a year-end replenishment?",
+        "How is a cash overage recorded?",
+        "When does the Petty Cash account itself change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the imprest petty cash system and why a fund is replenished at year-end.\n\nThe idea: a petty cash fund is a small supply of currency for minor bills. To save bookkeeping, no entry is made when the custodian pays a bill. Instead, the expenses are recorded all at once, from the receipts, when the fund is replenished.\n\nThe rule: the Petty Cash account stays at the fund's fixed amount and changes only when the fund is set up or its fixed amount changes. At replenishment, the company debits the expenses shown by the receipts, records any difference as cash over and short (an expense when short, a revenue when over), and credits cash for the amount that restores the currency to the fixed amount. The fund is also replenished at year-end, so the expenses fall in the right year and the petty cash reported is currency actually on hand.\n\nApplied to Bear: the $500 fund holds $140 of currency and $355 of receipts, so it is $5 short. Without a year-end replenishment, the ledger shows $500 of petty cash against $140 on hand, an overstatement of $360, and Year 2 expenses omit $355 + $5 = $360. Replenishing on December 31 would have fixed both:\n\n```journal\nDec 31, Year 2\nDr. Office supplies expense[x] 215\nDr. Postage expense[x] 140\nDr. Cash over and short[x] 5\n    Cr. Cash[a] 360\n```\n\nSee [Petty Cash Funds](/far/assets/cash-and-receivables#petty-cash-funds).",
+      "followups": [
+        "What if the fund had held $150 of currency instead?",
+        "How would Bear record an increase in the fixed amount?",
+        "Is cash over and short an expense or a revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01099.mcq-explain-choices": 1,
+    "MCQ-FAR-01099.mcq-concept": 1,
+    "MCQ-FAR-01099.mcq-remember": 1
+  }
+}

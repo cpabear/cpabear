@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00629",
+  "hash": "1812089f9a9b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Starting in 2026, only 90% of gambling losses count: 90% × $12,000 = $10,800. The deduction is then limited to the year's winnings, $8,000, so Cora deducts $8,000.\n\n**$7,200.** This applies the 90% to the winnings: 90% × $8,000. The 90% applies to the losses, and the result is then limited to the winnings.\n\n**$8,000.** This is the answer: the lesser of $10,800 or $8,000.\n\n**$10,800.** This takes 90% of the losses but skips the limit. Gambling losses are deductible only up to the year's winnings.\n\n**$12,000.** This is the draft's figure, which deducts every dollar of losses. Starting in 2026 only 90% of losses count, and the deduction cannot exceed winnings.\n\nCora still itemizes: $30,000 + $8,000 = $38,000 is well above the $16,100 standard deduction. The correction lowers her deduction by $12,000 - $8,000 = $4,000 and raises taxable income by the same amount. Losses above the limit are simply lost; they cannot be carried to another year.",
+      "followups": [
+        "What if Cora's losses had been $8,500?",
+        "What if Cora took the standard deduction instead?",
+        "Are lottery winnings taxable without a Form W-2G?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the two limits on gambling losses, one of which is new for 2026.\n\nGambling winnings go on Schedule 1 in full. Losses are an itemized deduction on Schedule A, and two limits apply:\n\n1. **The 90% rule.** Starting in 2026, only 90% of losses count.\n2. **The winnings limit.** The deduction cannot exceed the year's winnings, and the excess cannot be carried to another year.\n\nThe 90% applies to the losses first, and the winnings limit then caps the result:\n\n| Step | Cora |\n|---|---:|\n| Gambling losses | $12,000 |\n| 90% of losses | 10,800 |\n| Winnings, the limit | 8,000 |\n| Deduction, the lesser of the two | $8,000 |\n\nWhen losses are well above winnings, as here, the winnings limit decides the answer, and the 90% rule does not change it. The 90% rule bites when 90% of the losses comes to less than the winnings.\n\nThe deduction helps only if Cora itemizes. With $30,000 of other itemized deductions, far above the $16,100 standard deduction, she does. So the draft's $12,000 becomes $8,000, and taxable income rises by $4,000. See [Gambling Winnings on Form W-2G](/reg/taxation-of-individuals/how-to-review-form-1040#gambling-winnings-on-form-w-2g).",
+      "followups": [
+        "When does the 90% rule change the deduction?",
+        "What happens to the losses above the limit?",
+        "Did the 90% rule apply for 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00629.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Report the winnings in full.** $8,000 on Schedule 1.\n2. **Take 90% of the losses.** 90% × $12,000 = $10,800.\n3. **Apply the winnings limit.** The deduction is the lesser of $10,800 and the $8,000 of winnings: $8,000.\n4. **Confirm Cora itemizes.** $30,000 + $8,000 = $38,000, well above the $16,100 standard deduction, so the deduction counts.\n5. **Compare with the draft.** $12,000 - $8,000 = $4,000 less deduction, so taxable income rises by $4,000.\n\nOn the exam, apply the two gambling limits in order: 90% of the losses first, then the cap at winnings. Applying the 90% to the winnings instead gives the $7,200 trap.",
+      "followups": [
+        "What if Cora's winnings had been $11,000?",
+        "What if Cora's other itemized deductions were $5,000?",
+        "Can Cora net the losses on Schedule 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00629.mcq-explain-choices": 1,
+    "MCQ-REG-00629.mcq-concept": 1,
+    "MCQ-REG-00629.mcq-steps": 1
+  }
+}

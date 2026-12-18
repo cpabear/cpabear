@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00270",
+  "hash": "be9e52645113",
+  "answers": [
+    {
+      "id": "MCQ-REG-00270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The shares were worth $18,000 at the date of the gift, less than the father's $25,000 basis, so the dual basis rule applies. Marcus sold for $14,000, below the gift-date value, so his basis for the loss is that $18,000 value: $14,000 - $18,000 = a $4,000 loss.\n\n**$0.** This applies the no-gain, no-loss result. That result applies only when the sale price falls between the gift-date value ($18,000) and the donor's basis ($25,000). At $14,000, Marcus sold for less than both, so he has a loss.\n\n**$4,000.** This is the answer, as computed above. Because the loss is measured from the gift-date value, Marcus's holding period starts on the date of the gift; he held the shares two years, so the loss is long-term.\n\n**$7,000.** This is the decline in value while the father held the shares: $25,000 - $18,000. The dual basis rule exists to keep exactly that loss from passing to the donee. Only the decline after the gift, while Marcus held the shares, is his to deduct.\n\n**$11,000.** This uses the father's $25,000 basis: $14,000 - $25,000. The donor's basis is used only when the donee sells for more than it, at a gain. For a loss, the basis is the lower gift-date value.",
+      "followups": [
+        "What if Marcus had sold the shares for $21,000?",
+        "What if the shares had been worth $30,000 at the gift?",
+        "Why does Marcus's holding period start at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dual basis rule for gifts of property that has lost value.\n\nNormally a donee takes the donor's basis. If that rule applied to property worth less than its basis, a donor could hand a loss built up while he held the property to someone else to deduct. The dual basis rule prevents that. When the fair market value at the date of the gift is less than the donor's basis, the donee's basis depends on the later sale price:\n\n| Donee sells for | Basis used | Result |\n|---|---|---|\n| More than the donor's basis ($25,000) | Donor's basis | Gain |\n| Less than the value at the gift date ($18,000) | Value at the gift date | Loss |\n| Between the two | Neither | No gain or loss |\n\nMarcus sold for $14,000, below $18,000, so the second row applies: $14,000 - $18,000 = a $4,000 loss. The $7,000 decline from $25,000 to $18,000 happened while his father owned the shares, and no one deducts it.\n\nThe holding period follows the basis used. Because the loss is measured from the gift-date value, Marcus's holding period starts on the date of the gift, and two years makes the loss long-term. See [When FMV Is Below the Donor's Basis: The Dual Basis Rule](/reg/property-transactions/determination-of-basis#when-fmv-is-below-the-donors-basis-the-dual-basis-rule).",
+      "followups": [
+        "What if Marcus had sold the shares for $30,000?",
+        "Does the dual basis rule apply between spouses?",
+        "How would inheriting the shares change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the value at the gift date with the donor's basis.** $18,000 is less than $25,000, so the dual basis rule applies.\n2. **Place the sale price.** $14,000 is below the $18,000 gift-date value, so this is the loss case.\n3. **Use the gift-date value as basis.** The basis for the loss is $18,000.\n4. **Compute the loss.** $14,000 - $18,000 = ($4,000).\n5. **Set the holding period.** It starts on the date of the gift; two years makes the loss long-term.\n\nOn the exam, draw a number line with the gift-date value and the donor's basis on it, then see where the sale price falls: below both is a loss measured from the gift-date value, above both is a gain measured from the donor's basis, and in between is nothing.",
+      "followups": [
+        "What if Marcus had held the shares only six months?",
+        "What if his father had paid gift tax on the shares?",
+        "When does the donor's holding period tack on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00270.mcq-explain-choices": 1,
+    "MCQ-REG-00270.mcq-concept": 1,
+    "MCQ-REG-00270.mcq-steps": 1
+  }
+}

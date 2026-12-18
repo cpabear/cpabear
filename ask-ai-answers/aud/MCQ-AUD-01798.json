@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01798",
+  "hash": "f3608cc4b93b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01798.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified, with an emphasis-of-matter paragraph on the correction. A predecessor's modification carries into the current opinion only if its matter remains relevant and material to the current period, and a properly corrected misstatement does not.\n\n**Qualified, since the predecessor's qualification carries forward.** This treats the predecessor's opinion as automatically inherited. Under AU-C 510, the auditor evaluates the matter that caused the modification and modifies its own opinion only if the matter remains relevant and material to the current period. Panda corrected the departure, so it does not.\n\n**Qualified, since the departure affected the opening balances.** The restatement wrote off the capitalized costs, so the opening balances for Year 2 no longer contain them, and the auditor obtained sufficient evidence about those balances. A misstatement in opening balances leads to a qualified or adverse opinion only when it is not properly corrected.\n\n**Unmodified, with an emphasis-of-matter paragraph on the correction.** This is the answer. The corrected departure no longer misstates anything, so the opinion is not modified. The restatement corrects a material misstatement in previously issued statements, and AU-C 708 requires an emphasis-of-matter paragraph about it.\n\n**Adverse, since the departure affected two years.** An adverse opinion requires a material and pervasive misstatement in the statements being reported on. How many years a departure touched does not make it pervasive, and once corrected it misstates nothing.\n\nContrast the section's own example: had Bear Co. kept its land at appraised value in Year 2, the departure would still be there, and the successor's opinion would be qualified too. Correction is what breaks the chain. The 5% fall in revenue is not relevant.",
+      "followups": [
+        "What if Panda had not restated Year 1?",
+        "What does the successor say about the predecessor's unreissued report?",
+        "Must the successor audit the restatement adjustments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01798.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether a predecessor's modified opinion carries forward into a new auditor's opinion on the current period.\n\nIn plain English: a new auditor inherits the client's history, including the reasons the last auditor objected. But the new auditor reports on the statements in front of it. If the old problem is still in those statements, the new opinion is modified too. If it has been fixed, there is nothing left to object to, only a correction to point out.\n\nThe rule: under AU-C 510, if the predecessor modified its opinion on the prior period, the auditor evaluates the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's statements, the auditor modifies its own opinion. A matter that no longer affects the current statements does not call for a modification. A misstatement corrected by restating the prior period no longer misstates anything, although the restatement itself calls for an emphasis-of-matter paragraph.\n\nApplied to Panda: the predecessor qualified Year 1 for capitalized research and development costs. Panda restated Year 1 to write them off, and the successor obtained evidence about the opening balances, so the departure no longer affects Year 2. The opinion is unmodified, with an emphasis-of-matter paragraph about the correction of a material misstatement.\n\nSee [When the Predecessor's Opinion Was Modified](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#when-the-predecessors-opinion-was-modified).",
+      "followups": [
+        "What if Panda had written the costs off to Year 2 expense?",
+        "Can the successor rely on the predecessor's report for opening balances?",
+        "Does the successor's report mention the predecessor's qualification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01798.mcq-explain-choices": 1,
+    "MCQ-AUD-01798.mcq-concept": 1
+  }
+}

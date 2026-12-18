@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00248",
+  "hash": "e64f896eeb56",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a distribution of NPVs drawn from thousands of trials. Monte Carlo simulation gives each uncertain input a probability distribution, draws a value for every input, computes the NPV, and repeats the process thousands of times.\n\n**A distribution of NPVs from thousands of trials.** This is the answer. Three scenarios are a coarse picture of risk, and the simulation fills it in, so the analyst can read the average, the spread, and the probability of any result, such as a negative NPV. In the chapter, 1,700 negative results in Bear Co.'s 10,000 trials put the chance that automation fails to earn its 10% return at about 17%.\n\n**An NPV that does not depend on management's estimates.** The distributions, and the links between inputs that move together, are management's estimates. A simulation built on poor inputs produces a precise-looking but unreliable answer.\n\n**The NPV when several assumptions change together.** Polar's scenarios already do that, around a few coherent stories. What the simulation adds is thousands of combinations and the probability of each result, not the idea of changing assumptions together.\n\n**A decision that no longer needs management's judgment.** Like an expected value, a simulation informs the decision rather than making it. Management still decides whether a given chance of losing value is acceptable.",
+      "followups": [
+        "How does the analyst handle inputs that move together?",
+        "What does a 17% chance of a negative NPV tell management?",
+        "Does simulation replace the base, best, and worst cases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what Monte Carlo simulation adds to scenario analysis.\n\nThe idea: base, best, and worst cases describe three possible futures, but the real future can land anywhere, and three points say nothing about the outcomes between them. Monte Carlo simulation fills in the picture. Instead of three sets of values, the analyst gives each uncertain input a probability distribution and specifies which inputs move together. Then a computer:\n\n1. Draws a value for every input from its distribution.\n2. Computes the NPV.\n3. Repeats the process thousands of times.\n\nThe output is a distribution of NPVs, from which the analyst reads the average, the spread, and the probability of any result. If 1,700 of Bear Co.'s 10,000 trials produce a negative NPV, the chance that automation fails to earn its 10% return is about 17%, a finer answer than the scenarios' rough \"one case in four.\"\n\nWhat simulation does not do matters as much. The distributions and the links between inputs are estimates, so the result is only as good as they are. And the result informs the decision; management still decides whether the risk is acceptable. That is why the answer is a distribution of NPVs drawn from thousands of trials, not an estimate-free NPV or a decision that makes itself. See [Monte Carlo Simulation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#monte-carlo-simulation).",
+      "followups": [
+        "How is a simulation different from an expected value?",
+        "What distribution might Polar give unit volume?",
+        "Why must the analyst say which inputs move together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00248.mcq-explain-choices": 1,
+    "MCQ-BAR-00248.mcq-concept": 1,
+    "MCQ-BAR-00248.mcq-remember": 1
+  }
+}

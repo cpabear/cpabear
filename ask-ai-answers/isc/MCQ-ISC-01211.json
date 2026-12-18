@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01211",
+  "hash": "c1dbe4b5c274",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It addresses a matter not in the description that bears on the engagement or report.\" An other-matter paragraph points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.\n\n**It points to a disclosed matter that is fundamental to users' understanding.** This describes the other paragraph the partner plans, the emphasis-of-matter paragraph. Emphasis refers only to a matter appropriately presented or disclosed in the description or the assertion that the service auditor judges fundamental to users' understanding.\n\n**It describes the reasons for a modification.** That is the paragraph that comes with a modified opinion. Polar's opinion is unmodified, and neither an other-matter nor an emphasis-of-matter paragraph modifies the opinion.\n\n**It addresses a matter not in the description that bears on the engagement or report.** This is the answer. The other-matter paragraph looks outside the subject matter, to something users should know about the engagement, the service auditor's responsibilities, or the report itself.\n\n**It supplies information the description omitted.** This is the trap. A description that omits what the criteria require is misstated, and the remedy is a modified opinion, qualified or adverse depending on pervasiveness. No added paragraph, of either kind, can fill a gap in the description.\n\n| Paragraph | Points to | Modifies the opinion? |\n|---|---|---|\n| Emphasis of matter | A matter appropriately disclosed in the description or assertion | No |\n| Other matter | A matter not in the description or assertion, relevant to the engagement or report | No |\n| Basis for modification | The reasons for a modified opinion | It accompanies one |",
+      "followups": [
+        "Can an emphasis paragraph point to a significant change?",
+        "What if the description omits a required matter?",
+        "Who decides whether a matter is fundamental to users?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two kinds of paragraphs a service auditor may add to its report without modifying the opinion.\n\nThe idea: sometimes the opinion alone does not tell users everything they should notice. The attestation standards (AT-C section 205) let the service auditor add a paragraph to direct their attention, as long as the paragraph does not change or replace the opinion.\n\nThe rule: an emphasis-of-matter paragraph draws attention to a matter that is appropriately presented or disclosed in the description or the assertion and that, in the service auditor's judgment, is so important that it is fundamental to users' understanding. It refers only to information already presented. An other-matter paragraph points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report. Neither modifies the opinion. The limit is the same for both: if the description omits or misstates a matter that the criteria require, the description is misstated, and the remedy is a qualified or adverse opinion, not an added paragraph.\n\nApplied here: Polar's opinion is unmodified. The emphasis-of-matter paragraph will point to something Polar's description or assertion discloses, and the other-matter paragraph will address something outside them that bears on the engagement or the report.\n\nSee [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs) for Polar's change management example.",
+      "followups": [
+        "Does an emphasis paragraph ever change the opinion?",
+        "Must the description disclose significant changes during the period?",
+        "Can emphasis fix an undisclosed system change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01211.mcq-explain-choices": 1,
+    "MCQ-ISC-01211.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00402",
+  "hash": "f60279f17893",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is precision. The match covers every invoice, runs before payment, and sends exceptions to an independent buyer who resolves them promptly. Its weakness is how much it lets through without review.\n\n**Coverage.** The match applies to every vendor invoice, so it reaches all purchases. Its weakness is what it lets through, not what it skips.\n\n**Follow-up.** Exceptions go to a buyer independent of accounts payable, who investigates and resolves each one within two days. Follow-up is sound.\n\n**Precision.** This is the answer. Precision asks whether the control would catch a misstatement that matters. A 15% tolerance on about $40 million of purchases could let overbilling of up to 15% × $40,000,000 = $6,000,000 a year pass without review, and $6,000,000 ÷ $300,000 = 20 times materiality. A much tighter tolerance would make the match far more precise; the chapter's own example is that a match accepting differences of up to 10% is far less precise than one set at 2%.\n\n**Timing.** The match runs before each invoice is paid, and exceptions are cleared within two days, early enough for errors to be corrected before they reach the statements.",
+      "followups": [
+        "Is a loose tolerance a design or an operating problem?",
+        "How do settings affect an automated control's reliability?",
+        "How does precision apply to a manual review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests precision, the design question about how small a misstatement a control will catch.\n\nA control is effectively designed if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. That takes more than existing and running on time: the control has to be sensitive enough. For an automated control, the settings decide that. The chapter's example: a match that accepts price differences of up to 10% is far less precise than one set at 2%. The same idea applies to a manual review: one that investigates only variances over $500,000 will not reliably find a $300,000 error.\n\nSloth's match passes every design question but one:\n\n| Design question | Sloth's match |\n|---|---|\n| Coverage | Every vendor invoice |\n| Timing | Before payment; exceptions cleared within two days |\n| Performer | A buyer independent of accounts payable |\n| Follow-up | Every exception investigated and resolved |\n| Precision | 15% tolerance: up to 15% × $40,000,000 = $6,000,000 a year could pass unreviewed, 20 times materiality of $300,000 |\n\nBecause the match could let a material misstatement through even operating exactly as configured, the weakness is a design deficiency, and it sits in precision. A much tighter tolerance would fix it. See [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "followups": [
+        "How does the auditor examine an automated match's settings?",
+        "What happens to control risk after a design deficiency?",
+        "Can a control fail on more than one design question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00402.mcq-explain-choices": 1,
+    "MCQ-AUD-00402.mcq-concept": 1,
+    "MCQ-AUD-00402.mcq-remember": 1
+  }
+}

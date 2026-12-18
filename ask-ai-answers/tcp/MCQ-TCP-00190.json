@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00190",
+  "hash": "03adfb2dbedd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.54%. The tax-equivalent yield divides the tax-exempt yield by 1 minus the rate that taxable interest would bear, and for Morgan that rate includes the NIIT: 35% + 3.8% = 38.8%.\n\n**5.55%.** This multiplies instead of dividing: 4% × 1.388 = 5.55%. The tax-equivalent yield is 4% ÷ (1 - 0.388), which is larger.\n\n**6.15%.** This uses only the 35% income tax rate: 4% ÷ 0.65 = 6.15%. Taxable interest would also bear Morgan's 3.8% net investment income tax, and municipal bond interest escapes both, so the combined 38.8% is the right rate.\n\n**6.54%.** This is the answer. 4% ÷ (1 - 0.388) = 4% ÷ 0.612 = 6.54%. A taxable bond would have to yield 6.54% to match the municipal bond after tax.\n\n**10.31%.** This divides by the tax rate itself: 4% ÷ 0.388 = 10.31%. The divisor is 1 minus the rate, the share of taxable interest Morgan would keep.\n\nThe corporate bond's 6% is below 6.54%, so the municipal bond wins: 4% after tax, against 6% × 0.612 = 3.67% for the corporate bond.",
+      "followups": [
+        "What would the corporate bond have to yield to tie?",
+        "Does the NIIT apply to municipal bond interest?",
+        "What if Morgan also paid state tax on corporate interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax-equivalent yield, the tool for comparing a tax-exempt bond with a taxable one.\n\nIn plain English, a municipal bond's stated yield is already an after-tax yield, because its interest is generally exempt from federal income tax. A corporate bond's stated yield is before tax. The tax-equivalent yield restates the municipal bond's yield as the pretax yield a taxable bond would need to match it.\n\nThe formula from the chapter:\n\n$$\\text{Tax-Equivalent Yield} = \\frac{\\text{Tax-Exempt Yield}}{1 - \\text{Marginal Tax Rate}}$$\n\nThe rate to use is every tax that taxable interest would bear and the tax-exempt interest escapes. High-income investors may owe the 3.8% net investment income tax on taxable interest, and it does not apply to tax-exempt interest, so it belongs in the rate. With state taxes ignored, Morgan's rate is 35% + 3.8% = 38.8%.\n\n| Measure | Result |\n|---|---:|\n| Municipal bond's tax-equivalent yield: 4% ÷ 0.612 | 6.54% |\n| Corporate bond's pretax yield | 6.00% |\n| Municipal bond's after-tax yield | 4.00% |\n| Corporate bond's after-tax yield: 6% × 0.612 | 3.67% |\n\nBoth ways of comparing give the same verdict: the municipal bond wins. The answer is 6.54%. See [Return on Investment Net of Tax](/tcp/personal-financial-planning/#return-on-investment-net-of-tax).",
+      "followups": [
+        "When would the corporate bond be the better choice?",
+        "What income level brings in the net investment income tax?",
+        "Why is the NIIT part of the rate here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate taxable interest would bear.** Income tax 35% plus NIIT 3.8% = 38.8%. Municipal interest escapes both.\n2. **Find what Morgan keeps of each taxable dollar.** 1 - 0.388 = 0.612.\n3. **Divide the tax-exempt yield.** 4% ÷ 0.612 = 6.536%, or 6.54%.\n4. **Compare with the corporate bond.** 6.54% is above the corporate bond's 6%, so the municipal bond gives the higher after-tax return.\n5. **Confirm after tax, if you want.** Corporate: 6% × 0.612 = 3.67%; municipal: 4.00%.\n\nAnswer: 6.54%.\n\nExam tip: divide by 1 minus the rate, never by the rate itself. A quick check: the tax-equivalent yield times (1 - rate) must give back the tax-exempt yield, and 6.54% × 0.612 = 4.00%.",
+      "followups": [
+        "What would the yield be at a 24% rate without NIIT?",
+        "How do I find the corporate bond's after-tax yield?",
+        "What if the municipal bond yielded 3.5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00190.mcq-explain-choices": 1,
+    "MCQ-TCP-00190.mcq-concept": 1,
+    "MCQ-TCP-00190.mcq-steps": 1
+  }
+}

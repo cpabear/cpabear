@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01303",
+  "hash": "8e8c7250ef7a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Under ASC 330, when production is abnormally high, the fixed overhead per unit is decreased so that inventory is not carried above cost: here, $600,000 ÷ 60,000 = $10 a unit.\n\n**$240,000.** This carries the 12,000 units at variable manufacturing cost alone, 12,000 × $20, as variable costing would. GAAP requires absorption costing for inventory, so each unit also carries fixed overhead.\n\n**$360,000.** This is the answer. Ending inventory is 60,000 - 48,000 = 12,000 units. Each carries $20 of variable cost and $10 of fixed overhead, or $30, for $360,000.\n\n**$384,000.** This keeps the normal-capacity rate, $600,000 ÷ 50,000 = $12. At that rate, the 60,000 units produced would absorb $720,000 of fixed overhead, $120,000 more than was incurred. Inventory would be carried above cost, which the rule prevents.\n\n**$408,000.** This adds the $4 variable selling cost to each unit, 12,000 × ($20 + $10 + $4). Selling costs are period costs under both absorption and variable costing and never enter inventory.\n\nNormal capacity works in both directions, but not the same way. In an abnormally low year, the rate stays at the normal-capacity rate and the unallocated overhead is expensed. In an abnormally high year, the rate falls, so the units absorb no more than the overhead actually incurred.",
+      "followups": [
+        "What if production had been abnormally low instead?",
+        "How much fixed overhead is in Year 2 cost of goods sold?",
+        "What counts as normal capacity under ASC 330?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how U.S. GAAP sets the fixed overhead rate per unit when production is abnormally high.\n\nThe idea: if fixed overhead were simply divided by the units made, the cost of a unit would swing with each year's volume. GAAP anchors the rate to normal capacity, the production expected on average over a number of periods under normal circumstances. But that anchor must never put more overhead into inventory than the company spent.\n\nThe rule (ASC 330): fixed production overhead is allocated on the basis of normal capacity. When production is abnormally low, the rate per unit is not increased, and the unallocated overhead is expensed. When production is abnormally high, the rate per unit is decreased, so inventory is not carried above cost.\n\nApplied to Moon Bear: the normal-capacity rate is $600,000 ÷ 50,000 = $12. Producing 60,000 units at $12 would absorb $720,000, more than the $600,000 incurred, so the rate falls to $600,000 ÷ 60,000 = $10. Each of the 12,000 units in ending inventory carries $20 + $10 = $30, for $360,000. The $4 variable selling cost is a period cost and stays out.\n\nThe chapter's section [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs) works both a strike year and an abnormally strong year at Kodiak Partners.",
+      "followups": [
+        "How are abnormal freight and spoilage treated?",
+        "What happens to unallocated overhead in a low year?",
+        "May actual production be used instead of normal capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Units in ending inventory.** 60,000 produced - 48,000 sold = 12,000, with no beginning inventory.\n2. **Normal-capacity rate.** $600,000 ÷ 50,000 = $12 a unit.\n3. **Test for over-absorption.** 60,000 × $12 = $720,000, more than the $600,000 incurred. Production is abnormally high, so the rate must fall.\n4. **Adjusted rate.** $600,000 ÷ 60,000 = $10 a unit.\n5. **Unit cost.** $20 variable manufacturing cost + $10 fixed overhead = $30. Leave out the $4 selling cost.\n6. **Inventory.** 12,000 × $30 = $360,000.\n\nInventory is carried at $360,000. On the exam, compare actual production with normal capacity first: an abnormally low year keeps the normal rate, and an abnormally high year lowers it.",
+      "followups": [
+        "What would Year 2 cost of goods sold be?",
+        "What if production had been 40,000 units?",
+        "Why can't inventory absorb more overhead than was incurred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01303.mcq-explain-choices": 1,
+    "MCQ-BAR-01303.mcq-concept": 1,
+    "MCQ-BAR-01303.mcq-steps": 1
+  }
+}

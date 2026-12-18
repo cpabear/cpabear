@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00869",
+  "hash": "1f75cdee9546",
+  "answers": [
+    {
+      "id": "MCQ-REG-00869.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. The plant was used in Kodiak's business for 12 years, so under the functional test the gain is business income. It joins the operating income and is apportioned: 30% × ($2,000,000 + $500,000) = $750,000. The nonbusiness dividends are allocated to State A.\n\n**$750,000.** This is the answer. Business income is $2,000,000 + $500,000 = $2,500,000, and State B's 30% share is $750,000. The $100,000 of dividends goes to State A, Kodiak's commercial domicile, so State B taxes none of it.\n\n**$780,000.** This apportions the nonbusiness dividends along with the business income: 30% × ($2,500,000 + $100,000) = 30% × $2,600,000 = $780,000. Nonbusiness income is allocated, not apportioned.\n\n**$850,000.** This apportions the business income correctly but then allocates the $100,000 of dividends to State B: $750,000 + $100,000 = $850,000. Nonbusiness dividends go to the state of commercial domicile, State A.\n\n**$1,100,000.** This treats the gain as nonbusiness income allocated entirely to State B, where the plant sits: 30% × $2,000,000 = $600,000, plus $500,000 = $1,100,000. A plant used in the business is integral to it, so the gain is apportioned, not allocated.\n\nSelling a plant is not a regular transaction for a manufacturer, which is what makes the $1,100,000 choice tempting. Under the functional test, what decides the treatment is how the property was used, not how unusual the sale was or where the property is.",
+      "followups": [
+        "What if Kodiak had held the plant only as an investment?",
+        "What is the transactional test?",
+        "What if Kodiak were commercially domiciled in State B?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00869.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests UDITPA's functional test for business income, which decides how a gain on selling a business asset is taxed.\n\nIn plain English, a manufacturer does not sell plants in its regular course of business, so the sale might look like a one-off nonbusiness event. But the plant was a working part of the business, and income from such property is business income too. So the gain is shared among the states by formula, like the operating income, rather than handed to the state where the plant sits.\n\nUDITPA's definition of business income has two parts:\n\n| Test | Covers |\n|---|---|\n| Transactional | Income from transactions in the regular course of the business, such as sales to customers |\n| Functional | Income from property whose acquisition, management, and disposition are integral parts of the business |\n\nProperty never used in the business, such as land held only as an investment, fails both tests, and a gain on it is nonbusiness income allocated to the property's state.\n\nApply it to Kodiak. The plant was used in the business for 12 years, so its $500,000 gain is business income under the functional test. Business income is $2,000,000 + $500,000 = $2,500,000, and State B's share is 30% × $2,500,000 = $750,000. The $100,000 of nonbusiness dividends is allocated to State A, the commercial domicile. See [Gains on business property](/reg/taxation-of-entities/state-and-local-taxation#gains-on-business-property).",
+      "followups": [
+        "Would State A also tax part of the plant gain?",
+        "How is State B's 30% apportionment percentage computed?",
+        "Would a gain on a used warehouse be treated alike?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00869.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the plant gain.** The plant was used in the business for 12 years, so it is integral to the business. Under the functional test, the $500,000 gain is business income.\n2. **Classify the dividends.** The stem calls them nonbusiness, so they are allocated to the commercial domicile, State A.\n3. **Total business income.** $2,000,000 + $500,000 = $2,500,000.\n4. **Apportion to State B.** 30% × $2,500,000 = $750,000.\n5. **Add nonbusiness income allocated to State B.** None: the dividends go to State A.\n6. **State B taxable income.** $750,000 + $0 = $750,000.\n\nThe answer is $750,000.\n\nOn the exam, classify every gain by how the property was used before you place it. A gain on property used in the business is added to business income and apportioned, wherever the property sits.",
+      "followups": [
+        "What if Kodiak also had nonbusiness rent from State B?",
+        "What if State B's percentage were 40%?",
+        "What if the dividends were business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00869.mcq-explain-choices": 1,
+    "MCQ-REG-00869.mcq-concept": 1,
+    "MCQ-REG-00869.mcq-steps": 1
+  }
+}

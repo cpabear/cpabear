@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01023",
+  "hash": "8fbf57613b72",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01023.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tailored to enterprise needs. A governance system should be customized to the enterprise using design factors, and Panda adopted a global bank's system as it was.\n\n**Tailored to enterprise needs.** This is the answer. The principle says the governance system is customized to the enterprise using design factors, such as its strategy, risk profile, and size. A manufacturer with 80 employees and three IT staff does not need a global bank's five committees, nor equal priority on all 40 objectives. The consultant is asking Panda to design its system around its own factors.\n\n**Dynamic governance system.** This is the principle most easily confused with tailoring, because it also uses design factors. A dynamic system is reconsidered and adapted when a design factor changes. Panda's strategy, risk profile, and technology have not changed, so there is nothing to adapt to. The problem is that the system never fit Panda to begin with.\n\n**Holistic approach.** The holistic approach says a governance system is built from components of different types, such as processes, structures, policies, and skills, that work together. Panda has components; they were simply sized for a different enterprise.\n\n**End-to-end governance system.** This principle is about scope: the system covers all of the enterprise's information and technology, not just the IT function. Nothing suggests that any part of Panda's I&T sits outside its system.\n\nA quick test separates the two design-factor principles: tailoring asks whether the system fits the enterprise as it is, and the dynamic principle asks whether it still fits after something changes.",
+      "followups": [
+        "What are COBIT's six governance system principles?",
+        "Which design factors could change Panda's governance system later?",
+        "Is small and medium enterprises a COBIT focus area?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01023.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COBIT 2019's governance system principle that a governance system is tailored to enterprise needs.\n\nThe idea: there is no one right governance system for I&T. A global bank and a small manufacturer face different strategies, risks, and scale, so a system built for one will not suit the other. COBIT offers a core model of 40 governance and management objectives but does not expect every enterprise to give them equal weight.\n\nThe rule: COBIT's six governance system principles describe what an enterprise's governance system should be: provide stakeholder value, holistic approach, dynamic governance system, governance distinct from management, tailored to enterprise needs, and end-to-end governance system. Tailored to enterprise needs means the system is customized to the enterprise using design factors, such as enterprise strategy, risk profile, and enterprise size. Its neighbor, the dynamic principle, uses the same factors to adapt the system when one of them changes.\n\nApplied to Panda: it copied a bank's committees and gave every objective equal priority, ignoring its own size, strategy, and risks. None of its factors has changed, so the issue is not adapting but fitting. The consultant's advice to customize the system and give priority to the objectives that matter most to Panda is tailoring.\n\nSee [Governance System Principles (Six)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-system-principles-six).",
+      "followups": [
+        "How does COBIT use design factors to tailor a system?",
+        "What does the holistic approach principle mean?",
+        "How do system principles differ from framework principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01023.mcq-explain-choices": 1,
+    "MCQ-ISC-01023.mcq-concept": 1
+  }
+}

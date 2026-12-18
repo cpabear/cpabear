@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00085",
+  "hash": "ed22edbe3738",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,800. Peyton has no long-term gains, so Fund Y's $15,000 long-term loss is a net long-term loss, and it crosses over to offset the $15,000 short-term gain, which would have been taxed at 32%.\n\n**$0.** This assumes a long-term loss can offset only long-term gains. Losses net within their own group first, but a net loss left in one group crosses over to offset net gain in the other.\n\n**$960.** This lets only $3,000 of the loss cross over: 32% × $3,000. The $3,000 limit applies to a net capital loss offsetting ordinary income. Netting between the short-term and long-term groups has no limit.\n\n**$2,250.** This prices the loss at the 15% long-term rate: 15% × $15,000. A long-term loss is worth the capital gain rate only when long-term gains remain to absorb it. Peyton has none, so the loss lands on the short-term gain, taxed at the ordinary rate.\n\n**$4,800.** This is the answer: 32% × $15,000 = $4,800. After netting, Peyton has no net capital gain or loss, and the short-term gain that would have been taxed at 32% is gone.",
+      "followups": [
+        "What if Peyton also had a $5,000 long-term gain?",
+        "Would the $3,000 limit apply if the loss were $20,000?",
+        "Is a short-term gain taxed at ordinary rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how capital losses cross between the short-term and long-term groups, and what that does to a loss's value.\n\nIn plain English: a loss is worth whatever rate the gain it ends up erasing would have paid. Netting happens in two stages. First, short-term items net against each other and long-term items net against each other. Then, if one group ends with a net loss and the other with a net gain, the loss offsets the gain. Only after both stages does any net capital loss reach ordinary income, and then only $3,000 a year.\n\nThat gives the chapter's rule of thumb: a long-term loss is worth only the capital gain rate while long-term gains remain to absorb it. With none, it is worth the rate on the short-term gain it crosses over to.\n\n| Group | Before netting | After netting |\n|---|---:|---:|\n| Short-term | $15,000 gain | $0 |\n| Long-term | ($15,000) loss | $0 |\n\nPeyton's long-term group holds nothing but the loss, so the whole $15,000 crosses over and erases the short-term gain, which would have been taxed at Peyton's 32% ordinary rate. No net capital loss is left, so the $3,000 limit never applies. The saving is 32% × $15,000 = $4,800. See [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "followups": [
+        "What if Fund Y had been bought eight months ago?",
+        "How does this change when long-term gains exist?",
+        "Can a net short-term loss cross over the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00085.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** The $15,000 gain is short-term. Fund Y was bought three years ago, so its $15,000 loss is long-term.\n2. **Net within each group.** Short-term: $15,000 net gain. Long-term: no gains, so a $15,000 net loss.\n3. **Cross over.** The net long-term loss offsets the net short-term gain: $15,000 - $15,000 = $0. No net capital loss is left, so the $3,000 limit never comes into play.\n4. **Find the rate on what was removed.** A short-term gain is taxed at Peyton's ordinary rate, 32%. No NIIT applies.\n5. **Price it.** 32% × $15,000 = $4,800.\n\nAnswer: $4,800.\n\nPrice a loss at the rate of the gain it finally offsets, not at the rate that matches its own holding period.",
+      "followups": [
+        "What if the loss were $18,000 instead?",
+        "How much would a $15,000 short-term loss save?",
+        "What if Peyton were subject to the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00085.mcq-explain-choices": 1,
+    "MCQ-TCP-00085.mcq-concept": 1,
+    "MCQ-TCP-00085.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00249",
+  "hash": "594f83d532d4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $490,000. An asset held for sale is remeasured at each reporting date at the lower of its carrying amount or fair value less costs to sell, and a recovery is recognized only up to the losses previously recognized.\n\nFirst, the carrying amount on September 30: $900,000 - $380,000 - nine months of depreciation ($40,000 × 9/12 = $30,000) = $490,000. Fair value less costs to sell was $470,000 - $20,000 = $450,000, so Polar wrote the warehouse down by $40,000 and stopped depreciating it.\n\n**$450,000.** This leaves the September 30 write-down in place. At December 31, fair value less costs to sell has risen to $525,000 - $25,000 = $500,000. An asset held for sale is remeasured at each reporting date, and an increase is recognized as a gain up to the losses previously recognized.\n\n**$480,000.** This keeps depreciating through December 31: $900,000 - ($380,000 + $40,000) = $480,000. Depreciation stops when an asset is classified as held for sale, so the carrying amount stopped falling at $490,000 on September 30.\n\n**$490,000.** This is the answer. The $50,000 rise from $450,000 to $500,000 is recognized only up to the $40,000 loss recognized on September 30, so the warehouse goes back to $450,000 + $40,000 = $490,000, and Polar recognizes a $40,000 gain.\n\n**$500,000.** This is fair value less costs to sell at year-end. A recovery is limited to the cumulative loss previously recognized, so the warehouse cannot go above $490,000, its carrying amount when it was classified as held for sale.",
+      "followups": [
+        "What net gain or loss does Polar report for Year 2?",
+        "What if year-end fair value less costs to sell were $470,000?",
+        "How is the warehouse presented on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an asset **held for sale** is measured, and how far a later recovery can go.\n\nThe idea: once a company commits to selling an asset, what matters is what the sale will bring in, so the asset is carried at the lower of its carrying amount or fair value less costs to sell. Depreciation stops, because the asset's value will come from the sale, not from use.\n\nThe rules:\n\n- On classification, write the asset down to fair value less costs to sell if that is lower than its carrying amount, and stop depreciating.\n- At each later reporting date, remeasure. A further decline is a loss. An increase is a gain, but only up to the cumulative loss recognized while the asset has been held for sale, so it never returns above its carrying amount on the date it was classified.\n\n| Date | Carrying amount before | Fair value less costs to sell | Reported at | Gain (loss) |\n|---|---:|---:|---:|---:|\n| September 30 | $490,000 | $450,000 | $450,000 | ($40,000) |\n| December 31 | $450,000 | $500,000 | $490,000 | $40,000 |\n\nThe $490,000 on September 30 is $900,000 - $380,000 - $30,000 of depreciation for nine months. At December 31, the $50,000 increase is capped at the $40,000 loss, so the warehouse is reported at $490,000 and the other $10,000 of the increase is not recognized.\n\nThis differs from an asset held for use, whose impairment losses are never reversed. See [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
+      "followups": [
+        "What are the six criteria for held for sale?",
+        "What if Polar later decided not to sell?",
+        "Why does depreciation stop once the warehouse is held for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bring depreciation up to the classification date.** $40,000 × 9/12 = $30,000 for January through September.\n2. **Find the carrying amount on September 30.** $900,000 - $380,000 - $30,000 = $490,000.\n3. **Measure on September 30.** Fair value less costs to sell: $470,000 - $20,000 = $450,000. That is lower, so write the warehouse down by $490,000 - $450,000 = $40,000 and stop depreciating.\n4. **Remeasure at December 31.** Fair value less costs to sell: $525,000 - $25,000 = $500,000, an increase of $50,000.\n5. **Cap the recovery.** The gain is limited to the $40,000 loss previously recognized, so the warehouse goes to $450,000 + $40,000 = $490,000.\n\nThe answer is $490,000.\n\nFor an asset held for sale, the ceiling is its carrying amount on the day it was classified. Find that number first; no later measurement can go above it.",
+      "followups": [
+        "What journal entry records the December 31 gain?",
+        "What if the September 30 write-down had been $60,000?",
+        "What if Polar had sold the warehouse in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00249.mcq-explain-choices": 1,
+    "MCQ-FAR-00249.mcq-concept": 1,
+    "MCQ-FAR-00249.mcq-steps": 1
+  }
+}

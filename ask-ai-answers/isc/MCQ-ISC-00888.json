@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00888",
+  "hash": "898087f3fb8c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00888.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to move vendor setup out of the clerk's lane. The diagram shows duties that should be separated, and only that choice separates them.\n\n**Move vendor setup out of the clerk's lane.** This is the answer. The accounts payable clerk can add a vendor to the vendor master file and also record that vendor's invoices and schedule its payments. The clerk could set up a fictitious vendor, record invoices from it, and have it paid, and the controller's approval of the payment run would rest on records the clerk created. Giving vendor setup to a separate role, outside both accounts payable and purchasing, breaks that chain.\n\n**Add a second clerk to record vendor invoices.** Adding capacity is a fix for a bottleneck, but invoices are paid on time, so there is no bottleneck. A second clerk would leave vendor setup and invoice recording in the same lane.\n\n**Have the clerk log new vendors in a spreadsheet.** A log adds a redundant step, the kind of thing a model review tries to remove. Kept by the same clerk, it is no check at all: a clerk setting up a fictitious vendor could simply leave it out.\n\n**Combine the receiving and payables lanes into one.** Merging lanes puts even more duties in one role. Receiving goods and recording payables should stay separate, so this makes the risk worse.\n\nA BPMN diagram shows each role's work in its own lane, which is why it is useful here: a lane holding incompatible duties stands out at a glance.",
+      "followups": [
+        "What does a flowchart show that a DFD does not?",
+        "How would a bottleneck appear in a process model?",
+        "Why is keying the same data twice a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00888.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to investigate a business process model for improvements, here a BPMN diagram that reveals duties that should be separated.\n\nA business process model is a diagram of the steps, decisions, documents, data, and people in a process. The chapter names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams, which show how data moves among sources, processes, and data stores; and BPMN diagrams, which show the work of each role in its own lane. Investigating a model means looking for four kinds of improvement: redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated.\n\nLanes make BPMN especially good at the last of these: when one lane holds activities that should belong to different people, it shows at a glance.\n\nApplied to Polar: the accounts payable clerk's lane holds both adding new vendors to the master file and recording vendor invoices and scheduling payments. One person could create a fictitious vendor, record invoices from it, and get it paid, and the controller's approval of the payment run would rely on the clerk's own records. The diagram shows no bottleneck, since invoices are paid on time, and no re-keying, so the fix is to separate the duties: move vendor setup to a role outside accounts payable and purchasing.\n\nThe chapter introduces these notations in [Business Process Models](/isc/data-management#business-process-models), and the book's Business Process Models chapter explains each one in full.",
+      "followups": [
+        "Which notation shows how data moves among data stores?",
+        "How should a bottleneck at an approval step be fixed?",
+        "What does duplicate data entry cost a process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00888.mcq-explain-choices": 1,
+    "MCQ-ISC-00888.mcq-concept": 1
+  }
+}

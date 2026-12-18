@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01064",
+  "hash": "32793cb464e3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01064.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $41,000. An organization with more than one unrelated business computes UBTI separately for each one. A business with a loss counts as zero, and the $1,000 specific deduction is taken once, against the total.\n\nThe three businesses: the garage earns $110,000 - $80,000 = $30,000, the catering earns $52,000 - $40,000 = $12,000, and the advertising loses $26,000 - $18,000 = $8,000.\n\n**$33,000.** This nets the $8,000 advertising loss against the other two businesses: $30,000 + $12,000 - $8,000 - $1,000. Under the separate computation rule, the loss cannot offset income from another business. It carries forward against future advertising income only.\n\n**$39,000.** This takes the $1,000 specific deduction three times, once per business: $42,000 - $3,000. Computing each business separately does not multiply the specific deduction; it is taken once, against the total of the separately computed amounts.\n\n**$41,000.** This is the answer: $30,000 + $12,000 + $0 = $42,000, less the $1,000 specific deduction.\n\n**$42,000.** This handles the businesses correctly but leaves out the $1,000 specific deduction.\n\n| Business | Income or loss | Counts as |\n|---|---:|---:|\n| Parking garage | $30,000 | $30,000 |\n| Catering | 12,000 | 12,000 |\n| Magazine advertising | (8,000) | 0 |\n| Total | | $42,000 |\n| Specific deduction | | (1,000) |\n| UBTI | | $41,000 |\n\nThe $45,000 of rent from the debt-free building is excluded rent from real property, so it is not part of any business's income.",
+      "followups": [
+        "How is the advertising loss used in later years?",
+        "What tax does Panda owe on $41,000 of UBTI?",
+        "Can the garage's own loss carryforward offset its income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01064.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the separate computation of UBTI for each unrelated business, under §512(a)(6).\n\nThe idea: an exempt organization could once run a money-losing side business and use its losses to shelter the profits of a profitable one. Since 2018, that no longer works. Each business stands on its own, though the small $1,000 specific deduction is still given only once.\n\nThe rule: an organization with more than one unrelated business computes UBTI separately for each. A loss from one business cannot offset income from another, and a net operating loss from a business carries forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the $1,000 specific deduction is taken once, against that total.\n\nApplied to Panda: the garage earns $30,000 and the catering $12,000. The magazine advertising loses $8,000, so it counts as zero, and its loss carries forward against future advertising income. The total is $42,000, and after one $1,000 specific deduction, UBTI is $41,000. The rent from the debt-free building is excluded rent from real property.\n\nThe rule is in [Each Business Computed Separately](/tcp/entity-tax-compliance/tax-exempt-organizations#each-business-computed-separately).",
+      "followups": [
+        "Which expenses count as directly connected to the garage?",
+        "Why is the building rent excluded from UBTI?",
+        "What tax rate applies to Panda's UBTI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01064.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each business separately.** Garage: $110,000 - $80,000 = $30,000. Catering: $52,000 - $40,000 = $12,000. Advertising: $18,000 - $26,000, a loss of $8,000.\n2. **Set the loss to zero.** The advertising loss cannot offset the other businesses; it carries forward against future advertising income.\n3. **Add the separately computed amounts.** $30,000 + $12,000 + $0 = $42,000.\n4. **Take the specific deduction once.** $42,000 - $1,000 = $41,000.\n5. **Leave out excluded income.** The rent from the debt-free building is excluded rent from real property.\n\nUBTI is $41,000. On the exam, put each business on its own line, floor each at zero, and take the $1,000 only at the bottom.",
+      "followups": [
+        "What if the catering also had a loss?",
+        "How much of the advertising loss carries forward?",
+        "What if the building had been bought with a mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01064.mcq-explain-choices": 2,
+    "MCQ-TCP-01064.mcq-concept": 2,
+    "MCQ-TCP-01064.mcq-steps": 2
+  }
+}

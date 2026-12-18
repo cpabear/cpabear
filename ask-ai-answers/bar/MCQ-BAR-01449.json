@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01449",
+  "hash": "726a1773b6d8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01449.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 7.94%. The effective rate of any borrowing is its annual cost, including fees, divided by the money the borrower can actually use.\n\n**7.15%.** This divides the full $357,500 cost by the $5,000,000 borrowed. The bank requires 10% of the amount borrowed, $500,000, to stay on deposit, and Sun Bear keeps no other money there, so it can use only $4,500,000.\n\n**7.78%.** This divides only the $350,000 of interest by the $4,500,000 usable. The $7,500 commitment fee on the unused $3,000,000 is also a cost of the arrangement: Sun Bear pays it for the bank's binding promise to lend.\n\n**7.94%.** This is the answer: interest of 7% × $5,000,000 = $350,000, plus a fee of 0.25% × $3,000,000 = $7,500, is $357,500, and $357,500 ÷ $4,500,000 = 7.94%.\n\n**8.22%.** This charges the commitment fee on the whole $8,000,000 agreement, $20,000, which makes the cost $370,000. The fee applies only to the portion Sun Bear does not borrow, $8,000,000 - $5,000,000 = $3,000,000.\n\n| Item | Amount |\n|---|---:|\n| Interest | $350,000 |\n| Commitment fee | 7,500 |\n| Annual cost | $357,500 |\n| Usable funds ($5,000,000 - $500,000) | $4,500,000 |\n| Effective annual rate | 7.94% |",
+      "followups": [
+        "What if Sun Bear already kept $500,000 at the bank?",
+        "How does a revolving agreement differ from a line of credit?",
+        "What is a clean-up period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01449.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effective cost of a revolving credit agreement. A line of credit is an informal understanding that the bank may decline to honor; a revolving credit agreement is a formal commitment that binds the bank to lend up to the stated amount for its term, and the borrower may borrow, repay, and borrow again. Because the bank must stand ready to lend, it charges a commitment fee on the unused portion, which raises the effective rate.\n\nThe rule: effective annual rate = annual cost ÷ usable funds. Annual cost is interest plus any fees, here the commitment fee on the unused amount. Usable funds are the amount borrowed less any compensating balance the borrower would not otherwise keep.\n\nSun Bear borrows $5,000,000 at 7%, so interest is $350,000. The unused portion is $3,000,000, so the fee is 0.25% × $3,000,000 = $7,500, and the annual cost is $357,500. The bank holds a 10% compensating balance, $500,000, and Sun Bear keeps no other money there, so it can use $4,500,000. The effective rate is $357,500 ÷ $4,500,000 = 7.94%, nearly a point above the stated 7%.\n\nSee [Lines of Credit and Revolving Credit Agreements](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#lines-of-credit-and-revolving-credit-agreements).",
+      "followups": [
+        "When does a compensating balance cost nothing extra?",
+        "Why might a borrower prefer a revolving agreement?",
+        "How does a discounted loan raise the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01449.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest.** Interest is paid at maturity on the amount borrowed: 7% × $5,000,000 = $350,000.\n2. **Unused portion.** $8,000,000 - $5,000,000 = $3,000,000.\n3. **Commitment fee.** 0.25% × $3,000,000 = $7,500.\n4. **Annual cost.** $350,000 + $7,500 = $357,500.\n5. **Usable funds.** Sun Bear keeps no other money at the bank, so the whole balance comes out of the loan: $5,000,000 - 10% × $5,000,000 = $4,500,000.\n6. **Effective rate.** $357,500 ÷ $4,500,000 = 7.94%.\n\nThe answer is 7.94%. On the exam, list every cost in the numerator and take every dollar held back out of the denominator before dividing.",
+      "followups": [
+        "What if Sun Bear borrowed the full $8,000,000?",
+        "What if the loan were discounted as well?",
+        "How much must Sun Bear borrow to use $5,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01449.mcq-explain-choices": 1,
+    "MCQ-BAR-01449.mcq-concept": 1,
+    "MCQ-BAR-01449.mcq-steps": 1
+  }
+}

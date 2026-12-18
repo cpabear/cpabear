@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00056",
+  "hash": "97294a8f8cf1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the audit manager's sister as Grizzly's assistant controller. The firm is not independent if a close family member of a covered person holds an accounting role or a financial reporting oversight role at the audit client, and this is the only relationship that passes both tests.\n\n**The audit senior's cousin is Grizzly's chief financial officer.** The role is a financial reporting oversight role, but a cousin is not a close family member. Close family members are a person's spouse, spousal equivalent, parent, dependent, nondependent child, and sibling. A cousin is outside that circle, so the employment rule does not reach the relationship.\n\n**The audit manager's sister is Grizzly's assistant controller.** This is the answer. The manager is on the audit engagement team, so he or she is a covered person. A sibling is a close family member. And an assistant controller has more than minimal influence over the accounting records, which makes it an accounting role.\n\n**The lead partner's nondependent son is a Grizzly regional sales manager.** A nondependent child is a close family member, so the relationship passes the first test. But a regional sales manager has neither an accounting role nor a financial reporting oversight role, so it fails the second.\n\n**A staff auditor's father designs products in Grizzly's engineering group.** A parent is a close family member, but designing products gives him no influence over the accounting records or the financial statements.\n\nThe CFO choice is the tempting one, since it is the most senior financial role on the list. But the rule needs both the right relative and the right role, and a cousin is the wrong relative.",
+      "followups": [
+        "Who counts as immediate family versus close family?",
+        "Would a spousal equivalent count as close family?",
+        "Is a controller an accounting role or an oversight role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEC's employment rule for relatives of covered persons.\n\nThe SEC uses two family circles, and the wider one matters for employment:\n\n| Circle | Who is in it | What it may not do |\n|---|---|---|\n| Immediate family | Spouse, spousal equivalent, dependents | Hold any direct investment in the audit client |\n| Close family | Immediate family plus parents, nondependent children, and siblings | Hold an accounting role or a financial reporting oversight role at the client |\n\nThe roles are defined by influence:\n\n- An **accounting role** has more than minimal influence over the accounting records.\n- A **financial reporting oversight role** has influence over the financial statements, such as CFO or controller.\n\nSo three tests must all be met: the firm person is a covered person, the relative is a close family member, and the relative's job is one of those two roles.\n\n| Relationship | Covered person? | Close family? | Accounting or oversight role? |\n|---|---|---|---|\n| Senior's cousin, CFO | Yes | No | Yes |\n| Manager's sister, assistant controller | Yes | Yes | Yes |\n| Lead partner's nondependent son, sales manager | Yes | Yes | No |\n| Staff auditor's father, product design | Yes | Yes | No |\n\nEvery person from the firm here is on the audit, so each is a covered person. Only the manager's sister also clears the other two tests: a sibling is close family, and an assistant controller has more than minimal influence over the accounting records. See [Covered Persons and Their Families](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#covered-persons-and-their-families).",
+      "followups": [
+        "Which people at a firm are covered persons?",
+        "How would the answer change if the sister worked in sales?",
+        "What makes a role a financial reporting oversight role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00056.mcq-explain-choices": 1,
+    "MCQ-AUD-00056.mcq-concept": 1,
+    "MCQ-AUD-00056.mcq-remember": 1
+  }
+}

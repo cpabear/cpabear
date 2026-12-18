@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01418",
+  "hash": "7f79cd508e6b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.71. Paying a current liability with cash takes the same amount out of current assets and current liabilities, which leaves working capital unchanged but lowers any ratio that starts below 1.0.\n\n**0.63.** This takes the $150,000 out of current assets only: $750,000 ÷ $1,200,000 = 0.63. Paying a supplier also removes the $150,000 payable, so the denominator falls to $1,050,000 as well.\n\n**0.71.** This is the answer. After the payment, current assets are $900,000 - $150,000 = $750,000 and current liabilities are $1,200,000 - $150,000 = $1,050,000, so the ratio is $750,000 ÷ $1,050,000 = 0.71.\n\n**0.75.** This is the ratio before the payment, $900,000 ÷ $1,200,000. It assumes equal changes leave the ratio alone, which is true of working capital (a negative $300,000 before and after) but not of a ratio, unless the ratio is exactly 1.0.\n\n**0.86.** This takes the $150,000 out of current liabilities only: $900,000 ÷ $1,050,000 = 0.86. The payment uses cash, a current asset, so current assets fall too.\n\nThe direction follows from the starting point. Polar's current liabilities exceed its current assets, so $150,000 is 16.7% of the numerator but only 12.5% of the denominator, and the numerator shrinks faster. For a company with a current ratio above 1.0, the same payment would raise the ratio.",
+      "followups": [
+        "What if Polar's current ratio started at 2.0?",
+        "How would the payment affect Polar's quick ratio?",
+        "Why doesn't working capital change when Polar pays suppliers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a single transaction moves liquidity measures, and why working capital and a ratio can respond differently to the same transaction.\n\nWorking capital is current assets minus current liabilities, a difference. The current ratio is current assets divided by current liabilities, a quotient. When cash pays a current liability, both sides fall by the same amount. A difference does not change when the same amount comes out of both parts. A ratio does, and the direction depends on where it starts: a ratio above 1.0 rises, a ratio below 1.0 falls, and a ratio of exactly 1.0 stays put.\n\nThe reason is proportion. Taking $150,000 from the larger of the two parts is a smaller percentage change than taking it from the smaller part. Polar's current liabilities ($1,200,000) exceed its current assets ($900,000), so the payment cuts current assets by 16.7% and current liabilities by only 12.5%. The ratio falls from 0.75 to $750,000 ÷ $1,050,000 = 0.71, while working capital stays at a negative $300,000.\n\nThe chapter shows the other case with Panda, whose current ratio of 2.00 rises to 2.20 when it pays $1,000,000 of payables, while its quick ratio, which starts below 1.0, falls. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
+      "followups": [
+        "Does buying inventory with cash change the current ratio?",
+        "Why is inventory left out of the quick ratio?",
+        "What does a quick ratio below 1.0 tell an analyst?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01418.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the starting ratio.** $900,000 ÷ $1,200,000 = 0.75. It is below 1.0, so expect the payment to lower it.\n2. **Record both sides of the payment.** Cash falls by $150,000, so current assets become $900,000 - $150,000 = $750,000. Accounts payable fall by $150,000, so current liabilities become $1,200,000 - $150,000 = $1,050,000.\n3. **Compute the new ratio.** $750,000 ÷ $1,050,000 = 0.714, or 0.71.\n4. **Check working capital.** $750,000 - $1,050,000 = a negative $300,000, the same as before, as expected.\n5. **Leave out the long-term debt.** It is not a current liability.\n\nThe current ratio after the payment is 0.71. On the exam, change both sides of every transaction before dividing, and check the direction against the 1.0 rule.",
+      "followups": [
+        "What would Polar's quick ratio be after the payment?",
+        "What if Polar paid suppliers with a new long-term loan?",
+        "What if Polar paid $300,000 instead of $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01418.mcq-explain-choices": 1,
+    "MCQ-BAR-01418.mcq-concept": 1,
+    "MCQ-BAR-01418.mcq-steps": 1
+  }
+}

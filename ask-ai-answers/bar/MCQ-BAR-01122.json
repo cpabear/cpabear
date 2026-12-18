@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01122",
+  "hash": "89a6ba2ebbda",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000,000: land of $5,000,000, buildings of $20,000,000 - $8,000,000 = $12,000,000, and roads of $50,000,000 + $3,000,000 = $53,000,000.\n\n**$67,000,000.** This expenses the new lane: $5,000,000 + $12,000,000 + $50,000,000 = $67,000,000. Additions that increase capacity or efficiency are capitalized, even under the modified approach, so the $3,000,000 lane is added to the roads.\n\n**$68,500,000.** This also depreciates the roads: $70,000,000 - $1,500,000 = $68,500,000. A government using the modified approach records no depreciation on the network. The $1,500,000 is what straight-line depreciation would have been, there only to tempt.\n\n**$70,000,000.** This is the answer: $5,000,000 + $12,000,000 + $53,000,000 = $70,000,000.\n\n**$72,000,000.** This capitalizes the $2,000,000 of resurfacing: $70,000,000 + $2,000,000 = $72,000,000. Under the modified approach, preservation costs such as resurfacing are expensed as incurred.",
+      "followups": [
+        "What Year 2 expense does the road network produce?",
+        "What if Grizzly stopped meeting the modified approach requirements?",
+        "Why isn't land reduced by any depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how net capital assets are calculated, and how the modified approach treats infrastructure.\n\n**Net capital assets** are historical cost less accumulated depreciation and amortization, across every class. Land is not depreciated, so it counts at cost.\n\n**The modified approach.** A government that manages an eligible infrastructure network with an asset management system, and documents that it is preserved at the established condition level, does not depreciate the network:\n\n| Cost | Treatment |\n|---|---|\n| Preservation and maintenance, such as resurfacing | Expensed when incurred |\n| Additions and improvements that increase capacity or efficiency | Capitalized |\n| Depreciation | Not recorded |\n\nSo the roads' carrying amount changes only by capitalized additions.\n\n| Class | Net, December 31, Year 2 |\n|---|--:|\n| Land | $5,000,000 |\n| Buildings: $20,000,000 - $8,000,000 | 12,000,000 |\n| Roads: $50,000,000 + $3,000,000 lane | 53,000,000 |\n| Capital assets, net | $70,000,000 |\n\nThe $2,000,000 of resurfacing is a Year 2 expense, and the $1,500,000 of depreciation is never recorded. See [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
+      "followups": [
+        "What must the asset management system include?",
+        "How often are condition assessments required?",
+        "How is the modified approach shown in RSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Land.** Not depreciated: $5,000,000.\n2. **Buildings.** Cost less accumulated depreciation: $20,000,000 - $8,000,000 = $12,000,000.\n3. **Roads, start of year.** Carrying amount at January 1, Year 2: $50,000,000.\n4. **Roads, resurfacing.** Preservation, expensed: no change.\n5. **Roads, new lane.** Increases capacity, capitalized: $50,000,000 + $3,000,000 = $53,000,000.\n6. **Roads, depreciation.** None under the modified approach: still $53,000,000.\n7. **Add the classes.** $5,000,000 + $12,000,000 + $53,000,000 = $70,000,000.\n\nThe answer is $70,000,000.\n\nOn the exam, under the modified approach, a network's carrying amount moves only when something is added or improved. Maintenance and depreciation never touch it.",
+      "followups": [
+        "What if the lane had only restored the road's condition?",
+        "What would net capital assets be with ordinary depreciation?",
+        "Does the modified approach apply to the buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01122.mcq-explain-choices": 1,
+    "MCQ-BAR-01122.mcq-concept": 1,
+    "MCQ-BAR-01122.mcq-steps": 1
+  }
+}

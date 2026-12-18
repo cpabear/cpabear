@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00005",
+  "hash": "e0ce52eccb81",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is encrypting the laptop's entire drive. The question sets a hard condition: the control must work whether or not the thief ever connects the laptop to a network. Only encryption protects the data itself once a thief has the device in hand.\n\n**Encrypting the laptop's entire drive.** This is the answer. Full-disk encryption leaves every file on the drive unreadable without the key. It works with the laptop offline, after a restart, and even if the thief removes the drive and reads it on another computer.\n\n**Remote wipe through mobile device management.** A remote wipe is a useful control, but it works only when the laptop connects to a network and receives the wipe command. A thief who keeps the laptop offline never receives it and can read the files at leisure.\n\n**Automatic screen locking after 5 minutes idle.** A screen lock protects a running session from someone who walks up to an unattended laptop. A thief can restart the laptop, or pull out the drive, and read an unencrypted disk directly without ever facing the lock screen.\n\n**Endpoint detection and response software.** EDR tools detect and respond to malicious activity, such as malware, on a running device. They do not stop someone who physically holds the device from reading the data stored on it.\n\nThe 5-minute setting changes nothing: no idle timer protects a disk that someone reads directly. Remote wipe, screen locking, and EDR all have a place beside encryption, but none of them can stand in for it here.",
+      "followups": [
+        "When is remote wipe still worth having?",
+        "What else does mobile device management do?",
+        "Which controls belong on every laptop with customer data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which end-user device control protects data once the device itself is gone.\n\nEnd-user devices, the desktops, laptops, tablets, and phones employees use to reach the organization's systems, are a frequent entry point for attacks and a frequent exit point for data. A stolen laptop is the classic exit. The chapter lists the typical controls: device encryption, mobile device management (MDM), endpoint detection and response (EDR), automatic screen locking, remote wipe, and an acceptable use policy.\n\nEach control works under different conditions:\n\n| Control | What it protects | Protects files on a stolen laptop kept offline? |\n|---|---|---|\n| Full-disk encryption | The stored data, unreadable without the key | Yes |\n| Remote wipe through MDM | The data, once the wipe command arrives over a network | No |\n| Screen lock | A running session left unattended | No |\n| EDR | A running device, against malicious activity | No |\n\nKodiak's condition, that the control must work whether or not the thief connects the laptop to a network, rules out remote wipe. The thief's full physical control rules out the screen lock and EDR, since a thief can restart the laptop or remove the drive. Only encryption keeps the customer names and credit limits unreadable in every case, which is why full-disk encryption is the first control for laptops that hold sensitive data. See [End-User Devices](/isc/information-systems/it-infrastructure#end-user-devices).",
+      "followups": [
+        "Why are end-user devices an exit point for data?",
+        "How does an acceptable use policy protect devices?",
+        "What does EDR software actually look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00005.mcq-explain-choices": 1,
+    "MCQ-ISC-00005.mcq-concept": 1,
+    "MCQ-ISC-00005.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01684",
+  "hash": "d6bdcdae7585",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01684.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Required, because a state law requires recovering its costs with fees.\" An enterprise fund becomes mandatory when any one of three conditions is met, and a law requiring an activity's costs to be recovered with fees is one of them.\n\n**Charges fees to external users.** This is what allows an enterprise fund, not what requires one. Any activity that charges fees to the public may use an enterprise fund. To make one mandatory, one of the three specific conditions must also be met.\n\n**A state law requires recovering its costs with fees.** This is the answer. When laws or regulations require an activity's costs, including capital costs such as depreciation or debt service, to be recovered with fees and charges rather than taxes, the government must use an enterprise fund. The state law here requires exactly that, depreciation on the trucks included.\n\n**Optional, because its bonds are backed by full faith and credit.** The general obligation bonds do fail the debt condition, which requires debt secured solely by a pledge of the activity's net revenues. But the three conditions are alternatives. Failing one does not make the fund optional when another is met.\n\n**Required, because its debt service is paid from its fees.** This misreads the debt condition. What matters is the security behind the debt, not where the cash to pay it happens to come from. General obligation bonds are backed by the county's full faith and credit, so they are not secured solely by the fees, even though the fees pay them.\n\nA reliable way to work these: test each of the three conditions separately, and stop as soon as one is met.",
+      "followups": [
+        "What if the county's own pricing policy set the fees instead?",
+        "Could the county report the service in an internal service fund?",
+        "Would revenue bonds payable solely from fees change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01684.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a government must, rather than may, use an enterprise fund.\n\nThe idea is that some activities are run like businesses and should be reported like them. Any activity that charges fees to external users may go in an enterprise fund. GASB makes one mandatory when the activity is clearly meant to pay its own way, which it identifies with three conditions. Any one is enough:\n\n1. The activity's debt is secured solely by a pledge of the net revenues from its own fees and charges.\n2. Laws or regulations require its costs, including capital costs such as depreciation or debt service, to be recovered with fees and charges rather than taxes.\n3. The government's pricing policies set fees and charges to recover its costs, including capital costs.\n\nApplied to Grizzly County's solid waste service: the trucks were financed with general obligation bonds, backed by the county's full faith and credit, so the first condition fails even though the fees pay the debt service. The state law, though, requires the fees to recover the full cost of the service, including depreciation, which is the second condition. One condition is enough, so the county must report the service in an enterprise fund.\n\nThe word \"solely\" in the first condition is the usual trap: debt also backed by the government's full faith and credit never meets it, but another condition may still apply.\n\nThe chapter covers the three conditions in [Enterprise Funds and Internal Service Funds](/bar/governmental-financial-statements/proprietary-funds-financial-statements#enterprise-funds-and-internal-service-funds).",
+      "followups": [
+        "How does a government decide whether an enterprise fund is major?",
+        "When does an internal service fund go into business-type activities?",
+        "Does a golf course that only covers operating costs need one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01684.mcq-explain-choices": 1,
+    "MCQ-BAR-01684.mcq-concept": 1
+  }
+}

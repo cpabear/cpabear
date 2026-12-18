@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00082",
+  "hash": "1464f317464b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,100. The 0% band is measured by taxable income, and qualified dividends and long-term gains stack on top of ordinary income, so the room left is $98,900 minus taxable income from everything else, dividends included.\n\n**$7,900.** This subtracts AGI instead of taxable income: $98,900 - ($85,000 + $6,000) = $7,900. It forgets the $32,200 standard deduction. The band is defined by taxable income, so the deduction opens up room.\n\n**$40,100.** This is the answer. Taxable income before any sale is $85,000 + $6,000 - $32,200 = $58,800. The $6,000 of dividends already sits in the 0% band, so the gain fills the rest: $98,900 - $58,800 = $40,100.\n\n**$42,000.** This measures the room to the top of the 12% bracket: $100,800 - $58,800 = $42,000. The 0% capital gain rate ends a little lower, at $98,900, so the last $1,900 of that gain would be taxed at 15%.\n\n**$46,100.** This leaves the dividends out of the band: $98,900 - ($85,000 - $32,200) = $98,900 - $52,800 = $46,100. Dividends and gains share the band, and the $6,000 of dividends already uses part of it.\n\nThe $100,800 end of the 12% bracket is there to distract: \"fill the 12% bracket\" slightly overshoots the 0% band. Their MAGI stays far below the $250,000 NIIT threshold, and at 60 they have no senior deduction for the extra AGI to trim.",
+      "followups": [
+        "What if they were both 65 or older?",
+        "Does the gain still raise their AGI?",
+        "Can they buy the shares right back after selling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests gain harvesting: in a low-income year, a client can realize long-term gains taxed at 0% and buy the shares right back to raise their basis.\n\nThe idea: the brackets fill in layers. Ordinary income, here the pension less the standard deduction, goes in first. Qualified dividends and long-term gains stack on top of it. Whatever part of that top layer falls at or below $98,900 of taxable income on a 2026 joint return is taxed at 0%.\n\nThe rule: the room left in the 0% band is $98,900 minus taxable income from everything else, qualified dividends included.\n\n| Layer | Taxable income it fills |\n|---|---|\n| Ordinary income: $85,000 - $32,200 = $52,800 | $0 to $52,800 |\n| Qualified dividends, $6,000 | $52,800 to $58,800 |\n| Room for gain at 0% | $58,800 to $98,900 |\n\nSo Sam and Alex can realize $98,900 - $58,800 = $40,100 of long-term gain tax-free. The band ends a little below the top of the 12% bracket ($100,800), so \"fill the 12% bracket\" would overshoot by $1,900. The gain still raises AGI, which can cost phase-out items such as the senior deduction, but at 60 they do not have one yet. That is why the answer is $40,100. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "Why buy the shares back right after selling?",
+        "Does the wash sale rule apply to gains?",
+        "How would the senior deduction change this at 65?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find taxable income from everything else.** Pension $85,000 + dividends $6,000 = $91,000 of AGI. Less the $32,200 standard deduction: $58,800.\n2. **Place the dividends.** Qualified dividends stack on top of ordinary income, so they fill $52,800 to $58,800, already inside the 0% band.\n3. **Find the top of the band.** The 0% rate applies to taxable income up to $98,900 on a 2026 joint return. The $100,800 end of the 12% bracket is a different breakpoint.\n4. **Compute the room.** $98,900 - $58,800 = $40,100.\n5. **Check the side effects.** MAGI of $91,000 + $40,100 = $131,100 is far below the $250,000 NIIT threshold, and at 60 neither spouse has a senior deduction to lose.\n\nAnswer: $40,100.\n\nOn the exam, measure the 0% band with taxable income, not AGI, and count qualified dividends as part of the stack.",
+      "followups": [
+        "What if they itemized $40,000 instead?",
+        "How much tax if they realized $45,000 of gain?",
+        "Would a Roth conversion use the same room?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00082.mcq-explain-choices": 1,
+    "MCQ-TCP-00082.mcq-concept": 1,
+    "MCQ-TCP-00082.mcq-steps": 1
+  }
+}

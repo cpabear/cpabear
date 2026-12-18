@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00588",
+  "hash": "77e2131c9bf1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. The year's items net to a $60,000 negative adjustment, which is disregarded in measuring AAA for the distribution. AAA for the distribution is the beginning $45,000, and the next $15,000 comes out of AE&P as a dividend.\n\n**$0.** This adds the $20,000 gain to AAA before the distribution and holds back only the loss, as the stock basis rules do: $45,000 + $20,000 = $65,000 of AAA, enough to cover $60,000. When the year's reductions exceed its increases, the whole net adjustment is disregarded, so the gain does not raise AAA for the distribution either.\n\n**$15,000.** This is the answer. Reductions of $80,000 exceed increases of $20,000, a $60,000 net negative adjustment, which is ignored for the distribution. The first $45,000 of the $60,000 distribution comes from AAA, tax-free, and the remaining $15,000 comes from AE&P as a dividend.\n\n**$30,000.** This reduces AAA by the net loss before the distribution: $45,000 - $60,000 leaves AAA below zero, so all $30,000 of AE&P comes out as a dividend. The Code applies the net negative adjustment after distributions, precisely to keep a loss year from turning distributions into dividends.\n\n**$60,000.** This treats the whole distribution as a dividend, as if Panda were a C corporation. Only the part that comes out of AE&P is a dividend, and the first $45,000 comes from AAA.\n\nAfter the distribution, AAA ends at $45,000 - $45,000 - $60,000 = ($60,000), and $15,000 of AE&P remains. Sam's basis goes to $120,000 for the gain, $75,000 after the $45,000 from AAA (the dividend does not reduce it), and the loss uses that $75,000, with $5,000 suspended.",
+      "followups": [
+        "Why does the stock basis order differ from the AAA order?",
+        "How much of the $80,000 loss can Sam deduct?",
+        "What if Panda had made the AE&P-first election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how AAA is measured for distributions in a year when the corporation's items net to a loss.\n\nIn plain English, without a special rule, a loss year would be a bad time to distribute: the loss would shrink AAA first, and more of the distribution would spill into AE&P as a taxable dividend. The Code prevents that by measuring AAA for the year's distributions as if the year's items netted to zero.\n\nThe rule: in applying the ordering rules to a year's distributions, AAA is figured **without** the year's **net negative adjustment**, the excess of the year's reductions to AAA (other than for distributions) over its increases. The net loss reduces AAA after the distributions, and it can take AAA below zero.\n\nThis differs from the stock basis order, where income increases basis first, then distributions reduce it, then losses. For AAA, when losses exceed income, the whole net adjustment is set aside, so the income does not raise AAA for the distribution either.\n\n| AAA for Panda's distribution | Amount |\n|---|---:|\n| Beginning AAA | $45,000 |\n| Increases ($20,000 gain) less reductions ($80,000 loss) | net (60,000), disregarded |\n| AAA available for the distribution | $45,000 |\n| Distribution from AAA | 45,000 |\n| Distribution from AE&P (dividend) | 15,000 |\n\nA corporation with AE&P can therefore distribute up to its beginning AAA in a loss year without a dividend. Panda distributed $15,000 more than that, and that excess is the dividend. See [Distributions in a Loss Year](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-in-a-loss-year).",
+      "followups": [
+        "What if Panda had net income for the year?",
+        "Can AAA really end the year below zero?",
+        "How much could Panda distribute with no dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the year's net adjustment to AAA.** Increases: $20,000 gain. Reductions: $80,000 loss. Net: $20,000 - $80,000 = ($60,000), a net negative adjustment.\n2. **Disregard it for the distribution.** AAA available for the distribution is the beginning $45,000.\n3. **Apply the distribution to AAA.** The first $45,000 of the $60,000 is from AAA, tax-free, since Sam's basis covers it.\n4. **Apply the rest to AE&P.** $60,000 - $45,000 = $15,000, within the $30,000 of AE&P. This is a dividend.\n5. **Finish AAA (as a check).** $45,000 - $45,000 - $60,000 = ($60,000) at year-end.\n\nAnswer: $15,000.\n\nIn a loss year, start AAA for distributions at its beginning balance and ignore the year's items entirely. Apply the net loss only after the distribution.",
+      "followups": [
+        "What if the distribution had been $45,000?",
+        "What if the ordinary loss were only $10,000?",
+        "What is Sam's stock basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00588.mcq-explain-choices": 1,
+    "MCQ-TCP-00588.mcq-concept": 1,
+    "MCQ-TCP-00588.mcq-steps": 1
+  }
+}

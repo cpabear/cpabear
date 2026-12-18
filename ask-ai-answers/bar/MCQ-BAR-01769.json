@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01769",
+  "hash": "1df024727fe7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01769.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,650,000. The pension reconciling item is the contributions reported as expenditures less pension expense measured under GASB 68, and every contribution counts, including those made after the measurement date.\n\n**$2,350,000.** This adds back only the $800,000 paid before the measurement date: $3,000,000 + $800,000 - $1,450,000. The $300,000 paid after December 31, Year 1, is reported government-wide as a deferred outflow of resources rather than a reduction of the net pension liability, but it is still not pension expense. The fund charged it as an expenditure, so it is added back with the rest.\n\n**$2,650,000.** This is the answer: $3,000,000 + $1,100,000 - $1,450,000. The funds charged $350,000 less for pensions than the statement of activities, so the change in net position is $350,000 lower than the net change in fund balances.\n\n**$3,000,000.** This makes no pension adjustment, as if pension expense equaled the contributions. Government-wide, pension expense follows the net pension liability and its deferrals, not the cash paid.\n\n**$3,350,000.** This adds the $350,000 difference instead of subtracting it. When pension expense exceeds the contributions, the government-wide statements charge more than the funds did, so the item reduces the change in net position.\n\nThe $5,000,000 net pension liability is not needed. Only the year's expenditure and expense enter the reconciliation.",
+      "followups": [
+        "When would the pension item increase the change in net position?",
+        "How are contributions due and unpaid treated in the fund?",
+        "Does the same logic apply to OPEB?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-BAR-01769.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests why a governmental fund's pension cost differs from the pension expense in the statement of activities. The two use different measures.\n\nA governmental fund's pension expenditure is the employer's contribution for the year, plus any change in contributions due and unpaid. The statement of activities reports pension expense measured under GASB 68, which follows the net pension liability and its deferrals and does not depend on how much the government paid. The reconciling item is the difference: contributions reported as expenditures minus pension expense. When pension expense is larger, the item reduces the change in net position; when the contributions are larger, it increases it.\n\nContributions made after the measurement date do not change this. Government-wide they become a deferred outflow of resources rather than a reduction of the net pension liability, but they are still not pension expense, so the fund expenditure for them is still added back.\n\nApplied to Polar County, the contributions reported as expenditures are the full $1,100,000, including the $300,000 paid after the December 31, Year 1, measurement date. The reconciling item is $1,100,000 - $1,450,000 = -$350,000, so the change in net position is $3,000,000 - $350,000 = $2,650,000. See [Pension Contributions and Pension Expense](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#pension-contributions-and-pension-expense).",
+      "followups": [
+        "Why can pension expense be lower than the contributions?",
+        "What worksheet entry records the pension adjustment?",
+        "How do the pension deferrals affect the balance sheet reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-BAR-01769.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** $3,000,000.\n2. **Find the pension expenditures.** The contributions paid, $1,100,000, with no change in amounts due and unpaid. All of it counts, including the $300,000 paid after the measurement date.\n3. **Find pension expense.** $1,450,000 under GASB 68.\n4. **Compute the reconciling item.** $1,100,000 - $1,450,000 = -$350,000.\n5. **Apply it.** $3,000,000 - $350,000 = $2,650,000.\n\nThe change in net position is $2,650,000. On the exam, set the contributions against pension expense and let the sign of the difference decide; ignore the size of the net pension liability.",
+      "followups": [
+        "What if pension expense had been $900,000?",
+        "How would $100,000 of unpaid contributions change the expenditure?",
+        "Where do the post-measurement-date contributions appear government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01769.mcq-explain-choices": 2,
+    "MCQ-BAR-01769.mcq-concept": 2,
+    "MCQ-BAR-01769.mcq-steps": 2
+  }
+}

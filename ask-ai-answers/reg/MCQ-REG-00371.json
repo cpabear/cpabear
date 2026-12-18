@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00371",
+  "hash": "1218088808e4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,225. The log shows 15,000 ÷ 20,000 = 75% business use, more than 50%, so the SUV qualifies for bonus depreciation on its business-use basis of $48,000 × 75% = $36,000. At 5,800 pounds it is a passenger automobile, so the first-year cap with bonus depreciation, reduced to the business-use share, controls: $20,300 × 75% = $15,225.\n\n**$7,200.** This applies only regular MACRS: $36,000 × 20%. Business use is more than 50% and Bear did not elect out, so bonus depreciation applies, along with the higher cap that goes with it.\n\n**$15,225.** This is the answer. Bonus depreciation on $36,000 is more than the cap, so the cap controls, reduced for personal use.\n\n**$20,300.** This applies the full cap without reducing it for personal use. The cap is multiplied by the business-use percentage.\n\n**$36,000.** This deducts the whole business-use basis with no cap. A vehicle with a gross vehicle weight rating of 6,000 pounds or less is a passenger automobile, so the cap applies.\n\nBecause the president owns more than 5% of Bear, the commuting and personal miles cannot count as business use, so 75% is the right figure. The $12,300 cap applies only when bonus depreciation does not, so it plays no part here.",
+      "followups": [
+        "What if the SUV were rated at 6,200 pounds?",
+        "Would 40% business use change the method?",
+        "Where does Bear report the mileage evidence on Form 4562?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a passenger automobile with more than 50% business use is depreciated in its first year: bonus depreciation, held to a dollar cap that is reduced for personal use.\n\n| Question | Bear's SUV |\n|---|---|\n| Business use from the log | 15,000 ÷ 20,000 = 75%, more than 50%, so bonus depreciation and MACRS are available |\n| Passenger automobile? | Yes: rated at 5,800 pounds, 6,000 or less, so the annual caps apply |\n| Which cap? | Bonus depreciation applies (no election out), so $20,300 |\n\nThe deduction is the smaller of the computed amount and the cap, with the cap multiplied by the business-use percentage. Bonus depreciation on the business-use basis, $48,000 × 75% = $36,000, is far more than $20,300 × 75% = $15,225, so the cap controls: $15,225.\n\nThe president's ownership matters for the percentage. The president owns more than 5% of Bear, so the commuting and personal miles cannot be counted as business use, even if their value were reported as wages. The Kodiak exercise takes the same steps for its crossover SUV at 70%: $20,300 × 70% = $14,210. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "When does the $12,300 cap apply instead?",
+        "Why can't the president's commuting count as business use?",
+        "Does a heavier SUV face the same cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute business use.** 15,000 ÷ 20,000 = 75%. The president owns more than 5% of Bear, so commuting and personal miles stay out.\n2. **Apply the more-than-50% test.** 75% passes, so bonus depreciation applies; Bear did not elect out.\n3. **Find the business-use basis.** $48,000 × 75% = $36,000.\n4. **Compute bonus depreciation.** 100% of $36,000 = $36,000.\n5. **Check the weight.** 5,800 pounds is 6,000 or less, so the SUV is a passenger automobile and the cap applies.\n6. **Reduce the cap for personal use.** $20,300 × 75% = $15,225.\n7. **Take the smaller.** $15,225 is less than $36,000, so the deduction is $15,225.\n\nThe answer is $15,225. On the exam, check the weight rating before computing: it decides whether any cap applies, and a cap that applies must be multiplied by business use.",
+      "followups": [
+        "What if Bear had elected out of bonus for 5-year property?",
+        "What would the deduction be at 90% business use?",
+        "What if the log showed only 10,000 business miles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00371.mcq-explain-choices": 1,
+    "MCQ-REG-00371.mcq-concept": 1,
+    "MCQ-REG-00371.mcq-steps": 1
+  }
+}

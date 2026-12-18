@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00611",
+  "hash": "6b62c18a7be8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $384,000. Goodwill is $2,000,000 - $1,520,000 = $480,000. Kodiak, a private company, elected to amortize it over 10 years, $48,000 a year, so after two years it is $480,000 - $96,000 = $384,000.\n\n**$384,000.** This is the answer.\n\n**$432,000.** This takes only one year of amortization: $480,000 - $48,000. By December 31, Year 2, Kodiak has amortized goodwill for both Year 1 and Year 2.\n\n**$480,000.** This leaves goodwill unamortized, as a public business entity would, testing it only for impairment. Kodiak elected the private company alternative, so it amortizes goodwill.\n\n**$720,000.** This measures goodwill against Cub's $1,100,000 book value: $2,000,000 - $1,100,000 = $900,000, less two years at $90,000, or $720,000. Goodwill is the excess over the fair value of the identifiable net assets.\n\nCub's book value is there to distract; only fair values enter the goodwill computation.",
+      "followups": [
+        "Could Kodiak choose a life shorter than 10 years?",
+        "Can a not-for-profit entity amortize goodwill too?",
+        "What if Cub's net assets had been worth $2,100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill is measured and the private company alternative for it afterward.\n\n**Measuring goodwill.** Goodwill is the residual: what the acquirer paid for the business as a whole beyond its identifiable net assets at fair value. With 100% bought in one transaction, there is no NCI or previously held interest, so goodwill is the consideration transferred less the fair value of the identifiable net assets: $2,000,000 - $1,520,000 = $480,000. The acquiree's book values play no role.\n\n**After the acquisition.** Goodwill generally is not amortized; it is tested for impairment at least annually at the reporting unit level. Private companies and not-for-profit entities may elect an alternative that amortizes goodwill over 10 years or less.\n\n| | Without the election | Private company with the election |\n|---|---|---|\n| Amortized? | No; tested for impairment at least annually | Yes, over 10 years or less |\n| Kodiak's goodwill, December 31, Year 2 | $480,000 | $480,000 - 2 × $48,000 = $384,000 |\n\nKodiak elected the alternative with a 10-year life, so it amortizes $480,000 / 10 = $48,000 a year:\n\n```journal\nDec 31, Year 2\nDr. Amortization expense[x] 48,000\nCr. Goodwill[a] 48,000\n```\n\nAfter the same entry in Year 1, goodwill is $384,000. See [Goodwill](/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill).",
+      "followups": [
+        "What does goodwill represent beyond the identifiable net assets?",
+        "Is internally generated goodwill ever recorded?",
+        "At what level is goodwill tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00611.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute goodwill.** $2,000,000 - $1,520,000 = $480,000. Use fair value, not the $1,100,000 book value.\n2. **Compute annual amortization.** $480,000 / 10 = $48,000.\n3. **Count the years.** January 1, Year 1, to December 31, Year 2: two years.\n4. **Compute accumulated amortization.** 2 × $48,000 = $96,000.\n5. **Find the carrying amount.** $480,000 - $96,000 = $384,000.\n\nThe answer is $384,000.\n\nOn the exam, check the entity type first. A private company that elected the alternative amortizes goodwill; a public business entity never does.",
+      "followups": [
+        "What if the acquisition happened on July 1, Year 1?",
+        "Would unrecorded intangibles change the goodwill amount?",
+        "Does this election also let Kodiak subsume intangibles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00611.mcq-explain-choices": 1,
+    "MCQ-BAR-00611.mcq-concept": 1,
+    "MCQ-BAR-00611.mcq-steps": 1
+  }
+}

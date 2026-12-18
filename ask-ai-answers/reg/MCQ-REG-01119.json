@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01119",
+  "hash": "c7b9451142bf",
+  "answers": [
+    {
+      "id": "MCQ-REG-01119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is coverage under her spouse's plan that is not an HDHP. To contribute to an HSA, a taxpayer must be covered by an HDHP and by no other health coverage that is not an HDHP.\n\n**Bronze plan bought through an exchange.** This does not disqualify Rae. Starting in 2026, bronze and catastrophic plans bought through an exchange count as HDHPs.\n\n**Direct primary care fee within the cap.** This does not disqualify her either. Starting in 2026, a direct primary care arrangement does not end HSA eligibility as long as its fees stay within the monthly cap, and those fees are qualified medical expenses.\n\n**Telehealth before the deductible.** An HDHP may cover telehealth before the deductible is met, and that rule is now permanent, so this feature does not disqualify her.\n\n**Also covered by her spouse's non-HDHP plan.** This is the answer. A traditional plan, even a spouse's, is other health coverage that is not an HDHP, so Rae cannot contribute for any month in which she has it.\n\nAll three wrong choices describe OBBBA changes that widened eligibility starting in 2026. The one fact that still disqualifies her is the basic rule: no other coverage that is not an HDHP.",
+      "followups": [
+        "Can Rae's employer still contribute while she is ineligible?",
+        "What if her spouse's plan were also an HDHP?",
+        "Does enrolling in Medicare end HSA eligibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who may contribute to a health savings account. An HSA pairs a tax-favored account with a high-deductible health plan, and the law wants the taxpayer to be the one facing that high deductible, not someone covered by a second plan that pays first.\n\nThe rule: a taxpayer covered by an HDHP, and by no other health coverage that is not an HDHP, may contribute and deduct the contribution as an adjustment. OBBBA widened eligibility starting in 2026: bronze and catastrophic plans bought through an exchange count as HDHPs, a direct primary care arrangement no longer disqualifies a taxpayer if its fees stay within a monthly cap, and the rule letting an HDHP cover telehealth before the deductible is permanent.\n\nApplied to Rae: a bronze exchange plan, a direct primary care fee within the cap, and telehealth before the deductible are all allowed under those changes. Coverage under her spouse's traditional plan is a second coverage that is not an HDHP, and it could pay her medical costs before she meets the HDHP's deductible. That is what the eligibility rule forbids, so it makes her ineligible.\n\nSee [Health Savings Accounts (HSAs)](/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas).",
+      "followups": [
+        "What is the HSA catch-up contribution at age 55?",
+        "How are nonmedical HSA withdrawals taxed?",
+        "Do employer HSA contributions count against the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01119.mcq-explain-choices": 1,
+    "MCQ-REG-01119.mcq-concept": 1
+  }
+}

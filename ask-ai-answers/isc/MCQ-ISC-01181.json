@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01181",
+  "hash": "bbbf5508349a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the security logging switched off for 10 days during an upgrade. The test is one question: if the control worked perfectly every time, would it meet the criterion? If no, it is a design deficiency; if yes but it did not always work, it is an operating deviation.\n\n**A password setting that accepts 4-character passwords.** Enforced perfectly on every account, a 4-character minimum would still leave passwords easy to guess. The rule itself is too weak, which is a design deficiency.\n\n**Malware protection that covers servers but not laptops.** The control leaves out part of the population. Performed perfectly, it would protect every server and no laptop, so the gap is in the design, not in how the control was carried out.\n\n**A quarterly log review for a commitment to detect intrusions in a day.** A review once a quarter cannot detect an intrusion within a day, however careful the reviewer. A control too slow or too infrequent for its commitment is a design deficiency.\n\n**Security logging switched off for 10 days during an upgrade.** This is the answer. Logging that is on would meet the criterion, so the design is fine. For 10 days it was off, which means a suitably designed control did not operate as designed: an operating deviation.\n\n| Finding | Would perfect performance meet the criterion? | Classification |\n|---|---|---|\n| 4-character passwords | No | Design deficiency |\n| Laptops not covered | No | Design deficiency |\n| Quarterly review, 1-day commitment | No | Design deficiency |\n| Logging off for 10 days | Yes | Operating deviation |\n\nThe service auditor still investigates why the logging was off, since a cause built into the process can turn a deviation into a design problem.",
+      "followups": [
+        "When does an item count as neither a deficiency nor a deviation?",
+        "How can a deviation's cause make it a design deficiency?",
+        "What if the upgrade turns logging off every time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell a design deficiency from an operating deviation.\n\n**The idea.** Picture the control done perfectly, every time. If even that would not meet the criterion, the trouble is how the control was built. If perfect performance would work but the control sometimes was not performed as designed, the trouble is how it was carried out.\n\n**The rule.** Ask: \"If this control worked perfectly every time, would it meet the criterion?\" If no, it is a design deficiency. If yes, but it did not always work during the period, it is an operating deviation. If it did what it was designed to do every time, it is neither. Typical design deficiencies are a missing control, a control that covers only part of the population, a control too slow or infrequent for the commitment, and a rule that is too weak. Typical deviations are a control skipped, late, undocumented, or switched off for a time.\n\n**Applied here.** A 4-character password rule is too weak, malware protection that skips laptops covers only part of the population, and a quarterly review cannot meet a one-day commitment. Each would fail even if performed perfectly, so each is a design deficiency. Security logging works when it is on; it was switched off for 10 days, so it is the operating deviation.\n\nSee [Telling Them Apart](/isc/soc-engagements/evaluating-soc-2-controls#telling-them-apart).",
+      "followups": [
+        "Is an emergency change approved through its own path a deviation?",
+        "Why are contractors missing from HR a design problem?",
+        "How should the service auditor investigate the logging gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01181.mcq-explain-choices": 1,
+    "MCQ-ISC-01181.mcq-concept": 1
+  }
+}

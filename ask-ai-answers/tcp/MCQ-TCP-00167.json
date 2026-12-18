@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00167",
+  "hash": "c41038cf2beb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,800,000. Gift tax paid on a gift made within 3 years of death is added to the gross estate; the gift itself is not.\n\n**$6,000,000.** This leaves out the gift tax. Kim died on March 1, 2029, less than 3 years after the June 1, 2026, gift, so the $800,000 of gift tax she paid comes back into her gross estate (§2035(b)).\n\n**$6,800,000.** This is the answer. $6,000,000 + $800,000 of gift tax = $6,800,000. The add-back takes away the saving that paying a tax-exclusive gift tax would otherwise give.\n\n**$8,000,000.** This adds back the stock instead of the gift tax: $6,000,000 + $2,000,000. A completed gift of stock stays out of the gross estate. It enters the estate tax computation as an adjusted taxable gift, at its $2,000,000 value on the date of the gift.\n\n**$8,800,000.** This adds back both the stock and the gift tax: $6,000,000 + $2,000,000 + $800,000. Only the gift tax joins the gross estate. The gift is counted separately as an adjusted taxable gift, with credit for the gift tax paid on it.\n\nHad Kim lived past June 1, 2029, the $800,000 would have stayed out of her estate, saving 40% × $800,000 = $320,000 of estate tax.",
+      "followups": [
+        "How do adjusted taxable gifts enter the estate tax?",
+        "What if Kim had died on July 1, 2029?",
+        "Why is the gift tax added back but not the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 3-year rule for gift tax paid, the backstop to the gift tax's tax-exclusive advantage.\n\nThe gift tax is figured only on what the donee receives, so the dollars used to pay it escape transfer tax. The estate tax is figured on everything, including the dollars that pay it. A donor near death could use that gap by making large taxable gifts and paying the tax, shrinking the estate by the tax paid. Section 2035(b) closes the gap: **gift tax paid on a gift made within 3 years of death is added to the gross estate**.\n\nThe gift and the tax then follow separate tracks:\n\n| Item | Where it goes | Amount |\n|---|---|---:|\n| Property Kim owned at death | Gross estate | $6,000,000 |\n| Gift tax paid within 3 years of death | Gross estate | 800,000 |\n| Gross estate | | $6,800,000 |\n| The stock given on June 1, 2026 | Adjusted taxable gift, at its gift-date value | $2,000,000 |\n\nKim died on March 1, 2029, inside the 3 years, so the $800,000 is added. The stock is not; it counts only as an adjusted taxable gift, so any growth in it after June 1, 2026, stays out of the estate tax base. See [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
+      "followups": [
+        "Does Kim's estate get credit for the $800,000 paid?",
+        "What if Kim had made the gift in January 2026?",
+        "Is the stock valued at Kim's death or at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00167.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the time from gift to death.** June 1, 2026, to March 1, 2029, is 2 years and 9 months, less than 3 years.\n2. **Apply the add-back.** Gift tax paid on a gift within 3 years of death joins the gross estate: $800,000.\n3. **Leave the gift out.** The $2,000,000 of stock is a completed gift. It is not in the gross estate; it enters the estate tax base as an adjusted taxable gift.\n4. **Add.** $6,000,000 + $800,000 = $6,800,000.\n\nAnswer: $6,800,000.\n\nRead what the question asks for. The gross estate includes the gift tax add-back but not the gift. The estate tax base then adds the adjusted taxable gift on top of the taxable estate.",
+      "followups": [
+        "What is Kim's estate tax base with no deductions?",
+        "Would the add-back apply to a gift with no tax paid?",
+        "How much estate tax does the add-back cost Kim's estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00167.mcq-explain-choices": 1,
+    "MCQ-TCP-00167.mcq-concept": 1,
+    "MCQ-TCP-00167.mcq-steps": 1
+  }
+}

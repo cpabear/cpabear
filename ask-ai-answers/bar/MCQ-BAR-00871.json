@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00871",
+  "hash": "872d7301d90a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the storage tent lease. With its 4-month extension, it could run 14 months, and the short-term test looks at the maximum possible term, however unlikely the extension is. A lease that is not short-term is recorded at commencement as a capital outlay expenditure and an other financing source.\n\n**The backhoe lease.** The city expects to extend this lease, which makes it look long. But even with the extension, it can run at most 6 + 6 = 12 months, and a maximum possible term of 12 months or less is short-term. Its payments are simply expenditures as they come due.\n\n**The office trailer lease.** Nine months with no option to extend is short-term. Nothing is recorded at commencement.\n\n**The parking lot lease.** Twelve months with no option sits right at the limit. The exception covers a maximum possible term of 12 months **or less**, so this lease is short-term too.\n\n**The storage tent lease.** This is the answer. Its maximum possible term is 10 + 4 = 14 months, more than 12. The city's expectation that it will not extend does not matter: the test counts every option to extend, regardless of how likely it is to be exercised. So the general fund reports a capital outlay expenditure and an other financing source equal to the initial lease liability.",
+      "followups": [
+        "How are the short-term lease payments reported?",
+        "What if the tent's extension were only two months?",
+        "What amount would the tent lease's capital outlay equal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the short-term lease exception for a governmental fund lessee under GASB 87.\n\nNormally a lease is treated like buying an asset with borrowed money: at commencement, the governmental fund reports a capital outlay expenditure and an other financing source equal to the initial lease liability, then debt service as payments come due. Short-term leases skip all of that. They create no lease liability or lease asset, so nothing is recorded at commencement, and the payments are expenditures as they come due under the contract.\n\nThe test is mechanical: a lease is short-term if its **maximum possible term** under the contract, including any options to extend, is **12 months or less**. Likelihood plays no part. An option the government will probably never use still counts toward the maximum, and an option it will surely use cannot push a lease past 12 months if the total stays at 12 or below.\n\n| Lease | Maximum possible term | Short-term? |\n|---|---|---|\n| Backhoe | 6 + 6 = 12 months | Yes |\n| Office trailer | 9 months | Yes |\n| Parking lot | 12 months | Yes |\n| Storage tent | 10 + 4 = 14 months | No |\n\nOnly the storage tent lease exceeds 12 months, so it is the one the general fund records at commencement. See [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
+      "followups": [
+        "What does the fund report when a tent payment comes due?",
+        "How would the government-wide statements report the tent lease?",
+        "Is a 12-month lease with a one-month option short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00871.mcq-explain-choices": 1,
+    "MCQ-BAR-00871.mcq-concept": 1,
+    "MCQ-BAR-00871.mcq-remember": 1
+  }
+}

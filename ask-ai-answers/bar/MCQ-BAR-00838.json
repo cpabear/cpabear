@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00838",
+  "hash": "cde620e9d56b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00838.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220,000. Government-wide, balances within an activity type are eliminated, and only the net amount owed between governmental and business-type activities is reported, as internal balances. The general fund owes the water utility $300,000 and the utility owes the general fund $80,000, so business-type activities report $300,000 - $80,000 = $220,000 as an asset.\n\n**$0.** This eliminates every interfund balance. Only balances between funds of the same activity type disappear, such as the $200,000 the special revenue fund owes the general fund. Balances between the two activity types remain, as internal balances.\n\n**$220,000.** This is the answer. Business-type activities report internal balances of $220,000, governmental activities report ($220,000), and the total column shows zero.\n\n**$300,000.** This reports the utility's receivable without netting the $80,000 it owes the general fund. Internal balances are one net amount between the two activity types, not separate receivables and payables.\n\n**$380,000.** This adds the $80,000 the utility owes to the $300,000 it is owed: $300,000 + $80,000. A payable to governmental activities reduces the business-type activities' internal balance; it does not increase it.\n\nThe $200,000 the special revenue fund owes the general fund is there to distract. Both funds are in governmental activities, so the balance is eliminated and never reaches the internal balances line.",
+      "followups": [
+        "Why does the total column show zero for internal balances?",
+        "What if the utility owed a pension trust fund?",
+        "How are transfers between activity types reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00838.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how interfund balances are treated when fund statements become government-wide statements.\n\nThe idea: the government-wide statements report two activity columns, not individual funds. A balance between two funds in the same column is like money one pocket owes another: it disappears. A balance between the two columns is real from each column's point of view, so each reports it, and the two offset in the total column.\n\n| Balance | Same activity type? | Government-wide treatment |\n|---|---|---|\n| General fund owes the water utility $300,000 | No | Internal balance |\n| Water utility owes the general fund $80,000 | No | Internal balance, netted against the $300,000 |\n| Special revenue fund owes the general fund $200,000 | Yes, both governmental | Eliminated |\n\nOnly the net amount owed between the two activity types appears, on one line called internal balances: an asset in one column, a liability in the other. Bear City's net is $300,000 - $80,000 = $220,000 owed to business-type activities.\n\n| | Governmental activities | Business-type activities | Total |\n|---|---:|---:|---:|\n| Internal balances | ($220,000) | $220,000 | $0 |\n\nSo business-type activities report internal balances of $220,000. See [Example: Bear City Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-net-position).",
+      "followups": [
+        "Where does an internal service fund's balance go?",
+        "Are balances with fiduciary funds internal balances?",
+        "Are interfund services eliminated too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00838.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each fund by activity type.** The general fund and the special revenue fund are governmental activities. The water utility, an enterprise fund, is a business-type activity.\n2. **Eliminate the same-type balance.** The $200,000 the special revenue fund owes the general fund stays inside governmental activities, so it drops out.\n3. **Net the cross-type balances.** Owed to the utility: $300,000. Owed by the utility: $80,000. Net owed to business-type activities: $300,000 - $80,000 = $220,000.\n4. **Place the result.** Business-type activities report internal balances of $220,000 as an asset, governmental activities report ($220,000), and the total column shows $0.\n\nThe answer is $220,000.\n\nOn the exam, draw a line between the two activity columns and net only what crosses it. Everything that stays on one side is eliminated.",
+      "followups": [
+        "What if the utility owed the general fund $400,000?",
+        "Where would governmental activities show their ($220,000)?",
+        "How do the fund statements show the special revenue fund's loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00838.mcq-explain-choices": 1,
+    "MCQ-BAR-00838.mcq-concept": 1,
+    "MCQ-BAR-00838.mcq-steps": 1
+  }
+}

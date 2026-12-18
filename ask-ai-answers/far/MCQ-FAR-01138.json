@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01138",
+  "hash": "95e275c13f9c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $59,000. A rollforward gives the cost and accumulated depreciation removed by the sale; their difference is book value, and the proceeds equal book value plus the gain.\n\n**$41,000.** This subtracts the $9,000 gain from the $50,000 book value, which would be right for a loss. A gain means the proceeds were more than book value, so the gain is added.\n\n**$50,000.** This is the book value of the equipment sold, $120,000 - $70,000. It stops one step short: the proceeds were $9,000 more than book value.\n\n**$59,000.** This is the answer. Cost removed: $1,200,000 + $250,000 - $1,330,000 = $120,000. Accumulated depreciation removed: $480,000 + $110,000 - $520,000 = $70,000. Book value of $50,000 plus the $9,000 gain is $59,000.\n\n**$129,000.** This adds the gain to the $120,000 cost removed, ignoring the $70,000 of accumulated depreciation that left with the equipment. Gains and losses are measured against book value, not cost.\n\n| | Gross cost | Accumulated depreciation |\n|---|---:|---:|\n| Balance, January 1 | $1,200,000 | $480,000 |\n| Purchases | 250,000 | |\n| Depreciation expense | | 110,000 |\n| Disposals (solved) | (120,000) | (70,000) |\n| Balance, December 31 | $1,330,000 | $520,000 |",
+      "followups": [
+        "What journal entry records this sale?",
+        "What if the sale had produced a $9,000 loss?",
+        "Why might the subledger disagree with the general ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the PP&E rollforward. Each column follows the same pattern: beginning balance, plus additions, less disposals, equals ending balance. When one number is missing, the pattern solves for it, and a disposal shows up in both columns at once.\n\nThe rule: a disposal removes the asset's full cost from the gross cost column and its accumulated depreciation from the other column, so its net effect on the rollforward is the asset's book value. The proceeds and any gain or loss appear in cash and the income statement, not in the rollforward: gain or loss = proceeds - book value.\n\nFor Panda, the cost column gives $1,200,000 + $250,000 - disposals = $1,330,000, so the equipment sold cost $120,000. The accumulated depreciation column gives $480,000 + $110,000 - disposals = $520,000, so $70,000 was removed. Book value was $120,000 - $70,000 = $50,000. A $9,000 gain means the proceeds were $9,000 more than book value: $59,000.\n\n```journal\nDr. Cash[a] 59,000\nDr. Accumulated depreciation[ca] 70,000\n    Cr. Equipment[a] 120,000\n    Cr. Gain on sale of equipment[g] 9,000\n```\n\nSee [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
+      "followups": [
+        "How would I solve for depreciation expense instead?",
+        "What net PP&E does Panda report at year-end?",
+        "What if the equipment had been scrapped with no proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Solve the cost column for disposals.** $1,200,000 + $250,000 - $1,330,000 = $120,000 of cost removed.\n2. **Solve the accumulated depreciation column.** $480,000 + $110,000 - $520,000 = $70,000 removed.\n3. **Compute the book value of the equipment sold.** $120,000 - $70,000 = $50,000.\n4. **Add the gain to get the proceeds.** A gain means the proceeds exceeded book value: $50,000 + $9,000 = $59,000.\n\nPanda received $59,000. On the exam, set up both columns as beginning + additions - disposals = ending before solving anything.",
+      "followups": [
+        "What if Panda had reported a loss instead?",
+        "How is a fully depreciated asset removed from the rollforward?",
+        "What causes a fixed asset subledger to disagree with the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01138.mcq-explain-choices": 1,
+    "MCQ-FAR-01138.mcq-concept": 1,
+    "MCQ-FAR-01138.mcq-steps": 1
+  }
+}

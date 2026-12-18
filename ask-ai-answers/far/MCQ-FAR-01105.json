@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01105",
+  "hash": "2c54d2ed8d6f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is decreases; no effect. A recovery is recorded in two entries, one to reinstate the account and one to record the cash. Together they move $2,500 from receivables to cash without touching income.\n\n**No effect; no effect.** This looks only at the reinstatement. Debiting accounts receivable and crediting the allowance by $2,500 each leaves net receivables unchanged, but the second entry then credits accounts receivable for the cash collected, and that lowers net receivables by $2,500.\n\n**No effect; increases.** This treats the recovery as income and also misses the drop in receivables. Under the allowance method, the reinstatement credits the allowance, a contra-asset, not a revenue account.\n\n**Decreases; no effect.** This is the answer. Net receivables fall by $2,500 when the customer pays, and cash rises by the same amount, so total assets do not change. Neither entry debits or credits an income statement account.\n\n**Decreases; increases.** This gets the receivables right but adds income. The credit for the reinstated account goes to the allowance for credit losses, so the entries record no revenue or gain.\n\n```journal\nYear 2\nDr. Accounts receivable[a] 2,500\n    Cr. Allowance for credit losses[ca] 2,500\n```\n\n```journal\nYear 2\nDr. Cash[a] 2,500\n    Cr. Accounts receivable[a] 2,500\n```",
+      "followups": [
+        "What effect does a write-off have on net receivables?",
+        "How do recoveries affect year-end credit loss expense?",
+        "Why reinstate the account before recording the cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a recovery of a written-off account is recorded under the allowance method, and what it does to the financial statements.\n\nThe idea: when Bear wrote the account off in Year 1, it had already expensed the expected loss through the allowance. When the customer pays after all, Bear earns no new income. It has simply learned that an account it gave up on was good. So it puts the account back, then records the collection like any other.\n\nThe rule: a recovery first reinstates the account, debiting accounts receivable and crediting the allowance, and then records the collection, debiting cash and crediting accounts receivable. No credit loss expense or revenue is recorded. The higher allowance carries into the year-end adjustment, which brings the allowance to its required balance.\n\nApplied to Bear:\n\n- Reinstatement: gross receivables and the allowance both rise $2,500, so net receivables do not change.\n- Collection: gross receivables fall $2,500 and cash rises $2,500, so net receivables fall $2,500 and total assets do not change.\n- Neither entry touches an income statement account, so the entries have no effect on net income.\n\nSee [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
+      "followups": [
+        "How does a write-off affect credit loss expense?",
+        "Where do recoveries appear in the allowance rollforward?",
+        "Why is the direct write-off method not acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01105.mcq-explain-choices": 1,
+    "MCQ-FAR-01105.mcq-concept": 1,
+    "MCQ-FAR-01105.mcq-remember": 1
+  }
+}

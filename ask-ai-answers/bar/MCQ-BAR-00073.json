@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00073",
+  "hash": "cf9a111d682b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9,000. The high-low method uses February (14,000 units, the highest activity) and January (10,000 units, the lowest) to find a variable cost of $30 a unit and fixed cost of $180,000 a month. With a contribution margin of $50 - $30 = $20, breakeven is $180,000 ÷ $20 = 9,000 units.\n\n**3,600.** This divides the $180,000 of fixed cost by the $50 selling price. Each unit covers fixed cost only with its contribution margin, $20.\n\n**6,000.** This uses March and January, the months with the highest and lowest cost. That gives a variable cost of ($615,000 - $480,000) ÷ (13,000 - 10,000) = $45 a unit and fixed cost of $480,000 - ($45 × 10,000) = $30,000, so breakeven is $30,000 ÷ ($50 - $45) = 6,000. The method picks the months with the highest and lowest activity, and March's cost includes an unusual repair besides.\n\n**9,000.** This is the answer. The variable cost is ($600,000 - $480,000) ÷ (14,000 - 10,000) = $120,000 ÷ 4,000 = $30 a unit, and fixed cost is $480,000 - ($30 × 10,000) = $180,000. Breakeven is $180,000 ÷ $20 = 9,000 units.\n\n**15,000.** This finds the $30 rate but computes fixed cost as February's total cost less January's variable cost: $600,000 - ($30 × 10,000) = $300,000, and $300,000 ÷ $20 = 15,000. Fixed cost must come from a single month: its own total cost less the rate times its own volume.",
+      "followups": [
+        "How much did March's unusual repair cost?",
+        "What is Sun Bear's breakeven point in sales dollars?",
+        "Does April fit the same cost formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links two parts of the chapter. The high-low method splits Sun Bear's total cost into fixed and variable parts, and CVP analysis uses those parts to find breakeven.\n\n**The cost formula.** The high-low method takes the months with the highest and lowest activity, not cost: February (14,000 units, $600,000) and January (10,000 units, $480,000). Fixed cost is the same in both months, so the $120,000 difference in cost comes from the 4,000-unit difference in volume, $30 a unit. The rest of each month's cost is fixed: $480,000 - $300,000 = $180,000. Total cost = $180,000 + $30 per unit.\n\n**Breakeven.** Each unit sells for $50 and has $30 of variable cost, leaving a $20 contribution margin. Breakeven in units is fixed costs ÷ CM per unit: $180,000 ÷ $20 = 9,000 units.\n\nMarch is the trap. It has the highest cost, $615,000, but not the highest volume, and the formula predicts only $180,000 + ($30 × 13,000) = $570,000 for it; the extra $45,000 is the unusual repair. Picking the points by activity keeps an unusual month like that out of the estimate. April confirms the formula: $180,000 + ($30 × 11,000) = $510,000, exactly its actual cost. See [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method).",
+      "followups": [
+        "What is the margin of safety in a 12,000-unit month?",
+        "How many units would earn $60,000 a month?",
+        "Why does the method ignore March and April?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the high and low activity months.** February, 14,000 units and $600,000; January, 10,000 units and $480,000. March has the highest cost but not the highest volume.\n2. **Find the variable cost per unit.** ($600,000 - $480,000) ÷ (14,000 - 10,000) = $120,000 ÷ 4,000 = $30.\n3. **Find the fixed cost.** $600,000 - ($30 × 14,000) = $600,000 - $420,000 = $180,000. Check with January: $480,000 - ($30 × 10,000) = $180,000.\n4. **Find the contribution margin per unit.** $50 - $30 = $20.\n5. **Compute breakeven.** $180,000 ÷ $20 = 9,000 units.\n\nThe answer is 9,000 units.\n\nOn the exam, compute fixed cost from one month at a time and confirm it with the other: the two results must match. A different figure, such as the $300,000 that comes from mixing February's total with January's volume, means a step went wrong.",
+      "followups": [
+        "What would breakeven be at a $55 selling price?",
+        "What would the cost formula predict for 12,000 units?",
+        "How would I find breakeven in sales dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00073.mcq-explain-choices": 1,
+    "MCQ-BAR-00073.mcq-concept": 1,
+    "MCQ-BAR-00073.mcq-steps": 1
+  }
+}

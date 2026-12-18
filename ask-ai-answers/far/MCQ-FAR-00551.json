@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00551",
+  "hash": "412e839a8919",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00551.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $249,010. The ROU asset starts at the lease liability, adds payments made at or before commencement and initial direct costs, and subtracts lease incentives received.\n\n**$205,010.** This is the lease liability alone. Grizzly makes the first payment at commencement, so the liability is the present value of the five payments not yet made: $50,000 × 5.100197 = $255,010, less the $50,000 paid now, is $205,010. The ROU asset also picks up that $50,000 payment and the $4,000 commission, less the $10,000 incentive.\n\n**$232,327.** This uses the ordinary annuity factor: $50,000 × 4.766540 = $238,327, plus $4,000, less $10,000. That factor treats the payments as coming at year-end. Grizzly pays each January 1, starting at commencement, so the annuity due factor applies.\n\n**$249,010.** This is the answer: $205,010 + $50,000 + $4,000 - $10,000 = $249,010. Put another way, it is the present value of all six payments, $255,010, plus the commission, less the incentive.\n\n**$259,010.** This adds the $4,000 commission but leaves out the $10,000 incentive: $255,010 + $4,000. An incentive received from the lessor reduces the ROU asset.\n\nClassification does not matter here, because operating and finance leases are measured the same way at commencement.",
+      "followups": [
+        "What would the lease liability be with year-end payments?",
+        "Why does a lease incentive reduce the ROU asset?",
+        "Would legal fees for negotiating the lease be added too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00551.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the ROU asset is built from the lease liability. The liability is what Grizzly still owes. The ROU asset is what the right to use the equipment cost Grizzly, so it also counts what Grizzly paid at the start and what it got back.\n\nThe rule: the ROU asset equals the lease liability, plus lease payments made at or before commencement, plus initial direct costs (incremental costs of obtaining the lease, such as a broker's commission), minus lease incentives received.\n\n| Item | Amount |\n|---|--:|\n| Lease liability: PV of the 5 remaining payments ($255,010 - $50,000) | $205,010 |\n| Add: payment made at commencement | 50,000 |\n| Add: initial direct cost (broker's commission) | 4,000 |\n| Less: lease incentive received | (10,000) |\n| Right-of-use asset | $249,010 |\n\nThe payment made at commencement is where payments at the start of each period matter. The first $50,000 never sits in the liability, because it is paid on day one, but it is still part of the cost of the right of use. That is why the present value of all six payments as an annuity due, $50,000 × 5.100197 = $255,010, equals the liability plus the first payment.\n\nSo the ROU asset is $249,010. See [The ROU Asset](/far/special-topics-and-transactions/lease-accounting#the-rou-asset).",
+      "followups": [
+        "What if the lessor paid the incentive later in the lease?",
+        "How is the ROU asset amortized under an operating lease?",
+        "Why does a broker's commission count as an initial direct cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00551.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the timing.** Payments are due each January 1, beginning at commencement: an annuity due.\n2. **PV of all six payments.** $50,000 × 5.100197 = $255,010.\n3. **Lease liability.** The first payment is made at commencement, so the liability is $255,010 - $50,000 = $205,010.\n4. **Add the payment made at commencement.** $205,010 + $50,000 = $255,010.\n5. **Add initial direct costs.** The broker's commission is incremental: $255,010 + $4,000 = $259,010.\n6. **Subtract the lease incentive.** $259,010 - $10,000 = $249,010.\n\nThe ROU asset is $249,010.\n\nOn the exam, when payments come at the start of each period, the liability leaves out the first payment and the ROU asset includes it. The two differ by that payment before any other adjustment.",
+      "followups": [
+        "What is Grizzly's Year 1 interest on the $205,010 liability?",
+        "Does the commission change an operating lease's yearly cost?",
+        "What journal entry records the lease at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00551.mcq-explain-choices": 1,
+    "MCQ-FAR-00551.mcq-concept": 1,
+    "MCQ-FAR-00551.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01317",
+  "hash": "2e40460dfd74",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900 unfavorable. In three-way analysis, the efficiency variance is the variable overhead efficiency variance, because fixed overhead does not change with hours.\n\n**$900 unfavorable.** This is the answer. Employees worked 8,700 hours against 8,400 allowed, and the 300 extra hours × the $3 variable rate = $900.\n\n**$1,500 unfavorable.** This is the three-way spending variance: actual overhead of $99,600 less the flexible budget for actual hours, $72,000 + 8,700 × $3 = $98,100. It is the other controllable piece, not the efficiency variance.\n\n**$2,400 unfavorable.** This is the two-way budget (controllable) variance: $99,600 less the flexible budget for standard hours, $72,000 + 8,400 × $3 = $97,200. Two-way analysis combines spending and efficiency into this one figure; three-way analysis separates it into $1,500 and $900.\n\n**$3,300 unfavorable.** This prices the 300 extra hours at the full overhead rate of $11, the $3 variable rate plus the $8 fixed rate ($72,000 ÷ 9,000). Fixed overhead is a budgeted lump sum that extra hours do not add to, so it has no efficiency variance. The gap between budgeted and applied fixed overhead shows up in the volume variance instead.\n\n| Three-way variance | Computation | Amount |\n|---|---|---:|\n| Spending | $99,600 - $98,100 | $1,500 U |\n| Efficiency | 300 × $3 | $900 U |\n| Volume | $72,000 - 8,400 × $8 | $4,800 U |\n| **Total underapplied** | $99,600 - 8,400 × $11 | **$7,200 U** |",
+      "followups": [
+        "What would four-way analysis show here?",
+        "Why does every version share the same volume variance?",
+        "How is the two-way budget variance computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the overhead variances combine in three-way analysis. The total overhead variance, actual overhead minus overhead applied to standard hours, can be split two, three, or four ways. Every version ends with the same production volume variance; they differ only in how they group the rest.\n\nThe three-way version:\n\n- **Spending variance** = actual overhead - (budgeted fixed OH + variable rate × actual hours). It combines variable and fixed spending.\n- **Efficiency variance** = (actual hours - standard hours allowed) × variable rate. It is the variable overhead efficiency variance alone.\n- **Volume variance** = budgeted fixed OH - (standard hours allowed × fixed rate).\n\nFixed overhead has no efficiency variance, because it is a lump sum that hours do not drive.\n\nApplied to Black Bear: the fixed rate is $72,000 ÷ 9,000 = $8, so overhead is applied at $11 per standard hour, $92,400 for 8,400 hours, and $7,200 is underapplied. Spending is $99,600 - ($72,000 + $26,100) = $1,500 U. Efficiency is 300 extra hours × $3 = $900 U. Volume is $72,000 - $67,200 = $4,800 U. The three add up to $7,200. In two-way analysis, spending and efficiency merge into a $2,400 U budget variance.\n\nSee [Two-Way, Three-Way, and Four-Way Analysis](/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis).",
+      "followups": [
+        "How would four-way analysis split the spending variance?",
+        "What does the two-way budget variance include?",
+        "Why is the volume variance not a spending problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01317.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fixed overhead rate.** $72,000 ÷ 9,000 = $8 per hour, so the total rate is $3 + $8 = $11.\n2. **Extra hours.** 8,700 worked - 8,400 allowed = 300 hours.\n3. **Efficiency variance.** 300 × $3 = $900 unfavorable, using only the variable rate.\n4. **Check the other pieces.** Spending: $99,600 - ($72,000 + 8,700 × $3) = $1,500 U. Volume: $72,000 - 8,400 × $8 = $4,800 U.\n5. **Check the total.** Applied: 8,400 × $11 = $92,400. Underapplied: $99,600 - $92,400 = $7,200 = $1,500 + $900 + $4,800.\n\nThe three-way efficiency variance is $900 unfavorable. On the exam, compute every piece and make sure they add to the total underapplied or overapplied overhead.",
+      "followups": [
+        "What is the two-way budget variance here?",
+        "What if employees had worked 8,200 hours?",
+        "Why isn't the $8 fixed rate used for efficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01317.mcq-explain-choices": 1,
+    "MCQ-BAR-01317.mcq-concept": 1,
+    "MCQ-BAR-01317.mcq-steps": 1
+  }
+}

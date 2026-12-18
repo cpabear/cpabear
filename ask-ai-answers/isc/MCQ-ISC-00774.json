@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00774",
+  "hash": "6568dec752b9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00774.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the review did not operate effectively during the period. For a monthly control, one missed instance in a sample of 2 is enough to reach that conclusion.\n\n**It operated effectively, since every backup that month succeeded.** Whether harm occurred is not the test. The question is whether the control was performed, and in that month it was not. Had a backup job failed, no one would have rerun it. The successful backups are there to distract.\n\n**It operated effectively if 2 more months show no deviations.** Extending the sample is for a large sample with one deviation that has an isolated cause: 25 items, plus 15 more, evaluated as 40. A sample of 2 for a monthly control cannot absorb a deviation, so testing more months cannot rescue the control.\n\n**It did not operate effectively during the period.** This is the answer. The review is a suitably designed control that was skipped once in the 2 months tested. Samples for monthly, quarterly, and annual controls are small, so a single deviation means the control did not operate effectively throughout the period. The deviation goes in the results with the number of months tested, the nature of the deviation, and its cause as learned through inquiry, the busy month-end close.\n\n**It was not suitably designed, since one month was missed.** A monthly review of failed backup jobs, with reruns of any failure, is a sound design. Missing a month is a failure to perform it, an operating deviation, not a flaw in what it was built to do.\n\nWhether A1.2 is still met is a separate question. As in Case 2, it depends on whether another control in the description, tested and operating effectively, addressed the same risk in time.",
+      "followups": [
+        "Does the results entry mention the busy month-end close?",
+        "How would a missed daily review be handled instead?",
+        "What other control could keep A1.2 met here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00774.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a single deviation is evaluated in a small sample.\n\nThe idea: a sample is planned on the expectation that the control never fails. How much one failure says depends on how many items were tested. In a sample of 25 drawn from a control performed every day, one failure with an isolated cause might be a fluke worth testing further. In a sample of 2 drawn from 12 months, one failure is half of everything tested, and no extension can make that look rare.\n\nThe rule, from the methodology the chapter uses:\n\n| How often the control operates | Items tested | One deviation found |\n|---|---:|---|\n| Daily or more often | 25 | If isolated, may test 15 more and evaluate all 40 |\n| Monthly or quarterly | 2 | Control did not operate effectively |\n| Annually | 1 | Control did not operate effectively |\n\nApplied to Bear: the monthly review was missed in one of the 2 months selected. The review is suitably designed, so this is an operating deviation, and with a sample of 2 it means the control did not operate effectively during the period. The successful backups do not change that, because the test is whether the control was performed, not whether harm followed.\n\nThe conclusion on the control is not yet the conclusion on the criterion. Case 2 shows the next step: the quarterly restore test failed the same way, but the annual exercise met A1.3 in the missed quarter. See [Case 2: Availability](/isc/soc-engagements/soc-2-control-cases#case-2-availability).",
+      "followups": [
+        "Why can't a sample of 2 be extended like one of 25?",
+        "How should the results entry describe this deviation?",
+        "Does the busy close make the cause isolated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00774.mcq-explain-choices": 1,
+    "MCQ-ISC-00774.mcq-concept": 1,
+    "MCQ-ISC-00774.mcq-remember": 1
+  }
+}

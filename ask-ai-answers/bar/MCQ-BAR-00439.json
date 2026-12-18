@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00439",
+  "hash": "64f7a71c443f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is backward vertical integration. Bear bought a supplier of one of its own production inputs, paper, so that a disruption at an outside mill could not stop its notebook production again.\n\n**Backward vertical integration.** This is the answer. The mill fire showed how exposed Bear was to a single supplier. By owning a mill, Bear secures its supply of paper. The cost is the capital tied up in the mill, and Bear now has a paper business to run.\n\n**Related diversification.** Related diversification moves into adjacent products that the company sells, such as Sloth Security adding cybersecurity consulting to its physical security business. Bear bought the mill to supply itself, not to sell a new product.\n\n**Spreading purchases among suppliers.** This would also reduce Bear's dependence on one mill, by buying from several suppliers and regions, usually at a higher cost. But it involves no ownership. Bear chose to buy a supplier instead.\n\n**Unrelated diversification.** Unrelated diversification enters a different industry to spread risk, such as a food company buying a technology firm. Paper making is a different business from notebook making, which makes this choice tempting. But Bear bought the mill as part of its own supply chain, to secure its paper, not to spread its risk across industries.",
+      "followups": [
+        "What would spreading purchases cost Bear compared with owning a mill?",
+        "What is an example of related diversification for Bear?",
+        "What other risks does single-supplier sourcing create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a company responds when its source of production inputs is concentrated in one place.\n\nThe idea: a company that depends on one supplier is exposed to whatever disrupts that supplier, such as a natural disaster, a geopolitical event, or, for Bear, a fire. The chapter names two ways to reduce that concentration risk:\n\n| Response | How it reduces the risk | Its cost |\n|---|---|---|\n| Spread purchases across suppliers and regions | No single failure stops supply | Usually higher prices |\n| Acquire a supplier (backward vertical integration) | The company controls its own source | Capital tied up in the supplier |\n\nDiversification is a different response, aimed at what a company sells rather than what it buys. Related diversification moves into adjacent products; unrelated diversification enters a different industry. Both spread risk across products or markets.\n\nThe test is the purpose of the purchase. Bear bought the paper mill to feed its own notebook production after the fire stopped deliveries. That makes it a move back along its own supply chain toward its inputs, which is why the answer is backward vertical integration. See [Market Influences on Business Strategy](/bar/business-analysis-prospective/economic-and-market-influences#market-influences-on-business-strategy).",
+      "followups": [
+        "What other responses to market forces does the blueprint name?",
+        "How do productivity initiatives respond to rising costs?",
+        "What risks come with seeking new markets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00439.mcq-explain-choices": 1,
+    "MCQ-BAR-00439.mcq-concept": 1,
+    "MCQ-BAR-00439.mcq-remember": 1
+  }
+}

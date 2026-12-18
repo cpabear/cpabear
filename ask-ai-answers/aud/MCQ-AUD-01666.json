@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01666",
+  "hash": "5ab699f52b13",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01666.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to add the estimate of the strike's effect to the note. A material nonrecognized event is disclosed with its nature and an estimate of its financial effect, or a statement that no estimate can be made, and Kodiak's draft gives only the nature.\n\n**Add the estimate to the note.** This is the answer. Management already estimates that the strike will cut Year 2 operating income by about $2,000,000, so the note can and should give that estimate. With it, the note is complete.\n\n**Accrue the strike's expected loss.** The plants were running at December 31, Year 1, and the strike began on February 8, Year 2. The condition arose after the balance sheet date, so the strike is a nonrecognized event, and Kodiak does not adjust its Year 1 statements for it. Year 1 operating income stays at $7,500,000.\n\n**Leave the note as drafted.** Describing what happened and when is only half of the required disclosure. A note that gives neither an estimate of the financial effect nor a statement that one cannot be made is incomplete, and the auditor checks that the disclosure is complete, not merely present.\n\n**Remove the note.** Nonrecognized events are not recorded, but they are not ignored either. A material one must be disclosed so that the financial statements are not misleading.\n\nIf management refused to complete the note, the statements would be misstated by the omission, and the auditor would respond as it would to any uncorrected misstatement: a qualified opinion if the effect is material but not pervasive, or an adverse opinion if it is pervasive.",
+      "followups": [
+        "What if management could not estimate the strike's effect?",
+        "When would pro forma financial data be presented?",
+        "Could an emphasis-of-matter paragraph replace the missing estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01666.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a disclosure of a nonrecognized subsequent event must contain, and the auditor's job in checking it.\n\nThe idea: a nonrecognized event changes no numbers, so the note is the only place readers learn about it. If the note says only what happened, readers cannot judge how much it matters.\n\nThe rule: when a nonrecognized event is material enough that leaving it out would make the statements misleading, ASC 855 requires the entity to disclose the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made. Occasionally an event is significant enough that the entity also presents pro forma financial data. The auditor checks that the disclosure is there and complete. If management will not include a required disclosure, the omission is a misstatement and the auditor modifies the opinion; an emphasis-of-matter paragraph cannot fill the gap.\n\nApplied to Kodiak: the strike began on February 8, Year 2, after the balance sheet date, so Kodiak does not adjust its Year 1 statements. The strike is material, so it must be disclosed. The draft gives the nature but no estimate and no statement that one cannot be made, and management does have an estimate: about $2,000,000 of lost Year 2 operating income. The auditor asks management to add it.\n\nSee [Disclosing Nonrecognized Events](/aud/completing-the-audit-and-reporting/subsequent-events#disclosing-nonrecognized-events).",
+      "followups": [
+        "What opinion follows if management refuses to add the estimate?",
+        "Could a strike ever be a recognized subsequent event?",
+        "What does pro forma data show about a subsequent event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01666.mcq-explain-choices": 1,
+    "MCQ-AUD-01666.mcq-concept": 1
+  }
+}

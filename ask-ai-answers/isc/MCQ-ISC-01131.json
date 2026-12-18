@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01131",
+  "hash": "ab61e7e62199",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Polar needs Panda's controls, with its own, to meet its commitments.\" A vendor is a subservice organization only when it meets two conditions. Panda already meets the first, so the missing fact is the second.\n\n**Polar needs Panda's controls, with its own, to meet its commitments.** This is the answer. Storing the backups is part of the system Polar provides to its customers, which is the first condition. If Polar depends on Panda's controls, such as the vault's physical access controls, together with its own controls, to meet its service commitments and system requirements, the second condition is met too.\n\n**Panda issues its own SOC 2® report.** A vendor's own SOC report does not decide whether it is a subservice organization. The report becomes relevant afterward: if Polar carves Panda out, users usually look to Panda's report for assurance about its controls.\n\n**Polar's own controls verify and protect every backup.** This points the other way. When the service organization's own controls over a vendor's work are enough by themselves to achieve the objectives, the vendor's controls are not necessary, and the vendor is not a subservice organization.\n\n**Panda agrees to let Polar's service auditor test its controls.** Cooperation matters to the choice of method, since the inclusive method needs the subservice organization to allow testing and provide an assertion. It has no bearing on whether Panda is a subservice organization in the first place.\n\nThe $48,000 annual fee is a distraction. Neither the size of the contract nor the vendor's importance to Polar's costs enters the test.",
+      "followups": [
+        "How would Polar present Panda if it is carved out?",
+        "Is an office cleaning company ever a subservice organization?",
+        "What are complementary subservice organization controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the definition of a subservice organization.\n\nThe idea: a service organization relies on many vendors, but only some of them matter to its SOC report. A vendor matters when the report's users cannot get the assurance they need without also knowing about the vendor's controls.\n\nThe rule: a vendor is a subservice organization when both of these are true:\n\n1. It performs services that are part of the service organization's system provided to user entities.\n2. Its controls are necessary, in combination with the service organization's controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®).\n\nIf the service organization's own controls over the vendor's work, such as reviewing every output the vendor produces, are enough by themselves, the second condition fails and the vendor is not a subservice organization.\n\nApplied here: storing Polar Ledger's backups is part of the system, so Panda meets the first condition. Whether it meets the second depends on whether Polar relies on Panda's controls to protect the backups. If it does, Panda is a subservice organization, and Polar's description must present it by the inclusive or the carve-out method. If Polar's own controls verify and protect every backup, Panda is just a vendor. The fee, Panda's own report, and its willingness to be tested do not change the analysis.\n\nSee [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations) in the chapter.",
+      "followups": [
+        "What happens if Polar uses the inclusive method for Panda?",
+        "Who decides which method applies to a subservice organization?",
+        "Does Panda's own SOC 2® report help Polar's customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01131.mcq-explain-choices": 1,
+    "MCQ-ISC-01131.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00977",
+  "hash": "b59518324291",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00977.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to tell the committee to expect it and share the proposed wording. Under AU-C 706, when the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance about that expectation and about the proposed wording of the paragraph.\n\n**Obtain the audit committee's written approval of the wording.** The requirement is to communicate, not to obtain permission. The decision to include the paragraph, and its wording, remain the auditor's, and the committee's agreement is not required.\n\n**Tell the committee to expect it and share the proposed wording.** This is the answer. Kodiak's audit committee is charged with its governance, so before the report is released, the auditor tells the committee that the report will include an other-matter paragraph on the reviewed prior year and shares the draft wording.\n\n**Obtain a representation from management that the paragraph is accurate.** Written representations confirm management's own responsibilities and assertions. The paragraph is the auditor's statement in the auditor's report, so a representation is not a sign-off on its wording, and the communication the standard requires goes to those charged with governance.\n\n**Nothing, because only emphasis-of-matter paragraphs are communicated.** The requirement covers both kinds of paragraph. An other-matter paragraph is communicated in advance just as an emphasis-of-matter paragraph is.\n\nThe fact that the prior-year review report had no modifications is there to distract. The other-matter paragraph on a reviewed prior period is required whatever that report said, and the communication requirement applies either way.",
+      "followups": [
+        "What if the committee disagrees with the proposed wording?",
+        "What must the paragraph on the reviewed year say?",
+        "Why is a reviewed prior year an other-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00977.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a communication requirement in AU-C 706. In plain terms: no surprises. Before the report goes out, the people who oversee the entity's financial reporting should know what extra paragraphs it will carry and how they will read.\n\nThe rule: when the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance about that expectation and about the proposed wording of the paragraph. Three features are worth knowing for the exam:\n\n- **Both kinds.** It applies to other-matter paragraphs as well as emphasis-of-matter paragraphs.\n- **Communicate, not approve.** The decision to include the paragraph, and its wording, remain the auditor's. The committee's agreement is not required.\n- **To governance.** The communication goes to those charged with governance, here Kodiak's audit committee, not to management through a representation letter.\n\nThe communication serves both sides. The committee learns what the report will say and why, and may look again at a disclosure; the auditor learns whether the committee sees the matter differently, for example whether a note is about to change.\n\nFor Kodiak, the other-matter paragraph on the reviewed prior year is required, so before releasing the report, the auditor tells the audit committee to expect it and shares the proposed wording. See [Communicating the Paragraph in Advance](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#communicating-the-paragraph-in-advance).",
+      "followups": [
+        "Could the committee's input change the paragraph's wording?",
+        "Does this apply to a required emphasis paragraph too?",
+        "When must the auditor have this conversation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00977.mcq-explain-choices": 1,
+    "MCQ-AUD-00977.mcq-concept": 1,
+    "MCQ-AUD-00977.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01399",
+  "hash": "eef88d157e8b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01399.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,170,000. An enterprise fund uses the economic resources measurement focus and the accrual basis, so it reports its long-term debt as a liability and accrues interest as it builds up, as a business would.\n\n**$140,000.** This reports only the accounts payable, as if the utility were a governmental fund. A governmental fund leaves long-term debt out and recognizes interest when it is due. An enterprise fund is a proprietary fund and reports all of its liabilities, including the $3,000,000 of revenue bonds.\n\n**$3,140,000.** This reports the bonds but leaves out the interest accrued since October 1. Recognizing interest on long-term debt when it is due is the governmental fund rule; on the accrual basis, three months of interest, $3,000,000 × 4% × 3/12 = $30,000, is a liability at year-end.\n\n**$3,170,000.** This is the answer: $140,000 of accounts payable, $3,000,000 of bonds, and $30,000 of accrued interest.\n\n**$3,230,000.** This accrues the full $60,000 interest payment due on April 1, Year 2 ($3,000,000 × 4% × 6/12). Only October through December had passed by year-end; the interest for January through March accrues in Year 2.\n\nThe $260,000 of water delivered in December but billed in January is not a liability at all. On the accrual basis, it is Year 1 revenue and a receivable, an asset of the utility.",
+      "followups": [
+        "How is the December water reported in Year 1?",
+        "Would a governmental fund report the accrued interest?",
+        "How does the utility report depreciation on its plant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01399.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests accrual accounting in a proprietary fund.\n\nIn plain English, an enterprise fund keeps its books like a company. It runs a business inside the government, a water utility here, so it reports everything it owns and owes and recognizes revenues and expenses when they are earned or incurred, not when cash changes hands.\n\nThe rule: proprietary funds and fiduciary funds use the economic resources measurement focus and the accrual basis. They report all assets and liabilities, including capital assets and long-term debt, and they accrue interest on long-term debt. A governmental fund does the opposite: it reports no long-term debt and generally recognizes interest when it is due.\n\nApplied to Polar Valley Water Utility:\n\n- Accounts payable of $140,000 is a liability in any fund.\n- The $3,000,000 of revenue bonds is a liability of the enterprise fund.\n- Interest has accrued for October through December: $3,000,000 × 4% × 3/12 = $30,000.\n- The $260,000 of water delivered in December is revenue and a receivable, not a liability.\n\nTotal liabilities are $140,000 + $3,000,000 + $30,000 = $3,170,000.\n\nThe chapter compares the two approaches in [Accrual Accounting in Proprietary and Fiduciary Funds](/far/specialized-reporting/governmental-accounting#accrual-accounting-in-proprietary-and-fiduciary-funds).",
+      "followups": [
+        "What interest expense does the utility report for Year 1?",
+        "Would a capital projects fund report these bonds?",
+        "Do fiduciary funds also use the accrual basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01399.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** An enterprise fund uses the economic resources focus and the accrual basis.\n2. **List the liabilities.** Accounts payable, $140,000, and revenue bonds, $3,000,000.\n3. **Accrue the interest.** October 1 to December 31 is three months: $3,000,000 × 4% × 3/12 = $30,000.\n4. **Screen out the asset.** The $260,000 of December water billed in January is a receivable and revenue, not a liability.\n5. **Add.** $140,000 + $3,000,000 + $30,000 = $3,170,000.\n\nTotal liabilities are $3,170,000. Exam habit: in a proprietary fund, count interest from the last payment date to year-end, whatever the next payment date is.",
+      "followups": [
+        "What journal entry records the accrued interest?",
+        "How much interest is paid on April 1, Year 2?",
+        "What would the General Fund report for similar bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01399.mcq-explain-choices": 1,
+    "MCQ-FAR-01399.mcq-concept": 1,
+    "MCQ-FAR-01399.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00051",
+  "hash": "0766a97dcf12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overconfidence bias; familiarity threat. Skipping a planned walkthrough because the senior is sure nothing important has changed is overconfidence, and summer vacations with Ursa's controller are a familiarity threat.\n\n**Anchoring bias; self-interest threat.** Neither half fits. Anchoring is adjusting too little from a starting number, and the senior is not working from any number. A self-interest threat comes from the firm's or the auditor's own financial interest, such as fee dependence, and a friendship is not a financial interest.\n\n**Automation bias; familiarity threat.** The second half is right; the first is not. Automation bias is over-relying on output from systems, analytics, or AI tools. The senior is relying on personal experience with the client, not on any system's output.\n\n**Overconfidence bias; familiarity threat.** This is the answer. Overconfidence bias is overestimating one's own knowledge or accuracy, and six years on the engagement feeds it: the chapter's own example is a senior who assumes nothing important has changed and skips a planned walkthrough. A close friendship with client management is a familiarity threat, which makes management's explanations easier to accept.\n\n**Overconfidence bias; self-review threat.** The first half is right; the second is not. A self-review threat arises when the firm audits its own earlier work, such as records or a model it prepared. Nothing in the facts says the firm produced anything it now audits.\n\nThe two problems reinforce each other. Long experience breeds confidence, the friendship makes it easier to trust what the controller says, and both erode skepticism. Structural safeguards, such as review and challenge, address them.",
+      "followups": [
+        "How can a firm address a familiarity threat from friendship?",
+        "Why does long experience with a client feed overconfidence?",
+        "Is skipping a walkthrough also a judgment-making shortcut?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the chapter's impediments to skepticism: an unconscious bias and a threat. Each half of the answer needs its own label.\n\n**The bias.** Overconfidence bias is overestimating one's own knowledge or accuracy. It often shows up as skipped procedures, because the auditor feels sure of the answer before doing the work. Long experience with a client is a common source: after six years, the senior \"knows\" Ursa's purchasing process and decides the walkthrough is unnecessary.\n\n**The threat.** The threats that bear on independence also erode skepticism. A familiarity threat arises from a long or close relationship with the client, such as a friendship with the CFO, and it makes management's explanations easier to accept. Annual vacations with Ursa's controller are that kind of relationship.\n\n| Fact | Impediment |\n|---|---|\n| \"Sure that nothing important has changed,\" so the walkthrough is skipped | Overconfidence bias |\n| Vacations each summer with the controller | Familiarity threat |\n\nThe wrong pairs each mislabel one half. Anchoring needs a starting number, automation bias needs reliance on a system's output, self-interest needs a financial interest, and self-review needs the firm to be auditing its own work. None of those facts is present.\n\nBoth impediments push the same way, toward accepting the client's picture without testing it, which is why the chapter stresses structural safeguards such as review and challenge rather than reminders. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
+      "followups": [
+        "What are the four threats that erode skepticism?",
+        "How does confirmation bias differ from overconfidence?",
+        "What safeguards counter both bias and familiarity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00051.mcq-explain-choices": 1,
+    "MCQ-AUD-00051.mcq-concept": 1,
+    "MCQ-AUD-00051.mcq-remember": 1
+  }
+}

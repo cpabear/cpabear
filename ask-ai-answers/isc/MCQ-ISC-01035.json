@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01035",
+  "hash": "4ec45ca422e2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is stopping at the browser's certificate warning. In pharming, the victim does everything right and still lands on a fake site, and the certificate warning is often the only sign that something is wrong.\n\n**Stopping at the browser's certificate warning.** This is the answer. The attacker can send the bank's address to the attacker's own server, but that server cannot present a valid security certificate for the bank's address. That is why the browser warned. Had the analyst stopped there, she would never have entered her password.\n\n**Checking that she had typed the bank's address correctly.** She did type it correctly, as she does every day. That is what makes pharming different from attacks built on look-alike addresses: the attacker corrupts the lookup that turns the address into a server, so the right address leads to the wrong place.\n\n**Not clicking links in messages that claim to be from the bank.** This habit defends against phishing and smishing, which lure the victim with a link. The analyst received no message and clicked no link. Pharming reaches its victims without sending them anything to fall for.\n\n**Comparing the page's logo and layout with the real page.** The fake page looks exactly like the bank's sign-in page. Appearance is easy to copy, so the look of a page proves nothing.\n\nTwo controls work against this attack, one for users and one for the organization. Users should be taught to stop when the browser warns that a certificate is not valid. The organization should tightly control who can change DNS records and hosts files, which would have kept the attacker from altering this laptop's hosts file at all.",
+      "followups": [
+        "What does DNSSEC protect against?",
+        "How is a watering hole attack different from pharming?",
+        "Where can an attacker corrupt the address lookup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests pharming, an attack that reaches its victims without sending them anything to fall for.\n\nThe idea: computers find websites by turning the address a person types into the numeric address of a server. Pharming corrupts that lookup. The victim types the correct address and lands on the attacker's copy of the site, so the usual advice about suspicious links does not help.\n\nThe rule: the attacker can corrupt the lookup in three places: the records on a DNS server, the answers held in a DNS server's cache, or the hosts file on the victim's own computer, which the computer checks before it asks DNS. Because the victim did nothing wrong, training to spot suspicious links does not help. The defenses protect the lookup itself: DNS Security Extensions (DNSSEC), tight control over who can change DNS records and hosts files, and teaching users to stop when the browser warns that a site's security certificate is not valid.\n\nApplied to Polar: the attacker changed the hosts file on one laptop, which is why no other computer was affected. The analyst typed the right address, and the fake page looked exactly right. The one thing the attacker could not copy was the bank's certificate, so the browser warned, and clicking past that warning is what gave away the password. DNSSEC would not have helped here, since the laptop never asked DNS; control over changes to the hosts file would have.\n\nSee [Pharming and Watering Hole Attacks](/isc/security/threats-and-attacks#pharming-and-watering-hole-attacks).",
+      "followups": [
+        "How does pharming differ from spear phishing?",
+        "Which controls defend against watering hole attacks?",
+        "Who should be allowed to change DNS records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01035.mcq-explain-choices": 1,
+    "MCQ-ISC-01035.mcq-concept": 1
+  }
+}

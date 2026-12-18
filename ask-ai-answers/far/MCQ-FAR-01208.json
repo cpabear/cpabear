@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01208",
+  "hash": "a1f75ffdff76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $138,000. An assurance-type warranty's expected cost is accrued in the year of sale, while the costs of serving a service-type warranty are expensed as they are incurred.\n\n**$88,000.** This expenses both kinds of repairs as they are paid: $70,000 + $18,000. The assurance-type warranty is accrued at the sale, at its expected cost of 4,000 × $30 = $120,000, whenever the repairs are made. The $70,000 spent reduces the liability rather than being expensed.\n\n**$120,000.** This accrues the assurance-type warranty correctly but leaves out the $18,000 spent under the extended warranties. Those warranties are service-type: Polar defers their price as unearned warranty revenue and expenses the cost of serving them as incurred.\n\n**$138,000.** This is the answer: the $120,000 accrual for the assurance-type warranty plus the $18,000 incurred under the extended warranties.\n\n**$208,000.** This accrues $120,000, then also expenses the $70,000 of assurance-type repairs, and adds the $18,000. The assurance repairs are charged against the warranty liability set up at the sale, so expensing them counts the same cost twice.\n\n| Item | Treatment | Year 1 expense |\n|---|---|---:|\n| Assurance-type warranty | Accrue expected cost at the sale | $120,000 |\n| Assurance-type repairs paid | Reduce the liability | 0 |\n| Extended warranty costs | Expense as incurred | 18,000 |\n| Total | | $138,000 |\n\nThe $200,000 received for the extended warranties is not part of the expense: it is unearned warranty revenue, recognized over each two-year coverage period.",
+      "followups": [
+        "What is the warranty liability at December 31, Year 1?",
+        "Why aren't extended warranty costs accrued at the sale?",
+        "What if the protection plan came free with each dishwasher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two kinds of warranty and how each reaches expense. An assurance-type warranty only promises that the product works as intended. It is part of selling the product, so its whole expected cost belongs to the year of the sale. A service-type warranty, sold separately or covering more than that assurance, is a separate service the company sells, so its price is revenue earned over the coverage, and the cost of providing the service is an expense when incurred.\n\nThe rule: accrue the expected cost of an assurance-type warranty as warranty expense and a liability at the sale, and charge later repairs against the liability. For a service-type warranty, defer the price as unearned warranty revenue, recognize it over the coverage period, and expense actual costs as incurred.\n\nApplied to Polar:\n\n- Assurance-type: 4,000 × $30 = $120,000 of expense in Year 1. The $70,000 of repairs reduces the liability to $50,000.\n- Extended warranties: sold separately and covering accidental damage, so service-type. The $18,000 spent in Year 1 is expensed, and the $200,000 price is earned over two years.\n- Warranty expense: $120,000 + $18,000 = $138,000.\n\nSee [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
+      "followups": [
+        "How is the extended warranty revenue recognized over time?",
+        "What does the warranty rollforward in the notes show?",
+        "What if Polar's claims experience changes next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01208.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each warranty.** The one-year warranty only assures that the dishwasher works: assurance-type. The extended warranties are sold separately and cover accidental damage: service-type.\n2. **Accrue the assurance-type cost.** 4,000 × $30 = $120,000 of expense in the year of sale.\n3. **Charge the assurance repairs to the liability.** The $70,000 reduces the liability to $50,000; it is not expensed again.\n4. **Expense service-type costs as incurred.** $18,000.\n5. **Add.** $120,000 + $18,000 = $138,000.\n6. **Set aside the noise.** The $800 price and the $200,000 of extended warranty sales do not change the expense.\n\nThe answer is $138,000. On the exam, classify every warranty before computing anything.",
+      "followups": [
+        "How much assurance-type liability remains at year-end?",
+        "Where does the $200,000 from extended warranties go?",
+        "What if Year 2 repairs exceed the remaining liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01208.mcq-explain-choices": 1,
+    "MCQ-FAR-01208.mcq-concept": 1,
+    "MCQ-FAR-01208.mcq-steps": 1
+  }
+}

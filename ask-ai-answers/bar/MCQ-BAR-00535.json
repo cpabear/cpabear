@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00535",
+  "hash": "33ea46e9d686",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $767,000: the $800,000 sale less the expected payments to Polar for 30,000 coupons at $1.10 each, $33,000.\n\n**$767,000.** This is the answer. Expected redemptions: 100,000 × 30% = 30,000 coupons. Each costs Panda $1.00 + $0.10 = $1.10, so 30,000 × $1.10 = $33,000 reduces revenue: $800,000 - $33,000 = $767,000.\n\n**$770,000.** This deducts the coupon reimbursements, 30,000 × $1.00 = $30,000, but not the handling fee. The $0.10 per coupon is paid to Polar for no distinct good or service, so it too is consideration payable to a customer and reduces revenue: 30,000 × $0.10 = $3,000.\n\n**$789,000.** This deducts only the coupons redeemed by year-end: 10,000 × $1.10 = $11,000. The payments Panda expects to make are variable consideration, estimated when the sale is recognized, so Panda uses the 30% it expects to be redeemed, not the 10,000 redeemed so far.\n\n**$800,000.** This treats the coupons as a marketing expense. Payments Panda makes to its customer, Polar, that do not buy a distinct good or service reduce the transaction price, whatever their marketing purpose.",
+      "followups": [
+        "What if the handling fee paid for a distinct service?",
+        "How does Panda adjust if 40% of coupons are redeemed?",
+        "Why are payments for consumers' coupons made to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: consideration payable to a customer, and estimating variable consideration.\n\nThe idea: Panda sells to Polar, then pays Polar back $1.10 for every coupon a shopper uses at Polar's stores. Those payments buy nothing from Polar; they hand back part of what Polar paid. So they come off Panda's revenue rather than out of its marketing budget. And because Panda does not yet know how many coupons will be used, the reduction is an estimate.\n\nThe rules:\n\n- Consideration payable to a customer, such as a coupon, reduces the transaction price unless it pays for a distinct good or service the customer provides. Neither the $1.00 reimbursement nor the $0.10 handling fee does.\n- An amount that depends on future events is variable consideration, estimated when the sale is recognized. Panda's experience supports a 30% redemption rate.\n\n| | Coupons | Cost per coupon | Reduction of revenue |\n|---|--:|--:|--:|\n| Expected redemptions, 100,000 × 30% | 30,000 | $1.10 | $33,000 |\n| Redeemed by December 31 (part of the 30,000) | 10,000 | $1.10 | Not the measure |\n\nRevenue is $800,000 - $33,000 = $767,000. Panda updates the estimate at each reporting date as redemptions come in. That is why the answer is $767,000. See [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "followups": [
+        "When would a payment to Polar be a selling expense?",
+        "What if Panda had no redemption history?",
+        "How does a slotting fee compare with these coupons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the payments.** The $1.00 reimbursement and the $0.10 handling fee buy no distinct good or service from Polar, so both reduce the transaction price.\n2. **Cost per coupon.** $1.00 + $0.10 = $1.10.\n3. **Estimate redemptions.** Experience shows 30%: 100,000 × 30% = 30,000 coupons.\n4. **Estimate the total payment.** 30,000 × $1.10 = $33,000.\n5. **Set aside actual redemptions.** The 10,000 redeemed by December 31 are part of the 30,000 expected, not the measure.\n6. **Compute revenue.** $800,000 - $33,000 = $767,000.\n\nThe answer is $767,000.\n\nOn the exam, when a payment to a customer depends on how many shoppers act, estimate it like any variable consideration and deduct the whole estimate when the sale is recognized, not just what has been paid so far.",
+      "followups": [
+        "What would revenue be if 50% were expected to redeem?",
+        "What if Panda paid consumers directly instead of Polar?",
+        "How would Panda record the coupons redeemed by December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00535.mcq-explain-choices": 1,
+    "MCQ-BAR-00535.mcq-concept": 1,
+    "MCQ-BAR-00535.mcq-steps": 1
+  }
+}

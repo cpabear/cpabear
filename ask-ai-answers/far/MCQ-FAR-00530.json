@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00530",
+  "hash": "0ed9541ebf1b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. In a consignment, Bear keeps control of the units until Polar sells them to end customers, so Bear's revenue follows Polar's sales: 60 units × $500.\n\n**$18,000.** This is the cash Polar has remitted: 40 units × $500 × 90%. Bear recognizes revenue when Polar sells to the end customer, paid or not. The $9,000 still due for the other 20 units sold (20 × $500 × 90%) is a receivable.\n\n**$27,000.** This reports revenue net of Polar's 10% commission: $30,000 × 90%. Bear is the one selling to the end customers, through Polar, so it reports the full $30,000 as revenue and the $3,000 commission as a selling expense.\n\n**$30,000.** This is the answer: 60 × $500 = $30,000.\n\n**$50,000.** This treats the shipment of 100 units to Polar as a sale: 100 × $500. Delivery to a consignee is not a sale. Polar may return unsold units and has no unconditional obligation to pay for them, so control stays with Bear.\n\nBear's cost of goods sold is 60 × $300 = $18,000, and the 40 unsold units stay in Bear's inventory at 40 × $300 = $12,000.",
+      "followups": [
+        "How does Polar report its side of the consignment?",
+        "What if Polar had to pay for all units on delivery?",
+        "Where does Bear report the units Polar still holds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "In a **consignment**, the consignor (Bear) delivers products to a dealer, the consignee (Polar), to hold until a third-party customer buys them. Delivery to the consignee is **not** a sale, because the consignor keeps control until the ultimate sale. Revenue is recognized when the consignee sells to the end customer, or when a defined holding period expires.\n\nIndicators of a consignment:\n\n- The consignor controls the product until a specified event, such as the sale to an end customer.\n- The consignor can require the product's return or transfer it to another dealer.\n- The consignee has no unconditional obligation to pay for the product.\n\nPolar may return any unsold units and pays only for units it sells, so Bear's shipment is a consignment. Bear reports the full selling price as revenue and Polar's commission as a selling expense.\n\nFor Year 1:\n\n| Item | Amount |\n|---|---:|\n| Revenue (60 × $500) | $30,000 |\n| Commission expense (10% × $30,000) | $3,000 |\n| Cost of goods sold (60 × $300) | $18,000 |\n| Inventory still on consignment (40 × $300) | $12,000 |\n\nThe $18,000 of cash remitted does not decide revenue. See [Consignment Arrangements](/far/special-topics-and-transactions/revenue-recognition#consignment-arrangements).",
+      "followups": [
+        "How is a consignment different from a bill-and-hold?",
+        "Does Polar report the units as its inventory?",
+        "What journal entry records Bear's revenue from Polar's sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00530.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the arrangement.** Polar may return unsold units and pays only for what it sells, so this is a consignment. The shipment to Polar is not a sale.\n2. **Find the units sold to end customers.** 60 by December 31, Year 1.\n3. **Compute revenue at the full price.** 60 × $500 = $30,000.\n4. **Separate the commission.** 10% × $30,000 = $3,000, a selling expense, not a reduction of revenue.\n5. **Ignore the cash for revenue.** Polar remitted $18,000 for 40 units (40 × $500 × 90%). The $27,000 - $18,000 = $9,000 owed for the other 20 units is a receivable.\n6. **Finish the related amounts.** Cost of goods sold: 60 × $300 = $18,000. Inventory on consignment: 40 × $300 = $12,000.\n\nOn the exam, consignment revenue counts the units the consignee has sold, at the end customer's price.",
+      "followups": [
+        "What is Bear's gross profit on the consignment?",
+        "What if Polar had sold all 100 units?",
+        "What entry does Bear record when shipping to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00530.mcq-explain-choices": 1,
+    "MCQ-FAR-00530.mcq-concept": 1,
+    "MCQ-FAR-00530.mcq-steps": 1
+  }
+}

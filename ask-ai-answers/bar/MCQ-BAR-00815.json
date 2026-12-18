@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00815",
+  "hash": "b9b60c0c2811",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00815.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overfunded by $1,500,000.\" The plan's funded status compares net assets available for benefits with the actuarial present value of accumulated plan benefits at the same date: $24,000,000 - $22,500,000 = $1,500,000 overfunded at December 31, Year 3.\n\n**Underfunded by $2,000,000.** This uses the $26,000,000 projected benefit obligation: $24,000,000 - $26,000,000. The projected benefit obligation, with future salary increases, is what Panda uses in its own statements under ASC 715. The plan measures accumulated plan benefits, based on service and pay to date.\n\n**Underfunded by $1,500,000.** This compares the obligation with net assets at the beginning of the year: $21,000,000 - $22,500,000. The funded status compares the two amounts at the same date, and the obligation is as of December 31, Year 3.\n\n**Overfunded by $1,500,000.** This is the answer. Accumulated plan benefits are $11,000,000 + $9,500,000 + $2,000,000 = $22,500,000, and net assets at the same date are $24,000,000.\n\n**Overfunded by $3,500,000.** This counts only the vested benefits, $11,000,000 + $9,500,000 = $20,500,000: $24,000,000 - $20,500,000. Accumulated plan benefits also include nonvested benefits.",
+      "followups": [
+        "Why does the plan use accumulated rather than projected benefits?",
+        "What are the three categories of accumulated plan benefits?",
+        "What if Panda measured benefits at January 1, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00815.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a defined benefit plan's statements show its funded status.\n\nThe idea: the plan's statements answer one question for participants: are there enough assets to pay the benefits earned so far? The answer comes from setting two amounts side by side, at the same date.\n\nThe rule:\n\n- **Net assets available for benefits** come from the statement of net assets.\n- **Accumulated plan benefits** are the future benefits attributable to employees' service to date, at their actuarial present value. They are reported in three categories: vested benefits of participants currently receiving payments, other vested benefits, and nonvested benefits. All three count.\n- The **funded status** is the difference at the same date. Net assets above the obligation mean the plan is overfunded; below it, underfunded.\n\n| Panda Industries Pension Plan, December 31, Year 3 | Amount |\n|---|---:|\n| Vested benefits, participants currently receiving payments | $11,000,000 |\n| Other vested benefits | 9,500,000 |\n| Nonvested benefits | 2,000,000 |\n| Actuarial present value of accumulated plan benefits | 22,500,000 |\n| Net assets available for benefits | 24,000,000 |\n| Overfunded by | $1,500,000 |\n\nThe projected benefit obligation, which includes future salary increases, is the measure Panda uses in its own statements under ASC 715. It is not part of the plan's statements, so it does not enter the plan's funded status. See [Example: Statement of Accumulated Plan Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-accumulated-plan-benefits).",
+      "followups": [
+        "What would make this plan underfunded?",
+        "What changes accumulated plan benefits during the year?",
+        "Where may the plan present its accumulated plan benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00815.mcq-explain-choices": 1,
+    "MCQ-BAR-00815.mcq-concept": 1,
+    "MCQ-BAR-00815.mcq-remember": 1
+  }
+}

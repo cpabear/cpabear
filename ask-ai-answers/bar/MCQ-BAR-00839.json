@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00839",
+  "hash": "088f19e5730f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,900,000. Net expense is the function's expenses less its program revenues: $9,000,000 - ($600,000 + $1,500,000 + $2,000,000) = $9,000,000 - $4,100,000 = $4,900,000.\n\n**$2,900,000.** This takes the $2,000,000 of depreciation out of expenses: ($9,000,000 - $2,000,000) - $4,100,000. The statement of activities is on the full accrual basis, so depreciation is an expense of the function that uses the assets.\n\n**$3,100,000.** This treats the gasoline tax as program revenue: $9,000,000 - ($4,100,000 + $1,800,000). All taxes are general revenues, even a tax state law dedicates to road maintenance. The gasoline tax is reported with the other taxes, below the functions.\n\n**$4,900,000.** This is the answer. Public works has three kinds of program revenue: charges for services ($600,000), an operating grant ($1,500,000), and a capital grant ($2,000,000).\n\n**$6,900,000.** This leaves out the federal bridge grant: $9,000,000 - ($600,000 + $1,500,000). A grant restricted to the capital purposes of a function is program revenue of that function, reported in the capital grants and contributions column.",
+      "followups": [
+        "Where does the gasoline tax appear in the statement?",
+        "Why isn't a dedicated tax program revenue?",
+        "When are investment earnings program revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net (expense) revenue format of the statement of activities, which shows what each function costs the taxpayers.\n\nThe idea: for each function, the statement starts with its expenses and subtracts the revenues the function brings in itself or receives specifically for its purposes. What is left, the net expense, is the part that taxes and other general revenues must cover.\n\nThe rule: program revenues fall in three columns. Charges for services are exchange revenues directly related to the function. Operating grants and contributions are restricted to its operating purposes, and capital grants and contributions to its capital purposes. Everything else, including every tax, is a general revenue, reported below the functions.\n\n| Public works item | Amount | Where it goes |\n|---|---:|---|\n| Expenses, including depreciation | $9,000,000 | Expenses |\n| Permits and inspections | 600,000 | Charges for services |\n| State road maintenance grant | 1,500,000 | Operating grants and contributions |\n| Federal bridge grant | 2,000,000 | Capital grants and contributions |\n| Gasoline tax | 1,800,000 | General revenues |\n\nNet expense is $9,000,000 - ($600,000 + $1,500,000 + $2,000,000) = $4,900,000. Expenses are on the full accrual basis, so the $2,000,000 of depreciation stays in. The gasoline tax, though dedicated to roads, helps cover the net expense from below, with the other general revenues. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
+      "followups": [
+        "How are fines classified in the statement of activities?",
+        "What comes after general revenues on the statement?",
+        "What does a function with net revenue usually look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00839.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with full accrual expenses.** $9,000,000, with the $2,000,000 of depreciation kept in.\n2. **Classify each inflow.**\n   - Permits and inspections, $600,000: charges for services.\n   - State road maintenance grant, $1,500,000: an operating grant.\n   - Federal bridge grant, $2,000,000: a capital grant.\n   - Gasoline tax, $1,800,000: a tax, so a general revenue.\n3. **Add the program revenues.** $600,000 + $1,500,000 + $2,000,000 = $4,100,000.\n4. **Subtract.** $9,000,000 - $4,100,000 = $4,900,000 of net expense.\n\nThe answer is $4,900,000.\n\nOn the exam, sort out the taxes first: no tax is ever program revenue, however narrowly it is dedicated. Then confirm that the expenses include depreciation, since the statement of activities is on the full accrual basis. Those two checks rule out two of the wrong choices.",
+      "followups": [
+        "What if the bridge grant could be used for anything?",
+        "Is depreciation of the streets part of public works?",
+        "How does net expense lead to the change in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00839.mcq-explain-choices": 1,
+    "MCQ-BAR-00839.mcq-concept": 1,
+    "MCQ-BAR-00839.mcq-steps": 1
+  }
+}

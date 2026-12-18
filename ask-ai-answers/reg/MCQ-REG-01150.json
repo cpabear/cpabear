@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01150",
+  "hash": "e81f15203f8d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Ivy dies, and her interest passes to her estate.\" Under §706(c)(2), a partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death, and not for a partner whose interest continues.\n\n**Ivy dies.** This is the answer. Death ends Ivy's entire interest, even though her estate succeeds to it, so Grizzly's year closes for her on the date of death. Her share of Grizzly's items for the short period ending then goes on her final return, without waiting for Grizzly's year to end on September 30.\n\n**Ivy sells half of her interest.** A sale closes the year only when it is a sale of the partner's entire interest. After selling half, Ivy is still a partner, so she keeps reporting her share in her tax year in which Grizzly's year ends.\n\n**Ivy gives one-third of her interest to her son.** A gift of part of an interest does not close the year either. Ivy keeps two-thirds of her interest and reports on Grizzly's normal schedule.\n\n**A new partner joins.** Ivy's share falls from 30% to 20%, but her interest continues. The year does not close for a partner whose share shrinks when a new partner joins.\n\nThe test is one question: did the event end Ivy's whole interest? Only her death did. A partial sale, a partial gift, and a smaller share all leave her a partner, so the general timing rule still applies.",
+      "followups": [
+        "What goes on Ivy's final return if she dies in November?",
+        "Would a liquidation of Ivy's whole interest close the year?",
+        "How can a sale put 15 months on one return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exception to the timing rule for a partner who leaves. Normally a partner reports his or her share of partnership items in the partner's tax year in which the partnership's year ends. A partner who leaves the partnership altogether does not wait for that: the partnership's year closes for that partner on the day the interest ends.\n\nThe rule (§706(c)(2)): the partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share for the short period ending on that date goes on the partner's return for the year that includes the date. The year does not close for a partner who sells or gives away only part of an interest, or whose share shrinks when a new partner joins; that partner keeps reporting on the normal schedule. With a fiscal-year partnership, closing the year can put more than 12 months of partnership income on one return.\n\nApplied to Ivy: her death ends her entire interest, so Grizzly's year closes for her then, and her share through the date of death goes on her final return. Selling half, giving away one-third, or having her share cut to 20% each leaves her a partner, so none of them closes the year.\n\nSee [When a Partner's Entire Interest Ends](/reg/taxation-of-individuals/pass-through-entity-reporting#when-a-partners-entire-interest-ends).",
+      "followups": [
+        "How does the normal timing rule work with a fiscal year?",
+        "What if Ivy sold her entire interest on December 31?",
+        "Does the year close for the partners who remain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01150.mcq-explain-choices": 1,
+    "MCQ-REG-01150.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00610",
+  "hash": "8da79205da7a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,125; $0. Jon's $7,500 of basis is spread over all of his traditional IRAs: $142,500 at year-end plus the $7,500 converted, or $150,000. Basis is $7,500 ÷ $150,000 = 5% of that, so 5% × $7,500 = $375 of the conversion is tax free and $7,125 is taxable. The 10% additional tax does not apply to a conversion.\n\n**$0; $0.** This treats the conversion as all basis, as it would be if Jon had no other traditional IRA. The pro rata ratio counts the pretax rollover IRA too, so most of what he converted is treated as pretax money.\n\n**$7,125; $0.** This is the answer. Code 2 on the Form 1099-R reflects that, although Jon is under 59½, the additional tax does not apply.\n\n**$7,125; $713.** This applies the 10% additional tax: 10% × $7,125 = $712.50, or $713. A conversion to a Roth IRA is not subject to the additional tax, whatever the owner's age.\n\n**$7,500; $0.** This ignores Jon's basis. His nondeductible contribution gave him $7,500 of basis, and a share of it, $375, is allocated to the conversion.\n\nThis is the \"backdoor\" Roth trap: the strategy is nearly tax free only for a taxpayer with no other pretax IRA money. The basis not used, $7,500 - $375 = $7,125, stays with Jon's rollover IRA and carries forward on Form 8606.",
+      "followups": [
+        "Can Jon undo the conversion if he regrets it?",
+        "Would a 401(k) balance count in the ratio?",
+        "What does code 2 in box 7 mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a Roth conversion is taxed, and why the pro rata rule spoils a \"backdoor\" Roth for someone with other pretax IRA money.\n\nA Roth conversion moves money from a traditional IRA to a Roth IRA. It is taxed like a distribution from the traditional IRA: the converted amount is taxable except for its share of basis, figured with the same pro rata ratio as any distribution, with the conversion added to the year-end value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs.\n\nTwo things set a conversion apart from an ordinary early distribution:\n\n| Owner under 59½ | Early distribution | Roth conversion |\n|---|---|---|\n| Taxable amount | The part not covered by the pro rata share of basis | Same |\n| 10% additional tax | Yes, unless an exception applies | No (code 2 on Form 1099-R) |\n\nAnd a conversion is final: since 2018, it can no longer be recharacterized back to a traditional IRA.\n\nIn a backdoor Roth, a taxpayer whose income is too high for a Roth contribution makes a nondeductible traditional contribution and converts it. With no other traditional IRA money, the conversion is nearly all basis. Jon's $142,500 rollover IRA dilutes his basis: $7,500 ÷ ($142,500 + $7,500) = 5%, so only $375 of the conversion is tax free, $7,125 is taxable, and no additional tax applies. See [Roth Conversions](/reg/taxation-of-individuals/how-to-review-form-1040#roth-conversions).",
+      "followups": [
+        "How could Jon have made the conversion nearly tax free?",
+        "What happens to Jon's unused $7,125 of basis?",
+        "What if the rollover IRA were worth only $7,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00610.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis.** The $7,500 nondeductible contribution.\n2. **Build the denominator.** Year-end value of all traditional IRAs, $142,500 (the new IRA is empty after the conversion), plus the $7,500 converted: $150,000.\n3. **Compute the ratio.** $7,500 ÷ $150,000 = 5%.\n4. **Find the tax-free part.** 5% × $7,500 = $375.\n5. **Find the taxable part.** $7,500 - $375 = $7,125.\n6. **Check the additional tax.** A conversion is not subject to the 10% additional tax, even at age 40, and code 2 says so: $0.\n7. **Answer in the order asked.** $7,125; $0.\n\nThe basis left over, $7,500 - $375 = $7,125, carries forward on Form 8606.\n\nOn the exam, a backdoor Roth question often mentions the pretax IRA in a sentence of its own. Find every traditional, SEP, and SIMPLE IRA before you compute the ratio.",
+      "followups": [
+        "What if Jon had no rollover IRA at all?",
+        "Would the answer change if Jon were 62?",
+        "Does a SEP IRA count in the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00610.mcq-explain-choices": 1,
+    "MCQ-REG-00610.mcq-concept": 1,
+    "MCQ-REG-00610.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00688",
+  "hash": "9d6470befc95",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. The fictitious sales misstate the Year 1 records, a condition that existed at year-end, so they are reversed. The February market decline is a new condition and is not recognized.\n\n**$0.** This treats both discoveries as new events. The fictitious sales were recorded in December, Year 1, so they misstate the Year 1 statements. Finding them after year-end does not make them a Year 2 matter.\n\n**$30,000.** This reverses the two rules: it records the market decline and leaves the fraud. The decline arose from market conditions after the balance sheet date, so it is not recognized; the fraud existed at year-end, so it is.\n\n**$45,000.** This is the answer. Grizzly reverses the $45,000 of fictitious sales and the related receivables. No cost of goods sold was recorded for them, so pretax income falls by the full $45,000.\n\n**$75,000.** This also records the $30,000 February decline: $45,000 + $30,000. The securities stay at their December 31, Year 1, fair value, because the decline reflects market conditions after year-end. Grizzly discloses it if significant and recognizes it in Year 2.\n\nThe detail that no cost of goods sold was recorded matters: had cost been recorded, reversing the sales would also reverse that cost, and income would fall by less than $45,000.",
+      "followups": [
+        "What entry reverses the fictitious sales?",
+        "What if the market decline had happened in December?",
+        "How should Grizzly disclose the decline in fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pairs a recognized subsequent event that is easy to miss with a nonrecognized one that is easy to over-apply.\n\n**Fraud during the period: recognized.** A fraud that occurred during the reporting period is a condition that existed at the balance sheet date. The December fictitious sales are in the Year 1 records, so discovering them in February, before the statements are issued, means the statements must be adjusted. Grizzly reverses the sales and the receivables behind them:\n\n```journal\nDec 31, Year 1\nDr. Sales revenue[r] 45,000\nCr. Accounts receivable[a] 45,000\n```\n\nNo cost of goods sold was recorded for the fictitious sales, so there is nothing else to reverse, and pretax income falls by $45,000.\n\n**Market decline after year-end: not recognized.** The equity securities were worth their December 31, Year 1, fair value on that date. The February decline reflects new market conditions, so it is a nonrecognized (Type II) event: the securities stay at their year-end fair value, Grizzly discloses the decline if significant, and the loss belongs to Year 2.\n\nThe test is the same for both: did the cause exist at year-end? The fraud did; the market drop did not. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
+      "followups": [
+        "Why is a fraud a condition that existed at year-end?",
+        "In which year is the $30,000 decline recognized?",
+        "How would recorded cost of goods sold change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00688.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the fictitious sales.** They were recorded in December, Year 1, so they misstate the Year 1 statements: a recognized event.\n2. **Compute their effect.** Reverse $45,000 of sales. No cost of goods sold was recorded, so pretax income falls by $45,000.\n3. **Classify the market decline.** It came from market conditions in February, Year 2: a nonrecognized event, disclosed if significant. It has no Year 1 effect.\n4. **Total.** $45,000 + $0 = $45,000.\n\nOn the exam, a fraud that occurred during the period and is found before the statements are issued adjusts them; a change in market prices after year-end does not.",
+      "followups": [
+        "What if $27,000 of cost of goods sold had been recorded?",
+        "Which receivables does Grizzly reverse?",
+        "Where does the $30,000 decline appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00688.mcq-explain-choices": 1,
+    "MCQ-FAR-00688.mcq-concept": 1,
+    "MCQ-FAR-00688.mcq-steps": 1
+  }
+}

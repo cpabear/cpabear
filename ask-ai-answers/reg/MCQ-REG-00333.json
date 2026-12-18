@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00333",
+  "hash": "eace002208cb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Property that has no class life and is not assigned to another class is 7-year property, depreciated under 200% declining balance at 2 ÷ 7 a year, with half a year in 2026: $84,000 × 2/7 × 1/2 = $12,000.\n\n**$6,000.** This uses straight-line: $84,000 ÷ 7 × 1/2. The recovery period is right, but straight-line is the method for qualified improvement property and 27.5- and 39-year real property. Seven-year property uses 200% declining balance.\n\n**$9,000.** This uses the 150% declining balance rate: $84,000 × 1.5/7 × 1/2. The 150% method is for 15- and 20-year property. Seven-year property uses 200%.\n\n**$12,000.** This is the answer. The equipment is Bear's only property for the year and went into service in June, outside the last quarter, so the half-year convention applies. The IRS table's first-year rate of 14.29% gives the same amount, apart from rounding: $84,000 × 14.29% = $12,003.60.\n\n**$16,800.** This treats the equipment as 5-year property: $84,000 × 40% × 1/2. Five-year property is a defined list, such as automobiles, computers, and office equipment. Property with no assigned class falls into the 7-year class instead.",
+      "followups": [
+        "What would the 2027 deduction be?",
+        "What else is 7-year property besides unclassified assets?",
+        "What if the equipment went into service in November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from different parts of the chapter: the recovery period for property with no assigned class, and the method that goes with it.\n\n**Recovery period.** MACRS assigns each asset a recovery period by its class. When an asset has no class life and is not assigned to any other class, it falls into a catch-all: **7-year property**, the same class as office furniture and agricultural machinery.\n\n**Method.** The method follows the recovery period:\n\n| Property | Method |\n|---|---|\n| 3-, 5-, 7-, and 10-year | 200% declining balance |\n| 15- and 20-year (other than QIP) | 150% declining balance |\n| QIP, 27.5- and 39-year | Straight-line |\n\nSo the equipment uses 200% declining balance, an annual rate of 2 ÷ 7.\n\n**Convention.** The equipment is Bear's only property for the year and went into service in June, so the mid-quarter test is not met and the half-year convention applies: the first year gets half the annual rate.\n\nPutting it together: $84,000 × 2/7 × 1/2 = $12,000. That matches the IRS table's first-year rate of 14.29% for 7-year property, apart from rounding. Bear elected out of bonus depreciation and made no Section 179 election, so nothing comes off the cost first. See [Recovery Periods](/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods).",
+      "followups": [
+        "How many tax years does 7-year property take?",
+        "What is the ADS recovery period for office furniture?",
+        "Is 7-year property eligible for bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00333.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the equipment.** No class life and no other assigned class makes it 7-year property.\n2. **Pick the method.** Seven-year property uses 200% declining balance.\n3. **Compute the annual rate.** 2 ÷ 7, about 28.57%.\n4. **Pick the convention.** It is the only property placed in service in 2026, and it went in during June, not the last quarter, so the half-year convention applies.\n5. **Check for anything that comes first.** Bear elected out of bonus depreciation and made no Section 179 election, so the full $84,000 is depreciated.\n6. **Compute.** $84,000 × 2/7 × 1/2 = $12,000.\n\nThe answer is $12,000. On the exam, keep the fraction 2/7 rather than rounding to 28.57%: $84,000 × 2/7 comes out even, at $24,000, and half of it is $12,000.",
+      "followups": [
+        "What if Bear had not elected out of bonus depreciation?",
+        "What if the equipment were 5-year property after all?",
+        "What if Bear had expensed $24,000 under Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00333.mcq-explain-choices": 1,
+    "MCQ-REG-00333.mcq-concept": 1,
+    "MCQ-REG-00333.mcq-steps": 1
+  }
+}

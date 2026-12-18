@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01830",
+  "hash": "f9ebbb687f1c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is derived tax revenue for the fuel tax and imposed nonexchange revenue for the forfeitures. GASB 33 classifies a nonexchange revenue by what gives rise to it, not by who sets it or how it must be spent.\n\n**Derived tax revenue; imposed nonexchange revenue.** This is the answer. A motor fuel tax is levied on sales of fuel, which are exchanges between dealers and their customers, so it is a derived tax revenue, like sales and income taxes. Forfeitures are assessments the county imposes on people or property, not on an exchange, so they are imposed nonexchange revenues, in the same class as property taxes, fines, and penalties.\n\n**Derived tax revenue; government-mandated.** The fuel tax half is right, but the forfeitures are not government-mandated just because a state law provides for them. A government-mandated transaction is one in which one government requires another to carry out a program and provides the money for it. The state gives Grizzly nothing here; the vehicles come from the traffickers.\n\n**Government-mandated; imposed.** This treats the fuel tax as government-mandated because the state dictates how it is spent. But the money comes from fuel buyers, not from the state, and a requirement to spend it on roads is a purpose restriction. A purpose restriction does not change the class or delay recognition.\n\n**Imposed; imposed.** This classifies the fuel tax by who sets it. Every tax is imposed by some government. What makes a tax derived is that it falls on an exchange between other parties, and fuel sales are exactly that.\n\n| Item | What it falls on | Class |\n|---|---|---|\n| Motor fuel tax | Fuel sales between dealers and customers | Derived tax revenue |\n| Forfeitures | People or property, not an exchange | Imposed nonexchange revenue |",
+      "followups": [
+        "When should Grizzly recognize the motor fuel tax revenue?",
+        "When is forfeiture revenue recognized on the accrual basis?",
+        "Is a hotel occupancy tax derived or imposed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 33 sorts nonexchange revenues into classes. In a nonexchange transaction, the government receives value without giving equal value back, and the class decides when the asset and the revenue are recognized. So the first step on any problem is to classify.\n\nThe rule is to classify by what gives rise to the revenue:\n\n- **Derived tax revenues** are taxes on exchanges between other parties: sales, income, and motor fuel taxes.\n- **Imposed nonexchange revenues** are assessments on people or property that are not tied to an exchange: property taxes, fines, penalties, and forfeitures.\n- **Government-mandated** transactions arise when one government requires another to run a program and provides the money for it.\n- **Voluntary** transactions are resources given by agreement, such as most grants and private donations.\n\nApplied here, the motor fuel tax falls on fuel sales between dealers and their customers, so it is derived, and the county recognizes it when the sales occur. The forfeitures fall on the traffickers' property, not on an exchange, so they are imposed, recognized when the county's claim becomes enforceable. Two facts in the question are beside the point: that state law provides for both, and that the fuel tax must be spent on roads. Every tax rests on some law, and a spending requirement is a purpose restriction.\n\nThe chapter's table in [The Four Classes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes) lists each class with examples.",
+      "followups": [
+        "What makes a grant voluntary rather than government-mandated?",
+        "How are fines recognized in the general fund?",
+        "Does a purpose restriction ever delay revenue recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01830.mcq-explain-choices": 1,
+    "MCQ-BAR-01830.mcq-concept": 1
+  }
+}

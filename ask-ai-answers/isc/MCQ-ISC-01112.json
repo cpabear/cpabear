@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01112",
+  "hash": "67eeeaf8fd55",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is checking a rebuilt server before returning it to service. Verifying systems before they go back into service is the final step of the containment, eradication, and recovery phase.\n\n**Running a tabletop exercise.** Tabletop exercises test the plan and train the team before an incident occurs. They belong to preparation, along with writing the plan, assigning roles, acquiring tools, and arranging outside specialists and insurance.\n\n**Correlating alerts to set an incident's scope and severity.** Monitoring alerts, analyzing logs, correlating events, and determining scope and severity are how an incident is recognized and confirmed. That is detection and analysis.\n\n**Checking a rebuilt server before returning it to service.** This is the answer. The third phase limits the damage, removes the threat, and restores operations. Its recovery activities include restoring from clean backups and verifying systems before returning them to service.\n\n**Adding a detection rule after the lessons-learned review.** This improves future detection, which makes it tempting to call it detection. But it comes out of a lessons-learned review after the incident closed, so it is post-incident activity.\n\n| Phase | Step in this question |\n|---|---|\n| Preparation | Tabletop exercise |\n| Detection and analysis | Correlating alerts to set scope and severity |\n| Containment, eradication, and recovery | Checking the rebuilt server |\n| Post-incident activity | New detection rule from the review |\n\nIn Revision 3's vocabulary, the server check falls under the Recover function.",
+      "followups": [
+        "Where does preserving evidence fit among the phases?",
+        "How do Revision 3's CSF functions map to these phases?",
+        "Why do the phases loop back in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four phases of incident response in NIST SP 800-61 Revision 2, the model textbooks most often teach.\n\nThe idea: a response has a before, a recognition, an action, and an after.\n\n| Phase | Objective | Typical activities |\n|---|---|---|\n| Preparation | Be ready before an incident | Plan, roles, tools, training, tabletop exercises |\n| Detection and analysis | Recognize and confirm an incident | Monitor alerts, analyze logs, correlate events, set scope and severity |\n| Containment, eradication, and recovery | Limit damage, remove the threat, restore operations | Isolate systems, preserve evidence, remove malware, close the vulnerability, restore from clean backups, verify systems |\n| Post-incident activity | Learn and improve | Lessons-learned review, incident report, fix gaps, update the plan and detection rules |\n\nThe phases loop: new findings during containment often send the team back to analysis.\n\nApplied to Grizzly: the tabletop exercise is preparation, correlating alerts is detection and analysis, and the new detection rule comes from the lessons-learned review, so it is post-incident activity even though it improves detection. Checking a rebuilt server before it returns to service is verification, the last step of recovery, so it belongs to containment, eradication, and recovery.\n\nRevision 3, issued in April 2025, maps that phase to the CSF 2.0 functions Respond and Recover, and the server check falls under Recover. Expect either vocabulary on the exam. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "followups": [
+        "Which CSF functions form Revision 3's preparation layer?",
+        "Where do lessons learned sit under Revision 3?",
+        "Is isolating a server containment or eradication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01112.mcq-explain-choices": 1,
+    "MCQ-ISC-01112.mcq-concept": 1
+  }
+}

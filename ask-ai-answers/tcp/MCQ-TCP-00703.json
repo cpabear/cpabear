@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00703",
+  "hash": "274d7020aeba",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000,000. The stock qualifies for a 100% exclusion, but the exclusion is capped per issuer at the greater of the dollar cap or 10 times basis, and here 10 times basis is larger.\n\n**$0.** This excludes the whole $35,000,000 gain. A 100% exclusion still stops at the per-issuer cap: the greater of $16,500,000 or 10 × $3,000,000 = $30,000,000.\n\n**$5,000,000.** This is the answer. The gain is $38,000,000 - $3,000,000 = $35,000,000. Avery held the stock from August 2025 to September 2030, more than 5 years, so the exclusion is 100%, up to the cap. The cap is the greater of the $16,500,000 dollar cap or $30,000,000, so $30,000,000 is excluded and $35,000,000 - $30,000,000 = $5,000,000 is included in gross income as long-term capital gain.\n\n**$18,500,000.** This limits the exclusion to the dollar cap: $35,000,000 - $16,500,000 = $18,500,000. The cap is the greater of the two figures, and 10 times Avery's basis is larger.\n\n**$35,000,000.** This treats the stock as failing the gross assets test, using the $50,000,000 limit for older stock against Polar's $60 million. For stock acquired after July 4, 2025, the limit is $75,000,000, so Polar's stock qualifies.\n\nThat Avery has never sold other Polar stock matters only because the cap is per issuer: none of it has been used up by earlier sales.",
+      "followups": [
+        "What if Avery's basis had been $1,000,000?",
+        "What if Polar's gross assets were $80 million?",
+        "What if Avery sold in September 2029 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the per-issuer cap on the §1202 exclusion for qualified small business stock.\n\nIn plain English, §1202 can make an enormous gain tax-free, but not without limit. For each company's stock, the excluded gain is capped at a dollar amount or at 10 times what the investor paid, whichever is larger. The 10-times-basis prong lets an investor who paid a lot for the stock exclude more than the dollar cap.\n\nThe rules for stock acquired after July 4, 2025:\n\n| Rule | Amount |\n|---|---|\n| Exclusion after 5 years | 100% |\n| Per-issuer gain cap | Greater of the indexed dollar cap or 10 × basis |\n| Gross assets limit at issuance | $75,000,000 (indexed after 2026) |\n\nApplied to Avery:\n\n| Step | Amount |\n|---|---:|\n| Gain ($38,000,000 - $3,000,000) | $35,000,000 |\n| Dollar cap (given for 2030) | 16,500,000 |\n| 10 × basis | 30,000,000 |\n| Cap (the greater) | 30,000,000 |\n| Excluded | 30,000,000 |\n| Included in gross income | $5,000,000 |\n\nPolar's $60 million of gross assets passes the $75,000,000 limit, and more than 5 years of holding earns the full percentage, so the cap is the only thing that keeps gain in income. That is why the answer is $5,000,000. See [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
+      "followups": [
+        "What is the per-issuer cap for older stock?",
+        "Is the excluded gain taxed under the AMT?",
+        "What kinds of businesses cannot issue QSBS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00703.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm QSBS.** Newly issued stock of a domestic C corporation in manufacturing, meeting the active business requirement. Gross assets of $60 million are within the $75,000,000 limit for stock issued after July 4, 2025.\n2. **Find the percentage.** August 2025 to September 2030 is more than 5 years: 100%.\n3. **Compute the gain.** $38,000,000 - $3,000,000 = $35,000,000.\n4. **Compute the per-issuer cap.** The greater of the $16,500,000 dollar cap or 10 × $3,000,000 = $30,000,000: $30,000,000.\n5. **Compute the exclusion.** The lesser of the $35,000,000 gain or the $30,000,000 cap: $30,000,000.\n6. **Find the amount included.** $35,000,000 - $30,000,000 = $5,000,000, long-term capital gain.\n\nAnswer: $5,000,000.\n\nCompute both prongs of the cap every time. The question supplies the dollar cap so you can compare it, and the larger one wins.",
+      "followups": [
+        "What if the gain were only $25,000,000?",
+        "Does the cap apply per year or per issuer?",
+        "What if Avery had sold some Polar stock earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00703.mcq-explain-choices": 1,
+    "MCQ-TCP-00703.mcq-concept": 1,
+    "MCQ-TCP-00703.mcq-steps": 1
+  }
+}

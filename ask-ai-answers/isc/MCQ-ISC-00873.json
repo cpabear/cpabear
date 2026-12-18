@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00873",
+  "hash": "8e81bab22ca6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00873.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. Each sampled change is checked against every part of the policy: approval before deployment, test results in the ticket, and deployment by the release manager, with the emergency procedure as the one designed exception.\n\n**1.** This finds only one of the three exceptions, usually change 2, approved on April 9 for a change deployed on April 7. Testing only authorization stops there, but the policy has three requirements: change 3 also lacks test results, and change 5 was deployed by its own developer.\n\n**2.** This finds two of the three exceptions and misses one, most often change 3. Change 3 was approved before deployment and deployed by the release manager, so it looks clean at a glance. But with no test results in the ticket, there is no evidence that the required testing happened.\n\n**3.** This is the answer. Change 2 is an authorization exception, change 3 a testing exception, and change 5 a segregation of duties exception. Changes 1 and 6 meet every requirement, and change 4 followed the emergency procedure.\n\n**4.** This also counts change 4, because its approval came after deployment or because a developer deployed it. Both are what Grizzly's emergency procedure allows: deployment through the temporary, logged emergency account and approval by the next business day.\n\n| Change | Approved before deployment? | Tested? | Deployed by release manager? | Exception? |\n|---|---|---|---|---|\n| 1 | Yes | Yes | Yes | No |\n| 2 | No, April 9 after April 7 | Yes | Yes | Yes |\n| 3 | Yes | No evidence | Yes | Yes |\n| 4 | Emergency, next business day | Yes | Emergency account | No |\n| 5 | Yes | Yes | No, the developer | Yes |\n| 6 | Yes | Yes | Yes | No |",
+      "followups": [
+        "What if change 4 had no ticket at all?",
+        "Why draw the sample from the production change log?",
+        "Is approval after testing but before deployment fine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00873.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an auditor tests change control policies across a sample of changes.\n\nThe idea: a change control policy usually has several requirements, and each sampled change must meet all of them. An auditor who checks only one requirement per change, or who treats every after-the-fact approval as a failure, miscounts.\n\nThe rule: the chapter lists the policies to test, including acceptance criteria, authorization (approval by an appropriate person before deployment), code review, testing (required tests performed and results documented), logging and monitoring, segregation of duties (the person who writes a change is not the one who approves and deploys it), and access restrictions. Emergency changes are the designed exception: a temporary, logged emergency account and formal approval after the fact within a set period.\n\nApplied to Grizzly's sample, check each change against the three requirements:\n\n- Change 2 was approved two days after deployment: an authorization exception.\n- Change 3 has no test results in its ticket: a testing exception.\n- Change 5 was deployed by its own developer: a segregation of duties exception.\n- Change 4 was deployed by a developer and approved the next business day, but through the emergency procedure, so it is not an exception.\n- Changes 1 and 6 meet every requirement.\n\nThat is 3 exceptions. Drawing the sample from the production change log rather than from tickets also lets the auditor find changes that never had a ticket.\n\nSee [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "followups": [
+        "What does a code review policy add to testing?",
+        "How would I test the emergency policy's operation?",
+        "Why do approval dates matter in an authorization test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00873.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the policy's requirements.** Approval before deployment, test results in the ticket, and deployment by the release manager. An emergency change may be deployed by the developer through the emergency account and approved by the next business day.\n2. **Check change 1.** Approved March 2, deployed March 5, tested, deployed by the release manager: no exception.\n3. **Check change 2.** Approved April 9, deployed April 7, so the approval came 2 days after deployment. Exceptions so far: 1.\n4. **Check change 3.** No test results in the ticket. Exceptions so far: 2.\n5. **Check change 4.** An emergency, deployed through the emergency account on June 7 and approved on June 8, the next business day. Allowed: no exception.\n6. **Check change 5.** A normal change deployed by the developer who wrote it. Exceptions so far: 3.\n7. **Check change 6.** Approved October 1, deployed October 8, tested, deployed by the release manager: no exception.\n\nThe answer is 3 exceptions. On the exam, check every change against every requirement in turn, and read the emergency rules before counting an after-the-fact approval as an exception.",
+      "followups": [
+        "Would same-day approval before deployment be acceptable?",
+        "What if change 6 lacked the application owner's approval?",
+        "How does a walkthrough differ from this sample test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00873.mcq-explain-choices": 1,
+    "MCQ-ISC-00873.mcq-concept": 1,
+    "MCQ-ISC-00873.mcq-steps": 1
+  }
+}

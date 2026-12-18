@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00176",
+  "hash": "661deae15fbc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a payment saved with no payment date. PaymentDate has a data type and nothing else, so it may be NULL; every other field in the definition is protected.\n\n**A payment recorded for a vendor that does not exist.** VendorID is declared `NOT NULL REFERENCES Vendors (VendorID)`, and foreign key enforcement is on, so the database refuses any VendorID that is not in Vendors. That is referential integrity.\n\n**A payment saved with no payment date.** This is the answer. `PaymentDate DATE` has no `NOT NULL`, so an insert can leave the date out and the row is saved with NULL. A payment with no date cannot be assigned to a period, so it escapes a cutoff test of disbursements and the search for unrecorded liabilities, which selects payments made after year-end.\n\n**A payment that reuses an existing payment number.** PaymentID is the `PRIMARY KEY`, so a second row with the same number is refused. That is entity integrity.\n\n**A payment entered as a negative amount.** `CHECK (Amount > 0)` refuses zero and negative amounts, and `NOT NULL` refuses a missing one. That is domain integrity for Amount.\n\nThe fix is `PaymentDate DATE NOT NULL`, once any payments already missing a date are corrected.",
+      "followups": [
+        "Why fix existing NULL dates before adding NOT NULL?",
+        "Would a DEFAULT on PaymentDate be a good fix?",
+        "Which query finds payments already missing a date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to read a schema the way an examiner does: field by field, asking which integrity rule each constraint applies, and which field has none.\n\nA database enforces only what is written into the table definition. Panda's Payments table maps to the chapter's rules like this:\n\n| Field | Declaration | Rule applied |\n|---|---|---|\n| PaymentID | `PRIMARY KEY` | Entity integrity: unique, never NULL |\n| VendorID | `NOT NULL REFERENCES Vendors` | Referential integrity, and required |\n| PaymentDate | `DATE` only | Data type only: may be NULL |\n| Amount | `NOT NULL CHECK (Amount > 0)` | Domain integrity: required and positive |\n\nRead down the last column and the gap stands out. PaymentDate has a data type, which governs what kind of value it holds, but nothing requires a value at all. In the chapter's table of constraints, `NOT NULL` is the rule that prevents \"an invoice with no date, which escapes period cutoff,\" and the same holds for a payment.\n\nSo the error the design still lets through is a payment saved with no payment date. A payment like that cannot be assigned to a period, so it slips past a disbursements cutoff test and the search for unrecorded liabilities. The fix is `PaymentDate DATE NOT NULL`, after any payments already missing a date are corrected. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
+      "followups": [
+        "Would a CHECK on PaymentDate stop a NULL?",
+        "What does foreign key enforcement add to REFERENCES?",
+        "What would the chapter's full Invoices definition refuse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00176.mcq-explain-choices": 1,
+    "MCQ-ISC-00176.mcq-concept": 1,
+    "MCQ-ISC-00176.mcq-remember": 1
+  }
+}

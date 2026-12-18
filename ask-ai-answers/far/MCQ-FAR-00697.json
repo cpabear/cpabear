@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00697",
+  "hash": "4b92851383a5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $126,795. The income approach discounts the license's cash flows at the rate market participants would use, 10%, and the cash flows come at the end of each year, so the ordinary annuity factor applies: $40,000 × 3.169865 = $126,795.\n\n**$126,795.** This is the answer: four end-of-year cash flows of $40,000, discounted at the 10% market rate.\n\n**$132,485.** This discounts at Panda's own 8% incremental borrowing rate: $40,000 × 3.312127 = $132,485. Fair value uses market participants' assumptions, including the return they would require for the risk of these cash flows. Panda's borrowing rate is entity-specific.\n\n**$139,474.** This uses the 10% annuity due factor: $40,000 × 3.486852 = $139,474. An annuity due assumes each cash flow arrives at the start of a period. These cash flows arrive at the end of each year, so the ordinary annuity factor is the right one.\n\n**$160,000.** This adds up the cash flows without discounting them: 4 × $40,000 = $160,000. The income approach converts future amounts to a single present value, and cash received in later years is worth less today.\n\nPanda's 8% borrowing rate is there to distract: it plays no part in a market-based measurement.",
+      "followups": [
+        "What if the cash flows came at the start of each year?",
+        "How does the expected present value technique differ?",
+        "What other techniques fall under the income approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the income approach, which converts future amounts, such as cash flows or earnings, to a single present value. Its techniques include discounted cash flow models, option pricing models, and the multi-period excess earnings method.\n\nThe idea: a buyer of the license would pay today what its future cash flows are worth now, given their risk. Two choices set the number:\n\n- **The rate.** Fair value is market-based, so the cash flows are discounted at the rate market participants would require for their risk, here 10%. Panda's own incremental borrowing rate is entity-specific and is not used.\n- **The timing.** Cash flows at the end of each period call for the ordinary annuity factor. The annuity due factor is for cash flows at the start of each period.\n\nFor Panda's license, the 10% rate and the end-of-year timing pick out one factor from the table, the 4-period ordinary annuity factor at 10%:\n\n$40,000 × 3.169865 = $126,795\n\nThat is why the answer is $126,795. The chapter's patent example works the same way: $50,000 a year for 5 years at 8% is $50,000 × 3.99271 = $199,636. See [Income Approach](/far/special-topics-and-transactions/fair-value-measurement#income-approach).",
+      "followups": [
+        "Where does the 10% market rate come from?",
+        "Is an option pricing model really an income approach technique?",
+        "What if the cash flows were uncertain in amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00697.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the approach.** Panda converts future cash flows to a present value, so this is the income approach.\n2. **Choose the rate.** Market participants would discount at 10%. Panda's 8% borrowing rate is entity-specific, so it is out.\n3. **Choose the factor.** The $40,000 arrives at the end of each year for 4 years, an ordinary annuity. The 4-period ordinary annuity factor at 10% is 3.169865.\n4. **Discount.** $40,000 × 3.169865 = $126,794.60, or $126,795 rounded.\n5. **Check it against the undiscounted total.** The four cash flows add up to 4 × $40,000 = $160,000, and their present value must be well below that.\n\nThe answer is $126,795.\n\nOn the exam, when a table offers two rates and two kinds of annuity, settle the rate (whose assumptions?) and the timing (start or end of each period?) before you pick a factor.",
+      "followups": [
+        "How is the annuity factor computed without a table?",
+        "Would a higher risk premium raise or lower fair value?",
+        "What if the license lasted 5 years instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00697.mcq-explain-choices": 1,
+    "MCQ-FAR-00697.mcq-concept": 1,
+    "MCQ-FAR-00697.mcq-steps": 1
+  }
+}

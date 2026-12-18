@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00182",
+  "hash": "8e6925bd9e78",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,800. From the first payment, each annuity payment is split by the exclusion ratio into a tax-free return of the investment and a taxable part.\n\n**$0.** This treats the payments as a tax-free return of the investment until Casey recovers the $120,000. Annuity payments do not work that way: the exclusion ratio splits every payment from the start.\n\n**$4,800.** This is the answer. The exclusion ratio is the investment in the contract over the expected return: $120,000 ÷ $200,000 = 60%. So $1,000 × 60% = $600 of each payment is tax-free and $400 is taxable, and 12 payments give $400 × 12 = $4,800 of ordinary income.\n\n**$7,200.** This is the tax-free part: $600 × 12 = $7,200. The exclusion ratio gives the share of each payment that is excluded, not the share that is taxed.\n\n**$12,000.** This taxes every payment in full, as if Casey had no investment in the contract. Casey bought the annuity with after-tax money, so part of each payment returns it.",
+      "followups": [
+        "What happens once Casey recovers the full $120,000?",
+        "How are withdrawals taxed before an annuity is annuitized?",
+        "Why rarely buy an annuity inside an IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exclusion ratio, the rule that taxes payments from a nonqualified annuity.\n\nIn plain English, Casey paid $120,000 of after-tax money for the contract, so getting that money back should not be taxed, while the rest of what the contract pays is income. Rather than returning the investment first, the law spreads it over the payments Casey is expected to receive, so each payment is part return of investment and part income.\n\nThe rule from the chapter: each annuity payment is partly a tax-free return of the investment under the **exclusion ratio**, the investment in the contract divided by the expected return. Once the full investment has been recovered, every later payment is fully taxable.\n\n| Item | Amount |\n|---|---:|\n| Investment in the contract | $120,000 |\n| Expected return under the IRS tables | $200,000 |\n| Exclusion ratio | 60% |\n| Tax-free part of each $1,000 payment | $600 |\n| Taxable part of each payment | $400 |\n| Taxable this year (12 payments) | $4,800 |\n\nSo the answer is $4,800, and Casey recovers $7,200 of the investment tax-free this year. See [Annuities](/tcp/personal-financial-planning/#annuities).",
+      "followups": [
+        "How many years until Casey recovers the $120,000?",
+        "How do cash value withdrawals differ from annuity payments?",
+        "Is the taxable part ordinary income or capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00182.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the investment in the contract.** $120,000 paid with after-tax money.\n2. **Find the expected return.** $200,000 under the IRS tables.\n3. **Compute the exclusion ratio.** $120,000 ÷ $200,000 = 60%.\n4. **Split one payment.** Tax-free: $1,000 × 60% = $600. Taxable: $1,000 - $600 = $400.\n5. **Count the payments.** Payments start in January, so Casey receives 12 this year.\n6. **Compute the taxable total.** $400 × 12 = $4,800.\n7. **Check that the investment is not used up.** Casey recovers $600 × 12 = $7,200 this year, far less than $120,000, so the ratio applies to every payment.\n\nAnswer: $4,800.\n\nExam tip: once you have the exclusion ratio, check which side the question asks for. The excluded amount is a ready-made distractor.",
+      "followups": [
+        "What if payments had started in July?",
+        "What if Casey had paid $150,000 for the contract?",
+        "In which year do Casey's payments become fully taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00182.mcq-explain-choices": 1,
+    "MCQ-TCP-00182.mcq-concept": 1,
+    "MCQ-TCP-00182.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00618",
+  "hash": "6c57246a6e17",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. The acquisition method remeasures what Bear bought, Polar's land, at fair value, and leaves Bear's own land where it was.\n\n**$600,000.** This adds the two carrying amounts, $400,000 + $200,000. Polar's $200,000 is an old book value from 10 years ago. Bear has just bought that land at today's price, so it enters the consolidated balance sheet at its $350,000 fair value.\n\n**$750,000.** This is the answer. Bear's own land stays at its $400,000 carrying amount, and Polar's land comes in at its $350,000 acquisition-date fair value: $400,000 + $350,000 = $750,000.\n\n**$800,000.** This swaps the roles of the two companies: Bear's land at its $600,000 fair value and Polar's at its $200,000 carrying amount, $600,000 + $200,000. Only the acquiree's assets are remeasured.\n\n**$950,000.** This puts both parcels at fair value, $600,000 + $350,000. Bear bought nothing of its own in the deal, so its land stays at its $400,000 carrying amount.\n\nThe $600,000 fair value of Bear's land and the date Polar bought its land are there to distract. Neither enters the answer, and the $900,000 price matters for goodwill, not for land.",
+      "followups": [
+        "Would the answer change if Bear bought only 80% of Polar?",
+        "What if Polar's land were worth less than its carrying amount?",
+        "Where does the $150,000 land step-up go in the elimination entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the central idea of the acquisition method: an acquisition is a purchase, and a purchase is recorded at today's prices.\n\nWhen Bear obtains control of Polar, the consolidated statements treat Bear as having bought Polar's identifiable assets and assumed its liabilities. So the identifiable assets acquired and liabilities assumed are measured at their acquisition-date fair values, and Polar's old book values do not carry over. The acquirer, though, bought nothing of its own. Its assets stay at their carrying amounts, whatever they might be worth.\n\n| Land | Measured at | Amount |\n|---|---|---:|\n| Bear's (the acquirer's) | Carrying amount | $400,000 |\n| Polar's (the acquiree's) | Acquisition-date fair value | 350,000 |\n| Consolidated | | $750,000 |\n\nThe $150,000 by which Polar's land exceeds its book value is a step-up recorded in the consolidation worksheet; unless Polar elects pushdown accounting, its own books still show $200,000. How long Polar has held the land does not matter, because fair value is measured on the acquisition date. And Bear's $600,000 fair value is never recorded, because Bear's land was not part of any exchange.\n\nSo consolidated land is $400,000 + $350,000 = $750,000. See [The Acquisition Method](/far/special-topics-and-transactions/business-combinations#the-acquisition-method).",
+      "followups": [
+        "Are any acquired assets not measured at fair value?",
+        "How is the acquirer identified in a business combination?",
+        "What is pushdown accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the acquirer and the acquiree.** Bear paid $900,000 and gained control, so Bear is the acquirer and Polar the acquiree.\n2. **Measure the acquirer's land.** Bear's land is not part of the purchase, so it stays at its carrying amount, $400,000. Its $600,000 fair value is not used.\n3. **Measure the acquiree's land.** Polar's land is an identifiable asset acquired, measured at its acquisition-date fair value, $350,000. Its $200,000 carrying amount and its 10-year-old purchase date do not matter.\n4. **Add them.** $400,000 + $350,000 = $750,000.\n\nOn the exam, when a table gives fair values for both companies, cross out the acquirer's fair values first. Only the acquiree is remeasured.",
+      "followups": [
+        "What if Bear had paid with its own shares instead?",
+        "How is the land step-up handled in later years?",
+        "Do Polar's own books ever show the land at $350,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00618.mcq-explain-choices": 1,
+    "MCQ-FAR-00618.mcq-concept": 1,
+    "MCQ-FAR-00618.mcq-steps": 1
+  }
+}

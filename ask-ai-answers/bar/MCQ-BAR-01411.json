@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01411",
+  "hash": "66ea16f9cb1d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. A buyer's futures hedge locks in the futures price on the hedged quantity, so Bear pays $4.60 on 150,000 bushels whichever way the market moves, and the spot price on the rest.\n\n**$780,000.** This treats the futures as a gain. Bear bought futures at $4.60, a commitment to buy at that price. When the price falls to $4.20, those contracts lose $0.40 a bushel, $60,000 in all, which adds to Bear's cost. Subtracting it, $840,000 - $60,000 = $780,000, gets the sign backward.\n\n**$840,000.** This is 200,000 × $4.20, the cost at the spot price, leaving out the futures entirely. The hedge is part of the transaction: Bear must settle the $60,000 loss.\n\n**$870,000.** This prices the hedged bushels at $4.40, the spot price on the day Bear bought the futures: 150,000 × $4.40 + 50,000 × $4.20 = $870,000. A futures hedge locks in the futures price, $4.60, not the spot price at the time.\n\n**$900,000.** This is the answer: $840,000 at the spot price plus the $60,000 futures loss. Put another way, 150,000 × $4.60 = $690,000 plus 50,000 × $4.20 = $210,000.\n\nThe result shows the trade-off of a futures hedge: it protects against rising prices, but it gives up the savings when prices fall.",
+      "followups": [
+        "What if the spot price had risen to $5.00?",
+        "How does a producer hedge against falling prices?",
+        "Why did Bear hedge only part of its purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a futures hedge manages market (price) risk for a buyer of a commodity.\n\nThe idea: market risk is the risk of loss from changes in market prices. A company that must buy a commodity later fears rising prices, so it buys futures contracts now. If prices rise, the futures gain and offset the higher purchase price. If prices fall, the futures lose, offsetting the cheaper purchase. Either way, the hedged quantity costs the futures price.\n\nThe rule: net cost = quantity bought × spot price at purchase, plus the loss or minus the gain on the futures, where the gain or loss is (spot price at settlement - futures price) × hedged quantity. That always works out to the futures price on the hedged quantity and the spot price on the unhedged quantity.\n\nApplied to Bear: it hedges 150,000 of its 200,000 bushels at $4.60. The price falls to $4.20, so it buys all the corn for $840,000 and loses $0.40 × 150,000 = $60,000 on the futures. The net cost is $900,000, the same as 150,000 × $4.60 plus 50,000 × $4.20. The $4.40 spot price on the day Bear bought the futures plays no part; the hedge locks in the futures price, not the price at the time.\n\nThe chapter's Grizzly Industries oil example in [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk) shows the same lock-in when prices rise and when they fall.",
+      "followups": [
+        "Is a futures hedge sharing risk under COSO?",
+        "What does Bear give up by hedging with futures?",
+        "How would a full hedge change the net cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price all the corn at spot.** 200,000 × $4.20 = $840,000.\n2. **Find the futures result per bushel.** Bear bought at $4.60 and settles at $4.20: a loss of $0.40 a bushel.\n3. **Apply it to the hedged quantity only.** $0.40 × 150,000 = $60,000 loss.\n4. **Add the loss to the purchase cost.** $840,000 + $60,000 = $900,000.\n5. **Check with the lock-in view.** 150,000 × $4.60 = $690,000, plus 50,000 × $4.20 = $210,000, totals $900,000.\n\nThe net cost is $900,000. On the exam, ask first whether the hedger is a buyer or a seller: a buyer's futures gain when prices rise and lose when they fall.",
+      "followups": [
+        "What would the net cost be at a $5.00 spot price?",
+        "Why is the $4.40 spot price irrelevant?",
+        "What is Bear's net cost per bushel overall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01411.mcq-explain-choices": 1,
+    "MCQ-BAR-01411.mcq-concept": 1,
+    "MCQ-BAR-01411.mcq-steps": 1
+  }
+}

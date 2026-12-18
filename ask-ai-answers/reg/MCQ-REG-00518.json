@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00518",
+  "hash": "7ee04fcd2d4a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. An S corporation shareholder has no self-employment income from the corporation. Bea's salary bears payroll taxes instead, and her share of the corporation's income bears neither.\n\n**$0.** This is the answer. Bea works for Grizzly, so she is its employee. Her $70,000 salary is reported on Form W-2 and bears Social Security and Medicare taxes through payroll, half paid by Grizzly. Her $110,000 share of ordinary business income passes through on the K-1 to Schedule E, where it is subject to income tax but not self-employment tax.\n\n**$70,000.** This treats the salary as self-employment income. Wages bear Social Security and Medicare taxes through payroll withholding, with the corporation paying the employer's share, so they are not subject to SE tax as well.\n\n**$110,000.** This treats the K-1 income like a general partner's distributive share, which would be self-employment income. Income that passes through from an S corporation is not self-employment income, whatever the shareholder's role in the business.\n\n**$180,000.** This treats both the salary and the K-1 income as self-employment income: $70,000 + $110,000. It makes both of the mistakes above.\n\nThe $2,000 of interest is investment income, and the $50,000 distribution reduces Bea's stock basis. Neither is self-employment income.\n\nThis is why the IRS insists that a shareholder who works for an S corporation receive reasonable compensation as W-2 wages before taking distributions. A shareholder who paid herself too little salary could have the distributions recharacterized as wages.",
+      "followups": [
+        "What if Bea took no salary at all?",
+        "How would the answer differ if Grizzly were a partnership?",
+        "Who pays the Social Security tax on Bea's salary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation shareholder's income is taxed for Social Security and Medicare. The idea: work income bears payroll taxes once, either as wages through payroll or as self-employment tax, never both, and an S corporation's flow-through income bears neither.\n\n| Owner | What is self-employment income |\n|---|---|\n| Sole proprietor | All net profit on Schedule C |\n| General partner | Distributive share of ordinary business income plus guaranteed payments |\n| Limited partner | Only guaranteed payments for services, unless the partner plays a significant role in running the business |\n| S corporation shareholder | None |\n\nA shareholder who works for the corporation is its employee and must receive reasonable compensation as W-2 wages subject to payroll taxes. The rest of the corporation's income passes through on the K-1 and is not self-employment income at all.\n\nThat makes an S corporation a place where the line between salary and distributions matters. The IRS scrutinizes shareholder-employees who pay themselves an unreasonably low salary and take the rest as distributions to avoid payroll taxes. If it succeeds, the distributions are recharacterized as wages.\n\nFor Bea: the $70,000 salary bears payroll taxes, not SE tax. The $110,000 of ordinary business income goes on Schedule E and is not SE income. The interest is investment income, and the $50,000 distribution reduces her stock basis. Her self-employment income from Grizzly is $0. See [Self-Employment Tax by Entity](/reg/taxation-of-individuals/pass-through-entity-reporting#self-employment-tax-by-entity).",
+      "followups": [
+        "Is Bea's salary part of her QBI?",
+        "Where does Bea report the $110,000?",
+        "What does the IRS do if salary is unreasonably low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00518.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of owner.** Bea is the sole shareholder of an S corporation and works full time in it, so she is its employee.\n2. **Take the salary.** The $70,000 on Form W-2 bears Social Security and Medicare taxes through payroll. It is not self-employment income.\n3. **Take the K-1 income.** The $110,000 of ordinary business income passes through to Schedule E. For an S corporation shareholder, it is not self-employment income.\n4. **Take the rest.** The $2,000 of interest is investment income. The $50,000 distribution is not income; it reduces her stock basis.\n5. **Total.** Nothing on the list is self-employment income: $0.\n\nThe answer is $0.\n\nOn the exam, the word \"S corporation\" settles an SE tax question: the shareholder has no self-employment income from it. The wages that the shareholder must receive go through payroll instead.",
+      "followups": [
+        "What if Grizzly were a single-member LLC instead?",
+        "What if Bea did not work in the business?",
+        "What if Grizzly had an ordinary loss this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00518.mcq-explain-choices": 1,
+    "MCQ-REG-00518.mcq-concept": 1,
+    "MCQ-REG-00518.mcq-steps": 1
+  }
+}

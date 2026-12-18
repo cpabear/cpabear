@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01697",
+  "hash": "890ef2ec3b8e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Operating revenue; expenditures.\" A billing by an internal service fund for services at cost-recovery rates is an interfund service: revenue for the fund that provides it and an expenditure or expense for the fund that uses it.\n\n**Transfer in; transfer out.** A transfer is a flow of resources with nothing given in return. The parks department received printing for its $30,000, so this is an exchange between funds, not a transfer.\n\n**Noncapital subsidy; expenditures.** Under GASB 103, a subsidy comes from a party that receives no goods or services in return. The General Fund received printing, so the printing fund has earned charges for services, an operating revenue.\n\n**Operating revenue; expenses.** The printing fund's side is right, but the General Fund is a governmental fund. It uses the current financial resources measurement focus and the modified accrual basis, so it reports expenditures, not expenses.\n\n**Operating revenue; expenditures.** This is the answer. The printing fund records the billing the way the chapter's motor pool does:\n\n```journal\nDr. Due from General Fund[a] 30,000\nCr. Charges for Services[r] 30,000\n```\n\nThe General Fund records the other side:\n\n```journal\nDr. Expenditures[xp] 30,000\nCr. Due to Printing Fund[l] 30,000\n```",
+      "followups": [
+        "How would the water utility record a printing bill?",
+        "Where is the printing fund reported in the government-wide statements?",
+        "Is Bear City required to use an internal service fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an internal service fund and the fund it bills record an interfund service.\n\nThe idea: an internal service fund sells a shared service, here printing, to other departments, and the sale is recorded as if the two funds were dealing with outsiders. Each fund uses its own basis of accounting, so the two sides do not look the same.\n\nThe rule: billings for services at rates meant to recover cost are interfund services provided and used. The internal service fund, a proprietary fund on the accrual basis, records operating revenue, usually as charges for services. The paying fund records an expenditure if it is a governmental fund, such as the General Fund, or an expense if it is a proprietary fund. Neither side reports a transfer, because each gave something in return. Under GASB 103, the billing is not a subsidy either, since the General Fund received services.\n\nApplied to Bear City: the printing fund debits Due from General Fund and credits Charges for Services for $30,000, just as the chapter's motor pool does when it bills the police department. The General Fund debits Expenditures and credits Due to Printing Fund for the same amount.\n\nSee [Journal Entries](/bar/governmental-financial-statements/proprietary-funds-financial-statements#journal-entries).",
+      "followups": [
+        "How would an enterprise fund record the same printing bill?",
+        "Can an internal service fund ever be a major fund?",
+        "When does an internal service fund charge become a transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01697.mcq-explain-choices": 1,
+    "MCQ-BAR-01697.mcq-concept": 1
+  }
+}

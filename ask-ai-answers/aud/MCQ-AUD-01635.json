@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01635",
+  "hash": "6632da6ef3d8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $260,000. A cash dividend becomes a liability when the board declares it, and the auditor measures it on the shares outstanding on the record date.\n\n**$0.** This treats the dividend as a Year 2 item because the record date (January 5) and the payment (January 25) both fall in Year 2. But the legal obligation arises at declaration, December 15, Year 1. A dividend declared before year-end and paid after it is a liability at year-end.\n\n**$260,000.** This is the answer. On the record date Panda had 700,000 shares issued and 50,000 in treasury, so 650,000 shares were outstanding: 650,000 × $0.40 = $260,000.\n\n**$280,000.** This applies the rate to all 700,000 issued shares. Treasury shares are issued but not outstanding, so they receive no dividends. Including them overstates the liability by 50,000 × $0.40 = $20,000.\n\n**$520,000.** This adds the second dividend, declared January 20, Year 2. That declaration came after the balance sheet date, so it created no liability at December 31, Year 1. Because it came before the statements were issued, it may need to be disclosed as a subsequent event.\n\n| Dividend | Declared | Liability at December 31, Year 1? |\n|---|---|---|\n| First, $0.40 per share | December 15, Year 1 | Yes, $260,000 |\n| Second, $0.40 per share | January 20, Year 2 | No; consider disclosure |",
+      "followups": [
+        "What if shares were issued after the record date?",
+        "How does the auditor test dividends paid by a transfer agent?",
+        "Should the auditor check the dividend against loan covenants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a cash dividend becomes a liability and how the auditor recalculates it.\n\nThe idea: once a board declares a cash dividend, the company has a legal obligation to pay it. So the liability exists from the declaration date, whatever the record and payment dates are. And the dividend goes only to the shares in shareholders' hands on the record date.\n\nThe rule: for each declaration, the auditor reads the board minutes for the rate per share, the record date, and the payment date, and recalculates the total as the rate times the shares outstanding on the record date. Treasury shares are issued but not outstanding, so they receive no dividends. A dividend declared before year-end and paid after it is a liability at year-end. A dividend declared after year-end is not, though it may need to be disclosed as a subsequent event.\n\nApplied to Panda: the December 15 declaration came before year-end, so the dividend is a liability at December 31, Year 1, even though the record date and the payment are in Year 2. Shares outstanding on the record date are 700,000 - 50,000 = 650,000, so the liability is 650,000 × $0.40 = $260,000. The January 20 declaration is a Year 2 event, and the auditor considers whether it should be disclosed.\n\nSee [Testing Dividends](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#testing-dividends).",
+      "followups": [
+        "What if Panda issued shares between declaration and record date?",
+        "How could a loan covenant limit this dividend?",
+        "Where does the auditor find the record and payment dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01635.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the declaration date.** The board declared on December 15, Year 1, before year-end, so the dividend is a Year 1 liability.\n2. **Find the shares outstanding on the record date.** 700,000 issued - 50,000 in treasury = 650,000 shares.\n3. **Multiply by the rate.** 650,000 × $0.40 = $260,000.\n4. **Screen out later declarations.** The January 20, Year 2, dividend was declared after the balance sheet date, so it is not a Year 1 liability. Consider it for subsequent event disclosure.\n\nDividends payable are $260,000. On the exam, write down the declaration, record, and payment dates first: the declaration date decides whether there is a liability, and the record date decides how many shares it covers.",
+      "followups": [
+        "What if the board had declared on January 2, Year 2?",
+        "How would the auditor verify the 650,000 shares outstanding?",
+        "How would the auditor trace the January 25 payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01635.mcq-explain-choices": 1,
+    "MCQ-AUD-01635.mcq-concept": 1,
+    "MCQ-AUD-01635.mcq-steps": 1
+  }
+}

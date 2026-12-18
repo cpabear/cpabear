@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01468",
+  "hash": "ca9eda5e606c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01468.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is lower; more important. The degree of interaction measures how far the user entity controls the outsourced processing itself, and the less it does, the more the audit depends on the service organization's controls.\n\n**Higher; less important.** This reverses both effects. Bear gave up its central approval of changes and its review of the register, so it now does less to control the processing, not more. With Bear checking less, the processor's controls carry more of the risk.\n\n**Higher; more important.** The second half is right, but the first is not. A candidate who reads \"interaction\" as how much passes between the two organizations might think that managers sending changes straight to the processor raises it. The degree of interaction is the extent to which the user entity can, and chooses to, implement effective controls of its own over the processing, and Bear chose to drop two of them.\n\n**Lower; less important.** The first half is right, but the second does not follow. With lower interaction, Bear no longer has a practical way to catch the processor's errors, so the controls that matter sit more at the processor.\n\n**Lower; more important.** This is the answer. In Year 1, Bear authorized each change and checked the register before payment, a high degree of interaction. In Year 2 it stopped both, so its own controls address less of the risk, and its auditor depends more on the processor's controls, for example through the processor's SOC 1 report.\n\n| Year | Bear's own controls | Interaction | Processor's controls |\n|---|---|---|---|\n| Year 1 | Approval and register review | High | Less important |\n| Year 2 | Neither | Lower | More important |",
+      "followups": [
+        "What is an example of very low interaction?",
+        "When does high interaction take a provider outside AU-C 402?",
+        "How could Bear's auditor test a register review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01468.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the degree of interaction between a user entity and a service organization. In plain English: the more the user entity checks the provider's work itself, the less its auditor has to depend on the provider's controls.\n\n**The rule.** The degree of interaction is the extent to which the user entity can, and chooses to, implement effective controls of its own over the processing the service organization performs. It is high when the user entity authorizes each transaction and checks what comes back, for example by approving every payroll change before it is sent and reviewing the payroll register before payment. It is low when the service organization initiates or initially records, processes, and accounts for the transactions itself, and the user entity has no practical way to check the work. Then the controls that matter sit mostly at the service organization.\n\n**Applied here.** Bear's Year 1 practices are the chapter's own example of high interaction. In Year 2, Bear chose to stop the central approval and the register review. The processor's work did not change, but Bear's ability to catch its errors did, so the degree of interaction fell. With less of its own control over payroll, Bear's auditor depends more on the processor's controls and is more likely to need evidence about them, such as a SOC 1 Type 2 report. Bear's headcount is the same in both years and plays no part.\n\nSee [Degree of Interaction](/aud/internal-control/soc-reports#degree-of-interaction).",
+      "followups": [
+        "Why is a discretionary investment manager low interaction?",
+        "Does a broker executing Bear's ordered trades count?",
+        "Could Bear's auditor still take a substantive approach to payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01468.mcq-explain-choices": 1,
+    "MCQ-AUD-01468.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01131",
+  "hash": "a3be9b320048",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $109,750. A cost that extends an asset's useful life is capitalized, and the new book value, less salvage value, is depreciated over the revised remaining life.\n\n**$83,500.** This expenses the $30,000 overhaul and depreciates the $94,000 book value over eight years: ($94,000 - $10,000) ÷ 8 = $10,500, leaving $83,500. An extraordinary repair that extends useful life is capitalized, not expensed.\n\n**$105,000.** This capitalizes the overhaul but keeps the old six-year remaining life: ($124,000 - $10,000) ÷ 6 = $19,000 of depreciation. The overhaul added two years, so the book value is spread over eight.\n\n**$108,500.** This capitalizes the overhaul and uses eight years but ignores salvage value: $124,000 ÷ 8 = $15,500. Salvage value still limits the amount to be depreciated, so the base is $114,000.\n\n**$109,750.** This is the answer. Book value after the overhaul is $94,000 + $30,000 = $124,000; Year 5 depreciation is ($124,000 - $10,000) ÷ 8 = $14,250; and $124,000 - $14,250 = $109,750.\n\nThe $4,000 of routine servicing appears in no choice. It keeps the machine in normal operating condition, so it is a Year 5 expense.",
+      "followups": [
+        "What if Grizzly debited accumulated depreciation for the overhaul?",
+        "What if the overhaul only increased the machine's output?",
+        "How would a faster replacement part be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between keeping an asset running and making it better, and what happens to depreciation afterward. Ordinary repairs and maintenance keep an asset in normal operating condition, so they are expensed as incurred. Improvements and extraordinary repairs extend the useful life or increase capacity or efficiency, so they are capitalized.\n\nThe rule has two parts. First, capitalize the extraordinary repair, either by debiting the asset or by debiting accumulated depreciation; either way, book value rises by the cost. Second, treat the longer life as a change in estimate, applied prospectively: spread the new book value, less salvage value, over the revised remaining life. Past depreciation is not changed.\n\nFor Grizzly, straight-line depreciation through Year 4 was ($150,000 - $10,000) ÷ 10 = $14,000 a year, so book value at January 1, Year 5, was $94,000. The $30,000 overhaul extends the life, so book value becomes $124,000 and the remaining life becomes eight years. Year 5 depreciation is ($124,000 - $10,000) ÷ 8 = $14,250, and the carrying amount at year-end is $109,750. The $4,000 of routine servicing is expensed.\n\nSee [Costs After Acquisition](/far/assets/property-plant-and-equipment#costs-after-acquisition).",
+      "followups": [
+        "Is repainting a building every few years capitalized?",
+        "What if the overhaul did not extend the machine's life?",
+        "How does a capitalized overhaul appear in the PP&E rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the original annual depreciation.** ($150,000 - $10,000) ÷ 10 = $14,000.\n2. **Find book value before the overhaul.** Four years have passed: $150,000 - ($14,000 × 4) = $94,000.\n3. **Capitalize the overhaul.** It extends the life: $94,000 + $30,000 = $124,000.\n4. **Compute the new annual depreciation.** ($124,000 - $10,000) ÷ 8 remaining years = $14,250.\n5. **Find the year-end carrying amount.** $124,000 - $14,250 = $109,750.\n6. **Expense the routine servicing.** The $4,000 does not affect the machine's carrying amount.\n\nThe carrying amount is $109,750. On the exam, find book value at the date of the change first, then depreciate it over the remaining life.",
+      "followups": [
+        "What is Year 5 depreciation expense on the machine?",
+        "What would Year 6 depreciation be?",
+        "What if the overhaul also lowered the salvage value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01131.mcq-explain-choices": 1,
+    "MCQ-FAR-01131.mcq-concept": 1,
+    "MCQ-FAR-01131.mcq-steps": 1
+  }
+}

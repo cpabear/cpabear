@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01321",
+  "hash": "cfbaab6adcee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Explain the factors the team considered in applying materiality.\" The overview of the planned scope and timing covers how the auditor applies the concept of materiality, focusing on the factors considered rather than on specific amounts.\n\n**State the $400,000 and $300,000 amounts.** This shares exactly what the auditor usually keeps back. Specific materiality amounts would make the team's procedures predictable, and predictable procedures are easier to circumvent.\n\n**Explain the factors the team considered.** This is the answer. The partner can describe, for example, why pretax income is the benchmark and what else shaped the team's judgment, without giving the two amounts.\n\n**Leave materiality out.** Materiality is the auditor's judgment, but that does not take it off the agenda. How the auditor applies the concept is one of the matters the overview typically covers, along with the significant risks, the approach to internal control, the planned use of others, and the timing.\n\n**Ask the committee to choose the benchmark.** This turns a communication into a request for a decision. The auditor sets materiality and explains its approach; the committee is informed. In return, the committee shares its own views on risks, known or suspected fraud, and other matters relevant to the audit.\n\nThe 12% growth in Grizzly's revenue changes nothing about what the partner shares.",
+      "followups": [
+        "Why are sample sizes left out of the overview?",
+        "What does the auditor ask the audit committee at planning?",
+        "What does AS 1301 add for issuer audits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what goes into the auditor's early communication with those charged with governance about the planned scope and timing of the audit.\n\nThe idea: the auditor and the audit committee need to coordinate. The committee oversees financial reporting and should understand how the audit will work, but the auditor must not hand over a road map that someone could use to avoid detection. So the communication is an overview, not a detailed audit program.\n\nThe rule: the overview typically covers how the auditor plans to address the significant risks of material misstatement, whether due to fraud or error; the general approach to internal control; how the auditor applies the concept of materiality, focusing on the factors considered rather than specific amounts; the planned use of specialists, the internal audit function, or component auditors; and the expected timing of interim work, year-end fieldwork, and the report. Specific materiality amounts and detailed sample sizes are usually not shared, because predictable procedures are easier to circumvent.\n\nApplied here: Grizzly's team has set materiality at $400,000 (5% of pretax income) and performance materiality at $300,000. The partner discusses the factors behind the judgment, such as the choice of pretax income as the benchmark, but not the two amounts. Materiality stays the auditor's call, so the committee is not asked to set it or pick the benchmark.\n\nSee [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "followups": [
+        "Who are those charged with governance in a small company?",
+        "What practical matters does the auditor coordinate with management?",
+        "How does the planning communication run both ways?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01321.mcq-explain-choices": 1,
+    "MCQ-AUD-01321.mcq-concept": 1
+  }
+}

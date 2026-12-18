@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00629",
+  "hash": "da9fdde7c770",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $40,000. Dana is a general partner, so both her guaranteed payment and her distributive share are self-employment income, but only the distributive share is qualified business income.\n\n**$40,000; $40,000.** This gets the QBI right but leaves the guaranteed payment out of self-employment income. A guaranteed payment for services is self-employment income for every partner, general or limited.\n\n**$60,000; $40,000.** This gets the QBI right but treats Dana as a limited partner, whose self-employment income is limited to guaranteed payments for services. As a general partner, Dana also includes her $40,000 distributive share.\n\n**$100,000; $40,000.** This is the answer. Self-employment income: $60,000 guaranteed payment + $40,000 distributive share = $100,000. Qualified business income excludes guaranteed payments, so it is the $40,000 distributive share alone.\n\n**$100,000; $100,000.** This gets self-employment income right but counts the guaranteed payment as qualified business income. Guaranteed payments are not QBI to the partner; they are treated like wages, not like a share of the business's profit.\n\nThe $70,000 cash distribution is there to distract. It reduces Dana's outside basis but is neither self-employment income nor qualified business income.",
+      "followups": [
+        "What if Dana were a limited partner?",
+        "How much ordinary income does Dana report from Kodiak?",
+        "How would a minimum guaranteed amount change the split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guaranteed payment and a distributive share are treated differently, on two separate measures: self-employment income and qualified business income.\n\nIn plain English, a guaranteed payment is the partnership's version of a salary, and a distributive share is the partner's cut of the profit. Self-employment tax reaches a general partner's earnings of both kinds, because a general partner works in the business and owns it. The QBI deduction, by contrast, is meant for business profit, not pay, so it leaves guaranteed payments out.\n\n| Factor | Guaranteed payment | Distributive share |\n|---|---|---|\n| Self-employment tax | Yes, if paid for services | Yes for general partners; no for limited partners |\n| QBI deduction | Not qualified business income to the partner | Generally qualified business income |\n\nApplied to Dana, a general partner in a qualified trade or business:\n\n| Item | Amount | Self-employment income | QBI |\n|---|---:|---:|---:|\n| Guaranteed payment for services | $60,000 | $60,000 | $0 |\n| Distributive share of ordinary income | 40,000 | 40,000 | 40,000 |\n| Cash distribution | 70,000 | 0 | 0 |\n| Total | | $100,000 | $40,000 |\n\nThe 92.35% adjustment comes later in the self-employment tax computation; the question stops before it. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "followups": [
+        "Why are guaranteed payments excluded from QBI?",
+        "Would a guaranteed payment for capital be self-employment income?",
+        "How does a draw differ from a guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00629.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of partner.** Dana is a general partner.\n2. **Compute self-employment income.** A general partner includes guaranteed payments for services and the distributive share: $60,000 + $40,000 = $100,000.\n3. **Compute qualified business income.** Guaranteed payments are excluded, so only the $40,000 distributive share counts.\n4. **Set aside the distribution.** The $70,000 of cash reduces outside basis and is neither measure.\n5. **Answer in the order asked.** Self-employment income, then QBI: $100,000; $40,000.\n\nAnswer: $100,000; $40,000.\n\nOn a two-part partner question, run each item through each test separately. The guaranteed payment passes the self-employment test and fails the QBI test, so it moves the two answers apart.",
+      "followups": [
+        "What if the guaranteed payment were $90,000?",
+        "How do these items change Dana's outside basis?",
+        "What if Kodiak's business were not a qualified trade or business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00629.mcq-explain-choices": 1,
+    "MCQ-TCP-00629.mcq-concept": 1,
+    "MCQ-TCP-00629.mcq-steps": 1
+  }
+}

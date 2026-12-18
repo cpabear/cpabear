@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00987",
+  "hash": "1cbe4fab9d3f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00987.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a financing outflow, like a share repurchase.\" Withholding shares worth $400,000 and paying the employees' tax in cash has the same result as delivering all the shares and buying $400,000 of them back. GAAP classifies the payment by that substance, as a financing outflow.\n\n**As an operating outflow, like other compensation.** The awards are compensation, and the compensation cost itself is an operating item. But this cash payment settles part of an equity award in cash instead of shares, which is in substance a repurchase of Panda's own shares. Transactions in a company's own equity are financing.\n\n**As an investing outflow, like a purchase of shares.** Investing activities include buying other entities' equity securities. Panda's own shares are not an investment; reacquiring them reduces Panda's equity, and that is financing.\n\n**As a noncash transaction, disclosed only.** Withholding the shares involves no cash, but Panda then pays $400,000 in cash to the taxing authorities. That is a real cash outflow, so it is reported in the statement, not just disclosed.\n\n**As a financing outflow, like a share repurchase.** This is the answer. Cash paid to a taxing authority for shares withheld from an employee's award is a financing outflow. Apple's statement of cash flows shows the same item as its first financing line, \"Payments for taxes related to net share settlement of equity awards,\" $6,793 million in fiscal 2026.",
+      "followups": [
+        "Which other payments for a company's own shares are financing?",
+        "Why are share repurchases financing activities?",
+        "How large were Apple's share repurchases this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00987.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement of cash flows classifies a payment by its substance, using net share settlement of employee stock awards.\n\nWhen restricted stock units vest, the employee owes tax on the value of the shares. Many companies settle the awards net: instead of delivering every share and leaving the employee to pay the tax, the company keeps back enough shares to cover the tax and pays that amount in cash to the taxing authorities. Panda keeps back shares worth $400,000 and remits $400,000.\n\nLook at the two steps together. The result is the same as if Panda had delivered all the shares to the employees and then bought $400,000 of them straight back for cash, which the employees used to pay their tax.\n\nBuying back a company's own shares is a transaction with owners, so it is a financing activity. GAAP therefore classifies the cash paid to the taxing authority as a financing outflow, not as operating cash paid for compensation. The compensation cost of the awards is a separate matter: it is a noncash expense, added back in operating activities, as Apple adds back $13,789 million of share-based compensation expense.\n\nApple shows the payment on the first line of its financing activities, \"Payments for taxes related to net share settlement of equity awards.\" See [Apple](/far/financial-statement-presentation/sample-financial-statements#apple).",
+      "followups": [
+        "What else does Apple report in financing activities?",
+        "Why is buying back shares a financing activity?",
+        "How would a gross settlement change the cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00987.mcq-explain-choices": 1,
+    "MCQ-FAR-00987.mcq-concept": 1,
+    "MCQ-FAR-00987.mcq-remember": 1
+  }
+}

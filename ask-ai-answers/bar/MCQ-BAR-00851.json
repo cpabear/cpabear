@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00851",
+  "hash": "f41ee3f2e29f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,500,000. Net investment in capital assets is capital assets net of depreciation, less capital-related debt, adjusted for deferred outflows and inflows related to those assets or that debt: $60,000,000 - $25,000,000 + $500,000 = $35,500,000.\n\n**$34,500,000.** This subtracts the deferred loss on refunding: $60,000,000 - $25,000,000 - $500,000. A deferred outflow of resources increases net position, as an asset does, so a capital-related deferred outflow is added to this component, not subtracted.\n\n**$35,000,000.** This leaves out the deferred loss on refunding: $60,000,000 - $25,000,000. The refunding bonds replaced debt that financed capital assets, so they are capital-related debt, and the deferred outflow from the refunding relates to that debt. It belongs in this component.\n\n**$35,500,000.** This is the answer: net capital assets of $60,000,000, less the $25,000,000 of capital-related bonds, plus the $500,000 deferred outflow related to that debt.\n\n**$37,500,000.** This also adds the $2,000,000 of pension deferred outflows: $35,500,000 + $2,000,000. Those relate to pensions, not to capital assets or capital-related debt, so they are part of unrestricted net position.",
+      "followups": [
+        "Why are refunding bonds treated as capital-related debt?",
+        "Where would a deferred gain on refunding go?",
+        "How do the pension deferred outflows affect unrestricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full definition of net investment in capital assets, including the deferred items tied to capital debt.\n\nThe idea: this component pairs capital assets with everything connected to how they were financed. When bonds that financed capital assets are refunded, the new bonds take over that role. A loss on the refunding is reported as a deferred outflow of resources, and because it comes from capital-related debt, it belongs in the same component as that debt.\n\nThe rule: capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them, adjusted for any deferred outflows and inflows related to those assets or that debt. Deferred outflows increase net position, so related ones are added; related deferred inflows are subtracted.\n\n| Item | Amount | Component |\n|---|---:|---|\n| Capital assets, net | $60,000,000 | Net investment in capital assets |\n| Refunding bonds (replaced capital debt) | (25,000,000) | Net investment in capital assets |\n| Deferred loss on refunding | 500,000 | Net investment in capital assets |\n| Pension deferred outflows | 2,000,000 | Unrestricted |\n\nNet investment in capital assets is $60,000,000 - $25,000,000 + $500,000 = $35,500,000. See [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
+      "followups": [
+        "How do unspent bond proceeds change the computation?",
+        "Which component holds pension-related deferred inflows?",
+        "How is restricted net position measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00851.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with capital assets, net of accumulated depreciation.** $60,000,000.\n2. **Subtract capital-related debt.** The $25,000,000 of bonds refunded debt that financed capital assets, so they count: $60,000,000 - $25,000,000 = $35,000,000.\n3. **Adjust for related deferrals.** The $500,000 deferred loss on refunding is a deferred outflow tied to that debt. Deferred outflows increase net position, so add it: $35,000,000 + $500,000 = $35,500,000.\n4. **Set aside unrelated deferrals.** The $2,000,000 of pension deferred outflows goes to unrestricted net position.\n\nThe answer is $35,500,000.\n\nOn the exam, give each deferred item two checks: is it tied to capital assets or capital-related debt, and which way does it move net position? Outflows add, and inflows subtract.",
+      "followups": [
+        "What if accumulated depreciation were $5,000,000 higher?",
+        "How would unrestricted net position be computed next?",
+        "Why do deferred outflows increase net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00851.mcq-explain-choices": 1,
+    "MCQ-BAR-00851.mcq-concept": 1,
+    "MCQ-BAR-00851.mcq-steps": 1
+  }
+}

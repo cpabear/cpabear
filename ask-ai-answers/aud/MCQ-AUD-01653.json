@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01653",
+  "hash": "aedc606fe5e1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01653.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask management why the suit was omitted and obtain an updated response from counsel. Management's representations supplement the lawyer's response, and a suit missing from both management's list and the lawyer's response calls for more evidence, not reliance on management's word.\n\n**Ask management and obtain an update from counsel.** This is the answer. The auditor asks management why the suit was left off its list and obtains an updated response from Kodiak's outside counsel, whose January 10 response predates the January 20 filing. It then evaluates whether information available before the statements are issued shows a probable, estimable loss, which would require an accrual, or whether disclosure is enough.\n\n**Rely on management's representation.** The representation letter will state that management has disclosed all known litigation, but the news report shows a suit management did not disclose. A representation supplements other evidence and cannot outweigh evidence that contradicts it.\n\n**Conclude that disclosure is enough because the suit was filed in Year 2.** The filing date does not decide the period. The customer was injured in December, Year 1, so the cause arose before year-end, and a loss that is probable and estimable before issuance would be accrued in the Year 1 statements.\n\n**Withdraw from the engagement.** One omission does not call for withdrawal. The auditor investigates, obtains the evidence it needs, and considers what the omission says about the reliability of management's other representations. Withdrawal comes up in far more serious situations, such as management refusing to let the auditor communicate with its lawyers.",
+      "followups": [
+        "Why does the January 10 response date matter here?",
+        "What does the representation letter say about litigation?",
+        "How does the period of the cause affect accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01653.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how management's written representations about litigation fit with the other evidence, and how the auditor responds when other evidence contradicts them.\n\nThe idea: management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both. A representation commits management in writing, but it is not evidence that can stand against facts the auditor has found.\n\nThe rule: the representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the statements, and that they are accounted for and disclosed in accordance with the framework. The representations supplement the lawyer's response; they do not replace it. When the auditor learns of a matter that appears in neither management's list nor the lawyer's response, it asks management why, obtains an updated response from counsel, evaluates the accounting, and considers what the omission says about management's other representations.\n\nApplied to Kodiak: the January 20 suit postdates counsel's January 10 response, so the auditor needs an update, and management's list should have included it. Because the injury happened in December, Year 1, the auditor evaluates whether a loss is probable and estimable before issuance, which would require an accrual in the Year 1 statements, or whether disclosure is enough.\n\nSee [Management's Written Representations](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#managements-written-representations).",
+      "followups": [
+        "What if Kodiak's lawyer refused to update the response?",
+        "Can a representation letter ever replace the lawyer's letter?",
+        "What if the customer was injured in January, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01653.mcq-explain-choices": 1,
+    "MCQ-AUD-01653.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00519",
+  "hash": "042412326503",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. Progress is measured cumulatively with the latest estimate of total costs, and Year 2 revenue is cumulative revenue less what Year 1 already recognized.\n\n**$750,000.** This is the answer. Costs to date are $800,000 + $760,000 = $1,560,000, and estimated total costs are $1,560,000 + $840,000 = $2,400,000. Progress is $1,560,000 ÷ $2,400,000 = 65%, so cumulative revenue is 65% × $3,000,000 = $1,950,000. Year 1 recognized 40% ($800,000 ÷ $2,000,000) × $3,000,000 = $1,200,000. $1,950,000 - $1,200,000 = $750,000.\n\n**$950,000.** This measures progress on Year 2's costs alone: $760,000 ÷ $2,400,000 × $3,000,000. The revised estimate changes the progress on all costs to date, Year 1's included, so revenue must be computed cumulatively and Year 1's amount subtracted.\n\n**$1,140,000.** This uses the original $2,000,000 estimate of total costs: $1,560,000 ÷ $2,000,000 × $3,000,000 = $2,340,000, less $1,200,000. Each year-end uses the latest estimate, $2,400,000 at the end of Year 2.\n\n**$1,950,000.** This is cumulative revenue through Year 2. Year 2 revenue is that amount less the $1,200,000 recognized in Year 1.\n\nThe billings of $900,000 and $1,100,000 are there to distract: they decide whether Polar reports a contract asset or a contract liability, not how much revenue it recognizes.",
+      "followups": [
+        "What is Polar's gross profit for Year 2?",
+        "Does Polar report a contract asset or a contract liability?",
+        "Why isn't Year 1 revenue restated for the new estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a contract is satisfied over time, revenue follows **progress** toward completion. The cost-to-cost input method measures progress as costs incurred to date over total estimated costs. Two rules drive this question.\n\nFirst, progress is **cumulative**, using the **latest estimate** of total costs at each year-end. Revenue for the year is cumulative revenue to date less the revenue recognized in earlier years.\n\nSecond, a revised cost estimate is a **change in estimate**. Its whole effect falls in the current year through this cumulative catch-up, and earlier years are not restated.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Costs incurred to date | $800,000 | $1,560,000 |\n| Estimated total costs | $2,000,000 | $2,400,000 |\n| Percentage complete | 40% | 65% |\n| Cumulative revenue | $1,200,000 | $1,950,000 |\n| Revenue for the year | $1,200,000 | $750,000 |\n\nEach year's estimated total costs are costs to date plus estimated costs to complete: $800,000 + $1,200,000 in Year 1 and $1,560,000 + $840,000 in Year 2. The higher estimate lowers the progress on all the work done, so Year 2 absorbs the catch-up and recognizes $750,000. Billings do not enter the computation; they only determine the contract asset or contract liability. See [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "followups": [
+        "What is cumulative gross profit at the end of Year 2?",
+        "How would an output method measure progress instead?",
+        "What if the estimated costs exceeded the contract price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00519.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find costs to date at the end of Year 2.** $800,000 + $760,000 = $1,560,000.\n2. **Find the latest estimate of total costs.** Costs to date plus costs to complete: $1,560,000 + $840,000 = $2,400,000.\n3. **Compute progress.** $1,560,000 ÷ $2,400,000 = 65%.\n4. **Compute cumulative revenue.** 65% × $3,000,000 = $1,950,000.\n5. **Find Year 1 revenue.** Year 1 estimate of total costs: $800,000 + $1,200,000 = $2,000,000. Progress: $800,000 ÷ $2,000,000 = 40%. Revenue: 40% × $3,000,000 = $1,200,000.\n6. **Subtract.** $1,950,000 - $1,200,000 = $750,000.\n\nBillings play no part in revenue.\n\nOn the exam, rebuild total costs each year from costs to date plus costs to complete, and never apply a year's percentage to that year's costs alone.",
+      "followups": [
+        "What journal entries record Year 2 revenue and costs?",
+        "What if the estimate to complete were $1,040,000?",
+        "How do the billings affect the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00519.mcq-explain-choices": 1,
+    "MCQ-FAR-00519.mcq-concept": 1,
+    "MCQ-FAR-00519.mcq-steps": 1
+  }
+}

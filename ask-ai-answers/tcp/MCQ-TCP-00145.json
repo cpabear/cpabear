@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00145",
+  "hash": "5c54178ee8b5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Sasha qualifies as a real estate professional, but that makes a rental nonpassive only if Sasha also materially participates in it, and 80 hours a house meets no test. The rentals stay passive, and the $25,000 allowance, reduced for MAGI, covers $10,000.\n\n**$0.** This treats the rentals as passive with no exception. Sasha actively participates in each house, so the $25,000 allowance for active participation still applies, reduced for MAGI.\n\n**$10,000.** This is the answer. The allowance is $25,000 - 50% × ($130,000 - $100,000) = $25,000 - $15,000 = $10,000. Sasha deducts $10,000 of the $45,000 loss against nonpassive income, and $35,000 is suspended.\n\n**$25,000.** This ignores the phase-out. At $130,000 of MAGI, the allowance falls by 50% × $30,000 = $15,000.\n\n**$45,000.** This treats the rentals as nonpassive because Sasha is a real estate professional. Qualifying only removes the rule that rentals are passive by definition. Each rental is nonpassive only if Sasha also materially participates in it, and 80 hours a house, fewer than the property manager, meets no test. Even combined, which Sasha has not elected, 240 hours would meet none.",
+      "followups": [
+        "How many rental hours would make the rentals nonpassive?",
+        "Is Sasha's brokerage income passive or nonpassive?",
+        "What would the allowance be at $150,000 of MAGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two steps of the real estate professional exception, and what happens when an owner clears the first step and not the second.\n\n**Step 1: qualify.** A real estate professional spends more than 750 hours in real property trades or businesses in which the taxpayer materially participates, and more than half of all personal services in those businesses. Sasha's 1,800 brokerage hours, with no other job, meet both tests.\n\n**Step 2: materially participate in the rental.** Qualifying does not make rentals nonpassive. It only removes the rule that rentals are passive by definition. Each rental is nonpassive only if the taxpayer also materially participates in it, which is why most real estate professionals elect to treat all their rentals as one activity.\n\n| Step | Sasha | Result |\n|---|---|---|\n| Qualify as a real estate professional | 1,800 hours, all in real property | Yes |\n| Materially participate in each rental | 80 hours a house; the manager works more | No |\n| Allowance for active participation | Actively participates; MAGI $130,000 | $25,000 - $15,000 = $10,000 |\n\nSasha fails step 2, so the rentals stay passive. That sends them back to the general rule for rental real estate, where the $25,000 allowance applies, reduced by 50% × ($130,000 - $100,000) = $15,000, to $10,000. Sasha deducts $10,000, and $35,000 is suspended. See [Exception 2: Real Estate Professionals](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-2-real-estate-professionals).",
+      "followups": [
+        "Why do most real estate professionals make the grouping election?",
+        "Could a spouse's hours help Sasha materially participate?",
+        "What if Sasha elected to combine rentals and worked 600 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test real estate professional status.** 1,800 hours in a real property business (brokerage), more than 750, and all of Sasha's personal services. Sasha qualifies.\n2. **Test material participation in each rental.** 80 hours a house fails the 500-hour test and every test that needs more than 100 hours, and the manager works more. With no election, each house is tested alone. The rentals stay passive.\n3. **Compute the allowance.** Sasha actively participates. MAGI over $100,000: $130,000 - $100,000 = $30,000. Reduction: 50% × $30,000 = $15,000. Allowance: $25,000 - $15,000 = $10,000.\n4. **Compare with the net passive loss.** No passive income, so the net passive loss is $45,000. Deductible: the lesser, $10,000.\n5. **Suspend the rest.** $45,000 - $10,000 = $35,000.\n\nAnswer: $10,000.\n\nOn the exam, \"real estate professional\" in a stem starts a two-step test. Check material participation in the rentals before you call any of them nonpassive.",
+      "followups": [
+        "What if Sasha had $20,000 of passive income?",
+        "At what MAGI would Sasha's allowance disappear?",
+        "Would electing to combine the rentals help Sasha here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00145.mcq-explain-choices": 1,
+    "MCQ-TCP-00145.mcq-concept": 1,
+    "MCQ-TCP-00145.mcq-steps": 1
+  }
+}

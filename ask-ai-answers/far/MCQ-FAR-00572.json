@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00572",
+  "hash": "bce329762066",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00572.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,350. Income taxes payable is the current tax on taxable income, less the estimated payments already made.\n\n**$34,350.** This is the answer. Taxable income is $800,000 - $40,000 + $10,000 - $60,000 + $25,000 = $735,000. Current tax is $735,000 × 21% = $154,350, and Bear has already paid $120,000 of it, so $154,350 - $120,000 = $34,350 is still owed.\n\n**$42,750.** This leaves the $40,000 of municipal bond interest in taxable income, making it $775,000: $775,000 × 21% = $162,750, less $120,000 = $42,750. Municipal bond interest is a permanent difference that is never taxable, so it comes out of book income.\n\n**$48,000.** This applies the rate to pretax financial income: $800,000 × 21% = $168,000, less $120,000. The tax owed rests on taxable income, which removes the permanent differences and reflects the temporary ones.\n\n**$154,350.** This is current tax expense for the year. It is the right tax, but Bear has already paid $120,000 of it in estimated payments, so only the rest is a liability at year-end.\n\nThe temporary differences also create a $12,600 deferred tax liability ($60,000 × 21%) and a $5,250 deferred tax asset ($25,000 × 21%). Those affect deferred tax expense and the balance sheet's deferred tax accounts, but not the amount payable to the government for Year 1.",
+      "followups": [
+        "What is Bear's total income tax expense for Year 1?",
+        "What if estimated payments had exceeded the current tax?",
+        "Why is the warranty expense added back to book income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00572.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between income tax expense and income taxes payable.\n\nIncome tax expense on the income statement has two parts: current tax, the tax on this year's return, and deferred tax, the change in the deferred tax balances. Income taxes payable is narrower. It is only what the company still owes the government for this year: current tax less the estimated payments it has made. If the payments are larger than the current tax, the difference is an income tax receivable.\n\nSo the work is to find taxable income, then current tax, then subtract the payments. Taxable income starts from book income and adjusts for every difference:\n\n| Item | Kind | Adjustment |\n|---|---|---|\n| Municipal bond interest | Permanent | - $40,000 |\n| Fine paid to a regulator | Permanent | + $10,000 |\n| Excess tax depreciation | Temporary (DTL) | - $60,000 |\n| Warranty accrued but not paid | Temporary (DTA) | + $25,000 |\n\nTaxable income is $800,000 - $40,000 + $10,000 - $60,000 + $25,000 = $735,000, and current tax is $735,000 × 21% = $154,350. After $120,000 of estimated payments, Bear owes $34,350, which is the answer.\n\nThe temporary differences still matter, but elsewhere: they create a $12,600 deferred tax liability and a $5,250 deferred tax asset, which flow through deferred tax expense, not the amount payable. See [Computing Tax Expense](/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense).",
+      "followups": [
+        "Is income taxes payable a current liability?",
+        "How does deferred tax expense differ from current tax expense?",
+        "What journal entry records Bear's Year 1 provision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00572.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with book income.** $800,000.\n2. **Remove the permanent differences.** Subtract the never-taxable municipal bond interest and add back the never-deductible fine: $800,000 - $40,000 + $10,000 = $770,000.\n3. **Adjust for the temporary differences.** Subtract the extra tax depreciation, which Bear deducts now, and add back the warranty expense it cannot deduct until paid: $770,000 - $60,000 + $25,000 = $735,000 of taxable income.\n4. **Compute current tax.** $735,000 × 21% = $154,350.\n5. **Subtract the estimated payments.** $154,350 - $120,000 = $34,350 of income taxes payable.\n\nFor each temporary difference, ask whether the tax return has the item yet. Extra tax depreciation is already on the return, so it lowers taxable income; the unpaid warranty is not, so it is added back.",
+      "followups": [
+        "What if tax depreciation had been $60,000 less than book?",
+        "How would Bear record the deferred tax amounts?",
+        "What is Bear's effective tax rate here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00572.mcq-explain-choices": 1,
+    "MCQ-FAR-00572.mcq-concept": 1,
+    "MCQ-FAR-00572.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00049",
+  "hash": "8ac53614ec38",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar has a gap, because it must perform the user controls the report assumes. Kingfisher's report lists the review of change reports as a complementary user entity control, and its conclusions hold only if Polar performs it.\n\n**No gap, because the Type 2 report shows Kingfisher's controls operated.** The report covers Kingfisher's controls, and its conclusions assume that user entities perform the controls it lists. Kingfisher's controls operating does not cover a review that only Polar can do.\n\n**No gap, because outsourcing transferred responsibility for payroll.** This is the payroll manager's reasoning, and it is the core mistake. Outsourcing moves the work, not the responsibility. Polar remains responsible for its payroll and its financial reporting.\n\n**A gap, but Kingfisher must close it by reviewing the reports itself.** The review is assigned to user entities because only Polar knows which pay rate and bank account changes it authorized. Kingfisher can list the changes, but it cannot tell an authorized raise at Polar from an unauthorized one.\n\n**A gap, because Polar must perform the user controls the report assumes.** This is the answer. Until Polar reviews the change reports each pay period, an unauthorized change to a pay rate or a bank account could go unnoticed. Polar should start the review, and its auditor would treat the missing review as a deficiency in Polar's own controls.\n\nThe fact that Polar outsourced to cut costs is background. Saving money does not change who is responsible.",
+      "followups": [
+        "What unauthorized changes could slip through without the review?",
+        "Why would Polar's auditor treat this as Polar's deficiency?",
+        "What benefits can outsourcing bring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what outsourcing changes and what it does not, and the role of complementary user entity controls.\n\nOutsourcing moves a process, such as payroll, to a service organization. It can lower costs and bring in specialized skills. But the chapter is clear that the entity keeps responsibility for the process. It relies on the provider's SOC report to understand the provider's controls, and it must perform the complementary user entity controls the report assumes.\n\nThose user controls exist because some checks can be done only by the customer. A payroll provider can list every change to pay rates and bank accounts, but only the client knows which of those changes it actually authorized. So the provider's controls are designed on the assumption that each client reviews its own change report, and the SOC report's conclusions hold only if the client does.\n\n| Party | Role |\n|---|---|\n| Kingfisher | Processes payroll, operates its controls, sends change reports each pay period |\n| Polar | Keeps responsibility for payroll; reviews each change report |\n| Polar's auditor | Treats a missing user control as a deficiency in Polar's own controls |\n\nPolar's payroll manager assumed outsourcing transferred responsibility, so the review never happened. A Type 2 report showing that Kingfisher's controls operated does not fill the gap, and Kingfisher cannot fill it either. That is why the correct statement is that Polar has a gap, because it must perform the user controls the report assumes. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
+      "followups": [
+        "What other ways can Polar improve its AIS?",
+        "Why can't Kingfisher review the change reports for Polar?",
+        "How often should Polar review the change reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00049.mcq-explain-choices": 1,
+    "MCQ-ISC-00049.mcq-concept": 1,
+    "MCQ-ISC-00049.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01158",
+  "hash": "b6c1b23ed16a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $340,000. The general fund reports only the leave that has matured, the payout owed to employees who retired in December. The government-wide liability covers all the vacation attributable to past service that will be used or paid.\n\n**$0; $340,000.** This gets the government-wide amount right but reports nothing in the fund. The vacation owed to employees who have already retired has matured: it is due and will be paid from current resources in January. So the general fund reports it, 500 × $40 = $20,000.\n\n**$20,000; $340,000.** This is the answer. Fund: 500 × $40 = $20,000. Government-wide: (8,000 + 500) × $40 = $340,000.\n\n**$20,000; $420,000.** This adds the 2,000 hours of sick leave expected to become pension service credit: (8,000 + 500 + 2,000) × $40. Leave that is more likely than not to be converted into defined benefit pension credit is excluded from compensated absences, because it belongs in the net pension liability instead.\n\n**$340,000; $340,000.** This reports the whole liability in the fund. A governmental fund reports only leave that has matured, such as payouts owed to employees who have left. The other 8,000 hours are a general long-term liability, reported only government-wide.\n\nThe 300 hours of military leave are there to distract. Military leave is not recognized until it commences, and this leave begins in February, Year 3; none of the choices includes it.",
+      "followups": [
+        "How would salary-related payments change these amounts?",
+        "When would the military leave be recognized?",
+        "What expenditure does the general fund report for the retirees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines GASB 101's recognition rules with the split between governmental fund and government-wide reporting.\n\n**What is a liability at all.** Unused leave is a liability if it is attributable to services already rendered, accumulates, and is more likely than not to be used or paid. Leave more likely than not to become defined benefit pension credit is excluded, since the pension liability covers it. Parental, military, and jury duty leave is not recognized until it commences.\n\n**Where it is reported.** The government-wide statements report the full liability. A governmental fund reports only the amount normally paid with expendable available financial resources: leave that has matured, such as payouts owed to employees who left before year-end.\n\n| Leave | Government-wide | General fund |\n|---|--:|--:|\n| Vacation expected to be used or paid, 8,000 hours | $320,000 | None |\n| Vacation owed to December retirees, 500 hours | 20,000 | $20,000 |\n| Sick leave to pension credit, 2,000 hours | None (in the pension liability) | None |\n| Military leave beginning February, Year 3, 300 hours | None (until it begins) | None |\n| **Compensated absences** | **$340,000** | **$20,000** |\n\nSo the general fund reports $20,000 and the government-wide statement of net position $340,000. See [Reporting](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#reporting).",
+      "followups": [
+        "Where does the excluded sick leave show up instead?",
+        "What pay rate measures the leave?",
+        "Would a water utility employee's leave be reported differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the hours.** Vacation expected to be used or paid (8,000) and vacation owed to retirees (500) are compensated absences. Sick leave headed for pension credit (2,000) is excluded. Military leave (300) waits until it begins in February.\n2. **Government-wide liability.** (8,000 + 500) × $40 = $340,000.\n3. **Find what has matured.** Only the 500 hours owed to employees who have already retired.\n4. **General fund liability.** 500 × $40 = $20,000.\n\nThe answer is $20,000; $340,000.\n\nOn the exam, measure the government-wide liability first, then ask which part of it is already due to people who have left. That part, and only that part, goes in the governmental fund.",
+      "followups": [
+        "What if the retirees had been paid on December 31?",
+        "How is the more-likely-than-not test judged?",
+        "Would jury duty leave follow the military leave rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01158.mcq-explain-choices": 1,
+    "MCQ-BAR-01158.mcq-concept": 1,
+    "MCQ-BAR-01158.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01591",
+  "hash": "8b7efb18d814",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $33,000 increase in net income and a $28,000 decrease in OCI. Three kinds of exchange effects have two homes: transaction and remeasurement gains and losses go to net income, and translation adjustments go to OCI, along with exchange effects on an intercompany balance of a long-term investment nature.\n\n**$5,000 increase; $0.** This puts every item in net income: $45,000 - $12,000 - $20,000 - $8,000 = $5,000. The translation loss on Grizzly and the loss on the long-term loan both belong in OCI.\n\n**$13,000 increase; $8,000 decrease.** This puts the $20,000 translation loss in net income: $45,000 - $12,000 - $20,000 = $13,000. Grizzly's functional currency is the pound, so it is translated, not remeasured, and its adjustment goes to OCI. Only Panda, whose functional currency is the dollar, is remeasured, with its effect in net income.\n\n**$25,000 increase; $20,000 decrease.** This puts the $8,000 loss on the loan to Grizzly in net income: $45,000 - $12,000 - $8,000 = $25,000. A loan whose repayment Bear neither plans nor expects in the foreseeable future is of a long-term investment nature, so its exchange loss goes to OCI with the translation adjustment.\n\n**$33,000 increase; $28,000 decrease.** This is the answer. Net income: the $45,000 remeasurement gain less the $12,000 transaction loss on the euro payable, $33,000. OCI: the $20,000 translation loss plus the $8,000 loss on the long-term loan, $28,000.\n\n| Item | Kind | Goes to |\n|---|---|---|\n| Euro payable to supplier | Transaction | Net income |\n| Panda | Remeasurement | Net income |\n| Grizzly | Translation | OCI |\n| Long-term loan to Grizzly | Long-term investment nature | OCI |",
+      "followups": [
+        "What if the loan to Grizzly were due next year?",
+        "Are intercompany transaction losses eliminated in consolidation?",
+        "Why does remeasurement go to net income but translation to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where each kind of exchange rate effect is reported, one of the chapter's common traps.\n\nThe idea: exchange rates affect a group in three ways. A company that owes or is owed foreign currency has transaction gains and losses. A subsidiary whose books are kept in a currency other than its functional currency has remeasurement gains and losses. A subsidiary whose functional currency differs from the reporting currency produces a translation adjustment. The first two are exposures of the dollar business itself, so they go to net income. Translation restates a business that operates in its own currency, so it goes to OCI.\n\nThe rule: transaction and remeasurement gains and losses go to net income; translation adjustments go to OCI. One exception: exchange gains and losses on an intercompany balance of a long-term investment nature, one whose settlement is not planned or anticipated in the foreseeable future, go to OCI with the translation adjustment.\n\nApplied here: net income picks up the $45,000 remeasurement gain on Panda and the $12,000 transaction loss on the euro payable, a $33,000 increase. OCI picks up the $20,000 translation loss on Grizzly and the $8,000 loss on the long-term loan, a $28,000 decrease.\n\nSee [Common Traps](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#common-traps) and [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "followups": [
+        "Which subsidiaries are remeasured rather than translated?",
+        "What makes an intercompany balance long-term in nature?",
+        "Does the translation loss ever reach net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01591.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** Euro payable to an outside supplier: transaction, net income. Panda: remeasurement, net income. Grizzly: translation, OCI. Loan not expected to be repaid: long-term investment nature, OCI.\n2. **Net income.** $45,000 gain - $12,000 loss = $33,000 increase.\n3. **OCI.** $20,000 loss + $8,000 loss = $28,000 decrease.\n\nThe answer is a $33,000 increase in net income and a $28,000 decrease in OCI. Exam habit: label each exchange effect as transaction, remeasurement, or translation before adding anything, and look for the long-term investment exception.",
+      "followups": [
+        "What if Panda's functional currency were the peso?",
+        "How is a trade receivable from Grizzly treated?",
+        "Where does the CTA go when Grizzly is sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01591.mcq-explain-choices": 1,
+    "MCQ-BAR-01591.mcq-concept": 1,
+    "MCQ-BAR-01591.mcq-steps": 1
+  }
+}

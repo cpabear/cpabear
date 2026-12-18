@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01055",
+  "hash": "d34f176cafb1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. When more than 40% of the year's depreciable basis, other than 27.5- and 39-year real property, is placed in service in the fourth quarter, the mid-quarter convention applies to all the property placed in service that year, and each asset is treated as placed in service at the midpoint of its quarter.\n\nHere, $60,000 of $100,000, or 60%, went into service in November, so the convention applies to both assets.\n\n**$8,714.** This applies the mid-quarter convention only to the computers and leaves the furniture on the half-year convention: $40,000 × 2/7 × 1/2 = $5,714, plus $3,000. The test is applied to all the year's property together, and when it is met, every asset uses the mid-quarter convention, whatever its class or quarter.\n\n**$13,000.** This is the answer. The furniture, a first-quarter asset, gets 10.5 months: $40,000 × 2/7 × 10.5/12 = $10,000. The computers, a fourth-quarter asset, get 1.5 months: $60,000 × 40% × 1.5/12 = $3,000.\n\n**$14,476.** This counts whole months from the month each asset went into service, 11 months for the furniture and 2 for the computers. The convention uses the midpoint of the quarter instead: 10.5 months for any first-quarter asset and 1.5 months for any fourth-quarter asset.\n\n**$17,714.** This applies the half-year convention to both: $5,714 + $12,000. That would be right only if 40% or less of the year's basis had gone into service in the fourth quarter.\n\n| Asset | Quarter | Rate | Months | Depreciation |\n|---|---|---:|---:|---:|\n| Furniture, $40,000 | First | 2/7 | 10.5 | $10,000 |\n| Computers, $60,000 | Fourth | 40% | 1.5 | $3,000 |\n| Total | | | | $13,000 |",
+      "followups": [
+        "How would Section 179 on the computers change the test?",
+        "Does a building placed in service in November count?",
+        "How many months does a third-quarter asset get?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the mid-quarter convention. The half-year convention assumes purchases are spread over the year, so giving each one half a year is fair on average. When a business buys most of its property late in the year, that assumption fails, and the mid-quarter convention keeps it from taking half a year's depreciation on assets it owned for only weeks.\n\nThe rule: if more than 40% of the year's depreciable basis in property other than 27.5- and 39-year real property is placed in service in the last quarter, the mid-quarter convention replaces the half-year convention for all such property placed in service that year. Each asset is treated as placed in service at the midpoint of its quarter: 10.5 months for the first quarter, 1.5 months for the fourth. Property expensed under Section 179 is left out of the 40% test.\n\nApplied to Panda: the year's basis is $40,000 + $60,000 = $100,000, and $60,000 of it, 60%, went into service in November. The test is met, so both assets use the convention, including the furniture bought in February, which is in a different class. The furniture gets $40,000 × 2/7 × 10.5/12 = $10,000, and the computers $60,000 × 40% × 1.5/12 = $3,000, for $13,000, against $17,714 under the half-year convention.\n\nSee [Mid-Quarter Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention) in the chapter.",
+      "followups": [
+        "How could Panda have avoided the mid-quarter convention?",
+        "Which property is left out of the 40% test?",
+        "Does the convention ever help a taxpayer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01055.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the year's basis.** $40,000 + $60,000 = $100,000. Neither asset is real property, and nothing was expensed under Section 179.\n2. **Run the 40% test.** Fourth-quarter basis is $60,000 ÷ $100,000 = 60%, more than 40%, so the mid-quarter convention applies to both assets.\n3. **Find each asset's months.** February is in the first quarter: 10.5 months. November is in the fourth quarter: 1.5 months.\n4. **Depreciate the furniture.** Seven-year property, 200% declining balance at 2/7: $40,000 × 2/7 × 10.5/12 = $10,000.\n5. **Depreciate the computers.** Five-year property at 40%: $60,000 × 40% × 1.5/12 = $3,000.\n6. **Add them.** $10,000 + $3,000 = $13,000.\n\nThe answer is $13,000. On the exam, run the 40% test on the whole year's property before you compute any single asset's depreciation.",
+      "followups": [
+        "How many months would a second-quarter asset get?",
+        "How much would the half-year convention have allowed?",
+        "What if the computers cost only $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01055.mcq-explain-choices": 1,
+    "MCQ-REG-01055.mcq-concept": 1,
+    "MCQ-REG-01055.mcq-steps": 1
+  }
+}

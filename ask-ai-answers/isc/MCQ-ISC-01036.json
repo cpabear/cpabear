@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01036",
+  "hash": "f0b5ff13aedf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is session hijacking. The attacker never signed in; he took the token that proves the manager already had, and used it as his own.\n\n**Cross-site request forgery.** CSRF also rides on a session the user already has, which makes it the closest wrong choice. But in CSRF, hidden code tricks the user's own browser into sending a request, and the attacker never holds the token. Here the attacker captured the token and used it from his own computer.\n\n**SIM swapping.** SIM swapping moves the victim's phone number to a SIM card the attacker controls, so the attacker receives text-message login codes. The manager's codes come from an authenticator app, which is not tied to her phone number, and the attacker never needed a code at all.\n\n**Session hijacking.** This is the answer. Session hijacking steals or predicts a session token to impersonate a logged-in user. Because the system recognizes the manager by the token after she signs in, whoever holds the token is treated as her.\n\n**SQL injection.** SQL injection inserts commands into an input field so that the application's database query does something unintended. The attacker sent no commands; he used the system's normal screens, as the manager would.\n\nThe lesson: the password and the authenticator code protected the sign-in, and they worked. The session that followed was protected only by the token, and the system sent it unencrypted over a hotel network. Encrypting all traffic between the browser and the system would have kept the token out of the attacker's hands.",
+      "followups": [
+        "How does cross-site request forgery work without the token?",
+        "Why are authenticator apps safer than text-message codes?",
+        "What risks does public Wi-Fi pose to mobile users?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests session hijacking, one of the web application attacks the chapter names.\n\nThe idea: signing in to a web application happens once, but the application has to know who is sending every request after that. It does so with a session token, a value that travels with each request and says, in effect, \"this is the user who already signed in.\" For as long as the session lasts, the token is as good as the password and the second factor combined.\n\nThe rule: session hijacking steals or predicts a session token to impersonate a logged-in user. It differs from cross-site request forgery, which tricks the user's own browser into sending a request without the attacker ever holding the token. Strong passwords and multi-factor authentication protect the sign-in, not the session that follows.\n\nApplied to Grizzly: the manager signed in properly, with her password and a code from her authenticator app. The system then sent her session token unencrypted with each request over the hotel's network, where the attacker could capture it. From his own computer, he presented the token, and the system treated him as the manager. He never needed her password or a code. Encrypting the traffic between the browser and the system would have kept the token from being read in transit.\n\nSee [Web Application and Mobile Device Attacks](/isc/security/threats-and-attacks#web-application-and-mobile-device-attacks).",
+      "followups": [
+        "What is the usual sign of a SIM swap?",
+        "What mobile device attacks does the chapter name?",
+        "How does an evil twin capture a user's traffic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01036.mcq-explain-choices": 1,
+    "MCQ-ISC-01036.mcq-concept": 1
+  }
+}

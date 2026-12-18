@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00937",
+  "hash": "3aa1753d89fb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00937.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800. Shrinkage is the residual left after the count is adjusted to the goods Kodiak owns and the records are corrected for their own errors.\n\n**$1,800.** This is the answer. Owned goods are $180,000 - $6,000 + $9,000 + $4,000 = $187,000: the supplier's consigned goods come out, and Kodiak's goods at the retailer and in transit go in. The corrected records are $191,300 - $2,500 = $188,800, after the unrecorded return. The $188,800 - $187,000 = $1,800 left over is missing with no explanation.\n\n**$4,300.** This adjusts the count but not the records: $191,300 - $187,000 = $4,300. The $2,500 return is a recording error with its own entry against the vendor's payable, not goods that went missing.\n\n**$5,800.** This leaves out the $4,000 of goods in transit, comparing owned goods of $183,000 with records of $188,800. Kodiak bought them FOB shipping point, so it owned them from the moment they shipped, and they belong in the count.\n\n**$10,800.** This leaves out the $9,000 of goods at the retailer, comparing $178,000 with $188,800. A consignor keeps ownership of consigned goods until the consignee sells them.\n\nKodiak records two entries, the return first:\n\n```journal\nDec 31, Year 2\nDr. Accounts payable[l] 2,500\nCr. Inventory[a] 2,500\n```\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 1,800\nCr. Inventory[a] 1,800\n```",
+      "followups": [
+        "Why does the return reduce accounts payable instead of cost?",
+        "What if the goods in transit were bought FOB destination?",
+        "Where does the shrinkage go in the inventory rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00937.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's rule that shrinkage is what is left over, not the whole difference between the count and the records. Shrinkage means goods that are missing, lost or stolen, with no document to explain them. Before any amount can be called that, two other kinds of difference have to come out:\n\n1. **Adjust the count to owned goods.** A count captures what is in the warehouse. Goods held for others come out; owned goods elsewhere, such as goods out on consignment and goods in transit bought FOB shipping point, go in. These need no entry, because the records already treat them correctly.\n2. **Correct the records for their own errors.** An unrecorded return, a cutoff error, or a purchase recorded in the wrong period is fixed with an entry.\n\nOnly then are the two compared, and the residual is shrinkage, charged to cost of goods sold. For Kodiak:\n\n| Perpetual records | | Physical count | |\n|---|---:|---|---:|\n| Balance | $191,300 | As tagged | $180,000 |\n| Less: unrecorded return | (2,500) | Less: supplier's goods | (6,000) |\n| | | Add: goods at the retailer | 9,000 |\n| | | Add: goods in transit | 4,000 |\n| **Corrected** | **$188,800** | **Owned** | **$187,000** |\n\nThe $1,800 gap is the shrinkage. The raw gap, $191,300 - $180,000 = $11,300, mixes all of these causes together, which is why writing the whole difference off as shrinkage, as the staff did in the chapter's exercise, is wrong. See [Corrected Reconciliation, Rollforward, and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-reconciliation-rollforward-and-entries).",
+      "followups": [
+        "How does a periodic system handle shrinkage?",
+        "Should shrinkage be traced before it is written off?",
+        "What does the corrected inventory rollforward look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00937.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the count as tagged.** $180,000.\n2. **Adjust the count to owned goods.** Remove the supplier's consigned goods, $6,000. Add Kodiak's goods at the retailer, $9,000, and the goods in transit bought FOB shipping point, $4,000: $180,000 - $6,000 + $9,000 + $4,000 = $187,000.\n3. **Correct the records.** The records already include the goods in transit, so the only error is the unrecorded return: $191,300 - $2,500 = $188,800.\n4. **Take the residual.** $188,800 - $187,000 = $1,800 of shrinkage.\n5. **Record it.** The return reduces accounts payable and inventory by $2,500, and the shrinkage is charged to cost of goods sold, $1,800. Inventory ends at $191,300 - $2,500 - $1,800 = $187,000, the owned count.\n\nOn the exam, sort each fact into one of two columns, count or records, before you subtract. An item the records already handle correctly goes only in the count column.",
+      "followups": [
+        "What if the records were missing the goods in transit?",
+        "How would damaged goods in the count change this?",
+        "Why is the return recorded before the shrinkage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00937.mcq-explain-choices": 1,
+    "MCQ-FAR-00937.mcq-concept": 1,
+    "MCQ-FAR-00937.mcq-steps": 1
+  }
+}

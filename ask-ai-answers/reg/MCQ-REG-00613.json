@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00613",
+  "hash": "6f4c6ee32508",
+  "answers": [
+    {
+      "id": "MCQ-REG-00613.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $122,500: the $120,000 in the two boxes 1, plus the $2,500 by which Eli's combined deferrals exceed the $24,500 limit.\n\n**$120,000.** This is the draft's figure, the total of box 1. Each employer checked the limit only against its own plan, and Grizzly's $10,000 and Polar's $17,000 are each under $24,500, so neither Form W-2 shows an error. The limit applies to Eli across all of his plans, and only someone who adds the deferrals from both forms will see that he went over.\n\n**$122,500.** This is the answer. Eli's deferrals total $10,000 + $17,000 = $27,000, which is $27,000 - $24,500 = $2,500 over the limit. Box 1 already excludes all $27,000, so the $2,500 excess is added back to wages for 2026, the year of the deferral: $50,000 + $70,000 + $2,500 = $122,500. Eli is 38, so no catch-up contribution raises his limit.\n\n**$137,000.** This adds back all $17,000 of the Polar Co. deferrals, as if the second plan's deferrals were all excess: $120,000 + $17,000. After the $10,000 at Grizzly, Eli still had $24,500 - $10,000 = $14,500 of room, so only the last $2,500 he deferred at Polar was over the limit.\n\n**$147,000.** This adds back every deferral: $120,000 + $27,000. Deferrals within the $24,500 limit stay excluded from income; only the excess is taxable.\n\nThe fact that the excess is not returned by April 15, 2027, does not change the 2026 wages. Returned or not, the excess is added to wages for the year of the deferral. What the fact decides is later: because the excess stays in the plan, it will be taxed a second time when it is distributed.",
+      "followups": [
+        "What if Polar's plan returned the excess by April 15?",
+        "Would the answer change if Eli's deferrals were Roth?",
+        "What if Eli had been 52 years old?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00613.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on elective deferrals to 401(k) and 403(b) plans, and why a return with two Forms W-2 can understate wages even when each form is right.\n\nThe idea in plain English: the limit belongs to the employee, not to the plan. Each employer applies it only to the deferrals made through its own payroll, so an employee who changes jobs can go over the limit without either employer knowing.\n\nThe rule, as the chapter states it:\n\n- The limit ($24,500 for 2026, more for catch-up contributions at age 50 or older) applies to the employee across every employer, and traditional and Roth deferrals share it.\n- Any excess of traditional deferrals over the limit is added to wages for the year of the deferral.\n- What happens next depends on the plan:\n\n| If the excess is | Result |\n|---|---|\n| Paid back, with its earnings, by April 15 of the next year | The excess is not taxed again; the earnings are taxed when paid out |\n| Left in the plan | The excess is taxed a second time when it is eventually distributed |\n\nEli's boxes 1 total $50,000 + $70,000 = $120,000, and both already exclude his deferrals. His deferrals total $10,000 + $17,000 = $27,000, $2,500 over his $24,500 limit (at 38, he gets no catch-up). So his 2026 wages are $120,000 + $2,500 = $122,500. Because the excess stays in the plan, he will pay tax on that $2,500 again when it comes out. See [Roth Deferrals and Excess Deferrals](/reg/taxation-of-individuals/how-to-review-form-1040#roth-deferrals-and-excess-deferrals).",
+      "followups": [
+        "Why does box 1 exclude traditional 401(k) deferrals?",
+        "Why do boxes 3 and 5 show higher wages?",
+        "How do Roth deferrals show up in box 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00613.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with box 1 from each Form W-2.** $50,000 + $70,000 = $120,000. Box 1 already excludes the traditional deferrals reported with code D.\n2. **Add up the deferrals across every Form W-2.** $10,000 + $17,000 = $27,000. Neither employer saw the other's amount.\n3. **Find Eli's limit.** The 2026 limit is $24,500. Eli is 38, so he gets no catch-up contribution.\n4. **Compute the excess.** $27,000 - $24,500 = $2,500.\n5. **Add the excess to wages for the year of the deferral.** $120,000 + $2,500 = $122,500.\n6. **Check whether the April 15 fact changes 2026.** It does not. Because the excess was not returned by April 15, 2027, it stays in the plan and will be taxed again when distributed, but 2026 wages are $122,500 either way.\n\nOn the exam, whenever a return has more than one Form W-2 showing deferrals (codes D, E, AA, or BB), add them up and compare the total with one limit. No single form will show the problem.",
+      "followups": [
+        "What if Eli's deferrals had totaled $24,000?",
+        "How are the earnings on a returned excess taxed?",
+        "Does the same limit apply to a 403(b) plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00613.mcq-explain-choices": 2,
+    "MCQ-REG-00613.mcq-concept": 2,
+    "MCQ-REG-00613.mcq-steps": 2
+  }
+}

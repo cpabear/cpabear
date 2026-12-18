@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00298",
+  "hash": "dfaac6cb4161",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $88,000. Grizzly allocates the $110,000 it paid to the license, maintenance, and training in proportion to their fair values, and capitalizes only the license's share.\n\n**$88,000.** This is the answer. The fair values total $96,000 + $18,000 + $6,000 = $120,000. The license's share is $96,000 ÷ $120,000 = 80%, and $110,000 × 80% = $88,000.\n\n**$96,000.** This records the license at its separate selling price. Grizzly paid $110,000 for the bundle, not $120,000, so each element gets its relative share of what Grizzly actually paid. The license gets 80% of $110,000.\n\n**$100,000.** This uses the price the contract lists for the license. The allocation is based on objective evidence of each element's fair value, such as the vendor's separate selling prices, not on prices the contract happens to state. Here the contract lists maintenance at $5,000, though the vendor sells it separately for $18,000.\n\n**$110,000.** This capitalizes the whole price. Maintenance and training are separate elements, so their shares, $110,000 × 15% = $16,500 and $110,000 × 5% = $5,500, are not part of the software's cost.\n\nThe full allocation:\n\n| Element | Fair value | Share | Allocated |\n|---|---:|---:|---:|\n| License | $96,000 | 80% | $88,000 |\n| Maintenance | 18,000 | 15% | 16,500 |\n| Training | 6,000 | 5% | 5,500 |\n| Total | $120,000 | 100% | $110,000 |\n\nMaintenance is a prepaid expense recognized over the year, and training is expensed when it takes place.",
+      "followups": [
+        "How would Grizzly record the $110,000 payment?",
+        "Why ignore the prices listed in the contract?",
+        "When does Grizzly start amortizing the license?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to account for software bought in a package with other elements for one price.\n\nThe idea: only the license is internal-use software. The maintenance and training bundled with it are services, so part of the price really pays for them. To find the software's cost, Grizzly splits the single price by what each element is worth, not by the labels the contract puts on it.\n\nThe rule under ASC 350-40: allocate the price among all the elements in proportion to their fair values, based on objective evidence such as the prices at which the vendor sells each element separately, not necessarily the prices the contract lists. Then:\n\n- **License:** capitalize and amortize.\n- **Maintenance:** a prepaid expense, recognized over the period it covers.\n- **Training:** expense when it takes place.\n\nFor Grizzly, the fair values total $96,000 + $18,000 + $6,000 = $120,000, and the license is 80% of that. The license's cost is $110,000 × 80% = $88,000. Maintenance gets $110,000 × 15% = $16,500 and training $110,000 × 5% = $5,500.\n\nThe contract's listed prices ($100,000, $5,000, and $5,000) would put $12,000 more of the payment into the license, where it would be capitalized rather than expensed. Basing the split on objective evidence keeps a contract's labels from moving cost into the asset. See [Software Bought with Maintenance and Training](/far/assets/intangible-assets#software-bought-with-maintenance-and-training).",
+      "followups": [
+        "How much maintenance expense does Grizzly report for Year 2?",
+        "What if the bundle also included data conversion?",
+        "Why is training expensed rather than capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00298.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the fair values.** License $96,000, maintenance $18,000, training $6,000, from the vendor's separate prices. Set aside the contract's listed prices.\n2. **Total them.** $96,000 + $18,000 + $6,000 = $120,000.\n3. **Find the license's share.** $96,000 ÷ $120,000 = 80%.\n4. **Allocate the price actually paid.** $110,000 × 80% = $88,000.\n5. **Check the rest.** Maintenance: $110,000 × 15% = $16,500. Training: $110,000 × 5% = $5,500. Total: $88,000 + $16,500 + $5,500 = $110,000.\n\nGrizzly capitalizes $88,000 as internal-use software.\n\nOn the exam, the stem may give two sets of prices. Allocate the amount paid using the fair values (the separate selling prices), and treat the contract's stated prices as a distractor.",
+      "followups": [
+        "How are the maintenance and training shares recorded?",
+        "What is Year 2 amortization over a five-year life?",
+        "What if the bundle price had been $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00298.mcq-explain-choices": 1,
+    "MCQ-FAR-00298.mcq-concept": 1,
+    "MCQ-FAR-00298.mcq-steps": 1
+  }
+}

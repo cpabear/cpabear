@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00599",
+  "hash": "0c9f875c9c9e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00599.mcq-explain-choices.v3",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $0. Section 351 makes the formation tax-free, except that a liability the corporation assumes produces gain to the extent it exceeds the basis of the property contributed.\n\n**$40,000; $0.** This is the answer. Kim and Riley own all of Panda's stock after the transfers, so §351 applies. The $120,000 mortgage exceeds Kim's $80,000 basis in the land by $40,000, which is gain. Her stock basis is the land's $80,000 basis, plus the $40,000 gain, less the $120,000 liability: $0.\n\n**$40,000; $40,000.** The gain is right, but the basis applies only $80,000 of the liability, stopping basis at zero, and then adds the gain on top. The full $120,000 reduces basis: $80,000 + $40,000 - $120,000 = $0. The gain arises only because the liability would otherwise drive basis below zero, so it brings basis back to zero, never above.\n\n**$120,000; $80,000.** This treats the whole mortgage as boot. Gain would then be the lesser of the $220,000 realized ($180,000 of stock plus $120,000 of debt relief, less the $80,000 basis) and the $120,000 of boot, and basis would be $80,000 + $120,000 gain - $120,000 boot = $80,000. But a liability the corporation assumes is not boot; it produces gain only for the $40,000 by which it exceeds the land's basis. Kim took out the mortgage years ago to improve the land, so the assumption has a business purpose, and nothing makes the whole $120,000 taxable.\n\n**$220,000; $180,000.** This treats the exchange as fully taxable: $180,000 of stock plus $120,000 of debt relief, less the $80,000 basis, with the stock taking its $180,000 value as basis. That is the result when the transferors lack 80% control. Here Kim and Riley own 100%, so only the excess liability is taxed.\n\nThe land's $300,000 value is there to distract. In a §351 exchange, Kim's gain and stock basis come from the land's basis and the liability, not its value. Panda takes the land at $80,000 + $40,000 = $120,000.",
+      "followups": [
+        "What if the mortgage had been only $70,000?",
+        "Why isn't an assumed liability treated as boot?",
+        "Why does the gain only bring basis back to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00599.mcq-concept.v3",
+      "preset": "mcq-concept",
+      "text": "This question tests a §351 formation in which a shareholder contributes property whose mortgage is larger than its basis.\n\nIn plain English, §351 lets owners move property into a corporation they control without tax, because they have only changed the form of their investment. But a shareholder whose debt goes with the property is relieved of that debt. When the debt exceeds her basis in the property, she has been relieved of more than she has invested in it, and that excess is taxed now.\n\nThe rules apply to an S corporation exactly as to a C corporation:\n\n1. §351 applies if the shareholders who transfer property, counted together, own at least 80% of the stock immediately afterward.\n2. A liability the corporation assumes is not boot, but gain results to the extent liabilities exceed the basis of the property contributed.\n3. Stock basis is the basis of the property contributed, plus gain recognized, less liabilities assumed.\n4. The corporation's basis in the property is the shareholder's basis plus the gain she recognized.\n\n| Kim's stock basis | Amount |\n|---|---:|\n| Basis of the land | $80,000 |\n| Plus gain recognized ($120,000 - $80,000) | 40,000 |\n| Less mortgage Panda assumes | (120,000) |\n| Stock basis | $0 |\n\nKim and Riley own 100%, so §351 applies, and the only gain is the $40,000 excess liability. The answer is $40,000; $0.\n\nOne consequence matters especially in an S corporation. Panda's debt never adds to Kim's stock basis. A partner's share of partnership debt adds to the partner's basis, but an S corporation shareholder gets no basis for the corporation's debts. Kim starts with no basis to absorb Panda's losses unless she contributes more or lends to Panda directly. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributing-property).",
+      "followups": [
+        "How would this differ if Panda were a partnership?",
+        "What is Riley's basis in the Panda stock?",
+        "What happens when Panda later sells the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00599.mcq-steps.v3",
+      "preset": "mcq-steps",
+      "text": "1. **Test control.** Kim (land) and Riley (cash) both transfer property, and together they own all 100 shares afterward. That is at least 80%, so §351 applies.\n2. **Check the liability's purpose.** Kim took out the mortgage years ago to improve the land, so it has a business purpose and is not treated as boot.\n3. **Compare the liability with basis.** Mortgage $120,000 - basis $80,000 = $40,000. That excess is Kim's recognized gain.\n4. **Compute Kim's stock basis.** Land basis $80,000 + gain $40,000 - liability $120,000 = $0.\n5. **Note Panda's basis, for completeness.** $80,000 + $40,000 = $120,000 in the land.\n6. **Answer in the order asked.** Gain first, then basis: $40,000; $0.\n\nWhen a shareholder receives no other boot and liabilities exceed basis, stock basis always comes out to exactly zero. If a computation gives anything else, recheck it.",
+      "followups": [
+        "Why doesn't Panda's mortgage add to Kim's stock basis?",
+        "Does the land's $300,000 value matter anywhere here?",
+        "What if only Kim had transferred property to Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00599.mcq-explain-choices": 3,
+    "MCQ-TCP-00599.mcq-concept": 3,
+    "MCQ-TCP-00599.mcq-steps": 3
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01101",
+  "hash": "9d67ef12ea6c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225. An employer's gifts are compensation unless a specific section excludes them; here the achievement award is excluded up to the qualified plan limit and the tickets are de minimis, but the gift card is not.\n\n**$225.** This is the answer. The watch is a qualified plan award, excluded up to $1,600, so $1,800 - $1,600 = $200 is income. The $25 gift card is a cash equivalent and is income. $200 + $25 = $225.\n\n**$345.** This also taxes the $120 of basketball tickets. Occasional tickets to a sports or theater event are a de minimis fringe and are excluded.\n\n**$1,425.** This applies the $400 limit that governs awards outside a qualified plan: $1,800 - $400 = $1,400, plus the $25 gift card. Polar's award comes from a written, nondiscriminatory qualified plan, so the limit is $1,600.\n\n**$1,825.** This taxes the whole watch, as if any gift from an employer were compensation. The watch meets every condition for an employee achievement award: tangible personal property, given for length of service after the first five years, at a meaningful presentation, with no other award in the same year or the four before. Only the part above the limit is income.\n\nThe gift card is the trap in the other direction: it is small, but cash and cash equivalents are never de minimis.",
+      "followups": [
+        "What if Tess had been in her fourth year?",
+        "Would a cash award for length of service qualify?",
+        "Is a holiday ham taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests gifts and awards from an employer. The idea is that a transfer from an employer to an employee is pay, not a gift: §102(c) denies the gift exclusion, so anything the employer gives is compensation unless another section excludes it. Two sections do.\n\n- **De minimis fringe (§132(e)).** Property or services so small in value that accounting for them would be unreasonable: a holiday ham, flowers, occasional sports or theater tickets. Cash and cash equivalents such as gift cards never qualify.\n- **Employee achievement award (§74(c)).** Tangible personal property given for length of service or safety achievement as part of a meaningful presentation. The exclusion is $400 a year, or $1,600 in total if awards come from a written, nondiscriminatory qualified plan. A length-of-service award does not qualify in the first five years of employment, or if another one was received in the same year or the four years before.\n\nTess's watch meets the conditions and comes from a qualified plan, so $1,600 is excluded and $200 is income. The basketball tickets are occasional and de minimis. The $25 gift card is a cash equivalent, so it is income. She includes $200 + $25 = $225.\n\nSee [Gifts and Awards From an Employer](/reg/taxation-of-individuals/gross-income#gifts-and-awards-from-an-employer).",
+      "followups": [
+        "Who cannot exclude a safety achievement award?",
+        "Would a vacation given as an award be excluded?",
+        "What if Polar had no qualified plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01101.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the watch.** Tangible property, for length of service after five years, at a banquet, with no award in the prior four years: an achievement award.\n2. **Apply the limit.** A qualified plan award, so $1,600: $1,800 - $1,600 = $200 included.\n3. **Test the tickets.** Occasional sports tickets are de minimis: $0.\n4. **Test the gift card.** A cash equivalent, never de minimis: $25.\n5. **Add.** $200 + $0 + $25 = $225.\n\nThe answer is $225. On the exam, check first whether an award is tangible personal property, then which limit applies.",
+      "followups": [
+        "What if the watch had cost $1,500?",
+        "What if the award were an $1,800 cash bonus?",
+        "Would weekly game tickets still be de minimis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01101.mcq-explain-choices": 1,
+    "MCQ-REG-01101.mcq-concept": 1,
+    "MCQ-REG-01101.mcq-steps": 1
+  }
+}

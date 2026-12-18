@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01846",
+  "hash": "a8791e23cfa5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01846.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to state that it was compiled and that no assurance is provided. The accountant never gives more assurance on supplementary information than on the statements it accompanies, and a compilation gives none.\n\n**Say nothing about it.** Supplementary information is management's responsibility, and the accountant's paragraph says so. But users may assume the accountant stands behind everything in the document, so the accountant must state what responsibility, if any, it takes for the schedule, in an other-matter paragraph or a separate report.\n\n**Give an opinion on it in relation to the statements as a whole.** That is audit wording. An opinion on supplementary information comes only from an audit of the statements it accompanies. Birch & Burrow compiled Grizzly's statements, so it has no opinion to give.\n\n**State that it is not aware of any material modifications.** That is limited assurance, which comes only from a review in which the review procedures were applied to the information. A compilation involves no review procedures and gives no assurance on the statements, so it cannot give limited assurance on the schedule.\n\n**State that it was compiled and that no assurance is provided.** This is the answer. The accountant says the schedule is presented for additional analysis, is not a required part of the basic statements, and is management's responsibility; that it was subject to the compilation engagement and was not audited or reviewed; and that the accountant does not express an opinion, a conclusion, or any assurance on it.\n\nThe bank's request for the schedule and the $3,800,000 of cost of goods sold do not change the level of assurance.",
+      "followups": [
+        "What if the accountant had not compiled the schedule?",
+        "How would the wording differ in a review?",
+        "Can the accountant report on the schedule in a separate report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01846.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an accountant reports on supplementary information that accompanies compiled statements.\n\nThe idea: compiled or reviewed statements often come with extra schedules, such as a schedule of operating expenses or a five-year summary of key figures. Readers may assume the accountant stands behind everything in the document, so the accountant says plainly how far its responsibility reaches.\n\nThe rule: in an other-matter paragraph of its report or in a separate report, the accountant states that the information is presented for additional analysis, is not a required part of the basic statements, and is the responsibility of management. The rest depends on the engagement. In a compilation, the accountant says the information was subject to the compilation engagement (or was not) and was not audited or reviewed, and that it does not express an opinion, a conclusion, or any assurance on it. In a review, information subjected to the review procedures gets limited assurance, and information that was not gets none. The accountant never gives more assurance on supplementary information than on the statements it accompanies.\n\nApplied to Grizzly: Birch & Burrow compiled the statements and the schedule of cost of goods manufactured. A compilation gives no assurance on the statements, so the paragraph on the schedule says it was subject to the compilation engagement, was not audited or reviewed, and carries no opinion, conclusion, or assurance.\n\nSee [Supplementary Information](/aud/attestation-and-review-engagements/accounting-and-review-services#supplementary-information).",
+      "followups": [
+        "When does supplementary information get limited assurance?",
+        "What does the paragraph say if the schedule was not compiled?",
+        "Why can't the schedule get more assurance than the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01846.mcq-explain-choices": 1,
+    "MCQ-AUD-01846.mcq-concept": 1
+  }
+}

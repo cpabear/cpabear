@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00260",
+  "hash": "ac0af2b2e43e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Polar, because the risk stays with the seller until Ava approves. Ava took the copier to try it for use in her practice, with the right to return it, so this is a sale on approval, and title and risk stay with the seller until the buyer accepts.\n\n**Ava, because the copier was shipped FOB Polar's warehouse.** An FOB shipping point term would normally pass the risk to the buyer at the carrier. But the rules for a sale on approval override it: the risk stays with the seller until the buyer accepts.\n\n**Polar, because the risk stays with the seller until Ava approves.** This is the answer. Ava had 30 days to decide and was on day 10, still trying the copier. She had not approved it, so Polar bears the $6,000 loss.\n\n**Ava, because the copier was in her possession when it was destroyed.** Possession does not decide the risk in a sale on approval. Using the goods during the trial is not acceptance.\n\n**Ava, because a buyer bears the risk until goods are returned.** That is the rule for a sale or return, in which a buyer, usually a merchant, takes goods to resell them. Ava took the copier to use it, which makes this a sale on approval.",
+      "followups": [
+        "What if Ava had told Polar she would keep the copier?",
+        "Could Ava's creditors seize the copier during the trial?",
+        "Who holds title while Ava is still deciding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two risk-of-loss rules and asks which one wins: the FOB shipping point rule and the sale on approval rule.\n\nOn its own, \"FOB Polar's warehouse\" makes this a shipment contract, and the risk would pass to Ava when Polar delivered the copier to the carrier. But the contract also let Ava use the copier for 30 days and return it if she was not satisfied. That makes it a sale on approval, and a sale on approval has its own rule: title and risk stay with the seller until the buyer approves. That rule controls over the delivery term.\n\nThe difference between the two kinds of returnable sale turns on why the buyer took the goods:\n\n| | Sale on approval | Sale or return |\n|---|---|---|\n| Buyer takes the goods to | Try them | Resell them |\n| Title and risk | Stay with the seller until the buyer approves | Pass to the buyer on delivery |\n| Return | At the seller's risk and expense | At the buyer's risk and expense |\n\nAva is an accountant who took the copier to use in her practice, not to resell, so this is a sale on approval. On the tenth day she had not yet decided, and using the copier during the trial is not acceptance. The risk was still Polar's when lightning destroyed the copier, so Polar bears the $6,000 loss. See [Sale on Approval and Sale or Return](/reg/business-law/sales-article-of-the-ucc#sale-on-approval-and-sale-or-return).",
+      "followups": [
+        "When does a buyer on approval accept the goods?",
+        "Who pays to ship the copier back if Ava returns it?",
+        "What if Ava were a copier dealer buying to resell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00260.mcq-explain-choices": 1,
+    "MCQ-REG-00260.mcq-concept": 1,
+    "MCQ-REG-00260.mcq-remember": 1
+  }
+}

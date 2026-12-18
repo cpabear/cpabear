@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00230",
+  "hash": "4b7f97977627",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $30,000. Current E&P is shared pro rata by all of the year's distributions, and accumulated E&P then goes to the earliest distribution first.\n\n**$30,000; $30,000.** This allocates current E&P correctly, $30,000 to each, but leaves out the $20,000 of accumulated E&P. Accumulated E&P is also a source of dividends, applied in date order, so Dana's distribution picks it up.\n\n**$40,000; $40,000.** This prorates accumulated E&P along with current E&P, $10,000 to each. Only current E&P is prorated. Accumulated E&P goes to the earliest distribution until it is used up.\n\n**$50,000; $30,000.** This is the answer. Current E&P is allocated by size: $60,000 × $100,000 / $200,000 = $30,000 to each distribution. Dana's March 31 distribution, the earlier one, still has $70,000 not covered, so it takes all $20,000 of accumulated E&P: $30,000 + $20,000 = $50,000. Jordan's September 30 distribution gets only its $30,000 of current E&P.\n\n**$80,000; $0.** This applies current E&P in date order, so Dana's distribution absorbs all $60,000 plus the $20,000 of accumulated E&P. Current E&P is allocated pro rata to all of the year's distributions, whatever their dates.\n\nThe sale of the stock on July 1 does not change the allocation. Each distribution is tested on its own date, whoever owns the stock then.",
+      "followups": [
+        "How is the rest of each distribution taxed?",
+        "What if Bear Co. had a current E&P deficit?",
+        "What if the two distributions were different sizes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how E&P is allocated when a corporation makes more than one distribution in a year.\n\nThe idea: current E&P is the whole year's earnings, measured at year-end, so it is shared by all of the year's distributions in proportion to their size. Accumulated E&P is earnings already on hand when the year begins, so it is paid out first come, first served.\n\nThe rule:\n\n1. Allocate current E&P to each distribution: current E&P × the distribution / total distributions.\n2. Apply accumulated E&P to the distributions in date order, to cover what current E&P did not.\n3. Whatever is left of each distribution is a return of basis, then capital gain.\n\n| | Dana (March 31) | Jordan (September 30) |\n|---|---:|---:|\n| Distribution | $100,000 | $100,000 |\n| Current E&P, pro rata | 30,000 | 30,000 |\n| Accumulated E&P, in date order | 20,000 | 0 |\n| Dividend | 50,000 | 30,000 |\n| Rest of the distribution | 50,000 | 70,000 |\n\nDana's distribution comes first, so it uses all $20,000 of accumulated E&P, and none is left for Jordan. The change of ownership on July 1 does not matter: each distribution is tested on its own date. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "How is the rest of Jordan's $100,000 taxed?",
+        "What if accumulated E&P had been $90,000?",
+        "How is current E&P computed from taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the year's distributions.** $100,000 + $100,000 = $200,000.\n2. **Allocate current E&P pro rata.** Each distribution is half of the total: $60,000 × $100,000 / $200,000 = $30,000 each.\n3. **Find what current E&P leaves uncovered.** Each distribution has $100,000 - $30,000 = $70,000 left.\n4. **Apply accumulated E&P in date order.** Dana's March 31 distribution comes first and takes all $20,000, which is less than its $70,000 gap. Nothing is left for Jordan.\n5. **Add up each dividend.** Dana: $30,000 + $20,000 = $50,000. Jordan: $30,000 + $0 = $30,000.\n\nAnswer: $50,000; $30,000.\n\nProrate current E&P, then line up accumulated E&P by date. Doing both in date order, or both pro rata, produces the two most common wrong answers.",
+      "followups": [
+        "What if Dana's distribution had been $50,000?",
+        "Which shareholder gets a larger return of capital?",
+        "What if the distributions came in the reverse order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00230.mcq-explain-choices": 1,
+    "MCQ-TCP-00230.mcq-concept": 1,
+    "MCQ-TCP-00230.mcq-steps": 1
+  }
+}

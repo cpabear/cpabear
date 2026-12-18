@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00420",
+  "hash": "aad5171a1b10",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5.16%. Polar pays $240,000 of discounts plus a $15,000 backup line fee, $255,000 a year, and can use the $4,940,000 each issue raises: $255,000 ÷ $4,940,000 = 5.16%.\n\n**4.80%.** This divides the discounts by the face amount: $240,000 ÷ $5,000,000 = 4.80%. Polar receives only $4,940,000 from each issue, and the backup line fee is also a cost.\n\n**4.86%.** This divides the discounts by the $4,940,000 Polar receives, $240,000 ÷ $4,940,000 = 4.86%, but leaves out the $15,000 fee for the backup line, which Polar pays only because it issues paper.\n\n**5.10%.** This counts both costs but divides by the face amount: $255,000 ÷ $5,000,000 = 5.10%. Polar can use only the $4,940,000 it receives.\n\n**5.16%.** This is the answer. Each 90-day issue sells at a $60,000 discount ($5,000,000 - $4,940,000), and four issues a year make $240,000. Adding the $15,000 fee gives $255,000, on $4,940,000 of usable money.\n\nThe 6.5% rate on the line is there for comparison. Polar does not draw on the line, so it costs only the fee, and the paper's 5.16% is well below what a draw would cost.",
+      "followups": [
+        "Why is the backup line fee a cost of the paper?",
+        "Could Sun Bear Sporting issue paper the way Polar does?",
+        "How is this like a discounted bank loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective cost of commercial paper, which follows the same rule as every other short-term source: annual cost ÷ the money the company can actually use.\n\nCommercial paper is sold at a discount: investors pay less than the face amount and receive the face amount at maturity. The discount is the interest, and as with a discounted bank loan, the issuer receives less than it owes. Issuers usually back their paper with a bank line, and a fee the issuer pays for that line only because it issues paper is a cost of the paper.\n\n| Item | Amount |\n|---|---:|\n| Discount per issue ($5,000,000 - $4,940,000) | $60,000 |\n| Discounts a year (4 issues) | $240,000 |\n| Backup line fee | 15,000 |\n| Annual cost | $255,000 |\n| Money Polar can use | $4,940,000 |\n| Effective annual cost | 5.16% |\n\nThe 6.5% rate on the line is not a cost here, because Polar does not draw on it. Commercial paper is often cheaper than bank borrowing, which is why large companies with strong credit ratings use it, and at 5.16% against 6.5% it is cheaper for Polar too. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "followups": [
+        "What if the backup line fee were $50,000?",
+        "Why is commercial paper often cheaper than a bank loan?",
+        "Which companies can issue commercial paper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00420.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Discount per issue.** $5,000,000 - $4,940,000 = $60,000.\n2. **Discounts a year.** 4 × $60,000 = $240,000.\n3. **Add the backup line fee.** $240,000 + $15,000 = $255,000.\n4. **Usable money.** $4,940,000, what each issue raises.\n5. **Rate.** $255,000 ÷ $4,940,000 = 5.16%.\n6. **Compare.** 5.16% is below the 6.5% a draw on the line would cost.\n\nThe answer is 5.16%.\n\nOn the exam, treat commercial paper like a discounted loan: divide by the proceeds, not the face amount, and add any fee the borrowing causes.",
+      "followups": [
+        "What if each issue sold for $4,950,000?",
+        "How does this compare with a compensating balance loan?",
+        "Should Polar ever draw on the backup line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00420.mcq-explain-choices": 1,
+    "MCQ-BAR-00420.mcq-concept": 1,
+    "MCQ-BAR-00420.mcq-steps": 1
+  }
+}

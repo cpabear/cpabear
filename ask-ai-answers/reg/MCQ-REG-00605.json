@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00605",
+  "hash": "8f18169aed66",
+  "answers": [
+    {
+      "id": "MCQ-REG-00605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000; $1,200. When Kara stopped paying and did not catch up by the end of the cure period, the $12,000 unpaid balance became a deemed distribution. It is taxable even though no cash changed hands, and because Kara is 45 and code 1 shows no known exception, it bears the 10% additional tax: 10% × $12,000 = $1,200.\n\n**$0; $0.** This is the draft's treatment, leaving the form off because Kara received no cash. A deemed distribution is taxable anyway, and Form 1099-R reports it with code L for exactly that case.\n\n**$12,000; $0.** This includes the right amount but misses the additional tax. A deemed distribution is treated as a distribution for the 10% additional tax too, and Kara is under 59½ with no exception.\n\n**$12,000; $1,200.** This is the answer: the $12,000 balance is included in gross income, and 10% of it is the additional tax.\n\n**$20,000; $2,000.** This uses the original loan amount. Kara had already repaid $20,000 - $12,000 = $8,000, and only the balance unpaid when the cure period ended is a deemed distribution. Ten percent of the wrong base gives the wrong additional tax too.\n\nBecause a deemed distribution cannot be rolled over, nothing Kara deposits in an IRA changes the result. That is the difference from a loan offset when an employee leaves the job, which can be rolled over.",
+      "followups": [
+        "What if Kara had left her job with the loan unpaid?",
+        "What loan terms keep a plan loan from being taxed?",
+        "What if Kara were 60 when she stopped paying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00605.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a loan from a 401(k) plan can turn into taxable income without any cash changing hands.\n\nA plan loan within the limits of §72(p), generally no more than the lesser of $50,000 or the greater of half the vested balance or $10,000, and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code:\n\n| Event | What it is | Code | Can it be rolled over? |\n|---|---|---|---|\n| The participant stops paying and does not catch up by the end of the cure period | Deemed distribution of the unpaid balance | L | No |\n| The participant leaves the job, or the plan ends, with the loan unpaid | Qualified plan loan offset | M | Yes, until the return's due date, including extensions |\n\nEither way, the amount is taxable, and it bears the 10% additional tax if the participant is under 59½ and no exception applies.\n\nKara is still employed, so hers is the first case. Her $12,000 unpaid balance is a deemed distribution: $12,000 of gross income, and because she is 45 (code 1), 10% × $12,000 = $1,200 of additional tax. It cannot be rolled over.\n\nThe review point is the draft's reasoning: it left the form off because no check arrived. A Form 1099-R reporting a deemed distribution or a loan offset belongs on the return even though the participant receives no cash. See [Loans From an Employer Plan](/reg/taxation-of-individuals/how-to-review-form-1040#loans-from-an-employer-plan).",
+      "followups": [
+        "What does code 1 in box 7 tell a reviewer?",
+        "How long does a qualified plan loan offset allow for rollover?",
+        "Can a deemed distribution ever be rolled over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00605.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the event.** Kara stopped paying while still employed, and the cure period ended. That makes the unpaid balance a deemed distribution (code L), not a loan offset.\n2. **Find the amount.** Only the unpaid balance counts: $12,000, not the $20,000 originally borrowed.\n3. **Include it in gross income.** A deemed distribution is taxable though no cash is paid: $12,000. It cannot be rolled over, so no later deposit reduces it.\n4. **Test for the additional tax.** Kara is 45, under 59½, and code 1 shows no known exception.\n5. **Compute the additional tax.** 10% × $12,000 = $1,200.\n6. **Answer in the order asked.** $12,000; $1,200.\n\nOn the exam, a Form 1099-R with no cash behind it is still income. Read the code in box 7 to tell a deemed distribution (L) from a loan offset (M), since only the offset can be rolled over.",
+      "followups": [
+        "What if the unpaid balance had been $5,000?",
+        "How would the answer change if Kara had quit?",
+        "Is the deemed distribution reported if Kara gets no check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00605.mcq-explain-choices": 1,
+    "MCQ-REG-00605.mcq-concept": 2,
+    "MCQ-REG-00605.mcq-steps": 1
+  }
+}

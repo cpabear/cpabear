@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00419",
+  "hash": "fd8d21fac21e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 14.60%. Paying 20 days later keeps 20 × $50,000 = $1,000,000 more in Grizzly's hands, at an estimated annual cost of 0.8% × $18,250,000 = $146,000: $146,000 ÷ $1,000,000 = 14.60%.\n\n**0.80%.** This is the cost as a percentage of purchases. The cost per dollar of financing divides the $146,000 by the financing that stretching provides, $1,000,000.\n\n**5.84%.** This divides by all 50 days of payables: 50 × $50,000 = $2,500,000, and $146,000 ÷ $2,500,000 = 5.84%. Grizzly already has 30 days of free credit; stretching adds only 20 days, or $1,000,000.\n\n**10.43%.** This converts the 20 days at sales per day: $25,550,000 ÷ 365 = $70,000, so 20 × $70,000 = $1,400,000, and $146,000 ÷ $1,400,000 = 10.43%. Payables are owed for purchases, so a day of payables is worth a day of purchases, $18,250,000 ÷ 365 = $50,000.\n\n**14.60%.** This is the answer: about twice the 7% bank line, before counting harder-to-price effects such as lower priority when goods are scarce. Grizzly should use the line and pay on time.\n\nThe sales figure is there to distract, and the bank line's 7% is only for comparison.",
+      "followups": [
+        "What other costs does paying late create?",
+        "Does stretching payables raise ethical concerns?",
+        "How could Grizzly lengthen its payables legitimately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to put a price on stretching payables when there is no discount to lose.\n\nUnder net 30 with no discount, paying on day 30 is free credit. Paying later is not free: suppliers respond with late fees, higher prices, and less goodwill. Those costs can be estimated and turned into a rate, like any other source: annual cost ÷ the financing it provides. The financing is the extra payables, the purchases of each added day of credit.\n\n| Item | Grizzly |\n|---|---:|\n| Purchases a day ($18,250,000 ÷ 365) | $50,000 |\n| Days stretched (50 - 30) | 20 |\n| Financing provided (20 × $50,000) | $1,000,000 |\n| Annual cost (0.8% × $18,250,000) | $146,000 |\n| Cost per dollar | 14.60% |\n\nTwo bases trip people up. Payables are measured in purchases, not sales, and only the added days count, because the first 30 are already free. At 14.60%, stretching costs about twice the 7% bank line, and the estimate still leaves out effects that are hard to price, such as a weaker trade credit record. The chapter's integrated case prices Panda's stretching the same way, at 18.25%. See [Stretching Payables](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#stretching-payables).",
+      "followups": [
+        "How does stretching change Grizzly's cash conversion cycle?",
+        "Why did Panda's stretching cost 18.25%?",
+        "What if the supplier offered 2/10, net 30 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Purchases a day.** $18,250,000 ÷ 365 = $50,000.\n2. **Added days.** Day 50 - day 30 = 20 days.\n3. **Financing provided.** 20 × $50,000 = $1,000,000.\n4. **Annual cost.** 0.8% × $18,250,000 = $146,000.\n5. **Cost per dollar.** $146,000 ÷ $1,000,000 = 14.60%.\n6. **Compare.** 14.60% is about twice the 7% bank line, so Grizzly should borrow and pay on time.\n\nThe answer is 14.60%.\n\nOn the exam, measure payables days with purchases or cost of goods sold, never with sales.",
+      "followups": [
+        "What if the costs were 0.5% of purchases?",
+        "At what cost would stretching match the 7% line?",
+        "How does this compare with skipping a trade discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00419.mcq-explain-choices": 1,
+    "MCQ-BAR-00419.mcq-concept": 1,
+    "MCQ-BAR-00419.mcq-steps": 1
+  }
+}

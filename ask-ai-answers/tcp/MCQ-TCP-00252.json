@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00252",
+  "hash": "84f653784da5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $82,500. Compute the loss year by itself: gross income of $650,000 less $700,000 of expenses is a $50,000 loss before the DRD, and the full 65% DRD on the $50,000 of dividends, $32,500, increases it. The NOL is $50,000 + $32,500 = $82,500. The net capital loss and the 2024 carryforward stay out.\n\n**$50,000.** This allows no DRD because Panda already has a loss before it, as if the usual taxable income limit cut it to zero. That limit does not apply when the full DRD creates or increases an NOL, so the whole $32,500 is allowed.\n\n**$82,500.** This is the answer. Panda owns 25% of the payer, so its DRD rate is 65%: 65% × $50,000 = $32,500, added to the $50,000 operating loss.\n\n**$102,500.** This also adds the $20,000 net capital loss. A corporation's capital losses offset only capital gains, and a net capital loss never adds to an NOL. It carries back 3 years and forward 5 under the capital loss rules instead.\n\n**$132,500.** This deducts the $50,000 NOL carryforward from 2024 in figuring the 2026 loss. NOL carryovers from other years are left out of the loss year's computation. The 2024 NOL simply carries forward alongside the new one.\n\nThe two items left out each have their own path: the capital loss under the capital loss rules, and the 2024 NOL as a separate carryforward subject to the 80% limit when Panda has income again.",
+      "followups": [
+        "What if Panda owned 15% of the payer?",
+        "How will Panda use the two NOLs later?",
+        "Where does the $20,000 capital loss go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compute a corporation's NOL for the loss year, combining the NOL rules with the DRD and the capital loss rules.\n\nThe idea is that an NOL measures the year's real operating loss, so the computation isolates the year. Three items get special treatment:\n\n| Item | In the loss year |\n|---|---|\n| **DRD** | Allowed in full; the taxable income limit does not apply when the full DRD creates or increases an NOL |\n| **Net capital loss** | Never adds to an NOL; carries back 3 years and forward 5 as a short-term capital loss |\n| **NOL carryovers from other years** | Left out of the computation |\n\nFor Panda:\n\n- Operating result: $600,000 + $50,000 - $700,000 = $50,000 loss.\n- DRD: Panda owns 25% of the payer (at least 20%), so 65% × $50,000 = $32,500, allowed in full.\n- NOL: $50,000 + $32,500 = $82,500.\n\nThe 2026 NOL carries forward indefinitely, and when Panda uses it, the deduction cannot exceed 80% of taxable income. See [Computing the NOL](/tcp/entity-tax-compliance/c-corporations#computing-the-nol).",
+      "followups": [
+        "Can Panda carry the 2026 NOL back?",
+        "Why are other years' NOLs left out of the computation?",
+        "What is the 80% limit on NOL deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00252.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gross income.** $600,000 from operations + $50,000 of dividends = $650,000.\n2. **Loss before the DRD.** $650,000 - $700,000 = $50,000 loss.\n3. **DRD rate.** Panda owns 25% of the payer, so the rate is 65%.\n4. **DRD.** 65% × $50,000 = $32,500, allowed in full because it increases an NOL.\n5. **Leave out the net capital loss.** The $20,000 goes to the capital loss rules.\n6. **Leave out the 2024 carryforward.** The loss year is computed without NOLs from other years.\n7. **NOL.** $50,000 + $32,500 = $82,500.\n\nAnswer: $82,500.\n\nOn an NOL question, list each item and ask whether it belongs in the loss year. The DRD stays in, in full; capital losses, charitable contributions, and other years' NOLs stay out. Each wrong choice here leaves one of those items in the wrong place.",
+      "followups": [
+        "What if Panda had $10,000 of charitable contributions?",
+        "What if Panda had a $20,000 net capital gain instead?",
+        "Does the 2024 NOL face the same 80% limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00252.mcq-explain-choices": 1,
+    "MCQ-TCP-00252.mcq-concept": 1,
+    "MCQ-TCP-00252.mcq-steps": 1
+  }
+}

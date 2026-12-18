@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01040",
+  "hash": "e8b48c862f58",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $131,000. Pension amounts enter AOCI when they arise and leave it gradually as they are amortized into pension expense. Each amortization is a reclassification adjustment that reduces the debit balance, and each new net actuarial loss adds to it.\n\n**$107,000.** This subtracts the new $12,000 actuarial loss: $140,000 - $21,000 - $12,000. A net actuarial loss is a debit in OCI, like prior service cost, so it increases the debit balance. A net actuarial gain would reduce it.\n\n**$131,000.** This is the answer: $140,000 - $18,000 - $3,000 + $12,000. Both amortizations moved amounts out of AOCI and into pension expense, and the new loss entered AOCI.\n\n**$134,000.** This removes only the $18,000 of prior service cost amortization: $140,000 - $18,000 + $12,000. Amortizing a net actuarial loss into pension expense is a reclassification adjustment too, so the $3,000 also leaves AOCI.\n\n**$152,000.** This leaves out both reclassification adjustments, as if amortization affected only pension expense: $140,000 + $12,000. Amounts amortized into pension expense move out of AOCI as they enter net income.\n\nThe $70,000 contribution is a distractor. It changes the plan's funded status, but it does not touch AOCI.\n\n| Pension amounts in AOCI | Amount |\n|---|---:|\n| Debit balance, January 1, Year 2 | $140,000 |\n| Amortization of prior service cost | (18,000) |\n| Amortization of net actuarial loss | (3,000) |\n| New net actuarial loss | 12,000 |\n| Debit balance, December 31, Year 2 | $131,000 |",
+      "followups": [
+        "What is Bear's Year 2 pension OCI?",
+        "Why does amortizing prior service cost increase OCI?",
+        "How would a new actuarial gain change the balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how pension amounts move through AOCI. Prior service cost and net actuarial gains and losses enter OCI in the year they arise. They then leave AOCI gradually: prior service cost is amortized into pension expense over later years, and net actuarial gains and losses are amortized once they grow large enough.\n\nThe rule: each year's amortization is a reclassification adjustment. It increases pension expense, which reduces net income, and moves the same amount out of AOCI, which increases OCI. Comprehensive income does not change. A new net actuarial loss is a debit to OCI and adds to the AOCI debit balance.\n\nFor Bear, both kinds of amortization are reclassifications:\n\n```journal\nDr. Pension expense[x]                                 21,000\n    Cr. OCI (amortization of prior service cost)[oci]      18,000\n    Cr. OCI (amortization of net actuarial loss)[oci]       3,000\n```\n\nThe debit balance goes from $140,000 to $140,000 - $21,000 + $12,000 = $131,000. Year 2 pension OCI is a $9,000 gain: $21,000 of reclassifications less the $12,000 new loss. The $70,000 contribution does not touch AOCI.\n\nHow the amortization amounts are measured is a BAR topic; for FAR, the OCI side is what matters. See [Reclassifying Pension Amounts](/far/financial-statement-presentation/comprehensive-income#reclassifying-pension-amounts).",
+      "followups": [
+        "How does the amortization affect Bear's comprehensive income?",
+        "What happens to the new loss in later years?",
+        "How would income taxes change these AOCI amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01040.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning debit balance.** $90,000 + $50,000 = $140,000.\n2. **Remove the prior service cost amortized.** $140,000 - $18,000 = $122,000.\n3. **Remove the net actuarial loss amortized.** $122,000 - $3,000 = $119,000.\n4. **Add the new net actuarial loss.** $119,000 + $12,000 = $131,000.\n5. **Ignore the contribution.** The $70,000 affects plan assets, not AOCI.\n\nThe debit balance is $131,000. On the exam, treat each amortization as an amount leaving AOCI and each new loss as an amount entering it.",
+      "followups": [
+        "What pension OCI amount is reported for Year 2?",
+        "How does the $21,000 affect Year 2 net income?",
+        "What if the new item were a $12,000 actuarial gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01040.mcq-explain-choices": 1,
+    "MCQ-FAR-01040.mcq-concept": 1,
+    "MCQ-FAR-01040.mcq-steps": 1
+  }
+}

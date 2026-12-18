@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01070",
+  "hash": "fcfcc848d3db",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Only the current period, after evaluating the prior-period amounts.\" When prior-period amounts appear only as comparative information within the current statements, the opinion addresses the current period, and the auditor evaluates whether the comparative amounts are appropriately presented and agree with the statements they came from.\n\n**Each period, just as for complete comparative financial statements.** That is the rule for comparative financial statements, where the prior-period statements are complete and the opinion covers each period presented. Panda presents Year 1 only as comparative information, which is part of the Year 2 statements, so the opinion addresses Year 2.\n\n**Only the current period, with no work on the prior-period amounts.** The scope of the opinion is right, but the work is not. The Year 1 amounts are part of the Year 2 statements, so the auditor evaluates whether they are appropriately presented and agree with the statements they came from.\n\n**Only the current period, after evaluating the prior-period amounts.** This is the answer. The opinion covers Year 2, and the auditor's evaluation of the Year 1 comparative amounts supports that opinion.\n\n**The current period, plus a separate opinion on the prior-period amounts.** Comparative information receives no separate opinion. The auditor's work on it supports the opinion on the current-period statements, of which it is a part.\n\nThat Honeycomb & Hollow also audited Year 1 is there to distract. It does not change what the Year 2 opinion covers; the form of presentation does.",
+      "followups": [
+        "How many years do issuers usually present?",
+        "What if Panda presented a complete set of Year 1 statements?",
+        "What does \"agree with the statements they came from\" involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between comparative financial statements and comparative information, and what the auditor's opinion covers in each.\n\nBoth put last year's numbers next to this year's, but they are different things:\n\n| Presentation | What the prior period is | What the opinion covers | Auditor's work on the prior period |\n|---|---|---|---|\n| Comparative financial statements | A complete set of statements for each period | Each period presented | Reported on as its own complete set |\n| Comparative information | Amounts included within the current-period statements | Only the current period | Evaluates whether the amounts are appropriately presented and agree with the statements they came from |\n\nU.S. practice usually presents comparative financial statements. Issuers generally present three years of income statements and cash flows and two balance sheets, although smaller reporting companies may present two years. Comparative information is the less common form.\n\nPanda presents Year 1 only as comparative information within its Year 2 statements. So the Year 2 opinion addresses only Year 2. Honeycomb & Hollow still evaluates the Year 1 amounts, because they are part of the Year 2 statements, but it gives no separate opinion on them. That the same firm audited Year 1 does not change the scope of the opinion; the form of presentation decides it. See [Comparative Statements and Comparative Information](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#comparative-statements-and-comparative-information).",
+      "followups": [
+        "Does a continuing auditor update its prior opinion here?",
+        "What if the Year 1 amounts did not agree?",
+        "Why do U.S. companies usually present comparative statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01070.mcq-explain-choices": 1,
+    "MCQ-AUD-01070.mcq-concept": 1,
+    "MCQ-AUD-01070.mcq-remember": 1
+  }
+}

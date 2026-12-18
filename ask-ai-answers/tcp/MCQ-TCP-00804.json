@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00804",
+  "hash": "3ee4445b0616",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $205,598. Because the note bears no interest and the price is over $250,000, §1274 reduces the selling price to the note's present value at the short-term AFR, and Morgan's gain is that present value less his basis.\n\n**$185,848.** This discounts at the 6% long-term AFR: $400,000 × 0.839619 = $335,848, less $150,000. The long-term rate applies only to notes of more than 9 years.\n\n**$195,535.** This discounts at the 5% mid-term AFR: $400,000 × 0.863838 = $345,535, less $150,000. The mid-term rate applies to notes of more than 3 years, up to 9 years, and this note runs exactly 3 years.\n\n**$205,598.** This is the answer. A 3-year note takes the short-term AFR. Its present value is $400,000 × 0.888996 = $355,598, which becomes the selling price, so Morgan realizes $355,598 - $150,000 = $205,598. The other $400,000 - $355,598 = $44,402 is original issue discount: interest income to Morgan and an interest deduction for Bear Co. as it accrues.\n\n**$250,000.** This uses the stated price: $400,000 - $150,000. A note with no stated interest on a sale for more than $250,000 is recast under §1274, so part of the price is interest.",
+      "followups": [
+        "What is Bear Co.'s basis in the land?",
+        "Can Morgan report the gain on the installment method?",
+        "How does Bear Co. deduct the $44,402?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §1274, which recasts part of the price in a seller-financed sale as interest when the note's interest rate is too low.\n\nIn plain English, a seller who finances a sale could raise the price and drop the interest, turning ordinary interest income into capital gain. Section 1274 undoes that by valuing the note at what it is really worth: the present value of its payments, discounted at the AFR.\n\nThe steps:\n\n1. Compute the present value of all payments on the note at the AFR for its term.\n2. If the present value is less than the stated principal, the difference is original issue discount, which the seller reports as interest income and the buyer deducts as it accrues.\n3. The selling price, and so the seller's amount realized and the buyer's basis, is reduced to the present value.\n\n| Item | Amount |\n|---|---:|\n| Stated price | $400,000 |\n| Less: OID | (44,402) |\n| Amount realized, $400,000 × 0.888996 | $355,598 |\n| Morgan's basis | (150,000) |\n| Gain realized | $205,598 |\n\nThe note runs from January 1, 2027, to December 31, 2029, 3 years, so it takes the short-term AFR, which covers terms of 3 years or less. The price is over $250,000, so §1274 rather than §483 applies.\n\nSo Morgan realizes $205,598. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
+      "followups": [
+        "What if the price had been $240,000?",
+        "Is Morgan's gain capital gain or ordinary income?",
+        "Which AFR applies to a 10-year note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00804.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether §1274 applies.** The note bears no interest, so its rate is below the AFR, and the $400,000 price is more than $250,000. Yes.\n2. **Find the note's term.** January 1, 2027, to December 31, 2029: 3 years.\n3. **Pick the AFR.** Three years or less takes the short-term rate: 4%, factor 0.888996.\n4. **Discount the payment.** $400,000 × 0.888996 = $355,598. This is the selling price.\n5. **Compute the gain realized.** $355,598 - $150,000 = $205,598.\n6. **Set aside the rest.** $400,000 - $355,598 = $44,402 is OID, interest to Morgan over the 3 years, not part of the gain.\n\nAnswer: $205,598.\n\nA note of exactly 3 years is short-term. The mid-term category begins only when the term is more than 3 years.",
+      "followups": [
+        "How much OID does Morgan report as interest in total?",
+        "What if Bear Co. resells the land within 2 years?",
+        "Would §1239 apply if Morgan sold Bear Co. a building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00804.mcq-explain-choices": 1,
+    "MCQ-TCP-00804.mcq-concept": 1,
+    "MCQ-TCP-00804.mcq-steps": 1
+  }
+}

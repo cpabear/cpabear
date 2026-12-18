@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00546",
+  "hash": "af4d8673aea5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. While Theo held the house, its losses could offset only passive income, and his rental allowance was gone: 50% × ($160,000 - $100,000) = $30,000, more than the $25,000 allowance. Selling his entire interest to an unrelated buyer in a fully taxable sale changes that. All of the activity's losses, the $22,000 suspended from earlier years and the $6,000 for 2026, become deductible in 2026: $22,000 + $6,000 = $28,000.\n\n**$0.** This applies only the rental allowance, which phases out completely at $150,000 of modified AGI. A fully taxable sale of the entire interest to an unrelated party releases the losses whatever the taxpayer's modified AGI.\n\n**$10,000.** This lets the losses offset only the $10,000 gain on the sale. That gain is passive income and would absorb $10,000 of losses even without the disposition rule, but the disposition frees all of the losses to offset any kind of income.\n\n**$25,000.** This caps the release at the $25,000 rental allowance. The allowance limits losses while the activity is held; a disposition releases all of them.\n\n**$28,000.** This is the answer: every suspended and current loss from the house.\n\nThe $28,000 offsets the $10,000 gain on the sale first and then $18,000 of Theo's other income. His active participation matters only for the allowance, which his modified AGI has already eliminated.",
+      "followups": [
+        "What if Theo had sold the house to his sister?",
+        "Is the $10,000 gain on the sale passive income?",
+        "What if Theo had given the house to his son?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two passive activity rules: the $25,000 rental allowance and the release of suspended losses on a disposition.\n\nWhile a taxpayer holds a rental, its losses are passive and can offset only passive income, except for an allowance of up to $25,000 for an owner who actively participates. The allowance shrinks by 50% of modified AGI over $100,000 and is gone at $150,000. With modified AGI of $160,000, Theo gets no allowance, and with no other passive income, his losses piled up.\n\nA disposition ends that. When a taxpayer sells his entire interest in a passive activity to an unrelated party in a fully taxable transaction, all suspended losses from the activity are released and become deductible that year, against any income, because only then is the economic result of the activity final.\n\n| Loss | While Theo held the house | After the December 1 sale |\n|---|---|---|\n| $22,000 suspended from earlier years | Passive, no allowance | Released |\n| $6,000 operating loss for 2026 | Passive, no allowance | Released |\n| Deductible for 2026 | | $28,000 |\n\nThe released losses first offset the $10,000 gain on the sale and then $18,000 of Theo's other income. Neither the allowance nor its phase-out limits losses freed by a qualifying disposition. See [Disposing of a Passive Activity](/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity).",
+      "followups": [
+        "How would Theo's death have affected the suspended losses?",
+        "Would selling half the house release any losses?",
+        "How much allowance would Theo get at $120,000 MAGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00546.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the allowance.** 50% × ($160,000 - $100,000) = $30,000, which wipes out the $25,000 allowance. Without a disposition, the losses could offset only passive income.\n2. **Check the disposition.** Theo sold his entire interest, to an unrelated buyer, in a fully taxable sale. All three conditions are met, so the activity's losses are released.\n3. **Add up the activity's losses.** $22,000 suspended + $6,000 for 2026 = $28,000.\n4. **Deduct them all.** They offset the $10,000 gain on the sale first and then $28,000 - $10,000 = $18,000 of other income.\n\nThe answer is $28,000.\n\nOn the exam, when a question mentions a sale of a passive activity, test the disposition before spending time on the allowance or on passive income. A qualifying sale makes them irrelevant.",
+      "followups": [
+        "What if Theo's suspended losses had been $40,000?",
+        "What if Theo had kept the house through 2027?",
+        "Does the sale need to be for cash to qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00546.mcq-explain-choices": 1,
+    "MCQ-REG-00546.mcq-concept": 1,
+    "MCQ-REG-00546.mcq-steps": 1
+  }
+}

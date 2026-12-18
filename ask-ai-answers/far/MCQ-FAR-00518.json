@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00518",
+  "hash": "c3681a7d9cd0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A change in the transaction price is allocated on the same basis as at contract inception, using the original standalone selling prices, and the share for a satisfied obligation is recognized at once.\n\n**$0.** This treats A's revenue as fixed once A was delivered. A change in the transaction price is allocated to every performance obligation, satisfied ones included, and the share for a satisfied obligation is revenue in the period the price changes.\n\n**$20,000.** This is the answer. A's share of the $30,000 is $30,000 × $100,000 ÷ $150,000 = $20,000, on the inception standalone selling prices. A was delivered in Year 1, so the $20,000 is revenue in March, Year 2.\n\n**$25,000.** This allocates on the standalone selling prices at the time of the approval: $30,000 × $125,000 ÷ $150,000. Standalone selling prices that change after inception are ignored, so the contract is never reallocated because prices moved.\n\n**$30,000.** This gives the whole $30,000 to the delivered product. The approval concerns a facility that uses both products, so the payment does not relate specifically to A. It is shared, and B's $10,000 share waits until B is delivered.\n\nAt inception, the $120,000 fixed price was allocated $80,000 to A and $40,000 to B, on the same two-to-one basis.",
+      "followups": [
+        "When is B's $10,000 share recognized?",
+        "What if the bonus related only to product A?",
+        "Why are the new standalone selling prices ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The transaction price can change after a contract begins, most often when an uncertain bonus is resolved. Such a change is **not a new allocation**. It is allocated on the **same basis as at contract inception**, using the original standalone selling prices, even if those prices have since changed. Otherwise every price movement would reshuffle revenue already recognized.\n\nTiming then follows each obligation's status:\n\n| Obligation | Its share of the change is recognized |\n|---|---|\n| Already satisfied | As revenue, or a reduction of revenue, in the period the price changes |\n| Not yet satisfied | As the obligation is satisfied |\n\nThe one exception is a change that meets the criteria for allocating variable consideration entirely to one obligation: it relates specifically to that obligation, and giving it all to that obligation fits the allocation objective. That change goes entirely to that obligation.\n\nFor Polar, the $30,000 depends on approval of a facility that uses both products, so it is shared. At inception, A's standalone selling price was $100,000 of $150,000:\n\n- A: $30,000 × $100,000 ÷ $150,000 = $20,000, revenue in March, Year 2, since A was delivered in Year 1.\n- B: $10,000, recognized with B's other $40,000 when B is delivered.\n\nThe later prices of $125,000 and $25,000 are ignored. See [Changes in the Transaction Price](/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price).",
+      "followups": [
+        "Why was the $30,000 excluded at inception?",
+        "How much total revenue will product B bring in?",
+        "Would a penalty be allocated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00518.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the inception allocation basis.** Standalone selling prices at inception: A $100,000, B $50,000, total $150,000. A's share is $100,000 ÷ $150,000 = 2/3.\n2. **Ignore the later prices.** The $125,000 and $25,000 in March, Year 2, came after inception, so they do not affect the allocation.\n3. **Decide whether the change can go to one product.** The approval concerns a facility that uses both products, so the $30,000 does not relate specifically to A. It is shared.\n4. **Allocate the change.** A: $30,000 × 2/3 = $20,000. B: $30,000 × 1/3 = $10,000.\n5. **Recognize A's share now.** A was delivered in Year 1, so its $20,000 is revenue in March, Year 2, when the price changed.\n\nFor comparison, the $120,000 fixed price was allocated $80,000 to A and $40,000 to B at inception, on the same basis.\n\nOn the exam, when a question gives standalone selling prices at two dates and a later price change, allocate the change with the inception prices.",
+      "followups": [
+        "What total revenue does product A bring over the contract?",
+        "What if the approval came before A was delivered?",
+        "How was the constraint applied at inception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00518.mcq-explain-choices": 1,
+    "MCQ-FAR-00518.mcq-concept": 1,
+    "MCQ-FAR-00518.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00930",
+  "hash": "d6ffe1309ecd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to put parentheses around the two status tests. SQL applies `AND` before `OR`, so without parentheses the amount test attaches only to the Open test.\n\n**Parentheses around the two status tests.** This is the answer. `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` makes the amount test apply to both statuses. The result is invoices 5002 ($45,000), 5003 ($18,000), and 5005 ($30,000). Writing `Status IN ('Open', 'Disputed')` in place of the two status tests does the same thing.\n\n**Parentheses around the amount test and the Open test.** These parentheses only spell out what SQL already does. `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'` is how the original condition is read, so disputed invoice 5004, at $9,500, still comes back.\n\n**Change the `OR` to `AND`.** That would require an invoice to be open and disputed at once. No row has two statuses, so the condition is false for every invoice and the query returns nothing.\n\n**Move the Disputed test to the start.** `Status = 'Disputed' OR Amount > 10000 AND Status = 'Open'` still applies `AND` first. Where a test sits in the line does not change which operator binds first, just as rewriting 2 + 3 × 4 as 3 × 4 + 2 does not change the result.\n\nWhenever a `WHERE` clause mixes `AND` and `OR` without parentheses, rewrite it with the parentheses SQL implies, then compare it with the population the procedure needs.",
+      "followups": [
+        "What does the original query return?",
+        "Does NOT apply before AND in a WHERE clause?",
+        "How would IN shorten this WHERE clause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests operator precedence in a `WHERE` clause. In plain English, \"open or disputed invoices over $10,000\" groups the two statuses together. SQL does not read it that way unless you say so.\n\nThe rule: **`AND` is applied before `OR`**, the way multiplication comes before addition. So `A AND B OR C` means `(A AND B) OR C`, never `A AND (B OR C)`. Parentheses override the default, and `NOT` binds even more tightly than `AND`.\n\nApplied here, the analyst's condition is read as:\n\n```sql\n(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'\n```\n\nThe amount test guards only the open invoices. Every disputed invoice passes the second half on its own, whatever its amount, so invoice 5004 ($9,500) slips into a population that was meant to start above $10,000. The fix groups the statuses:\n\n```sql\nWHERE Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')\n```\n\nThat returns invoices 5002, 5003, and 5005. Moving tests around, or adding parentheses that match the default, changes nothing; only parentheses that change the grouping, or an `IN` list, do.\n\nThe chapter's worked example of this trap is in [Comparison and Logical Operators](/isc/data-management/sql-queries#comparison-and-logical-operators).",
+      "followups": [
+        "Can I always replace a list of ORs with IN?",
+        "What if the analyst also wanted paid invoices over $10,000?",
+        "What does NOT do when written without parentheses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00930.mcq-explain-choices": 1,
+    "MCQ-ISC-00930.mcq-concept": 1
+  }
+}

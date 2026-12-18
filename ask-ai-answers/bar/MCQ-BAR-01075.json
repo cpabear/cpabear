@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01075",
+  "hash": "17885105ab4d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,200,000. Under GASB 100, the error correction and the change in accounting principle are reported retroactively, and the change in useful lives, an estimate, is reported prospectively: $10,000,000 - $300,000 - $500,000 = $9,200,000.\n\n**$9,200,000.** This is the answer. Understated Year 1 depreciation means Year 1 net position was overstated by $300,000, so beginning net position is restated down by that amount. The new GASB standard's $500,000 cumulative effect on prior periods restates it down as well. Because Bear City presents only Year 2, both adjustments land in Year 2's beginning net position.\n\n**$9,500,000.** This corrects the depreciation error prospectively, through Year 2 expense: $10,000,000 - $500,000 = $9,500,000. Error corrections are reported retroactively, by restating beginning net position.\n\n**$9,600,000.** This also applies the change in useful lives retroactively: $9,200,000 + $400,000 = $9,600,000. A change in accounting estimate is reported prospectively, in the current and future periods, with no restatement. The longer lives simply lower depreciation in Year 2 and later.\n\n**$9,700,000.** This applies the new standard prospectively: $10,000,000 - $300,000 = $9,700,000. Changes in accounting principle are reported retroactively, so the $500,000 cumulative effect restates beginning net position.",
+      "followups": [
+        "What goes in the notes' reconciliation for these changes?",
+        "How would adding a component unit be reported?",
+        "Would a correction that raised net position work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 100 reports accounting changes and error corrections.\n\nThe idea: some changes say last year's numbers were wrong or were built on a method the government no longer uses, so the opening balance is fixed. Others are new information about the future, so they affect only the years ahead. Retroactive changes go back into beginning net position; prospective ones do not.\n\nThe rule:\n\n| Change | How reported | Effect on beginning net position |\n|---|---|---|\n| Change in accounting principle | Retroactively | Restated for the cumulative effect |\n| Error correction | Retroactively | Restated for the cumulative effect |\n| Change to or within the financial reporting entity | Adjusts beginning balances of the current period | Adjusted |\n| Change in accounting estimate | Prospectively | None |\n\nThe restatement appears as an adjustment to beginning net position for each reporting unit affected, and the notes include a tabular reconciliation of each beginning balance as previously reported, the adjustments, and the balance as restated.\n\nFor Bear City, the understated depreciation is an error correction ($300,000 down), and adopting the new GASB standard is a change in accounting principle ($500,000 down). Lengthening useful lives is a change in estimate, so the $400,000 is ignored for beginning net position. Restated beginning net position is $10,000,000 - $300,000 - $500,000 = $9,200,000. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
+      "followups": [
+        "How do I tell an estimate change from an error?",
+        "Where does the restatement appear on the statements?",
+        "Does fund balance get restated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each change.** Understated Year 1 depreciation: an error correction. New GASB standard: a change in accounting principle. Longer useful lives: a change in accounting estimate.\n2. **Pick the treatment.** Error corrections and changes in principle are retroactive. Changes in estimate are prospective.\n3. **Set the direction.** Too little depreciation overstated net position, so the correction reduces it by $300,000. The standard's cumulative effect reduces net position by $500,000.\n4. **Restate.** $10,000,000 - $300,000 - $500,000 = $9,200,000.\n5. **Leave the estimate for later.** The $400,000 is not added back; the longer lives lower depreciation in Year 2 and future years.\n\nThe answer is $9,200,000.\n\nOn the exam, sort first and compute second. The amounts are easy once each change is labeled retroactive or prospective.",
+      "followups": [
+        "What if the depreciation error had overstated expense instead?",
+        "Does the $400,000 ever show up in the statements?",
+        "Which change would adjust the current period's beginning balances only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01075.mcq-explain-choices": 1,
+    "MCQ-BAR-01075.mcq-concept": 1,
+    "MCQ-BAR-01075.mcq-steps": 1
+  }
+}

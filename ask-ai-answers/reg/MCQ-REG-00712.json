@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00712",
+  "hash": "28fd0d623bf6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000: the land's $40,000 adjusted basis, less the $30,000 mortgage Panda assumes, plus Dana's one-third share of all of Panda's liabilities after the contribution, $25,000.\n\n**$20,000.** This adds only one-third of the mortgage Dana brought in: $40,000 - $30,000 + $10,000. Her share of partnership liabilities covers all of Panda's debt, including the $45,000 bank loan it already owed. One-third of $45,000 + $30,000 = $75,000 is $25,000.\n\n**$35,000.** This is the answer. After the contribution Panda owes $45,000 + $30,000 = $75,000, and Dana's one-third share is $25,000. Her basis is $40,000 - $30,000 + $25,000 = $35,000. The net decrease in her liabilities, $30,000 - $25,000 = $5,000, is a deemed distribution well under her $40,000 basis, so she recognizes no gain.\n\n**$65,000.** This adds Dana's $25,000 share of liabilities but does not subtract the $30,000 mortgage Panda assumed: $40,000 + $25,000. When the partnership takes over a partner's own debt, the relief is treated as a cash distribution to her.\n\n**$75,000.** This starts from the land's $80,000 fair market value: $80,000 - $30,000 + $25,000. Under §721, basis carries over from the land's $40,000 adjusted basis, so the $40,000 of built-in gain stays with the land.",
+      "followups": [
+        "What is Panda's basis in the land Dana contributed?",
+        "What if Dana's share of liabilities were one-fourth?",
+        "Does Dana share the bank loan though she never signed it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a new partner's outside basis reflects partnership debt: both the debt she brings in and the debt the partnership already owes.\n\nThe idea: a partner's share of all partnership liabilities is part of her outside basis. So joining a partnership that has debt adds a share of that existing debt to her basis, as if she had contributed that much cash. At the same time, her own debt that the partnership takes over is treated as cash distributed to her.\n\nFor a contribution of property subject to debt:\n\n| Component | Dana |\n|---|---:|\n| Adjusted basis of the land, not its $80,000 value | $40,000 |\n| Less her mortgage that Panda assumes | (30,000) |\n| Plus one-third of Panda's liabilities after the contribution, ($45,000 + $30,000) × 1/3 | 25,000 |\n| Outside basis | $35,000 |\n\nThe key step is to measure her share against the partnership's total debt after the contribution, which includes both the existing $45,000 bank loan and the $30,000 mortgage. Her net debt relief is only $30,000 - $25,000 = $5,000, far less than her basis, so she has no gain. That is why the answer is $35,000. See [Outside basis](/reg/taxation-of-entities/general-partnership#outside-basis).",
+      "followups": [
+        "What if Panda had owed no bank loan?",
+        "Why is debt relief treated as a cash distribution?",
+        "What holding period does Panda take in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00712.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the land's adjusted basis.** $40,000, not the $80,000 fair market value.\n2. **Subtract the debt Panda assumes.** $40,000 - $30,000 = $10,000.\n3. **Total Panda's liabilities after the contribution.** $45,000 bank loan + $30,000 mortgage = $75,000.\n4. **Find Dana's share.** $75,000 × 1/3 = $25,000.\n5. **Add it.** $10,000 + $25,000 = $35,000.\n6. **Check for gain.** Net debt relief is $30,000 - $25,000 = $5,000, less than her $40,000 basis, so there is no gain.\n\nDana's outside basis is $35,000.\n\nOn the exam, when a partnership already has debt, a new partner's share comes from the total after the contribution, not just the debt she brought in.",
+      "followups": [
+        "What if the mortgage on the land had been $90,000?",
+        "What if Panda later repaid the bank loan?",
+        "How would Dana's basis change with a one-half share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00712.mcq-explain-choices": 1,
+    "MCQ-REG-00712.mcq-concept": 1,
+    "MCQ-REG-00712.mcq-steps": 1
+  }
+}

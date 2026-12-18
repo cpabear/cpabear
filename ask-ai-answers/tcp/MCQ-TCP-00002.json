@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00002",
+  "hash": "2fafeb8e84fc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $20,000. Kim sold in the same year she exercised, a disqualifying disposition, so there is no AMT adjustment, and her ordinary income is the bargain element limited to her actual gain.\n\n**$0; $20,000.** This is the answer. The bargain element at exercise is ($50 - $20) × 1,000 = $30,000, but the stock fell before the sale, and the actual gain is only ($40 - $20) × 1,000 = $20,000. In a disqualifying ISO disposition the ordinary income cannot exceed the actual gain, so Kim reports $20,000. Because the exercise and the sale fall in the same year, the regular tax already picks up the income, and there is nothing to adjust for AMT.\n\n**$0; $30,000.** This gets the AMT right but reports the full bargain element as ordinary income. The limit to the actual gain keeps Kim from reporting $30,000 of income on a sale that made her only $20,000.\n\n**$30,000; $0.** This is the treatment of an exercise when the shares are still held at year end: no regular income, and the bargain element as a positive AMT adjustment. Kim sold the shares in November 2026, so that rule does not apply.\n\n**$30,000; $20,000.** This gets the ordinary income right but keeps the AMT adjustment for the exercise. When a disqualifying sale falls in the same year as the exercise, there is no AMT adjustment.\n\nAfter the $20,000 of ordinary income, Kim's basis is $20,000 paid + $20,000 = $40,000, equal to the $40,000 she received, so she has no capital gain or loss.",
+      "followups": [
+        "What if Kim had sold in January 2027 instead?",
+        "What if Kim had sold the shares for $60 instead?",
+        "Why does the ordinary income stop at the actual gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a disqualifying ISO disposition when the exercise and the sale fall in the same year, and when the stock has dropped after exercise.\n\nThe idea: an ISO's tax break depends on holding the shares more than 2 years after the grant and more than 1 year after the exercise. A sale before then is a disqualifying disposition, and the bargain element is taxed as ordinary pay. Two refinements decide this question.\n\n- **The limit to the actual gain.** The ordinary income is the bargain element at exercise, but no more than the actual gain on the sale (sale price minus exercise price). If the stock falls after exercise, the employee does not report income she never received.\n- **No AMT adjustment in the same year.** The bargain element is an AMT adjustment only when the shares are still held at year end. When the disqualifying sale comes in the year of exercise, the regular tax already includes the income, so the AMT has nothing to add.\n\n| Kim's figures | Amount |\n|---|---:|\n| Bargain element at exercise, ($50 - $20) × 1,000 | $30,000 |\n| Actual gain, ($40 - $20) × 1,000 | $20,000 |\n| Ordinary income, the lesser | $20,000 |\n| AMT adjustment | $0 |\n\nThat is why the answer is $0; $20,000. Kim's basis becomes $40,000, so the sale produces no capital gain or loss. See [Incentive Stock Options (ISOs)](/tcp/individual-compliance-and-tax-planning/#incentive-stock-options-isos).",
+      "followups": [
+        "What would the AMT adjustment be if Kim kept the shares?",
+        "How long must Kim hold the shares to qualify?",
+        "Would a nonqualified option give a different answer here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00002.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the holding periods.** Grant March 1, 2026; exercise June 1, 2026; sale November 15, 2026. A qualifying sale needs more than 2 years after the grant (after March 1, 2028) and more than 1 year after the exercise (after June 1, 2027). The sale fails both, so it is a disqualifying disposition.\n2. **Compute the bargain element.** ($50 - $20) × 1,000 = $30,000.\n3. **Compute the actual gain.** ($40 - $20) × 1,000 = $20,000.\n4. **Take the lesser as ordinary income.** $20,000.\n5. **Find any capital gain.** Basis $20,000 + $20,000 = $40,000; amount realized $40,000; no gain or loss.\n6. **Decide the AMT adjustment.** The shares were sold in the year of exercise, so there is none: $0.\n7. **Answer in the order asked.** AMT adjustment first, then ordinary income: $0; $20,000.\n\nWhen the sale price is below the value at exercise, compute both the bargain element and the actual gain before you look at the choices.",
+      "followups": [
+        "What if the shares had sold for $15 per share?",
+        "How would a disqualifying ESPP sale differ here?",
+        "What makes a sale a disqualifying disposition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00002.mcq-explain-choices": 1,
+    "MCQ-TCP-00002.mcq-concept": 1,
+    "MCQ-TCP-00002.mcq-steps": 1
+  }
+}

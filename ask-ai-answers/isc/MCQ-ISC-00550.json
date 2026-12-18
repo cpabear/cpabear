@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00550",
+  "hash": "b886abd0f9cb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is block outbound files that DLP cannot open and inspect. The DLP tool did not miss the account numbers because its rules were weak; it missed them because it could not read the file at all.\n\n**Add rules that recognize more formats of account numbers.** New patterns cannot match content the tool cannot read. The archive's password protection hides every number inside it, whatever its format, so even a perfect pattern would never fire.\n\n**Turn on TLS inspection for all outbound web traffic.** TLS inspection decrypts traffic that is encrypted in transit, so the DLP tool can read web uploads. This file was locked by the employee before it was sent, and it went by email, not the web. Decrypting a connection would still leave a locked archive.\n\n**Block outbound files that DLP cannot open and inspect.** This is the answer. A password-protected archive is a blind spot in itself, so the fix is to treat files the tool cannot inspect as a risk: block them, or hold them for review, and allow exceptions only through an approved process. That closes the gap that pattern rules cannot.\n\n**Extend cloud DLP to the company's file-sharing service.** Cloud DLP watches the company's own cloud platforms. The file left by email, not through the file-sharing service, so cloud DLP would never see it.\n\nThe detail that the mail gateway inspects every message and attachment shows the tool was in the right place. Its problem was that it could not read what it inspected.",
+      "followups": [
+        "How does TLS inspection work at a web proxy?",
+        "Why do TLS inspection policies exempt banking sites?",
+        "Can DLP read text inside a photo of a document?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests DLP's biggest blind spot: content it cannot read.\n\nDLP works by inspecting content for patterns such as account numbers or Social Security numbers. If the tool cannot read the content, no pattern can match, however good the rules are. Encryption is the main cause, and the chapter describes the blind spots and the fix for each:\n\n| Blind spot | Fix |\n|---|---|\n| Web traffic encrypted in transit over TLS | TLS inspection at a web proxy, which decrypts, inspects, and re-encrypts |\n| A file the user encrypts or password-protects before sending | Block, or hold for review, outbound files DLP cannot open |\n| Text inside an image, such as a photo of a document | Optical character recognition before inspection |\n\nEndpoint DLP also helps, because it sees data on the device before it is encrypted for sending.\n\nKingfisher's gap is the second row. The gateway inspects every outbound message and attachment, so it was in the right place, but the customer list was inside a password-protected ZIP archive that it could not open. More patterns cannot match unreadable content, TLS inspection addresses traffic encrypted in transit rather than a file the user locked, and cloud DLP does not watch email. The fix is to block outbound files that DLP cannot open and inspect, with exceptions only through an approved process. See [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).",
+      "followups": [
+        "How would endpoint DLP have handled this employee?",
+        "Should blocked archives be quarantined for review?",
+        "What should employees be told about TLS inspection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00550.mcq-explain-choices": 1,
+    "MCQ-ISC-00550.mcq-concept": 1,
+    "MCQ-ISC-00550.mcq-remember": 1
+  }
+}

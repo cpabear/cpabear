@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00855",
+  "hash": "53595b91914f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00855.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Monitoring that alerts staff to a failure at once.\" Availability equals MTBF ÷ (MTBF + MTTR), and only monitoring works on the repair side of that formula.\n\n**Buying servers with a better record of reliability.** More reliable hardware fails less often, so it lengthens the time between failures. That raises the MTBF, while each repair still takes as long as before.\n\n**Adding redundant disks and fans to each server.** Redundant components let the system keep running when one part fails, so fewer part failures become system failures. The chapter lists redundant components among the ways to raise the MTBF.\n\n**Testing and approving every change before release.** Disciplined change management prevents failures caused by faulty changes. Fewer failures again means a higher MTBF, not faster repairs.\n\n**Monitoring that alerts staff to a failure at once.** The repair clock starts when the failure happens, not when someone notices it. Monitoring that detects a failure at once removes the time lost before anyone knows, so each repair finishes sooner. That lowers the MTTR.\n\n| Lever | What it changes |\n|---|---|\n| More reliable hardware | Raises MTBF |\n| Redundant components | Raises MTBF |\n| Disciplined change management | Raises MTBF |\n| Monitoring, spare parts, documented procedures, automatic failover | Lowers MTTR |\n\nAt 594 ÷ (594 + 6), Panda's system is at 99%. If monitoring cut the average repair to 4 hours, availability would rise to 594 ÷ 598, about 99.33%. The chapter notes that cutting repair time is often the cheaper route.",
+      "followups": [
+        "How much would doubling the MTBF raise availability here?",
+        "Does automatic failover lower the MTTR or raise the MTBF?",
+        "Can MTBF and MTTR show whether an SLA was met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00855.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A system's availability over time depends on two things: how often it breaks and how quickly it is fixed. Each has its own remedies, and the question asks you to sort them.\n\nThe rule: mean time between failures (MTBF) is the average time a system runs between failures, and higher is better. Mean time to repair (MTTR) is the average time to restore it after a failure, and lower is better. Over a long period:\n\nAvailability = MTBF ÷ (MTBF + MTTR)\n\nThere are two ways to raise it. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover.\n\nApplied to Panda: the warehouse system runs 594 hours and then is down 6, so availability is 594 ÷ 600 = 99%. Better servers, redundant disks and fans, and change testing all reduce how often it fails. Monitoring does nothing to prevent failures, but it ends the time a failure goes unnoticed, so each repair is shorter. Cutting the MTTR from 6 hours to 4 would give 594 ÷ 598, about 99.33%. As the chapter's example shows, a modest cut in repair time can match a large gain in MTBF, which is why cutting repair time is often the cheaper route.\n\nSee [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).",
+      "followups": [
+        "What MTBF would match the gain from a 4-hour MTTR?",
+        "Why do spare parts on hand lower the MTTR?",
+        "How is MTBF computed from a month's outage log?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00855.mcq-explain-choices": 1,
+    "MCQ-ISC-00855.mcq-concept": 1
+  }
+}

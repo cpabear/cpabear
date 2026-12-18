@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00644",
+  "hash": "613660160946",
+  "answers": [
+    {
+      "id": "MCQ-REG-00644.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. A partner reports her distributive share of income and her guaranteed payments, whether or not cash changes hands. Distributions are not income.\n\n**$40,000.** This subtracts the distributions from the income: $50,000 + $30,000 - $40,000 = $40,000. Distributions are not deductions. They reduce Sage's basis in her partnership interest.\n\n**$50,000.** This is the draft's figure, the box 1 amount alone. Guaranteed payments are reported separately, in boxes 4a and 4c, and a preparer who enters only box 1 leaves them out. A guaranteed payment is ordinary income to the partner, reported on Schedule E with the box 1 amount.\n\n**$70,000.** This counts the cash Sage received, $30,000 of guaranteed payments plus $40,000 of distributions, instead of the income allocated to her. A partner is taxed on her share of the partnership's income whether or not it is distributed, so the $50,000 is income even though she drew out only $40,000.\n\n**$80,000.** This is the answer: $50,000 of ordinary business income plus $30,000 of guaranteed payments. It reaches Schedule 1, line 5. As a general partner, Sage also reports the $80,000 on Schedule SE as self-employment income.\n\nThe chapter's Exercise 1 has the same error on Nina's return: the preparer entered only box 1, and the gap between Schedule SE and box 14, code A, which includes the guaranteed payments, gave it away.",
+      "followups": [
+        "Is the $50,000 also self-employment income for Sage?",
+        "How do the distributions change Sage's basis?",
+        "Where does Schedule E income land on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00644.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a partner reports from a Schedule K-1, and what she leaves off.\n\nIn plain English, a partnership's income is taxed to its partners as the partnership earns it, whether the partnership keeps the cash or pays it out. Cash a partner takes out is a withdrawal of her investment, not more income.\n\n| K-1 item | Treatment on Sage's return |\n|---|---|\n| Box 1, ordinary business income, $50,000 | Income on Schedule E, her distributive share |\n| Boxes 4a and 4c, guaranteed payments for services, $30,000 | Ordinary income on Schedule E, nonpassive, and self-employment income |\n| Box 19, cash distributions, $40,000 | Not income; reduces her basis in the interest |\n\nSchedule E income is $50,000 + $30,000 = $80,000, which reaches Schedule 1, line 5. Because Sage is a general partner and the payments are for services, she also reports the $80,000 on Schedule SE.\n\nA guaranteed payment is easy to miss because it sits in its own box rather than in box 1. In the chapter's Exercise 1, the clue was the self-employment line: Nina's box 14, code A showed $420,000, her $260,000 of box 1 income plus $160,000 of guaranteed payments, while Schedule SE showed only $260,000. See Message 4 of the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution).",
+      "followups": [
+        "What does box 14, code A on a K-1 report?",
+        "Are guaranteed payments qualified business income?",
+        "Why aren't partnership distributions taxed as income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00644.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the distributive share.** Box 1 reports $50,000 of ordinary business income. Sage reports it whether or not she received it in cash.\n2. **Add the guaranteed payments.** Boxes 4a and 4c report $30,000 for services, ordinary income to Sage on Schedule E: $50,000 + $30,000 = $80,000.\n3. **Set aside the distributions.** The $40,000 in box 19 is not income. It reduces her basis in the partnership interest.\n4. **Carry the total.** $80,000 on Schedule E reaches Schedule 1, line 5, an increase of $80,000 - $50,000 = $30,000 over the draft.\n5. **Follow the related form.** As a general partner, Sage also reports the $80,000 on Schedule SE as self-employment income.\n\nThe answer is $80,000.\n\nOn the exam, read a K-1 box by box. Income items go on the return whatever cash moved, and the cash line, box 19, changes basis, not income.",
+      "followups": [
+        "What if Sage had received no distributions at all?",
+        "How does the missing $30,000 change self-employment tax?",
+        "Does the deduction for half of SE tax change too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00644.mcq-explain-choices": 1,
+    "MCQ-REG-00644.mcq-concept": 1,
+    "MCQ-REG-00644.mcq-steps": 1
+  }
+}

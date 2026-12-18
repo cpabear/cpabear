@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01124",
+  "hash": "c96b4b52b1a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,500,000: the beginning $20,000,000, plus the $6,000,000 library moved from construction in progress, less the $1,500,000 cost of the building sold.\n\n**$24,500,000.** This is the answer: $20,000,000 + $6,000,000 - $1,500,000 = $24,500,000. The cost line of the rollforward changes only for assets entering or leaving the class.\n\n**$25,500,000.** This removes only the sold building's carrying amount from cost: $1,500,000 - $1,000,000 = $500,000, so $20,000,000 + $6,000,000 - $500,000 = $25,500,000. A disposal removes the full $1,500,000 cost from the cost line and its $1,000,000 of accumulated depreciation from the accumulated depreciation line.\n\n**$26,000,000.** This leaves the sold building in cost: $20,000,000 + $6,000,000 = $26,000,000. A disposal is a decrease in the rollforward.\n\n**$28,700,000.** This adds the fire station to buildings: $24,500,000 + $4,200,000 = $28,700,000. A project stays in construction in progress until it is placed in service, and the fire station was still under construction at December 31, Year 2.\n\nTwo other facts are there to distract. The $800,000 of depreciation goes on the accumulated depreciation line, not the cost line. And the $700,000 sale price affects only the gain on the sale, $700,000 - $500,000 carrying amount = $200,000, not the cost of buildings.",
+      "followups": [
+        "How does the accumulated depreciation line change in Year 2?",
+        "How does the construction in progress line change in Year 2?",
+        "Why isn't the $700,000 sale price in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the capital asset note rolls forward a class of assets.\n\nThe idea: the note follows each major class from its beginning balance through increases and decreases to its ending balance, with cost and accumulated depreciation on separate lines. Cost changes only when an asset joins or leaves the class; depreciation never touches the cost line.\n\nThe rules that apply:\n\n- When a project is **placed in service**, its cost moves from construction in progress to the proper class. That is an increase in buildings and a decrease in construction in progress.\n- A project still **under construction** stays in construction in progress.\n- A **disposal** removes the asset's full cost from the cost line and its accumulated depreciation from the accumulated depreciation line.\n\n| Buildings, at cost | Amount |\n|---|--:|\n| Balance, January 1, Year 2 | $20,000,000 |\n| Increase: library reclassified from construction in progress | 6,000,000 |\n| Decrease: building sold | (1,500,000) |\n| Balance, December 31, Year 2 | $24,500,000 |\n\nOn the accumulated depreciation line, buildings increase by the $800,000 of depreciation and decrease by the sold building's $1,000,000. The fire station's $4,200,000 is an increase in construction in progress. See [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
+      "followups": [
+        "What else must the capital asset note show separately?",
+        "What entry records the sale of the building?",
+        "How is depreciation in the note charged to functions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning cost.** $20,000,000.\n2. **Add the library.** Placed in service, so its $6,000,000 moves from construction in progress to buildings: $20,000,000 + $6,000,000 = $26,000,000.\n3. **Leave out the fire station.** Still under construction, so its $4,200,000 stays in construction in progress.\n4. **Remove the building sold.** Its full cost: $26,000,000 - $1,500,000 = $24,500,000.\n5. **Leave out depreciation.** The $800,000, and the sold building's $1,000,000 of accumulated depreciation, belong on the accumulated depreciation line.\n\nThe answer is $24,500,000.\n\nOn the exam, keep the cost line and the accumulated depreciation line apart. Depreciation never changes cost, and a disposal takes out the whole cost, not the carrying amount.",
+      "followups": [
+        "What is the gain or loss on the building sold?",
+        "How would a donated building enter the rollforward?",
+        "When will the fire station move into buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01124.mcq-explain-choices": 1,
+    "MCQ-BAR-01124.mcq-concept": 1,
+    "MCQ-BAR-01124.mcq-steps": 1
+  }
+}

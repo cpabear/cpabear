@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00126",
+  "hash": "9088717586ec",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the detail is lost, because backups are not an archive. Grizzly purged the Year 2 detail from its database at the end of Year 4, two years after Year 2 ended, and the last backup that held it was overwritten 90 days later. The seven-year requirement runs to the end of Year 9, so the detail was gone years too early.\n\n**The Year 2 detail can still be restored from the latest backup.** The latest backup copies the database as it is now, after the purge. Only backups taken before the end of Year 4 held the Year 2 detail, and with a 90-day rotation, every one of them was overwritten early in Year 5.\n\n**Grizzly complies, because a backup is one form of archive.** This is the confusion the question is built on. A backup is a short-term copy of current data, kept to restore systems after a loss and overwritten on a rotation. An archive holds the records themselves, moved to long-term storage for their retention period, indexed for retrieval, and protected from change.\n\n**Grizzly complies, provided its backups are all encrypted.** Encryption protects the backups' confidentiality. It does nothing to keep data that the rotation has already overwritten.\n\n**The detail is lost, because backups are not an archive.** This is the answer. Grizzly had rotating backups but no archive, and a company whose only copies of old records are rotating backups has no archive, however many backups it keeps. Before purging, Grizzly should have moved the detail to long-term storage, kept it for seven years, and tested that it could be retrieved.",
+      "followups": [
+        "What should Grizzly have done before purging the detail?",
+        "What are backups actually for, then?",
+        "Which life-cycle stage did Grizzly skip?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an archive and a backup, two things that both look like \"a copy kept somewhere safe\".\n\n| | Backup | Archive |\n|---|---|---|\n| What it holds | A copy of current data | The records themselves, moved out of active use |\n| Purpose | Restore systems after data is lost or corrupted | Keep records for their retention period |\n| How long | A short time, then overwritten or expired on a rotation | The full retention period |\n| Finding one record | Slow and uncertain: restore the whole copy | Indexed for retrieval, protected from change |\n\nThe rule that follows: rotating backups are not a way to keep records for years. A company whose only copies of old records are rotating backups has no archive, however many backups it keeps.\n\nGrizzly's timeline shows why. The Year 2 detail was purged from the database at the end of Year 4, two years after Year 2 ended. From then on, each nightly backup copied a database without it, and the 90-day rotation overwrote the last backup that held it early in Year 5. When the auditor asks in Year 6, nothing is left, though the seven-year requirement runs to the end of Year 9. So the detail is lost, because backups are not an archive. See [Archives, Backups, and Legal Holds](/isc/data-management/#archives-backups-and-legal-holds).",
+      "followups": [
+        "Why is a backup a poor way to find old records?",
+        "What controls does the archival stage need?",
+        "How does a retention schedule relate to an archive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00126.mcq-explain-choices": 1,
+    "MCQ-ISC-00126.mcq-concept": 1,
+    "MCQ-ISC-00126.mcq-remember": 1
+  }
+}

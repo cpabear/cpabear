@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00721",
+  "hash": "81b74dce3eaf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00721.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the useful lives are too short, so depreciation has been too fast. A gain on a sale means the asset fetched more than its carrying amount. When nearly every sale produces a gain, carrying amounts have been running below what the trucks are worth.\n\n**The useful lives are too short, so depreciation has been too fast.** This is the answer. Kodiak depreciates its trucks to zero over four years, yet keeps them five or six years and sells them for about 20% of cost. The lives are too short and the zero salvage value too low, so depreciation has outrun the trucks' actual decline in value. Gains on 22 of 24 sales are a steady pattern, not chance.\n\n**The useful lives are too long, so depreciation has been too slow.** Lives that are too long leave carrying amounts too high, which produces recurring losses on disposal, not gains.\n\n**The trucks may be impaired.** Impairment indicators point to a decline in value. Gains show the trucks are worth more than their carrying amounts, not less, and none of the trucks is idle.\n\n**Some truck disposals have gone unrecorded.** Unrecorded disposals leave assets on the register and are found through scrap proceeds or inquiries of plant personnel. These sales were recorded, with gains, which is how the pattern came to light.",
+      "followups": [
+        "How should Kodiak revise its useful lives and salvage value?",
+        "What pattern would suggest the lives are too long?",
+        "Is a revision here an error or a change in estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00721.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the entity's own disposals can test its depreciation estimates. Useful lives and salvage values are accounting estimates, and every sale is a check on them: the gain or loss compares what the asset fetched with its carrying amount.\n\n- **A steady pattern of gains** means carrying amounts have been running below what the assets are worth. Depreciation has been too fast, because the lives are too short, the salvage values too low, or both.\n- **A steady pattern of losses** points the other way, to lives that are too long.\n- **Many fully depreciated assets still in service** send the same signal as recurring gains.\n\nKodiak shows the first pattern clearly. It depreciates trucks to zero over four years, keeps them five or six years, and sells them for about 20% of cost, recording a gain on 22 of 24 sales. The four-year life and the zero salvage value both understate what the trucks deliver.\n\nWhen the evidence shows that an estimate no longer fits how the assets are used, management revises it, and the auditor checks the accounting. A change in useful life or salvage value is a change in accounting estimate, applied prospectively under ASC 250: the carrying amount at the date of the change, less the new salvage value, is spread over the remaining life, and prior years are not restated. See [What Disposal Gains Say About Useful Lives](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#what-disposal-gains-say-about-useful-lives).",
+      "followups": [
+        "How is depreciation computed after the revision?",
+        "Why aren't prior years restated for the change?",
+        "What would recurring losses on truck sales suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00721.mcq-explain-choices": 1,
+    "MCQ-AUD-00721.mcq-concept": 1,
+    "MCQ-AUD-00721.mcq-remember": 1
+  }
+}

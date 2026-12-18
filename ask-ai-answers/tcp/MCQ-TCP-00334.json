@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00334",
+  "hash": "1e0524154eb3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000 of ordinary income. A partial repayment recovers debt basis in proportion, and an advance with no written instrument produces ordinary income, not capital gain.\n\n**$2,000 of ordinary income.** This subtracts all $8,000 of debt basis from the $10,000 repayment. Debt basis is spread over the whole $20,000 balance, so each dollar repaid carries $8,000 / $20,000 = 40 cents of basis. Using all of it now would leave the remaining $10,000 balance with no basis at all.\n\n**$6,000 of ordinary income.** This is the answer. 40% of the $10,000 repayment, $4,000, is a tax-free recovery of basis, and the other 60%, $6,000, is income. Dana advanced the money without a note, so it is open account debt, and its repayment is not a sale or exchange: the income is ordinary.\n\n**$6,000 of capital gain.** This gets the amount right but not the character. Only a loan evidenced by a note gives capital gain on repayment. Had Dana taken a note, the same $6,000 would be capital gain.\n\n**$10,000 of ordinary income.** This treats the whole repayment as income, as if debt basis were gone. Dana still has $8,000 of debt basis, and a proportionate part of it comes back tax-free.\n\nAfter the repayment, Dana's debt basis in the remaining $10,000 balance is $8,000 - $4,000 = $4,000, still 40% of the balance.",
+      "followups": [
+        "What if Bear Co. had net income in 2026?",
+        "Why is an open account repayment ordinary income?",
+        "What if the other $10,000 is repaid next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an S corporation repays a shareholder loan whose debt basis earlier losses reduced.\n\nIn plain English, Dana used $12,000 of the basis in her advance to deduct losses. When the money comes back, the part she already used for deductions is taxed. Each dollar repaid carries the same fraction of gain as the loan as a whole.\n\nThe rules:\n\n- **Amount.** The share of each dollar repaid that is income equals the reduction in debt basis divided by the balance owed. The rest is a tax-free recovery of basis.\n- **Character.** Capital gain if the loan is evidenced by a note; ordinary income if it is an open account advance, one with no separate written instrument.\n\n| Dana's advance | Amount |\n|---|---:|\n| Balance before the repayment | $20,000 |\n| Debt basis (40% of the balance) | 8,000 |\n| Repayment | 10,000 |\n| Basis recovered: 40% × $10,000 | 4,000 |\n| Income: $10,000 - $4,000 | $6,000 |\n\nBear Co. had no income in 2026, so nothing restores her debt basis before the repayment. Dana advanced the money with no note or other written instrument, and her advances stay within the $25,000 the regulations allow for open account treatment, so the $6,000 is ordinary income. Her remaining $10,000 balance keeps $4,000 of debt basis. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "followups": [
+        "What if Dana's advances topped $25,000 at year-end?",
+        "What if Bear Co. repaid the full $20,000?",
+        "How do earlier losses reduce debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00334.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the fraction of basis left.** Debt basis $8,000 on a $20,000 balance: $8,000 / $20,000 = 40%.\n2. **Check for restoration.** Bear Co. has no income in 2026, so nothing restores debt basis before the repayment.\n3. **Split the repayment.** Basis recovered: $10,000 × 40% = $4,000. Income: $10,000 - $4,000 = $6,000.\n4. **Decide the character.** The advance had no note or other written instrument, so it is open account debt. Its repayment is not a sale or exchange, so the $6,000 is ordinary income.\n5. **Update debt basis.** $8,000 - $4,000 = $4,000 remains on the $10,000 balance.\n\nAnswer: $6,000 of ordinary income.\n\nTwo questions decide every loan repayment: how much basis comes back (a proportion, not all of it), and whether there is a note (capital gain) or not (ordinary income).",
+      "followups": [
+        "What if Dana's advance had been evidenced by a note?",
+        "How much income if the last $10,000 is repaid next?",
+        "Does Dana need to attach Form 7203 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00334.mcq-explain-choices": 1,
+    "MCQ-TCP-00334.mcq-concept": 1,
+    "MCQ-TCP-00334.mcq-steps": 1
+  }
+}

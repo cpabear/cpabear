@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00509",
+  "hash": "71e3112847bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3: the machine, the installation, and the maintenance. A promise is a performance obligation when the good or service is distinct, meaning it is capable of being distinct and distinct within the context of the contract. The warranty and the shipping are the two promises that do not count.\n\n**1.** This treats the whole contract as one combined item, as if the installation and maintenance were inputs to a single output. That would fit if, say, the installation significantly customized the machine. Here it does not modify the machine, and other vendors routinely provide it, so the three promises stay separate.\n\n**2.** This bundles the installation with the machine. The installation is distinct: the customer could hire another vendor to install the machine, and the installation does not change the machine, so it is a separate obligation.\n\n**3.** This is the answer. The machine, the standard installation, and the two years of maintenance are each capable of being distinct and separately identifiable in the contract. The one-year warranty only assures that the machine works as specified, an assurance-type warranty whose expected cost is accrued rather than a performance obligation. Shipping FOB destination happens while Kodiak still controls the machine, so it is a fulfillment cost.\n\n**4.** This counts the warranty or the shipping as a fourth obligation. An assurance-type warranty is accrued as a cost and receives no part of the price, and shipping before the customer obtains control is part of fulfilling the promise to deliver the machine.",
+      "followups": [
+        "What if the installation significantly customized the machine?",
+        "When is a warranty a separate performance obligation?",
+        "How is shipping treated after control transfers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Step 2 breaks a contract into its **performance obligations**, the units that later receive a share of the price. Each is a promise to transfer a distinct good or service. A good or service is distinct when both tests are met:\n\n1. **Capable of being distinct:** the customer can benefit from it on its own or with readily available resources.\n2. **Distinct within the context of the contract:** it is separately identifiable from the other promises, not just an input to a combined item.\n\nTwo kinds of promises drop out before the tests matter. An **assurance-type warranty**, one that only assures the product works as agreed, is not a performance obligation; its expected cost is accrued. **Shipping before control transfers** is a fulfillment cost, since the seller is still moving its own asset.\n\nApplied to Kodiak:\n\n| Promise | Performance obligation? | Why |\n|---|---|---|\n| Machine | Yes | Useful on its own |\n| Standard installation | Yes | Others provide it, and it does not modify the machine |\n| Two years of maintenance | Yes | A separate service over time |\n| One-year warranty | No | Assurance-type, accrued as a cost |\n| Shipping FOB destination | No | Kodiak controls the machine until delivery |\n\nThat leaves 3 performance obligations. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
+      "followups": [
+        "How would the price be split among the three obligations?",
+        "What makes a warranty service-type instead of assurance-type?",
+        "Is a software license with support one obligation or two?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every promise.** The machine, the installation, a one-year warranty, two years of maintenance, and shipping.\n2. **Set aside the warranty.** It only assures the machine works as specified, so it is an assurance-type warranty: Kodiak accrues its expected cost, and no price is allocated to it.\n3. **Set aside the shipping.** The terms are FOB destination, so Kodiak controls the machine until delivery. Shipping is part of fulfilling the promise to deliver the machine.\n4. **Test the installation.** It is standard, does not modify the machine, and other vendors routinely provide it. The customer could benefit from the machine with installation bought elsewhere, so it is distinct.\n5. **Test the machine and the maintenance.** The machine is useful on its own, and maintenance is a separate service the customer receives over two years. Both are distinct.\n6. **Count.** Machine, installation, maintenance: 3.\n\nOn the exam, cross off assurance warranties and shipping before control transfers first. Then ask of each remaining promise whether it significantly modifies or customizes another one. If not, it is usually distinct.",
+      "followups": [
+        "What if the terms were FOB shipping point?",
+        "Would an extended warranty sold separately add an obligation?",
+        "Why does it matter that other vendors offer installation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00509.mcq-explain-choices": 1,
+    "MCQ-FAR-00509.mcq-concept": 1,
+    "MCQ-FAR-00509.mcq-steps": 1
+  }
+}

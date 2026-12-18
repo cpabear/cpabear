@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01173",
+  "hash": "9403d12a185f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A bonus based on income after deducting the bonus depends on itself, so it is found by solving an equation: B = 10% × ($660,000 - B).\n\n**$46,047.** This also deducts income taxes, solving B = 10% × 75% × ($660,000 - B), so 1.075B = $49,500 and B = $46,047. That would be right for a bonus based on income after both the bonus and taxes. Grizzly's formula deducts the bonus but stops before taxes, so the 25% tax rate never enters.\n\n**$60,000.** This is the answer. Expanding the equation gives B = $66,000 - 0.1B, so 1.1B = $66,000 and B = $60,000. Check it against the formula: income after the bonus is $660,000 - $60,000 = $600,000, and 10% of that is $60,000.\n\n**$66,000.** This takes 10% of income before the bonus, $660,000 × 10%. That would be right for a bonus based on income before both the bonus and taxes. Because Grizzly's bonus is based on income after deducting it, the bonus must be smaller than this.\n\n**$73,333.** This solves the equation with the wrong sign, dividing $66,000 by 0.9 instead of 1.1. Moving the 0.1B to the left side adds it to B, giving 1.1B, not 0.9B. A quick check catches the slip: $660,000 - $73,333 = $586,667, and 10% of that is $58,667, not $73,333.\n\n| Bonus based on income | Equation | Bonus |\n|---|---|---:|\n| Before bonus and taxes | B = 0.10 × $660,000 | $66,000 |\n| After bonus, before taxes | B = 0.10 × ($660,000 - B) | $60,000 |\n| After bonus and taxes | B = 0.10 × 0.75 × ($660,000 - B) | $46,047 |",
+      "followups": [
+        "Is the bonus an expense of Year 1 or Year 2?",
+        "How do I set up the equations when taxes are deducted?",
+        "What entry accrues the bonus at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests accrued bonuses, and in particular how to compute a bonus that is based on income after the bonus itself. The idea is simple: a bonus is an expense of the year the employee earns it, even though it is paid later, so it is accrued at year-end. The tricky part is the formula.\n\nThe rule: read the bonus base carefully. If the bonus is a percentage of income before the bonus, multiply. If it is a percentage of income after deducting the bonus, the bonus appears on both sides: B = rate × (Income - B). If the plan also deducts income taxes, a second equation, T = tax rate × (Income - B), is solved together with the first.\n\nApplied to Grizzly: the base is income after the bonus but before taxes, so only the first equation applies. B = 0.10 × ($660,000 - B), so 1.1B = $66,000 and B = $60,000. The tax rate is a fact the formula does not use. Grizzly debits bonus expense and credits bonus payable for $60,000 at December 31, Year 1, and pays it in February, Year 2.\n\nThe chapter's section on [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities) works the same kind of equation for Polar Co.'s managers and shows how to add income taxes.",
+      "followups": [
+        "What would the bonus be if taxes were also deducted?",
+        "How are accrued wages split across a year-end?",
+        "Why does deducting the bonus require an equation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the base.** 10% of income after deducting the bonus, before deducting taxes. Taxes play no part.\n2. **Write the equation.** B = 0.10 × ($660,000 - B).\n3. **Expand it.** B = $66,000 - 0.10B.\n4. **Collect the bonus terms.** B + 0.10B = $66,000, so 1.1B = $66,000.\n5. **Solve.** B = $66,000 ÷ 1.1 = $60,000.\n6. **Check against the formula.** $660,000 - $60,000 = $600,000, and 10% × $600,000 = $60,000.\n\nBonus payable is $60,000. On the exam, always plug your answer back into the bonus formula; a wrong sign shows up at once.",
+      "followups": [
+        "How would I solve it with taxes deducted too?",
+        "What is the journal entry for the accrual?",
+        "What if the bonus rate were 5% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01173.mcq-explain-choices": 1,
+    "MCQ-FAR-01173.mcq-concept": 1,
+    "MCQ-FAR-01173.mcq-steps": 1
+  }
+}

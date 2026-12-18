@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01003",
+  "hash": "46ca0f61cad6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $510,000; $15,000. Net income and dividends flow through retained earnings, while other comprehensive income flows through AOCI, a separate part of equity.\n\n**$500,000; $25,000.** This closes the $10,000 unrealized loss into retained earnings, $510,000 - $10,000 = $500,000, and leaves AOCI at its beginning balance. An unrealized loss on AFS debt securities is OCI: it bypasses net income and retained earnings and reduces AOCI.\n\n**$510,000; $15,000.** This is the answer. Retained earnings are $400,000 + $160,000 - $50,000 = $510,000, and AOCI is $25,000 - $10,000 = $15,000.\n\n**$525,000; $15,000.** This subtracts only the $35,000 of dividends paid: $400,000 + $160,000 - $35,000 = $525,000. Retained earnings fall when the board declares a dividend, whether or not it has been paid. The $15,000 still unpaid is a liability, dividends payable, and the $35,000 paid shows up in the statement of cash flows.\n\n**$590,000; $15,000.** This adds the $80,000 stock issuance to retained earnings: $510,000 + $80,000. Issuing stock is a transaction with owners that increases contributed capital, not retained earnings.\n\n| Item | Retained earnings | AOCI |\n|---|---:|---:|\n| January 1, Year 2 | $400,000 | $25,000 |\n| Net income | 160,000 | |\n| Unrealized loss, net of tax | | (10,000) |\n| Dividends declared | (50,000) | |\n| December 31, Year 2 | $510,000 | $15,000 |",
+      "followups": [
+        "What is Panda's comprehensive income for Year 2?",
+        "Where does the unpaid $15,000 of dividends appear?",
+        "Why are dividends not part of comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how different items change different parts of equity, the point of the chapter's short illustration.\n\nThe idea: equity changes in two ways. Comprehensive income, which is net income plus other comprehensive income, changes it through the entity's own activities and holdings. Transactions with owners, such as issuing stock and paying dividends, change it from the owners' side. And within comprehensive income, the two parts land in different accounts.\n\nThe rule:\n\n- Net income increases retained earnings through the income statement.\n- OCI, such as an unrealized gain or loss on AFS debt securities, increases or decreases AOCI, not net income or retained earnings.\n- A cash dividend reduces retained earnings as a distribution to owners when it is declared.\n- A stock issuance increases contributed capital.\n\nApplied to Panda: retained earnings start at $400,000, rise by the $160,000 of net income, and fall by the $50,000 of dividends declared, to $510,000. AOCI starts at $25,000 and falls by the $10,000 unrealized loss, to $15,000. The $80,000 stock issuance goes to contributed capital, and the timing of the dividend payments matters only for the statement of cash flows and for dividends payable.\n\nSee [A Short Illustration](/far/introduction-and-conceptual-framework/introduction#a-short-illustration) and [How the Statements Articulate](/far/introduction-and-conceptual-framework/introduction#how-the-statements-articulate).",
+      "followups": [
+        "How would Panda compute total stockholders' equity at year-end?",
+        "Which statement shows the rollforward of AOCI?",
+        "What if the unrealized loss had been a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01003.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item to its account.** Net income and dividends go to retained earnings, the unrealized loss goes to AOCI, and the stock issuance goes to contributed capital.\n2. **Roll forward retained earnings.** $400,000 + $160,000 - $50,000 = $510,000. Use the dividends declared, not the dividends paid.\n3. **Roll forward AOCI.** $25,000 - $10,000 = $15,000.\n4. **Set aside the rest.** The $80,000 of stock proceeds is contributed capital, and the $35,000 paid affects cash, not retained earnings.\n\nThe answer is $510,000; $15,000. Exam habit: before computing any equity balance, label each item as net income, OCI, or a transaction with owners.",
+      "followups": [
+        "What is Panda's total comprehensive income for Year 2?",
+        "How much should Panda report as dividends payable?",
+        "Which statement reconciles each equity account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01003.mcq-explain-choices": 1,
+    "MCQ-FAR-01003.mcq-concept": 1,
+    "MCQ-FAR-01003.mcq-steps": 1
+  }
+}

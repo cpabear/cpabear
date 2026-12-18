@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01222",
+  "hash": "28ebbc50cfe7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $190,476. When bonds are issued with detachable warrants, the proceeds are split between the bonds and the warrants in proportion to their relative fair values, and the warrants' share is credited to additional paid-in capital.\n\n**$0.** This records all $2,000,000 as debt, which is the treatment for nondetachable warrants: a holder who must surrender the bond to exercise them holds one security, accounted for like a convertible bond. Grizzly's warrants are detachable and can be traded on their own, so they are a separate equity security.\n\n**$100,000.** This gives the bonds their full $1,900,000 fair value and the warrants whatever is left. When the fair values of both securities are known, neither receives its full fair value; the proceeds are split in proportion.\n\n**$190,476.** This is the answer. The bonds alone are worth $1,900,000 (95% of $2,000,000) and the 8,000 warrants $200,000 (8,000 × $25), a total of $2,100,000. The warrants receive $2,000,000 × ($200,000 ÷ $2,100,000) = $190,476.\n\n**$200,000.** This gives the warrants their full fair value and the bonds the rest. The two securities are worth $2,100,000 together, more than the $2,000,000 Grizzly received, so each receives its relative share.\n\nThe $40 exercise price and the 6% coupon are not used in the allocation. The bonds' share, $1,809,524, leaves a $190,476 discount, which Grizzly amortizes to interest expense over the 10 years.",
+      "followups": [
+        "Why are detachable warrants treated as equity?",
+        "How is the $190,476 discount amortized?",
+        "What changes if the warrants are nondetachable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how proceeds are split when bonds are sold with detachable warrants.\n\nThe idea: warrants make the bonds more attractive, so investors pay one price for a package of two securities. When the warrants are detachable, they can be traded apart from the bonds, so Grizzly has really sold two things: bonds, a liability, and warrants, usually equity. The single price has to be divided between them.\n\nThe rule: allocate the proceeds in proportion to the relative fair values of the bonds without the warrants and of the warrants, measured at the issue date. The warrants' share goes to additional paid-in capital, and any difference between the bonds' share and their face value is a discount or premium.\n\nFor Grizzly:\n\n- Bonds alone: 2,000 × $1,000 × 95% = $1,900,000.\n- Warrants: 2,000 bonds × 4 = 8,000 warrants, and 8,000 × $25 = $200,000.\n- Total fair value: $2,100,000.\n- Warrants' share: $2,000,000 × ($200,000 ÷ $2,100,000) = $190,476.\n- Bonds' share: $2,000,000 - $190,476 = $1,809,524, a $190,476 discount.\n\nSo even though the bonds sold at par, they carry a discount, which raises interest expense over their life.\n\nThe chapter works a premium example in [Bonds Issued with Detachable Warrants](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-with-detachable-warrants).",
+      "followups": [
+        "Why do bonds sold at par carry a discount here?",
+        "How are nondetachable warrants treated instead?",
+        "Does the discount affect Grizzly's interest expense each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fair value of the bonds alone.** 2,000 × $1,000 × 95% = $1,900,000.\n2. **Fair value of the warrants.** 2,000 × 4 = 8,000 warrants, and 8,000 × $25 = $200,000.\n3. **Total fair value.** $1,900,000 + $200,000 = $2,100,000.\n4. **Warrants' share of the proceeds.** $2,000,000 × ($200,000 ÷ $2,100,000) = $190,476.\n5. **Bonds' share.** $2,000,000 - $190,476 = $1,809,524, so the bonds carry a $190,476 discount.\n\nGrizzly credits $190,476 to additional paid-in capital. On the exam, allocate the proceeds received, not the fair values, and check that the two shares add back to the proceeds.",
+      "followups": [
+        "What journal entry records this bond issue?",
+        "What if the bonds had sold at 103 instead?",
+        "How is the bonds' discount amortized over the 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01222.mcq-explain-choices": 1,
+    "MCQ-FAR-01222.mcq-concept": 1,
+    "MCQ-FAR-01222.mcq-steps": 1
+  }
+}

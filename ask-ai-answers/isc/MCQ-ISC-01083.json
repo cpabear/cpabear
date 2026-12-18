@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01083",
+  "hash": "25d9bf6db258",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is AES. Nightly backups of a 3-terabyte database are bulk data, and bulk data calls for fast symmetric encryption, with AES as the current standard.\n\n**RSA.** RSA is asymmetric. Asymmetric encryption uses a key pair and is slow and computationally heavy, so it is used to exchange keys, sign messages, and encrypt email, not to encrypt terabytes in a four-hour window. Its strength, letting one key be shared openly, does not help here, because Grizzly is the only party that ever decrypts.\n\n**AES.** This is the answer. AES is symmetric: one secret key encrypts and decrypts. That makes it fast and suited to large volumes of stored data. The usual problem with symmetric encryption, getting the key safely to the other party, does not arise, because Grizzly encrypts and restores the backups itself.\n\n**SHA-256.** SHA-256 is a hashing algorithm, not an encryption algorithm. Hashing is one-way: it turns any input into a fixed-length digest that cannot be turned back. A hashed backup could never be restored, which defeats the purpose of a backup.\n\n**Triple DES (3DES).** 3DES is symmetric, so it has the right shape, but it is obsolete. AES has replaced DES and 3DES as the standard.\n\n| Choice | Type | Fit for nightly backups? |\n|---|---|---|\n| RSA | Asymmetric | No, too slow for bulk data |\n| AES | Symmetric | Yes, fast and current |\n| SHA-256 | Hash | No, cannot be reversed |\n| 3DES | Symmetric | No, obsolete |\n\nWhatever the algorithm, Grizzly still has to manage the keys: store them apart from the backups and back them up, or the backups are useless.",
+      "followups": [
+        "When would Grizzly need asymmetric encryption instead?",
+        "How do real systems combine symmetric and asymmetric keys?",
+        "Where should Grizzly store the AES keys?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between symmetric and asymmetric encryption, and when each is used.\n\nIn plain English, symmetric encryption is a single key that locks and unlocks, like a house key both people carry. Asymmetric encryption uses a pair of keys: what one key locks, only the other can unlock. The pair solves the problem of sharing a key safely, but the math behind it makes it slow.\n\nThe rule from the chapter:\n\n- **Symmetric** encryption uses one shared secret key, is fast, and suits large volumes of data, such as stored data and bulk transfers. AES is the current standard; DES and 3DES are obsolete.\n- **Asymmetric** encryption uses a public and private key pair, is slower and computationally heavy, and is used for exchanging keys, digital signatures, and encrypted email. RSA and elliptic curve cryptography are the common algorithms.\n- Real systems combine them: asymmetric encryption moves a symmetric key safely, and the symmetric key encrypts the data.\n\nApplied to Grizzly: a 3-terabyte backup in a four-hour window is bulk data, so speed decides the matter in favor of symmetric encryption. The usual weakness of symmetric encryption, distributing the key, disappears because only Grizzly decrypts. AES is the current symmetric standard. SHA-256 is not encryption at all, since a hash cannot be reversed.\n\nSee [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption) for the full comparison.",
+      "followups": [
+        "Why is asymmetric encryption slower than symmetric encryption?",
+        "Which key encrypts a message only Polar can read?",
+        "Why are DES and 3DES no longer acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01083.mcq-explain-choices": 1,
+    "MCQ-ISC-01083.mcq-concept": 1
+  }
+}

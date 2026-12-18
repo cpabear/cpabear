@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00474",
+  "hash": "68bbab5abd38",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18.50. Book value per common share is total stockholders' equity less preferred stock equity, divided by the common shares outstanding.\n\n**$15.42.** This divides by the 120,000 shares issued: $1,850,000 ÷ 120,000 = $15.42. Treasury shares are issued but not outstanding, so the denominator is 120,000 - 20,000 = 100,000.\n\n**$18.50.** This is the answer. Preferred stock equity is the liquidation value, 5,000 × $104 = $520,000, plus one year of arrears, 5,000 × $100 × 6% = $30,000, for $550,000. That leaves $2,400,000 - $550,000 = $1,850,000 for the common, and $1,850,000 ÷ 100,000 = $18.50.\n\n**$18.70.** This measures the preferred stock at its $500,000 par, so preferred stock equity is $500,000 + $30,000 = $530,000 and ($2,400,000 - $530,000) ÷ 100,000 = $18.70. Preferred stock equity is what the preferred stockholders would receive, here the $104 liquidation value per share.\n\n**$18.80.** This leaves out the dividends in arrears: ($2,400,000 - $520,000) ÷ 100,000 = $18.80. Cumulative preferred stockholders must receive their arrears before common stockholders receive anything, so the arrears belong to preferred stock equity, even though they are not a liability.",
+      "followups": [
+        "What if the preferred stock were noncumulative?",
+        "Why use liquidation value instead of par?",
+        "How would a call price change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests book value per share: the net assets that stand behind each share of common stock.\n\nThe idea: common stockholders own what is left after everyone ahead of them is paid. Creditors are already excluded, since equity is assets minus liabilities. Within equity, the preferred stockholders come first, so their claim must be taken out before dividing by the common shares.\n\nThe rule:\n\n$$\\text{Book value per share} = \\frac{\\text{Total stockholders' equity} - \\text{Preferred stock equity}}{\\text{Common shares outstanding}}$$\n\n**Preferred stock equity** is what the preferred stockholders would receive: the call price or liquidation value (par if neither applies), plus any dividends in arrears on cumulative preferred stock.\n\nFor Bear:\n\n| Item | Amount |\n|---|---:|\n| Total stockholders' equity | $2,400,000 |\n| Preferred at liquidation value, 5,000 × $104 | (520,000) |\n| Arrears, one year: 5,000 × $100 × 6% | (30,000) |\n| **Equity for common stockholders** | **$1,850,000** |\n| Common shares outstanding, 120,000 - 20,000 | 100,000 |\n| **Book value per share** | **$18.50** |\n\nNote that arrears are computed on par, at the stated rate, even though the preferred stock itself is measured at liquidation value. See [Book Value Per Share](/far/equity/stockholders-equity#book-value-per-share).",
+      "followups": [
+        "Are dividends in arrears a liability for this purpose?",
+        "Which shares count in the denominator?",
+        "What does book value per share tell an investor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00474.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the preferred stock.** It has a liquidation value: 5,000 × $104 = $520,000.\n2. **Add the arrears.** The stock is cumulative with one year unpaid: 5,000 × $100 × 6% = $30,000.\n3. **Total the preferred stock equity.** $520,000 + $30,000 = $550,000.\n4. **Find the common's equity.** $2,400,000 - $550,000 = $1,850,000.\n5. **Count the shares outstanding.** 120,000 issued - 20,000 in treasury = 100,000.\n6. **Divide.** $1,850,000 ÷ 100,000 = $18.50.\n\nBook value per common share is $18.50.\n\nOn the exam, the three usual traps are measuring preferred at par instead of its call or liquidation value, forgetting the arrears on cumulative stock, and dividing by shares issued. Check all three.",
+      "followups": [
+        "What if two years of dividends were in arrears?",
+        "What if the preferred stock had no liquidation value?",
+        "Would a treasury stock purchase change book value per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00474.mcq-explain-choices": 1,
+    "MCQ-FAR-00474.mcq-concept": 1,
+    "MCQ-FAR-00474.mcq-steps": 1
+  }
+}

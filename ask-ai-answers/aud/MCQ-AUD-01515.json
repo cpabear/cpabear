@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01515",
+  "hash": "a268750d761c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,320,000; yes. The expectation covers the machinery held all year plus six months of depreciation on the July 1 purchase, and the $130,000 difference exceeds the $75,000 the auditor will accept without investigation.\n\n**$1,200,000; yes.** This leaves out the July 1 purchase: $12,000,000 ÷ 10 = $1,200,000. Machinery bought midyear is depreciated for the months Panda owned it. The conclusion to investigate follows, but from a $250,000 difference that rests on the wrong expectation.\n\n**$1,320,000; yes.** This is the answer. $12,000,000 ÷ 10 = $1,200,000 for the full year, plus $2,400,000 ÷ 10 × 6/12 = $120,000 for the purchase, gives $1,320,000. Recorded depreciation of $1,450,000 exceeds it by $130,000, more than $75,000, so the auditor investigates.\n\n**$1,320,000; no.** The expectation is right, but the conclusion compares the $130,000 difference with performance materiality of $400,000. The threshold for investigation is the difference the auditor can accept without further investigation, which it set at $75,000.\n\n**$1,440,000; no.** This depreciates the July 1 purchase for a full year: $2,400,000 ÷ 10 = $240,000, plus $1,200,000. The difference from $1,450,000 would then be only $10,000, below the threshold. But Panda owned the new machinery for only six months of Year 2.",
+      "followups": [
+        "How would the auditor investigate the $130,000 difference?",
+        "What makes depreciation suitable for an analytical procedure?",
+        "What if Panda had sold machinery during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the substantive analytical procedure: building an independent expectation of a recorded amount, comparing it with the amount recorded, and investigating a difference larger than the auditor can accept.\n\nThe rule: substantive analytical procedures work best when the relationships among the data are plausible and predictable, the data used to build the expectation are reliable, and the expectation is precise enough to detect a material misstatement. The auditor decides how large a difference it can accept and investigates any larger one.\n\nDepreciation suits the method because it follows predictably from the asset base and useful lives, the chapter's own example for fixed assets. Applied to Panda:\n\n- Machinery held all year: $12,000,000 ÷ 10 = $1,200,000.\n- Machinery bought July 1: $2,400,000 ÷ 10 × 6/12 = $120,000.\n- Expectation: $1,320,000.\n\nRecorded depreciation is $1,450,000, so the difference is $130,000. That exceeds the $75,000 threshold, so the auditor investigates, for example by asking management about the difference and corroborating the answer. Performance materiality of $400,000 is not the investigation threshold; using it would let a meaningful difference pass unexamined.\n\nThe chapter covers the method in [Substantive Analytical Procedures](/aud/audit-evidence-and-procedures/substantive-procedures#substantive-analytical-procedures).",
+      "followups": [
+        "Why must the data used for the expectation be reliable?",
+        "When are analytical procedures alone enough for an assertion?",
+        "What other accounts suit a substantive analytical procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01515.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Depreciate the machinery held all year.** $12,000,000 ÷ 10 = $1,200,000.\n2. **Depreciate the July 1 purchase for six months.** $2,400,000 ÷ 10 = $240,000 a year, and $240,000 × 6/12 = $120,000.\n3. **Build the expectation.** $1,200,000 + $120,000 = $1,320,000.\n4. **Compute the difference.** $1,450,000 - $1,320,000 = $130,000.\n5. **Compare it with the investigation threshold.** $130,000 is more than $75,000, so the auditor investigates.\n6. **Set aside performance materiality.** The $400,000 is not the threshold the auditor set for investigating differences.\n\nThe answer is $1,320,000; yes. On the exam, prorate midyear purchases by the months owned, then compare the difference with the investigation threshold the question gives.",
+      "followups": [
+        "What if the purchase had been made on October 1?",
+        "What if recorded depreciation were $1,380,000?",
+        "How precise must the expectation be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01515.mcq-explain-choices": 1,
+    "MCQ-AUD-01515.mcq-concept": 1,
+    "MCQ-AUD-01515.mcq-steps": 1
+  }
+}

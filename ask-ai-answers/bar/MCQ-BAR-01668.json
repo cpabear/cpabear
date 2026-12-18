@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01668",
+  "hash": "79988bbd0f4c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Governmental fund statements; fiscal accountability. Whether this year's resources covered this year's spending, within the budget and legal limits, is a short-term question, and the governmental fund statements are built to answer it.\n\n**Government-wide statements; operational accountability.** The pairing of statements and accountability is right, but these are the wrong statements for this question. The government-wide statements use the economic resources focus and the full accrual basis, report capital assets and long-term debt, and show the government's long-run financial health. They do not measure this year's spending against this year's resources and budget.\n\n**Government-wide statements; fiscal accountability.** This attaches fiscal accountability to the wrong statements. The government-wide statements emphasize operational accountability; fiscal accountability is the emphasis of the governmental fund statements.\n\n**Governmental fund statements; operational accountability.** The statements are right, but the accountability is not. Operational accountability is the long-run view of the government-wide statements.\n\n**Governmental fund statements; fiscal accountability.** This is the answer. The governmental fund statements report only current financial resources, measured on the modified accrual basis. That focus shows whether the government raised enough this year to pay for what it spent this year, and it makes these statements the main way a government shows it complied with its budget and legal limits.\n\n| Feature | Governmental funds | Government-wide |\n|---|---|---|\n| Measurement focus | Current financial resources | Economic resources |\n| Basis of accounting | Modified accrual | Full accrual |\n| Reports capital assets and long-term debt? | No | Yes |\n| Accountability emphasized | Fiscal | Operational |",
+      "followups": [
+        "Why do governmental funds not report capital assets?",
+        "How is borrowing reported under the current financial resources focus?",
+        "How does fund balance differ from net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the link between a statement's measurement focus and the kind of accountability it shows.\n\nThe idea in plain English: a government answers two different questions. The short-term one is whether it raised enough this year to pay for what it spent this year, and whether it stayed within its budget and legal limits. The long-term one is whether it is financially healthy over time. Each set of statements is designed for one of them.\n\nThe rule:\n\n- **Governmental fund statements** use the current financial resources measurement focus and the modified accrual basis. They leave out capital assets and long-term debt, so buying a capital asset is an expenditure and borrowing is an other financing source. What is left is fund balance. They emphasize **fiscal accountability**.\n- **Government-wide statements** use the economic resources focus and the full accrual basis, report capital assets and long-term debt, and arrive at net position. They emphasize **operational accountability**.\n\nApplied here: the council member wants to know whether this year's resources covered this year's spending and whether the city kept to its budget. That is fiscal accountability, and the statements that answer it are the governmental fund statements. The government-wide statements show long-run financial health, a different question.\n\nSee the comparison table in [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/governmental-funds-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "Why are the two sets of statements reconciled?",
+        "Which liabilities do the governmental funds still report?",
+        "What makes revenue available under modified accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01668.mcq-explain-choices": 1,
+    "MCQ-BAR-01668.mcq-concept": 1
+  }
+}

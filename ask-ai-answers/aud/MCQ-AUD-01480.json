@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01480",
+  "hash": "ae81530fb7ab",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01480.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to agree selected schedule entries to the underlying contracts. An AI tool can produce plausible but wrong results, and the way to find them is to check the output against its sources.\n\n**Agree selected schedule entries to the underlying contracts.** This is the answer. If the tool invented a commitment, misread an amount, or attached a term to the wrong contract, comparing the schedule entry with the contract itself will show it. This answers one of the questions the auditor asks of any tool: can its results be explained, recalculated, or agreed to source documents?\n\n**Foot the schedule and agree its total to the commitments disclosure.** This tests arithmetic and whether the disclosure was copied correctly from the schedule. A wrong entry adds up just as neatly as a right one, so a misread contract would pass both checks.\n\n**Ask the software vendor for the tool's accuracy rate.** This is inquiry, and of a party that knows nothing about Panda's contracts. A vendor's general claim about the tool says nothing about whether this run, on these 300 contracts, produced the right answers. The auditor needs evidence about this output.\n\n**Accept the schedule, since the tool processed all 300 contracts.** Information is not reliable just because software produced it. Processing every contract is about coverage, not correctness: the tool could have read all 300 and still summarized some of them wrongly.\n\nAgreeing entries to contracts tests for wrong or invented entries. Because a tool can also miss a commitment, the auditor may also select contracts and trace them to the schedule, which tests completeness.",
+      "followups": [
+        "How would the auditor test whether the tool missed a contract?",
+        "Does the same apply to the audit team's own AI tools?",
+        "What controls over the AI tool should the auditor consider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01480.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates information generated using technology, including artificial intelligence.\n\nThe idea: software output looks precise, but it is only as good as the data that went in, what the tool does with it, and the controls around it. AI tools add a further risk. They can produce results that read well and are simply wrong, such as a summary that invents a contract term.\n\nThe rule: information is not reliable just because software produced it. The auditor asks the same questions whoever built the tool:\n\n- **Inputs:** What data did the tool use, and is it complete and accurate?\n- **Processing:** Can its results be explained, recalculated, or agreed to source documents?\n- **Controls:** Who can change the tool or its settings, and are changes tested and approved?\n- **Output risks:** Could it produce plausible but wrong results, or results biased toward a desired answer?\n\nApplied to Panda: the schedule of $14,600,000 of commitments came from an AI tool reading 300 contracts, and it feeds a disclosure. The risk the question names is a plausible but wrong result, so the auditor agrees selected entries to the contracts themselves, which tests whether the output agrees to its sources. Footing the schedule, asking the vendor, or relying on the fact that every contract was processed does not.\n\nThe chapter's section on [Information Generated Using Technology and AI](/aud/audit-evidence-and-procedures/audit-evidence#information-generated-using-technology-and-ai) ties these questions to the four reliability attributes.",
+      "followups": [
+        "What are the four reliability attributes for tool output?",
+        "Who is responsible for errors in the audit firm's own tool?",
+        "Why isn't processing every contract enough evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01480.mcq-explain-choices": 1,
+    "MCQ-AUD-01480.mcq-concept": 1
+  }
+}

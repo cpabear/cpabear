@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01385",
+  "hash": "9517b67f365a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. A gift of a long-lived asset is without donor restrictions unless the donor says how long it must be used, and the trust requires its parcel to be kept as a preserve in perpetuity.\n\n**$0.** This applies the default rule to both parcels. Land with no donor stipulation is without donor restrictions, which is right for the farmer's parcel. But the trust's requirement is a donor stipulation about how the land must be used, and for how long, so its parcel is with donor restrictions.\n\n**$80,000.** This measures the preserve at the trust's cost. A contributed nonfinancial asset is recognized at its fair value on the date of the gift, here $200,000. What the donor paid years ago does not matter.\n\n**$120,000.** This restricts the wrong parcel. The board's plan to build a reading center on the farmer's land is an internal decision the board can change, so it creates no restriction. Only a donor can restrict a gift, and the farmer set no terms.\n\n**$200,000.** This is the answer. The preserve's $200,000 fair value is a contribution with donor restrictions, and because the trust requires it to be kept in perpetuity, it stays in that class.\n\n| Parcel | Measure | Donor's terms | Class |\n|---|---:|---|---|\n| Farmer's | $120,000 | None | Without donor restrictions |\n| Trust's | $200,000 | Preserve in perpetuity | With donor restrictions |\n\nBoth gifts are presented in the statement of activities as contributions of nonfinancial assets, apart from gifts of cash and other financial assets.",
+      "followups": [
+        "How is the donated land shown on the statement?",
+        "Why doesn't the board's vote restrict the farmer's parcel?",
+        "What if the farmer had required ten years of use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a gift of land is measured and classified.\n\nThe idea: a gift of property is as real a contribution as a gift of cash, so it is recorded at what it is worth when received. Whether it is restricted depends only on what the donor said, not on what the NFP plans to do with it.\n\nThe rules:\n\n- **Measure.** A contributed nonfinancial asset is recognized at its fair value on the date of the gift (ASC 958-605). The donor's cost does not matter.\n- **Class.** Unless the donor says how long a long-lived asset must be used, the gift is without donor restrictions. A donor stipulation about use, such as keeping land as a preserve in perpetuity, makes it a contribution with donor restrictions.\n- **Presentation.** The statement of activities shows contributions of nonfinancial assets on their own line, apart from contributions of cash and other financial assets.\n\nApplied to Bruin: the farmer's parcel is a $120,000 contribution without donor restrictions. The board's vote to build on it is an internal decision and does not change the class. The trust's parcel is a $200,000 contribution with donor restrictions, because the trust requires it to be kept as a preserve in perpetuity. Contributions with donor restrictions from the two gifts are $200,000.\n\nGrizzly applied the same rule to its 40 donated acres: fair value of $180,000 and no restrictions, so a contribution without donor restrictions.\n\nSee [3. Contributed Land](/far/specialized-reporting/nfp-statement-of-financial-position#3-contributed-land).",
+      "followups": [
+        "What entry records the trust's parcel?",
+        "How much total contribution revenue do the two gifts produce?",
+        "Where would the board's plan for the land be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01385.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure each parcel at fair value.** The farmer's parcel is $120,000 and the trust's is $200,000. Ignore the donors' costs of $30,000 and $80,000.\n2. **Check the farmer's terms.** There are none, and the board's plan is internal, so the parcel is without donor restrictions: $0 restricted.\n3. **Check the trust's terms.** It requires a preserve in perpetuity, a donor restriction: $200,000 restricted.\n4. **Add the restricted amounts.** $0 + $200,000 = $200,000.\n\nThe answer is $200,000. On the exam, read each gift for a donor stipulation, and treat any board plan as irrelevant to the class.",
+      "followups": [
+        "What is total contribution revenue from both parcels?",
+        "How would the parcels appear on the statement of activities?",
+        "Would the preserve ever be released from restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01385.mcq-explain-choices": 1,
+    "MCQ-FAR-01385.mcq-concept": 1,
+    "MCQ-FAR-01385.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01595",
+  "hash": "690a87924af9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01595.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform procedures on Polar's financial information, or have another auditor do so. When an equity method investee's statements are unaudited, the auditor cannot accept them as they stand, so procedures are performed on the investee's information.\n\n**Accept Polar's statements.** Polar's statements are the source of Kodiak's share of earnings, but no one has tested them. Accepting them as they stand would leave Kodiak's $900,000 share of earnings, which is material, without audit evidence.\n\n**Disclaim an opinion.** An unaudited investee is not by itself a scope limitation. The auditor can obtain evidence by performing procedures on Polar's information. A modified opinion follows only if sufficient appropriate evidence cannot be obtained.\n\n**Perform procedures on Polar's financial information.** This is the requirement when the investee's statements are unaudited or the report on them is not satisfactory. The auditor, or another auditor, performs procedures on the investee's financial information. For nonissuers, AU-C 600 as revised by SAS 149 sets out these requirements, because an equity method investee is treated as a component of the group.\n\n**Obtain a written representation from Kodiak's management.** Kodiak's managers do not run Polar, and a representation is internal evidence in any case. It cannot replace evidence about the investee's earnings.\n\nBecause Polar and Kodiak share a year-end, there is no difference in reporting periods to evaluate here.",
+      "followups": [
+        "What if Polar's statements had an unmodified audit opinion?",
+        "How does a different investee year-end affect the audit?",
+        "What if carrying amount differs from Kodiak's share of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01595.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the evidence for an investor's share of an equity method investee's earnings.\n\nThe idea: under the equity method, the investor's income includes its share of the investee's net income. That number comes from the investee's own financial statements, so the quality of the evidence depends on whether someone has audited them.\n\nThe rule: the auditor reads the investee's audited statements and the auditor's report on them and decides whether they are satisfactory for this purpose. It also evaluates any difference between the two year-ends and obtains evidence for any material difference between the investment's carrying amount and the investor's share of the investee's net assets. If the investee's statements are unaudited, or the report is not satisfactory, the auditor (or another auditor) performs procedures on the investee's financial information. For nonissuers, AU-C 600 as revised by SAS 149 sets out these requirements, because an equity method investee is treated as a component of the group.\n\nApplied to Kodiak: Polar's statements are unaudited, and Kodiak's $900,000 share of Polar's income is material. So Kodiak's auditor, or another auditor, performs procedures on Polar's financial information. The matching year-ends remove one issue, but they do not make up for the missing audit.\n\nSee [Equity Method Investments](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#equity-method-investments).",
+      "followups": [
+        "Why is an equity method investee treated as a component?",
+        "Is a market price useful evidence for equity method earnings?",
+        "Who may perform the procedures on Polar's information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01595.mcq-explain-choices": 1,
+    "MCQ-AUD-01595.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01546",
+  "hash": "80dbbf1bfc10",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000: a $60,000 loss on the equipment plus $40,000 of legal fees. Assets the acquirer transfers are measured at fair value, with any difference from carrying amount in earnings, and acquisition-related costs are expensed, except costs to issue shares, which reduce additional paid-in capital.\n\n**$40,000.** This counts only the legal fees and includes the equipment in the consideration at its $260,000 carrying amount, so no loss arises. Other assets transferred are measured at their acquisition-date fair value, $200,000, and the $60,000 difference is a loss in Polar's earnings.\n\n**$60,000.** This recognizes the loss on the equipment but treats the $40,000 of legal fees as part of the price. The acquirer's legal, advisory, valuation, and due diligence fees are expensed as incurred.\n\n**$75,000.** This expenses the $15,000 of share issue costs and leaves out the legal fees, the reverse of the two rules: $60,000 + $15,000. Costs to register and issue shares are the exception to expensing; they reduce additional paid-in capital.\n\n**$100,000.** This is the answer: $60,000 + $40,000 = $100,000.\n\nFor reference, the consideration transferred is $900,000 + (10,000 × $40) + $200,000 = $1,500,000. The shares are recorded at their $400,000 fair value, and the $15,000 of issue costs reduces additional paid-in capital.",
+      "followups": [
+        "What if the equipment's fair value exceeded its carrying amount?",
+        "How are costs to issue debt to the sellers treated?",
+        "How much goes to additional paid-in capital for the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which effects of an acquisition reach the acquirer's earnings, and which belong elsewhere.\n\nThe idea: the consideration transferred is what the acquirer gives up for the business, all at acquisition-date fair value. Giving up an asset worth less than its book value is like selling it, so the acquirer records the loss. The costs of doing the deal are not part of the price at all.\n\nThe rules:\n\n- **Assets transferred** are measured at acquisition-date fair value, and any difference from carrying amount is a gain or loss in earnings.\n- **Transaction costs** are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nApplied to Polar: the equipment goes into the consideration at $200,000, so Polar recognizes a $260,000 - $200,000 = $60,000 loss. The $40,000 of legal fees is expensed. The $15,000 to register and issue the shares reduces additional paid-in capital and stays out of earnings. Earnings bear $60,000 + $40,000 = $100,000, and the consideration transferred is $900,000 + $400,000 + $200,000 = $1,500,000.\n\nThe chapter's table of components and the cost exception are in [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "followups": [
+        "How is contingent consideration measured in the consideration transferred?",
+        "How are shares issued as consideration measured?",
+        "What entry records the legal fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01546.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the equipment transferred.** Use fair value, $200,000. Loss: $260,000 - $200,000 = $60,000, in earnings.\n2. **Classify the legal fees.** Acquisition-related costs are expensed: $40,000.\n3. **Classify the share issue costs.** Costs to register and issue shares reduce additional paid-in capital: $15,000, not in earnings.\n4. **Add the earnings items.** $60,000 + $40,000 = $100,000.\n5. **Check the consideration (not asked).** $900,000 + 10,000 × $40 + $200,000 = $1,500,000.\n\nEarnings bear $100,000. On the exam, sort every cost into expense (deal fees), equity (share issue costs), or debt (debt issue costs); none of them is part of the price.",
+      "followups": [
+        "How would a gain on the equipment be reported?",
+        "What if Polar issued a note instead of shares?",
+        "Does the loss on the equipment affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01546.mcq-explain-choices": 1,
+    "MCQ-BAR-01546.mcq-concept": 1,
+    "MCQ-BAR-01546.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01224",
+  "hash": "ef0982c38949",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. At year-end, the issuer accrues the cash interest owed since the last payment date, which is the face amount times the coupon rate for the months elapsed. The effective rate affects expense, not the payable.\n\n**$15,667.** This is four months of interest expense: $940,000 × 5% × 4/12. Expense and payable differ when bonds carry a premium or discount. The payable is the coupon owed, and the $2,333 difference between the two is premium amortization.\n\n**$18,000.** This is the answer. Interest was last paid September 1, so four months have accrued at December 31: $900,000 × 6% × 4/12 = $18,000.\n\n**$18,800.** This applies the 6% coupon rate to the $940,000 carrying amount. The coupon is paid on the face amount, $900,000, so the carrying amount never enters the payable.\n\n**$27,000.** This is the full semiannual coupon due March 1, Year 3: $900,000 × 6% × 6/12. At December 31, only four of those six months have passed, so only four months are owed.\n\n| Item | Base | Rate | Months | Amount |\n|---|--:|--:|--:|--:|\n| Interest payable | $900,000 face | 6% coupon | 4 | $18,000 |\n| Interest expense | $940,000 carrying amount | 5% yield | 4 | $15,667 |\n| Premium amortized | | | | $2,333 |",
+      "followups": [
+        "What journal entry does Panda record at December 31?",
+        "How does Panda record the March 1 payment?",
+        "How would this differ for bonds issued at a discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the year-end accrual of bond interest when the fiscal year ends between interest dates.\n\nThe idea: interest builds up day by day, but bonds pay it only on the interest dates. At December 31, Panda owes the bondholders four months of interest since September 1 that it has not paid, so it records a liability for it and the expense that goes with it.\n\nThe rule: accrue interest from the last payment date to year-end. The liability, interest payable, is the cash interest owed: face times the coupon rate for the months elapsed. If the bonds carry a premium or discount, the issuer also records amortization for the same months, so interest expense is the carrying amount times the effective rate for those months.\n\nFor Panda:\n\n- Interest payable: $900,000 × 6% × 4/12 = $18,000.\n- Interest expense: $940,000 × 5% × 4/12 = $15,667.\n- Premium amortized: $18,000 - $15,667 = $2,333.\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 15,667\nDr. Premium on bonds payable[l] 2,333\n    Cr. Interest payable[l] 18,000\n```\n\nPanda reports $18,000 of interest payable at December 31, Year 2. See [Year-End Accrual](/far/liabilities/long-term-liabilities-and-bonds#year-end-accrual).",
+      "followups": [
+        "How much interest expense does Panda record on March 1?",
+        "Why does a premium make expense lower than cash interest?",
+        "What if the bonds paid interest April 1 and October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01224.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the last payment date.** September 1, Year 2.\n2. **Count the months to year-end.** September through December: 4 months.\n3. **Compute the coupon owed.** $900,000 × 6% × 4/12 = $18,000.\n4. **Set aside the carrying amount and yield.** They give interest expense ($940,000 × 5% × 4/12 = $15,667) and the $2,333 of premium amortized, not the payable.\n\nInterest payable is $18,000. On the exam, the payable always uses face and the coupon rate; expense uses the carrying amount and the yield.",
+      "followups": [
+        "What is Panda's interest expense for the four months?",
+        "What journal entry records the accrual?",
+        "How would a discount change the expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01224.mcq-explain-choices": 1,
+    "MCQ-FAR-01224.mcq-concept": 1,
+    "MCQ-FAR-01224.mcq-steps": 1
+  }
+}

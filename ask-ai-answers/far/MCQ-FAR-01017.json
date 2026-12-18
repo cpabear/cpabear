@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01017",
+  "hash": "6063587bb1ce",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under ASC 606, revenue is recognized when (or as) a performance obligation is satisfied by transferring a promised good or service to a customer, and in Year 1 Grizzly transferred only the goods delivered to Bear.\n\n**$25,000.** This recognizes revenue when cash is received, which is the cash basis. It counts Polar's advance, for goods not yet delivered, and misses the Bear sale, which was delivered but not yet paid.\n\n**$40,000.** This is the answer. Control of the goods passed to Bear on December 20, so Grizzly satisfied that performance obligation in Year 1. It records a $40,000 receivable and $40,000 of revenue, even though Bear pays in January.\n\n**$65,000.** This adds Polar's $25,000 advance to the Bear sale. Collecting cash before delivery does not satisfy a performance obligation, so the advance is unearned revenue, a liability, until Grizzly delivers on January 15, Year 2.\n\n**$125,000.** This adds the Panda contract as well, recognizing revenue on every contract as soon as it exists. Identifying the contract is the first of the five steps; revenue comes at the fifth, when the performance obligation is satisfied, which for Panda will be in February, Year 2.\n\n| Transaction | Goods transferred in Year 1? | Year 1 revenue |\n|---|---|---:|\n| Bear delivery | Yes | $40,000 |\n| Polar advance | No | $0 (unearned revenue) |\n| Panda contract | No | $0 |\n\nThe $28,000 cost of the goods delivered to Bear is cost of goods sold, a separate expense; it does not reduce revenue.",
+      "followups": [
+        "How does Grizzly record Polar's advance payment?",
+        "When does Grizzly recognize revenue on the Panda contract?",
+        "What are the five steps of the ASC 606 model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Revenue follows performance, not paperwork or payment. A company earns revenue by handing over what it promised, whenever the customer happens to pay and whenever the contract was signed.\n\nThe rule: under ASC 606, revenue is recognized when (or as) the entity satisfies a performance obligation by transferring a promised good or service to a customer. The five steps are to identify the contract, identify the performance obligations, determine the transaction price, allocate it to the performance obligations, and recognize revenue when (or as) each obligation is satisfied. Signing a contract completes only the first step, and cash collected before performance is unearned revenue, a liability.\n\nApplied here: control of Grizzly's goods passes on delivery. The Bear goods were delivered on December 20, Year 1, so that obligation is satisfied and the $40,000 is Year 1 revenue, with a receivable until Bear pays. The Polar goods have not been delivered, so the $25,000 collected is unearned revenue at December 31, Year 1. The Panda contract has been signed, but nothing has been delivered or paid, so it produces no revenue in Year 1.\n\nSee [Revenue Recognition (ASC 606)](/far/introduction-and-conceptual-framework/conceptual-framework#revenue-recognition-asc-606).",
+      "followups": [
+        "How is revenue recognized on a subscription over time?",
+        "What is a performance obligation?",
+        "How would the cash basis treat these transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01017.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the trigger.** Control passes on delivery, so revenue is recognized when goods are delivered.\n2. **Bear, December 20.** Delivered in Year 1: revenue of $40,000, with a receivable.\n3. **Polar, December 28.** Cash received, goods not delivered: unearned revenue of $25,000, no revenue.\n4. **Panda, December 30.** Contract signed, nothing delivered: no revenue.\n5. **Add.** $40,000 + $0 + $0 = $40,000.\n6. **Skip the noise.** The $28,000 cost of the Bear goods is cost of goods sold, not a reduction of revenue.\n\nThe answer is $40,000. Exam habit: for each transaction, ask whether the goods or services were transferred by year-end, and ignore when the cash moved.",
+      "followups": [
+        "What journal entry records the delivery to Bear?",
+        "How much unearned revenue is on the December 31 balance sheet?",
+        "What if Grizzly had delivered Polar's goods on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01017.mcq-explain-choices": 1,
+    "MCQ-FAR-01017.mcq-concept": 1,
+    "MCQ-FAR-01017.mcq-steps": 1
+  }
+}

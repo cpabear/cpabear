@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01082",
+  "hash": "a86be6a90d37",
+  "answers": [
+    {
+      "id": "MCQ-REG-01082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. Two corrections are needed: take the land out, and replace the half-year convention with the mid-month convention that buildings must use.\n\n**$22,000.** This is the answer. The building's basis is $2,340,000 - $468,000 = $1,872,000. A full year of 39-year straight-line depreciation is $1,872,000 ÷ 39 = $48,000. The mid-month convention treats the building as placed in service in the middle of July, so 2026 gets 5.5 months: $48,000 × 5.5/12 = $22,000.\n\n**$24,000.** This takes the land out but keeps the half-year convention, giving 6 months: $48,000 × 6/12. The half-year convention is for personal property; a nonresidential building always uses the mid-month convention.\n\n**$27,500.** This switches to the mid-month convention but still depreciates the land: $2,340,000 ÷ 39 = $60,000, and $60,000 × 5.5/12 = $27,500. Land is never depreciable, so the $468,000 the appraisal assigns to it must come out.\n\n**$30,000.** This is the draft's own amount, with both errors: it depreciates the land and uses the half-year convention, $60,000 × 6/12.\n\nNote the direction of each correction. Removing the land always lowers the deduction. Fixing the convention lowers it here, because a July building gets 5.5 months rather than 6, but it raised Kodiak's deduction in the exercise, where an April building gets 8.5 months rather than 6. The year the warehouse was built, 1998, does not matter: a purchased building starts its own 39-year recovery when the buyer places it in service.",
+      "followups": [
+        "How many months would a building placed in service in October get?",
+        "Why does the land stay on the schedule?",
+        "What if the closing statement included parking lot paving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two of the most common errors on a building purchase: depreciating land, and using the wrong convention.\n\nThe idea: a business that buys real estate buys two assets. The building wears out and is depreciated; the land does not and never is. And a building's first year is measured in months, not in halves of the year.\n\nThe rules:\n\n- **Land** is never depreciable. When land and a building are bought together, the price is split between them, usually by appraisal, and the land stays on the schedule with no recovery period, because its cost is part of the basis for a later sale.\n- **Nonresidential real property** is 39-year straight-line property under the **mid-month convention**: it is treated as placed in service in the middle of its month, so the first year gets half of that month plus each month after it.\n\nApplied to Grizzly: the building's basis is $2,340,000 - $468,000 = $1,872,000, and a full year is $1,872,000 ÷ 39 = $48,000. Placed in service in July, it gets half of July plus August through December, 5.5 months: $48,000 × 5.5/12 = $22,000. The draft's $2,340,000 ÷ 39 × 6/12 = $30,000 overstates the deduction by $8,000.\n\nKodiak's exercise makes the same two corrections in messages 1 and 2, for a warehouse placed in service in April, where the convention fix raises the deduction instead. See the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Why does tax software use table rates for buildings?",
+        "Does a building ever qualify for bonus depreciation?",
+        "How is a building treated in the 40% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split out the land.** $2,340,000 - $468,000 = $1,872,000 of building basis.\n2. **Find a full year's depreciation.** 39-year straight-line: $1,872,000 ÷ 39 = $48,000.\n3. **Count the months under mid-month.** Placed in service in July: half of July plus August through December, 0.5 + 5 = 5.5 months.\n4. **Prorate.** $48,000 × 5.5/12 = $22,000.\n5. **Compare with the draft.** $2,340,000 ÷ 39 × 6/12 = $30,000, so the correction lowers depreciation by $8,000.\n\nThe answer is $22,000. Exam habit: for any building, split out the land before you divide by 39, then count half a month for the month placed in service.",
+      "followups": [
+        "What would the deduction be for a December building?",
+        "What is the 2027 deduction for this warehouse?",
+        "How would I use the table rate instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01082.mcq-explain-choices": 1,
+    "MCQ-REG-01082.mcq-concept": 1,
+    "MCQ-REG-01082.mcq-steps": 1
+  }
+}

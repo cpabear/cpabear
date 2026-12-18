@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01144",
+  "hash": "07a8f4171283",
+  "answers": [
+    {
+      "id": "MCQ-REG-01144.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Section 1231 items get their character only after the owner nets all of them for the year, from every K-1 and from his own businesses, and a net §1231 loss is an ordinary loss, deductible in full.\n\n**$3,000.** This treats the net loss as a capital loss, which an individual can deduct against ordinary income only up to $3,000 a year. A net §1231 loss is not a capital loss; it is an ordinary loss with no such limit.\n\n**$8,000.** This is the answer. On Form 4797, Omar combines the $8,000 gain from Grizzly, the $4,000 gain on his land, and the $20,000 loss from Kodiak: $8,000 + $4,000 - $20,000 is a net loss of $8,000. The net loss is ordinary and fully deductible.\n\n**$12,000.** This nets only the two K-1 amounts, $20,000 - $8,000, and treats the land sale separately. Omar's own §1231 gain belongs in the same netting, which is the reason the K-1s report §1231 items on their own lines.\n\n**$20,000.** This deducts the Kodiak loss by itself and treats the two gains as long-term capital gains. No §1231 item gets its character alone; the gains and losses from every source are netted first.\n\nThe $35,000 of ordinary business income from Grizzly is ordinary income either way and plays no part in the §1231 netting.",
+      "followups": [
+        "What if the netting had produced a net gain instead?",
+        "How does the five-year lookback work for a net gain?",
+        "Why can't Grizzly net its §1231 items with Omar's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01144.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests why §1231 items are separately stated and netted by the owner. A gain or loss on business property held more than a year has no character until all of the taxpayer's §1231 items for the year are combined. The result depends on the owner's whole year, not on any one business.\n\nThe rule: an owner nets the §1231 gains and losses from every K-1 with those from his or her own businesses on Form 4797. A net gain is taxed as long-term capital gain, except that it is ordinary income to the extent of the owner's unrecaptured net §1231 losses from the five preceding years. A net loss is an ordinary loss, deductible in full. That is why the K-1 reports the entity's net §1231 gain or loss on its own line instead of folding it into ordinary business income.\n\nApplied to Omar: the $8,000 Grizzly gain and the $4,000 land gain are netted against the $20,000 Kodiak loss, for a net §1231 loss of $8,000. Because the net is a loss, it is ordinary and deductible in full, with no $3,000 limit like a capital loss. Neither gain is taxed as capital gain, and the lookback does not matter, because it applies only to a net gain.\n\nSee [Netting Section 1231 Items at the Owner Level](/reg/taxation-of-individuals/pass-through-entity-reporting#netting-section-1231-items-at-the-owner-level).",
+      "followups": [
+        "Will this year's net loss affect Omar's future §1231 gains?",
+        "What if Kodiak had reported only a $10,000 loss?",
+        "Where does a net §1231 gain go after Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01144.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Gather every §1231 item.** Grizzly K-1: $8,000 gain. Kodiak K-1: $20,000 loss. Omar's own land: $4,000 gain.\n2. **Net them on Form 4797.** $8,000 + $4,000 - $20,000 = a net loss of $8,000.\n3. **Characterize the net.** A net §1231 loss is an ordinary loss, deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so it does not matter here, and Omar has no earlier §1231 losses anyway.\n5. **Set aside the ordinary income.** The $35,000 of ordinary business income is not part of the §1231 netting.\n\nOmar deducts an $8,000 ordinary loss. On the exam, list every §1231 item from every source before deciding whether anything is a capital gain.",
+      "followups": [
+        "What if the land had sold at a $15,000 gain?",
+        "Where does the Grizzly ordinary income go on Form 1040?",
+        "How would a net gain be split under the lookback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01144.mcq-explain-choices": 2,
+    "MCQ-REG-01144.mcq-concept": 2,
+    "MCQ-REG-01144.mcq-steps": 2
+  }
+}

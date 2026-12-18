@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00960",
+  "hash": "ad1d962604dd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00960.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is assertion probable; unfavorable outcome reasonably possible. The unasserted-claims section of the letter mirrors ASC 450's disclosure rule, so management lists the claims that are probable of assertion and that, if asserted, would have at least a reasonable possibility of an unfavorable outcome.\n\n**Assertion reasonably possible; unfavorable outcome probable.** The outcome looks bad, but the claim fails the first test. Unless assertion is probable, an unasserted claim generally needs no disclosure under ASC 450, so the letter does not list it. A strong case that may never be brought does not qualify.\n\n**Assertion probable; unfavorable outcome remote.** The claim passes the first test and fails the second. If an unfavorable outcome is remote, no disclosure is needed even when assertion is probable, so there is nothing for the letter to list.\n\n**Assertion probable; unfavorable outcome reasonably possible.** This is the answer. Both tests are met: someone is likely to make the claim, and if they do, losing is at least reasonably possible. Bear's tent pole matter is this kind of claim: management believes Polar Inc. is probable to assert a claim and that an unfavorable outcome is reasonably possible.\n\n**Assertion remote; unfavorable outcome probable.** A claim that is unlikely ever to be made does not belong on the list, however the case would come out if it were brought.\n\nThe pairs are given in the order the question sets, likelihood of assertion first, so read each half against its own test.",
+      "followups": [
+        "How does the lawyer respond to the listed unasserted claims?",
+        "Why doesn't the lawyer list unasserted claims itself?",
+        "What about an unasserted claim that is probable on both counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00960.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which unasserted claims the audit inquiry letter lists, and why.\n\nAn unasserted claim is one no one has made yet, like Bear's tent poles that may not meet Polar Inc.'s specification. The letter does not want every theoretical claim, only those the financial statements might have to disclose. So the letter borrows ASC 450's disclosure test for unasserted claims, which has two gates in order:\n\n1. **Is assertion probable?** If not, the claim generally needs no disclosure, and it stops here.\n2. **If asserted, is an unfavorable outcome at least reasonably possible?** If the outcome is remote, no disclosure is needed.\n\nOnly claims that pass both gates go in the letter. That is why the sample's heading reads \"Considered by Management to Be Probable of Assertion and That, If Asserted, Would Have at Least a Reasonable Possibility of an Unfavorable Outcome.\"\n\nManagement prepares the list. The lawyer is not asked to name other unasserted claims, because volunteering them would compromise the lawyer's duty of confidentiality. Instead, the lawyer comments where its views differ and confirms that it will advise Bear when an unasserted claim may require disclosure.\n\nRun the choices through the gates. \"Reasonably possible\" assertion and \"remote\" assertion both fail the first gate, whatever the outcome. \"Probable\" assertion with a \"remote\" outcome fails the second. Only probable assertion with a reasonably possible unfavorable outcome passes both, so it is the claim the letter should list. See [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "followups": [
+        "How is pending litigation treated differently in the letter?",
+        "What does Bear estimate the tent pole loss could be?",
+        "Who signs the audit inquiry letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00960.mcq-explain-choices": 1,
+    "MCQ-AUD-00960.mcq-concept": 1,
+    "MCQ-AUD-00960.mcq-remember": 1
+  }
+}

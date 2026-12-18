@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00303",
+  "hash": "a26c1f573047",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is receiving customer checks and posting payments to customer accounts. That pairs custody of cash with recordkeeping, so one person could take a payment and change the records to hide it.\n\n**Approving customer credit limits and approving sales returns.** Both duties are authorizations. Without access to the cash or to the accounting records, the employee cannot take cash or hide a theft.\n\n**Recording sales in the sales journal and posting them to the general ledger.** Both duties are recordkeeping. Combining them can let errors go unnoticed, but the employee never touches the cash.\n\n**Receiving customer checks and posting payments to customer accounts.** This is the answer. The employee could keep one customer's check and hide the theft by crediting that customer with a later customer's payment, then covering that customer with the next payment (lapping), or by writing off the account. The customer's account looks paid, so no one complains.\n\n**Opening the mail and depositing customer checks.** Both duties involve custody of the checks. Because someone else posts the payments, a stolen check would leave the customer's account unpaid. The customer would eventually dispute the balance, and the theft would surface.\n\nEach wrong choice pairs two duties of the same kind, so stealing and concealing would require collusion with someone else.",
+      "followups": [
+        "How does lapping keep going month after month?",
+        "Who should post customer payments instead?",
+        "What if Grizzly were too small to separate these duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests segregation of duties, which keeps any one person from being able to both commit and conceal an error or fraud.\n\nThe idea: taking an asset is only half the problem for a thief. The other half is hiding it, and hiding it usually means changing the records. If the person who can reach the asset cannot touch the records, a theft shows up as a difference someone else will notice.\n\nSo three functions should be separated, sometimes remembered as ARC:\n\n| Function | In Grizzly's sales and cash receipts |\n|---|---|\n| Authorization of transactions | Approving credit limits and sales returns |\n| Recordkeeping | Recording sales, posting to the general ledger, posting customer payments |\n| Custody of the related assets | Opening the mail, receiving and depositing checks |\n\nThe dangerous combination is custody with recordkeeping, because it gives one person both the opportunity to take the asset and the means to cover it up.\n\nThree choices pair two duties from the same row: two authorizations, two recordkeeping steps, or two custody steps. The employee who receives checks and posts payments to customer accounts crosses custody and recordkeeping, and could pocket a check while keeping the customer's account looking paid by lapping later receipts. So that combination gives the greatest opportunity to steal cash and conceal the theft. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
+      "followups": [
+        "Why does collusion defeat segregation of duties?",
+        "Is authorization combined with custody also a problem?",
+        "What does ARC stand for again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00303.mcq-explain-choices": 1,
+    "MCQ-AUD-00303.mcq-concept": 1,
+    "MCQ-AUD-00303.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01657",
+  "hash": "2de10971ea31",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01657.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear's guarantee of the CEO's personal bank loan. ASC 850 requires disclosure of material related party transactions, except compensation and expense items in the ordinary course of business and transactions eliminated in consolidation, and the guarantee fits neither exception.\n\n**Salaries and bonuses to officers.** These are compensation arrangements in the ordinary course of business, which ASC 850 excludes from its disclosure requirement. The mistake is treating every payment to an officer as a related party transaction.\n\n**Reimbursements of business travel.** Expense allowances and similar items in the ordinary course of business are excluded along with compensation. Travel paid under Bear's standard policy is exactly that kind of item, so it needs no related party disclosure.\n\n**Management fees charged to Cub.** Cub is a wholly owned subsidiary, so the fees are eliminated in preparing the consolidated statements. Transactions eliminated in consolidation are not disclosed in those statements. The mistake is forgetting that the parent and subsidiary report as one entity.\n\n**Guarantee of the CEO's personal loan.** This is the answer. A guarantee of an officer's personal debt is not compensation in the ordinary course of business: it exposes Bear to a loss for the CEO's benefit. It is not eliminated in consolidation either, because the CEO is outside the consolidated group. As a material related party transaction, it is disclosed: the relationship, a description of the guarantee, and the amounts involved.\n\n| Item | Exception that applies | Disclosed? |\n|---|---|---|\n| Officers' salaries and bonuses | Ordinary compensation | No |\n| Travel reimbursements | Expense allowance | No |\n| Fees charged to Cub | Eliminated in consolidation | No |\n| Guarantee of CEO's loan | None | Yes |",
+      "followups": [
+        "Would sales to a 30% equity method investee be disclosed?",
+        "What if Bear made an interest-free loan to the CEO?",
+        "When must a control relationship be disclosed without transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01657.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the edges of the related party disclosure requirement. The general rule is broad: material related party transactions are disclosed. But two kinds of items are left out because disclosing them would add little.\n\nThe rule under ASC 850 excludes:\n\n- **Compensation arrangements, expense allowances, and similar items in the ordinary course of business,** such as officers' salaries, bonuses, and travel reimbursements.\n- **Transactions eliminated in preparing consolidated or combined statements,** such as sales or fees between a parent and its consolidated subsidiary. They never reach the consolidated statements, so there is nothing to disclose there.\n\nEverything else that is material and involves a related party is disclosed: the nature of the relationship, a description of the transactions, the dollar amounts, and the balances owed at year-end. Transactions with an equity method investee, for example, are not eliminated and are disclosed.\n\nApplied to Bear, the salaries, bonuses, and travel reimbursements fall under the compensation exception, and the fees charged to Cub are eliminated in consolidation. The guarantee of the CEO's personal bank loan is neither ordinary compensation nor an intercompany item: it is a commitment by Bear for the personal benefit of a member of management, so Bear's consolidated statements disclose it.\n\nThe chapter covers these exceptions in [Disclosure Exceptions and Control Relationships](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#disclosure-exceptions-and-control-relationships).",
+      "followups": [
+        "Why are intercompany sales not disclosed in consolidated statements?",
+        "Do issuer auditors still look at executive compensation?",
+        "What is disclosed when two companies share an owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01657.mcq-explain-choices": 1,
+    "MCQ-AUD-01657.mcq-concept": 1
+  }
+}

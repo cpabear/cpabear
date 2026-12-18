@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01185",
+  "hash": "b332ba877c80",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because a yearly scan could find the data months too late. Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment.\n\n**Yes, since it is described, was tested, and operated effectively.** Those are two of the three conditions. The third is timing, and the scan fails it: a scan once a year cannot get data deleted within 90 days of a contract's end.\n\n**No, since the deletion control itself did not operate effectively.** A failed control does not decide the criterion on its own. The conclusion is reached for the criterion as a whole, considering every control that addresses it, so a timely redundant or compensating control could have carried C1.2. This choice reaches the right answer for the wrong reason.\n\n**Yes, since the scan would find any data the deletion missed.** Finding the data eventually is not the commitment. If a contract ended just after a scan, its data could sit in storage for most of a year before the next scan found it, long past the 90-day deadline.\n\n**No, since a yearly scan could find the data months too late.** This is the answer. The scan addresses the right risk and works, but not in time to meet the commitment, so it cannot make up for the deletion control's deviations.\n\nThe legal hold exception does not enter the analysis: data on a valid hold is handled as the control provides, and nothing in the question suggests the 3 deviations were holds. The 3 deviations are reported in the results whatever the conclusion on C1.2.",
+      "followups": [
+        "How often would the scan need to run to count?",
+        "What is the difference between redundant and compensating controls?",
+        "Why must another control be in the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when another control can make up for a control that failed.\n\n**The idea.** One failed control does not automatically mean the criterion failed. If something else independently addresses the same risk, the criterion may still be met. But the backup has to actually do the job, including doing it fast enough.\n\n**The rule.** A redundant control independently addresses the same risk; a compensating control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk in time to meet the commitment. A quarterly access review does not make up for a failure to remove access within 24 hours.\n\n**Applied here.** Polar commits to deleting a customer's data within 90 days after the contract ends. Its deletion control failed in 3 of 25 contracts, more than the methodology tolerates. The annual scan is in Polar's description and was tested and operated effectively, so it meets two conditions. It fails the third: data the deletion missed could stay in storage for most of a year before the scan finds it, far beyond 90 days. Like the quarterly review against a 24-hour commitment, it comes too late, so it cannot support a conclusion that C1.2 was met.\n\nSee [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "followups": [
+        "What if the scan were not in Polar's description?",
+        "Can a manual control back up an automated one?",
+        "How is C1.2 evaluated if no other control helps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01185.mcq-explain-choices": 1,
+    "MCQ-ISC-01185.mcq-concept": 1
+  }
+}

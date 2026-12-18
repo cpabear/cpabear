@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01234",
+  "hash": "cd2da1c41449",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Common stock subscribed carries the par value of shares that have been subscribed but not yet issued. When a subscriber pays in full and the shares are issued, their par moves from common stock subscribed to common stock.\n\n**$40,000.** This is the answer: 4,000 unissued shares × $10 par. Of the 6,000 shares subscribed, 2,000 were paid in full and issued in December, so only 4,000 remain subscribed.\n\n**$60,000.** This is the par of all 6,000 shares subscribed, the balance on October 1. It misses the December entry: when Polar issued the 2,000 fully paid shares, it debited common stock subscribed and credited common stock for $20,000.\n\n**$80,000.** This is the balance of stock subscriptions receivable: the $100,000 price of the 4,000 unissued shares less the 20% already paid on them. The receivable tracks what subscribers still owe; common stock subscribed tracks par.\n\n**$100,000.** This is the full subscription price of the 4,000 unissued shares (4,000 × $25). The $15 per share above par went to APIC when the subscriptions were received.\n\n| Account at December 31, Year 2 | Balance |\n|---|---:|\n| Common stock subscribed (4,000 × $10) | $40,000 |\n| Common stock, from the subscriptions (2,000 × $10) | 20,000 |\n| APIC (6,000 × $15) | 90,000 |\n| Stock subscriptions receivable | 80,000 |\n\nThe $28 year-end market price is not used.",
+      "followups": [
+        "How is stock subscriptions receivable reported on the balance sheet?",
+        "What entry records the final payment and issuance?",
+        "How much did the subscriptions increase total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how stock subscriptions are recorded before and after the shares are issued. A subscription is a contract to buy shares now and pay later. The corporation records the commitment when it receives the subscription, but it issues the shares only when they are fully paid, so it needs a temporary account for shares promised but not yet issued.\n\nThe rule: on subscription, debit stock subscriptions receivable for the full price, credit **common stock subscribed** for par, and credit APIC for the excess. Collections reduce the receivable. When a subscriber has paid in full, the corporation issues the shares: it debits common stock subscribed and credits common stock for their par. Until then, the receivable is generally reported as a deduction from stockholders' equity.\n\nApplied to Polar: the October 1 subscriptions credited common stock subscribed for 6,000 × $10 = $60,000 and APIC for $90,000. In December, 2,000 shares were paid in full and issued, moving $20,000 to common stock. Common stock subscribed is left with $60,000 - $20,000 = $40,000, the par of the 4,000 shares still to be issued.\n\nThe chapter walks through the entries in [Stock Rights and Subscriptions](/far/equity/stockholders-equity#stock-rights-and-subscriptions).",
+      "followups": [
+        "When can subscriptions receivable be reported as an asset?",
+        "How are stock rights issued to stockholders recorded?",
+        "What happens to equity when the down payment is received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the subscriptions at par.** Common stock subscribed: 6,000 × $10 = $60,000 (APIC gets 6,000 × $15 = $90,000).\n2. **Find the shares issued.** 2,000 shares were paid in full and issued on December 1.\n3. **Move their par to common stock.** 2,000 × $10 = $20,000 leaves common stock subscribed.\n4. **Compute the balance.** $60,000 - $20,000 = $40,000, which equals the 4,000 unissued shares × $10.\n5. **Check the receivable separately.** $150,000 - $30,000 down payment - $40,000 collected in December = $80,000 still owed.\n\nCommon stock subscribed is $40,000. On the exam, keep three balances apart: par in common stock subscribed, the excess in APIC, and the amount owed in the receivable.",
+      "followups": [
+        "Where is the $80,000 receivable reported?",
+        "What entry did Polar make on December 1?",
+        "How do the subscriptions affect total stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01234.mcq-explain-choices": 1,
+    "MCQ-FAR-01234.mcq-concept": 1,
+    "MCQ-FAR-01234.mcq-steps": 1
+  }
+}

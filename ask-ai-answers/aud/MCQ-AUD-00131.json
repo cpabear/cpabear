@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00131",
+  "hash": "cf017eaec2c1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is what was discussed, when, and with whom. AU-C 230 requires the auditor to document discussions of significant findings or issues with management, those charged with governance, and others, including the matters discussed and when and with whom the discussions took place.\n\n**Only the final resolution, since the disagreement was resolved.** A disagreement with management about whether a bill-and-hold arrangement supports revenue is a significant finding or issue. Resolving it does not shrink the documentation to its ending. The file shows the basis for the conclusion, the alternatives considered, and the discussions along the way.\n\n**What was discussed, when, and with whom.** This is the answer. Here that covers the several meetings with Bear's CFO and the partner's phone call with the chair of the audit committee: the substance of each, its date, and who took part.\n\n**The partner's notes of every call, including her first impressions.** This asks for too much. Notes that reflect incomplete or preliminary thinking need not be kept in the final file. The requirement is a record of the discussions, not a transcript of the partner's thinking as it developed.\n\n**A written confirmation of the call signed by the committee chair.** Nothing requires the other party to confirm a discussion. The auditor's own documentation of what was discussed, when, and with whom is what the standard calls for.\n\nThe facts about Bear accepting the firm's position and adjusting revenue are there to suggest that, once the matter ended well, the history no longer matters. For a significant matter, it does.",
+      "followups": [
+        "Is a bill-and-hold disagreement a significant finding?",
+        "Must the alternatives the partner weighed be documented too?",
+        "Would an issuer's file list this in a completion document?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the documentation of significant findings or issues, and in particular the discussions about them. In plain English, when a hard issue is debated with the client, the file must show the debate: what was raised, with whom, and when, not just how it ended.\n\nFor each significant finding or issue, AU-C 230 requires the auditor to document:\n\n- the **basis for the conclusion**;\n- the **alternatives considered**;\n- any **consultation** with others; and\n- **discussions** of the matter with management, those charged with governance, and others, including what was discussed, when, and with whom.\n\nSignificant findings include matters involving significant risks, results indicating that the statements could be materially misstated, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. A disagreement with management over revenue recognition, such as the CFO's bill-and-hold position, is a significant finding or issue.\n\nThe requirement has limits. Notes reflecting preliminary thinking need not be kept, and the other party does not have to confirm the discussion.\n\nAt Bear, the discussions were the several meetings with the CFO and the call with the audit committee chair. The file records the substance of each, when it took place, and with whom, so an experienced auditor could follow how the matter was resolved. See [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
+      "followups": [
+        "Do the partner's draft notes have to stay in the file?",
+        "What if information contradicted the partner's conclusion?",
+        "Who must review the partner's documentation of the issue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00131.mcq-explain-choices": 1,
+    "MCQ-AUD-00131.mcq-concept": 1,
+    "MCQ-AUD-00131.mcq-remember": 1
+  }
+}

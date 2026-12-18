@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00790",
+  "hash": "fec7b20db0c1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. Ana's stock basis is adjusted for the year's items before the year-end sale: $50,000 + $30,000 + $2,000 - $10,000 - $4,000 = $68,000, and $90,000 - $68,000 = $22,000.\n\n**$18,000.** This leaves the charitable contributions out of the basis adjustments, giving basis of $72,000 and a gain of $90,000 - $72,000 = $18,000. Separately stated deductions that pass through to Ana reduce her stock basis just as the ordinary loss items would.\n\n**$22,000.** This is the answer. Basis rises for the $30,000 of ordinary business income and the $2,000 of tax-exempt interest to $82,000, falls for the $10,000 distribution to $72,000, and falls for the $4,000 of contributions to $68,000. The gain is $90,000 - $68,000 = $22,000.\n\n**$24,000.** This leaves the tax-exempt interest out of basis, giving basis of $66,000 and a gain of $90,000 - $66,000 = $24,000. Tax-exempt income increases stock basis so that it is not taxed later when Ana sells the stock.\n\n**$40,000.** This uses Ana's basis at the start of the year: $90,000 - $50,000. Stock basis is adjusted for the year's income, deductions, and distributions before the gain on a year-end sale is measured.\n\nThe $60,000 of wages is the distractor. It is taxed to Ana as compensation and has no effect on her stock basis; Bear already deducted it in arriving at the $30,000 of ordinary business income.",
+      "followups": [
+        "Why do the wages not increase Ana's stock basis?",
+        "What if Ana had sold the stock for $60,000?",
+        "Would accumulated E&P change Ana's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how stock basis is adjusted each year and why those adjustments matter on a sale. An S corporation's income is taxed to the shareholder as it is earned, whether or not it is distributed. If basis did not rise for that income, the shareholder would be taxed on it again when selling the stock. So basis tracks the shareholder's after-tax investment in the corporation.\n\nThe rule: stock basis starts with what the shareholder paid and is adjusted each year in this order:\n\n| Step | Adjustment | Ana |\n|---|---|---:|\n| Beginning basis | | $50,000 |\n| 1 | Increase for all income, tax-exempt included | +$30,000 + $2,000 |\n| 2 | Decrease for distributions | -$10,000 |\n| 3 | Decrease for nondeductible expenses | none |\n| 4 | Decrease for losses and deductions, separately stated items included | -$4,000 |\n| Ending basis | | $68,000 |\n\nThe gain on the sale is $90,000 - $68,000 = $22,000.\n\nWages are not part of the computation. Ana's $60,000 salary is compensation, taxed to her on her W-2, and Bear deducted it before reaching the $30,000 of ordinary business income. Only capital contributions, the items that pass through on the K-1, and distributions change stock basis. See [Stock basis ordering](/reg/taxation-of-entities/s-corporation#stock-basis-ordering).",
+      "followups": [
+        "How do nondeductible penalties affect stock basis?",
+        "Can stock basis ever go below zero?",
+        "How does Ana deduct the $4,000 of contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00790.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $50,000.\n2. **Add the income items.** Ordinary business income of $30,000 and tax-exempt interest of $2,000: $50,000 + $30,000 + $2,000 = $82,000.\n3. **Subtract the distribution.** $82,000 - $10,000 = $72,000.\n4. **Subtract the nondeductible expenses.** There are none.\n5. **Subtract the losses and deductions.** The $4,000 of charitable contributions passes through as a separately stated deduction: $72,000 - $4,000 = $68,000.\n6. **Ignore the wages.** Ana's $60,000 salary is compensation and does not touch stock basis.\n7. **Compute the gain.** $90,000 - $68,000 = $22,000.\n\nOn the exam, when a shareholder sells at year end, finish the year's basis adjustments first, then subtract. Check that every K-1 item, taxable or not, deductible or not, made it into the basis column.",
+      "followups": [
+        "What if Bear had distributed $40,000 instead of $10,000?",
+        "How would a capital contribution change the gain?",
+        "What if Ana had $3,000 of nondeductible penalties too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00790.mcq-explain-choices": 1,
+    "MCQ-REG-00790.mcq-concept": 1,
+    "MCQ-REG-00790.mcq-steps": 1
+  }
+}

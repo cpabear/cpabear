@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01308",
+  "hash": "7e033f7158e4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it needs unverifiable assumptions about management's past intent. Retrospective application is required unless it is impracticable, and ASC 250 accepts only three situations as impracticable. Cost and inconvenience are not among them.\n\n**Unverifiable assumptions about management's past intent.** This is one of the three situations: applying the principle would require assumptions about what management intended in a prior period, and those assumptions cannot be independently substantiated. Kodiak may then apply the change as far back as it practicably can.\n\n**Months of costly work.** Effort and expense do not make a change impracticable. The first situation requires that the entity be unable to apply the principle after making every reasonable effort, not that doing so is expensive.\n\n**Reduce reported income every prior year.** Whether restatement helps or hurts reported results has nothing to do with impracticability. A change that lowers prior-period income is restated the same way as one that raises it.\n\n**A different CPA firm audited prior years.** A change of auditors does not stop Kodiak from computing prior-period amounts under the new principle. It is not one of the three situations.\n\nThe three situations, for reference:\n\n1. The entity cannot apply the new principle after making every reasonable effort.\n2. Applying it requires assumptions about management's intent in a prior period that cannot be independently substantiated.\n3. It requires significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from information that became available later.",
+      "followups": [
+        "How is the change applied when it is impracticable?",
+        "Why is a change to LIFO usually impracticable?",
+        "What must Kodiak disclose if it cannot restate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a company may skip full retrospective application of a change in accounting principle.\n\nThe idea: retrospective application makes every period presented comparable, so ASC 250 requires it unless it truly cannot be done. Hard or expensive is not enough; the company must be unable to produce the prior-period numbers reliably.\n\nThe rule: retrospective application is impracticable in only three situations. The entity cannot apply the principle after every reasonable effort; applying it requires assumptions about management's intent in a prior period that cannot be independently substantiated; or it requires significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from what became known later. When one applies, the change goes back as far as practicable. If the cumulative effect can be determined, carrying amounts are adjusted at the start of the earliest practicable period, with the offset to retained earnings; if not, the principle is applied prospectively. Either way, the entity discloses why, and how it applied the change.\n\nApplied to Kodiak: only the need for unverifiable assumptions about past intent matches one of the three situations. The cost of the work, the direction of the effect, and a change of auditors do not.\n\nSee [When Retrospective Application Is Impracticable](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#when-retrospective-application-is-impracticable).",
+      "followups": [
+        "What if only the cumulative effect can be determined?",
+        "Which earlier periods are restated in that case?",
+        "Is a change to LIFO an example of impracticability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01308.mcq-explain-choices": 1,
+    "MCQ-FAR-01308.mcq-concept": 1,
+    "MCQ-FAR-01308.mcq-remember": 1
+  }
+}

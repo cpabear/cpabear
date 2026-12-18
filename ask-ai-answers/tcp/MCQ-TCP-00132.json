@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00132",
+  "hash": "b5c5beb7e92a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the 50% co-owner who approves tenants while a manager collects the rent. The allowance requires active participation, which needs at least a 10% interest in the property and bona fide involvement in management decisions.\n\n**A 50% co-owner who approves tenants.** This is the answer. A 50% interest clears the 10% minimum, and approving tenants is a management decision, so the co-owner actively participates even though a manager handles daily operations. At $80,000 of MAGI, the full $25,000 allowance is available.\n\n**A 20% limited partner who approves tenants.** A limited partner is treated by statute, §469(i)(6)(C), as not actively participating in the partnership's rental real estate, however involved the partner is. The 20% stake and the tenant approvals do not change that.\n\n**A 5% co-owner who helps set the rent.** Setting rent is a management decision, but active participation requires owning at least 10% of the property by value. A 5% owner cannot actively participate.\n\n**A married owner filing separately who lived with the spouse in March.** A married taxpayer filing separately who lived with the spouse at any time during the year gets no allowance at all. One month together is enough to lose it.\n\nThe $80,000 of MAGI is the same for everyone and below the $100,000 phase-out threshold, so it does not separate the choices.",
+      "followups": [
+        "What if the 5% owner bought another 10%?",
+        "How would the separate filer fare if living apart all year?",
+        "Does a property manager ever prevent active participation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who can use the $25,000 allowance, and the owners the statute shuts out no matter how involved they are.\n\nIn plain English, the allowance rewards landlords who have a real stake and a real say. A real stake means owning at least 10% of the property by value. A real say means bona fide involvement in management decisions, such as approving tenants, setting rents, and approving repairs. A property manager can handle daily operations without costing the owner the allowance.\n\nThree groups cannot use it however much they do:\n\n| Owner | Why the allowance is closed |\n|---|---|\n| Limited partner | Treated by statute as not actively participating (§469(i)(6)(C)) |\n| Owner of less than 10% | Below the ownership minimum |\n| Married filing separately, lived with the spouse at any time | Allowance is zero |\n\nApply it. The 50% co-owner has the stake and, by approving tenants, the say, so the co-owner actively participates, and at $80,000 of MAGI the full $25,000 allowance is open. The 20% limited partner approves tenants but is barred by statute. The 5% co-owner helps set the rent but owns too little. The separate filer who lived with the spouse in March gets nothing. Only the co-owner can deduct part of the loss under the allowance. See [Limits on the $25,000 Allowance](/tcp/passive-activity-and-at-risk-loss-limitations/#limits-on-the-25000-allowance).",
+      "followups": [
+        "Is the 10% measured by value or by area?",
+        "Is active participation the same as material participation?",
+        "What happens to the limited partner's rental loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00132.mcq-explain-choices": 1,
+    "MCQ-TCP-00132.mcq-concept": 1,
+    "MCQ-TCP-00132.mcq-remember": 1
+  }
+}

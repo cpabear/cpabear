@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01770",
+  "hash": "08b988629332",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to revisit the nature, timing, and extent of substantive tests of the allowance. A material weakness shows that the controls could fail, not that the financial statements are wrong, so the auditor responds with more substantive work and then decides whether the statements are fairly presented.\n\n**Revisit the nature, timing, and extent of substantive tests of the allowance.** The auditor planned to rely on the allowance controls, and it cannot rely on controls with a material weakness. It responds by changing its substantive procedures, usually doing more of them, closer to year-end, or of a more persuasive kind. If they show that the allowance is fairly stated, the opinion on the statements can be unmodified.\n\n**Express a qualified opinion on the financial statements because of the weakness.** A material weakness does not by itself modify the financial statement opinion, which depends on whether the statements are fairly presented. An unmodified opinion on the statements with an adverse opinion on ICFR is a common combination.\n\n**Keep its planned reliance on the controls, because the two opinions are separate.** The opinions are separate, but the audits are integrated, and each informs the other. Controls with a material weakness cannot support the reduced substantive testing the auditor had planned.\n\n**Disclaim an opinion on the statements, because the controls cannot be relied on.** A disclaimer responds to an inability to obtain sufficient appropriate evidence. Ineffective controls do not restrict the scope of the audit; substantive procedures can still provide the evidence about the allowance.\n\n| Result of the expanded procedures | Opinion on the statements | Opinion on ICFR |\n|---|---|---|\n| Statements fairly presented | Unmodified | Adverse |\n| Material misstatement left uncorrected | Qualified or adverse | Adverse |\n\nThe receivables turnover is a distractor.",
+      "followups": [
+        "When would the statement opinion be adverse as well?",
+        "Does a separate ICFR report mention the statement opinion?",
+        "Can the ICFR opinion be qualified instead of adverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the opinion on ICFR and the opinion on the financial statements relate.\n\nThe idea: the two opinions answer different questions. The ICFR opinion asks whether the controls were good enough to catch a material misstatement. The financial statement opinion asks whether the statements, as presented, are right. Weak controls raise the risk that the statements are wrong, so the auditor checks the statements more closely, but weak controls do not by themselves make the statements wrong.\n\nThe rule: a material weakness means the controls could fail to prevent or detect a material misstatement, not that one occurred. The auditor responds by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the statements are fairly presented, the auditor can give an unmodified opinion on the statements together with an adverse opinion on ICFR, a common combination. If a material misstatement remains uncorrected, the financial statement opinion is modified because of the misstatement.\n\nApplied to Kodiak: the auditor can no longer rely on the allowance controls, so it expands its substantive tests of the allowance. A qualified opinion or a disclaimer on the statements would be premature, since nothing yet shows a misstatement or a lack of evidence. The opinion on ICFR will be adverse either way.\n\nThe chapter's section [How the Two Opinions Relate](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate) has a table of the possible combinations.",
+      "followups": [
+        "What if the expanded tests find an uncorrected material misstatement?",
+        "How are combined and separate reports dated?",
+        "Why is an unmodified opinion with adverse ICFR so common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01770.mcq-explain-choices": 1,
+    "MCQ-AUD-01770.mcq-concept": 1
+  }
+}

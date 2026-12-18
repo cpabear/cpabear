@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00841",
+  "hash": "37992a8abb10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its purchase of a significant business.\" Because the 8-K is event-driven, it usually contains no financial statements. A significant business acquisition is the main exception.\n\n**The dismissal of its independent auditor.** A change in the certifying accountant is reported on Form 8-K, but the report describes the change. It includes no financial statements.\n\n**A material cybersecurity incident.** Item 1.05 calls for a description of the incident and its material impact, not financial statements.\n\n**The departure of its chief financial officer.** The departure of a principal officer is an 8-K event, but the report simply discloses the departure, with no financial statements.\n\n**Its purchase of a significant business.** This is the answer. When Kodiak completes a significant acquisition, investors need to see what it bought and how the combined company might look. So the 8-K must include the acquired business's financial statements and pro forma financial information showing the acquisition's effect. These may be filed with the initial 8-K or later by amendment.\n\nAll four events require an 8-K, so the question turns on what goes in it, not whether one is filed.",
+      "followups": [
+        "What does pro forma financial information show?",
+        "Is a change in control of Kodiak an 8-K event?",
+        "Would selling a significant business also require an 8-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a Form 8-K contains, not just when one is filed.\n\n**The idea.** Form 8-K is the current report. It tells investors about a material event soon after it happens, generally within four business days, so they do not have to wait for the next 10-Q or 10-K. Because it reports an event, not a period, it usually describes what happened and contains no regular set of financial statements.\n\n**The exception.** A **significant business acquisition** changes what the company is, and investors cannot judge it from a description alone. So the 8-K for a completed significant acquisition must provide:\n\n- the acquired business's financial statements, and\n- pro forma financial information showing the acquisition's effect on the registrant.\n\nThese may be filed later by amendment to the 8-K.\n\n**Applied to Kodiak.**\n\n| Event | 8-K? | Financial statements? |\n|---|---|---|\n| Auditor dismissed | Yes | No |\n| Material cybersecurity incident | Yes | No |\n| CFO departs | Yes | No |\n| Significant business purchased | Yes | Yes, the acquired business's, with pro forma information |\n\nOnly the acquisition calls for another entity's financial statements. See [Form 8-K (Current Report)](/far/specialized-reporting/public-company-reporting#form-8-k-current-report).",
+      "followups": [
+        "How soon is an 8-K generally due after an event?",
+        "When does the cybersecurity 8-K deadline start?",
+        "Is a new regional manager's hiring an 8-K event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00841.mcq-explain-choices": 1,
+    "MCQ-FAR-00841.mcq-concept": 1,
+    "MCQ-FAR-00841.mcq-remember": 1
+  }
+}

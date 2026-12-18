@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01101",
+  "hash": "4ff433478a74",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,350,000. Unassigned is the residual: $8,000,000 - $50,000 nonspendable - $700,000 restricted - $1,500,000 committed - $400,000 assigned = $5,350,000. The informal rainy day amount stays in it.\n\n**$5,350,000.** This is the answer. The prepaid insurance is nonspendable. The whole $700,000 transit grant is restricted, including the $200,000 encumbered by open purchase orders, because encumbered amounts are reported within the classification of the resources that will pay them. The disaster reserve is committed by council ordinance with a non-routine trigger. The $400,000 used to cover next year's projected deficit is assigned. The $1,000,000 rainy day amount meets neither the restricted nor the committed criteria, so it remains unassigned.\n\n**$5,400,000.** This leaves the prepaid insurance in unassigned: $5,350,000 + $50,000 = $5,400,000. Prepaid items are not in spendable form, so $50,000 of fund balance is nonspendable.\n\n**$5,750,000.** This leaves out the budget appropriation: $5,350,000 + $400,000 = $5,750,000. Existing fund balance used in the Year 3 budget to cover the projected excess of expenditures over revenues is assigned.\n\n**$6,850,000.** This leaves the $1,500,000 disaster reserve in unassigned, treating it like a reserve for revenue shortfalls: $5,350,000 + $1,500,000 = $6,850,000. A governor's disaster declaration is not expected to occur routinely, so the council's ordinance commits the money.\n\nThe $200,000 encumbrance needs no separate step: no choice subtracts it, because it is neither an expenditure nor a classification of its own.",
+      "followups": [
+        "Why isn't the rainy day amount assigned?",
+        "What if the encumbrances were for ordinary general fund supplies?",
+        "How would the rainy day amount become committed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question pulls the whole chapter together.\n\nThe chapter's method: start with the total, pull out the nonspendable amounts first, classify the spendable amounts by the source and strength of each constraint, and let unassigned be the residual. Along the way, three special rules apply here:\n\n- **Encumbrances** have no classification of their own. They sit within the classification of the resources that will pay them, so the $200,000 of open orders on the grant stays in restricted.\n- **Stabilization amounts** are committed only with formal action and a trigger not expected to occur routinely. The disaster reserve passes; the informal rainy day amount fails and stays unassigned, never assigned.\n- **Fund balance used in next year's budget** to cover a projected deficit is assigned.\n\n| Classification | Item | Amount |\n|---|---|--:|\n| Nonspendable | Prepaid insurance | $50,000 |\n| Restricted | Transit grant, including $200,000 encumbered | 700,000 |\n| Committed | Disaster reserve | 1,500,000 |\n| Assigned | Year 3 budget appropriation | 400,000 |\n| Unassigned | Residual, including the $1,000,000 rainy day amount | 5,350,000 |\n| Total | | $8,000,000 |\n\nUnassigned fund balance is $5,350,000. See [Comprehensive Example](/bar/governmental-transactions-and-items/fund-balances-and-components#comprehensive-example).",
+      "followups": [
+        "Which of these amounts are restricted net position government-wide?",
+        "What must the notes disclose about the disaster reserve?",
+        "How would a finance director's earmark change the residual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01101.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balance.** $8,000,000.\n2. **Remove nonspendable.** Prepaid insurance: $8,000,000 - $50,000 = $7,950,000.\n3. **Remove restricted.** The whole transit grant, encumbered part included: $7,950,000 - $700,000 = $7,250,000.\n4. **Remove committed.** The disaster reserve, set by ordinance with a non-routine trigger: $7,250,000 - $1,500,000 = $5,750,000.\n5. **Remove assigned.** The fund balance used in the Year 3 budget: $5,750,000 - $400,000 = $5,350,000.\n6. **Leave the rainy day amount.** It is informal, with no specific conditions for use, so it stays in unassigned.\n\nThe answer is $5,350,000.\n\nOn the exam, do not subtract an encumbrance on its own line. Find the classification of the money that will pay it, and it is already counted there.",
+      "followups": [
+        "What if the rainy day policy were adopted by ordinance?",
+        "What if the budget appropriation exceeded the projected deficit?",
+        "Is the encumbered $200,000 an expenditure in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01101.mcq-explain-choices": 1,
+    "MCQ-BAR-01101.mcq-concept": 1,
+    "MCQ-BAR-01101.mcq-steps": 1
+  }
+}

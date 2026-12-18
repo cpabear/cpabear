@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01713",
+  "hash": "6f4c2530c9dd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01713.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000; $250,000. A donated item added to a collection that the government does not capitalize is still recorded at its acquisition value as contribution revenue, with an equal program expense.\n\n**$0; $0.** This leaves the gift out because the collection is not capitalized. Choosing not to capitalize the collection keeps the map out of capital assets, but the donation is still recorded in the government-wide statements.\n\n**$90,000; $90,000.** This gets the treatment right but uses the resident's cost. A donated item is measured at its acquisition value at the date of the gift, not at what the donor paid years earlier.\n\n**$250,000; $0.** This records the revenue and then capitalizes the map, as it would for a capitalized collection. Because Bear City does not capitalize this collection, the map cannot sit among its capital assets, so the city recognizes a program expense equal to the revenue.\n\n**$250,000; $250,000.** This is the answer. The contribution revenue is the $250,000 acquisition value, and the equal $250,000 program expense keeps the map out of capital assets. The net effect on net position is zero.\n\nThe collection qualifies to go uncapitalized because it meets all three conditions: it is held for public exhibition, it is protected, kept unencumbered, and preserved, and sale proceeds must buy other collection items. The notes describe the collection and explain why it is not capitalized.",
+      "followups": [
+        "What three conditions let a collection go uncapitalized?",
+        "Are capitalized works of art depreciated?",
+        "What if Bear City capitalized its collection instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01713.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a government reports a gift to a collection it has chosen not to capitalize.\n\nWorks of art, historical treasures, and similar assets are capital assets, and governments generally capitalize them at historical cost, or at acquisition value if they are donated. GASB makes one exception. A government is encouraged, but not required, to capitalize a collection that:\n\n1. is held for public exhibition, education, or research rather than financial gain,\n2. is protected, kept unencumbered, cared for, and preserved, and\n3. is subject to a policy that sale proceeds buy other items for collections.\n\nWhen a government leaves such a collection uncapitalized, a donated item added to it still goes through the government-wide statements: it is recognized as contribution revenue and an equal program expense, so it never appears among the capital assets. The notes describe the collection and the reasons it is not capitalized.\n\nApplied to Bear City, the history museum's collection meets all three conditions and is not capitalized. The map is measured at its $250,000 acquisition value, not the resident's $90,000 cost, so the city reports $250,000 of contribution revenue and $250,000 of program expense.\n\nSee [Collections Not Capitalized](/bar/governmental-financial-statements/notes-to-financial-statements#collections-not-capitalized).",
+      "followups": [
+        "What do the notes say about a noncapitalized collection?",
+        "Is a capitalized painting ever depreciated?",
+        "What if the collection's sale proceeds went to the general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01713.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the collection.** It is exhibited to the public, protected and kept unencumbered, and sale proceeds must buy other collection items. The city has chosen not to capitalize it.\n2. **Measure the gift.** A donated item is measured at acquisition value at the date of the gift: $250,000. The resident's $90,000 cost does not matter.\n3. **Record the revenue.** Contribution revenue is $250,000.\n4. **Record the matching expense.** Because the map joins a noncapitalized collection, the city recognizes a program expense equal to the revenue, $250,000.\n\n```journal\nDr. Program expense, culture and recreation[x] 250,000\nCr. Contribution revenue[r] 250,000\n```\n\n5. **Check the effect.** $250,000 - $250,000 = $0 change in net position, and nothing is added to capital assets.\n\nThe answer is $250,000; $250,000. On the exam, decide first whether the collection is capitalized, then measure any gift at acquisition value.",
+      "followups": [
+        "What entry would a capitalized collection require?",
+        "Where do the notes mention the map's collection?",
+        "Would a purchased map be treated differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01713.mcq-explain-choices": 1,
+    "MCQ-BAR-01713.mcq-concept": 1,
+    "MCQ-BAR-01713.mcq-steps": 1
+  }
+}

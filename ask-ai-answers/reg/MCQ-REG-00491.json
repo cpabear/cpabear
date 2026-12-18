@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00491",
+  "hash": "ab684a8f8392",
+  "answers": [
+    {
+      "id": "MCQ-REG-00491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,465. Dana has three adjustments: half of her self-employment tax, $14,130 ÷ 2 = $7,065; her $6,000 of self-employed health insurance; and her $4,400 HSA contribution. $7,065 + $6,000 + $4,400 = $17,465.\n\n**$10,400.** This leaves out the deduction for half of self-employment tax: $6,000 + $4,400 = $10,400. A self-employed taxpayer deducts 50% of the SE tax computed on Schedule SE, here $7,065.\n\n**$11,465.** This leaves out the premiums, $7,065 + $4,400 = $11,465, as if they could be deducted only as an itemized medical expense. A self-employed individual deducts 100% of health insurance premiums as an adjustment, up to the net self-employment income of the business, for any month in which she is not eligible for an employer-subsidized plan. Dana meets both tests.\n\n**$13,065.** This leaves out the HSA contribution, $7,065 + $6,000 = $13,065, as if only employees could have HSAs. Anyone covered by a high-deductible health plan and no other health coverage may contribute and deduct the contribution as an adjustment.\n\n**$17,465.** This is the answer. Each item is an adjustment, and each is within its limit: the $6,000 of premiums is far below her $100,000 net profit, and $4,400 is the 2026 self-only HSA limit. Dana is 40, so she gets no catch-up.",
+      "followups": [
+        "What if Dana's spouse had an employer health plan?",
+        "Could Dana also deduct a SEP contribution?",
+        "How is Dana's self-employment tax figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Self-employed taxpayers get adjustments that mirror benefits an employer would otherwise provide, and an HSA deduction is open to anyone with qualifying coverage. All three of Dana's items are above the line, so they reduce AGI whether or not she itemizes.\n\n| Item | Rule | Dana's amount |\n|---|---|---:|\n| One-half of SE tax | 50% of the SE tax on Schedule SE | $14,130 ÷ 2 = $7,065 |\n| Self-employed health insurance | 100% of premiums, up to the business's net SE income; not for months eligible for an employer-subsidized plan | $6,000 |\n| HSA contribution | Up to the indexed limit, for someone covered by an HDHP and no other health coverage | $4,400 |\n| Total adjustments | | $17,465 |\n\nThe premiums are the item most often put in the wrong place. Premiums an individual pays with after-tax dollars are an itemized medical expense, subject to the 7.5%-of-AGI floor. A self-employed individual instead deducts them in full as an adjustment. Dana has no employer plan she is eligible for, and $6,000 is far below her net profit, so all of it counts. Her HSA contribution is exactly the $4,400 self-only limit for 2026, and at 40 she has no catch-up. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "followups": [
+        "What is Dana's maximum SEP contribution?",
+        "What if Dana were 56 years old?",
+        "Why do adjustments help more than itemized deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00491.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Half of SE tax.** $14,130 ÷ 2 = $7,065.\n2. **Self-employed health insurance.** Dana is not eligible for any employer's plan, and the $6,000 is less than her $100,000 net profit, so all $6,000 is deductible.\n3. **HSA contribution.** She has self-only HDHP coverage and no other coverage, and at 40 she gets no catch-up, so her limit is $4,400. She contributed exactly that.\n4. **Add.** $7,065 + $6,000 + $4,400 = $17,465.\n\nThe answer is $17,465. On the exam, run a self-employed taxpayer through a checklist of adjustments: half of SE tax, health insurance, and retirement plan contributions, plus anything open to everyone, such as an HSA.",
+      "followups": [
+        "What if Dana contributed $5,000 to her HSA?",
+        "What if Dana had family HDHP coverage?",
+        "What if Dana became eligible for an employer plan in July?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00491.mcq-explain-choices": 1,
+    "MCQ-REG-00491.mcq-concept": 1,
+    "MCQ-REG-00491.mcq-steps": 1
+  }
+}

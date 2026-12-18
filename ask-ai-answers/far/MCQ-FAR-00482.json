@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00482",
+  "hash": "21b982d9feb9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Within equity, separately from Grizzly's own equity.\" The 25% of Kodiak owned by outside stockholders is noncontrolling interest, reported in equity in the consolidated balance sheet, apart from the equity attributable to the parent.\n\n**As a liability, because it is owed to outside stockholders.** The noncontrolling stockholders are owners of the consolidated group, not its creditors. Grizzly owes them no repayment, so there is no liability.\n\n**As temporary equity, between liabilities and equity.** Temporary equity is for stock that its holders can force the issuer to redeem, presented that way by SEC registrants. Nothing here gives the outside stockholders that right.\n\n**Only in the notes to the consolidated statements.** The noncontrolling interest is part of the equity of the consolidated group, so it appears on the face of the balance sheet, not only in the notes.\n\n**Within equity, separately from Grizzly's own equity.** This is the answer. Consolidation brings in all of Kodiak's assets and liabilities, but Grizzly owns only 75% of the net assets. The other 25% belongs to Kodiak's outside stockholders and is shown in equity as noncontrolling interest, separately from the parent's equity. It increases for their share of Kodiak's net income and decreases for their share of Kodiak's dividends.",
+      "followups": [
+        "How does noncontrolling interest change each year?",
+        "Would a wholly owned subsidiary have noncontrolling interest?",
+        "What kind of stock belongs in temporary equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests noncontrolling interest (NCI) in a consolidated balance sheet.\n\nThe idea: when Grizzly consolidates Kodiak, it reports all of Kodiak's assets and liabilities, because it controls them, even though it owns only 75%. The outside stockholders' 25% claim on those net assets has to appear somewhere. They are owners, not lenders, so their claim is equity.\n\nThe rule: the portion of a consolidated subsidiary's equity that belongs to outside stockholders is reported as **noncontrolling interest**, **within equity** in the consolidated balance sheet, **separately from the parent's equity**. It increases for the noncontrolling stockholders' share of the subsidiary's net income and decreases for their share of its dividends.\n\n| Placement | Does it fit? |\n|---|---|\n| Liabilities | No: Grizzly owes the outside stockholders nothing |\n| Temporary equity | No: they cannot force anyone to redeem their shares |\n| Notes only | No: their claim is part of the group's equity, so it goes on the face |\n| **Equity, separate from the parent's** | **Yes: they are owners of the group** |\n\nSo the consolidated equity section has two parts: the equity attributable to Grizzly's stockholders, and the noncontrolling interest in Kodiak. See [Noncontrolling Interest](/far/equity/stockholders-equity#noncontrolling-interest).",
+      "followups": [
+        "Is NCI part of Grizzly's own stockholders' equity?",
+        "Why are outside stockholders treated as owners, not creditors?",
+        "What share of Kodiak's dividends reduces NCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00482.mcq-explain-choices": 1,
+    "MCQ-FAR-00482.mcq-concept": 1,
+    "MCQ-FAR-00482.mcq-remember": 1
+  }
+}

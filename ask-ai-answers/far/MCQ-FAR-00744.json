@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00744",
+  "hash": "b6377cc89dbb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,000: the cash gift ($50,000), the unconditional pledge ($30,000), and the veterinarian's surgery ($12,000).\n\n**$92,000.** This is the answer. Unconditional gifts and pledges are recognized when received or made, whatever their restrictions: $50,000 + $30,000 = $80,000. The veterinarian's surgery requires specialized skills that she has, and the shelter would otherwise pay for it, so it is recognized at fair value: $12,000. $80,000 + $12,000 = $92,000.\n\n**$100,000.** This adds the attorney's $8,000: $92,000 + $8,000. Answering phones does not require her legal skills, so the service is not recognized, whatever her billing rate.\n\n**$110,000.** This adds the $18,000 for the kennel-cleaning volunteers: $92,000 + $18,000. Their work requires no specialized skills and creates no nonfinancial asset, so it is not recognized, even at the minimum wage.\n\n**$132,000.** This adds the $40,000 matching promise: $92,000 + $40,000. A promise with a barrier (raising $40,000 of new gifts) and a right of release (the donor owes nothing otherwise) is conditional and is not recognized until Bear Haven raises the gifts.\n\nOf the $92,000, the $30,000 pledge for new kennels is with donor restrictions, and the rest is without donor restrictions. The surgery also creates an equal $12,000 expense.",
+      "followups": [
+        "When is the kennel pledge released from restriction?",
+        "What if Bear Haven raises the $40,000 by March 31?",
+        "How is the veterinarian's surgery recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines three recognition rules for contributions.\n\n**Unconditional gifts and pledges.** Recognized when received or promised, whatever their restrictions. A restriction affects the class, not the timing, so the $30,000 kennel pledge is revenue in Year 1, with donor restrictions.\n\n**Conditional promises.** Not recognized until the barrier is overcome. A promise payable only if Bear Haven raises $40,000 of new gifts, with the donor owing nothing otherwise, has a barrier and a right of release.\n\n**Contributed services.** Recognized at fair value only if they create or enhance a nonfinancial asset, or if they require specialized skills, the provider has those skills, and the NFP would otherwise buy them. The test is the service, not the person or the hourly rate.\n\n| Item | Rule | Recognized |\n|---|---|---:|\n| Cash gift | Unconditional | $50,000 |\n| Kennel pledge | Unconditional, restricted | 30,000 |\n| Matching promise | Conditional | 0 |\n| Veterinarian's surgery | Specialized skill the shelter would buy | 12,000 |\n| Kennel cleaners | No special skill, no asset | 0 |\n| Attorney answering phones | Her skill is not used | 0 |\n| Contribution revenue | | $92,000 |\n\nThe donated surgery is recorded as both revenue and expense, so it does not change net assets. See [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
+      "followups": [
+        "How is the kennel pledge classified in the cash flow statement?",
+        "What if the attorney reviewed the shelter's lease instead?",
+        "Is the matching promise disclosed anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00744.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash gift, $50,000.** Unconditional: recognized.\n2. **Kennel pledge, $30,000.** Unconditional and expected to be collected in full: recognized when made, with donor restrictions.\n3. **Matching promise, $40,000.** A barrier plus a right of release make it conditional: not recognized.\n4. **Veterinarian's surgery, $12,000.** A specialized skill that she has and that the shelter would otherwise buy: recognized.\n5. **Kennel-cleaning volunteers, $18,000.** No specialized skill and no asset created: not recognized.\n6. **Attorney answering phones, $8,000.** Her legal skill is not used: not recognized.\n7. **Add the recognized items.** $50,000 + $30,000 + $12,000 = $92,000.\n\nContribution revenue for Year 1 is $92,000.\n\nOn the exam, mark every item in or out before you add. In a long list, one conditional promise or one unskilled volunteer is easy to sweep in by mistake.",
+      "followups": [
+        "How much of the $92,000 is with donor restrictions?",
+        "What if the kennel pledge were due in three years?",
+        "Would a volunteer carpenter building kennels be recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00744.mcq-explain-choices": 1,
+    "MCQ-FAR-00744.mcq-concept": 1,
+    "MCQ-FAR-00744.mcq-steps": 1
+  }
+}

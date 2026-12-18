@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00382",
+  "hash": "6ccde098034c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000. A vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual depreciation caps do not apply. Business use of 80% is more than 50%, so Grizzly claims 100% bonus depreciation on the business-use portion: $70,000 × 80% = $56,000.\n\n**$9,840.** This applies the passenger automobile cap without bonus depreciation, reduced for personal use: $12,300 × 80%. The vehicle is not a passenger automobile, and bonus depreciation applies to it.\n\n**$16,240.** This applies the passenger automobile cap with bonus depreciation: $20,300 × 80%. That would be right at 6,000 pounds or less, but at 6,500 pounds the caps do not apply.\n\n**$32,000.** This is the limit for heavy sport utility vehicles, and it applies only to a Section 179 election. Grizzly makes no Section 179 election, and bonus depreciation has no such limit.\n\n**$56,000.** This is the answer. The full business-use basis is deducted through bonus depreciation, with no cap.\n\nThe stem gives both passenger automobile caps and the $32,000 Section 179 limit to test which, if any, applies. Here none does.",
+      "followups": [
+        "Would the answer change at 5,900 pounds?",
+        "Is a heavy SUV still listed property?",
+        "What if business use had been 50%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the weight line that decides whether a vehicle's depreciation is capped, and the difference between the caps and the heavy-SUV Section 179 limit.\n\n| Gross vehicle weight rating | Treatment |\n|---|---|\n| 6,000 pounds or less | A passenger automobile: the annual depreciation caps apply, multiplied by business use ($20,300 in the first year with bonus depreciation, $12,300 without it, for 2026) |\n| Over 6,000 pounds | Not a passenger automobile: no caps. For a sport utility vehicle, only the Section 179 deduction is limited, to $32,000 for 2026 |\n\nEither way, the vehicle is listed property, so it must be used more than 50% for business to get bonus depreciation, Section 179, or regular MACRS, and the deduction is figured on the business-use portion.\n\nGrizzly's SUV is rated at 6,500 pounds, so no cap applies. Business use is 80%, and Grizzly did not elect out of bonus depreciation, so it deducts 100% of the business-use basis: $70,000 × 80% = $56,000. It makes no Section 179 election, so the $32,000 limit never comes into play. Had the rating been 6,000 pounds or less, the cap would have held the deduction to $20,300 × 80% = $16,240. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Why was Kodiak's crossover capped at $14,210?",
+        "How does Section 179 work on a heavy SUV?",
+        "What if Grizzly had elected out for 5-year property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00382.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the weight.** 6,500 pounds is over 6,000, so the SUV is not a passenger automobile, and the annual caps do not apply.\n2. **Check business use.** 80% is more than 50%, so bonus depreciation is available.\n3. **Find the business-use basis.** $70,000 × 80% = $56,000.\n4. **Apply bonus depreciation.** Grizzly did not elect out, so 100%: $56,000.\n5. **Check Section 179.** There is no election, so the $32,000 limit for heavy sport utility vehicles does not apply.\n\nThe answer is $56,000. On the exam, a stem that gives both caps and the $32,000 limit is testing which one applies. The weight rating decides the caps, and the $32,000 limit matters only when Section 179 is elected.",
+      "followups": [
+        "What would 100% business use give?",
+        "How would electing out of bonus change the deduction?",
+        "Does the $32,000 limit apply to a heavy pickup truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00382.mcq-explain-choices": 1,
+    "MCQ-REG-00382.mcq-concept": 1,
+    "MCQ-REG-00382.mcq-steps": 1
+  }
+}

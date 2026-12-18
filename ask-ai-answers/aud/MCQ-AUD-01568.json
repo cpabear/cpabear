@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01568",
+  "hash": "2c918c9f102d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Yes; no: the auditor can rely on the approval control as planned but not on the receiving report control. When one sample serves several attributes, each attribute is evaluated on its own, against its own tolerable rate.\n\n**Yes; yes.** This compares the sample deviation rates with the tolerable rates: 2% is below 7%, and 1% is below 4%. But the decision always turns on the upper deviation rate. The receiving report attribute's upper rate of 4.7% exceeds its 4% tolerable rate, so the auditor cannot be 95% confident that its true rate is 4% or less.\n\n**Yes; no.** This is the answer. Approval has 2 deviations in 100 and an upper deviation rate of 6.2%, which does not exceed its 7% tolerable rate. The receiving report has 1 deviation in 100 and an upper rate of 4.7%, which exceeds its 4% tolerable rate.\n\n**No; yes.** This assumes the attribute with fewer deviations must be the one that passes, or compares each upper rate with the other attribute's tolerable rate (6.2% against 4%, and 4.7% against 7%). The count of deviations does not decide the result; the comparison with the attribute's own tolerable rate does.\n\n**No; no.** This treats the sample as a single test that fails when any attribute fails, or pools the 3 deviations as if they belonged to one attribute. Each attribute has its own deviations, its own rates, and its own conclusion, so one can pass while another fails.\n\n| Attribute | Deviations | Sample rate | Upper rate | Tolerable rate | Rely as planned? |\n|---|---:|---:|---:|---:|---|\n| Approval | 2 | 2% | 6.2% | 7% | Yes |\n| Receiving report | 1 | 1% | 4.7% | 4% | No |",
+      "followups": [
+        "What if one voucher failed both attributes?",
+        "How large must one sample for several attributes be?",
+        "Why does heavier reliance mean a lower tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates one sample used for several controls.\n\nThe idea: pulling documents is the costly part of a test of controls, so the auditor often examines one sample for several attributes at once. But each attribute is a separate control with its own planned reliance, so each gets its own verdict.\n\nThe rule: each attribute has its own tolerable and expected deviation rates. In evaluating the results, the auditor counts the deviations for each attribute separately, computes a separate sample deviation rate and upper deviation rate for each, and compares each with that attribute's tolerable rate. One attribute can pass while another fails.\n\nApplied to Grizzly's vouchers:\n\n- **Approval.** 2 deviations in 100 is a 2% sample rate, and the table gives an upper rate of 6.2%. That does not exceed the 7% tolerable rate, so the auditor relies on approval as planned.\n- **Receiving report.** 1 deviation in 100 is a 1% sample rate, with an upper rate of 4.7%. That exceeds the 4% tolerable rate, so the auditor cannot rely on this control as planned. It assesses control risk higher for the related assertions and expands its substantive procedures.\n\nThe result looks backward at first: the attribute with fewer deviations fails. The reason is the tolerable rate. The auditor planned heavy reliance on the receiving report, which set a tight 4% limit, and even one deviation in a sample of 100 leaves an upper rate above it.\n\nSee [Testing Several Attributes With One Sample](/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample).",
+      "followups": [
+        "Is the sample size set by the strictest attribute?",
+        "What does the auditor do after the receiving report fails?",
+        "How is the allowance for sampling risk computed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01568.mcq-explain-choices": 1,
+    "MCQ-AUD-01568.mcq-concept": 1
+  }
+}

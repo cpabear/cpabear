@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00437",
+  "hash": "b2389df8fc29",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the processor's management. Service organization management prepares the description of the system and identifies in it the control objectives, the complementary user entity controls, and any subservice organizations, such as the data center company that hosts the processor's system.\n\n**The processor's service auditor.** The service auditor examines the description and the controls and gives an opinion on them, but it does not prepare the description.\n\n**The processor's management.** This is the answer. The description is management's document, and management also provides a written assertion about the description, the design of the controls, and, for a Type 2 report, their operating effectiveness. Identifying subservice organizations is part of preparing the description.\n\n**Bear Co.'s management.** User entity management monitors the service organization and performs the complementary user entity controls. It does not write the processor's description.\n\n**Bear Co.'s auditor.** The user auditor evaluates and uses the report. It has no role in preparing the service organization's description. What it does do here is consider whether the data center's controls are relevant to Bear's audit and, if so, how to obtain evidence about them.\n\nThe pattern matches a financial statement audit: management prepares, and the auditor examines and gives an opinion. A SOC report applies that pattern at the service organization.",
+      "followups": [
+        "What does management's written assertion cover?",
+        "What should Bear's auditor do about the unmentioned data center?",
+        "Who performs the complementary user entity controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who is responsible for what in a SOC report.\n\nThe idea follows the familiar split in any audit: the people who run the system describe it, and an independent CPA examines what they say. A SOC report involves two organizations and two auditors, so there are four roles to keep apart.\n\n| Party | Responsibilities |\n|---|---|\n| Service organization management | Prepares the description of the system; identifies control objectives, complementary user entity controls, and subservice organizations; provides a written assertion |\n| Service auditor | Examines the description and controls and gives an opinion; for Type 2, tests operating effectiveness and describes the tests and results |\n| User entity management | Monitors the service organization; designs and operates the complementary user entity controls |\n| User auditor | Understands the services, evaluates and uses the report, tests complementary user entity controls when relying on them, addresses any gap period, and decides on further procedures and the effect on the opinion |\n\nThe data center company that hosts the processor's system is a subservice organization, and identifying it in the description is part of preparing the description. That falls to the processor's management, the first row.\n\nBear's auditor, for its part, would consider whether the data center's controls are relevant to the audit and, if so, how to obtain evidence about them. See [Who Is Responsible for What](/aud/internal-control/soc-reports#who-is-responsible-for-what).",
+      "followups": [
+        "How do the inclusive and carve-out methods treat a data center?",
+        "What if the data center's controls are relevant to Bear?",
+        "Does Bear's management have any role in the SOC report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00437.mcq-explain-choices": 1,
+    "MCQ-AUD-00437.mcq-concept": 1,
+    "MCQ-AUD-00437.mcq-remember": 1
+  }
+}

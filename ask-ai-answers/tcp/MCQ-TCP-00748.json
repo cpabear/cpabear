@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00748",
+  "hash": "74d8972a423d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 14, 2027. In a deferred exchange, the replacement must be received within 180 days after the transfer or by the due date of the return, with extensions, whichever is earlier.\n\n**December 30, 2026.** This is the 45th day after the November 15 transfer, the deadline for identifying the replacement in writing. Grizzly met it on December 20. The deadline for receiving the property is a separate, later date.\n\n**April 15, 2027.** This is the unextended due date of Grizzly's 2026 return. It is the deadline only if Grizzly files without an extension, and then the May 10 closing would come too late and the exchange would fail. With an extension, the return's due date moves past the 180th day.\n\n**May 14, 2027.** This is the answer. Counting from November 15, 2026: 15 days remain in November, and December through April add 31 + 31 + 28 + 31 + 30 = 151, for 166 days by April 30. Fourteen more days reach day 180 on May 14. The extended due date, October 15, 2027, is later, so the 180-day limit controls, and the May 10 closing qualifies.\n\n**October 15, 2027.** This is the extended due date of the return. The replacement must also be received within 180 days after the transfer, and whichever comes first is the deadline.\n\nThe reviewer's fix here is procedural: extend the 2026 return rather than file it on April 15.",
+      "followups": [
+        "What if Grizzly had identified the building on January 5?",
+        "What if the closing were set for May 20, 2027?",
+        "Which closing statements does Form 8824 tie to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two deadlines of a deferred like-kind exchange, and how a return's due date can cut the second one short.\n\nIn a deferred exchange, the client transfers its property first, usually to a qualified intermediary, and receives the replacement later. Two clocks start on the day of the transfer:\n\n| Deadline | Rule | Grizzly |\n|---|---|---|\n| Identify | Within 45 days after the transfer | December 30, 2026 (met on December 20) |\n| Receive | Within 180 days after the transfer, or by the due date of the return with extensions, if earlier | May 14, 2027, if the return is extended; April 15, 2027, if not |\n\nThe trap is the second clause of the receipt rule. After a transfer late in the year, the 180th day can fall after the next spring's unextended due date. Filed on April 15 without an extension, Grizzly's return would end the exchange period before the May 10 closing, and the exchange would fail. With an extension to October 15, 2027, the 180th day comes first and controls.\n\nSo the finding is not about an amount: the draft is right that no gain is recognized, but only if the return is extended. The last day is May 14, 2027. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
+      "followups": [
+        "Why does a late-year transfer make extensions important?",
+        "What must the reviewer tie Form 8824's dates to?",
+        "What extra filing does a related-party exchange need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00748.mcq-explain-choices": 1,
+    "MCQ-TCP-00748.mcq-concept": 1,
+    "MCQ-TCP-00748.mcq-remember": 1
+  }
+}

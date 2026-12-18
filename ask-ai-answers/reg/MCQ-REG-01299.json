@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01299",
+  "hash": "1f382527af24",
+  "answers": [
+    {
+      "id": "MCQ-REG-01299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $335,800. Without an election to close the books, an S corporation allocates each item per share, per day: spread evenly over the days of the year, and each day's amount over the shares outstanding that day.\n\n**$219,000.** This gives Alex 60% of the whole year's $365,000, as if 1,000 shares had been outstanding all year. For the first 292 days, only Alex's 600 shares were outstanding, so he was allocated all of each day's income.\n\n**$292,000.** This allocates to Alex only the 292 days before the issuance ($1,000 × 292). During the last 73 days he still held 600 of the 1,000 shares outstanding, so he is allocated 60% of those days' income too.\n\n**$333,000.** This allocates the income actually earned in each period: all of the $285,000 earned before the issuance plus 60% of the $80,000 earned after it. That is what closing the books would produce, but Panda made no election, so income is spread evenly by day.\n\n**$335,800.** This is the answer. Daily income is $365,000 ÷ 365 = $1,000. Alex gets 100% for 292 days ($292,000) and 60% for 73 days ($43,800), for $335,800. Ben's K-1 reports the other $29,200.\n\n| Period | Days | Shares outstanding | Alex | Ben |\n|---|---:|---:|---:|---:|\n| Before the issuance | 292 | 600 | $292,000 | $0 |\n| After the issuance | 73 | 1,000 | $43,800 | $29,200 |\n| Total | 365 | | $335,800 | $29,200 |",
+      "followups": [
+        "What would Ben's K-1 report if Panda closed its books?",
+        "When may an S corporation elect to close its books?",
+        "How does a partnership allocate income when interests change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an S corporation allocates income when the shares outstanding change during the year.\n\nThe idea: an S corporation's items belong to whoever owned the shares on each day of the year, in proportion to the shares they owned. The rule is per share, per day. Each item for the year is spread evenly over the days of the year, and each day's amount is spread over the shares outstanding that day. Closing the books, which allocates the income actually earned in each period, is an election, and Panda did not make one.\n\nApplied here:\n\n- Daily income: $365,000 ÷ 365 = $1,000.\n- First 292 days: 600 shares outstanding, all Alex's, so Alex gets $1,000 × 292 = $292,000.\n- Last 73 days: 1,000 shares outstanding and Alex holds 60%, so Alex gets $1,000 × 73 × 60% = $43,800, and Ben gets $29,200.\n- Alex's total: $335,800.\n\nThe $80,000 actually earned in the last 73 days does not matter under the per-day method. A reviewer checks the percentages entered in the software against the stock ledger and the date of every change, because the software allocates by whatever percentages it is given. A K-1 that gives a new owner income earned before he arrived is a common error.\n\nSee [Allocations when ownership changes](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
+      "followups": [
+        "What if Alex had sold 400 of his shares to Ben?",
+        "When can an S corporation elect to close its books?",
+        "How would a separately stated item be allocated here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find daily income.** $365,000 ÷ 365 = $1,000 a day.\n2. **Split the year at the issuance.** 365 - 73 = 292 days before; 73 days after.\n3. **Before the issuance.** 600 shares outstanding, all Alex's: $1,000 × 292 × 100% = $292,000.\n4. **After the issuance.** 1,000 shares outstanding, Alex holds 600: $1,000 × 73 × 60% = $43,800.\n5. **Add.** $292,000 + $43,800 = $335,800.\n6. **Check.** Ben: $1,000 × 73 × 40% = $29,200, and $335,800 + $29,200 = $365,000.\n7. **Answer.** $335,800.\n\nExam habit: with no election, ignore when the income was actually earned and divide by days and shares outstanding.",
+      "followups": [
+        "What would Alex's share be if Panda closed its books?",
+        "How is a shareholder who sells counted on the sale day?",
+        "What if Ben's shares had been outstanding for 146 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01299.mcq-explain-choices": 1,
+    "MCQ-REG-01299.mcq-concept": 1,
+    "MCQ-REG-01299.mcq-steps": 1
+  }
+}

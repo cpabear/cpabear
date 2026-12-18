@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00258",
+  "hash": "9acc2311d494",
+  "answers": [
+    {
+      "id": "MCQ-REG-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,300. The oral contract is enforceable under the exception for specially manufactured goods, and because Kodiak cannot resell the boxes at a reasonable price, it may recover the $8,000 price plus $300 of incidental damages for storing them after Bear's breach.\n\n**$0.** This treats the oral contract as unenforceable under the Statute of Frauds. The deal is for $500 or more and Bear signed nothing, but goods specially made for the buyer and not suitable for sale to others are an exception once the seller has substantially begun making them. Kodiak had finished the boxes before Bear refused them.\n\n**$7,800.** This subtracts the recycler's $500 scrap offer: $8,000 + $300 - $500 = $7,800. A seller suing for the price holds the goods for the buyer and credits the buyer only with the proceeds of a resale it actually makes. Kodiak has not sold the boxes, so an offer it has not taken reduces nothing.\n\n**$8,000.** This is the price alone. A seller that recovers the price may also recover incidental damages, such as the cost of storing the goods after the buyer's breach.\n\n**$8,300.** This is the answer. The boxes are identified to the contract, and no one else would buy boxes printed with Bear's logo, so Kodiak cannot resell them at a reasonable price. It recovers the price and its storage costs: $8,000 + $300 = $8,300.",
+      "followups": [
+        "What if Kodiak had not yet started making the boxes?",
+        "What if Kodiak later sells the boxes for scrap?",
+        "When else can a seller recover the full price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: an exception to the Statute of Frauds, and the seller's action for the price.\n\n**Is the contract enforceable?** A contract for the sale of goods for $500 or more needs a writing signed by the party against whom enforcement is sought, and Bear signed nothing. But specially manufactured goods are an exception: goods made for the buyer that are not suitable for sale to others, once the seller has substantially begun making them or committed to buy them. Boxes printed with Bear's logo fit exactly, and Kodiak had finished them before Bear refused. The oral contract is enforceable.\n\n**What can Kodiak recover?** Usually a seller left with goods resells them or sues for the contract price minus the market price. Recovering the full price is the exception, available only if:\n\n- The buyer accepted the goods,\n- Conforming goods were lost or damaged after the risk passed to the buyer, or\n- The seller cannot resell identified goods at a reasonable price.\n\nThe third applies here. The boxes are identified to Bear's contract, and only a scrap buyer wants them. So Kodiak recovers the $8,000 price and holds the boxes for Bear. Incidental damages, such as storage after the breach, are added: $300. The scrap offer is not deducted, because Kodiak credits Bear only with proceeds from a resale it actually makes.\n\n$8,000 + $300 = $8,300. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "followups": [
+        "What other SWAP exceptions could apply to an oral deal?",
+        "Why is the price, not resale, the measure here?",
+        "What are incidental damages for a seller?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the Statute of Frauds.** The price is $8,000, which is $500 or more, and Bear signed nothing, so Kodiak needs an exception.\n2. **Apply the specially manufactured goods exception.** The boxes carry Bear's logo, are not suitable for sale to others, and were finished before Bear refused. The oral contract is enforceable.\n3. **Choose the seller's remedy.** The boxes are identified to the contract, and Kodiak cannot resell them at a reasonable price, so it may recover the price: $8,000.\n4. **Add incidental damages.** Storage paid after Bear's breach: $8,000 + $300 = $8,300.\n5. **Ignore the scrap offer.** Kodiak holds the boxes for Bear and credits Bear only with proceeds of a resale it actually makes. A $500 offer it has not accepted changes nothing.\n6. **Answer.** Kodiak recovers $8,300.\n\nOn the exam, an action for the price is the exception, not the rule. Look for the facts that unlock it: goods accepted, goods lost after risk passed, or identified goods the seller cannot reasonably resell.",
+      "followups": [
+        "What if Kodiak had paid $300 of storage before the breach?",
+        "What if a distributor would buy the boxes for $6,000?",
+        "Could Kodiak recover the price for standard, unprinted boxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00258.mcq-explain-choices": 1,
+    "MCQ-REG-00258.mcq-concept": 1,
+    "MCQ-REG-00258.mcq-steps": 1
+  }
+}

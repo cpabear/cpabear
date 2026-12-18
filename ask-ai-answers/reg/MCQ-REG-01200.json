@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01200",
+  "hash": "2ab73efb49cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-01200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500 for 2026 and $120 for 2027. The limit on elective deferrals applies to the employee across all employers, an excess is wages for the year of the deferral, and when the plan returns it by April 15 of the next year, only the earnings are taxed, in the year they are paid.\n\n**$0; $3,620.** This waits to tax anything until the money comes back in 2027. The excess deferral belongs in wages for 2026, the year it was deferred, even though neither Form W-2 shows it.\n\n**$3,500; $120.** This is the answer. Gwen deferred $11,000 + $17,000 = $28,000, which is $3,500 over the $24,500 limit, so $3,500 is added to her 2026 wages. The plan returned the excess by April 15, 2027, so it is not taxed again, and the $120 of earnings is income in 2027, when it is paid out.\n\n**$3,500; $3,620.** This taxes the excess twice: once in 2026 wages and again when it is returned. That double tax happens when an excess is left in the plan and distributed later, not when it is returned on time.\n\n**$3,620; $0.** This includes the earnings in 2026 along with the excess. The earnings on a returned excess deferral are taxed when they are paid out, so they belong in 2027.\n\nThe Forms W-2 are no help here. Each employer checks only its own plan, and neither plan was over the limit on its own, so the reviewer has to add up the code D amounts from both forms.",
+      "followups": [
+        "What if Gwen left the excess in the Grizzly plan?",
+        "Do Roth 401(k) deferrals count toward the same limit?",
+        "Why didn't either employer catch the excess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limit on elective deferrals when an employee works for more than one employer during the year.\n\nThe idea: elective deferrals to a 401(k) or 403(b) plan come out of pay before income tax, but only up to an annual limit per person. Each employer applies the limit to its own plan, so an employee who changes jobs can go over the limit with no error on either Form W-2. The reviewer catches it by adding up the deferrals on all of the forms, since traditional and Roth deferrals share the limit.\n\nThe rule: any excess of traditional deferrals over the limit ($24,500 for 2026, more for catch-up contributions at age 50 or older) is added to wages for the year of the deferral. If the plan pays the excess back with its earnings by April 15 of the next year, the excess is not taxed again, and the earnings are taxed when paid out. If the excess stays in the plan, it is taxed a second time when it is eventually distributed.\n\nApplied to Gwen: $11,000 + $17,000 = $28,000 of traditional deferrals is $3,500 over the limit, so her 2026 wages rise from $88,000 to $91,500. The Grizzly Inc. plan returned the excess in March 2027, before April 15, so her 2027 income includes only the $120 of earnings.\n\nSee [Roth Deferrals and Excess Deferrals](/reg/taxation-of-individuals/how-to-review-form-1040#roth-deferrals-and-excess-deferrals) for the chapter's example.",
+      "followups": [
+        "Where are Roth 401(k) deferrals shown on Form W-2?",
+        "Why do boxes 3 and 5 exceed box 1?",
+        "What happens if the excess is returned after April 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the deferrals from every Form W-2.** Code D amounts: $11,000 + $17,000 = $28,000.\n2. **Compare with the limit.** $28,000 - $24,500 = $3,500 of excess deferrals.\n3. **Put the excess in the year of the deferral.** 2026 income includes the $3,500, so wages are $30,000 + $58,000 + $3,500 = $91,500.\n4. **Check when the excess came back.** March 2027 is before April 15, 2027, so the $3,500 is not taxed again.\n5. **Tax the earnings when paid.** The $120 is 2027 income.\n\nThe answer is $3,500 for 2026 and $120 for 2027. On the exam, whenever a taxpayer has two Forms W-2, total the box 12 deferrals before accepting box 1.",
+      "followups": [
+        "What if the plan returned the excess in May 2027?",
+        "Would the answer change if both deferrals were Roth?",
+        "How do boxes 3 and 5 treat the deferrals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01200.mcq-explain-choices": 1,
+    "MCQ-REG-01200.mcq-concept": 1,
+    "MCQ-REG-01200.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00754",
+  "hash": "8eb33787338a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $449,482. The leaseback covers the equipment's entire remaining economic life, so the transfer is not a sale, and Kodiak holds a $500,000 receivable from Polar. The first payment covers $30,000 of interest and collects $50,518, leaving $449,482.\n\n**$0.** This treats the transfer as a purchase of the equipment. A leaseback for the equipment's entire remaining life is a finance lease for Polar and a sales-type lease for Kodiak, so control has not passed. Kodiak records a receivable, not the equipment, and the receivable is still outstanding at year-end.\n\n**$419,482.** This subtracts the whole payment from the receivable: $500,000 - $80,518. Each payment first covers interest at 6%, $500,000 × 6% = $30,000, which is interest income. Only the rest, $80,518 - $30,000 = $50,518, collects the receivable.\n\n**$449,482.** This is the answer: $500,000 - $50,518 = $449,482.\n\n**$500,000.** This leaves the receivable at the amount paid, as if the payments were all income. Part of each payment collects the receivable, like a payment received on a loan.\n\nPolar's $380,000 carrying amount is there to distract. It affects Polar's books, not Kodiak's: the buyer-lessor measures its receivable from the cash it paid.",
+      "followups": [
+        "How much interest income does Kodiak report in Year 1?",
+        "What would Kodiak record if the leaseback ran three years?",
+        "How does Polar account for the $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the buyer-lessor's side of a failed sale and leaseback.\n\nThe idea: the same control question decides both parties' accounting, and their answers always mirror each other. If Polar keeps control through a finance leaseback, Kodiak has not bought anything. It has lent Polar $500,000, with the equipment's title as part of the arrangement, and the \"rent\" is Polar repaying the loan with interest.\n\nThe rule: if the transfer is not a sale, the buyer-lessor does not recognize the asset, even though it may hold title. It records the cash it paid as a receivable, the mirror image of the seller-lessee's financial liability. Its \"lease\" receipts are split between interest income and collection of the receivable.\n\n| | Polar (seller-lessee) | Kodiak (buyer-lessor) |\n|---|---|---|\n| Equipment | Kept and depreciated | Not recognized |\n| $500,000 | Financial liability | Receivable |\n| Each payment | Interest expense and repayment | Interest income and collection |\n\nKodiak's entries:\n\n```journal\nJan 1, Year 1\nDr. Receivable from Polar[a] 500,000\nCr. Cash[a] 500,000\n```\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 80,518\nCr. Interest Income[r] 30,000\nCr. Receivable from Polar[a] 50,518\n```\n\nThe receivable at December 31, Year 1, is $449,482. See [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
+      "followups": [
+        "Why can't Kodiak record the equipment if it holds title?",
+        "What if the transfer had qualified as a sale?",
+        "What is Polar's financial liability at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00754.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the leaseback.** Eight years is the equipment's entire remaining economic life: a finance lease for Polar, a sales-type lease for Kodiak.\n2. **Decide whether it is a sale.** Control has not passed, so it is not. Kodiak records a receivable of $500,000.\n3. **Compute Year 1 interest.** $500,000 × 6% = $30,000.\n4. **Find the collection of principal.** $80,518 - $30,000 = $50,518.\n5. **Compute the year-end receivable.** $500,000 - $50,518 = $449,482.\n\nThe answer is $449,482.\n\nOn the exam, a failed sale turns the buyer-lessor into a lender. Build one row of a loan table: interest at the rate given, then the remainder of the payment reduces the balance.",
+      "followups": [
+        "What would the receivable be after Year 2?",
+        "How would a fixed-price repurchase option affect Kodiak?",
+        "What does Kodiak record if the transfer is a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00754.mcq-explain-choices": 1,
+    "MCQ-BAR-00754.mcq-concept": 1,
+    "MCQ-BAR-00754.mcq-steps": 1
+  }
+}

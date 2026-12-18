@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01066",
+  "hash": "9729d81445e4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01066.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,960. Leaving an asset off two consecutive returns is an impermissible method of accounting, fixed with Form 3115, and the missed depreciation comes back as a negative §481(a) adjustment taken in full in the year of change.\n\n**$15,360.** This claims only the 2026 depreciation, $80,000 × 19.20%, and treats the 2024 and 2025 depreciation as lost. It is not lost. Basis has already fallen by it, because basis is reduced by the depreciation allowed or allowable, and Form 3115 lets Bear deduct it now.\n\n**$25,760.** This takes the 2026 depreciation plus one quarter of the $41,600 adjustment, $10,400. The four-year spread applies only to an adjustment that increases income. An adjustment that reduces income, such as depreciation never claimed, is deducted in full in the year of change.\n\n**$41,600.** This is the §481(a) adjustment alone: $16,000 for 2024 plus $25,600 for 2025. Bear also deducts the equipment's regular depreciation for 2026, its third recovery year.\n\n**$56,960.** The $41,600 adjustment plus the $15,360 of 2026 depreciation, all deducted on the 2026 return.\n\nThe open statute of limitations does not change the answer. Amending is the fix only when the error appears on one return. Here it ran on two consecutive returns, so a change in method is required.",
+      "followups": [
+        "What if only the 2025 return had omitted the equipment?",
+        "How is a positive §481(a) adjustment taken into income?",
+        "What happens if the equipment is sold before the fix?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01066.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how to fix a depreciation error that started in an earlier year.\n\nThe idea: some errors on a schedule did not begin this year, such as an asset that was never entered. Correcting this year's deduction is not enough, because the depreciation missed in earlier years still matters. How to recover it depends on how long the error ran.\n\nThe rule: if the wrong depreciation was claimed on only one return, the taxpayer generally amends that return. If an impermissible method, including not depreciating an asset at all, was used on two or more consecutive returns, the taxpayer has adopted it as a method of accounting and may not amend. Instead it files Form 3115 with the current year's return under the automatic consent procedures. The cumulative difference between the depreciation allowable and the depreciation claimed is a §481(a) adjustment. One that reduces income is deducted in full in the year of change; one that increases income is generally spread over four years.\n\nApplied here: the equipment was missing from both the 2024 and 2025 returns, so Bear files Form 3115 with its 2026 return. The allowable depreciation it missed, $16,000 + $25,600 = $41,600, is a negative adjustment deducted in full in 2026. Bear also claims 2026 depreciation of $15,360, for $56,960 in all.\n\nSee [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
+      "followups": [
+        "Why can't Bear simply amend both returns?",
+        "What does \"allowed or allowable\" mean for basis?",
+        "How would an overstated depreciation error be fixed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01066.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Decide between amending and Form 3115.** The equipment was left off two consecutive returns, 2024 and 2025, so Bear changes its method with Form 3115.\n2. **Compute the allowable depreciation it missed.** 2024: $80,000 × 20.00% = $16,000. 2025: $80,000 × 32.00% = $25,600. Total: $41,600.\n3. **Decide how the adjustment is taken.** It reduces income, so it is deducted in full in 2026.\n4. **Compute 2026 depreciation.** Third recovery year: $80,000 × 19.20% = $15,360.\n5. **Add.** $41,600 + $15,360 = $56,960.\n\nBear deducts $56,960 on its 2026 return. On the exam, count the returns the error ran on before choosing the fix.",
+      "followups": [
+        "What would Bear do if the error were on one return?",
+        "What is the equipment's adjusted basis at the end of 2026?",
+        "What if Bear had overclaimed $41,600 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01066.mcq-explain-choices": 2,
+    "MCQ-REG-01066.mcq-concept": 2,
+    "MCQ-REG-01066.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00504",
+  "hash": "cc4cd49b2890",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Panda pays more than the book value of its 25% interest, so the excess is a bonus to Bear and Polar, shared in their 60:40 profit-and-loss ratio.\n\n**$56,250.** This shares the bonus in the ratio of capital balances: Polar's $50,000 is 25% of $200,000, so $50,000 + 25% × $25,000 = $56,250. A bonus is shared in the profit-and-loss ratio, which gives Polar 40%.\n\n**$60,000.** This is the answer. Total capital is $150,000 + $50,000 + $100,000 = $300,000, and Panda's 25% is $75,000. Panda paid $25,000 more, and Polar's 40% of that bonus is $10,000: $50,000 + $10,000 = $60,000.\n\n**$62,500.** This splits the bonus equally, $12,500 each: $50,000 + $12,500. Equal sharing is the rule only when the agreement is silent, and Bear and Polar share profits and losses 60:40.\n\n**$90,000.** This applies the goodwill method: $100,000 ÷ 25% = $400,000 of implied value, less $300,000 of recorded capital, gives $100,000 of goodwill, of which Polar's 40% is $40,000. The partners use the bonus method, which records no goodwill.\n\nThe entry:\n\n```journal\nDr. Cash[a] 100,000\nCr. Panda, Capital[e] 75,000\nCr. Bear, Capital[e] 15,000\nCr. Polar, Capital[e] 10,000\n```",
+      "followups": [
+        "What is Bear's capital after Panda's admission?",
+        "What if Panda paid only $60,000 for 25%?",
+        "Why is the bonus shared 60:40, not by capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests which partners a bonus goes to on admission, and the ratio that shares it.\n\nUnder the bonus method, total capital after admission is old capital plus the new partner's contribution, and the new partner's account is set to its agreed share of that total. The difference between what the new partner paid and that share is a bonus:\n\n| New partner pays | Bonus goes to | Shared among existing partners by |\n|---|---|---|\n| More than its share of capital | The existing partners | Their profit-and-loss ratio |\n| Less than its share of capital | The new partner | Their profit-and-loss ratio |\n\nThe profit-and-loss ratio applies either way, not the ratio of capital balances.\n\nFor Kodiak, total capital is $150,000 + $50,000 + $100,000 = $300,000, and Panda's 25% is $75,000. Panda paid $100,000, so the $25,000 excess is a bonus to Bear and Polar, 60:40: Bear $15,000 and Polar $10,000. Polar's capital becomes $50,000 + $10,000 = $60,000. Total capital is still $300,000; no goodwill is added. See [Bonus Method](/far/equity/partnerships#bonus-method).",
+      "followups": [
+        "How would the goodwill method record Panda's admission?",
+        "What if the partners revalued assets first?",
+        "How do I tell which side receives the bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute total capital after admission.** $150,000 + $50,000 + $100,000 = $300,000.\n2. **Compute Panda's capital.** 25% × $300,000 = $75,000.\n3. **Compare it with the contribution.** $100,000 - $75,000 = $25,000. Panda paid more, so the bonus goes to Bear and Polar.\n4. **Share the bonus 60:40.** Bear $15,000. Polar $10,000.\n5. **Compute Polar's capital.** $50,000 + $10,000 = $60,000.\n\nCheck: Bear $165,000 + Polar $60,000 + Panda $75,000 = $300,000, and $75,000 is 25% of it.\n\nOn the exam, the bonus always follows the profit-and-loss ratio. Capital balances matter only for computing total capital.",
+      "followups": [
+        "What journal entry records Panda's admission?",
+        "What is Bear's capital under the goodwill method?",
+        "What if Bear and Polar shared profits equally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00504.mcq-explain-choices": 1,
+    "MCQ-FAR-00504.mcq-concept": 1,
+    "MCQ-FAR-00504.mcq-steps": 1
+  }
+}

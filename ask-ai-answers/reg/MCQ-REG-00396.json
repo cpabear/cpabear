@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00396",
+  "hash": "bc97dbea99ee",
+  "answers": [
+    {
+      "id": "MCQ-REG-00396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. Rita's provisional income is $20,000 + $3,000 + $6,000 = $29,000, between the $25,000 and $34,000 base amounts for a single filer, so the taxable portion is the lesser of 50% of the benefits ($6,000) or 50% × ($29,000 - $25,000) = $2,000.\n\n**$500.** This leaves the $3,000 of municipal bond interest out of provisional income: $20,000 + $6,000 = $26,000, and 50% × $1,000 = $500. Tax-exempt interest is excluded from gross income, but it is added back in measuring provisional income.\n\n**$2,000.** This is the answer. Half of the $4,000 by which provisional income exceeds $25,000 is $2,000, less than the $6,000 ceiling of half the benefits.\n\n**$4,000.** This taxes the full $4,000 by which provisional income exceeds $25,000. Between the base amounts, only half of that excess is taxable.\n\n**$6,000.** This is 50% of the benefits, the most that can be taxable between the two base amounts. It is a ceiling, not the answer: the taxable amount is the lesser of it or 50% of the excess over $25,000.\n\nRita's age is there to distract. Her senior deduction comes later on the return and does not change this computation.",
+      "followups": [
+        "What if Rita's provisional income were $40,000?",
+        "What are the base amounts for a joint return?",
+        "Does the senior deduction affect taxable benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much of a taxpayer's Social Security benefits is taxable.\n\nIn plain English, benefits are tax free for retirees with modest other income and become partly taxable as other income rises. The measuring stick is **provisional income**:\n\nProvisional income = AGI before the benefits + tax-exempt interest + 50% of the benefits\n\nIt is compared with base amounts fixed by statute:\n\n| Provisional income (single) | Portion of benefits taxable |\n|---|---|\n| Under $25,000 | None |\n| $25,000 to $34,000 | Lesser of 50% of the benefits or 50% of provisional income above $25,000 |\n| Over $34,000 | Up to 85% |\n\nMunicipal bond interest plays a double role: it is excluded from gross income, but it counts in provisional income, so it can make benefits taxable.\n\nFor Rita, provisional income is $20,000 + $3,000 + 50% × $12,000 = $29,000. That is in the middle band, so the taxable portion is the lesser of $6,000 or 50% × ($29,000 - $25,000) = $2,000. She includes $2,000. See [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "followups": [
+        "What base amount applies to a married filing separately filer?",
+        "How is the taxable amount figured above $34,000?",
+        "Are the base amounts indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00396.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute half of the benefits.** 50% × $12,000 = $6,000.\n2. **Compute provisional income.** AGI before the benefits $20,000 + tax-exempt interest $3,000 + $6,000 = $29,000.\n3. **Find the band.** For a single filer, $29,000 is between $25,000 and $34,000, so up to 50% of the benefits can be taxable.\n4. **Compute 50% of the excess over the first base amount.** 50% × ($29,000 - $25,000) = $2,000.\n5. **Take the lesser.** Lesser of $6,000 or $2,000 = $2,000.\n\nOn the exam, write out provisional income in full before you use the table; the municipal bond interest is easy to forget.",
+      "followups": [
+        "What if Rita had $2,000 of municipal interest instead?",
+        "What if Rita were married filing jointly?",
+        "What is the most of Rita's benefits that could be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00396.mcq-explain-choices": 1,
+    "MCQ-REG-00396.mcq-concept": 1,
+    "MCQ-REG-00396.mcq-steps": 1
+  }
+}

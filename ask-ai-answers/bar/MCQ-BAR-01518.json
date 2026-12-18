@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01518",
+  "hash": "d9e9c4ca77ae",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the shares employees may put back for cash 3 months after issuance. An award is a liability when the entity must, or can be required to, settle it in cash, and shares that can be put back for cash within six months after issuance are liabilities, because the employee never bears the risks and rewards of ownership for a reasonable period.\n\n**Stock options settled by issuing new shares.** These are the standard equity-classified award. Kodiak pays nothing in cash, so the options are measured once at grant-date fair value and credited to APIC.\n\n**Shares employees may put back for cash after 3 months.** This is the answer. Although the employees receive shares, they can hand them back for cash almost at once. Three months is inside the six-month window, so Kodiak can be required to pay cash before the employees have borne the risks of owning the shares.\n\n**RSUs net-settled for taxes at the maximum statutory rate.** Withholding shares to cover the employee's taxes does not make an award a liability as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's jurisdictions. These RSUs stay within that limit, so they are equity.\n\n**SARs Kodiak may settle in cash or shares and always settles in shares.** When the employer chooses how to settle, the award is equity unless its practice makes cash the real substance, such as usually settling in cash. Kodiak always settles in shares, so the SARs are equity.\n\n| Award | Who can force cash? | Classification |\n|---|---|---|\n| Options settled in shares | No one | Equity |\n| Shares puttable after 3 months | Employee | Liability |\n| RSUs withheld at the maximum rate | No one | Equity |\n| SARs, settled in shares in practice | No one | Equity |",
+      "followups": [
+        "What if the shares could be put back after a year?",
+        "How is a liability award measured after the grant date?",
+        "What if Kodiak usually settled its SARs in cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a share-based award as equity or a liability.\n\nThe idea: the line falls on whether the company can be forced to pay cash. If it can, the award is an obligation whose cost depends on the share price at settlement, so it is a liability and is remeasured until settled. If the company will settle only by issuing its own shares, the award is equity and is measured once, at the grant date.\n\nThe rules:\n\n- An award is liability-classified when the entity must, or can be required to, settle it in cash or other assets, as with cash-settled SARs and phantom stock.\n- Shares the employee can put back to the company for cash within six months after issuance are liabilities, because the employee never bears the risks and rewards of ownership for a reasonable period.\n- If the employer chooses the form of settlement, the award is equity unless its practice, such as usually settling in cash, makes it a substantive liability.\n- Withholding shares for taxes keeps an award in equity if the shares withheld are worth no more than the tax at the maximum statutory rate.\n\nKodiak's options settle in shares, its RSUs withhold within the limit, and its SARs, though Kodiak could settle them in cash, are always settled in shares. All three are equity. The puttable shares let employees demand cash after only three months, inside the six-month window, so they are the liability.\n\nSee [Liability-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards) and [Settlement Choices and Share Withholding](/bar/technical-accounting-assets-and-revenue/stock-compensation#settlement-choices-and-share-withholding).",
+      "followups": [
+        "What if employees could choose cash or shares for the SARs?",
+        "How does a nonpublic entity measure liability awards?",
+        "How is cash paid for withheld shares classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01518.mcq-explain-choices": 1,
+    "MCQ-BAR-01518.mcq-concept": 1
+  }
+}

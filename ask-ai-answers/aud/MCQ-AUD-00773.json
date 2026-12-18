@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00773",
+  "hash": "d365cb612b1d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00773.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the amount is reasonable, but the omitted disclosure is a misstatement. The auditor concludes on each significant estimate and its related disclosures, and here the two reach different verdicts.\n\n**The estimate and its related disclosures are both reasonable.** The amount is fine: $4,600,000 falls within the auditor's range of $4,500,000 to $5,100,000. But the conclusion covers the disclosures too, and Bear has left out the valuation technique and significant assumptions that the framework requires.\n\n**The amount is understated by $200,000, the distance to the range's midpoint.** The midpoint is ($4,500,000 + $5,100,000) ÷ 2 = $4,800,000, and $4,800,000 - $4,600,000 = $200,000. But any amount within the auditor's range is reasonable, so an amount inside the range is not misstated, and the distance to the midpoint is not a misstatement.\n\n**The amount is reasonable, but the omitted disclosure is a misstatement.** This is the answer. The amount lies inside the range. When estimation uncertainty is high, as it is when small changes in the discount rate and growth assumptions move the value a great deal, the framework often requires disclosure of the assumptions and how sensitive the amount is to them. Leaving out a required disclosure is itself a misstatement, which the auditor asks Bear to correct and, if Bear does not, evaluates for its effect on the opinion.\n\n**The auditor cannot conclude, so a disclaimer of opinion is required.** Nothing limits the auditor's evidence: it has a supported range and has identified the omission. A disclaimer is for a pervasive inability to obtain evidence, which is not the situation here.",
+      "followups": [
+        "What should Bear's disclosure about the valuation include?",
+        "What if Bear refuses to add the disclosure?",
+        "How wide can the auditor's range reasonably be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00773.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor concludes on an estimate, and why disclosures carry equal weight with the amount.\n\nAt the end of the audit, the auditor decides whether each significant estimate and its related disclosures are reasonable in the context of the framework or are misstated. Disclosures matter as much as the amount. When estimation uncertainty is high, the framework often requires disclosure of the assumptions used and how sensitive the amount is to them, because a reader cannot judge a single number without knowing how much it could move.\n\nBear's estimate splits into two parts with two answers:\n\n| Part | Evidence | Conclusion |\n|---|---|---|\n| The amount, $4,600,000 | Within the auditor's range of $4,500,000 to $5,100,000 | Reasonable |\n| The disclosure | Valuation technique and significant assumptions omitted, though the framework requires them | Misstated |\n\nThe amount is not misstated just because it sits below the midpoint: every amount in a supported range is reasonable, and a misstatement is measured only when management's amount falls outside the range. The disclosure is misstated because it leaves out what the framework requires, and that matters most for an estimate like this one, a model with unobservable inputs whose value swings with small changes in its assumptions.\n\nThe auditor asks Bear to correct the omission and, if Bear does not, evaluates its effect on the opinion. A disclaimer does not fit, because the auditor has the evidence it needs. See [Concluding on Estimates](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#concluding-on-estimates).",
+      "followups": [
+        "Why is a Level 3 fair value high in estimation uncertainty?",
+        "When would the amount itself be misstated?",
+        "Do low-risk estimates need the same evidence to conclude?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00773.mcq-explain-choices": 1,
+    "MCQ-AUD-00773.mcq-concept": 1,
+    "MCQ-AUD-00773.mcq-remember": 1
+  }
+}

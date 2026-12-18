@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01226",
+  "hash": "f90576dfe325",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Moving $20,000 from fire supplies to police overtime.\" Grizzly's legal level of budgetary control is the department, so only a move that changes a department's total appropriation needs the board.\n\n**Moving $20,000 from police supplies to police overtime.** Both line items are in the police department, so the department's total appropriation stays the same. With control at the department level, management can move amounts within a department without the board.\n\n**Moving $20,000 from fire equipment to fire supplies.** Both line items are in the fire department. Its total appropriation does not change, so no board action is needed.\n\n**Moving $20,000 from fire supplies to police overtime.** This is the answer. It lowers the fire department's appropriation by $20,000 and raises the police department's by $20,000. Appropriations by department are set at the legal level of control, so changing them is an amendment that takes the board's approval, even though total appropriations do not change.\n\n**Moving $20,000 from parks salaries to parks maintenance.** Both line items are in the parks department, so the move stays within the legal level of control.\n\nOnce the board approves the move, the entry changes only the subsidiary ledger of appropriations:\n\n```journal\nDr. Appropriations (Fire)[bud] 20,000\nCr. Appropriations (Police)[bud] 20,000\n```\n\nNeither total appropriations nor Budgetary Fund Balance changes.",
+      "followups": [
+        "What if control were at the object of expenditure level?",
+        "Does this transfer change Budgetary Fund Balance?",
+        "How is the police department's spending measured afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when moving spending authority between appropriations needs legislative approval.\n\nThe idea: not every budget change adds money. Often a government simply shifts authority from one place that does not need it to another that does. Whether managers can make that shift on their own depends on where the legislature drew its legal limits. Inside one of those limits, moving money is a management decision. Across them, it changes the law the legislature passed, so the legislature must approve it.\n\nThe rule: the **legal level of budgetary control** is the level at which spending cannot exceed appropriations without legislative approval. Moving amounts between line items below that level is a management decision. Moving amounts across that level needs the same legislative approval as any other amendment. In the ledger, a transfer between appropriations debits one appropriation and credits another in the subsidiary ledger; total appropriations and Budgetary Fund Balance do not change.\n\n| Proposed move | Crosses a department line? | Board approval? |\n|---|---|---|\n| Police supplies to police overtime | No | No |\n| Fire equipment to fire supplies | No | No |\n| Fire supplies to police overtime | Yes | Yes |\n| Parks salaries to parks maintenance | No | No |\n\nOnly the move from fire to police changes the departments' appropriations, so only it needs the county board. See [Transfers Between Appropriations](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#transfers-between-appropriations).",
+      "followups": [
+        "Why doesn't a transfer between appropriations change Budgetary Fund Balance?",
+        "What is an overexpenditure?",
+        "Is Appropriations a control account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01226.mcq-explain-choices": 1,
+    "MCQ-BAR-01226.mcq-concept": 1,
+    "MCQ-BAR-01226.mcq-remember": 1
+  }
+}

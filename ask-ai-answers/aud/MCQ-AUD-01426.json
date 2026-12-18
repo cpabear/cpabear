@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01426",
+  "hash": "310ffeea4662",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is changes to the operating systems and the database. In an infrastructure-as-a-service arrangement the provider runs only the infrastructure, so everything Polar installs on top of it, and the controls over it, stay with Polar.\n\n**Physical security over the data centers.** The provider owns and runs the data centers, so it controls who can enter them. Those controls belong in its SOC 1 report. Treating every control as the customer's, as if the ERP were still on-site, leads here.\n\n**Replacement of failed storage devices.** Storage is part of the infrastructure the provider manages under IaaS. Its controls over storage hardware are the provider's.\n\n**Maintenance of the networks within the data centers.** Networks are also infrastructure the provider manages. The auditor looks to the SOC 1 report for them.\n\n**Changes to the operating systems and the database.** This is the answer. Under IaaS, the entity still manages operating systems, databases, applications, user access, and data. Polar's own staff patch and maintain the operating systems and the database, so the auditor obtains its understanding of the controls over changes to them at Polar.\n\n| Model | Provider manages | Entity still manages |\n|---|---|---|\n| IaaS | Data centers, servers, storage, networks | Operating systems, databases, applications, user access, data |\n| PaaS | The infrastructure plus operating systems and platform software | Its applications, user access, data |\n| SaaS | The infrastructure, the platform, and the application | User access, configuration settings, data |",
+      "followups": [
+        "What would change if Polar moved to SaaS instead?",
+        "Who manages the operating systems under PaaS?",
+        "Does the SOC 1 report cover Polar's user access controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how cloud service models divide the IT environment between the provider and the entity. Moving to the cloud shifts some general IT controls to the provider, but never all of them, and the service model decides which ones shift.\n\nThe rule: under infrastructure as a service (IaaS), the provider manages the data centers, servers, storage, and networks, and the entity still manages operating systems, databases, applications, user access, and data. Platform as a service (PaaS) moves the operating systems and other platform software to the provider's side. Software as a service (SaaS) moves the application itself too, leaving the entity with user access, configuration settings, and its own data. For controls the provider performs, the auditor usually looks to the provider's SOC 1 report. For controls the entity keeps, the auditor obtains an understanding at the entity, as with any other application.\n\nApplied to Polar: the arrangement is IaaS, and Polar's IT staff install, patch, and maintain the operating systems and the database. Changes to them are Polar's to control, so the auditor looks at Polar's own change management for them. Physical security, storage, and networks sit with the provider and are covered by its SOC 1 Type 2 report.\n\nSee [Cloud Computing Arrangements](/aud/internal-control/information-technology-controls#cloud-computing-arrangements).",
+      "followups": [
+        "Which controls stay with the entity under SaaS?",
+        "Why can't Polar's auditor rely on the SOC 1 report alone?",
+        "How do access controls work in a cloud arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01426.mcq-explain-choices": 1,
+    "MCQ-AUD-01426.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00765",
+  "hash": "91eff825ba7d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The evidence supports the auditor's point estimate of $210,000, and when it does, the whole difference between that estimate and management's amount is a misstatement: $210,000 - $150,000 = $60,000.\n\n**$0.** This accepts $150,000 because it lies within management's own range of $150,000 to $250,000. But management's range is not audit evidence. The comparison is between management's amount and the auditor's point estimate, which the evidence supports.\n\n**$50,000.** This measures from the midpoint of management's range: ($150,000 + $250,000) ÷ 2 = $200,000, and $200,000 - $150,000 = $50,000. Management's range plays no part in measuring the misstatement, and the auditor's estimate is $210,000, not $200,000.\n\n**$60,000.** This is the answer. The auditor built a point estimate from January sales prices and its own analysis of the aging report, and the evidence supports it. The reserve is understated by $210,000 - $150,000 = $60,000.\n\n**$100,000.** This measures to the top of management's range: $250,000 - $150,000 = $100,000. Again, management's range does not set the misstatement; the auditor's point estimate does.\n\nThe $5,000 clearly trivial threshold is there to distract. It matters only for deciding which misstatements to accumulate, and $60,000 is well above it, so it goes on the summary of misstatements as a judgmental misstatement.",
+      "followups": [
+        "What if the auditor had developed a range instead?",
+        "Why isn't management's own range audit evidence?",
+        "What does the auditor do with the $60,000 next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a misstatement in an estimate is measured, and why it depends on what the auditor's own work produces.\n\nThe auditor's evidence can support either a range or a single amount, and the measurement follows:\n\n| The evidence supports | The misstatement is |\n|---|---|\n| A range of reasonable amounts | The difference between management's amount and the nearest end of the range, if it lies outside |\n| A point estimate | The whole difference between the auditor's point estimate and management's amount |\n\nThe logic is the same in both rows: the misstatement runs to the closest amount the evidence supports. When the evidence supports a range, every amount in it is reasonable, so only the distance to the nearest end is a misstatement. When the evidence supports one amount, that amount is the benchmark, and the full gap counts.\n\nPolar's facts add a twist: management's analysis produced its own range, from $150,000 to $250,000, and management booked the low end. That range is management's work, not audit evidence, so it does not set the measurement. Using January sales prices and its own analysis of the aging, the auditor developed a point estimate of $210,000 that the evidence supports.\n\nSo the misstatement is $210,000 - $150,000 = $60,000, an understatement of the obsolescence reserve, recorded on the summary of misstatements as a judgmental misstatement. Booking the low end of its own range, with evidence pointing higher, may also deserve a look as a possible sign of bias. See [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
+      "followups": [
+        "How do January sales prices support the point estimate?",
+        "Is booking the low end of a range a bias indicator?",
+        "Why does a point estimate count the whole difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00765.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what the evidence supports.** A point estimate of $210,000, not a range.\n2. **Pick the rule.** With a supported point estimate, the whole difference between it and management's amount is a misstatement.\n3. **Set aside management's range.** $150,000 to $250,000 is management's analysis, not audit evidence.\n4. **Compute the difference.** $210,000 - $150,000 = $60,000.\n5. **Name its direction.** The reserve is understated by $60,000.\n6. **Check the threshold.** $60,000 is well above the $5,000 clearly trivial amount, so it goes on the summary of misstatements as a judgmental misstatement.\n\nThe auditor treats $60,000 as a misstatement.\n\nOn the exam, first ask whose range or estimate the question gives. Only the auditor's, backed by evidence, measures a misstatement.",
+      "followups": [
+        "What if Polar had recorded $230,000?",
+        "How does this misstatement affect Polar's net income?",
+        "Does the clearly trivial threshold ever change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00765.mcq-explain-choices": 1,
+    "MCQ-AUD-00765.mcq-concept": 1,
+    "MCQ-AUD-00765.mcq-steps": 1
+  }
+}

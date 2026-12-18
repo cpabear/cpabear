@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00677",
+  "hash": "7d578eae3571",
+  "answers": [
+    {
+      "id": "MCQ-REG-00677.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,230. Each client's gifts are capped at $25 a year, plus the $8 of shipping, which falls outside the cap: 10 × $33 = $330. The imprinted calendars are not gifts at all, so all 300 × $3 = $900 is deductible. $330 + $900 = $1,230.\n\n**$1,005.** This applies one $25 limit to all the client gifts together: $25 + (10 × $8) + $900. The limit is $25 per recipient per year, so each of the 10 clients supports its own $25.\n\n**$1,150.** This counts the shipping toward the $25 limit: (10 × $25) + $900. Incidental costs such as shipping, packaging, and engraving are deductible in addition to the $25.\n\n**$1,230.** This is the answer. Each client received $60 + $30 = $90 of gifts, so each supports $25, plus $8 of shipping.\n\n**$1,880.** This deducts every gift in full: 10 × ($60 + $8 + $30) + $900. Gifts to each client are limited to $25 a year, however many gifts the client receives.\n\nThe restaurant gift card is the trap within the trap. It is a second gift to the same client, so it shares that client's single $25 limit rather than earning another.",
+      "followups": [
+        "What if the calendars had cost $6 each?",
+        "Are display racks given to a retailer treated as gifts?",
+        "What records does Jamie need for these gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00677.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on business gifts and the items that fall outside it.\n\nGifts to clients and customers are deductible, but only up to $25 per recipient per year, however many gifts the recipient receives. Three kinds of cost sit outside that cap:\n\n| Cost | Treatment |\n|---|---|\n| Gifts to each client | Deductible up to $25 per recipient per year |\n| Incidental costs (engraving, packaging, shipping) | Deductible in addition to the $25 |\n| Items costing $4 or less, with the business's name permanently imprinted, handed out widely | Not gifts; fully deductible |\n| Signs and display racks given to a retailer for its premises | Not gifts; fully deductible |\n\nApply it to Jamie:\n\n- Each client received a $60 basket and a $30 gift card, $90 in all, so each supports $25.\n- Shipping of $8 a client is incidental: $25 + $8 = $33 a client, or $330 for 10.\n- The $3 calendars carry Bear Co.'s name and were handed out widely, so all $900 is deductible.\n\nTotal: $330 + $900 = $1,230. See [Business Gifts and Recordkeeping](/reg/taxation-of-entities/sole-proprietorship#business-gifts-and-recordkeeping).",
+      "followups": [
+        "What if each client got only a $20 gift card?",
+        "What if the calendars carried no business name?",
+        "Is a $5 imprinted mug a gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00677.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total each client's gifts.** $60 basket + $30 gift card = $90, over the $25 limit.\n2. **Apply the per-recipient limit.** $25 a client.\n3. **Add the incidental cost.** Shipping is outside the limit: $25 + $8 = $33 a client.\n4. **Multiply by the clients.** 10 × $33 = $330.\n5. **Calendars.** $3 each, imprinted with Bear Co.'s name, handed out widely: not gifts. 300 × $3 = $900.\n6. **Total.** $330 + $900 = $1,230.\n\nOn the exam, work the $25 limit one recipient at a time, and pull shipping and similar costs out before you apply it.",
+      "followups": [
+        "What if Jamie had 20 clients instead of 10?",
+        "What if each basket cost $20 with $5 shipping?",
+        "What if the calendars were given only to the 10 clients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00677.mcq-explain-choices": 1,
+    "MCQ-REG-00677.mcq-concept": 1,
+    "MCQ-REG-00677.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01123",
+  "hash": "5bb453fb3c4c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the contribution to her own SEP-IRA. The self-employed adjustments cover what an employer would otherwise provide to the owner herself; what the owner pays for her employees is a business expense on Schedule C.\n\n**Her own SEP-IRA contribution.** This is the answer. Contributions to a self-employed owner's own SEP-IRA, SIMPLE IRA, or solo 401(k) are deductible as an adjustment to income, within the plan's limits.\n\n**Her assistant's SEP-IRA contribution.** A contribution for an employee is part of the cost of the employee's pay and benefits, so it is deducted on Schedule C and reduces the business's net profit.\n\n**Her assistant's health insurance.** Premiums for an employee's coverage are an employee benefit, also deducted on Schedule C. The self-employed health insurance adjustment is for the owner, her spouse, and her dependents.\n\n**Employer's FICA on her assistant's wages.** These payroll taxes are taxes paid in carrying on the business, deducted on Schedule C. The only adjustment for taxes is one-half of the owner's own self-employment tax.\n\n| Payment | Where it is deducted |\n|---|---|\n| Owner's own SEP-IRA contribution | Adjustment to income |\n| Employee's SEP-IRA contribution | Schedule C |\n| Employee's health insurance | Schedule C |\n| Employer's FICA on the employee's wages | Schedule C |",
+      "followups": [
+        "Is half of Pia's own self-employment tax an adjustment?",
+        "How is Pia's own SEP contribution limit computed?",
+        "Can Pia deduct her own health insurance premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a sole proprietor's business expenses and her self-employed adjustments. An employee gets health insurance, retirement contributions, and an employer's share of payroll taxes from her employer. A self-employed owner has no employer, so the Code gives her adjustments that mirror those benefits for herself.\n\nThe rule: a self-employed individual deducts as adjustments one-half of her own self-employment tax; 100% of health insurance premiums for herself, her spouse, and her dependents, up to the net self-employment income of the business and not for months in which she or her spouse is eligible for an employer-subsidized plan; and contributions to her own SEP-IRA, SIMPLE IRA, or solo 401(k) within the plan's limits. The costs of running the business, including pay and benefits for employees, are deducted on Schedule C.\n\nApplied to Pia: the SEP contribution, the health insurance, and the payroll taxes for her assistant are all costs of having an employee, so they go on Schedule C. Only the contribution to her own SEP-IRA is an adjustment to income.\n\nSee [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "followups": [
+        "What is the SEP limit for a self-employed owner?",
+        "When is the self-employed health insurance deduction disallowed?",
+        "Why is the SEP rate 20% rather than 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01123.mcq-explain-choices": 1,
+    "MCQ-REG-01123.mcq-concept": 1
+  }
+}

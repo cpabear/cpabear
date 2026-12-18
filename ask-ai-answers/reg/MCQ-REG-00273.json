@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00273",
+  "hash": "edf83e938b79",
+  "answers": [
+    {
+      "id": "MCQ-REG-00273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,000. With the alternative valuation date elected, each asset in the estate is valued at the earlier of 6 months after death or the date it is distributed or sold. The executor distributed the stock to Jamie 4 months after death, before the 6-month date, so the stock is valued on the distribution date at $92,000, and that is Jamie's basis.\n\n**$40,000.** This is the aunt's cost, the carryover basis that applies to gifts. Property acquired from a decedent takes a basis equal to its value for estate tax purposes, and the aunt's cost plays no part.\n\n**$85,000.** This is the value 6 months after death. That date applies only to property the estate still holds then. The stock left the estate at 4 months, so the earlier date, the distribution date, controls.\n\n**$92,000.** This is the answer, as explained above. Jamie's holding period is long-term, as it is for all property acquired from a decedent.\n\n**$100,000.** This is the value at the date of death, which would be Jamie's basis without the election. Once the executor validly elects the alternative valuation date, it applies to all of the estate's property, including this stock.",
+      "followups": [
+        "When may an executor elect the alternative valuation date?",
+        "What if the estate still held the stock at 6 months?",
+        "Can the election apply to only some of the assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the alternative valuation date for inherited property.\n\nInherited property normally takes a basis equal to its fair market value at the date of death. The estate tax is figured on the same values, so an estate whose assets fall in value soon after death would pay tax on value the heirs never receive. The alternative valuation date lets the executor value the estate later instead. The rules:\n\n- The executor may elect it only if it reduces both the value of the gross estate and the estate tax.\n- The election applies to all of the estate's property, not asset by asset.\n- Each asset is valued at the earlier of 6 months after death or the date it is distributed or sold.\n\nThe heir's basis follows the value the estate uses. For Jamie's stock:\n\n| Date | Value |\n|---|---:|\n| Date of death | $100,000 |\n| Distributed to Jamie, 4 months after death | 92,000 |\n| 6 months after death | 85,000 |\n\nThe stock left the estate at 4 months, earlier than the 6-month date, so it is valued at $92,000, and that is Jamie's basis. The $85,000 value would apply only to property still in the estate at 6 months. See [Alternative Valuation Date](/reg/property-transactions/determination-of-basis#alternative-valuation-date).",
+      "followups": [
+        "Why must the election lower both the estate and the tax?",
+        "What if the estate had sold the stock at 3 months?",
+        "Does the election change Jamie's holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the election applies.** The executor validly elected the alternative valuation date, so the $100,000 value at death does not control.\n2. **Find the two possible dates.** 6 months after death, or the date the stock left the estate. It was distributed to Jamie at 4 months.\n3. **Take the earlier date.** 4 months comes before 6 months, so the stock is valued on the distribution date.\n4. **Use that value as basis.** $92,000.\n5. **Ignore the aunt's cost.** The $40,000 she paid would matter for a gift, not for inherited property.\n\nOn the exam, ask whether the asset was still in the estate 6 months after death. If it was distributed or sold earlier, that date's value is the basis.",
+      "followups": [
+        "What if the stock had been distributed at 8 months?",
+        "What if the executor had not made the election?",
+        "Can an heir's basis be lower than the value at death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00273.mcq-explain-choices": 1,
+    "MCQ-REG-00273.mcq-concept": 1,
+    "MCQ-REG-00273.mcq-steps": 1
+  }
+}

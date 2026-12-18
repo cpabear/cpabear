@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01185",
+  "hash": "e8ba6374c7ae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. Only a loss that is both probable and reasonably estimable is accrued; the other matters are disclosed or left out, and gains are never accrued before they are realized.\n\n**$150,000.** This nets Polar's probable $100,000 judgment against the $250,000 loss. Polar's own suit is a gain contingency, and a gain is not recognized until it is realized, however likely it is. There is nothing to net against the accrued loss.\n\n**$250,000.** The first suit is probable, and counsel names a best estimate, so Polar records a $250,000 litigation loss and liability. Nothing else meets both conditions for accrual.\n\n**$650,000.** This adds the reasonably possible $400,000 loss. A reasonably possible loss is disclosed with its estimate, but it is not accrued, even when counsel can name a single amount.\n\n**$1,650,000.** This accrues every suit against Polar, including the remote $1,000,000 claim. A remote loss is generally neither accrued nor disclosed (guarantees of others' debts are the exception), and the amount a plaintiff seeks is not an estimate of the loss.\n\n| Matter | Likelihood | Treatment |\n|---|---|---|\n| First suit | Probable, $250,000 | Accrue |\n| Second suit | Reasonably possible, $400,000 | Disclose |\n| Third suit | Remote | Neither |\n| Polar's own suit | Probable gain, $100,000 | May disclose, never accrue |",
+      "followups": [
+        "What would Polar disclose about the second suit?",
+        "When would Polar's own suit produce a gain?",
+        "What if the remote matter were a guarantee instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three likelihood categories and the asymmetry between losses and gains. ASC 450 sorts each uncertain future event by how likely it is:\n\n- **Probable**: likely to occur.\n- **Reasonably possible**: more than remote but less than probable.\n- **Remote**: the chance is slight.\n\nFor a loss, probable and reasonably estimable means accrual; probable but not estimable, or reasonably possible, means disclosure; and remote generally means neither, except for guarantees of others' debts. For a gain, the rule is stricter: a gain is never accrued, however likely, and a probable or reasonably possible gain may only be disclosed, with care not to mislead. The asymmetry exists because recording a gain early could recognize income that never arrives.\n\nApplied to Polar:\n\n- The first suit is probable with a $250,000 best estimate, so it is accrued.\n- The second is reasonably possible, so Polar discloses the suit and its $400,000 estimate.\n- The third is remote and is not a guarantee, so Polar does nothing.\n- Polar's suit as plaintiff is a probable gain, so Polar may disclose it but records no receivable and no gain.\n\nPolar's Year 1 litigation loss is $250,000. The table in [Three Likelihood Categories](/far/liabilities/contingencies-and-commitments#three-likelihood-categories) sets the loss and gain treatments side by side.",
+      "followups": [
+        "How should Polar word the note about its own suit?",
+        "Is there a percentage that defines probable?",
+        "Why are remote guarantees disclosed when other remote losses are not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each matter by likelihood.** First suit: probable. Second: reasonably possible. Third: remote. Fourth: a probable gain, because Polar is the plaintiff.\n2. **Accrue only probable, estimable losses.** The first suit qualifies: $250,000.\n3. **Set aside the disclosure-only matters.** The second suit's $400,000 is disclosed, not accrued.\n4. **Drop the remote suit.** It is not a guarantee, so it is neither accrued nor disclosed, and the $1,000,000 demand is ignored.\n5. **Do not net the gain.** The $100,000 judgment is a gain contingency, recognized only when realized, so it does not reduce the loss.\n6. **Total the accruals.** Litigation loss = $250,000.\n\nThe answer is $250,000. On the exam, write the likelihood next to each matter before touching any numbers, and check which side, plaintiff or defendant, the company is on.",
+      "followups": [
+        "What if counsel gave the first suit a range instead?",
+        "Would insurance on the first suit change the liability?",
+        "How does the answer change if the second suit becomes probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01185.mcq-explain-choices": 1,
+    "MCQ-FAR-01185.mcq-concept": 1,
+    "MCQ-FAR-01185.mcq-steps": 1
+  }
+}

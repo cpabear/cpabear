@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01268",
+  "hash": "40d32e5c0d03",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to adjust the data for differences in accounting policies. A competitor analysis runs in a fixed sequence, and normalizing for comparability comes right after gathering peer data.\n\n**Adjust the data for differences in accounting policies.** This is the answer. Polar has selected its KPIs and gathered peer data, the first two steps. Its peers' accounting differs in ways that move both measures: one competitor's LIFO changes its cost of goods sold and so its gross margin, and another's operating lease cost reduces its EBITDA, while the depreciation on Polar's owned warehouses is added back. Until those differences are removed, a gap could reflect accounting rather than performance.\n\n**Compute the gaps between Polar and each competitor.** Identifying gaps is the fourth step. Computed now, the gaps would mix accounting differences with real differences in performance, and Polar might chase a gap that does not exist.\n\n**Develop action plans for the measures where Polar trails.** Action plans are the fifth step, and they depend on gaps measured on a comparable basis. Polar does not yet know where it truly trails.\n\n**Replace the competitors with ones that use Polar's policies.** Benchmarking is useful because it compares Polar with the companies it actually competes against. Differences in accounting are handled by normalizing the data, for example by comparing EBITDAR to remove the lease difference, not by swapping in less relevant peers.\n\n| Step | Status for Polar |\n|---|---|\n| 1. Select the KPIs | Done |\n| 2. Gather peer data | Done |\n| 3. Normalize for comparability | Next |\n| 4. Identify the gaps | Later |\n| 5. Develop action plans | Later |\n| 6. Monitor progress | Later |",
+      "followups": [
+        "How does EBITDAR remove the lease difference?",
+        "What besides accounting policies needs normalizing?",
+        "How does competitive benchmarking differ from functional benchmarking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the steps of a competitor analysis, and why normalizing comes before comparing. Benchmarking compares an entity's measures with a reference point: its own results elsewhere in the business, its competitors, or the best performers at a task. A competitor analysis follows six steps: select the KPIs, gather peer data, normalize the data for comparability, identify the gaps, develop action plans, and monitor progress.\n\nThe normalizing step deserves care. Before comparing, make sure accounting policies, business models, and geographic mix are similar enough. A different depreciation method or revenue recognition pattern can make a profitable company look weaker than its peers, or the reverse.\n\nPolar's peers show two such differences. A competitor on LIFO reports a different cost of goods sold, and so a different gross margin, from one on FIFO. A competitor that rents its warehouses under operating leases has lease cost inside operating expenses, which reduces its EBITDA, while Polar owns its warehouses and EBITDA adds back their depreciation. Comparing EBITDAR rather than EBITDA is one way to remove the second difference.\n\nSo Polar's next step is to normalize. Only then will the gaps it computes measure performance rather than accounting. See [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking) and [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
+      "followups": [
+        "What are the three types of benchmarking?",
+        "How can high turnover explain other benchmark gaps?",
+        "Why might depreciation methods distort an operating margin comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01268.mcq-explain-choices": 1,
+    "MCQ-BAR-01268.mcq-concept": 1
+  }
+}

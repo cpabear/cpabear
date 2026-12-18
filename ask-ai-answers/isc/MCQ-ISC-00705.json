@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00705",
+  "hash": "1e63c7dfdbc4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 64.3%; DC7. The provider covers 108 of the week's 168 hours, and because its controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization that DC7 requires the description to present.\n\n**35.7%; DC7.** The criterion is right, but 35.7% is Kodiak's own team's share: 12 hours × 5 weekdays = 60 hours, and 60 ÷ 168 = 35.7%. The question asks for the provider's share, which is the other 108 hours.\n\n**64.3%; DC6.** The share is right, but DC6 covers complementary user entity controls, controls that Kodiak's customers perform. The provider is a vendor Kodiak hires, not a customer, so its controls are not CUECs.\n\n**64.3%; DC7.** This is the answer. A week has 7 × 24 = 168 hours, Kodiak's team covers 60 of them, and the provider covers 168 - 60 = 108, so 108 ÷ 168 = 64.3%. A vendor whose controls are necessary to meet the criteria is a subservice organization, so DC7 asks the description to present it by the inclusive or carve-out method and to cover Kodiak's monitoring of it.\n\n**64.3%; DC8.** The share is right, but DC8 is for criteria that are not relevant to the system. Outsourcing an activity does not make its criteria irrelevant: the monitoring criteria are still met, partly through the provider, which DC7 presents.\n\nThe draft's claim that Kodiak's security team monitors alerts around the clock must also be corrected, since for most of the week the provider does. Kodiak's 120 employees do not affect the answer.",
+      "followups": [
+        "Should Kodiak present the provider inclusively or by carve-out?",
+        "How should Kodiak monitor the managed security provider?",
+        "Is the 24/7 claim a description misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines a simple computation with the test for a subservice organization.\n\nThe idea: a description must present the system as it actually works. Kodiak's draft says its own team monitors alerts around the clock, but most of the week a managed security provider does that work. When a vendor's controls are part of how the service organization meets its commitments, users need to know the vendor exists and how the report treats it.\n\nThe rule: DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. The description presents it by the inclusive method (its controls described and tested) or the carve-out method (the criteria its controls are meant to meet and the CSOCs assumed), and under either method covers the service organization's own monitoring of it. A vendor is a subservice organization because its controls are necessary, not because of its size or its share of the work.\n\n| Who monitors alerts | Hours per week | Share |\n|---|---|---|\n| Kodiak's team, weekdays 7 a.m. to 7 p.m. | 12 × 5 = 60 | 60 ÷ 168 = 35.7% |\n| The managed security provider, all other hours | 168 - 60 = 108 | 108 ÷ 168 = 64.3% |\n| Total | 7 × 24 = 168 | 100% |\n\nThe provider triages alerts and escalates incidents for 64.3% of the week, and the stem says its controls are necessary to meet the monitoring and incident criteria. So it is a subservice organization presented under DC7, not a customer control (DC6) or a reason to call criteria not relevant (DC8). See [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "followups": [
+        "What would the description say under the carve-out method?",
+        "Would the provider be a subservice organization at 10% coverage?",
+        "Which records would reveal a provider left off the vendor list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00705.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the hours in a week.** 7 days × 24 hours = 168 hours.\n\n2. **Find Kodiak's own coverage.** Weekdays from 7 a.m. to 7 p.m. is 12 hours a day, and 12 × 5 weekdays = 60 hours.\n\n3. **Find the provider's coverage.** The provider covers every other hour: 168 - 60 = 108 hours.\n\n4. **Convert to a share.** 108 ÷ 168 = 0.643, or 64.3%. This rules out 35.7%, which is Kodiak's share (60 ÷ 168).\n\n5. **Classify the provider.** The stem says the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria. That is the definition of a subservice organization, so DC7 applies. It is not DC6, which covers controls performed by user entities, and not DC8, since outsourcing an activity does not make its criteria irrelevant.\n\n6. **Answer.** 64.3%; DC7. The description must present the provider by the inclusive or carve-out method, cover Kodiak's monitoring of it, and correct the claim that Kodiak's own team monitors around the clock.\n\nExam tip: when a question asks for one party's share, write both shares down before choosing. The other party's share is almost always among the choices.",
+      "followups": [
+        "What if Kodiak's team also covered Saturday mornings?",
+        "What does DC7 require under the inclusive method?",
+        "Who is responsible for the provider's CSOCs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00705.mcq-explain-choices": 1,
+    "MCQ-ISC-00705.mcq-concept": 1,
+    "MCQ-ISC-00705.mcq-steps": 1
+  }
+}

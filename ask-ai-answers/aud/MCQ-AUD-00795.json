@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00795",
+  "hash": "4936ede11414",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the nature of the control relationship between the two companies. When two companies are under common ownership or management control, and that control could make the reporting entity's results or financial position significantly different from what they would be if the two were independent, the notes disclose the nature of the relationship even with no transactions between them.\n\n**Nothing, because there were no transactions.** Disclosure of a control relationship does not depend on transactions. The owner could direct customers and contracts from one company to the other at any time, which could significantly change Polar's results.\n\n**The nature of the control relationship.** This is the answer. Polar and Panda share an owner who runs both, and that common control could significantly change Polar's results, so Polar describes the relationship.\n\n**Panda's revenue, net income, and total assets.** Related party disclosures describe the relationship and any transactions with the related party. They do not require the related party's own financial results.\n\n**A pro forma estimate of Polar's results as an independent company.** ASC 850 asks for the nature of the control relationship, not an estimate of what Polar's results would have been without it. The disclosure describes the relationship; it does not quantify its effects.",
+      "followups": [
+        "What would Polar add if the companies had traded?",
+        "How does the auditor learn about common ownership?",
+        "What if the control could not significantly change results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one case in which related party disclosure is required without any transactions: a control relationship.\n\nIn plain English, an owner who controls two companies can move business between them whenever it chooses. Even in a year when the companies did no business together, a reader of one company's statements needs to know that someone could steer its results.\n\nThe rule under ASC 850: when the reporting entity and another entity are under common ownership or management control, and that control could make the reporting entity's results or financial position significantly different from what they would be if the two were autonomous, the notes disclose the nature of the control relationship, even with no transactions between them.\n\nThe disclosure is narrow. It describes the relationship; it does not report the other company's results or estimate what the entity would have earned on its own.\n\nApplied to Polar: the same individual wholly owns Polar and Panda and is CEO of both, and could direct customers and contracts from one to the other, which could significantly change Polar's results. So Polar discloses the nature of the control relationship. The chapter's Grizzly and Kodiak example follows the same pattern. See [Disclosure Exceptions and Control Relationships](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#disclosure-exceptions-and-control-relationships).",
+      "followups": [
+        "Which related party transactions need no disclosure at all?",
+        "Would a 5% shareholder in both companies trigger this?",
+        "What details are disclosed once transactions occur?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00795.mcq-explain-choices": 1,
+    "MCQ-AUD-00795.mcq-concept": 1,
+    "MCQ-AUD-00795.mcq-remember": 1
+  }
+}

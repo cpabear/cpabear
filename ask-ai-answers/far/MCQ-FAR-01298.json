@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01298",
+  "hash": "eec424fd183b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cumulative losses in recent years. A valuation allowance is needed when it is more likely than not that some of a deferred tax asset will not be realized, and recent cumulative losses are strong negative evidence because they are objectively verifiable.\n\n**Taxable temporary differences reversing in the same years.** Existing taxable temporary differences are one of the four sources of future taxable income. As they reverse, they add to taxable income, and the deductions can be used against it. That supports realization.\n\n**A tax-planning strategy.** A strategy the company would use to keep the benefit from expiring is another of the four sources. It is positive evidence, not negative.\n\n**Taxable income in carryback years.** Where a carryback is permitted, the deductions can be carried back against income already taxed, which also supports realization. This is a third source.\n\n**Cumulative pretax losses in recent years.** This is the answer. A record of recent losses suggests the company may not earn enough taxable income to use its deductions. Because it is a fact rather than a forecast, it is hard to overcome with projections of future profits.\n\n| Positive: sources of taxable income | Negative evidence |\n|---|---|\n| Reversals of existing taxable temporary differences | Cumulative losses in recent years |\n| Future taxable income from operations | Losses expected in the near future |\n| Taxable income in carryback years | Carryforwards that have expired unused |\n| Tax-planning strategies | Uncertainties that could hurt future profits |",
+      "followups": [
+        "How is a valuation allowance recorded in a journal entry?",
+        "What happens when the evidence improves in a later year?",
+        "Does an NOL carryforward need a valuation allowance assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the valuation allowance. A deferred tax asset is worth something only if the company will have enough taxable income in the future to use the deductions. If it may not, the asset is reduced.\n\nThe rule: a valuation allowance reduces a deferred tax asset to the amount that is more likely than not (more than 50% likely) to be realized. The judgment weighs all available evidence. Realization depends on taxable income from four sources: reversals of existing taxable temporary differences, future taxable income from operations, taxable income in prior carryback years where a carryback is permitted, and tax-planning strategies. Negative evidence includes cumulative losses in recent years, losses expected in the near future, a history of carryforwards expiring unused, and uncertainties that could hurt future profits. Objectively verifiable negative evidence, such as recent cumulative losses, is hard to overcome.\n\nFor Kodiak, three of the choices are sources of taxable income, which support realizing the asset. Cumulative losses in recent years point the other way: they suggest the deductions may go unused, so they weigh toward an allowance.\n\nSee [Valuation Allowance](/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance).",
+      "followups": [
+        "How does a valuation allowance affect income tax expense?",
+        "How is the deferred tax asset presented net of the allowance?",
+        "How often must the valuation allowance be reassessed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01298.mcq-explain-choices": 1,
+    "MCQ-FAR-01298.mcq-concept": 1,
+    "MCQ-FAR-01298.mcq-remember": 1
+  }
+}

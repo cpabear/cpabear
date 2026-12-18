@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00661",
+  "hash": "6b980cbf5362",
+  "answers": [
+    {
+      "id": "MCQ-REG-00661.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $366,000: $300,000 + $90,000 + $8,000 + $10,000 - $12,000 - $30,000.\n\n**$276,000.** This leaves out the federal income tax: $366,000 - $90,000. Net income per books is after the $90,000 of federal income tax expense, and federal income tax is never deductible, so it is added back.\n\n**$358,000.** This treats the customer meals as fully deductible: $366,000 - $8,000. Business meals are generally 50% deductible, so half of the $16,000, $8,000, is added back.\n\n**$363,000.** This deducts $3,000 of the capital loss, the allowance an individual gets against ordinary income: $366,000 - $3,000. A corporation's net capital loss offsets only capital gains, carried back 3 years and forward 5, so the full $10,000 is added back.\n\n**$366,000.** This is the answer. Add federal income tax ($90,000), the nondeductible half of meals ($8,000), and the net capital loss ($10,000). Subtract tax-exempt interest ($12,000) and the excess of tax over book depreciation ($30,000).\n\nThe $20,000 of state income tax is a distractor: the books and the return both deduct it. The facts that Kodiak has no NOL carryforward and received no dividends mean there are no deductions after Schedule M-1, so its total is taxable income.",
+      "followups": [
+        "What if Kodiak had a $4,000 capital gain too?",
+        "How is the capital loss used in later years?",
+        "Which of these adjustments are temporary differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00661.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a full Schedule M-1 reconciliation, like the chapter's Polar Co. walkthrough. Start with net income per books, add back what the books deducted but the return does not, and subtract what the books counted but the return does not.\n\n| | Amount |\n|---|---:|\n| Net income per books (after tax) | $300,000 |\n| Add: Federal income tax expense | 90,000 |\n| Add: Nondeductible half of business meals (50% × $16,000) | 8,000 |\n| Add: Net capital loss | 10,000 |\n| Subtract: Tax-exempt interest | (12,000) |\n| Subtract: Excess of tax over book depreciation | (30,000) |\n| Taxable income | $366,000 |\n\nTwo items catch candidates. A corporation's net capital loss is not deductible against ordinary income at all; it can be used only against capital gains, carried back 3 years and forward 5. So the whole $10,000 the books deducted is added back. And state income tax needs no line, because it is deductible on the return just as it is expensed on the books.\n\nKodiak has no NOL carryforward and no dividends, so nothing comes off after Schedule M-1 ends, and taxable income is $366,000. See [Walkthrough Example](/reg/taxation-of-entities/book-tax-differences#walkthrough-example).",
+      "followups": [
+        "What if the $300,000 were income before federal tax?",
+        "Is the excess tax depreciation a deferred tax liability?",
+        "How would Kodiak's meals appear on Schedule M-3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00661.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** $300,000 is after federal income tax, so the tax will be added back.\n2. **List the additions.** Federal income tax $90,000; nondeductible meals 50% × $16,000 = $8,000; net capital loss $10,000. Total: $108,000.\n3. **List the subtractions.** Tax-exempt interest $12,000; excess tax depreciation $30,000. Total: $42,000.\n4. **Ignore the state income tax.** It is deductible for both book and tax.\n5. **Compute.** $300,000 + $108,000 - $42,000 = $366,000.\n6. **Check for later deductions.** No NOL carryforward and no dividends, so $366,000 is taxable income.\n\nOn the exam, the capital loss is the trap for anyone who knows the individual rules. A corporation gets no $3,000 allowance; its whole net capital loss is added back.",
+      "followups": [
+        "What if the meals had been golf outings with customers?",
+        "What if Kodiak had a $50,000 NOL carryforward?",
+        "What if Kodiak had received $10,000 of dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00661.mcq-explain-choices": 1,
+    "MCQ-REG-00661.mcq-concept": 1,
+    "MCQ-REG-00661.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00184",
+  "hash": "65ff058c0142",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000: only the note received on the sale of the warehouse, due in Year 5. The installment receivables follow Panda's normal trade terms, so all of them are current, and the affiliate loan is due within a year.\n\n**$50,000.** This is the answer. The warehouse note is a nontrade receivable, classified by when it will be collected. It is due December 31, Year 5, more than a year after the balance sheet date, so it is noncurrent.\n\n**$75,000.** This also treats the $25,000 loan to the affiliate as noncurrent because it is not a trade receivable: $50,000 + $25,000 = $75,000. Being nontrade decides where the loan is shown, apart from trade receivables, but not whether it is current. It is due June 30, Year 3, within a year, so it is current.\n\n**$160,000.** This applies the one-year test to the installment receivables, adding the $110,000 due after December 31, Year 3, to the $50,000 note: $110,000 + $50,000 = $160,000. Installment and deferred receivables from customers are current assets even when some installments fall due more than a year away, as long as their terms conform to the normal trade practices of the business. Panda's 24-month terms are normal in its industry.\n\n**$350,000.** This treats all of the installment receivables as noncurrent because their terms run longer than a year: $300,000 + $50,000 = $350,000. Normal trade terms keep the whole balance in current assets, including the part due within the next year.\n\nPanda's current receivables are the $300,000 of installments, the $90,000 of trade accounts receivable, and the $25,000 affiliate loan, which is shown separately from trade receivables.",
+      "followups": [
+        "Why do normal trade terms override the one-year test?",
+        "How is the affiliate loan presented on the balance sheet?",
+        "What if the warehouse note were due in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how receivables are split between current and noncurrent assets, where two different rules apply.\n\n**Receivables from customers** follow the normal trade practices of the business. Installment and other deferred accounts and notes receivable from customers are current assets, even when some installments fall due more than a year away, as long as their terms conform to the normal trade practices of the business. A business that routinely sells on 24-month terms would otherwise split every sale across two sections of the balance sheet.\n\n**Nontrade receivables**, such as loans to affiliates and notes received on the sale of property, do not arise from sales to customers. Each is current or noncurrent according to when it will be collected. Those from officers, employees, and affiliated companies are also shown separately.\n\nPanda's receivables:\n\n| Receivable | Rule | Classification |\n|---|---|---|\n| Installments, $300,000 | Normal trade terms | Current, all of it |\n| Trade accounts receivable, $90,000 | Customer receivable | Current |\n| Affiliate loan, $25,000, due June 30, Year 3 | Nontrade, by collection date | Current, shown separately |\n| Warehouse note, $50,000, due Year 5 | Nontrade, by collection date | Noncurrent |\n\nOnly the warehouse note is noncurrent, so the answer is $50,000. See [Credit Balances and Nontrade Receivables](/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables).",
+      "followups": [
+        "What if the 24-month terms were unusual for the industry?",
+        "How are customer credit balances reported?",
+        "Why are affiliate receivables shown separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00184.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the receivables into customer and nontrade.** Customer: the installments and the trade accounts. Nontrade: the affiliate loan and the warehouse note.\n2. **Classify the customer receivables by trade practice.** The 24-month terms are normal in Panda's industry, so all $300,000 of installments are current, including the $110,000 due after Year 3. The $90,000 of trade accounts is current too.\n3. **Classify the nontrade receivables by collection date.** The affiliate loan is due June 30, Year 3, within a year of December 31, Year 2: current. The warehouse note is due December 31, Year 5: noncurrent.\n4. **Add the noncurrent items.** Only the warehouse note: $50,000.\n\nOn the exam, check where each receivable came from before applying the one-year test. A receivable from customers on normal trade terms is current however long the terms run.",
+      "followups": [
+        "What are Panda's total current receivables?",
+        "When would the warehouse note become current?",
+        "Does an officer's advance follow the trade practice rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00184.mcq-explain-choices": 1,
+    "MCQ-FAR-00184.mcq-concept": 1,
+    "MCQ-FAR-00184.mcq-steps": 1
+  }
+}

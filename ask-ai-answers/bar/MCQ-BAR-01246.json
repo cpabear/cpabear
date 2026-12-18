@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01246",
+  "hash": "f4e05cb9808d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01246.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda's current assets are mostly inventory and prepaid items. The current ratio and the quick ratio share a denominator, current liabilities, and differ only in which assets count, so a wide gap between them points to the assets the quick ratio leaves out.\n\n**Mostly inventory and prepaid items.** This is the answer. Current assets are 2.6 times current liabilities, but quick assets are only 0.6 times. The other 2.0, about 77% of current assets, must be inventory and prepaid items, which count in the current ratio but not in the quick ratio. That mix lifts the current ratio above the industry's while leaving the quick ratio below it.\n\n**Higher cash balance.** Cash is the most liquid quick asset. More cash would raise the quick ratio, the opposite of what Panda shows.\n\n**Higher current liabilities.** Current liabilities are the denominator of both ratios, so more of them would push both ratios down. Panda's current ratio is above the industry average, so this cannot explain the pattern.\n\n**Slower collection of receivables.** Slow collection means receivables pile up, and net receivables are quick assets. That would raise the quick ratio, not hold it below the industry's. It might be a concern for other reasons, such as credit losses, but it does not fit these ratios.\n\nThe practical lesson is the one in the chapter's warning: a current ratio above the industry's does not prove better liquidity. If the inventory behind Panda's 2.6 moves slowly, Panda may struggle to pay its bills on time, and its quick ratio of 0.6 is the better signal.",
+      "followups": [
+        "How would I check whether Panda's inventory is slow-moving?",
+        "What is the cash ratio, and when is it useful?",
+        "Can paying down payables flatter the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01246.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the liquidity ratios say when they are read together. Each ratio is stricter than the last about which assets count toward paying short-term obligations:\n\n- **Current ratio:** current assets ÷ current liabilities.\n- **Quick (acid-test) ratio:** cash, short-term investments, and net receivables ÷ current liabilities. It leaves out inventory and prepaid items.\n- **Cash ratio:** cash and cash equivalents ÷ current liabilities.\n\nThe idea is that inventory has to be sold, and often collected as a receivable, before it becomes cash, and prepaid items never become cash at all. So the gap between the current ratio and the quick ratio measures how much of current assets is tied up in those slower assets.\n\nFor Panda, the gap is 2.6 - 0.6 = 2.0 times current liabilities, so inventory and prepaid items make up about 2.0 ÷ 2.6 = 77% of current assets. That explains both comparisons at once: the large inventory lifts the current ratio above the industry's 1.9, while the small pool of quick assets leaves the quick ratio below the industry's 1.1. An analyst would next look at inventory turnover and days in inventory, to see whether the stock is moving or going stale.\n\nSee [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios), including its warning about current ratios that rest on slow-moving inventory.",
+      "followups": [
+        "What would Panda's days in inventory tell me here?",
+        "Why are prepaid items left out of the quick ratio?",
+        "Which liquidity ratio is the most conservative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01246.mcq-explain-choices": 1,
+    "MCQ-BAR-01246.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01430",
+  "hash": "b1e5b19b864f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that idle balances are pooled and can be invested. Concentration banking sweeps deposits from many local or regional accounts into one central account each day, so the regional accounts no longer need to hold idle cash.\n\n**Fewer days in the mail.** This is what a lockbox does: customers mail payments to a post office box near them, and the bank empties it several times a day. Concentration banking starts after the money is deposited, so it does not change mail time.\n\n**Grizzly's own checks take longer to clear.** That would add disbursement float, which arises when Grizzly pays. Sweeping deposits into a central account changes where Grizzly's collections sit, not how long its checks take to clear.\n\n**Payroll accounts funded as checks are presented.** This describes zero-balance accounts, which work on the payment side: the bank moves just enough from the master account to cover the checks presented. Concentration banking works on the collection side.\n\n**Idle balances pooled and invested.** This is the answer. Daily automated transfers let the six regional accounts run with much less cash. The chapter's Panda example frees $500,000 this way, worth $20,000 a year at a 4% Treasury bill rate. Pooling also gives the treasurer one balance to invest and one to borrow against.\n\nThe three techniques sit at different points in the flow of cash: a lockbox speeds money in, concentration banking pools it once it is deposited, and zero-balance accounts keep disbursement accounts empty until money goes out.",
+      "followups": [
+        "How do I measure the benefit of concentration banking?",
+        "How do zero-balance accounts keep separate records?",
+        "Why is idle cash in many accounts costly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests concentration banking and how it differs from the other cash management techniques in the chapter.\n\nThe idea in plain English: a company that collects through many local or regional bank accounts ends up with a little idle cash in each one. Spread across six banks, that adds up, and none of it earns anything. If the money is gathered into one place every day, the company needs far less sitting in the local accounts, and the treasurer can manage one pool.\n\nThe rule: concentration banking gathers deposits from many local or regional accounts into one central account each day, by automated transfer. The idle balances it frees can be invested or used to repay borrowing, and pooling gives the treasurer one balance to invest and one to borrow against. It works on the collection side, after deposit. A lockbox works earlier, cutting mail and processing time, and a zero-balance account works on the payment side, keeping disbursement accounts at zero until checks are presented.\n\nApplied to Grizzly: its six regional accounts each end the day with idle balances. Daily sweeps into one central account pool those balances, so Grizzly can invest the excess. The proposal does not change mail time (a lockbox does that), its own checks' clearing time, or how its payroll account is funded (zero-balance accounts do that).\n\nSee [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
+      "followups": [
+        "How much does Panda free with concentration banking?",
+        "When does a zero-balance account make sense?",
+        "How should Grizzly invest the pooled cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01430.mcq-explain-choices": 1,
+    "MCQ-BAR-01430.mcq-concept": 1
+  }
+}

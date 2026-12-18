@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00463",
+  "hash": "4a57c9f7511b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. The par value method treats the repurchase as if the shares were retired, so the excess of cost over the original issue price is charged to retained earnings at reacquisition, and the later reissuance does not change it.\n\n**$0.** This applies the cost method, under which retained earnings is charged only when treasury shares are reissued below cost and the APIC from treasury stock is used up. Under the par value method, the charge comes at reacquisition.\n\n**$7,000.** This charges retained earnings only for the 1,000 shares still in treasury: 1,000 × $7 = $7,000. The charge is made when the shares are reacquired, for all 2,000 of them, and the reissuance does not reverse it.\n\n**$9,000.** This treats the $5 a share by which the $30 reissue price exceeds the $25 cost as a credit to retained earnings: $14,000 - 1,000 × $5 = $9,000. Under the par value method, a reissuance is recorded like a new issuance: Treasury Stock is credited for par and APIC for the excess.\n\n**$14,000.** This is the answer. Each share cost $25 against an original issue price of $18, so retained earnings is charged 2,000 × ($25 - $18) = $14,000 at reacquisition.\n\n```journal\nDr. Treasury Stock[ce] 10,000\nDr. APIC (Common)[e] 26,000\nDr. Retained Earnings[e] 14,000\nCr. Cash[a] 50,000\n```\n\n```journal\nDr. Cash[a] 30,000\nCr. Treasury Stock[ce] 5,000\nCr. APIC (Common)[e] 25,000\n```",
+      "followups": [
+        "How is treasury stock presented under the par value method?",
+        "What if Bear had reacquired the shares at $15?",
+        "Does total equity fall by the same amount under both methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the par value method for treasury stock and how it differs from the cost method.\n\nThe idea: the par value method treats a buyback as if the shares were retired on the spot. Their original issuance is unwound, so the treasury shares sit on the books at par, as a deduction from capital stock. When they are later sold, the sale is treated like a brand-new issuance.\n\nThe rules:\n\n- **Reacquisition:** debit Treasury Stock for par, remove the original APIC on the shares, and charge any excess of cost over the original issue price to retained earnings (or credit APIC from treasury stock if the cost is lower).\n- **Reissuance:** credit Treasury Stock for par and APIC for the excess, like a new issuance. Retained earnings is not touched.\n\n| Feature | Cost method | Par value method |\n|---|---|---|\n| Treasury stock recorded at | Reacquisition cost | Par value |\n| APIC affected at purchase? | No | Yes, original APIC removed |\n| Retained earnings charged | On a reissuance below cost, after APIC (Treasury Stock) | At purchase, for cost above the original issue price |\n\nFor Bear, the original issue price was $18 ($5 par and $13 of APIC) and the cost $25, so reacquiring 2,000 shares removes $10,000 of par, $26,000 of APIC, and charges 2,000 × $7 = $14,000 to retained earnings. The reissuance at $30 credits Treasury Stock $5,000 and APIC $25,000. See [Par Value Method](/far/equity/stockholders-equity#par-value-method).",
+      "followups": [
+        "Which treasury stock method is more common?",
+        "What would the cost method charge to retained earnings here?",
+        "Why does the reissuance credit APIC for $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00463.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original APIC per share.** $18 - $5 = $13.\n2. **Find the cost of the shares.** 2,000 × $25 = $50,000.\n3. **Split the reacquisition.** Treasury Stock at par: 2,000 × $5 = $10,000. Original APIC removed: 2,000 × $13 = $26,000. Retained earnings for the rest: 2,000 × ($25 - $18) = $14,000. Check: $10,000 + $26,000 + $14,000 = $50,000.\n4. **Record the reissuance like a new issuance.** Proceeds: 1,000 × $30 = $30,000. Treasury Stock: 1,000 × $5 = $5,000. APIC: $30,000 - $5,000 = $25,000. Retained earnings is not affected.\n5. **Total the charges to retained earnings.** Only the $14,000 from step 3.\n\nBear charges $14,000 to retained earnings.\n\nOn the exam, check which method the question names before you start. Under the par value method the retained earnings charge happens at reacquisition; under the cost method it can happen only at reissuance.",
+      "followups": [
+        "What would the cost method's reissuance entry look like?",
+        "How much APIC does Bear end up with from these entries?",
+        "What if the shares were reissued at $20 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00463.mcq-explain-choices": 1,
+    "MCQ-FAR-00463.mcq-concept": 1,
+    "MCQ-FAR-00463.mcq-steps": 1
+  }
+}

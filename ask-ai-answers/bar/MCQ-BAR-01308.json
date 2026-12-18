@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01308",
+  "hash": "51dd096a7ce9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800 unfavorable. A flexible budget includes the step of a step cost that the actual volume requires, whether volume rose above the plan or fell below it.\n\n**$1,800 unfavorable.** This is the answer. At 5,500 machine hours one supervisor is enough, so the flexible budget is 5,500 × $2 + $15,000 = $26,000. Actual costs of $27,800 exceed it by $1,800.\n\n**$7,200 favorable.** This flexes the variable costs but keeps the $24,000 supervision step that the static budget assumed for 8,000 hours: 5,500 × $2 + $24,000 = $35,000. At 5,500 hours the cost schedule calls for only $15,000 of supervision, so this benchmark is $9,000 too generous and turns an overrun into an apparent saving.\n\n**$12,200 favorable.** This is the static budget variance. The static budget is 8,000 × $2 + $24,000 = $40,000, and actual costs of $27,800 are $12,200 below it, mostly because the plant ran 2,500 fewer hours.\n\n**$14,000 favorable.** This is the gap between the static budget of $40,000 and the correct flexible budget of $26,000. It is the cost that the lower volume should have saved, a volume effect, not a measure of how well the department controlled its spending.\n\n| Budget | Variable | Supervision | Total |\n|---|---:|---:|---:|\n| Static (8,000 hours) | $16,000 | $24,000 | $40,000 |\n| Flexible (5,500 hours) | $11,000 | $15,000 | $26,000 |\n| Actual | | | $27,800 |\n\nThe flexible budget variance is $1,800 U and the volume effect $14,000 F, together the $12,200 F static budget variance.",
+      "followups": [
+        "What is the relevant range for a step cost?",
+        "What if the plant had run 6,200 machine hours?",
+        "Is the $1,800 overrun the department manager's responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how step costs enter a flexible budget. A cost formula of a fixed amount plus a rate per unit holds only within the relevant range, the band of activity over which fixed costs stay fixed. Many costs that look fixed are step costs: a supervisor, a leased machine, or a shift is added once volume passes a point, and the cost schedule drops it again when volume falls back below that point.\n\nThe rule: when actual volume crosses a step, the flexible budget must include the step that the actual volume requires. Otherwise the flexible budget variance charges or credits the manager for a cost that the plan itself would have set differently at that volume.\n\nApplied to Grizzly: the static budget of 8,000 hours sat on the higher step, with two supervisors at $24,000. At the 5,500 hours actually run, the schedule calls for one supervisor at $15,000. The flexible budget is 5,500 × $2 + $15,000 = $26,000, and actual costs of $27,800 exceed it by $1,800. Leaving the $24,000 step in the flexible budget would credit the department with $9,000 of supervision that the lower volume did not need, so a real overrun would look like a $7,200 saving. The $9,000 drop in supervision belongs in the difference between the flexible and static budgets, with the rest of the volume effect.\n\n[Step Costs in the Flexible Budget](/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget) works the same idea with volume rising past a step.",
+      "followups": [
+        "How would this change if volume rose above 10,000 hours?",
+        "Why not flex step costs in proportion to volume?",
+        "Where does the $9,000 drop in supervision appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01308.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the step for actual volume.** 5,500 hours falls in the range up to 6,000 hours, so supervision is $15,000.\n2. **Flex the variable costs.** 5,500 × $2 = $11,000.\n3. **Build the flexible budget.** $11,000 + $15,000 = $26,000.\n4. **Compare actual with it.** $27,800 - $26,000 = $1,800, unfavorable because actual cost is higher.\n5. **Check the static budget split.** Static budget: 8,000 × $2 + $24,000 = $40,000. Volume effect: $40,000 - $26,000 = $14,000 F. Then $14,000 F - $1,800 U = $12,200 F, the static budget variance.\n\nThe flexible budget variance is $1,800 unfavorable. On the exam, read every step cost's ranges against actual volume before building the flexible budget.",
+      "followups": [
+        "What if actual costs had been $25,000?",
+        "How do I tell a step cost from a fixed cost?",
+        "What does the static budget variance tell the manager here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01308.mcq-explain-choices": 1,
+    "MCQ-BAR-01308.mcq-concept": 1,
+    "MCQ-BAR-01308.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01217",
+  "hash": "ee59cb4506dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000; $300,000. The debt service fund reports the two interest payments due in Year 2 plus the January 15, Year 3, payment it accrues under the optional exception. Government-wide, interest expense is one year of interest on $5,000,000 at 6%.\n\nEach semiannual interest payment is $5,000,000 × 6% × 6/12 = $150,000.\n\n**$300,000; $300,000.** The expense is right, but the expenditure counts only the January 15 and July 15 payments, $150,000 + $150,000, and ignores the exception. Bear provided resources in Year 2 for debt service due within one month after year-end, and its policy is to accrue, so the $650,000 is a Year 2 expenditure too.\n\n**$450,000; $300,000.** The expenditure accrues only the January 15, Year 3, interest: $300,000 + $150,000 = $450,000. The exception covers principal and interest due early in the next year, so the $500,000 installment is accrued as well.\n\n**$950,000; $300,000.** This is the answer. Expenditures: $150,000 (January 15, Year 2, not accrued in Year 1) + $150,000 (July 15) + $500,000 principal + $150,000 interest (January 15, Year 3) = $950,000. Interest expense: $5,000,000 × 6% = $300,000.\n\n**$950,000; $450,000.** The expense uses the fund's three interest expenditures, $150,000 × 3 = $450,000. Government-wide, interest expense is the interest that accrued during Year 2, a full year on $5,000,000. Accrued interest payable is the same at both year-ends (five and a half months), so expense equals one year's interest.\n\nThe $500,000 of principal is never an expense government-wide: it reduces the bonds payable.",
+      "followups": [
+        "What if Bear had transferred the money in January instead?",
+        "How does the general fund report the $650,000 transfer?",
+        "What is accrued interest payable government-wide at December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the optional exception to the when-due rule for debt service, and how it differs from government-wide accrual.\n\nThe rule: a governmental fund recognizes principal and interest on general long-term debt as expenditures **when due**, not as interest accrues. The exception: if the government has **already provided resources** to the debt service fund for principal and interest due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end. Bear meets both conditions (the $650,000 transfer, and a payment due January 15) and has a policy to accrue:\n\n```journal\nDec 31, Year 2\nDr. Expenditures (Debt Service, Principal)[xp] 500,000\nDr. Expenditures (Debt Service, Interest)[xp] 150,000\nCr. Principal Payable[l] 500,000\nCr. Interest Payable[l] 150,000\n```\n\n| Year 2 | Debt service fund | Governmental activities |\n|---|--:|--:|\n| Interest due January 15 | $150,000 | |\n| Interest due July 15 | 150,000 | |\n| January 15, Year 3, principal and interest accrued | 650,000 | |\n| Interest accrued for the year | | $300,000 |\n| Total | $950,000 | $300,000 |\n\nThe exception changes only the fund's timing. Government-wide, interest expense is still the $300,000 that accrued during Year 2, and the principal reduces the liability. That is why the answer is $950,000; $300,000. See [Debt Service](/bar/governmental-transactions-and-items/expenditures-and-expenses#debt-service).",
+      "followups": [
+        "Why is the exception limited to one month after year-end?",
+        "Is the exception required or a policy choice?",
+        "What liability does the government-wide statement show for the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each interest payment.** $5,000,000 × 6% × 6/12 = $150,000.\n2. **Add the payments due in Year 2.** January 15 (not accrued in Year 1, so it falls in Year 2) and July 15: $150,000 + $150,000 = $300,000.\n3. **Test the exception.** The January 15, Year 3, payment is due within one month after year-end, the general fund transferred $650,000 for it in December, and the city's policy is to accrue. All conditions are met.\n4. **Accrue the early-next-year payment.** $500,000 principal + $150,000 interest = $650,000.\n5. **Total the fund's expenditures.** $300,000 + $650,000 = $950,000.\n6. **Compute government-wide interest expense.** A full year on $5,000,000: $5,000,000 × 6% = $300,000. The principal is not an expense.\n\nThe answer is $950,000; $300,000.\n\nOn the exam, when the exception applies, it pulls in the whole payment, principal and interest. It never changes the government-wide figures.",
+      "followups": [
+        "What if the city's policy were not to accrue?",
+        "Which conditions must the optional exception meet?",
+        "What would the fund report in Year 3 for January 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01217.mcq-explain-choices": 1,
+    "MCQ-BAR-01217.mcq-concept": 1,
+    "MCQ-BAR-01217.mcq-steps": 1
+  }
+}

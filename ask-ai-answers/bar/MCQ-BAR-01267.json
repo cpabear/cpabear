@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01267",
+  "hash": "6fd7a000b49b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is return on equity. In the balanced scorecard's cause-and-effect chain, financial measures come last: they record the results of what happened earlier in the chain.\n\n**Training hours per employee.** This is a learning and growth measure, at the very start of the chain. It is a leading indicator: more or less training today tends to show up later in process quality, then in customer results, and finally in financial results.\n\n**Defect rate.** This is an internal process measure. Better or worse quality drives customer satisfaction and retention, which drive revenue, so the defect rate signals those effects before they reach the financial statements.\n\n**Customer retention rate.** This is a customer measure. It is itself an outcome of process quality, but it still comes before the financial results: customers who leave show up first in the retention rate and only later in lower revenue. Compared with the financial measures, it leads.\n\n**Return on equity.** This is the answer. It is a financial measure at the end of the chain, so it reports the combined effect of training, process quality, and customer loyalty after the fact. By the time return on equity falls, the problems behind it have already happened.\n\nThe point of the scorecard's balance is to watch the leading measures alongside the lagging financial ones, so management can act before problems reach the bottom line.",
+      "followups": [
+        "Which perspective does order fulfillment time belong to?",
+        "Why can strong financial results hide weaknesses?",
+        "How would Panda link training to return on equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the balanced scorecard is balanced. Developed by Robert Kaplan and David Norton, the scorecard translates strategy into objectives and measures from four perspectives: financial, customer, internal process, and learning and growth. Its purpose is to keep management from watching financial results while ignoring the customer, process, and people drivers that produce them.\n\nThe perspectives work best as a cause-and-effect chain. Learning and growth measures, such as training hours and turnover, drive internal process measures, such as the defect rate and cycle time. Those drive customer measures, such as retention and NPS, which in turn drive financial measures, such as return on equity and free cash flow. Measures early in the chain are leading indicators: a cut in training or a rise in defects shows up there first. Financial measures are lagging indicators: they report the outcome after the drivers have already moved.\n\nOn Panda's scorecard, training hours, the defect rate, and the retention rate all sit before the financial perspective and signal what is coming. Return on equity sits at the end and reflects their effects, so it is the lagging indicator. A scorecard that showed only return on equity could look healthy while the measures that predict next year's results were weakening.\n\nSee [The Balanced Scorecard](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#the-balanced-scorecard) for the four perspectives and [Linking the Perspectives](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives) for the chain.",
+      "followups": [
+        "What key question does each perspective answer?",
+        "Is employee turnover a leading or lagging indicator?",
+        "How does a scorecard reveal conflicting signals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01267.mcq-explain-choices": 1,
+    "MCQ-BAR-01267.mcq-concept": 1
+  }
+}

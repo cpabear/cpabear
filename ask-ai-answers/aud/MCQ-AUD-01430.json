@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01430",
+  "hash": "571e7fffe9f6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a sequence check on the shipping notice numbers. To catch a transaction that was never entered, a control has to account for every transaction that should have been, and the prenumbered notices make that possible.\n\n**A validity check on each customer number.** A validity check accepts only customer numbers on the approved list. It works on notices that are entered. A shipment whose notice never reaches the billing system is never checked, so this control cannot find it.\n\n**A limit check on the amount of each invoice.** A limit check rejects amounts outside set bounds, here $500,000 and above. Like the validity check, it acts only on data that is entered. It protects accuracy, not completeness.\n\n**Restricted distribution of the daily invoice register.** This is an output control: it makes sure the register reaches only authorized people. It says nothing about whether every shipment produced an invoice.\n\n**A sequence check on the shipping notice numbers.** This is the answer. A sequence check flags missing or duplicate document numbers. Because every shipment has a prenumbered notice, a gap in the numbers billed means a shipment that was never billed, and someone can investigate it.\n\nThe common mistake is to reach for an input control. Input controls are good at stopping bad data, but they cannot see data that never arrives.",
+      "followups": [
+        "Would a sequence check also catch duplicate invoices?",
+        "How do batch totals help with completeness?",
+        "How does a run-to-run total work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests application controls, and in particular which ones address completeness. The idea: different controls guard different things. Some make sure the data entered is valid and accurate; others make sure everything that should be processed actually is.\n\nThe rule: application controls are grouped by the stage of processing they address.\n\n- **Input controls** (validity checks, limit or range checks, check digits, completeness checks, batch totals) make sure data entered is complete, accurate, and authorized.\n- **Processing controls** (run-to-run totals, sequence checks that flag missing or duplicate document numbers, automated calculations) make sure transactions are processed completely and accurately once entered.\n- **Output controls** (reconciling output totals to input totals, restricting the distribution of reports, reviewing exception reports) make sure results are complete and accurate and reach only authorized people.\n\nApplied to Panda: the risk is shipments that are never billed. A missing shipment never reaches the billing system, so input controls such as the validity check and the $500,000 limit never see it. What does see it is a check on the prenumbered shipping notices: a sequence check flags any number that never produced an invoice, and investigating each gap finds the unbilled shipments.\n\nSee [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
+      "followups": [
+        "How does a check digit differ from a validity check?",
+        "What does an exception report add to input controls?",
+        "Who should investigate gaps flagged by the sequence check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01430.mcq-explain-choices": 1,
+    "MCQ-AUD-01430.mcq-concept": 1
+  }
+}

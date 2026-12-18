@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01404",
+  "hash": "944c501905c0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that general obligation bonds are a liability only in governmental activities. Governmental funds and governmental activities measure the same activities differently, and long-term debt is one of the items that reconcile the two.\n\n**General obligation bonds.** This is the answer. In a governmental fund, issuing the bonds was an other financing source, and the fund reports no long-term debt. Governmental activities, on the economic resources focus, report the bonds as a liability, which lowers their net position compared with the funds' fund balances.\n\n**Pension trust fund net position.** Fiduciary funds, pension trust funds included, are excluded from the government-wide statements, because their resources belong to others. They are not governmental funds either, so they are part of neither amount and cannot explain the gap.\n\n**Property taxes paid in advance.** Taxes collected before the year for which they are levied are a deferred inflow in both views, so they create no difference. The deferred inflow that appears only in the funds is a different one: current-levy taxes deferred because they are not yet available.\n\n**Enterprise fund capital assets.** Enterprise funds are proprietary funds reported in business-type activities, not governmental activities, and they are not part of the governmental funds either. Their capital assets have no place in this reconciliation.\n\n| Reconciling item | Governmental funds | Governmental activities |\n|---|---|---|\n| Capital assets | Expenditure when acquired | Asset, depreciated |\n| Long-term debt | Other financing source | Liability |\n| Interest on long-term debt | Generally when due | Accrued |\n| Revenue not yet available | Deferred inflow | Revenue |\n\nThe $4,000,000 and $9,500,000 totals do not matter here; the question asks only for a source of the difference.",
+      "followups": [
+        "How do capital assets enter the reconciliation?",
+        "Where do internal service funds go in government-wide statements?",
+        "Why are fiduciary funds left out of government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why governmental funds and governmental activities report different totals.\n\nIn plain English, a government presents two views of the same activities. The governmental funds show what is available to spend in the near term. The government-wide statements show everything the government owns and owes. Because the views measure different things, their bottom lines differ, and the government explains the gap in a reconciliation.\n\nThe rule: governmental funds use the current financial resources focus and the modified accrual basis; governmental activities in the government-wide statements use the economic resources focus and the accrual basis. The reconciling items come straight from that difference: capital assets (expenditures in the funds, depreciated assets government-wide), long-term debt (an other financing source in the funds, a liability government-wide), accrued interest, and revenues deferred in the funds because they were not available. Fiduciary funds are in neither total, and enterprise funds belong to business-type activities.\n\nApplied to Bear City: general obligation bonds repaid from governmental funds appear as a liability only in governmental activities, so they are a source of the difference. Pension trust funds are excluded from the government-wide statements, taxes paid in advance are deferred in both views, and enterprise fund assets are business-type.\n\nThe chapter lists the reconciling items in [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "followups": [
+        "Why is internal service fund activity usually governmental?",
+        "Which two statements are the government-wide statements?",
+        "How does a bond premium affect the two views?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01404.mcq-explain-choices": 1,
+    "MCQ-FAR-01404.mcq-concept": 1,
+    "MCQ-FAR-01404.mcq-remember": 1
+  }
+}

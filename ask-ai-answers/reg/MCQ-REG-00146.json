@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00146",
+  "hash": "a0ae51166148",
+  "answers": [
+    {
+      "id": "MCQ-REG-00146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Co-sureties share a loss in proportion to the maximum each agreed to guarantee, and Surety B's share is 25% of the $120,000 that Surety A paid.\n\n**$30,000.** This is the answer. The maximums total $200,000 + $100,000 + $100,000 = $400,000, so Surety B's share is $100,000 / $400,000 = 25%. Surety A paid $120,000, and 25% × $120,000 = $30,000.\n\n**$40,000.** This splits the $120,000 equally among the three sureties: $120,000 / 3 = $40,000. Co-sureties share in proportion to their maximums, not equally, and these maximums are not equal.\n\n**$50,000.** This applies Surety B's 25% to the original $200,000 loan. Contribution is based on the amount actually paid on the default. Polar repaid $80,000 before defaulting, so the loss the sureties share is $120,000.\n\n**$60,000.** This is everything Surety A paid beyond its own share: $120,000 - (50% × $120,000) = $60,000. Surety A recovers that excess from Surety B and Surety C together, $30,000 from each, not all of it from Surety B.\n\nSurety A may also seek reimbursement of the full $120,000 from Polar. Contribution only settles how the loss is shared among the sureties.",
+      "followups": [
+        "What can Surety A recover from Polar itself?",
+        "What if the bank had released Surety C?",
+        "Why could the bank collect everything from Surety A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contribution, the right that spreads a loss among co-sureties.\n\nWhen several sureties back the same debt, the creditor may collect the whole unpaid amount from any one of them, up to that surety's limit. The sureties then settle up among themselves. Each bears a share in proportion to the maximum it agreed to guarantee, and a co-surety that pays more than its share recovers the excess from the others.\n\nThe share is a percentage of the guaranteed maximums, applied to the amount actually paid:\n\n| Surety | Maximum | Share | Share of the $120,000 paid |\n|---|---:|---:|---:|\n| A | $200,000 | 50% | $60,000 |\n| B | $100,000 | 25% | $30,000 |\n| C | $100,000 | 25% | $30,000 |\n| Total | $400,000 | 100% | $120,000 |\n\nSurety A paid all $120,000 but bears only $60,000. It recovers the $60,000 excess through contribution, $30,000 from Surety B and $30,000 from Surety C. The original loan size does not set the shares: Polar repaid $80,000 before defaulting, and the sureties share only the loss on the $120,000 that went unpaid. See [Co-Sureties](/reg/business-law/debtor-creditor-relationships#co-sureties).",
+      "followups": [
+        "What if Surety B's limit had been $200,000?",
+        "How does contribution differ from reimbursement?",
+        "Could the bank collect more than $100,000 from Surety B?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount paid.** Polar borrowed $200,000, repaid $80,000, and defaulted on $200,000 - $80,000 = $120,000. Surety A paid all of it.\n2. **Add up the maximums.** $200,000 + $100,000 + $100,000 = $400,000.\n3. **Find Surety B's share.** $100,000 / $400,000 = 25%.\n4. **Apply the share to the amount paid.** 25% × $120,000 = $30,000.\n5. **Check the whole split.** Surety A bears 50% × $120,000 = $60,000, and Surety B and Surety C bear $30,000 each, which adds back to $120,000. Surety A recovers its $60,000 excess, $30,000 from each of the others.\n\nThe answer is $30,000.\n\nOn the exam, apply the percentage to the loss actually paid, not to the original loan. The $80,000 repayment is in the question to catch anyone who uses $200,000.",
+      "followups": [
+        "What if Polar had repaid nothing before defaulting?",
+        "What if all three had guaranteed $200,000 each?",
+        "Does Surety A also keep a claim against Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00146.mcq-explain-choices": 1,
+    "MCQ-REG-00146.mcq-concept": 1,
+    "MCQ-REG-00146.mcq-steps": 1
+  }
+}

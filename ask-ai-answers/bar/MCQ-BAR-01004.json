@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01004",
+  "hash": "86bd12491e9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The final-to-actual column compares the final budget with actual expenditures on the budgetary basis: $8,400,000 - $8,250,000 = $150,000 under budget.\n\n**$150,000.** This is the answer. The final budget is the original $8,000,000 after the council's amendment, $8,400,000. Budgetary-basis expenditures of $8,250,000 include the $150,000 of encumbrances outstanding at year-end, because that is how Bear City's budget is measured.\n\n**$250,000.** This compares actual expenditures with the original budget: $8,250,000 - $8,000,000 = $250,000. Against the original budget, spending was over, not under, and in any case the final-to-actual column uses the final budget, after the $400,000 amendment.\n\n**$300,000.** This uses GAAP-basis expenditures: $8,400,000 - $8,100,000 = $300,000. The actual column stays on the budgetary basis so it can be compared with the budget. The $150,000 difference between the two bases goes in the reconciliation to GAAP, not in the variance.\n\n**$400,000.** This is the original-to-final variance, the amendment itself: $8,400,000 - $8,000,000 = $400,000. GASB 103 requires it in its own column, separate from the final-to-actual variance.",
+      "followups": [
+        "How would the reconciliation to GAAP look here?",
+        "What if actual spending exceeded the final budget?",
+        "Why isn't the actual column on the GAAP basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the two variance columns in a GASB 103 budgetary comparison are measured.\n\nThe idea: the schedule answers two separate questions. How much did the budget change during the year? And did the government live within the budget it ended up with? Each gets its own column, and both use amounts measured the way the budget is.\n\nThe rule:\n\n- **Original to final** = final budget - original budget.\n- **Final to actual** = actual (budgetary basis) - final budget.\n- When the budgetary basis differs from GAAP, a reconciliation ties the actual column to the GAAP amounts.\n\nFor Bear City's expenditures:\n\n| Column | Amount |\n|---|--:|\n| Original budget | $8,000,000 |\n| Final budget | 8,400,000 |\n| Actual (budgetary basis) | 8,250,000 |\n| Variance: original to final | 400,000 increase |\n| Variance: final to actual | 150,000 under budget |\n\nThe reconciliation then bridges the $8,250,000 to the $8,100,000 of GAAP-basis expenditures by removing the $150,000 of outstanding encumbrances, which are not GAAP expenditures.\n\nSo the final-to-actual column shows expenditures $150,000 under budget. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
+      "followups": [
+        "Where are significant variances explained?",
+        "What if the council had cut appropriations instead?",
+        "Does a large original-to-final variance signal overspending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01004.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the final budget.** The original appropriation was $8,000,000, and the council amended it to $8,400,000. The final-to-actual column uses $8,400,000.\n2. **Pick the right actual amount.** The schedule's actual column is on the budgetary basis, which counts outstanding encumbrances as expenditures: $8,250,000. The $8,100,000 GAAP amount belongs in the reconciliation.\n3. **Compute the variance.** $8,400,000 - $8,250,000 = $150,000 under budget.\n4. **Check the other column.** The original-to-final variance is $8,400,000 - $8,000,000 = $400,000, the amendment, reported separately.\n5. **Check the bases.** $8,250,000 - $8,100,000 = $150,000, the year-end encumbrances, which the reconciliation explains.\n\nThe answer is $150,000.\n\nOn the exam, write down the original budget, the final budget, the budgetary actual, and the GAAP actual before computing anything. Each wrong choice here comes from pairing the wrong two.",
+      "followups": [
+        "What if $300,000 of encumbrances were outstanding instead?",
+        "How is the $400,000 amendment shown in the schedule?",
+        "Where would an overexpenditure be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01004.mcq-explain-choices": 1,
+    "MCQ-BAR-01004.mcq-concept": 1,
+    "MCQ-BAR-01004.mcq-steps": 1
+  }
+}

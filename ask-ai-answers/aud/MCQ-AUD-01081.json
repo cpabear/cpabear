@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01081",
+  "hash": "7382d3b95adc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to describe the uncorrected misstatement in the report's Other Information section. The income statement is right and the letter is wrong, so this is a misstatement of the other information. Management refused to correct it, those charged with governance did not require a correction, and the auditor is staying on the engagement, so AU-C 720 calls for describing the misstatement in the report.\n\n**Take no further action, since the opinion does not cover the other information.** The opinion does not cover the letter, but the auditor still must respond to an uncorrected material misstatement of it. Saying nothing would leave readers relying on a 25% figure the auditor knows is wrong.\n\n**Express a qualified opinion on the financial statements because of the inconsistency.** A qualified opinion responds to a misstatement of the financial statements. Here the statements correctly show a 9% increase, so there is no basis for modifying the opinion.\n\n**Add an emphasis-of-matter paragraph that refers readers to the letter to shareholders.** An emphasis-of-matter paragraph draws attention to a matter appropriately presented or disclosed in the financial statements. The letter is not part of the statements, and it is not appropriately presented.\n\n**Describe the uncorrected misstatement in the report's Other Information section.** This is the answer. Having gone to management and then to those charged with governance, the auditor takes appropriate action. Describing the uncorrected material misstatement in the Other Information section is that action here; withholding the report or withdrawing is for more serious cases, and the auditor has decided not to withdraw.",
+      "followups": [
+        "What does the auditor consider about management's integrity here?",
+        "When would withholding the report be appropriate instead?",
+        "Would the response differ if Bear Co. were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor escalates when the other information, not the financial statements, is wrong. The idea is that the auditor cannot fix the letter itself, but it can make sure readers are not misled by it with the auditor's report sitting beside it.\n\nThe rule under AU-C 720, once the auditor finds an apparent material misstatement:\n\n1. **Discuss it with management** and perform other procedures as needed to decide where the problem lies.\n2. **If the other information is wrong, ask management to correct it.**\n3. **If management refuses, go to those charged with governance** and request the correction.\n4. **If it remains uncorrected, take appropriate action:** describe the uncorrected material misstatement in the Other Information section of the report or, in more serious cases, withhold the report or withdraw from the engagement.\n\nAlong the way, the auditor considers what management's refusal says about its integrity and its other representations.\n\nBear Co.'s letter claims operating income rose 25%, while the correct income statement shows 9%. The auditor has completed steps 1 to 3 without success and has decided not to withdraw. So it describes the uncorrected misstatement in the Other Information section. The opinion on the statements stays unmodified, because the statements are right. See [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
+      "followups": [
+        "What if the income statement had been wrong instead?",
+        "What if the misstatement were found after the report date?",
+        "What does the Other Information section say when nothing is wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01081.mcq-explain-choices": 1,
+    "MCQ-AUD-01081.mcq-concept": 1,
+    "MCQ-AUD-01081.mcq-remember": 1
+  }
+}

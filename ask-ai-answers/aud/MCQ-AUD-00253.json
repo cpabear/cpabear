@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00253",
+  "hash": "4429aaef1959",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is susceptibility to fraud risk factors. Cash and small, valuable items that are easy to conceal and resell give employees an opportunity to steal them, a fraud risk factor that raises inherent risk for existence.\n\n**Complexity in preparing the information.** Complexity arises when information is hard to prepare or calculate, as with derivatives or complex consolidations. Fixed prices and merchandise that is easy to count involve little complexity.\n\n**Change in the business or its systems.** Change captures events such as new systems, new accounting standards, and acquisitions. Kodiak's systems and accounting policies have not changed in years.\n\n**Uncertainty in measuring the amounts.** Uncertainty applies to amounts that cannot be measured precisely, such as litigation outcomes or warranty reserves. Cash and counted merchandise at fixed prices can be measured precisely.\n\n**Susceptibility to fraud risk factors.** This is the answer. The factor's full name is susceptibility to misstatement due to management bias or other fraud risk factors, and it captures pressure or opportunity to shade the numbers or misappropriate assets. The chapter's own example is cash and easily sold inventory. Jewelry is small, valuable, and easy to conceal and resell, so the risk is that cash or merchandise on the books is no longer there, which threatens existence.\n\nThe stem works by elimination: fixed prices and easy counts rule out complexity and uncertainty, and systems and policies unchanged for years rule out change. What remains is the opportunity for theft.",
+      "followups": [
+        "Why does theft threaten existence rather than valuation?",
+        "Would subjectivity apply to any of Kodiak's balances?",
+        "What creates pressure, rather than opportunity, to misstate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the inherent risk factor that is about people rather than numbers. SAS 145 asks the auditor to assess inherent risk, before considering any controls, by considering five factors:\n\n| Factor | What it captures |\n|---|---|\n| Complexity | Information that is hard to prepare or calculate |\n| Subjectivity | Limits on objectivity because judgment is needed |\n| Change | Events or conditions that alter the business or its reporting |\n| Uncertainty | Amounts that cannot be measured precisely |\n| Susceptibility to misstatement due to management bias or other fraud risk factors | Pressure or opportunity to shade the numbers or misappropriate assets |\n\nThe first four describe how hard the amounts are to get right. The fifth asks whether someone has a reason or a chance to make them wrong. The chapter gives two kinds of example: bonus targets tied to earnings, a pressure to shade the numbers, and cash and easily sold inventory, an opportunity to take assets.\n\nKodiak's jewelry stores are the second kind. Large amounts of cash and small, high-value items that are easy to conceal and resell give employees an opportunity for misappropriation. If assets are stolen, what the books show may no longer exist, so the factor raises inherent risk for the existence of cash and inventory. The rest of the stem (fixed prices, easy counts, unchanged systems) rules out the other factors. See [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors).",
+      "followups": [
+        "Do controls over cash lower this inherent risk?",
+        "Is a fraud risk always a significant risk?",
+        "What factor would an earnings-based bonus raise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00253.mcq-explain-choices": 1,
+    "MCQ-AUD-00253.mcq-concept": 1,
+    "MCQ-AUD-00253.mcq-remember": 1
+  }
+}

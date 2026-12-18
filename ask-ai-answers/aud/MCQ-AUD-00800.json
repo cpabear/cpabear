@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00800",
+  "hash": "cfa6ed5b1b8e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask management to identify all transactions with the company. A related party that management never disclosed is a serious finding, and the auditor's follow-up starts with finding every transaction with it.\n\n**Add the company to the list and continue as planned.** This skips the follow-up an undisclosed related party requires: finding all the transactions, learning why controls missed the party, and reconsidering whether there are others.\n\n**Withdraw because management omitted the company.** Withdrawal is premature. The auditor first investigates; if the nondisclosure proves intentional, the auditor then evaluates the implications for fraud and for management's other representations.\n\n**Qualify the opinion because the party was not disclosed to the auditor.** Nothing yet prevents the auditor from obtaining evidence about the transactions. A modified opinion would follow only from a misstatement, such as material transactions left out of the notes, or an evidence problem the auditor cannot resolve.\n\n**Ask management to identify all transactions with the company.** This is the answer. The auditor then performs substantive procedures on them, including the guarantee and the purchases.\n\nThe full follow-up also includes sharing the information promptly with the engagement team, asking why Kodiak's controls failed to identify the company, and reconsidering whether other undisclosed related parties exist.",
+      "followups": [
+        "What if the omission turns out to be intentional?",
+        "Why ask why Kodiak's controls missed the company?",
+        "Which other sources reveal undisclosed related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does on finding a related party that management did not disclose.\n\nThe risk in related party work is that management leaves something out, so an omitted related party is a serious finding: management's list is incomplete, and the controls behind it missed something. The chapter's response:\n\n1. Share the information with the engagement team promptly.\n2. Ask management to identify every transaction with that party.\n3. Ask why the entity's controls failed to identify it.\n4. Perform substantive procedures on the transactions.\n5. Reconsider whether other undisclosed related parties may exist.\n6. If the nondisclosure appears intentional, evaluate the implications for fraud and for the reliability of management's other representations.\n\nThe response is investigation first. Withdrawal or a modified opinion may come later, but only if the investigation turns up intentional concealment, a misstatement, or evidence the auditor cannot obtain.\n\nFor Kodiak, the bank confirmation revealed a guarantee of a loan to a company owned by Kodiak's president, and the records show purchases from it. The step the question asks for is asking management to identify all transactions with the company, which the auditor then tests. See [Responding to Related Party Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions).",
+      "followups": [
+        "What procedures apply to the guarantee itself?",
+        "How do bank confirmations reveal related parties?",
+        "When would the auditor modify the opinion here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00800.mcq-explain-choices": 1,
+    "MCQ-AUD-00800.mcq-concept": 1,
+    "MCQ-AUD-00800.mcq-remember": 1
+  }
+}

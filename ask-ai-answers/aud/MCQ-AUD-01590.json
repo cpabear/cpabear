@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01590",
+  "hash": "66ca7fa4d64e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. In a proof of cash, deposits per bank, adjusted for the deposits in transit at both ends of the month, should equal receipts per books: $512,000 - $40,000 + $22,000 = $494,000, against $515,000 in Grizzly's journal.\n\n**$3,000.** This compares the bank's deposits with the books' receipts directly: $515,000 - $512,000. It skips both adjustments. The $40,000 in transit at November 30 was recorded in the books in November but credited by the bank in December, and the $22,000 in transit at December 31 was recorded in the books in December but not credited until January.\n\n**$15,000.** This reverses the adjustments: $512,000 + $40,000 - $22,000 = $530,000. Against that, the books' $515,000 would look $15,000 short, not over. The beginning deposits in transit are subtracted because the books recorded them last month, and the ending ones are added because the books recorded them this month.\n\n**$21,000.** Expected receipts per books are $494,000. The journal shows $515,000, so $21,000 of receipts recorded in December were neither deposited in December nor in transit at year-end. The auditor investigates the difference, which may be a recording error or receipts that were recorded and then taken.\n\n**$43,000.** This subtracts the November 30 deposits in transit but forgets to add the December 31 ones: $512,000 - $40,000 = $472,000, and $515,000 - $472,000 = $43,000. Grizzly recorded the $22,000 in December, so it belongs in the expected receipts.\n\nThe checks paid of $468,000 and the outstanding checks at both dates belong to the disbursements column and play no part here.",
+      "followups": [
+        "How would the disbursements column reconcile for Grizzly?",
+        "Why can't a year-end bank reconciliation find this difference?",
+        "How should the auditor follow up on the $21,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the receipts column of a proof of cash.\n\nThe idea: a year-end bank reconciliation proves only that two balances agree on one date. A proof of cash, sometimes called a four-column reconciliation, also reconciles the month's receipts and disbursements, per bank and per books, so the auditor sees whether the month's flows agree and not just its ending position. Each column must reconcile on its own.\n\nThe rule for receipts: start with deposits per bank, subtract the deposits in transit at the beginning of the month (recorded in the books last month), and add the deposits in transit at the end of the month (recorded in the books but not yet by the bank). The result should equal receipts per books. Disbursements work the same way with outstanding checks.\n\nApplied to Grizzly: $512,000 - $40,000 + $22,000 = $494,000 of receipts that the bank's records support. The cash receipts journal shows $515,000, so $21,000 of recorded receipts have no matching deposit. A difference like this can hide inside a month even when the ending balances seem to reconcile, which is the gap a proof of cash closes, and the auditor investigates it. A proof of cash is most useful when controls over cash are weak or fraud is suspected.\n\nSee [Proof of Cash](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#proof-of-cash).",
+      "followups": [
+        "How do outstanding checks enter the disbursements column?",
+        "When is a proof of cash worth preparing?",
+        "What pattern does an unrecorded receipt and withdrawal leave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with deposits per bank.** The bank credited $512,000 in December.\n2. **Subtract the beginning deposits in transit.** The $40,000 in transit at November 30 was recorded in the books in November: $512,000 - $40,000 = $472,000.\n3. **Add the ending deposits in transit.** The $22,000 in transit at December 31 was recorded in the books in December: $472,000 + $22,000 = $494,000.\n4. **Compare with receipts per books.** The journal shows $515,000: $515,000 - $494,000 = $21,000.\n5. **Set aside the disbursement facts.** Checks paid and outstanding checks belong to the disbursements column.\n\nReceipts per books exceed what the bank's records support by $21,000. On the exam, write each column as bank amount, minus beginning items, plus ending items, and use only the facts that belong to that column.",
+      "followups": [
+        "What would the disbursements column show for Grizzly?",
+        "Which column would reveal a missing disbursement?",
+        "What if the December 31 deposit in transit were fictitious?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01590.mcq-explain-choices": 1,
+    "MCQ-AUD-01590.mcq-concept": 1,
+    "MCQ-AUD-01590.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01227",
+  "hash": "d392086862b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. In a troubled debt restructuring by modification of terms, the debtor compares the total undiscounted future cash payments under the new terms with the carrying amount of the debt, including accrued interest, and recognizes a gain only if the carrying amount is larger.\n\n**$0.** This is the answer. The carrying amount is $1,000,000 + $80,000 = $1,080,000. The future payments are $950,000 of principal plus three interest payments of $47,500 ($950,000 × 5%), or $1,092,500. The payments exceed the carrying amount, so there is no gain. Bear keeps the debt at $1,080,000 and applies a new, lower effective rate from now on.\n\n**$80,000.** This treats the forgiven interest as a gain on its own. The test looks at the debt as a whole: the carrying amount, including the accrued interest, against all the payments still due. Here the payments exceed the carrying amount, so nothing is recognized.\n\n**$130,000.** This compares the $1,080,000 carrying amount with the new $950,000 principal. It leaves out the $142,500 of interest Bear will still pay, which is part of the future cash payments.\n\n**$248,125.** This discounts the new payments at the 10% market rate: $950,000 × 0.751315 + $47,500 × 2.486852 = $831,875, and $1,080,000 - $831,875 = $248,125. The test uses undiscounted payments, so the market rate and the factors are not used.\n\n| Test | Amount |\n|---|--:|\n| Carrying amount ($1,000,000 + $80,000) | $1,080,000 |\n| Future payments ($950,000 + 3 × $47,500) | $1,092,500 |\n| Gain (only if the carrying amount is larger) | $0 |",
+      "followups": [
+        "How does Bear compute interest expense after the restructuring?",
+        "What if the new principal were $900,000?",
+        "How would the lender account for this change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a troubled debt restructuring by modification of terms, from the debtor's side.\n\nThe idea: the lender has cut Bear's rate and principal because Bear is in financial difficulty. Whether Bear has a gain depends on whether, in plain cash terms, it will now pay back less than it owes on its books. If it will still pay more, there is no gain; the concession shows up as lower interest expense over the rest of the term.\n\nThe rule: compare the total **undiscounted** future cash payments under the new terms with the carrying amount of the debt, including accrued interest.\n\n- Future payments exceed the carrying amount: no gain. Compute a new effective rate that equates the future payments with the carrying amount, and apply it prospectively.\n- Future payments are less: recognize a gain for the difference, reduce the debt to the total future payments, and recognize no interest expense for the rest of the term.\n\nFor Bear, the carrying amount is $1,080,000, and the future payments are $950,000 + 3 × $47,500 = $1,092,500. The payments exceed the carrying amount by $12,500, so Bear recognizes no gain. That $12,500 becomes Bear's interest expense over the next three years, through the new effective rate.\n\nSee [Modification of Terms](/far/liabilities/long-term-liabilities-and-bonds#modification-of-terms).",
+      "followups": [
+        "What if future payments were less than the carrying amount?",
+        "Why is the 10% market rate not used here?",
+        "How does a combination restructuring change the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Carrying amount of the debt.** $1,000,000 principal + $80,000 accrued interest = $1,080,000.\n2. **Future interest.** $950,000 × 5% = $47,500 a year, and $47,500 × 3 = $142,500.\n3. **Total future payments.** $950,000 + $142,500 = $1,092,500.\n4. **Compare.** $1,092,500 is more than $1,080,000, so there is no gain.\n5. **Going forward.** Bear keeps the debt at $1,080,000 and uses a new effective rate, so the $12,500 difference becomes interest expense over three years.\n\nThe gain is $0. On the exam, never discount the new payments in this test.",
+      "followups": [
+        "What if the new rate were 3% instead?",
+        "How is the new effective rate found?",
+        "Does Bear record any entry on the restructuring date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01227.mcq-explain-choices": 1,
+    "MCQ-FAR-01227.mcq-concept": 1,
+    "MCQ-FAR-01227.mcq-steps": 1
+  }
+}

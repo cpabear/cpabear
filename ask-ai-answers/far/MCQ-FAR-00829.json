@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00829",
+  "hash": "f062504d8f08",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00829.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4.40. Basic EPS subtracts the current year's cumulative preferred dividend, declared or not, and subtracts noncumulative dividends only when declared.\n\n**$3.80.** This subtracts all $120,000 of dividends in arrears: ($500,000 - $120,000) ÷ 100,000 = $3.80. Half of the arrears is the Year 1 dividend, which already reduced income available to common shareholders when Year 1 EPS was computed. Only the current year's $60,000 is subtracted in Year 2.\n\n**$4.00.** This also subtracts the $40,000 noncumulative dividend: ($500,000 - $60,000 - $40,000) ÷ 100,000 = $4.00. A noncumulative dividend that is skipped is lost to the preferred shareholders for good, so it is subtracted only if declared, and none was.\n\n**$4.40.** This is the answer. Income available to common shareholders is $500,000 - $60,000 = $440,000, subtracting only the current year's cumulative dividend. $440,000 ÷ 100,000 = $4.40.\n\n**$5.00.** This subtracts no preferred dividends because the board declared none: $500,000 ÷ 100,000 = $5.00. The current year's cumulative dividend is still owed to the preferred shareholders before the common shareholders get anything, so it is subtracted whether or not it is declared.",
+      "followups": [
+        "What if the board had declared the noncumulative dividend?",
+        "What if all the arrears were paid in Year 3?",
+        "How would a net loss change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00829.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the numerator of basic EPS: **income available to common shareholders**.\n\n**The idea.** EPS measures earnings per share of common stock, so the numerator must leave out whatever belongs to preferred shareholders for the period. The question is which preferred dividends \"belong\" to the period.\n\n**The rule:**\n\n| Preferred stock type | Subtract from net income |\n|---|---|\n| Cumulative | The current year's dividend, whether or not declared |\n| Noncumulative | Only dividends declared |\n\nA skipped cumulative dividend is still owed before common shareholders get anything, so it reduces this year's income available to common shareholders. Prior-year arrears are not subtracted again, because each year's dividend already reduced that year's EPS. A skipped noncumulative dividend is simply gone, so nothing is subtracted unless the board declares it.\n\n**Applied to Panda:**\n\n| Item | Amount |\n|---|---:|\n| Net income | $500,000 |\n| Less current-year cumulative dividend (6% preferred) | (60,000) |\n| Less noncumulative dividend (not declared) | 0 |\n| Income available to common shareholders | $440,000 |\n\n$440,000 ÷ 100,000 shares = $4.40. Of the $120,000 in arrears at year-end, only the current year's $60,000 is subtracted. See [Numerator: Income Available to Common Shareholders](/far/specialized-reporting/public-company-reporting#numerator-income-available-to-common-shareholders).",
+      "followups": [
+        "How is the weighted average share count computed?",
+        "How are paid-in-kind preferred dividends handled in EPS?",
+        "Does convertible preferred stock change the numerator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00829.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $500,000.\n2. **Handle the cumulative preferred.** Subtract the current year's dividend whether or not it was declared: 10,000 shares × $100 × 6% = $60,000. Do not subtract the Year 1 dividend in arrears; it reduced Year 1's EPS.\n3. **Handle the noncumulative preferred.** Subtract only dividends declared. None was declared, so subtract $0.\n4. **Compute income available to common shareholders.** $500,000 - $60,000 = $440,000.\n5. **Divide by the weighted average shares.** $440,000 ÷ 100,000 = $4.40.\n\nPanda reports basic EPS of $4.40 for Year 2.\n\nOn the exam, when a stem gives dividends in arrears, treat the arrears as a trap: only one year's cumulative dividend, the current year's, ever comes out of the numerator.",
+      "followups": [
+        "What if the 6% preferred were noncumulative too?",
+        "What would basic EPS be if all dividends were declared?",
+        "How would basic EPS change with 125,000 weighted shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00829.mcq-explain-choices": 1,
+    "MCQ-FAR-00829.mcq-concept": 1,
+    "MCQ-FAR-00829.mcq-steps": 1
+  }
+}

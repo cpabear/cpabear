@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00754",
+  "hash": "0f4e61e39313",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Kodiak's promise is unconditional, so it is revenue now, with donor restrictions. Panda's promise has a barrier and a right of return, so none of it is revenue until Bruin opens the center.\n\n**$0.** This treats Kodiak's restricted pledge as if it were conditional. A restriction limits how the money may be used, but it does not delay recognition: an unconditional promise is revenue, with donor restrictions, when it is made.\n\n**$30,000.** This records the cash Panda advanced and ignores Kodiak's pledge, which gets both promises backwards. The $30,000 is a refundable advance, a liability, until the barrier is overcome, while Kodiak's pledge is revenue in Year 1 even though its cash arrives in Year 2.\n\n**$50,000.** This is the answer. Kodiak's $50,000 pledge, which Bruin expects to collect in full, is contribution revenue with donor restrictions in Year 1, restricted to the literacy program and, until March, by time. Panda's promise contributes nothing to revenue yet.\n\n**$80,000.** This adds Panda's $30,000 advance to Kodiak's pledge. Until Bruin opens the second center, the advance is a liability. The fact that the center was on schedule to open in May is there to distract: a condition is met when the barrier is overcome, not when it looks likely to be.\n\nThe other $60,000 of Panda's promise is not recorded at all; Bruin discloses it in the notes as a conditional promise.",
+      "followups": [
+        "What entry records Panda's $30,000 advance?",
+        "What happens when Bruin opens the center in May?",
+        "Where does the unpaid $60,000 of Panda's promise appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a **condition** and a **restriction**, two ideas that sound alike but do different jobs.\n\nA condition decides *when* a promise is revenue. A promise is conditional only if it has both a **barrier** the NFP must overcome and a **right of return** of assets transferred, or a right of release from the promise. Until the barrier is overcome, nothing is revenue, and cash received is a **refundable advance**, a liability.\n\nA restriction decides *which class* the revenue goes in. It limits how or when the money is used, but an unconditional promise is still revenue when it is made.\n\n| | Kodiak | Panda |\n|---|---|---|\n| Barrier and right of return? | No | Yes: open a center by June 30, Year 2, or return the advance |\n| Kind of promise | Unconditional, restricted | Conditional |\n| Year 1 revenue | $50,000, with donor restrictions | $0 |\n| Year 1 balance sheet | Pledge receivable | Refundable advance of $30,000 |\n\n```journal\nDr. Pledges receivable[a] 50,000\nCr. Contributions with donor restrictions[r] 50,000\n```\n\n```journal\nDr. Cash[a] 30,000\nCr. Refundable advance[l] 30,000\n```\n\nTotal contribution revenue is $50,000. See [Conditional Grant Received in Advance](/far/specialized-reporting/nfp-statement-of-financial-position#4-conditional-grant-received-in-advance).",
+      "followups": [
+        "Can a promise be both conditional and restricted?",
+        "Does a likely outcome ever count as overcoming the barrier?",
+        "Why is a refundable advance a liability rather than revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00754.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test Kodiak's promise for a condition.** It has no barrier and no right of return, so it is unconditional. Its purpose, the literacy program, is a restriction, not a condition.\n2. **Measure Kodiak's pledge.** It is due within a year and Bruin expects to collect it in full: $50,000 of contribution revenue with donor restrictions in Year 1.\n3. **Test Panda's promise for a condition.** It has a barrier (opening a second reading center by June 30, Year 2) and a right of return of any amount advanced, so it is conditional.\n4. **Record Panda's advance as a liability.** The $30,000 received is a refundable advance. The unpaid $60,000 is disclosed in the notes, not recorded.\n5. **Add the revenue.** $50,000 + $0 = $50,000.\n\nContribution revenue from the two promises is $50,000.\n\nOn the exam, look for both halves of a condition, a barrier plus a right of return or release, before treating a promise as conditional. Words like \"for the literacy program\" describe a restriction.",
+      "followups": [
+        "What if Panda's promise had no right of return?",
+        "How is Kodiak's restriction released later?",
+        "How would Bruin's Year 2 revenue change after the center opens?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00754.mcq-explain-choices": 1,
+    "MCQ-FAR-00754.mcq-concept": 1,
+    "MCQ-FAR-00754.mcq-steps": 1
+  }
+}

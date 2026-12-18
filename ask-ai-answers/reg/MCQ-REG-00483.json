@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00483",
+  "hash": "b94b648d6600",
+  "answers": [
+    {
+      "id": "MCQ-REG-00483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Grant's taxable income is below the threshold, so his deduction is the lesser of 20% of QBI, 20% × $100,000 = $20,000, or 20% of taxable income minus net capital gain, 20% × ($110,000 - $20,000) = $18,000.\n\n**$16,000.** This subtracts the capital gain from QBI: 20% × ($100,000 - $20,000) = $16,000. The gain was never part of QBI, which is the bakery's net ordinary income. Net capital gain is subtracted from taxable income, in the overall limit.\n\n**$18,000.** This is the answer. The taxable income limit, $18,000, is lower than 20% of QBI, $20,000, so it controls.\n\n**$20,000.** This is 20% of QBI with no overall limit. The deduction can never exceed 20% of taxable income before the QBI deduction minus net capital gain: 20% × $90,000 = $18,000.\n\n**$22,000.** This takes 20% of all $110,000 of taxable income, capital gain included. Taxable income serves only as a ceiling, and only after the $20,000 of net capital gain is subtracted, because that gain is already taxed at preferential rates.\n\nThe $30,000 of W-2 wages is there to distract. The W-2 wage and property limit applies only above the threshold, and Grant is well below it.",
+      "followups": [
+        "Why is net capital gain subtracted in the limit?",
+        "What if the bakery paid no wages at all?",
+        "What if Cub Bakery were an accounting practice instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The QBI deduction lets the owner of a sole proprietorship, partnership, or S corporation deduct up to 20% of qualified business income. Below an indexed threshold, the rule is short: the deduction is the **lesser** of\n\n- 20% of QBI, or\n- 20% of taxable income before the QBI deduction, minus net capital gain.\n\nThe second amount is a ceiling. Net capital gain is subtracted because it is already taxed at preferential rates.\n\n| Grant's figures | Amount | 20% |\n|---|---:|---:|\n| QBI from Cub Bakery | $100,000 | $20,000 |\n| Taxable income before the deduction | $110,000 | |\n| Less: net capital gain | (20,000) | |\n| Taxable income minus net capital gain | $90,000 | $18,000 |\n\nThe lesser amount is $18,000. The capital gain stays out of QBI, which is the business's net ordinary income; it matters only in the ceiling. And because Grant is below the threshold, neither the SSTB limit nor the W-2 wage and property limit applies, so the bakery's wages play no part. See [Qualified Business Income (QBI) Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "What happens to the limits above the threshold?",
+        "Does the QBI deduction reduce Grant's AGI?",
+        "Is there a minimum QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00483.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the threshold.** Grant's taxable income is well below it, so the SSTB and W-2 wage limits do not apply. Set the $30,000 of wages aside.\n2. **Compute 20% of QBI.** 20% × $100,000 = $20,000.\n3. **Remove net capital gain from taxable income.** $110,000 - $20,000 = $90,000.\n4. **Compute the ceiling.** 20% × $90,000 = $18,000.\n5. **Take the lesser.** $18,000 is less than $20,000.\n\nThe answer is $18,000. On the exam, a capital gain in a QBI stem belongs in exactly one place: subtracted from taxable income in the ceiling, never from QBI.",
+      "followups": [
+        "What if Grant had no capital gain?",
+        "What if the capital gain were only $5,000?",
+        "What if his taxable income were $95,000, gain included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00483.mcq-explain-choices": 1,
+    "MCQ-REG-00483.mcq-concept": 1,
+    "MCQ-REG-00483.mcq-steps": 1
+  }
+}

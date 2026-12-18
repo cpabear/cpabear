@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00650",
+  "hash": "4cb13b032dc2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is less variability, so a smaller total sample. Stratification groups similar items together, and in classical variables sampling, variability is what drives sample size.\n\n**No sampling risk in any of the three strata.** Only the stratum tested in full, the accounts over $100,000, has no sampling risk, because every item in it is examined. The two sampled strata still carry sampling risk.\n\n**No need to test any of the smallest balances.** The smallest balances form their own stratum and are still sampled, often with a smaller sample relative to their number. Stratification changes how the small items are tested, not whether they are.\n\n**No need to project the misstatements found.** Misstatements found in the sampled strata are still projected, stratum by stratum, to the stratum each was drawn from. Only those found in the stratum tested in full are used as found.\n\n**Less variability, so a smaller total sample.** This is the answer. Sloth's accounts run from $100 to $750,000, an enormous spread. Within each stratum the items are much more alike, so variability falls, and a smaller total sample achieves the same precision. Stratification also guarantees attention to the large items and lets the auditor apply different approaches to different strata.",
+      "followups": [
+        "Why doesn't PPS need a separate stratification step?",
+        "How are misstatements projected stratum by stratum?",
+        "Why test every account over $100,000 in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why auditors stratify a population before sampling. In classical variables sampling, the sample size depends heavily on the population's variability, measured by its standard deviation. Accounts that run from $100 to $750,000 are extremely variable, so one sample drawn from all of them would have to be large to give a precise estimate.\n\nStratification divides the population into groups of similar items, usually by dollar size, and samples each group separately. Within each group the items are more alike, so variability falls, and the total sample needed for the same precision is smaller. It brings two other benefits:\n\n- It guarantees attention to the large items, which can be tested in full.\n- It lets the auditor apply different approaches to different strata.\n\nWhat it does not do is remove sampling risk from the strata that are sampled, excuse the auditor from testing the small items, or remove the need to project. Each sampled stratum's misstatements are projected to that stratum.\n\nSloth Security's plan shows these benefits: the accounts over $100,000 are tested in full, and the other two strata are sampled separately. The main benefit, though, is the one that drives classical sample sizes: less variability, so a smaller total sample. That is why stratification matters most for classical variables sampling, while PPS stratifies automatically, because large items dominate its sample. See [Stratification](/aud/audit-sampling/sampling-for-substantive-tests#stratification).",
+      "followups": [
+        "Is the stratum tested in full free of sampling risk?",
+        "Can different strata use different sampling approaches?",
+        "How does variability drive a classical sample's size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00650.mcq-explain-choices": 1,
+    "MCQ-AUD-00650.mcq-concept": 1,
+    "MCQ-AUD-00650.mcq-remember": 1
+  }
+}

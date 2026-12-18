@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01066",
+  "hash": "4a2632155889",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $262,000. When bonds convert under their original terms, their carrying amount moves into equity: par value to common stock and the rest to APIC, with no gain or loss.\n\n**$238,000.** This treats the $12,000 premium as a discount and subtracts it: $300,000 - $12,000 - $50,000. A premium is added to the face amount, so the carrying amount is $312,000, not $288,000.\n\n**$250,000.** This uses the $300,000 face amount and ignores the unamortized premium: $300,000 - $50,000. The whole carrying amount, including the premium, leaves liabilities and enters equity.\n\n**$262,000.** This is the answer. The carrying amount is $300,000 + $12,000 = $312,000. Common stock is credited for par, 10,000 shares × $5 = $50,000, and APIC for the rest: $312,000 - $50,000 = $262,000.\n\n**$300,000.** This records the shares at their market value, 10,000 × $35 = $350,000, and credits APIC for $350,000 - $50,000. The market price is not used for a conversion under the original terms, and using it would mean recognizing a $38,000 loss, which the rule does not allow.\n\n```journal\nJul 1, Year 2\nDr. Bonds payable[l] 300,000\nDr. Premium on bonds payable[l] 12,000\n    Cr. Common stock[e] 50,000\n    Cr. Additional paid-in capital[e] 262,000\n```\n\nIn the statement of changes in stockholders' equity, the common stock column rises by $50,000 and the APIC column by $262,000, so total equity rises by $312,000.",
+      "followups": [
+        "How is the conversion shown in the statement of cash flows?",
+        "What if the bonds had an unamortized discount instead?",
+        "How does converting preferred stock affect total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a conversion of bonds into common stock appears in the equity columns.\n\nThe idea: a convertible bond is a liability until the holders convert. When they do, the company gives up the debt and issues shares in its place, so a liability becomes equity. Nothing is bought or sold at a market price; the new shares simply take over the bonds' book amount.\n\nThe rule: when bonds convert on their original terms, their carrying amount, including any unamortized discount or premium, is credited to common stock (at par) and APIC (the rest). No gain or loss is recognized, and total equity rises by the carrying amount. This differs from converting preferred stock, which only moves amounts between equity columns. Neither conversion appears in the statement of cash flows; both are disclosed as noncash financing activities.\n\nApplied to Panda: the carrying amount is $300,000 + $12,000 of premium = $312,000. The 10,000 new shares at $5 par go to common stock, $50,000, and the remaining $262,000 goes to APIC. The $35 market price plays no part.\n\nSee [Conversions and Retirements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#conversions-and-retirements).",
+      "followups": [
+        "Why is no gain or loss recognized on the conversion?",
+        "How does retiring treasury stock affect total equity?",
+        "Does a preferred stock conversion change total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01066.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the bonds' carrying amount.** Face plus unamortized premium: $300,000 + $12,000 = $312,000.\n2. **Compute the par value of the new shares.** 10,000 shares × $5 = $50,000, credited to common stock.\n3. **Credit APIC for the rest.** $312,000 - $50,000 = $262,000.\n4. **Ignore the market price.** Under the original conversion terms, the shares are recorded at the bonds' carrying amount, so the $35 price plays no part. The interest was paid just before, so no accrued interest is involved.\n5. **Check the total.** Common stock $50,000 + APIC $262,000 = $312,000, the liability removed, with no gain or loss.\n\nThe answer is $262,000. On the exam, find the carrying amount first, adding a premium or subtracting a discount, before splitting it between par and APIC.",
+      "followups": [
+        "By how much does total equity increase here?",
+        "How would a $12,000 discount change the APIC credit?",
+        "Where is the conversion disclosed outside the equity statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01066.mcq-explain-choices": 1,
+    "MCQ-FAR-01066.mcq-concept": 1,
+    "MCQ-FAR-01066.mcq-steps": 1
+  }
+}

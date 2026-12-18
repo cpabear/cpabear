@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00252",
+  "hash": "3c720aeaf112",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is two rows: receipt D-13 and deposit D-14. A full outer join keeps the unmatched rows of both tables, and the `WHERE` clause keeps only those.\n\n**No rows.** This is what an inner join would return. It keeps only the matched pairs, D-11 and D-12, and in a matched pair neither reference is NULL, so the `WHERE` clause removes everything.\n\n**One row: receipt D-13, which has no deposit.** This is a left join's result. Starting from Receipts, it keeps D-13 with NULL bank columns but has no row for D-14, which is not in Receipts.\n\n**One row: deposit D-14, which has no receipt.** This is a right join's result. It keeps every bank deposit, so D-14 appears with NULL receipt columns, but receipt D-13 is dropped.\n\n**Two rows: receipt D-13 and deposit D-14.** This is the answer. The full outer join returns four rows: D-11 and D-12 matched, D-13 with NULL bank columns, and D-14 with NULL receipt columns. `WHERE r.DepositRef IS NULL OR d.DepositRef IS NULL` keeps the last two.\n\nThe two rows are the reconciling items, and each needs follow-up. D-13 is $2,500 recorded in the books but not in the bank's file, perhaps a deposit in transit or cash recorded and never deposited. D-14 is $1,500 in the bank that the books do not show. Only a full outer join finds both kinds of exception in one query.",
+      "followups": [
+        "Could two left joins do the same job?",
+        "Why does the WHERE clause test both DepositRef columns?",
+        "What should treasury do about deposit D-14?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full outer join, the join for two-way reconciliations.\n\nEach join type decides which unmatched rows survive:\n\n| Join | Keeps unmatched rows from | Rows here, before `WHERE` |\n|---|---|---|\n| Inner | Neither table | D-11, D-12 |\n| Left | Receipts | D-11, D-12, D-13 |\n| Right | BankDeposits | D-11, D-12, D-14 |\n| Full outer | Both tables | D-11, D-12, D-13, D-14 |\n\nA reconciliation of the cash receipts journal to the bank's file has exceptions on both sides: receipts the bank never recorded, and deposits the books never recorded. A full outer join keeps every row from both tables, matched where possible, with NULLs on the side that has no match. Testing for those NULLs with `WHERE r.DepositRef IS NULL OR d.DepositRef IS NULL` then keeps only the exceptions.\n\nApplied to Bear Co., the four rows of the full outer join reduce to two: receipt D-13 ($2,500, no bank deposit) and bank deposit D-14 ($1,500, no receipt). So the answer is two rows, D-13 and D-14. See [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).",
+      "followups": [
+        "When is a left join enough for a reconciliation?",
+        "Can any right join be rewritten as a left join?",
+        "What would the query return without the WHERE clause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00252.mcq-explain-choices": 1,
+    "MCQ-ISC-00252.mcq-concept": 1,
+    "MCQ-ISC-00252.mcq-remember": 1
+  }
+}

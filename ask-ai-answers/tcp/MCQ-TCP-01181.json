@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01181",
+  "hash": "8a4961571a94",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $330,000 on the building and $100,000 on the land. Real property sold with its land is two assets, and the price is split between them using the contract allocation or an appraisal, because they go in different parts of Form 4797.\n\n**$0; $430,000.** This is the draft's single line, with the building coded as land. The total gain is right, but the building's gain belongs in Part III. Coded as land, it escapes the §291 amount a C corporation owes on a building.\n\n**$150,000; $100,000.** This uses the building's $600,000 cost as its basis: $750,000 - $600,000 = $150,000. Basis is cost less the depreciation claimed, $420,000, so the building's gain is $330,000.\n\n**$330,000; $100,000.** The contract puts $750,000 on the building, which has an adjusted basis of $600,000 - $180,000 = $420,000, for a $330,000 gain. The land gets $250,000 against its $150,000 cost, a $100,000 gain.\n\n**$380,000; $50,000.** This splits the price in proportion to the original costs: $600,000 of $750,000, or 80%, gives the building $800,000 and the land $200,000. The contract allocation, or an appraisal, splits the price, not the historical costs.\n\nOnce the building is in Part III, Grizzly reports a §291 amount of 20% of the lesser of its gain or its depreciation: 20% × $180,000 = $36,000 of ordinary income. The rest of the building's gain, $294,000, and the land's $100,000 are §1231 gain.",
+      "followups": [
+        "How is the §291 amount computed on Form 4797?",
+        "What if the contract did not allocate the price?",
+        "Would an individual seller owe any ordinary income here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accuracy pass: getting the amount realized and adjusted basis right for each asset, including a building sold with its land.\n\nThe idea: a building and the land under it are different kinds of property. The building is depreciable §1250 property, and its gain goes through Form 4797, Part III, where recapture and a corporation's §291 amount are computed. Land is not depreciable, and its gain is §1231 gain in Part I. A draft that reports them on one line, or codes the building as land, can get the total gain right and the character wrong.\n\nThe rule: split the price between building and land using the contract allocation or an appraisal, and compute each asset's gain from its own adjusted basis, taken from the tax records.\n\nApplied to Grizzly: the contract allocates $250,000 to the land and $750,000 to the building. The building's adjusted basis is $600,000 - $180,000 = $420,000, so its gain is $330,000, reported in Part III. The land's gain is $250,000 - $150,000 = $100,000, reported in Part I. Because Grizzly is a C corporation, Part III also produces a §291 amount of 20% × $180,000 = $36,000 of ordinary income, which the draft's single line left out.\n\nSee [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
+      "followups": [
+        "Why does a building coded as land escape recapture?",
+        "Does land ever produce depreciation recapture?",
+        "Where does unrecaptured §1250 gain come in for individuals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01181.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the price.** Land $250,000, per the contract; building $1,000,000 - $250,000 = $750,000.\n2. **Find the building's adjusted basis.** $600,000 - $180,000 = $420,000.\n3. **Compute the building's gain.** $750,000 - $420,000 = $330,000, reported in Part III.\n4. **Compute the land's gain.** $250,000 - $150,000 = $100,000, reported in Part I.\n5. **Check the total.** $330,000 + $100,000 = $430,000, the draft's total, so the error is in where the gain goes, not its size.\n6. **Note the character.** Part III gives a §291 amount of 20% × the lesser of $330,000 or $180,000 = $36,000 of ordinary income.\n\nBuilding $330,000; land $100,000. On the exam, whenever real property is sold with its land, split the price before computing anything.",
+      "followups": [
+        "What if Grizzly were an individual instead of a corporation?",
+        "What if the contract allocated $400,000 to the land?",
+        "Is a §291 amount ever computed on the land's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01181.mcq-explain-choices": 1,
+    "MCQ-TCP-01181.mcq-concept": 1,
+    "MCQ-TCP-01181.mcq-steps": 1
+  }
+}

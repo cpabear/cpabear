@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00205",
+  "hash": "0376cbcd6b13",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. Property passes under the will only if nothing else directs it, and an IRA whose beneficiary is the estate comes back under the will.\n\n**$600,000.** This counts only the residence and leaves out the IRA. A beneficiary designation decides who receives the account, and Pat named her estate, so the $300,000 IRA goes through probate and is distributed under the will.\n\n**$900,000.** This is the answer. The residence, titled in Pat's name alone with no survivorship or designation, passes under the will: $600,000. The IRA payable to Pat's estate does too: $300,000. Total $600,000 + $300,000 = $900,000. The TOD, POD, and insurance designations name other people.\n\n**$1,200,000.** This lets the will override the TOD and POD designations: $900,000 + $250,000 + $50,000 = $1,200,000. Accounts with those designations pass outside the will to the person named, here the niece and the daughter.\n\n**$1,600,000.** This adds every asset, including the $400,000 of life insurance. Proceeds payable to a named beneficiary pass under the policy to the son, not under the will.\n\nNaming the estate as an IRA beneficiary is usually a mistake: it puts the IRA through probate, and an estate is not a designated beneficiary, so the account often must be emptied faster than the children could have taken it.",
+      "followups": [
+        "What should Pat's IRA beneficiary form have said?",
+        "Are the TOD and POD accounts in Pat's gross estate?",
+        "What if a beneficiary form still names a former spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of control at death: beneficiary designations and survivorship come first, and the will governs only what is left.\n\nIn plain English, a will is the default instruction for a person's property, but many assets carry their own instructions. A retirement account, a life insurance policy, a bank account with a payable-on-death (POD) designation, and a brokerage account with a transfer-on-death (TOD) designation go straight to the person named, without probate, whatever the will says. Only property with no other instruction, or whose instruction points back to the estate, passes under the will.\n\nThe chapter's rules:\n\n| Asset | Passes under |\n|---|---|\n| Retirement accounts | The beneficiary designation |\n| Life insurance | The beneficiary designation on the policy |\n| Bank accounts | A POD designation |\n| Brokerage accounts | A TOD designation |\n| Other property | The will, unless jointly owned with survivorship |\n\n| Pat's asset | Directed by | Under the will |\n|---|---|---:|\n| Residence, sole name | Nothing else | $600,000 |\n| Brokerage account | TOD to niece | 0 |\n| Traditional IRA | Designation names the estate | 300,000 |\n| Life insurance | Designation names son | 0 |\n| Bank account | POD to daughter | 0 |\n| Total | | $900,000 |\n\nThe IRA is the twist: the designation controls, but it names the estate, so the IRA ends up under the will. See [Beneficiary Designations](/tcp/personal-financial-planning/#beneficiary-designations).",
+      "followups": [
+        "Does avoiding probate keep an asset out of the gross estate?",
+        "Why does the form control for a 401(k)?",
+        "When should a client review beneficiary designations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Residence.** Titled in Pat's name alone, with no survivorship or designation: passes under the will, $600,000.\n2. **Brokerage account.** TOD designation to the niece: passes outside the will.\n3. **Traditional IRA.** The designation names Pat's estate, so it passes through probate under the will: $300,000.\n4. **Life insurance.** The designation names her son: passes outside the will.\n5. **Bank account.** POD to her daughter: passes outside the will.\n6. **Add what passes under the will.** $600,000 + $300,000 = $900,000.\n\nAnswer: $900,000.\n\nExam tip: for each asset, ask whether anything other than the will names who gets it. If it names a person, the will does not reach it. If it names the estate, the will does.",
+      "followups": [
+        "What if the IRA named Pat's two children instead?",
+        "What if the brokerage account had no TOD designation?",
+        "Who receives the life insurance proceeds, and how?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00205.mcq-explain-choices": 1,
+    "MCQ-TCP-00205.mcq-concept": 1,
+    "MCQ-TCP-00205.mcq-steps": 1
+  }
+}

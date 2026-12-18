@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01054",
+  "hash": "4069ef14f492",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Physical; administrative.\" Controls are classified by what they are: cameras guard the physical environment, and a policy of access reviews is a procedure carried out by people.\n\n**Physical; administrative.** Physical controls protect the physical environment, and cameras belong with locked doors, guards, and badge readers. Administrative controls are policies, procedures, and people controls, and a policy of quarterly access reviews is a standard example. Both halves match.\n\n**Physical; technical.** The cameras are classified correctly, but the access review is not. The review uses a report from the ERP system, which tempts a candidate to call it technical. A technical control is built into technology, as a firewall or encryption is. Here managers do the controlling by reading the report and acting on it, under a policy, so the review is administrative.\n\n**Technical; administrative.** The access review is classified correctly, but the cameras are not. Cameras are electronic, so they can look like technical controls. Their purpose, though, is to watch the physical environment, the server room, so they are physical.\n\n**Technical; technical.** This makes both mistakes: it classifies each control by whether it uses technology rather than by what it protects or who carries it out.\n\n| Type | What it is | Examples |\n|---|---|---|\n| Physical | Controls over the physical environment | Locked doors, guards, cameras, badge readers |\n| Technical (logical) | Controls built into technology | Firewalls, encryption, access controls, IDS and IPS |\n| Administrative | Policies, procedures, and people controls | Security policies, training, background checks, access reviews |",
+      "followups": [
+        "Is a badge reader a physical or a technical control?",
+        "Why does a second identical firewall add little protection?",
+        "Is segregation of duties an administrative control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Defense in depth means relying on several layers of different controls, so that if one fails, others still protect the asset. To build layers that fail in different ways, it helps to know the three broad types of control. That classification is what this question tests.\n\nThe rule:\n\n- **Physical** controls protect the physical environment: locked doors, guards, cameras, badge readers.\n- **Technical (logical)** controls are built into technology: firewalls, encryption, access controls, IDS and IPS, anti-malware.\n- **Administrative** controls are policies, procedures, and people controls: security policies, training, background checks, segregation of duties.\n\nClassify a control by what it is and what it protects, not by whether it involves a device. Many physical controls are electronic, and many administrative controls rely on reports from a system.\n\nApplied to Illini Security: the cameras record who enters the server room, so they guard the physical environment and are physical. The quarterly access review is a policy that managers carry out, so it is administrative, even though they use an ERP report to do it. The chapter classifies a policy of quarterly access reviews the same way. By adding one physical and one administrative control around its financial data, Illini adds layers that fail in different ways from its technical controls, which is the point of defense in depth.\n\nThe chapter's section on [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth) covers the three types and how the layers fit together.",
+      "followups": [
+        "What are the layers of defense in depth, from outside in?",
+        "Is a background check a preventive or a detective control?",
+        "Why does encryption add more than a second firewall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01054.mcq-explain-choices": 1,
+    "MCQ-ISC-01054.mcq-concept": 1
+  }
+}

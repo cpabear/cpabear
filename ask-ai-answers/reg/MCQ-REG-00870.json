@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00870",
+  "hash": "10a0dce0b6a3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00870.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 35.0%. UDITPA values owned property at original cost and rented property at 8 times its annual rent: ($2,000,000 + 8 × $100,000) ÷ ($6,000,000 + 8 × $250,000) = $2,800,000 ÷ $8,000,000 = 35.0%.\n\n**33.3%.** This uses only owned property: $2,000,000 ÷ $6,000,000 = 33.3%. Rented property belongs in the property factor too, valued at 8 times its annual rent.\n\n**33.6%.** This adds the annual rent itself to owned property: ($2,000,000 + $100,000) ÷ ($6,000,000 + $250,000) = $2,100,000 ÷ $6,250,000 = 33.6%. One year's rent understates the value of rented property, which UDITPA values at 8 times the rent: $800,000 in State X and $2,000,000 everywhere.\n\n**35.0%.** This is the answer. State X property is $2,000,000 + $800,000 = $2,800,000, and property everywhere is $6,000,000 + $2,000,000 = $8,000,000, a ratio of 35.0%.\n\n**40.0%.** This values owned property at net book value: ($1,600,000 + $800,000) ÷ ($4,000,000 + $2,000,000) = $2,400,000 ÷ $6,000,000 = 40.0%. UDITPA values owned property at original cost, without subtracting depreciation.\n\nThe net book value line is there to distract. It is a real figure on Polar's books, but the property factor does not use it.",
+      "followups": [
+        "Is land included in the property factor?",
+        "What counts in the payroll factor?",
+        "How is the property factor used in the formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00870.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how UDITPA measures the property factor, one of the three factors in the traditional apportionment formula.\n\nIn plain English, the property factor asks what share of the company's real and tangible personal property is in the state. To compare owned and rented property on the same footing, UDITPA puts a value on each:\n\n| Property | Valued at |\n|---|---|\n| Owned property | Original cost, with no reduction for depreciation |\n| Rented property | 8 times the annual rent |\n\nThe factor is the average value of such property used in the state divided by the same property everywhere.\n\nApply it to Polar:\n\n| | State X | Everywhere |\n|---|---:|---:|\n| Owned property, at original cost | $2,000,000 | $6,000,000 |\n| Rented property, 8 × annual rent | 800,000 | 2,000,000 |\n| Total | $2,800,000 | $8,000,000 |\n\nThe property factor is $2,800,000 ÷ $8,000,000 = 35.0%. Net book value plays no part, and neither does the rent itself, only 8 times it.\n\nThe factor then joins the payroll and sales factors in the apportionment formula, which the state uses to take its share of business income. See [The traditional three-factor formula](/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula).",
+      "followups": [
+        "How is the sales factor measured for goods?",
+        "Are intangibles part of the property factor?",
+        "Do single sales factor states use the property factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00870.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right value for owned property.** Original cost, not net book value: $2,000,000 in State X and $6,000,000 everywhere.\n2. **Value the rented property.** 8 × annual rent: 8 × $100,000 = $800,000 in State X, and 8 × $250,000 = $2,000,000 everywhere.\n3. **Add to get the numerator.** $2,000,000 + $800,000 = $2,800,000.\n4. **Add to get the denominator.** $6,000,000 + $2,000,000 = $8,000,000.\n5. **Divide.** $2,800,000 ÷ $8,000,000 = 35.0%.\n\nThe answer is 35.0%.\n\nOn the exam, remember the two adjustments together: owned property at original cost, rented property at 8 times rent. Each wrong choice here skips one of them.",
+      "followups": [
+        "What if State X rent were $150,000?",
+        "What if State X owned property cost $3,000,000?",
+        "What if Polar's rent everywhere were $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00870.mcq-explain-choices": 1,
+    "MCQ-REG-00870.mcq-concept": 1,
+    "MCQ-REG-00870.mcq-steps": 1
+  }
+}

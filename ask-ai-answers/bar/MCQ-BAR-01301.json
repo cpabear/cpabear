@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01301",
+  "hash": "c5643254da99",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $204,000. Inventory fell by 2,000 units in Year 2, so absorption costing released $20,000 of fixed overhead deferred in Year 1, and its income is $20,000 lower than variable costing income of $224,000.\n\n**$194,000.** This subtracts the fixed overhead in all 3,000 units of beginning inventory, 3,000 × $10 = $30,000, from variable costing income. But 1,000 units remain at year-end, and they defer $10,000 of Year 2's fixed overhead. The difference depends on the net change in inventory, 2,000 units.\n\n**$204,000.** This is the answer. Each unit costs $25 + $10 = $35 under absorption costing, so cost of goods sold is 32,000 × $35 = $1,120,000. Sales of $1,600,000 less that cost and $276,000 of selling and administrative costs leave $204,000.\n\n**$224,000.** This is operating income under variable costing: contribution margin of 32,000 × ($50 - $28) = $704,000, less $300,000 of fixed overhead and $180,000 of fixed selling and administrative cost. Absorption costing expenses $320,000 of fixed overhead in Year 2 (32,000 × $10), $20,000 more.\n\n**$244,000.** This adds the $20,000 to variable costing income instead of subtracting it. Adding is right when production exceeds sales; here sales exceeded production, so deferred fixed overhead flowed out of inventory.\n\n| Fixed overhead expensed in Year 2 | Amount |\n|---|---:|\n| Variable costing: the year's total | $300,000 |\n| Absorption costing: 32,000 units sold × $10 | $320,000 |\n| Difference | $20,000 |",
+      "followups": [
+        "What if Year 1 had a different fixed overhead rate?",
+        "What would ending inventory cost under each method?",
+        "Which method shows higher income when inventory grows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of absorption and variable costing income when sales exceed production.\n\nThe idea: absorption costing holds part of each year's fixed overhead in ending inventory until the goods are sold. When a company sells more than it produces, it sells units made in an earlier year, and the fixed overhead deferred in them comes out of inventory into cost of goods sold. Absorption costing then expenses more fixed overhead than the year incurred, so its income is lower than variable costing income.\n\nThe rule: absorption income - variable income = change in inventory units × fixed overhead per unit, assuming the rate per unit is the same in beginning and ending inventory. Production above sales makes absorption income higher; sales above production makes it lower; over the life of the inventory both methods report the same total.\n\nApplied to Panda: fixed overhead is $300,000 ÷ 30,000 = $10 a unit in both years. Inventory fell from 3,000 to 1,000 units, a change of -2,000. Variable costing income is $224,000, so absorption income is $224,000 + (-2,000 × $10) = $204,000. Computed directly, absorption cost of goods sold is 32,000 × $35 = $1,120,000, and $1,600,000 - $1,120,000 - $276,000 = $204,000.\n\nThe chapter's [Worked Example: Kodiak Partners, Two Years](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years) follows the same reversal over two years.",
+      "followups": [
+        "How do I reconcile when the rate per unit changes?",
+        "Why do both methods match over the inventory's life?",
+        "What was Panda's Year 1 difference between the methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01301.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fixed overhead per unit.** $300,000 ÷ 30,000 produced = $10, the same in both years.\n2. **Absorption unit cost.** $25 + $10 = $35.\n3. **Gross profit.** Sales: 32,000 × $50 = $1,600,000. Cost of goods sold: 32,000 × $35 = $1,120,000. Gross profit: $480,000.\n4. **Selling and administrative.** (32,000 × $3) + $180,000 = $276,000.\n5. **Absorption income.** $480,000 - $276,000 = $204,000.\n6. **Check with the reconciliation.** Variable costing income: 32,000 × ($50 - $28) - $300,000 - $180,000 = $224,000. Inventory fell from 3,000 to 3,000 + 30,000 - 32,000 = 1,000 units, a drop of 2,000, so absorption income is 2,000 × $10 = $20,000 lower: $204,000.\n\nOperating income under absorption costing is $204,000. On the exam, decide the sign first: when inventory falls, absorption income is the lower one.",
+      "followups": [
+        "What is Panda's contribution margin per unit?",
+        "What if Panda had produced 32,000 units instead?",
+        "How much fixed overhead stays in ending inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01301.mcq-explain-choices": 1,
+    "MCQ-BAR-01301.mcq-concept": 1,
+    "MCQ-BAR-01301.mcq-steps": 1
+  }
+}

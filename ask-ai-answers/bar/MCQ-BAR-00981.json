@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00981",
+  "hash": "531917f72882",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00981.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Separating long-term liabilities from other liabilities.\" GASB 103 lists total liabilities, separating long-term liabilities from other liabilities, among the statement of net position elements the financial summary presents.\n\n**Separating governmental fund liabilities from proprietary fund liabilities.** The financial summary is drawn from the government-wide statements, so its columns are governmental activities and business-type activities, not fund types. Fund liabilities come from the fund statements.\n\n**Separating bonds from lease and subscription liabilities.** The kinds of long-term financing are described in MD&A's section on significant capital asset and long-term financing activity, and in the long-term liabilities note. The condensed summary shows long-term liabilities as one line.\n\n**Separating long-term liabilities from other liabilities.** This is the answer. Panda City's condensed statement of net position shows it: governmental activities report long-term liabilities of $42,500,000 and other liabilities of $3,500,000, for total liabilities of $46,000,000 in the current year.\n\n**Listing each major fund's liabilities in its own column.** Major funds are covered in the detailed analyses. The financial summary has columns for governmental and business-type activities, for the current and prior years.",
+      "followups": [
+        "How does the summary split total assets?",
+        "Which statement of activities items does the summary include?",
+        "Where are new bonds and leases described in MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00981.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the specific elements GASB 103 lists for the financial summary, MD&A's second section.\n\nThe idea: the financial summary is a condensed version of the government-wide statements, with this year beside last year. Condensed means few lines, but GASB 103 still asks for one split on each side of the statement of net position, so readers can see how much of the government is long-lived: capital assets among the assets, and long-term debt among the liabilities.\n\nThe rule: from the statement of net position, the financial summary presents, where applicable, total assets (separating capital assets from other assets), deferred outflows of resources, total liabilities (separating long-term liabilities from other liabilities), deferred inflows of resources, and net position by component. The columns are governmental and business-type activities, for the current and prior years.\n\n| Panda City, governmental activities | Current year | Prior year |\n|---|---:|---:|\n| Long-term liabilities | $42,500,000 | $40,000,000 |\n| Other liabilities | 3,500,000 | 3,200,000 |\n| Total liabilities | $46,000,000 | $43,200,000 |\n\nThe split comes from the government-wide statements, not from funds, and it stops at two lines; the detail of bonds, leases, and subscriptions belongs elsewhere. That is why the answer is separating long-term liabilities from other liabilities. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
+      "followups": [
+        "How is net position presented in the summary?",
+        "Are deferred inflows shown separately from liabilities?",
+        "What do the summary's columns represent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00981.mcq-explain-choices": 1,
+    "MCQ-BAR-00981.mcq-concept": 1,
+    "MCQ-BAR-00981.mcq-remember": 1
+  }
+}

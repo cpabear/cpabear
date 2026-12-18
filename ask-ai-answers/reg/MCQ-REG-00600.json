@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00600",
+  "hash": "2dfee617bd31",
+  "answers": [
+    {
+      "id": "MCQ-REG-00600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $1,000. Only the $40,000 Ana deposited in an IRA within 60 days escapes tax. The $10,000 the plan withheld was not rolled over, so it is taxable, and because Ana is 52 and no exception applies, it also bears the 10% additional tax: 10% × $10,000 = $1,000.\n\n**$0; $0.** This treats the whole $50,000 as rolled over. Ana deposited only the $40,000 she received. To roll over the whole distribution, she would have had to make up the $10,000 withheld from other funds, and she did not, so that part is taxable.\n\n**$10,000; $0.** This includes the right amount but misses the additional tax. Code 1 means Ana is under 59½ and the payer knows of no exception. The exception for leaving an employer applies only to a separation in or after the year the employee turns 55, and Ana is 52.\n\n**$10,000; $1,000.** This is the answer: $50,000 - $40,000 rolled over = $10,000 taxable, and 10% × $10,000 = $1,000 of additional tax.\n\n**$50,000; $5,000.** This ignores the rollover and taxes the whole gross distribution, with 10% × $50,000 = $5,000 of additional tax. The $40,000 deposited in a traditional IRA within 60 days is neither taxable nor subject to the additional tax.\n\nThe $10,000 withheld is not lost: it is credited against Ana's 2026 tax as a payment, like withholding from wages. Had the plan paid the money directly to her IRA as a direct rollover (code G), nothing would have been withheld or taxed.",
+      "followups": [
+        "How could Ana have avoided tax on the $10,000?",
+        "What if Ana had been 56 when she left?",
+        "What does code G in box 7 mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an employer plan pays an eligible rollover distribution to the participant instead of rolling it over directly.\n\nIn plain English: a direct rollover (code G) moves the money untouched and is not taxable. When the plan pays the participant instead, it must withhold 20%, and only what the participant deposits in an IRA or another plan within 60 days escapes tax. To roll over the whole distribution, the participant has to make up the withheld amount from other funds. Any part not rolled over is taxable, and if the participant is under 59½ (code 1 in box 7), it also bears the 10% additional tax unless an exception applies.\n\n| Piece of Ana's $50,000 | Rolled over? | Taxable | 10% additional tax |\n|---|---|---:|---:|\n| $40,000 paid to her and deposited in a traditional IRA | Yes, within 60 days | $0 | $0 |\n| $10,000 withheld | No | 10,000 | 1,000 |\n\nThe exception that might seem to help is separation from an employer's service in or after the year the employee turns 55, which applies to an employer plan but not an IRA. Ana is 52, so it does not apply.\n\nSo Ana includes $10,000 in gross income and owes $1,000 of additional tax. The $10,000 withheld is still credited against her 2026 tax as a payment. See [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
+      "followups": [
+        "Would a direct rollover have avoided the withholding?",
+        "Does the age-55 exception apply to IRA distributions?",
+        "How is the $10,000 withheld treated on her return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00600.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the distribution.** The plan withheld 20% of $50,000 = $10,000 and paid Ana $50,000 - $10,000 = $40,000.\n2. **Find what was rolled over.** She deposited the $40,000 in a traditional IRA within 60 days. She did not make up the $10,000 from other funds.\n3. **Compute the taxable amount.** $50,000 - $40,000 = $10,000. She has no basis in the plan, so none of it is tax free.\n4. **Test for the 10% additional tax.** Code 1 means under 59½ with no known exception. The separation-from-service exception needs a separation in or after the year she turns 55; at 52, she fails it.\n5. **Compute the additional tax.** 10% × $10,000 = $1,000.\n6. **Answer in the order asked.** $10,000; $1,000.\n\nThe $10,000 withheld also goes on the return as a payment against Ana's 2026 tax.\n\nOn the exam, when a plan pays a distribution to the participant, look for the 20% withheld: unless the facts say it was made up from other funds, that amount is the taxable piece.",
+      "followups": [
+        "What if Ana had deposited the full $50,000?",
+        "What if Ana were 59 when she left?",
+        "Does the additional tax apply to the amount rolled over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00600.mcq-explain-choices": 1,
+    "MCQ-REG-00600.mcq-concept": 1,
+    "MCQ-REG-00600.mcq-steps": 1
+  }
+}

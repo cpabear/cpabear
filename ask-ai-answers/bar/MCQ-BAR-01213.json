@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01213",
+  "hash": "42a879973d03",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,875,000: salaries of $2,500,000, supplies used of $315,000, lease amortization of $48,000, and lease interest of $12,000.\n\n**$2,845,000.** This subtracts the $15,000 decrease in supplies instead of adding it: $300,000 - $15,000 = $285,000 of supplies. When inventory falls, the city used more than it bought, $300,000 + $15,000 = $315,000, so the adjustment to the purchase-method expenditure is added.\n\n**$2,875,000.** This is the answer. Starting from the fund's expenditures of $2,500,000 + $300,000 + $240,000 + $40,000 + $12,000 = $3,092,000: remove the $240,000 capital outlay, add amortization of $240,000 ÷ 5 = $48,000, remove the $40,000 of principal, and add the $15,000 decrease in supplies. $3,092,000 - $240,000 + $48,000 - $40,000 + $15,000 = $2,875,000.\n\n**$2,915,000.** This leaves the $40,000 of lease principal in expenses: $2,875,000 + $40,000 = $2,915,000. Government-wide, principal payments reduce the lease liability. Only the interest is an expense.\n\n**$3,067,000.** This keeps the $240,000 capital outlay as an expense and records no amortization: $2,875,000 + $240,000 - $48,000 = $3,067,000. Government-wide, the lease is a capital asset, amortized at $48,000 a year over the five-year term.\n\nThe $12,000 of interest needs no adjustment: it was due and paid on December 31, so nothing was accrued at year-end.",
+      "followups": [
+        "How does the fund record the lease at commencement?",
+        "What if supplies inventory had risen by $15,000 instead?",
+        "What is the lease liability at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how governmental fund expenditures are converted to government-wide expenses, including a lease.\n\nThe idea: the fund recorded what it spent from current resources; the government-wide statements need the cost of resources used up. So each item where the two differ is adjusted.\n\n**The lease.** At commencement, the fund reports a capital outlay expenditure and an equal other financing source for the initial lease liability:\n\n```journal\nJan 1, Year 2\nDr. Expenditures (Capital Outlay)[xp] 240,000\nCr. Other Financing Sources (Lease)[ofs] 240,000\n```\n\nGovernment-wide, the same lease is a lease asset and a lease liability. The asset is amortized, and each payment's principal reduces the liability, so only amortization and interest are expenses.\n\n**Supplies.** The purchase method expensed everything bought. Accrual expenses what was used, so a decrease in inventory is added and an increase subtracted.\n\n| Adjustment | Amount |\n|---|--:|\n| Total fund expenditures | $3,092,000 |\n| Remove capital outlay (lease) | (240,000) |\n| Add amortization ($240,000 ÷ 5) | 48,000 |\n| Remove lease principal | (40,000) |\n| Add the decrease in supplies inventory | 15,000 |\n| Government-wide expenses | $2,875,000 |\n\nSalaries and the year-end interest payment are the same on both bases. See [Converting Fund Expenditures to Government-Wide Expenses](/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses).",
+      "followups": [
+        "Why is the lease reported as an other financing source?",
+        "How would accrued interest change the conversion?",
+        "What is the government-wide lease asset at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01213.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fund's expenditures.** $2,500,000 + $300,000 + $240,000 + $40,000 + $12,000 = $3,092,000.\n2. **Remove the capital outlay.** Government-wide, the lease is an asset: $3,092,000 - $240,000 = $2,852,000.\n3. **Add amortization.** $240,000 ÷ 5 = $48,000: $2,852,000 + $48,000 = $2,900,000.\n4. **Remove the principal.** It reduces the lease liability: $2,900,000 - $40,000 = $2,860,000.\n5. **Adjust supplies.** Inventory fell by $45,000 - $30,000 = $15,000, so the city used $315,000 while buying $300,000. Add the decrease: $2,860,000 + $15,000 = $2,875,000.\n6. **Leave the interest.** It was due and paid at year-end, so it is the same on both bases.\n7. **Check directly.** $2,500,000 + $315,000 + $48,000 + $12,000 = $2,875,000.\n\nThe answer is $2,875,000.\n\nOn the exam, check the direction of the supplies adjustment before adding: under the purchase method, an inventory decrease is added and an increase is subtracted.",
+      "followups": [
+        "What if the lease payment were due January 1 instead?",
+        "How would the consumption method change step 5?",
+        "What would depreciation adjustments look like for owned equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01213.mcq-explain-choices": 1,
+    "MCQ-BAR-01213.mcq-concept": 1,
+    "MCQ-BAR-01213.mcq-steps": 1
+  }
+}

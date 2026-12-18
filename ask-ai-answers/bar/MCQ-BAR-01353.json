@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01353",
+  "hash": "4633351b7ce2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400,000. A profit target stated as a percentage of sales grows with every sale, so it is subtracted from the contribution margin ratio rather than added to fixed costs.\n\n**$960,000.** This adds the target to the ratio, dividing $480,000 by 35% + 15% = 50%. The target takes 15 cents of each sales dollar for profit, so it leaves less, not more, to cover fixed costs: 20 cents.\n\n**$1,371,429.** This is breakeven sales, $480,000 ÷ 35%. At that level operating income is zero, not 15% of sales.\n\n**$2,228,571.** This fixes the target at 15% of last year's sales, $300,000, and computes ($480,000 + $300,000) ÷ 35%. But the target is 15% of the new sales level, which is higher than last year's. At $2,228,571, operating income would be $300,000, only about 13.5% of sales.\n\n**$2,400,000.** This is the answer. Each sales dollar keeps 15 cents as profit, leaving 35% - 15% = 20% to cover fixed costs, and $480,000 ÷ 20% = $2,400,000.\n\nThe check: $2,400,000 × 35% = $840,000 of contribution margin, less $480,000 of fixed costs, is $360,000, and $360,000 ÷ $2,400,000 = 15%. Last year's sales of $2,000,000 are not needed.",
+      "followups": [
+        "What if the 15% were net income after a 25% tax?",
+        "Why does a percentage target act like a variable cost?",
+        "Can a percentage target ever be out of reach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests profit targets stated as a percentage of sales. The idea: a target like \"operating income of 15% of sales\" is not a fixed amount. It grows with every sale, so it behaves like a variable cost: each sales dollar must first set aside its share of profit, and only what is left helps cover fixed costs.\n\nThe rule: required sales = fixed costs ÷ (CM ratio - target percentage). In units, the chapter's version is fixed costs ÷ (CM per unit - target % × price). An after-tax percentage target is first grossed up by dividing it by (1 - tax rate).\n\nApplied to Kodiak: the CM ratio is 35% and the target 15%, so each sales dollar has 20 cents left for fixed costs. Required sales are $480,000 ÷ 20% = $2,400,000, where operating income is $360,000, exactly 15% of sales. Treating the target as a fixed $300,000 based on last year's sales would give $2,228,571, which falls short, because the target rises as sales rise.\n\nSee [Targets Stated as a Percentage of Sales](/bar/business-analysis-prospective/planning-techniques#targets-stated-as-a-percentage-of-sales), where Panda Industries needs 20,000 lanterns to earn 10% of sales.",
+      "followups": [
+        "How do I state this target in units?",
+        "What if the target were net income after tax?",
+        "What happens if the target exceeds the CM ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01353.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the kind of target.** Operating income of 15% of sales grows with sales, so it acts like a variable cost.\n2. **Adjust the ratio.** 35% - 15% = 20% of each sales dollar is left for fixed costs.\n3. **Divide fixed costs.** $480,000 ÷ 20% = $2,400,000.\n4. **Check.** $2,400,000 × 35% = $840,000; $840,000 - $480,000 = $360,000; $360,000 ÷ $2,400,000 = 15%.\n5. **Ignore last year's sales.** The $2,000,000 is not part of the calculation.\n\nKodiak needs sales of $2,400,000. On the exam, subtract a percentage-of-sales target from the CM ratio, and add only fixed-dollar targets to fixed costs.",
+      "followups": [
+        "What sales give operating income of 10% of sales?",
+        "How would a 25% tax rate change the answer?",
+        "What is Kodiak's breakeven point in sales dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01353.mcq-explain-choices": 1,
+    "MCQ-BAR-01353.mcq-concept": 1,
+    "MCQ-BAR-01353.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01179",
+  "hash": "f963c7eefcfd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01179.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,000. A self-insurer recognizes the cost of loss events in the period they occur, including claims incurred but not reported (IBNR), and recognizes nothing for events that have not happened.\n\n**$55,000.** This is the self-insurance liability at December 31, Year 2 ($35,000 submitted plus $20,000 IBNR), not the expense. The expense covers all Year 2 care, including the $110,000 of Year 2 claims Sloth already paid during the year.\n\n**$145,000.** This counts the Year 2 claims that were paid ($110,000) and submitted ($35,000) but leaves out the $20,000 of IBNR claims. Employees received that care in Year 2, so its cost belongs in Year 2 even though no claim has been filed.\n\n**$150,000.** This is a cash-basis answer. The $150,000 paid includes $40,000 for Year 1 care, which was expensed in Year 1 when Sloth accrued it, and it leaves out the $55,000 of Year 2 care not yet paid.\n\n**$165,000.** This is the answer: $110,000 of Year 2 care paid, plus $35,000 submitted but unpaid, plus $20,000 IBNR.\n\nThe $170,000 Sloth expects for Year 3 belongs in no total. Choosing to bear a risk is not an obligation, and care not yet received is not a past event, so expected future claims are neither an expense nor a liability at December 31, Year 2.",
+      "followups": [
+        "What liability does Sloth report at December 31, Year 2?",
+        "Why are IBNR claims accrued before anyone files them?",
+        "Can Sloth accrue a reserve for expected Year 3 claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01179.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a self-insurer records. Self-insurance means the company bears its own risk rather than buying insurance. Choosing to bear a risk creates no obligation by itself; an obligation arises only when a loss event occurs.\n\nThe rule: once a loss event has occurred, the ordinary loss contingency rules apply. Claims for events before the balance sheet date are accrued when the loss is probable and reasonably estimable, including claims incurred but not reported (IBNR), where the event has happened but no claim has been filed. Nothing is accrued for future events, however likely.\n\nSo the expense for a year is the cost of that year's loss events. For Sloth, the loss events are the medical care employees received in Year 2:\n\n- Claims for Year 2 care already paid: $150,000 - $40,000 = $110,000. The $40,000 was Year 1 care, expensed in Year 1.\n- Claims submitted but unpaid: $35,000.\n- IBNR claims for Year 2 care: $20,000.\n\nThe total is $165,000. The liability account gives the same answer: ending liability of $55,000, plus payments of $150,000, less the beginning liability of $40,000, is $165,000. The $170,000 expected for Year 3 is ignored.\n\nThe chapter's section on [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance) shows the year-end entry for medical claims.",
+      "followups": [
+        "How does Sloth estimate claims nobody has submitted yet?",
+        "What entry records the year-end self-insurance accrual?",
+        "Does self-insuring a warehouse against fire create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01179.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the payments by year of care.** $150,000 paid - $40,000 for Year 1 care = $110,000 for Year 2 care.\n2. **Add Year 2 claims submitted but unpaid.** $110,000 + $35,000 = $145,000.\n3. **Add Year 2 claims incurred but not reported.** $145,000 + $20,000 = $165,000.\n4. **Exclude future claims.** The $170,000 expected for Year 3 has no past event behind it.\n5. **Check with the liability account.** Beginning $40,000 + expense $165,000 - payments $150,000 = ending $55,000, which is $35,000 + $20,000.\n\nExpense for Year 2 is $165,000. Exam habit: when a question asks for an expense, reconcile the liability account from its beginning to its ending balance.",
+      "followups": [
+        "What liability does Sloth report at December 31, Year 2?",
+        "What entry records the Year 2 claim payments?",
+        "Why is the $40,000 excluded from Year 2 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01179.mcq-explain-choices": 1,
+    "MCQ-FAR-01179.mcq-concept": 1,
+    "MCQ-FAR-01179.mcq-steps": 1
+  }
+}

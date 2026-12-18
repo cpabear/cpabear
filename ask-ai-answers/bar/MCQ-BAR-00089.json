@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00089",
+  "hash": "915d707b1453",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The cost per equivalent unit includes June's costs.\" Weighted average blends the cost carried in beginning inventory, which was incurred in June, with July's costs.\n\n**Equivalent units count only the work done in July.** This describes FIFO. FIFO leaves the work done on beginning inventory in June and counts only July's work. Weighted average counts all the work in the units completed and in ending inventory, whenever it was done.\n\n**The cost per equivalent unit excludes June's costs.** This also describes FIFO, which divides July's costs alone by July's work. Weighted average adds the costs carried in beginning inventory to July's.\n\n**The cost per equivalent unit includes June's costs.** This is the answer. Weighted average divides (beginning work in process cost + July's costs) by equivalent units that include the June work, so its cost per equivalent unit blends the two months.\n\n**Units completed exclude the units that were started in June.** This is true of neither method. Both count the beginning gallons among the units completed in July, because they were finished in July. The methods differ in how they treat the cost of beginning inventory and the work already done on it, not in the physical count.",
+      "followups": [
+        "Do both methods give the same total cost?",
+        "When do the two methods give nearly the same cost?",
+        "How do I get FIFO units from weighted average units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one thing that separates the weighted average and FIFO methods of process costing: how they treat beginning work in process.\n\nBoth methods follow the same five steps in the production cost report, and both count the same physical units. Beginning work in process is a batch of gallons that came into July partly done, carrying costs and work from June. The two methods disagree about whether that June work and cost belong in July's computation.\n\n| | Weighted average | FIFO |\n|---|---|---|\n| Equivalent units | Units completed + ending work in process: all the work in them, whenever done | Only the work done in July |\n| Numerator of the cost per unit | Beginning work in process cost + July's costs | July's costs only |\n| Cost per equivalent unit reflects | A blend of June and July | July alone |\n\nWeighted average treats beginning inventory's costs and work as if they belonged to July, so its cost per equivalent unit includes June's costs. FIFO keeps beginning inventory separate: it counts only the work done in July to finish those gallons, and divides only July's costs.\n\nThat is why the statement true of weighted average alone is that the cost per equivalent unit includes June's costs. The statements about counting only July's work and excluding June's costs describe FIFO, and both methods count the beginning gallons among the units completed in July. See [The Production Cost Report](/bar/business-analysis-historical/costing-methods#the-production-cost-report).",
+      "followups": [
+        "What are the five steps of a production cost report?",
+        "How are the beginning gallons costed under FIFO?",
+        "Which method better measures July's performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00089.mcq-explain-choices": 1,
+    "MCQ-BAR-00089.mcq-concept": 1,
+    "MCQ-BAR-00089.mcq-remember": 1
+  }
+}

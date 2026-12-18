@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01055",
+  "hash": "5357fe4f939c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $15,000. Under the cumulative earnings approach, a distribution is a return on the investment (operating) unless cumulative distributions, less amounts already classified as returns of investment, exceed cumulative equity in earnings. The current distribution, up to that excess, is a return of investment (investing).\n\n**$0; $45,000.** This treats the whole distribution as a return of investment because it is larger than Kodiak's $30,000 equity in Cub's Year 3 earnings. Even when distributions exceed earnings, only the excess, measured on a cumulative basis, is investing; the rest is still a return on the investment.\n\n**$20,000; $25,000.** This compares cumulative distributions of $115,000 with cumulative earnings of $90,000 and gets a $25,000 excess. It forgets to subtract the $10,000 of the Year 2 distribution already classified as a return of investment. That $10,000 was reported in investing in Year 2, so leaving it in would classify it as investing twice.\n\n**$30,000; $15,000.** This is the answer. Adjusted cumulative distributions are $115,000 - $10,000 = $105,000, which exceed cumulative earnings of $90,000 by $15,000. That $15,000 of the Year 3 distribution is investing, and the other $30,000 is operating.\n\n**$45,000; $0.** This treats the distribution as operating because Cub was profitable in Year 3. Current-year profit is not the test. Kodiak has now received $15,000 more, net of the earlier return of investment, than its cumulative share of Cub's earnings.\n\n| | Amount |\n|---|---:|\n| Cumulative distributions ($20,000 + $50,000 + $45,000) | $115,000 |\n| Less returns of investment in earlier years | (10,000) |\n| Adjusted cumulative distributions | 105,000 |\n| Cumulative equity in earnings ($50,000 + $10,000 + $30,000) | 90,000 |\n| Excess: investing part of the Year 3 distribution | $15,000 |",
+      "followups": [
+        "How does the indirect method treat Kodiak's Year 3 equity in earnings?",
+        "What does the nature of the distribution approach do differently?",
+        "Why was only $10,000 of the Year 2 distribution investing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an equity method investor classifies the cash distributions it receives. The idea: a distribution paid out of the investee's earnings is a return on the investment, like interest or dividends received, so it is operating. A distribution beyond what the investee has earned for the investor gives back part of the original investment, so it is investing.\n\nThe rule under the cumulative earnings approach: distributions are operating unless the investor's cumulative distributions received, less distributions classified as returns of investment in earlier periods, exceed its cumulative equity in earnings. When they do, the current distribution, up to that excess, is a return of investment and goes in investing. Subtracting the earlier returns of investment keeps a dollar from being classified as investing twice.\n\nApplied to Kodiak at the end of Year 3:\n\n- Cumulative distributions: $20,000 + $50,000 + $45,000 = $115,000.\n- Less the $10,000 already classified as investing in Year 2: $105,000.\n- Cumulative equity in earnings: $50,000 + $10,000 + $30,000 = $90,000.\n- Excess: $105,000 - $90,000 = $15,000.\n\nSo $15,000 of the Year 3 distribution is investing, and the remaining $30,000 is operating. The chapter explains both policy choices in [Distributions From Equity Method Investees](/far/financial-statement-presentation/statement-of-cash-flows#distributions-from-equity-method-investees).",
+      "followups": [
+        "When can Kodiak use the nature of the distribution approach?",
+        "What if Cub paid Kodiak $25,000 in Year 3 instead?",
+        "Does Kodiak subtract its equity in earnings under the indirect method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01055.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the distributions received.** $20,000 + $50,000 + $45,000 = $115,000.\n2. **Subtract earlier returns of investment.** $115,000 - $10,000 classified as investing in Year 2 = $105,000.\n3. **Total the equity in earnings.** $50,000 + $10,000 + $30,000 = $90,000.\n4. **Find the excess.** $105,000 - $90,000 = $15,000. This part of the Year 3 distribution is a return of investment, reported in investing.\n5. **The rest is operating.** $45,000 - $15,000 = $30,000.\n\nOperating $30,000; investing $15,000. Exam habit: under the cumulative earnings approach, always work from cumulative totals since the investment was acquired, and take out amounts already classified as investing.",
+      "followups": [
+        "How would the answer change if Year 3 earnings were $40,000?",
+        "Does Cub's $120,000 of net income matter here?",
+        "How does this distribution affect the indirect method adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01055.mcq-explain-choices": 1,
+    "MCQ-FAR-01055.mcq-concept": 1,
+    "MCQ-FAR-01055.mcq-steps": 1
+  }
+}

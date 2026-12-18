@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01722",
+  "hash": "d781c2079e40",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01722.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management's discussion and analysis. MD&A is the only RSI placed before the basic financial statements, and the basic financial statements open with the government-wide statement of net position.\n\n**The independent auditor's report.** The auditor's report does open the financial section, which is why it is tempting. But MD&A comes between it and the basic financial statements, so the report precedes MD&A, not the statement of net position.\n\n**The letter of transmittal.** The letter is in the introductory section, before the financial section begins. The mistake is to treat it as the same thing as MD&A. It is not RSI, it is not audited, and the auditor only reads it for material inconsistencies with the statements.\n\n**The general fund budgetary comparison schedule.** This is RSI, like MD&A, but it is presented after the notes with the pension and OPEB schedules. The mistake is assuming all RSI is presented together.\n\n**Management's discussion and analysis.** This is the answer. MD&A sits at the front of the financial section, right after the auditor's report and immediately before the basic financial statements.\n\nThe order of Panda City's report:\n\n| Order | Item | Classification |\n|---|---|---|\n| 1 | Letter of transmittal | Introductory section, not RSI |\n| 2 | Independent auditor's report | Start of the financial section |\n| 3 | MD&A | RSI |\n| 4 | Government-wide statements, fund statements, notes | Basic financial statements |\n| 5 | Budgetary comparison schedule | RSI |\n| 6 | Combining statements for nonmajor funds | Supplementary information |",
+      "followups": [
+        "Is the letter of transmittal covered by the audit?",
+        "Where does the statistical section fit in the ACFR?",
+        "How does supplementary information differ from RSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01722.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where MD&A sits in the annual comprehensive financial report (ACFR). The idea is that MD&A is management's guide to the financial statements, so it comes just before them, the way an introduction comes before a book's chapters.\n\nThe rule: the ACFR has three sections, introductory, financial, and statistical. The financial section runs in this order:\n\n1. The independent auditor's report.\n2. MD&A, which is RSI.\n3. The basic financial statements: the government-wide statements, the fund statements, and the notes.\n4. The other RSI, such as budgetary comparison schedules and pension and OPEB schedules.\n5. Supplementary information, such as combining statements for nonmajor funds.\n\nMD&A is the only RSI that comes before the basic financial statements. Every other RSI schedule follows the notes.\n\nApplied to Panda City: the government-wide statement of net position is the first basic financial statement, so the item that immediately precedes it is the last item before the basic statements, and that is MD&A. The auditor's report is one step earlier, the letter of transmittal is back in the introductory section, and the budgetary comparison schedule comes after the notes.\n\nThe chapter's section [Where MD&A Fits in the ACFR](/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr) shows the layout as a diagram and a table.",
+      "followups": [
+        "Why is MD&A placed before the basic statements?",
+        "What does the auditor do with combining statements?",
+        "Can the transmittal letter repeat what MD&A says?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01722.mcq-explain-choices": 1,
+    "MCQ-BAR-01722.mcq-concept": 1
+  }
+}

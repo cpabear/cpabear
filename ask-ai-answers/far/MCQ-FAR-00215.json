@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00215",
+  "hash": "a3a9421d7715",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Lower of cost or market; lower of cost and NRV.\" The test depends on the cost flow method: LIFO and the retail inventory method use lower of cost or market, and every other method uses lower of cost and net realizable value.\n\n**Lower of cost and NRV; lower of cost and NRV.** This applies the newer test to all inventory. ASC 330 moved most methods to lower of cost and NRV but kept lower of cost or market for inventory measured using LIFO or the retail inventory method, so the LIFO stoves stay under the older test.\n\n**Lower of cost and NRV; lower of cost or market.** This reverses the rule, putting the LIFO stoves under the newer test and the weighted-average tents under the older one.\n\n**Lower of cost or market; lower of cost and NRV.** This is the answer. The stoves are measured using LIFO, so they are carried at the lower of cost or market, where market is replacement cost limited by a ceiling (NRV) and a floor (NRV less a normal profit margin). The tents use weighted average, which, like FIFO and every other method except LIFO and retail, is carried at the lower of cost and NRV.\n\n**Lower of cost or market; lower of cost or market.** This applies the older test to all inventory. Only LIFO and the retail inventory method keep it, so the weighted-average tents compare cost with NRV.\n\nThe question also checks that \"respectively\" is read in order: the stoves first, then the tents.",
+      "followups": [
+        "How is market computed under lower of cost or market?",
+        "Which test applies to FIFO inventory?",
+        "Can one company use both tests at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which measurement rule applies to inventory after it is recorded at cost. Both rules share one idea: inventory should not be carried above what the company can recover by selling it. When the goods' utility falls below cost, through damage, obsolescence, or falling prices, the carrying amount comes down. ASC 330 uses two versions of the test, and the cost flow method decides which one applies.\n\n| Cost flow method | Measurement rule |\n|---|---|\n| LIFO or the retail inventory method | Lower of cost or market |\n| FIFO, average cost, and every other method | Lower of cost and net realizable value |\n\nNRV is the estimated selling price less the costs to complete and sell. Under lower of cost and NRV, compare cost with NRV and take the lower. Under lower of cost or market, market is replacement cost, but no higher than NRV (the ceiling) and no lower than NRV less a normal profit margin (the floor); compare that market with cost.\n\nPanda measures its stoves with LIFO, so they use lower of cost or market. Its tents use weighted average, so they use lower of cost and NRV. One company can apply both tests, because the rule follows the method used for each group of inventory. See [Subsequent Measurement](/far/assets/inventory#subsequent-measurement).",
+      "followups": [
+        "Can a write-down be reversed if prices recover?",
+        "What is net realizable value, exactly?",
+        "Does the retail method always use lower of cost or market?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00215.mcq-explain-choices": 1,
+    "MCQ-FAR-00215.mcq-concept": 1,
+    "MCQ-FAR-00215.mcq-remember": 1
+  }
+}

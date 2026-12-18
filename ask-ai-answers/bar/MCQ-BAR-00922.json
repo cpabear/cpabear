@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00922",
+  "hash": "42b98a394621",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,350,000. Net position is assets less liabilities, with investments at fair value: ($450,000 + $18,600,000 + $700,000) - ($90,000 + $310,000) = $19,750,000 - $400,000 = $19,350,000.\n\n**$16,750,000.** This reports the investments at cost: $450,000 + $16,000,000 + $700,000 - $400,000 = $16,750,000. Fiduciary funds generally report investments at fair value, $18,600,000.\n\n**$18,650,000.** This leaves out the $700,000 contribution receivable: $450,000 + $18,600,000 - $400,000 = $18,650,000. Fiduciary funds use the accrual basis, so contributions due from the county at year-end are assets.\n\n**$19,350,000.** This is the answer: total assets of $19,750,000 less total liabilities of $400,000. The same amount must be ending net position on the statement of changes in fiduciary net position.\n\n**$19,750,000.** This is total assets. Net position is what remains after the $90,000 of accounts payable and the $310,000 of benefits payable.\n\nThe investments' $16,000,000 cost is there to distract: the statement uses fair value.",
+      "followups": [
+        "How would the statement of changes tie to this amount?",
+        "What caption would a pension trust fund use instead?",
+        "Why aren't future OPEB benefits a liability here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to prepare a statement of fiduciary net position from a fund's balances.\n\nThe idea: the statement of fiduciary net position is a balance sheet for resources held for others. Assets less liabilities is net position, and for an OPEB trust fund that net position is labeled **restricted for OPEB**, because it is held for the plan's members.\n\nTwo measurement rules shape the numbers:\n\n- **Fair value.** Fiduciary funds generally report investments at fair value, not cost.\n- **Accrual basis.** Amounts due at year-end are recognized, such as contributions receivable from the employer and benefits payable to members.\n\nFor Grizzly County's OPEB trust fund at June 30, Year 2:\n\n| | Amount |\n|---|--:|\n| Cash | $450,000 |\n| Investments, at fair value | 18,600,000 |\n| Contributions receivable from the county | 700,000 |\n| Total assets | $19,750,000 |\n| Accounts payable | $90,000 |\n| Benefits payable | 310,000 |\n| Total liabilities | $400,000 |\n| Net position restricted for OPEB | $19,350,000 |\n\nThe $19,350,000 must also equal ending net position on the statement of changes in fiduciary net position. See [Statement of Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-fiduciary-net-position).",
+      "followups": [
+        "What gets reported in the statement of changes?",
+        "Where would a change in fair value appear?",
+        "Do custodial funds report net position too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00922.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the investments at fair value.** Use $18,600,000, not the $16,000,000 cost.\n2. **Total the assets.** Cash $450,000 + investments $18,600,000 + contributions receivable $700,000 = $19,750,000. The receivable counts because fiduciary funds use the accrual basis.\n3. **Total the liabilities.** Accounts payable $90,000 + benefits payable $310,000 = $400,000.\n4. **Subtract.** $19,750,000 - $400,000 = $19,350,000.\n\nThe answer is $19,350,000.\n\nOn the exam, treat a cost figure in parentheses beside investments as a signal: fiduciary funds use the fair value, and the cost is there to tempt.",
+      "followups": [
+        "What if the investments' fair value were $15,000,000?",
+        "What if the county had paid its contribution by June 30?",
+        "How does this net position tie to the statement of changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00922.mcq-explain-choices": 1,
+    "MCQ-BAR-00922.mcq-concept": 1,
+    "MCQ-BAR-00922.mcq-steps": 1
+  }
+}

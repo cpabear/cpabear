@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00758",
+  "hash": "be7c7c0a030a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $312,382: the full $60,000 fixed payment, including maintenance under Bear's election, discounted over the seven-year lease term at 8%, $60,000 × 5.206370.\n\n**$199,636.** This leaves out both the renewal period and the maintenance: $50,000 × 3.992710. The two-year renewal Bear is reasonably certain to exercise is part of the lease term, and Bear's election makes the maintenance part of the lease payments.\n\n**$239,563.** This measures the lease over the five-year noncancelable term only: $60,000 × 3.992710. Periods covered by a renewal option the lessee is reasonably certain to exercise are part of the lease term, so the term is 5 + 2 = 7 years.\n\n**$260,319.** This separates out the $10,000 of maintenance: $50,000 × 5.206370. Without an election, that would be right. But Bear elected, for this class of equipment, to treat each lease component and its related nonlease components as a single lease component, so the whole $60,000 is a lease payment.\n\n**$312,382.** This is the answer: $60,000 × 5.206370 = $312,382.\n\nThe 1% of sales is left out of every choice, correctly. It is a variable payment based on performance, not on an index or rate, so it is not a lease payment; Bear expenses it as incurred. The 10-year economic life matters for classifying the lease, not for measuring the liability.",
+      "followups": [
+        "What if the renewal rent were the market rent then?",
+        "How is the 1% of sales recorded each year?",
+        "What if Bear were not reasonably certain to renew?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three judgments a lessee makes when reading an agreement: the lease term, the components, and which variable payments count.\n\nThe idea: the lease liability should capture what Bear is committed to, or reasonably certain to, pay for the right to use the machine, over the period it is reasonably certain to use it. Payments that depend on how much Bear sells are not known in advance, so they stay out.\n\nThe rules:\n\n- **Lease term:** the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise.\n- **Components:** separate lease and nonlease components (such as maintenance) on a relative standalone price basis, unless the lessee elects, by class of asset, to treat each lease and its related services as a single lease component.\n- **Variable payments:** those based on an index or rate are lease payments; those based on usage or performance, such as a percentage of sales, are excluded and expensed as incurred.\n\n| Item | Treatment | Effect |\n|---|---|---|\n| 5-year term plus 2-year renewal, reasonably certain | Lease term of 7 years | Use the 7-period factor |\n| $10,000 maintenance, with the election | Part of the lease payment | Payment is $60,000 |\n| 1% of sales | Performance-based | Excluded, expensed as incurred |\n\nThe liability is $60,000 × 5.206370 = $312,382, at the incremental borrowing rate because the implicit rate is not readily determinable. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "followups": [
+        "What if the variable payment were tied to the CPI?",
+        "How would Bear allocate the payment without the election?",
+        "What right-of-use asset does Bear record at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00758.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** Five noncancelable years plus the two-year renewal Bear is reasonably certain to exercise: 7 years.\n2. **Set the payment.** Bear elected to combine components, so the maintenance stays in: the lease payment is the full $60,000.\n3. **Drop the sales-based rent.** The 1% of sales depends on performance, so it is excluded.\n4. **Pick the rate and factor.** The implicit rate is not readily determinable, so use the 8% incremental borrowing rate. Payments are at year-end over 7 periods: 5.206370.\n5. **Discount.** $60,000 × 5.206370 = $312,382.\n\nThe answer is $312,382.\n\nOn the exam, settle the term and the payment amount before you choose a factor. A table with factors for two different periods is a hint that the term is in question.",
+      "followups": [
+        "What interest expense does Bear report in Year 1?",
+        "What if the payments were made at the start of each year?",
+        "How does Bear expense the maintenance if it doesn't elect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00758.mcq-explain-choices": 1,
+    "MCQ-BAR-00758.mcq-concept": 1,
+    "MCQ-BAR-00758.mcq-steps": 1
+  }
+}

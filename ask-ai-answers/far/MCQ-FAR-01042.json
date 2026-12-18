@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01042",
+  "hash": "de9259f2d172",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $634,000. Current assets are items expected to be turned into cash, sold, or used up within one year, presented at their net amounts, and cash set aside for a long-term purpose is not among them.\n\n**$589,000.** This leaves out the $45,000 of trading securities: $634,000 - $45,000. Trading securities are held to be sold in the near term, so they are short-term investments, a current asset listed right after cash and cash equivalents.\n\n**$634,000.** This is the answer: cash in checking ($95,000), trading securities ($45,000), accounts receivable net of the allowance ($230,000 - $14,000 = $216,000), inventories ($260,000), and the prepaid rent for the first half of Year 3 ($18,000).\n\n**$648,000.** This reports accounts receivable at the gross $230,000, so it is $14,000 too high. Receivables are presented net of the allowance for credit losses, which is a contra account to receivables, often shown parenthetically on the face of the balance sheet.\n\n**$784,000.** This adds the $150,000 restricted for building the new plant. That cash cannot be used to pay current obligations, because it is set aside for a long-term purpose, so it is a noncurrent asset even though it is cash. The same reasoning keeps a bond sinking fund out of current assets.\n\nThe equipment ($400,000) is property, plant, and equipment, and no choice includes it.",
+      "followups": [
+        "Where does the restricted cash go on the balance sheet?",
+        "Why is prepaid rent a current asset?",
+        "What if the trading securities were AFS bonds held long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in current assets and at what amount.\n\n**The idea.** Current assets are the resources a company can draw on to pay its bills over the coming year. Lenders read the total as a measure of liquidity, so it should hold only items that will really be available, at the amounts the company expects to realize.\n\n**The rule.** Current assets are expected to be converted to cash, sold, or consumed within one year (or the operating cycle, if longer), and they are listed in order of liquidity: cash and cash equivalents, short-term investments such as trading securities, accounts receivable net of the allowance for credit losses, inventories, and prepaid expenses. Cash restricted for a long-term purpose is not a current asset, even though it is cash.\n\n**Applied here.** Grizzly's current assets are:\n\n| Item | Amount |\n|---|---:|\n| Cash in checking | $95,000 |\n| Trading securities | 45,000 |\n| Accounts receivable, net ($230,000 - $14,000) | 216,000 |\n| Inventories | 260,000 |\n| Prepaid rent | 18,000 |\n| Total current assets | $634,000 |\n\nThe $150,000 restricted for the plant is noncurrent because it cannot be spent on current operations, and the equipment is property, plant, and equipment.\n\nSee [Current Assets](/far/financial-statement-presentation/balance-sheet#current-assets).",
+      "followups": [
+        "How are cash equivalents different from short-term investments?",
+        "Is a bond sinking fund ever a current asset?",
+        "Where is prepaid rent for Year 4 reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each item whether it is current.** Cash in checking, trading securities, receivables, inventories, and the prepaid rent for January through June, Year 3, all turn into cash or get used up within a year.\n2. **Exclude the long-term items.** The $150,000 restricted for the plant is set aside for a long-term purpose, and the equipment is property, plant, and equipment.\n3. **Net the receivables.** $230,000 - $14,000 allowance = $216,000.\n4. **Add the current items.** $95,000 + $45,000 + $216,000 + $260,000 + $18,000 = $634,000.\n\nTotal current assets are $634,000. On the exam, check every contra account (the allowance here) and every line that says \"restricted\" before you add.",
+      "followups": [
+        "What would the current ratio be with $300,000 of current liabilities?",
+        "Is the allowance shown on the face of the balance sheet?",
+        "Where are trading securities listed among current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01042.mcq-explain-choices": 1,
+    "MCQ-FAR-01042.mcq-concept": 1,
+    "MCQ-FAR-01042.mcq-steps": 1
+  }
+}

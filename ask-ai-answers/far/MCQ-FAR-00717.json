@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00717",
+  "hash": "abfeea95aa76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $445,000: $600,000 + $80,000 + $15,000 - $250,000.\n\n**$345,000.** This also subtracts the $100,000 of board-designated gifts: $445,000 - $100,000. A board designation is an internal decision, not a donor restriction. Only a donor's restriction to a long-term purpose moves a contribution to financing, so the board-designated gifts remain operating inflows.\n\n**$415,000.** This subtracts the $15,000 increase in accounts payable instead of adding it: $600,000 + $80,000 - $15,000 - $250,000. A larger payables balance means some expenses were recorded but not yet paid in cash, so the increase is added back.\n\n**$445,000.** This is the answer. Start with the $600,000 change in total net assets, add back the noncash depreciation ($80,000) and the increase in payables ($15,000), and subtract the $250,000 endowment gift, which belongs in financing activities.\n\n**$695,000.** This leaves the endowment gift in operating activities: $445,000 + $250,000. Contributions that donors restrict to an endowment or to buying long-lived assets are financing inflows, so the indirect method takes them out of the change in net assets.\n\nThe $250,000 then appears in financing activities as proceeds from contributions restricted for endowment, and the $100,000 stays in operating activities.",
+      "followups": [
+        "Where exactly does the $250,000 appear in the cash flow statement?",
+        "What if the donor had restricted the $100,000 to the building?",
+        "How would a decrease in accounts payable change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indirect method for an NFP. A business starts from net income; an NFP starts from the change in total net assets, its counterpart. The reconciliation then does the usual work, plus one NFP step:\n\n1. **Add back noncash expenses**, such as depreciation.\n2. **Adjust for changes in operating assets and liabilities.** An increase in accounts payable is added, because expenses were recorded without paying cash.\n3. **Subtract contributions restricted by donors for long-term purposes.** They are included in the change in net assets, but their cash belongs in financing activities, so the reconciliation takes them out.\n\nThe key word in step 3 is donors. A gift restricted by a donor to an endowment or to acquiring long-lived assets moves to financing. A gift the board designates for a building has no donor restriction. The board can change its mind, so the gift is unrestricted, and its cash stays in operating activities.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Change in total net assets | $600,000 |\n| Add: depreciation | 80,000 |\n| Add: increase in accounts payable | 15,000 |\n| Less: contribution restricted to permanent endowment | (250,000) |\n| Net cash provided by operating activities | $445,000 |\n\nThe board-designated $100,000 is left alone. See [Indirect Method](/far/specialized-reporting/not-for-profit-accounting#indirect-method).",
+      "followups": [
+        "Why don't board designations move cash to financing?",
+        "What if the donor restricted the gift to a building instead?",
+        "Do realized gains on investments get subtracted too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the change in total net assets.** $600,000.\n2. **Add back noncash expenses.** Depreciation reduced net assets without using cash: $600,000 + $80,000 = $680,000.\n3. **Adjust for operating liabilities.** Payables rose by $15,000, so that much expense went unpaid: $680,000 + $15,000 = $695,000.\n4. **Remove long-term donor-restricted contributions.** The $250,000 gift restricted to a permanent endowment is a financing inflow: $695,000 - $250,000 = $445,000.\n5. **Leave the board-designated gifts in.** The $100,000 has no donor restriction, so it stays in operating activities.\n\nNet cash provided by operating activities is $445,000, and the $250,000 appears in financing activities.\n\nOn the exam, check each contribution for who imposed the limit. A donor's restriction to endowment or long-lived assets comes out; a board's designation stays in.",
+      "followups": [
+        "What would financing activities show for Bruin?",
+        "How would a $15,000 decrease in payables change this?",
+        "Is the $100,000 a contribution without donor restrictions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00717.mcq-explain-choices": 1,
+    "MCQ-FAR-00717.mcq-concept": 1,
+    "MCQ-FAR-00717.mcq-steps": 1
+  }
+}

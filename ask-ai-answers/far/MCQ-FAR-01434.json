@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01434",
+  "hash": "d0f178f59b66",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 37.0%. To restate a LIFO company's gross profit margin to FIFO, subtract the increase in the LIFO reserve from LIFO cost of goods sold.\n\n**33.0%.** This adds the $40,000 increase in the reserve to cost of goods sold: ($2,000,000 - $1,340,000) ÷ $2,000,000. A growing reserve means FIFO inventory grew by more than LIFO inventory, so FIFO kept more cost on the balance sheet and charged less to cost of goods sold.\n\n**35.0%.** This is the margin Bear reports under LIFO: ($2,000,000 - $1,300,000) ÷ $2,000,000. It is right for Bear's own statements, but the analyst wants a figure comparable with FIFO competitors, so cost of goods sold has to be restated.\n\n**37.0%.** FIFO cost of goods sold is $1,300,000 - ($120,000 - $80,000) = $1,260,000. Gross profit is $2,000,000 - $1,260,000 = $740,000, and $740,000 ÷ $2,000,000 = 37.0%.\n\n**41.0%.** This subtracts the whole ending reserve: $1,300,000 - $120,000 = $1,180,000. The reserve is the cumulative difference between FIFO and LIFO inventory, built up over all the years Bear has used LIFO. Only this year's change, $40,000, flowed through Year 2's cost of goods sold.\n\nThe lower LIFO margin is what the chapter predicts: with rising prices, LIFO charges the newest, highest costs to cost of goods sold. The $400,000 of ending inventory is not needed for the margin, though it would be needed to restate inventory turnover or the current ratio.",
+      "followups": [
+        "What is Bear's ending inventory on a FIFO basis?",
+        "How does a shrinking reserve affect FIFO cost of goods sold?",
+        "Does LIFO raise or lower Bear's inventory turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an inventory cost flow method changes the ratios, and how analysts undo the difference. When prices are rising and quantities are not falling, LIFO charges the newest, highest costs to cost of goods sold. A LIFO company therefore reports higher cost of goods sold and lower margins than an identical FIFO company.\n\nThe tool for restating is the LIFO reserve, the difference between inventory at FIFO and at LIFO. Two rules follow:\n\n- FIFO inventory = LIFO inventory + LIFO reserve.\n- FIFO cost of goods sold = LIFO cost of goods sold - increase in the LIFO reserve during the year.\n\nThe second rule works because the reserve grows by exactly the cost that FIFO keeps in inventory and LIFO sends to cost of goods sold.\n\nApplied to Bear: the reserve rose from $80,000 to $120,000, an increase of $40,000. FIFO cost of goods sold is $1,300,000 - $40,000 = $1,260,000, gross profit is $2,000,000 - $1,260,000 = $740,000, and the FIFO gross profit margin is $740,000 ÷ $2,000,000 = 37.0%, against 35.0% as reported. The two points of difference come from the cost flow assumption, not from better pricing or buying.\n\nThe chapter's section on [Inventory Methods and the Ratios](/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios) shows the same restatement for inventory turnover.",
+      "followups": [
+        "How does LIFO affect the current ratio?",
+        "What if the LIFO reserve had decreased during Year 2?",
+        "Would net profit margin also rise on a FIFO basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01434.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in the reserve.** $120,000 - $80,000 = $40,000 increase.\n2. **Restate cost of goods sold to FIFO.** $1,300,000 - $40,000 = $1,260,000.\n3. **Compute FIFO gross profit.** $2,000,000 - $1,260,000 = $740,000.\n4. **Divide by net sales.** $740,000 ÷ $2,000,000 = 37.0%.\n5. **Compare with LIFO.** The reported margin is ($2,000,000 - $1,300,000) ÷ $2,000,000 = 35.0%, so the restatement adds 2.0 points.\n\nThe FIFO gross profit margin is 37.0%. On the exam, remember that the reserve's change adjusts cost of goods sold, while the reserve's balance adjusts inventory.",
+      "followups": [
+        "Would FIFO raise Bear's net income too?",
+        "How would the reserve change if prices fell?",
+        "Why does a growing reserve lower FIFO cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01434.mcq-explain-choices": 1,
+    "MCQ-FAR-01434.mcq-concept": 1,
+    "MCQ-FAR-01434.mcq-steps": 1
+  }
+}

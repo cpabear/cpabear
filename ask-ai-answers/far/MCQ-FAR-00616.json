@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00616",
+  "hash": "9df32b6e04be",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overstated; no effect.\" The rent error is a counterbalancing error: it understated Year 1 income and overstated Year 2 income by the same $22,000, so by December 31, Year 2, retained earnings is right.\n\n**Understated; understated.** This describes Year 1. Bear charged all $24,000 to Year 1, though only December's $2,000 belonged there, so Year 1 expense was $22,000 too high and Year 1 income and retained earnings $22,000 too low. The question asks about Year 2, when the error reverses.\n\n**Understated; no effect.** This gets retained earnings right but turns Year 2 income the wrong way. Year 2 used the warehouse from January through November without bearing any rent, so Year 2 expense is too low and income too high.\n\n**Overstated; no effect.** This is the answer. The $24,000 × 11/12 = $22,000 of rent for January through November belongs to Year 2, and Year 2 recorded none of it, so Year 2 net income is overstated by $22,000. That overstatement offsets the $22,000 understatement of Year 1, so retained earnings at December 31, Year 2, is correct.\n\n**Overstated; overstated.** This sees the Year 2 overstatement but forgets that Year 2 began with retained earnings understated by $22,000. The two cancel by the end of Year 2.",
+      "followups": [
+        "What were the effects at December 31, Year 1?",
+        "What entry corrects this if found during Year 2?",
+        "How much rent expense belongs to Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a counterbalancing error caused by a missed deferral.\n\nWhen Bear pays rent in advance, part of the payment buys use of the warehouse in the next year. Under the accrual basis, that part is prepaid rent, an asset, until the months arrive. Charging the whole payment to expense moves cost into the wrong year. One year bears too much expense and the next too little, so the misstatement of income reverses, and retained earnings is right again once the second year is closed.\n\n| Item | Year 1 | Year 2 |\n|---|---|---|\n| Rent expense | Overstated $22,000 | Understated $22,000 |\n| Net income | Understated $22,000 | Overstated $22,000 |\n| Retained earnings, end of year | Understated $22,000 | Correct |\n| Prepaid rent, end of year | Understated $22,000 | Correct |\n\nBear's payment covered December, Year 1, through November, Year 2. Only $24,000 × 1/12 = $2,000 belonged to Year 1; the other $22,000 belonged to Year 2. With no adjustment, Year 2 recorded none of its rent, so Year 2 net income is overstated, and by the end of Year 2 that has cancelled the Year 1 understatement in retained earnings. See [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
+      "followups": [
+        "How would comparative statements for Years 1 and 2 show this?",
+        "Does a missed accrual counterbalance the same way?",
+        "When does an error not counterbalance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00616.mcq-explain-choices": 1,
+    "MCQ-FAR-00616.mcq-concept": 1,
+    "MCQ-FAR-00616.mcq-remember": 1
+  }
+}

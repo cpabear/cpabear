@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00412",
+  "hash": "4b684f338498",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The 2026 recapture brought Pat's amount at risk back to zero, the $10,000 contribution raises it to $10,000, and that limits the $23,000 of 2027 losses and deductions he has from Panda.\n\n**$0.** This leaves the amount at risk $15,000 below zero, so the $10,000 contribution only brings it to -$5,000. The recapture already restored the amount at risk to zero at the end of 2026, so Pat starts 2027 at zero, not below it.\n\n**$8,000.** This treats the recaptured $15,000 as gone for good, so only the $8,000 loss is tested against $10,000 at risk. The amount recaptured becomes a deduction from Panda in 2027, alongside the $8,000 loss.\n\n**$10,000.** This is the answer. Amount at risk: $0 + $10,000 contribution = $10,000. Losses and deductions from Panda: $8,000 rental loss + $15,000 carried from the recapture = $23,000. $10,000 clears the at-risk limit, and $23,000 - $10,000 = $13,000 is suspended under §465.\n\n**$23,000.** This lets the recaptured $15,000 skip the at-risk limit. The deduction carried to 2027 is allowed only to the extent Pat is at risk that year.\n\nBasis is not the constraint here: Pat's outside basis of $25,000 + $10,000 = $35,000 covers the $8,000 loss, and the recaptured amount already reduced basis when it was first deducted. What clears the at-risk limit still faces the passive activity rules, because Pat is a limited partner in a rental activity.",
+      "followups": [
+        "What if Pat had contributed $25,000 instead?",
+        "How is the $13,000 suspended loss released later?",
+        "Why doesn't the recaptured amount reduce basis again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens the year after at-risk recapture.\n\nRecapture under §465(e) is a matter of timing. When the amount at risk falls below zero, the owner includes the deficit in income, which restores the amount at risk to zero. The amount included is then treated as a deduction from the same activity in the next year, where it must clear the at-risk limit again. The owner gives the deduction back now and can take it again when more is at risk.\n\nSo in the next year, the recaptured amount joins that year's own losses, and both are measured against the amount at risk:\n\n| Pat's 2027 at-risk test | Amount |\n|---|---:|\n| Amount at risk at the start (restored by recapture) | $0 |\n| Cash contributed | 10,000 |\n| Amount at risk | $10,000 |\n| 2027 rental loss | $8,000 |\n| Deduction carried from the recapture | 15,000 |\n| Losses and deductions to test | $23,000 |\n| Clears the at-risk limit | $10,000 |\n\nThe other $13,000 stays suspended under §465 until Pat's amount at risk rises again. Outside basis does not get in the way, because the $10,000 contribution brings it to $35,000.\n\nThe $10,000 that clears is not yet deductible for certain: Pat is a limited partner in a rental activity, so the passive activity rules come next. See [When the Amount at Risk Goes Negative](/tcp/entity-tax-compliance/how-to-review-basis-schedules#when-the-amount-at-risk-goes-negative).",
+      "followups": [
+        "Would a nonrecourse loan to Panda raise Pat's amount at risk?",
+        "How do the passive rules treat this $10,000?",
+        "What is Pat's amount at risk at the end of 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00412.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start the amount at risk at zero.** The 2026 recapture restored it from -$15,000 to $0.\n2. **Add the contribution.** $0 + $10,000 = $10,000. Pat's share of liabilities did not change.\n3. **List the losses and deductions from Panda.** The $8,000 rental loss for 2027 and the $15,000 deduction carried from the recapture: $8,000 + $15,000 = $23,000.\n4. **Apply the at-risk limit.** $10,000 clears; $23,000 - $10,000 = $13,000 is suspended under §465.\n5. **Check basis.** $25,000 + $10,000 = $35,000 covers the $8,000 loss. The recaptured amount reduced basis when it was first deducted, so it does not reduce basis again.\n\nAnswer: $10,000.\n\nAfter a recapture, write the carried deduction into the next year's list of losses before you test anything. Forgetting it, or letting it skip the test, accounts for two of the wrong choices.",
+      "followups": [
+        "What if Pat's 2027 rental income were $8,000?",
+        "What if Pat contributed nothing in 2027?",
+        "What if Pat's 2027 rental loss were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00412.mcq-explain-choices": 1,
+    "MCQ-TCP-00412.mcq-concept": 1,
+    "MCQ-TCP-00412.mcq-steps": 1
+  }
+}

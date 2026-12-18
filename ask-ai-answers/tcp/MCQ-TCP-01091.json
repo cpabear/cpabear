@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01091",
+  "hash": "ac88e99f170c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,800. A PTET election moves the state tax from the owner's capped itemized deduction to the entity's own deduction, which reduces the income that passes through to the owner.\n\n**$0.** This treats the election as a wash, since the state tax is the same and only the payer changes. The federal difference is where the deduction lands. Polar deducts the $40,000 in computing its income, outside the SALT cap, so Lee's pass-through income falls by $40,000.\n\n**$8,400.** This applies the 21% corporate rate to the $40,000. Polar is an S corporation and pays no federal income tax; its deduction reduces Lee's share of income, which is taxed at Lee's 37% rate.\n\n**$11,100.** This is 37% × $30,000, which assumes Lee was already deducting $10,000 of the state income tax under the cap. But Lee's $15,000 of property tax alone fills the $10,000 cap, so without the election none of the state income tax is deductible, and the election adds the full $40,000.\n\n**$14,800.** This is the answer. Lee's cap is at the $10,000 floor: modified AGI of $900,000 is $395,000 over the $505,000 threshold, and 30% × $395,000 = $118,500 more than wipes out the $30,400 of the cap above the floor. With the election, Lee's income falls by $40,000, the SALT deduction stays at $10,000, and the saving is 37% × $40,000 = $14,800.\n\nA closing note: owners whose income phases the cap down to the floor gain the most from a PTET election.",
+      "followups": [
+        "What would Lee's SALT cap be at $600,000 of modified AGI?",
+        "Why can a C corporation deduct all its state taxes?",
+        "When does the SALT cap return to $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why PTET elections remain valuable. The idea: an individual owner's state income tax on pass-through income is an itemized deduction squeezed by the SALT cap, but the same tax paid by the entity is a business deduction that the cap does not reach.\n\nThe rule: for 2026, the SALT cap is $40,400, reduced by 30% of modified AGI above $505,000, but not below $10,000. Many states let partnerships and S corporations elect to pay the state tax at the entity level, deduct it federally, and give the owners a credit, and OBBBA did not restrict these elections.\n\nApplied to Lee: modified AGI of $900,000 is $395,000 over the threshold, and 30% of that, $118,500, drives the cap down to the $10,000 floor. Lee's $15,000 property tax already fills it, so the $40,000 of state income tax on Polar's income does Lee no good as an itemized deduction. With the election, Polar deducts the $40,000, Lee's share of income falls to $760,000, and the state credit covers Lee's tax on it. At 37%, that saves $14,800, while the total state tax does not change.\n\nSee [Pass-Through Entity Taxes](/tcp/entity-tax-planning/tax-planning-for-c-corporations#pass-through-entity-taxes).",
+      "followups": [
+        "Would the election help if Lee's modified AGI were $400,000?",
+        "Why does a C corporation not need a PTET election?",
+        "How does the cap's floor change for 2030?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01091.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Lee's SALT cap.** Modified AGI over the threshold: $900,000 - $505,000 = $395,000. Reduction: 30% × $395,000 = $118,500. Cap: $40,400 - $118,500 is below $10,000, so the cap is the $10,000 floor.\n2. **Without the election.** State income tax: 5% × $800,000 = $40,000. SALT paid: $40,000 + $15,000 = $55,000. Deductible: $10,000.\n3. **With the election.** Polar pays and deducts the $40,000, so Lee's share of income falls to $760,000. Lee's SALT paid is the $15,000 property tax, and the deduction is still $10,000.\n4. **Compare taxable income.** Lee's income is $40,000 lower, and itemized deductions are unchanged.\n5. **Compute the saving.** 37% × $40,000 = $14,800.\n\nThe answer is $14,800. On the exam, find the owner's cap first; if other taxes already fill it, the whole PTET deduction is a gain.",
+      "followups": [
+        "What if Lee paid no property tax?",
+        "How does the 30% phase-down work near the floor?",
+        "What is the 2026 SALT cap with no phase-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01091.mcq-explain-choices": 1,
+    "MCQ-TCP-01091.mcq-concept": 1,
+    "MCQ-TCP-01091.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00343",
+  "hash": "aed0c85faaa8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Without an election to close the books, Kodiak allocates income per share, per day, and Sam is treated as owning his shares on the day of the sale.\n\n**$75,000.** This is half of the $150,000 actually earned through April 10, the result of closing the books. Kodiak and its shareholders did not make that election, so the per-day method applies.\n\n**$99,000.** This counts only the 99 days before the sale: $1,000 × 99. The seller is treated as owning the stock on the day of the sale, so Sam's period runs through April 10, the 100th day.\n\n**$100,000.** This is the answer. Kodiak earns $730,000 / 365 = $2,000 a day, and Sam's 500 of 1,000 shares carry half of it, $1,000 a day. For days 1 through 100, he is allocated $1,000 × 100 = $100,000.\n\n**$365,000.** This is half of the full year's income, as if Sam had owned his shares all year. Pat owned them for the 265 days after the sale, and that $265,000 is allocated to Pat.\n\nDana's $365,000 share is not affected by Sam's sale. The $150,000 earned through April 10 would matter only if the books were closed.",
+      "followups": [
+        "When is closing the books allowed?",
+        "How does the $100,000 affect Sam's gain on the sale?",
+        "Who reports the income for the rest of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation allocates a year's income when a shareholder sells stock partway through the year.\n\nIn plain English, each share earns an equal slice of each day's income, and whoever owns the share that day gets the slice. The seller keeps the slice for the day of the sale.\n\nThe rules:\n\n- **Default: per share, per day.** Each item is spread evenly over the days of the year and over the shares outstanding each day.\n- **The sale day.** The selling shareholder is treated as owning the stock on the day of the sale.\n- **Election to close the books.** If the seller's entire interest ends, the corporation and all affected shareholders may elect to allocate actual results to the periods before and after the sale.\n\n| Item | Amount |\n|---|---:|\n| Kodiak's income per day ($730,000 / 365) | $2,000 |\n| Sam's share per day (500 of 1,000 shares) | $1,000 |\n| Sam's days (January 1 through April 10) | 100 |\n| Allocated to Sam | $100,000 |\n| Allocated to Pat (265 days) | $265,000 |\n\nSam's entire interest ended, so the books could have been closed, which would have given him half of the $150,000 actually earned through April 10, or $75,000. No one elected it, so the answer is $100,000. See [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
+      "followups": [
+        "Why would Sam prefer to close the books here?",
+        "Does the per-day rule apply to losses too?",
+        "How does the allocation affect Pat's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00343.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for an election.** No one elected to close the books, so income is allocated per share, per day.\n2. **Find the daily income.** $730,000 / 365 = $2,000 a day.\n3. **Find Sam's share per day.** 500 / 1,000 = 50%: $2,000 × 50% = $1,000 a day.\n4. **Count Sam's days.** The seller owns the stock on the day of the sale, so Sam counts January 1 through April 10: 100 days.\n5. **Compute Sam's allocation.** $1,000 × 100 = $100,000.\n6. **Check Pat's share.** $1,000 × (365 - 100) = $265,000, and $100,000 + $265,000 = $365,000, half of the year's income.\n\nAnswer: $100,000.\n\nWatch the sale day. It goes to the seller, so the seller's day count equals the sale date's day number.",
+      "followups": [
+        "What if Sam had sold on the 200th day?",
+        "What is Dana's allocation for 2026?",
+        "How would a loss for the year be allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00343.mcq-explain-choices": 1,
+    "MCQ-TCP-00343.mcq-concept": 1,
+    "MCQ-TCP-00343.mcq-steps": 1
+  }
+}

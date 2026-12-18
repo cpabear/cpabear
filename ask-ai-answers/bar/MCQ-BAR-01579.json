@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01579",
+  "hash": "0d2496a88d68",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $192,000. Each cash flow is translated at the rate when it occurred, and the financing section holds only the borrowing and the dividends.\n\n**$88,000.** This includes the equipment purchase: $192,000 less £80,000 × $1.30 = $104,000 leaves $88,000. Buying equipment is an investing activity, so it belongs in the investing section, not in financing.\n\n**$180,000.** This translates the net financing inflow of £150,000 (£200,000 - £50,000) at the $1.20 year-end rate. The year-end rate is for balances, such as ending cash. Cash flows take the rates when they happened.\n\n**$189,000.** This translates the £150,000 at the $1.26 weighted-average rate. An average may be used when the result is substantially the same as using actual rates, as for operating cash spread evenly over the year. The loan and the dividends each happened on one day, at rates of $1.27 and $1.24, so the average does not fit.\n\n**$192,000.** This is the answer. The loan brought in £200,000 × $1.27 = $254,000, and the dividends paid out £50,000 × $1.24 = $62,000: $254,000 - $62,000 = $192,000.\n\nThe other lines fall into place the same way. Operating cash flows are £120,000 × $1.26 = $151,200, and the investing outflow is $104,000. The effect of exchange rate changes on cash is a separate line in the reconciliation, not part of any activity.",
+      "followups": [
+        "How is the effect of exchange rates on cash computed?",
+        "Why can't the statement come from translated balance sheet changes?",
+        "What amount would Cub report for investing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a foreign subsidiary's statement of cash flows is translated.\n\nThe idea in plain English: a cash flow statement reports what actually moved, so each flow should be stated in dollars at the rate of the day it moved. You cannot just take changes in the translated balance sheet, because every dollar change mixes real cash flows with the effect of the rate change.\n\nThe rule: each cash flow is translated at the exchange rate when it occurred. An appropriately weighted average rate may be used if the result is substantially the same, which fits flows spread evenly over the year, such as operating receipts. The effect of exchange rate changes on cash held in foreign currency is reported as a separate line in the reconciliation of the change in cash. It is not an operating, investing, or financing activity, because no cash moved.\n\nApplied here: Cub's financing activities are the bank loan and the dividends to Bear. Each happened on one date, so each takes that date's rate: £200,000 × $1.27 = $254,000 in, and £50,000 × $1.24 = $62,000 out, for net financing inflows of $192,000. The equipment purchase is an investing activity at $1.30, and the operating cash flows, which came in evenly, take the $1.26 average.\n\nSee [Translating the Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translating-the-statement-of-cash-flows).",
+      "followups": [
+        "How is the effect of exchange rate changes reported?",
+        "What rate applies to Cub's operating cash flows?",
+        "Why is no cash flow translated at the year-end rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01579.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the financing flows.** The bank loan (inflow) and the dividends to Bear (outflow). The equipment purchase is investing.\n2. **Translate the loan at its date's rate.** £200,000 × $1.27 = $254,000.\n3. **Translate the dividends at their date's rate.** £50,000 × $1.24 = $62,000.\n4. **Net them.** $254,000 - $62,000 = $192,000.\n\nNet cash provided by financing activities is $192,000. On the exam, classify each flow first, then give each one-day flow its own date's rate, and save the average for flows spread evenly over the year.",
+      "followups": [
+        "How would I find the exchange rate effect on Cub's cash?",
+        "How much is net cash from operating activities in dollars?",
+        "Would a loan repayment use the original borrowing rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01579.mcq-explain-choices": 1,
+    "MCQ-BAR-01579.mcq-concept": 1,
+    "MCQ-BAR-01579.mcq-steps": 1
+  }
+}

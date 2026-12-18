@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01164",
+  "hash": "ce45b3cf4530",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"We are not aware of any material modifications that should be made to it.\" When supplementary information has been subjected to the review procedures applied to the basic statements, the accountant gives it the same limited assurance as the statements, in negative form, and states that it has not audited the information and does not express an opinion on it.\n\n**In our opinion, it is fairly stated in all material respects in relation to the statements.** An opinion on supplementary information in relation to the financial statements as a whole comes from an audit. A review report gives no opinion on anything.\n\n**It was subject to our compilation engagement, and we provide no assurance on it.** This is compilation wording. In a review, information subjected to the review procedures receives the same limited assurance as the statements.\n\n**We have not audited or reviewed it and provide no assurance on it.** This wording is for supplementary information the accountant did not subject to the review procedures. Kodiak's schedule went through the same inquiries and analytical procedures as the statements.\n\n**We are not aware of any material modifications that should be made to it.** This is the answer. The paragraph also says the schedule is presented for additional analysis, is not a required part of the basic statements, is management's responsibility, and has been subjected to the review procedures.\n\nThe bank's request for the schedule does not change the wording; the work done on the schedule does.",
+      "followups": [
+        "What if the accountant hadn't reviewed the schedule?",
+        "Can a separate report replace the other-matter paragraph?",
+        "What kinds of schedules count as supplementary information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an accountant says about supplementary information, such as a schedule of expenses, that accompanies compiled or reviewed statements. The information sits outside the basic statements, and users may assume the accountant stands behind everything in the document. So the accountant states what responsibility, if any, it takes, in an other-matter paragraph or a separate report. That statement always says the information is presented for additional analysis, is not a required part of the basic statements, and is management's responsibility. The rest follows the work done:\n\n| Engagement and work done | What the accountant says |\n|---|---|\n| Review, information subjected to the review procedures | It was subjected to the review procedures; not aware of any material modifications; not audited, no opinion |\n| Review, information not subjected to the review procedures | Not audited or reviewed; no opinion, conclusion, or any assurance |\n| Compilation | No opinion, conclusion, or any assurance |\n\nUnderneath is one rule: the accountant never gives more assurance on supplementary information than on the statements it accompanies, and gives limited assurance only when the review procedures were actually applied.\n\nKodiak's statements were reviewed, and the accountant applied the same inquiries and analytical procedures to the schedule of general and administrative expenses, with no problems found. That is the first row, so the other-matter paragraph states that the accountant is not aware of any material modifications that should be made to the schedule. See [Supplementary Information](/aud/attestation-and-review-engagements/accounting-and-review-services#supplementary-information).",
+      "followups": [
+        "What would the paragraph say after a compilation?",
+        "Is a consolidating schedule supplementary information too?",
+        "Who is responsible for the supplementary information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01164.mcq-explain-choices": 1,
+    "MCQ-AUD-01164.mcq-concept": 1,
+    "MCQ-AUD-01164.mcq-remember": 1
+  }
+}

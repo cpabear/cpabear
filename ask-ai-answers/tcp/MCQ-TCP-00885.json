@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00885",
+  "hash": "14e12bfb79e6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The $25,000 allowance for active participation is reduced by 50% of MAGI above $100,000, and MAGI is AGI figured before any passive loss, so the rental loss itself does not lower it.\n\n**$10,000.** This is the answer. MAGI is $126,000 of wages + $4,000 of interest = $130,000. The reduction is 50% × ($130,000 - $100,000) = $15,000, so the allowance is $25,000 - $15,000 = $10,000, less than the $22,000 loss.\n\n**$12,000.** This leaves the interest out of MAGI: 50% × ($126,000 - $100,000) = $13,000, and $25,000 - $13,000 = $12,000. Interest income is part of AGI, so it is part of MAGI. The same figure is also the part of the loss that stays suspended, $22,000 - $10,000, which is not the part deducted.\n\n**$21,000.** This subtracts the rental loss before figuring MAGI: $130,000 - $22,000 = $108,000, giving an allowance of $25,000 - $4,000 = $21,000. MAGI is AGI before passive losses, so the loss being tested cannot shrink its own phase-out.\n\n**$22,000.** This ignores the phase-out and lets the whole loss, which is under $25,000, through. The allowance shrinks once MAGI exceeds $100,000 and is gone at $150,000.\n\nJesse deducts $10,000 against wages and interest, and $12,000 is suspended until Jesse has passive income or sells the house.",
+      "followups": [
+        "At what MAGI would Jesse's allowance disappear?",
+        "What if Jesse were married filing separately?",
+        "Does using a property manager affect active participation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the $25,000 allowance for active participation and how MAGI is measured for its phase-out.\n\nThe idea: rental activities are passive by definition, but owners with moderate incomes who help manage their own rentals get a break. They may deduct some rental loss against wages and other income, and the break fades as income rises.\n\nThe rule, §469(i): an individual who actively participates in a rental real estate activity, owning at least 10% and making bona fide management decisions, may deduct up to $25,000 of rental losses a year against nonpassive income. The allowance is reduced by 50% of MAGI above $100,000 and is gone at $150,000. MAGI here is AGI figured before passive losses. These amounts are fixed in the statute and not indexed.\n\nApplied to Jesse: MAGI is the $126,000 of wages plus the $4,000 of interest, or $130,000; the $22,000 rental loss is not subtracted first. The allowance is $25,000 - 50% × $30,000 = $10,000. With no passive income to absorb the loss, Jesse deducts $10,000 against nonpassive income, and $12,000 is suspended.\n\nSee [Exception 1: The $25,000 Allowance for Active Participation](/tcp/passive-activity-and-at-risk-loss-limitations#exception-1-the-25000-allowance-for-active-participation).",
+      "followups": [
+        "How is active participation different from material participation?",
+        "Does the $25,000 allowance change with inflation?",
+        "What happens to the suspended $12,000 next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00885.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Figure MAGI.** AGI before passive losses: $126,000 + $4,000 = $130,000.\n2. **Find the excess over $100,000.** $130,000 - $100,000 = $30,000.\n3. **Compute the reduction.** 50% × $30,000 = $15,000.\n4. **Compute the allowance.** $25,000 - $15,000 = $10,000.\n5. **Compare with the loss.** Jesse has no passive income, so the lesser of the $22,000 loss and the $10,000 allowance is deducted: $10,000. The other $12,000 is suspended.\n\nThe answer is $10,000. On the exam, compute MAGI before subtracting the rental loss, then halve the excess over $100,000.",
+      "followups": [
+        "How much would Jesse deduct with MAGI of $150,000?",
+        "What if Jesse also had $5,000 of passive income?",
+        "Could Jesse deduct more as a real estate professional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00885.mcq-explain-choices": 1,
+    "MCQ-TCP-00885.mcq-concept": 1,
+    "MCQ-TCP-00885.mcq-steps": 1
+  }
+}

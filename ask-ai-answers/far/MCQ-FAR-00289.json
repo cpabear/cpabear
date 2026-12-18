@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00289",
+  "hash": "c6c579837e08",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The court ruled the patent invalid, so it no longer gives Panda an exclusive right, and nothing about it has a future benefit left to report.\n\n**$0.** This is the answer. Because the defense failed, Panda expenses the $25,000 of legal fees and writes off the patent's $90,000 carrying amount ($150,000 cost - $60,000 accumulated amortization) as a loss. Year 2 income bears $115,000 in all.\n\n**$25,000.** This writes off the patent but keeps the legal fees as an asset, as if legal costs on a patent were always capitalized. The costs of defending a patent are capitalized only when the defense succeeds, because only then do they protect a right that still has value.\n\n**$90,000.** This expenses the legal fees but keeps the patent at its carrying amount. A patent ruled invalid, with no appeal planned, provides no future benefit, so its carrying amount is written off.\n\n**$115,000.** This capitalizes the $25,000 of legal fees and keeps the $90,000 patent: the treatment for a successful defense. Here the defense failed.\n\nThe write-off removes both the cost and the accumulated amortization:\n\n```journal\nDec 31, Year 2\nDr. Accumulated amortization (patent)[ca] 60,000\nDr. Loss on patent write-off[lo] 90,000\nCr. Patent[a] 150,000\n```",
+      "followups": [
+        "What if Panda had won the lawsuit?",
+        "How are successful defense costs amortized?",
+        "Which patent legal costs are capitalized from the start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a patent, and to the costs of defending it, when the defense fails.\n\nThe idea: an asset is something that will bring future benefits. Legal fees spent defending a patent are worth capitalizing only if they protect a right that still exists. Once a court rules the patent invalid, Panda has no exclusive right left, so neither the patent nor the fees offer any future benefit.\n\nThe rule:\n\n| Outcome of the defense | Legal fees | Patent |\n|---|---|---|\n| Successful | Capitalized, added to the patent and amortized over its remaining life | Stays on the books |\n| Failed | Expensed | Written off |\n\nFor Panda, the defense failed and no appeal is planned. So:\n\n- The $25,000 of legal fees is expensed in Year 2.\n- The patent's carrying amount, $150,000 - $60,000 = $90,000, is written off as a loss, which removes both the patent and its accumulated amortization.\n\nYear 2 income bears $25,000 + $90,000 = $115,000, and the patent's net amount on the December 31, Year 2, balance sheet is $0. See [Recognizing Intangible Assets](/far/assets/intangible-assets#recognizing-intangible-assets).",
+      "followups": [
+        "Why are successful defense costs capitalized instead of expensed?",
+        "How would the entry look after a successful defense?",
+        "How does an impairment write-down differ from this write-off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00289.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the patent's carrying amount.** Cost $150,000 - accumulated amortization $60,000 = $90,000. The $60,000 already includes Year 2 amortization, so no more is needed.\n2. **Decide what to do with the legal fees.** Defense costs are capitalized only when the defense succeeds. The court ruled the patent invalid, so the $25,000 is expensed in Year 2.\n3. **Decide whether the patent survives.** An invalid patent gives no exclusive right and no future benefit, and Panda will not appeal. The $90,000 carrying amount is written off as a loss.\n4. **Total the Year 2 charge.** $25,000 + $90,000 = $115,000 against income.\n5. **Read the balance sheet.** Nothing is left of the patent: $0.\n\nOn the exam, read for the outcome of the lawsuit before you touch the numbers. \"Successfully defended\" and \"ruled invalid\" lead to opposite treatments of the same legal fees.",
+      "followups": [
+        "What journal entry removes the patent from the books?",
+        "Does the $25,000 count as part of the loss?",
+        "Would Panda record Year 2 amortization before the write-off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00289.mcq-explain-choices": 1,
+    "MCQ-FAR-00289.mcq-concept": 1,
+    "MCQ-FAR-00289.mcq-steps": 1
+  }
+}

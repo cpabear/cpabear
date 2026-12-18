@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00594",
+  "hash": "6091e7e81374",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. The withdrawal has none of the features of real debt, so it is a distribution, taxed in layers: $40,000 from AAA, tax-free; $25,000 from AE&P, a dividend; and the last $15,000 a tax-free return of stock basis.\n\n**$0.** This accepts the label in Bear's books. A shareholder loan avoids tax only if it is bona fide debt that both sides intend to be repaid. Here there is no note, no interest, no due date, no collateral, and no repayment or plan to repay, so the $80,000 is a distribution, whatever the books call it.\n\n**$25,000.** This is the answer. Treated as a distribution, the first $40,000 comes from AAA, tax-free because Alex's $150,000 basis covers it. The next $25,000 exhausts Bear's AE&P and is a dividend. The remaining $80,000 - $40,000 - $25,000 = $15,000 is a return of stock basis, tax-free.\n\n**$40,000.** This treats everything beyond AAA as a dividend: $80,000 - $40,000. The dividend layer stops when the $25,000 of AE&P is used up. After AE&P, a distribution reduces any remaining stock basis, and only beyond that is it capital gain.\n\n**$80,000.** This taxes the whole withdrawal as a dividend, the C corporation rule for a corporation with ample E&P. An S corporation's distribution comes first from AAA, and only the AE&P layer is a dividend.\n\nAlex's stock basis falls to $150,000 - $40,000 = $110,000 for the AAA layer, stays there for the dividend, and falls to $95,000 for the return of basis. A written note at a market rate of interest, with payments actually made on schedule, would have kept the $80,000 a loan.",
+      "followups": [
+        "What features make a shareholder loan bona fide?",
+        "What if Bear had never had accumulated E&P?",
+        "Does treating it as a loan in the books help at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a withdrawal an S corporation calls a loan is really a distribution, and what that costs a corporation with AE&P.\n\nIn plain English, a shareholder who borrows from the corporation has no income, because the money has to be paid back. But calling a withdrawal a loan does not make it one. If nobody expects repayment, the shareholder simply took money out of the business, and that is a distribution.\n\nThe rules:\n\n- A loan is **bona fide** if it is a real debt both sides intend to be repaid. The IRS and the courts look for a written note, a fixed due date or repayment schedule, stated interest, security, actual repayments, and treatment as a loan in the corporation's records.\n- An advance without those features is a distribution (or, for a shareholder who works in the business, possibly wages).\n- A distribution from a corporation with AE&P comes out in layers: AAA, tax-free to the extent of stock basis; then AE&P, a dividend; then remaining basis; then capital gain.\n\n| Layer | Amount | Treatment |\n|---|---:|---|\n| AAA | $40,000 | Tax-free, reduces basis |\n| AE&P | 25,000 | Dividend, no basis reduction |\n| Remaining basis | 15,000 | Tax-free, reduces basis |\n| Total | $80,000 | |\n\nFor a corporation that has never had AE&P, recharacterization usually changes only basis and timing. For Bear, with AE&P, it turns part of a \"loan\" into a $25,000 dividend. See [Loans From the Corporation to a Shareholder](/tcp/entity-tax-planning/tax-planning-for-s-corporations#loans-from-the-corporation-to-a-shareholder).",
+      "followups": [
+        "How does a below-market note change the result?",
+        "Could the withdrawal be treated as wages instead?",
+        "Who reports the interest Alex would pay on a real loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00594.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether it is a loan.** No note, interest, due date, collateral, or repayment: not bona fide debt. Treat the $80,000 as a 2026 distribution.\n2. **Apply AAA first.** AAA before distributions is $40,000. The first $40,000 is tax-free, since Alex's $150,000 basis covers it. Basis falls to $110,000.\n3. **Apply AE&P next.** $80,000 - $40,000 = $40,000 remains. AE&P is $25,000, so $25,000 is a dividend. It does not reduce basis.\n4. **Apply remaining basis.** $40,000 - $25,000 = $15,000 is a return of basis. Basis falls to $95,000.\n5. **Check for capital gain.** Basis of $110,000 covers the $15,000, so there is none.\n\nAnswer: $25,000.\n\nThe dividend layer can never exceed AE&P. Once AE&P is used up, the next layer is basis, not more dividend.",
+      "followups": [
+        "What if Alex's stock basis had been $50,000?",
+        "What if Bear's AE&P were $60,000?",
+        "What if Bear had made the AE&P-first election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00594.mcq-explain-choices": 1,
+    "MCQ-TCP-00594.mcq-concept": 1,
+    "MCQ-TCP-00594.mcq-steps": 1
+  }
+}

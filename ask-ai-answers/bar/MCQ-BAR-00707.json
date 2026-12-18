@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00707",
+  "hash": "edc6f6e103a9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,760,000. When an embedded derivative is bifurcated, it is measured first, at fair value, and the host takes what is left of the proceeds: $3,000,000 - $240,000 = $2,760,000.\n\n**$2,700,000.** This measures the host at its own fair value, the value of a similar note without the feature. The host is not measured on its own. It gets the residual of the hybrid's basis after the embedded derivative takes its fair value.\n\n**$2,760,000.** This is the answer. Grizzly received $3,000,000, the embedded derivative's fair value is $240,000, and the host gets the other $2,760,000. The $240,000 difference from the $3,000,000 face amount is a discount, amortized to interest expense over the five years.\n\n**$3,000,000.** This leaves all the proceeds with the host, as if nothing were bifurcated. A bifurcated feature is recognized separately, as a derivative at fair value, so it takes its share of the proceeds.\n\n**$3,240,000.** This adds the derivative's fair value to the proceeds instead of subtracting it. The $3,000,000 is the price of both parts together, so the host gets less than $3,000,000, not more.\n\nThe $2,700,000 fair value of a similar note is there to distract: the residual approach does not use it. The 2% fixed rate and the five-year term matter later, for interest and amortization, not for the initial split.",
+      "followups": [
+        "Why is the embedded derivative a liability for Grizzly?",
+        "How is the $240,000 discount amortized?",
+        "What happens when the S&P 500 rises after issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the proceeds of a hybrid instrument are split when an embedded derivative is bifurcated.\n\nThe idea: Grizzly sold one note for $3,000,000, but the note is really two things: a plain five-year note, and a promise to pay holders more if the S&P 500 rises. Once the feature must be separated, the $3,000,000 has to be divided between them.\n\nThe rule: the embedded derivative is measured first, at fair value, and the host contract takes the rest. The host's initial carrying amount is the hybrid's basis, usually the proceeds, minus the embedded derivative's fair value. The host is never valued on its own, which is why the fair value of a similar note without the feature plays no part.\n\nFor Grizzly, the feature is a liability, because Grizzly will pay holders more if the index rises:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 3,000,000\nCr. Note Payable[l] 2,760,000\nCr. Embedded Derivative Liability[l] 240,000\n```\n\nAfter that, each part follows its own rules. The derivative is remeasured at fair value at each reporting date, with changes in earnings. The host is carried at amortized cost, and the $240,000 discount ($3,000,000 face less the $2,760,000 carrying amount) is amortized to interest expense over the five years. See [Measuring a Bifurcated Embedded Derivative](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#measuring-a-bifurcated-embedded-derivative).",
+      "followups": [
+        "What if the embedded feature were not an option?",
+        "How does the $240,000 liability change after issuance?",
+        "Why isn't the host measured at its own fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00707.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the split.** The stem says Grizzly must bifurcate the equity-indexed feature, so the note is divided into a host and an embedded derivative.\n2. **Start from the hybrid's basis.** Grizzly received $3,000,000 in cash for the whole note.\n3. **Measure the embedded derivative first.** Its fair value at issuance is $240,000, recorded as a liability.\n4. **Give the host the rest.** $3,000,000 - $240,000 = $2,760,000.\n5. **Note the discount.** Face $3,000,000 - carrying amount $2,760,000 = $240,000, amortized to interest expense over five years.\n6. **Set aside the similar note's fair value.** The $2,700,000 is not part of the computation.\n\nThe answer is $2,760,000.\n\nOn the exam, when a stem gives both the derivative's fair value and a fair value for the host, use only the derivative's: the host is always the leftover.",
+      "followups": [
+        "What journal entry records the issuance?",
+        "What if the note had been issued for $2,900,000?",
+        "Where does the embedded derivative's later change in value go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00707.mcq-explain-choices": 1,
+    "MCQ-BAR-00707.mcq-concept": 1,
+    "MCQ-BAR-00707.mcq-steps": 1
+  }
+}

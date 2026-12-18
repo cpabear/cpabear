@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00095",
+  "hash": "0c7a16170afb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $515,000: accounts payable, accrued interest, and the entire $300,000 note, which the bank is likely to accelerate.\n\n**$215,000.** This counts only $200,000 + $15,000 and leaves the whole note noncurrent, as if it were classified by its final installment. Even apart from the acceleration clause, the $100,000 installment due December 31, Year 3, is due within a year and is current.\n\n**$315,000.** This treats only the first installment as current: $215,000 + $100,000. That would be right for a healthy borrower, but the note has a subjective acceleration clause, and Grizzly's three years of large losses and its struggle to pay suppliers make acceleration likely. When acceleration is likely, the whole note is current.\n\n**$515,000.** This is the answer: $200,000 + $15,000 + $300,000 = $515,000.\n\n**$1,015,000.** This also moves the bonds to current liabilities: $515,000 + $500,000. Financial difficulty makes debt current only when the lender has a right to demand repayment. The bond indenture has no acceleration clause, and the bonds are not due until Year 9, so they stay noncurrent however weak Grizzly is.",
+      "followups": [
+        "What if Grizzly were profitable with plenty of cash?",
+        "When would the acceleration clause need only disclosure?",
+        "Would a covenant violation on the bonds change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a subjective acceleration clause makes long-term debt current.\n\nA subjective acceleration clause lets the lender demand repayment if, in its own judgment, the borrower's financial condition deteriorates. Unlike a covenant, it sets no measurable test. The clause alone does not make the debt current, because the lender has not yet used its judgment. What matters is how likely the lender is to use it:\n\n| Circumstances | Treatment |\n|---|---|\n| Recurring losses or liquidity problems make acceleration likely | Current liability |\n| Acceleration is remote | Noncurrent liability, with no disclosure needed |\n| Anything in between | Noncurrent liability, with the clause disclosed |\n\nGrizzly sits in the first row. Three years of large losses and trouble paying suppliers are exactly the recurring losses and liquidity problems the rule describes, so the bank is likely to demand the full $300,000 within the year. The whole note is current, not just the $100,000 installment due December 31, Year 3.\n\nThe bonds show the limit of the rule. Financial trouble makes debt current only through a right the lender holds, and the bond indenture gives the bondholders none. Due in Year 9, the bonds stay noncurrent.\n\nCurrent liabilities are $200,000 + $15,000 + $300,000 = $515,000. See [Demand Notes and Acceleration Clauses](/far/financial-statement-presentation/balance-sheet#demand-notes-and-acceleration-clauses).",
+      "followups": [
+        "How does a subjective clause differ from a debt covenant?",
+        "Is a demand note treated the same way?",
+        "Why does the classification matter so much to lenders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the plainly current items.** Accounts payable $200,000 + accrued interest $15,000 = $215,000.\n2. **Classify the note by its schedule first.** Three installments of $100,000: the one due December 31, Year 3, is current, and $200,000 is due later.\n3. **Apply the subjective acceleration clause.** Grizzly has three years of large losses and is struggling to pay suppliers, so acceleration is likely. The whole $300,000 note is current, not just the first installment.\n4. **Check the bonds.** The indenture has no acceleration clause, and the $500,000 is due in Year 9, so the bonds stay noncurrent. Financial trouble alone gives the bondholders no right to demand repayment.\n5. **Add.** $215,000 + $300,000 = $515,000.\n\nOn the exam, a subjective acceleration clause is only half the test. Read the borrower's circumstances: recurring losses or liquidity problems make the whole debt current.",
+      "followups": [
+        "What would working capital be if current assets were $600,000?",
+        "What if Grizzly had only one year of small losses?",
+        "Is accrued interest on the bonds a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00095.mcq-explain-choices": 1,
+    "MCQ-FAR-00095.mcq-concept": 1,
+    "MCQ-FAR-00095.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00211",
+  "hash": "d2803a034ffb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,950. Perpetual LIFO costs each sale from the newest units on hand on the date of that sale.\n\n**$4,750.** This is FIFO, which sends the oldest costs out first: 100 units at $20 and 110 at $25, $2,000 + $2,750 = $4,750.\n\n**$4,800.** This is the moving-average method. After the March 9 sale, 40 units at $20 ($800) remain; the March 18 purchase adds $4,000, so 200 units cost $4,800, or $24 each. The March 26 sale costs 150 × $24 = $3,600, and $1,200 + $3,600 = $4,800.\n\n**$4,950.** This is the answer. On March 9, only the beginning units are on hand, so the sale costs 60 × $20 = $1,200. On March 26, the newest units are the 160 bought March 18, so the sale costs 150 × $25 = $3,750. Total: $1,200 + $3,750 = $4,950.\n\n**$5,000.** This is periodic LIFO, which applies the method once, at month-end, so the 210 units sold take the 160 newest units at $25 and 50 at $20: $4,000 + $1,000 = $5,000. That lets the March 9 sale draw on units Kodiak did not buy until March 18. A perpetual system uses only the units on hand at each sale.\n\nThe $40 selling price is there to distract: it sets revenue, not cost of goods sold.",
+      "followups": [
+        "What is Kodiak's ending inventory under perpetual LIFO?",
+        "Why does FIFO give the same answer either way?",
+        "What would gross profit be for March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the timing of the cost flow differs between perpetual and periodic systems. A periodic system works out cost of goods sold once, at period-end, as if every sale came after every purchase. A perpetual system costs each sale when it happens, so a sale can draw only on the units on hand that day.\n\nThe rule: FIFO gives the same answer under either system, because the oldest units are the oldest whenever you look. LIFO and the average methods can differ, because the newest units, or the average, on the date of a sale are not the same as at period-end.\n\n**Perpetual LIFO (Kodiak's method).** On March 9, the only units on hand are the 100 at $20, so the sale takes 60 of them: $1,200. On March 26, the newest units are the March 18 purchase, so the sale takes 150 of them at $25: $3,750. Cost of goods sold is $4,950, and ending inventory is 40 units at $20 and 10 at $25, $1,050.\n\n**Periodic LIFO.** At month-end, the 210 units sold take the 160 newest at $25 and 50 at $20: $5,000. That charges the March 9 sale with costs from a purchase made nine days later.\n\nKodiak uses a perpetual system, so cost of goods sold is $4,950. See [Cost Flow Assumptions](/far/assets/inventory#cost-flow-assumptions).",
+      "followups": [
+        "How does moving average differ from weighted average?",
+        "When would perpetual and periodic LIFO give the same answer?",
+        "Which method gives the highest income when prices rise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00211.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the dates.** Beginning, 100 units at $20; sale of 60 on March 9; purchase of 160 at $25 on March 18; sale of 150 on March 26.\n2. **Cost the March 9 sale.** Only the beginning units are on hand: 60 × $20 = $1,200. Left: 40 units at $20.\n3. **Add the March 18 purchase.** On hand: 40 at $20 and 160 at $25.\n4. **Cost the March 26 sale from the newest units.** 150 × $25 = $3,750. Left: 40 at $20 and 10 at $25.\n5. **Add the two sales.** $1,200 + $3,750 = $4,950.\n6. **Check with ending inventory.** Goods available: $2,000 + $4,000 = $6,000. Ending inventory: 40 × $20 + 10 × $25 = $1,050. $6,000 - $1,050 = $4,950.\n\nOn the exam, work perpetual LIFO and moving-average problems date by date, and never let a sale reach a purchase dated after it.",
+      "followups": [
+        "What if a third sale of 30 units followed?",
+        "How would I compute this under periodic FIFO?",
+        "Why is the $40 selling price irrelevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00211.mcq-explain-choices": 1,
+    "MCQ-FAR-00211.mcq-concept": 1,
+    "MCQ-FAR-00211.mcq-steps": 1
+  }
+}

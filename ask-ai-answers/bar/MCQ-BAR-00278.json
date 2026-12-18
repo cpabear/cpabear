@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00278",
+  "hash": "f842773fe6d7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 37.5%. The degree of total leverage is contribution margin ÷ (EBIT - interest) = $900,000 ÷ ($300,000 - $60,000) = 3.75, so a 10% rise in sales raises EPS by 3.75 × 10% = 37.5%.\n\n**12.5%.** This applies only the degree of financial leverage, $300,000 ÷ $240,000 = 1.25, to the 10% change in sales. Financial leverage magnifies the change in EBIT, and EBIT changes by 30% here, not 10%: 1.25 × 30% = 37.5%.\n\n**30.0%.** This applies only the degree of operating leverage, $900,000 ÷ $300,000 = 3.0. That gives the change in EBIT. Fixed interest then magnifies the effect on EPS further.\n\n**37.5%.** This is the answer: DTL = DOL × DFL = 3.0 × 1.25 = 3.75, and 3.75 × 10% = 37.5%.\n\n**42.5%.** This adds the two degrees, 3.0 + 1.25 = 4.25, and applies the total to 10%. Leverage compounds: operating leverage turns a 10% change in sales into a 30% change in EBIT, and financial leverage turns that into 1.25 × 30% = 37.5%. Total leverage is the product, 3.0 × 1.25 = 3.75.\n\nA direct check confirms it. Expected EPS is ($300,000 - $60,000) × 75% ÷ 100,000 = $1.80. With 10% more sales, contribution margin rises $90,000 and EBIT becomes $390,000, so EPS is ($390,000 - $60,000) × 75% ÷ 100,000 = $2.475, which is 37.5% higher. The tax rate and share count drop out of the percentage; they matter only for this check.",
+      "followups": [
+        "What if sales came in 10% lower instead?",
+        "What is the downside of Moon Bear's high total leverage?",
+        "How would more interest expense change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests operating, financial, and total leverage: how fixed costs magnify a change in sales on its way to EPS.\n\nFixed costs do not move with sales, so each extra dollar of contribution margin flows straight through to profit. Fixed operating costs create operating leverage between sales and EBIT. Fixed interest creates financial leverage between EBIT and EPS. The two stack.\n\n| Measure | Formula | Moon Bear |\n|---|---|---|\n| DOL | Contribution margin ÷ EBIT | $900,000 ÷ $300,000 = 3.0 |\n| DFL | EBIT ÷ (EBIT - interest) | $300,000 ÷ $240,000 = 1.25 |\n| DTL | DOL × DFL, or contribution margin ÷ (EBIT - interest) | $900,000 ÷ $240,000 = 3.75 |\n\nEach degree is a multiplier on a percentage change. A 10% rise in sales raises EBIT by 3.0 × 10% = 30%, and a 30% rise in EBIT raises EPS by 1.25 × 30% = 37.5%. That is the same as 3.75 × 10%.\n\nLeverage works in both directions: a 10% shortfall in sales would cut EPS by 37.5%. That is the risk side of fixed costs. The degrees also assume the cost structure holds, which is why the question says prices and cost structure do not change. See [Operating and Financial Leverage](/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage).",
+      "followups": [
+        "What does a high DOL say about a company's costs?",
+        "How do preferred dividends affect financial leverage?",
+        "Is a higher DTL good or bad for shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00278.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute DOL.** $900,000 ÷ $300,000 = 3.0.\n2. **Compute DFL.** $300,000 ÷ ($300,000 - $60,000) = $300,000 ÷ $240,000 = 1.25.\n3. **Multiply for DTL.** 3.0 × 1.25 = 3.75, or directly $900,000 ÷ $240,000 = 3.75.\n4. **Apply it to the change in sales.** 3.75 × 10% = 37.5%.\n5. **Check through EPS.** Expected: ($300,000 - $60,000) × 75% ÷ 100,000 = $1.80. With higher sales, contribution margin is $990,000, fixed costs stay at $900,000 - $300,000 = $600,000, EBIT is $390,000, and EPS is ($390,000 - $60,000) × 75% ÷ 100,000 = $2.475. Then $2.475 ÷ $1.80 = 1.375, a 37.5% increase.\n\nThe answer is 37.5%.\n\nOn the exam, multiply the degrees of leverage; never add them.",
+      "followups": [
+        "What would EBIT be if sales rose 20%?",
+        "What is Moon Bear's DFL on its own?",
+        "Can I skip DOL and DFL and compute DTL directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00278.mcq-explain-choices": 1,
+    "MCQ-BAR-00278.mcq-concept": 1,
+    "MCQ-BAR-00278.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01148",
+  "hash": "45f4fbd467c3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $114,000. The equity method gives the investor its share of the income that belongs to the investee's common stockholders. For noncumulative preferred stock, only the dividends actually declared come out first.\n\n**$102,000.** This deducts the full $60,000 stated preferred dividend: 30% × ($400,000 - $60,000). That is the rule for cumulative preferred stock, whose dividend is deducted whether or not it is declared. For noncumulative stock, the $40,000 not declared is never owed, so only the $20,000 declared is deducted.\n\n**$105,000.** This deducts the declared $20,000 and also the $30,000 other comprehensive loss: 30% × ($400,000 - $20,000 - $30,000). Grizzly's $9,000 share of Kodiak's OCI goes to Grizzly's own OCI, not to equity in earnings. $105,000 is the net increase in the investment account, not the income figure.\n\n**$114,000.** This is the answer: 30% × ($400,000 - $20,000) = $114,000.\n\n**$120,000.** This deducts no preferred dividends: 30% × $400,000. The $20,000 the board declared on the preferred stock belongs to the preferred stockholders, so the common stockholders, including Grizzly, share only in the rest.\n\n| Preferred stock | Dividend deducted |\n|---|---|\n| Cumulative | The year's full dividend, declared or not |\n| Noncumulative | Only the dividends declared |",
+      "followups": [
+        "What if the preferred stock had been cumulative?",
+        "How does Grizzly record its share of Kodiak's OCI loss?",
+        "What if Kodiak had declared no preferred dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an investee's preferred stock and other comprehensive income affect the equity method. The idea: an investor that owns common stock shares only in what belongs to the common stockholders. Preferred stockholders get their claim first, and items of OCI stay out of income on the investor's books just as they do on the investee's.\n\nThe rule: the investor computes its share of the investee's net income after deducting preferred dividends. For cumulative preferred stock, the year's dividend is deducted whether or not it is declared; for noncumulative preferred stock, only the dividends actually declared are deducted. The investor's share of the investee's OCI goes to the investor's own OCI, not to equity in earnings, and changes the investment account.\n\nApplied to Grizzly: Kodiak's preferred stock is noncumulative, and its board declared $20,000 of the $60,000 stated dividend. So income available to common stockholders is $400,000 - $20,000 = $380,000, and Grizzly's equity in earnings is 30% × $380,000 = $114,000. Kodiak's $30,000 other comprehensive loss gives Grizzly a $9,000 loss in its own OCI. The investment rises by $114,000 - $9,000 = $105,000.\n\nThe chapter covers both in [Investee Preferred Stock and Other Comprehensive Income](/far/assets/investments#investee-preferred-stock-and-other-comprehensive-income).",
+      "followups": [
+        "What entry records Grizzly's share of Kodiak's OCI?",
+        "Why is an undeclared noncumulative dividend never deducted?",
+        "What happens if Kodiak pays common dividends too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01148.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the preferred stock.** Noncumulative, so deduct only the dividends declared: $20,000.\n2. **Find income for common stockholders.** $400,000 - $20,000 = $380,000.\n3. **Take Grizzly's share.** 30% × $380,000 = $114,000 equity in earnings.\n4. **Handle the OCI separately.** 30% × $30,000 = $9,000 loss in Grizzly's OCI, not in equity in earnings.\n5. **Check the investment.** It rises by $114,000 - $9,000 = $105,000, with no common dividends to subtract.\n\nThe answer is $114,000. On the exam, check whether preferred stock is cumulative before deciding which dividend to subtract.",
+      "followups": [
+        "What would the answer be with cumulative preferred stock?",
+        "How does Grizzly record the $9,000 OCI loss?",
+        "What if Kodiak had declared the full preferred dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01148.mcq-explain-choices": 1,
+    "MCQ-FAR-01148.mcq-concept": 1,
+    "MCQ-FAR-01148.mcq-steps": 1
+  }
+}

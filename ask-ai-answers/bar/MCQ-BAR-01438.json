@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01438",
+  "hash": "53f57d319b5d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1,000 units. The EOQ is a square root, so it moves less than its inputs, and it moves opposite to the holding cost: when the holding cost rises by a factor of 2.25, the EOQ falls by the square root of 2.25, a factor of 1.5.\n\n**667 units.** This cuts the order size in proportion to the holding cost: 1,500 × 4 ÷ 9 = 667. That forgets the square root. The EOQ falls only by the square root of 9 ÷ 4, so it ends at two-thirds of 1,500, not four-ninths.\n\n**1,000 units.** This is the answer. Directly: the square root of (2 × 90,000 × $50 ÷ $9) is the square root of 1,000,000, or 1,000 units. By the shortcut: 1,500 × 2/3 = 1,000.\n\n**1,500 units.** This keeps the old EOQ because demand and the cost per order did not change. The holding cost is in the formula's denominator, and it more than doubles.\n\n**2,250 units.** This multiplies by 3/2 instead of dividing, moving the EOQ the wrong way. A higher holding cost makes each unit dearer to keep, so Kodiak should hold less by ordering smaller amounts more often.\n\nWith the new EOQ, Kodiak's orders rise from 60 to 90 a year, and its average inventory falls from 750 to 500 units.",
+      "followups": [
+        "What if the cost per order rose to $112.50 instead?",
+        "How much must demand rise to double the EOQ?",
+        "Why does a lower order cost support just-in-time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the EOQ responds to a change in its inputs. Because the EOQ is a square root, it moves less than its inputs: doubling annual demand or the cost per order raises it by only about 41%, and doubling the holding cost cuts it by about 29%. To double the EOQ, demand or the cost per order must quadruple.\n\nThe rule follows from the formula, EOQ = the square root of (2DS ÷ H). Demand and the cost per order are in the numerator, so the EOQ rises with the square root of an increase in either. The holding cost is in the denominator, so the EOQ falls with the square root of an increase in it.\n\nHere the holding cost rises from $4 to $9, a factor of 2.25. The square root of 2.25 is 1.5, so the EOQ falls from 1,500 to 1,500 ÷ 1.5 = 1,000 units. Computing it fresh gives the same answer: the square root of (2 × 90,000 × $50 ÷ $9) = 1,000. With holding more costly, Kodiak orders smaller amounts more often, 90 orders a year instead of 60, and holds 500 units on average instead of 750.\n\nSee [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
+      "followups": [
+        "What happens to the EOQ if demand quadruples?",
+        "Why can inventory grow more slowly than sales?",
+        "What makes up the holding cost of a unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ratio of holding costs.** $9 ÷ $4 = 2.25.\n2. **Square root of the ratio.** The square root of 2.25 = 1.5.\n3. **Move the EOQ the right way.** The holding cost is in the denominator, so divide: 1,500 ÷ 1.5 = 1,000 units.\n4. **Check with the formula.** 2 × 90,000 × $50 = 9,000,000; divided by $9 = 1,000,000; square root = 1,000 units.\n\nThe answer is 1,000 units. On the exam, decide the direction first (higher demand or order cost raises the EOQ, higher holding cost lowers it), then scale by the square root of the ratio.",
+      "followups": [
+        "What EOQ results if the holding cost falls to $1?",
+        "How many orders a year will Kodiak now place?",
+        "What is Kodiak's new total ordering and holding cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01438.mcq-explain-choices": 1,
+    "MCQ-BAR-01438.mcq-concept": 1,
+    "MCQ-BAR-01438.mcq-steps": 1
+  }
+}

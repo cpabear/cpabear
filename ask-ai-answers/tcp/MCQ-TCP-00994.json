@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00994",
+  "hash": "ab240f5c966f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00994.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Sam, who deducts a loss suspended in 2025. Form 7203 must be attached for any year in which the shareholder claims a deduction for a share of the corporation's loss, and that includes a loss carried forward because of the basis limit.\n\n**Alex, a dividend out of AE&P.** The distribution trigger covers distributions that are not reported as dividends, because those are the ones whose tax depends on stock basis. A dividend out of AE&P is taxed as a dividend and does not reduce basis, so on its own it does not require the form.\n\n**Jordan, bought more shares.** Disposing of stock requires the form, whether or not there is a gain, because the gain or loss depends on basis. Buying stock is not one of the triggers; Jordan simply adds the cost of the new shares to his basis records.\n\n**Kim, contributed cash.** A contribution raises stock basis, and Kim must keep track of that, but it is not one of the four events that require the form.\n\n**Sam, deducts a suspended loss.** This is the answer. Claiming a deduction for a share of the corporation's loss requires the form, including a loss disallowed in an earlier year by the basis limit. The form shows how much of the carried loss his basis now allows and how much still carries forward.\n\n| Event | Requires Form 7203? |\n|---|---|\n| Deducting a loss, current or carried | Yes |\n| Nondividend distribution | Yes |\n| Disposing of stock | Yes |\n| Repayment of a loan to the corporation | Yes |\n| Dividend out of AE&P, purchase, or contribution | No |",
+      "followups": [
+        "Does Kim still need to track her basis each year?",
+        "Which part of Form 7203 tracks debt basis?",
+        "What if Jordan gave some shares to his daughter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00994.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a shareholder must attach Form 7203, the stock and debt basis schedule. Form 1120-S and the K-1 report each shareholder's share of the items but no basis figure, so the shareholder figures basis, and the form shows it in the years when basis changes the tax.\n\nThe rule: the shareholder must attach Form 7203 for any year in which the shareholder:\n\n1. claims a deduction for a share of the corporation's loss, including a loss carried from an earlier year because of the basis limit;\n2. receives a distribution that is not reported as a dividend;\n3. disposes of any of the stock, whether or not there is a gain; or\n4. receives a repayment of a loan made to the corporation.\n\nIn other years the form is not attached, but the shareholder still tracks basis, because each year's form starts from the last one's ending balances.\n\nApplied to the four shareholders: Sam's deduction of a loss suspended in 2025 is the first event, so he attaches the form. Alex's dividend out of AE&P is reported as a dividend, so the second event does not apply. Jordan bought stock rather than disposing of it, and Kim's contribution is not on the list. Jordan and Kim still update their basis records, but none of the three attaches the form.\n\nSee [Who Must Attach Form 7203](/tcp/entity-tax-compliance/s-corporations#who-must-attach-form-7203).",
+      "followups": [
+        "What are the three parts of Form 7203?",
+        "Why does a reviewer ask for every earlier Form 7203?",
+        "Does a partial loan repayment require the form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00994.mcq-explain-choices": 1,
+    "MCQ-TCP-00994.mcq-concept": 1
+  }
+}

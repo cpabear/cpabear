@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00555",
+  "hash": "4957b1ffdc0d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00555.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is equity award; financing outflow. Withholding shares to cover the employee's taxes does not make the RSUs a liability, as long as the shares withheld are worth no more than the tax at the maximum statutory rate. And the cash Bear sends the tax authorities for the withheld shares is in substance a repurchase of its own shares, a financing outflow.\n\n**Equity award; operating outflow.** The classification of the award is right, but the payment is placed with employee pay. Bear is not paying wages here: it keeps 2,000 shares it would otherwise issue and pays $80,000 of cash in their place, which is the same as issuing the shares and buying them back. A repurchase of the entity's own shares is a financing activity.\n\n**Equity award; investing outflow.** Investing activities involve acquiring and disposing of assets such as property and investments. Bear's own shares are not an investment it holds, and paying cash for them is a financing outflow.\n\n**Equity award; financing outflow.** This is the answer. The RSUs are settled in shares, the withholding stays within the maximum statutory rate, and the $80,000 is a payment for Bear's own shares.\n\n**Liability award; financing outflow.** The cash flow classification is right, but net share settlement makes an award a liability only if the employer may withhold shares worth **more** than the tax at the maximum statutory rate. Bear's plan allows withholding up to that limit and no further, so the RSUs remain equity.",
+      "followups": [
+        "What if Bear could withhold above the maximum statutory rate?",
+        "Why is the cash payment treated as a share repurchase?",
+        "What if employees could demand cash instead of shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00555.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules about net share settlement, where an employer keeps some of the shares from a vesting award and pays the employee's tax in cash.\n\n**Classification.** When an award vests or is exercised, the employer must withhold the employee's income tax. Keeping shares to fund that tax does not turn an equity award into a liability, as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions. If the plan allows withholding above that amount, the **whole** award becomes a liability.\n\n**Cash flows.** The cash the employer remits for the withheld shares is a financing outflow. The reasoning: Bear could have issued all the shares and let the employee sell some to pay the tax. Instead it keeps 2,000 shares and pays $80,000 of cash. Economically, that is issuing the shares and buying them right back, and buying back the entity's own shares is a financing activity.\n\n| Question | Rule | Bear |\n|---|---|---|\n| Is the award a liability? | Only if withholding may exceed the tax at the maximum statutory rate | No: equity award |\n| Where is the cash payment? | Financing, as a repurchase of own shares | $80,000 financing outflow |\n\nSo the RSUs stay equity-classified, measured at the grant date, and the $80,000 is a financing outflow. See [Settlement Choices and Share Withholding](/bar/technical-accounting-assets-and-revenue/stock-compensation#settlement-choices-and-share-withholding).",
+      "followups": [
+        "How does an employer's settlement choice affect classification?",
+        "Would withholding change the RSUs' compensation cost?",
+        "What if Bear usually settled RSUs in cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00555.mcq-explain-choices": 1,
+    "MCQ-BAR-00555.mcq-concept": 1,
+    "MCQ-BAR-00555.mcq-remember": 1
+  }
+}

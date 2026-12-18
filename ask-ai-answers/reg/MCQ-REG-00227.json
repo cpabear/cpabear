@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00227",
+  "hash": "fbd576170469",
+  "answers": [
+    {
+      "id": "MCQ-REG-00227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no contract was formed, because the offer was firm for only 3 months. Polar's signed letter was a merchant's firm offer, irrevocable without consideration, but no firm offer stays irrevocable for more than 3 months.\n\n**No contract was formed, because the offer was firm for only 3 months.** This is the answer. Polar deals in office furniture, so it is a merchant; its offer was a signed writing; and it assured Bear the offer would be held open. That made it a firm offer. The irrevocable period ran 3 months from February 1, through May 1. After that, the offer stayed open but could be revoked like any other offer. Polar's June 10 revocation ended it, so Bear's June 20 acceptance came too late.\n\n**No contract was formed, because Bear paid nothing to keep the offer open.** This applies the common law rule, under which an offer can be revoked before acceptance unless the offeree paid to keep it open. A merchant's firm offer needs no consideration. Had Polar tried to revoke on April 10, the offer would still have been irrevocable, so the missing payment is not why the contract failed.\n\n**A contract was formed, because the offer was firm until September 1.** This takes Polar's promise at face value. The UCC caps the irrevocable period at 3 months, whatever the offer states, so the 7 months Polar promised shrank to 3.\n\n**A contract was formed, because a merchant's signed offer cannot be revoked.** A firm offer is irrevocable only for the time stated, or a reasonable time if none is stated, and never for more than 3 months. It is not irrevocable forever.\n\nThe 500 desks at $300 each are there to distract: the price and quantity have no bearing on whether the offer was still open.",
+      "followups": [
+        "Was Polar's revocation effective when sent or when received?",
+        "Does a firm offer have to be signed by the merchant?",
+        "What if the letter stated no time at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the merchant's firm offer, one of the rules that make Article 2 friendlier to trade than the common law.\n\nAt common law, an offer can be revoked at any time before acceptance unless the offeree paid to keep it open. The UCC lets a merchant make a binding promise to hold an offer open without being paid for it, but only within limits.\n\nAn offer is irrevocable without consideration if it is:\n\n1. Made by a **merchant**,\n2. In a **signed writing**,\n3. That **assures** the offer will be held open.\n\nIt stays irrevocable for the time stated, or a reasonable time if none is stated, but never more than **3 months**.\n\nPolar's letter meets all three requirements, so Bear did not need to pay anything. But the promise to hold the offer until September 1 runs 7 months, and the cap cuts it to 3. Put the dates in order:\n\n- **February 1:** the firm offer is made.\n- **May 1:** the 3-month irrevocable period ends. The offer is still open, but Polar may now revoke it.\n- **June 10:** Polar revokes, and the offer ends when Bear receives the notice.\n- **June 20:** Bear tries to accept an offer that no longer exists.\n\nSo no contract was formed, and the reason is the 3-month cap, not the lack of consideration. See [Merchant's Firm Offer](/reg/business-law/sales-article-of-the-ucc#merchants-firm-offer).",
+      "followups": [
+        "Does the firm offer rule apply to a non-merchant seller?",
+        "When is a revocation effective under the common law?",
+        "How would an option contract change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00227.mcq-explain-choices": 1,
+    "MCQ-REG-00227.mcq-concept": 1,
+    "MCQ-REG-00227.mcq-remember": 1
+  }
+}

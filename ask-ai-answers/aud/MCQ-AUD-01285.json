@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01285",
+  "hash": "17dcc3c6ab69",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01285.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the return of the CFO's nondependent adult son. PCAOB Rule 3523 bars tax services to a person in a financial reporting oversight role at an issuer audit client and to that person's immediate family, which means a spouse, spousal equivalent, or dependent.\n\n**CFO's nondependent adult son.** This is the answer. A 27-year-old son who supports himself is not a dependent, so he is a close family member, not immediate family. Rule 3523 does not reach his return, and with audit committee preapproval the firm may prepare it.\n\n**CFO's dependent daughter.** A dependent is immediate family. Preparing her return is a tax service to the immediate family of a person in an oversight role, which impairs independence.\n\n**Joint return of the chief accounting officer and her spouse.** The chief accounting officer is herself in a financial reporting oversight role. The firm may not prepare her return, and filing jointly with her spouse does not change that.\n\n**CFO's spouse, filed separately.** A spouse is immediate family whatever the filing status. Filing separately changes the return, not the relationship.\n\n| Person | Relationship to an oversight role | Barred by Rule 3523? |\n|---|---|---|\n| CFO's nondependent adult son | Close family, not immediate family | No |\n| CFO's dependent daughter | Immediate family | Yes |\n| Chief accounting officer | Holds the role | Yes |\n| CFO's spouse | Immediate family | Yes |\n\nThe trap is mixing up the two family circles. Immediate family is the narrow one, used for the SEC's investment rule and for Rule 3523. Close family adds parents, nondependent children, and siblings, and it matters for the SEC's rule on relatives who work at the client.",
+      "followups": [
+        "Can the firm prepare a director's personal tax return?",
+        "What if the CFO was promoted while her return was underway?",
+        "Does Rule 3523 reach the CFO's parents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01285.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests PCAOB Rule 3523, one of the PCAOB's three restrictions on tax services for issuer audit clients. Tax services are not banned for an issuer, but doing personal tax work for the people who oversee the company's financial statements creates a relationship that can color the audit: the auditor would be helping, and earning fees from, the very people whose reporting it evaluates.\n\nThe rule: a firm is not independent if it provides tax services to a person in a financial reporting oversight role at the audit client, such as the CFO, controller, or chief accounting officer, or to that person's immediate family. Immediate family means a spouse, spousal equivalent, and dependents. The exceptions cover people in the role only because they sit on the board, people whose role comes only from an immaterial affiliate or one audited by another firm, and people newly hired or promoted, for work already in process and finished within 180 days.\n\nApplied to Panda: the chief accounting officer holds the role herself, and the CFO's spouse and dependent daughter are immediate family, so the firm may not prepare their returns. The CFO's son is 27 and supports himself, so he is not a dependent. He is close family, a wider circle that Rule 3523 does not use, so the firm may prepare his return with preapproval.\n\nSee [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services), and [Covered Persons and Their Families](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#covered-persons-and-their-families) for the two family circles.",
+      "followups": [
+        "What makes a tax transaction aggressive under Rule 3522?",
+        "What must the firm tell the audit committee before tax work?",
+        "Who counts as close family under the SEC's rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01285.mcq-explain-choices": 2,
+    "MCQ-AUD-01285.mcq-concept": 2
+  }
+}

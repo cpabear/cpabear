@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01658",
+  "hash": "c76cc6bf9945",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01658.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reading officers' and directors' conflict-of-interest questionnaires. The risk with related parties is that management's list leaves something out, so the auditor needs sources that reveal relationships independently of that list.\n\n**Management's written representation.** A representation that the list is complete is still management's word. If management omitted a party, whether by oversight or on purpose, the same management can sign the representation. It is required evidence near the end of the audit, but it uncovers nothing new. The mistake is treating inquiry or assurance as a search.\n\n**Conflict-of-interest questionnaires.** This is the answer. The questionnaires ask each officer and director to report outside business interests, such as companies they own or manage. Comparing those interests with the companies Kodiak buys from, sells to, or lends to can reveal a related party that management did not list.\n\n**Confirmations to the largest customers.** A positive confirmation asks a customer to agree to the balance it owes. That is evidence that the receivable exists and is accurate. It does not say who owns or controls the customer, so it would not reveal a relationship. The mistake is assuming any external evidence addresses related parties.\n\n**Recomputing interest on bank loans.** This tests the accuracy of interest on loans from an outside lender. It is a legitimate procedure for interest expense, but it has nothing to do with the officers' and directors' outside interests.\n\nOther sources that can reveal missing related parties include board and committee minutes, contracts and loan agreements, bank and legal confirmations, tax returns and ownership records, and prior-year audit files.",
+      "followups": [
+        "What do board minutes reveal about related parties?",
+        "How can a bank confirmation reveal a related party?",
+        "What are significant unusual transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01658.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor identifies related parties. The idea in plain English: management knows its related parties far better than the auditor does, and the danger is that it will not mention some of them. So the auditor cannot stop at asking.\n\nThe rule: in risk assessment, the auditor asks management to identify its related parties, the nature of each relationship, and the year's transactions, and obtains an understanding of the controls over identifying, authorizing, approving, and recording them. Because inquiry alone is not enough, the auditor stays alert throughout the audit for relationships management did not mention, using sources such as:\n\n- Board and committee minutes\n- Contracts, loan agreements, and guarantees\n- Bank and legal confirmations\n- Conflict-of-interest questionnaires\n- Proxy statements and other SEC filings, for issuers\n- Tax returns and ownership records\n- Prior-year audit files and the predecessor auditor\n\nApplied to Kodiak, the auditor already has management's list and wants to find what it leaves out. Conflict-of-interest questionnaires ask officers and directors directly about their outside business interests, so they are the source most likely to turn up a company that Kodiak deals with and that management left off. A written representation repeats management's word, and confirming customer balances or recomputing interest tests other assertions.\n\nThe chapter's table of sources is in [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "followups": [
+        "What warning signs suggest an undisclosed related party?",
+        "What must an issuer's auditor learn about executive officers?",
+        "Why does the engagement team discuss related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01658.mcq-explain-choices": 1,
+    "MCQ-AUD-01658.mcq-concept": 1
+  }
+}

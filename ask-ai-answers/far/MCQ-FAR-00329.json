@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00329",
+  "hash": "886d3b18db8f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,000. Property taxes are expensed ratably over the taxing authority's fiscal year, here the calendar year. Panda's fiscal year, July 1, Year 1, through June 30, Year 2, takes six months of each bill: $30,000 × 6/12 + $36,000 × 6/12 = $15,000 + $18,000 = $33,000.\n\n**$18,000.** This counts only January through June, Year 2: $36,000 × 6/12. Panda's fiscal year also includes July through December, Year 1, which carry half of the Year 1 taxes, $15,000.\n\n**$30,000.** This is the Year 1 tax bill. Property taxes are expensed over the months the levy covers, and Panda's fiscal year covers only six months of calendar Year 1 and six months of calendar Year 2.\n\n**$33,000.** This is the answer: half of the Year 1 taxes for July through December ($15,000) plus half of the Year 2 taxes for January through June ($18,000).\n\n**$36,000.** This is the cash Panda paid during the fiscal year, on March 1, Year 2. Half of that payment covers July through December, Year 2, which falls in Panda's next fiscal year. At June 30, Year 2, that $18,000 is prepaid property taxes, an asset.",
+      "followups": [
+        "What if Panda's fiscal year ended March 31?",
+        "What if the taxes were billed in arrears instead?",
+        "How would a calendar-year company expense these taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how property taxes are recognized when a company's fiscal year differs from the tax year.\n\nIn plain English: a property tax bill pays for a year of the taxing authority's calendar. Whatever month the bill is paid, its cost belongs to the months it covers. When a company's own year straddles two tax years, its expense combines part of each bill.\n\nThe rule: property taxes are accrued **ratably over the fiscal year of the taxing authority**, month by month over the period for which they are levied. A payment made before those months pass is a prepaid asset, and months that pass before payment are accrued as a liability.\n\nApplied to Panda's fiscal year ended June 30, Year 2:\n\n| Months in Panda's fiscal year | Tax bill | Share | Expense |\n|---|---:|---:|---:|\n| July to December, Year 1 | $30,000 | 6/12 | $15,000 |\n| January to June, Year 2 | 36,000 | 6/12 | 18,000 |\n| Total | | | $33,000 |\n\nPanda paid each bill on March 1. The Year 2 payment of $36,000 covers the whole calendar year, so at June 30, Year 2, the $18,000 for July through December, Year 2, is still prepaid. Property tax expense is $33,000, not the $36,000 paid. See [Property Taxes](/far/liabilities/current-liabilities-and-contingencies#property-taxes).",
+      "followups": [
+        "What entry records the March 1, Year 2, payment?",
+        "When would Panda report property taxes payable instead?",
+        "What is the monthly expense from January, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the tax year.** Grizzly County levies for each calendar year.\n2. **Identify Panda's fiscal year.** July 1, Year 1, through June 30, Year 2: six months of calendar Year 1 and six months of calendar Year 2.\n3. **Expense the Year 1 share.** $30,000 × 6/12 = $15,000 for July through December, Year 1.\n4. **Expense the Year 2 share.** $36,000 × 6/12 = $18,000 for January through June, Year 2.\n5. **Add them.** $15,000 + $18,000 = $33,000.\n6. **Check the balance sheet.** The remaining $36,000 - $18,000 = $18,000 of the Year 2 bill is prepaid at June 30, Year 2.\n\nThe answer is $33,000. On the exam, match each month of the company's fiscal year to the tax bill that covers it. When the bill was paid does not change the expense.",
+      "followups": [
+        "How much was prepaid at June 30, Year 1?",
+        "What if Panda paid the Year 2 bill in July?",
+        "What if the county's tax year ran July to June?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00329.mcq-explain-choices": 1,
+    "MCQ-FAR-00329.mcq-concept": 1,
+    "MCQ-FAR-00329.mcq-steps": 1
+  }
+}

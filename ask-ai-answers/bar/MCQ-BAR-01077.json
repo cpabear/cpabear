@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01077",
+  "hash": "66fd0ca2708c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400,000. Only constraints imposed by external parties or enabling legislation restrict net position: the unspent road grant ($400,000) and the permanent fund principal the donor requires the city to keep intact ($1,000,000).\n\n**$400,000.** This counts only restricted fund balance. The permanent fund principal is nonspendable in the fund, but the reason it cannot be spent is the donor's requirement, an external restriction. In the statement of net position it is restricted net position, shown as nonexpendable.\n\n**$1,400,000.** This is the answer: $400,000 + $1,000,000 = $1,400,000, of which $1,000,000 is nonexpendable and $400,000 expendable.\n\n**$1,550,000.** This adds the $150,000 of supplies inventories: $1,400,000 + $150,000 = $1,550,000. Inventories are nonspendable only because of their form. No outside party restricts their use, so they are unrestricted net position.\n\n**$1,700,000.** This adds the $300,000 committed to a future park: $1,400,000 + $300,000 = $1,700,000. A constraint the council imposed by ordinance and can remove is not a restriction of net position.\n\nThe $200,000 assigned to next year's budget gap is unrestricted as well: an assignment reflects only the government's intent.",
+      "followups": [
+        "Why is the permanent fund principal nonexpendable, not expendable?",
+        "What if a state law dedicated the park money?",
+        "Where do the inventories go in the statement of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the five fund balance classifications translate into the components of net position.\n\nThe idea: fund balance and net position sort resources by different questions. Fund balance asks how firmly an amount is tied up, including by the government's own decisions and by the form of the asset. Restricted net position asks a narrower question: did someone outside the government's governing body, or the law, impose the limit?\n\nThe rule: net position is restricted when external parties (creditors, grantors, contributors, other governments' laws) or constitutional provisions or enabling legislation constrain its use. Committed and assigned amounts are self-imposed, so they are unrestricted net position. Restricted net position is narrower than restricted, committed, and assigned fund balance combined.\n\n| Fund balance | Source of the constraint | Net position |\n|---|---|---|\n| Nonspendable: inventories, $150,000 | The form of the asset | Unrestricted |\n| Nonspendable: permanent fund principal, $1,000,000 | Donor | Restricted, nonexpendable |\n| Restricted: road grant, $400,000 | Grantor | Restricted, expendable |\n| Committed: park, $300,000 | Council ordinance | Unrestricted |\n| Assigned: budget gap, $200,000 | Intent | Unrestricted |\n\nSo restricted net position is $1,000,000 + $400,000 = $1,400,000. Notice that the nonspendable category splits: what matters is why the amount cannot be spent. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "followups": [
+        "Why can the council's ordinance not create restricted net position?",
+        "When does enabling legislation count as a restriction?",
+        "What makes up unrestricted net position here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01077.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask why each amount is constrained.** Inventories: their form. Permanent fund principal: the donor. Road grant: the grantor. Park: the council. Budget gap: intent.\n2. **Keep the external constraints.** The donor and the grantor are external parties, so those two amounts are restricted net position.\n3. **Drop the rest.** Form, council ordinances, and intent do not restrict net position: $150,000 + $300,000 + $200,000 = $650,000 goes to unrestricted.\n4. **Add the restricted amounts.** $1,000,000 + $400,000 = $1,400,000.\n5. **Label the split.** The $1,000,000 that must be kept intact is nonexpendable; the $400,000 grant is expendable.\n\nThe answer is $1,400,000.\n\nOn the exam, do not map fund balance labels one for one. \"Nonspendable\" can hold both restricted and unrestricted amounts, so look past the label to the source.",
+      "followups": [
+        "What if the grant had $100,000 of payables against it?",
+        "Would the permanent fund's unspent earnings be restricted too?",
+        "What if the donor allowed the principal to be spent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01077.mcq-explain-choices": 1,
+    "MCQ-BAR-01077.mcq-concept": 1,
+    "MCQ-BAR-01077.mcq-steps": 1
+  }
+}

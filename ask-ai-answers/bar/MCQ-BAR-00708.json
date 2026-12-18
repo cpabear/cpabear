@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00708",
+  "hash": "f8553c70592d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00708.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,905,000; $150,000. After bifurcation, each part follows its own rules: the host is carried at amortized cost, and the embedded derivative is remeasured at fair value.\n\n**$1,880,000; $150,000.** This remeasures the derivative but leaves the host at its initial amount. The host is carried at amortized cost, so the $25,000 of discount amortized in Year 1 increases its carrying amount.\n\n**$1,905,000; $120,000.** This amortizes the host's discount but leaves the derivative at its initial $120,000 fair value. A bifurcated embedded derivative is remeasured at fair value at each reporting date, like any derivative.\n\n**$1,905,000; $150,000.** This is the answer. Host: $1,880,000 + $25,000 = $1,905,000. Derivative: its year-end fair value, $150,000.\n\n**$2,000,000; $150,000.** This carries the host at its face amount and ignores the $120,000 discount created when part of the proceeds went to the derivative. Only $25,000 of that discount is amortized in Year 1, so the host is still $2,000,000 - $1,905,000 = $95,000 below face.\n\nThe $30,000 rise in the derivative liability, from $120,000 to $150,000, is a loss in Year 1 earnings, because the derivative is not designated as a hedge. The $25,000 of amortization is interest expense, on top of the note's fixed interest.",
+      "followups": [
+        "Why does a rise in copper prices increase the liability?",
+        "Where does the $25,000 of amortization go?",
+        "What if copper fell and the liability dropped to $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00708.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens after an embedded derivative is bifurcated: the two parts go their separate ways.\n\nAt issuance, Panda split the $2,000,000 of proceeds: $120,000 to the copper feature, at fair value, and the remaining $1,880,000 to the host note. From then on:\n\n| Part | Measured at | Year 1 change | December 31, Year 1 |\n|---|---|---|---|\n| Host note | Amortized cost | +$25,000 of discount amortization, to interest expense | $1,905,000 |\n| Embedded derivative | Fair value | +$30,000, a loss in earnings | $150,000 |\n\nThe host is accounted for as if it stood alone. A debt host carried at amortized cost moves toward its face amount as the discount created by the split is amortized:\n\n```journal\nDec 31, Year 1\nDr. Interest Expense[x] 25,000\nCr. Note Payable[l] 25,000\n```\n\nThe embedded derivative is treated like any derivative that is not designated as a hedge: it is remeasured at fair value at each reporting date, with the change in earnings. The copper feature is a liability, because Panda pays holders more if copper rises, so its increase is a loss:\n\n```journal\nDec 31, Year 1\nDr. Loss on Embedded Derivative[lo] 30,000\nCr. Embedded Derivative Liability[l] 30,000\n```\n\nSo the balance sheet shows the note at $1,905,000 and the derivative liability at $150,000. See [Measuring a Bifurcated Embedded Derivative](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#measuring-a-bifurcated-embedded-derivative).",
+      "followups": [
+        "Will the host reach $2,000,000 by maturity?",
+        "Why is the copper feature a liability rather than an asset?",
+        "How was the $1,880,000 initial amount determined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00708.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the host's initial amount.** $1,880,000, the $2,000,000 of proceeds less the derivative's $120,000 fair value.\n2. **Amortize the discount.** The host is carried at amortized cost. Year 1 amortization is $25,000: $1,880,000 + $25,000 = $1,905,000.\n3. **Check the discount left.** $2,000,000 - $1,905,000 = $95,000, to be amortized over the rest of the note's term.\n4. **Remeasure the derivative.** It is carried at fair value: $150,000 at December 31, Year 1.\n5. **Find the derivative's earnings effect.** $150,000 - $120,000 = $30,000 increase in a liability, a loss in Year 1 earnings.\n6. **Answer in the order asked.** Host first, then derivative: $1,905,000; $150,000.\n\nThe answer is $1,905,000; $150,000.\n\nOn the exam, two parts of one instrument can follow two different measurement rules. Ask of each part: amortized cost or fair value?",
+      "followups": [
+        "What entries record the Year 1 changes?",
+        "Why does amortization increase the host's carrying amount?",
+        "What if the derivative's fair value fell to $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00708.mcq-explain-choices": 1,
+    "MCQ-BAR-00708.mcq-concept": 1,
+    "MCQ-BAR-00708.mcq-steps": 1
+  }
+}

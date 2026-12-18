@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00804",
+  "hash": "fd1fcbe7cc8b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The actuarial present value of accumulated plan benefits.\" Only a defined benefit plan promises a future benefit, so only the Bear Co. plan has an obligation to measure and report.\n\n**A statement of net assets available for benefits.** Both plans present this, along with a statement of changes in net assets available for benefits. These two statements are the core set for every pension plan, so they do not set the Bear Co. plan apart.\n\n**The sponsor's net periodic pension cost for the year.** This is Bear Co.'s own expense under ASC 715, reported in Bear Co.'s financial statements. The plan is a separate entity, and its statements report the plan's assets and obligation, not the sponsor's cost.\n\n**A schedule of each participant's individual account balance.** Neither plan's statements list individual account balances. In the Polar Inc. plan, each participant's benefit is simply the account balance, which is exactly why that plan has no separate obligation to report.\n\n**The actuarial present value of accumulated plan benefits.** This is the answer. The Bear Co. plan promises a benefit, so it reports the obligation, the actuarial present value of accumulated plan benefits, along with the significant effects of the factors that changed it during the year. It may present them as separate statements, combined with the net asset statements, or in the notes. The Polar Inc. 401(k) plan has no benefit obligation, because each participant is entitled only to his or her account balance.",
+      "followups": [
+        "As of what date may the benefit information be presented?",
+        "Does either plan need a statement of cash flows?",
+        "What factors change accumulated plan benefits during a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each kind of plan must present, and the answer follows from what each plan promises.\n\nEvery pension plan's statements answer one question: are there enough assets to pay the benefits? Both kinds of plan start with the same two statements:\n\n1. A **statement of net assets available for benefits** at the end of the plan year, which works like a balance sheet.\n2. A **statement of changes in net assets available for benefits** for the year.\n\nA defined contribution plan stops there (with the notes), because its benefit is whatever is in each account: there is no separate promise to measure. A defined benefit plan promises a future benefit, so it also reports the other side of the comparison:\n\n3. The **actuarial present value of accumulated plan benefits**, as of the beginning or the end of the year.\n4. The **significant effects of the factors that changed it** during the year.\n\nItems 3 and 4 may be separate statements, combined with the net asset statements, or in the notes, as long as each is presented in its entirety in one place.\n\n| Required information | Bear Co. plan (defined benefit) | Polar Inc. 401(k) plan (defined contribution) |\n|---|---|---|\n| Statement of net assets available for benefits | Yes | Yes |\n| Statement of changes in net assets available for benefits | Yes | Yes |\n| Accumulated plan benefits and the changes in them | Yes | No |\n\nThe sponsor's pension cost is outside both sets, since it belongs in the sponsor's own statements under ASC 715. So the item only the Bear Co. plan presents is the actuarial present value of accumulated plan benefits. See [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
+      "followups": [
+        "Why don't the plans report the sponsor's pension cost?",
+        "Can the benefit information go in the notes instead?",
+        "How does a defined benefit plan show its funded status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00804.mcq-explain-choices": 1,
+    "MCQ-BAR-00804.mcq-concept": 1,
+    "MCQ-BAR-00804.mcq-remember": 1
+  }
+}

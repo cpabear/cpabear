@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01160",
+  "hash": "568f11558267",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $5,000. A franchisee records the initial franchise fee at the present value of the payments, amortizes it over the period of expected benefit, and recognizes the note's discount as interest over the note's term.\n\n**$8,000; $5,000.** This is the answer. The note is a single payment due in three years, so its present value is $66,550 × 0.751315 = $50,000. The franchise costs $30,000 + $50,000 = $80,000, amortized over 10 years: $8,000. Interest for Year 1 is $50,000 × 10% = $5,000.\n\n**$8,000; $6,655.** This gets the franchise right but computes interest on the note's $66,550 face amount. Interest is the effective rate times the note's carrying amount, which at the start of Year 1 is its $50,000 present value.\n\n**$9,655; $0.** This records the franchise at the $96,550 total of the payments and amortizes that over 10 years, with no interest. A non-interest-bearing note still carries interest implicitly: the $16,550 difference between its face and its present value is interest, recognized over three years.\n\n**$26,667; $5,000.** This amortizes the $80,000 over three years, the note's term. The franchise benefits Kodiak for its 10-year term; the payment schedule affects only the interest.\n\nTwo facts are distractors. The ordinary annuity factor would fit equal installments, but this note is one payment, so the present value of $1 applies. The continuing fee of 5% of sales, $20,000, is an operating expense as sales occur, part of neither amount asked.\n\n```journal\nJan 1, Year 1\nDr. Franchise[a] 80,000\nDr. Discount on note payable[cl] 16,550\nCr. Cash[a] 30,000\nCr. Note payable[l] 66,550\n```",
+      "followups": [
+        "What is the note's carrying amount at December 31, Year 1?",
+        "How much interest will Kodiak recognize in Year 2?",
+        "What if the note were paid in three annual installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a franchisee records and expenses an initial franchise fee paid partly with a note.\n\nThe idea: Kodiak bought a 10-year right to run a restaurant under a national brand, and that right is an intangible asset. Because part of the price is paid three years later with no stated interest, the face of the note overstates what Kodiak really paid at the start; the difference is interest for waiting.\n\nThe rule: the franchisee records the franchise as an intangible asset at the present value of the payments and amortizes it over the period of expected benefit, usually the franchise term. The note is recorded at its present value, and its discount is recognized as interest expense over the note's term. Continuing fees based on sales are expensed as the sales occur.\n\nFor Kodiak, the present value of the note is $66,550 × 0.751315 = $50,000, so the franchise costs $30,000 + $50,000 = $80,000. Amortization over 10 years is $8,000 a year. The $16,550 discount becomes interest over three years, starting with $50,000 × 10% = $5,000 in Year 1. The $20,000 continuing fee is a separate expense.\n\nThe chapter works a similar example under [Franchises](/far/assets/intangible-assets#franchises).",
+      "followups": [
+        "Why is the continuing fee expensed rather than capitalized?",
+        "What if Kodiak expected to benefit for only 8 years?",
+        "How is the franchise tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the note.** It is a single payment in three years: $66,550 × 0.751315 = $50,000.\n2. **Find the franchise cost.** $30,000 cash + $50,000 = $80,000.\n3. **Amortize the franchise.** $80,000 ÷ 10 years = $8,000.\n4. **Compute Year 1 interest.** $50,000 × 10% = $5,000.\n5. **Set aside the extras.** The continuing fee (5% × $400,000 = $20,000) is a separate operating expense, and the annuity factor does not fit a single payment.\n\nThe answer is $8,000; $5,000. On the exam, match the factor to the payment pattern before you multiply: one payment uses the present value of $1.",
+      "followups": [
+        "What is Year 2 interest expense on the note?",
+        "What entry records paying the note in Year 3?",
+        "What if the note bore 10% stated interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01160.mcq-explain-choices": 1,
+    "MCQ-FAR-01160.mcq-concept": 1,
+    "MCQ-FAR-01160.mcq-steps": 1
+  }
+}

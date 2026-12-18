@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01045",
+  "hash": "4f6a75819864",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Capital gains allocated to corpus normally stay out of DNI, but when the trustee actually distributes them, using discretion the instrument gives it, and consistently treats them as part of the distribution, they belong in DNI.\n\n**$30,000.** This subtracts the $20,000 gain: $50,000 - $20,000. That is the usual step for gains allocated to corpus, because the income beneficiaries never receive them. Here Pat does receive the gain, so it carries out to her and stays in DNI.\n\n**$43,900.** This is taxable income before the distribution deduction: $24,000 + $20,000 - $100. It is the starting point. DNI still adds back the $100 exemption and the $6,000 of tax-exempt interest.\n\n**$44,000.** This adds back the exemption but leaves out the tax-exempt interest. It is not taxable, but DNI includes it, net of any expenses allocable to it, so that a beneficiary who receives it keeps the exemption.\n\n**$50,000.** This is the answer: $43,900 + $100 + $6,000 = $50,000, with nothing subtracted for the distributed gain.\n\nPat's $50,000 carries out all of DNI: $24,000 of taxable interest, a $20,000 long-term capital gain that keeps its character, and $6,000 of tax-exempt interest that she excludes. The trust deducts $50,000 - $6,000 = $44,000 and has no taxable income.",
+      "followups": [
+        "What are the other situations where gains enter DNI?",
+        "How does Pat report the capital gain?",
+        "What if the trustee had kept the gain in corpus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when capital gains are part of DNI.\n\nDNI is meant to measure what the income beneficiaries actually get. Gains allocated to corpus normally stay with the trust, so DNI leaves them out and the trust pays the tax. When a beneficiary does receive the gains, they belong in DNI: they carry out to the beneficiary and keep their character on the beneficiary's return.\n\nUnder the regulations, that happens in three situations: the instrument, or state law where it is silent, allocates gains to income; the gains are allocated to corpus, but the trustee, using discretion the instrument or state law gives it, actually distributes them or consistently treats them as part of a distribution; or the trust terminates and distributes everything.\n\nThe Honey Family Trust is the second case. Its instrument allocates gains to corpus but lets the trustee distribute corpus, and the trustee distributes the gain to Pat each year and treats it consistently as part of the distribution. So nothing is subtracted for the gain, and DNI is $24,000 + $6,000 + $20,000 = $50,000. Pat reports $24,000 of interest and a $20,000 long-term capital gain.\n\nThe chapter's section on [When Capital Gains Are Part of DNI](/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni) lists the three situations.",
+      "followups": [
+        "Is the Honey Family Trust simple or complex?",
+        "What happens to capital gains when a trust terminates?",
+        "Who pays the tax on a gain kept in corpus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01045.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the trust.** It distributes corpus (the gain), so it is complex: exemption $100.\n2. **Taxable income before the distribution deduction.** $24,000 of interest + $20,000 of gain - $100 = $43,900. The tax-exempt interest is left out.\n3. **Add back the exemption.** $43,900 + $100 = $44,000.\n4. **Add the net tax-exempt interest.** There are no expenses, so $44,000 + $6,000 = $50,000.\n5. **Decide whether to subtract the gain.** It is allocated to corpus, but the trustee distributes it and consistently treats it as part of the distribution, so nothing is subtracted.\n\nDNI is $50,000. On the exam, before subtracting a gain allocated to corpus, ask whether the beneficiary actually received it.",
+      "followups": [
+        "What is the trust's distribution deduction?",
+        "How much tax-exempt interest does Pat exclude?",
+        "Does the trust owe any income tax for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01045.mcq-explain-choices": 1,
+    "MCQ-TCP-01045.mcq-concept": 1,
+    "MCQ-TCP-01045.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00730",
+  "hash": "7b7d5cb9b88e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00730.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $6,000. Discontinuance is prospective: the $40,000 deferred while hedge accounting applied stays in AOCI, and the forward's later changes go to earnings.\n\n**$0; $46,000.** This releases the AOCI balance into earnings when hedge accounting stops: $40,000 + $6,000. Only a forecasted transaction that is probable not to occur does that, and Panda's gas purchase is still probable.\n\n**$30,000; $16,000.** This moves all of Year 2's change in fair value to earnings, $10,000 + $6,000, including the $10,000 that arose from January to June while the hedge was still in place. Discontinuance does not reach back. That gain stays in AOCI, so AOCI is $40,000, not $40,000 - $10,000 = $30,000.\n\n**$40,000; $6,000.** This is the answer. The $40,000 in AOCI at June 30 stays there until the gas purchase affects earnings. From July 1 the forward is an ordinary derivative, so its $6,000 increase goes to earnings.\n\n**$46,000; $0.** This keeps recording the forward's changes in OCI after hedge accounting ended: $40,000 + $6,000. From July 1, the forward has no hedge designation, so its changes in fair value go to earnings.",
+      "followups": [
+        "What if the gas purchase became probable not to occur?",
+        "When will the $40,000 reach earnings?",
+        "Would a fair value hedge be discontinued the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00730.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a cash flow hedge is discontinued but the hedged transaction is still expected.\n\nHedge accounting stops **prospectively** when the hedge is no longer highly effective. That has two consequences, one for the past and one for the future:\n\n- **The past stays put.** The gain already in AOCI was deferred to match the gas purchase, which is still probable. So it generally stays in AOCI and is reclassified when the purchase affects earnings, for example as the products made with the gas are sold. Only if it became probable that the purchase would not occur would it be reclassified at once.\n- **The future is ordinary.** From the date hedge accounting stops, the forward is a derivative without a hedge designation, so each later change in its fair value goes to earnings.\n\nFor Panda:\n\n| Period | Change in the forward's fair value | Where it goes |\n|---|--:|---|\n| Through June 30, Year 2 (including $10,000 in Year 2) | $40,000 | AOCI, until the purchase affects earnings |\n| July 1 to December 31, Year 2 | 6,000 | Earnings |\n\n```journal\nDec 31, Year 2\nDr. Forward Contract[a] 6,000\nCr. Gain on Forward Contract[g] 6,000\n```\n\nSo AOCI is $40,000, and the Year 2 gain in earnings is $6,000. See [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
+      "followups": [
+        "What else can end hedge accounting prospectively?",
+        "Why doesn't the $10,000 from Year 2 move to earnings?",
+        "How would the forward's later losses be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00730.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when hedge accounting stopped.** June 30, Year 2, prospectively. Changes through June 30 fall under hedge accounting; changes after it do not.\n2. **Check the AOCI balance at that date.** $40,000, which includes the $10,000 from January to June, Year 2.\n3. **Decide whether AOCI is released.** The purchase is still probable, so the $40,000 stays in AOCI until the purchase affects earnings.\n4. **Account for the forward after June 30.** It is now an undesignated derivative, so its $6,000 increase goes to earnings.\n5. **Answer in the order asked.** AOCI first, then the gain in earnings.\n\nThe answer is $40,000; $6,000.\n\nOn the exam, draw a line at the discontinuance date: before it, OCI; after it, earnings. AOCI leaves early only if the hedged transaction is probable not to occur.",
+      "followups": [
+        "What if the purchase were delayed past March, Year 3?",
+        "What if Panda had removed the designation instead?",
+        "What entry reclassifies the $40,000 later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00730.mcq-explain-choices": 1,
+    "MCQ-BAR-00730.mcq-concept": 1,
+    "MCQ-BAR-00730.mcq-steps": 1
+  }
+}

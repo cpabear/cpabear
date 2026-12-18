@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00739",
+  "hash": "3a3512149238",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00739.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. A sole proprietorship is sold asset by asset, and only the goodwill Sage built produces long-term capital gain.\n\n**$500,000.** This is the answer. Under the residual method, the inventory takes its $40,000 FMV, the equipment its $160,000 FMV, and the rest of the price, $700,000 - $40,000 - $160,000 = $500,000, is goodwill. Sage built the goodwill, so it has no basis, and it is a capital asset held since 2016: a $500,000 long-term capital gain.\n\n**$510,000.** This adds the inventory's $40,000 - $30,000 = $10,000 gain. Inventory is not a capital asset, so its gain is ordinary income.\n\n**$640,000.** This treats the equipment's $160,000 - $20,000 = $140,000 gain as §1231 gain that ends up as long-term capital gain. The gain is less than the $180,000 of depreciation, so all of it is §1245 recapture, which is ordinary income.\n\n**$650,000.** This is the draft's figure: $700,000 - $50,000 of total basis, as one capital gain on \"the business.\" The tax law sees a sale of each asset, and each gain takes its own character.\n\nThe total gain is $650,000 either way. What the review changes is the character: $10,000 + $140,000 = $150,000 of it is ordinary income.",
+      "followups": [
+        "What if Sage had bought the goodwill instead of building it?",
+        "How would a covenant not to compete change the result?",
+        "Which form do Sage and the buyer attach for the allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00739.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the sale of a whole business is reported.\n\nThe tax law does not treat a business as one capital asset. A sale of a sole proprietorship, or of any group of assets that make up a trade or business, is a sale of each asset, and the price must be allocated among them. Section 1060 requires the residual method: the price fills seven classes in order, each up to the FMV of its assets, and whatever is left is goodwill and going-concern value (Class VII).\n\nCharacter then follows each asset:\n\n| Asset | Price | Basis | Gain | Character |\n|---|---:|---:|---:|---|\n| Inventory | $40,000 | $30,000 | $10,000 | Ordinary |\n| Equipment | 160,000 | 20,000 | 140,000 | §1245 recapture (less than $180,000 of depreciation) |\n| Goodwill Sage built (the residual) | 500,000 | 0 | 500,000 | Long-term capital gain |\n| Total | $700,000 | $50,000 | $650,000 | |\n\nGoodwill that a seller built is a capital asset with no basis, and its gain is long-term because the business is more than a year old. Goodwill a seller bought and amortized would instead be §1231 property, with the amortization recaptured under §1245.\n\nThe draft's single $650,000 capital gain has the right total and the wrong character on $150,000 of it. The long-term capital gain is $500,000. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
+      "followups": [
+        "What are the seven asset classes, in order?",
+        "Is the buyer bound by the allocation in the agreement?",
+        "How are a cash-method business's receivables treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00739.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the price to inventory.** Its FMV, $40,000.\n2. **Allocate to equipment.** Its FMV, $160,000.\n3. **Put the residual in goodwill.** $700,000 - $40,000 - $160,000 = $500,000.\n4. **Compute each gain.** Inventory: $40,000 - $30,000 = $10,000. Equipment: $160,000 - $20,000 = $140,000. Goodwill: $500,000 - $0 = $500,000.\n5. **Characterize each.** Inventory: ordinary. Equipment: the $140,000 gain is less than $180,000 of depreciation, so it is all §1245 ordinary income. Goodwill Sage built: a capital asset held since 2016, so long-term capital gain.\n6. **Total the long-term capital gain.** $500,000.\n\nAnswer: $500,000.\n\nCheck: $10,000 + $140,000 + $500,000 = $650,000, the draft's total. When the total ties but the question asks about one character, the error is in the split, not the arithmetic.",
+      "followups": [
+        "What if the equipment's FMV had been $250,000?",
+        "How much ordinary income does Sage report in total?",
+        "What if the bakery had been open only ten months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00739.mcq-explain-choices": 1,
+    "MCQ-TCP-00739.mcq-concept": 1,
+    "MCQ-TCP-00739.mcq-steps": 1
+  }
+}

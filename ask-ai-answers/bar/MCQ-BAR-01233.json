@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01233",
+  "hash": "78db0d28c4c9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Encumbered amounts are reported within whatever classification already applies to the resources that will pay them, and only the office equipment order is payable from resources that are not already restricted or committed.\n\n**$0.** This treats encumbrances as purely budgetary, leaving the amounts in unassigned fund balance. Encumbrances are budgetary, but GASB 54 does not let encumbered amounts stay in unassigned. Ordinary general fund resources set aside for an open purchase order are reported as assigned, because the order reflects an intended use approved by management.\n\n**$60,000.** This is the answer. The office equipment will be paid from general fund resources with no other constraint, so its $60,000 is reported as assigned fund balance. The other two orders keep the classification of the money behind them.\n\n**$90,000.** This adds the park renovation contract: $60,000 + $30,000 = $90,000. Those resources were committed by council ordinance, so the encumbered $30,000 stays within committed fund balance. An encumbrance does not move money out of a stronger classification.\n\n**$130,000.** This includes all three: $60,000 + $30,000 + $40,000 = $130,000. GASB 54 has no separate encumbrance category. The $40,000 for police radios is payable from a restricted state grant, so it stays restricted, and the $30,000 park contract stays committed.\n\nThe city also discloses significant encumbrances in the notes.",
+      "followups": [
+        "What entries move the $60,000 into assigned fund balance?",
+        "What happens to the encumbrances in Year 3?",
+        "Why aren't these open orders reported as liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how outstanding encumbrances are reported in fund balance at year-end.\n\nThe idea: an open purchase order is not an expenditure or a liability, because nothing has been received. But the government plans to honor it, so readers should see that part of fund balance is spoken for. GASB 54 handles this without a new category: the encumbered amount simply sits in the classification that already describes the money that will pay it.\n\nThe rule: an outstanding encumbrance is never an expenditure or a liability in the GAAP statements. Encumbered amounts are reported within **restricted**, **committed**, or **assigned**, whichever already applies to the resources. For ordinary general fund resources, that is usually **assigned**, because the purchase order reflects an intended use approved by management, not a formal commitment by the governing body. Significant encumbrances are also disclosed in the notes.\n\n| Open commitment | Resources that pay it | Reported within |\n|---|---|---|\n| Office equipment, $60,000 | Ordinary general fund money | Assigned |\n| Park renovation, $30,000 | Committed by ordinance | Committed |\n| Police radios, $40,000 | Restricted state grant | Restricted |\n\nBecause appropriations lapse, the city closes the encumbrances at year-end and re-establishes them in Year 3, but that does not change the classification. Assigned fund balance for these encumbrances is $60,000. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "followups": [
+        "What if appropriations did not lapse?",
+        "Can an encumbrance ever be reported as unassigned?",
+        "How does the budgetary schedule treat these open orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what pays each order.** Office equipment: ordinary general fund resources. Park contract: resources committed by ordinance. Police radios: a restricted state grant.\n2. **Keep restricted resources restricted.** The $40,000 for radios stays in restricted fund balance.\n3. **Keep committed resources committed.** The $30,000 for the park stays in committed fund balance.\n4. **Assign the rest.** The $60,000 office equipment order has no other constraint, and encumbered amounts may not stay unassigned, so it is assigned.\n5. **Total the assigned amount.** $60,000.\n\nThe answer is $60,000.\n\nOn the exam, never subtract an encumbrance from fund balance or report it in a category of its own. Ask what money will pay for it, and use that money's classification.",
+      "followups": [
+        "What if the office equipment were paid from committed resources?",
+        "How much is reported as restricted fund balance for these orders?",
+        "Why does GASB 54 give encumbrances no category of their own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01233.mcq-explain-choices": 1,
+    "MCQ-BAR-01233.mcq-concept": 1,
+    "MCQ-BAR-01233.mcq-steps": 1
+  }
+}

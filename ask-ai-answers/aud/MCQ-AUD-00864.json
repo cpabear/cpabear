@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00864",
+  "hash": "9eef4bc96b43",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is February 20, Year 2. In a review, as in an audit, the representation letter is dated as of the date of the accountant's report.\n\n**December 31, Year 1.** This is the balance sheet date. Like an auditor's letter, the review representation letter covers the period through the date of the report on the statements, so a year-end date leaves out the weeks after it.\n\n**January 15, Year 2.** This is when Panda's management finished preparing the statements. A letter dated then would leave a gap between January 15 and the February 20 report date.\n\n**February 20, Year 2.** This is the answer. A review provides limited assurance, so the accountant obtains a representation letter from management, and the dating rule follows the audit rule: the letter is dated as of the date of the accountant's review report.\n\n**March 1, Year 2.** This is when Panda sent the statements to its bank. The letter matches the date of the review report, not the date the statements are distributed.\n\nTwo rules combine here. A review, unlike a compilation, requires a representation letter, and the letter takes the report's date.",
+      "followups": [
+        "Would a compilation of these statements need a letter?",
+        "What if the accountant's report were dated later?",
+        "Who signs the representation letter in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: which engagements require written representations, and how the letter is dated.\n\n**Which engagements.** Written representations go with assurance. Auditors obtain them, and so do accountants performing reviews of financial statements under the SSARSs, because a review provides limited assurance. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.\n\n**What date.** In an audit, the letter is dated as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events, so management's representations cover the same period. A review follows the same rule: the letter is dated as of the date of the accountant's review report.\n\nPanda's timeline sorts the choices:\n\n| Date | Event |\n|---|---|\n| December 31, Year 1 | Balance sheet date |\n| January 15, Year 2 | Management finished the statements |\n| February 20, Year 2 | Accountant's review report |\n| March 1, Year 2 | Statements sent to the bank |\n\nThe balance sheet date and the date the statements were finished are too early and leave a gap before the report. The date the statements reached the bank is later than the period the report covers. The letter is dated as of the review report date, February 20, Year 2. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
+      "followups": [
+        "What do management's representations in a review cover?",
+        "Does a review of interim information need a letter too?",
+        "Why is a letter dated before the report a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00864.mcq-explain-choices": 1,
+    "MCQ-AUD-00864.mcq-concept": 1,
+    "MCQ-AUD-00864.mcq-remember": 1
+  }
+}

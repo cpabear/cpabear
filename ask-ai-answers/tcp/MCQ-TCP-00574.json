@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00574",
+  "hash": "16220173244f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00574.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,250. The sale took place within the recognition period, so the gain reported in 2027 under the installment method is still built-in gain: 75% × $300,000 = $225,000, taxed at 21%.\n\n**$0.** This assumes that gain received after December 31, 2026, escapes the tax because the recognition period is over. What matters is when the sale happens. A sale within the period stays subject to the tax for every payment, including those collected after the period ends.\n\n**$15,750.** This treats 25% of the 2027 payment as gain: 25% × $300,000 = $75,000, and 21% × $75,000 = $15,750. The 25% is the basis share ($100,000 ÷ $400,000), not the gain share. The gross profit percentage is $300,000 ÷ $400,000 = 75%. (By coincidence, $15,750 is also the correct tax for 2026, on the $100,000 payment at closing.)\n\n**$42,000.** This subtracts the land's whole $100,000 basis from the 2027 payment: 21% × ($300,000 - $100,000) = 21% × $200,000. Under the installment method, basis is recovered in proportion to each payment through the gross profit percentage, not all at once.\n\n**$47,250.** This is the answer. The gain is $400,000 - $100,000 = $300,000, all of it built-in gain at conversion, so the gross profit percentage is 75%. The 2027 payment brings in 75% × $300,000 = $225,000 of gain, and 21% × $225,000 = $47,250.\n\nThe interest on the deferred payment is there to distract: it is income earned after the sale, not gain on the land, so it does not enter the computation. NUBIG and taxable income are stated to be large enough, so neither limits the tax.",
+      "followups": [
+        "How much built-in gains tax does Bear owe for 2026?",
+        "What if Bear had sold the land in January 2027?",
+        "Does the interest on the installment note bear the tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00574.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether an installment sale can push built-in gain past the end of the recognition period.\n\nIn plain English, the built-in gains tax looks at when the corporation sells, not when it collects. An installment sale spreads the gain over the years the payments come in, but if the sale itself happened during the 5-year recognition period, every dollar of built-in gain it produces stays subject to the tax, even the gain reported after the period ends. Only waiting to sell until the period is over avoids the tax.\n\nThe installment method then decides how much gain each year reports: each payment times the gross profit percentage, which is gain ÷ contract price.\n\n| Year | Payment | Gain at 75% | Built-in gains tax at 21% |\n|---|---:|---:|---:|\n| 2026 | $100,000 | $75,000 | $15,750 |\n| 2027 | 300,000 | 225,000 | 47,250 |\n| Total | $400,000 | $300,000 | $63,000 |\n\nAll $300,000 of gain is built-in gain, because the land's FMV at conversion equaled its sale price. The installment sale moved most of the tax into 2027 but did not reduce it. Selling one month later, in 2027, would have avoided it entirely. See [Minimizing the Tax](/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax).",
+      "followups": [
+        "Why does the sale date control rather than the payment date?",
+        "How is the gross profit percentage computed?",
+        "Which other strategies reduce the built-in gains tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00574.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing of the sale.** The recognition period ends December 31, 2026. The sale on December 1, 2026, is within it, so all built-in gain from the sale is subject to the tax, whenever it is reported.\n2. **Compute the total gain.** $400,000 - $100,000 = $300,000.\n3. **Compute the built-in gain at conversion.** FMV $400,000 - basis $100,000 = $300,000. All of the gain is built-in gain.\n4. **Compute the gross profit percentage.** $300,000 ÷ $400,000 = 75%.\n5. **Compute the gain reported in 2027.** 75% × $300,000 payment = $225,000.\n6. **Check the limits.** NUBIG and taxable income are large enough, and there are no carryforwards, so the full $225,000 is taxed.\n7. **Apply the rate.** 21% × $225,000 = $47,250.\n\nAnswer: $47,250.\n\nCheck the date of the sale, not the date of the payment. An installment sale inside the period carries the tax into later years.",
+      "followups": [
+        "How much gain does Bear report in 2026?",
+        "What is Bear's total built-in gains tax on this sale?",
+        "Do the shareholders also report the 2027 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00574.mcq-explain-choices": 1,
+    "MCQ-TCP-00574.mcq-concept": 1,
+    "MCQ-TCP-00574.mcq-steps": 1
+  }
+}

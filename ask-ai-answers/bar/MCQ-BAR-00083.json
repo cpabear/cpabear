@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00083",
+  "hash": "04d3a7280fb8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,261,000. Over- or underapplied overhead compares actual overhead with the overhead applied to jobs, and Kodiak closes the difference to cost of goods sold.\n\n**$1,233,000.** This compares actual overhead of $487,000 with the $504,000 estimate and treats the $17,000 difference as overapplied: $1,250,000 - $17,000. The estimate only sets the rate. The comparison is with applied overhead, 34,000 × $14 = $476,000.\n\n**$1,239,000.** This finds the right $11,000 difference but subtracts it: $1,250,000 - $11,000. Actual overhead of $487,000 exceeds the $476,000 applied, a debit (underapplied) balance, which adds to cost of goods sold.\n\n**$1,250,000.** This leaves the overhead balance open. Jobs were charged $11,000 less overhead than Kodiak incurred, so cost of goods sold is understated until the balance is closed.\n\n**$1,261,000.** This is the answer. The rate is $504,000 ÷ 36,000 = $14 per machine hour. Applied overhead is 34,000 × $14 = $476,000. Actual overhead exceeds it by $487,000 - $476,000 = $11,000, which is underapplied, and $1,250,000 + $11,000 = $1,261,000.",
+      "followups": [
+        "Why did using fewer machine hours cause underapplied overhead?",
+        "When would Kodiak prorate the balance instead?",
+        "How does closing the balance affect net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what over- or underapplied overhead is and how closing it changes cost of goods sold.\n\nUnder normal costing, jobs are charged overhead at a predetermined rate, an estimate. Actual overhead is debited to Manufacturing Overhead as it is incurred, and applied overhead is credited to the same account as jobs use the base. At year-end the account rarely balances:\n\n- A **debit** balance (actual more than applied) is **underapplied** overhead: jobs were undercosted.\n- A **credit** balance (applied more than actual) is **overapplied** overhead: jobs were overcosted.\n\nThe balance is measured against applied overhead, never against the original estimate. The estimate's only job was to set the rate.\n\n| Kodiak, Year 2 | Amount |\n|---|---:|\n| Actual overhead (debits) | $487,000 |\n| Applied overhead, 34,000 machine hours × $14 (credits) | 476,000 |\n| **Underapplied (debit balance)** | **$11,000** |\n\nKodiak closes the balance to cost of goods sold, the usual treatment when it is immaterial, since most of the undercosted jobs have been sold:\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 11,000\nCr. Manufacturing Overhead[clr] 11,000\n```\n\nClosing underapplied overhead raises cost of goods sold, to $1,250,000 + $11,000 = $1,261,000, and lowers income. Closing overapplied overhead would do the opposite. See [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
+      "followups": [
+        "What if Kodiak's balance had been material?",
+        "Does a credit balance raise or lower cost of goods sold?",
+        "Why compare with applied overhead, not the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00083.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the predetermined rate.** $504,000 ÷ 36,000 estimated machine hours = $14 per machine hour.\n2. **Compute applied overhead.** 34,000 actual machine hours × $14 = $476,000.\n3. **Compare with actual overhead.** $487,000 - $476,000 = $11,000. Actual exceeds applied, so overhead is underapplied: a debit balance in Manufacturing Overhead.\n4. **Close it to cost of goods sold.** Underapplied overhead means jobs were undercosted, so cost of goods sold goes up: $1,250,000 + $11,000 = $1,261,000.\n\nThe answer is $1,261,000.\n\nA quick sign check for the exam: \"under\" means jobs got too little cost, so the closing entry adds to cost of goods sold; \"over\" means they got too much, so it subtracts.",
+      "followups": [
+        "How would prorating change the $1,261,000?",
+        "What if Kodiak had used 37,000 machine hours?",
+        "Which journal entry closes the overhead balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00083.mcq-explain-choices": 1,
+    "MCQ-BAR-00083.mcq-concept": 1,
+    "MCQ-BAR-00083.mcq-steps": 1
+  }
+}

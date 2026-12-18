@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00758",
+  "hash": "dc4cbf2a9867",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fair value of a private company stake from unobservable inputs. AU-C 540 directs the auditor to assess an estimate's inherent risk by looking at estimation uncertainty, complexity, and subjectivity, and a Level 3 fair value is high on all three.\n\n**Accrued utilities, based on the January bill for December service.** The actual bill arrives before the statements are issued, so the \"estimate\" is nearly a known amount. There is almost no estimation uncertainty, the computation is simple, and little judgment is involved.\n\n**A warranty reserve for a mature product with a stable claim history.** Years of stable claims make the reserve fairly predictable. The chapter uses exactly this kind of reserve as an example of lower risk: a product with a long claim history is far more predictable than, say, a lawsuit's outcome.\n\n**Straight-line depreciation of standard office equipment.** A simple method applied to ordinary assets involves little complexity or judgment, so inherent risk is low.\n\n**Fair value of a private company stake from unobservable inputs.** This is the answer. With no market price, the value comes from a valuation model whose inputs, such as projected cash flows and a discount rate, cannot be observed. The amount is hard to measure precisely (uncertainty), the model may need a specialist (complexity), and choosing the inputs takes heavy judgment (subjectivity). That makes it the most susceptible to error and to management bias.\n\nThe fact that the auditor will not test controls does not change the ranking. It means control risk is at the maximum for all four, so the risk of material misstatement equals inherent risk, and the question turns on inherent risk alone.",
+      "followups": [
+        "Could a Level 3 valuation be a significant risk?",
+        "Why assess inherent risk and control risk separately?",
+        "What does a retrospective review add to the risk assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor assesses the inherent risk of an accounting estimate.\n\nAn estimate is an amount that cannot be measured precisely, so it rests on judgment and forecasts. That makes it a natural place for honest error and for management bias. AU-C 540 gives the auditor three inherent risk factors to look at:\n\n- **Estimation uncertainty:** how precisely the amount can be measured at all.\n- **Complexity:** how complicated the method or data is.\n- **Subjectivity:** how much judgment the method, assumptions, and data require.\n\nThe higher these factors, the higher the inherent risk, and the more susceptible the estimate is to bias. Applied to Polar's four estimates:\n\n| Estimate | Uncertainty | Complexity | Subjectivity |\n|---|---|---|---|\n| Accrued utilities from the January bill | Very low | Low | Low |\n| Warranty reserve, mature product, stable claims | Low | Low | Low |\n| Straight-line depreciation, office equipment | Low | Low | Low |\n| Level 3 fair value of a private company stake | High | High | High |\n\nThe auditor assesses inherent risk and control risk separately. If it does not test controls over an estimate, control risk is at the maximum and the risk of material misstatement equals inherent risk. Since Polar's auditor will test none of these controls, the ranking of inherent risk is also the ranking of the risk of material misstatement.\n\nSo the fair value of the private company stake, measured from unobservable inputs, carries the highest inherent risk. See [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
+      "followups": [
+        "Which other estimates sit on the higher-risk side?",
+        "How does subjectivity differ from estimation uncertainty?",
+        "What changes if the auditor plans to test controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00758.mcq-explain-choices": 1,
+    "MCQ-AUD-00758.mcq-concept": 1,
+    "MCQ-AUD-00758.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01256",
+  "hash": "0ef4c1969c7c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a regression of shipping cost on orders. The analyst wants to know how a cost responds to a driver, and that is what a statistical model such as regression measures.\n\n**Regression of shipping cost on orders.** This is the answer. Regression fits a line through the 36 monthly pairs of orders and cost. Its slope estimates how much shipping cost rises with each additional order, which is exactly what the analyst wants to know.\n\n**Aging schedule of customer receivables.** An aging schedule is a report that sorts receivables by how long they have been outstanding, to show which are at risk of not being collected. It has nothing to do with shipping cost.\n\n**Trend line chart of monthly shipping cost.** A trend line chart is a visualization of cost over time. It shows whether shipping cost rose or fell from month to month, but the number of orders changed too, so it cannot separate the effect of orders from everything else that happened over time.\n\n**Variance report of cost against budget.** A variance report shows where actual cost departed from plan. It compares cost with the budget, not with its driver, so it cannot estimate the cost of an extra order.\n\n| Output | Examples | What it helps you see |\n|---|---|---|\n| Reports | Variance reports, aging schedules | Departures from plan; receivables at risk |\n| Visualizations | Trend line charts, scatter plots | Trends over time; correlations |\n| Statistical models | Regression, anomaly detection | How a cost responds to a driver; unusual transactions |",
+      "followups": [
+        "How would a scatter plot help before running the regression?",
+        "Does a regression prove that orders cause the cost?",
+        "What would anomaly detection look for in shipping data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which analytical output fits which purpose. Analytic tools produce three broad kinds of output:\n\n- **Reports**, such as variance reports and aging schedules, show where results departed from plan and which receivables are at risk.\n- **Visualizations**, such as trend line charts and scatter plots, show trends over time and correlations between two variables.\n- **Statistical models**, such as regression analysis and anomaly detection, show how a cost or revenue responds to a driver and flag unusual transactions.\n\nThe skill is to start from the question being asked. Polar's analyst wants a number: the added shipping cost for each additional order. That is the response of a cost to its driver, so the right tool is a regression of shipping cost on the number of orders, using the 36 months of data. A scatter plot would show the two moving together, and a trend chart would show cost over time, but neither estimates the cost per order.\n\nThe output still needs judgment, which is the chapter's main point about analytics. A regression measures how closely cost and orders move together; it does not prove that orders drive the cost. The analyst has to decide whether the relationship makes business sense and whether it will hold, for example after a change of carrier.\n\nSee [Analytical Outputs](/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs).",
+      "followups": [
+        "Why is correlation not proof of causation?",
+        "When is a trend line chart the better choice?",
+        "How should I check the data before running a regression?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01256.mcq-explain-choices": 1,
+    "MCQ-BAR-01256.mcq-concept": 1
+  }
+}

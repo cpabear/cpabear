@@ -1,0 +1,240 @@
+---
+uid: aud-information-technology-controls-practice
+chapter: aud-information-technology-controls
+title: Information Technology Controls Practice Set
+sidebar_label: Information Technology Controls
+description: Practice questions on information technology controls for the AUD section of the CPA exam, grouped by the sections of the Information Technology Controls chapter.
+---
+
+These questions practice the [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## The IT Environment {/* #the-it-environment */}
+
+These questions test [The IT Environment](/aud/internal-control/information-technology-controls#the-it-environment).
+
+<MultipleChoice id="MCQ-AUD-01425">
+
+Grizzly Industries, a nonissuer, records its sales and receivables in a custom ERP system that its own programmers maintain. During risk assessment, Grizzly's auditor identifies the ERP as an IT application relevant to the audit, identifies the risks arising from its use of IT, and identifies the general IT controls that address those risks. The auditor has not yet decided whether to rely on any controls. At this stage, what is the auditor required to do with those general IT controls?
+
+- Test whether they operated effectively throughout the period
+  > Tests of operating effectiveness come only if the auditor plans to rely on the controls. Treating risk assessment as a test of controls leads to this choice.
+- [o] Evaluate their design and determine their implementation
+  > For each general IT control that addresses an identified risk arising from IT, the auditor evaluates whether it is designed effectively and determines whether it has been implemented, as it does for other identified controls.
+- List them in the audit documentation without evaluating them
+  > Identifying the controls is not the end of the work. The auditor goes on to evaluate the design of each one and determine whether it has been implemented.
+- Communicate them to those charged with governance in writing
+  > Written communication to those charged with governance covers significant deficiencies and material weaknesses the auditor identifies, not a list of the entity's controls.
+
+For nonissuers, AU-C 315, as revised by SAS 145, requires the auditor to understand how the entity uses IT, identify the IT applications relevant to the audit, identify the risks arising from the use of IT for those applications, and identify the general IT controls that address them. The auditor then evaluates the design of each of those controls and determines whether it has been implemented, just as it does for other identified controls. This is not yet a test of operating effectiveness, which the auditor performs only if it plans to rely on the controls. Because Grizzly's ERP is custom software that its own programmers can change, program change controls will be among the general IT controls the auditor looks at most closely.
+
+</MultipleChoice>
+
+## Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
+
+These questions test [Cloud Computing Arrangements](/aud/internal-control/information-technology-controls#cloud-computing-arrangements).
+
+<MultipleChoice id="MCQ-AUD-01426">
+
+Polar Inc. moves its ERP system to an infrastructure-as-a-service (IaaS) arrangement. The provider owns and runs the data centers, servers, storage, and networks, and it gives its customers a SOC 1 Type 2 report. Polar's own IT staff install, patch, and maintain the operating systems and the database on the provider's virtual servers, run the ERP, and manage user access. For which of the following would Polar's auditor most likely obtain an understanding of the controls at Polar rather than look to the provider's SOC 1 report?
+
+- Physical security over the data centers that house the servers
+  > The provider owns and runs the data centers, so physical security is its control, covered by its SOC 1 report.
+- Replacement of failed storage devices in the data centers
+  > Storage is part of the infrastructure the provider manages under IaaS, so the auditor looks to the SOC 1 report for these controls.
+- Maintenance of the networks within the data centers
+  > The provider manages the networks in an IaaS arrangement. Its controls over them are in its SOC 1 report.
+- [o] Changes to the operating systems and the database
+  > Under IaaS, the entity manages everything above the infrastructure: operating systems, databases, applications, user access, and data. Polar's own staff patch and change them, so the controls are Polar's.
+
+The three cloud service models differ in how much of the IT environment the provider manages. Under infrastructure as a service, the provider manages the data centers, servers, storage, and networks, and the entity still manages operating systems, databases, applications, user access, and data. Under platform as a service, the provider also runs the operating systems and other software that applications run on, and under software as a service it runs the application too. For the controls the provider performs, the auditor usually looks to the provider's SOC 1 report; for the controls the entity keeps, the auditor obtains an understanding at the entity. Polar's IT staff maintain the operating systems and the database, so controls over changes to them are Polar's.
+
+</MultipleChoice>
+
+## Managing Access {/* #managing-access */}
+
+These questions test [Managing Access](/aud/internal-control/information-technology-controls#managing-access).
+
+<MultipleChoice id="MCQ-AUD-01427">
+
+When Kodiak Corp. hired a receiving clerk, its IT department set up her ERP account by copying the account of the warehouse manager. As a result, the clerk, whose job is to record goods received, can also view the customer master file, run sales reports, and see the cost of every product. She cannot approve purchases, release payments, or change any master data. Which access principle does Kodiak's practice most directly violate?
+
+- [o] Least privilege
+  > Users should receive only the access their job requires. Copying the manager's account gave the clerk access to customer files and sales reports that recording receipts does not need.
+- Segregation of incompatible access
+  > Segregation keeps one user from holding incompatible access, such as the ability to both create vendors and approve payments. Viewing customer files and sales reports gives the clerk no such combination with recording receipts.
+- Prompt removal of access
+  > Prompt removal applies when employees leave or change jobs. The clerk is new and still in the job her account was set up for.
+- Control over privileged access
+  > Privileged access is administrator-level power, such as creating users or changing data directly in the database. The clerk's extra access is to view ordinary files and reports.
+
+Effective access management rests on least privilege, segregation of incompatible access, careful control of privileged access, prompt removal of access when people leave or change jobs, and periodic reviews of each user's access. Copying another user's account gives the new user whatever that person can do, whether or not the new job needs it. The clerk's extra access lets her see more than her job requires but not commit and conceal an error, so the principle at stake is least privilege. Kodiak should build her access from a role defined for receiving, and its periodic access reviews should catch accounts like this one.
+
+</MultipleChoice>
+
+## Managing Program and Other Changes {/* #managing-program-and-other-changes */}
+
+These questions test [Managing Program and Other Changes](/aud/internal-control/information-technology-controls#managing-program-and-other-changes).
+
+<MultipleChoice id="MCQ-AUD-01428">
+
+Bear Co.'s own programmers maintain the custom revenue module of its ERP system. Each change starts with a written change request and is tested in a separate test environment. The IT manager then approves it, and an IT operations staff member, not the programmer who wrote it, moves it into production. Each step is recorded in a change log. The controller and the revenue staff learn of a change only after it is in production. Which weakness in Bear's change process should concern the auditor most?
+
+- No one independent of the programmer moves changes into production
+  > An IT operations staff member, not the programmer who wrote the change, moves each change into production, so this element is in place.
+- Changes are not tested before they reach production
+  > Every change is tested in a separate test environment before it is moved into production.
+- [o] No business user approves changes before they go live
+  > Approval by both IT and the business owner is a key element of change management. Only the IT manager approves Bear's changes, so no one who knows the revenue process confirms that a change does what the business needs.
+- Changes are not recorded in a change log
+  > Bear records each step, from the request to the move into production, in its change log.
+
+Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach production. The key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the one who moves it into production. Bear has every element but business approval. IT's approval shows that a change works technically, but only the controller or another business owner can confirm that a change to how revenue is calculated or recorded is the change the business wanted. Without that approval, an inappropriate change could reach production and affect revenue before anyone in accounting knew of it.
+
+</MultipleChoice>
+
+## Managing IT Operations {/* #managing-it-operations */}
+
+These questions test [Managing IT Operations](/aud/internal-control/information-technology-controls#managing-it-operations).
+
+<MultipleChoice id="MCQ-AUD-01429">
+
+Ursa Security backs up its ERP database every night to a data center in another city. A job scheduler starts each backup automatically, and IT receives an alert whenever a backup fails to finish. In the three years since the process began, IT has never tried to restore data from a backup. Which additional control would best address the risk that Ursa cannot recover its data after a system failure?
+
+- Storing a second copy of each backup at the headquarters
+  > Ursa already keeps its backups in another city. One more copy does not show that any copy can actually be restored.
+- [o] Periodically restoring data from a backup and checking it
+  > Backup and recovery procedures should be periodically tested. Restoring data and checking it is the only way to know the backups work before Ursa needs them.
+- Requiring IT management to approve changes to the backup job
+  > Change management keeps the backup job from being altered without approval, but the job could run exactly as designed and still produce backups that cannot be restored.
+- Restricting access to the backup files to IT operations staff
+  > Restricting access protects the backups from misuse. It does not show that they can be used to recover data.
+
+IT operations controls keep systems running as intended day to day: job scheduling, so batch processes run on time and in order; monitoring that alerts staff to failures; backup and recovery procedures that are periodically tested; and incident management for identifying and resolving problems. Ursa schedules its backups, monitors them, and stores them in another city, but a backup that has never been restored is untested. A corrupted file or a missing step in the recovery procedure would come to light only after a failure, when the data might already be lost. Periodic restoration tests close that gap.
+
+</MultipleChoice>
+
+## Application Controls {/* #application-controls */}
+
+These questions test [Application Controls](/aud/internal-control/information-technology-controls#application-controls).
+
+<MultipleChoice id="MCQ-AUD-01430">
+
+Panda Industries prints a prenumbered shipping notice for each order it ships. Billing clerks enter each notice into the billing system, which creates the invoice. The system accepts only customer numbers on the approved customer list and invoice amounts below \$500,000. Panda's controller is concerned that some shipments are never billed. Which control would best detect a shipment that was never billed?
+
+- A validity check on each customer number entered
+  > A validity check tests the customer number on each notice that is entered. A notice that is never entered is never checked.
+- A limit check on the amount of each invoice
+  > A limit check rejects unreasonable amounts on the notices that are entered. It cannot flag a shipment that never reached the billing system.
+- Restricted distribution of the daily invoice register
+  > Restricting who receives the invoice register is an output control over who sees results. It does nothing to show that every shipment produced an invoice.
+- [o] A sequence check on the shipping notice numbers
+  > Accounting for every number in the prenumbered sequence flags missing notices, which are shipments that were never billed. A sequence check is a processing control over completeness.
+
+Application controls are grouped by the stage of processing they address. Input controls such as validity checks, limit checks, and check digits test the data that is entered, so they cannot catch a transaction that is never entered at all. Processing controls include sequence checks that flag missing or duplicate document numbers. Because Panda's shipping notices are prenumbered, a sequence check reveals any notice that never produced an invoice, and someone then investigates each gap. The validity check and the \$500,000 limit protect the validity and accuracy of the invoices that are entered, not the completeness of billing.
+
+</MultipleChoice>
+
+## Automated and Manual Controls {/* #automated-and-manual-controls */}
+
+These questions test [Automated and Manual Controls](/aud/internal-control/information-technology-controls#automated-and-manual-controls).
+
+<MultipleChoice id="MCQ-AUD-01431">
+
+Kodiak Corp.'s ERP system automatically blocks any sales order that would put a customer over its credit limit. In April, Year 1, the auditor tested the control by entering one test order over a customer's limit and one under it, and the system blocked and accepted them as designed. The auditor also tested the general IT controls over the ERP and found that, from January through December, no one changed the credit check program and no one could bypass it. Kodiak processed 48,000 sales orders in Year 1. What more does the auditor need in order to rely on the credit check for all of Year 1?
+
+- [o] No further tests of the credit check
+  > An automated control performs the same way every time. One test, with evidence that general IT controls kept its program unchanged and prevented bypass all year, supports reliance for the whole period.
+- A second test of the credit check at year-end
+  > A year-end retest would be needed only if the auditor lacked evidence that the program stayed the same. The general IT controls provide that evidence for the rest of the year.
+- Tests of a sample of orders from each month
+  > Testing a sample spread over the year suits a manual control, whose performance can vary from day to day. An automated control backed by effective general IT controls does not vary.
+- Management's representation that the program was unchanged
+  > A representation is not evidence that a control operated effectively. The tests of the general IT controls already show the program was unchanged.
+
+Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if general IT controls show that the program was not changed and the control was not bypassed. Kodiak's auditor has both: an effective test of the credit check in April and effective general IT controls over the ERP from January through December. The number of orders does not matter, since the control treats the last order of the year exactly as it treats the first. If the general IT controls had been weak, the auditor would have had to test the control more extensively or obtain the evidence some other way.
+
+</MultipleChoice>
+
+## Spreadsheets and Other End-User Computing {/* #spreadsheets-and-other-end-user-computing */}
+
+These questions test [Spreadsheets and Other End-User Computing](/aud/internal-control/information-technology-controls#spreadsheets-and-other-end-user-computing).
+
+<MultipleChoice id="MCQ-AUD-01432">
+
+Polar Inc. calculates its inventory obsolescence reserve in a spreadsheet that one accountant built and maintains on a shared drive. The spreadsheet uses item-level data exported from Polar's ERP system, whose general IT controls are effective. No one else reviews the formulas, and the file is not protected. The auditor decides not to rely on any controls over the spreadsheet. Which procedure is most appropriate for the reserve?
+
+- Accept the reserve, since the ERP's general IT controls are effective
+  > The ERP's general IT controls cover the ERP, not the spreadsheet. An unprotected file whose formulas no one reviews sits outside IT's change management and access controls.
+- Have the accountant recheck the formulas and sign off on them
+  > A preparer rechecking his or her own work is not an independent check, and the auditor has already decided not to rely on controls over the spreadsheet.
+- [o] Test the exported data and recalculate the reserve independently
+  > Without reliance on controls over the spreadsheet, the auditor tests the completeness and accuracy of the data exported from the ERP and recalculates the reserve itself.
+- Inspect the file's properties for the date it was last changed
+  > A last-modified date shows when the file changed, not whether its formulas or data are right.
+
+Spreadsheets and other end-user tools usually sit outside IT's change management and access controls, so formulas can be changed without review and no one tracks who changed what. Effective general IT controls over the ERP do not reach a spreadsheet built from data exported from it. When the auditor does not rely on controls over a key spreadsheet, it reperforms the calculation: it tests that the data exported from the ERP is complete and accurate, then recalculates the reserve independently and compares the result with Polar's.
+
+</MultipleChoice>
+
+## Artificial Intelligence and Other Emerging Technologies {/* #artificial-intelligence-and-other-emerging-technologies */}
+
+These questions test [Artificial Intelligence and Other Emerging Technologies](/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies).
+
+<MultipleChoice id="MCQ-AUD-01433">
+
+Panda Records uses an AI tool to match customer payments to open invoices. The tool reads open invoices from Panda's main billing system. In Year 2, Panda acquires a music label whose customers are still billed in the label's separate billing system, and payments from those customers now arrive in Panda's main bank account. No one has changed or retrained the tool, and access to it is well controlled. Which risk does the acquisition most directly create for the tool's output?
+
+- A model retrained without change management
+  > No one has changed or retrained the tool. That risk arises when a model is changed, which has not happened here.
+- [o] Matches based on incomplete invoice data
+  > An AI tool's outputs depend on the quality and completeness of the data it uses. The tool never sees the label's invoices, so it cannot match those customers' payments correctly.
+- Bias carried over from the training data
+  > Bias is a pattern a model learned from the data it was trained on. The problem here is simpler: a whole set of open invoices is missing from the data the tool reads.
+- Unauthorized changes to the tool's settings
+  > Access to the tool is well controlled, and nothing suggests anyone changed its settings.
+
+For the auditor, an AI tool is another IT application with some distinctive risks: outputs that depend on the quality and completeness of the data the tool uses, models changed or retrained outside change management, outputs that are hard to explain or simply wrong, and bias learned from data. The acquisition changed Panda's data, not its tool. Payments from the label's customers now reach the bank account, but their invoices sit in a system the tool does not read, so those payments may go unmatched or be applied to the wrong invoices. Panda needs to bring those invoices into the data the tool reads, and management's review of the tool's matches before they are recorded should look for misapplied payments.
+
+</MultipleChoice>
+
+## Cybersecurity {/* #cybersecurity */}
+
+These questions test [Cybersecurity](/aud/internal-control/information-technology-controls#cybersecurity).
+
+<MultipleChoice id="MCQ-AUD-01434">
+
+In October, Year 2, hackers steal the names and credit card numbers of 60,000 customers from Honey Entertainment's online ticketing website. The website keeps operating throughout, and the attack does not reach Honey's accounting systems, so no financial data is lost or changed. By Honey's December 31 year-end, several customers have sued Honey, and a regulator has opened an inquiry. Which matter is Honey's auditor most likely to evaluate because of the breach?
+
+- [o] The accounting for and disclosure of the claims
+  > A breach can bring losses, contingent liabilities, and disclosure obligations. The lawsuits and the regulator's inquiry are loss contingencies, so the auditor evaluates whether Honey has accounted for and disclosed them properly.
+- The completeness of ticket revenue during the attack
+  > Completeness is at risk when an incident disrupts operations or destroys data, so that transactions go unrecorded. The website kept running and the accounting systems were untouched.
+- The cutoff of ticket revenue at year-end
+  > Cutoff concerns recording sales in the right period. A breach two months before year-end does not affect when ticket sales are recorded.
+- The occurrence of ticket sales recorded in October
+  > The hackers stole customer data. They did not process unauthorized transactions or change financial data, so the recorded sales are no less real.
+
+Cyber incidents can affect the financial statements in several ways: financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted, which affects the completeness of recorded transactions, and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether any significant incidents occurred during the period and how they were reflected in the financial statements. Honey's breach took customer data without touching its accounting systems or interrupting sales, so its main financial statement effect is the lawsuits and the regulatory inquiry. The auditor evaluates whether Honey has properly accounted for and disclosed these claims, along with the breach's costs and any insurance recoveries.
+
+</MultipleChoice>
+
+## How IT Controls Affect the Audit {/* #how-it-controls-affect-the-audit */}
+
+These questions test [How IT Controls Affect the Audit](/aud/internal-control/information-technology-controls#how-it-controls-affect-the-audit).
+
+<MultipleChoice id="MCQ-AUD-01435">
+
+During the audit of Grizzly Industries, a nonissuer, the auditor finds that 30 users in the accounting and sales departments have administrator rights in the ERP system, which let them change any data directly, and that none of their activity is logged. Grizzly's program change controls are effective. The auditor had planned to select receivables to confirm from the ERP's aged receivables report. What is the most likely effect on this plan?
+
+- None, since the program change controls are effective
+  > Effective change controls show that the report's program was not altered, but users with administrator rights can change the data the report draws on. The report is only as reliable as that data.
+- A disclaimer of opinion, since no ERP data can be trusted
+  > A control deficiency is not a scope limitation. The auditor can still obtain sufficient appropriate evidence by testing the data, so there is no reason to disclaim.
+- [o] More testing of the report's data before it is used
+  > With ineffective access controls, the auditor cannot simply rely on system reports in the affected application. It tests the completeness and accuracy of the report's data, for example by tracing items between the report and source documents, before selecting from it.
+- Confirmation of only the balances those users changed
+  > With no log of their activity, the auditor cannot tell which balances those users changed. A general IT control weakness is pervasive within the application it covers.
+
+When general IT controls are ineffective, the auditor cannot simply rely on automated controls or system reports in the affected applications, and more substantive testing, or testing of the data itself, is needed. A weakness in a general IT control is pervasive within the applications it covers. Grizzly's program change controls show that the aging report's logic is sound, but 30 users can change any data with no trail, so the receivables the report lists, and their ages, may not be complete or accurate. Before using the report to select balances to confirm, the auditor obtains evidence that its data is complete and accurate, and it evaluates the access weakness as a control deficiency.
+
+</MultipleChoice>

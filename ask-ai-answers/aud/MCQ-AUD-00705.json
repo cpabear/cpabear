@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00705",
+  "hash": "124486757cba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. GAAP allocates fixed production overhead on normal capacity: $2,000,000 ÷ 200,000 = $10 a unit. Grizzly used $2,000,000 ÷ 160,000 = $12.50 a unit, so each of the 40,000 units in ending inventory carries $2.50 too much: 40,000 × $2.50 = $100,000.\n\n**$0.** This accepts spreading the fixed overhead over actual production. When production is abnormally low, the rate per unit does not rise. It stays at the normal-capacity rate of $10, and the overhead left unallocated is expensed.\n\n**$100,000.** This is the answer, computed above. It is the part of the idle-plant cost that ended up in ending inventory.\n\n**$400,000.** This is all of the overhead that should have been expensed: 40,000 units of idle capacity (200,000 - 160,000) × $10 = $400,000. Grizzly spread that $400,000 over all 160,000 units it produced, $2.50 each, so 120,000 × $2.50 = $300,000 left with the units sold, in cost of sales, and only 40,000 × $2.50 = $100,000 is still in inventory.\n\n**$500,000.** This is all of the fixed overhead in ending inventory: 40,000 × $12.50. Inventory may carry fixed overhead at $10 a unit, 40,000 × $10 = $400,000, so only the $100,000 above that is excess.\n\nThe $30 a unit of direct costs is there to distract. Direct costs attach to each unit whatever the production level, and they are correct as recorded.",
+      "followups": [
+        "What happens to the rate in an abnormally high production year?",
+        "Does the $100,000 overstate Grizzly's net income too?",
+        "How does the auditor spot capitalized idle-capacity costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how fixed production overhead is assigned to inventory when a plant runs well below capacity. Fixed overhead does not shrink when production falls. If a company spread the whole amount over fewer units, each unit would absorb the cost of idle plant, and inventory would be overstated.\n\nGAAP prevents that by allocating fixed overhead on the basis of normal capacity, the production expected over a number of periods under normal circumstances. When production is abnormally low, because of a strike, a long shutdown, or a collapse in demand, the rate per unit does not rise. The overhead left unallocated is expensed in the period it is incurred. In a period of abnormally high production, the rate per unit falls, so inventory is not carried above actual cost.\n\nFor Grizzly:\n\n| Rate | Per unit | 40,000 units in ending inventory |\n|---|---:|---:|\n| Allowed: $2,000,000 ÷ 200,000 | $10.00 | $400,000 |\n| Used: $2,000,000 ÷ 160,000 | $12.50 | $500,000 |\n| Excess | $2.50 | $100,000 |\n\nThe auditor compares the year's production with normal capacity, recalculates the overhead rate, and looks for idle-capacity costs that were capitalized. The risk runs one way: spreading a slow year's fixed overhead over fewer units overstates ending inventory. Here it is overstated by $100,000, which the auditor proposes to remove. See [Fixed Overhead and Abnormal Capacity](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#fixed-overhead-and-abnormal-capacity).",
+      "followups": [
+        "How does the auditor decide production was abnormally low?",
+        "What if Grizzly had produced more than normal capacity?",
+        "Where should the $400,000 of idle-plant cost go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00705.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the allowed rate.** Fixed overhead is allocated on normal capacity: $2,000,000 ÷ 200,000 = $10 a unit.\n2. **Find the rate Grizzly used.** It spread the whole cost over actual production: $2,000,000 ÷ 160,000 = $12.50 a unit.\n3. **Find the excess per unit.** $12.50 - $10.00 = $2.50 a unit.\n4. **Apply it to the units in ending inventory.** 40,000 × $2.50 = $100,000.\n5. **Check the rest.** The idle-plant cost is 40,000 idle units × $10 = $400,000. Of that, 120,000 units sold × $2.50 = $300,000 already went to cost of sales. The $30 of direct costs a unit does not enter the calculation.\n\nFixed overhead in ending inventory exceeds the amount GAAP allows by $100,000.\n\nOn the exam, watch for two different 40,000s: the idle capacity (200,000 - 160,000) and the units left in ending inventory. The question asks only about the overhead in ending inventory.",
+      "followups": [
+        "What adjustment would the auditor propose here?",
+        "How is normal capacity measured?",
+        "Would the answer change if direct costs were higher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00705.mcq-explain-choices": 1,
+    "MCQ-AUD-00705.mcq-concept": 1,
+    "MCQ-AUD-00705.mcq-steps": 1
+  }
+}

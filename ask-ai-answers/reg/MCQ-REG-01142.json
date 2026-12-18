@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01142",
+  "hash": "147830e9c676",
+  "answers": [
+    {
+      "id": "MCQ-REG-01142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $15,000. A single-member LLC that has not elected corporate status is disregarded, so each of its activities goes on Tess's return where it would go if she ran it herself.\n\n**$0; $0.** This treats Polar Goods as a separate taxpayer that files its own return and keeps the income off Tess's. That happens only if the LLC elects to be taxed as a corporation, which it has not. A disregarded entity files no income tax return, so everything it earns shows up on Tess's Form 1040.\n\n**$0; $75,000.** This reports both activities on Schedule E, as if the LLC were a partnership sending Tess a K-1. A single-member LLC issues no K-1, and only its rental real estate goes on Schedule E.\n\n**$60,000; $15,000.** This is the answer. The retail shop is a business, so its $60,000 of net profit goes on Schedule C and is subject to self-employment tax. The warehouse is rental real estate, so its $15,000 goes on Schedule E, Part I, and is not self-employment income, because Tess is not a dealer and the LLC provides no substantial services.\n\n**$75,000; $0.** This lumps the rent in with the shop on Schedule C. Holding both activities in one LLC does not merge them: rental real estate goes on Schedule E whether the owner holds it directly or through a disregarded LLC.\n\nThe $30,000 Tess withdrew does not change any of these amounts. A withdrawal is neither income nor an expense; she is taxed on the LLC's profit whether or not she takes it out.",
+      "followups": [
+        "What if Polar Goods elected to be taxed as a corporation?",
+        "Is the warehouse rent subject to self-employment tax?",
+        "What if the LLC had a second member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a disregarded entity is and where its activities go. A single-member LLC is a separate business under state law, but for federal income tax it is ignored unless it elects to be taxed as a corporation. The owner reports its activities as if the LLC did not exist.\n\nThe rule (Reg. §301.7701-3): a single-member LLC that has not elected corporate status files no income tax return of its own, and all of its income and expenses appear on the owner's return. Each activity goes where it would go if the owner ran it directly:\n\n- A business goes on Schedule C, and its net profit is subject to self-employment tax.\n- Rental real estate goes on Schedule E, Part I, and is not self-employment income unless the owner is a dealer or provides substantial services, as a hotel does.\n\nApplied to Tess: Polar Goods has made no election, so it is disregarded. The shop's $60,000 is business income on Schedule C, and the warehouse's $15,000 is rental income on Schedule E. Her $30,000 withdrawal is not income; she reports the profit whether or not she takes it out. So she reports $60,000 on Schedule C and $15,000 on Schedule E.\n\nThe chapter compares the entity types in [Types of Pass-Through Entities](/reg/taxation-of-individuals/pass-through-entity-reporting#types-of-pass-through-entities).",
+      "followups": [
+        "How would a two-member LLC report the same activities?",
+        "When is rental income self-employment income?",
+        "Is the warehouse income passive for Tess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01142.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the entity.** Polar Goods is a single-member LLC with no election to be taxed as a corporation, so it is disregarded: it files no return, and its items go on Tess's return.\n2. **Sort the activities.** The retail shop is a business. The warehouse is rental real estate, and Tess is not a dealer and provides no substantial services.\n3. **Place the business.** The shop's net profit goes on Schedule C: $60,000.\n4. **Place the rental.** The warehouse's net rental income goes on Schedule E, Part I: $15,000.\n5. **Drop the irrelevant fact.** The $30,000 withdrawal is neither income nor an expense, so it changes neither amount.\n6. **Check the total.** $60,000 + $15,000 = $75,000, all on Tess's return, split by activity.\n\nTess reports $60,000 on Schedule C and $15,000 on Schedule E. On the exam, ask first whether the LLC is disregarded, then place each activity as if the owner ran it directly.",
+      "followups": [
+        "How much of this is subject to self-employment tax?",
+        "What if the LLC ran a motel instead?",
+        "Does the withdrawal reduce Tess's Schedule C profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01142.mcq-explain-choices": 1,
+    "MCQ-REG-01142.mcq-concept": 1,
+    "MCQ-REG-01142.mcq-steps": 1
+  }
+}

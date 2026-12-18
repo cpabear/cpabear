@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00133",
+  "hash": "b66ce991ff28",
+  "answers": [
+    {
+      "id": "MCQ-REG-00133.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $15,000. A payment Grizzly made to Panda before it had notice of the assignment discharged that much of its debt; a payment after notice did not. So the $15,000 paid on March 5 is gone as far as Grizzly is concerned, and Kodiak must look to Panda for it, while the $25,000 paid on March 20 leaves Grizzly still owing Kodiak.\n\n**$0; $40,000.** This treats every payment to Panda as discharging Grizzly. A payment to the assignor discharges the obligor only if it comes before the obligor receives notice, and the March 20 payment came after Kodiak's March 10 notice.\n\n**$15,000; $25,000.** This reverses the rule, counting the payment made after notice and not the one made before. It is the March 5 payment, made while Grizzly had never heard of Kodiak, that discharges Grizzly.\n\n**$25,000; $15,000.** This is the answer. The March 5 payment discharged $15,000 of the $40,000, and Panda holds that $15,000 for Kodiak, so Kodiak can collect it only from Panda. The March 20 payment came after notice and discharged nothing, so Grizzly still owes Kodiak $40,000 - $15,000 = $25,000, even though that means Grizzly pays the amount twice. (Panda holds the $25,000 for Kodiak too, but Kodiak need not look to Panda for it.)\n\n**$40,000; $0.** This runs the rule from the date of the assignment, March 1, rather than the date of notice. The assignment took effect between Panda and Kodiak on March 1, but Grizzly could not be expected to pay someone it had never heard of.\n\nThe $36,000 Kodiak paid for the assignment is a distractor: it does not limit what Kodiak may collect. Grizzly's oversight does not help it either; once it has notice, only payment to Kodiak discharges it.",
+      "followups": [
+        "What if Kodiak had notified Grizzly on March 2?",
+        "Did Panda need Grizzly's consent to assign the right?",
+        "Why does an assignee usually notify the obligor at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00133.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what notice of an assignment does for the obligor, the party who owes the performance.\n\nAn assignment of a right to payment takes effect between the assignor and the assignee as soon as it is made, and the obligor's consent is not needed. But the obligor cannot be expected to pay someone it has never heard of, so notice draws a line:\n\n| Obligor pays the assignor | Effect |\n|---|---|\n| Before receiving notice | Discharges the obligor to the extent of the payment; the assignee collects that amount from the assignor, who holds it for the assignee |\n| After receiving notice | Does not discharge the obligor, who must still pay the assignee, even if that means paying twice |\n\nOn the timeline:\n\n- **March 1:** Panda assigns its $40,000 right to Kodiak. Grizzly knows nothing.\n- **March 5:** Grizzly pays Panda $15,000. No notice yet, so this discharges $15,000.\n- **March 10:** Kodiak notifies Grizzly.\n- **March 20:** Grizzly pays Panda $25,000. Grizzly has notice, so this discharges nothing.\n\nGrizzly still owes Kodiak $40,000 - $15,000 = $25,000, and Kodiak's only route to the other $15,000 is Panda. Hence $25,000; $15,000. Notice matters for defenses too: the obligor can raise against the assignee any defense arising from the contract itself, and other defenses against the assignor that arose before notice. See [Notice of an Assignment](/reg/business-law/contracts#notice-of-an-assignment).",
+      "followups": [
+        "How is an assignment different from a delegation?",
+        "Which contract rights cannot be assigned?",
+        "Can Grizzly raise defenses it had against Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00133.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the notice date.** Kodiak notified Grizzly on March 10. That date, not the March 1 assignment, is the dividing line.\n2. **Sort the payments.** March 5 ($15,000) is before notice. March 20 ($25,000) is after notice.\n3. **Apply the rule for payments before notice.** A payment to the assignor before notice discharges the obligor to the extent of the payment, so $15,000 of Grizzly's $40,000 debt is gone. Kodiak must collect that $15,000 from Panda, which holds it for Kodiak.\n4. **Apply the rule for payments after notice.** A payment to the assignor after notice does not discharge the obligor. Grizzly still owes Kodiak $40,000 - $15,000 = $25,000.\n5. **Ignore the price of the assignment.** Kodiak paid $36,000, but that does not limit what it may collect.\n6. **Answer in the order asked.** From Grizzly, $25,000; only from Panda, $15,000.\n\nOn the exam, put the assignment, the notice, and each payment on a timeline. Only payments made before notice count for the obligor.",
+      "followups": [
+        "What if both payments came before March 10?",
+        "What if Grizzly never received notice at all?",
+        "What if Grizzly had paid Kodiak on March 20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00133.mcq-explain-choices": 2,
+    "MCQ-REG-00133.mcq-concept": 2,
+    "MCQ-REG-00133.mcq-steps": 2
+  }
+}

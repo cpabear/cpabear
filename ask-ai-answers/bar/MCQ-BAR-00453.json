@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00453",
+  "hash": "85e5ef114772",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00453.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. In a business combination achieved in stages, goodwill is measured for 100% of Kodiak: the consideration transferred, plus the fair value of the noncontrolling interest, plus the fair value of the previously held interest, less the fair value of the identifiable net assets. $2,700,000 + $600,000 + $1,000,000 - $3,600,000 = $700,000.\n\n**$100,000.** This leaves out the noncontrolling interest: $2,700,000 + $1,000,000 - $3,600,000. Bear consolidates all of Kodiak's identifiable net assets, so goodwill is measured for all of Kodiak too, and the 15% held by others enters at its $600,000 fair value.\n\n**$500,000.** This uses the $800,000 carrying amount of the original 25%: $2,700,000 + $600,000 + $800,000 - $3,600,000. When Bear gains control, it remeasures that interest to its $1,000,000 fair value, and the remeasured amount goes into the goodwill computation. The equity method carrying amount is used only to measure the gain.\n\n**$640,000.** This measures the noncontrolling interest at its proportionate share of the identifiable net assets, 15% × $3,600,000 = $540,000: $2,700,000 + $540,000 + $1,000,000 - $3,600,000. IFRS allows that option, but U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value, $600,000.\n\n**$700,000.** This is the answer. The three amounts added cover 60% + 15% + 25% = 100% of Kodiak, all at fair value, and the $4,300,000 total exceeds the $3,600,000 of identifiable net assets by $700,000.\n\nRemeasuring the original interest also gives Bear a gain in earnings on July 1, Year 2:\n\n```journal\nJul 1, Year 2\nDr. Investment in Kodiak Corp.[a] 200,000\nCr. Gain on Remeasurement of Investment[g] 200,000\n```",
+      "followups": [
+        "Where does the $200,000 remeasurement gain get reported?",
+        "What if Kodiak's identifiable net assets were worth $4,500,000?",
+        "Is this goodwill amortized or tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00453.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill is measured when the acquirer already owned part of the acquiree and buys less than all of the rest.\n\nThe idea: once Bear gains control, it consolidates every one of Kodiak's identifiable assets and liabilities at fair value, not just 85% of them. Goodwill is the excess of the whole business's value over those net assets, so the value side must also cover all of Kodiak, whoever owns each piece.\n\nThe rule:\n\n$$\\text{Goodwill} = \\text{Consideration transferred} + \\text{FV of NCI} + \\text{FV of previously held interest} - \\text{FV of identifiable net assets}$$\n\nTwo measurement rules feed it. U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value; IFRS also allows its proportionate share of the identifiable net assets, but U.S. GAAP does not. And a previously held interest is remeasured to fair value on the acquisition date, with the difference from its carrying amount recognized as a gain or loss in earnings.\n\n| Piece of Kodiak | Measured at |\n|---|--:|\n| 60% bought on July 1, Year 2 (cash paid) | $2,700,000 |\n| 15% noncontrolling interest (fair value) | 600,000 |\n| 25% held before (remeasured to fair value) | 1,000,000 |\n| Total for 100% of Kodiak | $4,300,000 |\n| Less: fair value of identifiable net assets | (3,600,000) |\n| Goodwill | $700,000 |\n\nThe remeasurement from $800,000 to $1,000,000 is a separate $200,000 gain in Bear's earnings; it does not change goodwill. That is why the answer is $700,000. See [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement).",
+      "followups": [
+        "Why is goodwill measured for all of Kodiak, not 60%?",
+        "What if remeasuring the 25% produced a loss instead?",
+        "Could this combination produce a bargain purchase gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00453.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a business combination.** Bear goes from 25% to 85% and obtains control, so it applies the acquisition method to Kodiak as a whole.\n2. **Remeasure the previously held interest.** The 25% goes from its $800,000 carrying amount to its $1,000,000 fair value. Bear recognizes the $200,000 difference as a gain in earnings.\n3. **Add the three fair value pieces.** Cash paid $2,700,000 + noncontrolling interest $600,000 + previously held interest $1,000,000 = $4,300,000.\n4. **Check that they cover 100%.** 60% + 15% + 25% = 100% of Kodiak.\n5. **Subtract the identifiable net assets.** $4,300,000 - $3,600,000 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, a stem with an old equity method investment gives you two numbers for it. The fair value goes into goodwill; the carrying amount is used only to compute the remeasurement gain or loss.",
+      "followups": [
+        "How would IFRS's partial goodwill option change the answer?",
+        "What if the noncontrolling interest were worth $650,000?",
+        "What if Bear had bought 100% of Kodiak at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00453.mcq-explain-choices": 2,
+    "MCQ-BAR-00453.mcq-concept": 2,
+    "MCQ-BAR-00453.mcq-steps": 2
+  }
+}

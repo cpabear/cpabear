@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01041",
+  "hash": "eb283ae3cb1f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. A gain is long-term only if the property was held more than one year, but some property takes its holding period from earlier property or from a special rule.\n\n**$5,000.** This treats the inherited Polar shares as short-term, because Jordan's aunt held them about 2 months and Jordan held them 2 more. Inherited property is always long-term, however briefly the decedent or the heir held it, so the $6,000 gain is long-term too. Leaving it out leaves only the $5,000 Kodiak gain.\n\n**$6,000.** This starts the holding period of the new Kodiak shares on December 20, 2025, so they look short-term. Because the December 5 sale was a wash sale, the holding period of the shares sold, 3 years, tacks on to the replacement shares, and the $5,000 gain is long-term.\n\n**$11,000.** This is the answer: the $6,000 Polar gain, long-term because the shares were inherited, plus the $5,000 Kodiak gain, long-term because the old shares' holding period tacks on.\n\n**$15,000.** This also counts the $4,000 Grizzly gain. The holding period begins the day after purchase, April 11, 2025, and includes the day of sale. On April 10, 2026, Jordan had held the shares exactly one year, which is short-term. He needed to sell on April 11, 2026, or later for the gain to be long-term.\n\n| Shares | Rule | Character | Gain |\n|---|---|---|---:|\n| Polar Co. | Inherited property is always long-term | Long-term | $6,000 |\n| Grizzly Inc. | Held exactly one year | Short-term | $4,000 |\n| Kodiak Corp. | Wash sale holding period tacks on | Long-term | $5,000 |",
+      "followups": [
+        "When does a donor's holding period tack on to a gift?",
+        "Would the Grizzly gain be long-term if sold a day later?",
+        "How is the $4,000 short-term gain taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the holding period, which decides whether a capital gain is short-term or long-term. The idea is that the Code gives better rates to investments held more than a year, and a few rules let property carry over time from earlier shares or ignore the actual time held.\n\nThe rule: property held one year or less is short-term, and property held more than one year is long-term. The holding period begins the day after the property is acquired and includes the day it is sold. Some property takes its holding period from elsewhere:\n\n- Inherited property is always long-term.\n- In a wash sale, the holding period of the shares sold tacks on to the replacement shares.\n- For a gift, the donor's holding period tacks on when the donee uses the donor's basis.\n\nFor Jordan, the Polar shares are inherited, so their $6,000 gain is long-term even though they were held only a few months in all. The new Kodiak shares pick up the 3 years Jordan held the shares sold in the wash sale, so their $5,000 gain is long-term too. The Grizzly shares' holding period started April 11, 2025, so the April 10, 2026, sale came after exactly one year, which is short-term. Long-term gain is $6,000 + $5,000 = $11,000.\n\nSee [Holding Period](/reg/property-transactions/gains-and-losses#holding-period).",
+      "followups": [
+        "When does a gift's holding period start on the gift date?",
+        "What sale date would make the Grizzly gain long-term?",
+        "Why do wash sale replacement shares get the old holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Polar Co.: apply the inheritance rule.** Inherited property is always long-term, so the $6,000 gain is long-term, whatever the combined holding period.\n2. **Grizzly Inc.: count from the day after purchase.** The holding period starts April 11, 2025. On April 10, 2026, Jordan had held the shares exactly one year, which is not more than one year, so the $4,000 gain is short-term.\n3. **Kodiak Corp.: add the wash sale holding period.** The new shares replaced shares sold at a loss 15 days earlier, so the 3 years Jordan held the old shares tack on. The $5,000 gain is long-term.\n4. **Add the long-term gains.** $6,000 + $5,000 = $11,000.\n\nThe answer is $11,000. On the exam, check each sale for a tacking rule or the inheritance rule before you count months.",
+      "followups": [
+        "How would a gift change the holding period analysis?",
+        "What if Jordan sold the Grizzly shares on April 11, 2026?",
+        "Does the Kodiak wash sale also change the shares' basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01041.mcq-explain-choices": 1,
+    "MCQ-REG-01041.mcq-concept": 1,
+    "MCQ-REG-01041.mcq-steps": 1
+  }
+}

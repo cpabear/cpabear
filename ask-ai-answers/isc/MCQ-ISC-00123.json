@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00123",
+  "hash": "6d748ad0ebb4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is quarterly sales by product category. Panda's fact table has a grain of one product per month, and this analysis only sums those rows to a coarser level: products roll up to categories, and months roll up to quarters.\n\n**Monthly sales by customer and product.** No row carries a customer. Sales were summed by product and month before loading, so the customer detail was summed away, and there is no customer key to join to a customer dimension. This analysis needs a finer grain.\n\n**Quarterly sales by product category.** This is the answer. The product dimension gives each product's category, so the rows can be grouped by category, and the date dimension rolls months into quarters. A product's three monthly rows add up to its quarter, and the products in a category add up to the category. Nothing has to be split.\n\n**Daily sales by product and brand.** Brand is fine, because it is in the product dimension, but day is not. Each row is a month's total, and a table can be summed above its grain but never broken down below it.\n\n**Monthly sales by sales representative.** No sales representative appears on the rows or in either dimension. Like the customer, that detail was summed away before loading.\n\nEach wrong choice needs a detail finer than one product for one month: a customer, a day, or a sales representative. Those analyses need a fact table at the grain of the individual sales line.",
+      "followups": [
+        "What grain would sales by customer require?",
+        "Could the mart report yearly sales by brand?",
+        "How does GROUP BY roll monthly rows up to quarters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **grain** of a fact table: the level of detail that one row represents.\n\nThe idea in plain English: once detail is summed away, it is gone. If each row is already a monthly total for one product, the row cannot say which day the sales happened or who bought.\n\nThe rule: a fact table can always be summed up to a coarser level, through the attributes its dimensions describe, but it can never be broken down below its grain. A table at too coarse a grain cannot answer the question at all; one at a finer grain than needed is simply summed with `GROUP BY`.\n\n| Analysis | Needs | Can Panda's mart do it? |\n|---|---|---|\n| Quarterly sales by product category | Products rolled up to categories, months to quarters | Yes |\n| Monthly sales by customer and product | A customer on each row | No |\n| Daily sales by product and brand | A day on each row | No |\n| Monthly sales by sales representative | A sales representative on each row | No |\n\nPanda's rows are one product for one month, joined to a product dimension with category and brand and to a date dimension. Quarterly sales by product category only sums rows upward through those two dimensions, so the mart can support it. Each of the others needs a finer grain, the individual sales line, which is why quarterly sales by category is the answer. See [The Grain of a Fact Table](/isc/data-management/#the-grain-of-a-fact-table).",
+      "followups": [
+        "Why can't a dimension table add the missing customer detail?",
+        "Is a finer grain than needed ever a problem?",
+        "What grain does a table of individual sales lines have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00123.mcq-explain-choices": 1,
+    "MCQ-ISC-00123.mcq-concept": 1,
+    "MCQ-ISC-00123.mcq-remember": 1
+  }
+}

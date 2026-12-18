@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00135",
+  "hash": "100ae1d76d55",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,600 unfavorable. Standard hours allowed come from the equivalent units of conversion work done in May, the FIFO measure, not from units completed or units started.\n\n**$2,000 unfavorable.** This allows hours for the 3,800 units completed: 3,800 × 2 = 7,600 hours, so (7,700 - 7,600) × $20 = $2,000. Units completed overstate May's work on the 500 beginning units, which were 60% converted in April, and leave out the work done on the 700 units still in process.\n\n**$5,600 unfavorable.** This is the answer. May's work was 500 × 40% = 200 equivalent units to finish beginning inventory, 3,800 - 500 = 3,300 units started and completed, and 700 × 30% = 210 for ending inventory, 3,710 in all. They allow 3,710 × 2 = 7,420 hours, and (7,700 - 7,420) × $20 = $5,600 unfavorable.\n\n**$6,000 favorable.** This allows hours for all 4,000 units started as if all were finished: 4,000 × 2 = 8,000 hours, so (7,700 - 8,000) × $20 = -$6,000. The 700 units in ending inventory are only 30% converted.\n\n**$6,400 favorable.** This uses weighted-average equivalent units, 3,800 + 210 = 4,010, which allow 8,020 hours: (7,700 - 8,020) × $20 = -$6,400. Weighted average counts the conversion done on beginning inventory in April, which April's variances already covered.\n\nThe fact that materials go in at the start is there to distract. It would matter for a materials quantity variance, but labor follows conversion.",
+      "followups": [
+        "How many materials equivalent units did May's work need?",
+        "Why does FIFO, not weighted average, set the hours allowed?",
+        "What if ending inventory had been 50% converted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"output\" means when a department has work in process at the start and end of the month.\n\nThe standard quantity allowed depends on the output of the period. In a process costing department, units completed are a poor measure: some of their work was done last month, and some of this month's work sits in units not yet finished. So output is measured in **equivalent units of work done this period**, the FIFO figure, separately for each input. Work done on beginning inventory in an earlier month is left out, because that month's variances already covered it.\n\nLabor is a conversion cost, added evenly, so Sun Bear's May output for labor is:\n\n| Work done in May | Conversion |\n|---|---:|\n| Finish 500 units in beginning inventory (40% left) | 200 |\n| Start and complete 3,800 - 500 = 3,300 units | 3,300 |\n| Start 700 units in ending inventory (30% done) | 210 |\n| Equivalent units of work done in May | 3,710 |\n\nThose 3,710 units allow 3,710 × 2 = 7,420 standard hours. The crews worked 7,700, so the labor efficiency variance is (7,700 - 7,420) × $20 = $5,600 unfavorable. Materials would use their own count, since all materials go in at the start. See [Output Measured in Equivalent Units](/bar/business-analysis-historical/variance-analysis#output-measured-in-equivalent-units).",
+      "followups": [
+        "How would weighted average distort the hours allowed?",
+        "Does the labor rate variance also use equivalent units?",
+        "Would variable overhead efficiency use the same 7,420 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Finish beginning inventory.** The 500 units were 60% converted in April, so May added 40%: 500 × 40% = 200 equivalent units.\n2. **Count units started and completed.** 3,800 completed - 500 from beginning inventory = 3,300.\n3. **Start ending inventory.** 700 × 30% = 210 equivalent units.\n4. **Total May's conversion work.** 200 + 3,300 + 210 = 3,710 equivalent units.\n5. **Find standard hours allowed.** 3,710 × 2 = 7,420 hours.\n6. **Compute the efficiency variance.** (7,700 - 7,420) × $20 = 280 × $20 = $5,600. More hours than allowed, so unfavorable.\n\nThe answer is $5,600 unfavorable.\n\nAs a check on the units, 500 in beginning inventory + 4,000 started = 4,500, which equals 3,800 completed + 700 in ending inventory.\n\nOn the exam, use the conversion percentages for labor and overhead, and for beginning inventory use the work left to do in this period, not the work already done.",
+      "followups": [
+        "What if beginning inventory had been 20% converted?",
+        "How do I compute weighted-average equivalent units here?",
+        "What would the variance be if crews worked 7,300 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00135.mcq-explain-choices": 1,
+    "MCQ-BAR-00135.mcq-concept": 1,
+    "MCQ-BAR-00135.mcq-steps": 1
+  }
+}

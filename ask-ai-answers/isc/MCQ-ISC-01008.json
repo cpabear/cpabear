@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01008",
+  "hash": "bcbb553fae8e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Recover. CSF 2.0 places restoring the assets and operations an incident affected, and communicating about that recovery, in the Recover Function.\n\n**Protect.** Protect covers safeguards that manage cybersecurity risk, such as data security, access control, and awareness and training. Grizzly's encrypted, quarterly-tested backups are a Protect safeguard, which is why this choice tempts. But the question asks about using the backups to restore the order system after an attack, and that is recovery, not protection.\n\n**Detect.** Detect covers finding and analyzing possible attacks and compromises, through continuous monitoring and adverse event analysis. By the time Grizzly restores its system, the attack has already been found and contained.\n\n**Respond.** Respond covers the actions taken on a detected incident: incident management, analysis, reporting and communication, and mitigation. Grizzly's containment of the ransomware and its report to law enforcement were Respond activities. The mistake is to treat everything after an attack as Respond, and to read the updates to customers as incident reporting. They are communication about the recovery.\n\n**Recover.** This is the answer. Recover's Categories are recovery plan execution and recovery communication. Carrying out the recovery plan, restoring the order system from backups, verifying the restored data, and telling customers when ordering will resume all fall there.\n\n| Activity | Function |\n|---|---|\n| Encrypting and testing backups | Protect |\n| Containing the ransomware, reporting it to law enforcement | Respond |\n| Restoring the system and verifying its data | Recover |\n| Telling customers when ordering resumes | Recover |",
+      "followups": [
+        "Which Function covers continuous monitoring of networks?",
+        "Where does CSF 2.0 put lessons learned after an incident?",
+        "Do the six Functions have to run in order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the Respond and Recover Functions of the CSF 2.0 Core.\n\n**The idea.** When an attack hits, an organization first has to deal with the incident itself: stop it from spreading, work out what happened, and tell the people who need to know. Then it has to get its systems and business back to normal. The CSF gives these two jobs separate Functions.\n\n**The rule.** The Core has six Functions: Govern, Identify, Protect, Detect, Respond, and Recover. Respond covers actions regarding a detected incident, through incident management, analysis, reporting and communication, and mitigation. Recover covers restoring the assets and operations affected by an incident, through recovery plan execution and recovery communication. The Functions operate at the same time and continuously, not as a strict sequence, but each activity still belongs to one of them.\n\n**Applied here.** Grizzly's containment and its report to law enforcement were Respond. Two days later, it executes its recovery plan, restoring the order system from backups and verifying the data: that is recovery plan execution. Its updates telling customers when ordering will resume are recovery communication. Both are Recover. The backups themselves, encrypted and tested before the attack, are a Protect safeguard that made the recovery possible.\n\nSee [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions) for the outcome and example Categories of each Function.",
+      "followups": [
+        "What does the Govern Function cover?",
+        "Which Function covers asset management and risk assessment?",
+        "How did CSF 2.0 change where improvements are listed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01008.mcq-explain-choices": 1,
+    "MCQ-ISC-01008.mcq-concept": 1
+  }
+}

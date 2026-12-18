@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01387",
+  "hash": "36e9b2786cc4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01387.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1.82. Conversion ends the bond interest, which raises net income by the after-tax interest saved, and it adds new shares, so EPS is ($2,000,000 + $180,000) ÷ 1,200,000.\n\n**$1.67.** This divides the original $2,000,000 of net income by the 1,200,000 shares after conversion. It counts the new shares but forgets that the bonds they replace no longer cost interest. The $240,000 of interest saved, less tax, adds $180,000 to net income.\n\n**$1.82.** This is the answer. Interest saved is 6% × $4,000,000 = $240,000, or $240,000 × (1 - 25%) = $180,000 after tax, so net income becomes $2,180,000. The 4,000 bonds convert into 4,000 × 50 = 200,000 shares, for 1,200,000 in all. EPS = $2,180,000 ÷ 1,200,000 = $1.82.\n\n**$1.87.** This adds back the full $240,000 of interest: $2,240,000 ÷ 1,200,000. Interest was deductible, so when it stops, taxable income rises and Polar pays $60,000 more tax. Only the after-tax $180,000 reaches net income.\n\n**$2.18.** This adds the after-tax interest saved but divides by the original 1,000,000 shares: $2,180,000 ÷ 1,000,000. Conversion issues 200,000 new shares, which share in the earnings.\n\nConversion lowers EPS from $2.00 to $1.82 because each new share brings only $180,000 ÷ 200,000 = $0.90 of added earnings, less than the $2.00 each existing share earns. The $45 share price does not enter the calculation.",
+      "followups": [
+        "When would conversion raise EPS instead of lowering it?",
+        "How does conversion change Polar's debt-to-equity ratio?",
+        "How is the conversion recorded under U.S. GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01387.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effect of converting debt to equity on earnings per share.\n\nThe idea: when convertible bonds convert, two things happen at once. The bonds' interest stops, so net income rises. New shares are issued, so the earnings are spread more thinly. Which effect wins decides whether EPS goes up or down.\n\nThe rule: after conversion, net income rises by the after-tax interest saved, interest × (1 - T), and shares rise by the number the bonds convert into. Conversion dilutes EPS when the after-tax interest saved per new share is less than EPS before conversion.\n\nApplied to Polar: interest of 6% × $4,000,000 = $240,000 saves $180,000 after tax, so net income rises from $2,000,000 to $2,180,000. The 4,000 bonds convert into 200,000 shares, so shares rise from 1,000,000 to 1,200,000. EPS falls from $2.00 to $2,180,000 ÷ 1,200,000 = $1.82. The quick test predicts it: $180,000 ÷ 200,000 = $0.90 per new share, below $2.00, so conversion dilutes.\n\nUnder U.S. GAAP, a conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss, so the $45 market price of the shares affects neither net income nor EPS. On the balance sheet, $4,000,000 moves from debt to equity, which cuts debt-to-equity.\n\nSee [Converting Debt to Equity](/bar/business-analysis-prospective/capital-structure#converting-debt-to-equity).",
+      "followups": [
+        "What journal entry records the conversion?",
+        "Why do convertible bonds carry a lower coupon?",
+        "How does conversion affect times interest earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01387.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest saved, before tax.** 6% × $4,000,000 = $240,000.\n2. **Interest saved, after tax.** $240,000 × (1 - 0.25) = $180,000.\n3. **New net income.** $2,000,000 + $180,000 = $2,180,000.\n4. **New shares.** $4,000,000 ÷ $1,000 = 4,000 bonds, and 4,000 × 50 = 200,000 shares.\n5. **Total shares.** 1,000,000 + 200,000 = 1,200,000.\n6. **EPS.** $2,180,000 ÷ 1,200,000 = $1.82.\n\nEPS is $1.82. On the exam, adjust the numerator and the denominator together, and add back interest net of tax.",
+      "followups": [
+        "How much did conversion dilute each share?",
+        "What if the bonds carried a 10% coupon?",
+        "How would conversion change Polar's debt-to-equity ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01387.mcq-explain-choices": 1,
+    "MCQ-BAR-01387.mcq-concept": 1,
+    "MCQ-BAR-01387.mcq-steps": 1
+  }
+}

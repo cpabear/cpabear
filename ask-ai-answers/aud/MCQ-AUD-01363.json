@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01363",
+  "hash": "114500e59c62",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01363.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consider whether the information is relevant to identifying and assessing risks. AU-C 315 lets the auditor draw on earlier work, and when the engagement partner has performed other engagements for the entity, such as a tax engagement, the partner considers whether information from that work is relevant.\n\n**Consider whether it is relevant to identifying and assessing risks.** This is the answer. An IRS examination of the prices Polar charges its foreign subsidiaries bears on its income tax accounts, so it is likely relevant to the risk assessment for those accounts. The partner considers it rather than starting the audit as if the tax work had never happened.\n\n**Disregard it, since it came from outside the audit.** This is exactly what the requirement rules out. Information from the engagement partner's other engagements for the entity is a source the auditor is directed to consider.\n\n**Use it only if management confirms it in written representations.** No such condition exists. The requirement is to consider relevance, and management's confirmation is not a precondition for using what the partner already knows.\n\n**Treat it as evidence that Polar's tax liability is understated.** This jumps to a conclusion. An examination in progress tells the auditor where a risk may lie, not that the accounts are misstated. It shapes the risk assessment, and the procedures that follow provide the evidence.\n\nThe firm's three earlier audits and Polar's $3 million of tax expense in Year 1 do not change the requirement.",
+      "followups": [
+        "How may the auditor use last year's audit documentation?",
+        "What role do continuance procedures play in risk assessment?",
+        "Must the auditor confirm last year's understanding still holds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01363.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses information from outside the current audit's own procedures: the firm's acceptance and continuance work, the engagement partner's other engagements, and previous audits.\n\n**The idea.** On a recurring client, the firm already knows a lot, and some of that knowledge comes from other work, such as tax services. Ignoring it would weaken the risk assessment, but using it blindly could be just as bad.\n\n**The rule.** AU-C 315 sets three requirements. The auditor considers whether information from the firm's acceptance or continuance procedures is relevant to identifying and assessing risks. If the engagement partner has performed other engagements for the entity, such as a tax engagement, the partner considers whether information from that work is relevant. And when the auditor intends to use information from previous audits, it evaluates whether that information remains relevant and reliable for the current audit.\n\n**Applied here.** Polar's engagement partner learned in the tax engagement that the IRS is examining the prices Polar charges its foreign subsidiaries. That bears on the risk that Polar's income tax accounts are misstated, so she considers it in the risk assessment. It is neither set aside nor treated as proof of a misstatement.\n\nSee [Information From Prior Audits and Other Engagements](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#information-from-prior-audits-and-other-engagements).",
+      "followups": [
+        "How does the auditor confirm last year's understanding still holds?",
+        "What information do continuance procedures provide?",
+        "Which sources does the auditor use to understand the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01363.mcq-explain-choices": 2,
+    "MCQ-AUD-01363.mcq-concept": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01305",
+  "hash": "c8bc12fee363",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01305.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the CEO's sanction by a regulator for falsifying earnings. Once the preconditions are met, the firm still weighs management's integrity, its own competence and resources, and its independence, and here only integrity is in doubt.\n\n**IFRS rather than U.S. GAAP.** IFRS, issued by the IASB, is presumed acceptable for the general purpose statements of a business like Panda. The framework is part of the preconditions, which the firm has already found present, so the choice of IFRS gives no reason to decline.\n\n**Lender's reliance on the statements.** Outside users relying on audited statements is the usual reason for an audit. It does not touch management's honesty, the firm's staffing, or its independence. Reading it as a reason to decline confuses the audit's purpose with a risk to the firm.\n\n**Significant deficiency reported by the predecessor.** Communications about significant deficiencies and material weaknesses are among the matters the successor asks the predecessor about, and the answer matters for planning. But control deficiencies are common. They shape the auditor's risk assessment; by themselves they do not show that management is dishonest.\n\n**CEO sanctioned for falsifying earnings.** This is the answer. The chapter lists regulatory sanctions, known fraud, and a reputation for aggressive accounting as red flags about the integrity of those who own, manage, and govern the entity. An auditor depends on management's representations and cooperation, so evidence that the CEO has falsified earnings goes to the heart of whether the firm should take the client.\n\n| Consideration | Panda |\n|---|---|\n| Preconditions | Present |\n| Independence | Met |\n| Competence and resources | Met |\n| Management's integrity | In doubt |",
+      "followups": [
+        "What other red flags bear on management's integrity?",
+        "How could the predecessor help assess management's integrity?",
+        "What if the firm lacked staff with industry expertise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01305.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the acceptance decision beyond the preconditions. The preconditions tell the auditor that an audit is possible. They do not tell the firm whether it should take on this client, and a firm that avoids bad clients avoids most bad audits.\n\nThe rule: meeting the preconditions is necessary but not enough. The firm also considers:\n\n- **Management's integrity:** the honesty and ethical values of those who own, manage, and govern the entity. Red flags include regulatory sanctions, known fraud, or a reputation for aggressive accounting.\n- **Competence and resources:** whether the firm has the people, expertise, and time to do the work properly.\n- **Independence and ethics:** whether the firm can meet all applicable independence requirements.\n\nApplied to Panda: the preconditions are present, the firm is independent, and it has staff who know the industry. That leaves integrity. A CEO sanctioned by a regulator for falsifying earnings is a direct red flag, and it is the fact most likely to lead the firm to decline. IFRS is an acceptable framework, a lender's reliance is why audits exist, and a significant deficiency is a matter for risk assessment rather than a sign of dishonesty.\n\nSee [Deciding Whether to Accept the Client](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client).",
+      "followups": [
+        "How does the predecessor inquiry feed the integrity assessment?",
+        "Should a firm accept if it lacks the needed expertise?",
+        "Is independence one of the preconditions for an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01305.mcq-explain-choices": 1,
+    "MCQ-AUD-01305.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00484",
+  "hash": "77e1dc8d6fa0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Each module works on its own, so each is amortized from its own ready date, whatever the in-service plan: order entry $600,000 ÷ 5 × 9/12 = $90,000, plus billing $300,000 ÷ 5 × 3/12 = $15,000.\n\n**$0.** This waits for the January 1, Year 2, in-service date. Amortization begins when software is ready for its intended use, even if the company plans to place the whole system in service later. The year-end close is there to distract.\n\n**$45,000.** This treats the system as one asset and starts amortizing all $900,000 on October 1, when the last module was ready: $900,000 ÷ 5 × 3/12 = $45,000. ASC 350-40 looks at each module separately, and the order-entry module, which works on its own, was ready on April 1.\n\n**$105,000.** This is the answer: nine months for order entry and three months for billing.\n\n**$135,000.** This amortizes both modules from April 1: $900,000 ÷ 5 × 9/12 = $135,000. The billing module was not ready for its intended use until October 1, so it has only three months.",
+      "followups": [
+        "What if order entry depended entirely on the billing module?",
+        "What is the system's carrying amount at year-end?",
+        "Does a module need to be placed in service first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how amortization works when internal-use software is finished in pieces. Large systems are often built and switched on in modules, and a finished module that can do its job is a usable asset from the day it is ready.\n\nThe rule: ASC 350-40 looks at each module or component separately. Amortization of a module begins when that module is ready for its intended use, meaning all substantial testing of it is complete, even if the company plans to place the whole system in service later. The one exception is a module whose functionality depends entirely on other modules: it waits until those modules are ready too.\n\nBoth of Grizzly's modules work on their own, so the exception does not apply:\n\n| Module | Cost | Ready | Months in Year 1 | Year 1 amortization |\n|---|--:|---|--:|--:|\n| Order entry | $600,000 | April 1 | 9 | $600,000 ÷ 5 × 9/12 = $90,000 |\n| Billing | $300,000 | October 1 | 3 | $300,000 ÷ 5 × 3/12 = $15,000 |\n| Total | $900,000 | | | $105,000 |\n\nThe planned January 1, Year 2, in-service date delays neither module. See [Software Completed in Modules](/bar/technical-accounting-assets-and-revenue/internally-developed-software#software-completed-in-modules).",
+      "followups": [
+        "When does a dependent module start being amortized?",
+        "Does the in-service date ever matter for internal-use software?",
+        "How would Year 2 amortization be computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00484.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to treat the modules separately.** Each works on its own, so each is amortized from its own ready date. The January 1, Year 2, in-service plan does not matter.\n2. **Order-entry module.** $600,000 ÷ 5 = $120,000 a year. April 1 to December 31 is 9 months: $120,000 × 9/12 = $90,000.\n3. **Billing module.** $300,000 ÷ 5 = $60,000 a year. October 1 to December 31 is 3 months: $60,000 × 3/12 = $15,000.\n4. **Add.** $90,000 + $15,000 = $105,000.\n\nThe answer is $105,000.\n\nOn the exam, look in the stem for \"works on its own\" or \"depends on\" for each module: those words decide whose ready date starts the clock.",
+      "followups": [
+        "What entry records Year 1 amortization?",
+        "What if billing depended entirely on order entry?",
+        "What would Year 2 amortization be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00484.mcq-explain-choices": 1,
+    "MCQ-BAR-00484.mcq-concept": 1,
+    "MCQ-BAR-00484.mcq-steps": 1
+  }
+}

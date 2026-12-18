@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00911",
+  "hash": "037922e24544",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A December check recorded in the books at the wrong amount.\" Each column of a proof of cash reconciles on its own, so the columns that fail show where, and when, the error arose. Here the disbursements and ending balance columns fail, and the beginning balance and receipts columns reconcile.\n\n**A December check recorded in the books at the wrong amount.** This is the answer. The error misstates the books' December disbursements, so the disbursements column is off by $450. Because the ending balance is the beginning balance plus receipts less disbursements, the ending book balance is off by the same $450. The beginning balance and receipts are untouched.\n\n**A November check left off the November 30 list of outstanding checks.** This throws off the beginning balance column, because the adjusted bank balance at November 30 is too high. The check clears in December, so the disbursements column is off too. By December 31 it has cleared, so the ending balance column reconciles. The failing columns would be beginning and disbursements.\n\n**A November receipt recorded in the books at the wrong amount.** A November error sits in the beginning book balance and carries to the end of December, so the beginning balance and ending balance columns would be off. December's receipts and disbursements columns would reconcile.\n\n**A December receipt recorded in the books at the wrong amount.** This throws off the receipts column and the ending balance column. The disbursements column would reconcile.\n\nThe November 30 amounts, $4,000 of deposits in transit and $6,200 of outstanding checks, are background. The answer turns on which columns fail, not on those amounts.",
+      "followups": [
+        "How does a proof of cash differ from a bank reconciliation?",
+        "What pattern would a bank error in December create?",
+        "How do outstanding checks move between the columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A proof of cash reconciles the month's activity as well as its balances. It has four columns, each reconciled from bank to books: the beginning balance, receipts, disbursements, and the ending balance. Each column must reconcile on its own, so a difference shows up in the column, and the month, where it arose.\n\nThe ending balance is the beginning balance plus receipts less disbursements, so an error carries into the ending column unless it clears within the month. That gives each kind of error its own fingerprint:\n\n| Error | Beginning | Receipts | Disbursements | Ending |\n|---|---|---|---|---|\n| December check at the wrong amount in the books | Reconciles | Reconciles | Off | Off |\n| November check left off the November 30 list | Off | Reconciles | Off | Reconciles |\n| November receipt at the wrong amount in the books | Off | Reconciles | Reconciles | Off |\n| December receipt at the wrong amount in the books | Reconciles | Off | Reconciles | Off |\n\nPolar's pattern, disbursements and ending off with beginning and receipts reconciling, matches only the first row. A December check recorded at the wrong amount misstates December's book disbursements and the ending book balance by the same $450, while nothing about November or December's receipts changes.\n\nThe November check left off the list is the closest distractor. It is a disbursement, but its error starts at November 30, so the beginning column fails, and it clears in December, so the ending column reconciles. See [Proof of Cash](/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash).",
+      "followups": [
+        "When is a proof of cash worth preparing?",
+        "How do deposits in transit roll forward between months?",
+        "What entry corrects the December check error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00911.mcq-explain-choices": 1,
+    "MCQ-FAR-00911.mcq-concept": 1,
+    "MCQ-FAR-00911.mcq-remember": 1
+  }
+}

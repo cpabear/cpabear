@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01027",
+  "hash": "aa6fbc57b9c0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. When a distribution drives the amount at risk below zero, the deficit is included in income, but only up to the losses from the activity deducted in earlier years, less any amounts recaptured before (§465(e)).\n\n**$0.** This tests the distribution only against outside basis. Basis of $34,000 covers the $15,000, so there is no §731 gain, but the amount at risk is a separate figure that leaves out the $30,000 seller note. It falls from $4,000 to $11,000 below zero, which triggers recapture.\n\n**$6,000.** This is the answer. The deficit is $11,000, and the losses Kim deducted in earlier years total $6,000, with none recaptured, so the inclusion is the smaller amount, $6,000.\n\n**$11,000.** This includes the whole deficit. Recapture takes back deductions Kim actually took, so it cannot exceed the $6,000 of earlier losses from Cub.\n\n**$15,000.** This includes the whole distribution. The distribution is tax-free under §731 because basis covers it, and recapture is measured by the deficit in the amount at risk, not by the cash received.\n\nThe $6,000 included is treated as a deduction from Cub in 2027, where it must clear the at-risk limit again. Recapture is a matter of timing: Kim gives the deduction back now and can take it again when more is at risk.",
+      "followups": [
+        "When can Kim deduct the recaptured $6,000 again?",
+        "Why does basis stay positive while at-risk goes negative?",
+        "What if Cub had $5,000 of income this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests at-risk recapture. Basis can never go below zero, but the amount at risk can. The two part ways when cash comes out of an activity financed with debt that counts for basis but not at risk, such as a nonrecourse note to the seller. A distribution reduces both, and basis may still cover it while the amount at risk falls below zero. The owner has then deducted losses with money that is no longer at risk.\n\nThe rule: if the amount at risk is less than zero at year-end, the owner includes the deficit in gross income, limited to the losses from the activity deducted in earlier years, less any amounts recaptured before (§465(e)). The amount included is treated as a deduction from the same activity in the next year, where it must clear the at-risk limit again.\n\nApplied here, Kim's outside basis of $34,000 covers the $15,000 distribution, so it is tax-free under §731, and her basis falls to $19,000. Her amount at risk, $4,000, falls to $11,000 below zero. She deducted only $6,000 of Cub losses in earlier years, so she includes $6,000, not $11,000, and carries a $6,000 deduction to 2027.\n\nSee [When the Amount at Risk Goes Negative](/tcp/entity-tax-compliance/how-to-review-basis-schedules#when-the-amount-at-risk-goes-negative).",
+      "followups": [
+        "How does a contribution next year affect the carried deduction?",
+        "Would qualified nonrecourse financing change the result?",
+        "Does the passive activity limit apply to Kim too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01027.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the distribution against basis.** $34,000 - $15,000 = $19,000, so the distribution is tax-free under §731.\n2. **Run the amount at risk separately.** $4,000 - $15,000 leaves a deficit of $11,000.\n3. **Find the recapture ceiling.** Earlier losses deducted, $6,000, less amounts recaptured before, $0, is $6,000.\n4. **Include the smaller amount.** The lesser of $11,000 and $6,000 is $6,000.\n5. **Carry the deduction.** The $6,000 becomes a 2027 deduction from Cub, subject to the at-risk limit.\n\nThe answer is $6,000. On the exam, keep basis and the amount at risk in two columns, and cap any recapture at the losses already deducted.",
+      "followups": [
+        "What if Kim had deducted $20,000 of earlier losses?",
+        "What brings the amount at risk back above zero?",
+        "What if Cub's note were qualified nonrecourse financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01027.mcq-explain-choices": 1,
+    "MCQ-TCP-01027.mcq-concept": 1,
+    "MCQ-TCP-01027.mcq-steps": 1
+  }
+}

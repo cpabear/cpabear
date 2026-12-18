@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00923",
+  "hash": "f17d6ca3d0eb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00923.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the rows fit the dependency, and the dictionary or the data's owner must confirm it. Sample rows can disprove a dependency but never prove one.\n\n**The rows prove it, so the table breaks 3NF.** Rows show only what has happened, not what must happen. In the chapter's sample Products table, every product has a different list price, so ListPrice appears to determine ProductName, but nothing stops two products from sharing a price tomorrow. The same limit applies here, so the 3NF conclusion comes too early.\n\n**The rows disprove it, because each code appears on many rows.** Repetition is not a disproof. A disproof needs two rows with the same ItemCode and different descriptions. Many rows with the same code and the same description are, if anything, consistent with the dependency.\n\n**The rows fit it; the dictionary or data owner must confirm it.** This is the answer. No code shows two descriptions, so the rows do not rule the dependency out. Whether each item code must have exactly one description, or whether the description can vary, for example by warehouse, is a business rule. The examiner uses the rows to rule dependencies out and the dictionary to rule them in.\n\n**The rows prove it only if every row is examined.** Even the whole table shows only the data entered so far. A business rule can allow a second description that simply has not been used yet. More rows strengthen the evidence but never turn it into proof.\n\nIf the dependency is confirmed, ItemDescription depends on ItemCode, a non-key field, and the table fails third normal form.",
+      "followups": [
+        "What would a single disproving pair of rows look like here?",
+        "Where in the dictionary would this rule be recorded?",
+        "What is the fix if the dependency is confirmed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00923.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to judge dependencies, the facts the normal forms are built on, from a handful of rows.\n\nIn plain English, one field determines another when each value of the first always goes with exactly one value of the second. Rows can catch a dependency failing, but they cannot show that it must hold, because the data records only what has happened so far.\n\nThe rule has two halves:\n\n- Rows can **disprove** a dependency: two rows with the same value in one field and different values in another show that the first does not determine the second.\n- Rows cannot **prove** one: whether it holds is a business rule, confirmed in the data dictionary or by the data's owner.\n\nSo the examiner uses the rows to rule dependencies out and the dictionary to rule them in, and only then decides which normal form a table breaks.\n\nApplied to Bear Co.'s StockMoves: across 500 rows and 60 item codes, no code shows two descriptions. Nothing is disproved, so the rows fit the dependency. The auditor still has to ask the dictionary or the inventory data's owner whether each code has exactly one description. If so, ItemDescription depends on ItemCode, a non-key field, and moving it to an Items table puts the table in third normal form.\n\nSee [Finding Dependencies in Sample Rows](/isc/data-management/normalization-and-database-review#finding-dependencies-in-sample-rows).",
+      "followups": [
+        "How does this apply to judging a partial dependency?",
+        "Can sample rows show that a field is not a key?",
+        "Who would count as the data's owner for StockMoves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00923.mcq-explain-choices": 1,
+    "MCQ-ISC-00923.mcq-concept": 1
+  }
+}

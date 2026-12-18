@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00919",
+  "hash": "217f22491929",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00919.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Permanent fund.\" Donated resources are not fiduciary under GASB 84, and gifts that must stay invested, with only the earnings spent on a program for the city's residents, belong in a permanent fund.\n\n**Private-purpose trust fund.** Older materials give a scholarship fund as the classic private-purpose trust. Under GASB 84, though, resources a government receives as donations come from voluntary nonexchange transactions, which the fiduciary activity test excludes. The only exception is a pass-through grant with no administrative or direct financial involvement, and this is not one.\n\n**Custodial fund.** Custodial funds report fiduciary activities that are not held in a trust. These gifts are not fiduciary at all, and city staff also choose the recipients each year, which shows the city running the program itself.\n\n**Special revenue fund.** This would fit if the donors let the city spend the gifts themselves on scholarships. Because the $2,000,000 must stay invested permanently and only the earnings may be spent, the resources belong in a permanent fund.\n\n**Permanent fund.** This is the answer. The gifts are restricted so that only the earnings may be spent, on scholarships for graduates of local high schools, a program that benefits the city's residents. That is what a permanent fund reports.",
+      "followups": [
+        "What if the donors let the city spend the principal?",
+        "How does a permanent fund differ from a private-purpose trust?",
+        "When can a pass-through grant be fiduciary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00919.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 84 changed the treatment of donated scholarship funds.\n\nThe idea: fiduciary funds report resources a government holds for others, not resources it has received for its own programs. When residents give a city money to award scholarships, the gifts are the city's own resources, given for a program that serves its residents. GASB 84 makes this explicit: assets derived from the government's own voluntary nonexchange transactions, such as donations, fail the fiduciary activity test. The only exception is a pass-through grant with no administrative or direct financial involvement.\n\nSo the gifts go in a governmental fund, and the donors' terms decide which one:\n\n| Donors' terms | Fund |\n|---|---|\n| The gifts may be spent on the program | Special revenue fund |\n| The gifts must be kept; only the earnings may be spent on the program | Permanent fund |\n\nBear City's donors require the $2,000,000 to stay invested permanently and allow only the earnings to be spent, on scholarships for graduates of local high schools. That is a permanent fund. City staff choosing the recipients each year fits the same conclusion: the city runs the program itself. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "followups": [
+        "What still goes in a private-purpose trust fund?",
+        "What other resources fail the fiduciary test?",
+        "Is a park endowment treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00919.mcq-explain-choices": 1,
+    "MCQ-BAR-00919.mcq-concept": 1,
+    "MCQ-BAR-00919.mcq-remember": 1
+  }
+}

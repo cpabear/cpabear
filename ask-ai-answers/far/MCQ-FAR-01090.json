@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01090",
+  "hash": "3c0cb12453c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. Financing activities report the cash received from and paid to owners and lenders, and only actual cash.\n\n**$50,000.** This subtracts the $180,000 of dividends declared. The statement of cash flows reports dividends paid: $180,000 - $45,000 still payable = $135,000. The $45,000 will be a financing outflow in Year 3, when it is paid.\n\n**$95,000.** This is the answer: $500,000 from the stock issue, less $120,000 for treasury stock, $135,000 of dividends paid, and $150,000 of principal repaid.\n\n**$215,000.** This leaves out the $120,000 paid for treasury stock, as if it were an investment. Buying back its own shares is a payment to Polar's owners, so it is a financing outflow, like Bear's $225,000 purchase of treasury stock.\n\n**$295,000.** This counts the $200,000 note given for equipment as a financing inflow. No cash changed hands, so the purchase is not in the body of the statement. It is disclosed as a noncash investing and financing activity, as Bear discloses its equipment acquired by issuing a note payable.\n\nThe $40,000 of interest is not in financing activities either. Under U.S. GAAP, interest paid is an operating cash flow, and a company using the indirect method discloses it in the supplemental disclosures.",
+      "followups": [
+        "Why is interest paid operating rather than financing?",
+        "How would Polar disclose the equipment bought with a note?",
+        "When will the $45,000 of dividends payable appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the financing section of the statement of cash flows. The statement explains the change in cash by sorting every receipt and payment into operating, investing, or financing activities. Financing is the cash that moves between the company and the people who fund it: its stockholders and its lenders.\n\nThe rules:\n\n- Financing inflows include cash from issuing stock and borrowing.\n- Financing outflows include buying treasury stock, paying dividends, and repaying principal.\n- Only cash counts. Dividends declared but unpaid, and assets bought by issuing a note, are not cash flows; the note purchase is disclosed as a noncash investing and financing activity.\n- Interest paid is an operating cash flow under U.S. GAAP.\n\nApplied to Polar:\n\n- Stock issued: +$500,000\n- Treasury stock: -$120,000\n- Dividends paid: -$135,000 ($180,000 declared - $45,000 payable)\n- Debt principal repaid: -$150,000\n- Net cash provided by financing activities: $95,000\n\nBear's statement has the same lines: $400,000 from issuing stock, -$225,000 for treasury stock, -$246,000 of dividends, and -$100,000 of debt repaid, with the equipment bought with a note in the supplemental disclosures. See [Statements of Cash Flows](/far/financial-statement-presentation/sample-financial-statements#statements-of-cash-flows).",
+      "followups": [
+        "How do I find dividends paid from dividends payable?",
+        "What goes in the supplemental disclosures?",
+        "Is buying AFS securities investing or financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the financing transactions.** The stock issue, treasury stock, dividends, and principal repayment all involve owners and lenders.\n2. **Convert dividends to cash.** $180,000 declared - $45,000 still payable = $135,000 paid.\n3. **Drop the noncash item.** The $200,000 note for equipment used no cash; it is disclosed, not reported.\n4. **Move interest to operating.** The $40,000 of interest paid is an operating outflow.\n5. **Add the cash flows.** $500,000 - $120,000 - $135,000 - $150,000 = $95,000.\n\nNet cash provided by financing activities is $95,000. On the exam, check each financing item for words like \"declared\" or \"issued a note\" before you put it in the statement.",
+      "followups": [
+        "What if $30,000 of dividends were payable at the beginning?",
+        "Where does the $40,000 of interest appear?",
+        "How would a new bank loan affect financing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01090.mcq-explain-choices": 1,
+    "MCQ-FAR-01090.mcq-concept": 1,
+    "MCQ-FAR-01090.mcq-steps": 1
+  }
+}

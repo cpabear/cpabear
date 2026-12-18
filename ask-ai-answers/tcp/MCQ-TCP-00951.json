@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00951",
+  "hash": "cfe432fe080c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00951.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Form 851 only. Form 851 goes with every consolidated return, and Form 1122 is attached only for the group's first consolidated year, even when a new subsidiary joins later.\n\n**Form 851 only.** This is the answer. Form 851, the Affiliations Schedule, lists each member, its ownership, and its share of the estimated tax payments, and it is attached every year. Sloth Security joins a group that filed a consolidated return for 2026, so it is included without a consent.\n\n**Form 1122 for Sloth Security only.** This swaps the roles of the two forms. Form 1122 is the one-time consent; Form 851 is the annual schedule. A 2027 return without Form 851 would be missing the one form every consolidated return needs.\n\n**Form 851, plus Form 1122 for Sloth Security.** This treats each new member as needing its own consent. The consents are given once, by every corporation that was a member during any part of the first consolidated year. A subsidiary that joins in a later year is included without one, because the group filed a consolidated return for the year before.\n\n**Form 851, plus Form 1122 for every subsidiary.** This repeats the first year's consents. Once the group has filed a consolidated return, it must keep filing them, and no member signs Form 1122 again.\n\n| Form | What it is | When it is attached |\n|---|---|---|\n| Form 851 | Affiliations Schedule | Every consolidated return |\n| Form 1122 | Subsidiary's consent | First consolidated year only |",
+      "followups": [
+        "Who signs the group's consolidated Form 1120?",
+        "Does Sloth Security change to Bear Co.'s tax year?",
+        "What does Form 851 show about estimated tax payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00951.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the paperwork of the consolidated return election and how it changes after the first year.\n\nThe idea: filing a consolidated return is an election the group makes once, by filing one. The first year needs consent from every subsidiary. After that, the election simply continues, and the group keeps filing consolidated returns until the IRS lets it stop.\n\nThe rule: every corporation that was a member during any part of the first consolidated year consents, each subsidiary by signing Form 1122, which is attached only for that first year. The common parent files one Form 1120 for the group, checks the consolidated return box, and attaches Form 851, the Affiliations Schedule, every year. A subsidiary that joins in a later year is included without a Form 1122, because the group filed a consolidated return for the year before.\n\nApplied here: the Bear Co. group filed its first consolidated return for 2026 with Forms 1122 from Cub Supply and Kodiak Realty. For 2027, it must file a consolidated return again, attaching Form 851, which lists Bear Co., Cub Supply, Kodiak Realty, and now Sloth Security. Sloth Security joined at the end of the day on March 31, 2027, so its income from April 1 is on the group's return, and it signs nothing.\n\nSee [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to) for the full list of requirements.",
+      "followups": [
+        "Can the group stop filing consolidated returns in 2028?",
+        "Who is liable for the group's 2027 tax?",
+        "Where does Sloth Security report its January to March income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00951.mcq-explain-choices": 1,
+    "MCQ-TCP-00951.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00438",
+  "hash": "e5014d11a819",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. When only part of an issue is retired, the issuer removes that part's share of the face value and of the unamortized premium and issue costs. The bonds retired are $300,000 ÷ $1,000,000 = 30% of the issue.\n\nNet carrying amount of the whole issue: $1,000,000 + $30,000 - $10,000 = $1,020,000. The retired bonds' share is 30% × $1,020,000 = $306,000: $300,000 of face, plus $9,000 of premium, less $3,000 of issue costs. Panda paid $300,000 × 99% = $297,000.\n\n**$9,000.** This is the answer: $306,000 - $297,000 = $9,000. Panda paid less than the carrying amount, so it is a gain.\n\n**$12,000.** This leaves out the retired bonds' $3,000 share of the issue costs: $300,000 + $9,000 = $309,000, and $309,000 - $297,000 = $12,000. Unamortized issue costs are a direct deduction from the carrying amount, like a discount.\n\n**$15,000.** This adds the issue costs instead of deducting them: $300,000 + $9,000 + $3,000 = $312,000, and $312,000 - $297,000 = $15,000. Issue costs reduce the carrying amount; they never increase it.\n\n**$23,000.** This removes all of the unamortized premium and issue costs: $300,000 + $30,000 - $10,000 = $320,000, and $320,000 - $297,000 = $23,000. Only the 30% share that belongs to the bonds retired comes off. The other 70% stays with the bonds still outstanding.\n\n```journal\nJun 30, Year 5\nDr. Bonds payable[l] 300,000\nDr. Premium on bonds payable[l] 9,000\nCr. Debt issue costs[cl] 3,000\nCr. Cash[a] 297,000\nCr. Gain on extinguishment[g] 9,000\n```",
+      "followups": [
+        "What happens to the remaining $21,000 of premium?",
+        "How is the gain classified in the income statement?",
+        "What if Panda bought the bonds at 103 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a partial retirement of bonds. A bond issue's premium, discount, and issue costs belong to all the bonds in it, in proportion to their face. When only some of the bonds are retired, only their share of those balances goes with them.\n\nThe rule: the gain or loss is the retired bonds' share of the net carrying amount less the reacquisition price. The net carrying amount is face plus any unamortized premium, or minus any unamortized discount, and minus unamortized issue costs.\n\n| | Whole issue | Retired (30%) | Remaining (70%) |\n|---|--:|--:|--:|\n| Face value | $1,000,000 | $300,000 | $700,000 |\n| Unamortized premium | 30,000 | 9,000 | 21,000 |\n| Unamortized issue costs | (10,000) | (3,000) | (7,000) |\n| Net carrying amount | $1,020,000 | $306,000 | $714,000 |\n\nPanda paid $300,000 × 99% = $297,000 for bonds carried at $306,000, so it has a $9,000 gain, reported in income from continuing operations. The remaining $21,000 of premium and $7,000 of issue costs stay on the books and continue to be amortized over the life of the bonds still outstanding.\n\nThe retirement came immediately after an interest payment and amortization, so the balances are already current. That is why the answer is $9,000. See [Retirements Between Interest Dates and Partial Retirements](/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements).",
+      "followups": [
+        "How would a discount change the computation?",
+        "What if the repurchase came between interest dates?",
+        "Does holding the bonds instead of retiring them change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the fraction retired.** $300,000 ÷ $1,000,000 = 30%.\n2. **Find the net carrying amount of the issue.** $1,000,000 + $30,000 - $10,000 = $1,020,000.\n3. **Take the retired share.** $1,020,000 × 30% = $306,000. Check it by pieces: $300,000 + $9,000 - $3,000 = $306,000.\n4. **Find the reacquisition price.** $300,000 × 99% = $297,000.\n5. **Compare.** $306,000 - $297,000 = $9,000. The carrying amount exceeds the price, so it is a gain.\n\nPanda reports a $9,000 gain on the repurchase.\n\nOn the exam, in a partial retirement, prorate every balance that adjusts face (premium, discount, and issue costs alike) before comparing with the price paid. The other 70% here, $21,000 of premium and $7,000 of issue costs, stays with the bonds still outstanding.",
+      "followups": [
+        "What entry records the repurchase?",
+        "What is the carrying amount of the bonds still outstanding?",
+        "Would buying at 102 produce a gain or a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00438.mcq-explain-choices": 1,
+    "MCQ-FAR-00438.mcq-concept": 1,
+    "MCQ-FAR-00438.mcq-steps": 1
+  }
+}

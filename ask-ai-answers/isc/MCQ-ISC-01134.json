@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01134",
+  "hash": "7456c7996ff0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Withdraw and consider whether to report the circumstances.\" Once an engagement is under way, its terms change only with a reasonable justification, and a client that refuses to continue on the original terms leaves the service auditor no other course.\n\n**Withdraw and consider whether to report the circumstances.** This is the answer. Polar wants to switch Polar Ltd. to the carve-out method to keep deviations out of the report, which the AICPA's guidance gives as an example of a request without a reasonable justification. The service auditor declined, and management will not let the original engagement continue. Where law or regulation permits, as here, the service auditor withdraws and considers whether it must report the circumstances to anyone.\n\n**Agree, since management chooses each method.** Management does choose the method for each subservice organization, but at the outset. Once the engagement is under way, the method is not a tool for managing the opinion.\n\n**Agree if the description explains the reason.** Disclosing the reason does not create a justification. Users would still get a report from which the deviations had been removed on purpose.\n\n**Agree and test Polar Ltd.'s controls as CSOCs.** This misunderstands the carve-out method, under which CSOCs are listed but not tested at all. It would also still be a change made without a reasonable justification.\n\nA change in circumstances that affects users' needs could justify a change in terms. Nothing about the arrangement with Polar Ltd. changed except that deviations were found.",
+      "followups": [
+        "What would count as a reasonable justification for a change?",
+        "Can management drop a control objective to avoid a qualification?",
+        "Can one report use both inclusive and carve-out methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the service auditor may agree to change the terms of a SOC engagement, and what it does when it will not.\n\nThe idea: management picks the method for each subservice organization before the work starts. Once the service auditor has begun and found problems, a change in scope could be used to hide them, so the standards ask why the change is wanted.\n\nThe rule: the service auditor agrees to a change in the terms of an engagement only if there is a reasonable justification for it, such as a change in circumstances that affects users' needs. The AICPA's guidance gives two examples of requests that lack one: dropping a control objective because the opinion on it would likely be modified, and switching a subservice organization from the inclusive to the carve-out method to keep deviations found there out of the report. If management will not let the original engagement continue, the service auditor withdraws where law or regulation permits and considers whether it must report the circumstances to anyone.\n\nApplied here: Polar asked to carve out Polar Ltd. after deviations were found, for no reason but to keep them out of the report. The service auditor declined, and management then refused to continue on the original terms. Because law and regulation permit it, the service auditor withdraws and considers whether to report what happened.\n\nSee [Choosing and Changing the Method](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-and-changing-the-method) in the chapter.",
+      "followups": [
+        "Why would Polar include its subsidiary in the first place?",
+        "What does the service auditor test for a carved-out vendor?",
+        "Must the service auditor be independent of Polar Ltd.?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01134.mcq-explain-choices": 1,
+    "MCQ-ISC-01134.mcq-concept": 1
+  }
+}

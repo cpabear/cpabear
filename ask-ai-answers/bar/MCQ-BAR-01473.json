@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01473",
+  "hash": "78f17b2f3c80",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01473.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is amortizing goodwill without making the intangibles election. The two private company elections are linked in one direction only: the intangibles election requires the goodwill alternative, but not the other way around.\n\n**Amortizing goodwill without making the intangibles election.** This is the answer. Polar may amortize goodwill under the alternative and keep recognizing every identifiable intangible, such as customer relationships and noncompetition agreements, apart from goodwill. The intangibles election is a separate, optional choice.\n\n**Making the intangibles election without amortizing goodwill.** This reverses the link. A company that subsumes certain intangibles into goodwill must also adopt the goodwill alternative and amortize goodwill.\n\n**Amortizing goodwill over 15 years when its benefits last that long.** The alternative amortizes goodwill on a straight-line basis over 10 years, or less if a shorter life is more appropriate. Even a later revision of the remaining life cannot push the cumulative period past 10 years.\n\n**Subsuming a customer list that could be sold separately into goodwill.** The intangibles election covers only customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements. A customer list that could be sold on its own is still recognized separately, even under the election.\n\n| Policy | Allowed for a private company? |\n|---|---|\n| Goodwill alternative alone | Yes |\n| Goodwill alternative plus intangibles election | Yes |\n| Intangibles election alone | No |\n| Goodwill life over 10 years | No |",
+      "followups": [
+        "Can a public business entity elect either alternative?",
+        "How is goodwill tested under the private company alternative?",
+        "Can Polar shorten the goodwill life later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01473.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the private company alternative for goodwill and how it links to the election for intangible assets.\n\nA full annual goodwill impairment test can be costly for a private company. So private companies, and by a later extension not-for-profit entities, may choose a simpler model. Public business entities may not.\n\nThe rules:\n\n- **Goodwill alternative.** Goodwill is amortized on a straight-line basis over 10 years, or less if a shorter life is more appropriate. It is tested for impairment only when a triggering event occurs, at the entity level or the reporting unit level, by policy election.\n- **Intangibles election.** A company that elects the goodwill alternative may also choose not to recognize two kinds of intangibles separately in a business combination, subsuming them into goodwill: customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements.\n- **The link runs one way.** The intangibles election requires the goodwill alternative. The goodwill alternative does not require the intangibles election.\n\nApplied to Polar: it may amortize goodwill and still recognize all identifiable intangibles separately. It may not make the intangibles election alone, use a life longer than 10 years, or subsume a customer list that could be sold separately.\n\nSee [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill) in the chapter.",
+      "followups": [
+        "How is goodwill amortization recorded each year?",
+        "At what level does a private company test goodwill?",
+        "Can a not-for-profit entity use the goodwill alternative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01473.mcq-explain-choices": 1,
+    "MCQ-BAR-01473.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00746",
+  "hash": "c95c1f9a43bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00746.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $470,000: gifts of $400,000, plus investment return of $140,000 net of the $10,000 fee, less the $70,000 released when return was spent on scholarships.\n\n**$400,000.** This reports the investment return in net assets without donor restrictions, which leaves only the new gifts in this class and nothing to release. The donors restricted the endowment's return to scholarships, so it is with donor restrictions until spent for them.\n\n**$410,000.** This leaves out the $60,000 of unrealized gains: $470,000 - $60,000. An NFP has no other comprehensive income, so unrealized gains are part of investment return in the statement of activities.\n\n**$470,000.** This is the answer. Investment return is $60,000 + $30,000 + $60,000 - $10,000 = $140,000, all with donor restrictions. The $70,000 spent on scholarships is released. $400,000 + $140,000 - $70,000 = $470,000.\n\n**$540,000.** This leaves out the release: $400,000 + $140,000. Spending $70,000 of restricted return on scholarships satisfies that much of the restriction and moves it to net assets without donor restrictions, where the scholarships themselves are reported.",
+      "followups": [
+        "What if the endowment were underwater?",
+        "Why are the gifts themselves never released?",
+        "How would unrestricted endowment return be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00746.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a donor-restricted endowment moves through net assets with donor restrictions in one year.\n\nThree rules apply:\n\n1. **The gifts are perpetually restricted.** New gifts to a permanent endowment go into net assets with donor restrictions and stay there.\n2. **Investment return follows the donor's restriction.** An NFP has no other comprehensive income, so realized and unrealized gains go in the statement of activities, and return is reported net of external and direct internal investment expenses. Return is without donor restrictions unless a donor or the law restricts it; here the donors restricted it to scholarships, so it is with donor restrictions.\n3. **Spending for the purpose releases the restriction.** When Polar spends $70,000 of the return on scholarships, that much is released to net assets without donor restrictions, where the scholarships themselves are reported.\n\n| Item | With donor restrictions |\n|---|---:|\n| New gifts | $400,000 |\n| Interest and dividends | 60,000 |\n| Realized gains | 30,000 |\n| Unrealized gains | 60,000 |\n| Outside manager's fees | (10,000) |\n| Released for scholarships | (70,000) |\n| Increase | $470,000 |\n\nThe endowment is not underwater, so no deficiency enters the picture. See [Investments](/far/specialized-reporting/not-for-profit-accounting#investments).",
+      "followups": [
+        "How would a market loss this year be reported?",
+        "What if the donors placed no restriction on the return?",
+        "Where does the $70,000 appear in the other column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00746.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with new gifts.** $400,000 to the permanent endowment, with donor restrictions.\n2. **Compute investment return.** $60,000 + $30,000 + $60,000 = $150,000 of income and gains, less the $10,000 outside fee: $140,000.\n3. **Classify the return.** The donors restricted it to scholarships, so it is with donor restrictions.\n4. **Subtract the release.** $70,000 of return was appropriated and spent on scholarships, so it moves to net assets without donor restrictions.\n5. **Add it up.** $400,000 + $140,000 - $70,000 = $470,000.\n\nThe increase in net assets with donor restrictions from the endowment is $470,000.\n\nOn the exam, one column can hold gifts, return, and releases at once. Work them in that order and watch the sign of the release.",
+      "followups": [
+        "Would a board-designated endowment be classified the same way?",
+        "How would a $10,000 internal investment salary change this?",
+        "What if only $40,000 were spent on scholarships?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00746.mcq-explain-choices": 2,
+    "MCQ-FAR-00746.mcq-concept": 2,
+    "MCQ-FAR-00746.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00559",
+  "hash": "33c196796522",
+  "answers": [
+    {
+      "id": "MCQ-REG-00559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400. The $6,000 limit for two children is reduced by Ray's $2,000 of excluded dependent care assistance, leaving $4,000 of eligible expenses, and the 2026 rate at $110,000 of AGI on a joint return is 35%: $4,000 × 35% = $1,400.\n\n**$800.** This applies a 20% rate to $4,000, the rate the law before 2026 used at this income. Starting in 2026, OBBBA's rates apply, and the rate is 35% for joint filers from just over $43,000 of AGI until AGI passes $150,000.\n\n**$1,400.** This is the answer. Eligible expenses are the smallest of the $9,000 paid, the $6,000 limit less the $2,000 excluded assistance ($4,000), and the lower earner's income (more than $40,000). That is $4,000, and $4,000 × 35% = $1,400.\n\n**$2,000.** This applies the top 50% rate to $4,000. The 50% rate is only for AGI of $15,000 or less.\n\n**$2,100.** This ignores the employer assistance: $6,000 × 35%. Excluded dependent care assistance reduces the $6,000 limit dollar for dollar.",
+      "followups": [
+        "What if their AGI were $250,000?",
+        "What if Paula earned only $3,000?",
+        "Is the child and dependent care credit refundable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the child and dependent care credit is measured: an expense base, which has several limits, times a rate that depends on AGI.\n\n**The expense base** is the smallest of:\n\n- the qualifying care expenses paid,\n- $3,000 for one qualifying individual or $6,000 for two or more, reduced by any excluded employer-provided dependent care assistance, and\n- the earned income of the lower-earning spouse.\n\n**The rate**, starting in 2026, is 50% for AGI of $15,000 or less. It drops 1 point for each $2,000 (or part) of AGI above $15,000 until it reaches 35%, which happens once AGI passes $43,000. It stays at 35% until AGI reaches $150,000 on a joint return ($75,000 otherwise), then drops 1 point for each $4,000 of additional AGI ($2,000 otherwise), but never below 20%.\n\nFor Paula and Ray, the base is $6,000 - $2,000 = $4,000; they paid $9,000, and both earn more than $40,000, so neither of the other limits binds. AGI of $110,000 sits on the 35% plateau. The credit is $4,000 × 35% = $1,400, and it is nonrefundable, so it can only reduce their tax. See [Child and Dependent Care Credit](/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit).",
+      "followups": [
+        "What if one child were 13 years old?",
+        "Which care expenses qualify for the credit?",
+        "How does a student spouse meet the earned income limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00559.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the dollar limit.** Two qualifying children under 13: $6,000.\n2. **Reduce it by excluded employer assistance.** $6,000 - $2,000 = $4,000.\n3. **Check the other limits.** They paid $9,000, more than $4,000. Each spouse earns more than $40,000, so the lower earner's income does not bind. Eligible expenses: $4,000.\n4. **Find the rate.** Joint AGI of $110,000 is past the point where the rate reaches 35% (just over $43,000) and not above $150,000, so the rate is 35%.\n5. **Compute the credit.** $4,000 × 35% = $1,400.\n\nThe rates for this credit changed in 2026, so make sure you are using the new schedule: 50% at the bottom, a 35% plateau, and a 20% floor.",
+      "followups": [
+        "What would the credit be at AGI of $30,000?",
+        "What if the employer assistance were $6,000?",
+        "Does the $9,000 they paid matter at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00559.mcq-explain-choices": 1,
+    "MCQ-REG-00559.mcq-concept": 1,
+    "MCQ-REG-00559.mcq-steps": 1
+  }
+}

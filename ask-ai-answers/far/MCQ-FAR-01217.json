@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01217",
+  "hash": "8b967ff7c022",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,717. A noninterest-bearing note is recorded at its present value, and under the effective interest method each year's interest is the carrying amount at the start of that year times the market rate.\n\n**$13,717.** This is the answer. Polar receives $200,000 × 0.793832 = $158,766. Year 1 interest is $158,766 × 8% = $12,701, all of it discount amortization, since no cash is paid, so the carrying amount at the start of Year 2 is $171,467. Year 2 interest is $171,467 × 8% = $13,717.\n\n**$13,745.** This is straight-line amortization: the $41,234 discount divided by three years. Straight-line is acceptable only when the result is not materially different, and Polar uses the effective interest method, under which interest is smaller in Year 1 and larger in Year 3 than the straight-line amount.\n\n**$14,815.** This applies 8% to the carrying amount at the end of Year 2, $185,184. That balance is the starting point for Year 3, so the result is Year 3 interest. Interest for Year 2 accrues on the balance outstanding during Year 2.\n\n**$16,000.** This applies 8% to the $200,000 face amount, as if the note bore 8% stated interest. The face already includes three years of interest; the note is carried at its present value, and the rate applies to that carrying amount.\n\nA shortcut: the carrying amount at the start of Year 2 is the present value of $200,000 with two years left, $200,000 × 0.857339 = $171,467, and 8% of that is $13,717.",
+      "followups": [
+        "What journal entry does Polar make on December 31, Year 1?",
+        "How is the discount shown on the balance sheet?",
+        "What if Polar gave the note for a machine instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a noninterest-bearing note is measured and how its discount is amortized.\n\nNo lender lends for free. A note with no stated interest still carries interest, built into the face amount: Polar receives less cash today than the $200,000 it will repay. So the note is recorded at its present value at the market rate, and the gap between face and present value is a discount. The discount is the interest Polar pays for the use of the money, and it is amortized to interest expense over the note's life.\n\nUnder the effective interest method, interest expense each period is the carrying amount at the start of the period times the market rate at issuance. The carrying amount rises as the discount is amortized, so interest expense rises each year, and the carrying amount reaches face at maturity.\n\nFor Polar:\n\n| Year | Beginning Carrying Amount | Interest (8%) | Ending Carrying Amount |\n|---|--:|--:|--:|\n| 1 | $158,766 | $12,701 | $171,467 |\n| 2 | 171,467 | 13,717 | 185,184 |\n| 3 | 185,184 | 14,816 | 200,000 |\n\nYear 2 interest expense is $13,717. Year 3 is rounded up by $1 so the note reaches exactly $200,000.\n\nThe chapter's [Noninterest-Bearing Notes](/far/liabilities/long-term-liabilities-and-bonds#noninterest-bearing-notes) section works the same idea for Polar's two-year note.",
+      "followups": [
+        "Why does interest expense rise each year?",
+        "What if Polar gave the note for a truck instead?",
+        "How is the discount presented in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the note at present value.** $200,000 × 0.793832 = $158,766. The $41,234 difference is a discount.\n2. **Year 1 interest.** $158,766 × 8% = $12,701. No cash is paid, so all of it amortizes the discount.\n3. **Carrying amount at the start of Year 2.** $158,766 + $12,701 = $171,467. (Check: $200,000 × 0.857339 = $171,467.)\n4. **Year 2 interest.** $171,467 × 8% = $13,717.\n\nYear 2 interest expense is $13,717. On the exam, always apply the rate to the carrying amount at the start of the period, never to face.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 2?",
+        "Would straight-line amortization ever be allowed here?",
+        "How would a 10% market rate change the discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01217.mcq-explain-choices": 1,
+    "MCQ-FAR-01217.mcq-concept": 1,
+    "MCQ-FAR-01217.mcq-steps": 1
+  }
+}

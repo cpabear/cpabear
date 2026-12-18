@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00515",
+  "hash": "a35b6fbe2e3a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $70,000 capital loss. Bruin's $120,000 gain on the equipment passes through and raises Jordan's stock basis to $270,000 before he figures his own result, and $200,000 of equipment for that stock is a $70,000 loss.\n\n**No gain or loss.** This would be the result only if the pass-through gain raised Jordan's basis to exactly the $200,000 he receives, as when stock basis matches the corporation's basis in its assets. Here his basis starts at $150,000, well above Bruin's $80,000 basis in the equipment, and ends at $270,000.\n\n**$50,000 capital gain.** This compares the equipment's $200,000 value with Jordan's basis before the pass-through: $200,000 - $150,000 = $50,000. Bruin's $120,000 gain raises his basis first, to $270,000. (The $50,000 is his net economic gain, but it does not come out as a single capital gain.)\n\n**$70,000 ordinary loss.** The amount is right, but the character is not. A shareholder's gain or loss on stock in a liquidation is capital. Only the gain that passes through from Bruin keeps its ordinary character as depreciation recapture.\n\n**$70,000 capital loss.** This is the answer. Bruin recognizes $200,000 - $80,000 = $120,000 of gain, all ordinary §1245 recapture because it is less than the $260,000 - $80,000 = $180,000 of depreciation taken. That gain passes through to Jordan and raises his basis to $150,000 + $120,000 = $270,000. He receives $200,000 for the stock: $200,000 - $270,000 = a $70,000 capital loss.\n\nThe equipment's $260,000 cost is there only to show how much depreciation was taken, which makes all of Bruin's gain ordinary.",
+      "followups": [
+        "How much of Jordan's capital loss offsets ordinary income?",
+        "What basis does Jordan take in the equipment?",
+        "What if Jordan's stock basis were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation's liquidation is taxed once, and how the character of the two pieces can split.\n\nThe idea: an S corporation recognizes gain on its assets as if it sold them, just as a C corporation does, but the gain passes through to the shareholders and raises their stock basis before they compute their own gain or loss on the stock. That is what prevents a second tax. The two pieces keep different characters, though:\n\n| Piece | Character | Jordan |\n|---|---|---:|\n| Entity-level gain that passes through | Its own character: here, ordinary §1245 recapture | $120,000 ordinary income |\n| Shareholder's gain or loss on the stock | Capital | $70,000 capital loss |\n| Net | | $50,000 |\n\nThe split hurts when stock basis is higher than the corporation's basis in its assets. Jordan's $150,000 stock basis is well above Bruin's $80,000 basis in the equipment, so the pass-through brings in $120,000 of ordinary income while the stock produces a $70,000 capital loss. His net economic gain is $200,000 - $150,000 = $50,000, but a capital loss offsets ordinary income only up to $3,000 a year if he has no capital gains, so the mismatch can cost him for years. See [S Corporation](/tcp/entity-tax-planning/formation-and-liquidation#s-corporation-1).",
+      "followups": [
+        "How does an S liquidation differ from a C liquidation?",
+        "Why is stock basis often above the asset basis?",
+        "Could the built-in gains tax apply to Bruin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00515.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bruin's gain on the equipment.** $200,000 FMV - $80,000 basis = $120,000.\n2. **Find its character.** Depreciation taken is $260,000 - $80,000 = $180,000. The $120,000 gain is less than that, so all of it is ordinary §1245 recapture.\n3. **Pass the gain through.** Jordan reports $120,000 of ordinary income, and his stock basis rises to $150,000 + $120,000 = $270,000.\n4. **Find Jordan's result on the stock.** $200,000 received - $270,000 basis = -$70,000, a loss.\n5. **Find its character.** A shareholder's gain or loss on stock in a liquidation is capital: a $70,000 capital loss.\n\nAnswer: $70,000 capital loss.\n\nOn the exam, always raise stock basis by the pass-through gain before measuring the shareholder's own gain or loss. Doing it the other way round produces the $50,000 gain trap.",
+      "followups": [
+        "What if Bruin also distributed $30,000 of cash?",
+        "What if Bruin had been a C corporation?",
+        "Would selling Bruin's stock avoid the ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00515.mcq-explain-choices": 1,
+    "MCQ-TCP-00515.mcq-concept": 1,
+    "MCQ-TCP-00515.mcq-steps": 1
+  }
+}

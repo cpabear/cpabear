@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00518",
+  "hash": "6dc80230d475",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reevaluate the risk and the procedures planned for November and December. When interim procedures find misstatements the auditor did not expect, the standards require it to evaluate whether the related risk assessment, and the planned nature, timing, or extent of the procedures covering the remaining period, need to be modified.\n\n**Continue with the planned analytical procedures, since $120,000 is below performance materiality.** The amount found at October 31 does not show how large the problem is by year-end. If invoices went unrecorded through October, the same cause may have kept working in November and December. Unexpected misstatements call for reevaluating the plan whatever their size compared with materiality, and the $200,000 performance materiality is there to tempt this choice.\n\n**Reevaluate the risk and the procedures planned for November and December.** This is the answer. The interim plan rested on a low risk assessment, and $120,000 of unrecorded invoices, far more than expected, suggests that assessment was wrong. Analytical procedures alone are unlikely to be enough for the remaining period, and a search for unrecorded liabilities at year-end is a likely response.\n\n**Repeat all the October 31 procedures at year-end and discard the interim results.** Modifying the plan may include repeating some procedures at year-end, but the interim results remain evidence. The auditor decides what more is needed rather than starting over.\n\n**Propose an adjustment for the $120,000 and make no other change to the plan.** Correcting the misstatement found fixes October, not the risk that the same problem continued in November and December. The $120,000 is accumulated as a misstatement, but the plan for the remaining period still has to be reconsidered.",
+      "followups": [
+        "What might have caused the unrecorded invoices?",
+        "How does a search for unrecorded liabilities work?",
+        "Does this finding affect the auditor's view of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does when interim substantive procedures find unexpected misstatements.\n\nInterim testing rests on a risk assessment that said the account could safely be tested early. A surprise at the interim date is a sign that assessment may have been wrong. So the standards require the auditor to evaluate whether the related risk assessment, and the planned nature, timing, or extent of the substantive procedures covering the **remaining period**, need to be modified.\n\nThe usual result is more persuasive work for the remaining period and less reliance on the interim results. The auditor might:\n\n- extend or repeat the interim procedures at year-end;\n- test the transactions recorded after the interim date in detail; or\n- replace an analytical rollforward with tests of details.\n\nIt also considers what caused the misstatements, because a cause that persists into the remaining period will affect the year-end balance too.\n\nGrizzly's auditor assessed payables risk as low and planned analytical procedures only for November and December. The October tests found $120,000 of unrecorded invoices, far more than expected. Unrecorded invoices are a completeness problem, an analytical rollforward is a less direct test of completeness than a search for unrecorded liabilities, and the cause may still be at work. So the auditor reevaluates the risk and the plan for the last two months, likely with a search for unrecorded liabilities at year-end. Comparing $120,000 with the $200,000 performance materiality misses the point: the question is what the surprise says about the risk, not whether this one amount is small. See [Misstatements Found at an Interim Date](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-found-at-an-interim-date).",
+      "followups": [
+        "What if the misstatements had been expected and small?",
+        "Why are unrecorded invoices a completeness problem?",
+        "Should the auditor raise the assessed risk for payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00518.mcq-explain-choices": 1,
+    "MCQ-AUD-00518.mcq-concept": 1,
+    "MCQ-AUD-00518.mcq-remember": 1
+  }
+}

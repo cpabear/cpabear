@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00047",
+  "hash": "ea060448b33b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to document how the team addressed the inconsistency. When the auditor identifies information that is inconsistent with its final conclusion on a significant matter, it must document how the inconsistency was addressed, even when the conclusion stands.\n\n**Nothing further, because the final conclusion did not change.** The requirement does not depend on the outcome. Inventory is a significant account, the email was inconsistent with the team's conclusion, and the team resolved it. The file has to show that resolution, not only the conclusion it supports.\n\n**Document how the team addressed the inconsistency.** This is the answer. The workpapers should show the email, the team's investigation, and the finding that Ursa wrote the obsolete product off before year-end, so a reviewer can see that the contrary evidence was confronted rather than ignored.\n\n**Remove the email from the file, because it was resolved.** Setting contrary evidence aside is exactly what the requirement is meant to prevent. A file scrubbed of everything that did not fit the conclusion hides how the conclusion was tested.\n\n**Report the email to Ursa's audit committee as a deficiency.** Nothing in the facts points to a control deficiency. Ursa wrote the product off before year-end, as it should have. The requirement concerns the audit file, not a communication to those charged with governance.\n\nThe timing, near the end of the audit, is the point of the question. That is when pressure to wrap up makes it most tempting to treat a resolved issue as one that needs no record.",
+      "followups": [
+        "What judgment-making shortcuts does this requirement guard against?",
+        "Does this apply only to significant matters?",
+        "Why is pressure near the end of an audit risky?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a documentation rule the standards use to push back against judgment-making shortcuts.\n\nThe idea: under time or cognitive pressure, auditors fall back on mental shortcuts, such as accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming an engagement is \"just like\" another one. A common result is that evidence that does not fit a conclusion already reached gets quietly set aside.\n\nThe rule: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. The requirement forces the auditor to confront contrary evidence instead of setting it aside, and it leaves a record that a reviewer can follow.\n\nThree features of the rule decide this question:\n\n- It applies to a **significant matter**. Inventory is a significant account, so it qualifies.\n- It applies to information **inconsistent with the final conclusion**. The warehouse manager's email describing a large quantity of obsolete product was.\n- It requires documenting **how the inconsistency was addressed**, whether or not the conclusion changes.\n\nUrsa's team investigated and found the product had been written off before year-end, so its conclusion stands. Doing nothing more, or removing the email, would erase the record of exactly the evidence the rule targets, and reporting to the audit committee addresses a deficiency that does not exist. Documenting how the team addressed the email is the answer. See [Judgment-Making Shortcuts](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts).",
+      "followups": [
+        "How does this rule relate to confirmation bias?",
+        "What other shortcuts do auditors take under time pressure?",
+        "How does documentation help when judgments are evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00047.mcq-explain-choices": 1,
+    "MCQ-AUD-00047.mcq-concept": 1,
+    "MCQ-AUD-00047.mcq-remember": 1
+  }
+}

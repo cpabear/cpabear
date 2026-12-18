@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00634",
+  "hash": "bf189bdf136c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00634.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $180,000. The distribution falls outside the 2-year disguised sale window but inside §737's 7 years, so Sam recognizes §737 gain, and that gain raises his outside basis before the equipment's basis is set.\n\n**$0; $150,000.** This finds no gain because the distribution came more than 2 years after the contribution, which ends the disguised sale presumption. But §737 has its own 7-year window, and Grizzly still holds Sam's appreciated land. The $150,000 basis follows from that mistake: with no gain, the equipment would take the lesser of Grizzly's $180,000 basis or Sam's $150,000 outside basis.\n\n**$50,000; $150,000.** This gets the gain right but limits the equipment's basis to Sam's outside basis before the gain. Under §737, the gain increases outside basis first, to $150,000 + $50,000 = $200,000, so there is room for the full $180,000.\n\n**$50,000; $180,000.** This is the answer. Section 737 taxes the lesser of the equipment's $200,000 value minus Sam's $150,000 outside basis, $50,000, or his net precontribution gain, $400,000 - $150,000 = $250,000. The $50,000 gain raises his basis to $200,000, and the equipment takes the lesser of Grizzly's $180,000 basis or that $200,000. His outside basis falls to $20,000.\n\n**$125,000; $200,000.** This treats the distribution as a disguised sale of half the land: $200,000 ÷ $400,000 = 50%, so $200,000 - 50% × $150,000 = $125,000 of gain, and a cost basis of $200,000 in the equipment. A distribution more than 2 years after a contribution is presumed not to be part of a sale, and the stem says nothing rebuts that.\n\nGrizzly's basis in the land also rises by the $50,000 of gain, to $200,000.",
+      "followups": [
+        "What if the distribution had come in January 2025?",
+        "What if Sam's outside basis had been $250,000?",
+        "How much built-in gain remains in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00634.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two timing rules for a partner who contributed appreciated property and later takes something out: the **2-year** disguised sale presumption and the **7-year** rule of §737.\n\nIn plain English, both rules stop a partner from cashing out of contributed property tax-free, but they look at different things. The disguised sale rule asks whether the contribution and distribution were really one sale. Section 737 asks whether the partner swapped his appreciated property for other partnership property while the partnership still holds what he put in.\n\n| Rule | Window | Sam's distribution, 3 years and 3 months after the contribution |\n|---|---|---|\n| Disguised sale | Within 2 years presumed a sale; after 2 years presumed not | Presumed not a sale |\n| §737 | Within 7 years, while the partnership holds the contributed property | Applies |\n\nUnder §737, Sam recognizes the lesser of the other property's FMV minus his outside basis ($200,000 - $150,000 = $50,000) or his net precontribution gain ($400,000 - $150,000 = $250,000): $50,000. The gain then works through the bases:\n\n| Item | Amount |\n|---|---:|\n| Sam's outside basis after the gain ($150,000 + $50,000) | $200,000 |\n| Equipment basis, lesser of $180,000 or $200,000 | 180,000 |\n| Sam's outside basis afterward | 20,000 |\n| Grizzly's basis in the land ($150,000 + $50,000) | 200,000 |\n\nSee [Receiving Other Property Within 7 Years (§737)](/tcp/entity-tax-planning/tax-planning-for-partnerships#receiving-other-property-within-7-years-737).",
+      "followups": [
+        "Why does the gain increase Grizzly's basis in the land?",
+        "What if Grizzly had distributed the land back to Sam?",
+        "When does Sam's §737 exposure end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00634.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the 2-year presumption.** March 2023 to June 2026 is more than 2 years, so the distribution is presumed not to be a disguised sale.\n2. **Check §737.** Within 7 years, Grizzly still holds the land, and the equipment is other property, so §737 applies.\n3. **First test.** Equipment FMV $200,000 - outside basis $150,000 = $50,000.\n4. **Second test.** Net precontribution gain $400,000 - $150,000 = $250,000.\n5. **Take the lesser.** Sam recognizes $50,000.\n6. **Raise outside basis.** $150,000 + $50,000 = $200,000.\n7. **Set the equipment's basis.** Lesser of Grizzly's $180,000 or $200,000: $180,000. Outside basis falls to $20,000.\n8. **Answer in the order asked.** Gain, then equipment basis: $50,000; $180,000.\n\nAnswer: $50,000; $180,000.\n\nWhen a distribution comes 2 to 7 years after a contribution of appreciated property, the disguised sale rules usually step aside and §737 steps in. Check both clocks on every such question.",
+      "followups": [
+        "What if the equipment's inside basis were $220,000?",
+        "What if Grizzly had sold the land in 2025?",
+        "What if the equipment were worth $450,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00634.mcq-explain-choices": 1,
+    "MCQ-TCP-00634.mcq-concept": 1,
+    "MCQ-TCP-00634.mcq-steps": 1
+  }
+}

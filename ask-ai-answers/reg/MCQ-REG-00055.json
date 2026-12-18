@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00055",
+  "hash": "302e9eebabe3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3 years. For a trade or business, the 25% test measures the omission against gross receipts, before cost of goods sold. Kodiak left out $360,000 against $1,600,000 of sales reported: $360,000 ÷ $1,600,000 = 22.5%, which is not more than 25%.\n\n**3 years.** This is the answer. The omission falls short of the 25% line, so the general 3-year period applies. Kodiak filed on its due date, April 15, 2027, so the IRS has until April 15, 2030.\n\n**6 years.** This measures the omission against gross profit: $1,600,000 - $1,100,000 = $500,000, and $360,000 ÷ $500,000 = 72%. Gross profit is the usual meaning of gross income for a seller of goods, but not for this test. Here gross income stated in the return means gross receipts, before subtracting cost of goods sold.\n\n**7 years.** This borrows the period for refund claims involving bad debts and worthless securities. It is a refund rule for the taxpayer, not an assessment period for the IRS.\n\n**No time limit.** This applies the rule for a fraudulent return or a year with no return. Kodiak filed a return, and the omission was not fraudulent.\n\nThe $1,100,000 of cost of goods sold is the bait in this question. It matters only if you use the wrong base.",
+      "followups": [
+        "What if Kodiak sold services instead of goods?",
+        "What if Kodiak had also reported interest income?",
+        "Would disclosing the $360,000 change anything here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure an omission for the 6-year assessment period.\n\nIn plain English, the IRS gets 6 years instead of 3 when a return leaves out a large share of income. \"Large\" means more than 25% of the **gross income stated in the return**, and for a business that phrase has a special meaning.\n\nThe rule: for a trade or business, gross income for this test means **gross receipts**, the amounts received or accrued from selling goods or services, **before subtracting cost of goods sold**. That is not the usual meaning of gross income, which for a seller of goods is sales less cost of sales. Using gross receipts makes the base larger, so a business must leave out more before the 6-year period applies.\n\n| Base | Amount | Omission as a share |\n|---|---|---|\n| Gross receipts (the right base) | $1,600,000 | $360,000 ÷ $1,600,000 = 22.5% |\n| Gross profit (the wrong base) | $500,000 | $360,000 ÷ $500,000 = 72% |\n\nKodiak is a retailer, so the test uses its $1,600,000 of sales. The omission is 22.5%, not more than 25%, so the general 3-year period applies, running from April 15, 2027, to April 15, 2030. See [Measuring an Omission of Gross Income](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income).",
+      "followups": [
+        "How much could Kodiak omit before the 6-year rule applies?",
+        "Does the 6-year period cover the whole return?",
+        "What if the omission were fraudulent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00055.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gross income stated in the return.** Kodiak is a retailer, a trade or business, so use gross receipts before cost of goods sold: $1,600,000 of sales. Ignore the $1,100,000 of cost of goods sold.\n2. **Compare the omission with that base.** $360,000 ÷ $1,600,000 = 22.5%.\n3. **Apply the 25% line.** The 6-year period needs an omission of more than 25%. Another way to see it: 25% × $1,600,000 = $400,000, and $360,000 is less than that.\n4. **Rule out the other periods.** The return was not fraudulent, a return was filed, and Kodiak did not agree to extend, so neither the unlimited period nor an extension applies.\n5. **State the period.** The general 3 years, measured from April 15, 2027, the date Kodiak filed on time.\n\nThe answer is 3 years.\n\nOn the exam, when a business's omission question gives cost of goods sold, compute the 25% threshold on sales first. If you find yourself dividing by gross profit, start over.",
+      "followups": [
+        "What if Kodiak had omitted $420,000 of sales instead?",
+        "What if Kodiak had filed in February 2027?",
+        "Does the 3-year period cover refund claims too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00055.mcq-explain-choices": 1,
+    "MCQ-REG-00055.mcq-concept": 1,
+    "MCQ-REG-00055.mcq-steps": 1
+  }
+}

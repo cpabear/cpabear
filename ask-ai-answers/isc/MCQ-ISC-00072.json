@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00072",
+  "hash": "28d0ca27c6ff",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 24 GB. A differential backup copies everything changed since the last full backup, Sunday's: 10 GB + 6 GB + 8 GB = 24 GB.\n\n**8 GB.** This is what an incremental backup would copy on Wednesday night: only the changes since the last backup of any type, Tuesday night's. A differential reaches back to the last full backup.\n\n**16 GB.** This is Tuesday night's differential: 10 GB + 6 GB = 16 GB. Wednesday night's adds Wednesday's 8 GB.\n\n**24 GB.** This is the answer. Monday's 10 GB, Tuesday's 6 GB, and Wednesday's 8 GB are all changes since Sunday's full backup. Because each day's changes are in records not changed earlier in the week, nothing overlaps, and the amounts simply add.\n\n**400 GB.** This is the size of a full backup. A differential copies only the data changed since the last full backup.\n\nThe 400 GB size of the database is there to distract: a differential depends on what changed, not on how big the database is. To restore on Thursday morning, Polar needs only Sunday's full backup and this 24 GB differential.",
+      "followups": [
+        "What if Tuesday's changes hit Monday's records again?",
+        "Which backups would an incremental scheme need to restore?",
+        "When does the differential start over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a differential backup copies, and why it grows each night.\n\nA **differential** backup copies all data changed since the last **full** backup. An **incremental** backup copies only the data changed since the last backup of **any** type. That one difference in starting point drives everything else:\n\n| Night | Changes that day | Incremental copies | Differential copies |\n|---|---:|---:|---:|\n| Monday | 10 GB | 10 GB | 10 GB |\n| Tuesday | 6 GB | 6 GB | 16 GB |\n| Wednesday | 8 GB | 8 GB | 24 GB |\n\nThe differential keeps reaching back to Sunday, so it grows each night until the next full backup starts it over. That is the trade-off: a differential takes longer each day, but the restore is simpler, needing only the last full backup and the latest differential. Incrementals are quickest to take, but a restore needs every one of them, in order.\n\nThe stem says each day's changes are in records not changed earlier in the week, so the daily amounts add with no overlap. Wednesday night's differential copies 10 GB + 6 GB + 8 GB = 24 GB. See [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "followups": [
+        "Which backup type uses the least storage overall?",
+        "Why is a differential restore faster than an incremental one?",
+        "Would a full backup every night be better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the last full backup.** Sunday night.\n2. **List the changes since then.** Monday 10 GB, Tuesday 6 GB, Wednesday 8 GB.\n3. **Check for overlap.** The stem says each day's changes are in records not changed earlier in the week, so no record is counted twice.\n4. **Add them.** 10 GB + 6 GB + 8 GB = 24 GB.\n\nThe database's 400 GB is the size of a full backup, not of the differential, so set it aside.\n\nOn the exam, ask \"since when?\" before adding anything. A differential runs since the last full backup; an incremental runs since the last backup of any type, which would make Wednesday night's just 8 GB.",
+      "followups": [
+        "What did Monday's and Tuesday's differentials copy?",
+        "Which backups restore the database on Thursday morning?",
+        "What would the week's incrementals total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00072.mcq-explain-choices": 1,
+    "MCQ-ISC-00072.mcq-concept": 1,
+    "MCQ-ISC-00072.mcq-steps": 1
+  }
+}

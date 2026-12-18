@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00874",
+  "hash": "dccb07cd17a4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,266. When income raises MAGI into the senior deduction's phase-out, each dollar also shrinks the deduction, so the effective rate exceeds the bracket rate.\n\nThe conversion raises MAGI from $145,000 to $155,000. Only the $5,000 above $150,000 reduces the deduction.\n\n**$2,200.** This prices the conversion at the 22% bracket alone. It misses the phase-out: losing $300 of senior deduction adds $300 to taxable income and $66 of tax.\n\n**$2,266.** This is the answer. The senior deduction falls by 6% × $5,000 = $300, taxable income rises by $10,000 + $300 = $10,300, and 22% × $10,300 = $2,266.\n\n**$2,332.** This applies the 6% to the whole $10,000, cutting the deduction by $600. The first $5,000 of the conversion only brings MAGI up to $150,000, where the phase-out begins.\n\n**$3,520.** This treats the senior deduction as a cliff, lost in full once MAGI passes $150,000: 22% × ($10,000 + $6,000). The deduction phases out gradually, at 6% of the excess.\n\nCorey, at 63, has no senior deduction to lose, so only Ainsley's matters. Every dollar of MAGI above $150,000 costs 22% × 1.06 = 23.32% until the deduction is gone.",
+      "followups": [
+        "At what MAGI is Ainsley's senior deduction fully gone?",
+        "Would a $5,000 conversion avoid the phase-out?",
+        "Does the conversion also affect the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effective marginal rate: what the next dollar of income actually costs once phase-outs are counted.\n\n**The idea.** A bracket rate tells you the tax on a dollar of taxable income. But some deductions shrink as income rises, so a dollar of income can add more than a dollar of taxable income. Pricing a move at the bracket rate alone understates its cost.\n\n**The rule.** The senior deduction is $6,000 for each person 65 or older, reduced by 6% of MAGI over $150,000 on a joint return. In that range, each extra dollar of MAGI adds $1.06 of taxable income. The chapter's case watches the same breakpoint for 2027: the Bruins' deferral is cheap only while MAGI stays below the $150,000 point where Drew's senior deduction starts to shrink.\n\n**Applied here.** Ainsley's conversion lifts MAGI to $155,000, $5,000 into the phase-out, so the senior deduction falls by $300. Taxable income rises $10,300, and at 22% the tax rises $2,266, an effective rate of 22.66% on the conversion. A conversion of $5,000 or less would have cost exactly 22%, while each dollar past $150,000 costs 23.32%.\n\nSee [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "followups": [
+        "Which other items create hidden marginal rates?",
+        "How did the Bruins keep their deferral below the breakpoints?",
+        "What happens to the 0% dividend band as income rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00874.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Taxable part of the conversion.** Ainsley has no basis, so all $10,000 is ordinary income.\n2. **New MAGI.** $145,000 + $10,000 = $155,000.\n3. **Excess over the threshold.** $155,000 - $150,000 = $5,000. The first $5,000 of the conversion stays below the phase-out.\n4. **Lost senior deduction.** 6% × $5,000 = $300, leaving Ainsley $5,700.\n5. **Added taxable income.** $10,000 + $300 = $10,300.\n6. **Added tax.** 22% × $10,300 = $2,266.\n\nThe conversion adds $2,266. On the exam, measure a phase-out only on the MAGI above its threshold, and add the lost deduction to taxable income.",
+      "followups": [
+        "What if MAGI started at $160,000 instead?",
+        "How much would a $5,000 conversion add?",
+        "Does the conversion change Corey's deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00874.mcq-explain-choices": 1,
+    "MCQ-TCP-00874.mcq-concept": 1,
+    "MCQ-TCP-00874.mcq-steps": 1
+  }
+}

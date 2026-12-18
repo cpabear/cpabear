@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01557",
+  "hash": "f1aa943c3031",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01557.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consolidate Grizzly, since the rights are only protective. A majority owner is presumed to control, and only substantive participating rights held by the noncontrolling owners overcome that presumption; protective rights do not.\n\n**Equity method, since the investor can veto pricing.** Approving the prices of transactions between the majority owner and the entity is a protective right. It keeps Bear from shifting value out of Grizzly through self-dealing, but it gives the investor no part in Grizzly's ordinary-course decisions, so it does not take control away from Bear.\n\n**Consolidate Grizzly, since the rights are only protective.** This is the answer. Every right the investor holds guards its investment against self-dealing or a fundamental change: the pricing of transactions with Bear, sales of significant assets outside the ordinary course of business, and a merger or liquidation. The ordinary-course decisions, selecting and paying senior management and approving the operating and capital budgets, belong to Bear's directors alone.\n\n**Equity method, since the investor can block a merger.** Approving a merger or liquidation is a classic protective right. It lets the investor stop a fundamental change to its investment, not run the business.\n\n**Consolidate 70% of Grizzly's assets and liabilities.** Consolidation is never proportionate. Bear combines 100% of Grizzly's assets, liabilities, revenues, and expenses and presents the investor's 30% as a noncontrolling interest in equity.\n\n| Right | Kind | Effect on consolidation |\n|---|---|---|\n| Approve pricing of Bear-Grizzly transactions | Protective | None |\n| Approve sales of significant assets outside the ordinary course | Protective | None |\n| Approve a merger or liquidation | Protective | None |\n| Approve budgets or management hiring and pay (Bear holds these) | Participating | Would prevent consolidation |",
+      "followups": [
+        "What if the investor had to approve Grizzly's operating budget?",
+        "When is a participating right not substantive?",
+        "How would Bear account for Grizzly without consolidating it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01557.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether rights held by noncontrolling owners take control away from a majority owner.\n\nThe idea: owning more than 50% of the votes usually means you run the company, so the voting interest model presumes control. A partner's veto rights can change that, but only if they let the partner share in running the business day to day. Rights that merely protect the partner's money from big, unusual changes leave the majority owner in control.\n\nThe rule sorts the rights into two kinds:\n\n- **Protective rights** let the noncontrolling owners block fundamental changes: amendments to the articles of incorporation, sales of significant assets outside the ordinary course of business, a merger or liquidation, the issuance or repurchase of equity, and the pricing of transactions between the majority owner and the entity. They do not prevent consolidation.\n- **Substantive participating rights** let them block or take part in significant decisions made in the ordinary course of business: selecting, firing, and setting the pay of management, and approving the operating and capital budgets. They prevent the majority owner from consolidating, which usually leads to the equity method.\n\nApplied here: the investor's rights cover related-party pricing, major asset sales, and a merger or liquidation, all protective. Bear's directors alone select and pay management and approve the budgets. Bear's 70% therefore gives it control, and it consolidates Grizzly with a 30% noncontrolling interest.\n\nSee [Participating and Protective Rights](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#participating-and-protective-rights).",
+      "followups": [
+        "Why does pricing approval count as protective rather than participating?",
+        "What if the investor could fire Grizzly's senior managers?",
+        "Would Bear consolidate Grizzly if it owned exactly 50%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01557.mcq-explain-choices": 1,
+    "MCQ-BAR-01557.mcq-concept": 1
+  }
+}

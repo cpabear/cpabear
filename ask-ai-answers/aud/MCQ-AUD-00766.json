@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00766",
+  "hash": "bb576c61eee5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate the actuary's competence, capabilities, and objectivity. When management uses a specialist and the auditor plans to use the specialist's work as audit evidence, the auditor must first evaluate the specialist.\n\n**Accept the actuary's report as given, since actuaries are licensed experts.** A credential does not make the work appropriate evidence. The auditor still evaluates the specialist and the work before relying on it, just as it would not accept any other evidence without considering its source.\n\n**Evaluate the actuary's competence, capabilities, and objectivity.** This is the answer. Competence and capabilities speak to whether the actuary can do the work well; objectivity speaks to whether the actuary might lean toward what Polar wants. Alongside that evaluation, the auditor obtains an understanding of the actuary's work and evaluates whether it is appropriate evidence for the pension obligation.\n\n**Refer to the actuary in the auditor's report to share responsibility.** The auditor's report does not divide responsibility with management's specialist. The auditor alone is responsible for the opinion.\n\n**Redo the actuary's work using an auditor's specialist instead.** The auditor may engage its own specialist when it needs specialized skill to evaluate the estimate, but it is not required to redo management's specialist's work. If it does engage one, it still remains responsible for the conclusion.",
+      "followups": [
+        "What could impair the actuary's objectivity?",
+        "When should the auditor hire its own specialist?",
+        "How does the auditor understand the actuary's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor uses the work of a specialist on a complex estimate.\n\nSome estimates need expertise an auditor does not have. A pension obligation depends on actuarial assumptions about mortality, turnover, and discount rates, so companies like Polar hire an actuary. The actuary's report then becomes evidence the auditor wants to use. But evidence is only as good as its source, so the auditor has to judge the source.\n\nThe chapter distinguishes two kinds of specialist:\n\n| | Management's specialist | Auditor's specialist |\n|---|---|---|\n| Engaged by | The company, to help make the estimate | The auditor, to help evaluate it |\n| Example | An actuary for pension obligations, an appraiser for real estate | A valuation expert who develops an independent value |\n| What the auditor does | Evaluates the specialist's competence, capabilities, and objectivity; understands the work; evaluates whether it is appropriate evidence for the assertion | Engages one when it needs specialized skill, and remains responsible for the conclusion |\n\nPolar's actuary is management's specialist, so the required step is the evaluation in the left column. Nothing in the standards lets a credential replace that evaluation, lets the auditor's report share responsibility with the actuary, or requires the auditor to redo the actuary's work.\n\nSo the auditor must evaluate the actuary's competence, capabilities, and objectivity. See [Contradictory Evidence and Specialists](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists).",
+      "followups": [
+        "Is the auditor responsible for an auditor's specialist's conclusions?",
+        "What makes the actuary's work appropriate evidence?",
+        "Which estimates commonly involve specialists?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00766.mcq-explain-choices": 1,
+    "MCQ-AUD-00766.mcq-concept": 1,
+    "MCQ-AUD-00766.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00128",
+  "hash": "e672dc0e763e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $353,000. Cash paid for operating expenses = operating expenses excluding noncash items + increase in prepaids - increase in accrued liabilities. Accrued wages decreased, so their change enters as a negative number: ($400,000 - $60,000) + $5,000 - (-$8,000) = $353,000.\n\n**$343,000.** This subtracts the increase in prepaid insurance: $340,000 - $5,000 + $8,000. Paying for insurance in advance takes more cash than the year's expense, so the $5,000 increase is added.\n\n**$353,000.** This is the answer. Depreciation of $60,000 used no cash, so the cash-based expenses start at $340,000. Building up prepaid insurance took $5,000 more cash, and paying down accrued wages took $8,000 more: $340,000 + $5,000 + $8,000 = $353,000.\n\n**$400,000.** This reports operating expenses as if all were paid in cash. Depreciation used no cash, and the changes in prepaids and accrued wages also separate the expense from the cash paid.\n\n**$413,000.** This leaves depreciation in: $400,000 + $5,000 + $8,000. Depreciation is a noncash expense, so it is removed before adjusting for prepaids and accrued liabilities.",
+      "followups": [
+        "What if accrued wages had increased by $8,000?",
+        "Why is depreciation not a cash payment for expenses?",
+        "How would a decrease in prepaid insurance change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the direct method turns operating expenses into cash paid. Operating expenses are recognized as incurred, but three things make the expense differ from the cash:\n\n- **Noncash expenses,** such as depreciation, are in the expense but never paid in cash. Remove them first.\n- **Prepaids.** When prepaid insurance grows, cash was paid ahead of the expense, so more cash went out than the expense shows. Add an increase.\n- **Accrued liabilities.** When accrued wages grow, part of the expense is not yet paid. When they shrink, the entity paid off amounts it owed from earlier, so more cash went out. Subtract an increase; add a decrease.\n\nThe chapter's formula, with each change as an increase (a decrease enters as a negative number):\n\n$$\\text{Cash paid} = \\text{Operating expenses (excluding noncash items)} + \\Delta\\text{Prepaids} - \\Delta\\text{Accrued liabilities}$$\n\nFor Panda:\n\n| Step | Amount |\n|---|---:|\n| Operating expenses | $400,000 |\n| Less depreciation | (60,000) |\n| Plus increase in prepaid insurance | 5,000 |\n| Plus decrease in accrued wages payable | 8,000 |\n| Cash paid for operating expenses | $353,000 |\n\nSee [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "followups": [
+        "How is cash paid to suppliers computed?",
+        "Does the indirect method adjust for the same changes?",
+        "Where is depreciation shown under the direct method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00128.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with operating expenses.** $400,000.\n2. **Remove the noncash expense.** Depreciation used no cash: $400,000 - $60,000 = $340,000.\n3. **Adjust for prepaid insurance.** It increased, so Panda paid $5,000 more than the expense: $340,000 + $5,000 = $345,000.\n4. **Adjust for accrued wages.** They decreased, so Panda paid $8,000 of wages owed from earlier on top of the year's expense: $345,000 + $8,000 = $353,000.\n\nCash paid for operating expenses is $353,000.\n\nOn the exam, strip out depreciation and amortization first. Then ask of each change, \"Did this take more cash or less?\" A bigger prepaid and a smaller accrued liability both take more cash.",
+      "followups": [
+        "What if prepaid insurance had decreased by $5,000?",
+        "Would amortization of a patent also be removed?",
+        "How are cash payments to employees reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00128.mcq-explain-choices": 1,
+    "MCQ-FAR-00128.mcq-concept": 1,
+    "MCQ-FAR-00128.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00458",
+  "hash": "2ab1e694a375",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The instrument does not say which income the gift comes from, so the gift is treated as paid proportionately from each class, and the part paid from tax-exempt interest is not deductible.\n\n**$6,000.** This is the nondeductible part, the share of the gift treated as paid from tax-exempt interest: $24,000 × 25% = $6,000. The deduction is the rest of the gift.\n\n**$16,000.** This measures the tax-exempt share against the taxable interest alone: $30,000 / $90,000 = one-third, and $24,000 - $8,000 = $16,000. The share is tax-exempt income over all of the trust's income: $30,000 / ($90,000 + $30,000) = 25%.\n\n**$18,000.** This is the answer. Total income is $90,000 + $30,000 = $120,000, of which 25% is tax-exempt. The gift is treated as $24,000 × 25% = $6,000 from tax-exempt interest and $18,000 from taxable interest, and only the $18,000 is deductible.\n\n**$24,000.** This deducts the whole gift. The gift comes proportionately from each class of income, and the tax-exempt part is not deductible.\n\nThere is no percentage limit, so all $18,000 is deductible. The deduction reduces the trust's DNI, and because a charity is not a beneficiary, the payment carries out no DNI. The fact that Bruin Community Foundation is a public charity does not change the result.",
+      "followups": [
+        "How does the $18,000 deduction affect the trust's DNI?",
+        "Could a simple trust make this contribution?",
+        "What if the trustee paid the gift early next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a complex trust deducts a charitable contribution.\n\nA trust deducts a charitable gift, with no percentage limit, when two conditions hold: its instrument authorizes the gift, and the gift is paid out of the trust's gross income. A simple trust cannot make charitable contributions at all; a gift makes a trust complex for the year.\n\nThe wrinkle is tax-exempt income. The part of a gift paid from tax-exempt income is not deductible, since that income was never taxed. When the instrument does not say which income a gift comes from, the gift is treated as paid proportionately from each class of the trust's income.\n\n| Class | Income | Share | Part of the gift | Deductible? |\n|---|---:|---:|---:|---|\n| Taxable interest | $90,000 | 75% | $18,000 | Yes |\n| Tax-exempt interest | 30,000 | 25% | 6,000 | No |\n| Total | $120,000 | 100% | $24,000 | |\n\nTwo more rules matter for later computations. The charitable deduction is taken in figuring taxable income before the distribution deduction, so it reduces DNI. And a charity is not treated as a beneficiary, so the gift carries out no DNI and takes no part in the tier rules.\n\nThe deduction is $18,000. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
+      "followups": [
+        "Can the trustee count next year's gift for this year?",
+        "How does a charitable gift fit into the tier rules?",
+        "What if the instrument did not authorize gifts to charity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00458.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the gift qualifies.** The instrument authorizes payments of income to charity, and the $24,000 is paid from the year's income, so it is deductible with no percentage limit, apart from any part paid from tax-exempt income.\n2. **Total the trust's income.** $90,000 + $30,000 = $120,000.\n3. **Find the tax-exempt share.** $30,000 / $120,000 = 25%.\n4. **Compute the nondeductible part.** $24,000 × 25% = $6,000.\n5. **Compute the deduction.** $24,000 - $6,000 = $18,000.\n\nThe answer is $18,000.\n\nThe $6,000 is a distractor for anyone who stops at the nondeductible part. Finish by subtracting it from the gift, and read the question again to confirm it asks for the deduction.",
+      "followups": [
+        "What if the trust had no tax-exempt interest?",
+        "What if the gift had been $40,000?",
+        "How does the gift change the trust's DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00458.mcq-explain-choices": 1,
+    "MCQ-TCP-00458.mcq-concept": 1,
+    "MCQ-TCP-00458.mcq-steps": 1
+  }
+}

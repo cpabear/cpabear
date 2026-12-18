@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01413",
+  "hash": "af308ce88da2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Faulty judgment. The review was performed exactly as designed; what failed was the controller's decision about how to design it, and a wrong decision about how a control is designed is the faulty judgment limitation.\n\n**Human error.** Human error is a slip in carrying out a control: a reviewer misreads a report, an employee misunderstands an instruction, or someone is tired. The analyst did nothing of the kind. The review ran every month exactly as designed, so the problem is not in how it was performed.\n\n**Faulty judgment.** This is the answer. People decide how controls are designed, and those decisions can be wrong, especially with incomplete information. The controller set the investigation threshold at 20% after misjudging how much regional sales normally vary. Since a misstatement that matters would move a region's sales by only 5% to 10%, the review was built to miss it, and the $400,000 overstatement passed through.\n\n**Collusion.** Collusion is two or more people acting together to defeat a control, such as a purchasing agent and a receiving clerk working a scheme. No one here worked with anyone else, and no one tried to get around the review.\n\n**Cost versus benefit.** This limitation is a deliberate choice: the entity decides a control would cost more than the risk is worth and accepts the risk. The controller did not weigh the cost of a tighter threshold and decide to live with the risk. The controller simply misjudged how the business behaves.\n\nThe facts that Grizzly has 12 regions and an experienced accounting staff do not change the answer. Experience does not stop a control from being designed on a wrong assumption.",
+      "followups": [
+        "Why can internal control give only reasonable assurance?",
+        "Which limitation applies when two employees work together?",
+        "How do small entities make these limitations worse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the inherent limitations of internal control, and in particular the difference between a control that was designed badly and one that was performed badly.\n\nThe idea: no system of internal control can give more than reasonable assurance, because people design and run it, and people have limits. The chapter lists five inherent limitations:\n\n- **Faulty judgment:** decisions about how controls are designed and how to respond to what they find can be wrong.\n- **Human error:** someone misreads, misunderstands, or is tired when performing a control.\n- **Collusion:** two or more people together defeat controls that depend on separating their duties.\n- **Management override:** managers direct others to bypass controls.\n- **Cost versus benefit:** the entity accepts some risks because controlling them would cost more than they are worth.\n\nApplied to Grizzly: the analyst performed the review every month exactly as designed, which rules out human error. No one worked together or bypassed the review, which rules out collusion and override. No one decided the risk was too expensive to control. The failure traces to one decision, the controller's choice of a 20% threshold based on a wrong view of how regional sales behave. That is faulty judgment in the design of a control.\n\nFor the auditor, the lesson is that a control operating as designed is not a guarantee: a well-run control can still rest on a wrong judgment. The chapter covers all five limitations in [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
+      "followups": [
+        "Why does monitoring matter when business conditions change?",
+        "What makes management override different from collusion?",
+        "How do these limitations affect the risk of material misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01413.mcq-explain-choices": 1,
+    "MCQ-AUD-01413.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00865",
+  "hash": "395c312cff50",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is phased conversion. A phased conversion introduces the new system in stages, such as one module at a time, and Polar is bringing in the general ledger, payables, and payroll modules months apart.\n\n**Direct cutover.** A direct cutover turns off the old system and puts the whole new system into use at once. It is the cheapest approach and the riskiest, with nothing to fall back on. Polar is not switching everything at once; it moves one module at a time.\n\n**Parallel conversion.** A parallel conversion runs the old and new systems side by side on the same work and compares their results before the old one is retired. It is the safest approach and the most expensive. Polar retires each old module as soon as its replacement goes live, so it never runs both on the same work.\n\n**Phased conversion.** This is Polar's approach. Each module goes live in its own stage, and each stage limits the exposure: a problem in the new payables module, say, does not touch payroll, which stays on the old system until July.\n\n**Pilot conversion.** A pilot conversion puts the new system into use for one group or location first, then everywhere. If Polar had put the full new system into one office first, that would be a pilot. Instead, all three offices start each module together.\n\nThe distinction to remember: a pilot limits where the new system goes live, and a phased conversion limits which parts of it go live.",
+      "followups": [
+        "Which conversion approach is cheapest, and why?",
+        "When is a parallel conversion worth its cost?",
+        "What risk remains in a pilot conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four approaches to converting from an old system to a new one, and how to tell them apart from the facts.\n\nThe idea: every conversion is a bet that the new system works. The approaches differ in how much is exposed at once, and they trade risk against cost.\n\n| Approach | How it works | Risk | Cost |\n|---|---|---|---|\n| Direct (cutover) | Old system off, new one live at once | Highest | Lowest |\n| Parallel | Both run side by side, results compared | Lowest | Highest |\n| Pilot | New system live for one group or location first | Moderate | Moderate |\n| Phased | New system introduced in stages, such as one module at a time | Moderate | Moderate |\n\nTo identify the approach, ask two questions. Does the old system keep running on the same work as the new one? If so, it is parallel. Does the whole new system go live everywhere at once? If so, it is a direct cutover. If the rollout is limited, ask what is limited: location or group (pilot) or function (phased).\n\nApplied to Polar: the old general ledger stops when the new one starts, so there is no parallel run. The new system does not go live all at once, because payables and payroll come later. And all three offices start each module together, so the limit is by function, not by location. That is a phased conversion.\n\nSee [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
+      "followups": [
+        "Which approach suits a payroll system best?",
+        "What controls apply to the data moved during conversion?",
+        "What does a post-implementation review look at?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00865.mcq-explain-choices": 1,
+    "MCQ-ISC-00865.mcq-concept": 1
+  }
+}

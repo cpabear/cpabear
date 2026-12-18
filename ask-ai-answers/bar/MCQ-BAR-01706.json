@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01706",
+  "hash": "abf8300a95bc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is In the notes; a liability in the government-wide statements. Under GASB Statement No. 67, a single-employer plan discloses its net pension liability in its notes, while the employer reports it as a liability in its own accrual-basis statements.\n\n**A liability in its statement of fiduciary net position; the notes only.** This reverses the two roles. The plan's statement of fiduciary net position shows what the plan owns and what it owes now, such as benefits already due. The obligation for benefits members will be paid in the future is measured actuarially and disclosed in the plan's notes. Grizzly County, the employer, is the one that reports the $24,000,000 on the face of its statements.\n\n**Not reported at all; a liability in the government-wide statements.** The employer side is right, but the plan does report the amount: its notes show the total pension liability of $96,000,000, the fiduciary net position of $72,000,000, the net pension liability of $24,000,000, and fiduciary net position as 75% of the total pension liability.\n\n**In the notes; a liability in the general fund balance sheet.** The plan side is right, but governmental funds use the modified accrual basis and report the employer's contributions as expenditures. A long-term obligation like the net pension liability goes in the government-wide statements, not in a governmental fund.\n\n**In the notes; a liability in the government-wide statements.** This is the answer, matching the chapter's rule for a single-employer plan and its employer. The $40,000,000 of covered payroll is used in the plan's RSI, which shows the net pension liability as 60% of covered payroll.",
+      "followups": [
+        "What 10-year schedules does the plan present as RSI?",
+        "How is the total pension liability measured?",
+        "What does a cost-sharing plan report in its notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where a pension plan's net pension liability is reported. The idea: the plan and the employer look at the same obligation from opposite sides. The plan holds assets to pay benefits; the employer owes whatever those assets do not cover.\n\nThe rule: the plan's statements show only what it owns and what it owes now. The benefits members have earned for past service, to be paid in the future, are measured actuarially as the **total pension liability**. The total pension liability less the plan's **fiduciary net position** is the **net pension liability**. Under GASB Statement No. 67, a single-employer or cost-sharing plan reports it in its notes, with the total pension liability, the fiduciary net position, and fiduciary net position as a percentage of the total pension liability. The employer reports the net pension liability in its government-wide statements.\n\nApplied here: the net pension liability is $96,000,000 - $72,000,000 = $24,000,000, and fiduciary net position is $72,000,000 / $96,000,000 = 75% of the total pension liability. The plan reports both in its notes, and its RSI shows the net pension liability as $24,000,000 / $40,000,000 = 60% of covered payroll. Grizzly County reports the $24,000,000 as a liability in its government-wide statements.\n\nSee [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
+      "followups": [
+        "Does the plan's statement show benefits already due?",
+        "How is the money-weighted rate of return reported?",
+        "How do governmental funds report the employer's contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01706.mcq-explain-choices": 1,
+    "MCQ-BAR-01706.mcq-concept": 1
+  }
+}

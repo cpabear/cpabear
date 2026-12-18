@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01706",
+  "hash": "db5fa67a6d74",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of how the CAM was addressed in the audit. AS 3101 requires four elements for each critical audit matter: identify it, describe the principal considerations that made it a CAM, describe how it was addressed in the audit, and refer to the relevant accounts or disclosures.\n\n**A separate opinion on the acquired customer relationships.** This turns a CAM into a second, narrower opinion. The CAM section's standard introduction says the opposite: by communicating CAMs, the auditor is not providing separate opinions on them or on the accounts or disclosures to which they relate.\n\n**Management's written response to the auditor's description.** This assumes management gets a say in the CAM section. The CAMs are the auditor's communication. The auditor determines and describes them, and nothing calls for management to respond in the report.\n\n**The amount of any misstatement the auditor found in the account.** This treats a CAM as a report of findings. The four required elements cover what the matter is, why it was a CAM, how the auditor addressed it, and where it appears in the statements. An amount of misstatement is not among them.\n\n**A description of how the CAM was addressed in the audit.** This is the answer. Here the description would cover the procedures applied to the valuation of the customer relationships, such as the work of the valuation specialist the matter required.\n\n| Required for each CAM | Not required |\n|---|---|\n| Identify the CAM | A separate opinion on the account |\n| Principal considerations that made it a CAM | Management's response |\n| How it was addressed in the audit | An amount of misstatement |\n| Reference to the relevant accounts or disclosures | |",
+      "followups": [
+        "What makes a matter a critical audit matter?",
+        "Which issuer audits are exempt from reporting CAMs?",
+        "What if the auditor finds no critical audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the report must say about each critical audit matter. The idea: CAMs give investors a look at the hardest parts of the audit, the areas where the auditor's judgment was most challenged, without changing the opinion itself.\n\nThe rule: a CAM is any matter arising from the audit that was communicated or required to be communicated to the audit committee and that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. For each CAM, the report must:\n\n- Identify the CAM\n- Describe the principal considerations that led the auditor to decide it was a CAM\n- Describe how the CAM was addressed in the audit\n- Refer to the relevant accounts or disclosures\n\nThe section opens with standard language stating that communicating CAMs does not alter the opinion on the financial statements, taken as a whole, and that the auditor is not providing separate opinions on them.\n\nApplied to Polar: the valuation of the acquired customer relationships was discussed with the audit committee, relates to a material account, and required especially subjective judgment and a valuation specialist, so it is a CAM. The report identifies it, explains why it was a CAM, describes how the auditor addressed it, and points to the related accounts and notes. It gives no separate opinion and no management response.\n\nThe chapter's section [Critical Audit Matters (Issuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers) covers the definition and the required elements.",
+      "followups": [
+        "What factors help the auditor decide whether a matter is a CAM?",
+        "Does a qualified report still include the CAM section?",
+        "How must the auditor document CAM determinations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01706.mcq-explain-choices": 1,
+    "MCQ-AUD-01706.mcq-concept": 1
+  }
+}

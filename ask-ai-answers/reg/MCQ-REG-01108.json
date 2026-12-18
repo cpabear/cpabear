@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01108",
+  "hash": "344b3b501b24",
+  "answers": [
+    {
+      "id": "MCQ-REG-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Married filing separately, because Gwen is still married.\" Gwen is married on December 31, Hal will not sign a joint return, and she cannot be considered unmarried because no child of hers lives in the home.\n\n**Married filing separately, because Gwen is still married.** This is the answer. Without a divorce or separation decree, Gwen is married on December 31. A joint return needs Hal's agreement, and the considered-unmarried test fails, so she files separately.\n\n**Married filing jointly, because they are still married.** Being married on December 31 allows a joint return, but both spouses must agree and sign it. Hal refuses, so Gwen cannot file jointly on her own.\n\n**Single, because Hal moved out before July 1.** Living apart never makes a married taxpayer single. Hal's leaving before the last six months of the year meets one of the tests for being considered unmarried, but that label leads only to head of household, and Gwen fails another of its tests.\n\n**Head of household, because her dependent mother lived with her.** A dependent parent is a qualifying person for an unmarried taxpayer, so this would work if Gwen were divorced. But Gwen is married, and to be considered unmarried she needs a child, stepchild, or foster child whose main home was hers for more than half the year. Her mother does not count for that test.\n\n| Considered-unmarried test | Gwen |\n|---|---|\n| Files a separate return | Yes |\n| Pays more than half the home's cost | Yes |\n| Spouse out of the home for the last six months | Yes |\n| Home of her child, stepchild, or foster child | No |",
+      "followups": [
+        "What if Gwen's daughter had lived with her instead?",
+        "Would a decree of separate maintenance change Gwen's status?",
+        "Must a dependent parent live with an unmarried head of household?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the \"considered unmarried\" rule, which lets some married taxpayers file as head of household.\n\nThe idea: a married parent whose spouse has left the home is in much the same position as a single parent, so the law treats that parent as unmarried for head of household. The rule is aimed at parents, not at every married person living apart.\n\nA married taxpayer is considered unmarried only if all of these are true:\n\n1. The taxpayer files a separate return.\n2. The taxpayer paid more than half the cost of keeping up the home for the year.\n3. The spouse did not live in the home at any time during the last six months of the year.\n4. The home was the main home of the taxpayer's child, stepchild, or foster child for more than half the year.\n5. The taxpayer can claim the child as a dependent, or could but for releasing the claim to the other parent.\n\nApplied to Gwen: Hal left in February, so the six-month test is met, and Gwen pays all the costs of the home. But the person in her home is her mother, not a child, so the fourth test fails. Gwen is therefore married for head of household purposes too. Because Hal will not sign a joint return, she files as married filing separately. If Gwen were unmarried, her dependent mother would be a qualifying person, but that path is closed to a married taxpayer.\n\nSee [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh) for the qualifying person table.",
+      "followups": [
+        "What if Hal had moved out in August instead?",
+        "Which home costs count toward the more-than-half test?",
+        "Does a mother in a nursing home qualify an unmarried taxpayer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01108.mcq-explain-choices": 1,
+    "MCQ-REG-01108.mcq-concept": 1
+  }
+}

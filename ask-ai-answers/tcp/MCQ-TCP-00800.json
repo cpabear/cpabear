@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00800",
+  "hash": "08e3ac2d2901",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,301. On a term loan to a shareholder that is not a gift loan, the whole benefit of the low rate is counted on the day of the loan: the excess of the $300,000 loaned over the present value of the payment, a dividend to Harper.\n\n**$10,668.** This is Kodiak's 2027 interest income: $266,699 × 4%, the first year's accrual of the discount. The dividend is the whole discount, transferred to Harper on the day the loan is made.\n\n**$12,000.** This computes a year's forgone interest as for a demand loan: $300,000 × 4%. A term loan that is not a gift loan is recast up front, at the excess of the amount loaned over its present value.\n\n**$33,301.** This is the answer. The loan runs 3 years, so the short-term AFR applies. The payment's present value is $300,000 × 0.888996 = $266,699, and $300,000 - $266,699 = $33,301 is treated as a dividend to Harper on January 1, 2027, because she is a shareholder and Kodiak has ample E&P.\n\n**$36,000.** This adds up 3 years of forgone interest without discounting: $300,000 × 4% × 3. The up-front transfer is the excess of the amount loaned over the present value of the payment.\n\nThe mid-term rate and its factor are there to distract. A 3-year loan takes the short-term rate, because the mid-term category starts above 3 years.",
+      "followups": [
+        "How does Kodiak report the $33,301 over the 3 years?",
+        "What if the loan were due in 5 years?",
+        "How is a gift term loan taxed for income tax purposes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how §7872 treats a below-market term loan that is not a gift loan.\n\nIn plain English, a demand loan is recast a year at a time, because no one knows how long it will last. A term loan has a fixed repayment date, so the Code measures the whole benefit of the low rate on day one: Harper gets $300,000 now in exchange for a promise worth less than that.\n\nThe rules:\n\n1. On the loan date, the lender is treated as transferring to the borrower the excess of the amount loaned over the present value of the required payments, discounted at the AFR for the loan's term.\n2. On a loan to a shareholder, that excess is a dividend (to the extent of E&P) in the year the loan is made.\n3. The same excess is original issue discount, which the lender reports as interest income as it accrues over the term at a constant yield.\n\n| Item | Amount |\n|---|---:|\n| Amount loaned | $300,000 |\n| Present value at 4%, $300,000 × 0.888996 | 266,699 |\n| Discount: dividend to Harper on January 1, 2027 | $33,301 |\n\nA 3-year loan uses the short-term AFR, because the mid-term category starts above 3 years. Kodiak reports the $33,301 as interest income over the term, starting with $266,699 × 4% = $10,668 in 2027.\n\nSo Harper reports a $33,301 dividend for 2027. See [Term Loans to Shareholders](/tcp/property-transactions/related-party-transactions#term-loans-to-shareholders).",
+      "followups": [
+        "What is Kodiak's interest income for 2028?",
+        "Can Harper deduct the interest she is treated as paying?",
+        "Why is a term loan recast differently from a demand loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00800.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the loan type.** A term loan, due on a fixed date, from a corporation to a 60% shareholder, interest-free. It is not a gift loan, so the benefit is recast up front.\n2. **Find the term and the rate.** January 1, 2027, to December 31, 2029, is 3 years. A term of 3 years or less takes the short-term AFR: 4%, with a factor of 0.888996.\n3. **Discount the payment.** $300,000 × 0.888996 = $266,699.\n4. **Compute the discount.** $300,000 - $266,699 = $33,301.\n5. **Characterize it.** Harper is a shareholder and Kodiak has ample E&P, so the $33,301 is a dividend, received on the loan date, January 1, 2027.\n\nAnswer: $33,301.\n\nFor a term loan that is not a gift loan, the borrower's deemed transfer comes all at once and the lender's interest comes over time. Expect the first year's interest to appear as a distractor for the up-front amount.",
+      "followups": [
+        "What is Kodiak's interest income for 2027?",
+        "What if the loan were a demand loan instead?",
+        "Which AFR would apply to a 4-year term loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00800.mcq-explain-choices": 1,
+    "MCQ-TCP-00800.mcq-concept": 1,
+    "MCQ-TCP-00800.mcq-steps": 1
+  }
+}

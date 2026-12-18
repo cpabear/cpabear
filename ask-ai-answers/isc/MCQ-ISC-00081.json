@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00081",
+  "hash": "8fae080f87f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 99.17%; 1.5 hours. Availability is (720 - 6) ÷ 720 = 99.17%, and 6 hours of repairs over 4 failures average 1.5 hours each.\n\n**99.17%; 1.5 hours.** This is the answer. A 30-day month of round-the-clock service is 30 × 24 = 720 hours of agreed service time. Availability is (720 - 6) ÷ 720 = 714 ÷ 720 = 99.17%. The mean time to repair (MTTR) is the total repair time divided by the number of failures: 6 ÷ 4 = 1.5 hours.\n\n**99.17%; 6.0 hours.** The availability is right, but 6 hours is the total downtime, not the average. The MTTR divides it by the 4 failures.\n\n**99.17%; 178.5 hours.** The availability is right, but 178.5 hours is the running time divided by the failures, 714 ÷ 4. That is the mean time between failures (MTBF), not the MTTR.\n\n**99.79%; 1.5 hours.** The MTTR is right, but this availability counts only one average outage: (720 - 1.5) ÷ 720 = 99.79%. Downtime is the total of all 4 outages, 6 hours.\n\nThe 2-second average response time is there to distract. It measures performance, not availability, so it enters neither calculation.",
+      "followups": [
+        "Would a 99.9% SLA have allowed 6 hours down?",
+        "What availability do the MTBF and MTTR give?",
+        "How would a business-hours SLA change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two measures from the chapter: the availability percentage under an SLA, and the mean time to repair (MTTR).\n\n**Availability under an SLA** compares the time the system was down with the time it was supposed to be up: (agreed service time - downtime) ÷ agreed service time. Bear's SLA covers 24 hours a day, so a 30-day month gives 720 hours of agreed service time. All 6 hours of outages fall inside it, so availability is (720 - 6) ÷ 720 = 99.17%.\n\n**Reliability measures** describe how the system behaves between and during failures:\n\n| Measure | Meaning | Bear's month |\n|---|---|---|\n| Mean time between failures (MTBF) | Average running time between failures; higher is better | 714 ÷ 4 = 178.5 hours |\n| Mean time to repair (MTTR) | Average time to restore after a failure; lower is better | 6 ÷ 4 = 1.5 hours |\n\nSo the answer is 99.17%; 1.5 hours. Here the reliability view gives the same availability: MTBF ÷ (MTBF + MTTR) = 178.5 ÷ 180, also 99.17%. Response time is a performance measure, so it enters neither formula. See [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
+      "followups": [
+        "How much downtime does a 99.9% SLA allow monthly?",
+        "How could Bear lower its MTTR?",
+        "Why doesn't response time count toward availability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00081.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the agreed service time.** Round-the-clock coverage for 30 days: 30 × 24 = 720 hours.\n2. **Find the downtime.** The system was down 6 hours in total, all within the agreed service time.\n3. **Compute availability.** (720 - 6) ÷ 720 = 714 ÷ 720 = 0.99167, or 99.17%.\n4. **Compute the MTTR.** Total repair time ÷ number of failures = 6 ÷ 4 = 1.5 hours.\n5. **Answer in the order asked.** Availability first, then the MTTR: 99.17%; 1.5 hours.\n6. **Set aside the extra fact.** The 2-second average response time measures performance, not availability, so it enters neither calculation.\n\nOn the exam, keep the two reliability measures apart. The MTTR divides downtime by failures; the MTBF divides running time, 714 hours here, by failures, which gives 178.5 hours, a tempting wrong choice.",
+      "followups": [
+        "What if the SLA covered only business hours?",
+        "How is the MTBF computed for this month?",
+        "What availability would 8 hours of downtime give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00081.mcq-explain-choices": 1,
+    "MCQ-ISC-00081.mcq-concept": 1,
+    "MCQ-ISC-00081.mcq-steps": 1
+  }
+}

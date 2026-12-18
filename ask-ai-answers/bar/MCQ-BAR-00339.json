@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00339",
+  "hash": "24469a39784b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $330,000. Add every rate Polar pays and subtract what it receives: 7.00% on the bonds + 4.75% on the swap - 6.25% from the swap = 5.50%, and 5.50% × $6,000,000 = $330,000.\n\n**$45,000.** This nets the 7% coupon against the 6.25% Polar receives, 0.75% × $6,000,000 = $45,000, but leaves out the variable payment Polar makes on the swap, SOFR + 0.75% = 4.75%.\n\n**$285,000.** This counts only the swap's variable payment: 4.75% × $6,000,000 = $285,000. It assumes the 6.25% received cancels the bond coupon, but the coupon is 7%, so 0.75% of it remains a cost.\n\n**$330,000.** This is the answer: 7.00% - 6.25% + 4.75% = 5.50%, and 5.50% × $6,000,000 = $330,000.\n\n**$420,000.** This is the bond interest alone: 7% × $6,000,000. The swap's payments and receipts change Polar's net cost.\n\nWhatever SOFR does, Polar now pays SOFR + 1.50% (7.00% - 6.25% + 0.75%). The swap has turned its fixed-rate bonds into synthetic variable-rate debt, which helps while SOFR stays below 5.50% and costs more than the 7% coupon if SOFR rises above it.",
+      "followups": [
+        "At what SOFR would Polar pay more than 7%?",
+        "How does a pay-fixed swap differ from this one?",
+        "Why use a swap instead of refinancing the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an interest rate swap changes a borrower's exposure without refinancing.\n\nThe idea: Polar has fixed-rate bonds at 7% and expects rates to fall. Instead of retiring the bonds, it agrees with a counterparty to exchange payments on a $6,000,000 notional amount: it receives a fixed 6.25% and pays a variable SOFR + 0.75%. The bonds stay in place; the swap changes what Polar's borrowing costs on net.\n\nThe rule: add up every rate the borrower pays and subtract what it receives.\n\n| Item | Rate |\n|---|---:|\n| Pay on the bonds (fixed) | 7.00% |\n| Receive on the swap (fixed) | (6.25%) |\n| Pay on the swap (SOFR 4% + 0.75%) | 4.75% |\n| Net cost | 5.50% |\n\n5.50% × $6,000,000 = $330,000.\n\nThe two fixed rates largely cancel, leaving 0.75% of fixed cost plus the variable leg, so Polar effectively pays SOFR + 1.50%. A receive-fixed, pay-variable swap turns fixed-rate debt into synthetic variable-rate debt, which suits a borrower expecting rates to fall. A pay-fixed, receive-variable swap does the reverse, for a borrower worried that rates will rise. See [Interest Rate Risk](/bar/business-analysis-prospective/risk-management#interest-rate-risk).",
+      "followups": [
+        "What does synthetic variable-rate debt mean?",
+        "What would Polar's cost be if SOFR rose to 6%?",
+        "How would an interest rate cap compare here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the swap's variable rate for the year.** SOFR + 0.75% = 4% + 0.75% = 4.75%.\n2. **List every rate Polar pays.** Bonds 7.00% + swap 4.75% = 11.75%.\n3. **Subtract what Polar receives.** 11.75% - 6.25% = 5.50%.\n4. **Apply the rate to the notional amount.** 5.50% × $6,000,000 = $330,000.\n5. **Check in dollars.** Bond interest $420,000 + swap payment $285,000 - swap receipt $375,000 = $330,000.\n\nThe answer is $330,000.\n\nOn the exam, write each leg with its sign before you add. Each wrong choice here comes from leaving out one or more legs.",
+      "followups": [
+        "What if SOFR averaged 3% instead?",
+        "How does Bear's pay-fixed swap example work?",
+        "Does the swap change the bonds' 7% coupon?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00339.mcq-explain-choices": 1,
+    "MCQ-BAR-00339.mcq-concept": 1,
+    "MCQ-BAR-00339.mcq-steps": 1
+  }
+}

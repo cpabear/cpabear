@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00619",
+  "hash": "8ed32a44b2a5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00619.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Each reinvested distribution was taxed when paid and bought shares with a basis equal to the amount reinvested, so Hank's basis is $30,000 + $14,000 = $44,000, and his gain is $62,000 - $44,000 = $18,000.\n\n**$12,000.** This also adds the $6,000 of cash distributions to basis: $62,000 - ($44,000 + $6,000). A distribution taken in cash is taxed the same way, but it buys no shares, so it adds nothing to basis.\n\n**$18,000.** This is the answer. It is all long-term, because Hank's last reinvestment was in 2020, years before the November 2026 sale.\n\n**$23,000.** This adds only the reinvested dividends to basis: $62,000 - ($30,000 + $9,000). Reinvested capital gain distributions bought shares too, so the $5,000 belongs in basis as well.\n\n**$32,000.** This is the draft's figure, which uses only the original $30,000 investment: $62,000 - $30,000. It taxes the $14,000 of reinvested distributions a second time, once when paid and again as part of the gain.\n\nHank reports the sale on Form 8949 as long-term with basis not reported to the IRS, entering the $44,000 basis himself.",
+      "followups": [
+        "What if Hank had reinvested a distribution in 2026?",
+        "Why do cash distributions add nothing to basis?",
+        "Are fund shares bought after 2012 covered securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00619.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of mutual fund shares when distributions are reinvested. Each reinvestment is a purchase. The distribution is taxed in the year it is paid, as Form 1099-DIV reports, and the shares it buys take a basis equal to the amount reinvested and a holding period that starts on the reinvestment date. Distributions taken in cash are taxed the same way but buy nothing, so they add nothing to basis.\n\n| Hank's money in the fund | Taxed when paid? | Added to basis |\n|---|---|---:|\n| Original investment, 2010 | No (his own money) | $30,000 |\n| Reinvested dividends | Yes | 9,000 |\n| Reinvested capital gain distributions | Yes | 5,000 |\n| Distributions taken in cash since 2020 | Yes | 0 |\n| Basis | | $44,000 |\n\nHis gain is $62,000 - $44,000 = $18,000, long-term, since his last reinvestment was years before the sale.\n\nThe review risk is in the records. Mutual fund shares bought before 2012 are generally noncovered, so the Form 1099-B may show no basis, and a client's own records often show only the first check. A draft that uses that figure, as this one did, reports $32,000 and taxes every reinvested distribution twice. See [Reinvested Dividends](/reg/taxation-of-individuals/how-to-review-form-1040#reinvested-dividends).",
+      "followups": [
+        "How would a recent reinvestment affect the holding period?",
+        "What if the broker had reported a basis?",
+        "Does it matter that some distributions were capital gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00619.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the original investment.** $30,000 in 2010.\n2. **Add every reinvested distribution.** $9,000 of dividends + $5,000 of capital gain distributions = $14,000. Each was taxed when paid and bought shares.\n3. **Leave out the cash distributions.** The $6,000 taken in cash was taxed but bought nothing.\n4. **Compute basis.** $30,000 + $14,000 = $44,000.\n5. **Compute the gain.** $62,000 - $44,000 = $18,000.\n6. **Check the holding period.** The last reinvestment was in 2020, so every share was held more than a year: long-term.\n\nOn the exam, sort a fund's distributions into reinvested and taken in cash before adding anything. Only the reinvested pile goes into basis, whatever kind of distribution it was.",
+      "followups": [
+        "What if $1,000 had been reinvested in March 2026?",
+        "How does Hank report the sale on Form 8949?",
+        "How much did the draft overstate Hank's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00619.mcq-explain-choices": 1,
+    "MCQ-REG-00619.mcq-concept": 1,
+    "MCQ-REG-00619.mcq-steps": 1
+  }
+}

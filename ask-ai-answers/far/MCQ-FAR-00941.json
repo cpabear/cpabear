@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00941",
+  "hash": "f243847156db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00941.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500; $2,000. Shrinkage and a write-down are two separate losses: shrinkage is goods that are missing, and a write-down is for goods that are there but worth less than their cost.\n\n**$1,500; $2,000.** This nets the write-down against the count difference: $3,500 - $2,000 = $1,500. The count was priced at the records' unit costs, so the whole $3,500 shortfall is goods that are missing. The lanterns are present, counted at their $80 cost, and their write-down is a separate loss.\n\n**$3,500; $1,000.** This writes the lanterns down to their $60 replacement cost: $4,000 - (50 × $60) = $1,000. Kodiak uses FIFO, so it measures inventory at the lower of cost and net realizable value. Replacement cost does not enter that test.\n\n**$3,500; $1,750.** This uses the $45 selling price without deducting the $5 of selling costs: $4,000 - (50 × $45) = $1,750. Net realizable value is the selling price less the costs to complete and sell.\n\n**$3,500; $2,000.** This is the answer. The count, priced at cost, is $300,000 - $296,500 = $3,500 short of the records, which is shrinkage. The lanterns cost 50 × $80 = $4,000, and their net realizable value is 50 × ($45 - $5) = $2,000, so they are written down by $2,000.\n\nKodiak records the two separately and reports inventory of $296,500 - $2,000 = $294,500:\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 3,500\nCr. Inventory[a] 3,500\n```\n\n```journal\nDec 31, Year 2\nDr. Loss on inventory write-down[lo] 2,000\nCr. Inventory[a] 2,000\n```",
+      "followups": [
+        "What if the lanterns' net realizable value exceeded their cost?",
+        "Why is replacement cost ignored for a FIFO company?",
+        "How do the two losses appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00941.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between shrinkage and an inventory write-down, which a count can turn up at the same time.\n\n**Shrinkage** is goods that should be on hand but are not. To isolate it, the count is priced at the records' unit costs, so that comparing it with the perpetual records measures only missing goods. Here that gap is $300,000 - $296,500 = $3,500.\n\n**A write-down** is for goods that are on hand but worth less than they cost, because they are damaged or obsolete. A FIFO company measures inventory at the lower of cost and net realizable value, where net realizable value is the estimated selling price less the costs to complete and sell. Replacement cost plays no part in that test. The write-down is a loss in the period it occurs, and the written-down amount becomes the goods' new cost.\n\nFor the lanterns:\n\n| | Per lantern | 50 lanterns |\n|---|---:|---:|\n| Cost | $80 | $4,000 |\n| Net realizable value ($45 - $5) | $40 | $2,000 |\n| Write-down | $40 | $2,000 |\n\nThe two are kept apart because they have different causes and call for different responses: shrinkage points to a control problem in the warehouse, and a write-down to slow-moving or mishandled stock. So the answer is $3,500 of shrinkage and a $2,000 write-down. See [Damaged Goods Found in the Count](/far/accounting-basics/reconciling-inventory-ppe-and-payables#damaged-goods-found-in-the-count).",
+      "followups": [
+        "What is the lanterns' cost after the write-down?",
+        "What would shrinkage be if the count were $299,000?",
+        "Why price the count at cost before writing goods down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00941.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the shrinkage at cost.** The count was priced at the records' unit costs, so the gap is all missing goods: $300,000 - $296,500 = $3,500.\n2. **Find the lanterns' cost.** 50 × $80 = $4,000.\n3. **Find their net realizable value.** Selling price less costs to sell: $45 - $5 = $40 a lantern, and 50 × $40 = $2,000. Ignore the $60 replacement cost; a FIFO company does not use it.\n4. **Compare cost with net realizable value.** $4,000 - $2,000 = $2,000 write-down.\n5. **Report inventory.** $296,500 - $2,000 = $294,500.\n6. **Answer in the order asked.** Shrinkage first, then the write-down: $3,500; $2,000.\n\nOn the exam, when a question gives both replacement cost and selling price data for a FIFO or average cost company, replacement cost is the distractor.",
+      "followups": [
+        "What if the lanterns needed repairs before they could sell?",
+        "What is each lantern's new cost after the write-down?",
+        "What if the count were priced at net realizable value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00941.mcq-explain-choices": 1,
+    "MCQ-FAR-00941.mcq-concept": 1,
+    "MCQ-FAR-00941.mcq-steps": 1
+  }
+}

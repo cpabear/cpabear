@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00532",
+  "hash": "99e0ed539b0f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing a recent hire's check date with the date access was granted. For a specific hire, those two dates show whether practice matched the policy's requirement that the check come first.\n\n**Reading HR's onboarding policy and procedures manual.** This is the \"read the documentation\" step. It tells the CPA what should happen, which is where a walkthrough starts, but it is only one side of the comparison.\n\n**Asking the HR manager whether checks are finished before access is granted.** This is the \"ask questions\" step. Inquiry tells the CPA what the manager believes happens. It does not show what happened for an actual hire.\n\n**Comparing a recent hire's check date with the date access was granted.** This is the answer. It sets the requirement (access only after the check is complete) beside observed practice for a real instance (the actual dates). If access came first, practice differs from policy, and the CPA documents the difference and asks why it happened.\n\n**Inspecting the screening vendor's contract for its promised turnaround times.** The contract shows how quickly checks should come back. It says nothing about whether access waited for them.\n\nThe chapter's Bear Co. example shows the comparison at work: three recent hires were given ERP access before their checks came back, so the auditor documented a deviation.",
+      "followups": [
+        "What should the CPA do if access came first?",
+        "How many hires does a walkthrough usually trace?",
+        "Would one matching hire prove the control works all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the steps of a walkthrough, and which step does the comparing.\n\nThe idea: a walkthrough follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The comparison needs both halves: the requirement, and evidence of practice for a real instance.\n\nThe chapter's six steps, applied to Illini's onboarding:\n\n| Step | What it means here |\n|---|---|\n| 1. Select the procedure | Granting system access to new hires |\n| 2. Read the documentation | The policy: no access until the background check is complete |\n| 3. Observe or trace | Pick a recent hire and obtain the check completion date and the access grant date |\n| 4. Ask questions | Talk with the HR manager and IT staff who grant access |\n| 5. Compare | Set the two dates side by side against the policy's requirement |\n| 6. Document | Record any difference and ask why it exists |\n\nThe comparison step is the one that matches observed practice against the documented requirement. For a policy that access must wait for the background check, that is the two dates for an actual hire. Reading the manual is step 2, asking the HR manager is step 4, and the vendor contract is not part of the comparison at all.\n\nSo the step that compares practice with the requirement is comparing a recent hire's check date with the date access was granted. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "followups": [
+        "Why does a walkthrough include inquiry if it is weak evidence?",
+        "What are the three usual reasons practice differs from policy?",
+        "What does a human resources walkthrough look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00532.mcq-explain-choices": 1,
+    "MCQ-ISC-00532.mcq-concept": 1,
+    "MCQ-ISC-00532.mcq-remember": 1
+  }
+}

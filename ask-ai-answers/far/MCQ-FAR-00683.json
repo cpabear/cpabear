@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00683",
+  "hash": "cfbb1093a185",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Held and used; $600,000.\" The held-for-sale criteria were first met after year-end, so the plant stays held and used at its carrying amount in the Year 1 statements.\n\n**Held for sale; $520,000.** This treats the board's February decision as evidence about year-end and measures the plant at fair value less costs to sell, $560,000 - $40,000 = $520,000. The decision is a new development: the criteria were first met on February 10, Year 2, so the plant stays held and used in the Year 1 statements.\n\n**Held and used; $520,000.** The classification is right, but this uses fair value less costs to sell, the measurement for an asset held for sale. A plant held and used stays at its carrying amount unless it is impaired.\n\n**Held and used; $560,000.** This writes the plant down to fair value. A plant held and used is written down only if it fails the impairment test, and this plant passed.\n\n**Held and used; $600,000.** This is the answer. The plant stays in property, plant, and equipment at its $600,000 carrying amount, and Polar discloses the planned sale.\n\nThe $60,000 of Year 1 depreciation is there to distract: it is already reflected in the $600,000.",
+      "followups": [
+        "What does Polar disclose about the planned sale?",
+        "What happens to the plant in Year 2?",
+        "What if the criteria had been met on December 20, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a plan to sell a long-lived asset, made after year-end, is reported.\n\nAn asset is classified as held for sale only when a list of criteria is met, beginning with management's commitment to a plan to sell it. If the criteria are first met after the balance sheet date but before the statements are issued, the decision is a new development, not evidence about year-end. So ASC 360 keeps the asset held and used in the year-end statements: it stays in property, plant, and equipment, it is depreciated through year-end, and it is not remeasured to fair value less costs to sell.\n\n| | Year 1 statements | Year 2, once the criteria are met |\n|---|---|---|\n| Classification | Held and used | Held for sale |\n| Depreciation | Through December 31, Year 1 | Stops |\n| Measurement | Carrying amount, unless impaired | Lower of carrying amount and fair value less costs to sell |\n\nPolar's plant passed the impairment test for assets held and used, so it is reported at its $600,000 carrying amount. The notes describe the facts and circumstances leading to the expected sale and its expected manner and timing. In Year 2, Polar reclassifies the plant and, if its carrying amount is above fair value less costs to sell, writes it down then. See [Plans to Sell an Asset After Year-End](/far/special-topics-and-transactions/subsequent-events#plans-to-sell-an-asset-after-year-end).",
+      "followups": [
+        "Why isn't the board's decision a recognized subsequent event?",
+        "What if the board had committed to the plan before year-end?",
+        "When does Polar stop depreciating the plant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00683.mcq-explain-choices": 1,
+    "MCQ-FAR-00683.mcq-concept": 1,
+    "MCQ-FAR-00683.mcq-remember": 1
+  }
+}

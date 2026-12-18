@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01030",
+  "hash": "24b6424b07ef",
+  "answers": [
+    {
+      "id": "MCQ-REG-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; long-term. When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price, and the holding period follows whichever basis is used.\n\n**$6,000; long-term.** This is the answer. Sarah sold for $56,000, above her uncle's $50,000 basis, so she uses his basis: $56,000 - $50,000 = $6,000. Because she uses the donor's basis, his holding period, which began in 2019, tacks on to hers, so the gain is long-term.\n\n**$6,000; short-term.** The amount is right, but this starts the holding period on the date of the gift. That happens only when the gift-date value is used to compute a loss. A gain computed with the donor's basis carries the donor's holding period with it.\n\n**$24,000; long-term.** This uses the $32,000 value at the gift date as basis: $56,000 - $32,000. That value is the basis only for computing a loss. For a gain, Sarah uses the donor's basis.\n\n**$24,000; short-term.** This uses the gift-date value as basis and starts the holding period at the gift, which are both rules for a loss sale. Sarah sold above the donor's basis, so neither applies.\n\n| Sale price | Basis used | Holding period |\n|---|---|---|\n| Above $50,000 | $50,000 (donor's basis) | Tacks on, from 2019 |\n| Below $32,000 | $32,000 (gift-date value) | Starts at the gift |\n| $32,000 to $50,000 | Neither | No gain or loss |",
+      "followups": [
+        "What if Sarah had sold for $40,000?",
+        "What would her loss be at a $28,000 price?",
+        "Would gift tax paid change her basis here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **dual basis rule** for gifts. The idea: a donor may not pass a built-in loss to someone else. If property has fallen below the donor's basis by the time of the gift, that decline happened while the donor held it, so the donee may not deduct it. But the donee keeps the donor's basis for measuring any gain.\n\nThe rule, when the fair market value at the gift is less than the donor's adjusted basis:\n\n- A sale **above the donor's basis** uses the donor's basis, and the result is a gain.\n- A sale **below the gift-date value** uses that value, and the result is a loss.\n- A sale **between** the two produces no gain or loss.\n\nThe holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the gift-date value is used to compute a loss, the holding period starts on the date of the gift.\n\nApplied to Sarah: the shares were worth $32,000 at the gift, below her uncle's $50,000 basis, so the dual basis rule applies. She sold for $56,000, above his basis, so she uses $50,000 and recognizes a $6,000 gain. Using his basis brings his holding period, starting in 2019, so the gain is long-term although Sarah owned the shares for only five months.\n\nSee [When FMV Is Below the Donor's Basis: The Dual Basis Rule](/reg/property-transactions/determination-of-basis#when-fmv-is-below-the-donors-basis-the-dual-basis-rule).",
+      "followups": [
+        "What happens if the gift-date value exceeds the donor's basis?",
+        "How does inherited property's basis differ from this?",
+        "Does the dual basis rule apply between spouses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01030.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the gift-date value with the donor's basis.** $32,000 is below $50,000, so the dual basis rule applies.\n2. **Place the sale price.** $56,000 is above the donor's $50,000 basis, so use the donor's basis.\n3. **Compute the gain.** $56,000 - $50,000 = $6,000.\n4. **Set the holding period.** The donor's basis is used, so his holding period from 2019 tacks on: long-term.\n\nSarah has a $6,000 long-term gain. On the exam, place the sale price on a line with the gift-date value and the donor's basis before computing anything.",
+      "followups": [
+        "What if the sale price were $45,000?",
+        "How long would Sarah's holding period be for a loss?",
+        "What if the shares were worth $60,000 at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01030.mcq-explain-choices": 1,
+    "MCQ-REG-01030.mcq-concept": 1,
+    "MCQ-REG-01030.mcq-steps": 1
+  }
+}

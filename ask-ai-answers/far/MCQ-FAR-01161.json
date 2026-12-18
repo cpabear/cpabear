@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01161",
+  "hash": "ca85b3e859b6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. Organization costs, the costs of forming a new entity, are expensed as incurred for financial reporting, whatever the tax return does.\n\n**$0.** This defers the organization costs, as the tax return does when it amortizes them over 15 years. For financial reporting, ASC 720 requires start-up and organization costs to be expensed as incurred, so they cannot sit on the balance sheet.\n\n**$17,000.** This is the answer. The $14,000 of legal fees for the charter and bylaws and the $3,000 of state incorporation fees are the costs of forming Kodiak: organization costs, expensed in Year 1.\n\n**$42,000.** This adds the $25,000 of underwriting and legal fees for the stock issue, treating them as organization costs. Costs of issuing stock are a different item: they reduce the proceeds of the issue, recorded as a reduction of additional paid-in capital, so they never reach the income statement.\n\n**$57,000.** This adds the $40,000 of delivery trucks as a cost of starting the business. Long-lived assets bought for a new business are capitalized as property, plant, and equipment and depreciated once in service; the question says to ignore that depreciation.\n\n| Cost | Treatment |\n|---|---|\n| Legal fees for charter and bylaws, $14,000 | Expense (organization cost) |\n| State incorporation fees, $3,000 | Expense (organization cost) |\n| Stock issue costs, $25,000 | Reduce additional paid-in capital |\n| Delivery trucks, $40,000 | Capitalize as property, plant, and equipment |",
+      "followups": [
+        "How are start-up costs of a new store treated?",
+        "What entry records the stock issue costs?",
+        "Is training employees before opening also expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that organization costs are expensed as incurred, and how they differ from other costs a new company pays.\n\nThe idea: forming a company, with lawyers drafting a charter and the state charging filing fees, feels like an investment in the company's whole future. But the benefit is too vague to measure as an asset, so GAAP treats it as a cost of the period. Tax law is more generous and lets part of these costs be amortized, which is why the two sets of books differ.\n\nThe rule: start-up and organization costs (ASC 720), such as the costs of opening a new facility or forming a new entity, are expensed as incurred for financial reporting. Costs that buy something else keep their own treatment: equipment and vehicles are capitalized as property, plant, and equipment, and the costs of issuing stock reduce the proceeds of the issue.\n\nFor Kodiak, the legal fees for the charter and bylaws ($14,000) and the state incorporation fees ($3,000) are organization costs, so Year 1 expense is $17,000. The underwriting and legal fees for the stock issue reduce additional paid-in capital, and the trucks are capitalized. The tax amortization creates a difference between book and tax, but it does not change the book treatment.\n\nThe chapter covers this under [Costs That Are Always Expensed](/far/assets/intangible-assets#costs-that-are-always-expensed).",
+      "followups": [
+        "Are research and development costs ever capitalized?",
+        "How is R&D equipment with alternative uses treated?",
+        "Do organization costs ever create an intangible asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01161.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify organization costs.** Legal fees for the charter and bylaws ($14,000) and state incorporation fees ($3,000) are costs of forming the entity.\n2. **Expense them.** $14,000 + $3,000 = $17,000, expensed as incurred under ASC 720.\n3. **Set aside the stock issue costs.** The $25,000 reduces the proceeds recorded in additional paid-in capital; it is not an expense.\n4. **Capitalize the trucks.** The $40,000 is property, plant, and equipment, and the question says to ignore depreciation.\n5. **Ignore the tax treatment.** Tax amortization does not change financial reporting.\n\nYear 1 expense is $17,000. On the exam, ask what each cost buys: forming the entity is an expense, raising capital is equity, and long-lived assets are capitalized.",
+      "followups": [
+        "Is rent paid before opening a start-up cost?",
+        "What if Kodiak bought a patent before opening?",
+        "Why are the trucks not a start-up cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01161.mcq-explain-choices": 1,
+    "MCQ-FAR-01161.mcq-concept": 1,
+    "MCQ-FAR-01161.mcq-steps": 1
+  }
+}

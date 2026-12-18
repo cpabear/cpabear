@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01203",
+  "hash": "c6027db32b1b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $3,200,000. A construction contract is recorded only as the builder performs: work done and billed is a liability, and the unperformed rest of the contract is a commitment that is disclosed.\n\n**$0; $3,500,000.** This treats everything Polar has not paid as an unexecuted commitment. But the builder has already done $1,800,000 of work, and Polar has paid only $1,500,000 of it. The $300,000 billed and unpaid is owed now, so it is a liability, not part of the commitment.\n\n**$300,000; $3,200,000.** This is the answer. The $300,000 owed for work performed is recorded, and the $5,000,000 - $1,800,000 = $3,200,000 of work not yet performed is disclosed as the remaining commitment.\n\n**$300,000; $3,500,000.** This records the $300,000 correctly but also counts it in the commitment, by subtracting only the payments from the contract price. Work already performed is on the books, paid or not, so the commitment covers only the work still to come.\n\n**$3,500,000; $0.** This records the unpaid contract price as a liability. Polar owes nothing for work the builder has not done, so that part of the contract is not recorded. It is a significant commitment to acquire plant, so it is disclosed.\n\n| Part of the contract | Amount | Treatment |\n|---|---:|---|\n| Work performed and paid | $1,500,000 | In construction in progress; cash paid |\n| Work performed, not yet paid | 300,000 | In construction in progress; liability |\n| Work not yet performed | 3,200,000 | Disclosed commitment |\n| Contract price | $5,000,000 | |\n\nThe 40-year useful life affects depreciation later, not either amount here.",
+      "followups": [
+        "What if Polar had paid all the billings by year-end?",
+        "How is a deposit paid before work begins reported?",
+        "When does a purchase commitment produce a recorded loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between what a contract puts on the books and what it leaves in the notes. A signed contract is a promise to act in the future. While neither party has performed, nothing is recorded. As the builder performs, the work becomes an asset, and whatever Polar owes for it becomes a liability.\n\nThe rule: an unexecuted commitment is generally not recorded. Significant commitments, such as contracts to acquire plant and equipment, are disclosed in the notes, at what remains under the contract rather than the original price, because the part already performed is on the books.\n\nApplied to Polar:\n\n- The builder has completed $1,800,000 of work, recorded as construction in progress.\n- Polar paid $1,500,000 of the billings, so it owes $300,000, a liability.\n- The other $5,000,000 - $1,800,000 = $3,200,000 of work has not been performed, so it is disclosed as Polar's remaining commitment.\n\nThe trap is subtracting only the cash paid from the contract price. That would disclose $3,500,000 and count the $300,000 payable twice: once as a liability and again as a commitment. The chapter's own example has a deposit before any work, where the deposit is the only thing on the books; here the work performed is on the books too.\n\nSee [Commitments](/far/liabilities/commitments-and-warranties#commitments).",
+      "followups": [
+        "Is a signed purchase order for inventory ever recorded?",
+        "What other commitments must be disclosed in the notes?",
+        "How does Polar record the builder's next billing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the work performed.** The builder has completed and billed $1,800,000, which Polar recorded as construction in progress.\n2. **Find what Polar owes for it.** Billed $1,800,000 - paid $1,500,000 = $300,000. This is a liability at December 31, Year 1.\n3. **Find the unperformed part of the contract.** $5,000,000 - $1,800,000 = $3,200,000. Neither party has performed it, so it is not recorded.\n4. **Decide the disclosure.** A contract to acquire plant is a significant commitment, so Polar discloses the $3,200,000 that remains.\n5. **Set aside the noise.** The 40-year useful life does not affect either amount.\n\nThe answer is $300,000; $3,200,000. On the exam, split the contract price into paid, performed but unpaid, and unperformed before you pick an amount.",
+      "followups": [
+        "Would a deposit before any work change the commitment?",
+        "What if the contract were for inventory instead of plant?",
+        "How does the disclosure change at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01203.mcq-explain-choices": 1,
+    "MCQ-FAR-01203.mcq-concept": 1,
+    "MCQ-FAR-01203.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01453",
+  "hash": "656a7a07f96d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to give the records to someone without custody, with independent counts. Polar's storekeeper holds the goods, keeps the records, and takes the count, so she can make the records agree with whatever is left.\n\n**Count monthly, with the storekeeper counting.** More counts by the same person add frequency but not independence. If she takes materials, she can still adjust the records to her own count each month. The mistake is treating more often as better checked.\n\n**Give the records to someone without custody, with independent counts.** This is the answer. When the perpetual records are kept by people without custody, and people independent of both compare them with physical counts, a shortage becomes a difference that someone other than the storekeeper must investigate and approve before the records are adjusted. She can no longer take goods and hide it.\n\n**Restrict entry to the storekeeper alone.** A tighter lock protects against other people. The risk here is the storekeeper herself, who already has access. This applies a physical safeguard to a segregation of duties problem.\n\n**Investigate material usage variances monthly.** Variance analysis can reveal wrong quantities or costs charged to production. It is broad and indirect, and it works on the quantities charged, not on whether the storeroom records match the goods. A storekeeper who adjusts the records to her count would leave no difference between them to explain.\n\nThe common thread is the separation of custody from recordkeeping. A check of the records against the goods is only as strong as the independence of the person who makes it.",
+      "followups": [
+        "What do prenumbered move tickets address?",
+        "Who should approve adjustments after a count?",
+        "How do materials requisitions prevent unrecorded issues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls in the inventory and production process, especially keeping custody of goods apart from the records of them.\n\nThe idea: if one person holds the goods and also keeps the records, she can take goods and change the records to hide it. A count she takes herself only confirms what she wants it to show. The fix is to make the comparison between goods and records someone else's job.\n\nThe rule: the perpetual records are kept by people without custody of the goods, and people independent of both compare them with physical counts. Differences are investigated and approved before the records are adjusted. Around that sit the other controls of the process: approved, prenumbered requisitions for every issue, move tickets for completed goods, standard costs with variances investigated, and locked storerooms.\n\nApplied to Polar: the storekeeper has custody, keeps the records, counts, and adjusts the records to her count. Every check in that chain is her own. Counting more often, locking the storeroom tighter, or analyzing variances leaves her in control of both the goods and the evidence about them. Moving the records to someone without custody, with independent counts and approved adjustments, is the one change that lets a shortage show up as a difference someone else must explain.\n\nSee [Controls in the Inventory and Production Process](/aud/internal-control/controls-in-business-processes#controls-in-the-inventory-and-production-process).",
+      "followups": [
+        "What do standard cost variances reveal?",
+        "Why are materials requisitions prenumbered?",
+        "How do move tickets address completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01453.mcq-explain-choices": 1,
+    "MCQ-AUD-01453.mcq-concept": 1
+  }
+}

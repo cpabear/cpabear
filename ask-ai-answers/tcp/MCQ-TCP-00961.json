@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00961",
+  "hash": "290c206edf56",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. A CNOL is the excess of the group's deductions over its income, computed on group totals, and a consolidated net capital loss is never part of it.\n\n**$200,000.** This takes 80% of the $250,000 loss. The 80% limit applies when a CNOL is deducted in a later year, measured on that year's CTI before the NOL deduction. It does not shrink the loss itself.\n\n**$250,000.** This is the answer. The members' ordinary items net to $150,000 - $400,000 = ($250,000). Bear Co.'s income absorbs part of Cub Supply's loss in the consolidated computation, and what is left is the CNOL.\n\n**$300,000.** This adds Kodiak Realty's $50,000 capital loss. Capital gains and losses are netted on group totals, and a consolidated net capital loss cannot offset ordinary income, so it cannot create or increase a CNOL. It carries back 3 years and forward 5 as a capital loss; with no capital gains from 2023 through 2025, it carries forward as a short-term capital loss.\n\n**$400,000.** This is Cub Supply's own separate loss. In a consolidated return, Bear Co.'s $150,000 of income offsets part of it in 2026, so only $250,000 remains to carry forward.\n\nThe CNOL is attributed to Cub Supply, the only member with a separate NOL, and it carries forward indefinitely, deductible in each later year up to 80% of CTI before the NOL deduction.",
+      "followups": [
+        "How much of the CNOL can the group deduct in 2027?",
+        "What happens to the CNOL if Cub Supply leaves?",
+        "Can the 2026 CNOL be carried back to 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a consolidated group computes its net operating loss.\n\nThe idea: a consolidated return nets every member's results first. Only if the group as a whole has a loss is there an NOL to carry. A member's loss that other members' income absorbs is used up now, not carried. And capital losses follow their own track: they offset only capital gains.\n\nThe rule: if the group's deductions exceed its income, the result is a consolidated net operating loss (CNOL). For a loss arising after 2017, there is no carryback (except for farming losses), the carryforward is indefinite, and the deduction in a later year is limited to 80% of CTI computed before the NOL deduction. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5 as a short-term capital loss. The CNOL is attributed to the members that produced it, in proportion to their separate NOLs.\n\nApplied here: Bear Co.'s $150,000 offsets part of Cub Supply's $400,000 loss, leaving a $250,000 CNOL, all attributed to Cub Supply. Kodiak Realty's $50,000 capital loss stays out of it and carries forward on its own. In 2027, with CTI of $500,000, the group could deduct up to $400,000, so the whole CNOL could be used.\n\nSee [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "followups": [
+        "How is a CNOL split when two members have losses?",
+        "Why does attribution matter while all members stay?",
+        "What tax would the group owe in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00961.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the members' ordinary items.** $150,000 - $400,000 = ($250,000).\n2. **Set aside the capital loss.** Kodiak Realty's $50,000 capital loss is a consolidated net capital loss. It cannot offset ordinary income, so it is not part of the CNOL.\n3. **Leave the 80% limit for later.** The limit applies when the CNOL is deducted in a later year, not in the loss year.\n4. **State the CNOL.** $250,000, attributed to Cub Supply and carried forward indefinitely.\n\nThe answer is $250,000. On the exam, keep capital losses in their own bucket before you compute any NOL.",
+      "followups": [
+        "Where does Kodiak Realty's capital loss go next?",
+        "How much of the CNOL is used in 2027?",
+        "What if Kodiak Realty also had an operating loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00961.mcq-explain-choices": 1,
+    "MCQ-TCP-00961.mcq-concept": 1,
+    "MCQ-TCP-00961.mcq-steps": 1
+  }
+}

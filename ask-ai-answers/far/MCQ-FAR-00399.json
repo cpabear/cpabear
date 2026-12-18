@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00399",
+  "hash": "9c9c8322dfd5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00399.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $0. The assurance-type warranty is accrued as expense in the year of sale, and the extended warranties are service-type warranties whose revenue is earned over coverage that has not begun.\n\n**$18,000; $0.** This expenses repairs as they are paid. The expected cost of an assurance-type warranty, 2,000 × $25 = $50,000, is accrued in the year the scooters are sold, whenever the repairs are made. The $18,000 of Year 1 repairs is charged against that liability.\n\n**$50,000; $0.** This is the answer. Warranty expense is 2,000 × $25 = $50,000. The extended warranties cover the second and third years after each sale, so none of their coverage falls in Year 1 and no warranty revenue is earned.\n\n**$50,000; $90,000.** This gets the expense right but recognizes the extended warranty revenue at the sale: 500 × $180 = $90,000. A separately sold extended warranty is a service-type warranty, a separate performance obligation earned over its coverage period. At December 31, Year 1, the full $90,000 is unearned warranty revenue, a contract liability.\n\n**$68,000; $0.** This adds the $18,000 of repairs to the $50,000 accrual. The repairs reduce the liability set up at the sale; expensing them too counts the cost twice.\n\nThe $900 selling price is there to distract: the accrual uses the expected cost per scooter, not the price. At year-end, the assurance warranty liability is $50,000 - $18,000 = $32,000.",
+      "followups": [
+        "When will Grizzly start earning the extended warranty revenue?",
+        "How are repairs under the extended warranties expensed?",
+        "What separates an assurance-type from a service-type warranty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00399.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of warranties that ASC 606 separates, which are accounted for in opposite ways.\n\n- An **assurance-type warranty** promises only that the product works as intended. It is not a separate service, so its expected cost is accrued as warranty expense at the sale, with a warranty liability. Repairs later reduce the liability.\n- A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so the price paid for it is deferred and recognized as revenue over the coverage period. The costs of servicing it are expensed as incurred.\n\n| | Assurance-type | Service-type (extended) |\n|---|---|---|\n| What it is | A cost of the sale | A service sold |\n| At the sale | Accrue the expected cost | Defer the price |\n| Year 1 amount | Expense: 2,000 × $25 = $50,000 | Revenue: $0 |\n| Year-end balance | Liability: $50,000 - $18,000 = $32,000 | Unearned revenue: 500 × $180 = $90,000 |\n\nGrizzly's extended warranties begin only when the one-year assurance warranty expires, covering the second and third years after each sale. No coverage period falls in Year 1, so none of the $90,000 is earned. That is why the answer is $50,000; $0. See [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
+      "followups": [
+        "What entry records the extended warranty sales?",
+        "Why is the $90,000 a liability rather than revenue?",
+        "What if the extended warranty were included in the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00399.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the warranties.** The one-year warranty comes with every scooter and assures it works: assurance-type. The extended warranties are sold separately: service-type.\n2. **Accrue the assurance-type cost.** 2,000 × $25 = $50,000 of warranty expense in Year 1, the year of sale.\n3. **Handle the repairs.** The $18,000 spent in Year 1 is charged against the warranty liability, not expensed again. Liability at year-end: $50,000 - $18,000 = $32,000.\n4. **Defer the extended warranty price.** 500 × $180 = $90,000 is collected and recorded as unearned warranty revenue.\n5. **Find the revenue earned.** Coverage begins in the second year after each sale, so none falls in Year 1: $0.\n6. **Answer in the order asked.** Expense, then revenue: $50,000; $0.\n\nOn the exam, check when a separately sold warranty's coverage starts. Revenue follows the coverage period, not the date the cash comes in.",
+      "followups": [
+        "What is the unearned warranty revenue at year-end?",
+        "What entry records the $18,000 of repairs?",
+        "What if the assurance warranty cost $30 per scooter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00399.mcq-explain-choices": 1,
+    "MCQ-FAR-00399.mcq-concept": 1,
+    "MCQ-FAR-00399.mcq-steps": 1
+  }
+}

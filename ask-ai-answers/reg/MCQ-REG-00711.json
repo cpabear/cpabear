@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00711",
+  "hash": "2e19cad4dec8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Jordan's $50,000 basis is reduced by the $10,000 of cash and by the inventory's $15,000 carryover basis, and the $25,000 left over is a capital loss.\n\n**$0.** This applies the usual rule that a distribution produces no loss. A liquidating distribution has an exception: a partner recognizes a loss when he receives only cash, unrealized receivables, and inventory, and their total is less than his outside basis. Jordan received only cash and inventory.\n\n**$22,000.** This uses the inventory's $18,000 fair market value: $50,000 - $10,000 - $18,000. Inventory takes the partnership's basis, $15,000, never more, so the loss is measured against that amount.\n\n**$25,000.** This is the answer. $50,000 - $10,000 - $15,000 = $25,000 of basis has nowhere to go, because inventory cannot take more than the partnership's basis in it. Jordan recognizes that $25,000 as a capital loss.\n\n**$40,000.** This leaves out the inventory: $50,000 - $10,000. Jordan takes the inventory with a $15,000 basis, which uses up that much of his outside basis.\n\nHad Jordan also received a parcel of land, the land would have absorbed the remaining $25,000 of basis, and he would have recognized no loss.",
+      "followups": [
+        "What basis does Jordan take in the inventory?",
+        "Could Jordan have a gain on this liquidation?",
+        "What if Jordan had received $60,000 of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a partner can recognize a loss on a liquidating distribution.\n\nThe idea: a liquidating distribution ends the partner's interest, so all of his outside basis has to go somewhere. Normally it moves into the assets he receives, and no loss is recognized. But some assets have a cap on the basis they can take. If the partner receives only those, the leftover basis cannot move, and it becomes a loss.\n\nThe rule, in order:\n\n1. Cash reduces outside basis first.\n2. Unrealized receivables and inventory take the partnership's basis in them, never more.\n3. Any other property absorbs whatever basis remains.\n4. A loss is recognized only if the partner receives nothing but cash, unrealized receivables, and inventory, and their total is less than his outside basis.\n\nFor Jordan:\n\n| Step | Basis left |\n|---|---:|\n| Outside basis before the distribution | $50,000 |\n| Cash received | (10,000) |\n| Inventory, at the partnership's $15,000 basis | (15,000) |\n| Remaining basis, recognized as a capital loss | $25,000 |\n\nThe inventory's $18,000 fair market value does not matter. Had Jordan also received land, it would have taken the $25,000, and he would have had no loss. That is why the answer is $25,000. See [Liquidating distributions](/reg/taxation-of-entities/general-partnership#liquidating-distributions).",
+      "followups": [
+        "How does a current distribution of inventory differ?",
+        "What if Kodiak had liabilities that Jordan shared?",
+        "Why does receiving land change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00711.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the distribution.** It is liquidating, and Jordan receives only cash and inventory, the kind of distribution in which a loss is possible.\n2. **Apply the cash.** $50,000 - $10,000 = $40,000 of basis left.\n3. **Give the inventory the partnership's basis.** Inventory takes $15,000, never more, whatever its $18,000 value: $40,000 - $15,000 = $25,000.\n4. **Recognize the leftover basis as a loss.** No other property is left to absorb the $25,000, so Jordan recognizes a $25,000 capital loss.\n\nOn the exam, before computing a liquidation loss, check the list of what was distributed. One piece of other property, such as land or equipment, absorbs the leftover basis and eliminates the loss.",
+      "followups": [
+        "What if Jordan also received equipment with a $5,000 basis?",
+        "What if Jordan's outside basis had been $25,000?",
+        "What if the inventory's value had fallen to $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00711.mcq-explain-choices": 1,
+    "MCQ-REG-00711.mcq-concept": 1,
+    "MCQ-REG-00711.mcq-steps": 1
+  }
+}

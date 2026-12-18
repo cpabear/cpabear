@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01095",
+  "hash": "51789aac3ca6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is updating its understanding of the entity's internal control. An AU-C 930 review rests on an understanding of the entity and its environment, including its internal control, largely carried over from the annual audit and updated for changes. A review of financial statements under the SSARSs does not require the accountant to understand internal control.\n\n**Performing analytical procedures on the financial information.** Analytical procedures are core procedures in both kinds of review, so this is not a difference.\n\n**Inquiring of management about accounting principles and practices.** Inquiries of management are required under both AU-C 930 and the SSARSs.\n\n**Updating its understanding of the entity's internal control.** This is the answer. Honeycomb & Hollow, as Kodiak's auditor, uses its understanding of internal control over annual and interim financial reporting to identify the kinds of misstatements that could occur and to choose its procedures. The other firm, which does not audit its client, reviews under the SSARSs without that requirement.\n\n**Obtaining written representations from management.** Both standards require written representations from management.",
+      "followups": [
+        "How does the auditor use its understanding of internal control?",
+        "Why can't the other firm use AU-C 930?",
+        "Does either review include tests of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what sets an interim review by the entity's auditor apart from a review by an accountant who is not the auditor. On the surface they look alike: both ask questions, analyze numbers, and get written representations. The difference is the foundation underneath.\n\nAn AU-C 930 review is performed by the entity's auditor, and it rests on an understanding of the entity and its environment, including its internal control over both annual and interim financial reporting. That understanding is largely carried over from the annual audit and updated for changes. The auditor uses it to identify the kinds of misstatements that could occur and to choose its review procedures. A review of financial statements under the SSARSs also uses analytical procedures, inquiries, and written representations, but the accountant is not required to obtain an understanding of internal control.\n\n| Requirement | AU-C 930 review by the auditor | SSARS review |\n|---|---|---|\n| Analytical procedures | Yes | Yes |\n| Inquiries of management | Yes | Yes |\n| Written representations | Yes | Yes |\n| Understanding of internal control | Yes, updated from the audit | Not required |\n\nSo updating its understanding of Kodiak's internal control is the requirement Honeycomb & Hollow's review has and the other firm's review does not. See [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
+      "followups": [
+        "Which internal control does the AU-C 930 review cover?",
+        "What does the auditor update the understanding for?",
+        "Why does AU-C 930 apply only to the entity's auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01095.mcq-explain-choices": 1,
+    "MCQ-AUD-01095.mcq-concept": 1,
+    "MCQ-AUD-01095.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00942",
+  "hash": "ccf32efe6f72",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00942.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300,000; $42,200,000. The capital asset note rolls each class forward, and a finished project moves from construction in progress to the class it belongs to.\n\n**$3,300,000; $39,000,000.** This removes the fire station from construction in progress but never adds it to buildings: $40,000,000 - $1,000,000 = $39,000,000. A completed project moves from one class to the other, so the $3,200,000 decrease in construction in progress is matched by a $3,200,000 increase in buildings.\n\n**$3,300,000; $40,700,000.** This also removes the building held for sale: $40,000,000 + $3,200,000 - $1,000,000 - $1,500,000 = $40,700,000. Under GASB 104, a capital asset held for sale stays in its major class; the note discloses its historical cost and accumulated depreciation separately.\n\n**$3,300,000; $42,200,000.** This is the answer. Construction in progress: $4,000,000 + $2,500,000 - $3,200,000 = $3,300,000. Buildings: $40,000,000 + $3,200,000 - $1,000,000 = $42,200,000.\n\n**$6,500,000; $39,000,000.** This leaves the finished fire station in construction in progress, $4,000,000 + $2,500,000 = $6,500,000, and so never adds it to buildings. Once a project is placed in service, its cost is reclassified to the asset class it belongs to.",
+      "followups": [
+        "What does GASB 104 require for assets held for sale?",
+        "How does accumulated depreciation change for the building sold?",
+        "What if the sale were not probable within one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00942.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **rollforward** at the heart of the capital asset note, and two rules about what moves between classes.\n\nThe idea: the note shows, for each major class, where the year started, what came in, what went out, and where it ended. A finished project is not new spending; it is the same cost moving from construction in progress to its permanent class. An asset the government plans to sell is still its asset, so it stays put.\n\nThe rule: the capital asset note presents the beginning balance, increases, decreases, and ending balance for each major class, with land and construction in progress shown separately because they are not depreciated. Under **GASB 104**, an asset is held for sale if the government has decided to sell it and the sale is probable within one year of the statement date. It stays in its major class, and the note discloses its historical cost and accumulated depreciation by class.\n\n| | Construction in progress | Buildings |\n|---|--:|--:|\n| Beginning | $4,000,000 | $40,000,000 |\n| Increase: construction costs | 2,500,000 | |\n| Increase: fire station placed in service | | 3,200,000 |\n| Decrease: fire station placed in service | (3,200,000) | |\n| Decrease: building sold | | (1,000,000) |\n| Ending | $3,300,000 | $42,200,000 |\n\nThe $1,500,000 building held for sale is still in the $42,200,000. See [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
+      "followups": [
+        "What else does the capital asset note report by function?",
+        "Would a leased building go in the buildings class?",
+        "Why are land and construction in progress shown separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00942.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll construction in progress forward.** Start at $4,000,000, add the year's $2,500,000 of construction costs, and subtract the $3,200,000 fire station placed in service: $4,000,000 + $2,500,000 - $3,200,000 = $3,300,000.\n2. **Move the fire station into buildings.** The $3,200,000 that left construction in progress is an increase in buildings.\n3. **Remove the building sold.** Its $1,000,000 cost is a decrease in buildings.\n4. **Leave the building held for sale where it is.** Under GASB 104 it stays in its major class; its cost and accumulated depreciation are disclosed separately.\n5. **Roll buildings forward.** $40,000,000 + $3,200,000 - $1,000,000 = $42,200,000.\n\nThe answer is $3,300,000; $42,200,000.\n\nOn the exam, check that every transfer out of construction in progress shows up as a transfer into another class: the two amounts must match.",
+      "followups": [
+        "What if the fire station were still unfinished at year-end?",
+        "Does the held-for-sale building need a debt disclosure?",
+        "How are this year's construction costs shown in the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00942.mcq-explain-choices": 1,
+    "MCQ-BAR-00942.mcq-concept": 1,
+    "MCQ-BAR-00942.mcq-steps": 1
+  }
+}

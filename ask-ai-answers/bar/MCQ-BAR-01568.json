@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01568",
+  "hash": "148f1bced078",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Remeasurement; net income. A subsidiary in a highly inflationary economy is remeasured as if the reporting currency were its functional currency, whatever the indicators say.\n\n**Remeasurement; net income.** This is the answer. The highly inflationary override replaces the usual judgment about the functional currency. Andean Bear's statements are remeasured into U.S. dollars under the temporal method, and remeasurement gains and losses are reported in net income, like transaction gains and losses.\n\n**Remeasurement; other comprehensive income.** The method is right, but the home is wrong. Only translation adjustments go to OCI. A remeasurement gain or loss goes to net income, because remeasurement restates the books as if they had been kept in dollars all along.\n\n**Translation; net income.** This gets both parts wrong. Translation does not apply here, and even where it does, the translation adjustment goes to OCI and stays out of net income until the subsidiary is sold or liquidated.\n\n**Translation; other comprehensive income.** This is what the indicators alone would give. Andean Bear sells locally at prices set by local competition, buys locally, and borrows locally, all of which point to the local currency. But the economy is highly inflationary, and that override applies whatever the indicators say.\n\n| Situation | Method | Exchange effect |\n|---|---|---|\n| Functional currency is the local currency | Translation (current rate) | OCI |\n| Functional currency is the parent's currency | Remeasurement (temporal) | Net income |\n| Highly inflationary economy | Remeasurement (temporal) | Net income |",
+      "followups": [
+        "Why does high inflation require remeasurement instead of translation?",
+        "Which indicators would point to the U.S. dollar instead?",
+        "Where does a remeasurement loss appear in Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one override in choosing the method: a highly inflationary economy.\n\nNormally, the method follows the functional currency, the currency of the primary economic environment in which the subsidiary operates. Management judges it from indicators: cash flows, sales prices, sales market, expenses, financing, and intercompany transactions. A local functional currency means translation under the current rate method, with the translation adjustment in OCI. The parent's currency as the functional currency means remeasurement under the temporal method, with the gain or loss in net income.\n\nThe override: if the subsidiary operates in a highly inflationary economy, its statements are remeasured as if the reporting currency were its functional currency, whatever the indicators say. In plain English, a currency losing value that fast is not a stable measuring unit, so the books are restated in a stable one, the parent's currency.\n\nApplied here: Andean Bear's indicators all point to its local currency, which would normally mean translation. But cumulative inflation over three years has passed 100%, so the economy is highly inflationary. Andean Bear's statements are remeasured into U.S. dollars, and the remeasurement gain or loss goes to net income.\n\nThe chapter's [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency) section sets out the indicators and the override.",
+      "followups": [
+        "How does translation differ from remeasurement in the statements?",
+        "Can a subsidiary's functional currency be a third currency?",
+        "How is a remeasurement gain different from a translation adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01568.mcq-explain-choices": 1,
+    "MCQ-BAR-01568.mcq-concept": 1
+  }
+}

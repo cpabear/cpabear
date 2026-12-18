@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01101",
+  "hash": "47084594ced2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01101.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 24 shares. A redemption is substantially disproportionate only if the shareholder ends up with less than 50% of the voting stock and less than 80% of his former percentage, both measured against the shares outstanding after the redemption.\n\n**11 shares.** This leaves Alex with 49 shares, fewer than half of the original 100. But redeemed shares are no longer outstanding, so Alex would own 49 of 89 shares, 55.1%, which fails both tests.\n\n**13 shares.** This leaves Alex with 47 shares, fewer than 80% of the 60 he held. The 80% test compares percentages, not share counts: 47 of 87 shares is 54.0%, above both 48% and 50%.\n\n**21 shares.** This passes the 50% test, since 39 of 79 shares is 49.4%, but not the 80% test. Alex's former percentage is 60%, so he must end below 80% × 60% = 48%.\n\n**24 shares.** This is the answer. Alex keeps 36 of 76 shares, 47.4%, which is less than 50% and less than 48%. Redeeming 23 would leave him 37 of 77, 48.1%, just above the 48% line.\n\nA closing note: Casey is unrelated, so no shares are attributed to Alex under §318. If Casey were Alex's child, Alex would be treated as owning all the remaining shares, and no number of shares would pass this test.",
+      "followups": [
+        "What if Casey were Alex's brother?",
+        "How is Alex's gain computed if the test is met?",
+        "What happens to the basis of shares redeemed as a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01101.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the substantially disproportionate redemption test. The idea: a redemption deserves sale treatment only when it really shrinks the shareholder's stake. A shareholder who still controls the corporation, or whose stake barely moves, is in substance receiving a dividend.\n\nThe rule (§302(b)(2)): after the redemption, the shareholder must own less than 50% of the voting power and less than 80% of the percentage owned before. Ownership is measured after the §318 attribution rules and against the shares outstanding after the redemption, since redeemed shares are no longer outstanding. If the test is met, the shareholder has exchange treatment: capital gain or loss after recovering the basis of the shares redeemed. If not, the distribution is a dividend to the extent of E&P.\n\nApplied to Alex: he starts at 60%, so he must end below 48%, which is stricter than the 50% line. Each share redeemed also shrinks the total outstanding, so his percentage falls slowly. At 23 shares redeemed he holds 37 of 77, 48.1%; at 24 he holds 36 of 76, 47.4%. Casey is unrelated, so no attribution applies.\n\nSee [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "followups": [
+        "What if Alex's daughter owned the other 40 shares?",
+        "How does a complete termination differ from this test?",
+        "What does the 1% excise tax on buybacks apply to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01101.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Set the two targets.** Less than 50%, and less than 80% × 60% = 48%. The 48% target is the stricter one.\n2. **Write the percentage after redeeming some shares.** Shares Alex keeps ÷ shares still outstanding: (60 - shares redeemed) ÷ (100 - shares redeemed).\n3. **Try 23 shares.** 37 ÷ 77 = 48.1%. Not below 48%, so it fails.\n4. **Try 24 shares.** 36 ÷ 76 = 47.4%. Below 48% and 50%, so it passes.\n5. **Pick the smallest that passes.** 24 shares.\n\nThe answer is 24 shares. On the exam, divide by the shares outstanding after the redemption, and check the 80% test, which often binds before the 50% test.",
+      "followups": [
+        "What if Alex had owned 40 of the 100 shares?",
+        "What is Alex's gain if his basis is $120,000?",
+        "Why is the 48% test stricter than 50% here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01101.mcq-explain-choices": 2,
+    "MCQ-TCP-01101.mcq-concept": 2,
+    "MCQ-TCP-01101.mcq-steps": 2
+  }
+}

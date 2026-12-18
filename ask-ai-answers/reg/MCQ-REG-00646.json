@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00646",
+  "hash": "3729a52b10e9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00646.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000, all long-term. Ida's basis in the inherited shares is their $50,000 value at her mother's death, so the sale is a $6,000 loss, long-term because inherited property is always long-term.\n\n**$0.** This uses her mother's $8,000 basis, which turns the sale into a $44,000 - $8,000 = $36,000 gain and leaves no loss to carry. Carrying over the donor's basis is the rule for gifts. Inherited property takes its fair market value at the date of death, $50,000.\n\n**$2,000, of which $1,000 is short-term.** This treats the shares as short-term because Ida held them only from June to September. Short-term would then be $2,000 - $6,000 = a $4,000 loss and long-term the $1,000 carryover, and the $3,000 deduction would use up short-term loss first, leaving $1,000 of each. But inherited property is long-term however briefly the heir holds it.\n\n**$2,000, all long-term.** This is the answer. Long-term: the $6,000 loss plus the $1,000 carryover, a $7,000 loss. Short-term: a $2,000 gain. Offsetting them leaves a $5,000 net capital loss, long-term in character because the short-term group ended with a gain. Ida deducts $3,000 in 2026 and carries $5,000 - $3,000 = $2,000 to 2027.\n\n**$5,000, all long-term.** This is the net capital loss before the annual deduction. Ida deducts $3,000 of it against ordinary income in 2026, and only the rest carries forward.\n\nThe mother's $8,000 cost is there to distract. Once she died, the date-of-death value replaced it.",
+      "followups": [
+        "What if Ida had received the shares as a gift?",
+        "What if Ida had sold the shares for $55,000?",
+        "How does the $2,000 carryover enter Ida's 2027 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00646.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the basis and holding period of inherited property, and the capital loss carryover.\n\nIn plain English, an heir starts fresh. Inherited property takes a basis equal to its fair market value at the date of death, not what the decedent paid, and it counts as held long-term no matter how soon the heir sells it. A drop in value after the death is a real loss to the heir.\n\n| Item | Rule | Ida |\n|---|---|---|\n| Basis | Fair market value at the date of death | $50,000, not the $8,000 cost |\n| Holding period | Always long-term | Long-term, though held three months |\n| Gain or loss | Amount realized less basis | $44,000 - $50,000 = $6,000 loss |\n\nThen the capital loss rules run as usual. Long-term: the $6,000 loss plus the $1,000 long-term carryover, a $7,000 loss. Short-term: the $2,000 gain. Net capital loss: $5,000, long-term because the short-term group ended with a gain. Ida deducts $3,000 and carries $2,000 forward, all long-term.\n\nThe answer is $2,000, all long-term. Each wrong choice breaks one link in the chain: the decedent's basis, a short-term holding period, or skipping the $3,000 deduction.",
+      "followups": [
+        "Would a sale at $50,000 produce any gain or loss?",
+        "What if the shares were worth less than $8,000 at death?",
+        "Why does the short-term gain not stay short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00646.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Ida's basis.** Inherited property takes its fair market value at death: $50,000. Her mother's $8,000 cost does not matter.\n2. **Compute the result on the shares.** $44,000 - $50,000 = a $6,000 loss.\n3. **Classify it.** Inherited property is always long-term, so the three months Ida held the shares do not matter.\n4. **Net the long-term group.** $6,000 loss + $1,000 long-term carryover = a $7,000 loss.\n5. **Net the short-term group.** A $2,000 gain.\n6. **Offset the groups.** $7,000 - $2,000 = a $5,000 net capital loss, long-term in character.\n7. **Deduct the limit and carry the rest.** Ida files single, so she deducts $3,000, and $5,000 - $3,000 = $2,000 carries to 2027, all long-term.\n\nThe answer is $2,000, all long-term.\n\nOn the exam, when a question mentions a death, find the date-of-death value first. It sets the heir's basis, and the inheritance itself makes the holding period long-term.",
+      "followups": [
+        "What if Ida's short-term gain had been $8,000?",
+        "What if the 2025 carryover had been short-term?",
+        "What if Ida's mother had paid $60,000 for the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00646.mcq-explain-choices": 1,
+    "MCQ-REG-00646.mcq-concept": 1,
+    "MCQ-REG-00646.mcq-steps": 1
+  }
+}

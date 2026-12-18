@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00512",
+  "hash": "d683c397d32d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,650. Start-up costs and organizational costs are figured separately, each with its own $5,000 deduction and $50,000 threshold, and both are amortized for the 9 months from April through December. The stock commissions are never deducted.\n\n**$3,200.** This deducts only the start-up costs. The $14,000 of legal and state fees to incorporate are organizational costs, which a corporation deducts and amortizes under the same rule as start-up costs; only the commissions to sell stock are not deductible.\n\n**$3,425.** This lumps the two categories together under one limit: $14,000 + $54,500 = $68,500 exceeds $50,000 by $18,500, which wipes out the $5,000, and $68,500 / 180 × 9 = $3,425. Each category has its own $5,000 and its own $50,000 threshold.\n\n**$8,175.** This denies the whole $5,000 start-up deduction because the costs exceed $50,000, amortizing all $54,500: $54,500 / 180 × 9 = $2,725, plus $5,450 of organizational costs. The $5,000 is reduced only by the $4,500 excess, leaving $500.\n\n**$8,650.** This is the answer. Start-up costs: $5,000 - $4,500 = $500 deducted, and ($54,500 - $500) / 180 = $300 a month × 9 = $2,700, for $3,200. Organizational costs: the full $5,000, plus ($14,000 - $5,000) / 180 = $50 a month × 9 = $450, for $5,450. Total: $3,200 + $5,450 = $8,650.\n\nThe $9,000 of commissions to sell stock is there to tempt you to add it in. It reduces the capital Polar raised and is never deducted or amortized.",
+      "followups": [
+        "What if start-up costs were $55,000 or more?",
+        "What is Polar's deduction for these costs in 2027?",
+        "How would a partnership treat its selling commissions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deduction for a new corporation's organizational and start-up costs, and the rule that the two categories are figured separately.\n\n**Organizational costs** create the entity: legal fees for the charter and state incorporation fees (§248 for a corporation). **Start-up costs** prepare the business to open: market studies and training employees before opening (§195). For each category on its own:\n\n1. Deduct up to $5,000 in the year the business begins.\n2. Reduce that $5,000 dollar for dollar by the category's costs above $50,000.\n3. Amortize the rest ratably over 180 months, starting with the month the business begins.\n\nCosts of issuing stock are neither: they reduce the capital raised and are never deducted.\n\n| Polar Inc., April 1, 2026 | Start-up costs | Organizational costs |\n|---|---:|---:|\n| Costs | $54,500 | $14,000 |\n| Immediate deduction | $5,000 - $4,500 = $500 | $5,000 |\n| Amortized over 180 months | $54,000 | $9,000 |\n| Monthly amortization | $300 | $50 |\n| April through December, 9 months | $2,700 | $450 |\n| 2026 deduction | $3,200 | $5,450 |\n\nAdded together, $3,200 + $5,450 = $8,650. Lumping the two together would push them over the $50,000 threshold and lose most of the immediate deduction, which is why keeping them apart matters. See [Organizational, Start-Up, and Syndication Costs](/tcp/entity-tax-planning/formation-and-liquidation#organizational-start-up-and-syndication-costs).",
+      "followups": [
+        "When does amortization start for these costs?",
+        "Does a partnership figure organizational costs the same way?",
+        "What kinds of costs count as start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Legal and state fees to incorporate: $14,000 organizational. Market studies and training: $54,500 start-up. Commissions to sell stock: $9,000, never deducted.\n2. **Start-up costs, immediate deduction.** $54,500 - $50,000 = $4,500 over the threshold, so $5,000 - $4,500 = $500.\n3. **Start-up costs, amortization.** ($54,500 - $500) / 180 = $300 a month. April through December is 9 months: $300 × 9 = $2,700. Start-up total: $500 + $2,700 = $3,200.\n4. **Organizational costs, immediate deduction.** $14,000 is under $50,000, so the full $5,000.\n5. **Organizational costs, amortization.** ($14,000 - $5,000) / 180 = $50 a month × 9 = $450. Organizational total: $5,000 + $450 = $5,450.\n6. **Add the two.** $3,200 + $5,450 = $8,650.\n\nAnswer: $8,650.\n\nOn the exam, set up two columns, one per category, and run the full rule down each. The threshold reduction and the amortization are figured on each category's own costs.",
+      "followups": [
+        "What if Polar began business on October 1?",
+        "What if organizational costs were $52,000?",
+        "How much amortization remains after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00512.mcq-explain-choices": 1,
+    "MCQ-TCP-00512.mcq-concept": 1,
+    "MCQ-TCP-00512.mcq-steps": 1
+  }
+}

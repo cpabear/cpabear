@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00389",
+  "hash": "fb39252ab433",
+  "answers": [
+    {
+      "id": "MCQ-REG-00389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $98,500: the $95,000 salary, the $3,000 moving reimbursement, and the $500 of dependent care assistance above the $7,500 exclusion. The health insurance and the group-term life coverage are fully excluded.\n\n**$95,500.** This excludes the moving reimbursement: $95,000 + $500. OBBBA permanently ended the exclusion for moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees, and Iris is neither.\n\n**$98,000.** This excludes all $8,000 of dependent care assistance: $95,000 + $3,000. The exclusion is $7,500 starting in 2026, so $8,000 - $7,500 = $500 is income.\n\n**$98,500.** This is the answer. $95,000 + $3,000 + $500 = $98,500. The $14,000 of health insurance premiums is excluded under §106, and the $300 cost of $50,000 of group-term life coverage is within the §79 exclusion.\n\n**$101,000.** This uses the old $5,000 dependent care limit, so $8,000 - $5,000 = $3,000 is included: $95,000 + $3,000 + $3,000. OBBBA raised the limit to $7,500 starting in 2026.\n\nNo choice includes the health insurance or the life insurance. Those lines test whether a candidate knows they are fully excluded.",
+      "followups": [
+        "What would change if Iris were in the Armed Forces?",
+        "What if her life insurance coverage were $150,000?",
+        "What is the dependent care limit for married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the starting rule for fringe benefits: a benefit is taxable compensation unless a specific section excludes it, and some exclusions have dollar limits.\n\nEach of Iris's benefits gets its own test:\n\n| Benefit | Rule | Included |\n|---|---|---:|\n| Health insurance premiums, $14,000 | Fully excluded (§106) | $0 |\n| Group-term life, $50,000 of coverage | Cost of the first $50,000 excluded (§79) | 0 |\n| Dependent care assistance, $8,000 | Excluded up to $7,500 starting in 2026 (§129) | 500 |\n| Moving reimbursement, $3,000 | No exclusion outside the Armed Forces and the intelligence community | 3,000 |\n\nTwo OBBBA changes drive the answer. The dependent care exclusion rose from $5,000 to $7,500 starting in 2026, so only the excess over $7,500 is income. And the exclusion for moving expense reimbursements ended permanently, except for members of the Armed Forces and certain intelligence-community employees.\n\nGross income is $95,000 + $500 + $3,000 = $98,500. See [Fringe Benefits](/reg/taxation-of-individuals/gross-income#fringe-benefits).",
+      "followups": [
+        "Are bicycle commuting reimbursements still excluded?",
+        "Which fringe benefits have no dollar limit?",
+        "How much transit and parking can an employer provide tax free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with salary.** $95,000.\n2. **Health insurance.** Employer-paid premiums are fully excluded under §106: add $0.\n3. **Group-term life.** The cost of the first $50,000 of coverage is excluded under §79, and Iris has exactly $50,000, so the $300 cost is excluded: add $0.\n4. **Dependent care assistance.** Excluded up to $7,500 starting in 2026: $8,000 - $7,500 = $500 included.\n5. **Moving reimbursement.** OBBBA ended this exclusion except for members of the Armed Forces and certain intelligence-community employees, and Iris is neither: add $3,000.\n6. **Add.** $95,000 + $500 + $3,000 = $98,500.\n\nOn the exam, check the year: the dependent care limit is $7,500 starting in 2026, and $5,000 before that.",
+      "followups": [
+        "What if Polar paid $7,000 of dependent care instead?",
+        "How is life insurance coverage above $50,000 valued?",
+        "Do employer student loan payments count as educational assistance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00389.mcq-explain-choices": 1,
+    "MCQ-REG-00389.mcq-concept": 1,
+    "MCQ-REG-00389.mcq-steps": 1
+  }
+}

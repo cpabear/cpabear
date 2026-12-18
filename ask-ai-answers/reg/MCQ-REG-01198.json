@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01198",
+  "hash": "3e8a056f637a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,500. Nondeductible contributions give a traditional IRA owner basis, and every distribution carries out a share of it, in the ratio of total basis to the year-end value of all traditional, SEP, and SIMPLE IRAs plus the year's distributions. The basis not used carries forward on Form 8606.\n\n**$2,000.** This recovers basis first, so the whole $10,000 comes out tax free and $12,000 - $10,000 = $2,000 is left. Contributions-first ordering is the rule for Roth IRAs, not for traditional IRAs.\n\n**$9,600.** This puts only the Kodiak Bank IRA in the ratio: $12,000 ÷ ($40,000 + $10,000) = 24%, so $2,400 of basis is used and $9,600 is left. All of Ivy's traditional, SEP, and SIMPLE IRAs count as one, wherever they are held, so the SEP IRA belongs in the denominator.\n\n**$10,500.** This is the answer. The denominator is $40,000 + $30,000 + $10,000 = $80,000, and $12,000 ÷ $80,000 = 15%. The nontaxable part is 15% × $10,000 = $1,500, so $12,000 - $1,500 = $10,500 carries forward.\n\n**$12,000.** This uses none of the basis, as if the whole $10,000 were taxable. That is what a draft produces when it copies a box 2a showing the whole distribution as taxable: it taxes part of Ivy's own after-tax money and leaves the basis untouched.\n\nOf the $10,000 distribution, $8,500 is taxable. Because Ivy is 64, no 10% additional tax applies.",
+      "followups": [
+        "Why is the $10,000 distribution added to the denominator?",
+        "How would a Roth conversion change the computation?",
+        "What if Ivy's SEP IRA were a Roth IRA instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the pro rata rule for distributions from traditional IRAs that hold basis, and how Form 8606 tracks that basis from year to year.\n\nA taxpayer who makes nondeductible contributions to a traditional IRA has basis: money that was already taxed. Basis does not come out first. Each distribution is partly a tax-free return of basis and partly taxable, in the ratio of total basis to the combined value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs, wherever they are held. The nontaxable part is the distribution times total basis, divided by the year-end value of all the IRAs plus the year's distributions. The distributions are added back because they left the accounts before year-end. Form 8606 computes the split and carries the unused basis to the next year.\n\nTwo review errors are common: copying a box 2a that shows the whole distribution as taxable, and leaving the other IRAs out of the ratio.\n\nApplied to Ivy: her IRAs are worth $40,000 + $30,000 = $70,000 at year-end, plus the $10,000 distributed, for $80,000. Her $12,000 of basis is 15% of that, so $1,500 of the distribution is tax free and $8,500 is taxable. Form 8606 carries $12,000 - $1,500 = $10,500 of basis to 2027.\n\nSee [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "followups": [
+        "Does a Roth IRA follow the same pro rata rule?",
+        "What happens to Ivy's basis if she empties every IRA?",
+        "Why does the SEP IRA count in the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the IRA values at year-end.** Kodiak Bank IRA $40,000 + Sun Bear SEP IRA $30,000 = $70,000.\n2. **Add back the distribution.** $70,000 + $10,000 = $80,000.\n3. **Compute the basis ratio.** $12,000 ÷ $80,000 = 15%.\n4. **Find the nontaxable part.** 15% × $10,000 = $1,500, so $10,000 - $1,500 = $8,500 is taxable.\n5. **Carry the rest forward.** $12,000 - $1,500 = $10,500.\n\nThe basis carried to 2027 is $10,500. On the exam, list every traditional, SEP, and SIMPLE IRA before building the ratio, not just the one that paid.",
+      "followups": [
+        "What if Ivy made a nondeductible contribution for 2026?",
+        "What if Ivy also converted $5,000 to a Roth IRA?",
+        "Where does the taxable amount go on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01198.mcq-explain-choices": 1,
+    "MCQ-REG-01198.mcq-concept": 1,
+    "MCQ-REG-01198.mcq-steps": 1
+  }
+}

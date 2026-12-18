@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00453",
+  "hash": "5a4754751a86",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is prompt injection. The attacker hid instructions in the input the AI assistant reads, white-font text in an email, so that the assistant would take an action it should not.\n\n**Data poisoning.** Data poisoning corrupts the data a model learns from. The attacker did not touch the assistant's training data. The instructions were hidden in an incoming email the assistant was processing.\n\n**Deepfake impersonation.** Deepfakes are AI-generated audio or video of a trusted person, such as the CFO, used to approve a payment or reset a password. No one's voice or image was faked here; the attack is plain text.\n\n**Prompt injection.** This is the answer. Prompt injection hides instructions in content an AI tool processes, such as an email, a web page, or a document, in the hope that the tool will obey them. Here the hidden text told the assistant to put the attacker's bank account number in its next draft payment record.\n\n**Spear phishing.** Spear phishing tricks a particular person into acting. This email is aimed at the AI assistant, not the clerk: the instructions are in white font that a human reader would never see.\n\nThe email's look as a routine invoice question is camouflage for any human who glances at it; the real audience is the assistant. The defenses are the familiar ones applied with less trust in the tool's output: limit what the tool can do on its own, treat its drafts as unverified, and keep a human review of any change to payment details, with a call-back to the vendor at a number already on file.",
+      "followups": [
+        "How would data poisoning attack an AI assistant?",
+        "Why should AI drafts of payment changes be verified?",
+        "How has AI changed phishing attacks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the new threats that come with AI tools, and the difference between prompt injection and data poisoning.\n\nThe chapter's point about AI is that it changes the threat landscape in two ways. Attackers use it, to write fluent phishing at scale, clone voices and fake video, and speed up reconnaissance and malware development. And organizations that adopt AI tools add new targets:\n\n| Threat | What the attacker corrupts |\n|---|---|\n| Prompt injection | The input the AI tool reads, by hiding instructions in it |\n| Data poisoning | The data the model learns from |\n\nPrompt injection works because an AI tool that reads content may treat instructions inside that content as instructions to follow. An email, a web page, or a document can carry them, and they can be hidden from human readers.\n\nBear's assistant reads incoming vendor emails and drafts payment records for a clerk to review. The attacker's email looked like a routine invoice question but contained white-font text, invisible to a person, telling the assistant to swap in the attacker's bank account in its next draft. The instructions sit in the input, not the training data, and they target the tool, not a person, so this is prompt injection rather than data poisoning or spear phishing.\n\nThe defenses are mostly familiar, applied with less trust in what the tool produces: limit what it can do on its own, treat its drafts as unverified, and keep human review of any change to payment details, with a call-back to the vendor at a number already on file. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "followups": [
+        "How do deepfakes change business email compromise?",
+        "Why is a call-back still needed with AI tools?",
+        "What makes the threat landscape change over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00453.mcq-explain-choices": 1,
+    "MCQ-ISC-00453.mcq-concept": 1,
+    "MCQ-ISC-00453.mcq-remember": 1
+  }
+}

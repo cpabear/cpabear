@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00383",
+  "hash": "b5475c55706c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $0. The loss and the counterclaim are judged separately: the probable loss is accrued at the best estimate, and the probable counterclaim, a gain contingency, is not recognized.\n\n**$250,000; $0.** This nets the counterclaim against the loss: $400,000 - $150,000 = $250,000. The counterclaim is a gain contingency, so it is not recognized at all, and an unrecognized item leaves nothing to offset against the liability.\n\n**$300,000; $0.** This accrues the minimum of the $300,000 to $600,000 range. The minimum is used only when no amount in the range is a better estimate than any other. Counsel names $400,000 as most likely.\n\n**$400,000; $0.** This is the answer. Bear accrues counsel's $400,000 best estimate and discloses a reasonably possible additional loss of up to $600,000 - $400,000 = $200,000. The counterclaim is a probable gain contingency, which Bear may disclose but does not recognize until it is realized.\n\n**$400,000; $150,000.** The liability is right, but this recognizes the counterclaim because it is probable. A gain contingency is never accrued, however likely, even when it involves the same party as the loss.\n\nThat neither matter is insured only rules out an insurance receivable.",
+      "followups": [
+        "What if the distributor settled the counterclaim before year-end?",
+        "Why doesn't the same counterparty allow offsetting here?",
+        "How should Bear word its note on the counterclaim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules and checks that the same counterparty does not blur them.\n\n**The loss.** A loss contingency is accrued when it is probable and reasonably estimable. With a range, the accrual is the best estimate when one amount is better than any other, and the minimum only when none is. Counsel names $400,000 as most likely, so Bear accrues $400,000 and discloses up to $200,000 more.\n\n**The counterclaim.** A gain contingency is never accrued, however likely. Bear's $150,000 counterclaim is probable, but it is recognized only when realized, through a final judgment or a settlement. Until then Bear may disclose it, with care not to mislead.\n\n**No netting.** Because the counterclaim is not an asset on the books, there is nothing to set against the liability. The asymmetry applies to each matter on its own, even though both involve the same distributor.\n\n| Matter | Likelihood | Recognized |\n|---|---|---|\n| Distributor's suit against Bear | Probable loss, best estimate $400,000 | $400,000 liability |\n| Bear's counterclaim | Probable gain of $150,000 | $0 |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nSo Bear reports a $400,000 litigation liability and no receivable for the counterclaim. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "followups": [
+        "Why are probable gains and probable losses treated differently?",
+        "What would Bear accrue with no most likely amount?",
+        "When would the counterclaim finally be recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00383.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the loss.** The loss is probable, and counsel names $400,000 as the most likely amount in the $300,000 to $600,000 range. Accrue the best estimate: $400,000.\n2. **Measure the counterclaim.** It is a gain contingency. However probable, it is not recognized until realized. Receivable: $0.\n3. **Check for offsetting.** With no counterclaim receivable on the books, nothing can be netted against the liability. It stays at $400,000.\n4. **Check for insurance.** Neither matter is insured, so there is no other receivable.\n5. **Note the disclosures.** A reasonably possible additional loss of up to $600,000 - $400,000 = $200,000, and the counterclaim, described with care.\n6. **Answer in the order asked.** $400,000; $0.\n\nOn the exam, treat each lawsuit in a pair on its own: run the loss through the loss rules and the gain through the gain rules, even when the same two parties are involved.",
+      "followups": [
+        "What if Bear's insurer covered the distributor's suit?",
+        "What if the counterclaim were only reasonably possible?",
+        "What if the distributor paid the counterclaim in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00383.mcq-explain-choices": 1,
+    "MCQ-FAR-00383.mcq-concept": 1,
+    "MCQ-FAR-00383.mcq-steps": 1
+  }
+}

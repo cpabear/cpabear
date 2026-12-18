@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00096",
+  "hash": "38ad12ad8e96",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $114,000. Salary reductions for an HSA or a health FSA through a cafeteria plan escape both income tax and FICA, but a pretax 401(k) deferral escapes only income tax: $120,000 - $4,000 - $2,000 = $114,000.\n\n**$94,000.** This also subtracts the 401(k) deferral: $114,000 - $20,000. That gives wages for income tax. Pretax 401(k) deferrals are still subject to Social Security and Medicare tax.\n\n**$100,000.** This subtracts only the 401(k) deferral: $120,000 - $20,000. That reverses the rule: the cafeteria plan contributions escape FICA, and the 401(k) deferral does not.\n\n**$114,000.** This is the answer. Start with the $120,000 salary, subtract the $4,000 HSA and $2,000 FSA salary reductions, and leave the $20,000 deferral in.\n\n**$120,000.** This excludes nothing. HSA and health FSA salary reductions through a cafeteria plan are not subject to FICA.\n\nThis is how the Bruins' case reaches Drew's $154,000 of Medicare wages from a $160,000 salary: only his $6,000 of payroll HSA contributions come out.",
+      "followups": [
+        "Why does a payroll HSA contribution beat a direct one?",
+        "Which of Drew's reductions lower his Medicare wages?",
+        "Do Roth 401(k) contributions reduce any wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which payroll reductions lower which wage base. One salary can produce two different wage figures: wages for income tax and wages for FICA (Social Security and Medicare).\n\n| Salary reduction | Income tax wages | FICA wages |\n|---|---|---|\n| Pretax 401(k) deferral | Reduced | Not reduced |\n| HSA contribution through a cafeteria plan | Reduced | Reduced |\n| Health FSA contribution through a cafeteria plan | Reduced | Reduced |\n\nThe law treats the two kinds differently: elective deferrals to a 401(k) are excluded from income but remain FICA wages, while qualified benefits paid through a cafeteria plan are excluded from both. That is why the chapter notes that a payroll HSA contribution saves more than one made directly: it also escapes FICA.\n\nFor Sasha:\n\n- Medicare wages: $120,000 - $4,000 - $2,000 = $114,000.\n- Income tax wages: $114,000 - $20,000 = $94,000.\n\nSo the answer is $114,000. The Bruins' case works the same way: Drew's $160,000 salary less $6,000 of payroll HSA contributions gives $154,000 of Medicare wages, and his $24,500 of deferrals come out only of his taxable wages, $129,500. See [The Facts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
+      "followups": [
+        "Why do Medicare wages matter for the Additional Medicare Tax?",
+        "Does an HSA contribution made directly escape FICA?",
+        "How much FICA does Sasha's HSA reduction save?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00096.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the salary.** $120,000.\n2. **Sort the reductions.** HSA and health FSA through the cafeteria plan: excluded from FICA wages. 401(k) deferral: still FICA wages.\n3. **Subtract the cafeteria plan amounts.** $120,000 - $4,000 - $2,000 = $114,000.\n4. **Leave the 401(k) in.** Medicare wages stay $114,000.\n5. **Check the other figure.** Income tax wages would be $114,000 - $20,000 = $94,000, which is the trap in the choices.\n\nAnswer: $114,000.\n\nWhen a stem asks for Medicare or Social Security wages, the 401(k) deferral stays in; when it asks for taxable wages, it comes out.",
+      "followups": [
+        "What are Sasha's Social Security wages?",
+        "How much Medicare tax does Sasha owe?",
+        "What if Sasha's HSA contribution were made directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00096.mcq-explain-choices": 1,
+    "MCQ-TCP-00096.mcq-concept": 1,
+    "MCQ-TCP-00096.mcq-steps": 1
+  }
+}

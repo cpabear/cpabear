@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00392",
+  "hash": "ceebedb6a07d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The required order puts increases first, then distributions, then losses, so the distribution is tested against $8,000 of stock basis before the loss touches it.\n\n**$0.** This lets the part of the distribution that exceeds stock basis reduce debt basis instead: $12,000 - $8,000 = $4,000 taken out of the $20,000 debt basis, with no gain. Distributions reduce only stock basis. Any excess over stock basis is capital gain, even when debt basis remains.\n\n**$4,000.** This is the answer. Stock basis is $5,000 + $3,000 of tax-exempt interest = $8,000 before the distribution. The $12,000 distribution exceeds it by $12,000 - $8,000 = $4,000, which is capital gain, and stock basis ends at zero. The $10,000 loss then reduces debt basis from $20,000 to $10,000, so Sam deducts all of it.\n\n**$7,000.** This leaves out the tax-exempt interest: $12,000 - $5,000 = $7,000. Tax-exempt income increases stock basis at the first step, along with taxable income, so it shelters $3,000 of the distribution.\n\n**$12,000.** This is the staff's draft. It applies the loss first: $8,000 of stock basis absorbs $8,000 of the loss, the other $2,000 reduces debt basis to $18,000, and the whole $12,000 distribution then meets zero stock basis. Distributions reduce basis before losses do.\n\nThe draft's error costs Sam twice: it overstates the gain by $12,000 - $4,000 = $8,000, and it leaves debt basis at $18,000 instead of $10,000, which overstates the basis available for later losses.",
+      "followups": [
+        "What if Grizzly later repaid the $20,000 note?",
+        "Why can't a distribution reduce debt basis?",
+        "Can Sam elect to take losses before distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the adjustments to an S corporation shareholder's stock basis. Basis never goes below zero, so when the year's decreases exceed what basis can absorb, the order decides which item gets the basis: the distribution, which would otherwise be taxed, or the loss, which would otherwise be suspended.\n\nThe regulations fix the order, and Form 7203 follows it:\n\n| Step | Adjustment | Sam's 2026 |\n|---|---|---:|\n| | Beginning stock basis | $5,000 |\n| 1 | Increases, including tax-exempt income | 3,000 |\n| 2 | Nondividend distributions | (12,000) |\n| 3 | Nondeductible expenses | 0 |\n| 4 | Losses and deductions | (10,000) |\n\nTwo more rules finish the picture. A distribution in excess of stock basis is capital gain, and distributions never reduce debt basis. Losses in excess of stock basis go to debt basis.\n\nApplied to Sam: stock basis is $8,000 when the $12,000 distribution comes out, so $4,000 is capital gain and stock basis is zero. The $10,000 loss then reduces debt basis from $20,000 to $10,000, and all of it is deductible.\n\nPutting distributions ahead of losses usually favors the shareholder on distributions, since tax-free cash is protected, but it means a loss may find no stock basis left. Here the debt basis rescues the loss, while nothing can rescue the excess distribution. That is why $4,000 is the gain. See [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule).",
+      "followups": [
+        "Where do nondeductible expenses fall in the order?",
+        "How does a net increase restore Sam's debt basis?",
+        "How does the election for nondeductible expenses change the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balances.** Stock basis $5,000; debt basis $20,000.\n2. **Add the increases.** Tax-exempt interest counts: $5,000 + $3,000 = $8,000 of stock basis.\n3. **Apply the distribution next.** $12,000 against $8,000 of stock basis leaves stock basis at zero, and the excess is gain: $12,000 - $8,000 = $4,000. Debt basis does not absorb any of it.\n4. **Apply nondeductible expenses.** There are none.\n5. **Apply the loss last.** Stock basis is zero, so the $10,000 loss reduces debt basis: $20,000 - $10,000 = $10,000. All of the loss is deductible.\n6. **Compare with the draft.** The draft reported $12,000 of gain and left debt basis at $18,000. The corrected gain is $4,000, an $8,000 difference that changes Form 8949, and debt basis drops by another $8,000.\n\nAnswer: $4,000.\n\nOn the exam, when a question says a draft applied the items \"in the wrong order\", rebuild the schedule from the top in the required order rather than adjusting the draft's figures.",
+      "followups": [
+        "How would a $15,000 loss change the result?",
+        "What is Sam's debt basis at year-end?",
+        "Where does the $4,000 gain get reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00392.mcq-explain-choices": 1,
+    "MCQ-TCP-00392.mcq-concept": 1,
+    "MCQ-TCP-00392.mcq-steps": 1
+  }
+}

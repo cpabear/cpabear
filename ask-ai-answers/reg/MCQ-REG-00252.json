@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00252",
+  "hash": "4a52df5bb50c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a store that repairs and sells laptops sells Bear's laptop to an unsuspecting customer. Under the entrusting rule of UCC §2-403, a merchant who deals in goods of the kind can transfer all of the entruster's rights to a buyer in the ordinary course of business, even though the merchant had no right to sell.\n\n**A store that repairs and sells laptops sells Bear's laptop to an unsuspecting customer.** This is the answer. Bear handed its laptop to a store that deals in laptops, which is entrusting, whatever the reason, such as repair. The customer bought in good faith, without knowing the sale violated Bear's rights, so the customer is a buyer in the ordinary course and takes Bear's title. Bear's remedy is against the store.\n\n**A repair shop that does not sell vehicles sells Bear's truck to an unsuspecting buyer.** Entrusting protects only buyers from a merchant that deals in goods of that kind. A shop that repairs trucks but does not sell them cannot pass Bear's title, however innocent its buyer.\n\n**A store that repairs and sells laptops sells Bear's laptop to a customer who knows it is Bear's.** A buyer who knows the sale violates the owner's rights is not a buyer in the ordinary course of business, so the entrusting rule does not protect the customer.\n\n**A thief steals Bear's laptop and sells it to a dealer who buys it in good faith.** A thief has no title and cannot pass any, even to a good-faith buyer. Bear never chose to hand the laptop to anyone, so it can recover the laptop from whoever holds it.",
+      "followups": [
+        "What remedy does Bear have against the laptop store?",
+        "What if a friend who borrowed the laptop sold it?",
+        "What makes someone a buyer in the ordinary course?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests entrusting, one of the two ways a buyer can get better title than its seller had.\n\nThe idea is a choice between two innocent parties. An owner who hands goods to a merchant that sells goods of that kind has created the risk that the merchant will sell them. A customer who buys from that merchant's stock has no way to know the goods were not the merchant's. The UCC puts the loss on the owner, who chose the merchant.\n\nUnder UCC §2-403, the elements are:\n\n| Element | Requirement |\n|---|---|\n| Entrusting | The owner delivers goods to a merchant, for any reason, such as repair |\n| Merchant | Deals in goods of that kind |\n| Buyer in the ordinary course | Buys in good faith, without knowing the sale violates the owner's rights, from the merchant's regular stock |\n| Effect | The buyer takes the entruster's title; the owner's remedy is against the merchant |\n\nEntrusting differs from theft. A thief has no title and cannot pass any, even to a good-faith buyer from a dealer, so the owner can recover stolen goods from whoever holds them.\n\nRun each sale through the elements. Only the laptop store that sells laptops, selling to a customer who knows nothing, meets them all. The truck fails the merchant element, the knowing customer fails the buyer element, and the stolen laptop was never entrusted. See [Entrusting](/reg/business-law/sales-article-of-the-ucc#entrusting).",
+      "followups": [
+        "How does voidable title differ from entrusting?",
+        "Why does the law protect the buyer over the owner here?",
+        "Can Bear recover the laptop from the customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00252.mcq-explain-choices": 1,
+    "MCQ-REG-00252.mcq-concept": 1,
+    "MCQ-REG-00252.mcq-remember": 1
+  }
+}

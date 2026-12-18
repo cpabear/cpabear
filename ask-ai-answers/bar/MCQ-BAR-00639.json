@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00639",
+  "hash": "a77fcfa6ed14",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Neither consolidates Den, since power over it is shared.\" A VIE is consolidated only by a party that has both power and significant economic exposure. Here every decision that most significantly affects Den needs both companies' approval, so neither has the power alone, and Den has no primary beneficiary.\n\n**Each consolidates half of Den's assets and liabilities.** Consolidation is never proportionate. A primary beneficiary consolidates all of a VIE, and here there is no primary beneficiary at all.\n\n**Each consolidates Den, since each has significant exposure.** Exposure, through each company's half of the equity and its guarantee of half the debt, is only half of the test. Power is the other half, and neither company has it on its own. Besides, only one party can be the primary beneficiary, so two companies can never both consolidate the same VIE.\n\n**Each applies the voting interest model to its 50% stake.** Den is a VIE, so the VIE model applies instead of the voting interest model. (Even under the voting interest model, 50% is not more than 50%, so neither would consolidate.)\n\n**Neither consolidates Den, since power over it is shared.** This is the answer. Kodiak and Grizzly are unrelated, and Den's operating plan, capital spending, and hiring of managers, the decisions that most significantly affect its performance, each require the consent of both. Power is shared, no party is the primary beneficiary, and each company accounts for its own interest in Den without consolidating it and makes the disclosures required of a variable interest holder.",
+      "followups": [
+        "What if Kodiak alone approved the capital spending?",
+        "Why can't a VIE have two primary beneficiaries?",
+        "What must Kodiak and Grizzly disclose about Den?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests shared power under the VIE model.\n\nThe idea: consolidation is for the one party that runs a VIE and bears its risks. When two unrelated parties must both say yes before anything important happens, neither one runs it, so neither consolidates.\n\nThe rule: power is **shared** when decisions about the activities that most significantly affect the VIE's economic performance require the consent of each of two or more unrelated parties. No single party then has the power, so no party is the primary beneficiary, and none consolidates. Each accounts for its own interest and makes the disclosures required of a party that holds a variable interest.\n\nShared power is not the same as split power:\n\n| Situation | Who has power | Result |\n|---|---|---|\n| Shared: each key decision needs every party's consent | No one alone | No primary beneficiary; no one consolidates |\n| Split: parties direct different activities | The party directing the activities that most significantly affect performance | That party consolidates, if it also has significant exposure |\n\nDen is the shared case. Its operating plan, capital spending, and hiring of managers are the decisions that matter most, and each needs both Kodiak's and Grizzly's approval. Both companies have significant exposure through their equity and guarantees, but exposure without power does not make a primary beneficiary. So neither consolidates Den. See [When Power Is Shared](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#when-power-is-shared).",
+      "followups": [
+        "What if Grizzly handled only routine administration?",
+        "Do the debt guarantees count as variable interests?",
+        "Is power reassessed if one party gains a deciding vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00639.mcq-explain-choices": 1,
+    "MCQ-BAR-00639.mcq-concept": 1,
+    "MCQ-BAR-00639.mcq-remember": 1
+  }
+}

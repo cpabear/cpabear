@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00950",
+  "hash": "b2072ea91efd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00950.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000; $12,000. When a project is placed in service, its cost moves out of construction in progress into the class it belongs to, and depreciation begins that month. The production line began operating on July 1, so both happen then.\n\n**$120,000; $12,000.** This is the answer. Transferring the line's $240,000 to equipment leaves $360,000 - $240,000 = $120,000 in construction in progress for the warehouse expansion. Depreciation for July through December is $240,000 ÷ 10 × 6/12 = $12,000.\n\n**$120,000; $24,000.** This makes the transfer but takes a full year of depreciation, $240,000 ÷ 10. The line began operating on July 1, and Grizzly depreciates from the month an asset is placed in service, so Year 2 gets six months.\n\n**$360,000; $0.** This leaves the line in construction in progress, as recorded. Nothing in construction in progress is depreciated, but the line has been in use since July 1, so it belongs in equipment and its depreciation began then.\n\n**$360,000; $12,000.** This depreciates the line but leaves its cost in construction in progress. Once an asset is placed in service, its cost is transferred to the class it belongs to.\n\nTwo facts are there to distract. The October 5 final invoice does not matter: depreciation starts when the asset is used, whatever the state of its paperwork. And the $8,000 of capitalized interest stays in the line's cost and moves with it; capitalization simply stopped when the line was ready for use. The entries:\n\n```journal\nDec 31, Year 2\nDr. Equipment[a] 240,000\nCr. Construction in progress[a] 240,000\n```\n\n```journal\nDec 31, Year 2\nDr. Depreciation expense[x] 12,000\nCr. Accumulated depreciation[ca] 12,000\n```",
+      "followups": [
+        "Why does capitalized interest stay in the line's cost?",
+        "How do reviewers spot a project left in CIP?",
+        "What if the line started operating on November 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00950.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the life cycle of construction in progress: it collects costs while an asset is being built, and it empties when the asset is placed in service.\n\n**While building.** Construction in progress holds the costs of an asset under construction, including interest capitalized during construction. Nothing in it is in use, so it is not depreciated.\n\n**At the in-service date.** When the asset is ready and being used, three things happen at once: its cost is transferred to its proper class (here, equipment), depreciation begins that month, and interest capitalization has already ended. The transfer moves cost between classes without changing total cost.\n\nThe date that matters is when the asset began to be used, not when its last invoice was paid. A project left in construction in progress after it is placed in service is easy to miss, because total cost is right; but the cost sits in the wrong class, and depreciation is understated from the in-service date.\n\nFor Grizzly:\n\n| | Construction in progress | Equipment |\n|---|---:|---:|\n| As recorded | $360,000 | |\n| Transfer the production line | (240,000) | 240,000 |\n| Corrected | $120,000 | $240,000 |\n\nDepreciation runs from July: $240,000 ÷ 10 × 6/12 = $12,000. So the answer is $120,000; $12,000. See [Construction in Progress](/far/accounting-basics/reconciling-inventory-ppe-and-payables#construction-in-progress).",
+      "followups": [
+        "Why isn't construction in progress depreciated?",
+        "What evidence shows when a project was placed in service?",
+        "How does the CIP transfer appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00950.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the in-service date.** The line began operating July 1, Year 2. The October 5 invoice date is irrelevant.\n2. **Transfer the line out of construction in progress.** Its full $240,000, including the $8,000 of capitalized interest, moves to equipment.\n3. **Compute ending construction in progress.** $360,000 - $240,000 = $120,000, the warehouse expansion still under construction.\n4. **Count the months of depreciation.** July through December: 6 months.\n5. **Compute depreciation.** $240,000 ÷ 10 × 6/12 = $12,000.\n6. **Answer in the order asked.** Construction in progress first: $120,000; $12,000.\n\nOn the exam, look for the phrase \"began operating\" or \"placed in service.\" That date starts depreciation and ends the asset's time in construction in progress, whatever the invoices say.",
+      "followups": [
+        "What if the line had a 12-year life?",
+        "Would the warehouse expansion's costs be depreciated yet?",
+        "What entry moves the line out of CIP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00950.mcq-explain-choices": 1,
+    "MCQ-FAR-00950.mcq-concept": 1,
+    "MCQ-FAR-00950.mcq-steps": 1
+  }
+}

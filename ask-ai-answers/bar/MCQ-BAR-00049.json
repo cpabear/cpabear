@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00049",
+  "hash": "e323abcc8f9d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that EBITDA overstates Bear's earning power more than Cub's. EBITDA leaves out depreciation, and Bear's trucks wear out at a cost of about $12 million a year.\n\n**EBITDA overstates Bear's earning power more than Cub's.** This is the answer. Bear's operating income is about $20 million - $12 million = $8 million, while Cub's is about $20 million - $2 million = $18 million. Depreciation is a real cost of using up long-lived assets, and Bear's $14 million of capital spending shows the trucks really must be replaced. So Bear's EBITDA sits much further above its sustainable earnings.\n\n**Bear's free cash flow is likely higher than Cub's.** It is likely far lower. With similar EBITDA and similar interest, the big difference in cash is capital spending: Bear spent $14 million and Cub $1 million. That spending, which EBITDA ignores, absorbs most of Bear's cash.\n\n**Bear's operating income is about the same as Cub's.** Equal EBITDA does not mean equal operating income. After depreciation and amortization, Bear's is about $8 million and Cub's about $18 million.\n\n**EBITDA measures both companies' earning power equally well.** EBITDA ignores depreciation, so it flatters a capital-intensive company like Bear far more than one that needs few assets, like Cub. The omission is $12 million for Bear and only $2 million for Cub.\n\nThe similar interest expense is there to rule out financing as an explanation. What separates the two is how much each spends on long-lived assets.",
+      "followups": [
+        "Why is depreciation a real cost if it is noncash?",
+        "How would free cash flow compare for the two companies?",
+        "What other limitations of non-GAAP measures matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of EBITDA's main limitations: it ignores capital intensity.\n\nEBITDA adds back depreciation and amortization because they are noncash allocations. That makes companies with different asset bases easier to compare in one sense, but it also removes a real economic cost. Trucks, machines, and buildings wear out and must be replaced. Depreciation is how GAAP spreads that cost over the years the asset is used. A company that needs many long-lived assets therefore looks far more profitable on an EBITDA basis than its cash flows support.\n\n| Year 2, in millions | Bear Co. | Cub Entertainment |\n|---|---:|---:|\n| EBITDA | $20 | $20 |\n| Depreciation and amortization | (12) | (2) |\n| Operating income (about) | $8 | $18 |\n| Capital spending | $14 | $1 |\n\nThe two companies look identical on EBITDA, but Bear's trucks consume about $12 million a year, and its $14 million of capital spending confirms they must be replaced. Cub needs few assets, so EBITDA is close to its operating income. The same $20 million represents very different earning power and very different free cash flow. That is why EBITDA overstates Bear's earning power more than Cub's. See [Limitations of Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#limitations-of-non-gaap-measures).",
+      "followups": [
+        "Is depreciation the same as capital spending each year?",
+        "Why do analysts still use EBITDA for capital-intensive firms?",
+        "How does EBITDAR treat a company that leases its trucks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00049.mcq-explain-choices": 1,
+    "MCQ-BAR-00049.mcq-concept": 1,
+    "MCQ-BAR-00049.mcq-remember": 1
+  }
+}

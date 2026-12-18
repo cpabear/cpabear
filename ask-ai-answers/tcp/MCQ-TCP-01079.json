@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01079",
+  "hash": "2f54de05a00d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $30,000. In a partnership liquidation, a partner recognizes gain only when cash exceeds outside basis, and inventory takes the partnership's basis or, if less outside basis is left, whatever is left.\n\n**$0; $30,000.** This is the answer. The $20,000 of cash is less than Pat's $50,000 outside basis, so she has no gain. The cash reduces her basis to $30,000. The inventory would take Grizzly's $40,000 basis, but only $30,000 is left, so it takes $30,000.\n\n**$0; $40,000.** This carries over Grizzly's inside basis. The partnership's basis is a ceiling for inventory, but nothing guarantees the inventory the full amount. Pat cannot create basis she does not have: $20,000 of cash plus a $40,000 inventory basis would exceed her $50,000 outside basis.\n\n**$10,000; $40,000.** This treats the inventory's basis as if it were cash: $20,000 + $40,000 - $50,000 = $10,000 of gain. Only cash, including relief from liabilities, triggers gain. Property, inventory included, simply absorbs whatever basis remains.\n\n**$25,000; $55,000.** This applies the corporate liquidation rule: $20,000 + $55,000 = $75,000 of value received, less $50,000 of basis, with an FMV basis in the inventory. A partnership liquidation defers the gain in the basis of the property instead.\n\nPat has no loss either. A loss is possible only when a partner receives nothing but cash, receivables, and inventory and their basis falls short of outside basis. Here the inventory's $40,000 basis is more than the $30,000 left, so no basis is left over.",
+      "followups": [
+        "What if Pat's outside basis had been $90,000?",
+        "Would the result change if Grizzly distributed land instead?",
+        "How does liability relief affect Pat's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how basis flows in a partnership liquidation. A partnership liquidation is built to defer gain: rather than tax the partner on the value received, the law moves the partner's outside basis into the property received. Gain is recognized only when cash alone exceeds basis, because cash cannot carry a deferred gain.\n\nThe rules: the partnership recognizes no gain or loss. The partner recognizes gain only if cash received exceeds outside basis, and loss only if the partner receives nothing but cash, unrealized receivables, and inventory with a total basis below outside basis. Otherwise, the outside basis left after the cash becomes the basis of the property received. Unrealized receivables and inventory never take a higher basis than the partnership had in them, but they can take less when the outside basis left is smaller.\n\nApplied here: Pat's $20,000 of cash is less than her $50,000 outside basis, so she recognizes no gain, and her basis falls to $30,000. The inventory's inside basis is $40,000, more than the $30,000 left, so the inventory takes $30,000, and no basis remains for a loss. The $25,000 difference between the inventory's $55,000 value and its $30,000 basis is deferred until she sells it.\n\nSee [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "followups": [
+        "When can a partner recognize a loss in a liquidation?",
+        "What if Pat also received land?",
+        "How do partnership liabilities change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01079.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for gain.** Cash of $20,000 against outside basis of $50,000. The cash is less, so the gain is $0.\n2. **Reduce basis by the cash.** $50,000 - $20,000 = $30,000 left.\n3. **Assign basis to the inventory.** The smaller of Grizzly's $40,000 basis and the $30,000 left: $30,000.\n4. **Check for loss.** No basis is left over ($30,000 - $30,000 = $0), so there is no loss.\n5. **Ignore FMV.** The inventory's $55,000 value does not enter the computation; its $25,000 of appreciation is deferred.\n\nThe answer is $0; $30,000. On the exam, apply cash first, then give inventory and receivables the partnership's basis, capped by what is left.",
+      "followups": [
+        "What if the cash had been $60,000?",
+        "What if the inventory's inside basis were $20,000?",
+        "Does Grizzly recognize anything on the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01079.mcq-explain-choices": 1,
+    "MCQ-TCP-01079.mcq-concept": 1,
+    "MCQ-TCP-01079.mcq-steps": 1
+  }
+}

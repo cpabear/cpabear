@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00669",
+  "hash": "b235fcda82d7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $7,000 loss. Only the pound receivable and the yen payable are foreign currency items, and both moved against Bear.\n\n**$1,000 gain.** This treats the rise in the yen as a gain on the payable: a $4,000 gain less the $3,000 loss on the receivable. A stronger yen means Bear needs more dollars to pay, so the payable brings a $4,000 loss.\n\n**$1,000 loss.** This treats the fall in the pound as a gain on the receivable: a $3,000 gain less the $4,000 loss on the payable. A weaker pound means the receivable will bring in fewer dollars, a $3,000 loss.\n\n**$3,000 loss.** This counts only the receivable and leaves out the yen payable because the distributor is in the United States. The currency of settlement decides, not the other party's location, so the yen payable is a foreign currency item.\n\n**$7,000 loss.** This is the answer. The receivable falls by £100,000 × ($1.30 - $1.27) = $3,000, and the yen payable rises by ¥8,000,000 × ($0.0075 - $0.0070) = $4,000. Both are losses: $3,000 + $4,000 = $7,000.\n\nThe $50,000 owed to the Paris supplier is there to distract. It is invoiced and payable in dollars, so the euro's rise does not affect it.",
+      "followups": [
+        "Why doesn't the euro's rise affect the Paris payable?",
+        "What if the yen payable were owed to a Tokyo supplier?",
+        "Where is the $7,000 loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter: what counts as a foreign currency transaction, and which way a rate change moves the result.\n\n**What counts.** A transaction is a foreign currency transaction when it will be settled in a currency other than the functional currency, wherever the other party is:\n\n| Item | Settled in | Exposed to rates? |\n|---|---|---|\n| Receivable from a customer in London | Pounds | Yes |\n| Payable to a U.S. distributor | Yen | Yes |\n| Payable to a supplier in Paris | Dollars | No |\n\n**Which way.** Ask how many dollars Bear will receive or pay:\n\n| | Foreign currency strengthens | Foreign currency weakens |\n|---|---|---|\n| Receivable | Gain | Loss |\n| Payable | Loss | Gain |\n\nThe pound weakened from $1.30 to $1.27, so the receivable will bring in fewer dollars: a loss of £100,000 × $0.03 = $3,000. The yen strengthened from $0.0070 to $0.0075, so the payable will cost more dollars: a loss of ¥8,000,000 × $0.0005 = $4,000.\n\nThe net is a $7,000 loss in Year 2 net income. See [Summary of Exchange Rate Effects](/far/special-topics-and-transactions/foreign-currency-issues#summary-of-exchange-rate-effects).",
+      "followups": [
+        "What if the pound had strengthened instead?",
+        "Who bears the exchange risk on the Paris payable?",
+        "Is inventory bought in yen remeasured too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00669.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen each item.** The pound receivable and the yen payable will be settled in foreign currencies, so both count. The Paris payable is fixed in dollars, so it drops out.\n2. **Receivable.** £100,000 × ($1.30 - $1.27) = £100,000 × $0.03 = $3,000. The pound weakened, so the receivable lost value: a $3,000 loss.\n3. **Yen payable.** ¥8,000,000 × ($0.0075 - $0.0070) = ¥8,000,000 × $0.0005 = $4,000. The yen strengthened, so Bear owes more dollars: a $4,000 loss.\n4. **Net.** $3,000 loss + $4,000 loss = $7,000 loss.\n\nOn the exam, write the direction, gain or loss, beside each item before you net them, so a flipped sign shows up.",
+      "followups": [
+        "What if the receivable were £200,000?",
+        "What entry records the yen payable's loss?",
+        "Would the Paris payable count if invoiced in euros?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00669.mcq-explain-choices": 1,
+    "MCQ-FAR-00669.mcq-concept": 1,
+    "MCQ-FAR-00669.mcq-steps": 1
+  }
+}

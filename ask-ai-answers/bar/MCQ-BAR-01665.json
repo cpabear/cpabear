@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01665",
+  "hash": "d022195cc2c7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,300,000. Net expense is full accrual expenses less program revenues, so capital outlay gives way to depreciation and the capital grant counts as program revenue.\n\n**$4,300,000.** This is the answer. Expenses are the $6,000,000 of current costs plus $1,100,000 of depreciation, or $7,100,000. Program revenues are $700,000 + $900,000 + $1,200,000 = $2,800,000. $7,100,000 - $2,800,000 = $4,300,000.\n\n**$4,700,000.** This uses the fund expenditures, $6,000,000 + $1,500,000 = $7,500,000, as the expenses. In the government-wide statements, the fire trucks are capitalized; their cost reaches expense only through depreciation, part of the $1,100,000.\n\n**$5,500,000.** This leaves out the $1,200,000 federal grant, giving program revenues of only $1,600,000. A grant restricted to buying a function's capital assets is program revenue of that function, reported in the capital grants and contributions column.\n\n**$5,800,000.** This expenses both the $1,500,000 of capital outlay and the $1,100,000 of depreciation, so expenses become $8,600,000. That counts the trucks' cost twice: once when they are bought and again as they are depreciated.\n\n| Item | Fund amount | Government-wide |\n|---|---|---|\n| Current costs | $6,000,000 | $6,000,000 expense |\n| Capital outlay | $1,500,000 | Capitalized |\n| Depreciation | None | $1,100,000 expense |\n| Program revenues | $2,800,000 | $2,800,000 |\n| Net expense | | $4,300,000 |",
+      "followups": [
+        "In which column does the operating grant appear?",
+        "How would interest on the county's bonds be reported?",
+        "What if the federal grant were unrestricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests building a line of the statement of activities from governmental fund data, the second step in preparing the government-wide statements.\n\nThe idea: the statement of activities shows each function's full accrual cost and the program revenues that offset it. Fund data starts on a different basis, so expenditures must be converted first.\n\nThe rule:\n\n- **Expenses** are the function's fund expenditures with capital outlay removed and depreciation added, along with any other accruals.\n- **Program revenues** are charges for services, operating grants and contributions, and capital grants and contributions restricted to the function.\n- **Net (expense) revenue** is expenses less program revenues.\n\nApplied to Grizzly County's public safety function: current costs of $6,000,000 stay as expenses. The $1,500,000 spent on fire trucks is capitalized, and depreciation of $1,100,000 on all of public safety's capital assets is added, so expenses are $7,100,000. Program revenues are charges for services of $700,000, operating grants of $900,000, and the $1,200,000 federal grant restricted to the trucks, a capital grant: $2,800,000 in all. Net expense is $7,100,000 - $2,800,000 = $4,300,000, the part of public safety's cost left for general revenues.\n\nSee [Step 2: Statement of Activities](/bar/governmental-financial-statements/government-wide-financial-statements#step-2-statement-of-activities) in the chapter.",
+      "followups": [
+        "Where would property taxes appear on this statement?",
+        "How is interest on long-term debt shown?",
+        "How does the statement of activities tie to net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01665.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with current expenditures.** $6,000,000.\n2. **Capitalize the capital outlay.** The $1,500,000 for the fire trucks becomes a capital asset, not an expense.\n3. **Add depreciation.** $6,000,000 + $1,100,000 = $7,100,000 of expenses.\n4. **Add up program revenues.** Charges $700,000 + operating grants $900,000 + capital grant $1,200,000 = $2,800,000.\n5. **Subtract.** $7,100,000 - $2,800,000 = $4,300,000 of net expense.\n\nPublic safety's net expense is $4,300,000. On the exam, convert expenses to full accrual before subtracting any revenue, and check every grant for a restriction to the function.",
+      "followups": [
+        "What would public safety's capital grants column show?",
+        "How would a sales tax dedicated to public safety be classified?",
+        "What if depreciation were $1,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01665.mcq-explain-choices": 1,
+    "MCQ-BAR-01665.mcq-concept": 1,
+    "MCQ-BAR-01665.mcq-steps": 1
+  }
+}

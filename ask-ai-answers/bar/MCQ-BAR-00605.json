@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00605",
+  "hash": "14761b6b8417",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. An indemnification asset is recognized at the same time, and on the same basis, as the item it indemnifies. Polar recognizes no liability for the environmental claim, so it recognizes no indemnification asset either.\n\nWhy no liability: Polar cannot determine the claim's fair value, so the claim is recognized at the acquisition date only if a loss is probable and the amount can be reasonably estimated. The loss is only reasonably possible, so nothing is recognized, and Polar will account for the claim under ASC 450 afterward.\n\n**$0.** This is the answer.\n\n**$80,000.** This uses the low end of the $80,000 to $250,000 range, as ASC 450 does for a probable loss when no amount in the range is a better estimate. The loss here is not probable, so there is no liability to measure and no asset to match.\n\n**$165,000.** This uses the midpoint of the range: ($80,000 + $250,000) / 2 = $165,000. No measure of the loss matters when no liability is recognized.\n\n**$200,000.** This recognizes the seller's full promise, up to its cap. An indemnification asset follows the indemnified item; it is not recognized on its own just because the seller has promised to pay.\n\nThe former owner's financial strength is there to distract. Whether the asset can be collected would matter only if an indemnification asset were recognized.",
+      "followups": [
+        "What if the claim's fair value were $90,000?",
+        "What happens if the loss becomes probable next year?",
+        "How does the $200,000 cap limit the asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two linked rules: when an acquirer recognizes an acquiree's contingency, and how an indemnification asset follows it.\n\n**Contingencies.** In a business combination, a contingency is recognized at its acquisition-date fair value if that fair value can be determined during the measurement period. If it cannot, the contingency is recognized only if it is probable that the liability had been incurred at the acquisition date and the amount can be reasonably estimated. Otherwise nothing is recognized at the acquisition date, and the contingency is accounted for afterward under ASC 450.\n\n**Indemnification assets.** When the seller promises to reimburse the acquirer for a specific contingency, the acquirer recognizes an indemnification asset at the same time, and on the same basis, as the indemnified item, taking into account any contractual limit on the amount and, for an asset not measured at fair value, whether it can be collected. The asset mirrors the liability.\n\n| Contingency | Liability | Indemnification asset |\n|---|---|---|\n| Fair value can be determined | At fair value | At fair value, within any limit |\n| No fair value; loss probable and reasonably estimable | Recognized | Recognized on the same basis |\n| No fair value; loss not probable | None | None |\n\nPolar's claim falls in the last row: no fair value, and a loss that is only reasonably possible. So the indemnification asset is $0, and the claim stays off the acquisition-date balance sheet. See [Contingencies and Indemnification Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingencies-and-indemnification-assets).",
+      "followups": [
+        "How did the chapter's Sloth Security lawsuit example work?",
+        "Does an indemnification asset change goodwill?",
+        "When does collectibility reduce an indemnification asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00605.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the claim for fair value.** Polar cannot determine its fair value, so the fair value route is closed.\n2. **Apply the fallback test.** Recognize the claim only if a loss is probable and reasonably estimable. It is only reasonably possible, so Polar recognizes no liability.\n3. **Match the indemnification asset to the liability.** The asset is recognized at the same time and on the same basis as the indemnified item. With no liability, there is no asset.\n4. **Set aside the other numbers.** The $80,000 to $250,000 range and the $200,000 cap would matter only if a liability were recognized.\n\nThe answer is $0.\n\nOn the exam, work the indemnified item first and the indemnification asset second. The asset never gets ahead of the liability.",
+      "followups": [
+        "What if the loss were probable at the acquisition date?",
+        "How does ASC 450 treat a range with no best estimate?",
+        "Does Polar disclose the claim in its notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00605.mcq-explain-choices": 1,
+    "MCQ-BAR-00605.mcq-concept": 1,
+    "MCQ-BAR-00605.mcq-steps": 1
+  }
+}

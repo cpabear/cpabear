@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01777",
+  "hash": "bdd3f5ebc79a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01777.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($7,000,000). Unrestricted net position is the residual after net investment in capital assets and restricted net position, and liabilities with no related capital asset push it down.\n\n**($7,000,000).** This is the answer. Total net position is $38,000,000 of assets less $27,000,000 of liabilities, or $11,000,000. Net investment in capital assets is $30,000,000 - $12,000,000 = $18,000,000, since only the road bonds are capital-related. Nothing is restricted, so unrestricted net position is $11,000,000 - $18,000,000 = ($7,000,000).\n\n**($3,000,000).** This treats the $4,000,000 landfill liability as capital-related debt, making net investment in capital assets $14,000,000. The liability is an obligation for future closure and postclosure care costs, not a borrowing to acquire, build, or improve a capital asset. Like compensated absences and claims, it is funded from future revenues and reduces unrestricted net position.\n\n**$2,000,000.** This subtracts the school bonds in net investment in capital assets, making it $9,000,000. The schools belong to Polar School District, a separate government, so the county reports no capital asset for them. Debt for assets the government does not own is not capital-related and falls into unrestricted net position.\n\n**$6,000,000.** This leaves the school bonds and the landfill liability out of net position, as a governmental fund would, making total net position $24,000,000. The government-wide statements use the economic resources measurement focus and report all long-term liabilities.\n\nThe $3,000,000 of unassigned fund balance is measured on the current financial resources focus, which leaves out both long-term liabilities. That is how a county can show a positive general fund balance and negative unrestricted net position at the same time.",
+      "followups": [
+        "Does negative unrestricted net position mean the county is struggling?",
+        "How do net pension liabilities affect unrestricted net position?",
+        "What if the county owned the schools instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01777.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why unrestricted net position is often negative.\n\nThe idea: unrestricted net position is whatever is left after the other two components are carved out. Net investment in capital assets takes capital assets and the debt that bought them. Restricted takes externally restricted resources and the liabilities they will pay. Every other asset and liability lands in unrestricted, including long-term liabilities that have nothing to show for them.\n\nThe rule: unrestricted net position equals total net position less net investment in capital assets and restricted net position. It can be negative. The usual causes are long-term liabilities with no related capital asset: net pension and OPEB liabilities, debt for assets the government does not own, and compensated absences, claims, and landfill obligations.\n\nApplied to Polar County:\n\n- Total net position: $30,000,000 + $8,000,000 - $12,000,000 - $9,000,000 - $4,000,000 - $2,000,000 = $11,000,000.\n- Net investment in capital assets: only the road bonds financed a county asset, so $30,000,000 - $12,000,000 = $18,000,000.\n- Restricted: $0.\n- Unrestricted: $11,000,000 - $18,000,000 = ($7,000,000).\n\nThe school bonds and the landfill liability, $13,000,000 together, sit in unrestricted net position with no asset against them. A negative result like this does not by itself mean the county is in trouble; it has taxing power and ongoing revenues to meet these obligations over time.\n\nSee [Unrestricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#unrestricted-net-position).",
+      "followups": [
+        "Why do governmental funds not report the school bonds?",
+        "How would restricted grant cash change the answer?",
+        "In what order should I compute the three components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01777.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total net position.** Assets: $30,000,000 + $8,000,000 = $38,000,000. Liabilities: $12,000,000 + $9,000,000 + $4,000,000 + $2,000,000 = $27,000,000. No deferrals. $38,000,000 - $27,000,000 = $11,000,000.\n2. **Net investment in capital assets.** Only the road bonds financed a capital asset the county owns: $30,000,000 - $12,000,000 = $18,000,000.\n3. **Restricted net position.** No assets are restricted: $0.\n4. **Unrestricted net position.** The residual: $11,000,000 - $18,000,000 - $0 = ($7,000,000).\n5. **Ignore the fund balance.** The $3,000,000 of unassigned fund balance is measured on a different basis.\n\nUnrestricted net position is ($7,000,000). On the exam, compute total first, then net investment in capital assets, then restricted, and take unrestricted as the residual so the components always sum to the total.",
+      "followups": [
+        "How would deferred outflows for pensions change step 1?",
+        "What if $2,000,000 of other assets were restricted grants?",
+        "Would a deferred gain on refunding the road bonds matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01777.mcq-explain-choices": 1,
+    "MCQ-BAR-01777.mcq-concept": 1,
+    "MCQ-BAR-01777.mcq-steps": 1
+  }
+}

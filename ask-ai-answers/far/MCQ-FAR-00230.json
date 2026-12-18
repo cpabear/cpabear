@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00230",
+  "hash": "acf4e2b1f9fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,000. Estimate the inventory Bear owned at May 31 with the gross profit method, then remove the goods in transit, which were not in the warehouse.\n\n**$53,000.** This is the answer. Goods available are $50,000 + $210,000 = $260,000. With a 25% gross profit on sales, cost of goods sold is 75% of net sales: $260,000 of sales × 75% = $195,000. Estimated inventory owned at May 31 is $260,000 - $195,000 = $65,000. Of that, $12,000 was in transit under FOB shipping point terms, so the fire destroyed $65,000 - $12,000 = $53,000.\n\n**$65,000.** This is all the inventory Bear owned on May 31, including the $12,000 in transit. Bear owned those goods, but they were with the carrier, not in the warehouse, so the fire did not touch them.\n\n**$77,000.** This adds the $12,000 to the estimate, as if it were missing: $65,000 + $12,000. The goods are already in purchases, so they are already in the $65,000; because they were not in the warehouse, they come out of the loss.\n\n**$183,000.** This uses the 25% gross profit rate as the cost of goods sold rate: $260,000 of sales × 25% = $65,000 of cost of goods sold, and $260,000 - $65,000 - $12,000 = $183,000. Cost of goods sold is 75% of net sales.\n\nGoods available and net sales are both $260,000 here, which makes it easy to mix them up; keep track of which one each step uses.",
+      "followups": [
+        "What if the goods had been shipped FOB destination?",
+        "What if the 25% were a markup on cost?",
+        "Why can't Bear use this estimate in its annual statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the gross profit method with ownership of goods in transit.\n\n**The estimate.** The gross profit method estimates inventory when it cannot be counted: goods available less estimated cost of goods sold, where cost of goods sold is net sales × (1 - the gross profit percentage). It is not acceptable for annual financial statements, but it is used for insurance claims like this one.\n\n**What was lost.** Goods shipped FOB shipping point belong to the buyer from the moment the seller hands them to the carrier. So the $12,000 in transit was Bear's, and it is in purchases and in the estimate, but it was with the carrier, not in the warehouse.\n\n| | Amount |\n|---|---:|\n| Goods available ($50,000 + $210,000) | $260,000 |\n| Estimated cost of goods sold ($260,000 of sales × 75%) | (195,000) |\n| Estimated inventory owned at May 31 | $65,000 |\n| Goods in transit, not in the warehouse | (12,000) |\n| Estimated inventory destroyed | $53,000 |\n\nThe estimate tells you what Bear owned; the facts about where the goods were tell you what burned. See [Gross Profit Method](/far/assets/inventory#gross-profit-method).",
+      "followups": [
+        "When does the gross profit method apply besides fires?",
+        "How do I convert a markup on cost to gross profit?",
+        "Who owns goods shipped FOB shipping point in transit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute goods available.** $50,000 + $210,000 = $260,000. Purchases already include the $12,000 in transit.\n2. **Find the cost of goods sold rate.** Gross profit is 25% of sales, so cost is 75%.\n3. **Estimate cost of goods sold.** Net sales of $260,000 × 75% = $195,000.\n4. **Estimate inventory owned at May 31.** $260,000 - $195,000 = $65,000.\n5. **Remove what was not in the warehouse.** The $12,000 in transit was Bear's but with the carrier: $65,000 - $12,000 = $53,000.\n\nOn the exam, after estimating inventory, adjust for where the goods physically were: subtract goods in transit or salvaged, since only goods in the building were lost.",
+      "followups": [
+        "What if $5,000 of goods were also salvaged?",
+        "What if net sales had been $240,000?",
+        "How would purchase returns change goods available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00230.mcq-explain-choices": 1,
+    "MCQ-FAR-00230.mcq-concept": 1,
+    "MCQ-FAR-00230.mcq-steps": 1
+  }
+}

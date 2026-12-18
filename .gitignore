@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules
+
+# Production
+/build
+
+# Generated files
+.docusaurus
+.cache-loader
+.wrangler
+# Message Batches waiting for scripts/write-ask-ai-answers.ts --collect
+.ask-ai-batches
+content/illustration-styles/.batch.json
+content/illustration-styles/requests.jsonl
+
+# Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
+# before .tsx, so a stray copy silently overrides the real component.
+/src/**/*.js
+/docusaurus.config.js
+/sidebars.js
+
+# Misc
+.DS_Store
+# The Worker's local secrets (wrangler dev)
+.dev.vars
+.dev.vars.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00628",
+  "hash": "021eb35fa2db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00628.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Polar's list of customers, which could be sold or licensed.\" An intangible is recognized apart from goodwill only if it arises from contractual or legal rights or is separable, and only the customer list meets either test.\n\n**Polar's assembled and trained workforce of 200 employees.** A trained workforce has value, but it arises from no contract and cannot be sold or transferred on its own. It fails both criteria, so its value is part of goodwill.\n\n**Cost savings Bear expects from combining the two companies.** Expected synergies are a classic part of goodwill. They are not an asset Polar owns, and they exist only in the combined business, so they cannot be separated from it.\n\n**Contracts Polar was negotiating with new customers at the acquisition date.** Potential contracts are not assets at the acquisition date: no contract exists yet, so there is no contractual right to recognize. Whatever value they have is part of goodwill.\n\n**Polar's list of customers, which could be sold or licensed.** This is the answer. A customer list meets the separability criterion, because it can be sold, licensed, or exchanged on its own. Bear recognizes it at fair value in consolidation, even though Polar never recorded it.\n\nThe fact that Polar recorded none of the items does not help sort them. Internally developed intangibles are rarely on the acquiree's books, and the acquirer recognizes them anyway when they meet a criterion.",
+      "followups": [
+        "Which intangibles meet the contractual-legal criterion?",
+        "What if Polar had signed the customer contracts before the acquisition?",
+        "How is the customer list expensed after the acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00628.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which intangible assets an acquirer recognizes separately from goodwill.\n\nGoodwill is the residual: whatever the acquirer pays for that it cannot pin to an identifiable asset. So the acquirer first identifies every intangible it can and measures each at fair value. An intangible is recognized apart from goodwill if it meets either of two criteria:\n\n- **Contractual-legal criterion:** it arises from contractual or legal rights, whether or not it can be separated from the business. Patents, trademarks, customer contracts, non-compete agreements, and licenses qualify this way.\n- **Separability criterion:** it can be sold, transferred, licensed, rented, or exchanged on its own. Customer lists, unpatented technology, and databases qualify this way.\n\nItems that meet neither criterion stay in goodwill. The chapter names the three most common: an assembled workforce, the synergies the acquirer expects, and potential contracts still under negotiation.\n\nHere the customer list could be sold or licensed, so it is separable and recognized at fair value. The workforce, the cost savings, and the contracts under negotiation are exactly those three, so they stay in goodwill. That Polar never recorded the list does not matter: internally developed intangibles are not on the acquiree's books, and the acquirer recognizes them in consolidation. See [Identifiable Intangible Assets](/far/special-topics-and-transactions/business-combinations#identifiable-intangible-assets).",
+      "followups": [
+        "Is acquired in-process research and development recognized separately?",
+        "Why can't an assembled workforce be recognized as an asset?",
+        "How does recognizing the customer list affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00628.mcq-explain-choices": 1,
+    "MCQ-FAR-00628.mcq-concept": 1,
+    "MCQ-FAR-00628.mcq-remember": 1
+  }
+}

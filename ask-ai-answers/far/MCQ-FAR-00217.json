@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00217",
+  "hash": "0e2bbe379e57",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. A write-down to NRV becomes the lanterns' new cost basis, and GAAP does not allow it to be reversed in annual financial statements when prices recover.\n\n**$50,000.** This uses replacement cost, which matters only under the lower of cost or market rule for LIFO and the retail method. Panda uses FIFO, so it compares cost with NRV, and the replacement cost is a distractor.\n\n**$52,000.** This is the answer. After the Year 1 write-down, the lanterns' cost is $52,000. At December 31, Year 2, that cost is compared with the current NRV of $58,000. Cost is lower, so the lanterns stay at $52,000, and the $6,000 recovery is not recognized.\n\n**$58,000.** This writes the lanterns back up to their recovered NRV. A write-down is not reversed in annual statements; only a recovery within the same fiscal year, in interim reports, may be.\n\n**$60,000.** This restores the original cost. The write-down replaced $60,000 as the lanterns' cost basis, so the old cost no longer plays any part.",
+      "followups": [
+        "What if NRV had fallen to $49,000 in Year 2?",
+        "When can an inventory write-down be reversed?",
+        "What entry did Panda record at December 31, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens after an inventory write-down. When inventory is written down to NRV, the written-down amount becomes its new cost. The old cost is gone for good, so a later price recovery is not a gain to record; it only means no further write-down is needed.\n\nThe rule: under lower of cost and NRV, each year compare the current cost basis, after any earlier write-down, with the current NRV, and carry the lower. GAAP does not allow a write-down to be reversed if prices later recover, other than a recovery within the same fiscal year in interim reports.\n\nFor Panda's lanterns:\n\n| Date | Cost basis | NRV | Carried at |\n|---|---:|---:|---:|\n| December 31, Year 1 | $60,000 | $52,000 | $52,000, after an $8,000 write-down |\n| December 31, Year 2 | 52,000 | 58,000 | 52,000, with no entry |\n\nThe $50,000 replacement cost plays no part: Panda uses FIFO, so it applies lower of cost and NRV, not lower of cost or market. The lanterns are reported at $52,000, and the higher NRV will show up as a larger gross profit when they are sold. See [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).",
+      "followups": [
+        "What does a new cost basis mean in practice?",
+        "Can an interim write-down be reversed later that year?",
+        "How is net realizable value computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Panda uses FIFO, so it applies the lower of cost and NRV. Replacement cost is not used.\n2. **Find the current cost basis.** The Year 1 write-down from $60,000 to $52,000 made $52,000 the new cost.\n3. **Compare it with the current NRV.** Cost of $52,000 against NRV of $58,000: cost is lower.\n4. **Apply the no-reversal rule.** The $6,000 recovery ($58,000 - $52,000) is not recognized in annual statements.\n5. **Answer.** The lanterns are reported at $52,000.\n\nOn the exam, treat a written-down amount as the new cost. Falling prices can push inventory down again, but recoveries never push it back up in annual statements.",
+      "followups": [
+        "What if Panda sold the lanterns in Year 3 for $58,000?",
+        "Why is the $50,000 replacement cost ignored?",
+        "How did the write-down affect Year 1 net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00217.mcq-explain-choices": 1,
+    "MCQ-FAR-00217.mcq-concept": 1,
+    "MCQ-FAR-00217.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00204",
+  "hash": "c776cc0818cb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. For spouses holding property as joint tenants with right of survivorship, half is included in the first spouse's estate and steps up, and the survivor's own half keeps its cost basis.\n\n**$400,000.** This keeps the original cost for the whole property. The half included in Quinn's gross estate takes a basis equal to its value at his death, $500,000.\n\n**$500,000.** This counts only the half Robin inherited, at its stepped-up value. Robin also keeps her own half, with its $400,000 × 50% = $200,000 cost basis.\n\n**$700,000.** This is the answer. Quinn's half, $1,000,000 × 50% = $500,000, is included in his estate and steps up to that value. Robin's half keeps its $200,000 cost basis. $500,000 + $200,000 = $700,000.\n\n**$1,000,000.** This steps up both halves, the rule for community property. Robin and Quinn live in a state that is not a community property state, and for spouses holding as joint tenants, only the half included in the estate gets a new basis.\n\nThat each spouse paid half does not matter here: for spouses, half is included whoever paid.",
+      "followups": [
+        "What if Quinn had paid the entire $400,000?",
+        "How would community property change Robin's basis?",
+        "What gain would Robin have on a $1,000,000 sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis step-up for spousal joint tenancy, and how it differs from community property.\n\nIn plain English, inherited property takes a new basis equal to its value at the date of death, which wipes out the built-in gain. But the step-up reaches only the part of the property included in the decedent's estate. For a married couple holding as joint tenants with right of survivorship, only half is in the first spouse's estate, so only that half gets the new basis. The survivor's own half was never inherited and keeps its old basis.\n\nThe rules from the chapter:\n\n| Spouses' ownership | Included in the first spouse's estate | Step-up |\n|---|---|---|\n| JTWROS or tenancy by the entirety | 50%, whoever paid | The decedent's half only |\n| Community property | 50% | Both halves |\n\n| Robin's basis after Quinn's death | Amount |\n|---|---:|\n| Quinn's half, stepped up to value at death ($1,000,000 × 50%) | $500,000 |\n| Robin's half, original cost ($400,000 × 50%) | 200,000 |\n| Robin's basis | $700,000 |\n\nRobin and Quinn live in a state that is not a community property state, so Robin's own half does not step up. The answer is $700,000. Had they held the land as community property, Robin's basis would be $1,000,000. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "followups": [
+        "How is JTWROS between non-spouses included in the estate?",
+        "What does tenancy by the entirety add for married couples?",
+        "How much of the land is in Quinn's gross estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00204.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the share included in Quinn's estate.** Spouses holding as JTWROS: 50%, whoever paid.\n2. **Value Quinn's half at death.** $1,000,000 × 50% = $500,000, which becomes the basis of that half.\n3. **Find the basis of Robin's own half.** Half the original cost: $400,000 × 50% = $200,000. It was not inherited, so it does not step up.\n4. **Check for community property.** Not a community property state, so Robin's half gets no step-up.\n5. **Add the two halves.** $500,000 + $200,000 = $700,000.\n\nAnswer: $700,000.\n\nExam tip: build the survivor's basis in two halves, one inherited and one owned all along. Only the inherited half takes the date-of-death value.",
+      "followups": [
+        "What if Robin had died first instead?",
+        "What if the land were worth only $300,000 at death?",
+        "What if Robin sells the land later for $1,100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00204.mcq-explain-choices": 1,
+    "MCQ-TCP-00204.mcq-concept": 1,
+    "MCQ-TCP-00204.mcq-steps": 1
+  }
+}

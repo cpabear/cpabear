@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00793",
+  "hash": "14fad9c4857c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a supplier wholly owned by Bear's chief financial officer. Under ASC 850, related parties are defined by control and influence, not by how important a relationship is. The CFO is part of management and controls the supplier, so the CFO's influence over both companies could keep them from dealing at arm's length.\n\n**A supplier wholly owned by Bear's CFO.** This is the answer. A company that a member of management controls is a related party, so material purchases from it are related party transactions to be disclosed.\n\n**A customer that buys 40% of Bear's output.** Economic dependence on a major customer does not make it a related party. It is a concentration, which may call for disclosure under other guidance.\n\n**An investor that holds 8% of Bear's voting stock.** A principal owner holds more than 10% of the voting interests. An 8% holder with no board seat and no other means of influence is not a related party.\n\n**A bank that holds Bear's only long-term loan.** A lender dealing on ordinary, market-rate terms is not a related party, however large the loan. The loan belongs in the debt note, not among related party transactions.",
+      "followups": [
+        "What if the investor held 12% of the voting stock?",
+        "Would a company owned by the CFO's brother count?",
+        "What must Bear disclose about the supplier purchases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a related party under ASC 850.\n\nIn plain English, a related party is someone who can influence the entity, or be influenced by it, enough that the two might not deal at arm's length. Size and importance are beside the point; control and influence decide it.\n\nASC 850's list:\n\n- Affiliates and equity method investees\n- Trusts for the benefit of employees, such as pension plans managed by management\n- Principal owners (owners of more than 10% of the voting interests) and their immediate families\n- Management and their immediate families\n- Any other party that can significantly influence the entity's policies, or be significantly influenced by it, so that one party might be prevented from fully pursuing its own interests\n\nApplied to Bear's four counterparties:\n\n| Party | Related? | Why |\n|---|---|---|\n| Supplier wholly owned by the CFO | Yes | The CFO is management and controls the supplier |\n| Customer buying 40% of output | No | A concentration, not influence |\n| 8% investor with no board seat | No | Not over 10%, and no other means of influence |\n| Bank lending at market rates | No | Ordinary terms, no influence over policies |\n\nSo the supplier owned by the CFO is the related party. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "followups": [
+        "Is a concentration with one customer ever disclosed?",
+        "What if the 8% investor sat on Bear's board?",
+        "Are equity method investees always related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00793.mcq-explain-choices": 1,
+    "MCQ-AUD-00793.mcq-concept": 1,
+    "MCQ-AUD-00793.mcq-remember": 1
+  }
+}

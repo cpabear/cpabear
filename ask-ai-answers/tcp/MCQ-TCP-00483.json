@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00483",
+  "hash": "a53702ad9e63",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00483.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,000. A social club's UBTI is all of its gross income except exempt function income: the nonmember dining nets $80,000 - $50,000 = $30,000, the $40,000 of investment income is taxed in full, and the $1,000 specific deduction leaves $69,000.\n\n**$29,000.** This excludes the interest and dividends, as a §501(c)(3) organization would: $30,000 - $1,000 = $29,000. For a social club the Code turns the rule around. Only exempt function income is excluded, so investment income is taxed.\n\n**$39,000.** This treats the nonmember dining sales as exempt function income, leaving only the investment income: $40,000 - $1,000 = $39,000. Exempt function income is limited to what members pay for the club's goods, services, and facilities. Sales to nonmembers are taxed.\n\n**$49,000.** This deducts the $20,000 loss on member activities ($700,000 of dues and fees less $720,000 of costs): $69,000 - $20,000 = $49,000. The costs of serving members are not connected with the club's taxable income, so a loss on member activities cannot shelter it.\n\n**$69,000.** This is the answer: $30,000 + $40,000 - $1,000 = $69,000. The club is a nonprofit corporation, so its tax is 21% × $69,000 = $14,490.",
+      "followups": [
+        "What counts as exempt function income for a social club?",
+        "Why is a social club taxed on its investment income?",
+        "What rate applies if the club were organized as a trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00483.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how UBTI works for a social club exempt under §501(c)(7), such as a country club or a yacht club, and why it is the reverse of the rule for charities.\n\nA charity is exempt because it serves the public, so the Code taxes only its unrelated business and excludes its passive investment income. A social club is exempt for a narrower reason: its members pool their money to provide recreation for themselves. That reason covers only the members' own payments for what the club provides them. So the Code turns the rule around (§512(a)(3)): a social club's UBTI is all of its gross income except **exempt function income**, the dues, fees, and charges members pay for the club's goods, services, and facilities.\n\n| Polar Yacht Club | Treatment |\n|---|---|\n| Members' dues and fees, $700,000 | Exempt function income: excluded |\n| Costs of serving members, $720,000 | Not deductible against taxable income |\n| Nonmember dining, $80,000 less $50,000 of direct costs | Taxed: $30,000 |\n| Interest and dividends, $40,000 | Taxed in full |\n| Specific deduction | $1,000 |\n\nUBTI is $30,000 + $40,000 - $1,000 = $69,000, taxed at 21% because the club is a corporation. The $20,000 loss on member activities stays outside the computation, so it cannot shelter the investment income. See [Social Clubs and Investment Income](/tcp/entity-tax-compliance/tax-exempt-organizations#social-clubs-and-investment-income).",
+      "followups": [
+        "Can a social club qualify under §501(c)(3)?",
+        "What direct costs can the club deduct from nonmember sales?",
+        "Are nonmember greens fees at a country club taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00483.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Remove exempt function income.** Members' dues and fees of $700,000 are excluded.\n2. **Remove the costs of serving members.** The $720,000 is connected with exempt function income, not with taxable income, so it is not deductible. The $20,000 member loss goes nowhere.\n3. **Compute the nonmember dining income.** $80,000 - $50,000 of direct costs = $30,000.\n4. **Add the investment income in full.** Interest and dividends: $40,000.\n5. **Subtract the specific deduction.** $30,000 + $40,000 - $1,000 = $69,000.\n\nAnswer: $69,000 of UBTI. As a nonprofit corporation, the club pays 21% × $69,000 = $14,490.\n\nOn the exam, check which kind of exempt organization the question names before computing UBTI. A §501(c)(7) club is taxed on the passive income a §501(c)(3) charity would exclude.",
+      "followups": [
+        "What if the club also earned $25,000 of nonmember greens fees?",
+        "Must the club file Form 990-T for 2026?",
+        "Would a §501(c)(3) charity owe tax on the same dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00483.mcq-explain-choices": 2,
+    "MCQ-TCP-00483.mcq-concept": 2,
+    "MCQ-TCP-00483.mcq-steps": 2
+  }
+}

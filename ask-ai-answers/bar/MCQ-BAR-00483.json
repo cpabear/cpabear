@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00483",
+  "hash": "bd1c3878de80",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Internal-use software is amortized from the date it is ready for its intended use, April 1, even though Panda placed it in service only on October 1. Annual amortization is $720,000 ÷ 6 = $120,000, and Year 1 has nine months: $120,000 × 9/12 = $90,000.\n\n**$0.** This waits for the first full year of use. Amortization starts on the ready date, so Year 1 carries nine months of it.\n\n**$30,000.** This starts amortization on October 1, when the system was placed in service: $120,000 × 3/12 = $30,000. The delayed office move is there to distract. Once all substantial testing is complete and the system is ready for its intended use, amortization begins, whether or not the software has been placed in service.\n\n**$90,000.** This is the answer: nine months, April through December, at $120,000 a year.\n\n**$120,000.** This takes a full year of amortization, as if the system had been ready on January 1. It became ready only on April 1.",
+      "followups": [
+        "Why doesn't the placed-in-service date matter?",
+        "What if the system were built in separate modules?",
+        "What is the carrying amount at December 31, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when amortization of internal-use software begins. The idea is that the asset starts to be used up once it is finished and usable, not when the company gets around to switching it on. Capitalization and amortization meet at one point: the software stops collecting costs and starts being amortized when it is substantially complete and ready for its intended use, meaning all substantial testing is done.\n\nThe rule: amortization begins when the software is ready for its intended use, whether or not it has been placed in service. It is straight-line over the useful life unless another systematic and rational basis better reflects how the software is used.\n\n| Date | Event | Effect |\n|---|---|---|\n| April 1, Year 1 | Testing complete, ready for intended use | Capitalization stops; amortization starts |\n| October 1, Year 1 | Placed in service after the office move | No effect on amortization |\n\nPanda's annual amortization is $720,000 ÷ 6 = $120,000. April 1 to December 31 is nine months, so Year 1 amortization is $120,000 × 9/12 = $90,000. The same rule applies module by module when a system is finished in pieces. See [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization).",
+      "followups": [
+        "How does the rule work for modules that depend on others?",
+        "Does software to be sold start amortizing at the same point?",
+        "Where does Panda report this amortization expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00483.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the start date.** Amortization begins when the software is ready for its intended use, with all substantial testing complete: April 1, Year 1. The October 1 in-service date does not matter.\n2. **Compute annual amortization.** $720,000 ÷ 6 years = $120,000.\n3. **Count the months in Year 1.** April 1 through December 31 is 9 months.\n4. **Prorate.** $120,000 × 9/12 = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, when a stem gives both a \"ready for its intended use\" date and a \"placed in service\" date, the in-service date is the distractor for internal-use software.",
+      "followups": [
+        "What entry records Panda's Year 1 amortization?",
+        "What is the carrying amount after Year 2?",
+        "What if testing had finished on October 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00483.mcq-explain-choices": 1,
+    "MCQ-BAR-00483.mcq-concept": 1,
+    "MCQ-BAR-00483.mcq-steps": 1
+  }
+}

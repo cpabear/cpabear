@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01493",
+  "hash": "86d3bad171e3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01493.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No effect; understated. Recording the held checks took $40,000 out of both cash and accounts payable, which leaves working capital unchanged but moves the current ratio, and Panda's ratio is below 1.\n\n**Overstated; overstated.** This counts only the $40,000 taken out of accounts payable, as if the entry had lowered liabilities alone. The same entry credited cash for $40,000, so current assets fell by the same amount.\n\n**No effect; overstated.** Working capital is right, but this applies the usual example without checking the ratio. Shrinking both sides equally raises a ratio above 1, which is why holding checks usually flatters it. Panda's ratio is below 1, so the same shrinking lowers it.\n\n**No effect; understated.** This is the answer. As drafted, the ratio is $180,000 ÷ $240,000 = 0.75, with working capital of negative $60,000. Corrected, it is $220,000 ÷ $280,000 = 0.79, with working capital still negative $60,000. The draft understates the ratio and leaves working capital unchanged.\n\n**Understated; understated.** This counts only the $40,000 taken out of cash. Accounts payable fell by the same $40,000, so working capital did not change.\n\n| | As drafted | Corrected |\n|---|---:|---:|\n| Current assets | $180,000 | $220,000 |\n| Current liabilities | 240,000 | 280,000 |\n| Working capital | (60,000) | (60,000) |\n| Current ratio | 0.75 | 0.79 |\n\nThe $900,000 of total assets plays no part. The correcting entry adds the checks back:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 40,000\n    Cr. Accounts payable[l] 40,000\n```",
+      "followups": [
+        "What if Panda's current ratio had been above 1?",
+        "When does a check count as a payment?",
+        "What if the checks were mailed but recorded in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01493.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cutoff trap for payments. A check is a payment only when it leaves the company's control. A check written and recorded on December 31 but held in the office until January has paid nothing: the company still has the cash and still owes the vendor. At year-end, held checks are added back to both cash and accounts payable.\n\nRecording held checks shrinks current assets and current liabilities by the same amount. That never changes working capital, the difference between them. It does change the current ratio, and the direction depends on where the ratio starts. When current assets exceed current liabilities, a ratio above 1, equal reductions raise the ratio, which is why the chapter says the practice flatters it. When current liabilities are larger, a ratio below 1, equal reductions lower it.\n\nPanda's draft shows $180,000 of current assets against $240,000 of current liabilities, a ratio of 0.75. Adding the $40,000 back to both gives $220,000 against $280,000, a ratio of 0.79. Working capital is negative $60,000 in both. So recording the checks early had no effect on working capital and understated the current ratio.\n\nSee [Common Traps](/far/accounting-basics/reconciling-inventory-ppe-and-payables#common-traps).",
+      "followups": [
+        "What if Panda's current ratio had been 1.5?",
+        "How does a check mailed but recorded late differ?",
+        "Why does a ratio above 1 rise when both sides shrink?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01493.mcq-explain-choices": 1,
+    "MCQ-FAR-01493.mcq-concept": 1,
+    "MCQ-FAR-01493.mcq-remember": 1
+  }
+}

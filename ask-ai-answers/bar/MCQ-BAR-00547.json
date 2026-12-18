@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00547",
+  "hash": "bdbc3b7e9163",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a look-back to the share price when the offering begins. A look-back is an option feature, and a plan with an option feature beyond the few that are allowed is compensatory, even if it offers no discount at all.\n\n**A 5% discount from the market price on the purchase date.** A discount of 5% or less automatically meets the condition on terms, so it keeps the plan noncompensatory. A price based on the market price on the purchase date is also one of the features a noncompensatory plan may have.\n\n**A look-back to the share price when the offering begins.** This is the answer. A look-back sets the price from the lower of the share price at the start and at the end of the offering period. If the price rises during the period, employees buy at the old, lower price; if it falls, they buy at the new one. That one-way protection is an option, so it makes the plan compensatory.\n\n**A right to withdraw before the purchase for a full refund.** Letting employees cancel before the purchase date and get their money back is expressly allowed. A noncompensatory plan may have it.\n\n**Payment for the shares through payroll withholding.** This is simply how most plans collect the purchase price. It gives employees neither a discount nor an option, so it has no effect on the test.\n\nEligibility for all employees with three months of service meets the participation condition, so the setup in the stem does not make the plan compensatory on its own.",
+      "followups": [
+        "What other option features may a noncompensatory plan have?",
+        "What if the discount were 8% instead of 5%?",
+        "Can a discount above 5% ever keep a plan noncompensatory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions an employee stock purchase plan must meet to be noncompensatory, so that no compensation cost is recognized.\n\nThe idea: a plan that gives employees only what any shareholder could get is not paying them. Anything extra, whether a meaningful discount or an option, is compensation.\n\nA plan is noncompensatory only if it meets all three conditions:\n\n1. **Terms.** Its terms are no more favorable than those available to all holders of the same class of shares, or any discount is no larger than the per-share issuance costs avoided. A discount of 5% or less meets this automatically.\n2. **Participation.** Substantially all employees who meet limited employment qualifications may participate on an equitable basis.\n3. **No option features,** except three that are allowed: up to 31 days to enroll after the price is fixed, a price based solely on the market price on the purchase date, and the right to cancel before the purchase date for a refund.\n\nApplied to Panda's choices: a 5% discount passes the first condition, the refund right is one of the allowed features, and payroll withholding is only a payment method. A look-back, though, lets employees buy at the lower of the price at the start and at the end of the offering period. That is an option feature, and it is not on the allowed list, so it makes the plan compensatory, with or without a discount. See [Employee Stock Purchase Plans](/bar/technical-accounting-assets-and-revenue/stock-compensation#employee-stock-purchase-plans).",
+      "followups": [
+        "Why is a 5% discount automatically acceptable?",
+        "What if only executives could join the plan?",
+        "Does failing one condition make the whole discount compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00547.mcq-explain-choices": 1,
+    "MCQ-BAR-00547.mcq-concept": 1,
+    "MCQ-BAR-00547.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00887",
+  "hash": "9f84f220c289",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is timeliness; update quantities as stock moves. The data was right when recorded, complete, and valid, but it is not current enough for the daily decisions it supports.\n\n**Accuracy; recount stock more carefully each Monday.** Accuracy asks whether a value matches the real world. Test counts show the quantities are correct as of each Monday, so the count is not the problem, and a more careful count would change nothing. The quantities go stale as stock moves during the week.\n\n**Completeness; add the missing items to the report.** Completeness asks whether all required records and values are present. Every item and location appears, so nothing is missing.\n\n**Timeliness; update quantities as stock moves.** This is the answer. Timeliness asks whether data is current enough for its use. Weekly quantities cannot support reorder decisions made each morning, so by Thursday the report shows stock already shipped. Recording receipts and shipments as they occur, or at least updating the quantities daily, makes the data as current as its use requires.\n\n**Validity; require whole-number quantities on entry.** Validity asks whether a value fits its required format, type, and range. Each quantity is already a whole number of the item's unit, so the values are valid, and a rule for valid entry would not make them current.\n\n| Dimension | Holds at Bear? | Why |\n|---|---|---|\n| Accuracy | Yes, as of each Monday | Test counts agree |\n| Completeness | Yes | Every item and location appears |\n| Validity | Yes | Whole-number quantities |\n| Timeliness | No | Weekly data used daily |",
+      "followups": [
+        "How does validity differ from accuracy?",
+        "What would a consistency failure look like here?",
+        "How does profiling help before combining data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the data quality dimensions, and timeliness in particular. \"Data quality\" covers several distinct properties, and naming the right one points to the right fix.\n\nThe chapter lists six dimensions, each a question:\n\n- **Accuracy:** does the value match the real world?\n- **Completeness:** are all required records and values present?\n- **Consistency:** does the same data agree across systems and records?\n- **Timeliness:** is the data current enough for its use?\n- **Validity:** does the value fit its required format, type, and range?\n- **Uniqueness:** is each real-world item recorded only once?\n\nTimeliness is judged against the use. Weekly figures can be timely enough for a monthly report and badly stale for a daily decision.\n\nApplied to Bear: the quantities are correct as of each Monday's count, every item and location is present, and each quantity is a valid whole number. But the buyers decide every morning what to reorder, and the quantities change only once a week, so by Thursday the report still shows stock that has already shipped, and stockouts follow. That is the chapter's own example of a timeliness failure: inventory counts updated weekly but used for daily reordering. The fix is to make the data current for its use, by recording receipts and shipments as they occur or at least updating daily. Recounting more carefully would not help, because the counts are already right.\n\nSee [Data Quality Dimensions](/isc/data-management#data-quality-dimensions).",
+      "followups": [
+        "Can two systems agree and still be inaccurate?",
+        "What is an example of a uniqueness failure?",
+        "Why can input validation not ensure accuracy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00887.mcq-explain-choices": 1,
+    "MCQ-ISC-00887.mcq-concept": 1
+  }
+}

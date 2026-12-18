@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00665",
+  "hash": "15be0a32f5c6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Grizzly's $500,000 is income before federal income tax, so there is no tax expense to add back: $500,000 - $20,000 + $6,000 - $40,000 + $4,000 = $450,000.\n\n**$352,000.** This starts from the $402,000 of net income after tax and never adds the $98,000 of federal income tax back: $402,000 - $20,000 + $6,000 - $40,000 + $4,000. Starting from after-tax income works only if the federal tax expense is added back.\n\n**$450,000.** This is the answer. Subtract the $20,000 of tax-exempt municipal bond interest and the $40,000 of installment gain deferred to later years; add back the $6,000 of officer life insurance premiums and the $4,000 fine.\n\n**$490,000.** This taxes the full $50,000 installment gain in 2026. Under the installment method, only the $10,000 reported for tax this year is taxable, so the other $50,000 - $10,000 = $40,000 is subtracted.\n\n**$548,000.** This adds the $98,000 of federal income tax expense to income that is already before tax: $450,000 + $98,000. The add-back belongs only when the starting point is after tax.\n\nThe $30,000 of state income tax is a distractor: the books and the return both deduct it, so it needs no adjustment. The installment sale is a temporary difference that creates a deferred tax liability; the interest, premiums, and fine are permanent.",
+      "followups": [
+        "Why does the installment sale create a deferred tax liability?",
+        "Why are the officer life insurance premiums not deductible?",
+        "When will the remaining $40,000 of gain be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's first exam trap: always check the starting point before reconciling.\n\nSchedule M-1 starts with net income per books after federal income tax, so the tax expense is added back. But some questions give income before federal income tax instead. Then there is nothing to add back, and adding it would count the tax twice. Grizzly's question gives both figures, $500,000 before tax and $402,000 after, so either works if used consistently: $402,000 + $98,000 = $500,000.\n\nFrom $500,000, each remaining item is a book-tax difference or not:\n\n| Item | Kind | Adjustment |\n|---|---|---:|\n| Municipal bond interest | Permanent | ($20,000) |\n| Officer life insurance premiums, Grizzly the beneficiary | Permanent | 6,000 |\n| Installment gain not yet taxed ($50,000 - $10,000) | Temporary | (40,000) |\n| Fine paid to a government agency | Permanent | 4,000 |\n| State income tax | Not a difference | 0 |\n\n$500,000 - $20,000 + $6,000 - $40,000 + $4,000 = $450,000. The installment sale is the only temporary difference: the books take the whole gain at the sale, the return takes it as payments arrive, so it creates a deferred tax liability. See [Common Exam Traps](/reg/taxation-of-entities/book-tax-differences#common-exam-traps).",
+      "followups": [
+        "What if the officer died and Grizzly collected the proceeds?",
+        "Why is state income tax not a book-tax difference?",
+        "What other temporary differences create deferred tax liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00665.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the starting point.** Income before federal income tax: $500,000. (Net income of $402,000 plus the $98,000 of tax gives the same figure.)\n2. **Subtract the municipal bond interest.** $500,000 - $20,000 = $480,000.\n3. **Add back the life insurance premiums.** $480,000 + $6,000 = $486,000.\n4. **Subtract the deferred installment gain.** $50,000 - $10,000 = $40,000 is not taxed in 2026: $486,000 - $40,000 = $446,000.\n5. **Add back the fine.** $446,000 + $4,000 = $450,000.\n6. **Leave the state income tax alone.** It is deductible for both book and tax.\n\nOn the exam, circle the words \"before\" or \"after\" federal income tax first. Both wrong starting points have a matching choice here: $352,000 and $548,000.",
+      "followups": [
+        "What if the installment sale reported $30,000 for tax in 2026?",
+        "What if book depreciation exceeded tax depreciation by $10,000?",
+        "How would Schedule M-3 show the installment gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00665.mcq-explain-choices": 1,
+    "MCQ-REG-00665.mcq-concept": 1,
+    "MCQ-REG-00665.mcq-steps": 1
+  }
+}

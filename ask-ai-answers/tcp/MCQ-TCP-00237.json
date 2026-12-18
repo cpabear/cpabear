@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00237",
+  "hash": "719060c8e3d0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The advance is due on a fixed date and bears a market rate.\" A fixed maturity date and a reasonable stated rate are what an outside lender would demand, so they point toward real debt.\n\n**Repayment only when earnings permit.** This points toward equity. A real lender expects to be repaid whether or not the borrower is profitable. Repayment tied to earnings is how an owner gets paid.\n\n**Advances fourteen times Bear Co.'s total equity.** This points toward equity. A debt-to-equity ratio that high means Bear Co. is thinly capitalized, and an outside lender would not advance that much against so little equity.\n\n**Interest and principal left unpaid without protest.** This points toward equity. A creditor enforces the repayment schedule; a shareholder who lets payments slide without complaint is acting as an owner.\n\n**Fixed date and market rate.** This is the answer. These are the terms an unrelated lender would require: a set maturity and a reasonable rate, the same features as a written note with a schedule that is followed.\n\nThe stakes explain the question. If the advance is treated as equity, Bear Co.'s \"interest\" payments become nondeductible dividends, and its repayments become distributions, taxable to Dana as dividends to the extent of Bear Co.'s ample E&P.",
+      "followups": [
+        "What happens to Bear Co.'s interest deduction if it is equity?",
+        "What does thinly capitalized mean?",
+        "Does a written note alone make the advance debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **debt or equity** question for a shareholder's advance to her corporation.\n\nIn plain English, a shareholder can call money she puts into her corporation a loan, but the label does not decide. The IRS asks whether the arrangement looks like something an unrelated lender would accept. If it does not, the advance is treated as a contribution to capital.\n\n| Supports debt | Supports equity |\n|---|---|\n| Written note with a fixed maturity date | Repayment only when earnings permit |\n| Reasonable stated interest rate | Payments skipped without protest |\n| Repayment schedule that is followed | Thin capitalization: debt far exceeds equity |\n| Terms an outside lender would accept | Terms no outside lender would accept |\n\nThe result matters to both sides. As debt, Bear Co. deducts the interest, and repayments of principal simply return Dana's loan. As equity, the \"interest\" becomes nondeductible dividends, and the repayments become distributions, dividends to the extent of E&P.\n\nOf the four facts in the question, three sit in the equity column: repayment tied to earnings, advances fourteen times equity, and ignored defaults. Only a fixed maturity date with a market rate supports debt. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "followups": [
+        "How are repayments taxed if the advance is equity?",
+        "Does Bear Co.'s label on the books matter?",
+        "What if Bear Co. fails and the loan goes bad?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00237.mcq-explain-choices": 1,
+    "MCQ-TCP-00237.mcq-concept": 1,
+    "MCQ-TCP-00237.mcq-remember": 1
+  }
+}

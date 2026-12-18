@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01434",
+  "hash": "85cabdf83a8c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the accounting for and disclosure of the claims. A cyber incident can affect the financial statements through losses, contingent liabilities, and disclosure obligations, and Honey's lawsuits and regulatory inquiry are exactly those.\n\n**The accounting for and disclosure of the claims.** This is the answer. The customer lawsuits and the regulator's inquiry are loss contingencies. The auditor evaluates whether Honey has properly accounted for and disclosed them, along with the breach's costs and any insurance recoveries.\n\n**The completeness of ticket revenue during the attack.** Completeness becomes a risk when an incident disrupts operations or destroys data, so that real transactions go unrecorded. Honey's website kept operating and its accounting systems were untouched, so nothing stopped sales from being recorded. Carrying over the ransomware pattern, where an outage threatens completeness, leads here.\n\n**The cutoff of ticket revenue at year-end.** Cutoff is about recording sales in the right period. A breach in October has no bearing on whether late December and early January sales land in the right year.\n\n**The occurrence of ticket sales recorded in October.** Occurrence is at risk when fictitious or unauthorized transactions are recorded. The hackers stole customer data; they did not process transactions or change financial data.\n\nThe key facts are that the attack never reached the accounting systems and never interrupted sales. That leaves the claims as the breach's main financial statement effect.",
+      "followups": [
+        "How would a ransomware outage change the auditor's focus?",
+        "Should the auditor consider whether access controls were deficient?",
+        "What costs of the breach need accounting attention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how cyber incidents affect the financial statements and the audit. The idea: a cyber incident is not only an IT problem. Depending on what it hits, it can corrupt the records, create false transactions, stop the business from recording real ones, or leave the entity facing claims.\n\nThe rule: the chapter lists the ways an incident can reach the financial statements. Financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted (affecting the completeness of recorded transactions), and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether the entity has assessed its cybersecurity risks, how its access and network controls protect financial systems, whether any significant incidents occurred during the period, and how they were reflected in the financial statements.\n\nApplied to Honey: the breach was significant, but it stole customer data from the ticketing website without touching the accounting systems or interrupting sales. That rules out lost or corrupted financial data, unauthorized transactions, and a threat to completeness. What remains are the customer lawsuits and the regulator's inquiry, which are contingent liabilities, plus the breach's costs and any insurance recoveries. The auditor evaluates how Honey accounted for and disclosed them.\n\nSee [Cybersecurity](/aud/internal-control/information-technology-controls#cybersecurity).",
+      "followups": [
+        "How does the auditor test completeness after a system outage?",
+        "Does a cyber incident always mean expanded audit procedures?",
+        "What does the auditor ask about the entity's cyber risk assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01434.mcq-explain-choices": 1,
+    "MCQ-AUD-01434.mcq-concept": 1
+  }
+}

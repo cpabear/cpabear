@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01631",
+  "hash": "b83fc552be11",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. Bear reports every note it owes at year-end, including one it left off its books, and nothing it does not owe.\n\n**$650,000.** This is the total of Bear's own schedule, $400,000 + $250,000. It misses the $150,000 Third Bank note, which Bear signed on December 20 and never recorded. The board approved the borrowing and the bank confirms it, so Bear owes it at year-end. Finding a loan like this is the reason the auditor confirms with every bank Bear used, not only the two with recorded loans.\n\n**$800,000.** This is the answer: $400,000 + $250,000 + $150,000. It includes the two recorded notes and the unrecorded Third Bank note.\n\n**$1,000,000.** This also counts the $200,000 Fourth Bank note. Fourth Bank reports no balance because the note was repaid in September. A loan repaid during the year is not a liability at year-end, though the auditor still confirms with that bank because Bear did business with it.\n\n**$1,100,000.** This adds Second Bank's $300,000 unused line of credit. A line of credit is a promise to lend, not a loan. Bear has borrowed nothing under it, so it owes nothing, though the line may be described in the debt note.\n\n| Item | Owed at December 31? | Amount |\n|---|---|---|\n| First Bank note | Yes | $400,000 |\n| Second Bank note | Yes | $250,000 |\n| Second Bank unused line | No | $0 |\n| Third Bank note (unrecorded) | Yes | $150,000 |\n| Fourth Bank note (repaid) | No | $0 |\n| Total | | $800,000 |\n\nThe 6% rate and the collateral on the First Bank note are terms the auditor traces to the debt note. They do not change the amount owed.",
+      "followups": [
+        "Why confirm with a bank that shows no recorded loan?",
+        "What other evidence could reveal an unrecorded borrowing?",
+        "Where does the unused line of credit show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the auditor confirms debt with every lender the client did business with, and what the replies mean for the balance sheet.\n\nThe idea: a company's own debt schedule can only list loans the company recorded. If a borrowing never made it onto the books, no test that starts from the schedule will find it. The lender, though, knows what it lent, so the auditor goes outside the client's records and asks.\n\nThe rule: the auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client \"forgot\" is one of the few ways to find an unrecorded borrowing. The board minutes should show authorization for new borrowings.\n\nApplied to Bear: Third Bank, where Bear had no recorded loan, reports a $150,000 note, and the December board minutes approve it. That is an unrecorded liability, a completeness error, and it belongs in notes payable. The other replies show what does not belong: Fourth Bank's note was repaid in September, and Second Bank's $300,000 line of credit is unused. Notes payable are $400,000 + $250,000 + $150,000 = $800,000.\n\nThe chapter's section on [Confirmation and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents) describes the full procedure.",
+      "followups": [
+        "Which assertion does the Third Bank reply relate to?",
+        "What should the auditor do about the unrecorded loan?",
+        "Does the bank confirmation for cash also report loans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01631.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what Bear recorded.** The schedule shows $400,000 to First Bank and $250,000 to Second Bank: $400,000 + $250,000 = $650,000.\n2. **Add loans the confirmations reveal.** Third Bank reports a $150,000 note Bear signed on December 20, and the board approved it. It is owed at year-end: $650,000 + $150,000 = $800,000.\n3. **Leave out what Bear does not owe.** Fourth Bank's $200,000 note was repaid in September, so its balance is $0. Second Bank's $300,000 line of credit is unused, so nothing was borrowed under it.\n4. **Ignore terms that do not change the amount.** The 6% rate and the receivables pledged as collateral matter for the debt note, not for the balance.\n\nNotes payable are $800,000. On the exam, ask one question of each reply: does Bear owe this amount on the balance sheet date?",
+      "followups": [
+        "Would accrued interest on the Third Bank note matter too?",
+        "What if Fourth Bank's note were still outstanding?",
+        "Should the auditor trace the line of credit to the debt note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01631.mcq-explain-choices": 1,
+    "MCQ-AUD-01631.mcq-concept": 1,
+    "MCQ-AUD-01631.mcq-steps": 1
+  }
+}

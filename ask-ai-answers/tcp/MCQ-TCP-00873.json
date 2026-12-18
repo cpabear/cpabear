@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00873",
+  "hash": "7753ee36f16d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00873.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,800. Starting in 2026, charitable gifts are deductible only to the extent they exceed 0.5% of AGI, and the SALT cap is $40,400.\n\n**$30,800.** This caps state and local taxes at $10,000, the limit that applied before 2025: $10,000 + $12,000 + $8,800. For 2026 the cap is $40,400, and their MAGI is below the phase-down, so all $18,000 is deductible.\n\n**$38,800.** This is the answer: $18,000 of state and local taxes, $12,000 of mortgage interest, and $10,000 - $1,200 = $8,800 of gifts, where the floor is 0.5% × $240,000.\n\n**$39,950.** This applies the 0.5% floor to the gifts themselves: 0.5% × $10,000 = $50. The floor is 0.5% of the contribution base, generally AGI.\n\n**$40,000.** This leaves out the floor entirely. Gifts are no longer deductible from the first dollar; gifts up to 0.5% of AGI give no deduction.\n\nTheir mortgage interest is on $400,000 of acquisition debt, under the $750,000 limit, so all of it counts. At $38,800, itemizing beats the $32,200 joint standard deduction.",
+      "followups": [
+        "Would bunching two years of gifts help them more?",
+        "How would a donor-advised fund change their deductions?",
+        "How much does the 0.5% floor cost them in tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00873.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the itemized deductions in a 2026 projection, computed the way the Bruins' baseline computes them.\n\n**The idea.** A projection has to decide whether the client itemizes, and that depends on the itemized total under the current rules. Two rules changed for 2026: the state and local tax cap is much higher than the old $10,000, and charitable gifts now have a floor.\n\n**The rule.** For 2026 the SALT cap is $40,400, reduced only at very high MAGI. Mortgage interest on acquisition debt up to $750,000 is deductible. Charitable contributions are deductible only to the extent the year's gifts exceed 0.5% of the contribution base, generally AGI. The client then deducts the larger of the itemized total or the standard deduction ($32,200 for a 2026 joint return).\n\n**Applied here.** Arden and Blake's $18,000 of taxes fits under the cap, and the $12,000 of interest is on a $400,000 mortgage. Their $10,000 of gifts loses 0.5% × $240,000 = $1,200 to the floor, leaving $8,800. Itemized deductions total $38,800, which beats the standard deduction. The Bruins' projection works the same way: $20,000 of taxes, $9,000 of interest, and $12,000 of gifts less a $1,347 floor, for $39,653.\n\nSee [The Baseline Projection](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-baseline-projection).",
+      "followups": [
+        "Does the 0.5% floor apply to non-itemizers?",
+        "Why do the Bruins take the standard deduction in 2027?",
+        "How is the senior deduction claimed alongside the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00873.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **State and local taxes.** $18,000 is under the $40,400 cap, and MAGI is below the phase-down: $18,000.\n2. **Mortgage interest.** Acquisition debt of $400,000 is under $750,000: $12,000.\n3. **Charitable floor.** 0.5% × $240,000 AGI = $1,200.\n4. **Gifts after the floor.** $10,000 - $1,200 = $8,800.\n5. **Add.** $18,000 + $12,000 + $8,800 = $38,800.\n6. **Compare.** $38,800 exceeds the $32,200 standard deduction, so they itemize.\n\nItemized deductions are $38,800. On the exam, apply the 0.5% floor to AGI, not to the gifts.",
+      "followups": [
+        "What if their AGI were $400,000?",
+        "What if their state and local taxes were $45,000?",
+        "Would giving appreciated shares change the floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00873.mcq-explain-choices": 1,
+    "MCQ-TCP-00873.mcq-concept": 1,
+    "MCQ-TCP-00873.mcq-steps": 1
+  }
+}

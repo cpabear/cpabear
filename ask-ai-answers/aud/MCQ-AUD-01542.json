@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01542",
+  "hash": "f9442fccc1bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear signs the request, and the auditor sends it and receives the reply. The client may authorize a confirmation, but only the auditor sends it and receives the response.\n\n**Bear signs the request; the auditor sends it and receives the reply.** This is the answer. Banks often require the customer's consent before they will answer, and a signature from an authorized Bear officer provides it. The auditor then mails the request to an address it has verified and receives the reply directly, so Bear never has the request or the response in its hands.\n\n**Bear signs and mails the request, and the bank replies directly to the auditor.** The reply route is right, but the sending is not. A request that Bear mails could be altered before it goes out, or sent to an address Bear controls, where someone could fabricate a reply that appears to come from the bank. The client does not send the request.\n\n**The auditor sends an unsigned request and treats a refusal as a nonresponse.** This overreacts to the bank's requirement. Client authorization is routine and does not weaken the auditor's control. Sending an unsigned request would create a nonresponse for no reason and push the auditor toward weaker alternative evidence.\n\n**Bear obtains the bank's year-end statement and gives it to the auditor.** A statement that passes through Bear's hands is not a direct written response from the bank to the auditor, so it is not an external confirmation. It also may not report everything a bank confirmation covers, such as the line of credit and any collateral.\n\nThe $3,500,000 deposit and the $2,000,000 line of credit show why the confirmation matters, but they do not change who sends it.",
+      "followups": [
+        "How should the auditor verify the bank's address?",
+        "What if the bank's reply arrives at Bear's office instead?",
+        "Do electronic confirmation platforms change who controls the process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's control over the confirmation process.\n\nThe idea: a confirmation is persuasive because it comes from outside the entity and travels directly to the auditor. If management could touch the request or the reply, it could change the question, redirect the request, or fabricate the answer, and the evidence would be worth little.\n\nThe rule: the auditor controls the process from start to finish:\n\n- The auditor selects the items, prepares the requests, and sends them directly to the confirming parties. The client may authorize a request (banks often require the customer's consent), but the client does not send it.\n- The auditor verifies addresses and contact details independently, rather than relying only on a list from management.\n- Responses go directly to the auditor, never to the client.\n\nA client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.\n\nApplied to Bear: the bank's demand for an officer's signature is ordinary consent, so Bear's treasurer signs. But the treasurer's offer to mail the request goes too far. The auditor takes the signed request, sends it to the bank at an independently verified address, and receives the bank's reply directly. The deposit balance and the line of credit are then confirmed by evidence Bear never handled.\n\nSee [Maintaining Control Over the Process](/aud/audit-evidence-and-procedures/external-confirmations#maintaining-control-over-the-process).",
+      "followups": [
+        "What should the auditor do if the client insists on mailing?",
+        "How does the auditor check a confirming party's contact details?",
+        "How should the auditor treat a reply routed through the client?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01542.mcq-explain-choices": 1,
+    "MCQ-AUD-01542.mcq-concept": 1
+  }
+}

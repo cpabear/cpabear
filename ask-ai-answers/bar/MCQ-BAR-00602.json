@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00602",
+  "hash": "1d1ec1e2f1cc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Panda is buying back a right it granted to Sun Bear, so it recognizes a reacquired right as an intangible asset apart from goodwill. A reacquired right is measured on the basis of the remaining contractual term, without renewals, and amortized over that same term: $300,000 / 5 = $60,000.\n\n**$0.** This treats the license as indefinite-lived because renewals are expected. A reacquired right is amortized over the remaining contractual term of the contract, however likely a renewal is.\n\n**$20,000.** This uses the right amount, $300,000, but amortizes it over 15 years, the five remaining plus two expected five-year renewals: $300,000 / 15 = $20,000. The amortization period is the remaining contractual term only.\n\n**$48,000.** This measures and amortizes the license as other intangibles are, including the renewals: $720,000 / 15 = $48,000. A reacquired right is an exception to fair value measurement, and renewals are left out of both the amount and the period.\n\n**$60,000.** This is the answer: the $300,000 value over the five remaining years.\n\nThe expected renewals and the $720,000 value are there to distract. They would matter for most intangibles, but not for a reacquired right.",
+      "followups": [
+        "Does the reacquired right reduce goodwill?",
+        "What kinds of rights can be reacquired?",
+        "What if only two years remained on the license?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reacquired rights, one of the exceptions to fair value measurement in a business combination.\n\nThe idea: sometimes the acquiree holds a right that the acquirer itself granted before the deal, such as a franchise, a license to use the acquirer's trade name, or a technology license. When the deal closes, the acquirer has bought that right back. It recognizes the **reacquired right** as an intangible asset separately from goodwill, under two rules that differ from those for other intangibles:\n\n- **Measurement:** based on the remaining contractual term of the contract, without the renewals that market participants would expect.\n- **Amortization:** over that same remaining contractual term.\n\n| | Reacquired right | Other intangibles |\n|---|---|---|\n| Expected renewals in the value | Left out | Included, as market participants would |\n| Amortization period | Remaining contractual term | Includes the renewals |\n\nIf the contract's terms are favorable or unfavorable compared with current market terms, the acquirer also recognizes a gain or loss on settling that preexisting relationship, separately from the business combination. Panda's license is at market, so there is none.\n\nFive years remain on the license, and its value over those years is $300,000. Panda records a $300,000 reacquired right and amortizes $300,000 / 5 = $60,000 in Year 1, and the same each year through Year 5. See [Reacquired Rights](/bar/technical-accounting-combinations-and-reporting/business-combinations#reacquired-rights).",
+      "followups": [
+        "What if the license terms favored Sun Bear?",
+        "Is a reacquired right ever indefinite-lived?",
+        "How does this differ from a defensive intangible asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the reacquired right.** Panda granted the license to Sun Bear and now owns Sun Bear, so it has bought the right back. It recognizes the right apart from goodwill.\n2. **Measure it on the remaining term.** Use the value over the five remaining years, $300,000, not the $720,000 that includes renewals.\n3. **Set the amortization period.** The remaining contractual term: 5 years, not 15.\n4. **Check for a settlement gain or loss.** The terms are at market, so there is none.\n5. **Compute Year 1 amortization.** $300,000 / 5 = $60,000.\n\nThe answer is $60,000.\n\nOn the exam, a right the acquirer granted to the acquiree signals a reacquired right. Leave renewals out of both the amount and the period.",
+      "followups": [
+        "What is the license's carrying amount at the end of Year 1?",
+        "Would renewals count for a license from a third party?",
+        "What entry records the $60,000 each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00602.mcq-explain-choices": 1,
+    "MCQ-BAR-00602.mcq-concept": 1,
+    "MCQ-BAR-00602.mcq-steps": 1
+  }
+}

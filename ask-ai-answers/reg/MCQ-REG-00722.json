@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00722",
+  "hash": "93b214168717",
+  "answers": [
+    {
+      "id": "MCQ-REG-00722.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The $5,000 of rental income is passive and absorbs $5,000 of the Kodiak loss; nothing else Pat has can absorb the rest.\n\n**$0.** This deducts the whole $15,000 loss, against Pat's wages among other income. Pat is a limited partner who does not work in Kodiak's business, so the loss is passive, and a passive loss offsets only passive income. Wages are nonpassive.\n\n**$3,000.** This treats the $4,000 of interest and the $3,000 of qualified dividends as passive income: $15,000 - $5,000 - $4,000 - $3,000 = $3,000. Interest and dividends the partnership earns on its investments are portfolio income, which is not passive income even when it comes from the same partnership, and it cannot absorb passive losses.\n\n**$10,000.** This is the answer. The $15,000 loss is passive. Passive income from any passive activity can absorb it, and Pat's $5,000 of net rental income qualifies. So $5,000 is deductible, and $15,000 - $5,000 = $10,000 is suspended and carries forward until Pat has more passive income or disposes of the interest.\n\n**$15,000.** This lets the Kodiak loss offset only income from Kodiak, so none of it is used. Passive losses and passive income are netted across activities: the rental house, a separate passive activity, absorbs part of the Kodiak loss.\n\nThe $110,000 of wages is there to distract: wages are nonpassive and play no part.",
+      "followups": [
+        "Is the $7,000 of interest and dividends still taxed?",
+        "What if Pat's rental house had a loss instead?",
+        "When can Pat deduct the suspended $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00722.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between passive income and portfolio income for a limited partner.\n\nIn plain English, the passive activity rules sort income into baskets, and a passive loss can be used only against the passive basket. A limited partner who does not work in the business has a passive share of its loss. The partnership's investment earnings are a different kind of income altogether: interest, dividends, royalties, and gains on investment property are **portfolio income**, not passive income, even when they come from the very partnership that produced the loss.\n\n| Pat's 2026 income | Basket | Absorbs the Kodiak loss? |\n|---|---|---|\n| Rental house net income, $5,000 | Passive | Yes |\n| Kodiak interest, $4,000 | Portfolio | No |\n| Kodiak qualified dividends, $3,000 | Portfolio | No |\n| Wages, $110,000 | Nonpassive | No |\n\nThe $15,000 passive loss offsets the $5,000 of passive income, and the remaining $10,000 is suspended and carries forward. The $7,000 of portfolio income is taxed in full. This is one reason a partnership separately states its interest and dividends rather than netting them into ordinary business income: netting would let portfolio income absorb passive loss. That is why the answer is $10,000. See [Portfolio income is not passive income](/reg/taxation-of-entities/limited-partnership#portfolio-income-is-not-passive-income).",
+      "followups": [
+        "Are royalties from Kodiak passive or portfolio income?",
+        "What frees a suspended passive loss for good?",
+        "Would working 600 hours change Pat's result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00722.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the Kodiak loss.** Pat is a limited partner who does not work in the business, so the $15,000 loss is passive.\n2. **Find Pat's passive income.** The $5,000 of net rental income from the house is passive.\n3. **Set aside everything else.** The $4,000 of interest and $3,000 of dividends are portfolio income, and the $110,000 of wages is nonpassive. None can absorb a passive loss.\n4. **Apply the loss against passive income.** $5,000 of the loss is deductible.\n5. **Compute the suspended loss.** $15,000 - $5,000 = $10,000.\n\n$10,000 of the Kodiak loss is suspended for 2026.\n\nOn the exam, sort every K-1 line into passive, portfolio, or nonpassive before netting anything. Interest and dividends on a partnership's investments never go in the passive basket.",
+      "followups": [
+        "What if the rental house had $20,000 of net income?",
+        "What if Kodiak had also allocated Pat $2,000 of royalties?",
+        "Which comes first, the at-risk limit or the passive limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00722.mcq-explain-choices": 1,
+    "MCQ-REG-00722.mcq-concept": 1,
+    "MCQ-REG-00722.mcq-steps": 1
+  }
+}

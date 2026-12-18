@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00554",
+  "hash": "5b899d0fd234",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $156,000. Each installment is the smaller of the annualized amount and the regular installment plus every reduction taken on earlier installments. The regular installment is 25% × $320,000 = $80,000. The first two installments were $42,000 each, $38,000 below it, so the reductions total $76,000, and $80,000 + $76,000 = $156,000. The annualized amount, 75% × (21% × $1,600,000) - $84,000 = $168,000, is larger, so Bear pays $156,000.\n\n**$80,000.** This pays only the regular installment. Once the annualized amount exceeds the regular installment, Bear must also make up the $38,000 by which each earlier installment fell short, $76,000 in all.\n\n**$156,000.** This is the answer. Bear's payments then total $84,000 + $156,000 = $240,000, exactly 75% of $320,000, so it is back on the regular schedule.\n\n**$168,000.** This is the annualized amount: 6 months' income of $800,000 annualizes to $1,600,000, with a tax of $336,000; 75% of that is $252,000, less the $84,000 paid. It is larger than the regular installment plus reductions, so Bear pays the smaller figure.\n\n**$252,000.** This is the cumulative annualized amount due by the third installment, 75% × $336,000, without subtracting the $84,000 already paid.",
+      "followups": [
+        "Why is the regular installment based on 2025's tax?",
+        "Are the earlier reductions ever forgiven?",
+        "What if Bear's first two payments had been $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a corporation using the annualized income installment method catches up to the regular schedule.\n\nIn plain English, annualizing lets a corporation pay less early in the year, but those savings are borrowed, not forgiven. Once its annualized income passes the regular schedule, it must catch up on everything it skipped.\n\nThe rule (§6655(e)(1)(B)): each installment is the smaller of the annualized amount or the regular installment plus every reduction taken on earlier installments. Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount.\n\n| Bear's third installment | Amount |\n|---|---:|\n| Annualized income: $800,000 × 12/6 | $1,600,000 |\n| Annualized tax at 21% | 336,000 |\n| 75% cumulative share | 252,000 |\n| Less paid ($42,000 × 2) | (84,000) |\n| Annualized amount | $168,000 |\n| Regular installment: 25% × $320,000 | $80,000 |\n| Plus earlier reductions: ($80,000 - $42,000) × 2 | 76,000 |\n| Regular installment plus reductions | $156,000 |\n\nThe smaller is $156,000, which brings Bear's total to $240,000, or 75% of last year's $320,000. Bear is not a large corporation, so its regular installment can rest on last year's lower tax. See [Returning to the Regular Installment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#returning-to-the-regular-installment).",
+      "followups": [
+        "What if Bear were a large corporation?",
+        "How did Bear arrive at its $42,000 first installment?",
+        "Can the fourth installment be more than $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the regular installment.** Bear is not large, and last year's tax is the lower one: 25% × $320,000 = $80,000.\n2. **Find the earlier reductions.** Each of the first two installments was $80,000 - $42,000 = $38,000 short; $38,000 × 2 = $76,000.\n3. **Regular installment plus reductions.** $80,000 + $76,000 = $156,000.\n4. **Compute the annualized amount.** $800,000 × 12/6 = $1,600,000; 21% × $1,600,000 = $336,000; 75% × $336,000 = $252,000; $252,000 - $84,000 = $168,000.\n5. **Take the smaller.** $156,000 is less than $168,000.\n\nAnswer: $156,000. Check: $84,000 + $156,000 = $240,000 = 75% × $320,000.\n\nWhen annualized income jumps in a later period, compute both figures. If the annualized amount is the larger one, the answer is the regular installment plus the earlier shortfalls.",
+      "followups": [
+        "What if 6 months' income had been only $500,000?",
+        "What penalty applies if Bear pays only $80,000?",
+        "Why can't Bear keep paying the lower annualized amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00554.mcq-explain-choices": 1,
+    "MCQ-TCP-00554.mcq-concept": 1,
+    "MCQ-TCP-00554.mcq-steps": 1
+  }
+}

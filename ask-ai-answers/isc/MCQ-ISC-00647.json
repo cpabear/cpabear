@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00647",
+  "hash": "cfed93a3ea07",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the controls were effective throughout the period to meet the criteria. A report on security and availability that anyone can read is a SOC 3® report, and a SOC 3® assertion is a single statement: the controls within the system were effective throughout the period to provide reasonable assurance that the service commitments and system requirements were achieved, based on the applicable Trust Services Criteria.\n\n**The description fairly presents the system as designed and implemented.** \"Fairly presents\" is SOC 1® wording, for reports on controls relevant to user entities' financial reporting. Kodiak's subject is security and availability, and a report for the public has no detailed description to present.\n\n**The description is presented in accordance with the description criteria.** This is SOC 2® wording. The subject fits, but a SOC 2® report is restricted to management, user entities, and other specified parties, so Kodiak could not post it for anyone to read.\n\n**The controls were suitably designed as of a date to meet the criteria.** A design-only assertion as of a date is a Type 1 assertion. Kodiak's examination covers the year ended June 30, Year 2, a period, and a SOC 3® assertion speaks to effectiveness throughout a period.\n\n**The controls were effective throughout the period to meet the criteria.** This is the answer. It is the one statement a SOC 3® assertion makes, with no separate statements about a description or about design.\n\nThe stem's two clues do all the work: \"security and availability\" points to the Trust Services Criteria, and \"for anyone to read\" points to general use. Together they mean SOC 3®.",
+      "followups": [
+        "Could Kodiak share a SOC 2® report with prospective customers?",
+        "Is a SOC for Cybersecurity report also general use?",
+        "What does a SOC 3® report leave out compared with SOC 2®?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two links in a chain: the intended users decide the report, and the report decides the assertion.\n\nThe idea: management's assertion has to match the report it supports. So before asking what management asserts, ask which report Kodiak needs.\n\n**Step 1, the report.** Kodiak wants a report on security and availability that anyone can read:\n\n| Report | Subject | Intended users |\n|---|---|---|\n| SOC 1® | Controls relevant to user entities' ICFR | Restricted |\n| SOC 2® | Security, availability, processing integrity, confidentiality, or privacy | Restricted to specified parties |\n| SOC 3® | The same subject as SOC 2®, without the detailed description or tests | General use; often posted on a website |\n\nOnly SOC 3® covers the Trust Services categories for general use.\n\n**Step 2, the assertion.** A SOC 3® report has no detailed description, so management asserts only that the controls within the system were effective throughout the period to provide reasonable assurance that the service commitments and system requirements were achieved based on the applicable Trust Services Criteria. The other assertions differ: a SOC 1® description \"fairly presents\" the system, a SOC 2® description is \"presented in accordance with the description criteria,\" and a Type 1 assertion stops at design as of a date.\n\nApplied to Kodiak: a public report on security and availability is a SOC 3® report, and its assertion is the single statement that the controls were effective throughout the year ended June 30, Year 2, to meet the criteria. See [Management's Assertions](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions).",
+      "followups": [
+        "Who counts as a specified party for a SOC 2® report?",
+        "What does a Type 2 assertion add to a Type 1 assertion?",
+        "Which criteria apply to Kodiak's availability controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00647.mcq-explain-choices": 1,
+    "MCQ-ISC-00647.mcq-concept": 1,
+    "MCQ-ISC-00647.mcq-remember": 1
+  }
+}

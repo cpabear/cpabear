@@ -1,0 +1,525 @@
+---
+uid: aud-attestation-engagements
+---
+
+# Attestation Engagements
+
+CPAs are asked to report on far more than historical financial statements: a company's compliance with a loan agreement, the controls at a service organization, a financial forecast, or the effects of an acquisition shown in pro forma statements. The AICPA's **Statements on Standards for Attestation Engagements (SSAEs)**, codified in the **AT-C sections**, give all of these engagements a common framework. This chapter first sets out the shared vocabulary, then covers the three engagement types (examination, review, and agreed-upon procedures), and finally the special subject matters the exam likes to test: prospective financial information, pro forma information, and compliance.
+
+---
+
+## The Building Blocks: Subject Matter, Criteria, and Assertions {/* #the-building-blocks-subject-matter-criteria-and-assertions */}
+
+Every attestation engagement measures a **subject matter** against **criteria**. The subject matter is the thing being reported on, such as an entity's cybersecurity program, its compliance with a contract, or a forecast. The criteria are the benchmarks used to measure or evaluate it, such as a published control framework or the terms of the contract.
+
+The practitioner may accept an engagement only if the criteria are **suitable**, which means they are:
+
+- **Relevant** to the subject matter
+- **Objective** (free from bias)
+- **Measurable**, so that measurements are reasonably consistent
+- **Complete**, so that no relevant factors are omitted
+
+The criteria must also be available to the intended users, either publicly or in the practitioner's report. When the criteria suit only a limited group of users (for example, because those users helped develop them) or are available only to specified parties, the examination or review report includes an **alert that restricts its use** to those parties.
+
+The **responsible party** is the party responsible for the subject matter, usually management. In many engagements the responsible party gives the practitioner a written **assertion** about the subject matter (for example, "Bear Co. complied with the covenants in Section 6 of its loan agreement"). The practitioner must be **independent** in every examination, review, and agreed-upon procedures engagement.
+
+**Example:** Bear Co. engages a CPA to examine its cybersecurity risk management program. The subject matter is management's description of the program and the effectiveness of its controls. The criteria are the description criteria and trust services criteria the AICPA publishes for cybersecurity examinations. Because those criteria are suitable and publicly available, the engagement can proceed.
+
+<MultipleChoice id="MCQ-AUD-01131">
+
+Bear Co. pays royalties to Grizzly Inc. under a license agreement. Bear engages a CPA to examine its schedule of royalties payable to Grizzly for Year 2, measured against the royalty terms of the agreement, and Bear's management provides a written assertion about the schedule. The agreement is confidential, so its terms are available only to Bear and Grizzly. The CPA concludes that the terms are relevant, objective, measurable, and complete. How does the limited availability of the criteria affect the engagement?
+
+- The CPA must decline, because suitable criteria must be publicly available
+  > Criteria must be available to the intended users, not necessarily to the public. Criteria available only to specified parties are acceptable when the report's use is restricted to those parties.
+- The CPA may perform agreed-upon procedures, but not an examination
+  > Nothing about the criteria rules out an examination. Limited availability affects who may use the report, not which engagement is possible.
+- [o] The CPA may examine it, but the report must restrict its use
+  > When suitable criteria are available only to specified parties, the examination report includes an alert restricting its use to those parties, here Bear and Grizzly.
+- The CPA may examine it and issue a report for general use
+  > A general-use report would reach readers who cannot see the criteria the schedule was measured against, so the report must be restricted to the parties that have them.
+
+Suitable criteria are relevant, objective, measurable, and complete, and they must also be available to the intended users. The license terms meet the first test, and they are available to Bear and Grizzly, so the CPA can examine the schedule. Because the criteria are available only to those specified parties, the examination report includes an alert restricting its use to them. The same alert is needed when criteria suit only a limited group of users, such as the parties that helped develop them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01132">
+
+Panda Industries asks a CPA to examine its statement that its three plants met an energy-use target for Year 2. The criteria were written by an outside engineering firm with no stake in the results, are published on Panda's website, and spell out exactly how to measure each kilowatt-hour so that different measurers reach the same totals. But they count electricity only and leave out natural gas, which supplies 40% of the energy the plants use. Which characteristic of suitable criteria do the criteria lack?
+
+- Relevance
+  > The criteria do relate to the subject matter, the plants' energy use. The problem is not what they measure but what they leave out.
+- Objectivity
+  > Objective criteria are free from bias. An outside firm with no stake in the results wrote these, and nothing suggests they lean toward a particular outcome.
+- Measurability
+  > Measurable criteria allow reasonably consistent measurements. These spell out how to measure each kilowatt-hour, so different measurers reach the same totals.
+- [o] Completeness
+  > Complete criteria omit no relevant factors. Leaving out natural gas, 40% of the plants' energy, omits a factor that could change a user's view of whether the target was met.
+
+Suitable criteria are relevant, objective, measurable, and complete. These criteria relate to energy use, were written by an independent party, and produce consistent measurements, and they are publicly available. But a statement about meeting an energy-use target that ignores 40% of the energy used leaves out a relevant factor, so the criteria are not complete. The practitioner may accept an attestation engagement only if the criteria are suitable, so Panda would need to add natural gas (or narrow the statement to electricity use) before the engagement could proceed.
+
+</MultipleChoice>
+
+---
+
+## Three Types of Attestation Engagements {/* #three-types-of-attestation-engagements */}
+
+| Type | Level of Assurance | Nature of Procedures | Report Expression |
+|---|---|---|---|
+| **Examination** | Reasonable (high) | Extensive procedures, similar to an audit | Opinion: "In our opinion, ... is presented, in all material respects, in accordance with ..." |
+| **Review** | Limited | Primarily inquiry and analytical procedures | Conclusion: "We are not aware of any material modifications that should be made ..." |
+| **Agreed-upon procedures (AUP)** | None | Specific procedures the engaging party agrees to | Procedures and findings only, with no opinion or conclusion |
+
+The assurance ladder mirrors the one for financial statements: an examination is like an audit, a review is like a review of financial statements, and an AUP engagement gives only findings.
+
+<MultipleChoice id="MCQ-AUD-01133">
+
+Polar Inc. engages a CPA who is independent of it to report on its statement of greenhouse gas emissions for Year 2, measured against suitable, publicly available criteria. Polar's management provides a written assertion about the statement, and Polar's lenders want the highest level of assurance available under the SSAEs. Which of the following should the CPA's report contain?
+
+- Procedures performed and findings, with no opinion or conclusion
+  > This is an agreed-upon procedures report, which gives no assurance at all. Users draw their own conclusions from the findings.
+- [o] An opinion on whether it is presented in accordance with the criteria
+  > An examination gives reasonable assurance, the highest level under the SSAEs, and expresses an opinion on whether the subject matter is presented, in all material respects, in accordance with the criteria.
+- A conclusion that the CPA is not aware of needed material modifications
+  > This negative-form conclusion belongs to a review, which gives only limited assurance.
+- A disclaimer, because the SSAEs cover only financial information
+  > The SSAEs apply to any subject matter that can be measured against suitable criteria, including nonfinancial information such as emissions.
+
+The SSAEs offer three levels of service. An examination gives reasonable (high) assurance through extensive procedures, and its report expresses an opinion. A review gives limited assurance, mainly through inquiry and analytical procedures, and its report expresses a negative-form conclusion. An agreed-upon procedures engagement gives no assurance; its report lists the procedures and findings. Polar's lenders want the highest level, so the CPA performs an examination and expresses an opinion. Emissions are a valid subject matter because suitable criteria exist.
+
+</MultipleChoice>
+
+---
+
+## Examination Engagements {/* #examination-engagements */}
+
+An **examination** gives the highest level of assurance available under the SSAEs: **reasonable assurance**. The practitioner plans and performs procedures to obtain sufficient appropriate evidence and then expresses an **opinion**. There are two kinds of examination:
+
+- In an **assertion-based examination** (AT-C 205), the responsible party measures the subject matter against the criteria and provides a written assertion. The practitioner requests that assertion and may report on either the subject matter or the assertion.
+- In a **direct examination** (AT-C 206, added by SSAE 21), the practitioner does the measuring or evaluating. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement or evaluation.
+
+The examination report includes a title with the word **"independent,"** identifies the subject matter, the criteria, and the responsible party, describes the responsibilities of the responsible party and the practitioner, states that the examination was conducted under AICPA attestation standards and that the practitioner is independent, and gives the opinion, signature, city and state, and date.
+
+When the subject matter is **materially misstated**, the practitioner expresses a **qualified** or **adverse** opinion, and the opinion is stated directly on the subject matter rather than on the assertion. A scope limitation can lead to a qualified opinion or a disclaimer.
+
+**Example:** Kodiak Partners, a service organization, engages a CPA firm to examine its description of its system and the design and operating effectiveness of its controls, measured against the AICPA's trust services criteria. This is a SOC 2 engagement, an assertion-based examination, and the firm issues an opinion. A SOC 1 engagement, which covers controls relevant to user entities' financial reporting, is also an examination, performed under AT-C 320; the [SOC Reports](../internal-control/soc-reports.md) chapter compares the two.
+
+<MultipleChoice id="MCQ-AUD-01134">
+
+Grizzly Inc. engages a CPA to examine its schedule of water usage for Year 2, measured against criteria described in the notes to the schedule. Management provides a written assertion that the schedule is presented in accordance with the criteria. The CPA finds that usage at one of Grizzly's six plants is understated by an amount that is material but not pervasive, and management will not revise the schedule. How should the CPA report?
+
+- [o] A qualified opinion directly on the schedule of water usage
+  > A material misstatement that is not pervasive calls for a qualified opinion, and when the subject matter is materially misstated, the practitioner reports directly on it rather than on management's assertion.
+- A qualified opinion on management's assertion about the schedule
+  > Management's assertion that the schedule follows the criteria is itself wrong. When the subject matter is materially misstated, the opinion is expressed directly on the subject matter, not on the assertion.
+- An adverse opinion directly on the schedule of water usage
+  > An adverse opinion is for a misstatement that is both material and pervasive. This one is confined to one plant of six.
+- An unmodified opinion, with a paragraph emphasizing the understatement
+  > An emphasis paragraph cannot cure a misstatement. When the subject matter is materially misstated and not corrected, the opinion must be modified.
+
+In an assertion-based examination under AT-C 205, the practitioner may usually report either on the subject matter or on the responsible party's assertion about it. Once the practitioner finds a material misstatement that is not corrected, the opinion is modified and is stated directly on the subject matter. The kind of modification follows the same logic as an audit: a qualified opinion when the misstatement is material but not pervasive, and an adverse opinion when it is also pervasive. The report also describes the matter that gives rise to the modification, here the understatement at the one plant.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01135">
+
+Kodiak Partners engages a CPA to measure its Year 2 greenhouse gas emissions against a published emissions protocol and to express an opinion on the results. The protocol is suitable and publicly available. Kodiak's management accepts responsibility for its emissions but has not measured them itself and will not provide a written assertion about them. Which engagement may the CPA perform?
+
+- [o] A direct examination of the emissions
+  > In a direct examination (AT-C 206), the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
+- An assertion-based examination of the emissions
+  > An assertion-based examination (AT-C 205) requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
+- A review of the emissions
+  > A review (AT-C 210) gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for.
+- No examination, because one requires an assertion
+  > This was true before SSAE 21. Direct examinations under AT-C 206 now let the practitioner examine subject matter without an assertion.
+
+The SSAEs recognize two kinds of examination. In an assertion-based examination (AT-C 205), the responsible party measures the subject matter against the criteria and gives the practitioner a written assertion. In a direct examination (AT-C 206, added by SSAE 21), the practitioner measures or evaluates the subject matter and expresses an opinion on the results, with no assertion needed. Kodiak wants the CPA to do the measuring and wants an opinion, so a direct examination fits.
+
+</MultipleChoice>
+
+---
+
+## Review Engagements {/* #review-engagements */}
+
+A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance**. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
+
+The review report follows the examination report's structure, with two differences in wording. It states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is independent.
+
+:::caution
+
+The SSAEs do **not** permit a review of **prospective financial information**, **internal control**, or **compliance** with specified requirements. For those subject matters, the choices are an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). The exam tests this restriction often.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-01136">
+
+Panda Industries wants a CPA who is independent of it to provide limited assurance, at less cost than an examination, on one of several subject matters. Panda's historical financial statements are audited each year, as were those of a company it acquired this year. On which of the following may the CPA perform a review engagement under the SSAEs?
+
+- Panda's financial forecast for the next two years
+  > Prospective financial information may be examined, compiled, or subjected to agreed-upon procedures, but the SSAEs do not permit a review of it.
+- The effectiveness of Panda's internal control over payroll processing
+  > The SSAEs do not permit a review of internal control. The practitioner can examine it or perform agreed-upon procedures.
+- Panda's compliance with the covenants of its loan agreement
+  > Compliance with specified requirements cannot be reviewed. Under AT-C 315, the practitioner can examine it or perform agreed-upon procedures.
+- [o] Pro forma financial information reflecting the acquisition
+  > AT-C 310 permits a review of pro forma financial information. The historical statements of Panda and the company it acquired are both audited, so even an examination would be possible.
+
+AT-C 210 allows a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under AT-C 310, as long as the assurance does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they support either engagement, and a review gives the limited assurance Panda wants.
+
+</MultipleChoice>
+
+---
+
+## Agreed-Upon Procedures Engagements {/* #agreed-upon-procedures-engagements */}
+
+In an **agreed-upon procedures (AUP) engagement** under AT-C 215, the practitioner performs specific procedures and reports the **findings**. The **engaging party** agrees to the procedures and acknowledges that they are appropriate for its purpose. The practitioner gives no opinion or conclusion; users draw their own conclusions from the findings. Because the findings must be factual, procedures have to be specific (for example, "compare the invoice total to the amount recorded in the receivables ledger"), not vague ("review the receivables for reasonableness").
+
+**SSAE 19** made AUP engagements more flexible. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges that they are appropriate before the report is issued. The responsible party no longer has to provide a written assertion. Independence is still required, but the AICPA Code applies a modified version of the independence rules: the practitioner needs to be independent only of the responsible party (the borrower, say, and not the lender that engages the CPA to perform procedures on the borrower's records).
+
+The AUP report includes:
+
+- A title with the word "independent"
+- Identification of the engaging party, the responsible party, and the subject matter
+- A statement that the engaging party has agreed to and acknowledged that the procedures are appropriate for the intended purpose, that the report may not be suitable for any other purpose, and that users are responsible for deciding whether the procedures meet their needs
+- Each procedure performed and the related findings
+- A statement that the engagement was conducted under the AICPA's attestation standards
+- A statement that the practitioner was not engaged to perform, and did not perform, an examination or review and expresses no opinion or conclusion, and that additional procedures might have brought other matters to light
+- A statement that the practitioner is required to be independent and to meet other ethical requirements
+- An alert restricting the report's use, when the practitioner decides one is needed (an AUP report is not automatically restricted)
+- The signature, city and state, and date
+
+**Example:** Panda Industries is applying for a loan. The bank wants to know whether Panda's receivables aging schedule foots and whether selected customer balances agree to invoices. Panda engages a CPA to perform exactly those procedures. The CPA reports the procedures and the findings (for example, "The schedule footed without exception; two of 25 balances differed from the invoices by a total of \$3,400"). The CPA does not say whether the receivables are fairly stated.
+
+<MultipleChoice id="MCQ-AUD-01137">
+
+A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a loan. Midway through the engagement, the bank asks the CPA to add a procedure: compare the invoice dates of 20 selected receivables with the aging categories in Panda's aged trial balance. The CPA helped the bank word the new procedure. Which of the following must the CPA obtain before issuing the report?
+
+- A written assertion from Panda's management about its receivables
+  > Since SSAE 19, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement.
+- [o] The bank's acknowledgment that the procedures suit its purpose
+  > The engaging party must agree to the procedures and acknowledge that they are appropriate for its purpose. A procedure added during the engagement is fine, as long as that acknowledgment covers it before the report is issued.
+- Evidence sufficient to give negative assurance on the receivables
+  > An agreed-upon procedures report presents findings only, with no opinion or conclusion, so the CPA does not gather evidence to support negative assurance.
+- A statement from the bank that the CPA did not develop the new procedure
+  > Under SSAE 19 the practitioner may help develop the procedures. What matters is that the engaging party takes responsibility for their appropriateness.
+
+AT-C 215, as revised by SSAE 19, makes the engaging party (the bank) responsible for the procedures: it agrees to them and acknowledges that they are appropriate for its intended purpose. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges their appropriateness before the report is issued. The responsible party (Panda) need not give a written assertion, and the report presents procedures and findings without an opinion or a conclusion. The CPA must still be independent of Panda.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01138">
+
+Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable records of Panda Industries, which has applied to Kodiak Bank for a loan. Panda's management is responsible for the records. Which of the following would impair the CPA's independence for this engagement?
+
+- The CPA has a car loan from Kodiak Bank on normal lending terms
+  > Kodiak Bank is the engaging party, not the responsible party, and the modified independence rules for agreed-upon procedures look only to the responsible party.
+- The CPA's firm also audits Kodiak Bank's financial statements
+  > Serving the engaging party in another role does not matter here. Independence is required only of Panda, the responsible party.
+- [o] The CPA's spouse owns 5% of Panda's common stock
+  > A spouse's direct financial interest is treated as the CPA's own, and Panda is the responsible party, the one party the CPA must be independent of.
+- The CPA's spouse owns 5% of Kodiak Bank's common stock
+  > This would matter if the bank were the responsible party. Under the modified rules, the CPA need not be independent of the engaging party.
+
+Independence is required in every agreed-upon procedures engagement, but the AICPA Code applies a modified version of the rules: the practitioner must be independent of the responsible party only. Here the responsible party is Panda, the borrower whose records are tested, and the engaging party is Kodiak Bank. A direct financial interest held by the CPA's spouse is attributed to the CPA, so the spouse's stock in Panda impairs independence. The CPA's relationships with Kodiak Bank do not.
+
+</MultipleChoice>
+
+### Findings and Materiality Limits {/* #findings-and-materiality-limits */}
+
+Because users draw their own conclusions in an AUP engagement, the practitioner reports **all** the findings from the procedures, not just the ones that seem important. Materiality, the filter that decides what matters in an audit or an examination, does not apply to the findings **unless the engaging party agrees to a materiality limit**. When it does, the limit is defined in advance (for example, differences under \$100 are not reported), and the practitioner's report **describes the agreed-upon limit**, so readers know what was left out. The findings themselves are facts that the procedures produced, stated plainly ("the invoice total differed from the ledger balance by \$650"), never an opinion, a conclusion, or a judgment such as "the balances appear reasonable."
+
+**Example:** Kodiak Bank engages a CPA to compare 30 of Panda Industries' customer balances with the related invoices and agrees that differences under \$100 need not be reported. The CPA finds five differences: \$40, \$60, \$95, \$180, and \$2,300. The report describes the \$100 limit and lists the two differences above it, \$180 and \$2,300. Without the agreed limit, the report would list all five, including the \$195 of small differences.
+
+<MultipleChoice id="MCQ-AUD-01139">
+
+Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a \$4,000,000 loan. One procedure compares 40 customer balances with the related invoices. Kodiak Bank and the CPA agree in the engagement letter that differences of less than \$250 will not be reported. The CPA finds seven differences: four under \$250 that total \$410, and three of \$900, \$1,600, and \$5,200. Which of the following should the CPA's report include?
+
+- All seven differences, since materiality does not apply to findings
+  > Materiality does not apply to findings unless the engaging party agrees to a limit. Kodiak Bank agreed to one, so the differences under \$250 are left out.
+- The three larger differences, with no mention of the \$250 limit
+  > Leaving out the small differences is right, but readers must be told why. The report describes any agreed-upon materiality limit.
+- [o] The three larger differences and a description of the \$250 limit
+  > Because the engaging party agreed to a materiality limit, the report lists only the differences of \$250 or more and describes the limit, so readers know what was left out.
+- A conclusion that the receivables are not materially misstated
+  > An agreed-upon procedures report presents procedures and findings only. It gives no opinion or conclusion, however small the differences.
+
+In an agreed-upon procedures engagement, the practitioner reports all findings, because users draw their own conclusions from them. Materiality does not apply unless the engaging party agrees to a limit, and any agreed-upon limit must be described in the report. Kodiak Bank agreed that differences under \$250 need not be reported, so the report lists the three differences of \$900, \$1,600, and \$5,200 and describes the \$250 limit. The four small differences, \$410 in total, are left out under the limit. The size of the loan does not affect the findings, and the report gives no conclusion on the receivables.
+
+</MultipleChoice>
+
+---
+
+## Prospective Financial Statements {/* #prospective-financial-statements */}
+
+**Prospective financial statements** look forward. They come in two forms that differ in their assumptions and in who may use them:
+
+| Type | Definition | Use |
+|---|---|---|
+| **Forecast** | Expected financial position, results, and cash flows, based on the conditions the responsible party expects to exist and the course of action it expects to take | **General use**: may be distributed to any third party |
+| **Projection** | Expected results given one or more **hypothetical assumptions** ("what if we build the new plant?") | **Limited use**: the responsible party and third parties negotiating directly with it |
+
+A practitioner may **examine**, **compile**, or perform **agreed-upon procedures** on prospective financial statements, but may **not review** them. An examination of prospective financial information follows **AT-C 305**. In an examination, the practitioner reports on whether the statements are presented in conformity with AICPA presentation guidelines and whether the assumptions provide a reasonable basis for the forecast (or, for a projection, given the hypothetical assumptions).
+
+**Example:** Grizzly Inc. prepares a three-year forecast assuming 8% annual revenue growth under current market conditions and asks its CPA to examine it. The CPA evaluates whether the assumptions are reasonable and the presentation follows AICPA guidelines, then issues an examination opinion. The report also warns that actual results will usually differ from the forecast.
+
+<MultipleChoice id="MCQ-AUD-01140">
+
+Grizzly Inc. prepares financial statements for the next three years based on the hypothetical assumption that it builds a second plant, and it engages its CPA to examine them. Grizzly's historical statements are audited, and the CPA finds the assumptions reasonable. To which of the following may Grizzly appropriately give the statements and the CPA's examination report?
+
+- [o] A bank negotiating directly with Grizzly for a loan
+  > Statements built on a hypothetical assumption are a projection, which is for limited use: the responsible party and third parties negotiating directly with it, such as this bank.
+- Investors buying Grizzly's bonds in a public offering
+  > Public investors are not negotiating directly with Grizzly. Only a forecast, which rests on the conditions Grizzly expects, is suitable for general use such as an offering.
+- Any shareholder who asks for a copy at the annual meeting
+  > Shareholders who simply request a copy are not negotiating directly with Grizzly, so a projection is not appropriate for them.
+- Trade creditors who download it from Grizzly's website
+  > Posting statements on a website is general distribution, which suits a forecast but not statements built on a hypothetical assumption.
+
+Building a second plant is a hypothetical assumption ("what if we build it?"), so these prospective statements are a projection, not a forecast. A projection is for limited use: the responsible party and third parties negotiating directly with it, who can ask about the assumptions. The examination report on a projection includes an alert restricting its use to those parties. A forecast, based on the conditions the responsible party expects to exist and the course of action it expects to take, is suitable for general use. The audited historical statements do not change the answer.
+
+</MultipleChoice>
+
+### Compiling Prospective Financial Statements {/* #compiling-prospective-financial-statements */}
+
+The compilation option for prospective statements is not an attestation engagement at all. When SSAE 18 removed compilations of prospective information from the attestation standards, **SSARS 23** moved them into **AR-C 80**, alongside compilations of historical statements, and moved the preparation of prospective information into AR-C 70. A compilation of a forecast or projection gives **no assurance**, and the accountant need not be independent, although a lack of independence is disclosed in the report.
+
+The compilation report has the usual AR-C 80 elements, including the statement that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the **forecasted or projected results may not be achieved**, and the accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date. Two presentation requirements act as gatekeepers. The accountant does not issue a compilation report on prospective information that leaves out the **summary of significant assumptions**, and does not issue one on a projection that leaves out either the **identification of the hypothetical assumptions** or a **description of the limitations** on the presentation's usefulness.
+
+**Example:** Kodiak Corp. asks its CPA to compile a forecast of its next two years' results. Kodiak's draft lists projected sales and expenses but no assumptions, so the CPA asks Kodiak to add the summary of significant assumptions (unit sales growth of 4%, a 2% price increase, and stable labor costs) before issuing any report. Once Kodiak adds it, the CPA's report states that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report.
+
+<MultipleChoice id="MCQ-AUD-01141">
+
+Polar Inc., a nonissuer, engages its CPA to compile a financial forecast of its results for the next two years, which Polar will give to its suppliers. The forecast includes a summary of significant assumptions, and the CPA is independent of Polar. Which of the following statements must the CPA's compilation report include?
+
+- [o] The forecasted results may not be achieved
+  > A compilation report on prospective financial information adds two statements to the usual elements: the forecasted or projected results may not be achieved, and the accountant assumes no responsibility to update the report.
+- We will update this report if conditions change
+  > This reverses the rule. The report states that the accountant assumes no responsibility to update it for events and circumstances occurring after its date.
+- The assumptions provide a reasonable basis for the forecast
+  > An opinion on the assumptions comes from an examination under AT-C 305. A compilation gives no assurance on the assumptions or on anything else.
+- We are not aware of any material modifications to the forecast
+  > This is a review conclusion, and prospective financial information cannot be reviewed.
+
+Since SSARS 23, a compilation of prospective financial information is an SSARS engagement under AR-C 80. The report has the usual compilation report elements, including that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the forecasted results may not be achieved, and the accountant assumes no responsibility to update the report for events and circumstances occurring after its date. Because a compilation gives no assurance, the report says nothing about whether the assumptions are reasonable; that opinion would come from an examination.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01142">
+
+Bear Co., a nonissuer, engages its CPA to compile a financial projection of its results for the next two years if it acquires a competitor, an acquisition Bear's board has not yet approved. Bear will use the projection in negotiating a loan with Kodiak Bank. Bear's draft includes a summary of significant assumptions, but management refuses to identify the acquisition as a hypothetical assumption or to describe the limitations on the projection's usefulness. What should the CPA do?
+
+- Issue the compilation report, since a compilation gives no assurance
+  > Giving no assurance does not relax the presentation requirements. AR-C 80 bars a compilation report on a projection that lacks these items.
+- [o] Decline to issue a compilation report on the projection
+  > No compilation report may be issued on a projection that leaves out either the identification of the hypothetical assumptions or a description of the limitations on its usefulness.
+- Issue the report with a paragraph describing the missing items
+  > A separate paragraph is how a compilation report discloses a departure in historical statements. For a projection, these items are required before any report can be issued.
+- Issue the report but restrict its use to Kodiak Bank
+  > A projection is already for limited use. Restricting the report does not supply the hypothetical assumption or the limitations that users need.
+
+A compilation of prospective financial information is an SSARS engagement under AR-C 80. Users cannot understand a projection without knowing which assumptions are hypothetical and how its usefulness is limited, so AR-C 80 does not allow a compilation report on a projection that leaves out either item. The same is true of any forecast or projection that leaves out the summary of significant assumptions. Bear's draft has the summary but not the other two items, so the CPA does not issue a report unless management adds them. A paragraph in the report or a restriction on its use cannot fix a presentation that lacks information users need.
+
+</MultipleChoice>
+
+---
+
+## Pro Forma Financial Information {/* #pro-forma-financial-information */}
+
+**Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit: if the acquirer's statements were audited but a significant acquired company's were only reviewed, the pro forma information can be reviewed but not examined. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
+
+**Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
+
+<MultipleChoice id="MCQ-AUD-01143">
+
+Bear Co. acquires Polar Inc., a significant business, and prepares pro forma financial information showing combined results for Year 2 as if the acquisition had occurred on January 1, Year 2. Bear's Year 2 financial statements were audited; Polar's were reviewed but not audited. Bear asks its CPA for the highest level of assurance available on the pro forma information. What may the CPA provide?
+
+- A compilation, since Polar's statements were not audited
+  > Reviewed statements support more than a compilation, which gives no assurance at all. Compiling pro forma information is also an SSARS engagement under AR-C 120, not an attestation engagement.
+- An examination, supported by Bear's audited statements
+  > For a business combination, the assurance test applies to each significant constituent part. Looking only at the acquirer's audited statements overlooks Polar's.
+- None until Polar's statements are audited
+  > Reviewed historical statements support a review of pro forma information. An audit of every part is needed only for an examination.
+- [o] A review, limited by Polar's reviewed statements
+  > The lowest level of assurance among the significant constituent parts sets the limit. Polar's statements were only reviewed, so the pro forma information can be reviewed but not examined.
+
+Under AT-C 310, a practitioner may examine or review pro forma financial information, but the assurance on it cannot exceed the assurance on the historical statements it is built on. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit. Bear's statements were audited, but Polar's were only reviewed, so the CPA may review the pro forma information but may not examine it. A compilation of pro forma information is possible too, but under AR-C 120, and it gives no assurance.
+
+</MultipleChoice>
+
+### What the Pro Forma Report Covers {/* #what-the-pro-forma-report-covers */}
+
+The practitioner does not re-examine the historical amounts that pro forma information starts from; those were already audited or reviewed. The report focuses on what management adds: its assumptions about the transaction and the adjustments built from them. An examination opinion addresses three things:
+
+1. Whether management's **assumptions** provide a reasonable basis for presenting the significant effects directly attributable to the transaction
+2. Whether the related **pro forma adjustments** give appropriate effect to those assumptions
+3. Whether the **pro forma column** reflects the proper application of those adjustments to the historical amounts
+
+A review gives a negative-form conclusion on the same three matters. The report also explains that pro forma information shows what the significant effects might have been had the transaction occurred earlier, and that it is **not necessarily indicative** of the results that would have been attained, so readers do not take it for a prediction or a restatement.
+
+**Example:** Grizzly Inc. acquires a smaller company and presents a pro forma income statement as if the acquisition had occurred at the start of the year. Management assumes, among other things, that the \$1,000,000 loan used to pay for the acquisition would have carried 6% interest for the full year. The practitioner considers whether that assumption is a reasonable basis, checks that the adjustment adds \$60,000 of interest expense, and checks that the pro forma column adds the adjustment to the historical amounts correctly. The opinion does not say whether Grizzly's historical statements are fairly presented; the audit report on them does that.
+
+<MultipleChoice id="MCQ-AUD-01144">
+
+Bear Co. sold its furniture division and engages Honeycomb & Hollow LLP to examine pro forma financial information showing Bear's Year 2 income as if the sale had occurred on January 1, Year 2. Bear's Year 2 statements were audited. Management assumes that the division's \$2,000,000 of revenue and \$1,500,000 of expenses are removed and that the sale proceeds repaid a loan that carried \$100,000 of interest expense. The practitioner finds these assumptions reasonable, and the adjustments column reflects them correctly. Historical income before taxes was \$3,000,000, but the pro forma column shows \$2,400,000. Which part of the practitioner's opinion does this affect?
+
+- Whether the historical statements are presented fairly under GAAP
+  > The pro forma opinion does not cover the historical statements, which were audited separately. The historical \$3,000,000 is not in question.
+- Whether management's assumptions provide a reasonable basis
+  > The practitioner found the assumptions reasonable. The problem arises after the assumptions and the adjustments are set.
+- Whether the adjustments give appropriate effect to the assumptions
+  > The adjustments column correctly removes the division's \$500,000 of income and the \$100,000 of interest expense. The error comes in combining the adjustments with the historical amounts.
+- [o] Whether the pro forma column applies the adjustments properly
+  > Historical income of \$3,000,000, less the division's \$500,000 of income, plus the \$100,000 of interest removed, is \$2,600,000. The column shows \$2,400,000 because it subtracts the interest instead of adding it back.
+
+An examination opinion on pro forma financial information covers three matters: whether management's assumptions provide a reasonable basis for presenting the significant effects directly attributable to the transaction, whether the pro forma adjustments give appropriate effect to those assumptions, and whether the pro forma column reflects the proper application of those adjustments to the historical amounts. Removing the division takes away \$2,000,000 - \$1,500,000 = \$500,000 of income, and removing the interest expense adds \$100,000, so pro forma income before taxes should be \$3,000,000 - \$500,000 + \$100,000 = \$2,600,000. The column shows \$2,400,000 (\$3,000,000 - \$500,000 - \$100,000), so the adjustments were applied improperly, and that is the part of the opinion affected.
+
+</MultipleChoice>
+
+---
+
+## Compliance Attestation {/* #compliance-attestation */}
+
+Under **AT-C 315**, a practitioner may **examine** an entity's compliance with specified requirements (laws, regulations, contracts, or grants) or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not available. The [Reporting on Compliance](./reporting-on-compliance.md) chapter covers these engagements and their reports in detail.
+
+---
+
+## Using the Work of Other Practitioners {/* #using-the-work-of-other-practitioners */}
+
+Some attestation engagements involve more than one firm. **SSAE 23** aligned the attestation standards with the quality management standards and replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. SSAE 23 applies to engagements beginning on or after December 15, 2025.
+
+<MultipleChoice id="MCQ-AUD-01145">
+
+Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under the AICPA attestation standards, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
+
+- Participating practitioner; participating practitioner
+  > Birch & Burrow is not on the engagement team and reports on its part separately. Doing work on part of the subject matter does not by itself make a firm a participating practitioner.
+- Referred-to practitioner; participating practitioner
+  > This reverses the terms. The firm working under the engagement partner's direction is the participating practitioner; the firm whose report is referred to is the referred-to practitioner.
+- [o] Participating practitioner; referred-to practitioner
+  > Thicket & Den works as part of the engagement team under the engagement partner's direction and supervision, and Birch & Burrow reports on part of the subject matter outside the team.
+- Referred-to practitioner; referred-to practitioner
+  > Thicket & Den issues no report of its own and works under Honeycomb & Hollow's supervision, so there is nothing to refer to. It is part of the engagement team.
+
+SSAE 23 replaced the old term "other practitioner" with two terms. A participating practitioner performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision, as Thicket & Den does. A referred-to practitioner reports on part of the subject matter, is not on the engagement team, and may be referred to in the practitioner's report, as Birch & Burrow is.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Engagement | Assurance | Report Expression | Key Point |
+|---|---|---|---|
+| **Examination** | Reasonable | Opinion | Assertion-based (AT-C 205) or direct (AT-C 206) |
+| **Review** | Limited | Conclusion (negative assurance) | Not allowed for prospective information, internal control, or compliance |
+| **Agreed-upon procedures** | None | Procedures and findings | Engaging party acknowledges the procedures are appropriate; use may be restricted |
+| **Forecast** | Examination, compilation, or AUP | Varies | General use; no review |
+| **Projection** | Examination, compilation, or AUP | Varies | Limited use; no review |
+| **Pro forma** | Examination or review | Varies | Historical statements must be audited (for an examination) or reviewed |
+| **Compliance** | Examination or AUP | Varies | No review |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-AUD-01146">
+
+Kodiak Partners processes payroll for hundreds of employers. The auditors of those employers need a report on the design and operating effectiveness of Kodiak's controls that are relevant to their clients' financial reporting, and they want an opinion, not just findings. Kodiak's management will provide a written assertion. Which engagement should Kodiak request?
+
+- A SOC 2 examination against the trust services criteria
+  > A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria. User auditors need controls relevant to financial reporting.
+- [o] A SOC 1 examination of its controls
+  > A SOC 1 engagement (AT-C 320) is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion.
+- A review of its controls
+  > The SSAEs do not permit a review of internal control, and a review would give only limited assurance.
+- Agreed-upon procedures on its controls
+  > An agreed-upon procedures report presents findings with no opinion, and the user auditors want an opinion.
+
+Controls at a service organization that matter to user entities' financial reporting are reported on in a SOC 1 engagement, an examination under AT-C 320 that gives reasonable assurance and ends in an opinion on the description of the system and on the design and operating effectiveness of the controls. A SOC 2 engagement measures controls against the trust services criteria instead. The SSAEs do not permit a review of internal control, and agreed-upon procedures give findings rather than an opinion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01147">
+
+Grizzly Inc. engages a CPA to examine its schedule of royalties receivable from eight licensees for Year 2, measured against the terms of the license agreements, and Grizzly's management provides a written assertion. One licensee will not let the CPA see the sales records on which its royalties are based, and no other procedures can provide the evidence. How should the CPA report if the possible effects of this limitation are material but not pervasive, and if they are material and pervasive, respectively?
+
+- [o] Qualified opinion; disclaimer of opinion
+  > A scope limitation is a lack of evidence, so it leads to a qualified opinion when the possible effects are material but not pervasive and to a disclaimer of opinion when they are pervasive.
+- Qualified opinion; adverse opinion
+  > An adverse opinion answers a material and pervasive misstatement that the practitioner has found. When evidence is missing, the practitioner cannot tell whether the schedule is misstated, so a pervasive limitation leads to a disclaimer.
+- Adverse opinion; disclaimer of opinion
+  > An adverse opinion requires a known misstatement. A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion.
+- Unmodified opinion with emphasis; qualified opinion
+  > An emphasis paragraph cannot make up for missing evidence, and this choice treats each case one step too leniently. A pervasive limitation calls for a disclaimer.
+
+An examination follows the same logic as an audit. A material misstatement that the practitioner finds leads to a qualified opinion, or to an adverse opinion if it is pervasive. A scope limitation, where the practitioner cannot obtain sufficient appropriate evidence, leads to a qualified opinion if the possible effects are material but not pervasive and to a disclaimer of opinion if they are pervasive. The missing licensee records are a scope limitation, so the answers are a qualified opinion and a disclaimer of opinion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01148">
+
+Polar Inc. engages a CPA who is independent of it to review its statement of greenhouse gas emissions for Year 2, measured against a published emissions protocol. Polar's lenders accept limited assurance, and the review finds no problems. Which of the following statements should the CPA's review report include?
+
+- Our review was designed to obtain reasonable assurance about the statement
+  > Reasonable assurance is the aim of an examination. A review aims for limited assurance, mainly through inquiry and analytical procedures.
+- We were not required to be independent of Polar for this review
+  > Independence is required in every review, and the report states that the practitioner is required to be independent.
+- [o] A review is substantially less in scope than an examination
+  > The review report states that a review is substantially less in scope than an examination and that no opinion is expressed, and then gives a negative-form conclusion.
+- Our procedures and findings are listed below, with no conclusion
+  > Procedures and findings with no conclusion make up an agreed-upon procedures report. A review report ends with a conclusion.
+
+A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01149">
+
+Kodiak Bank engages a CPA to perform agreed-upon procedures on the inventory records of Panda Industries, which has applied for a loan. Panda's other lenders would also like to read the report. The CPA sees no need to restrict the report's use, and Kodiak Bank has acknowledged that the procedures are appropriate for its purpose. Which of the following is true of the CPA's report?
+
+- Its use must be restricted to Kodiak Bank, the engaging party
+  > An agreed-upon procedures report is not automatically restricted to the engaging party. It includes a restricted-use alert only when the practitioner decides one is needed.
+- [o] It may be issued without an alert restricting its use
+  > An agreed-upon procedures report is not automatically restricted. The practitioner adds an alert only when it decides one is needed, so this report may go to Panda's other lenders.
+- It must include an opinion so other lenders can rely on it
+  > An agreed-upon procedures report gives no opinion or conclusion, whoever reads it. Each reader draws its own conclusions from the findings.
+- It must be restricted to Kodiak Bank and Panda, the parties named in it
+  > Naming the engaging party and the responsible party in the report does not restrict its use. Restriction depends on the practitioner's judgment.
+
+Under AT-C 215, as revised by SSAE 19, an agreed-upon procedures report includes an alert restricting its use only when the practitioner decides one is needed. Because the CPA sees no need here, the report can be issued without the alert, and Panda's other lenders may read it. The report still states that it may not be suitable for any other purpose and that users are responsible for deciding whether the procedures meet their needs, and it presents procedures and findings, not an opinion or a conclusion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01150">
+
+Panda Industries engages a CPA who is independent of it to examine its financial forecast for the next two years, which it plans to include in a public offering document. The forecast assumes 6% annual sales growth under current market conditions, and its presentation follows the AICPA guidelines. Which of the following statements belongs in the CPA's examination report?
+
+- [o] The assumptions provide a reasonable basis for the forecast
+  > The opinion in an examination of a forecast states whether it is presented in conformity with the AICPA guidelines and whether the underlying assumptions provide a reasonable basis for it.
+- The forecast is presented fairly in accordance with GAAP
+  > GAAP governs historical statements. A forecast is measured against the AICPA's presentation guidelines and the reasonableness of its assumptions.
+- The forecasted results will be achieved in all material respects
+  > No practitioner can promise future results. The report warns that actual results will usually differ from the forecast and that the differences may be material.
+- Use of this report is restricted to parties negotiating with Panda
+  > Restriction to parties negotiating directly with the responsible party applies to a projection. A forecast is suitable for general use, including an offering.
+
+An examination of prospective financial information under AT-C 305 ends in an opinion on two things: whether the forecast is presented in conformity with the AICPA's presentation guidelines, and whether the underlying assumptions provide a reasonable basis for management's forecast. The report also warns that there will usually be differences between forecasted and actual results, and that they may be material. A forecast reflects the conditions management expects and the course of action it expects to take, so it is suitable for general use, including an offering document. Only a projection is limited to the responsible party and parties negotiating directly with it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01151">
+
+Kodiak Bank requires Panda Industries to provide a CPA's report on Panda's compliance with the covenants in its loan agreement for Year 2. Panda approaches a CPA who serves on Panda's board of directors. Kodiak Bank would accept an examination, a review, or agreed-upon procedures, and offers to engage the CPA itself if that helps. What should the CPA do?
+
+- Perform an examination and disclose the lack of independence in the report
+  > Disclosing a lack of independence is allowed only in a compilation of financial statements under SSARSs. An examination requires independence, and disclosure does not cure its absence.
+- Perform a review, since it provides only limited assurance
+  > A review requires independence too, and the SSAEs do not permit a review of compliance with specified requirements in any case.
+- Perform agreed-upon procedures, with Kodiak Bank as the engaging party
+  > Having Kodiak Bank engage the CPA does not help. The modified independence rules for agreed-upon procedures require independence of the responsible party, and Panda is responsible for complying with the covenants.
+- [o] Decline, because each of these engagements requires independence
+  > Every examination, review, and agreed-upon procedures engagement requires independence, and in each the CPA would have to be independent of Panda. Serving on Panda's board rules that out.
+
+The practitioner must be independent in every examination, review, and agreed-upon procedures engagement, and a CPA who serves on a client's board of directors is not independent of it. An examination of compliance under AT-C 315 is therefore out. Agreed-upon procedures use modified independence rules that look only to the responsible party, but Panda is the responsible party whoever engages the CPA. A review of compliance is not available at all. Only a compilation of financial statements under SSARSs lets a CPA who is not independent proceed by disclosing that fact.
+
+</MultipleChoice>

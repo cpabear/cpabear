@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00926",
+  "hash": "032595299a33",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00926.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,218,000. Solve the rollforward with every noncash reduction on its own line, so collections are what is left: $240,000 + $1,300,000 - $18,000 - $9,000 - $30,000 - $265,000 = $1,218,000.\n\n**$1,218,000.** This is the answer. Credit memos, write-offs, and the conversion to a note each reduced receivables without any cash coming in, so each is subtracted before collections are solved for.\n\n**$1,227,000.** This treats the write-offs as collections: $240,000 + $1,300,000 - $18,000 - $30,000 - $265,000. A write-off removes an account from receivables against the allowance, with no cash coming in.\n\n**$1,236,000.** This leaves out the credit memos: $240,000 + $1,300,000 - $9,000 - $30,000 - $265,000. Returns and allowances reduce what customers owe without any cash changing hands.\n\n**$1,248,000.** This treats the note as a collection: $240,000 + $1,300,000 - $18,000 - $9,000 - $265,000. Converting the account moved $30,000 from accounts receivable to notes receivable; Kodiak has not received the cash.\n\nThe $45,000 of cash sales and the note's 8% rate and six-month term are there to distract. Cash sales never passed through receivables, and the note and its interest will be collected on the note, not on accounts receivable.\n\n```journal\nOct 1, Year 2\nDr. Notes receivable[a] 30,000\nCr. Accounts receivable[a] 30,000\n```",
+      "followups": [
+        "How much interest does the note earn in Year 2?",
+        "What if Kodiak had also factored some receivables?",
+        "Would recoveries reinstated change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00926.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A receivables rollforward has more than one way down. Some reductions take receivables off the books with no cash from the customer at all, and a rollforward that solves for collections must give each of them its own line, or the solved figure will count them as cash.\n\n| Reduction | Entry | Cash from customers? |\n|---|---|---|\n| Collections on account | Debit cash, credit receivables | Yes |\n| Credit memos (returns and allowances) | Debit sales returns and allowances, credit receivables | No |\n| Write-offs | Debit allowance, credit receivables | No |\n| Account converted to a note | Debit notes receivable, credit accounts receivable | No |\n\nA note does not collect the account; it moves the amount to another asset. Kodiak will collect the $30,000 and its interest on the note, in Year 3.\n\nWith every noncash reduction on its own line: $240,000 + $1,300,000 - $18,000 - $9,000 - $30,000 - collections = $265,000, so collections are $1,218,000.\n\nCash sales are a separate trap in the other direction. They are cash from customers, but they never passed through receivables, so they do not belong in the rollforward. Solving for a line is the way to answer an exam question when collections are withheld; in a review, collections on account would come from the cash receipts journal and the result would be compared with the ledger. See [Reductions That Are Not Collections](/far/accounting-basics/reconciliations-and-rollforwards#reductions-that-are-not-collections).",
+      "followups": [
+        "How is a sale of receivables shown in the rollforward?",
+        "Why do pledged receivables stay in the rollforward?",
+        "Must the note conversion also clear the subledger account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00926.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the rollforward.** Beginning + credit sales - credit memos - write-offs - conversion to a note - collections = ending.\n2. **Leave out cash sales.** The $45,000 never passed through receivables.\n3. **Add the increases.** $240,000 + $1,300,000 = $1,540,000.\n4. **Subtract the noncash reductions.** $1,540,000 - $18,000 - $9,000 - $30,000 = $1,483,000.\n5. **Solve for collections.** $1,483,000 - collections = $265,000, so collections = $1,483,000 - $265,000 = $1,218,000.\n6. **Check against the choices.** Each wrong choice is $1,218,000 plus one of the noncash reductions: $9,000 of write-offs, $18,000 of credit memos, or the $30,000 note.\n\nOn the exam, before solving for collections, list every way receivables went down without cash: credit memos, write-offs, notes, and sales of receivables. Each one left in the solved figure inflates collections by its amount.",
+      "followups": [
+        "What if a written-off account had been recovered?",
+        "What source would support collections in a real review?",
+        "What if the note had been signed for $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00926.mcq-explain-choices": 1,
+    "MCQ-FAR-00926.mcq-concept": 1,
+    "MCQ-FAR-00926.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01472",
+  "hash": "491ca0148b1a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to stop, since no quantitative test is required this year. The qualitative assessment sends Grizzly to the quantitative test only when impairment is more likely than not, and 40% is not.\n\n**Measure the unit's fair value and compare it with its carrying amount.** This is the quantitative test, and Grizzly would run it if the qualitative assessment found it more likely than not, a likelihood above 50%, that the unit's fair value is below its carrying amount. A 40% likelihood falls short. The mistake is treating any real chance of impairment as enough to require the full test.\n\n**Compare the unit's undiscounted cash flows with its carrying amount.** Undiscounted cash flows belong to the ASC 360 recoverability test for long-lived assets. The goodwill test, qualitative or quantitative, never uses them.\n\n**Compute the implied fair value of the unit's goodwill.** This was the old Step 2 of the goodwill test, which ASU 2017-04 eliminated. Today the quantitative test is a single comparison of the unit's fair value with its carrying amount, with the loss capped at goodwill.\n\n**Stop, since no quantitative test is required this year.** This is the answer. Grizzly concluded that impairment is not more likely than not, so the annual test ends with no impairment.\n\nTwo notes. Grizzly could have skipped the qualitative step and gone straight to the quantitative test; it may do that for any reporting unit in any period. And if later events suggest the unit's goodwill may be impaired, Grizzly must look again before next year's test date.",
+      "followups": [
+        "What factors does the qualitative assessment weigh?",
+        "Can Grizzly skip Step 0 next year and use it later?",
+        "What does the quantitative test compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the optional qualitative assessment, often called Step 0, in the goodwill impairment test.\n\nMeasuring a reporting unit's fair value takes time and money. If the business is clearly healthy, a careful look at the circumstances can show that an impairment is unlikely, and the entity can stop there.\n\nThe rule (ASC 350-20):\n\n1. The entity may first weigh qualitative factors, the impairment indicators, to decide whether it is **more likely than not** that the reporting unit's fair value is below its carrying amount. More likely than not means a likelihood of more than 50%.\n2. If the answer is no, the test stops: no quantitative test and no impairment.\n3. If the answer is yes, or if the entity skips Step 0, it runs the quantitative test: the unit's fair value against its carrying amount, including goodwill, with any loss capped at the goodwill.\n4. Step 0 is optional for any reporting unit in any period.\n\nApplied to Grizzly: after weighing the events and circumstances, it puts the chance that the unit's fair value is below its carrying amount at 40%. That is not more likely than not, so the annual test ends at Step 0 with no impairment. Grizzly measures no fair value this year unless later events call for a test between annual dates.\n\nSee [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill) in the chapter, whose flowchart shows where Step 0 fits.",
+      "followups": [
+        "What if the likelihood were 60% instead?",
+        "Is the qualitative step also available for trademarks?",
+        "How is the loss measured if the quantitative test fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01472.mcq-explain-choices": 1,
+    "MCQ-BAR-01472.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01117",
+  "hash": "567366a3c80a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,800,000. An asset impaired by construction stoppage is reported at the lower of its carrying amount or fair value, so the annex is written down from $9,000,000 to $5,200,000: $9,000,000 - $5,200,000 = $3,800,000.\n\n**$3,400,000.** This removes the $400,000 of architect fees from the carrying amount: ($9,000,000 - $400,000) - $5,200,000 = $3,400,000. Architect fees are part of the annex's historical cost, like any professional fees needed to build it, so they stay in the $9,000,000 compared with fair value.\n\n**$3,800,000.** This is the answer. The carrying amount of $9,000,000 exceeds the fair value of $5,200,000, so the annex is reported at $5,200,000, and the difference is the impairment loss.\n\n**$5,200,000.** This is the fair value, the amount the annex is written down to, not the amount of the loss.\n\n**$9,000,000.** This writes off all of the construction in progress. The annex is reported at the lower of carrying amount or fair value, and the unfinished structure still has a fair value of $5,200,000, so that much remains on the statement of net position.\n\nThe $7,000,000 cost to finish the annex is there to distract. The county has stopped the project and has no plans to resume, so the cost to complete it does not enter the calculation.",
+      "followups": [
+        "What entry records the write-down of the annex?",
+        "What if the county planned to resume construction next year?",
+        "Which other impaired assets are measured at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government measures an impairment caused by construction stoppage under GASB 42.\n\nThe idea: a project that will not be finished no longer has the service utility the government was building toward. What it still has is an unfinished structure that is worth what someone would pay for it. So the asset comes down to that value, if it is lower than the cost recorded.\n\nThe rule: when construction stops, for example for lack of funding, the asset is reported at the **lower of its carrying amount or fair value**, the same measure used for an impaired capital asset the government will no longer use.\n\n| Step | Amount |\n|---|--:|\n| Carrying amount (construction in progress, including architect fees) | $9,000,000 |\n| Fair value of the unfinished structure | 5,200,000 |\n| Impairment loss: $9,000,000 - $5,200,000 | $3,800,000 |\n\nThe carrying amount is the full historical cost accumulated in construction in progress, so the $400,000 of architect fees stays in it. The $7,000,000 cost to finish plays no part, because the county has no plans to finish.\n\nThis is the one cause measured at fair value. Physical damage uses the restoration cost approach, and changes in laws, regulations, or technology use the service units approach, both of which apply a ratio to the carrying amount. See [Other Measurement Approaches](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#other-measurement-approaches).",
+      "followups": [
+        "What if the fair value exceeded the carrying amount?",
+        "Why aren't the architect fees removed from the carrying amount?",
+        "How did Bear City's recreation center example work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01117.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cause and approach.** Construction stopped with no plans to resume: measure at the lower of carrying amount or fair value.\n2. **Find the carrying amount.** Construction in progress of $9,000,000, including the $400,000 of architect fees, which are part of historical cost.\n3. **Compare with fair value.** $5,200,000 is lower than $9,000,000, so the annex is written down to $5,200,000.\n4. **Compute the loss.** $9,000,000 - $5,200,000 = $3,800,000.\n5. **Set aside the cost to finish.** The $7,000,000 does not enter the calculation.\n\nThe answer is $3,800,000.\n\nOn the exam, the loss is the write-down, not the new carrying amount. Subtract fair value from the carrying amount rather than reporting fair value itself.",
+      "followups": [
+        "What if the fair value were only $1,000,000?",
+        "What would the annex be reported at after the write-down?",
+        "How does this differ from a temporary impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01117.mcq-explain-choices": 1,
+    "MCQ-BAR-01117.mcq-concept": 1,
+    "MCQ-BAR-01117.mcq-steps": 1
+  }
+}

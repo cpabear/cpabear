@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01221",
+  "hash": "e617879a06e0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. An investor using the equity method reports its share of the investee's results on its books and treats dividends as a return of its investment; the tax return ignores the investee's results and taxes the dividends.\n\n**$12,000.** This adds the dividends but lets Grizzly's $40,000 share of Salmon's loss stand as a deduction. Salmon's loss belongs to Salmon for tax. Grizzly cannot deduct it, so it is added back.\n\n**$40,000.** This adds back the share of the loss but forgets the dividends. The books recorded the $12,000 as a reduction of the investment, not as income, but for tax the dividends are income. They are taxable but not in book income, so they are added.\n\n**$44,200.** This gets both adjustments right, $52,000, and then subtracts the dividends-received deduction of 65% × $12,000 = $7,800. The deduction is real, but it is a special deduction taken after the line where Schedule M-1 ends, so it is not part of the reconciliation.\n\n**$52,000.** This is the answer: add back the $40,000 share of the loss and add the $12,000 of dividends.\n\n| Item | Books | Tax return | M-1 adjustment |\n|---|---|---|---|\n| Share of Salmon's loss | ($40,000) | None | Add $40,000 |\n| Dividends received | Reduce investment | $12,000 income | Add $12,000 |\n| Net | | | Add $52,000 |\n\nThe $52,000 is a temporary difference, which reverses when the investment's book carrying amount and tax basis come back together, such as on a sale of the stock. The $7,800 dividends-received deduction is a permanent difference.",
+      "followups": [
+        "What if Salmon had net income instead of a loss?",
+        "When does this temporary difference reverse?",
+        "Why isn't the dividends-received deduction on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the book-tax differences from an equity method investment. The idea: the books follow the investee's economic results, while the tax return follows the dividends the investor actually receives.\n\nAn investor with significant influence, generally 20% to 50% of the stock, uses the equity method. Its books record its share of the investee's net income or loss and reduce the investment for dividends received. The return does the reverse: the investee's earnings or losses are not the investor's, and the dividends are income. On Schedule M-1, the investor removes its share of the investee's results (subtracting income or adding back a loss) and adds the dividends. The dividends then qualify for the dividends-received deduction, 65% for an owner of at least 20% but less than 80%, taken after Schedule M-1 ends.\n\nGrizzly owns 40% of Salmon. Its books show a $40,000 share of Salmon's $100,000 loss, which the return does not allow, so Grizzly adds it back. Its $12,000 share of Salmon's $30,000 of dividends is not in book income but is taxable, so Grizzly adds it too. The net Schedule M-1 addition is $52,000. Grizzly then deducts 65% × $12,000 = $7,800 as a special deduction.\n\nThe chapter's section on [Equity Method Investments](/reg/taxation-of-entities/book-tax-differences#equity-method-investments) walks through the case of an investee with income.",
+      "followups": [
+        "Why does the DRD come after Schedule M-1?",
+        "Is the equity method difference temporary or permanent?",
+        "What if Salmon had no earnings and profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01221.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the share of the loss.** Grizzly's books deducted its 40% × $100,000 = $40,000 share of Salmon's loss. The return does not, so add back $40,000.\n2. **Add the dividends.** Grizzly received 40% × $30,000 = $12,000. The books recorded no income, but the return taxes it, so add $12,000.\n3. **Total the Schedule M-1 adjustment.** $40,000 + $12,000 = $52,000.\n4. **Keep the DRD separate.** The 65% deduction, $7,800, is a special deduction after Schedule M-1. It does not reduce the M-1 adjustment.\n\nThe net addition is $52,000. On the exam, handle an equity method investment in two moves: take out the book share of earnings or losses, then put in the dividends.",
+      "followups": [
+        "What would taxable income be after the DRD?",
+        "How would a 15% ownership change the accounting?",
+        "What if Salmon paid no dividends this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01221.mcq-explain-choices": 1,
+    "MCQ-REG-01221.mcq-concept": 1,
+    "MCQ-REG-01221.mcq-steps": 1
+  }
+}

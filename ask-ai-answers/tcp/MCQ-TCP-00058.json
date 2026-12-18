@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00058",
+  "hash": "cf9a93937e5d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,750. The bonus pushes Dana's MAGI past $100,000, where the $25,000 rental loss allowance starts to phase out, so taxable income rises by more than the bonus.\n\n**$2,200.** This prices the bonus at the 22% bracket rate alone, $10,000 × 22%. It misses the second effect: MAGI rises from $95,000 to $105,000, and the allowance falls by 50% of the $5,000 above $100,000.\n\n**$2,750.** This is the answer. Before the bonus, MAGI is under $100,000, so the full $25,000 allowance applies and taxable income is $95,000 - $25,000 - $16,100 = $53,900. With the bonus, the allowance is $25,000 - 50% × $5,000 = $22,500, and taxable income is $105,000 - $22,500 - $16,100 = $66,400. The $12,500 increase is all in the 22% bracket: $12,500 × 22% = $2,750.\n\n**$3,300.** This cuts the allowance by 50% of the whole bonus, $5,000, so taxable income rises by $15,000 and tax by $3,300. The phase-out counts only MAGI above $100,000, and the first $5,000 of the bonus stays below that point.\n\n**$4,400.** This cuts the allowance by a full dollar for each dollar of bonus, so taxable income rises by $20,000 and tax by $4,400. The allowance falls by 50 cents a dollar, and only above $100,000.\n\nThe effective rate is $2,750 ÷ $10,000 = 27.5%. The $2,500 of allowance the bonus takes away is not lost: it joins the suspended loss and waits for passive income or a sale of the house.",
+      "followups": [
+        "At what MAGI does the $25,000 allowance disappear?",
+        "What if Dana deferred the bonus to January 2027?",
+        "How is the suspended rental loss used later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a phase-out raises the effective marginal rate above the bracket rate. A taxpayer who actively participates in a rental can deduct up to $25,000 of rental loss against other income each year. That allowance shrinks by 50 cents for each dollar of MAGI above $100,000 and is gone at $150,000. Inside that range, a dollar of extra income adds $1.50 of taxable income: the dollar itself, plus 50 cents of loss that is suspended.\n\nDana's $10,000 bonus straddles the start of the phase-out, so only the part above $100,000 carries the extra cost:\n\n| | Without bonus | With bonus |\n|---|---:|---:|\n| MAGI | $95,000 | $105,000 |\n| Rental loss allowed | $25,000 | $22,500 |\n| Standard deduction | $16,100 | $16,100 |\n| Taxable income | $53,900 | $66,400 |\n\nTaxable income rises by $12,500, all in the 22% bracket, so tax rises by $2,750, an effective rate of 27.5% on the bonus. The first $5,000 of the bonus costs 22%, and the second $5,000 costs 22% × 1.5 = 33%.\n\nThe suspended $2,500 is deferred, not lost: it carries forward until Dana has passive income or sells the house. So part of the extra cost is a timing cost, and it is one of the interactions the chapter says to check before pricing a move. See [The Marginal Rate That Matters](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#the-marginal-rate-that-matters).",
+      "followups": [
+        "How much of Dana's $30,000 loss is suspended with the bonus?",
+        "How does the senior deduction phase-out compare?",
+        "Would taking the bonus in 2027 save the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00058.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Taxable income without the bonus.** MAGI is $95,000, below $100,000, so the full $25,000 allowance applies (the other $5,000 of the $30,000 loss is suspended): $95,000 - $25,000 - $16,100 = $53,900.\n2. **New MAGI with the bonus.** $95,000 + $10,000 = $105,000.\n3. **Reduce the allowance.** $105,000 - $100,000 = $5,000 over the threshold; 50% × $5,000 = $2,500. Allowance: $25,000 - $2,500 = $22,500.\n4. **Taxable income with the bonus.** $105,000 - $22,500 - $16,100 = $66,400.\n5. **Check the bracket.** Both $53,900 and $66,400 are between $50,400 and $105,700, so the whole change is taxed at 22%.\n6. **Compute the added tax.** $66,400 - $53,900 = $12,500; $12,500 × 22% = $2,750.\n\nAnswer: $2,750.\n\nOn the exam, when a MAGI threshold sits between the before and after figures, only the part above the threshold triggers the phase-out. Split the extra income at the threshold.",
+      "followups": [
+        "What if Dana's MAGI started at $105,000?",
+        "What is Dana's effective rate on each half of the bonus?",
+        "Does the bonus ever affect the NIIT here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00058.mcq-explain-choices": 1,
+    "MCQ-TCP-00058.mcq-concept": 1,
+    "MCQ-TCP-00058.mcq-steps": 1
+  }
+}

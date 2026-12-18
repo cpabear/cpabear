@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00272",
+  "hash": "b77a9276fcc2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ten payments, with no guarantee which ten. `LIMIT` keeps the first rows of the result, and with no `ORDER BY`, nothing decides which rows come first.\n\n**The ten largest payments, in descending order of amount.** Nothing in the query refers to the amount. To get the ten largest, the query needs `ORDER BY Amount DESC` before the `LIMIT`.\n\n**The ten smallest payments, since ascending is the default.** Ascending is the default direction of an `ORDER BY`, but this query has no `ORDER BY`, so there is no direction at all.\n\n**An error, because `LIMIT` requires an `ORDER BY` clause.** `LIMIT` is valid on its own. The query runs; it simply does not do what the analyst intended.\n\n**Ten payments, with no guarantee which ten.** This is the answer. Without `ORDER BY`, the database returns whichever ten rows it reads first, often in the order they were stored, and the choice can change from one run to the next.\n\nThe 4,800 rows in the table do not change the answer; they show how little ten arbitrary rows cover. A reviewer who tests those ten believes the largest items were covered when they may not have been. The fix is `ORDER BY Amount DESC LIMIT 10`, or `SELECT TOP 10 ... ORDER BY Amount DESC` in SQL Server.",
+      "followups": [
+        "How do I write this with TOP in SQL Server?",
+        "Does FETCH FIRST need ORDER BY too?",
+        "Why might the same query return different rows tomorrow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one case where sorting changes which rows a data set holds.\n\nOrdinarily, `ORDER BY` only arranges rows; the same rows come back either way. `LIMIT`, `FETCH FIRST`, and `TOP` are different: they keep only the first rows of the result, so whatever decides which rows come first also decides which rows are kept. Without `ORDER BY`, the database promises no order at all, so \"first\" means whatever the database happens to read first.\n\n| Query ends with | Returns |\n|---|---|\n| `LIMIT 10` | Ten rows, which ten not defined |\n| `ORDER BY Amount DESC LIMIT 10` | The ten largest payments |\n| `ORDER BY Amount LIMIT 10` | The ten smallest payments |\n\nThe analyst's query has a limit but no `ORDER BY`, so it returns ten of Kodiak Corp.'s 4,800 payments with no guarantee which ten, and possibly different ones on the next run. The dialect does not change this: `SELECT TOP 10` in SQL Server needs the same `ORDER BY`. Whenever a query limits its rows, read its `ORDER BY` as carefully as its `WHERE`. See [Dialect Differences](/isc/data-management/sql-joins-and-query-review#dialect-differences).",
+      "followups": [
+        "Does ORDER BY affect completeness in other queries?",
+        "What other dialect differences might appear on the exam?",
+        "Does the stored order of rows ever guarantee anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00272.mcq-explain-choices": 1,
+    "MCQ-ISC-00272.mcq-concept": 1,
+    "MCQ-ISC-00272.mcq-remember": 1
+  }
+}

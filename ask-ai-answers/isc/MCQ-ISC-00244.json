@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00244",
+  "hash": "9bf6158853d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4; 3. `SELECT DISTINCT` lists NULL once, as a value of its own, while `COUNT(DISTINCT Status)`, like every aggregate other than `COUNT(*)`, skips NULLs.\n\n**3; 3.** The count is right, but the list is not. `DISTINCT` in a `SELECT` list treats all NULLs as one value and lists it once, so the list has four rows: Paid, Open, Disputed, and NULL.\n\n**3; 4.** This reverses the two rules. The list of distinct values includes NULL, and `COUNT` skips it, even when it counts distinct values.\n\n**4; 3.** This is the answer. The six statuses reduce to Paid, Open, Disputed, and NULL, so `SELECT DISTINCT Status` returns 4 rows. `COUNT(DISTINCT Status)` counts the different values that are present, Paid, Open, and Disputed, and returns 3.\n\n**4; 4.** The list is right, but `COUNT(DISTINCT Status)` ignores NULLs. It counts only the values present.\n\nThe difference of one between the two results is itself a signal that some orders have no status at all. The other counts make the same point: `COUNT(*)` returns 6 and `COUNT(Status)` 4, a gap of two orders with no status.",
+      "followups": [
+        "How would GROUP BY Status summarize these six orders?",
+        "Why does COUNT skip NULL but DISTINCT keep it?",
+        "How would I list the two orders with no status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how NULL is treated by two features that both say DISTINCT but do different jobs.\n\n**`SELECT DISTINCT` lists values.** It removes repeated output rows, and for that purpose it treats all NULLs as one value, so NULL appears once in the list, just as `GROUP BY` collects all NULLs into one group. The list shows every value the column holds, including the empty one.\n\n**`COUNT(DISTINCT ...)` is an aggregate.** Every aggregate function except `COUNT(*)` ignores NULLs, and adding `DISTINCT` does not change that. It counts the different values that are present.\n\n| Expression | What it does with NULL | Result for Kodiak's six orders |\n|---|---|---:|\n| `SELECT DISTINCT Status` | Lists it once | 4 rows |\n| `COUNT(DISTINCT Status)` | Skips it | 3 |\n| `COUNT(Status)` | Skips it | 4 |\n| `COUNT(*)` | Counts every row | 6 |\n\nSo the answer is 4; 3: the list is Paid, Open, Disputed, and NULL, and the count covers Paid, Open, and Disputed.\n\nFor a reviewer, the mismatches are useful. A list one row longer than the distinct count means NULLs are present, and `COUNT(*)` minus `COUNT(Status)`, 6 - 4 = 2, says how many. That is also why `SELECT DISTINCT` is a good first look at a column before filtering on it: it shows the NULL that a `WHERE` test would silently drop. See [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).",
+      "followups": [
+        "Would GROUP BY Status give four groups too?",
+        "What does WHERE Status <> 'Paid' do with the NULL orders?",
+        "How would I count only the orders with no status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the six statuses.** Paid, Open, NULL, Disputed, Open, NULL.\n2. **Apply SELECT DISTINCT.** Remove repeats, treating the two NULLs as one value: Paid, Open, NULL, Disputed. That is 4 rows.\n3. **Apply COUNT(DISTINCT Status).** First set aside the NULLs, as every aggregate except `COUNT(*)` does, leaving Paid, Open, Disputed, and Open.\n4. **Count the different values left.** Paid, Open, and Disputed: 3.\n5. **Answer in the order asked.** The list first, then the count: 4; 3.\n\nThe answer is 4; 3.\n\nOn the exam, sort each feature by what it does. Listing and grouping (`DISTINCT`, `GROUP BY`) keep NULL as one value; aggregating (`COUNT(column)`, `SUM`, `AVG`) drops it.",
+      "followups": [
+        "What would COUNT(*) and COUNT(Status) return?",
+        "What if every order had a status?",
+        "Would the answers change if only one status were NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00244.mcq-explain-choices": 1,
+    "MCQ-ISC-00244.mcq-concept": 1,
+    "MCQ-ISC-00244.mcq-steps": 1
+  }
+}

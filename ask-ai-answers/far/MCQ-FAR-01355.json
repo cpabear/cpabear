@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01355",
+  "hash": "ae266799e2b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,600,000. Fair value is measured for the unit of account, the individual share: a restriction that is part of the security is reflected, but a blockage factor never is.\n\n**$3,100,000.** This deducts both discounts: ($40 - $4 - $5) × 100,000. The $4 restriction discount is right, but the $5 blockage discount is not. The size of Bear's holding is a characteristic of Bear, not of the shares, so no blockage factor is allowed at any level of the hierarchy.\n\n**$3,500,000.** This deducts the blockage discount and ignores the restriction: ($40 - $5) × 100,000. It has the rule backward. The restriction passes to any buyer, so it is reflected; the blockage discount is not.\n\n**$3,600,000.** This is the answer: ($40 - $4) × 100,000. The restriction is imposed on the shares themselves by securities law and would pass to any market participant that bought them, so buyers would pay $4 a share less.\n\n**$4,000,000.** This uses the unrestricted quoted price with no adjustment: $40 × 100,000. That price is for shares a buyer could sell freely. Bear's shares carry a restriction that any buyer would take on, so they are worth less.\n\nThe $30 a share Bear paid is an entry price from the past and plays no part.\n\n| Adjustment | Whose characteristic? | Reflected? |\n|---|---|---|\n| Restriction under securities law | The shares | Yes |\n| Blockage discount | Bear, the holder | No |\n| Lock-up Bear agreed to by contract | Bear, the holder | No |",
+      "followups": [
+        "Why is a lock-up agreement treated differently from this restriction?",
+        "Are broker commissions deducted in measuring the shares?",
+        "Would a blockage factor be allowed at Level 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the unit of account and what it means for discounts on a holding of shares.\n\nThe idea: fair value prices the thing being measured, not the circumstances of the entity that holds it. For shares, the unit of account is the individual share, so fair value asks what a market participant would pay for each share, then multiplies by the number held.\n\nThe rule follows from that. A feature that belongs to the security itself, and would pass to any buyer, affects what a buyer would pay, so it is reflected in fair value. A feature that belongs to the holder is not. A blockage factor, a discount because a holding is too large for the market to absorb at once, reflects the size of the holding, so it is not allowed at any level of the hierarchy. A contractual sale restriction that the holder agreed to separately, such as an underwriter's lock-up, is also ignored.\n\nApplied here: securities law bars public sale of the shares themselves for a year, and that restriction would pass to any buyer, so market participants would pay $40 - $4 = $36 a share. The $5 a share Bear expects to lose by selling its whole block at once is a blockage factor and is ignored. Fair value is $36 × 100,000 = $3,600,000.\n\nSee [Unit of Account](/far/special-topics-and-transactions/fair-value-measurement#unit-of-account).",
+      "followups": [
+        "What change does ASU 2026-03 make for investment companies?",
+        "Who sets the unit of account for an asset?",
+        "What if the restriction bound only Bear, by contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01355.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the unit of account.** The individual share: fair value is the price per share times 100,000.\n2. **Start from the quoted price.** Kodiak's unrestricted shares trade at $40.\n3. **Adjust for features of the security.** The restriction under securities law passes to any buyer, so deduct the $4 discount: $40 - $4 = $36.\n4. **Ignore features of the holder.** The $5 blockage discount reflects the size of Bear's holding, so it is not deducted.\n5. **Ignore history.** The $30 Bear paid does not matter.\n6. **Multiply.** $36 × 100,000 = $3,600,000.\n\nFair value is $3,600,000. On the exam, ask of each discount: would it pass to any buyer of one share? If not, leave it out.",
+      "followups": [
+        "What if Bear held only 1,000 shares?",
+        "How would a lock-up Bear agreed to change the answer?",
+        "Why is no discount taken for a large block?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01355.mcq-explain-choices": 1,
+    "MCQ-FAR-01355.mcq-concept": 1,
+    "MCQ-FAR-01355.mcq-steps": 1
+  }
+}

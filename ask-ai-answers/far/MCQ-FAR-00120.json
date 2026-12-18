@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00120",
+  "hash": "b48fa01b65af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $16,000. Under the indirect method, the $6,000 loss is added back to net income because it used no cash, and the investing inflow is the $16,000 of cash received. The loss is the carrying amount less the proceeds: $22,000 - $16,000 = $6,000.\n\n**($6,000); $16,000.** This deducts the loss as if it were a gain. A loss reduced net income without using any cash, so it is added back. Only a gain is subtracted.\n\n**$0; $16,000.** This leaves the loss in net income. The full $16,000 of proceeds is reported in investing, so without the add-back, operating cash flows would be understated by $6,000.\n\n**$6,000; $16,000.** This is the answer. Net income already reflects the $6,000 loss, which is not an operating cash outflow, so it is added back. The cash from the sale appears once, in full, as a $16,000 investing inflow.\n\n**$6,000; $22,000.** This reports the trucks' carrying amount as the inflow. The carrying amount is a book value; the investing inflow is the cash actually received for the trucks.\n\nThe $90,000 purchase of new trucks is there to distract. It is a separate investing outflow. Cash flows are reported gross, so Kodiak shows the $90,000 purchase and the $16,000 of proceeds on separate lines, not a net outflow of $74,000.",
+      "followups": [
+        "What if the trucks had been sold at a gain?",
+        "Why can't Kodiak report the trucks net as $74,000?",
+        "Where does the $90,000 purchase appear in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sale of equipment splits between the operating and investing sections under the indirect method. The sale brings in cash once, but it touches net income too, through the gain or loss.\n\nThe rule has two parts:\n\n- **Investing activities** report the full cash proceeds, $16,000.\n- **Operating activities** remove the gain or loss from net income: subtract a gain, add back a loss. A gain left in net income would count part of the proceeds twice, and a loss left in would understate operating cash flows, since it used no cash.\n\nKodiak's sections show both parts, along with the new trucks:\n\n| Section | Line | Amount |\n|---|---|---:|\n| Operating | Loss on sale of trucks, added back | 6,000 |\n| Investing | Purchase of trucks | (90,000) |\n| Investing | Proceeds from sale of trucks | 16,000 |\n\nThe investing lines stay separate because cash flows are generally reported gross. Purchases and sales of equipment never qualify for net reporting, however often they happen.\n\nA quick check: the loss is the trucks' $22,000 carrying amount less the $16,000 received. The carrying amount never appears in the statement, because it is a book value, not a cash flow. See [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
+      "followups": [
+        "How would a gain on the sale be adjusted?",
+        "What items may be reported net instead of gross?",
+        "Does the direct method show the loss on the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00120.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gain or loss.** Proceeds of $16,000 against a carrying amount of $22,000 give a loss: $22,000 - $16,000 = $6,000.\n2. **Adjust net income.** The loss reduced net income without using cash, so add it back: $6,000.\n3. **Report the investing inflow.** Use the cash received, not the carrying amount: $16,000.\n4. **Keep the purchase separate.** The $90,000 paid for new trucks is its own investing outflow. It does not change the answer for the sale.\n5. **Answer in the order asked.** Operating adjustment first, then the investing inflow: $6,000; $16,000.\n\nOn the exam, remember the direction: gains are subtracted and losses added back, because the whole cash from the sale already sits in investing.",
+      "followups": [
+        "What if the old trucks had sold for $25,000?",
+        "Would depreciation on the trucks also be added back?",
+        "What if Kodiak had bought the new trucks on credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00120.mcq-explain-choices": 1,
+    "MCQ-FAR-00120.mcq-concept": 1,
+    "MCQ-FAR-00120.mcq-steps": 1
+  }
+}

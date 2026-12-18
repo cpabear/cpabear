@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01318",
+  "hash": "2e8b67b4355a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As an addition showing when it was made, by whom, and why.\" The assembly period is for administrative work. New procedures performed after the report date are not assembly, so their documentation is identified as an addition, even while the file is still being assembled.\n\n**An addition showing when, by whom, and why.** This is the answer. The firm learned of a fact that existed at the report date (a subsequently discovered fact) and performed new procedures on March 25. The documentation of that work must show when it was made, by whom, and why, so no one mistakes it for evidence that supported the March 4 report.\n\n**Routine assembly work.** Assembly covers deleting superseded drafts, sorting and cross-referencing, signing off on completion checklists, and documenting evidence that was obtained, discussed, and agreed with the team before the report date. New procedures fall outside that list. Filing them as routine would blur the line between what supported the report and what came later.\n\n**Work dated March 4, Year 2.** The report was dated March 4 because by then the auditor had sufficient appropriate evidence, including evidence that the documentation had been reviewed. Backdating new work to that date would misrepresent when it was done.\n\n**A separate file, since the audit file closed at release.** The file does not close at release. The report release date, March 11, starts the 60-day assembly period, which for Bear runs to May 10, Year 2. Even after that, additions are allowed when properly identified. Keeping the work outside the audit file would leave the file incomplete.",
+      "followups": [
+        "What may the senior write up during assembly?",
+        "What must exist before the report can be dated?",
+        "Can documentation be deleted after the completion date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between the report date and the assembly period.\n\n**The idea.** The auditor's report is dated when the audit evidence is complete, so everything that supports the opinion must exist by then. The assembly period after release is housekeeping: it organizes a file that is already finished in substance.\n\n**The rule.** Under AU-C 700, the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence, including evidence that the audit documentation has been reviewed. After the report date, the assembly period allows administrative work only:\n\n- deleting superseded drafts;\n- sorting, collating, and cross-referencing;\n- signing off on completion checklists; and\n- documenting evidence obtained, discussed, and agreed with the engagement team before the report date.\n\nNew procedures and new conclusions are not assembly. If the auditor performs new procedures after the report date, for example because of a subsequently discovered fact, the documentation is identified as an addition that shows when it was made, by whom, and why.\n\n**Applied here.** Bear's report is dated March 4 and released March 11. The March 25 procedures respond to a newly learned fact, so they are new work, not assembly. Their documentation goes in the file as an identified addition, not as routine workpapers and not backdated to March 4.\n\nSee [The Report Date and the Assembly Period](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period).",
+      "followups": [
+        "How is a cutoff test done before the report date handled?",
+        "Why must documentation be reviewed before the report date?",
+        "How long does Bear's assembly period last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01318.mcq-explain-choices": 1,
+    "MCQ-AUD-01318.mcq-concept": 1
+  }
+}

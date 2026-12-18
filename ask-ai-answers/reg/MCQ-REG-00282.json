@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00282",
+  "hash": "a44ec529c3fb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,250. Loan costs are amortized over the term of the loan: $9,000 ÷ 36 months = $250 a month. Grizzly deducted 3 months in 2026, October through December, or $750. In 2027 it amortizes January through June, 6 × $250 = $1,500, and when it pays off the loan on June 30, it deducts the unamortized balance, $9,000 - $750 - $1,500 = $6,750. The 2027 total is $1,500 + $6,750 = $8,250, every dollar of the fees not deducted in 2026.\n\n**$1,500.** This amortizes January through June and stops there. When a loan is paid off early, the unamortized balance is deducted in that year, so the remaining $6,750 comes in 2027 too.\n\n**$3,000.** This takes a full year of amortization, $9,000 ÷ 3, as if the loan were outstanding all year. The payoff ends the amortization and lets Grizzly deduct everything left.\n\n**$6,750.** This deducts the balance left at June 30 but leaves out the $1,500 of amortization for the 6 months Grizzly had the loan in 2027.\n\n**$8,250.** This is the answer, as computed above.\n\nThe fact that the payoff cash came from a new partner's contribution is there to distract. Where the money came from does not change the deduction.",
+      "followups": [
+        "What would Grizzly deduct in 2027 without the payoff?",
+        "Which fees count as loan costs?",
+        "What if the loan had a 5-year term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a business deducts loan costs, such as points, commitment fees, and legal fees for the loan documents.\n\nFees paid to get a business loan pay for the use of the money over the whole term, so they are capitalized and amortized over the term of the loan rather than deducted when paid. If the loan ends early, there is no term left to spread the fees over, so any unamortized balance is deducted in the year of the payoff.\n\nFor Grizzly's 3-year loan, the monthly amount is $9,000 ÷ 36 = $250:\n\n| Period | Computation | Deduction |\n|---|---|---:|\n| 2026: October to December | 3 × $250 | $750 |\n| 2027: January to June | 6 × $250 | 1,500 |\n| 2027: balance at payoff | $9,000 - $750 - $1,500 | 6,750 |\n\nThe 2027 deduction is $1,500 + $6,750 = $8,250. With the $750 in 2026, Grizzly deducts the full $9,000, only sooner than it would have over 36 months. See [Loan Costs](/reg/property-transactions/determination-of-basis#loan-costs).",
+      "followups": [
+        "Why are loan fees amortized rather than deducted when paid?",
+        "Would Grizzly deduct anything for the loan in 2028?",
+        "How are start-up costs amortized by comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly amortization.** $9,000 ÷ 36 months = $250.\n2. **Find what was deducted in 2026.** October through December: 3 × $250 = $750.\n3. **Amortize 2027 up to the payoff.** January through June: 6 × $250 = $1,500.\n4. **Deduct the unamortized balance at payoff.** $9,000 - $750 - $1,500 = $6,750.\n5. **Add the 2027 amounts.** $1,500 + $6,750 = $8,250.\n\nAs a check, the 2027 deduction must be everything not deducted in 2026: $9,000 - $750 = $8,250.",
+      "followups": [
+        "What if Grizzly had paid off the loan in December 2027?",
+        "What if the fees had been paid on January 1, 2026?",
+        "What if the loan had a term of 18 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00282.mcq-explain-choices": 1,
+    "MCQ-REG-00282.mcq-concept": 1,
+    "MCQ-REG-00282.mcq-steps": 1
+  }
+}

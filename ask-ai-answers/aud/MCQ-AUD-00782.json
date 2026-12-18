@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00782",
+  "hash": "258f19e01f2f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00782.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Only the breach of contract suit is probable, and because no amount in its $400,000 to $1,000,000 range is a better estimate than any other, Kodiak accrues the minimum of the range.\n\n**$400,000.** This is the answer. The probable suit is accrued at the minimum, $400,000, and the possible additional loss of $1,000,000 - $400,000 = $600,000 is disclosed. The environmental claim is reasonably possible, so it is disclosed with its $250,000 estimate, and the remote customer suit is neither accrued nor, generally, disclosed.\n\n**$650,000.** This also accrues the reasonably possible environmental claim: $400,000 + $250,000 = $650,000. A reasonably possible loss is disclosed, with its estimate, but not accrued.\n\n**$700,000.** This accrues the midpoint of the range: ($400,000 + $1,000,000) ÷ 2 = $700,000. When no amount in the range is a better estimate than any other, the entity accrues the minimum, not the midpoint.\n\n**$1,000,000.** This accrues the top of the range. The amount above the minimum is disclosed as a possible additional loss, not accrued.\n\nThe amounts the plaintiffs seek, $1,200,000 and $2,000,000, are there to distract. The amount claimed is not the measure of the loss, and the customer suit is remote in any case.",
+      "followups": [
+        "What if $800,000 were the best estimate in the range?",
+        "What does Kodiak disclose about the environmental claim?",
+        "Why accrue the minimum instead of the midpoint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00782.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor checks the accounting for the matters in a lawyer's response.\n\nThe idea: the lawyer's assessment of each matter, which management accepts here, sets its accounting under ASC 450-20, and the auditor checks that the entity followed it.\n\n| Likelihood of loss | Accounting |\n|---|---|\n| Probable | Accrue if the amount can be reasonably estimated, and disclose |\n| Reasonably possible | Disclose the nature and an estimate of the loss or range; no accrual |\n| Remote | Generally no disclosure |\n\nOne more rule applies to ranges: when a probable loss is estimated as a range and no amount in it is a better estimate than any other, the entity accrues the minimum and discloses the possible additional loss.\n\nApplied to Kodiak's three matters:\n\n- **Breach of contract suit:** probable, $400,000 to $1,000,000, no better estimate. Accrue $400,000 and disclose up to $600,000 more.\n- **Environmental claim:** reasonably possible. Disclose the $250,000 estimate, with no accrual.\n- **Customer suit:** remote. No accrual and generally no disclosure.\n\nThe total accrual is $400,000. The chapter's Grizzly Industries example works the same way: an accrual for the probable claim, and disclosure of the reasonably possible one with its range. See [Example: Grizzly Industries](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#example-grizzly-industries).",
+      "followups": [
+        "What if the contract suit's loss could not be estimated?",
+        "When does a remote loss still need disclosure?",
+        "What if management disagreed with the lawyer's assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00782.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the matters by likelihood.** Breach of contract suit: probable. Environmental claim: reasonably possible. Customer suit: remote.\n2. **Set aside what is not accrued.** The reasonably possible claim is disclosed with its $250,000 estimate. The remote suit is not accrued and generally not disclosed.\n3. **Measure the probable loss.** The range is $400,000 to $1,000,000, and no amount in it is a better estimate than another, so accrue the minimum, $400,000.\n4. **Note the disclosure.** The possible additional loss is $1,000,000 - $400,000 = $600,000, disclosed in the notes.\n5. **Total the accruals.** $400,000 + $0 + $0 = $400,000.\n\nKodiak should accrue $400,000.\n\nOn the exam, read the words around a range before picking a number. \"Best estimate\" means accrue that amount; \"no amount better than any other\" means accrue the minimum.",
+      "followups": [
+        "What if the environmental claim became probable before issuance?",
+        "Do the amounts the plaintiffs seek matter at all?",
+        "How does Grizzly's example in the chapter compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00782.mcq-explain-choices": 1,
+    "MCQ-AUD-00782.mcq-concept": 1,
+    "MCQ-AUD-00782.mcq-steps": 1
+  }
+}

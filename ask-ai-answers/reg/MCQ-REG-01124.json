@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01124",
+  "hash": "1d2234b1d09a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,250. The standard deduction is the basic amount for the filing status plus one additional amount for each condition, and the additional amount is larger for an unmarried taxpayer.\n\n**$20,200.** This starts from the single filer's $16,100: $16,100 + (2 × $2,050). Rita files as head of household, which has its own basic amount of $24,150.\n\n**$26,200.** This adds only one additional amount: $24,150 + $2,050. Rita is both 65 or older and blind, so she adds one amount for each condition.\n\n**$27,450.** This uses the married rate: $24,150 + (2 × $1,650). A head of household is unmarried, so she uses the $2,050 amount.\n\n**$28,250.** This is the answer: $24,150 + (2 × $2,050) = $24,150 + $4,100.\n\n| Piece | Amount |\n|---|---:|\n| Basic standard deduction, head of household | $24,150 |\n| Additional amount for age 65 or older | $2,050 |\n| Additional amount for blindness | $2,050 |\n| Standard deduction | $28,250 |\n\nThe senior deduction for 2025 through 2028 is separate from the standard deduction and is not part of this figure.",
+      "followups": [
+        "Does Rita also qualify for the senior deduction?",
+        "What if Rita were married filing jointly?",
+        "How is a dependent's standard deduction limited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the standard deduction is built. Every taxpayer who does not itemize starts with a basic amount set by filing status, and taxpayers who are older or blind get extra amounts on top.\n\nThe rule: the basic amounts are indexed; for 2026 they are $16,100 for single or MFS, $24,150 for head of household, and $32,200 for MFJ or a qualifying surviving spouse. A taxpayer who is 65 or older or blind adds an additional standard deduction for each condition. It is larger for unmarried taxpayers ($2,050 per condition for 2026) than for married taxpayers ($1,650).\n\nApplied to Rita: she files as head of household, so her basic amount is $24,150. She is 68 and blind, two conditions, and she is unmarried, so each adds $2,050. Her standard deduction is $24,150 + $4,100 = $28,250. She is not anyone's dependent, so the limit for dependents does not apply.\n\nSee [Standard Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction).",
+      "followups": [
+        "Who cannot use the standard deduction at all?",
+        "When should Rita itemize instead?",
+        "What standard deduction does a dependent with wages get?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basic amount for her filing status.** Rita is unmarried and keeps a home for her dependent grandson, so she files as head of household: $24,150.\n2. **Count the conditions.** Age 68, which is 65 or older: one. Legally blind: two.\n3. **Pick the rate.** Rita is unmarried, so each condition adds $2,050, not the $1,650 married amount.\n4. **Compute the additional amount.** 2 × $2,050 = $4,100.\n5. **Add.** $24,150 + $4,100 = $28,250.\n\nThe answer is $28,250. On the exam, confirm the filing status and marital status first, then count each condition separately.",
+      "followups": [
+        "What if only Rita's age qualified?",
+        "How does the senior deduction fit with this amount?",
+        "What if Rita were married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01124.mcq-explain-choices": 1,
+    "MCQ-REG-01124.mcq-concept": 1,
+    "MCQ-REG-01124.mcq-steps": 1
+  }
+}

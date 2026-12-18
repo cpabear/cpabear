@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01366",
+  "hash": "498f5e60721f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000. The auditor picks the benchmark that reflects what the primary users care about most, and for an asset-based entity such as a bank, that is total assets.\n\n**$75,000.** This applies 5% to pretax income of $1,500,000. Pretax income is the usual benchmark for profit-oriented entities with stable earnings, whose users focus on profit. Bruin's users focus on the loans and securities it holds, not on its earnings.\n\n**$90,000.** This applies 0.5% to total revenue of $18,000,000. Revenue is the usual benchmark for entities with volatile or near-zero earnings. It does not reflect what a bank's users care about.\n\n**$240,000.** This applies 1% to total equity of $24,000,000. Equity suits entities whose users focus on net assets. Bruin's users look at the assets themselves, the loans and securities, rather than what is left after liabilities.\n\n**$1,200,000.** This is the answer: 0.5% × $240,000,000 = $1,200,000. Banks and investment funds are the chapter's examples of asset-based entities, where total assets is the benchmark.\n\n| Benchmark | Firm guideline | Amount | Suits |\n|---|---|---:|---|\n| Pretax income | 5% | $75,000 | Stable earnings |\n| Total revenue | 0.5% | $90,000 | Volatile or near-zero earnings |\n| Total equity | 1% | $240,000 | Users focused on net assets |\n| Total assets | 0.5% | $1,200,000 | Asset-based entities such as banks |\n\nThe standards prescribe no benchmark or percentage. Firm guidelines like these, applied with professional judgment, set the amount.",
+      "followups": [
+        "Which benchmark suits a not-for-profit entity?",
+        "Do auditing standards require a specific materiality percentage?",
+        "What benchmark fits a company near break-even?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor sets materiality for the financial statements as a whole: a percentage applied to a benchmark that reflects what users care about most.\n\nIn plain English, materiality should be measured against the number the statements' main users watch. Investors in a steady business watch profit, so a percentage of pretax income makes sense there. A bank's users watch the loans and securities it holds, so its materiality is measured against its assets.\n\nThe rule: overall materiality is set during planning, usually by applying a percentage to a benchmark chosen with the primary users in mind. Firm guidelines typically use 5% to 10% of income before taxes for profit-oriented entities with stable earnings, 0.5% to 1% of total revenue for entities with volatile or near-zero earnings, 0.5% to 1% of total assets for asset-based entities such as banks and investment funds, 1% to 2% of total equity where users focus on net assets, and 0.5% to 1% of total expenses for not-for-profit entities and governments. The standards themselves prescribe no percentages.\n\nApplied to Bruin: it is a bank whose users focus on what it holds, so the benchmark is total assets. Under the firm's guideline, 0.5% × $240,000,000 = $1,200,000. The other figures in the table would tie materiality to things Bruin's users do not focus on.\n\nSee [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole) for the benchmark table.",
+      "followups": [
+        "Why do auditors use total expenses for not-for-profits?",
+        "Can the auditor use average earnings as the benchmark?",
+        "How is performance materiality set from overall materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01366.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the entity and its users.** Bruin is a bank, and its users focus on the loans and securities it holds rather than on its earnings. That makes it an asset-based entity.\n2. **Choose the benchmark.** For an asset-based entity, the benchmark is total assets of $240,000,000.\n3. **Apply the firm's percentage.** The guideline for total assets is 0.5%: 0.5% × $240,000,000 = $1,200,000.\n4. **Check the others are poor fits.** Pretax income: 5% × $1,500,000 = $75,000. Revenue: 0.5% × $18,000,000 = $90,000. Equity: 1% × $24,000,000 = $240,000. Each comes from a benchmark meant for a different kind of entity.\n\nOverall materiality is $1,200,000. On the exam, decide who the users are and what they watch before you touch a number.",
+      "followups": [
+        "Why is total equity not the benchmark here?",
+        "Which benchmark fits a company with volatile earnings?",
+        "When would the auditor set a lower level for one account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01366.mcq-explain-choices": 1,
+    "MCQ-AUD-01366.mcq-concept": 1,
+    "MCQ-AUD-01366.mcq-steps": 1
+  }
+}

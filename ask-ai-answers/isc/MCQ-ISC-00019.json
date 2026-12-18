@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00019",
+  "hash": "493803f9d75b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is provider and concentration risk, including the cost of leaving. Bear depends on one provider's proprietary services, faces a 40% price increase it cannot easily escape, and would need 18 months to move. That is vendor lock-in.\n\n**Data location and compliance with laws such as the GDPR.** Data location matters when a law restricts where data may be stored or processed. The facts say only that Bear's data sits in the provider's U.S. data centers, and nothing suggests a law forbids that.\n\n**Provider and concentration risk, including the cost of leaving.** This is the answer. This governance question asks what happens if the provider has an outage, raises prices, or fails, and how hard it would be to move to another provider. Bear built its order system on the provider's proprietary database and messaging services, so leaving means rewriting the system. With an 18-month exit, Bear has little choice but to accept the price increase.\n\n**Unauthorized use of cloud services by business units.** Shadow IT arises when business units sign up for cloud services without IT, legal, or finance knowing. Bear's order system is a known, approved use of the cloud, and its IT director knows the system well enough to estimate the cost of moving it.\n\n**Ongoing monitoring of the provider's SOC reports and service levels.** Monitoring asks whether management reviews the provider's controls and performance. The provider's SOC 2 report has no exceptions, so the provider's controls are not the problem. Bear's problem is its dependence, not the provider's performance.\n\nThe U.S. data centers and the clean SOC 2 report are there to rule out two of the other governance questions. Neither bears on the price increase.",
+      "followups": [
+        "How could Bear's contract have limited the price increase?",
+        "Would going multi-cloud have avoided this lock-in?",
+        "What exit plan should the board have required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the governance questions in COSO's cloud guidance: provider and concentration risk.\n\nThe idea in plain English: once a company depends on one cloud provider, that provider's problems become the company's problems. An outage stops the company's systems, a price increase raises its costs, and a failure could leave it without the service. How much that dependence matters depends on how hard it would be to leave. When leaving is slow and costly, the company is locked in to the provider and has little power to resist its terms.\n\nThe chapter frames the question this way: what happens if the provider suffers an outage, raises prices, or fails, and how hard would it be to move to another provider (vendor lock-in)? It also notes, in its discussion of multi-cloud, that an application built on one provider's proprietary services is locked in to that provider, however many other providers the company uses.\n\nBear is a clear case. Its order system uses the provider's proprietary database and messaging services, so moving means rewriting it, an 18-month project. The 40% price increase shows the cost of that lock-in: Bear has little choice but to pay.\n\nUnder COSO's guidance, Bear's board and management should have weighed this lock-in when they set the cloud strategy and responded with exit plans and contract terms, rather than discovering it at renewal. The other governance questions, data location, shadow IT, and ongoing monitoring, do not fit the facts. See [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
+      "followups": [
+        "When does data location become a governance problem?",
+        "What is shadow IT, and why does it matter?",
+        "Which ERM component covers responding to this risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00019.mcq-explain-choices": 1,
+    "MCQ-ISC-00019.mcq-concept": 1,
+    "MCQ-ISC-00019.mcq-remember": 1
+  }
+}

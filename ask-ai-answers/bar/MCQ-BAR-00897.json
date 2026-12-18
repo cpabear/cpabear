@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00897",
+  "hash": "e15bf57ce47d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. The sewer fund paid $600,000 more than the old bonds' net carrying amount, reports it as a deferred outflow of resources, and amortizes it over the old bonds' 10 remaining years: $600,000 - $60,000 = $540,000 at December 31, Year 2.\n\n**$0.** This recognizes the $600,000 at once as a loss on extinguishment, as a business would. A proprietary fund treats a refunding as replacing one borrowing with another, so it defers the difference and recognizes it in interest expense over time.\n\n**$540,000.** This is the answer. Net carrying amount: $9,000,000 + $200,000 = $9,200,000. Difference: $9,800,000 - $9,200,000 = $600,000. Period: the shorter of 10 years (old bonds) or 20 years (new bonds), so 10. Amortization: $600,000 / 10 = $60,000 a year. Balance at year-end: $600,000 - $60,000 = $540,000.\n\n**$570,000.** This amortizes over the new bonds' 20-year life: $600,000 / 20 = $30,000, leaving $570,000. The period is the shorter of the old bonds' remaining life and the new bonds' life, which here is 10 years.\n\n**$720,000.** This compares the reacquisition price with the face amount and ignores the premium: $9,800,000 - $9,000,000 = $800,000, less $800,000 / 10 = $80,000, leaves $720,000. The difference is measured from the net carrying amount, which includes the $200,000 unamortized premium.\n\nThe refunding entry:\n\n```journal\nJan 1, Year 2\nDr. Revenue Bonds Payable[l] 9,000,000\nDr. Premium on Revenue Bonds[l] 200,000\nDr. Deferred Outflow (Loss on Refunding)[do] 600,000\nCr. Cash[a] 9,800,000\n```",
+      "followups": [
+        "What entry records the Year 2 amortization?",
+        "How would an unamortized discount change the difference?",
+        "Is the deferred outflow part of net investment in capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a proprietary fund measures and amortizes the deferred amount from a debt refunding.\n\nThe idea: when a fund refunds bonds, it pays a reacquisition price to retire them, and that price rarely matches what the old bonds were carried at. A business would book the gap as a gain or loss right away. GASB treats the refunding as one continuing borrowing, so the gap becomes part of the cost of borrowing, spread over time through interest expense.\n\nThe rule has three parts:\n\n1. **Measure from the net carrying amount:** the face amount adjusted for any unamortized premium or discount, not the face amount alone.\n2. **Classify by direction:** a price higher than the net carrying amount is a deferred outflow of resources; a lower price is a deferred inflow.\n3. **Amortize over the shorter** of the remaining life of the old debt or the life of the new debt, as a component of interest expense.\n\nFor the sewer fund:\n\n| Step | Computation | Amount |\n|---|---|--:|\n| Net carrying amount | $9,000,000 + $200,000 | $9,200,000 |\n| Deferred outflow at refunding | $9,800,000 - $9,200,000 | 600,000 |\n| Year 2 amortization | $600,000 / 10 | 60,000 |\n| Deferred outflow, December 31, Year 2 | $600,000 - $60,000 | 540,000 |\n\nThe $60,000 is part of Year 2 interest expense. See [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings).",
+      "followups": [
+        "Why is the amortization period the shorter of the two lives?",
+        "What if the fund had paid $9,100,000 instead?",
+        "Do government-wide statements report refundings differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00897.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net carrying amount.** Face plus unamortized premium: $9,000,000 + $200,000 = $9,200,000.\n2. **Compare it with the reacquisition price.** $9,800,000 - $9,200,000 = $600,000. The price is higher, so this is a deferred outflow of resources.\n3. **Pick the amortization period.** The shorter of the old bonds' 10 remaining years and the new bonds' 20 years: 10 years.\n4. **Compute a year's amortization.** $600,000 / 10 = $60,000, added to Year 2 interest expense.\n5. **Find the year-end balance.** $600,000 - $60,000 = $540,000.\n\nThe answer is $540,000.\n\nOn the exam, two details set the traps: whether a premium or discount adjusts the carrying amount, and which of the two lives is shorter. Write both down before you compute.",
+      "followups": [
+        "What is the deferred outflow at December 31, Year 3?",
+        "What if the new bonds matured in 8 years?",
+        "How does the $60,000 appear in the operating statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00897.mcq-explain-choices": 1,
+    "MCQ-BAR-00897.mcq-concept": 1,
+    "MCQ-BAR-00897.mcq-steps": 1
+  }
+}

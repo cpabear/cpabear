@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00679",
+  "hash": "009fd381032d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000, the loan to the supplier. A bad debt deduction requires basis, and of the three amounts, only the supplier loan has basis and a business purpose.\n\n**$0.** This applies the cash-method rule for unpaid bills to the supplier loan as well. A cash-method owner cannot deduct an unpaid fee, but a loan is different: the cash Sarah lent is its basis, so a worthless business loan is a business bad debt under either method.\n\n**$5,000.** This is the answer. Sarah lent the supplier cash to keep it in business, a business reason, so the $5,000 is a business bad debt, deducted as an ordinary loss on Schedule C.\n\n**$6,000.** This adds the $1,000 loan to Sarah's cousin: $5,000 + $1,000. A personal loan is a nonbusiness bad debt. Because it is wholly worthless, Sarah deducts it, but only as a $1,000 short-term capital loss on Schedule D, never on Schedule C. The written note does not change its personal purpose.\n\n**$13,000.** This adds the uncollected $8,000 fee: $5,000 + $8,000. Under the cash method, Sarah never included the fee in income, so it has no basis and produces no deduction. Deducting it would give her a deduction for income she never reported.\n\nAn accrual-method owner would get a different answer: she would have included the $8,000 fee in income when she billed it, so it would be a business bad debt too.",
+      "followups": [
+        "What if Sarah used the accrual method?",
+        "What if the cousin's loan were only partly worthless?",
+        "Does it matter that the supplier loan was not to a customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a worthless receivable or loan produces a bad debt deduction, and where it goes.\n\nThe core idea is basis. A bad debt deduction recovers something already taxed or already spent. An accrual-method owner who bills a client has already included the fee in income, so the receivable has basis. A cash-method owner has not, so an unpaid bill has none, and deducting it would mean deducting income never reported. A loan is different from an unpaid bill: the cash lent is the basis, under either method.\n\nThe purpose of the debt then decides where any deduction goes:\n\n| Debt | Basis? | Treatment |\n|---|---|---|\n| Unpaid fee, cash method ($8,000) | No | No deduction |\n| Loan to a supplier for a business reason ($5,000) | Yes, the cash lent | Business bad debt: ordinary deduction on Schedule C |\n| Personal loan to a cousin ($1,000) | Yes, the cash lent | Nonbusiness bad debt: short-term capital loss on Schedule D, only when wholly worthless |\n\nSo Sarah's Schedule C business bad debt is $5,000. The cousin's loan is deductible too, but as a $1,000 short-term capital loss on Schedule D. See [Bad Debts](/reg/taxation-of-entities/sole-proprietorship#bad-debts).",
+      "followups": [
+        "Can a business bad debt be deducted when only partly worthless?",
+        "Is a worthless loan to an employee a business bad debt?",
+        "What business reasons support a business loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00679.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the method.** Sarah uses the cash method, so uncollected fees were never income.\n2. **The $8,000 fee.** No basis, so no deduction: $0.\n3. **The $5,000 supplier loan.** Cash lent for a business reason has basis under either method: a $5,000 business bad debt on Schedule C.\n4. **The $1,000 loan to her cousin.** A personal loan is a nonbusiness bad debt. It is wholly worthless, so it is a $1,000 short-term capital loss on Schedule D, not a Schedule C deduction.\n5. **Total for Schedule C.** $5,000.\n\nOn the exam, ask two questions about each debt in order: does it have basis, and was it made for a business reason? Only a yes to both puts it on Schedule C.",
+      "followups": [
+        "What if the supplier loan were only partly worthless?",
+        "What if the client paid the fee next year after all?",
+        "Would the answer change if the fee were for goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00679.mcq-explain-choices": 1,
+    "MCQ-REG-00679.mcq-concept": 1,
+    "MCQ-REG-00679.mcq-steps": 1
+  }
+}

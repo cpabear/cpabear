@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01748",
+  "hash": "9c668be2bf20",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Basis for Qualified Opinion; Emphasis of Matter. The investment causes the qualification, and the properly disclosed change in inventory method gets the emphasis-of-matter paragraph AU-C 708 requires, in its own section.\n\n**Basis for Qualified Opinion; Emphasis of Matter.** This is the answer. The auditor cannot obtain sufficient appropriate evidence about the equity method investment, a scope limitation whose possible effects are material but not pervasive, so the opinion is qualified and the basis section explains why. The change from FIFO to weighted average was accounted for and disclosed as GAAP requires, so it is not a reason to modify the opinion, but its material effect calls for a required emphasis-of-matter paragraph that refers to Note 4.\n\n**Basis for Qualified Opinion; Basis for Qualified Opinion.** The mistake is treating a change in accounting principle as a problem with the statements. A change that is properly accounted for and disclosed affects comparability, not fair presentation, so it does not belong among the reasons for the qualification.\n\n**Basis for Qualified Opinion; Other Matter.** The first half is right. The second half misreads where the change lives: it is disclosed in Note 4, inside the financial statements, so the paragraph that points to it is an emphasis-of-matter paragraph. Other-matter paragraphs cover things the statements do not contain.\n\n**Other Matter; Emphasis of Matter.** The second half is right, but the scope limitation is in the wrong section. Insufficient evidence about a material item requires a modified opinion, and the reasons for a qualification go in the Basis for Qualified Opinion section. An other-matter paragraph adds information without modifying the opinion, so it cannot carry the reason for one.\n\n| Matter | Problem with the statements or evidence? | Section |\n|---|---|---|\n| Investment in affiliate | Yes, insufficient evidence | Basis for Qualified Opinion |\n| Change in inventory method | No, properly disclosed | Emphasis of Matter |",
+      "followups": [
+        "Could the auditor emphasize the investment instead of qualifying?",
+        "What must the Emphasis of Matter section on Note 4 say?",
+        "Would an issuer's report treat the inventory change differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether an emphasis-of-matter paragraph can appear in a report with a modified opinion, and how the two matters are kept apart.\n\nThe idea is simple once you separate two questions. First, is anything wrong with the statements or the evidence? That decides the opinion. Second, is there a properly disclosed matter readers should not miss? That decides whether to emphasize. A report can answer yes to both, about different matters.\n\nThe rule: the conditions in AU-C 706 concern the matter emphasized, not the opinion. The matter must be appropriately presented or disclosed, and it must not itself require a modified opinion. So a qualified report can still emphasize a different matter. The matter causing the qualification goes in the Basis for Qualified Opinion section, and the emphasized matter gets its own Emphasis of Matter section that refers to the note and states that the opinion is not modified with respect to it. The reason for a qualification can never be the subject of emphasis, because the auditor cannot call a disclosure appropriate while reporting a problem with it.\n\nApplied to Grizzly: the affiliate's refusal leaves the auditor without sufficient appropriate evidence about the investment, and the possible effects are material but not pervasive, so the opinion is qualified and the basis section describes the investment. The change in inventory method is properly accounted for and disclosed, and AU-C 708 requires an emphasis-of-matter paragraph for a change in accounting principle with a material effect, so that paragraph appears in its own section, pointing to Note 4.\n\nSee [Emphasis Alongside a Modified Opinion](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-alongside-a-modified-opinion).",
+      "followups": [
+        "What if the effects of the scope limitation were pervasive?",
+        "Which matters may the auditor emphasize at its discretion?",
+        "Would a misstatement instead of a scope limitation change the sections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01748.mcq-explain-choices": 1,
+    "MCQ-AUD-01748.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01504",
+  "hash": "a274a15fcb2e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an effective control environment throughout Grizzly. When controls tested at an interim date are relied on for the whole year, the auditor decides what additional evidence the remaining period needs, and a strong control environment is one of the factors that reduces it.\n\n**A longer period between the interim date and year-end.** The length of the remaining period is a factor, but it works the other way. The longer the untested stretch, the more time the controls had to stop working, so more evidence is needed, not less.\n\n**An effective control environment throughout Grizzly.** This is the answer. The control environment is the foundation the other controls rest on. When it is strong, it is more likely that the controls tested at the interim date kept operating through year-end, so the auditor needs less additional evidence about the remaining period.\n\n**A larger planned reduction in substantive procedures.** The more the auditor plans to cut substantive work because of the controls, the more it is relying on them, and the more evidence it needs that they worked for the whole year.\n\n**A higher assessed risk of material misstatement for returns.** The more significant the assessed risks, the more persuasive the evidence must be, including evidence about the remaining period.\n\nHoneycomb has already done the first required step, obtaining evidence that the controls did not change significantly after the interim date. The 4,000 returns a year do not affect the direction of any factor.\n\n| Factor | Effect on evidence needed |\n|---|---|\n| Higher assessed risk | More |\n| Longer remaining period | More |\n| Larger planned reduction in substantive work | More |\n| Effective control environment | Less |",
+      "followups": [
+        "What evidence about significant changes would Honeycomb obtain?",
+        "How might Honeycomb obtain the additional evidence it needs?",
+        "What if a control changed significantly after the interim date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor rolls interim tests of controls forward to year-end.\n\nIn plain English: auditors often test controls before year-end to spread the work. But reliance usually covers the whole year, so the auditor has to bridge the gap between the interim date and year-end. How much bridging is needed depends on how much is riding on the controls and how likely they are to have kept working.\n\nThe rule in AU-C 330 has two steps. The auditor obtains evidence about any significant changes to the controls after the interim date, and determines what additional evidence is needed for the remaining period. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment. Higher risks, a longer remaining period, and more planned reliance each call for more evidence; a strong control environment calls for less.\n\nApplied to Grizzly: Honeycomb has already done the first step. For the second, an effective control environment makes it more likely that the returns controls kept operating after the interim date, so less additional evidence is needed. The other three choices each push the needed evidence up. In practice, the additional evidence might be inquiry, inspection of change logs, and a small additional sample from the last months of the year, as in the chapter's Bear Co. example.\n\nSee [Testing at an Interim Date](/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date).",
+      "followups": [
+        "Do interim results alone ever cover the whole year?",
+        "Why does planned reliance increase the evidence needed?",
+        "Can a written representation replace roll-forward evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01504.mcq-explain-choices": 1,
+    "MCQ-AUD-01504.mcq-concept": 1
+  }
+}

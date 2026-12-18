@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01549",
+  "hash": "0602961708fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak may apply pushdown accounting, as a change in accounting principle. An acquiree that did not elect pushdown accounting when control changed may elect it in a later period for its most recent change-in-control event.\n\n**May not, since it could elect only in Year 1.** The election can be made in the reporting period in which the change in control occurs, but that is not the only chance. An acquiree that passed on it then may elect it later for its most recent change-in-control event, which Polar's acquisition still is.\n\n**May, but only prospectively, as a change in estimate.** Pushdown accounting adopts a new basis of accounting for the acquiree's separate statements. A later election is therefore a change in accounting principle, not a revision of an estimate.\n\n**Must, since Polar owns all of Kodiak's shares.** Pushdown accounting is always an election for the acquiree, whatever share the acquirer owns. Kodiak could keep its historical basis indefinitely.\n\n**May, as a change in accounting principle.** This is the answer. Kodiak may elect pushdown accounting in Year 3 for Polar's acquisition, its most recent change-in-control event, and report it as a change in accounting principle.\n\nOne more rule completes the picture: once Kodiak applies pushdown accounting to Polar's acquisition, the choice is irrevocable. Kodiak cannot later return to its historical basis for that event.",
+      "followups": [
+        "What does Kodiak's balance sheet show under pushdown accounting?",
+        "How is a bargain purchase gain pushed down?",
+        "Is Polar's acquisition debt pushed down to Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the election to apply pushdown accounting, and when an acquiree can make it.\n\nThe idea: after Polar acquires Kodiak, Polar's consolidated statements show Kodiak's assets and liabilities at new, fair-value-based amounts. Kodiak's own statements, which its lenders read, can either keep the old historical amounts or adopt Polar's new basis. Pushdown accounting is the second choice.\n\nThe rules:\n\n- **Who chooses.** The acquiree may elect pushdown accounting when an acquirer obtains control of it. It is never required.\n- **When.** The election can be made for each change-in-control event, in the reporting period in which the event occurs. An acquiree that does not elect it then may elect it later for its most recent change-in-control event, as a change in accounting principle.\n- **Permanence.** Once pushdown accounting is applied to an event, the choice is irrevocable.\n- **What it does.** The acquiree's separate statements show its identifiable assets and liabilities at the amounts the acquirer recognized, plus the acquirer's goodwill. A bargain purchase gain goes to additional paid-in capital, and the acquirer's acquisition debt is pushed down only if the acquiree is obligated on it.\n\nApplied to Kodiak: it passed on the election in Year 1, but Polar's acquisition is still its most recent change in control, so it may elect pushdown accounting in Year 3 as a change in accounting principle, and it cannot undo the choice afterward.\n\nThe chapter covers the election in [Pushdown Accounting](/bar/technical-accounting-combinations-and-reporting/business-combinations#pushdown-accounting).",
+      "followups": [
+        "What equity does Kodiak report after applying pushdown accounting?",
+        "How does pushdown accounting treat Polar's goodwill?",
+        "Does Polar's earn-out appear in Kodiak's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01549.mcq-explain-choices": 1,
+    "MCQ-BAR-01549.mcq-concept": 1
+  }
+}

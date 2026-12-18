@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01625",
+  "hash": "d870f92c14c8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01625.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining unpaid invoices received after year-end. The search for unrecorded liabilities has several procedures, and each one reaches a different kind of omission, so the right one depends on where the evidence of this liability actually sits.\n\n**Cash disbursements made after year-end.** This is the first procedure in the search, but it only finds liabilities that have been paid by the time the auditor looks. Polar had not paid Sloth's invoice when fieldwork ended on February 26, so there is no disbursement to examine. The mistake is assuming the disbursement review catches everything.\n\n**Unmatched receiving reports from before year-end.** Receiving reports are prepared when goods arrive and are counted and inspected. Sloth provided consulting services, which never pass through the receiving department, so no receiving report exists to point to the liability.\n\n**Vouching recorded payables to the vendors' invoices.** Vouching starts from the recorded payables and looks for support, which tests existence. The liability to Sloth was never recorded, so it can never be selected. Testing completeness requires starting outside the payables records.\n\n**Unpaid invoices received after year-end.** This is the answer. Sloth's invoice arrived on February 10 and was still unpaid, so it sits among the unpaid invoices the auditor examines. It bills for services performed in December, which Polar owed at December 31, Year 1, but did not record.\n\nPolar should accrue the $45,000:\n\n```journal\nDecember 31, Year 1\nDr. Consulting Expense[x] 45,000\nCr. Accounts Payable[l] 45,000\n```\n\nThe $1,240,000 of recorded payables does not affect which procedure finds the omission.",
+      "followups": [
+        "How far past year-end should the search run?",
+        "Why can't vouching find an unrecorded liability?",
+        "What if Polar had paid Sloth on February 20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01625.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The concept is the search for unrecorded liabilities, the most important substantive procedure for payables. A liability that was never recorded is not in the accounting records, so sampling the records cannot find it. The auditor has to start with evidence outside the payables ledger and work back to see whether the liability was recorded at year-end.\n\nThe rule: the auditor examines cash disbursements made after year-end and the related invoices, reviews unmatched receiving reports from before year-end, examines unpaid invoices and vendor statements received after year-end, and inquires of management and purchasing about obligations that might not have been recorded. The search usually runs from year-end up to near the report date. For each item, the question is when the goods or services were received: anything received before year-end was owed at year-end.\n\nHere, the services were performed in December, so Polar owed $45,000 at December 31, Year 1. But this liability leaves a trail in only some of the places the auditor looks. It was not paid during the search period, so no disbursement exists. It was for services, so no receiving report exists. It was billed in February and still unpaid, so it appears among the unpaid invoices received after year-end. That is why the search uses several procedures rather than one.\n\nSee [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "followups": [
+        "Which assertion does the search for unrecorded liabilities test?",
+        "How does the auditor decide which January payments to examine?",
+        "What entry corrects an unrecorded December service liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01625.mcq-explain-choices": 1,
+    "MCQ-AUD-01625.mcq-concept": 1
+  }
+}

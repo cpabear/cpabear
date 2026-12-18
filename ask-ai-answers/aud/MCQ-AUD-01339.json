@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01339",
+  "hash": "b3aa105ed8d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that consultation is required because the firm's policies call for it. Under AU-C 220, the engagement partner takes responsibility for the team consulting on difficult or contentious matters, on matters the firm's policies say require consultation, and on other matters the partner judges need it.\n\n**Optional, because the matter is not difficult.** This reads the requirement as if it covered only difficult or contentious matters. Matters named in the firm's policies are a separate trigger, so the team's view that the sale plainly meets the criteria does not excuse it from consulting.\n\n**Required, because the firm's policies call for it.** Honeycomb & Hollow's policy names every bill-and-hold arrangement. The team consults the national accounting group, and the engagement partner then determines that the nature, scope, and conclusions of the consultation are agreed with the group and that the conclusions agreed have been implemented.\n\n**Required only if the reviewer asks.** Consultation follows from the firm's policies and the engagement partner's responsibility, not from a reviewer's request. A reviewer considers whether appropriate consultation took place; the reviewer does not trigger it. Polar's audit may not even have an engagement quality review.\n\n**Required only if the sale is material.** The policy covers every bill-and-hold arrangement, whatever its size. The sale is $180,000 of $24,000,000 of revenue, or 0.75%, but the size of the item does not change what the policy requires.\n\nBill-and-hold sales are a natural subject for required consultation because whether control has passed to the customer is often a close call, even when it looks plain to the team.",
+      "followups": [
+        "What if the team disagrees with the national group's conclusion?",
+        "When can the report be dated after a difference of opinion?",
+        "Who confirms that consultation conclusions were implemented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the engagement partner's responsibility for consultation under AU-C 220.\n\n**The idea.** Firms set up consultation so that hard or risky questions get the benefit of people with more expertise than the team. Some subjects are risky enough that the firm requires consultation every time, so that the decision to consult does not rest with a team that may be too close to the facts.\n\n**The rule.** The engagement partner takes responsibility for the team consulting, at the appropriate level inside or outside the firm, on:\n\n- difficult or contentious matters;\n- matters the firm's policies say require consultation; and\n- other matters the partner judges need it.\n\nAsking the question is not the end of it. The partner determines that the nature and scope of the consultation, and the conclusions resulting from it, are agreed with the party consulted, and that the conclusions agreed have been implemented.\n\n**Applied here.** Honeycomb & Hollow's policies require consultation on every bill-and-hold arrangement. The Polar team found one and thinks it plainly qualifies for revenue recognition, but the second trigger applies regardless of the team's view and regardless of the sale's size. The team consults the national accounting group, and the engagement partner confirms that the conclusions are agreed and implemented.\n\nSee [Consultation and Differences of Opinion](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#consultation-and-differences-of-opinion).",
+      "followups": [
+        "What must happen before dating the report if views differ?",
+        "Can a partner withdraw over an unresolved difference?",
+        "Does the engagement quality reviewer evaluate the consultation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01339.mcq-explain-choices": 1,
+    "MCQ-AUD-01339.mcq-concept": 1
+  }
+}

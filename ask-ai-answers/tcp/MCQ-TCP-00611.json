@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00611",
+  "hash": "4ee01c068ef8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00611.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A limited partner's self-employment income from the partnership is limited to guaranteed payments for services, so Riley's $30,000 guaranteed payment counts and his $50,000 distributive share does not.\n\n**$0.** This treats a limited partner as never having self-employment income. The limited partner rule removes the distributive share, not payments for services: a guaranteed payment for services is subject to self-employment tax even when a limited partner receives it.\n\n**$30,000.** This is the answer. The payment is fixed without regard to Sun Bear's income and is made for services Riley performs as a partner, so it is a §707(c) guaranteed payment for services. That is self-employment income even for a limited partner, and it is the only self-employment income Riley has from Sun Bear.\n\n**$50,000.** This reverses the rule: it counts the distributive share and leaves out the guaranteed payment. For a limited partner, the payment for services is included and the distributive share is not.\n\n**$80,000.** This adds the $30,000 guaranteed payment and the $50,000 distributive share, the result for a general partner, who includes both. Riley is a limited partner who takes no part in management.\n\nThe $20,000 cash distribution is there to distract. It reduces Riley's outside basis but is neither income nor self-employment income. Riley still reports $80,000 of ordinary income from Sun Bear; only $30,000 of it bears self-employment tax.",
+      "followups": [
+        "What if Riley were a general partner?",
+        "Is Riley's guaranteed payment qualified business income?",
+        "What if Riley performed the services as an outsider would?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00611.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's self-employment income depends on the kind of partner and the kind of payment.\n\nIn plain English, self-employment tax falls on earnings from work. A general partner runs the business, so the whole distributive share is treated as earnings from work. A limited partner is treated as an investor: the distributive share is a return on the investment, so it escapes self-employment tax. But when the partnership pays a limited partner for services, the payment works like a salary and is taxed like one.\n\n| Partner | Guaranteed payment for services | Distributive share of ordinary income |\n|---|---|---|\n| General partner | Self-employment income | Self-employment income |\n| Limited partner | Self-employment income | Not self-employment income |\n\nA guaranteed payment (§707(c)) is a payment to a partner, acting as a partner, for services or for the use of capital, fixed without regard to partnership income. A payment for services the partner performs as an outsider would is a §707(a) payment instead, taxed exactly as if paid to a nonpartner.\n\nRiley is a limited partner, and the $30,000 is a §707(c) guaranteed payment for marketing services he performs as a partner, so it is self-employment income. His $50,000 distributive share is taxable income but not self-employment income, and the $20,000 distribution affects only his outside basis. The answer is $30,000. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "followups": [
+        "How does the $20,000 distribution change Riley's outside basis?",
+        "When does a guaranteed payment escape self-employment tax?",
+        "What is Riley's total ordinary income from Sun Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00611.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of partner.** Riley is a limited partner who takes no part in managing Sun Bear.\n2. **Classify the $30,000.** It is fixed without regard to Sun Bear's income and paid for services Riley performs as a partner: a §707(c) guaranteed payment for services.\n3. **Apply the limited partner rule.** A limited partner's self-employment income is limited to guaranteed payments for services, so the $30,000 is included.\n4. **Exclude the distributive share.** The $50,000 is taxable ordinary income to Riley, but not self-employment income.\n5. **Set aside the distribution.** The $20,000 of cash is not income; it only reduces outside basis.\n6. **Total.** $30,000 + $0 = $30,000 of net earnings from self-employment, before the 92.35% adjustment.\n\nAnswer: $30,000.\n\nOn self-employment questions, ask first whether the partner is general or limited, then whether each payment is for services. A cash distribution never enters the computation.",
+      "followups": [
+        "What is Riley's amount after the 92.35% adjustment?",
+        "What if the $30,000 were for the use of capital?",
+        "Does the partnership deduct Riley's guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00611.mcq-explain-choices": 2,
+    "MCQ-TCP-00611.mcq-concept": 2,
+    "MCQ-TCP-00611.mcq-steps": 2
+  }
+}

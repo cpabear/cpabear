@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01322",
+  "hash": "6037f5881b1f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. An intangible asset acquired in a business combination is recognized apart from goodwill if it meets either criterion: it arises from contractual or legal rights, or it is separable.\n\n**$70,000.** This recognizes only the registered trademark, the one item that meets both criteria. The test is \"either, or,\" not \"both.\" Requiring both would push every noncompete agreement and every unpatented technology into goodwill.\n\n**$110,000.** This applies only the contractual-legal criterion, recognizing the trademark ($70,000) and the noncompete agreement ($40,000). The software technology has no patent behind it, but Polar could license it to other companies, so it meets the separability criterion.\n\n**$160,000.** This applies only the separability criterion, recognizing the trademark ($70,000) and the technology ($90,000), and drops the noncompete agreement because it cannot be transferred. It arises from a contract, so it meets the contractual-legal criterion whether or not it can be separated.\n\n**$200,000.** The trademark, the noncompete agreement, and the technology: $70,000 + $40,000 + $90,000 = $200,000.\n\n| Item | Contractual-legal | Separable | Recognized |\n|---|---|---|---|\n| Registered trademark | Yes | Yes | Yes |\n| Noncompete agreement | Yes | No | Yes |\n| Unpatented technology | No | Yes | Yes |\n| Assembled workforce | No | No | No |\n| Contracts under negotiation | No | No | No |\n\nThe workforce ($120,000) and the contracts under negotiation ($50,000) meet neither criterion, so their value is part of goodwill.",
+      "followups": [
+        "Why is an assembled workforce never recognized separately?",
+        "Is the noncompete agreement amortized after the acquisition?",
+        "How is acquired in-process research and development treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which intangibles an acquirer recognizes separately from goodwill.\n\nThe idea: goodwill is what is left after every identifiable asset has been measured. An intangible is identifiable if a legal right pins it down or if it could be split off and dealt with on its own. Anything that cannot be pinned down either way stays in the residual.\n\nThe rule has two criteria, and meeting either one is enough:\n\n- **Contractual-legal:** the asset arises from contractual or legal rights, whether or not it can be separated from the business. Trademarks, customer contracts, noncompete agreements, and licenses qualify.\n- **Separability:** the asset can be sold, transferred, licensed, rented, or exchanged on its own. Customer lists, unpatented technology, and databases qualify.\n\nAn assembled workforce, expected synergies, and contracts still being negotiated meet neither and are part of goodwill.\n\nApplied here: the trademark meets both criteria, the noncompete agreement meets the contractual-legal criterion even though it cannot be transferred, and the unpatented software meets the separability criterion because Polar could license it. Bear recognizes $70,000 + $40,000 + $90,000 = $200,000, even though Polar recorded none of them. The workforce and the contracts under negotiation, $170,000, fall into goodwill.\n\nSee [Identifiable Intangible Assets](/far/special-topics-and-transactions/business-combinations#identifiable-intangible-assets) for the chapter's table of examples.",
+      "followups": [
+        "Is a customer list contractual-legal or separable?",
+        "Why are potential contracts not recognized as assets?",
+        "Are these intangibles amortized after the acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01322.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each item against both criteria.** An item needs to meet only one.\n2. **Registered trademark, $70,000.** A legal right, and Polar could sell or license it. Recognize.\n3. **Noncompete agreement, $40,000.** Arises from a contract, though it cannot be transferred. Recognize.\n4. **Unpatented technology, $90,000.** No patent or contract, but Polar could license it, so it is separable. Recognize.\n5. **Assembled workforce, $120,000.** Meets neither criterion. Part of goodwill.\n6. **Contracts under negotiation, $50,000.** Not yet contracts, and separable from nothing. Part of goodwill.\n7. **Add the recognized items.** $70,000 + $40,000 + $90,000 = $200,000.\n\nThe answer is $200,000. On the exam, ask two quick questions of each item, \"Is there a contract or legal right?\" and \"Could it be sold or licensed on its own?\", and recognize it on either yes.",
+      "followups": [
+        "What if the noncompete agreement could be sold?",
+        "Would a customer list be recognized here?",
+        "How would the workforce's value affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01322.mcq-explain-choices": 1,
+    "MCQ-FAR-01322.mcq-concept": 1,
+    "MCQ-FAR-01322.mcq-steps": 1
+  }
+}

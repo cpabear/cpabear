@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01431",
+  "hash": "14c0747ac349",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01431.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.00 times. Accounts receivable turnover divides net credit sales by average net accounts receivable, so each part needs an adjustment: returns come out of sales, and the allowance comes out of receivables.\n\n**10.96 times.** This uses average gross receivables, ($210,000 + $250,000) ÷ 2 = $230,000: $2,520,000 ÷ $230,000. The ratio uses net receivables, the amount Grizzly expects to collect, so the allowance for credit losses is subtracted at both dates.\n\n**12.00 times.** Net credit sales are $2,600,000 - $80,000 = $2,520,000. Net receivables are $200,000 at January 1 and $220,000 at December 31, an average of $210,000. $2,520,000 ÷ $210,000 = 12.00.\n\n**12.38 times.** This uses sales of $2,600,000 before returns and allowances: $2,600,000 ÷ $210,000. Returned goods and allowances granted are not amounts customers will pay, so the numerator is net credit sales.\n\n**12.60 times.** This uses beginning net receivables of $200,000: $2,520,000 ÷ $200,000. Sales happen all year, so the denominator is the average of the beginning and ending balances, not one date's balance.\n\nA turnover of 12.00 means Grizzly collects its average receivable balance 12 times a year, or about every 365 ÷ 12.00 = 30.4 days.",
+      "followups": [
+        "How does A/R turnover feed the cash conversion cycle?",
+        "What if some of Grizzly's sales were for cash?",
+        "Why does a higher turnover mean faster collection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01431.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests accounts receivable turnover, a measure of how quickly a company collects from its customers. The more times a year the receivables balance turns over, the faster credit sales become cash.\n\nThe rule: A/R turnover = net credit sales ÷ average net accounts receivable. Each part has a reason behind it:\n\n- **Net credit sales.** Only credit sales create receivables, and sales returns and allowances reduce what customers owe.\n- **Net receivables.** The allowance for credit losses is subtracted, so the balance is what Grizzly expects to collect.\n- **Average.** Sales are a flow over the year and receivables a balance at one date, so the balance is averaged.\n\nApplied to Grizzly: net credit sales are $2,600,000 - $80,000 = $2,520,000. Net receivables are $210,000 - $10,000 = $200,000 at the start of the year and $250,000 - $30,000 = $220,000 at the end, an average of $210,000. Turnover is $2,520,000 ÷ $210,000 = 12.00 times, which gives days sales outstanding of about 30.4 days.\n\nThe chapter covers this in [Accounts Receivable Turnover](/far/specialized-reporting/financial-ratio-analysis#accounts-receivable-turnover) and turns it into days in [Days Sales Outstanding (DSO)](/far/specialized-reporting/financial-ratio-analysis#days-sales-outstanding-dso).",
+      "followups": [
+        "What if the question gave only total net sales?",
+        "How does a growing allowance affect turnover?",
+        "How is DSO computed from this turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01431.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net credit sales.** All sales were on credit: $2,600,000 - $80,000 = $2,520,000.\n2. **Find net receivables at each date.** January 1: $210,000 - $10,000 = $200,000. December 31: $250,000 - $30,000 = $220,000.\n3. **Average them.** ($200,000 + $220,000) ÷ 2 = $210,000.\n4. **Divide.** $2,520,000 ÷ $210,000 = 12.00 times.\n5. **Convert to days if asked.** 365 ÷ 12.00 = 30.4 days sales outstanding.\n\nThe turnover is 12.00 times. On the exam, adjust both parts before dividing: net the sales, net the receivables, then average.",
+      "followups": [
+        "What turnover would ending receivables give?",
+        "What if the allowance were $10,000 at both dates?",
+        "Why use average rather than ending receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01431.mcq-explain-choices": 1,
+    "MCQ-FAR-01431.mcq-concept": 1,
+    "MCQ-FAR-01431.mcq-steps": 1
+  }
+}

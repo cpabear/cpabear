@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00955",
+  "hash": "b873a42194a1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00955.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in RSI, presented after the notes. A government that uses the modified approach describes the election in its accounting policies note, but the supporting schedules, including the results of the condition assessments, are required supplementary information.\n\n**In RSI, presented after the notes.** This is the answer. The results of the three most recent condition assessments, like the comparison of estimated and actual preservation costs for the past five years, are RSI. RSI is required by GASB but sits outside the basic financial statements and receives only limited audit procedures.\n\n**In the capital asset note, after the rollforward.** The capital asset note rolls forward the network's balances, but the modified approach schedules are RSI, outside the basic financial statements.\n\n**In the summary of significant accounting policies.** The accounting policies note describes the election of the modified approach. It does not hold the results of the condition assessments, which are RSI.\n\n**In the statistical section, with other trend data.** The statistical section holds trend data such as the legal debt margin, but GASB places the modified approach schedules in RSI.",
+      "followups": [
+        "What else must a government do to use the modified approach?",
+        "How often must the bridges be assessed?",
+        "Is RSI covered by the auditor's opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00955.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the **modified approach** shows up in the annual report, which is split across three places.\n\nThe idea: a government that skips depreciation for its infrastructure has to show readers that the assets really are being kept up. That evidence is ongoing, multiyear data rather than a policy or a balance, and GASB puts it in RSI, after the notes, rather than in the basic statements.\n\n| Item | Where it goes |\n|---|---|\n| The election to use the modified approach | Summary of significant accounting policies |\n| The network's balances | Capital asset note rollforward |\n| Results of the three most recent condition assessments | RSI, after the notes |\n| Estimated and actual preservation costs for the past five years | RSI, after the notes |\n\nThe rule: RSI is required by GASB, but it sits outside the basic financial statements and receives only limited audit procedures. The modified approach schedules are RSI, along with MD&A, the budgetary comparison schedules, and the pension and OPEB schedules.\n\nApplied here: the condition assessment results for Grizzly County's bridges are RSI, presented after the notes. See [The Modified Approach](/bar/governmental-financial-statements/notes-to-financial-statements#the-modified-approach).",
+      "followups": [
+        "What does the comparison of preservation costs show?",
+        "Is MD&A also RSI?",
+        "What makes RSI different from the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00955.mcq-explain-choices": 1,
+    "MCQ-BAR-00955.mcq-concept": 1,
+    "MCQ-BAR-00955.mcq-remember": 1
+  }
+}

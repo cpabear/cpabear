@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01284",
+  "hash": "b4d259f5fb93",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01284.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,698. In an operating lease, the right-of-use asset is amortized by whatever amount keeps total cost straight-line: the straight-line lease cost less the interest on the liability. The commission raises both the starting asset and the straight-line cost.\n\n**$81,698.** This is the lease liability at year-end: $106,379 + $5,319 - $30,000. It treats the asset as if it started at the liability, with no commission. The $4,000 commission is an initial direct cost, so the asset starts at $110,379, and $3,000 of the commission is still in it at year-end.\n\n**$82,784.** This amortizes the $110,379 asset straight-line over four years, $27,595 a year, the way a finance lease would. In an operating lease, amortization is a plug: the lease cost less interest.\n\n**$84,698.** This is the answer. Lease cost is ($120,000 + $4,000) ÷ 4 = $31,000. Interest is $106,379 × 5% = $5,319. Amortization is $31,000 - $5,319 = $25,681, so the asset is $110,379 - $25,681 = $84,698.\n\n**$85,698.** This amortizes the asset by the $30,000 payment less interest, $24,681, as if lease cost were just the payment. The commission is part of the total cost of the lease, spread evenly over the term, so lease cost is $31,000.\n\nA quick check: the asset equals the liability plus the unamortized commission, $81,698 + $3,000 = $84,698.",
+      "followups": [
+        "How would a lease incentive change these amounts?",
+        "What journal entries does Panda record at year-end?",
+        "Why does the amortization grow each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01284.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an operating lease runs through the balance sheet. The lessee reports one straight-line lease cost, but behind it the liability is still accounted for like a loan, and the right-of-use asset absorbs the difference.\n\nThe rule:\n\n- The right-of-use asset starts at the lease liability plus initial direct costs (less any incentives).\n- Lease cost each year is the total cost of the lease (payments plus initial direct costs, less incentives) divided by the term.\n- Interest on the liability increases it, and payments reduce it.\n- The asset is amortized by the lease cost less that year's interest.\n\nApplied to Panda:\n\n| Year 1 | Lease liability | ROU asset |\n|---|--:|--:|\n| Commencement | $106,379 | $110,379 |\n| Interest (5%) | 5,319 | |\n| Payment | (30,000) | |\n| Amortization ($31,000 - $5,319) | | (25,681) |\n| End of Year 1 | $81,698 | $84,698 |\n\nThe asset exceeds the liability by the $3,000 of the commission not yet spread to cost, so the asset equals the liability adjusted for unamortized initial direct costs.\n\nThe chapter walks through the same pattern in [Year 1: Payment and Expense](/far/special-topics-and-transactions/lease-accounting#year-1-payment-and-expense).",
+      "followups": [
+        "What would prepaid rent do to the asset?",
+        "What happens to the asset if it becomes impaired?",
+        "How would the balances differ under a finance lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01284.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start the asset.** $106,379 liability + $4,000 commission = $110,379.\n2. **Find the straight-line lease cost.** Total cost is 4 × $30,000 + $4,000 = $124,000, and $124,000 ÷ 4 = $31,000 a year.\n3. **Compute interest on the liability.** $106,379 × 5% = $5,318.95, or $5,319.\n4. **Amortize the asset by the plug.** $31,000 - $5,319 = $25,681.\n5. **Carry the asset forward.** $110,379 - $25,681 = $84,698.\n6. **Check.** The liability is $106,379 + $5,319 - $30,000 = $81,698. Adding the $3,000 of unamortized commission gives $84,698.\n\nThe right-of-use asset is $84,698. On the exam, amortize an operating lease asset by lease cost less interest, not straight-line, unless it has been impaired.",
+      "followups": [
+        "What is the asset at the end of Year 2?",
+        "How much of the commission is in each year's cost?",
+        "What would change if this were a finance lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01284.mcq-explain-choices": 1,
+    "MCQ-FAR-01284.mcq-concept": 1,
+    "MCQ-FAR-01284.mcq-steps": 1
+  }
+}

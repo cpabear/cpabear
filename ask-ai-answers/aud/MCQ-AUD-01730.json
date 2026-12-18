@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01730",
+  "hash": "dfe48cade25c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01730.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the audit committee; annually. For an issuer, AS 1301 makes the audit committee the party to the engagement letter and has the auditor provide the letter to it every year, whether or not anything has changed.\n\n**Management; only when the terms change.** This applies the nonissuer approach on both points. Under AU-C 210, the auditor agrees the terms with management or those charged with governance and, on a recurring audit, assesses whether the terms need revising rather than sending a new letter every year. Grizzly is an issuer, so AS 1301 applies instead.\n\n**Management; annually.** The timing is right, but the party is not. For an issuer, the understanding of the terms is established with the audit committee, which oversees the auditor, not with the management whose statements are being audited.\n\n**The audit committee; only when the terms change.** The party is right, but the timing borrows from nonissuer practice. AS 1301 requires the auditor to provide the engagement letter to the audit committee annually, so the third year needs one even though nothing has changed.\n\n**The audit committee; annually.** This is the answer. AS 1301 requires the auditor to establish an understanding of the terms with the audit committee, record it in an engagement letter, and provide that letter to the audit committee each year.\n\n| | Nonissuer (AU-C 210) | Issuer (AS 1301) |\n|---|---|---|\n| Agree the terms with | Management or those charged with governance | Audit committee |\n| Recurring audit | Assess whether the terms need revising | Provide the letter annually |\n\nThe $640,000 fee and the unchanged people do not affect the requirement.",
+      "followups": [
+        "What must every engagement letter contain?",
+        "When does a recurring nonissuer audit need a new letter?",
+        "How do the other audit letters change for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01730.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the engagement letter works for an issuer under PCAOB standards, and how that differs from a nonissuer audit.\n\nThe idea: the engagement letter records what the auditor and the client have agreed the audit will do. In a public company, the audit committee, not management, oversees the auditor, so the PCAOB makes the audit committee the party to the agreement and has the letter come back to it every year.\n\nThe rule: AS 1301 requires the auditor of an issuer to establish an understanding of the terms of the audit with the audit committee and record it in an engagement letter, which the auditor provides to the audit committee annually. Under AU-C 210, for a nonissuer, the auditor agrees the terms with management or those charged with governance before performing the audit. On a recurring nonissuer audit, the auditor assesses whether the terms need revising and whether management needs a reminder of them, and a new letter follows when the terms or management change.\n\nApplied to Grizzly: it is an issuer, so the understanding is with its audit committee. It is the third year and nothing has changed, but that matters only under the nonissuer rule. Under AS 1301, the auditor provides the engagement letter to the audit committee again this year.\n\nSee [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "followups": [
+        "What terms must every engagement letter include?",
+        "What would call for a new letter for a nonissuer?",
+        "How does the internal control letter's timing differ for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01730.mcq-explain-choices": 1,
+    "MCQ-AUD-01730.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00959",
+  "hash": "b9ff082da1a2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a process that transforms data. In the Yourdon and DeMarco style of data flow diagram, a process is drawn as a circle, and \"2 Prepare invoice\" has everything a process has: a number, a name for the work it does, and data flowing in and out.\n\n**A process that transforms data.** This is the answer. The circle receives shipment data from D1 Shipments and sends an invoice to the customer, turning one kind of data into another. In the Gane and Sarson style the chapter's diagrams use, the same process would be a rounded rectangle.\n\n**An external entity that receives the invoice.** The external entity in this diagram is the customer, a party outside the process, which a DFD draws as a rectangle. The circle is what sends the invoice to it.\n\n**A data store where invoices are kept.** A data store is data at rest, drawn as two parallel lines and given a D number. The data store in this diagram is D1 Shipments, which feeds the circle. Nothing in the facts suggests the circle holds data.\n\n**An on-page connector to another part of the diagram.** The mistake is carrying a flowchart symbol into a DFD. On a flowchart, a small circle with a letter is an on-page connector. A DFD has only four elements, external entities, processes, data stores, and data flows, and no connectors. A circle with a number and a name for work is a process.\n\nThe chapter notes that DFD drawing styles differ only in shapes, so identify an element by its role in the diagram: a process is numbered, named for work, and has flows both in and out.",
+      "followups": [
+        "What is a context diagram, and how is it numbered?",
+        "Can data flow directly between two data stores?",
+        "What is a black hole in a DFD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four elements of a data flow diagram and how drawing styles show them. A DFD shows how data moves, not the order in which things happen, and it does that with only four elements:\n\n- **External entities**: people, organizations, or systems outside the process that send or receive data.\n- **Processes**: work that transforms data, numbered 1, 2, 3.\n- **Data stores**: data at rest, such as a file, table, or database.\n- **Data flows**: data moving between the other elements, drawn as arrows labeled with what moves.\n\nDrawing styles differ only in shapes. Gane and Sarson, the style the chapter's diagrams use, draw a process as a rounded rectangle, and Yourdon and DeMarco draw it as a circle. So the shape alone does not identify an element across styles; its role in the diagram does. A process has a number, a name for the work it performs, and data flowing both in and out. One more rule helps: every data flow starts or ends at a process.\n\nApplied to Kodiak: \"2 Prepare invoice\" is numbered, named for work, reads shipment data from data store D1, and sends an invoice to the customer, an external entity. It is a process drawn in the Yourdon and DeMarco style, and both of its flows connect to it, as the rule requires. The trap is the flowchart's on-page connector, also a small circle, which a DFD does not use.\n\nSee [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
+      "followups": [
+        "What does balancing mean between DFD levels?",
+        "What is a miracle process in a DFD?",
+        "Why can't a DFD show whether approvals happen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00959.mcq-explain-choices": 1,
+    "MCQ-ISC-00959.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01014",
+  "hash": "e9723105475f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 2 to 6.\" Under the modified approach, the RSI shows the three most recent complete condition assessments and five years of estimated and actual preservation costs.\n\n**The Year 5 assessment, and estimated and actual preservation costs for Year 6.** This presents a single year of each. The schedules exist to show trends, so they cover three assessments and five reporting periods.\n\n**The Year 3 and Year 5 assessments, and depreciation that would have been recorded.** This has two problems. It shows only two assessments, not three, and it adds depreciation. The modified approach replaces depreciation, so no depreciation amount is presented.\n\n**The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 4 to 6.** The assessments are right, but the cost comparison covers only three years. It must cover each of the past five reporting periods, Years 2 through 6.\n\n**The Year 1, 3, and 5 assessments, and estimated and actual costs for Years 2 to 6.** This is the answer. Bear City's three most recent complete assessments are Years 1, 3, and 5, shown with their dates. The five reporting periods ending with Year 6 are Years 2 through 6, and for each, the schedule compares the amount Bear City estimated it needed to preserve the streets at the established condition level with the amount actually expensed.",
+      "followups": [
+        "How often must condition assessments be performed?",
+        "What disclosures accompany the modified approach schedules?",
+        "What happens if the streets fall below the condition level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the RSI a government presents when it uses the modified approach for an infrastructure network.\n\nThe idea: a government that elects the modified approach does not depreciate a network such as its streets. In exchange, it has to show readers that it is actually keeping the network in the condition it promised. The RSI is that evidence, and a trend is more convincing than a snapshot.\n\nThe rule: for each network or subsystem, two schedules:\n\n| Schedule | What it covers |\n|---|---|\n| Assessed condition | The three most recent complete condition assessments, with the dates they were performed |\n| Estimated versus actual preservation costs | The estimated amount needed to maintain and preserve the network at the established condition level, compared with the amount actually expensed, for each of the past five reporting periods |\n\nAssessments must be performed at least every three years. The schedules come with disclosures of the basis for the condition measurement and the scale used, the condition level the government intends to maintain, and factors that significantly affect the trends.\n\nBear City assessed its streets in Years 1, 3, and 5, so those three are the most recent. For the Year 6 report, the five reporting periods are Years 2 through 6. No depreciation is recorded under the modified approach, so none appears. See [Modified Approach Schedules for Infrastructure](/bar/governmental-financial-statements/required-supplementary-information#modified-approach-schedules-for-infrastructure).",
+      "followups": [
+        "Does a government that depreciates its roads present these schedules?",
+        "What if Bear City stops meeting the modified approach requirements?",
+        "Where does the RSI sit in the annual report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01014.mcq-explain-choices": 1,
+    "MCQ-BAR-01014.mcq-concept": 1,
+    "MCQ-BAR-01014.mcq-remember": 1
+  }
+}

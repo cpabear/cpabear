@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00011",
+  "hash": "bd2c72cf1ed2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a partner in the Denver office who works only on other clients. Every partner in the office where the lead attest engagement partner primarily practices is a covered member, whether or not the partner works on the engagement.\n\n**A staff accountant in the Denver office who works only on other clients.** Office location makes partners covered members, not staff. A staff accountant who is not on the team, cannot influence the engagement, and provides no services to Panda is not a covered member.\n\n**A manager in the Chicago office who gave Panda 8 hours of tax advice this year.** A partner or manager who provides nonattest services to an attest client becomes a covered member once those services reach 10 hours in a fiscal year. Eight hours is below that threshold.\n\n**A partner in the Chicago office who has no involvement with Panda.** Chicago is not the lead engagement partner's office. A partner elsewhere who neither works on nor can influence the engagement, and provides no services to Panda, is not a covered member.\n\n**A partner in the Denver office who works only on other clients.** This is the answer. The lead engagement partner primarily practices in Denver, so every Denver partner is a covered member with respect to Panda.\n\nThe stem rules out the engagement team and anyone able to influence the engagement, so the question comes down to two tests: the office test, which only partners can meet, and the 10-hour test.",
+      "followups": [
+        "Would the Chicago manager be covered after 12 hours?",
+        "Is the firm itself a covered member?",
+        "Would a Denver partner's spouse's Panda stock impair independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who must be independent. The independence rules apply to **covered members**, the people whose interests and relationships with an attest client can impair the firm's independence. A covered member is:\n\n- an individual on the attest engagement team;\n- an individual in a position to influence the attest engagement, such as a supervisor of the engagement partner;\n- a partner or manager who provides nonattest services to the attest client, once those services reach 10 hours in a fiscal year;\n- a partner in the office where the lead attest engagement partner primarily practices;\n- the firm itself, including its employee benefit plans; and\n- an entity whose policies any of the above can control.\n\nThe office test is the one that reaches people who never touch the engagement. It covers every partner in the lead partner's office, but only partners: staff in the same office are not covered by their location.\n\nApplied to Panda, the stem rules out the first two categories for everyone. The Denver staff accountant sits in the right office but is not a partner. The Chicago manager's 8 hours of tax advice fall short of the 10-hour threshold. The Chicago partner has no link to Panda at all. The Denver partner is covered simply by being a partner in the lead partner's office. See [Who Must Be Independent](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent).",
+      "followups": [
+        "Do a covered member's family members have to be independent?",
+        "Is the firm's employee benefit plan a covered member?",
+        "Who counts as able to influence the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00011.mcq-explain-choices": 1,
+    "MCQ-AUD-00011.mcq-concept": 1,
+    "MCQ-AUD-00011.mcq-remember": 1
+  }
+}

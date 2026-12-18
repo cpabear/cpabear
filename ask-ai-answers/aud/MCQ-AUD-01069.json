@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01069",
+  "hash": "25f28002a154",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion, because the departure still materially misstates Year 2. Under AU-C 510, when the predecessor's opinion on the prior period was modified and the matter remains relevant and material to the current period, the auditor modifies its own opinion on the current period. Grizzly still has not recorded the liability, and its effect is material but not pervasive.\n\n**Unmodified, because the qualification was the predecessor's responsibility.** The predecessor was responsible for its report on Year 1, but the unrecorded liability is still missing from the December 31, Year 2, balance sheet. That misstates Year 2, and Honeycomb & Hollow is responsible for its opinion on Year 2, whoever reported on Year 1.\n\n**Unmodified, with an other-matter paragraph describing the earlier qualification.** If the predecessor's report is not reissued, an other-matter paragraph does describe it, including the reasons for the qualification. But that paragraph reports on the prior period's audit. It does not replace the auditor's own modification for a departure that still misstates the current period.\n\n**Qualified, because the departure still materially misstates Year 2.** This is the answer. Environmental cleanup costs that are probable and reasonably estimable must be recorded as a liability. Leaving it out is a departure from GAAP, and because its effect is material but not pervasive, the opinion is qualified.\n\n**Adverse, because the departure has now continued for two years.** An adverse opinion requires effects that are material and pervasive. How long a departure has lasted does not make it pervasive, and the stem says it is not.\n\nThe 8% revenue increase is there to distract; it has no bearing on the opinion.",
+      "followups": [
+        "What if Grizzly recorded the liability and restated Year 1?",
+        "What does the successor say about the predecessor's qualification?",
+        "When would this departure call for an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a predecessor's modified opinion affects the successor's opinion in an initial audit.\n\nAn initial audit inherits the predecessor's conclusions as well as its balances. The idea is simple: a problem that made last year's statements wrong may still make this year's wrong, and changing auditors does not make it go away.\n\nUnder AU-C 510, if the predecessor modified its opinion on the prior period, the auditor evaluates the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter **remains relevant and material** to the current period's statements, the auditor modifies its own opinion on the current period. Whether it carries forward depends on what has happened since:\n\n| What happened since | Effect on the current opinion |\n|---|---|\n| The departure from GAAP was not corrected | It usually still misstates the current statements, so the modification continues |\n| The error was corrected by restating the prior period | Nothing is misstated now, so no modification; the restatement calls for an emphasis-of-matter paragraph |\n\nGrizzly is in the first row. The predecessor qualified Year 1 because Grizzly did not record a material environmental liability that was probable and reasonably estimable. At December 31, Year 2, the liability is still unrecorded, and its effect is material but not pervasive. So Honeycomb & Hollow qualifies its opinion on Year 2. The revenue increase is irrelevant. See [When the Predecessor's Opinion Was Modified](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#when-the-predecessors-opinion-was-modified).",
+      "followups": [
+        "How does the chapter's land example compare?",
+        "What if the predecessor's report on Year 1 is reissued?",
+        "Does the predecessor's qualification affect risk assessment too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01069.mcq-explain-choices": 1,
+    "MCQ-AUD-01069.mcq-concept": 1,
+    "MCQ-AUD-01069.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00411",
+  "hash": "7c57718950a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,200. A control that invoices at shipped quantities and sales order prices bills 150 × $90 = $13,500 for the jackets plus 60 × $45 = $2,700 for the helmets, or $16,200.\n\n**$13,500.** This bills only the jackets, as if a partly shipped line waited for the backorder. The control bills each shipment at the quantity actually shipped, so the 60 helmets that left the warehouse are billed now.\n\n**$15,900.** This prices the helmets at $40 from the customer's purchase order: $13,500 + 60 × $40 = $15,900. The $40 is an outdated price that Polar's sales order corrected, and the control uses the sales order price, $45.\n\n**$16,200.** This is the answer: shipped quantities at sales order prices, $13,500 + $2,700. The 20 backordered helmets, 20 × $45 = $900, are billed on a separate invoice when they ship.\n\n**$17,100.** This bills all 80 helmets ordered: $13,500 + 80 × $45 = $17,100. The 20 on backorder have not shipped, so billing them now would record a sale that has not occurred.\n\nBilling shipped quantities addresses occurrence and accuracy; billing at sales order prices addresses accuracy. In a walkthrough, reperforming the invoice this way shows whether the automated control works as designed.",
+      "followups": [
+        "Which assertion does the ship date on the invoice address?",
+        "Why use the sales order price, not the customer's?",
+        "Does one reperformed invoice test the control for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor reperforms an automated billing control in a walkthrough.\n\nAn automated invoicing control is designed to bill what actually left the warehouse at the price the entity authorized. Each part of that design addresses an assertion:\n\n- **Shipped quantities, not ordered quantities:** a sale is billed only when it occurs, which addresses occurrence and accuracy.\n- **Sales order prices, not the customer's purchase order:** the sales order carries the entity's price, which addresses accuracy.\n\nIn a walkthrough, the auditor reperforms the control on a current transaction: it works out what the invoice should show and compares that with what the ERP produced. If they agree, the control works as designed on that transaction. That supports implementation, and for an automated control with effective general IT controls, it can also support operating effectiveness.\n\nFor Polar's shipment:\n\n| Item | Shipped | Sales order price | Amount |\n|---|---:|---:|---:|\n| Jackets | 150 | $90 | $13,500 |\n| Helmets | 60 | $45 | $2,700 |\n| Invoice | | | $16,200 |\n\nThe 20 backordered helmets are billed later, when they ship. The customer's $40 helmet price was outdated and corrected on the sales order, so it plays no part. The invoice should show $16,200. The Bear Co. walkthrough shows the same pattern: Sun Bear's invoice billed the 190 sleeping bags shipped, not the 200 ordered. See [Walkthrough Notes: Sales Order SO-48213](/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213).",
+      "followups": [
+        "Why does an automated control need effective general IT controls?",
+        "What would a wrong invoice amount mean for the control?",
+        "How were Sun Bear's backordered bags billed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule the control follows.** The ERP bills the quantity shipped at the sales order price.\n2. **Take quantities from the shipment, not the order.** All 150 jackets shipped; 60 of the 80 helmets shipped, with 20 backordered.\n3. **Take prices from the sales order, not the customer's purchase order.** Jackets $90; helmets $45. The customer's $40 was outdated, and the sales order corrected it.\n4. **Bill the jackets.** 150 × $90 = $13,500.\n5. **Bill the helmets shipped.** 60 × $45 = $2,700.\n6. **Add.** $13,500 + $2,700 = $16,200.\n\nThe invoice should show $16,200. The 20 backordered helmets, 20 × $45 = $900, go on a later invoice when they ship.\n\nOn the exam, a billing reperformance question usually plants two traps: the ordered quantity and the customer's price. Use what shipped, at the price on the sales order.",
+      "followups": [
+        "Which assertions does billing shipped quantities address?",
+        "What if the ERP had billed all 80 helmets?",
+        "Who should be able to change sales order prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00411.mcq-explain-choices": 1,
+    "MCQ-AUD-00411.mcq-concept": 1,
+    "MCQ-AUD-00411.mcq-steps": 1
+  }
+}

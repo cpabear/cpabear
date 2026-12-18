@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00627",
+  "hash": "59fdd7b82081",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00627.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400,000. Consolidated equipment is Bear's own equipment, plus Polar's equipment at its carrying amount in Polar's books, plus whatever is left of the step-up after two years of depreciation.\n\n**$1,400,000.** This is the answer. The step-up is $500,000 - $400,000 = $100,000, depreciated over 10 years at $10,000 a year, so $100,000 - $20,000 = $80,000 remains at December 31, Year 2. Consolidated equipment is $1,000,000 + $320,000 + $80,000 = $1,400,000.\n\n**$1,410,000.** This deducts only Year 2's $10,000 of depreciation on the step-up: $1,000,000 + $320,000 + $90,000. Polar's books never recorded the step-up, so each year's worksheet records it again and reduces it by all the depreciation since the acquisition, here two years.\n\n**$1,420,000.** This adds the full $100,000 step-up without depreciating it: $1,000,000 + $320,000 + $100,000. The step-up is depreciated over the equipment's 10-year remaining life, $10,000 a year.\n\n**$1,500,000.** This carries Polar's equipment at its $500,000 acquisition-date fair value: $1,000,000 + $500,000. That amount is depreciated after the acquisition, $40,000 a year in Polar's books and $10,000 a year in the worksheet.\n\nBear's 80% ownership is there to distract: all of Polar's equipment is consolidated, stepped up to 100% of its fair value.",
+      "followups": [
+        "What is the group's annual depreciation on Polar's equipment?",
+        "What does the Year 2 worksheet entry for the step-up record?",
+        "When will the equipment step-up be fully depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00627.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how fair value adjustments carry into later years.\n\nPolar did not elect pushdown accounting, so its own books keep the equipment at its old basis and depreciate that basis. The $100,000 step-up to fair value lives only in the consolidation worksheet. The worksheet starts each year from the two companies' books, so each year it must record the step-up again and reduce it by all the depreciation since the acquisition, not just the current year's.\n\nTwo views give the same December 31, Year 2, amount for Polar's equipment:\n\n| View | Computation | Amount |\n|---|---|---:|\n| Polar's books plus remaining step-up | $320,000 + ($100,000 - 2 × $10,000) | $400,000 |\n| Fair value less group depreciation | $500,000 - 2 × $50,000 | $400,000 |\n\nPolar's books depreciate $400,000 over 10 years, $40,000 a year, and the worksheet adds $10,000 a year on the step-up, so the group depreciates $50,000 a year. Bear owns 80%, but consolidation includes all of Polar's equipment, stepped up to 100% of fair value.\n\nConsolidated equipment is $1,000,000 + $400,000 = $1,400,000. See [Fair Value Adjustments in Later Years](/far/special-topics-and-transactions/business-combinations#fair-value-adjustments-in-later-years).",
+      "followups": [
+        "What is pushdown accounting?",
+        "Why isn't the step-up limited to Bear's 80% share?",
+        "How would an inventory step-up be handled in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00627.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the step-up.** $500,000 - $400,000 = $100,000.\n2. **Depreciate the step-up.** Over the 10-year remaining life: $100,000 ÷ 10 = $10,000 a year. After two years, $100,000 - $20,000 = $80,000 remains.\n3. **Take Polar's equipment from its books.** $320,000, which is $400,000 less two years of $40,000 depreciation.\n4. **Add Bear's equipment.** $1,000,000, at its carrying amount.\n5. **Total.** $1,000,000 + $320,000 + $80,000 = $1,400,000.\n\nAs a check, Polar's equipment at its $500,000 fair value less two years of group depreciation at $50,000 a year is $400,000, and $1,000,000 + $400,000 = $1,400,000.\n\nOn the exam, count every year since the acquisition date, not just the current year, when you reduce a step-up.",
+      "followups": [
+        "How much depreciation does the worksheet add in Year 2?",
+        "What if Polar had elected pushdown accounting?",
+        "What if the equipment's remaining life were 5 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00627.mcq-explain-choices": 1,
+    "MCQ-FAR-00627.mcq-concept": 1,
+    "MCQ-FAR-00627.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01042",
+  "hash": "606f6d6d9c78",
+  "answers": [
+    {
+      "id": "MCQ-REG-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $1,500. Digital assets are property: receiving them as pay is ordinary income at their fair market value, and exchanging them for another digital asset is a taxable disposition measured from that basis.\n\n**$0; $7,500.** This skips the income when Kai receives the units, which leaves him with no basis, so the whole $7,500 looks like gain on the exchange. Digital assets received as payment for services are ordinary income at their fair market value when received, 3 × $2,000 = $6,000, and that amount becomes their basis.\n\n**$6,000; $0.** This gets the fee income right but treats the August exchange as a nontaxable like-kind exchange. Section 1031 applies only to real property, so exchanging one digital asset for another is a taxable disposition.\n\n**$6,000; $1,500.** This is the answer. Kai reports $6,000 of ordinary income in January. In August he realizes $7,500, the value of the new units, against his $6,000 basis, for a $1,500 capital gain. It is short-term, because he held the units only from January to August.\n\n**$6,000; $3,000.** This also taxes the $1,500 rise in the new units' value, from $7,500 to $9,000, by year-end. Holding a digital asset is not a taxable event. Kai's basis in the new units is $7,500, and the rise is taxed only when he sells, exchanges, or spends them.\n\n| Event | Taxable? | Amount |\n|---|---|---:|\n| Receives 3 units as his fee | Yes, ordinary income | $6,000 |\n| Exchanges them for another cryptocurrency | Yes, capital gain | $1,500 |\n| New units rise to $9,000 by December 31 | No | $0 |",
+      "followups": [
+        "What is Kai's basis in the new cryptocurrency units?",
+        "What if Kai had used the units to buy a car?",
+        "Where does Kai report the exchange on his return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how digital assets are taxed. The idea is that, for federal tax purposes, cryptocurrency is property, not money. So each time it is received as pay or disposed of, the usual property rules apply.\n\nThe rules from the chapter:\n\n- Digital assets received as payment for services are ordinary income at their fair market value when received, and that amount becomes their basis.\n- A taxpayer recognizes gain or loss on selling a digital asset, exchanging it for another digital asset, or using it to pay for goods or services. Exchanges do not qualify for like-kind treatment, because §1031 applies only to real property.\n- Buying with dollars, simply holding, and moving assets between one's own wallets are not taxable events.\n\nFor Kai, the January fee is ordinary income of 3 × $2,000 = $6,000, which gives him a $6,000 basis. The August exchange is a taxable disposition: he realizes the $7,500 value of the new units and recognizes $7,500 - $6,000 = $1,500 of short-term capital gain. The new units take a $7,500 basis, and their rise to $9,000 at year-end is not taxed while he holds them.\n\nSee [Digital Assets](/reg/property-transactions/gains-and-losses#digital-assets).",
+      "followups": [
+        "Is a staking reward taxed the same way as Kai's fee?",
+        "Does the wash sale rule apply to cryptocurrency losses?",
+        "When would Kai's gain on the exchange be long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax the fee when received.** 3 units × $2,000 = $6,000 of ordinary income in January.\n2. **Set the basis.** The $6,000 included in income becomes Kai's basis in the 3 units.\n3. **Recognize gain on the exchange.** Exchanging one digital asset for another is taxable: $7,500 - $6,000 = $1,500 of capital gain, short-term because he held the units less than a year.\n4. **Ignore the year-end value.** The rise from $7,500 to $9,000 is unrealized, and simply holding a digital asset is not a taxable event.\n\nThe answer is $6,000; $1,500. On the exam, label each digital asset event as a receipt of income, a disposition, or mere holding before you compute.",
+      "followups": [
+        "What would Kai's gain be if he later sold for $9,000?",
+        "Does Kai report the exchange on Form 8949?",
+        "What if Kai held the units more than a year first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01042.mcq-explain-choices": 1,
+    "MCQ-REG-01042.mcq-concept": 1,
+    "MCQ-REG-01042.mcq-steps": 1
+  }
+}

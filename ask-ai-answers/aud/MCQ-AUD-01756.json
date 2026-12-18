@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01756",
+  "hash": "001da76c9aa2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to determine whether the schedule's form and content follow the franchise agreement. When the auditor reports on supplementary information in relation to the financial statements as a whole, it checks the information against the criteria used to prepare it, along with its other procedures in addition to the audit.\n\n**Apply only the limited procedures for RSI.** Inquiry, comparison, and written representations are the limited procedures for required supplementary information, and they support no assurance. The schedule is not RSI: the franchisor, not an accounting standard setter, asks for it, and the firm is engaged to give an opinion on it. That opinion calls for more, including reconciling the schedule to the records.\n\n**Audit each restaurant's sales at its own materiality.** This treats the schedule as if it stood alone. The firm uses the $120,000 materiality for the financial statements as a whole and need not perform procedures as extensive as an opinion on each restaurant's sales would require.\n\n**Read the schedule for material inconsistency.** Reading and considering is the duty for other information in the annual report, which the auditor is not engaged to report on. The firm is engaged to report on this schedule.\n\n**Determine whether its form and content follow the franchise agreement.** This is the answer. The firm inquires about the schedule's purpose and the criteria used to prepare it. Here the criteria come from the franchise agreement, so the firm determines whether the schedule's form and content comply with them.\n\nThe 14 restaurants do not change the procedures, only how many rows the schedule has.",
+      "followups": [
+        "How does the firm reconcile the schedule to the records?",
+        "What if Grizzly changed how it prepared the schedule this year?",
+        "Where does the firm report its opinion on the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedures behind an \"in relation to\" opinion. In plain English: the auditor builds on the audit it already did, adding enough work to tie the schedule to the audited records and check that it is prepared the way its criteria say, without auditing the schedule as if it stood alone.\n\n**The rule.** Using the same materiality as in the audit of the financial statements, the auditor performs these procedures in addition to the audit:\n\n- inquire of management about the purpose of the information and the criteria used to prepare it;\n- determine whether its form and content comply with those criteria;\n- understand how it was prepared and whether the methods changed from the prior period;\n- compare and reconcile it to the underlying records or the financial statements;\n- inquire about any significant assumptions or interpretations;\n- evaluate its appropriateness and completeness, considering the results of the audit; and\n- obtain written representations from management.\n\nThe procedures need not be as extensive as an opinion on the information standing alone would require.\n\n**Applied here.** Grizzly's franchise agreement tells it how to prepare the schedule of sales by restaurant, so the agreement supplies the criteria. The firm determines whether the schedule's form and content follow it, reconciles the schedule to the sales records, and uses the $120,000 materiality from the audit rather than a separate materiality for each restaurant.\n\nSee [Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#procedures).",
+      "followups": [
+        "Why doesn't the firm set a lower materiality for the schedule?",
+        "How do these procedures differ from those for RSI?",
+        "What written representations does the firm get for the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01756.mcq-explain-choices": 1,
+    "MCQ-AUD-01756.mcq-concept": 1
+  }
+}

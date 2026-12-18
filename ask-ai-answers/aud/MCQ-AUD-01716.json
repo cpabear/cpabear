@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01716",
+  "hash": "1876f700270a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the material investments valued using unobservable inputs. A critical audit matter must arise from the current-period audit, be communicated or required to be communicated to the audit committee, relate to accounts or disclosures that are material, and involve especially challenging, subjective, or complex auditor judgment. Every matter here was communicated, so the last two tests decide.\n\n**Cash confirmed with Bear's banks.** Cash is material, so it passes the materiality test. But confirming balances directly with the banks, without exception, called for no especially challenging, subjective, or complex judgment. Materiality alone does not make a critical audit matter.\n\n**Immaterial warranty reserve.** The estimate required complex judgment, so it passes the judgment test. But a critical audit matter must relate to accounts or disclosures that are material to the financial statements. An immaterial reserve fails, however hard it was to audit.\n\n**Overall audit strategy and timing.** The strategy is communicated to the audit committee, but that is only the starting point. It does not relate to any material account or disclosure, and it involved no especially challenging judgment about one. The mistake is treating every audit committee communication as a critical audit matter.\n\n**Material investments valued with unobservable inputs.** This is the answer. The investments are material, the matter was communicated, and auditing a fair value built on unobservable inputs requires especially subjective and complex judgment. It resembles the goodwill impairment assessment for the Retail reporting unit in Bear's sample report.\n\n| Matter | Material account? | Especially challenging judgment? | Critical audit matter? |\n|---|---|---|---|\n| Cash | Yes | No | No |\n| Warranty reserve | No | Yes | No |\n| Audit strategy | No account | No | No |\n| Investments | Yes | Yes | Yes |",
+      "followups": [
+        "What must the report say about each critical audit matter?",
+        "Does a critical audit matter change the opinion?",
+        "Are critical audit matters required in a qualified issuer report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the definition of a critical audit matter, which the issuer report itself states at the top of its Critical Audit Matters section. The idea is to tell users which parts of the audit were hardest: the areas where the auditor had to make its most difficult calls about amounts that matter.\n\nThe definition has three parts, and a matter must meet all of them. It arises from the current-period audit and was communicated or required to be communicated to the audit committee. It relates to accounts or disclosures that are material to the financial statements. And it involved especially challenging, subjective, or complex auditor judgment. The section also says that communicating critical audit matters does not alter the opinion and is not a separate opinion on the matters or the accounts they relate to.\n\nApplied to Bear: all four matters reached the audit committee, so the other two parts decide. Cash is material but routine. The warranty reserve is complex but immaterial. The audit strategy is not an account or disclosure at all. Only the investments valued with unobservable inputs are both material and especially judgmental, like the goodwill impairment assessment in the sample report, where the firm used valuation specialists to evaluate the discount rate.\n\nSee [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion) for the sample section.",
+      "followups": [
+        "How does the sample report describe its goodwill critical audit matter?",
+        "Do nonissuer reports have critical audit matters?",
+        "Are critical audit matters reported with an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01716.mcq-explain-choices": 1,
+    "MCQ-AUD-01716.mcq-concept": 1
+  }
+}

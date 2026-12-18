@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01511",
+  "hash": "bda4bd4e2179",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining title documents for a sample of machines in the register. The concern is that Kodiak records rented machines as its own, which is a rights and obligations concern, so the test must show who owns the recorded machines.\n\n**Inspecting machines at the job sites.** Physical inspection tests existence. It shows that a machine is there, not who owns it. A machine rented from the related partnership sits at the same job sites and would pass inspection, so this test cannot catch the problem.\n\n**Recomputing depreciation.** This tests accuracy and valuation: whether depreciation on the recorded machines is computed correctly. It assumes the machines are Kodiak's and says nothing about ownership.\n\n**Tracing machines at the job sites to the register.** This runs in the completeness direction, from the physical items to the records, and finds owned machines left out of the register. The concern here is the opposite: machines in the register that Kodiak does not own. Tracing a rented machine to the register would simply find it there.\n\n**Examining title documents.** This is the answer. Title documents show who owns each machine, and the sample is drawn from the register, the population that holds the machines at risk. A machine recorded as Kodiak's but titled to the related partnership is a misstatement. Loan agreements, examined alongside, would show machines pledged as collateral.\n\n| Test | Direction | Assertion |\n|---|---|---|\n| Inspect recorded machines | Register to job site | Existence |\n| Trace job-site machines | Job site to register | Completeness |\n| Recompute depreciation | Recorded amounts | Valuation |\n| Examine title documents | Register to title | Rights and obligations |",
+      "followups": [
+        "How does tracing differ from vouching?",
+        "Which test of details addresses presentation of the equipment?",
+        "When are tests of details better than analytical procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests matching a test of details to the assertion at risk. Tests of details examine individual items to see whether they are correctly stated, and each kind of test gives direct evidence about specific assertions. The skill is to name the assertion first, then pick the test that speaks to it.\n\nThe chapter's examples pair assertions with tests:\n\n- **Existence:** confirm or inspect recorded items.\n- **Completeness:** trace from source documents or physical items to the records.\n- **Accuracy, valuation, and allocation:** recompute and evaluate amounts.\n- **Rights and obligations:** examine title documents and loan agreements.\n- **Presentation:** read the notes for proper classification and description.\n\nApplied to Kodiak: the risk is that machines rented from a related partnership are recorded as Kodiak's own. They exist and sit at Kodiak's job sites, so existence and completeness tests will not catch them, and depreciation has nothing to do with who owns them. The assertion at risk is rights and obligations, so the auditor selects machines from the register and examines their title documents. A machine titled to someone else overstates Kodiak's equipment.\n\nSee [Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details) for the chapter's table of assertions and tests.",
+      "followups": [
+        "What makes a technology-assisted analysis a test of details?",
+        "Which accounts call for tests of details over analytics?",
+        "What test of details addresses completeness of sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01511.mcq-explain-choices": 1,
+    "MCQ-AUD-01511.mcq-concept": 1
+  }
+}

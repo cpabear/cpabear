@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01417",
+  "hash": "0da20eb2e3d1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $370,000. Two of the three entries change income, and they push it the same way; the third changes only the balance sheet.\n\n**$130,000.** This nets the two income effects against each other: $250,000 - $120,000. But the second entry credits wages expense, which reduces expense and raises income. Both entries overstate income, so their effects add.\n\n**$250,000.** This counts the fictitious sales but misses the reversed accrual. The December wages were properly accrued, and the CFO's entry removed $120,000 of Year 2 expense, which will now land in Year 3 when the wages are paid.\n\n**$370,000.** This is the answer. The sales entry adds $250,000 of revenue for goods shipped on January 6, Year 3, with no cost of goods sold recorded because the goods remain in inventory, so income rises by the full $250,000. The accrual reversal removes $120,000 of expense. $250,000 + $120,000 = $370,000.\n\n**$570,000.** This adds the $200,000 debt entry. Moving debt due on March 31, Year 3, from current to long-term understates current liabilities, but both accounts are liabilities, so income is unaffected.\n\n| Entry | Effect on Year 2 pretax income |\n|---|---|\n| Sales for goods shipped in Year 3 | +$250,000 |\n| Reversal of the December wage accrual | +$120,000 |\n| Debt moved from current to long-term | None |\n| Total overstatement | $370,000 |\n\nEach entry shows the marks of override: made at year-end, at the CFO's direction, with no explanation.",
+      "followups": [
+        "Which characteristics flag an entry for journal entry testing?",
+        "How would the auditor detect the January shipments?",
+        "What if Bear had also recorded cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests inappropriate journal entries, the most direct way management overrides controls, and how such entries distort the financial statements.\n\nThe idea: management controls the books. It can record entries that have no real transaction behind them, or that undo proper ones, to reach a target. Such entries are often made near the end of a period, outside the normal process, by people who do not usually make entries, or with little explanation.\n\nThe rule: management may record fictitious or unsupported journal entries to inflate revenue, capitalize costs that should be expenses, or understate liabilities. The auditor responds by testing the appropriateness of journal entries and other adjustments on every audit.\n\nApplied to Bear, the three entries use different techniques:\n\n- **Inflating revenue.** Recording $250,000 of sales for goods shipped in January, Year 3, puts next year's revenue in Year 2. With no cost of goods sold recorded, income rises by $250,000.\n- **Understating liabilities.** Reversing the accrual for wages earned in December removes a $120,000 liability and the matching expense, so income rises by $120,000.\n- **Misclassifying liabilities.** Moving debt due in Year 3 to long-term makes current liabilities look smaller but does not change income.\n\nYear 2 pretax income is overstated by $370,000. All three entries were made on December 31, at the CFO's direction, with no explanation, which are the marks the auditor's selection criteria look for.\n\nSee [Inappropriate Journal Entries](/aud/internal-control/limitations-of-controls-and-management-override#inappropriate-journal-entries).",
+      "followups": [
+        "Why does the auditor focus on entries at period-end?",
+        "How does the auditor make sure the entry listing is complete?",
+        "What other override techniques does AU-C 240 describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the entries by what they touch.** Entries that hit revenue or expense accounts change income; entries between two balance sheet accounts do not.\n2. **Sales entry.** A credit to sales revenue of $250,000 for goods shipped in Year 3. No cost of goods sold was recorded, since the goods are still in inventory, so Year 2 income rises by $250,000.\n3. **Wage accrual reversal.** A credit to wages expense of $120,000. A credit to an expense reduces it, so income rises by $120,000.\n4. **Debt entry.** A debit to the current portion of long-term debt and a credit to long-term debt, $200,000 each. Both are liabilities, so the effect on income is $0.\n5. **Add the effects.** $250,000 + $120,000 + $0 = $370,000.\n\nYear 2 pretax income is overstated by $370,000. On the exam, check the direction of every credit to an expense account: it raises income, so it adds to a revenue overstatement rather than offsetting it.",
+      "followups": [
+        "How would these entries affect Year 3 pretax income?",
+        "Which of these entries would also misstate working capital?",
+        "How does the auditor select year-end entries for testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01417.mcq-explain-choices": 1,
+    "MCQ-AUD-01417.mcq-concept": 1,
+    "MCQ-AUD-01417.mcq-steps": 1
+  }
+}

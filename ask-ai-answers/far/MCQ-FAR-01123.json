@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01123",
+  "hash": "8af56352037e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $462,000. Cost of goods sold is beginning inventory plus net purchases less ending inventory, and beginning inventory must first be corrected for the consigned goods counted in error.\n\n**$462,000.** This is the answer. Beginning inventory is $90,000 - $8,000 = $82,000, because goods Bear held on consignment belong to Grizzly, the consignor. Net purchases are $500,000 - $10,000 = $490,000. Cost of goods sold is $82,000 + $490,000 - $110,000 = $462,000.\n\n**$470,000.** This uses beginning inventory as reported: $90,000 + $490,000 - $110,000. The $8,000 of consigned goods were never Bear's, so the reported figure overstates beginning inventory and would overstate cost of goods sold by the same amount.\n\n**$472,000.** This corrects beginning inventory but leaves out the purchase returns: $82,000 + $500,000 - $110,000. Goods returned to suppliers are no longer available for sale, so net purchases are $490,000.\n\n**$478,000.** This adds the consigned goods to beginning inventory instead of taking them out: $98,000 + $490,000 - $110,000. The count already included them, which is what overstated it, so the correction is a subtraction.\n\nNet sales of $720,000 do not enter the computation; they matter for gross profit, not cost of goods sold.\n\n| Item | Amount |\n|---|---:|\n| Beginning inventory, corrected | $82,000 |\n| Net purchases | 490,000 |\n| Goods available for sale | $572,000 |\n| Ending inventory | (110,000) |\n| Cost of goods sold | $462,000 |",
+      "followups": [
+        "How did the error affect Year 1 net income?",
+        "Would the error correct itself by the end of Year 2?",
+        "What would Bear's Year 2 gross profit be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the inventory rollforward and how an error in one year's count carries into the next.\n\nThe idea: every inventory balance satisfies one identity, beginning inventory + net purchases - cost of goods sold = ending inventory. Rearranged, cost of goods sold = beginning inventory + net purchases - ending inventory. Because this year's ending inventory is next year's beginning inventory, an error in one count misstates income in both years.\n\nBear's December 31, Year 1, count of $90,000 included $8,000 of goods it held as consignee. A consignor keeps title until the goods are sold, so those goods belonged to Grizzly, and Bear's true inventory was $82,000. That is Bear's correct beginning inventory for Year 2. Net purchases are $500,000 less $10,000 of returns, or $490,000. With the correct ending count of $110,000, cost of goods sold is $82,000 + $490,000 - $110,000 = $462,000.\n\nHad Bear used the $90,000, Year 2 cost of goods sold would have been $8,000 too high, offsetting the $8,000 overstatement of Year 1 income. The error counterbalances over the two years.\n\nSee [Rollforwards and Count Reconciliations](/far/assets/inventory#rollforwards-and-count-reconciliations).",
+      "followups": [
+        "How does a perpetual system reveal shrinkage?",
+        "What if the Year 2 count had also included consigned goods?",
+        "How did the error affect Year 1 retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01123.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct beginning inventory.** $90,000 - $8,000 of Grizzly's consigned goods = $82,000.\n2. **Compute net purchases.** $500,000 - $10,000 of purchase returns = $490,000.\n3. **Compute goods available for sale.** $82,000 + $490,000 = $572,000.\n4. **Subtract ending inventory.** $572,000 - $110,000 = $462,000.\n5. **Ignore net sales.** The $720,000 affects gross profit, not cost of goods sold.\n\nCost of goods sold is $462,000. On the exam, check each input to the rollforward, including last year's count, for ownership errors before you compute.",
+      "followups": [
+        "What is Bear's Year 2 gross profit?",
+        "Is Year 2 ending retained earnings affected by the error?",
+        "How would a perpetual system have caught this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01123.mcq-explain-choices": 1,
+    "MCQ-FAR-01123.mcq-concept": 1,
+    "MCQ-FAR-01123.mcq-steps": 1
+  }
+}

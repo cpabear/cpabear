@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00107",
+  "hash": "f646ca546474",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes; no. Bear is an issuer, and AS 1301 requires its auditor to provide the engagement letter to the audit committee every year. Grizzly is a nonissuer, and AU-C 210 does not require a new letter each year when nothing calls for revising or restating the terms.\n\n**Yes; yes.** The first half is right. The second applies the issuer rule to Grizzly. For a nonissuer, the auditor assesses each year whether the terms need revising or the entity needs a reminder, and here nothing has changed and Grizzly understands its terms.\n\n**Yes; no.** This is the answer. Bear's audit committee gets the letter annually under AS 1301, even with nothing new. Grizzly's audit can continue under the existing terms, because none of the usual triggers for a new or revised letter is present: no change in management, governance, ownership, business, or framework, and no sign of misunderstanding.\n\n**No; yes.** This reverses the two rules. The annual letter is the PCAOB requirement for issuers, while a nonissuer's recurring audit may continue under the existing terms.\n\n**No; no.** The second half is right, but the first applies the nonissuer rule to Bear. Under AS 1301, an issuer's auditor establishes the terms with the audit committee, records them in an engagement letter, and provides that letter every year, whether or not anything changed.\n\nThe stem's long list of things that did not change is what settles Grizzly's half. It does not affect Bear's, because the issuer rule does not depend on change.",
+      "followups": [
+        "What changes would call for a new nonissuer letter?",
+        "Who agrees to the terms of an issuer audit?",
+        "Must the nonissuer auditor still reassess the terms each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how engagement letters work for continuing clients, and how the issuer and nonissuer rules differ.\n\n**Nonissuers (AU-C 210).** The auditor does not have to issue a new engagement letter every year. Each year, though, it must assess whether circumstances require revising the terms and whether the entity needs a reminder of the existing ones. A new or revised letter is usually appropriate after:\n\n- a change in senior management or in those charged with governance;\n- a significant change in ownership, or in the nature or size of the business;\n- a change in legal or regulatory requirements, or in the financial reporting framework; or\n- any sign that management misunderstands the objective or scope of the audit.\n\n**Issuers (AS 1301).** The auditor establishes the terms of the engagement with the audit committee, records them in an engagement letter, and provides the letter to the audit committee every year. There is no \"nothing changed\" exception.\n\n| Client | Standard | Engagement letter each year? |\n|---|---|---|\n| Bear Co., issuer | AS 1301 | Yes, always |\n| Grizzly Industries, nonissuer | AU-C 210 | Only if circumstances call for it |\n\nNeither company had a change in management, governance, ownership, business, or framework, and both understand their terms. That matters only for Grizzly. So the answer, in the order asked, is yes for Bear and no for Grizzly. See [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
+      "followups": [
+        "What must the engagement letter contain?",
+        "Which PCAOB standard covers acceptance as a preliminary activity?",
+        "Would a doubling in Grizzly's size change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00107.mcq-explain-choices": 1,
+    "MCQ-AUD-00107.mcq-concept": 1,
+    "MCQ-AUD-00107.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00271",
+  "hash": "6aa271e899b1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Sloth Security joins at the end of the day on April 30, and from May 1 it uses Bear Co.'s calendar year, so the group's 2026 return includes its income for May 1 through December 31: $20,000 + $70,000 = $90,000.\n\n**$20,000.** This keeps Sloth Security on its June 30 year, so only May and June fall in the group's 2026 return. A new member whose tax year differs from the parent's uses the common parent's tax year from the day after it joins.\n\n**$70,000.** This starts Sloth Security's membership with its next fiscal year, on July 1. Membership begins at the end of the day the stock is bought, so its income from May 1 is included.\n\n**$90,000.** This is the answer: $20,000 for May and June plus $70,000 for July through December.\n\n**$130,000.** This includes all of calendar 2026: $40,000 + $20,000 + $70,000. The $40,000 earned January through April belongs to the period before Sloth Security joined. It goes on Sloth Security's separate return for the short year from July 1, 2025, through April 30, 2026.\n\nNo ratable election was made, and none was available: the election is allowed only if the member is not required to change its tax year, and Sloth Security has to give up its June 30 year. So each part of the year uses its actual results.",
+      "followups": [
+        "What period does Sloth Security's last separate return cover?",
+        "Why can't Sloth Security keep its June 30 year?",
+        "Would the answer change if Sloth Security were calendar-year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a new member's year is split when its tax year differs from the parent's.\n\nThe idea: a corporation's income belongs on the group's return only for the time it is a member, and all members share one tax year, the common parent's. So a fiscal-year subsidiary that joins a calendar-year group ends its own year on the day it joins and moves to the calendar year from the next day.\n\nThe rules:\n\n1. A corporation becomes a member at the end of the day its ownership changes, and its tax year ends then.\n2. Its income before it joins goes on its own separate return; its income from the next day goes on the group's return.\n3. A new member whose tax year differs from the parent's files a separate return for the short year that ends on the day it joins, and from the next day it uses the common parent's tax year.\n\n| Period | Income | Return |\n|---|---:|---|\n| January 1 to April 30, 2026 | $40,000 | Sloth Security's separate return for July 1, 2025, to April 30, 2026 |\n| May 1 to June 30, 2026 | 20,000 | Group's 2026 return |\n| July 1 to December 31, 2026 | 70,000 | Group's 2026 return |\n\nThe group's 2026 return includes $20,000 + $70,000 = $90,000. Sloth Security's old June 30 year-end stops mattering once it joins. See [Members Joining and Leaving](/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving).",
+      "followups": [
+        "Does Sloth Security sign a Form 1122 when it joins?",
+        "What if Sloth Security joined at the end of June 30?",
+        "Does Sloth Security bring its own NOLs into the group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the day Sloth Security joins.** Bear Co. buys it at the end of the day on April 30, 2026, so it becomes a member then, and its tax year ends.\n2. **Close its old year.** Sloth Security files a separate return for its short year, July 1, 2025, through April 30, 2026. The $40,000 earned January through April 2026 goes there.\n3. **Switch to the parent's year.** From May 1, Sloth Security uses Bear Co.'s calendar year, so its June 30 year-end drops out.\n4. **Collect the group's periods.** May 1 through June 30: $20,000. July 1 through December 31: $70,000.\n5. **Add them.** $20,000 + $70,000 = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, a fiscal-year subsidiary's old year-end is a distraction once it joins. Draw a timeline, mark the day it joins, and everything after that day through the parent's year-end goes on the group's return.",
+      "followups": [
+        "Why isn't the ratable election available to Sloth Security?",
+        "How many returns does Sloth Security file for 2026 income?",
+        "What if Bear Co. had a June 30 year instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00271.mcq-explain-choices": 1,
+    "MCQ-TCP-00271.mcq-concept": 1,
+    "MCQ-TCP-00271.mcq-steps": 1
+  }
+}

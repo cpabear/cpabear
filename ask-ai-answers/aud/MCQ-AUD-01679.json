@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01679",
+  "hash": "f2772ce3fc09",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the strike that has stopped production at Panda's only plant. Work stoppages and other labor difficulties are among the internal matters that may raise substantial doubt.\n\n**Panda paid all dividends in arrears on its cumulative preferred stock.** Dividends in arrears are a recognized sign of financial difficulty. Paying them off is the opposite: it shows Panda had the cash to clear a past shortfall. The mistake is reacting to the words \"in arrears\" without noticing that the arrears are gone.\n\n**Panda's controlling shareholder guaranteed its bank loan with her own securities.** This is support from an owner, which belongs on the other side of the analysis. It may help mitigate conditions when the auditor evaluates management's plans, if the shareholder both intends and is able to provide it. It is not a condition that raises doubt.\n\n**A strike has stopped production at Panda's only plant since October.** This is the answer. A work stoppage is one of the internal matters, and one that shuts the only plant cuts off Panda's ability to produce, sell, and generate the cash it needs to meet its obligations.\n\n**The auditor found a material weakness in Panda's inventory controls.** A material weakness raises the risk of misstatement and must be communicated, but it concerns the reliability of the financial statements, not Panda's ability to pay its debts as they come due.\n\nEven the strike does not settle the question alone. The auditor considers it together with any other conditions, in the aggregate, and then evaluates management's plans.",
+      "followups": [
+        "What are the four groups of going concern conditions?",
+        "Would losing a key license be an internal or external matter?",
+        "Does one condition like this strike prove substantial doubt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions and events that may raise substantial doubt about an entity's ability to continue as a going concern.\n\n**The idea.** Some facts suggest that an entity may not be able to pay its obligations as they come due within the look-ahead period. The auditor needs to recognize them, and to tell them apart from facts that look negative but are not about the entity's ability to pay, or that point the other way.\n\n**The rule.** The conditions fall into four groups:\n\n- **Negative trends:** recurring operating losses, working capital deficiencies, negative cash flows from operations, adverse key financial ratios\n- **Other signs of financial difficulty:** loan defaults, dividends in arrears, denial of usual trade credit, the need to restructure debt or sell substantial assets\n- **Internal matters:** work stoppages or other labor difficulties, dependence on one project, uneconomic long-term commitments, the need to significantly revise operations\n- **External matters:** legal proceedings or legislation that could threaten operations, loss of a key franchise, license, or patent, loss of a principal customer or supplier, an uninsured or underinsured catastrophe\n\nNo single condition automatically means substantial doubt exists. The auditor considers conditions in the aggregate and then considers management's plans.\n\n**Applied here.** The strike at Panda's only plant is a work stoppage, an internal matter. The paid-off arrears reverse a sign of difficulty, the shareholder's guarantee is possible support, and a control weakness is about the reliability of the statements. So the strike is the condition that raises the question, and the auditor weighs it with anything else it finds.\n\nSee [Conditions and Events That May Raise Substantial Doubt](/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt).",
+      "followups": [
+        "How does the auditor weigh several conditions together?",
+        "Is denial of trade credit a negative trend?",
+        "When would the shareholder's guarantee help alleviate the doubt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01679.mcq-explain-choices": 1,
+    "MCQ-AUD-01679.mcq-concept": 1
+  }
+}

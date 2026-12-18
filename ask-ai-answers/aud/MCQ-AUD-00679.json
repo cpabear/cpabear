@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00679",
+  "hash": "6b29756d106a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $565,000. A transfer between Panda's own accounts should leave total cash unchanged, so both sides belong in the same period. Transfer 2 counts $60,000 in both accounts and is removed; Transfer 3 leaves $25,000 out of both accounts and is added back: $600,000 - $60,000 + $25,000 = $565,000.\n\n**$515,000.** This subtracts both Transfer 2 and Transfer 3: $600,000 - $60,000 - $25,000 = $515,000. Transfer 3 is the opposite error. Its disbursement was recorded in December and its receipt in January, which understates cash, so its amount is added back, not taken out.\n\n**$540,000.** This removes the double-counted $60,000 from Transfer 2, $600,000 - $60,000 = $540,000, but leaves Transfer 3's cutoff error in place, which still understates cash by $25,000.\n\n**$565,000.** This is the answer, computed above. Transfer 1 had both sides recorded on December 29 and needs no correction.\n\n**$600,000.** This accepts the reported balance. Transfers 2 and 3 each have their two sides recorded in different years, which misstates year-end cash in opposite directions.\n\nTransfer 2, with its receipt recorded December 31 and its disbursement January 3, is the kiting pattern, and the auditor would look into why it happened as well as correct it.",
+      "followups": [
+        "Why does Transfer 3 understate cash rather than overstate it?",
+        "What else does a bank transfer schedule list?",
+        "Does Transfer 2 prove that someone committed fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reading a bank transfer schedule and correcting year-end cash for transfers whose two sides fall in different years.\n\nA transfer from one of Panda's accounts to another moves cash but creates none, so total cash should not change. That holds only if the disbursement and the receipt are recorded in the same period. When they straddle year-end, December 31 cash is wrong:\n\n| Transfer | Amount | Disbursement recorded | Receipt recorded | Effect on reported cash | Correction |\n|---|---:|---|---|---|---|\n| 1 | $40,000 | Dec. 29 | Dec. 29 | None | None |\n| 2 | 60,000 | Jan. 3 | Dec. 31 | Counted in both accounts: overstated | Subtract $60,000 |\n| 3 | 25,000 | Dec. 31 | Jan. 2 | In neither account: understated | Add $25,000 |\n\nTransfer 2 is the pattern kiting relies on: the receipt is recorded before year-end and the disbursement after, so the same cash appears twice. Transfer 3 is the opposite cutoff error, which the auditor also asks the client to correct, though it is not kiting.\n\nCorrected cash is $600,000 - $60,000 + $25,000 = $565,000. See [Kiting](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting).",
+      "followups": [
+        "How does kiting exploit the float between banks?",
+        "Why compare book dates rather than clearing dates?",
+        "What if Transfer 1 had both sides in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00679.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Know the rule.** A transfer between Panda's own accounts should leave total cash unchanged, so its disbursement and receipt belong in the same year.\n2. **Transfer 1.** Both sides recorded on December 29. No correction.\n3. **Transfer 2.** Receipt recorded December 31, disbursement January 3. The $60,000 is counted in both accounts at year-end, so subtract it: $600,000 - $60,000 = $540,000.\n4. **Transfer 3.** Disbursement recorded December 31, receipt January 2. The $25,000 has left one account on the books but not reached the other, so add it back: $540,000 + $25,000 = $565,000.\n\nPanda should report cash of $565,000 at December 31, Year 1.\n\nOn the exam, check each transfer's two book dates and ask which side is in December. Receipt only in December means double counting, so subtract. Disbursement only in December means the cash is missing, so add.",
+      "followups": [
+        "What if Transfer 3 had been recorded as both in December?",
+        "Which transfer would the auditor investigate as kiting?",
+        "How do clearing dates show up on the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00679.mcq-explain-choices": 1,
+    "MCQ-AUD-00679.mcq-concept": 1,
+    "MCQ-AUD-00679.mcq-steps": 1
+  }
+}

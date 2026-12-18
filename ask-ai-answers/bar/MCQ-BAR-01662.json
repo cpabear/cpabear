@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01662",
+  "hash": "84670b9e6d77",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01662.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"in its own column, apart from direct expenses.\" The statement must always show each function's direct expenses, so a government that allocates indirect expenses reports the allocation in a separate column.\n\n**Added into the direct expenses column.** Mixing the allocated amounts into direct expenses would hide what each function costs directly, which the statement must show at a minimum. Direct expenses are those clearly identifiable to a function, such as a police department's salaries and supplies; central purchasing, personnel, and accounting costs are not.\n\n**On its own line, like interest.** A separate line is used for an expense that is not spread among the functions. Interest on general long-term debt is generally reported that way, and depreciation of an asset that serves all functions, such as city hall, may be too. Bear City has chosen to spread its central service costs among the functions, so they are shown function by function, not on one line.\n\n**Disclosed in the notes.** The allocation is reported on the face of the statement of activities, in a column beside each function's direct expenses, not only described in the notes.\n\n**In its own column.** This is the answer. The allocated amounts sit in a column next to the direct expenses, so readers can see both each function's direct cost and its cost including its share of central services.",
+      "followups": [
+        "How is depreciation of a shared building reported?",
+        "When is interest included in a function's direct expenses?",
+        "Is a government required to allocate indirect expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01662.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between direct and indirect expenses in the statement of activities.\n\nThe idea: readers of the statement of activities want to see what each function costs. Some costs clearly belong to one function; others, like central administration, support every function and can be spread only by some allocation method. GASB keeps the two apart, so the clear numbers are never blurred by the allocated ones.\n\nThe rule: the expenses column must show, at a minimum, each function's direct expenses, those specifically associated with a service, program, or department and so clearly identifiable to a particular function. A government may also allocate indirect expenses, such as the costs of central administration, to the functions. If it does, the allocated amounts appear in a column of their own, separate from direct expenses.\n\nApplied to Bear City: the $1,200,000 of purchasing, personnel, and accounting costs support every function, so they are indirect. Because Bear City allocates them, it adds an allocation column beside the expenses column, showing each function's share. Each function's direct expenses stay as they were, so a reader can compare functions with or without the allocation.\n\nSee [Direct and Indirect Expenses](/bar/governmental-financial-statements/government-wide-financial-statements#direct-and-indirect-expenses) in the chapter, which also covers where depreciation and interest go.",
+      "followups": [
+        "How is general infrastructure depreciation reported?",
+        "Is interest on long-term debt a direct expense?",
+        "What if Bear City chose not to allocate these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01662.mcq-explain-choices": 1,
+    "MCQ-BAR-01662.mcq-concept": 1
+  }
+}

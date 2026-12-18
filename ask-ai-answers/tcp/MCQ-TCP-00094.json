@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00094",
+  "hash": "9e89619ed10b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The required annual payment is the lesser of 90% of the 2026 tax or 100% of the 2025 tax, and the 100% test applies because Avery's 2025 AGI did not exceed $150,000: $48,000 - $36,000 of withholding = $12,000. Withholding is treated as paid evenly through the year, so December withholding covers all four installments.\n\n**$12,000.** This is the answer. 90% × $70,000 = $63,000; 100% × $48,000 = $48,000; the lesser is $48,000. Withholding of $36,000 + $12,000 = $48,000 is treated as $12,000 per quarter, so every installment is met.\n\n**$16,800.** This uses 110% of the 2025 tax: 110% × $48,000 = $52,800, less $36,000. The 110% rule applies only when prior-year AGI exceeded $150,000, and Avery's was $140,000.\n\n**$27,000.** This aims for 90% of the 2026 tax: $63,000 - $36,000. The required payment is the lesser of the two tests, and $48,000 is lower.\n\n**$34,000.** This withholds the full projected tax: $70,000 - $36,000. The safe harbors require less; Avery can pay the remaining $70,000 - $48,000 = $22,000 with the return without a penalty.",
+      "followups": [
+        "Why wouldn't a January 15 estimate work as well?",
+        "What if Avery's 2025 AGI had been $160,000?",
+        "Does the safe harbor reduce the tax Avery owes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the estimated tax safe harbors and why year-end withholding is the best fix for a shortfall.\n\nThe idea: to avoid the underpayment penalty, a client must pay enough during the year through withholding and estimates, in four equal installments. The client does not have to pay the whole tax, only a required annual payment.\n\nThe rules:\n\n- The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000).\n- The penalty is figured installment by installment.\n- Withholding is treated as paid evenly through the year, whenever it actually comes out of pay. An estimated payment counts only from the day it is made.\n\n| Test | Avery's amount |\n|---|---:|\n| 90% of 2026 tax: 90% × $70,000 | $63,000 |\n| 100% of 2025 tax (2025 AGI $140,000) | 48,000 |\n| Required annual payment (the lesser) | 48,000 |\n| Withholding already projected | (36,000) |\n| Shortfall | $12,000 |\n\nExtra withholding of $12,000 in December brings total withholding to $48,000, which counts as $12,000 in each quarter, so every installment is met. A $12,000 estimate on January 15 would satisfy the fourth installment but leave the first three short until then, and the penalty would run on them. Avery still owes $22,000 with the return; the safe harbor avoids the penalty, not the tax. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "followups": [
+        "What is the annualized income installment method?",
+        "Which taxes count toward the 90% test?",
+        "What if Avery's projection proves too high?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the current-year test.** 90% × $70,000 = $63,000.\n2. **Compute the prior-year test.** Avery's 2025 AGI was $140,000, not over $150,000, so use 100%: $48,000.\n3. **Take the lesser.** $48,000 is the required annual payment, or $12,000 per installment.\n4. **Subtract what is already paid.** Withholding $36,000, no estimates: $48,000 - $36,000 = $12,000 short.\n5. **Choose the fix.** Withholding is treated as paid evenly, so $12,000 more in December makes total withholding $48,000, or $12,000 per quarter, covering all four installments.\n\nAnswer: $12,000.\n\nOn safe harbor questions, check last year's AGI against $150,000 before you pick 100% or 110%.",
+      "followups": [
+        "How much would Avery owe with the return?",
+        "What if Avery paid the $12,000 on January 15?",
+        "What if Avery's 2025 tax had been $65,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00094.mcq-explain-choices": 1,
+    "MCQ-TCP-00094.mcq-concept": 1,
+    "MCQ-TCP-00094.mcq-steps": 1
+  }
+}

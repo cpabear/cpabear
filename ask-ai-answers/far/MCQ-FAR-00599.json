@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00599",
+  "hash": "2d472ccfa118",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $80,000. The Year 1 accrual was the attorneys' best estimate when the statements were issued, so settling for less is new information: a change in estimate, recognized in Year 2 income. Nothing goes back to retained earnings.\n\n**$0; $64,000.** This gets the first part right but reports the effect net of tax: $80,000 × (1 - 20%) = $64,000. The question asks for the increase in pretax income, which is the full $80,000. The $16,000 of tax on it belongs in Year 2 income tax expense.\n\n**$0; $80,000.** This is the answer. Polar removes the $500,000 liability and pays $420,000, so the $500,000 - $420,000 = $80,000 difference increases Year 2 pretax income. Opening retained earnings is untouched because the Year 1 statements were not wrong.\n\n**$64,000; $0.** This treats the difference as an error, corrected through retained earnings net of tax. An error would mean Polar overlooked or misused facts that existed when the Year 1 statements were prepared. Here the accrual used the best information available, and the settlement came later.\n\n**$80,000; $0.** This also treats the difference as an error, and corrects it before tax as well. No prior period adjustment applies here at all, and one would be net of tax if it did.\n\n```journal\nDr. Litigation liability[l] 500,000\nCr. Cash[a] 420,000\nCr. Gain on litigation settlement[g] 80,000\n```",
+      "followups": [
+        "What if the suit had settled for $580,000?",
+        "Where does the tax on the $80,000 show up?",
+        "Is a revised warranty liability handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a change in estimate and an error when an estimate settles at a different amount.\n\nMany amounts are estimates, and estimates rarely land exactly. If the original amount was a good-faith estimate based on the information available when the statements were prepared, the difference is a change in estimate: it goes into income in the period the new information arrives, and the earlier statements stand. An error comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed at the time, and it is corrected by restating the prior period.\n\nSo the test is not whether the outcome differs from the estimate. It is whether the earlier statements used the facts available then.\n\n| | Change in estimate | Error |\n|---|---|---|\n| Cause | New information or later events | Facts that existed and were missed or misused |\n| Where it goes | Current-period income, pretax | Opening retained earnings, net of tax |\n| Prior periods | Not restated | Restated |\n\nPolar's $500,000 accrual was its attorneys' best estimate when the Year 1 statements were issued, and the June, Year 2, settlement is new information. Polar removes the liability, pays $420,000, and reports the $80,000 difference in Year 2 pretax income, with its tax effect in Year 2 income tax expense. Retained earnings at January 1, Year 2, is not adjusted, so the answer is $0; $80,000. See [Change in Estimate or Error?](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#change-in-estimate-or-error)",
+      "followups": [
+        "What if a clerk had dropped a zero from the accrual?",
+        "Does Polar need to disclose this change in estimate?",
+        "Why doesn't the lower settlement mean Year 1 was wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00599.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the difference.** The $500,000 accrual was the attorneys' best estimate when the Year 1 statements were issued. The settlement is new information, so the difference is a change in estimate, not an error.\n2. **Answer the first part.** A change in estimate is applied prospectively. Nothing is restated, so the adjustment to retained earnings at January 1, Year 2, is $0.\n3. **Compute the difference.** Liability recorded, $500,000, less cash paid, $420,000 = $80,000.\n4. **Decide its direction.** Polar settled for less than it accrued, so removing the liability produces an $80,000 credit to income, which increases Year 2 pretax income.\n5. **Keep it pretax.** The question asks about pretax income, so the 20% tax rate does not reduce the $80,000. The $16,000 of tax on it ($80,000 × 20%) is part of Year 2 income tax expense.\n6. **Answer in the order asked.** $0; $80,000.\n\nOn the exam, classify first. Whether an amount is pretax or net of tax, and where it goes, follow from whether the item is a change in estimate or an error.",
+      "followups": [
+        "What entry does Polar record at settlement?",
+        "Is the $80,000 recorded as a gain or a smaller loss?",
+        "Would anything change if Year 1 were presented comparatively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00599.mcq-explain-choices": 1,
+    "MCQ-FAR-00599.mcq-concept": 1,
+    "MCQ-FAR-00599.mcq-steps": 1
+  }
+}

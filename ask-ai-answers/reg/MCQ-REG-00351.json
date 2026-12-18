@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00351",
+  "hash": "cbb5384fc15e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000: $100,000 of bonus depreciation on the land improvements plus $200,000 of Section 179 expense on the HVAC system. The $50,000 for the land is never depreciable.\n\n**$100,000.** This takes bonus depreciation on the paving, curbs, and fencing but leaves the HVAC system to 39-year depreciation with the building. HVAC on a nonresidential building is excluded from bonus depreciation, but it qualifies for Section 179, and Grizzly elects Section 179 for costs like it.\n\n**$200,000.** This expenses the HVAC system but misses the land improvements. Paving, curbs, and fencing are 15-year property, which qualifies for 100% bonus depreciation because Grizzly signed every contract in 2026.\n\n**$300,000.** This is the answer. Each cost goes to its own class: the land improvements get $100,000 of bonus depreciation, the HVAC system gets $200,000 of Section 179 expense, and the land gets nothing. $100,000 + $200,000 = $300,000.\n\n**$350,000.** This includes the $50,000 for the land under the lot. Land is not depreciable and qualifies for neither bonus depreciation nor Section 179.",
+      "followups": [
+        "Why can't the land improvements be expensed under Section 179?",
+        "What if Grizzly had elected out for 15-year property?",
+        "Would a new elevator qualify for Section 179 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort a mixed set of costs into classes before deciding which first-year deduction, if any, each can take. Bonus depreciation and Section 179 overlap a great deal, but not completely, and this question sits in the gaps.\n\n| Cost | Class | Bonus depreciation | Section 179 |\n|---|---|---|---|\n| Land, $50,000 | Not depreciable | No | No |\n| Paving, curbs, fencing, $100,000 | Land improvements, 15-year | Yes | No |\n| HVAC for the office building, $200,000 | Building component, 39-year | No | Yes |\n\nThe reasons:\n\n- **Land** never wears out, so nothing about it is depreciable.\n- **Land improvements** have a 15-year recovery period, 20 years or less, so they qualify for bonus depreciation, at 100% for property acquired after January 19, 2025. They are not Section 179 property.\n- **HVAC** on a nonresidential building is part of the 39-year building, so bonus depreciation does not reach it. But Section 179 expressly covers HVAC systems, roofs, fire protection and alarm systems, and security systems on nonresidential buildings placed in service after the building itself.\n\nGrizzly takes bonus depreciation on the $100,000 of land improvements and elects Section 179 for the $200,000 HVAC system, with neither Section 179 limit binding: $300,000 in all. See [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility).",
+      "followups": [
+        "How would the paving be depreciated without bonus?",
+        "Would a new roof be treated like the HVAC system?",
+        "What if a Section 179 limit had bound here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00351.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost into its class.** Land: not depreciable. Paving, curbs, and fencing: 15-year land improvements. HVAC on the office building: a 39-year building component.\n2. **Land: $0.** It qualifies for neither bonus depreciation nor Section 179.\n3. **Land improvements: bonus depreciation.** 15-year property qualifies, and with contracts signed in 2026 the rate is 100%: $100,000 × 100% = $100,000.\n4. **HVAC: Section 179.** Bonus depreciation does not cover 39-year property, but Section 179 covers HVAC on a nonresidential building, and Grizzly elects it. Neither limit binds: $200,000.\n5. **Add.** $100,000 + $200,000 = $300,000.\n\nThe answer is $300,000. On the exam, sort before you compute: land, land improvements, building components, and the building itself each follow different rules, and a stem that lists them together is testing whether you keep them apart.",
+      "followups": [
+        "Would fencing bought under a 2024 contract get 100%?",
+        "Do the land improvements count in the 40% test?",
+        "What if the Section 179 business income limit had bound?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00351.mcq-explain-choices": 1,
+    "MCQ-REG-00351.mcq-concept": 1,
+    "MCQ-REG-00351.mcq-steps": 1
+  }
+}

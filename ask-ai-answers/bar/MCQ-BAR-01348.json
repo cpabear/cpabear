@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01348",
+  "hash": "69d3571a21bf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8.0%. Cash flows stated at today's prices are real, so they are discounted at the real rate, and the real rate comes from (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\n**8.0%.** This is the answer: 1.134 ÷ 1.05 = 1.08, so the real rate is 8.0%. Discounting the real savings at 8.0% gives exactly the NPV Grizzly would get by inflating the savings 5% a year and discounting at 13.4%.\n\n**8.4%.** This subtracts inflation from the nominal rate, 13.4% - 5% = 8.4%. That shortcut is only an approximation. The rates compound, so they are linked by multiplying, and only the exact 8.0% makes the real analysis match the nominal one.\n\n**13.4%.** This mixes the two bases: savings at today's prices discounted at a rate that includes expected inflation. The rate charges the project for inflation that the cash flows never credit, so the NPV comes out too low. This is the error the chapter warns against.\n\n**19.1%.** This adds inflation to the nominal rate instead of taking it out: 1.134 × 1.05 = 1.191. The nominal rate already contains inflation; the real rate is what is left after removing it, so it must be lower than 13.4%, not higher.\n\nA one-year check shows why 8.0% works. A $100,000 saving at today's prices becomes $105,000 in Year 1. At the nominal rate, $105,000 ÷ 1.134 = $92,593. At the real rate, $100,000 ÷ 1.08 = $92,593. The tax rate and the six-year life do not change the rate.",
+      "followups": [
+        "What if some cash flows do not rise with inflation?",
+        "How would I inflate the savings for Year 2?",
+        "Does inflation change the depreciation tax savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests consistency between cash flows and the discount rate when prices are rising. In plain English: a required return like 13.4% already includes compensation for the inflation investors expect. If the cash flows are stated at today's prices, they leave inflation out, so the rate must leave it out too.\n\nThe rule: discount nominal cash flows at the nominal rate, or real cash flows at the real rate, where (1 + nominal rate) = (1 + real rate) × (1 + inflation rate). Either pairing gives the same NPV. Mixing them, real cash flows at a nominal rate, understates the NPV, because the rate charges for inflation that the cash flows never receive.\n\nApplied to Grizzly: the savings are estimated at today's prices, so they are real. Grizzly could inflate them by 5% a year and use 13.4%, or keep them as they are and use the real rate: 1.134 ÷ 1.05 - 1 = 8.0%. The simple subtraction, 13.4% - 5% = 8.4%, is close but not exact, so it would not reproduce the nominal answer.\n\nOne caution from the chapter: not every cash flow follows prices. Depreciation tax savings are fixed in dollars by the asset's cost, so they do not rise with inflation. Here the question says the savings all rise with inflation, so a single real rate works.\n\nSee [Inflation: Keep the Cash Flows and the Rate Consistent](/bar/business-analysis-prospective/planning-techniques#inflation-keep-the-cash-flows-and-the-rate-consistent).",
+      "followups": [
+        "How do I convert a real rate back to nominal?",
+        "Why do depreciation tax savings stay fixed in dollars?",
+        "How did the chapter value Bear Co.'s labor saving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the cash flows.** The savings are stated at today's prices, so they are real cash flows.\n2. **Match the rate.** Real cash flows need the real rate, not the 13.4% nominal rate.\n3. **Write the relationship.** (1 + nominal) = (1 + real) × (1 + inflation), so 1 + real = 1.134 ÷ 1.05.\n4. **Compute.** 1.134 ÷ 1.05 = 1.08, so the real rate is 1.08 - 1 = 8.0%.\n5. **Check with one year.** A $100,000 real saving is $105,000 nominal in Year 1: $105,000 ÷ 1.134 = $92,593, and $100,000 ÷ 1.08 = $92,593.\n\nThe rate is 8.0%. On the exam, decide first whether the cash flows are real or nominal, then pick the rate that matches.",
+      "followups": [
+        "What nominal rate matches 8% real and 3% inflation?",
+        "Why is 13.4% minus 5% not exact?",
+        "Would the answer change for a ten-year project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01348.mcq-explain-choices": 1,
+    "MCQ-BAR-01348.mcq-concept": 1,
+    "MCQ-BAR-01348.mcq-steps": 1
+  }
+}

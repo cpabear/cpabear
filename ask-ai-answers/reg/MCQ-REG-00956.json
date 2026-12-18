@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00956",
+  "hash": "e8f7aa8069bf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00956.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no contract was formed, because the price list was not an offer. Advertisements, price lists, and catalogs are generally invitations to negotiate, so the customer who responds makes the offer.\n\n**Formed when Bear mailed its letter.** The mailbox rule makes an acceptance effective when it is dispatched, but it applies only when there is an offer to accept. Cub's price list was an invitation to negotiate, so Bear's letter could not accept it. Bear's letter was itself the offer.\n\n**Formed because the price was definite.** Definiteness is one requirement of an offer, but not the only one. An offer must also show intent to be bound. A price list mailed to every business in town does not show that Cub meant to be bound to everyone who answered, which it could not do with a limited number of crews.\n\n**No contract, because the price list was not an offer.** This is the answer. Cub's price list invited offers. Bear's signed letter was the offer, and Cub's reply that it could not do the job rejected it. With no acceptance, no contract was formed.\n\n**No contract, because Bear's letter added a start date.** This reaches the right result for the wrong reason. It treats the price list as an offer and Bear's letter as a counteroffer under the mirror image rule. Since the price list was never an offer, there was nothing for Bear's letter to counter.\n\nOn the exam, before applying the mailbox rule or the mirror image rule, first ask whether the first communication was an offer at all.",
+      "followups": [
+        "Can an advertisement ever be an offer?",
+        "When does an offer lapse if it states no time?",
+        "Does the UCC treat catalogs differently from the common law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00956.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as an offer. An offer gives the other party the power to create a contract just by accepting, so the law looks for real signs that the offeror meant to be bound.\n\nThe rule: an offer must be made with **intent to be bound** (judged objectively), must be **definite** in its terms, and must be **communicated** to the offeree. Advertisements, price lists, and catalogs are generally **invitations to negotiate**, not offers. A business that sends its prices to many people is asking them to make offers, which it can then accept or reject. Treating a price list as an offer would bind the business to every customer who answered, even more than it could serve.\n\nApplied here: Cub mailed its price list to every business in town. Even though it stated a price per square foot, it did not show intent to be bound to each business that replied. Bear's signed letter accepting \"your price\" was therefore the offer. Cub was free to reject it, and it did, so no contract was formed. Cub's lack of a free crew shows why the rule makes sense: it never promised to clean every office in town.\n\nSee [Offer](/reg/business-law/contracts#offer) for the requirements of an offer and the ways an offer ends.",
+      "followups": [
+        "How does an offer end before it is accepted?",
+        "What is an option contract?",
+        "Does a counteroffer end the original offer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00956.mcq-explain-choices": 1,
+    "MCQ-REG-00956.mcq-concept": 1
+  }
+}

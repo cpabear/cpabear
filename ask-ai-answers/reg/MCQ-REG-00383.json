@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00383",
+  "hash": "31a3f2c054d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,600. A sport utility vehicle rated over 6,000 pounds is not a passenger automobile, so no annual cap applies, but its Section 179 deduction is limited to $32,000. Section 179 comes first, leaving $70,000 - $32,000 = $38,000. Grizzly elected out of bonus depreciation for 5-year property, so MACRS applies next: $38,000 × 20% = $7,600. Total: $32,000 + $7,600 = $39,600.\n\n**$39,600.** This is the answer, with each provision applied in order to the basis the one before it leaves.\n\n**$46,000.** This applies MACRS to the full $70,000 cost, $14,000, on top of the $32,000 Section 179 deduction. Section 179 reduces the basis that MACRS depreciates.\n\n**$47,200.** This applies the full-year 200% declining balance rate of 40% to the remaining $38,000: $38,000 × 40% = $15,200, plus $32,000. The half-year convention allows 20% in the first year.\n\n**$70,000.** This expenses the whole cost under Section 179. A sport utility vehicle over 6,000 pounds is limited to $32,000 of Section 179 expense, whatever the overall Section 179 limits would allow.",
+      "followups": [
+        "What if Grizzly had not elected out of bonus depreciation?",
+        "Would a 5,900-pound SUV face the $32,000 limit?",
+        "What happens to the remaining basis in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Section 179 limit for heavy sport utility vehicles and the order in which first-year deductions apply.\n\nA vehicle rated over 6,000 pounds is not a passenger automobile, so the annual depreciation caps do not apply. A sport utility vehicle over 6,000 pounds has a limit of its own instead, on Section 179 only: $32,000 for 2026. Bonus depreciation and MACRS are not limited by it.\n\nThe provisions then apply in order, each on the basis the one before it leaves:\n\n| Step | Basis | Deduction |\n|---|---:|---:|\n| Section 179, held to the $32,000 SUV limit | $70,000 | $32,000 |\n| Bonus depreciation, elected out for 5-year property | 38,000 | 0 |\n| MACRS, 20% under the half-year convention | 38,000 | 7,600 |\n| Total | | $39,600 |\n\nThe SUV is used 100% for business and is the only addition, and neither the overall Section 179 dollar limit nor the business income limit binds, so the SUV limit is the only one that matters. Had Grizzly not elected out, bonus depreciation would have deducted the remaining $38,000 as well. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Does the $32,000 limit apply to bonus depreciation?",
+        "Which comes first, Section 179 or bonus depreciation?",
+        "What is the SUV's basis at the end of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00383.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the weight.** 6,400 pounds is over 6,000, so no passenger automobile cap applies, but Section 179 on this SUV is limited to $32,000.\n2. **Apply Section 179 first.** Grizzly elects the largest amount allowed, $32,000. Remaining basis: $70,000 - $32,000 = $38,000.\n3. **Apply bonus depreciation next.** Grizzly elected out for 5-year property: $0.\n4. **Apply MACRS last.** The SUV is the only addition, placed in service in April, so the half-year convention applies: $38,000 × 20% = $7,600.\n5. **Add.** $32,000 + $7,600 = $39,600.\n\nThe answer is $39,600. On the exam, keep the heavy-SUV $32,000 limit in its lane: it caps only Section 179, and MACRS or bonus depreciation still applies to the basis that remains.",
+      "followups": [
+        "What if Grizzly had elected only $20,000 of Section 179?",
+        "What if the SUV had gone into service in November?",
+        "Would the overall Section 179 limits ever matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00383.mcq-explain-choices": 1,
+    "MCQ-REG-00383.mcq-concept": 1,
+    "MCQ-REG-00383.mcq-steps": 1
+  }
+}

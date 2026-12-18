@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00516",
+  "hash": "895a03340f01",
+  "answers": [
+    {
+      "id": "MCQ-REG-00516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. Each K-1 item goes where it would go if Wes had earned it directly. The ordinary business income, interest, dividends, and capital gain are all income: $30,000 + $2,000 + $3,000 + $4,000 = $39,000. The charitable contributions are an itemized deduction, and the distributions are not income.\n\n**$30,000.** This counts only the ordinary business income on Schedule E. The separately stated items are income too: the $2,000 of interest and $3,000 of dividends go on Schedule B, and the $4,000 capital gain on Schedule D. Being stated separately changes where an item goes, not whether it is income.\n\n**$38,000.** This subtracts the $1,000 of charitable contributions: $39,000 - $1,000. Contributions pass through as a separately stated item because each owner's deduction depends on his or her own AGI, and they are deductible only on Schedule A, below AGI, if Wes itemizes.\n\n**$39,000.** This is the answer. Every income item on the K-1 reaches AGI on its own schedule. With no other capital gains or losses, the $4,000 long-term gain enters AGI in full.\n\n**$59,000.** This adds the $20,000 of cash distributions: $39,000 + $20,000. A distribution reduces Wes's basis. He is taxed on his share of the partnership's income whether or not it is distributed, so counting the cash too would tax the same income twice.\n\nThe fact that Wes has no other capital gains or losses keeps the $4,000 from being netted against anything on Schedule D.",
+      "followups": [
+        "Is Wes's $30,000 share self-employment income?",
+        "Where would a §1231 gain on the K-1 go?",
+        "How does the $20,000 distribution affect Wes's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how K-1 items reach the owner's AGI. A partnership passes through its ordinary business income as one figure and states other items separately because they can affect owners differently. On the owner's return, each item keeps its character and goes where it would go if the owner had earned it directly.\n\nThe question is which of those places are above AGI:\n\n| Wes's K-1 item | Where it goes | Effect on AGI |\n|---|---|---:|\n| Ordinary business income | Schedule E, Part II | $30,000 |\n| Interest income | Schedule B | 2,000 |\n| Qualified dividends | Schedule B | 3,000 |\n| Net long-term capital gain | Schedule D | 4,000 |\n| Charitable contributions | Schedule A, if itemizing | None; below AGI |\n| Cash distributions | Not reported as income; reduces basis | None |\n| Total | | $39,000 |\n\nCharitable contributions are separately stated because the deduction depends on each owner's own AGI, and they are an itemized deduction taken after AGI, not a reduction of it. Distributions are not income at all: Wes is taxed on his share of the partnership's income whether or not any cash comes out, and the cash reduces his basis.\n\nSo these items raise Wes's AGI by $39,000. See [Where K-1 Items Go on Form 1040](/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040).",
+      "followups": [
+        "Where would a §179 deduction from the K-1 go?",
+        "Where does tax-exempt interest from a K-1 go?",
+        "Where would foreign taxes paid on the K-1 go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00516.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with ordinary business income.** $30,000, on Schedule E. It is in AGI.\n2. **Add the separately stated income items.** Interest of $2,000 and dividends of $3,000 on Schedule B, and the $4,000 long-term capital gain on Schedule D. Wes has no other capital gains or losses, so nothing nets against the gain.\n3. **Check the deductions.** The $1,000 of charitable contributions goes on Schedule A, after AGI, and only if Wes itemizes. It does not reduce AGI.\n4. **Leave out the distributions.** The $20,000 reduces Wes's basis; it is not income.\n5. **Add.** $30,000 + $2,000 + $3,000 + $4,000 = $39,000.\n\nThe answer is $39,000.\n\nOn the exam, go down the K-1 line by line and ask two questions of each item: is it income at all, and if it is a deduction, is it above or below AGI?",
+      "followups": [
+        "What if the K-1 also showed $6,000 of guaranteed payments?",
+        "Which of these K-1 items count as QBI?",
+        "What would change if Wes took the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00516.mcq-explain-choices": 1,
+    "MCQ-REG-00516.mcq-concept": 1,
+    "MCQ-REG-00516.mcq-steps": 1
+  }
+}

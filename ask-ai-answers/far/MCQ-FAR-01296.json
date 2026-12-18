@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01296",
+  "hash": "545d74a64a71",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,500. The gain is book income in Year 1 but taxed only as the cash comes in, so the gain in the uncollected balance is a future taxable amount, which creates a deferred tax liability.\n\n**$10,500.** This is the tax on the gain Panda collected in Year 1. With a 40% gross profit percentage ($200,000 ÷ $500,000), the $125,000 collected carries $50,000 of gain, and $50,000 × 21% = $10,500. That gain is on the Year 1 return, so it is part of current tax, not the deferred balance.\n\n**$31,500.** This is the answer. The $375,000 still to be collected carries $375,000 × 40% = $150,000 of gain that has not yet been taxed, and $150,000 × 21% = $31,500.\n\n**$42,000.** This applies the rate to the whole $200,000 gain, as if none of it had been taxed yet. The $50,000 of gain in the Year 1 collection was taxed in Year 1, so only $150,000 remains to reverse.\n\n**$78,750.** This applies the rate to the $375,000 installment receivable. Most of each collection is the recovery of the land's cost; only 40% of it is gain.\n\n| Item | Amount |\n|---|--:|\n| Gain in the books | $200,000 |\n| Gain taxed in Year 1 ($125,000 × 40%) | (50,000) |\n| Gain not yet taxed | $150,000 |\n| Deferred tax liability at 21% | $31,500 |\n\nPanda's other $800,000 of taxable income affects only current tax.",
+      "followups": [
+        "How does this liability reverse in Years 2 through 4?",
+        "What is Panda's current tax expense for Year 1?",
+        "What if the rate for Year 3 and later were 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a deferred tax liability from an installment sale. When income goes into the books before it goes on the return, the company will pay the tax later. The untaxed amount is a future taxable amount, and its tax is a deferred tax liability.\n\nThe rule: a deferred tax liability equals the taxable temporary difference times the enacted rate expected to apply when it reverses. For an installment sale, the temporary difference is the gain in the books not yet reported for tax: the gross profit percentage times the uncollected balance.\n\nPanda's gain is $200,000 on a $500,000 price, a 40% gross profit percentage. It collected $125,000 in Year 1, so $50,000 of gain went on the Year 1 return. The $375,000 still to come holds $150,000 of gain, which will be taxed at $50,000 a year as Panda collects $125,000 in each of Years 2, 3, and 4. At 21%, the deferred tax liability is $150,000 × 21% = $31,500, and it falls by $10,500 a year as it reverses.\n\nThis works the same way as the depreciation example in [Deferred Tax Liability](/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-liability): the book basis of the receivable exceeds its tax basis, and the gap will be taxed later.",
+      "followups": [
+        "What is Panda's Year 1 deferred tax expense for the sale?",
+        "How would a rate change affect this liability?",
+        "Why does excess tax depreciation also create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01296.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gross profit percentage.** $200,000 ÷ $500,000 = 40%.\n2. **Find the gain taxed in Year 1.** $125,000 collected × 40% = $50,000.\n3. **Find the gain not yet taxed.** $200,000 - $50,000 = $150,000, the same as the $375,000 uncollected × 40%.\n4. **Apply the enacted rate.** $150,000 × 21% = $31,500.\n5. **Classify it.** The gain will raise taxable income as it is collected, so the tax on it is a deferred tax liability.\n\nThe deferred tax liability is $31,500. On the exam, apply the rate to the untaxed gain, never to the receivable itself.",
+      "followups": [
+        "How much of the liability reverses in Year 2?",
+        "What is Panda's Year 1 deferred tax expense?",
+        "How is the liability shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01296.mcq-explain-choices": 1,
+    "MCQ-FAR-01296.mcq-concept": 1,
+    "MCQ-FAR-01296.mcq-steps": 1
+  }
+}

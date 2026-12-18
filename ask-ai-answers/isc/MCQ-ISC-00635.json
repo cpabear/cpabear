@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00635",
+  "hash": "728b6e9f9a0e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consider whether Grizzly actually performs the CUEC. Bear Co.'s controls achieve the control objectives only together with the CUECs, so the unmodified opinion assumes that employers like Grizzly perform them.\n\n**Rely on the report without further work, since the CUEC is disclosed.** Disclosure tells user entities and their auditors what they are expected to do. It is not evidence that Grizzly does it. If Grizzly never tells Bear Co. when a portal user leaves, that former employee may still be able to reach the payroll portal, and Bear Co.'s controls would not stop it.\n\n**Ask Bear Co.'s service auditor to test the CUEC at Grizzly.** CUECs operate at user entities, outside the scope of Bear Co.'s examination, so the service auditor does not test them. Checking what Grizzly does is the job of Grizzly's own auditor.\n\n**Obtain Bear Co.'s written representation that Grizzly performs it.** Bear Co. cannot speak for what Grizzly does. The CUEC is Grizzly's responsibility, and Bear Co.'s management can represent only about its own description, assertion, and controls.\n\n**Consider whether Grizzly actually performs the CUEC.** This is the answer. A user auditor relying on a SOC report must consider whether its client performs the CUECs. Grizzly's auditor plans to rely on Bear Co.'s controls to reduce control risk over payroll, so it needs to know whether Grizzly notifies Bear Co. promptly when an authorized portal user leaves. If Grizzly does not, Bear Co.'s controls do not by themselves achieve the related control objective for Grizzly, and the gap is Grizzly's.\n\nThe unmodified opinion does not change this. It is clean on the condition that user entities perform the CUECs, so for Grizzly it is only as good as Grizzly's own performance.",
+      "followups": [
+        "What if Grizzly never notifies Bear Co. about departures?",
+        "Would a Type 1 report support reducing control risk?",
+        "Why must the report's period overlap Grizzly's fiscal year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a CUEC means for the user auditor.\n\nThe idea: a SOC 1® report covers one half of a shared arrangement. Bear Co.'s controls work on the assumption that each employer does certain things itself. The report can speak for Bear Co.'s half, but only the employer, and its auditor, can account for the other half.\n\nThe rule: complementary user entity controls are controls that the service organization's management assumed, in designing its system, that user entities would perform, and that are necessary together with the service organization's controls to achieve the objectives. They are:\n\n- identified by the service organization's management and listed in the description;\n- not tested by the service auditor, because they operate at user entities;\n- the responsibility of each user entity; and\n- relevant to the user auditor, who must consider whether its client performs them before relying on the report.\n\nApplied to Grizzly: Bear Co.'s report lists a CUEC that each employer notifies Bear Co. promptly when an employee authorized to use the client portal leaves. Without that notice, Bear Co. has no way of knowing to remove the access, so its access controls protect Grizzly's payroll only if Grizzly does its part. The unmodified opinion assumes that it does. Grizzly's auditor, planning to rely on Bear Co.'s controls to reduce control risk over payroll, therefore considers whether Grizzly actually performs the CUEC, for example by checking that departing portal users were reported to Bear Co. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "followups": [
+        "Who is responsible if a former Grizzly employee misuses the portal?",
+        "What other CUECs might a payroll processor list?",
+        "Does the service auditor ever evaluate CUECs at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00635.mcq-explain-choices": 1,
+    "MCQ-ISC-00635.mcq-concept": 1,
+    "MCQ-ISC-00635.mcq-remember": 1
+  }
+}

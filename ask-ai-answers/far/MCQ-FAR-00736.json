@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00736",
+  "hash": "e65b52427b3e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00736.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The endowment and its unappropriated return are donor-restricted, so the whole $110,000 decline, including the $50,000 by which the fund is now underwater, is reported in net assets with donor restrictions.\n\n**$0.** This is the answer. The decline is $1,060,000 - $950,000 = $110,000. It first wipes out the $60,000 Year 1 gain, which stayed with donor restrictions because it was never appropriated, and then takes the fund $50,000 below the $1,000,000 gift. All of it reduces net assets with donor restrictions.\n\n**$50,000.** This charges the underwater amount, $1,000,000 - $950,000, to net assets without donor restrictions. That was the FASB's former rule. Under the current rule, losses on an underwater endowment reduce net assets with donor restrictions, and the endowment stays in that class even though it is underwater.\n\n**$60,000.** This treats the unappropriated Year 1 gain as without donor restrictions and reverses it there. Return on a donor-restricted endowment stays with donor restrictions until it is appropriated for spending, and none of it was.\n\n**$110,000.** This charges the whole decline to net assets without donor restrictions. The endowment and its return are donor-restricted, so the loss stays in that class.\n\nBruin also discloses the fund's fair value of $950,000, the original gift of $1,000,000, the $50,000 deficiency, and its policy on spending from underwater endowments.",
+      "followups": [
+        "What happens if the fund recovers in Year 3?",
+        "When does endowment return become without donor restrictions?",
+        "Does the underwater fund move to a different class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00736.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP reports losses on a donor-restricted endowment, including one that falls underwater.\n\nAn endowment is underwater when its fair value falls below the original gift or the amount the donor or law requires the NFP to maintain. Two rules decide where the losses go:\n\n1. **Return on a donor-restricted endowment stays with donor restrictions until it is appropriated for spending.** Bruin's $60,000 Year 1 gain was never appropriated, so it sat in net assets with donor restrictions at the end of Year 1.\n2. **Losses on an underwater endowment reduce net assets with donor restrictions.** The endowment stays in that class even when it is underwater. Under the FASB's former rule, the underwater amount was charged to net assets without donor restrictions; that rule is gone.\n\n| | Amount |\n|---|---:|\n| Fair value, December 31, Year 1 | $1,060,000 |\n| Fair value, end of Year 2 | 950,000 |\n| Decline in Year 2 | $110,000 |\n| Absorbs the unappropriated Year 1 gain | 60,000 |\n| Takes the fund underwater | 50,000 |\n\nAll $110,000 is reported in net assets with donor restrictions, and none in net assets without donor restrictions. Bruin discloses the fund's fair value ($950,000), the original gift ($1,000,000), the deficiency ($50,000), and its policy on spending from underwater endowments. See [Underwater Endowments](/far/specialized-reporting/not-for-profit-accounting#underwater-endowments).",
+      "followups": [
+        "What did the FASB's former rule require for underwater endowments?",
+        "What if Bruin had appropriated the $60,000 gain?",
+        "How is a loss on a quasi-endowment reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00736.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the Year 2 decline.** $1,060,000 - $950,000 = $110,000.\n2. **Find where the Year 1 gain sat.** The $60,000 gain was not appropriated for spending, so it stayed in net assets with donor restrictions.\n3. **Split the decline.** The first $60,000 eliminates that gain; the remaining $110,000 - $60,000 = $50,000 puts the fund below its $1,000,000 original gift.\n4. **Classify each piece.** The reversal of the restricted gain reduces net assets with donor restrictions. The $50,000 underwater amount also reduces net assets with donor restrictions under the current rule.\n5. **Answer.** The decrease in net assets without donor restrictions is $0.\n\nOn the exam, an underwater endowment does not touch net assets without donor restrictions. The $50,000 is the deficiency Bruin discloses, not a charge to that class.",
+      "followups": [
+        "What if the fair value fell only to $1,020,000?",
+        "What journal entry records the $110,000 decline?",
+        "What does Bruin disclose about the underwater fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00736.mcq-explain-choices": 1,
+    "MCQ-FAR-00736.mcq-concept": 1,
+    "MCQ-FAR-00736.mcq-steps": 1
+  }
+}

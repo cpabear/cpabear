@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01156",
+  "hash": "c29bde59d7cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000; $1,950,000. The general fund's pension expenditures are the contributions paid plus the increase in matured, unpaid contributions. Government-wide pension expense is built from the actuary's components, with only one-fourth of the experience loss.\n\n**$1,800,000; $1,950,000.** This records only the contributions paid in cash. The $200,000 was due on December 31, Year 2, so it had matured by year-end: it is a liability of the general fund and an expenditure of Year 2, even though it was paid in January.\n\n**$2,000,000; $1,950,000.** This is the answer. Fund: $1,800,000 + $200,000 = $2,000,000. Government-wide: $1,500,000 + $2,400,000 - $2,000,000 - $400,000 + $50,000 + ($1,600,000 ÷ 4) = $1,950,000.\n\n**$2,000,000; $2,000,000.** This treats the required contributions as pension expense. Government-wide, contributions reduce the net pension liability; they are not a component of pension expense, which is built from service cost, interest, and the other items the actuary reports.\n\n**$2,000,000; $3,150,000.** This recognizes the whole $1,600,000 experience loss in Year 2: $1,950,000 + $1,200,000. Experience differences are recognized over the average remaining service lives of all employees, here four years, so only $400,000 is expense in Year 2, and $1,200,000 is a deferred outflow of resources.\n\nProjected and actual earnings are equal, so there is no earnings difference to defer.",
+      "followups": [
+        "What liability does the general fund report at year-end?",
+        "How do contributions change the net pension liability?",
+        "What if the $200,000 had been due in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the gap between what a governmental fund reports for pensions and what the government-wide statements report.\n\n**Governmental funds** measure current financial resources. A pension obligation is a fund liability only when it has matured, such as contributions due to the plan but unpaid at year-end. Pension **expenditures** equal the amounts paid plus the change in matured, unpaid amounts.\n\n**Government-wide**, pension **expense** measures the cost of benefits earned, built from the actuary's components: service cost, interest, benefit changes, less projected earnings and employee contributions, plus administrative expense, plus the current share of deferred items. Employer contributions are not part of it.\n\n| | General fund | Government-wide |\n|---|---|---|\n| Measures | Contributions paid plus the change in matured, unpaid amounts | Actuarial cost of the year |\n| Year 2 | $1,800,000 + $200,000 = $2,000,000 | $1,950,000 |\n\nThe general fund's entry for the year:\n\n```journal\nDr. Expenditures (Pension)[xp] 2,000,000\nCr. Cash[a] 1,800,000\nCr. Pension Contributions Payable[l] 200,000\n```\n\nGovernment-wide, the expense is $1,500,000 + $2,400,000 - $2,000,000 - $400,000 + $50,000 + $400,000 = $1,950,000, and the other $1,200,000 of the experience loss waits as a deferred outflow. See [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "followups": [
+        "What would the expense be if earnings fell short?",
+        "What if the county had paid the full $2,000,000 in Year 2?",
+        "How does the experience loss affect the net pension liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01156.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General fund: contributions paid.** $1,800,000.\n2. **General fund: change in matured, unpaid amounts.** $0 at the start of the year, $200,000 due and unpaid at the end: +$200,000. Expenditures: $1,800,000 + $200,000 = $2,000,000.\n3. **Government-wide: immediate components.** Service cost $1,500,000 + interest $2,400,000 = $3,900,000.\n4. **Subtract the offsets.** Projected earnings $2,000,000 and employee contributions $400,000: $3,900,000 - $2,400,000 = $1,500,000.\n5. **Add administrative expense.** $1,500,000 + $50,000 = $1,550,000.\n6. **Add one-fourth of the experience loss.** $1,600,000 ÷ 4 = $400,000: $1,550,000 + $400,000 = $1,950,000.\n\nThe answer is $2,000,000; $1,950,000.\n\nOn the exam, employer contributions belong to the fund figure and never to pension expense. Keep them in the first half of a \"respectively\" answer.",
+      "followups": [
+        "What deferred outflow does Polar report at year-end?",
+        "How would a change of benefit terms affect Year 2 expense?",
+        "How does the general fund treat the January payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01156.mcq-explain-choices": 1,
+    "MCQ-BAR-01156.mcq-concept": 1,
+    "MCQ-BAR-01156.mcq-steps": 1
+  }
+}

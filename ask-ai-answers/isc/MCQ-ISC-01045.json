@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01045",
+  "hash": "9a4343ef77ea",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an always-on VPN required through mobile device management. Grizzly cannot secure a hotel's network, so the protection has to travel with the laptop.\n\n**An always-on VPN required through mobile device management.** This is the answer. A VPN encrypts traffic from the device to the company whatever network carries it. If an auditor's laptop joins an evil twin, everything it sends is encrypted before it leaves the laptop, and the attacker captures only scrambled traffic. Mobile device management can require the VPN on company devices, so it does not depend on each auditor remembering to turn it on.\n\n**Joining only hotel networks that require a password.** A Wi-Fi password does not stop an evil twin when the attacker knows it, and a hotel's password is printed in every room. The attacker sets up the twin with the same name and the same password.\n\n**Certificate-based authentication (802.1X) for Grizzly's office Wi-Fi.** Enterprise authentication with certificates is the chapter's answer to a twin of the company's own network, because each device checks the network's certificate before connecting. Grizzly controls that certificate; it has no say over the hotel's network.\n\n**Wireless intrusion detection at Grizzly's headquarters.** This spots an access point broadcasting the company's network name where no company equipment should be. It watches Grizzly's own premises and cannot see an access point in a hotel.\n\nThe disk encryption in the facts protects data on a lost laptop, not traffic over the air. Settings that stop laptops from joining open networks automatically would add another layer, but the VPN is what protects the traffic once a laptop has joined.",
+      "followups": [
+        "How does 802.1X stop an evil twin at the office?",
+        "Why do devices join an evil twin automatically?",
+        "What can an attacker do from a man-in-the-middle position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests evil twin access points and which controls work on a network the company does not run.\n\nThe idea: in an evil twin attack, the attacker sets up a wireless access point that broadcasts the same network name as a legitimate one. Phones and laptops often join a familiar name automatically, and a stronger signal can draw them away from the real access point. Once a device connects, all its traffic passes through the attacker's equipment, a man-in-the-middle position.\n\nThe rule: a Wi-Fi password does not stop an evil twin when the attacker knows it, as with a hotel's posted password, because the twin uses the same password. The controls protect the traffic and the choice of network. An always-on VPN, which mobile device management can require on company devices, encrypts traffic from the device to the company whatever network carries it, and settings can stop devices from joining open networks automatically. For the company's own Wi-Fi, enterprise authentication with certificates (802.1X) and wireless intrusion detection add protection the company controls.\n\nApplied to Grizzly: the auditors work from hotels where anyone staying there knows the Wi-Fi password, so an attacker can build a convincing twin. Grizzly cannot add certificates or intrusion detection to a hotel's network. What it can control is the laptop, and an always-on VPN means that even a laptop that joins the twin sends only encrypted traffic, as in the chapter's airport example.\n\nSee [Evil Twin Access Points](/isc/security/threats-and-attacks#evil-twin-access-points).",
+      "followups": [
+        "What does wireless intrusion detection look for?",
+        "Why doesn't a shared office password stop an evil twin?",
+        "What is a man-in-the-middle attack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01045.mcq-explain-choices": 1,
+    "MCQ-ISC-01045.mcq-concept": 1
+  }
+}

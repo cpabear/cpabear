@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00195",
+  "hash": "6ae406af49c4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 48. Grizzly counts its 42 full-time employees plus 12 × 60 ÷ 120 = 6 full-time equivalents. Its independent contractors are not employees, so they do not count.\n\n**42.** This counts only the full-time employees. The hours of part-time employees are converted into full-time equivalents and added, so the 12 part-time employees add 6.\n\n**48.** This is the answer. Each month of 2025, the part-time employees worked 12 × 60 = 720 hours, and 720 ÷ 120 = 6 full-time equivalents. Add the 42 full-time employees for 48. The count was the same every month, so the average is 48. That is below 50, so Grizzly is not an applicable large employer for 2026.\n\n**54.** This counts each part-time employee as a full-time employee: 42 + 12 = 54. Part-time hours are pooled and divided by 120, so 12 employees working 60 hours each make only 6 equivalents.\n\n**56.** This adds the 8 contractors to the correct 48. Only employees count toward applicable large employer status. The contractors work on Grizzly's projects using their own equipment and methods, so under the common law control test Grizzly controls only the result, and they are not employees.\n\nThe contractors' 160 hours a month are there to distract. At 130 hours or more, an employee would count as full time, but hours never turn a contractor into an employee.",
+      "followups": [
+        "What if the contractors were really misclassified employees?",
+        "What if each part-time employee worked 100 hours?",
+        "Does Grizzly risk a §4980H payment for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: how to count employees for applicable large employer (ALE) status, and who counts as an employee in the first place.\n\nALE status for a year depends on the prior year's workforce. Each month, count full-time employees (at least 130 hours of service) and add full-time equivalents: the total hours of all other employees, counting no more than 120 hours for any one, divided by 120. If the 12-month average is 50 or more, the employer is an ALE.\n\nOnly employees enter that count, and whether a worker is an employee depends on the common law control test: does the business have the right to control what work is done and how? Grizzly's contractors use their own equipment and methods, so Grizzly controls only the result, and they are independent contractors.\n\n| Worker group in 2025 | Employees? | Counted as |\n|---|---|---|\n| 42 full-time employees | Yes | 42 |\n| 12 part-time employees at 60 hours | Yes | 720 ÷ 120 = 6 |\n| 8 contractors at about 160 hours | No | 0 |\n| Total | | 48 |\n\nWith 48, below 50, Grizzly is not an ALE for 2026, so the employer mandate does not apply to it that year. See [Counting Full-Time Equivalents](/reg/business-law/government-regulation-of-business#counting-full-time-equivalents).",
+      "followups": [
+        "Would two more full-time hires in 2025 change the result?",
+        "Can Grizzly still claim the small business health care credit?",
+        "Why does the count use 2025 rather than 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the prior year.** ALE status for 2026 depends on Grizzly's workforce in 2025.\n2. **Decide who is an employee.** The 8 contractors use their own equipment and methods, so under the control test they are independent contractors. Leave them out entirely, whatever their hours.\n3. **Count full-time employees each month.** 42.\n4. **Total the part-time hours each month.** 12 × 60 = 720 hours. No one is over the 120-hour limit per employee.\n5. **Convert to full-time equivalents.** 720 ÷ 120 = 6.\n6. **Add.** 42 + 6 = 48 each month, so the 12-month average is 48.\n7. **Compare with 50.** 48 is below 50, so Grizzly is not an ALE for 2026.\n\nThe answer is 48.\n\nOn the exam, sort the workers before you count them. Contractors drop out first, then part-time hours are pooled, and only then do you add.",
+      "followups": [
+        "What if four part-time employees worked 140 hours?",
+        "What if Grizzly's numbers varied month to month?",
+        "Would an ALE have to offer the part-timers coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00195.mcq-explain-choices": 1,
+    "MCQ-REG-00195.mcq-concept": 1,
+    "MCQ-REG-00195.mcq-steps": 1
+  }
+}

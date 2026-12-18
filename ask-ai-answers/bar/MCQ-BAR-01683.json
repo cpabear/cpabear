@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01683",
+  "hash": "a5c10b869ca1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,130,000. Unassigned fund balance in the general fund is what is left of total fund balance after the nonspendable, restricted, committed, and assigned amounts.\n\n**$1,130,000.** This is the answer. Total fund balance is $2,570,000 of assets - $710,000 of liabilities - $210,000 of deferred inflows = $1,650,000. Subtract nonspendable inventories and prepaid rent, $120,000, and the committed $400,000: $1,650,000 - $120,000 - $400,000 = $1,130,000.\n\n**$1,250,000.** This leaves the $90,000 of inventories and $30,000 of prepaid rent in unassigned. Items not in spendable form are nonspendable fund balance, just as the chapter's worked example classifies its inventories.\n\n**$1,340,000.** This treats the $210,000 of unavailable property taxes as fund balance. A deferred inflow of resources sits between liabilities and fund balance on the balance sheet, so it reduces fund balance: the taxes are not yet available to spend.\n\n**$1,530,000.** This leaves the $400,000 committed by the board's ordinance in unassigned. Formal action of the highest decision-making authority commits fund balance, and only the same kind of action can remove the constraint.\n\n| Balance sheet | Amount |\n|---|--:|\n| Total assets | $2,570,000 |\n| Total liabilities | (710,000) |\n| Deferred inflows | (210,000) |\n| Total fund balance | $1,650,000 |\n| Nonspendable | (120,000) |\n| Committed | (400,000) |\n| Unassigned | $1,130,000 |",
+      "followups": [
+        "How would the capital projects fund report the amount it owes?",
+        "What if the finance director had set aside $100,000 for software?",
+        "Why is unearned revenue a liability, not a deferred inflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second step of the chapter's worked example: building a general fund balance sheet from account balances and classifying its fund balance.\n\nThe idea: once the operating statement has updated fund balance, the balance sheet shows what the fund owns, what it owes, what is deferred, and how the rest is constrained. Fund balance is whatever makes the two sides equal, and its classifications must add up to it.\n\nThe rule:\n\n- Assets + Deferred Outflows of Resources = Liabilities + Deferred Inflows of Resources + Fund Balances.\n- Unearned revenue is a liability; unavailable property taxes are a deferred inflow of resources.\n- Fund balance is classified as nonspendable (inventories, prepaid items), restricted, committed (formal action of the highest decision-making authority), assigned, and unassigned, the residual that only the general fund reports as a positive amount.\n\nApplied to Grizzly County:\n\n- Assets: $1,800,000 + $500,000 + $150,000 + $90,000 + $30,000 = $2,570,000.\n- Liabilities: $640,000 + $70,000 = $710,000. Deferred inflows: $210,000.\n- Total fund balance: $2,570,000 - $710,000 - $210,000 = $1,650,000.\n- Nonspendable: $90,000 + $30,000 = $120,000. Committed: $400,000.\n- Unassigned: $1,650,000 - $120,000 - $400,000 = $1,130,000.\n\nThe chapter's version is [Step 2: Balance Sheet](/bar/governmental-financial-statements/governmental-funds-financial-statements#step-2-balance-sheet), which classifies inventories as nonspendable and the rest as unassigned.",
+      "followups": [
+        "How does the operating statement update fund balance?",
+        "What closing entry moves the year's activity into fund balance?",
+        "When would part of this balance be restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01683.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the assets.** $1,800,000 + $500,000 + $150,000 + $90,000 + $30,000 = $2,570,000.\n2. **Total the liabilities.** $640,000 + $70,000 = $710,000.\n3. **Find total fund balance.** $2,570,000 - $710,000 - $210,000 of deferred inflows = $1,650,000.\n4. **Take out nonspendable amounts.** Inventories and prepaid rent: $90,000 + $30,000 = $120,000.\n5. **Take out committed amounts.** $400,000 committed by ordinance.\n6. **Compute unassigned.** $1,650,000 - $120,000 - $400,000 = $1,130,000.\n\nUnassigned fund balance is $1,130,000. On the exam, find total fund balance first, then peel off each class from most to least constrained.",
+      "followups": [
+        "What is total fund balance here?",
+        "How would an assigned amount change unassigned fund balance?",
+        "Is the amount due from the capital projects fund spendable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01683.mcq-explain-choices": 1,
+    "MCQ-BAR-01683.mcq-concept": 1,
+    "MCQ-BAR-01683.mcq-steps": 1
+  }
+}

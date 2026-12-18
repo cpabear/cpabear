@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00282",
+  "hash": "b3c3d35e8113",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Check each covenant and take the lower limit. The debt-to-equity covenant allows debt of 1.2 × $5,000,000 = $6,000,000, or $2,000,000 more. The coverage covenant allows $2,500,000 more. The debt-to-equity covenant binds first.\n\n**$500,000.** This is the total interest the coverage covenant allows, $1,500,000 ÷ 3.0, not an amount of borrowing. Grizzly already pays $300,000 of that interest, which leaves room for $200,000 more.\n\n**$2,000,000.** This is the answer. Borrowing leaves equity at $5,000,000, so debt may reach $6,000,000. After borrowing $2,000,000, debt-to-equity is exactly 1.2, and times interest earned is $1,500,000 ÷ ($300,000 + $160,000) = $1,500,000 ÷ $460,000 = 3.26, still above 3.0.\n\n**$2,500,000.** This applies only the coverage covenant: $200,000 of added interest ÷ 8% = $2,500,000. Borrowing that much would push debt-to-equity to $6,500,000 ÷ $5,000,000 = 1.3, above the 1.2 limit.\n\n**$6,000,000.** This is the total debt the debt-to-equity covenant allows. Grizzly already owes $4,000,000, so only $2,000,000 more is available.\n\nThe fact that the equipment adds no earnings until the following year matters: it keeps EBIT at $1,500,000 for the coverage test.",
+      "followups": [
+        "What if the equipment added EBIT right away?",
+        "What happens if Grizzly breaches a covenant anyway?",
+        "Could Grizzly raise more by also issuing stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how loan covenants limit a capital structure decision.\n\nLenders protect themselves with financial covenants, ratio thresholds the borrower must maintain. New borrowing moves those ratios, so before it borrows, a company works out how much each covenant allows and takes the smallest amount. Breaking a covenant is a technical default, even if every payment is made on time, and the lender may then accelerate the loan, charge a penalty rate, or freeze credit lines.\n\nThe method: solve each covenant for the added debt it allows, holding everything else as the facts say.\n\n| Covenant | Limit | Room today | New debt allowed |\n|---|---|---|---|\n| Debt-to-equity no higher than 1.2 | Debt up to 1.2 × $5,000,000 = $6,000,000 | $6,000,000 - $4,000,000 = $2,000,000 of debt | $2,000,000 |\n| Times interest earned of at least 3.0 | Interest up to $1,500,000 ÷ 3.0 = $500,000 | $500,000 - $300,000 = $200,000 of interest | $200,000 ÷ 8% = $2,500,000 |\n\nTwo facts hold the inputs still: borrowing does not change equity, and the equipment adds no EBIT until next year. The lower limit, $2,000,000, binds. At that amount, debt-to-equity is exactly 1.2 and times interest earned is $1,500,000 ÷ $460,000 = 3.26. If Grizzly needed more, it could finance the rest with equity or ask the lender to amend the covenant before borrowing. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "followups": [
+        "How do affirmative and negative covenants differ?",
+        "Why doesn't borrowing change equity?",
+        "How does a covenant breach affect debt classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Debt-to-equity limit.** Equity stays at $5,000,000, so debt may reach 1.2 × $5,000,000 = $6,000,000. Room: $6,000,000 - $4,000,000 = $2,000,000.\n2. **Times interest earned limit.** EBIT stays at $1,500,000, so interest may reach $1,500,000 ÷ 3.0 = $500,000. Room: $500,000 - $300,000 = $200,000 of interest, which supports $200,000 ÷ 8% = $2,500,000 of new debt.\n3. **Take the lower.** $2,000,000 is less than $2,500,000, so the debt-to-equity covenant binds.\n4. **Check both at $2,000,000.** Debt-to-equity: $6,000,000 ÷ $5,000,000 = 1.2. Interest: $300,000 + $2,000,000 × 8% = $460,000, and $1,500,000 ÷ $460,000 = 3.26.\n\nThe answer is $2,000,000.\n\nOn the exam, solve each covenant separately for the added debt, then take the smaller amount. Turn an interest limit into a borrowing limit by dividing by the interest rate.",
+      "followups": [
+        "What if the debt-to-equity limit were 1.4?",
+        "What if Grizzly could borrow at 10% instead?",
+        "How would a stock issue change the debt-to-equity limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00282.mcq-explain-choices": 1,
+    "MCQ-BAR-00282.mcq-concept": 1,
+    "MCQ-BAR-00282.mcq-steps": 1
+  }
+}

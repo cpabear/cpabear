@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00110",
+  "hash": "ed5be8c6890f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is documentation, testing, and formal approval after the fact. An actively exploited critical vulnerability can justify the emergency change process, which shortens what happens before deployment. It does not remove the rest of the process: the change still has to be documented, tested, and formally approved within a set period, with a review of whether it was a genuine emergency.\n\n**No further steps, since emergency changes are exempt from review.** Emergency status shortens the process but does not remove it. An emergency route with no follow-up would be a back door around the controls, and a sound policy is designed to stop \"emergency\" from becoming one.\n\n**Removal of the patch until it completes the normal testing cycle.** Removing the patch would reopen a vulnerability that attackers are exploiting right now. The remaining testing is done after the fact, with the patch left in place.\n\n**Documentation, testing, and formal approval after the fact.** This is the answer. The on-call manager's phone approval and the brief test let Bear act within hours. The policy then requires the change to be documented, tested more fully, and formally approved within a set period, such as the next business day, and reviewed to confirm that it really was an emergency. Here it plainly was, but the review still has to happen and be recorded.\n\n**Written certification from the vendor that the patch is safe.** A vendor's assurance is not one of Bear's change controls. It does not replace Bear's own documentation, testing, and approval of a change to Bear's production servers.\n\nThe next-morning scan is a distractor. It is the validation step of patch management: it confirms the patch installed on every server, which is good, but it does not replace the after-the-fact approval and review.",
+      "followups": [
+        "Who may approve an emergency change by phone?",
+        "How should production access be granted during an emergency?",
+        "What would make the auditor doubt an emergency was genuine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how emergency changes fit into change management, here for a security patch.\n\nThe idea in plain English: some changes cannot wait. When attackers are exploiting a flaw, a week of normal testing and approval could be a week of breaches. A sound policy lets the organization act fast, but it keeps the controls by moving them: the full documentation, testing, and approval come after the change instead of before.\n\nThe rule: patch management normally runs from monitoring and prioritizing through testing, scheduling, deploying, validating, and documenting. A critical vulnerability that attackers are already exploiting may justify the emergency change process, which shortens testing. Even then, every emergency change must be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.\n\n| Step | Normal change | Emergency change |\n|---|---|---|\n| Approval | Before deployment | By phone before; formal approval after |\n| Testing | Full, before deployment | Brief before; completed after |\n| Documentation | Throughout | Completed after |\n| Review of whether it was an emergency | Not needed | Required |\n\nApplied to Bear Co., the on-call manager approved by phone, IT deployed after a brief test, and the next-morning scan confirmed installation. That covers deployment and validation. What a sound policy still requires is the after-the-fact column: documentation, testing, formal approval, and review. The patch stays in place while that is done. See [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
+      "followups": [
+        "What is a break-glass account used for?",
+        "How would an auditor test emergency changes for the year?",
+        "Why is a high share of emergency changes a warning sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00110.mcq-explain-choices": 1,
+    "MCQ-ISC-00110.mcq-concept": 1,
+    "MCQ-ISC-00110.mcq-remember": 1
+  }
+}

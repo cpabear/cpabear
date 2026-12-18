@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00225",
+  "hash": "1b465ff7cc8b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $60,000. Blake's shares do not count toward control, so Alex fails the 80% test and is taxed on his whole gain, and Blake has ordinary income for his services either way.\n\n**$0; $0.** This treats the whole formation as tax-free. Stock received for services is ordinary income in every case, and here Alex also fails the control test.\n\n**$0; $60,000.** This gets Blake right but counts his 30 shares toward control, so Alex looks like part of a group owning 100%. Stock issued for services does not count. Alex, the only transferor of property, owns 70 of 100 shares, short of 80%.\n\n**$80,000; $0.** This taxes Alex but treats Blake's stock as a tax-free part of the formation. Services are not property, so §351 never covers Blake. He has ordinary income equal to the stock's $60,000 FMV.\n\n**$80,000; $60,000.** This is the answer. With only 70%, Alex falls outside §351 and recognizes his realized gain, $140,000 - $60,000 = $80,000, taking a $140,000 basis in his stock. Blake has $60,000 of ordinary income for his services.",
+      "followups": [
+        "What if Blake had received only 15 shares?",
+        "How is Alex's stock basis figured without §351?",
+        "Is Blake's income ordinary even when §351 applies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the control requirement of §351 and how services fit into it.\n\nThe idea: §351 lets people who move property into a corporation they control change the form of their investment without tax. Services are not property, so someone who contributes only services is outside that shelter, and his shares do not help anyone else meet the control test.\n\nThe rules:\n\n- **Control** means the transferors of property own at least 80% of the voting power and 80% of each other class of stock immediately afterward.\n- **Stock received for services** is ordinary income equal to its FMV, and it does not count toward control.\n- If the property transferors fall short of 80%, §351 does not apply to anyone, and they recognize their entire realized gains or losses.\n\n| Person | Contributes | Shares | Counts toward control? | Result |\n|---|---|---:|---|---|\n| Alex | Land (basis $60,000, FMV $140,000) | 70 | Yes | $80,000 gain |\n| Blake | Services worth $60,000 | 30 | No | $60,000 ordinary income |\n\nAlex is the only transferor of property and ends with 70%, so the exchange is fully taxable to him: $140,000 - $60,000 = $80,000. Blake's income does not depend on §351 at all. That is why the answer is $80,000; $60,000. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "followups": [
+        "Why don't services count as property?",
+        "How could Blake's shares count toward control?",
+        "Does the control test change for an existing corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00225.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transferors of property.** Alex transfers land. Blake contributes only services, which are not property, so he is not a transferor.\n2. **Test control.** Only Alex's shares count: 70 of 100, or 70%. That is below 80%, so §351 does not apply.\n3. **Compute Alex's gain.** Realized gain: $140,000 FMV of stock received - $60,000 basis = $80,000. Without §351, all of it is recognized.\n4. **Compute Blake's income.** Stock received for services is ordinary income equal to its FMV: $60,000.\n5. **Answer in the order asked.** Alex's gain, then Blake's income: $80,000; $60,000.\n\nAnswer: $80,000; $60,000.\n\nOn the exam, check the services shareholder's percentage first. If it is more than 20%, the property transferors cannot reach 80% on their own.",
+      "followups": [
+        "What if Blake had contributed equipment instead of services?",
+        "What if Alex had received 85 of 100 shares?",
+        "What if Blake held exactly 20% of the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00225.mcq-explain-choices": 1,
+    "MCQ-TCP-00225.mcq-concept": 1,
+    "MCQ-TCP-00225.mcq-steps": 1
+  }
+}

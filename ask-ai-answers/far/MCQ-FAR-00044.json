@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00044",
+  "hash": "b94fc4ef8001",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $143,000: accrual revenue of $441,000 less accrual expenses of $298,000.\n\n**$130,000.** This is cash-basis income: $420,000 - $290,000. The accrual basis adjusts both revenue and expenses for the changes in the related balances.\n\n**$137,000.** This leaves out the $6,000 decrease in unearned revenue: ($420,000 + $15,000) - $298,000. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue, so the decrease is added.\n\n**$143,000.** This is the answer. Revenue is $420,000 + $15,000 increase in receivables + $6,000 decrease in unearned revenue = $441,000. Expenses are $290,000 + $8,000 increase in accrued expenses = $298,000. Net income is $441,000 - $298,000 = $143,000.\n\n**$159,000.** This subtracts the $8,000 increase in accrued expenses: $441,000 - ($290,000 - $8,000). Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.\n\nThe $50,000 of dividends is there to distract. Dividends are a distribution to owners, not an expense, so they never reduce net income.",
+      "followups": [
+        "What if accounts receivable had decreased instead?",
+        "Where do the dividends appear in the statements?",
+        "Why isn't cash-basis income acceptable under GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting a whole income statement from the cash basis to the accrual basis.\n\nUnder the accrual basis, revenue is recognized when a performance obligation is satisfied and expenses when incurred, whenever the cash moves. Each balance sheet account in the question marks a gap between the two:\n\n| Balance | Change | Effect |\n|---|---|---|\n| Accounts receivable | Up $15,000 | Revenue earned but not collected: add to revenue |\n| Unearned revenue | Down $6,000 | Cash from Year 1 earned in Year 2: add to revenue |\n| Accrued expenses payable | Up $8,000 | Costs incurred but not paid: add to expense |\n\nSo:\n\n- Revenue = $420,000 + $15,000 + $6,000 = $441,000\n- Expenses = $290,000 + $8,000 = $298,000\n- Net income = $441,000 - $298,000 = $143,000\n\nThe dividends are not part of the conversion. A dividend is a distribution to owners, a decrease in equity that is not an expense, so it never enters net income on either basis. See [Accrual Basis vs. Cash Basis](/far/introduction-and-conceptual-framework/conceptual-framework#accrual-basis-vs-cash-basis).",
+      "followups": [
+        "How would prepaid expenses change the expense side?",
+        "What does a decrease in accrued expenses mean?",
+        "Is cash collected in advance ever revenue right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Revenue: start with cash collected.** $420,000.\n2. **Add the increase in receivables.** $45,000 - $30,000 = $15,000 earned but not yet collected: $420,000 + $15,000 = $435,000.\n3. **Add the decrease in unearned revenue.** $10,000 - $4,000 = $6,000 collected in Year 1 and earned in Year 2: $435,000 + $6,000 = $441,000.\n4. **Expenses: start with cash paid for operating expenses.** $290,000. Leave out the $50,000 of dividends, which are a distribution to owners.\n5. **Add the increase in accrued expenses.** $20,000 - $12,000 = $8,000 incurred but not yet paid: $290,000 + $8,000 = $298,000.\n6. **Compute net income.** $441,000 - $298,000 = $143,000.\n7. **Check from cash-basis income.** $420,000 - $290,000 = $130,000, then $130,000 + $15,000 + $6,000 - $8,000 = $143,000.\n\nOn the exam, scan the cash payments for transactions with owners, such as dividends, before converting. They never enter net income.",
+      "followups": [
+        "What if prepaid expenses had increased by $5,000?",
+        "What if unearned revenue had risen instead of fallen?",
+        "Does the order of the adjustments matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00044.mcq-explain-choices": 1,
+    "MCQ-FAR-00044.mcq-concept": 1,
+    "MCQ-FAR-00044.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00163",
+  "hash": "63ea60e31c0e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `SELECT ReceiptNo FROM Receipts GROUP BY ReceiptNo HAVING COUNT(*) > 1`. Grouping by the intended key puts the rows that share a receipt number together, and `HAVING` keeps only the groups with more than one row: the duplicated numbers.\n\n**`SELECT DISTINCT ReceiptNo ... ORDER BY ReceiptNo`.** `DISTINCT` lists each receipt number once, so a number that appears on three rows looks exactly like one that appears on one. The query hides the very problem it was meant to find.\n\n**`SELECT ReceiptNo ... GROUP BY ReceiptNo HAVING COUNT(*) > 1`.** This is the answer. `GROUP BY ReceiptNo` forms one group for each number, `COUNT(*)` counts the rows in each group, and `HAVING COUNT(*) > 1` keeps the groups with two or more. The result lists every receipt number that appears on more than one row, which is the list the auditor asked for.\n\n**`SELECT ReceiptNo, COUNT(*) ... WHERE COUNT(*) > 1 GROUP BY ReceiptNo`.** `WHERE` filters individual rows before they are grouped, when no counts exist yet, so the database returns an error. A test on a count belongs in `HAVING`.\n\n**`SELECT COUNT(DISTINCT ReceiptNo), COUNT(*) FROM Receipts`.** A difference between the two counts shows that something is wrong, but the query lists no receipt numbers. And the difference can also come from NULL receipt numbers, which `COUNT(DISTINCT)` ignores, so it does not even prove there are duplicates.\n\nEntity integrity has a second half, which this query does not cover: every row must have a key value. A separate query, `WHERE ReceiptNo IS NULL`, finds rows with no number at all. Once the data is corrected, declaring ReceiptNo the primary key stops new duplicates.",
+      "followups": [
+        "Why do duplicate receipt numbers risk double payments?",
+        "How would the query also show each number's count?",
+        "Would declaring a primary key now fix old duplicates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests entity integrity, and how to test it in the data when the schema does not enforce it.\n\nEntity integrity means every table has a primary key, and no key value is NULL or duplicated, so every record can be identified without ambiguity. When the key is declared, the database refuses a second row with the same value. Polar's Receipts table declares no key, so nothing has stopped duplicates, and the auditor has to test the data instead.\n\nThe test for duplicates is a grouped query:\n\n```sql\nSELECT ReceiptNo\nFROM Receipts\nGROUP BY ReceiptNo\nHAVING COUNT(*) > 1;\n```\n\n`GROUP BY` puts the rows that share a number into one group, and `HAVING` keeps only the groups with more than one row. The other half of entity integrity, a missing key, takes its own query: `WHERE ReceiptNo IS NULL`.\n\n| Query | What it shows |\n|---|---|\n| `SELECT DISTINCT ReceiptNo` | Each number once; duplicates disappear |\n| `WHERE COUNT(*) > 1` | An error: no counts exist before grouping |\n| `COUNT(DISTINCT ReceiptNo), COUNT(*)` | That something may be wrong, but no numbers |\n| `GROUP BY ... HAVING COUNT(*) > 1` | Every duplicated number |\n\nThe finding matters because receipts are matched to purchase orders and vendor invoices by number. A shared number can attach a receipt to the wrong order, and a receipt entered twice can support two payments for goods received once. So the query that produces the list is the `GROUP BY` with `HAVING COUNT(*) > 1`. See [Entity Integrity](/isc/data-management/relational-databases#entity-integrity).",
+      "followups": [
+        "What does the database say when it refuses a duplicate key?",
+        "How would the auditor see all rows for a duplicated number?",
+        "Why can't a primary key value be NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00163.mcq-explain-choices": 1,
+    "MCQ-ISC-00163.mcq-concept": 1,
+    "MCQ-ISC-00163.mcq-remember": 1
+  }
+}

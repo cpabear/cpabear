@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00209",
+  "hash": "c4b9596985fa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $560,000; $47. The machine adds two fixed costs, the maintenance contract and depreciation, and it lowers variable cost, which raises the contribution margin.\n\n**$460,000; $47.** This adds the $60,000 contract but leaves out depreciation because it is not a cash cost: $400,000 + $60,000 = $460,000. Depreciation of $500,000 ÷ 5 = $100,000 a year is still a fixed cost of owning the machine, and breakeven and operating income must cover it.\n\n**$560,000; $23.** The fixed costs are right, but this subtracts the $12 saving from the old margin: $35 - $12 = $23. The saving lowers variable cost from $55 to $43, so it adds to the contribution margin: $90 - $43 = $47.\n\n**$560,000; $47.** This is the answer. Fixed costs are $400,000 + $60,000 + $100,000 = $560,000, and the contribution margin is $90 - ($55 - $12) = $47.\n\n**$960,000; $47.** This charges the machine's whole $500,000 cost to one year: $400,000 + $60,000 + $500,000. Straight-line depreciation spreads the cost over the five-year life at $100,000 a year.\n\nThe 25% tax rate is there to distract. Fixed costs and contribution margin are pretax amounts, so the rate changes neither one.",
+      "followups": [
+        "What is Sun Bear's breakeven before and after the machine?",
+        "Why does depreciation count here but not in cash flows?",
+        "How does the machine change Sun Bear's operating leverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade at the heart of automation: a machine swaps variable cost for fixed cost.\n\nIn plain English, the machine does work on each unit that used to cost more, so each unit is cheaper to make. But Sun Bear now pays for the machine every year, whether it makes one unit or twenty thousand, so fixed costs rise.\n\nThe rule, as the chapter's Bear Co. case shows, is that the new fixed costs are the old fixed costs plus every new annual fixed charge, including straight-line depreciation on the machine, and the new contribution margin is the price less the reduced variable cost. Depreciation uses no cash, but for breakeven and operating income it is a fixed cost like any other.\n\n| Item | Without the machine | With the machine |\n|---|---:|---:|\n| Variable cost per unit | $55 | $43 |\n| Contribution margin per unit | $35 | $47 |\n| Fixed costs | $400,000 | $560,000 |\n\nThe fixed costs with the machine are $400,000 + $60,000 for the contract + $500,000 ÷ 5 of depreciation = $560,000, which is why the answer is $560,000; $47. The trade raises breakeven from about 11,429 units ($400,000 ÷ $35) to about 11,915 ($560,000 ÷ $47), just as Bear Co.'s automated line raises its fixed costs from $360,000 to $570,000 while lifting each cooler's margin by $30. See [The Running Case: Bear Co. Considers Automation](/bar/business-analysis-prospective/planning-techniques#the-running-case-bear-co-considers-automation).",
+      "followups": [
+        "Why does breakeven rise even though the margin improves?",
+        "At what volume would the machine start earning more?",
+        "Does the tax rate ever matter in breakeven analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the depreciation.** $500,000 ÷ 5 years = $100,000 a year, straight-line with no salvage value.\n2. **Add the new fixed costs.** $400,000 + $60,000 maintenance contract + $100,000 depreciation = $560,000.\n3. **Find the new variable cost.** $55 - $12 = $43 a unit.\n4. **Find the new contribution margin.** $90 - $43 = $47 a unit, up from $90 - $55 = $35.\n5. **Set aside the tax rate.** Fixed costs and contribution margin are measured before tax, so the 25% rate does not enter.\n6. **Answer in the order asked.** Fixed costs first, then contribution margin: $560,000; $47.\n\nOn the exam, a saving in variable cost per unit raises the contribution margin; it never comes out of it. And depreciation is a fixed cost in CVP even though it uses no cash.",
+      "followups": [
+        "What if the machine had a $50,000 salvage value?",
+        "What would Sun Bear's cash breakeven be with the machine?",
+        "How much does the machine raise Sun Bear's breakeven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00209.mcq-explain-choices": 1,
+    "MCQ-BAR-00209.mcq-concept": 1,
+    "MCQ-BAR-00209.mcq-steps": 1
+  }
+}

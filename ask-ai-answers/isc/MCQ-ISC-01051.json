@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01051",
+  "hash": "5b6a5e36a5bb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Ending the rule set by denying anything not explicitly allowed.\" Whatever the type of firewall, a sound rule set ends by denying by default, so traffic no one approved is blocked even before anyone knows it is dangerous.\n\n**Adding a rule that blocks the new tool's port.** This fixes the one gap the team has found, but it keeps the rule set's design: block what is known to be bad, allow the rest. The next tool on an unlisted port gets through the same way. The mistake is treating the symptom rather than the default.\n\n**Reviewing the rules every month.** More frequent reviews add blocking rules sooner, but each review can block only threats the team has already identified. Between reviews, and for anything the team misses, the last rule still lets traffic through.\n\n**Ending the rule set by denying anything not explicitly allowed.** This turns the rule set from a denylist into an allowlist. Polar writes rules for the traffic its business needs, and the final rule blocks everything else. The new tool's traffic is blocked because nothing permits it, and so is the next tool's. This is the same default-deny idea as application allowlisting.\n\n**Replacing it with a stateful inspection firewall.** A next-generation firewall is stateful inspection plus awareness of applications and users, so this would be a step down, not a fix. A firewall of any type follows its rules, and a stateful firewall whose last rule allows everything passes the tool's traffic too. The mistake is blaming the type of firewall for a weakness in its rules.",
+      "followups": [
+        "How does a denylist differ from an allowlist?",
+        "What does a next-generation firewall add to stateful inspection?",
+        "Why can't a network firewall stop SQL injection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A firewall is only as good as its rules. This question tests the principle that sets the default: a sound rule set ends by denying anything not explicitly allowed.\n\nIn plain English, there are two ways to write the rules. One lists what is dangerous and blocks it, letting everything else through. The other lists what the business needs and allows it, blocking everything else. The first works like a denylist and the second like an allowlist. A denylist can stop only threats someone has already identified; an allowlist stops unknown threats too, because anything not on the list is blocked by default.\n\nThe rule: whatever the type of firewall, whether packet-filtering, stateful inspection, application-level, next-generation, or web application, a sound rule set ends by denying anything not explicitly allowed. It is the same default-deny idea as allowlisting software, IP addresses, or email senders.\n\nApplied to Polar: its 40 rules each block something known to be dangerous, and its last rule allows the rest. That is a denylist, and the new remote-access tool slipped through because no rule named its port. Blocking that port, or reviewing more often, keeps the same design and waits for the next tool. Changing the default so the rule set ends by denying everything not allowed fixes the design. The type of firewall was never the problem; a next-generation firewall follows its rules like any other.\n\nThe chapter's section on [Firewall Types](/isc/security/mitigation#firewall-types) compares the types and states the default-deny rule.",
+      "followups": [
+        "Which firewall type admits replies but refuses unsolicited traffic?",
+        "What does an application-level proxy firewall examine?",
+        "Why is allowlisting stronger against new malware?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01051.mcq-explain-choices": 1,
+    "MCQ-ISC-01051.mcq-concept": 1
+  }
+}

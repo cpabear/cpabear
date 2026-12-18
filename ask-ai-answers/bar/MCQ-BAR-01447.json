@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01447",
+  "hash": "8b91c93c862e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reject it, since the rate omits late fees and lost supplier goodwill.\" Stretching lowers the formula's rate, but the formula prices only the lost discount, not the real costs of paying late.\n\n**Accept it, since the formula's rate includes the costs of paying late.** The formula includes only the discount given up and the days of credit it buys. It leaves out late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher prices in future quotes, and a weaker credit record.\n\n**Accept it, since paying late lengthens DPO like negotiating longer terms.** Both lengthen DPO, but only one is legitimate. Negotiating longer terms changes the agreement; paying after the due date breaks it, which brings the costs above and raises ethical questions about honoring agreed terms.\n\n**Reject it, since the 9.31% rate overstates the cost.** Rejecting is right, but the reason is wrong. The 9.31% is computed correctly: 2 ÷ 98 × 365 ÷ (90 - 10) = 9.31%. If anything, it understates the cost of stretching.\n\n**Reject it, since the rate omits late fees and lost goodwill.** This is the answer. Paying on day 90 lowers the formula's rate because the same 2% buys 80 days instead of 20. But 9.31% is already above the 9% line before counting what the formula leaves out, so stretching loses on cost alone and loses further once those costs are added.\n\nSun Bear's best course is to borrow on its line and pay on day 10, and to negotiate longer terms if it wants a longer DPO.",
+      "followups": [
+        "What does skipping the discount cost at day 30?",
+        "What are the hidden costs of paying late?",
+        "Where does stretching rank among financing sources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests stretching payables, which means paying after the due date. The trade discount formula makes stretching look cheaper, because the same discount buys more days of credit, but the formula leaves out most of what paying late costs.\n\nThe formula's rate for stretching is d ÷ (1 - d) × 365 ÷ (day paid - D). For 2/10, net 30 paid on day 90, that is 0.02 ÷ 0.98 × 365 ÷ 80 = 9.31%. The real costs the formula ignores are late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher prices in future quotes, and a weaker trade credit record that raises the cost of other credit. Stretching that becomes policy also raises ethical questions about honoring agreed terms. Lengthening DPO by negotiating longer terms is legitimate; paying late is not a strategy.\n\nFor Sun Bear, the treasurer's comparison is incomplete: 9.31% already exceeds the 9% line, and the costs the formula leaves out push stretching's true cost higher still. Sun Bear should borrow on its line and pay on day 10, since skipping the discount and paying on day 30 costs 37.24% a year.\n\nSee [Stretching Payables](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#stretching-payables).",
+      "followups": [
+        "Why does stretching lower the formula's rate?",
+        "What is the compounded cost of skipping 2/10, net 30?",
+        "How is DPO lengthened legitimately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01447.mcq-explain-choices": 1,
+    "MCQ-BAR-01447.mcq-concept": 1
+  }
+}

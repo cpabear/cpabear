@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01462",
+  "hash": "05ccde2234d0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to look for other controls over the same risk and evaluate their design. Once a control is found deficient, the auditor stops counting on it and turns to whatever else might address the risk, and to substantive work.\n\n**Test the operating effectiveness of the match.** A control that is not effectively designed is neither relied on nor tested. Even operating perfectly, the match compares the invoice with a receiving record that the buyer could fake, so it cannot meet its objective. Testing how often it operated would show nothing useful.\n\n**Look for other controls over the same risk.** This is the answer. Another control may address the risk that Polar pays for goods it never received, such as a count of deliveries at the dock by someone outside purchasing, or a review of the receipts that buyers record. The auditor evaluates the design and implementation of any it finds.\n\n**Move substantive tests to an interim date and reduce samples.** This runs the wrong way. A deficiency calls for more persuasive substantive procedures, at or near year-end, over larger samples or whole populations, aimed at the points where the process breaks.\n\n**Communicate only if it proves to be a material weakness.** Significant deficiencies, not only material weaknesses, are communicated in writing to those charged with governance. The auditor evaluates severity, alone and in combination with other deficiencies affecting the same assertions, before deciding what to communicate.\n\nThe auditor also considers fraud: a buyer who can both order from a vendor and record a receipt has the opportunity to have Polar pay for goods that never arrived.",
+      "followups": [
+        "What sets control risk when a control is deficient?",
+        "How does a deficiency in operation differ from design?",
+        "How is a deficiency's severity evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's response when a control fails the design or implementation test.\n\nThe idea: a deficient control cannot be counted on, so the auditor plans as if it were not there. It then looks for anything else that might cover the risk, does more and better substantive work where the process breaks, thinks about whether the gap invites fraud, and decides how serious the deficiency is and whom to tell.\n\nThe rule: whether the deficiency is in design or in operation, the auditor:\n\n1. Does not rely on or test the control, so control risk for the affected assertions is at the maximum.\n2. Looks for other controls that address the same risk and evaluates their design and implementation.\n3. Changes the nature, timing, and extent of substantive procedures: more persuasive, at or near year-end, over larger samples or whole populations.\n4. Considers fraud.\n5. Evaluates severity, alone and in combination, and communicates significant deficiencies and material weaknesses in writing to those charged with governance.\n\nApplied to Polar: the three-way match relies on receiving records that the buyers who place orders can create. A buyer could order from a vendor and record a receipt for goods that never arrived, and the match would pass the invoice. The auditor does not test the match. It looks for another control over the occurrence of purchases, plans stronger substantive work near year-end, considers the fraud opportunity, and evaluates the deficiency's severity.\n\nSee [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
+      "followups": [
+        "What if this were an integrated audit of an issuer?",
+        "Can a control fixed before year-end be relied on?",
+        "How are deficiencies communicated to those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01462.mcq-explain-choices": 1,
+    "MCQ-AUD-01462.mcq-concept": 1
+  }
+}

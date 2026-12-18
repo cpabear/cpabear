@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01469",
+  "hash": "693850e1a7dd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the auditor of Ursa's financial statements. A SOC 1 report is a restricted-use report on controls relevant to user entities' financial reporting, and its intended users are the service organization's management, its user entities, and their auditors.\n\n**A bank deciding whether to lend.** A lender to the processor is outside the restricted group. It plays no part in a user entity's financial reporting and is not one of the parties the report is for. The mistake is assuming that anyone with a business interest in the processor may use the report.\n\n**Investors on the processor's website.** This describes a general-use report, which is a SOC 3 report. A SOC 3 report covers the Trust Services Criteria in a short form that can be posted for anyone. A SOC 1 report is restricted and is not meant for the public.\n\n**The auditor of Ursa's financial statements.** This is the answer. Ursa is a user entity, and its auditor is a user auditor, the party a SOC 1 report is built for. The auditor uses the report to understand the processor's controls and, because this is a Type 2 report, as possible evidence that they operated.\n\n**A regulator reviewing data security.** Data security is a SOC 2 subject. SOC 2 reports address security, availability, processing integrity, confidentiality, or privacy against the Trust Services Criteria and go to specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators. A SOC 1 report is not addressed to them.\n\n| Report | Subject | Intended users |\n|---|---|---|\n| SOC 1 | Controls relevant to user entities' financial reporting | Service organization management, user entities, user auditors |\n| SOC 2 | Trust Services Criteria | Specified parties with knowledge of the system |\n| SOC 3 | Trust Services Criteria, short form | Anyone |",
+      "followups": [
+        "Which Trust Services category does every SOC 2 report cover?",
+        "Can Ursa's auditor use a SOC 2 report instead?",
+        "Which standards govern SOC 1 and SOC 2 reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three types of SOC reports and who each is for. In plain English: a SOC 1 report is built for financial statement audits, so it goes to the people involved in those audits. SOC 2 and SOC 3 reports answer broader questions about a system for other audiences.\n\n**The rule.** A SOC 1 report, issued under AT-C 320, covers controls at the service organization relevant to user entities' internal control over financial reporting. Its use is restricted to management of the service organization, user entities, and user auditors. A SOC 2 report, under AT-C 205, covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, evaluated against the AICPA Trust Services Criteria, and goes to specified parties with sufficient knowledge of the system. A SOC 3 report covers the same criteria in a short general-use report, which can be posted on a website.\n\n**Applied here.** The processor's report is a SOC 1 report, so its intended users are the processor's management, its customers such as Ursa, and their auditors. Ursa's auditor is a user auditor and so is an intended user. A lender to the processor is not. Public investors would need a SOC 3 report, and a regulator interested in data security fits a SOC 2 report. The number of customers the processor has makes no difference to who may use the report.\n\nSee [Types of SOC Reports](/aud/internal-control/soc-reports#types-of-soc-reports).",
+      "followups": [
+        "Why can't a SOC 2 report replace a SOC 1 report?",
+        "What is a control objective in a SOC 1 report?",
+        "When would a provider choose a SOC 3 report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01469.mcq-explain-choices": 1,
+    "MCQ-AUD-01469.mcq-concept": 1
+  }
+}

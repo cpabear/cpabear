@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01012",
+  "hash": "10228bd29856",
+  "answers": [
+    {
+      "id": "MCQ-REG-01012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,500. Polar's admission in court makes the oral contract enforceable up to the 500 lamps it admitted, and the 200 lamps Kodiak paid for are part of those 500.\n\n**$0.** This treats the contract as wholly unenforceable because nothing is in writing. A contract for $500 or more does need a signed writing, but the SWAP exceptions can make an oral contract enforceable, and two of them apply here.\n\n**$5,000.** This uses only the performance exception: payment made and accepted for 200 lamps, 200 × $25 = $5,000. It overlooks the admission exception, which reaches further.\n\n**$12,500.** This is the answer. Polar admitted in its pleading that it agreed to sell 500 lamps, so the contract is enforceable up to that quantity: 500 × $25 = $12,500.\n\n**$20,000.** This enforces all 800 lamps Kodiak claims, 800 × $25. The admission exception reaches only the quantity admitted, and nothing but Kodiak's word supports the other 300.\n\n| Exception | Quantity enforceable |\n|---|---|\n| Payment made and accepted | 200 lamps |\n| Admission in court | 500 lamps |\n| Largest enforceable quantity | 500 lamps |",
+      "followups": [
+        "What if Polar had admitted the deal in its testimony instead?",
+        "Would a note signed only by Kodiak help Kodiak?",
+        "What if Kodiak had received and accepted 300 lamps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Statute of Frauds for sales of goods and two of its exceptions.\n\n**The idea.** A large sale should rest on more than one party's word. The Statute of Frauds asks for written proof, but it gives way when other reliable evidence shows that a deal was made, and then only as far as that evidence goes.\n\n**The rule.** A contract for the sale of goods for $500 or more is enforceable only if a writing signed by the party against whom enforcement is sought shows that a contract was made, and only up to the quantity the writing states. The SWAP exceptions make an oral contract enforceable:\n\n- **S**pecially manufactured goods\n- **W**ritten confirmation between merchants\n- **A**dmission in court, up to the quantity admitted\n- **P**erformance: goods received and accepted, or paid for with the payment accepted, but only for that quantity\n\n**Applied here.** The $20,000 deal is oral, and Polar signed nothing. Kodiak's accepted payment covers 200 lamps. Polar's pleading admits a contract for 500 lamps, so the contract is enforceable up to 500, which includes the 200 paid for. The largest enforceable amount is 500 × $25 = $12,500.\n\nSee [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "followups": [
+        "How does the written confirmation exception work between merchants?",
+        "Does the writing need to state the price?",
+        "When do specially manufactured goods escape the Statute of Frauds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01012.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the Statute of Frauds applies.** 800 × $25 = $20,000, which is $500 or more, so the contract needs a writing signed by Polar, the party being sued. There is none.\n2. **Look for exceptions.** Two apply: payment made and accepted, and an admission in court.\n3. **Measure the payment exception.** Kodiak paid $5,000 for 200 lamps, and Polar accepted it: 200 lamps are enforceable.\n4. **Measure the admission exception.** Polar's pleading admits a contract for 500 lamps: enforceable up to 500 lamps.\n5. **Take the larger quantity, without adding.** The 200 paid-for lamps are part of the 500 admitted, so the enforceable quantity is 500, not 700.\n6. **Price it.** 500 × $25 = $12,500.\n\nThe answer is $12,500. On the exam, measure each exception by its own quantity, and remember that no exception reaches beyond what it proves.",
+      "followups": [
+        "What if Polar had denied any contract in its pleading?",
+        "Can the payment exception cover lamps not yet paid for?",
+        "Does the Statute of Frauds apply to a $450 sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01012.mcq-explain-choices": 1,
+    "MCQ-REG-01012.mcq-concept": 1,
+    "MCQ-REG-01012.mcq-steps": 1
+  }
+}

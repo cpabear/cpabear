@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00746",
+  "hash": "cb661e330364",
+  "answers": [
+    {
+      "id": "MCQ-REG-00746.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $310,000. Grizzly is far above the small business threshold, so §163(j) limits its interest deduction to its business interest income plus 30% of adjusted taxable income (ATI). ATI is $710,000 - $10,000 + $300,000 = $1,000,000, so the limit is $10,000 + (30% × $1,000,000) = $310,000.\n\n**$220,000.** This computes ATI without adding back depreciation: $710,000 - $10,000 = $700,000, and $10,000 + (30% × $700,000) = $220,000. That was the rule for 2022 through 2024. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion.\n\n**$310,000.** This is the answer. ATI removes business interest income and adds back the depreciation: $1,000,000. The limit is the $10,000 of business interest income plus $300,000, and the other $400,000 - $310,000 = $90,000 of interest carries forward indefinitely.\n\n**$313,000.** This leaves the $10,000 of business interest income in ATI ($1,010,000) and then adds it again to the limit: $10,000 + (30% × $1,010,000) = $313,000. Business interest income enters the limit only once, as its own term, so it comes out of ATI.\n\n**$400,000.** This deducts all the interest, as if Grizzly were exempt. The small business exemption applies only when average annual gross receipts are at or below the threshold, and Grizzly's $90 million is well above $32 million.",
+      "followups": [
+        "What happens to the $90,000 of disallowed interest next year?",
+        "Would an NOL deduction be added back to ATI too?",
+        "What if Grizzly's average gross receipts were $30 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00746.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the business interest expense limitation of §163(j).\n\nThe idea is to cap how much interest a business can deduct relative to its earnings. The cap is measured against adjusted taxable income (ATI), which is roughly EBITDA: earnings before interest, taxes, depreciation, and amortization.\n\nThe rule:\n\n$$\\text{Deductible business interest} = \\text{Business interest income} + 30\\% \\times \\text{ATI}$$\n\nATI is taxable income computed without business interest expense and business interest income, without NOL deductions, and, for tax years beginning after 2024, without depreciation, amortization, and depletion. Interest disallowed in one year carries forward indefinitely. Corporations that meet the small business gross receipts test are exempt.\n\nGrizzly's ATI:\n\n| Step | Amount |\n|---|---:|\n| Taxable income before business interest expense | $710,000 |\n| Less: business interest income | (10,000) |\n| Add back: depreciation | 300,000 |\n| ATI | $1,000,000 |\n\nGrizzly's $90 million of average receipts is well above the $32 million threshold, so the limit applies. It may deduct $10,000 + (30% × $1,000,000) = $310,000 of its $400,000 of interest, and the other $90,000 carries forward. See [Business interest expense limitation](/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation).",
+      "followups": [
+        "Why is depreciation added back to ATI?",
+        "Does disallowed interest ever expire?",
+        "How does business interest income raise the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00746.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the exemption.** Average gross receipts of $90 million are above the $32 million threshold, so the §163(j) limit applies.\n2. **Start from taxable income before business interest expense.** $710,000.\n3. **Take out business interest income.** $710,000 - $10,000 = $700,000. It enters the limit separately.\n4. **Add back depreciation.** For 2026, ATI is computed before depreciation: $700,000 + $300,000 = $1,000,000.\n5. **Compute the limit.** $10,000 + (30% × $1,000,000) = $10,000 + $300,000 = $310,000.\n6. **Compare with the interest expense.** Grizzly has $400,000, so it deducts $310,000 and carries forward $400,000 - $310,000 = $90,000, with no time limit.\n\nOn the exam, check the year when a question asks about ATI. For 2022 through 2024, depreciation was not added back, and a choice built on that rule is a common distractor.",
+      "followups": [
+        "What if Grizzly had $50,000 of business interest income?",
+        "What if depreciation had been $500,000?",
+        "What if Grizzly had a $100,000 interest carryforward from 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00746.mcq-explain-choices": 1,
+    "MCQ-REG-00746.mcq-concept": 1,
+    "MCQ-REG-00746.mcq-steps": 1
+  }
+}

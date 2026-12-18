@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00843",
+  "hash": "e85b420562d8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $20,000. Jamie is a shareholder who uses the cash method, so Bear cannot deduct her bonus until she includes it in income, in 2027. Removing the $20,000 from the 2026 return raises ordinary business income by $20,000, and because the bonus is not deducted anywhere on the 2026 return, Schedule K, line 18, rises by $20,000 too.\n\n**$0; $0.** This accepts both accruals. Jamie owns only 10%, but for an S corporation every shareholder is a related person, however small the interest, so her bonus is deductible only when she includes it in income.\n\n**$12,000; $12,000.** This defers the supervisor's bonus instead of Jamie's. A bonus to an employee who owns no stock is deductible when accrued if it is paid within 2½ months after year end, and the supervisor was paid January 20, 2027. The $12,000 stays deducted for 2026.\n\n**$20,000; $0.** This treats the correction as a move between page 1 and Schedule K, which would leave line 18 unchanged. Jamie's bonus is not moved anywhere on the 2026 return; it is not deductible for 2026 at all, so line 18 rises with ordinary business income.\n\n**$20,000; $20,000.** This is the answer. On Schedule M-1, the $20,000 shows as an expense recorded on the books but not deducted on the return.\n\nJamie's being an officer does not matter here. What matters is that she owns stock, any amount of it.",
+      "followups": [
+        "When does Bear deduct Jamie's bonus?",
+        "What if Jamie used the accrual method?",
+        "Would the answer differ if Bear were a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things together: the related party rule for amounts an S corporation owes its shareholders at year end, and how a timing correction affects Schedule K, line 18.\n\n**The deduction rule.** An accrual-method business normally deducts an expense when incurred. But under §267(a)(2), it cannot deduct an amount owed to a related person who uses the cash method until the payee includes it in income. For an S corporation, §267(e) treats every shareholder as related, however small the interest. A bonus to an employee who owns no stock is deductible when accrued if paid within 2½ months after year end.\n\n| Bonus | Payee related? | Paid by March 15, 2027? | 2026 deduction |\n|---|---|---|---:|\n| Jamie, 10% shareholder | Yes | Not relevant | $0 |\n| Supervisor, no stock | No | Yes, January 20 | $12,000 |\n\n**The line 18 effect.** Most corrections in this chapter move an item from page 1 to Schedule K, which changes ordinary business income but not line 18, because line 18 includes both. This one is different: the bonus leaves the 2026 return entirely. So ordinary business income and line 18 both rise by $20,000, and Schedule M-1 shows the bonus as an expense recorded on the books but not on the return.\n\nThat is why the answer is $20,000; $20,000 rather than $20,000; $0. See [Amounts owed to owners at year end](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
+      "followups": [
+        "Which other corrections change both totals at once?",
+        "How does a reviewer spot accruals owed to owners?",
+        "Would a partnership's guaranteed payment be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00843.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test Jamie's bonus.** Jamie owns stock, so she is related, whatever her percentage. She uses the cash method and was paid in 2027, so Bear deducts the $20,000 in 2027, not 2026.\n2. **Test the supervisor's bonus.** The supervisor owns no stock, so the related party rule does not apply. Paid January 20, 2027, within 2½ months after year end, so the $12,000 stays deducted for 2026.\n3. **Find the change in ordinary business income.** Removing Jamie's bonus: +$20,000.\n4. **Find the change in line 18.** The bonus is not moved to Schedule K; it leaves the 2026 return altogether. Line 18 starts from ordinary business income, so it also rises: +$20,000.\n5. **Answer in the order asked.** $20,000; $20,000.\n\nOn the exam, ask whether a correction moves an item within the return or takes it out of the year. Only the second changes Schedule K, line 18.",
+      "followups": [
+        "What if the supervisor had been paid on April 1, 2027?",
+        "What if Jamie's bonus had been paid December 31, 2026?",
+        "Does this correction change Bear's 2026 AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00843.mcq-explain-choices": 1,
+    "MCQ-REG-00843.mcq-concept": 1,
+    "MCQ-REG-00843.mcq-steps": 1
+  }
+}

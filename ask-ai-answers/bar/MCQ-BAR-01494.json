@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01494",
+  "hash": "a4e34ff0a165",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $482,000. Each kind of variable consideration is estimated with the method that better predicts it: the most likely amount for an outcome that either happens or does not, and the expected value for a range of outcomes across many similar contracts.\n\n**$472,000.** This uses the expected value for both: $50,000 × 80% = $40,000 for the bonus, plus $32,000 for the savings fee. The bonus will be either $50,000 or nothing, so $40,000 is an amount Kodiak can never actually receive. For a two-outcome bonus, the most likely amount is the better predictor.\n\n**$480,000.** This swaps the methods: the bonus at its expected value of $40,000 and the savings fee at its most likely amount of $40,000, the 45% outcome. Each uncertainty gets the wrong method.\n\n**$482,000.** This is the answer: $400,000 + $50,000 + $32,000. The bonus is taken at its most likely amount because finishing on time is 80% likely, and the savings fee at its expected value: $0 × 15% + $20,000 × 25% + $40,000 × 45% + $60,000 × 15% = $0 + $5,000 + $18,000 + $9,000 = $32,000.\n\n**$490,000.** This uses the most likely amount for both: $50,000 plus $40,000. The savings fee has four possible outcomes, and Kodiak has many similar contracts, which is exactly when the expected value predicts better than any single outcome.\n\n| Component | Outcomes | Method | Amount |\n|---|---|---|---:|\n| Fixed fee | One | None needed | $400,000 |\n| Bonus | Two | Most likely amount | $50,000 |\n| Savings fee | Four, many similar contracts | Expected value | $32,000 |\n| Transaction price | | | $482,000 |",
+      "followups": [
+        "What if Kodiak had little experience with similar contracts?",
+        "How would the constraint change the savings fee estimate?",
+        "How does Kodiak update these estimates each period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to estimate variable consideration. The idea: when part of the price depends on future events, the seller puts its best estimate of that part into the transaction price, and the right estimate depends on the shape of the uncertainty.\n\nThe rule: the entity uses whichever of two methods better predicts the amount it will receive.\n\n- **Expected value**, the probability-weighted sum of the possible amounts, fits when there are many possible outcomes, often across many similar contracts.\n- **Most likely amount**, the single most likely outcome, fits when there are only two possible outcomes, such as a bonus that is earned or not.\n\nThe choice is made for each uncertainty, so one contract can use both methods. The estimate then passes through the constraint, which here limits neither amount.\n\nKodiak's contract has two uncertainties. The bonus is binary: Kodiak gets $50,000 or nothing, and getting it is 80% likely, so the most likely amount is $50,000. The savings fee has four outcomes and a history of similar contracts behind it, so the expected value fits: $0 + $5,000 + $18,000 + $9,000 = $32,000. The transaction price is $400,000 + $50,000 + $32,000 = $482,000.\n\nSee [Estimating Variable Consideration](/bar/technical-accounting-assets-and-revenue/revenue-recognition#estimating-variable-consideration) and the chapter's [Example: Bear Co. Performance Bonus](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-bear-co-performance-bonus).",
+      "followups": [
+        "What kinds of contract terms make consideration variable?",
+        "When does the constraint keep an estimate out of the price?",
+        "How is a retroactive volume rebate estimated each quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01494.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the fixed and variable parts.** The fixed fee is $400,000; the variable parts are the bonus and the savings fee.\n2. **Pick a method for the bonus.** It has two outcomes, $50,000 or $0, so use the most likely amount. Finishing on time is 80% likely: $50,000.\n3. **Pick a method for the savings fee.** It has four outcomes and many similar contracts, so use the expected value:\n   - $0 × 15% = $0\n   - $20,000 × 25% = $5,000\n   - $40,000 × 45% = $18,000\n   - $60,000 × 15% = $9,000\n   - Total: $32,000\n4. **Apply the constraint.** Kodiak concludes it limits neither estimate, so both stay in full.\n5. **Add.** $400,000 + $50,000 + $32,000 = $482,000.\n\nThe transaction price is $482,000. On the exam, choose the method separately for each uncertainty: two outcomes mean the most likely amount, and a spread of outcomes means the expected value.",
+      "followups": [
+        "What if the on-time bonus were only 40% likely?",
+        "What if the constraint allowed only $20,000 of the fee?",
+        "How is this price recognized if the work spans two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01494.mcq-explain-choices": 1,
+    "MCQ-BAR-01494.mcq-concept": 1,
+    "MCQ-BAR-01494.mcq-steps": 1
+  }
+}

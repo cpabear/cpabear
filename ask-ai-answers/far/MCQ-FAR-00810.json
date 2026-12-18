@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00810",
+  "hash": "528dad5c6256",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,000. Grizzly files on the accrual method, so its income tax basis expense is the tax on its Year 2 return, with no deferred taxes.\n\n**$0.** This drops income taxes altogether. The income tax basis has no deferred taxes, but Grizzly is a C corporation that owes tax on the income its return reports, and it reports that tax as an expense.\n\n**$55,000.** This is the tax Grizzly paid during the year. Grizzly uses the accrual method, so it reports the tax on its Year 2 return whether or not it has been paid.\n\n**$63,000.** This is the answer: the tax on the Year 2 return. Of it, $63,000 - $55,000 = $8,000 is still payable at year-end.\n\n**$72,000.** This adds the $9,000 of GAAP deferred tax expense: $63,000 + $9,000. Deferred taxes arise from differences between book and tax methods, and income tax basis statements use the tax methods, so there are none.\n\nThe $9,000 of GAAP deferred tax expense is there to distract: it describes what GAAP statements would show, not these.",
+      "followups": [
+        "Where does the $8,000 still owed appear?",
+        "Why does faster tax depreciation create GAAP deferred taxes?",
+        "What other items differ between GAAP and the income tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how income taxes work on the income tax basis. Under GAAP, income tax expense has two parts: current tax, what the return shows, and deferred tax, the effect of temporary differences between book and tax amounts. Grizzly's tax depreciation exceeds its book depreciation, so GAAP would add $9,000 of deferred tax expense.\n\nThe income tax basis removes the second part entirely. The statements use the same methods as the return, so book and tax amounts are the same: there are no temporary differences, no deferred tax asset or liability, and no deferred tax expense. What remains is the tax the return reports.\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Current tax | $63,000 | $63,000 |\n| Deferred tax | $9,000 | None |\n| Income tax expense | $72,000 | $63,000 |\n\nGrizzly files on the accrual method, so the expense is the $63,000 on its Year 2 return, not the $55,000 of estimated payments. In summary, for the year:\n\n```journal\nDr. Income tax expense[x] 63,000\nCr. Cash[a] 55,000\nCr. Income taxes payable[l] 8,000\n```\n\nThat is why the answer is $63,000. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "followups": [
+        "Are nontaxable revenues still reported on this basis?",
+        "How does warranty cost differ under the income tax basis?",
+        "Why do owners of small businesses prefer this basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis and method.** Income tax basis, on the tax accrual method.\n2. **Drop deferred taxes.** The statements use the return's methods, so there are no book-tax differences to defer. The $9,000 of GAAP deferred tax expense does not apply.\n3. **Take the tax on the return.** On the accrual method, the expense is the Year 2 tax, $63,000, whether paid or not.\n4. **Treat the payments separately.** The $55,000 of estimated payments reduces what Grizzly owes: $63,000 - $55,000 = $8,000 is still payable at year-end.\n5. **Answer.** Income tax expense is $63,000.\n\nOn the exam, \"income tax basis\" plus \"deferred taxes\" is a signal: the answer never includes deferred taxes.",
+      "followups": [
+        "What if Grizzly had paid $70,000 in estimates?",
+        "Can income tax basis statements ever show a deferred tax asset?",
+        "How would Grizzly's GAAP balance sheet differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00810.mcq-explain-choices": 1,
+    "MCQ-FAR-00810.mcq-concept": 1,
+    "MCQ-FAR-00810.mcq-steps": 1
+  }
+}

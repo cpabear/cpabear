@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01277",
+  "hash": "6376adb4a521",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it makes the CFO's explanations easier for the partner to accept. A long, close friendship with the client's CFO is a familiarity threat, and the chapter describes its effect on skepticism in exactly those terms.\n\n**Reluctant to raise issues that could cost the firm fees.** This describes a self-interest threat, such as heavy fee dependence on a client. Ursa's fee is a small share of the firm's revenue, so the facts point away from it.\n\n**Less likely to find mistakes in the firm's own work.** This describes a self-review threat, which arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes. Nothing suggests the firm prepared anything it now audits.\n\n**Pressured to back down when the CFO threatens the firm.** This describes an undue influence threat (other frameworks call it intimidation), such as a hint that the firm will be replaced. Ursa's management has never pressed the firm.\n\n**The CFO's explanations become easier to accept.** This is the familiarity threat at work. Nine years on the engagement and a friendship dating back to college make it natural to take the CFO's word, the opposite of probing explanations instead of accepting them at face value.\n\n| Threat | Effect on skepticism |\n|---|---|\n| Self-interest | Reluctance to raise contentious issues |\n| Familiarity | Management's explanations easier to accept |\n| Undue influence | Pressure to back down |\n| Self-review | Not looking hard for one's own mistakes |",
+      "followups": [
+        "Do these threats also affect the firm's independence?",
+        "How does a familiarity threat differ from overconfidence bias?",
+        "Which threat arises when the firm designs a client's model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how threats, the ones described in the Code of Professional Conduct, impede professional skepticism.\n\nThe idea: threats are usually discussed as risks to independence, but they erode skepticism too, each in its own way. Skepticism means a questioning mind and a critical assessment of evidence, and each threat gives the auditor a reason, often unnoticed, to question less.\n\nThe chapter pairs each threat with its effect:\n\n- A **self-interest threat**, such as heavy fee dependence, makes the team reluctant to raise contentious issues.\n- A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept.\n- An **undue influence threat**, such as a hint that the firm will be replaced, pressures the auditor to back down.\n- A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.\n\nAt Ursa, the partner has led the audit for nine years and has been close friends with the CFO since college. That is a familiarity threat, and its effect is that the CFO's explanations go down easily. The stem rules out the other effects: the fee is small, management has never pressed the firm, and nothing suggests the firm audits its own work.\n\nSee [Threats](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#threats).",
+      "followups": [
+        "Can one relationship create more than one threat?",
+        "How does heavy fee dependence affect skepticism?",
+        "What do other frameworks call an undue influence threat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01277.mcq-explain-choices": 1,
+    "MCQ-AUD-01277.mcq-concept": 1,
+    "MCQ-AUD-01277.mcq-remember": 1
+  }
+}

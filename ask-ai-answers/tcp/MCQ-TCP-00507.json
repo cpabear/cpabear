@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00507",
+  "hash": "67ba3fa03f7b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 15, 2027. An S election takes effect for the current year if it is filed no later than 2 months and 15 days after that year begins, and for a calendar year that is March 15.\n\n**December 31, 2026.** This assumes the election must be filed before the year it covers. Filing at any time during the preceding year is allowed, but it is not required: an election filed early in 2027 can still take effect for 2027.\n\n**March 15, 2027.** This is the answer. Counting 2 months and 15 days from January 1, 2027, the year the election is to cover, gives March 15, 2027. Form 2553, with every shareholder's consent, filed by then makes Panda an S corporation from January 1, 2027.\n\n**April 15, 2027.** This ties the deadline to the due date of Panda's 2026 corporate return. The election deadline runs from the start of the year the election covers, not from any return's due date.\n\n**October 15, 2027.** This uses the extended due date of the 2026 return. Extending a return does not extend the time to make an S election.\n\nThe return due dates and the plan to extend are in the stem to distract. Without relief for a late election, a Form 2553 filed after March 15, 2027, takes effect on January 1, 2028.",
+      "followups": [
+        "Who must consent to the S election?",
+        "What if Panda filed Form 2553 in November 2026?",
+        "Is forming an S corporation taxed differently from a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an S election takes effect.\n\nAn S corporation starts life as an ordinary corporation: it is formed in a §351 exchange exactly like a C corporation, and S status is a separate step. The corporation files Form 2553, signed with the consent of every shareholder. The timing rule decides which year the election covers:\n\n| Form 2553 filed | Election takes effect |\n|---|---|\n| Any time during the preceding tax year | The next tax year |\n| No later than 2 months and 15 days after the tax year begins | The current tax year |\n| After that, without relief | The following tax year |\n\nThe deadline is counted from the first day of the year the election is to cover. Return due dates, extended or not, play no part.\n\nPanda wants S status from January 1, 2027. It can file at any time in 2026, or in 2027 up to 2 months and 15 days after January 1, which is March 15, 2027. That is the latest date. Its 2026 return, due April 15, 2027, and its extension to October 15, 2027, do not move the deadline. See [S Corporation](/tcp/entity-tax-planning/formation-and-liquidation#s-corporation).",
+      "followups": [
+        "What if Panda used a fiscal year starting July 1?",
+        "Does Panda face a built-in gains tax after converting?",
+        "What does a C corporation using LIFO owe on electing S?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00507.mcq-explain-choices": 1,
+    "MCQ-TCP-00507.mcq-concept": 1,
+    "MCQ-TCP-00507.mcq-remember": 1
+  }
+}

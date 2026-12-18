@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01129",
+  "hash": "dbcc42a68d62",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a note describing management's interpretation of the agreement. For a contractual basis, the statements describe any significant interpretations of the contract on which they are based.\n\n**A note quantifying how net earnings would differ under GAAP measurement.** Special-purpose statements describe how their basis differs from GAAP, but the effects of the differences need not be quantified.\n\n**Written approval of management's interpretation from First National Bank.** AU-C 800 has the auditor understand management's significant interpretations of the contract and expects the statements to describe them. It does not require the other party's written approval.\n\n**A note describing management's interpretation of the agreement.** This is the answer. The agreement defines net earnings but is silent on insurance recovery gains, and management decided to leave the $400,000 gain out. Whether a gain of that size counts toward net earnings is a significant interpretation, all the more because the bank uses net earnings to test a covenant. So the statements should describe how management interpreted the definition, letting readers see the judgment behind the figure.\n\n**Inclusion of the gain in net earnings, as GAAP would require.** The statements are measured under the agreement's provisions, not GAAP. Management's reading of the definition is what the statements must describe.",
+      "followups": [
+        "Why does the covenant make the interpretation significant?",
+        "Who would the report's alert name here?",
+        "What else must the report on these statements include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a requirement that belongs to the contractual basis: significant interpretations of the contract.\n\nA contractual basis follows the financial reporting provisions of an agreement, and an agreement cannot settle every question in advance. When a provision is silent or unclear, management has to decide how to apply it, and that decision can change the figures the other party relies on. So AU-C 800 links two steps:\n\n- **At acceptance**, the auditor obtains an understanding of any significant interpretations of the contract that management made in preparing the statements.\n- **In evaluating the statements**, the auditor evaluates whether they describe those interpretations.\n\nThese sit alongside the usual requirements: a description of the basis and how it differs from GAAP, not quantified, and, in the report, a description of the statements' purpose and a restricted-use alert.\n\nPolar's loan agreement defines net earnings but does not say whether a gain from an insurance recovery belongs in it. Management excluded the $400,000 gain. That is a significant interpretation, especially because First National Bank uses net earnings to test a covenant. The auditor expects a note describing how management interpreted the definition. The statements stay measured under the agreement, not GAAP, and nothing requires the bank's written approval. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "followups": [
+        "When does the auditor first learn of these interpretations?",
+        "Does a regulatory basis carry the same interpretation rule?",
+        "Does the report describe the purpose of these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01129.mcq-explain-choices": 1,
+    "MCQ-AUD-01129.mcq-concept": 1,
+    "MCQ-AUD-01129.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01261",
+  "hash": "5200245d5683",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is August 20, Year 2. A covered member's direct financial interest impairs independence if it is held during the period of the professional engagement, which begins when the member signs an initial engagement letter or begins the attest work, whichever comes first.\n\n**January 1, Year 2.** This treats the whole year under audit as off-limits. For financial interests, the Code looks at the period of the professional engagement, not the period the financial statements cover. A holding sold before a new client's engagement began does not impair independence, even if the partner held it during the year being audited.\n\n**August 20, Year 2.** This is the answer. The firm started audit planning work on August 20, before the engagement letter was signed, so the period began that day. The partner had to have sold the shares before then.\n\n**September 3, Year 2.** This starts the period at the engagement letter. The period begins at whichever comes first, the signed letter or the start of the attest work, and here the work came first.\n\n**March 15, Year 3.** The report date is the earliest the period can end, not when it begins. Holding the shares into the engagement would mean a covered member held a direct financial interest during the period, which impairs independence.\n\nThe shares' immateriality is a distractor. A direct financial interest impairs independence no matter how small; materiality matters only for indirect interests.",
+      "followups": [
+        "When does the period end for a recurring client?",
+        "What if the shares were held through a mutual fund?",
+        "Which rules also reach the period the statements cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the period of the professional engagement, which sets when covered members must be independent.\n\nThe idea: independence is required while the firm acts as the client's auditor, from the moment the relationship starts. The rules on financial interests and loans follow that relationship, not the calendar of the financial statements.\n\nThe rule: the period of the professional engagement begins when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first. It lasts for the entire professional relationship and ends when either side gives notice that the relationship is over, or when the report is issued, whichever is later. A covered member's stock in the client impairs independence only if it is held during that period, so a holding sold before a new client's engagement began does not, even within the year being audited. A direct financial interest held during the period impairs independence no matter how small.\n\nApplied here: Grizzly is a new client. The firm began planning on August 20, Year 2, and the letter came on September 3, so the period started August 20. The partner's 200 shares, though immaterial, are a direct interest. If he sold them before August 20, independence is not impaired, even though Grizzly's Year 2 statements cover months when he owned them. Holding them on or after August 20 would impair it.\n\nThe timing rules, including what happens between engagements for a recurring client, are in [The Period of the Professional Engagement](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-period-of-the-professional-engagement).",
+      "followups": [
+        "Does the period restart each year for a recurring client?",
+        "Which rules reach the period covered by the statements?",
+        "What if the partner had inherited the shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01261.mcq-explain-choices": 1,
+    "MCQ-AUD-01261.mcq-concept": 1
+  }
+}

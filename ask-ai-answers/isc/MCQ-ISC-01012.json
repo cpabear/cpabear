@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01012",
+  "hash": "4e51719fae8f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep a separate Profile for each division, each with its own scope. CSF 2.0 lets a Profile cover the whole organization or only part of it, so an organization may keep several.\n\n**Prepare one Profile for the whole organization.** This assumes a Profile must cover everything. It need not: a Profile can cover one division or a set of systems. Forcing Bear's stores and its payment division into one Profile would blur their different risks and requirements.\n\n**Skip scoping and record current practices.** Scoping is the first of the five steps, and it is where the Profile's high-level facts and assumptions, including what it covers, are documented. Recording current practices is part of the third step, creating the Profile, after the information has been gathered. This choice jumps ahead.\n\n**Scope each Profile by choosing a Tier.** This mixes up two parts of the CSF. Tiers describe how rigorous the organization's risk governance and management practices are, and Bear's are already at Tier 3. A Profile's scope is about what part of the organization it covers and the facts and assumptions behind it, not a Tier.\n\n**Keep a separate Profile for each division.** This is the answer. The stores and the payment-processing division face different risks, and the division's PCI DSS requirements will shape its target outcomes. Two Profiles, each scoped to one division, fit CSF 2.0's first step.\n\nThe five steps, for reference: scope the Profile, gather the information needed, create the Profile, analyze the gaps and create an action plan, and implement the plan and update the Profile.",
+      "followups": [
+        "What information is gathered in the second step?",
+        "What does a prioritized action plan look like?",
+        "Why does an organization repeat the five steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first of CSF 2.0's five steps for creating and using an Organizational Profile: scoping.\n\n**The idea.** Before an organization can describe its cybersecurity posture, it has to decide what it is describing. A large company may have parts that face very different threats and rules, and one Profile for all of them could hide what matters in each.\n\n**The rule.** CSF 2.0 sets out five steps:\n\n1. **Scope the Profile:** document the high-level facts and assumptions it rests on. A Profile can cover the whole organization or only part, such as one division or a set of systems, so an organization may keep several, each with its own scope.\n2. **Gather the information needed,** such as policies, risk priorities, business impact analyses, and the requirements and standards the organization follows.\n3. **Create the Profile:** current practices and target outcomes.\n4. **Analyze the gaps and create a prioritized action plan.**\n5. **Implement the plan and update the Profile.**\n\n**Applied here.** Bear's retail stores and its payment-processing division face different risks, and only the division must comply with PCI DSS. Scoping one Profile to each division lets the payment Profile reflect PCI DSS in its target outcomes, while the stores' Profile reflects their own risks. Bear's Tier 3 rating describes its practices, not the scope of a Profile.\n\nSee [Creating and Using a Profile](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#creating-and-using-a-profile) for a worked example.",
+      "followups": [
+        "How is a Current Profile different from a Target Profile?",
+        "When should Bear update its Current Profile?",
+        "Could Bear start from a Community Profile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01012.mcq-explain-choices": 1,
+    "MCQ-ISC-01012.mcq-concept": 1
+  }
+}

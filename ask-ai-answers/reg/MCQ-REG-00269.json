@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00269",
+  "hash": "571e33e61015",
+  "answers": [
+    {
+      "id": "MCQ-REG-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. The land was worth more than the father's basis at the date of the gift, so Taylor takes his $60,000 carryover basis, increased by the part of the gift tax attributable to the appreciation: $56,400 × ($160,000 - $60,000) ÷ $141,000 = $40,000. Her basis is $60,000 + $40,000 = $100,000, and $150,000 - $100,000 = $50,000.\n\n**($10,000).** This uses the $160,000 value at the date of the gift as basis: $150,000 - $160,000. A basis equal to fair market value is the rule for inherited property. A gift worth at least the donor's basis keeps the donor's basis.\n\n**$33,600.** This adds all $56,400 of gift tax to the father's basis, for $116,400: $150,000 - $116,400. Only the share of the tax that falls on the appreciation is added. The appreciation is $100,000 of the $141,000 taxable gift, so $40,000 of the tax is added; the other $16,400 is tax on the part of the gift that was not appreciation.\n\n**$50,000.** This is the answer, as computed above. Because Taylor uses her father's basis, his holding period tacks on to hers.\n\n**$90,000.** This uses the father's $60,000 basis but skips the gift tax adjustment: $150,000 - $60,000. When the donor pays gift tax on appreciated property, the part attributable to the appreciation increases the donee's basis.\n\nThe $19,000 annual exclusion matters only because it makes the taxable gift $141,000, the denominator of the fraction.",
+      "followups": [
+        "Why is only part of the gift tax added to basis?",
+        "What if the land had been worth $50,000 at the gift?",
+        "Does Taylor's holding period include her father's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of gifted property that was worth at least the donor's basis at the date of the gift.\n\nA gift is not a purchase, so the donee has no cost of her own. She steps into the donor's shoes instead: she takes his adjusted basis (a carryover basis), and his holding period tacks on to hers. The appreciation he built up is not taxed at the gift; it waits in the carried-over basis until she sells.\n\nThere is one adjustment. If the donor paid gift tax, part of that tax was levied on the appreciation, and that part is added to the donee's basis:\n\n$$\\text{Basis Increase} = \\text{Gift Tax Paid} \\times \\frac{\\text{FMV} - \\text{Donor's Basis}}{\\text{Taxable Gift}}$$\n\nThe taxable gift is the fair market value minus the annual exclusion. For Taylor:\n\n| Item | Amount |\n|---|---:|\n| Father's adjusted basis | $60,000 |\n| Gift tax increase: $56,400 × $100,000 ÷ $141,000 | 40,000 |\n| Taylor's basis | $100,000 |\n| Sale price | 150,000 |\n| Recognized gain | $50,000 |\n\nHad Taylor inherited the land instead, her basis would have been its value at death, which is why gift and inheritance questions are so often paired. See [When FMV Is at Least the Donor's Basis](/reg/property-transactions/determination-of-basis#when-fmv-is-at-least-the-donors-basis).",
+      "followups": [
+        "How is the taxable gift computed?",
+        "What if the father had paid no gift tax?",
+        "What if Taylor had inherited the land instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the value at the gift date with the donor's basis.** $160,000 is more than $60,000, so Taylor takes the father's basis, and the dual basis rule does not apply.\n2. **Find the appreciation.** $160,000 - $60,000 = $100,000.\n3. **Compute the gift tax added to basis.** $56,400 × $100,000 ÷ $141,000 = $40,000.\n4. **Compute Taylor's basis.** $60,000 + $40,000 = $100,000.\n5. **Compute the gain.** $150,000 - $100,000 = $50,000.\n\nOn the exam, the denominator is the taxable gift, after the annual exclusion, not the fair market value. Dividing by the $160,000 value instead would add only $35,250.",
+      "followups": [
+        "What if Taylor had sold the land for $90,000?",
+        "What if the father's basis had been $160,000?",
+        "How would $28,200 of gift tax change Taylor's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00269.mcq-explain-choices": 1,
+    "MCQ-REG-00269.mcq-concept": 1,
+    "MCQ-REG-00269.mcq-steps": 1
+  }
+}

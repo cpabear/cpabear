@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01478",
+  "hash": "16403c23d4bc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm the manager's answer by walking a purchase through the process. Information from an earlier audit can serve as evidence this year only after the auditor evaluates whether it remains relevant and reliable, and inquiry alone does not show that.\n\n**Use it as it stands.** This treats the purchasing manager's answer as proof. Inquiry is a useful start, since it tells the auditor what to expect, but inquiry alone rarely provides sufficient appropriate evidence. The manager might not know about a change made elsewhere, such as an update to the accounting system.\n\n**Confirm the answer by walking a purchase through the process.** This is the answer. The auditor learns of changes through inquiry and confirms what it hears by observation or inspection, such as walking a transaction through the system again. Following one Year 2 purchase from order to receipt to recording shows whether the Year 1 documentation still describes what happens.\n\n**Replace it with a new understanding.** This overreacts. Nothing requires the auditor to start over each year. Evidence from earlier work is a natural starting point, as long as the auditor evaluates whether it still holds.\n\n**Obtain a written representation.** A representation puts management's word in writing, but it is still management's word. It corroborates nothing.\n\nThe increase in purchases from $18,000,000 to $21,000,000 is a change in volume. It does not by itself show whether the process changed, so it does not decide the question either way.",
+      "followups": [
+        "Can last year's receivable confirmation help in Year 2?",
+        "What kinds of changes make prior-year evidence out of date?",
+        "Does the same rule apply to acceptance and continuance information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when evidence from an earlier audit can be used in the current one.\n\nThe idea is simple: last year's work describes last year. It is a natural starting point, but the entity may have changed since then, and the auditor cannot assume it has not.\n\nThe rule: before using information from previous audits, or from the firm's acceptance and continuance procedures, as audit evidence in the current audit, the auditor evaluates whether it **remains relevant and reliable**. A new accounting system, new management, or a new line of business can make last year's understanding out of date. The auditor learns of changes through inquiry and confirms what it hears by observation or inspection, such as walking a transaction through the system again.\n\nApplied to Bear: the purchasing manager's answer is inquiry, which tells the auditor what to expect but does not show it. Walking a Year 2 purchase through ordering, receiving, and recording, and comparing each step with the Year 1 documentation, confirms the answer. If the walkthrough matches, the Year 1 understanding can be carried forward; if it does not, the auditor updates it. The rise in purchases reflects volume, not a change in the process.\n\nPrior-year substantive evidence works differently: it rarely helps, because balances and transactions turn over every year. The chapter's section on [Evidence From Earlier Audits](/aud/audit-evidence-and-procedures/audit-evidence#evidence-from-earlier-audits) covers both.",
+      "followups": [
+        "Why does a prior-year confirmation say little about this year?",
+        "When can a prior-year legal opinion still be relevant?",
+        "What if the walkthrough shows the process changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01478.mcq-explain-choices": 1,
+    "MCQ-AUD-01478.mcq-concept": 1
+  }
+}

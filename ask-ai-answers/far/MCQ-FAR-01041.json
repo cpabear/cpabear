@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01041",
+  "hash": "5a08ec58e9d2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a current asset, because it matures within one year.\" The line between current and noncurrent is one year or the operating cycle, whichever is longer, measured forward from the balance sheet date.\n\n**Current asset, matures within one year.** Panda's operating cycle is about 45 days, far shorter than a year, so the one-year test applies. The certificate matures on November 30, Year 3, 11 months after December 31, Year 2. It will turn into cash within the year, so it is a current asset, reported with short-term investments.\n\n**Cash equivalent.** This mixes up two different tests. Maturing within one year makes an item current, but a cash equivalent must have an original maturity of three months or less when the holder buys it. Panda bought this certificate on April 1, Year 2, with about 20 months to run, so it is not a cash equivalent, even as it nears maturity.\n\n**Noncurrent, matures after the operating cycle.** This uses the 45-day cycle as the dividing line. The rule takes the longer of the two periods. The operating cycle replaces the year only for a company whose cycle runs past a year, such as a winery aging its product.\n\n**Noncurrent, original term over one year.** This looks back at the original 20-month term. For current versus noncurrent, what counts is the time left after the balance sheet date, and only 11 months remain. The original term matters only for the cash equivalent test.\n\n| Test | Clock starts | Limit | The certificate |\n|---|---|---|---|\n| Current asset | Balance sheet date | One year (the cycle is shorter) | 11 months left: current |\n| Cash equivalent | Date bought | Three months | 20 months: not a cash equivalent |",
+      "followups": [
+        "What if Panda's operating cycle were 18 months?",
+        "When is a Treasury bill a cash equivalent?",
+        "How would a certificate maturing in Year 4 be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dividing line between current and noncurrent items in a classified balance sheet.\n\n**The idea.** A classified balance sheet splits assets and liabilities into those that will turn over soon and those that will not, so readers can judge liquidity. \"Soon\" needs a fixed yardstick, and that yardstick is a year, unless the business's normal cycle of buying, making, selling, and collecting takes longer.\n\n**The rule.** The dividing line is one year from the balance sheet date or the operating cycle, whichever is longer. The operating cycle is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. Most companies have cycles shorter than a year, so the one-year test applies; a company with a long cycle, such as a winery aging its product, uses the cycle instead. The test looks forward from the balance sheet date, not back to when the item was acquired.\n\n**Applied here.** Panda's cycle is about 45 days, so one year is the longer period and the one that applies. On December 31, Year 2, the certificate of deposit has 11 months left before it matures on November 30, Year 3, so it is a current asset. Its original 20-month term keeps it out of cash equivalents, which need an original maturity of three months or less, so it goes with short-term investments.\n\nSee [Classified and Unclassified Balance Sheets](/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets), and for cash equivalents, [Current Assets](/far/financial-statement-presentation/balance-sheet#current-assets).",
+      "followups": [
+        "Why do banks often use an unclassified balance sheet?",
+        "How does a long operating cycle affect inventory classification?",
+        "Where do short-term investments fall in the order of liquidity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01041.mcq-explain-choices": 1,
+    "MCQ-FAR-01041.mcq-concept": 1,
+    "MCQ-FAR-01041.mcq-remember": 1
+  }
+}

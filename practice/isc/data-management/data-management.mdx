@@ -1,0 +1,299 @@
+---
+uid: isc-data-management-practice
+chapter: isc-data-management
+title: Data Management Practice Set
+sidebar_label: Data Management
+description: Practice questions on data management for the ISC section of the CPA exam, grouped by the sections of the Data Management chapter.
+---
+
+These questions practice the [Data Management](/isc/data-management) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Data Extraction Methods and Techniques {/* #data-extraction-methods-and-techniques */}
+
+These questions test [Data Extraction Methods and Techniques](/isc/data-management#data-extraction-methods-and-techniques).
+
+<MultipleChoice id="MCQ-ISC-00875">
+
+Panda Industries' IT staff extract all Year 2 sales invoices for the company's auditor, who did not see the extraction run. The auditor compares three figures for the extract with the same figures produced independently from the billing system. The record count, 18,240, and the total invoice amount, \$46,815,000, agree. A hash total of the invoice numbers differs by 27. Which conclusion should the auditor draw?
+
+- The extract is reliable, since count and amount agree
+  > A hash total means nothing as a number, but a difference in it still shows that the extract's invoices are not exactly the source's. Agreement of the other two totals does not settle that.
+- The extract is missing a batch of invoices
+  > A missing batch would make the extract's record count and total amount lower than the source's. Both agree.
+- [o] Some invoice numbers differ from the source's
+  > The hash total sums invoice numbers, so a difference in it means the extract holds at least one invoice number the source does not, even though the count and amount agree.
+- Some invoice amounts were changed in the extract
+  > A changed amount would show in the total invoice amount, which agrees. The hash total sums invoice numbers, not amounts, so it cannot reveal a changed amount.
+
+Before relying on extracted data, the auditor compares its record count and control totals with figures produced independently from the source, and each total catches a different problem. The record count catches missing or extra records, and the amount total catches missing records and changed amounts. A hash total sums a field that means nothing as a number, such as document numbers, so it catches records that were swapped or renumbered even when the count and amount agree. A difference of 27 fits, for example, an extract that lists invoice 10452 twice and leaves out invoice 10425, which was for the same amount. The auditor should compare the extract's invoice numbers with the source's to find the difference before using the file.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-00876">
+
+Grizzly Inc.'s nightly ETL job loads sales from its ERP system into its data warehouse. Last night the extract step pulled 250,000 rows, which agrees with the ERP system's own count. The transform step removed 1,800 duplicate rows and sent 700 rows with invalid product codes to an error file for correction. The load step reports 246,900 rows written to the warehouse, with a total sales amount of \$31,240,000. How many rows are unaccounted for?
+
+- [o] 600 rows
+  > Of the 250,000 rows extracted, 250,000 - 1,800 - 700 = 247,500 should have reached the warehouse. Only 246,900 did, so 600 rows are missing with no explanation.
+- 1,300 rows
+  > This also counts the 700 rejected rows as unaccounted for. They are accounted for: the error file holds them for correction.
+- 2,400 rows
+  > This also counts the 1,800 duplicates as unaccounted for. The transform step removed them on purpose and reports how many it removed.
+- 3,100 rows
+  > This compares the load count with the extract count directly, 250,000 - 246,900, and ignores the rows the transform step removed and rejected.
+
+Record counts should reconcile through every step of ETL: the rows extracted equal the rows loaded plus the rows the transform step removed or rejected, each with its own count. Here 250,000 - 1,800 - 700 = 247,500 rows should have reached the warehouse, but only 246,900 did, so 600 rows are unaccounted for. The duplicates and the rejected rows are explained by the transform step's own counts; the 600 are not. A job that never checks its counts against the source lets rows vanish unnoticed, so the 600 must be found before anyone relies on the warehouse's sales figures. The sales total would help only if it were compared with the same total for the 247,500 rows that should have been loaded.
+
+</MultipleChoice>
+
+## ETL and ELT {/* #etl-and-elt */}
+
+These questions test [ETL and ELT](/isc/data-management#etl-and-elt).
+
+<MultipleChoice id="MCQ-ISC-00877">
+
+Kodiak Corp. loads its traditional data warehouse each night by ETL: data is extracted from the ERP system, transformed in a staging area, and only the transformed data is loaded. The transform step has always dropped the ERP system's sales channel field. The controller now wants three years of revenue by sales channel, and the ERP system still holds three years of detail. What must Kodiak do to produce the analysis?
+
+- Rerun a revised transformation on the raw data in the warehouse
+  > That is how ELT works. Under ETL, the warehouse holds only transformed data, so it has no raw data to transform again.
+- [o] Extract the three years again with the field kept
+  > Under ETL, changing a transformation usually means extracting again from the sources. The ERP system still holds the detail, so Kodiak can extract it again and transform it with the sales channel kept.
+- Group the warehouse's existing revenue rows by sales channel
+  > The transform step dropped the field before loading, so the warehouse's rows have no sales channel to group by.
+- Add sales channel to the nightly load from tomorrow onward
+  > This captures the field only for data loaded from now on. The three years the controller wants would still lack it.
+
+ETL transforms data in a staging area before loading, so the target holds only transformed data. ELT loads raw data into the target and transforms it there, so the raw data stays available. That difference decides what happens when a transformation changes. Kodiak's warehouse never received the sales channel field, because the transform step dropped it, and it holds no raw data to transform again. Kodiak must revise the transform step to keep the field and extract the three years again from the ERP system, then agree the reloaded data's record counts and control totals to the source. Under ELT, the analysts could have rerun a new transformation on the raw data already in the warehouse.
+
+</MultipleChoice>
+
+## Data Storage Types {/* #data-storage-types */}
+
+These questions test [Data Storage Types](/isc/data-management#data-storage-types).
+
+<MultipleChoice id="MCQ-ISC-00878">
+
+Grizzly Inc. wants a single repository that combines ten years of data from its ERP, CRM, and payroll systems. The data is to be cleaned and made consistent before it is loaded, so that the finance, sales, and HR departments all report the same figures for revenue, headcount, and margin. The CRM system also produces web chat transcripts, which Grizzly does not plan to analyze. Which storage type fits this need?
+
+- A data lake
+  > A lake holds raw data in its native format and applies structure only when the data is read. Grizzly wants its data cleaned and made consistent before loading.
+- A data mart for each department
+  > A data mart is a subset of a warehouse focused on one function. Separate marts would not give one integrated repository, and marts loaded on their own could report different figures.
+- An operational database
+  > An operational database runs day-to-day transactions on mostly current data from one system. It does not integrate ten years of data from several systems.
+- [o] A data warehouse
+  > A warehouse is a central repository of structured, integrated data from many sources, cleaned before loading and organized for enterprise-wide reporting on historical data.
+
+Organizations choose storage by what they need to do with the data. A data warehouse is a central repository of structured, integrated data from many sources, with structure applied before the data is loaded, organized for enterprise-wide reporting on historical data, which is exactly Grizzly's need. A data lake stores raw data in its native format and applies structure only when the data is read, which suits exploration rather than consistent reporting. A data mart is a subset of a warehouse for one function, so it serves one department and is loaded from the warehouse rather than replacing it. An operational database records the business's current transactions. The chat transcripts Grizzly does not plan to analyze do not change the answer.
+
+</MultipleChoice>
+
+## Operational Databases and Data Warehouses {/* #operational-databases-and-data-warehouses */}
+
+These questions test [Operational Databases and Data Warehouses](/isc/data-management#operational-databases-and-data-warehouses).
+
+<MultipleChoice id="MCQ-ISC-00879">
+
+Grizzly Inc.'s order entry system lets 150 clerks enter and update orders and payments at the same time. In its database, each customer's address is stored once, in the Customers table, and each order refers to its customer by CustomerID. The system keeps two years of orders. What is the main reason the database is designed this way?
+
+- So large queries can summarize years of orders quickly
+  > Fast summary queries are the aim of a warehouse's denormalized design, such as a star schema. Storing each fact once adds joins rather than removing them.
+- [o] So each address is updated in one place only
+  > An operational database is normalized so that each fact is updated in one place. When a customer moves, the clerk changes one row, and no other copy of the address can be left out of date.
+- So data from the ERP and CRM systems is combined
+  > Integrating data from many systems is what a data warehouse does. An operational database holds mostly current data from one system.
+- So history is kept as data is loaded in batches
+  > Batch loads of historical data describe a data warehouse. An operational database changes constantly, as transactions occur.
+
+Operational databases are built for online transaction processing (OLTP): many users entering and updating small transactions at the same time, quickly and reliably. Their tables are normalized so that each fact is updated in one place. Grizzly stores each address once and has orders refer to it by key, so an address change touches one row and cannot leave a stale copy behind. Data warehouses are built for online analytical processing (OLAP): large read-only queries over historical data integrated from many systems, loaded in batches and often denormalized, as in a star schema, so that queries need fewer joins. The other three choices describe a warehouse, not an operational database.
+
+</MultipleChoice>
+
+## Database Schemas {/* #database-schemas */}
+
+These questions test [Database Schemas](/isc/data-management#database-schemas).
+
+<MultipleChoice id="MCQ-ISC-00880">
+
+Polar Inc. is choosing between a star schema and a snowflake schema for its sales data warehouse. The product dimension will hold 4,000 products in 25 categories, and the sales fact table about 30 million sales lines. The Camping category, which has 160 products, is to be renamed Outdoor. How many rows must be changed to rename the category in the star schema and in the snowflake schema, respectively?
+
+- 1; 1
+  > This treats the star schema as if it kept categories in a table of their own. A star schema's product dimension is one table that repeats the category name on every product row.
+- 1; 160
+  > This reverses the two designs. The star schema repeats the name on product rows, and the snowflake schema keeps it once in a category table.
+- [o] 160; 1
+  > The star schema's product dimension repeats "Camping" on each of the category's 160 product rows, so all 160 change. The snowflake schema stores the name once in its category table, so one row changes.
+- 160; 160
+  > This assumes the snowflake schema also repeats the name on product rows. Its product rows hold only a category_id, which does not change when the name does.
+
+Both designs keep measurements in a fact table and descriptions in dimension tables; they differ in how the dimensions are stored. A star schema keeps each dimension in one denormalized table, so the product dimension repeats the category name on every product row, and renaming Camping changes all 160 of its rows. A snowflake schema normalizes the dimension into sub-tables, so the name is stored once in a category table, and the product rows carry only a category_id, which stays the same. The snowflake design stores less redundant data; the star design needs fewer joins, so its queries run faster, and its repetition is acceptable because a controlled ETL process loads the table. The fact table's rows hold a product_id, not the category name, so neither design changes them.
+
+</MultipleChoice>
+
+## The Grain of a Fact Table {/* #the-grain-of-a-fact-table */}
+
+These questions test [The Grain of a Fact Table](/isc/data-management#the-grain-of-a-fact-table).
+
+<MultipleChoice id="MCQ-ISC-00881">
+
+Kodiak Corp.'s controller asks for Year 2 sales by customer for each week, to study how quickly customers reorder. Kodiak's data warehouse and data marts hold sales fact tables at four different grains, each joined to the date, product, customer, and store dimensions through whichever of those keys its rows carry. Which fact table can answer the question?
+
+- One row per store per day
+  > Daily store totals can be summed to weeks, but customers were summed away before loading, and the rows carry no customer key.
+- One row per customer per month
+  > The rows carry the customer, but months cannot be split into weeks. A table can be summed above its grain but never broken down below it.
+- One row per product per week
+  > The rows are weekly, but they hold no customer. Sales to all customers were summed together for each product.
+- [o] One row per sales line
+  > Each sales line carries its date and its customer, so the lines can be summed by customer and week with `GROUP BY`.
+
+The grain of a fact table, the level of detail one row represents, decides which questions it can answer. A table can always be summed to a coarser level with `GROUP BY`, but it can never be broken down below its grain. The controller needs both the customer and the week. Daily store totals and weekly product totals carry no customer, and monthly customer totals cannot be split into weeks. Only the sales line table holds both details, and its lines can be summed by customer and, through the date dimension, by week.
+
+</MultipleChoice>
+
+## The Data Life Cycle {/* #the-data-life-cycle */}
+
+These questions test [The Data Life Cycle](/isc/data-management#the-data-life-cycle).
+
+<MultipleChoice id="MCQ-ISC-00882">
+
+Each pay period, Polar Inc.'s HR system sends a file of employee pay data, including bank account numbers, over the internet to the outside company that processes Polar's payroll. At which stage of the data life cycle is this data, and which key control does that stage call for, respectively?
+
+- [o] Active use; encryption in transit
+  > Data that is accessed, processed, and shared is in active use. Sending it over the internet calls for encryption in transit, so that no one can read it on the way.
+- Storage; backup and recovery
+  > Backup and recovery protect data kept in databases and other repositories. The file here is being shared with another company for processing.
+- Archival; retrieval procedures
+  > Archival covers data no longer in active use but still required. Current pay data sent for processing is in active use.
+- Creation or collection; input validation
+  > Input validation applies when data is first generated or collected. The pay data already exists and is being shared for processing.
+
+The data life cycle runs from creation or collection through storage and active use to archival and disposition, and each stage needs its own controls. Active use covers data that is accessed, processed, analyzed, and shared, and its key controls are access controls, processing integrity controls, audit trails, and encryption in transit. Sending pay data with bank account numbers to an outside processor is sharing it, so the file should be encrypted on its way. The copies kept in Polar's HR system are in storage and need access controls, encryption, and backups, but those controls do not protect the file while it travels.
+
+</MultipleChoice>
+
+## Archives, Backups, and Legal Holds {/* #archives-backups-and-legal-holds */}
+
+These questions test [Archives, Backups, and Legal Holds](/isc/data-management#archives-backups-and-legal-holds).
+
+<MultipleChoice id="MCQ-ISC-00883">
+
+Bear Co.'s retention schedule calls for purchasing records to be destroyed seven years after the contract they relate to ends. Bear's contract with Polar Inc. ended on December 31, Year 1. In Year 3, Polar sued Bear over the contract, and Bear's general counsel placed the contract's records on legal hold. The suit was settled in Year 5, and the general counsel released the hold. No other litigation involving the contract is pending or anticipated. When should Bear destroy the records?
+
+- In Year 5, as soon as the hold is released
+  > Releasing a hold does not call for destruction. It ends the suspension, and the records go back to the normal schedule, which keeps them to the end of Year 8.
+- [o] At the end of Year 8, as the schedule calls for
+  > The schedule keeps the records seven years after the contract ended on December 31, Year 1, so to the end of Year 8. The hold ended in Year 5, before that date, so it no longer affects them.
+- In Year 12, seven years after the hold is released
+  > A hold suspends scheduled destruction only while it lasts. It does not start a new retention period.
+- Never, because the records were once under a hold
+  > A released hold leaves no lasting duty to keep the records. Once it is released, the retention schedule applies again.
+
+A retention schedule says when each class of data is destroyed, and a legal hold overrides it while litigation is pending or reasonably anticipated: scheduled destruction of the data the hold covers is suspended until the hold is released. The hold does not start a new retention period, and releasing it does not call for destruction either. The records simply go back to the schedule. Bear's schedule keeps them seven years after the contract ended on December 31, Year 1, so to the end of Year 8. The hold ran from Year 3 to Year 5, before that date, so it changes nothing, and Bear should securely destroy the records at the end of Year 8. Had the suit still been pending then, the records would have been kept until the hold was released.
+
+</MultipleChoice>
+
+## Relational Database Structure {/* #relational-database-structure */}
+
+These questions test [Relational Database Structure](/isc/data-management#relational-database-structure).
+
+<MultipleChoice id="MCQ-ISC-00884">
+
+An auditor examining Polar Inc.'s payroll database profiles the Employees table. EmployeeID, the primary key, is unique and never NULL, and every DeptID matches a row in the Departments table. The data dictionary says that PayType may hold only 'H' for hourly or 'S' for salaried and that HourlyRate must be greater than zero, but 23 rows hold a PayType of 'X' or 'Z', and 4 rows show a negative HourlyRate. Which data integrity rule is the database not applying?
+
+- Entity integrity
+  > Entity integrity requires a primary key that is unique and never NULL. EmployeeID meets both tests.
+- Referential integrity
+  > Referential integrity requires each foreign key to match a record in the parent table. Every DeptID matches a department.
+- [o] Domain integrity
+  > Domain integrity keeps each value within its field's type, format, and allowed values. PayType values of 'X' and 'Z' and negative hourly rates fall outside what the data dictionary allows.
+- Normalization to third normal form
+  > Normalization stores each fact in one place by putting fields in the right tables. Values outside a field's allowed range are a failure of the rule on the field, whatever the table's design.
+
+The blueprint asks whether a database applies three integrity rules, enforced by constraints, and whether its data dictionary agrees with the schema and the data. Entity integrity requires each primary key to be unique and never NULL, which EmployeeID meets. Referential integrity requires each foreign key to match a parent record, which every DeptID does. Domain integrity requires each value to fit its field's type, format, and allowed values, and here the data breaks the dictionary's rules for PayType and HourlyRate, so domain integrity is not being applied. Once the bad rows are corrected, constraints that allow only 'H' and 'S' and only rates above zero would keep the problem from coming back.
+
+</MultipleChoice>
+
+## Structured Query Language (SQL) {/* #structured-query-language-sql */}
+
+These questions test [Structured Query Language (SQL)](/isc/data-management#structured-query-language-sql).
+
+<MultipleChoice id="MCQ-ISC-00885">
+
+Grizzly Inc.'s auditor wants a list of the open invoices at December 31, Year 2, with each customer's name. The Invoices table holds 420 open invoices totaling \$3,150,000. Six of them, totaling \$48,000, carry a CustomerID that has no row in the Customers table, and 35 customers in the Customers table have no open invoices. The auditor's query selects the open invoices and joins them to the Customers table with an `INNER JOIN` on CustomerID. How many rows will the query return?
+
+- [o] 414 rows
+  > An inner join keeps only rows with a match in both tables. The six invoices whose customer is missing drop out without warning, leaving 420 - 6 = 414.
+- 420 rows
+  > This assumes the join keeps every invoice. Only a join that keeps all rows of Invoices, such as a left join from Invoices, would return the six unmatched invoices.
+- 449 rows
+  > This adds the 35 customers with no open invoices to the 414 matched rows. An inner join drops them, because they have no invoice to match.
+- 455 rows
+  > This keeps the unmatched rows on both sides, 414 + 6 + 35. An inner join keeps neither the unmatched invoices nor the unmatched customers.
+
+An inner join returns only the rows that have a match in both tables. The six invoices whose CustomerID has no row in Customers drop out without any warning, and the 35 customers with no open invoices have nothing to pair with, so the query returns 420 - 6 = 414 rows. The result totals \$3,150,000 - \$48,000 = \$3,102,000, understating open invoices by \$48,000. This is one of the traps the blueprint's relevance and completeness task targets, and reconciling the result's record count and total to the Invoices table finds it at once. The six missing invoices, receivables from customers the system does not know, are the ones most worth investigating.
+
+</MultipleChoice>
+
+## Data Integration {/* #data-integration */}
+
+These questions test [Data Integration](/isc/data-management#data-integration).
+
+<MultipleChoice id="MCQ-ISC-00886">
+
+Panda Industries' controller wants one dashboard showing current inventory from its three regional inventory systems. IT proposes to leave the data in each system, with no copy in a central repository, and to use a software layer that reads all three systems each time the dashboard is opened and presents their data as one combined view. Which integration method has IT proposed?
+
+- ETL into a central repository
+  > ETL copies the data into a central repository, such as a data warehouse. IT's proposal leaves the data where it is.
+- API integration between the systems
+  > In API integration, systems exchange data with one another in real time. Here no system sends data to another; a separate layer reads all three.
+- Manual consolidation in spreadsheets
+  > Manual consolidation has people copy data into spreadsheets, the method with the highest risk of error. IT's layer is automated.
+- [o] Data virtualization
+  > Data virtualization leaves the data in place in its sources and presents a combined view of it, which is what IT has proposed.
+
+Data can be integrated by ETL into a central repository (the most common approach), by data virtualization, which leaves the data in place and presents a combined view, by API integration, in which systems exchange data in real time, or by manual consolidation in spreadsheets, which carries the highest risk of error. IT's layer reads the three systems when the dashboard opens and copies nothing to a repository, so it is data virtualization. Whatever the method, the combined view must still be reconciled to the sources, for example by agreeing each system's item count and inventory total, and differences in format and meaning between the systems still have to be resolved.
+
+</MultipleChoice>
+
+## Data Quality Dimensions {/* #data-quality-dimensions */}
+
+These questions test [Data Quality Dimensions](/isc/data-management#data-quality-dimensions).
+
+<MultipleChoice id="MCQ-ISC-00887">
+
+Bear Co.'s buyers decide each morning which items to reorder, using an on-hand inventory report from Bear's inventory system. The system's quantities are updated once a week, from a count taken each Monday, and test counts show they are correct as of each Monday. Every item and location appears in the report, and each quantity is a whole number of the item's unit. By Thursday, the report regularly shows stock that has already been shipped, and stockouts follow. Which data quality dimension has failed, and what should Bear do, respectively?
+
+- Accuracy; recount stock more carefully each Monday
+  > Test counts show the quantities are correct as of each Monday, so the Monday count is not the problem. The data goes stale during the week.
+- Completeness; add the missing items to the report
+  > Every item and location appears in the report, so no records or values are missing.
+- [o] Timeliness; update quantities as stock moves
+  > Quantities updated weekly are not current enough for decisions made daily. Recording receipts and shipments as they occur keeps the report current for its use.
+- Validity; require whole-number quantities on entry
+  > Each quantity is already a whole number of the item's unit, so the values fit their required format and type.
+
+Naming the right quality dimension points to the right fix. Timeliness asks whether data is current enough for its use. Bear's quantities are correct as of each Monday, every item and location is present, and each quantity fits its format, so accuracy as of the count, completeness, and validity all hold. But quantities refreshed weekly cannot support decisions made daily, so by midweek the report no longer reflects the stock on hand. The fix is to make the data as current as its use requires: record receipts and shipments as they occur, or at least update the quantities each day. A more careful Monday count would not help, since the Monday counts are already right.
+
+</MultipleChoice>
+
+## Business Process Models {/* #business-process-models */}
+
+These questions test [Business Process Models](/isc/data-management#business-process-models).
+
+<MultipleChoice id="MCQ-ISC-00888">
+
+Polar Inc.'s BPMN diagram of purchasing has lanes for the requesting departments, purchasing, receiving, accounts payable, and the controller. The accounts payable clerk's lane holds two activities: "Add new vendors to the vendor master file" and "Record vendor invoices and schedule payments." The controller's lane holds "Approve the weekly payment run." Invoices are paid on time, and no step is keyed twice. Which improvement best addresses the risk the diagram shows?
+
+- [o] Move vendor setup out of the clerk's lane
+  > A clerk who can add a vendor and record its invoices could set up a fictitious vendor and bill Polar through it. Giving vendor setup to another role separates the duties.
+- Add a second clerk to record vendor invoices
+  > More staff relieves a bottleneck, but invoices are paid on time, and the clerk's lane would still hold both vendor setup and invoice recording.
+- Have the clerk log new vendors in a spreadsheet
+  > A log kept by the same clerk adds a redundant step and no separation. The clerk could leave a fictitious vendor out of it.
+- Combine the receiving and payables lanes into one
+  > Combining lanes puts more duties in one role, which makes the problem worse. Receiving and recording payables should stay apart.
+
+Investigating a process model means looking for redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. A BPMN diagram puts each activity in the lane of the role that performs it, so a lane holding incompatible duties stands out. Polar's accounts payable clerk can add a vendor to the master file and record that vendor's invoices, so the clerk could create a fictitious vendor and bill Polar through it, and the controller's approval of the payment run would rest on records the clerk created. Moving vendor setup to a separate role, such as a master data team outside both accounts payable and purchasing, separates the duties. The diagram shows no bottleneck or re-keying, so more staff or another log would not address the risk.
+
+</MultipleChoice>

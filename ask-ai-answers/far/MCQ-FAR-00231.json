@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00231",
+  "hash": "8f3d31a2e68f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,500; $5,000. The count shows what is actually on hand, so it is the correct inventory. Shrinkage is the difference between the corrected records and the count.\n\n**$80,500; $5,000.** This is the answer. First record the unrecorded receipt: the records rise to $84,000 + $1,500 = $85,500. The count of $80,500 already includes those goods, so it is the correct balance, and the rest of the difference, $85,500 - $80,500 = $5,000, is shrinkage.\n\n**$82,000; $2,000.** This treats the receipt as recorded in the perpetual records but missing from the count, adding it to the count ($80,500 + $1,500) and comparing that with the $84,000 of records. It is the other way around: the goods were counted, but their receipt was never recorded.\n\n**$82,000; $3,500.** This adds the $1,500 receipt to the count even though the count already includes it, so the goods are counted twice: $80,500 + $1,500 = $82,000, against corrected records of $85,500, a $3,500 difference.\n\n**$84,000; $0.** This accepts the perpetual records. The records are corrected to agree with the count, not the other way around, and a difference the count confirms is shrinkage.\n\nThe two entries:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 1,500\nCr. Accounts payable[l] 1,500\n```\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 5,000\nCr. Inventory[a] 5,000\n```",
+      "followups": [
+        "What if the count had not included the December 30 goods?",
+        "Why is shrinkage charged to cost of goods sold?",
+        "How does the unrecorded receipt affect accounts payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests a count reconciliation under a perpetual system. The perpetual records say what should be on hand, and the physical count says what is. When they differ, first correct the recording errors you can identify, then treat the remaining difference confirmed by the count as shrinkage from theft, breakage, or spoilage, written off, usually to cost of goods sold.\n\n| | Amount |\n|---|---:|\n| Perpetual records | $84,000 |\n| Add: goods received December 30, not recorded | 1,500 |\n| Corrected records | $85,500 |\n| Physical count, including the December 30 goods | (80,500) |\n| Shrinkage | $5,000 |\n\nThe order matters. Had Kodiak written off the whole $3,500 gap between $84,000 and $80,500 as shrinkage, it would have hidden a $1,500 unrecorded purchase and understated both shrinkage and accounts payable. Correcting the receipt first shows that $5,000 of goods is really missing.\n\nThe count, $80,500, is the inventory reported. The entries debit Inventory and credit Accounts payable for $1,500, then debit Cost of goods sold and credit Inventory for $5,000. See [Rollforwards and Count Reconciliations](/far/assets/inventory#rollforwards-and-count-reconciliations).",
+      "followups": [
+        "What other errors can explain a count difference?",
+        "How do the records, subledger, and count reconcile?",
+        "Why is the count treated as the correct amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fix the recording error first.** The December 30 receipt was never recorded: $84,000 + $1,500 = $85,500 in corrected records, with $1,500 more in accounts payable.\n2. **Check whether the count includes the goods.** It does, so the count needs no adjustment: $80,500.\n3. **Compute shrinkage.** $85,500 - $80,500 = $5,000, written off to cost of goods sold.\n4. **Report inventory at the count.** $80,500.\n5. **Answer in the order asked.** Inventory, then shrinkage: $80,500; $5,000.\n\nOn the exam, for each reconciling item, ask whether it is missing from the records, from the count, or from both, and adjust only the side that is missing it.",
+      "followups": [
+        "What if the count had missed goods in a back room?",
+        "How would consigned goods in the count change this?",
+        "Does shrinkage ever go to a separate loss account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00231.mcq-explain-choices": 1,
+    "MCQ-FAR-00231.mcq-concept": 1,
+    "MCQ-FAR-00231.mcq-steps": 1
+  }
+}

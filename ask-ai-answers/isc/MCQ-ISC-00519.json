@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00519",
+  "hash": "686080605db1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to trace the acquisition through assessment to the register. The CPA wants to learn whether the process responds to significant changes, and the August acquisition of Kodiak is exactly the kind of change Polar's policy says should start a new assessment.\n\n**Inspect the March annual assessment for the CIO's sign-off.** This shows that the scheduled cycle ran and was approved. But it was finished in March, before the acquisition, so it says nothing about how the process responds to change.\n\n**Ask the CIO how the policy's triggers for reassessment work.** Inquiry describes how the process is supposed to work. It does not show that the process operated for an actual change.\n\n**Trace the acquisition through assessment to the register.** This is the answer. A walkthrough of risk management starts from an event that should have set the process in motion. Following the acquisition shows whether it was assessed, whether its risks were rated for likelihood and impact and given owners and responses, whether any acceptance was approved at the right level, and whether the risks reached the risk register. If any step is missing, practice differs from policy.\n\n**Read the policy to confirm it names acquisitions as a trigger.** The policy shows what should happen, and the stem already says acquisitions are a trigger. A walkthrough compares that requirement with what actually happened for a specific instance.",
+      "followups": [
+        "What if the acquisition never reached the risk register?",
+        "Would adding a major vendor work as the trace instead?",
+        "How would the CPA walk through human resources similarly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a walkthrough of IT risk management should start.\n\nThe idea: a risk management process has two jobs. It runs on a schedule, and it reacts to significant changes. The schedule is easy to check, because the annual assessment either happened or it did not. The reaction is harder to check, and it is where a process most often fails quietly: the annual cycle runs on time while a major change since then never gets assessed.\n\nThe rule: a walkthrough of this process starts from something that should have set it in motion. The CPA picks a recent significant change and traces it through each requirement:\n\n1. Was the change assessed?\n2. Were its risks rated for likelihood and impact?\n3. Was each risk given an owner and a response (mitigate, transfer, avoid, or accept)?\n4. Was any acceptance approved at the level the policy requires?\n5. Were the risks recorded in the risk register?\n\nPolar's policy names acquisitions as a trigger, and Polar acquired Kodiak Corp. in August, after the March annual assessment. So the acquisition is the instance to trace. Inspecting the March assessment tests only the schedule, asking the CIO tests only what the CIO believes, and reading the policy tests only what should happen.\n\nSo the procedure that best serves the purpose is tracing the acquisition through assessment to the register.",
+      "followups": [
+        "What four things does an IT risk management policy usually require?",
+        "Who should approve accepting the most serious risks?",
+        "How does this approach apply to training and education?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00519.mcq-explain-choices": 1,
+    "MCQ-ISC-00519.mcq-concept": 1,
+    "MCQ-ISC-00519.mcq-remember": 1
+  }
+}

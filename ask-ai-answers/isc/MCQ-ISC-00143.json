@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00143",
+  "hash": "2430c562bf40",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to integrate the systems so each order is entered once and passed on. The flowchart shows duplicate data entry, the same order keyed into two systems, and the 3% of orders that differ are its cost. Capturing each order once removes the second entry and the errors it causes.\n\n**Have a supervisor compare a sample of orders in both systems weekly.** A sample review catches some differences after they happen, but it leaves both entries, and the errors they keep causing, in place.\n\n**Hire a second clerk to key the ERP entry from the CRM screen.** A second clerk would still key data that already exists electronically and would make the same kind of errors. It moves the redundant step to another person without removing it.\n\n**Integrate the systems so each order is entered once and passed on.** This is the answer. Through an API integration, the CRM system passes each order to the ERP system as it is entered, so the order is captured once and there is no second keying to get wrong. The model's problem is a re-keyed step, and this removes it.\n\n**Combine the two systems' order data in a monthly spreadsheet.** Manual consolidation in spreadsheets carries the highest risk of error of any integration method, and it leaves both entries in place. It would also come far too late to help shipping and billing.",
+      "followups": [
+        "What other integration methods could connect the two systems?",
+        "What should Panda check once the integration is running?",
+        "What other problems should a flowchart review look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to investigate a business process model for improvements, here a **redundant, re-keyed step**.\n\nThe idea: a process model such as a flowchart shows each step, document, and person in a process. Reading one means looking for the problems the blueprint names: redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. Each kind of problem has its own kind of fix, and a good fix removes the cause rather than catching its effects.\n\nWhen the same data is keyed into two systems, every second entry is a chance for an error, and the two systems drift apart. The fix is to capture the data once and pass it on. The chapter's integration methods show the range:\n\n| Method | Effect on Panda's double keying |\n|---|---|\n| API integration: systems exchange data in real time | Removes the second entry |\n| Manual consolidation in spreadsheets | Leaves both entries; highest risk of error |\n\nPanda's flowchart shows a sales clerk keying each order into the CRM system and then again into the ERP system, and about 3% of orders differ. A weekly sample review only catches some differences after the fact, and a second clerk repeats the keying. Integrating the systems so the CRM system passes each order to the ERP system as it is entered removes the duplicate step and its errors, which is why it is the answer. See [Business Process Models](/isc/data-management/#business-process-models).",
+      "followups": [
+        "How would a data flow diagram show the duplicate entry?",
+        "Why is a sample review weaker than removing the step?",
+        "How should the integrated orders be reconciled to the source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00143.mcq-explain-choices": 1,
+    "MCQ-ISC-00143.mcq-concept": 1,
+    "MCQ-ISC-00143.mcq-remember": 1
+  }
+}

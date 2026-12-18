@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01175",
+  "hash": "7056d3eb877e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the misstatement is confined to the support function. Once a misstatement is judged material, the choice between a qualified and an adverse opinion on the description depends on how far it reaches.\n\n**The misstatement is confined to the support function.** This is the answer. Polar corrected everything else, so the rest of the description meets the criteria. The remaining problem, the support console and help desk portal left outside the boundaries, is limited to one function. A material misstatement confined to a specific part of the description leads to a qualified opinion.\n\n**Management gave a business reason for drawing the boundary.** \"Support is not part of the product\" does not justify the boundary: the console reaches customer data and the portal receives incident reports, so both are needed to provide the service. And management's reason says nothing about how far the misstatement reaches, which is what decides between qualified and adverse.\n\n**Only 24 of Polar's employees can reach ledgers this way.** The number of agents bears on materiality, and the service auditor has already judged the misstatement material: 24 people viewing customer ledgers through a path the report would not cover bears directly on the access commitment. Pervasiveness is a separate question.\n\n**The opinions on design and operating effectiveness are unmodified.** The opinion on the description rests on its own evaluation. Unmodified opinions on the controls do not make a description misstatement less pervasive, and those opinions depend on separate evaluations, such as whether the access criteria are met with support access left out.\n\n| Uncorrected material misstatement | Opinion on the description |\n|---|---|\n| Confined to a specific part | Qualified |\n| Pervasive | Adverse |",
+      "followups": [
+        "What would the paragraph before the opinion say?",
+        "When is a description misstatement pervasive?",
+        "What if Polar had also refused to disclose Sun Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a qualified and an adverse opinion on the description.\n\nThe idea: a misstatement must first be material to affect the opinion at all. Then the question is reach. A material problem in one corner of the description lets users rely on the rest, with a warning. A problem that runs through the description, or goes to its core, means users cannot rely on it.\n\nThe rule: if management refuses to correct a material misstatement, the service auditor modifies the opinion on the description and describes the matter in a paragraph before the opinion. The opinion is qualified (\"except for\") when the misstatement is confined to a specific part of the description, and adverse when it is pervasive: not confined, a substantial part of the description, or fundamental to users' understanding.\n\nApplied here: Polar's refusal to bring the support console and help desk portal inside the boundaries is material, because 24 agents can view customer ledgers through a path the report would not cover, and that bears directly on the access commitment. But it is confined to the support function, and Polar corrected everything else. So the opinion on the description is qualified, with a paragraph explaining that DC3 requires disclosure of the components used to provide the services. Had Polar also refused to disclose Sun Bear, the misstatements would likely have been pervasive, with an adverse opinion on the description and then on design and operating effectiveness too.\n\nSee [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
+      "followups": [
+        "Why does omitting a criterion lead to a disclaimer?",
+        "Can the opinion on design still be unmodified here?",
+        "What if Polar refused to delete the firewall review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01175.mcq-explain-choices": 1,
+    "MCQ-ISC-01175.mcq-concept": 1
+  }
+}

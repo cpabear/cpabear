@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00260",
+  "hash": "5ce467a41c20",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00260.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. An asset held for sale is carried at the lower of its carrying amount or fair value less costs to sell, depreciation stops on classification, and the asset is remeasured at each reporting date.\n\n**$5,000.** This compares the $250,000 carrying amount with year-end fair value alone: $250,000 - $245,000. An asset held for sale is measured at fair value less costs to sell, $245,000 - $25,000 = $220,000.\n\n**$20,000.** This keeps depreciating the machine for October through December, $40,000 × 3/12 = $10,000, lowering its carrying amount to $240,000, and $240,000 - $220,000 = $20,000. Depreciation stops when an asset is classified as held for sale, so the machine stays at $250,000.\n\n**$25,000.** This is the drop in fair value since September 30: $270,000 - $245,000. The loss is not measured between two fair values. It runs from the machine's $250,000 carrying amount, which it kept on September 30 because fair value less costs to sell, $260,000, was higher, down to fair value less costs to sell at year-end, $220,000. That measure also picks up the rise in costs to sell from $10,000 to $25,000.\n\n**$30,000.** This is the answer. At December 31, fair value less costs to sell is $220,000, below the $250,000 carrying amount, so Grizzly writes the machine down by $250,000 - $220,000 = $30,000 and reports it at $220,000.",
+      "followups": [
+        "Why is no gain recognized on September 30?",
+        "What journal entry records the $30,000 loss?",
+        "What if the machine's value recovers next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00260.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the **held-for-sale model** from start to finish. The idea: once a company commits to selling an asset, the asset is worth to it what a sale will bring in, so it is carried at the lower of its carrying amount or fair value less costs to sell, and it is no longer depreciated.\n\nThe rules:\n\n- **On classification:** compare the carrying amount with fair value less costs to sell. If fair value less costs to sell is lower, write the asset down to it and recognize a loss; if it is higher, the asset keeps its carrying amount. Stop depreciating.\n- **At each reporting date:** remeasure. A decline below the carrying amount is a loss. A recovery is a gain only up to the losses previously recognized.\n\nFor Grizzly:\n\n| Date | Carrying amount | Fair value less costs to sell | Reported at | Loss |\n|---|---:|---:|---:|---:|\n| September 30 | $250,000 | $270,000 - $10,000 = $260,000 | $250,000 | $0 |\n| December 31 | $250,000 | $245,000 - $25,000 = $220,000 | $220,000 | $30,000 |\n\nOn September 30 nothing is recognized: the lower amount is the existing $250,000. Depreciation stops, so the carrying amount is still $250,000 at year-end, when fair value less costs to sell has fallen to $220,000. The loss is $30,000. See [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
+      "followups": [
+        "What are the criteria for held-for-sale classification?",
+        "How does this differ from impairment of an asset held for use?",
+        "What if Grizzly decided at year-end to keep the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00260.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Measure on September 30.** Fair value less costs to sell: $270,000 - $10,000 = $260,000. The carrying amount, $250,000, is lower, so the machine stays at $250,000, with no loss and no gain.\n2. **Stop depreciation.** From September 30 the machine is held for sale, so it stays at $250,000 through December 31.\n3. **Remeasure at December 31.** Fair value less costs to sell: $245,000 - $25,000 = $220,000.\n4. **Compare.** $220,000 is below $250,000.\n5. **Compute the loss.** $250,000 - $220,000 = $30,000.\n\nThe answer is $30,000, and the machine is reported at $220,000.\n\nSubtract costs to sell every time you measure an asset held for sale, and do not depreciate it after the classification date.",
+      "followups": [
+        "What if year-end costs to sell were only $10,000?",
+        "Where is the machine presented on the balance sheet?",
+        "What if fair value less costs to sell rose to $260,000 later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00260.mcq-explain-choices": 2,
+    "MCQ-FAR-00260.mcq-concept": 2,
+    "MCQ-FAR-00260.mcq-steps": 2
+  }
+}

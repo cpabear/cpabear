@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01279",
+  "hash": "965b420ea96e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the whole third floor of Polar's building. A contract contains a lease only if it conveys the right to control the use of an identified asset, so each choice has to pass two tests: is there an identified asset, and does Bear control its use?\n\n**The whole third floor.** A portion of a larger asset is an identified asset if it is physically distinct, and a whole floor of a building is. Bear alone uses the floor and decides how it is used, so it directs the use and obtains substantially all of the benefits for the five years. Both tests are met, so this contract contains a lease.\n\n**30% of the pipeline's capacity.** A share of capacity that is not physically distinct is an identified asset only if it is substantially all of the asset's capacity. Thirty percent is far short, and the pipeline also carries other customers' gas, so there is no identified asset. Bear is buying a transport service.\n\n**Storage space Polar moves around.** A supplier's right to substitute another asset means there is no identified asset when the right is substantive: the supplier has the practical ability to swap and benefits economically from doing so. Polar moves the space whenever that saves it money, so both conditions hold.\n\n**A specified ship.** The ship is identified, so this contract passes the first test. It fails the second: Polar crews it and decides its routes, so Polar, not Bear, directs how and for what purpose it is used. Bear is buying a shipping service.\n\n| Contract | Identified asset? | Bear controls use? |\n|---|---|---|\n| Third floor | Yes, physically distinct | Yes |\n| 30% of pipeline | No | Not reached |\n| Movable storage space | No, substantive substitution | Not reached |\n| Specified ship | Yes | No |",
+      "followups": [
+        "When is a supplier's substitution right not substantive?",
+        "Would 95% of the pipeline's capacity be an identified asset?",
+        "What does it mean to direct how an asset is used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of a lease. A lease is a right to control the use of a specific asset for a period of time in exchange for consideration. If the customer cannot point to a particular asset, or the supplier still runs the asset as it sees fit, the customer is buying a service, not leasing an asset.\n\nThe rule has two parts:\n\n- **Identified asset.** The asset is named in the contract or implicitly specified. A supplier's substitution right defeats this only if it is substantive: the supplier can practically swap the asset and would benefit economically from doing so. A portion of a larger asset's capacity qualifies only if it is physically distinct or is substantially all of the asset's capacity.\n- **Right to control the use.** The customer directs how and for what purpose the asset is used and obtains substantially all of its economic benefits during the period of use.\n\nApplied here, the third floor is a physically distinct portion of the building, and Bear alone uses it as it decides, so that contract contains a lease. The 30% share of the pipeline is neither physically distinct nor substantially all of its capacity. The storage space can be swapped at Polar's choice and to its benefit. The ship is identified, but Polar directs its use.\n\nThe chapter sets out the full rule in [What Is a Lease?](/far/special-topics-and-transactions/lease-accounting#what-is-a-lease).",
+      "followups": [
+        "Can 20% of a power plant's output be a lease?",
+        "Once a lease exists, how does Bear classify it?",
+        "Must the contract name the asset explicitly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01279.mcq-explain-choices": 1,
+    "MCQ-FAR-01279.mcq-concept": 1,
+    "MCQ-FAR-01279.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00944",
+  "hash": "0e4d5002c00d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Panda is bound, because Kim had actual authority to sign the contract.\" An agency can be created by an oral agreement with no pay, and only the equal dignities rule calls for written authority, which does not reach a contract for a band.\n\n**Not bound, no consideration.** This treats an agency like a contract that needs consideration. It does not. A friend who agrees to act for free is still an agent, so Kim's doing the job as a favor has no effect on Panda's liability.\n\n**Not bound, authority not in writing.** This stretches the equal dignities rule. That rule requires written authority only when the contract the agent will sign must itself be in writing under the Statute of Frauds, such as a sale of land. A contract for a band to play at next month's picnic is not such a contract, so oral authority was enough.\n\n**Bound, actual authority.** This is the answer. Panda's president asked Kim to hire a band and set a $3,000 limit. That is express actual authority, and the $2,500 contract fell within it. The contract bound Panda when Kim signed it, and Panda's later change of mind does not undo it.\n\n**Bound only if it ratifies.** Ratification lets a principal adopt an act that was unauthorized when it was done. Kim's act was authorized from the start, so there was nothing to ratify.\n\n| Requirement | Needed here? |\n|---|---|\n| Agreement, oral or written | Yes, and Panda gave one |\n| Consideration | No |\n| Writing | Only under the equal dignities rule, which does not apply |\n| Principal's capacity | Yes, and Panda has it |",
+      "followups": [
+        "What if Kim had been asked to sell Panda's land?",
+        "Can a minor serve as Panda's agent?",
+        "Could Panda be bound by estoppel without any agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an agency is formed. In plain English, an agency is a relationship, not a bargain: one person agrees to act for another, and that is enough. The law asks for few formalities because the principal chose to put the agent in its place.\n\nThe rule: most agencies are created by agreement, which may be oral or written. No consideration is required, so an unpaid friend can be an agent. The principal must have capacity to make the contracts the agent will sign, but the agent need not. A writing is needed only under the equal dignities rule: when the agent's contract must be in writing under the Statute of Frauds, such as a sale of land, the agent's authority must be in writing too. An agency can also arise without an agreement, by ratification, estoppel, or operation of law.\n\nApplied here: Panda's president orally asked Kim to hire a band for up to $3,000, and Kim agreed. That created an agency and gave Kim express authority. Her lack of pay does not matter, and a contract for a band to play next month is not one the Statute of Frauds requires to be in writing, so oral authority was enough. Kim's $2,500 contract was within her authority, so Panda is bound.\n\nThe chapter's section on [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency) covers each way an agency can arise.",
+      "followups": [
+        "What is a power of attorney?",
+        "Does the agent need legal capacity to contract?",
+        "What if Kim had spent $3,500 on the band?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00944.mcq-explain-choices": 1,
+    "MCQ-REG-00944.mcq-concept": 1
+  }
+}

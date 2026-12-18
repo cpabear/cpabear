@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00118",
+  "hash": "10900a68b16d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Casey's amount at risk is $40,000, the $30,000 of cash plus the equipment's $10,000 adjusted basis, and the nonrecourse debt adds nothing to it.\n\n**$0.** This tests the loss against basis instead of the amount at risk. Casey's basis is $30,000 + $10,000 + $25,000 = $65,000, so the whole $60,000 clears the basis limit. But basis includes a partner's share of all partnership liabilities, while the amount at risk leaves out nonrecourse debt that is not qualified nonrecourse financing.\n\n**$15,000.** This counts the equipment at its $15,000 fair market value: $30,000 + $15,000 = $45,000 at risk, and $60,000 - $45,000 = $15,000 suspended. Contributed property adds its adjusted basis, $10,000, not its value.\n\n**$20,000.** This is the answer. Amount at risk: $30,000 + $10,000 = $40,000. The at-risk limit allows $40,000 of the $60,000 loss and suspends $60,000 - $40,000 = $20,000 until Casey's amount at risk increases.\n\n**$30,000.** This counts only the cash, so $60,000 - $30,000 = $30,000 would be suspended. The adjusted basis of property contributed to the activity is at risk too.\n\nThe $40,000 that clears §465 then moves on to the passive activity rules, where a limited partner's loss is almost always passive.",
+      "followups": [
+        "What if the debt were qualified nonrecourse financing?",
+        "How does Casey's suspended $20,000 get released later?",
+        "Why does basis include the nonrecourse debt but at-risk not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second hurdle a loss must clear, the at-risk rules, and how the amount at risk differs from basis.\n\nIn plain English, the at-risk rules let an owner deduct a loss only up to what the owner could actually lose in the activity. Money and property the owner put in count. Debt counts only if the owner is personally on the hook for it, with one exception for real estate.\n\nThe rule: the amount at risk includes cash contributed, the adjusted basis of property contributed, recourse debt, and qualified nonrecourse financing for real estate. Nonrecourse debt that is not qualified nonrecourse financing is not at risk. The loss allowed is the lesser of the loss that cleared basis or the amount at risk at year end, and the excess is carried forward in the same activity.\n\n| Item | Basis | At risk |\n|---|---:|---:|\n| Cash | $30,000 | $30,000 |\n| Equipment, at adjusted basis | 10,000 | 10,000 |\n| Share of nonrecourse debt | 25,000 | 0 |\n| Total | $65,000 | $40,000 |\n\nThe $60,000 loss clears the $65,000 of basis, but only $40,000 of it clears the $40,000 at risk. The $20,000 excess is suspended under §465, which is why $20,000 is the answer. The equipment's $15,000 fair market value plays no part in either column. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations/#at-risk-rules-irc-465).",
+      "followups": [
+        "What if Casey were personally liable for the debt?",
+        "Does the suspended $20,000 still reduce Casey's basis?",
+        "What happens to the $40,000 under the passive rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit first.** Basis = cash $30,000 + equipment's adjusted basis $10,000 + share of liabilities $25,000 = $65,000. The $60,000 loss is less, so all of it clears basis.\n2. **Compute the amount at risk.** Cash $30,000 + equipment's adjusted basis $10,000 = $40,000. Leave out the $25,000 of nonrecourse debt, because it is not qualified nonrecourse financing, and ignore the equipment's $15,000 fair market value.\n3. **Compare the loss with the amount at risk.** The allowed loss is the lesser of $60,000 and $40,000: $40,000.\n4. **Compute the suspended amount.** $60,000 - $40,000 = $20,000, carried forward in Kodiak Partners until Casey's amount at risk increases.\n5. **Send the rest to the next hurdle.** The $40,000 moves on to the passive activity rules.\n\nAnswer: $20,000.\n\nOn the exam, build two columns side by side, basis and at risk, and drop the nonrecourse debt only from the second.",
+      "followups": [
+        "How much of the $40,000 is likely deductible this year?",
+        "What is Casey's amount at risk at year end?",
+        "What if Kodiak allocated $10,000 of income next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00118.mcq-explain-choices": 1,
+    "MCQ-TCP-00118.mcq-concept": 1,
+    "MCQ-TCP-00118.mcq-steps": 1
+  }
+}

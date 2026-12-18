@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00562",
+  "hash": "7e439e2cfc89",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Lowering the exercise price is a modification, and its incremental cost is the fair value after the repricing less the fair value immediately before it: ($5 - $2) × 8,000 = $24,000. The options are already vested, so no service remains, and the whole amount is expensed in Year 5.\n\n**$0.** This treats the cost as complete once the options vested. A repricing hands employees extra value, and that value is compensation, whether the options are vested or not.\n\n**$4,000.** This spreads the $24,000 over the 6 years left in the 10-year contractual term: $24,000 / 6 = $4,000. Cost is spread over a service period, not over the time to expiration. These options are vested, so no further service is required, and the cost is recognized at once.\n\n**$8,000.** This measures the incremental value against the $4 grant-date fair value: ($5 - $4) × 8,000 = $8,000. The comparison is with the fair value immediately before the modification, $2, because that is what the employees gave up in the exchange.\n\n**$24,000.** This is the answer, recognized immediately:\n\n```journal\nJan 1, Year 5\nDr. Compensation Expense[x] 24,000\nCr. Additional Paid-In Capital (Stock Options)[e] 24,000\n```\n\nThe $32,000 recognized through Year 4 stays as it is.",
+      "followups": [
+        "What if the options had still been unvested?",
+        "Why compare with the value just before the repricing?",
+        "What if the repriced options were worth $1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a modification of a **vested** award is recognized.\n\nThe idea: a repricing lowers the exercise price of options that are underwater, so they become more valuable. ASC 718 treats that as an exchange: the employees give up the old options, worth $2 each just before the change, and receive new ones worth $5. The $3 of extra value per option is extra pay.\n\nThe rule has two parts:\n\n1. **Measure** the incremental cost: fair value of the modified award less fair value of the original immediately before the modification.\n2. **Recognize** it according to the service still required:\n\n| Award status | Treatment of incremental cost |\n|---|---|\n| Vested | Expensed at once |\n| Unvested | Added to the unrecognized grant-date cost and spread over the remaining service period |\n\nGrizzly's options vested on December 31, Year 4, and all $32,000 of their original cost has been recognized. The incremental cost is ($5 - $2) × 8,000 = $24,000, and with no service period left, Grizzly expenses all of it in Year 5. Total cost for the award becomes $32,000 + $24,000 = $56,000. See [Modifications](/bar/technical-accounting-assets-and-revenue/stock-compensation#modifications).",
+      "followups": [
+        "How would Grizzly spread the cost if the options were unvested?",
+        "What if Grizzly canceled the options instead?",
+        "Is the $32,000 already recognized ever reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00562.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the event.** Lowering the exercise price is a repricing, a kind of modification.\n2. **Find the value given up.** Fair value immediately before: $2 per option.\n3. **Find the value received.** Fair value immediately after: $5 per option.\n4. **Compute the incremental cost.** ($5 - $2) × 8,000 = $3 × 8,000 = $24,000.\n5. **Decide the timing.** The options are vested, so no service remains. Expense all $24,000 in Year 5.\n6. **Leave the original cost alone.** The $32,000 recognized through Year 4 is unchanged.\n\nThe answer is $24,000.\n\nOn the exam, two facts settle a repricing: the before-and-after fair values give the amount, and vested or unvested gives the timing. The grant-date fair value and the contractual term are distractors.",
+      "followups": [
+        "What total cost does the award carry after the repricing?",
+        "What if the modification had lowered the options' value?",
+        "Why is the grant-date fair value irrelevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00562.mcq-explain-choices": 1,
+    "MCQ-BAR-00562.mcq-concept": 1,
+    "MCQ-BAR-00562.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00856",
+  "hash": "d0ae34772ee0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00856.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. A §527 political organization pays no tax on its exempt function income (contributions, membership dues, and proceeds from political fundraising events), so only the $4,000 of interest and the $2,000 of dividends are subject to tax: $4,000 + $2,000 = $6,000.\n\n**$6,000.** This is the answer. Exempt function income totals $150,000 + $12,000 + $20,000 = $182,000. The investment income is not exempt function income, so it is taxed at the highest corporate rate.\n\n**$26,000.** This also taxes the $20,000 from the fundraising dinner: $6,000 + $20,000 = $26,000. Proceeds from a political fundraising event are exempt function income, like contributions.\n\n**$38,000.** This exempts only the contributions and taxes everything else: $12,000 + $20,000 + $4,000 + $2,000 = $38,000. Membership dues and fundraising proceeds are exempt function income too.\n\n**$188,000.** This taxes every receipt, as if Ursa were an ordinary corporation: $150,000 + $12,000 + $20,000 + $4,000 + $2,000 = $188,000. A §527 organization is taxed only on income other than exempt function income.\n\nThe individuals who contributed cannot deduct their gifts, and the gifts are not subject to gift tax, but neither fact changes what Ursa is taxed on.",
+      "followups": [
+        "What rate applies to Ursa's $6,000?",
+        "Can Ursa's contributors deduct their gifts as business expenses?",
+        "How is a social welfare group taxed on campaign spending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00856.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a §527 political organization is taxed.\n\nIn plain English, a political organization exists to influence elections, and the money it raises for that purpose is not taxed. Anything else it earns, mainly investment income, is taxed like a corporation's income, at the highest corporate rate.\n\nA §527 organization is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.\n\n| Receipt | Exempt function income? | Taxed? |\n|---|---|---|\n| Contributions | Yes | No |\n| Membership dues | Yes | No |\n| Political fundraising proceeds | Yes | No |\n| Interest, dividends, other investment income | No | Yes |\n\nApply it to Ursa. The $150,000 of contributions, $12,000 of dues, and $20,000 from the dinner, $182,000 in all, are exempt function income. The $4,000 of interest and $2,000 of dividends are not, so $6,000 is subject to tax before deductions.\n\nThis is the opposite of most §501(c) organizations, which owe income tax only on unrelated business income and keep ordinary bank interest and dividends tax-free. A political organization's exemption covers only its political money. See [Section 527 Political Organizations](/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations).",
+      "followups": [
+        "Are contributions to Ursa subject to gift tax?",
+        "Would a charity owe tax on the same interest?",
+        "What makes an organization a §527 political organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00856.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **List the exempt function income.** Contributions $150,000, membership dues $12,000, and fundraising dinner proceeds $20,000.\n2. **Total it.** $150,000 + $12,000 + $20,000 = $182,000. None of it is taxed.\n3. **List everything else.** Interest $4,000 and dividends $2,000.\n4. **Total the taxable receipts.** $4,000 + $2,000 = $6,000, taxed at the highest corporate rate.\n5. **Check the totals.** $182,000 + $6,000 = $188,000, which matches all the receipts.\n\nThe answer is $6,000.\n\nOn the exam, sort a political organization's receipts into what it raises and what it earns. Money raised for its political purpose is exempt; money its bank account and investments earn is taxed.",
+      "followups": [
+        "What if Ursa also had a $3,000 gain on stock?",
+        "What if Ursa earned $10,000 of interest instead?",
+        "What if Ursa's dues doubled to $24,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00856.mcq-explain-choices": 2,
+    "MCQ-REG-00856.mcq-concept": 2,
+    "MCQ-REG-00856.mcq-steps": 2
+  }
+}

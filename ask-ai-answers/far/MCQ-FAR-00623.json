@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00623",
+  "hash": "1cc0bf8541c3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,600,000. Consolidated equity is the parent's own equity plus the noncontrolling interest at fair value. The subsidiary's own equity accounts are eliminated.\n\n**$1,400,000.** This is Bear's equity alone. It leaves out the noncontrolling interest, the claim of Polar's other owners on 25% of Polar. That claim is presented within consolidated equity, so it is added.\n\n**$1,575,000.** This adds a noncontrolling interest of 25% × $700,000 = $175,000, its proportionate share of Polar's identifiable net assets. That measurement is an IFRS option. U.S. GAAP measures the noncontrolling interest at its $200,000 acquisition-date fair value.\n\n**$1,600,000.** This is the answer: Bear's $1,400,000 plus the $200,000 noncontrolling interest. Bear paid cash, so its own equity did not change.\n\n**$1,800,000.** This adds Polar's $400,000 of book equity to Bear's: $1,400,000 + $400,000. The elimination entry removes all of Polar's equity accounts and records the noncontrolling interest in their place.\n\nThe $700,000 fair value of Polar's identifiable net assets is needed for goodwill, ($600,000 + $200,000) - $700,000 = $100,000, but not for total equity.",
+      "followups": [
+        "What would consolidated equity be if Bear had issued shares?",
+        "Why isn't the noncontrolling interest reported as a liability?",
+        "What is consolidated retained earnings on the acquisition date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the elimination entry does to equity.\n\nIn the consolidation worksheet, the parent's investment account is replaced with the subsidiary's assets and liabilities at fair value. The subsidiary's equity accounts are eliminated in the same entry: the part of Polar that Bear owns is already represented by Bear's investment, and the part Bear does not own is recorded as the noncontrolling interest, at its acquisition-date fair value. The noncontrolling interest is presented within consolidated equity, apart from the parent's equity.\n\nThe chapter's memory aid, CAR IN BIG, gives the entry's lines. For Polar:\n\n```journal\nJan 1, Year 1\nDr. Common stock (Polar)[e] 100,000\nDr. Retained earnings (Polar)[e] 300,000\nDr. Net assets step-up[a] 300,000\nDr. Goodwill[a] 100,000\nCr. Investment in Polar[a] 600,000\nCr. Noncontrolling interest[e] 200,000\n```\n\nThe step-up is $700,000 - $400,000 = $300,000, and goodwill is ($600,000 + $200,000) - $700,000 = $100,000. The debits total $800,000, the full fair value of Polar.\n\nAfter the entry, Polar's $400,000 of equity is gone, and only Bear's $1,400,000 and the $200,000 noncontrolling interest remain: $1,600,000. Consolidated retained earnings is Bear's $900,000 alone, because Polar's earnings before the acquisition were earned for its former owners. See [The Elimination Entry](/far/special-topics-and-transactions/business-combinations#the-elimination-entry).",
+      "followups": [
+        "What does each letter in CAR IN BIG stand for?",
+        "How does the entry change if an asset is worth less?",
+        "How does IFRS measure the noncontrolling interest differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00623.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear's own equity after the acquisition.** Bear paid cash, so its equity is unchanged: $1,400,000.\n2. **Eliminate Polar's equity.** Polar's $100,000 of common stock and $300,000 of retained earnings are removed in the elimination entry. None of the $400,000 reaches the consolidated balance sheet.\n3. **Add the noncontrolling interest.** It is recorded at its acquisition-date fair value, $200,000, within equity.\n4. **Total.** $1,400,000 + $200,000 = $1,600,000.\n\nAs a check on the elimination entry, Bear's $600,000 plus the $200,000 noncontrolling interest is $800,000, which equals Polar's identifiable net assets of $700,000 plus goodwill of $100,000.\n\nOn the exam, consolidated equity on the acquisition date is the parent's equity, including any shares it issued for the acquisition, plus the noncontrolling interest.",
+      "followups": [
+        "What would total equity be if Bear owned 100% of Polar?",
+        "How much goodwill does this acquisition produce?",
+        "Why is Polar's retained earnings left out of consolidated equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00623.mcq-explain-choices": 1,
+    "MCQ-FAR-00623.mcq-concept": 1,
+    "MCQ-FAR-00623.mcq-steps": 1
+  }
+}

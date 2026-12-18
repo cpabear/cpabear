@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00670",
+  "hash": "6376b99a5a22",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00670.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,500. The effect of exchange rate changes on cash is the balancing line: the change in translated cash that the translated cash flows do not explain.\n\nTranslated cash rose from €200,000 × $1.10 = $220,000 to €300,000 × $1.20 = $360,000, a $140,000 increase. The translated cash flows are operations of €150,000 × $1.15 = $172,500, less equipment of €50,000 × $1.12 = $56,000, or $116,500.\n\n**$20,000.** This is only the effect on the opening cash: €200,000 × ($1.20 - $1.10) = $20,000. The operating cash came in at the $1.15 average and gained $0.05 a euro by year-end, and the euros spent on equipment at $1.12 missed the rise to $1.20, so both change the effect.\n\n**$23,500.** This is the answer: $140,000 - $116,500 = $23,500. As a check, €200,000 × $0.10 + €150,000 × $0.05 - €50,000 × $0.08 = $20,000 + $7,500 - $4,000 = $23,500.\n\n**$27,500.** This leaves out the equipment purchase: $20,000 + $7,500 = $27,500. The €50,000 left Sun Bear at $1.12, before the euro rose to $1.20, so those euros missed €50,000 × $0.08 = $4,000 of the gain.\n\n**$30,000.** This applies the full year's rate change to the ending cash: €300,000 × $0.10 = $30,000. Only the opening cash was held all year; the year's cash flows came and went at other rates.\n\nThe €30,000 noncash gain on selling land for a note receivable is there to distract. No cash moved, so it is neither a cash flow nor part of the effect on cash.",
+      "followups": [
+        "Why isn't the effect on cash an operating activity?",
+        "Why does the equipment purchase reduce the effect?",
+        "What if the euro had weakened during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00670.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a translated statement of cash flows is built.\n\nThe idea: you cannot build it from the changes in the translated balance sheet, because every change in dollars mixes real cash flows with the effect of the rate change. Instead, each cash flow is translated at the exchange rate when it occurred, and the effect of exchange rate changes on the cash Sun Bear held is reported as a separate line in the reconciliation of the change in cash. That line is not an operating, investing, or financing activity, because no cash moved.\n\nThe rule: translate each cash flow at the rate when it occurred. An appropriately weighted average rate may be used if the result is substantially the same, as it is for cash received evenly.\n\n| Cash flow line | Euros | Rate | Dollars |\n|---|--:|---|--:|\n| Net cash from operating activities | €150,000 | $1.15 average | $172,500 |\n| Purchase of equipment | (50,000) | $1.12 when paid | (56,000) |\n| Effect of exchange rate changes on cash | | | 23,500 |\n| Net increase in cash | €100,000 | | $140,000 |\n| Cash, January 1 | 200,000 | $1.10 | 220,000 |\n| Cash, December 31 | €300,000 | $1.20 | $360,000 |\n\nThe effect is positive because the euro strengthened while Sun Bear held euros. The land sold for a note brought in no cash, so it stays out of the statement's cash lines.",
+      "followups": [
+        "Can the average rate be used for the equipment purchase?",
+        "How would a dividend paid in euros be translated?",
+        "Why can't the statement come from balance sheet changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00670.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate opening and ending cash.** €200,000 × $1.10 = $220,000 and €300,000 × $1.20 = $360,000.\n2. **Find the change in translated cash.** $360,000 - $220,000 = $140,000.\n3. **Translate each cash flow at its own rate.** Operations, received evenly: €150,000 × $1.15 = $172,500. Equipment, paid at $1.12: €50,000 × $1.12 = $56,000 out. Net: $172,500 - $56,000 = $116,500.\n4. **Leave out the land sale.** It was for a note, so no cash moved.\n5. **Solve for the effect.** $140,000 - $116,500 = $23,500.\n6. **Check by pieces.** Opening cash €200,000 × $0.10 = $20,000, plus operating inflow €150,000 × $0.05 = $7,500, less equipment €50,000 × $0.08 = $4,000: $23,500.\n\nThe answer is $23,500.\n\nOn the exam, the effect is a gain when the foreign currency strengthened while cash was held, and a loss when it weakened.",
+      "followups": [
+        "What is the effect if the euro stayed at $1.10?",
+        "How do I check the effect using rate changes?",
+        "Where does the effect line appear in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00670.mcq-explain-choices": 1,
+    "MCQ-BAR-00670.mcq-concept": 1,
+    "MCQ-BAR-00670.mcq-steps": 1
+  }
+}

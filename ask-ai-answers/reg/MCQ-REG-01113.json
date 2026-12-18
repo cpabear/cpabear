@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01113",
+  "hash": "90b1bc3f49bb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500. Gross income for the qualifying relative test is income that is not exempt from tax, with business income counted at gross sales less the cost of goods sold.\n\n**$3,300.** This subtracts all of the business expenses: $6,000 - $2,500 - $1,200 + $1,000 = $3,300. For this test, business income is measured before expenses other than the cost of goods sold, so the $1,200 of other expenses cannot be deducted.\n\n**$3,500.** This gets the business income right, $6,000 - $2,500 = $3,500, but leaves out the $1,000 of unemployment compensation. Unemployment compensation is taxable, so it counts.\n\n**$4,500.** This is the answer: $3,500 of business gross income plus $1,000 of unemployment compensation. Gus's gross income is less than $5,300, so he passes the test.\n\n**$5,300.** This adds the $800 of municipal bond interest: $4,500 + $800 = $5,300. Tax-exempt interest is not gross income, so it does not count. The mistake would matter: $5,300 is not less than the $5,300 limit, so Gus would fail.\n\n| Item | Counts? | Amount |\n|---|---|---|\n| Social Security benefits (none taxable) | No | $0 |\n| Municipal bond interest | No | $0 |\n| Unemployment compensation | Yes | $1,000 |\n| Gross sales less cost of goods sold | Yes | $3,500 |\n| Other business expenses | Not deducted | $0 |\n| Gross income for the test | | $4,500 |",
+      "followups": [
+        "How is rental income measured for this test?",
+        "What if part of Gus's Social Security were taxable?",
+        "Does a partner count net or gross partnership income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gross income test for a qualifying relative.\n\nThe idea: a qualifying relative must not have much income of his own. The limit is the exemption amount, which still exists for this test even though the personal exemption deduction is zero: the relative's gross income must be less than $5,300 for 2026.\n\nTwo rules decide what counts:\n\n- **Only taxable income counts.** Gross income means income that is not exempt from tax, so tax-exempt interest, gifts, and Social Security benefits that are not taxable are ignored, however large. Taxable unemployment compensation, the taxable part of Social Security, and the taxable part of a scholarship count.\n- **Some income counts before expenses.** Rental income counts at gross receipts, with no deduction for expenses, and business income counts at gross sales less the cost of goods sold. A partner counts his share of the partnership's gross income.\n\nApplied to Gus: his furniture business has gross sales of $6,000 and cost of goods sold of $2,500, so it adds $3,500; the $1,200 of other business expenses is not subtracted. His $1,000 of unemployment compensation is taxable and counts. His $14,000 of nontaxable benefits and $800 of municipal bond interest do not. His gross income is $4,500, under the limit, so he passes, and Rae may claim him if the other tests are met.\n\nSee [The Gross Income Test](/reg/taxation-of-individuals/filing-status#the-gross-income-test) for a rental example.",
+      "followups": [
+        "What if Gus's other expenses were cost of goods sold?",
+        "Does a qualifying child face a gross income test?",
+        "What is the gross income limit for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each receipt and ask whether it is taxable.** Social Security benefits (none taxable) and municipal bond interest are exempt, so they are left out. Unemployment compensation and business income count.\n2. **Measure the business income.** Gross sales less cost of goods sold, with no other expenses: $6,000 - $2,500 = $3,500.\n3. **Add the other taxable income.** $3,500 + $1,000 of unemployment compensation = $4,500.\n4. **Compare with the limit.** $4,500 is less than $5,300, so Gus passes the gross income test.\n\nGus's gross income for the test is $4,500. On the exam, cross out every exempt item first, then watch for rental and business income, which count before most expenses.",
+      "followups": [
+        "How would $4,800 of gross rents change the answer?",
+        "What if Gus received $500 of taxable Social Security?",
+        "Does the test use the relative's AGI instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01113.mcq-explain-choices": 1,
+    "MCQ-REG-01113.mcq-concept": 1,
+    "MCQ-REG-01113.mcq-steps": 1
+  }
+}

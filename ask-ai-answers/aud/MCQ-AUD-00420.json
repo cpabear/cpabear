@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00420",
+  "hash": "73233bc2dc59",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"design and operating effectiveness of key controls; design and implementation only.\" The two audits differ because AS 2201 requires the integrated audit to test controls, while a nonissuer audit tests them only when it must or chooses to.\n\n**Design and implementation only; design and implementation only.** This understates the integrated audit. AS 2201 requires the auditor to test the operating effectiveness of the controls important to its conclusion for each relevant assertion.\n\n**Design and implementation only; design and operating effectiveness of key controls.** This reverses the two audits. Operating effectiveness is tested in Polar's integrated audit, not in Panda's fully substantive audit.\n\n**Design and operating effectiveness of key controls; design and implementation only.** This is the answer. For Polar, the firm tests the design and operating effectiveness of the controls important to its conclusion on each relevant assertion over revenue. For Panda, the firm still evaluates the design and implementation of the identified controls, as in every audit, but need not test their operation: it is not relying on them, and substantive procedures alone can provide sufficient evidence.\n\n**Design and operating effectiveness of key controls; design and operating effectiveness of key controls.** This applies the integrated audit's requirement to Panda. A nonissuer auditor tests operating effectiveness only when relying on controls or when substantive procedures alone are not enough, and neither applies here.",
+      "followups": [
+        "When would Panda's auditor have to test controls anyway?",
+        "Does a fully substantive audit skip walkthroughs?",
+        "How does the auditor pick Polar's key controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when each level of work on controls is required.\n\nTwo levels of work on controls run through the chapter:\n\n| | Design and implementation | Operating effectiveness |\n|---|---|---|\n| Question | Could the control prevent or detect a material misstatement, and is it in use? | Did it operate as designed, consistently, throughout the period? |\n| When required | Every audit, for the identified controls | When relying on controls, when substantive procedures alone are not enough, and in an integrated audit |\n\nThe integrated audit adds its own rule. AS 2201 calls for tests of the controls important to the auditor's conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. Those key controls are tested for design and operating effectiveness, because the auditor is giving an opinion on internal control.\n\nApply that to the firm's two engagements:\n\n- **Polar, an issuer, in an integrated audit.** The firm tests the design and operating effectiveness of the key controls over revenue.\n- **Panda, a nonissuer, with a fully substantive approach.** The firm still evaluates the design and implementation of the identified controls, as in every audit. It does not rely on controls, and substantive procedures alone can provide sufficient evidence, so neither trigger for testing operation applies.\n\nSo the answer is design and operating effectiveness of key controls for Polar, and design and implementation only for Panda. See [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "followups": [
+        "Can design and implementation work ever lower control risk?",
+        "Why evaluate controls Panda's auditor won't rely on?",
+        "Do automated controls in Polar's audit need a sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00420.mcq-explain-choices": 1,
+    "MCQ-AUD-00420.mcq-concept": 1,
+    "MCQ-AUD-00420.mcq-remember": 1
+  }
+}

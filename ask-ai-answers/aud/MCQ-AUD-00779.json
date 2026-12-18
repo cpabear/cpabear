@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00779",
+  "hash": "bd9140a5b990",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear's management; the auditor. Management prepares the letter of audit inquiry, on its own letterhead, because the attorney-client relationship belongs to the client. The lawyer replies directly to the auditor, so the response does not pass through management's hands.\n\n**The auditor; the auditor.** The second half is right: the response goes to the auditor. But the auditor does not prepare the letter. The attorney-client relationship is Bear's, so the request for the lawyer to discuss Bear's legal matters comes from Bear.\n\n**The auditor; Bear's management.** This reverses both roles. Management prepares the letter, and the response must not be routed through management.\n\n**Bear's management; Bear's management.** The first half is right. But a response sent to management could be altered or withheld before the auditor saw it, which defeats the letter's purpose: independent corroboration of management's information.\n\n**Bear's management; the auditor.** This is the answer. Management prepares the letter, and the lawyer replies directly to the auditor.\n\nBecause Bear is a nonissuer, AU-C 501 applies, and the auditor then sends the letter management prepared. Under AS 2505, for an issuer, the auditor asks management to send it. That difference does not change who prepares the letter or where the reply goes.",
+      "followups": [
+        "Why does the response go straight to the auditor?",
+        "What does the letter ask the lawyer to provide?",
+        "What if management refuses to send the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the letter of audit inquiry is set up, and why.\n\nThe letter is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted.\n\nTwo facts shape the letter. The attorney-client relationship belongs to the client, so the request comes from the client, on its letterhead. And the auditor wants evidence that management cannot alter, so the answer bypasses management.\n\n| Step | Nonissuer (AU-C 501) | Issuer (AS 2505) |\n|---|---|---|\n| Prepares the letter | Management, on its letterhead | Management, on its letterhead |\n| Sends the letter | The auditor | Management, at the auditor's request |\n| Receives the response | The auditor, directly | The auditor, directly |\n\nBear is a nonissuer, so management prepares the letter, the auditor sends it, and the lawyer replies to the auditor. The answer is Bear's management; the auditor. See [The Letter of Audit Inquiry](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry).",
+      "followups": [
+        "Does the auditor also write to in-house counsel?",
+        "What happens if the lawyer refuses to respond?",
+        "Can the auditor meet with the lawyer in person?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00779.mcq-explain-choices": 1,
+    "MCQ-AUD-00779.mcq-concept": 1,
+    "MCQ-AUD-00779.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01762",
+  "hash": "60b5043e89d7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is vacation leave that employees have earned but not yet used. Governmental funds report only the liabilities that current financial resources will pay, which for long-term obligations means only the amounts that have matured; the government-wide statements report every obligation.\n\n**Salaries for the last week of June.** These are reported on both statements. Salaries are paid in full soon after year-end from current financial resources, so the general fund reports them as a liability when employees earn them, and the statement of net position reports the same liability.\n\n**An amount the general fund owes a special revenue fund.** This is the reverse case: a liability in the funds but not government-wide. The general fund reports a payable and the special revenue fund a receivable, but both sit inside governmental activities, so the worksheet eliminates them.\n\n**Bond principal that came due on June 30.** This is reported on both statements. The funds recognize debt service when it is due, so principal that has matured and is still unpaid is a liability of the debt service fund. Government-wide, it is still part of the debt.\n\n**Vacation leave earned but not yet used.** This is the answer. Compensated absences that have not matured are a long-term obligation. The funds report an expenditure and a liability only for leave that has matured. The government-wide statements report the full liability, so the reconciliation of fund balances to net position subtracts it.\n\n| Obligation | Governmental funds | Government-wide |\n|---|---|---|\n| Salaries payable in July | Liability | Liability |\n| Owed to another governmental fund | Liability | Eliminated |\n| Matured bond principal | Liability | Liability |\n| Unused vacation leave | No liability | Liability |",
+      "followups": [
+        "When does a compensated absence become a matured liability?",
+        "How is an increase in compensated absences reconciled?",
+        "Why are amounts due between governmental funds eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the two sets of statements report different liabilities. Governmental funds show the current financial resources available to spend in the near term, so they report only the obligations those resources will pay. The government-wide statements show all economic resources and obligations, so they report every obligation.\n\nThe rule follows from the measurement focus. On the modified accrual basis, a fund reports short-term payables that are paid soon after year-end, such as salaries, and reports long-term obligations (bonds, compensated absences, pensions, OPEB, claims) only to the extent they have matured. On the accrual basis, the full obligation is a liability whether or not it is due.\n\nApplied to Bear City's obligations at June 30, Year 2:\n\n- Salaries payable early in July are a fund liability and a government-wide liability.\n- Bond principal that came due on June 30 has matured, so it is a liability on both.\n- Vacation leave employees have earned but not used has not matured, so only the government-wide statements report it.\n- The amount the general fund owes a special revenue fund is a fund liability that is eliminated government-wide, because both funds are inside governmental activities.\n\nThat leaves the unused vacation leave as the only liability reported government-wide but not in the funds. In the reconciliation, it is one of the liabilities subtracted from total fund balances. See [Why Conversion Is Needed](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed).",
+      "followups": [
+        "How are matured compensated absences reported in the funds?",
+        "Which other long-term liabilities do the funds leave out?",
+        "How does interest differ between the two bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01762.mcq-explain-choices": 1,
+    "MCQ-BAR-01762.mcq-concept": 1
+  }
+}

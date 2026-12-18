@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01279",
+  "hash": "ad504020e951",
+  "answers": [
+    {
+      "id": "MCQ-REG-01279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the domestic manufacturer owned by 50 U.S. citizens and a qualified retirement plan trust. To be an S corporation, a corporation must meet every eligibility requirement: it must be domestic, have only eligible shareholders and no more than 100 of them, have one class of stock, and not be an ineligible corporation.\n\n**A corporation organized in Canada.** It fails the first requirement. An S corporation must be organized under U.S. federal or state law. Who owns the stock does not matter: U.S. citizen shareholders cannot make a foreign corporation domestic.\n\n**A domestic insurance company.** Insurance companies are ineligible corporations, along with banks that use the reserve method for bad debts and DISCs. The company's 30 shareholders would be fine, but the kind of business rules it out.\n\n**A domestic retailer with preferred stock.** Stock with a preference on liquidation proceeds carries different economic rights from the common stock, so it is a second class of stock. An S corporation may have voting and nonvoting common stock, because only voting rights differ, but not preferred stock.\n\n**A domestic manufacturer with a qualified retirement plan trust.** This is the answer. Eligible shareholders include individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, namely §501(c)(3) charities and qualified retirement plan trusts. The manufacturer is domestic, has 51 eligible shareholders, and has one class of stock.\n\n| Corporation | Requirement it fails |\n|---|---|\n| Canadian corporation | Domestic corporation |\n| Insurance company | Not an ineligible corporation |\n| Retailer with preferred stock | One class of stock |\n| Manufacturer | None |",
+      "followups": [
+        "Could a partnership own some of the manufacturer's stock?",
+        "Would nonvoting common stock create a second class of stock?",
+        "How are family members counted toward the 100-shareholder limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the S corporation eligibility requirements. In plain English, Subchapter S is meant for domestic, closely held corporations with simple ownership: a limited group of permitted owners who share in the business's economics the same way. Pass-through taxation is the reward, and a corporation must meet every requirement, and keep meeting it, to have it.\n\nThe rule lists five requirements:\n\n1. **Domestic corporation:** organized under U.S. federal or state law.\n2. **Eligible shareholders only:** individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations (§501(c)(3) charities and qualified retirement plan trusts). No partnerships, corporations, or nonresident aliens.\n3. **No more than 100 shareholders,** with members of one family counted as one.\n4. **One class of stock:** identical rights to distributions and liquidation proceeds, though voting rights may differ.\n5. **Not an ineligible corporation,** such as an insurance company, a bank using the reserve method for bad debts, or a DISC.\n\nApplied to the four corporations: the Canadian corporation fails the first test, the retailer's preferred stock fails the fourth, and the insurance company fails the fifth. The manufacturer passes all five: it is domestic, its 50 U.S. citizens and its qualified retirement plan trust are all eligible shareholders, 51 is under the limit, and it has one class of stock.\n\nThe chapter's [Eligibility requirements](/reg/taxation-of-entities/s-corporation#eligibility-requirements) table sets out each test.",
+      "followups": [
+        "What happens if the manufacturer later sells stock to a corporation?",
+        "Can a §501(c)(3) charity hold S corporation stock?",
+        "Which trusts are allowed to hold S corporation stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01279.mcq-explain-choices": 1,
+    "MCQ-REG-01279.mcq-concept": 1
+  }
+}

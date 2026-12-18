@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00750",
+  "hash": "7baecf5a8f84",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evidence that the report included every new privileged account. The review covers only what the report lists, so the service auditor has to know the report was complete.\n\n**Her written statement that she reviewed every weekly report.** A representation is management's word, not evidence that the review was performed, and it says nothing about whether the report was complete. The service auditor already has better evidence of the review itself: the signed reports and her follow-up notes.\n\n**Evidence that the report included every new privileged account.** This is the answer. A privileged account missing from the weekly report would never be reviewed, however carefully the security manager read it. The service auditor obtains this evidence by reperforming the query that produces the report, or by testing its logic along with the general IT controls that protect it.\n\n**Evidence that no privileged account was misused during the period.** Whether harm occurred is not the test. The question is whether the control operated as designed, and a period without misuse says nothing about whether the review covered every account.\n\n**A walkthrough of one week's review with the security manager.** A walkthrough shows how the control works and that it is in place, which is design and implementation evidence. The service auditor has already gone further by inspecting 5 weeks of signed reports. Neither tells it whether the report itself was complete.\n\nThe 5 clean weeks show the review was done on what the report showed. Evidence about the report shows that what it showed was everything.",
+      "followups": [
+        "How does reperforming the report's query work?",
+        "Which general IT controls protect a system report?",
+        "Is this the same as testing the population's completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a control's dependence on the reports it uses.\n\nThe idea: many review controls work from a list the system produces. The reviewer can only act on what is in front of her. If the list quietly leaves something out, the review fails for that item without anyone noticing, and a test that only looks at signatures and follow-up notes will not notice either.\n\nThe rule: when a control relies on a report produced by the service organization's system, the control is only as good as the report. Along with testing the review, the service auditor obtains evidence that the report is complete and accurate, by reperforming the query that produces it or by testing its logic along with the general IT controls that protect it. This is the same concern the service auditor has about the population it samples from: both are information produced by the service organization.\n\nApplied to Polar:\n\n| What was tested | What it shows | What it leaves open |\n|---|---|---|\n| 5 of 52 weekly reports, signed, with follow-up notes | The security manager reviewed what each report listed | Whether each report listed every new privileged account |\n| Reperforming the report's query, or testing its logic and the general IT controls over it | The report included every new privileged account | Nothing further on this point |\n\nSo the other evidence the service auditor needs is evidence that the report included every new privileged account. See [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete)",
+      "followups": [
+        "How many weeks does a weekly control's sample include?",
+        "What if the report's query excluded service accounts?",
+        "Why is a walkthrough not enough here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00750.mcq-explain-choices": 1,
+    "MCQ-ISC-00750.mcq-concept": 1,
+    "MCQ-ISC-00750.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01076",
+  "hash": "d98ce4161f8a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is operating statistics included in the annual report. Under AU-C 720, other information is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's annual report. Operating statistics meet both parts of that description.\n\n**The notes to Kodiak's audited financial statements.** The notes are part of the financial statements, and the auditor audits them. Other information is what the annual report holds besides the statements and the auditor's report.\n\n**The press release on annual results, issued separately.** The press release reports on the same year, but it is issued outside the annual report. A standalone document is not other information under AU-C 720, however closely its figures track the statements.\n\n**Operating statistics included in the annual report.** This is the answer. They sit in the annual report and are neither the statements nor the auditor's report. The auditor reads them and considers whether they are materially inconsistent with the statements or with what it learned in the audit, without auditing them or giving any assurance on them.\n\n**Supplementary schedules on which the auditor reports.** Supplementary information the auditor reports on in relation to the financial statements as a whole is covered by AU-C 725, which has its own procedures and wording. It is not other information under AU-C 720.",
+      "followups": [
+        "What if the press release were bound into the annual report?",
+        "Is required supplementary information ever other information?",
+        "When should the auditor obtain the final annual report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where other information begins and ends. Under AU-C 720, other information is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's annual report. So an item has to pass two tests: it must be inside the annual report, and it must not be something the auditor audits or reports on under another standard.\n\n| Item | Other information? | Why |\n|---|---|---|\n| Operating statistics in the annual report | Yes | In the annual report, and not the statements or the auditor's report |\n| Notes to the financial statements | No | Part of the audited statements |\n| Supplementary schedules the auditor reports on | No | Covered by AU-C 725 |\n| Standalone press release | No | Outside the annual report |\n\nFor other information, the auditor's job is narrow. It reads it and considers whether it is materially inconsistent with the statements or with the auditor's knowledge from the audit. It does not audit it and gives no assurance on it.\n\nKodiak's press release fails the first test because it is issued separately. The notes and the supplementary schedules fail the second, because the auditor audits the notes and reports on the schedules. Only the operating statistics pass both, so they are the other information the auditor must read and consider. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
+      "followups": [
+        "Is the letter to shareholders always other information?",
+        "What does the auditor do with required supplementary information instead?",
+        "Does reading other information give users any assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01076.mcq-explain-choices": 1,
+    "MCQ-AUD-01076.mcq-concept": 1,
+    "MCQ-AUD-01076.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01133",
+  "hash": "9e86fc8ce705",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A list of the CSOCs that Bear Co. assumes Kingfisher performs.\" Under the carve-out method, Kingfisher's controls are excluded from the examination, and the report says only enough about Kingfisher for users to see what is assumed of it.\n\n**A detailed description of Kingfisher's controls and system components.** This belongs to the inclusive method, under which the description covers the subservice organization's relevant services, system components, and controls. A carve-out description covers the nature of Kingfisher's services and the CSOCs.\n\n**Kingfisher management's written assertion.** Subservice organization management provides an assertion only under the inclusive method. Under the carve-out method, only Bear Co.'s management asserts.\n\n**A list of the CSOCs.** This is the answer. Bear Co.'s description identifies Kingfisher, describes the hosting services it provides, and lists the complementary subservice organization controls Bear Co. assumes Kingfisher performs, such as restricting physical access to the data center and protecting servers against fire and power loss.\n\n**Tests of Kingfisher's controls and their results.** The service auditor tests a subservice organization's controls only under the inclusive method. Under the carve-out method, it tests Bear Co.'s own controls for monitoring Kingfisher instead, such as Bear Co.'s annual review of Kingfisher's SOC 2® report.\n\nBear Co.'s 640 user entities do not affect the answer. They and their auditors look to Kingfisher's own SOC report for assurance about the carved-out controls.",
+      "followups": [
+        "How do users get assurance about Kingfisher's controls?",
+        "What makes a vendor a subservice organization?",
+        "Must the service auditor be independent of Kingfisher here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a SOC report contains about a subservice organization presented by the carve-out method.\n\nThe idea: a service organization can either bring its vendor's controls into its own report (inclusive) or cut them out and tell users what it assumes the vendor does (carve-out). Carving out keeps the report about the service organization while still showing users which outside controls the system depends on.\n\nThe rule: under the carve-out method, the description identifies the subservice organization, describes the nature of the services it provides, and lists the complementary subservice organization controls (CSOCs) the service organization assumes it performs. The service auditor does not test those controls, and the subservice organization's management provides no assertion. The service auditor does test the service organization's own controls for monitoring the subservice organization. Under the inclusive method, by contrast, the subservice organization's controls are described and tested, and its management asserts.\n\nApplied here: Bear Co. carves out Kingfisher, so its report lists the CSOCs, such as restricting physical access to the data center and protecting servers against fire and power loss. It contains no detailed description of Kingfisher's controls, no assertion from Kingfisher's management, and no tests of Kingfisher's controls. Users who need assurance about those controls usually turn to Kingfisher's own SOC report.\n\nSee [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods) in the chapter.",
+      "followups": [
+        "Which of Bear Co.'s controls over Kingfisher get tested?",
+        "When would Bear Co. choose the inclusive method?",
+        "How do CSOCs differ from CUECs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01133.mcq-explain-choices": 1,
+    "MCQ-ISC-01133.mcq-concept": 1
+  }
+}

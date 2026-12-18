@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00938",
+  "hash": "8fd04181e53c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. When a liquidating corporation distributes property subject to a liability, §336(b) treats the property's FMV as no less than the liability, so the corporation's gain is at least the liability minus the property's basis.\n\n**$160,000.** This measures the gain with the land's actual FMV: $250,000 - $90,000. That would be right if the mortgage were below the land's value. Here the $320,000 mortgage is higher, and §336(b) puts $320,000 in place of the $250,000 FMV in computing Polar's gain.\n\n**$230,000.** This is the answer. Polar is treated as selling the land for $320,000, so its gain is $320,000 - $90,000 = $230,000. Polar borrowed $320,000 against land with a $90,000 basis, and the rule makes sure the borrowed amount above basis is taxed before the land leaves the corporation.\n\n**$320,000.** This treats the whole mortgage as gain. The amount realized is $320,000, but the land's $90,000 adjusted basis still comes off it.\n\n**$480,000.** This adds the mortgage to the land's FMV ($250,000 + $320,000 - $90,000), as if Polar received the land's value and debt relief on top of it. Section 336(b) sets a floor on the FMV equal to the liability. It uses the greater of the two, not their sum.\n\nThe $200,000 of cash produces no gain to Polar, and Riley's $50,000 stock basis affects only her own gain on her stock under §331, where the mortgage she takes on reduces her amount realized.",
+      "followups": [
+        "How does the mortgage affect Riley's gain on her stock?",
+        "Would the gain change if the mortgage were only $200,000?",
+        "Can Polar recognize a loss on property it distributes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a liability on distributed property affects the liquidating corporation's gain.\n\nIn a complete liquidation, the corporation is treated as if it sold each asset to its shareholders at FMV (§336). A mortgage complicates that. If the corporation could hand over land worth less than its mortgage and count only the land's value, the cash it borrowed against the land, above its basis, would never be taxed. So §336(b) sets a floor: the FMV of distributed property is treated as no less than any liability the property is subject to or the shareholder assumes. The corporation's gain is therefore at least the liability minus the property's basis.\n\nHere, the land is worth $250,000, but Riley takes it subject to a $320,000 mortgage. The floor applies, so Polar is treated as receiving $320,000 for land with a $90,000 basis, and its gain is $320,000 - $90,000 = $230,000. If the mortgage had been below $250,000, the floor would not matter, and the gain would be $250,000 - $90,000 = $160,000.\n\nThe liability also counts on the shareholder's side: it reduces Riley's amount realized on her stock, because taking on the debt is part of the price of what she receives.\n\nThe chapter covers both sides in [Liabilities in a Liquidation](/tcp/entity-tax-compliance/c-corporations#liabilities-in-a-liquidation).",
+      "followups": [
+        "How is a liquidating distribution taxed to Riley?",
+        "Does the cash Polar distributes produce any gain?",
+        "What if Polar were an 80% subsidiary liquidating into its parent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00938.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Polar is liquidating, so it recognizes gain as if it sold the land at FMV (§336).\n2. **Compare the FMV with the liability.** The land's FMV is $250,000, and the mortgage is $320,000. Under §336(b), the FMV is treated as no less than the liability, so use $320,000.\n3. **Subtract the adjusted basis.** $320,000 - $90,000 = $230,000.\n4. **Set aside the facts the rule does not use.** The $200,000 of cash produces no gain to Polar, and Riley's $50,000 stock basis matters only for her own gain.\n\nPolar's gain is $230,000. On the exam, whenever distributed property carries debt, compare the debt with the FMV and use the larger number as the amount realized.",
+      "followups": [
+        "What gain would Polar have if the mortgage were $180,000?",
+        "Does the same floor apply in a nonliquidating distribution?",
+        "When are losses on liquidating distributions disallowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00938.mcq-explain-choices": 1,
+    "MCQ-TCP-00938.mcq-concept": 1,
+    "MCQ-TCP-00938.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00821",
+  "hash": "9b673d2309a9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,750. Grizzly's 2026 return was due March 15, 2027, and it was filed May 20 with no extension: two full months late and part of a third, which counts as a month. Everyone who was a partner at any time during 2026 counts, which is five. 5 partners × 3 months × $250 = $3,750.\n\n**$0.** This assumes no penalty because a partnership owes no income tax. The late filing penalty does not depend on tax due. It is a fixed amount for each partner for each month, and only reasonable cause excuses it.\n\n**$2,500.** This counts only the full months late: 5 × 2 × $250 = $2,500. The penalty applies to each month or part of a month, so the five days after May 15 count as a third month.\n\n**$3,000.** This counts only the four partners at the start of the year: 4 × 3 × $250 = $3,000. The penalty counts every person who was a partner at any time during the year, so the partner admitted on July 1 counts too.\n\n**$3,750.** This is the answer: five partners, three months, $250 each.\n\nA Form 7004 filed by March 15 would have extended the due date six months, to September 15, and avoided the penalty entirely.",
+      "followups": [
+        "What if Grizzly had filed Form 7004 by March 15?",
+        "What if the fifth partner had joined in January 2027?",
+        "Does the same penalty apply to an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the penalty for filing a partnership return late.\n\nIn plain English, a partnership pays no income tax, so a penalty based on tax due would be zero. Instead, the penalty is a flat charge per owner per month: the more owners and the longer the delay, the larger it gets.\n\nThe rules, as the chapter states them:\n\n- Form 1065 is due on the 15th day of the 3rd month after the tax year ends: **March 15** for a calendar year. Form 7004 extends it by six months.\n- The penalty applies for each **month or part of a month** the failure continues, up to 12 months.\n- It is multiplied by the number of persons who were **partners at any time during the year**.\n- The base amount, $195 per person per month in the statute, is indexed for inflation; this question gives $250.\n- It applies even though the entity owes no tax, and only **reasonable cause** excuses it.\n\n| Factor | Grizzly |\n|---|---|\n| Due date | March 15, 2027 |\n| Filed | May 20, 2027, no extension |\n| Months late | March 16 to May 20: 2 full months and part of a third = 3 |\n| Partners counted | 4 at January 1 + 1 admitted July 1 = 5 |\n| Penalty | 5 × 3 × $250 = $3,750 |\n\nThe same structure applies to an S corporation, counting shareholders instead of partners. See [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
+      "followups": [
+        "Is the $250 a month fixed by statute?",
+        "What if a partner had left the firm in March?",
+        "Does filing an incomplete return trigger the penalty too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00821.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the due date.** A calendar-year Form 1065 is due March 15, so the 2026 return was due March 15, 2027. No extension was requested.\n2. **Count the months late.** March 16 to April 15 is one month, April 16 to May 15 is a second, and May 16 to May 20 is part of a third. Each part of a month counts as a month: 3 months.\n3. **Count the partners.** Four on January 1, plus the fifth admitted July 1. Anyone who was a partner at any time during the year counts: 5.\n4. **Check for an excuse.** No reasonable cause, so the penalty applies. Owing no tax does not matter.\n5. **Multiply.** 5 partners × 3 months × $250 = $3,750.\n\nThe answer is $3,750. On the exam, round any partial month up to a full month, and count every partner who was in the partnership at any point in the year, not only those at the start or end.",
+      "followups": [
+        "What if the return had been filed on May 15?",
+        "What would the penalty be at 14 months late?",
+        "How do I count months from an extended due date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00821.mcq-explain-choices": 1,
+    "MCQ-REG-00821.mcq-concept": 1,
+    "MCQ-REG-00821.mcq-steps": 1
+  }
+}

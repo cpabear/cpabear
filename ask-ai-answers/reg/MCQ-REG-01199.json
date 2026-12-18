@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01199",
+  "hash": "460056c0c760",
+  "answers": [
+    {
+      "id": "MCQ-REG-01199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,200. A Roth conversion is taxed like a distribution from a traditional IRA, and its share of basis comes from the pro rata ratio over all of the taxpayer's traditional, SEP, and SIMPLE IRAs, with the amount converted added back to the year-end value.\n\n**$12,600.** This uses only the Kodiak Bank IRA, the account that made the conversion: $9,000 ÷ ($12,000 + $18,000) = 30%, so $5,400 is treated as basis. The SEP IRA is one of Ada's IRAs too, and the pro rata rule treats all of them as one account, wherever they are held.\n\n**$15,750.** This divides the basis by the year-end values alone: $9,000 ÷ $72,000 = 12.5%, or $2,250 of basis. The $18,000 converted left the account before December 31, so it is added back to the denominator.\n\n**$16,200.** This is the answer. The denominator is $12,000 + $60,000 + $18,000 = $90,000, and $9,000 ÷ $90,000 = 10%. So $18,000 × 10% = $1,800 is a tax-free return of basis, and $16,200 is taxable.\n\n**$18,000.** This is the draft's figure, which ignores basis altogether. Ada's nondeductible contributions created $9,000 of basis, tracked on Form 8606, and part of it comes out with every distribution or conversion.\n\nTwo facts in the question do not change the taxable amount. Ada's age matters only for the 10% additional tax, which never applies to a conversion, and code 2 on Form 1099-R says exactly that. Her remaining basis, $9,000 - $1,800 = $7,200, carries forward on Form 8606.",
+      "followups": [
+        "What if Ada had no SEP IRA at all?",
+        "Why doesn't the 10% additional tax apply here?",
+        "Can Ada undo the conversion if she changes her mind?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a Roth conversion is taxed when the taxpayer has basis in a traditional IRA.\n\nIn plain English: money moved from a traditional IRA to a Roth IRA is treated as if it were taken out, so it is taxable, except for the part that returns the taxpayer's own after-tax contributions. The taxpayer cannot choose to convert just the after-tax dollars. Every dollar that leaves carries the same mix of basis and pretax money as the taxpayer's IRAs as a whole.\n\nThe rule: the nontaxable part of a conversion is the amount converted times total basis, divided by the year-end value of all traditional, SEP, and SIMPLE IRAs plus the year's distributions and conversions. The 10% additional tax does not apply to a conversion at any age, and since 2018 a conversion cannot be recharacterized.\n\nApplied to Ada: her IRAs are worth $12,000 + $60,000 = $72,000 at year-end, and adding back the $18,000 converted gives $90,000. Her $9,000 of basis is 10% of that, so $1,800 of the conversion is tax free and $16,200 is taxable. The SEP IRA holds only pretax money, so it dilutes her basis. That is the same trap that makes a \"backdoor\" Roth mostly taxable for someone who also has a pretax rollover IRA.\n\nThe chapter covers this in [Roth Conversions](/reg/taxation-of-individuals/how-to-review-form-1040#roth-conversions), building on [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "followups": [
+        "How would a regular distribution from the SEP IRA be taxed?",
+        "What does Form 8606 track from year to year?",
+        "Why is a backdoor Roth mostly taxable with a rollover IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01199.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the year-end value of all IRAs.** Kodiak Bank IRA $12,000 + SEP IRA $60,000 = $72,000.\n2. **Add back the conversion.** $72,000 + $18,000 = $90,000.\n3. **Find the basis ratio.** $9,000 ÷ $90,000 = 10%.\n4. **Find the tax-free part.** $18,000 × 10% = $1,800.\n5. **Find the taxable part.** $18,000 - $1,800 = $16,200.\n6. **Check the additional tax.** A conversion is exempt from the 10% additional tax, which code 2 confirms, so there is none.\n\nThe taxable amount is $16,200. On the exam, list every traditional, SEP, and SIMPLE IRA before you compute the ratio, and add back what left during the year.",
+      "followups": [
+        "How much basis does Ada carry into 2027?",
+        "What if Ada converted the whole Kodiak Bank IRA?",
+        "What if Ada also took a $5,000 distribution this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01199.mcq-explain-choices": 1,
+    "MCQ-REG-01199.mcq-concept": 1,
+    "MCQ-REG-01199.mcq-steps": 1
+  }
+}

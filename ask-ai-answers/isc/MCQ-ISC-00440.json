@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00440",
+  "hash": "c875eb5f9670",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is password spraying. One password tried once against each of 1,800 accounts, then a pause and a second password, keeps every account under the lockout threshold of five.\n\n**Brute force attack.** A brute force attack tries every possible combination of characters, which means many guesses against an account. Against a live sign-in page, the lockout after five failures would stop it. Here each account saw only one or two attempts.\n\n**Credential stuffing.** Credential stuffing tries username and password pairs stolen from another site, so each account gets its own leaked password. The logs show every account receiving the same password, which is not what stolen pairs would look like.\n\n**Dictionary attack.** A dictionary attack narrows the guesses to common words and passwords, but it still runs through a list against an account, so it would trip the lockout after five failures. The attacker here tried one password across all the accounts, not many passwords against one.\n\n**Password spraying.** This is the answer. Spraying turns the guessing attack sideways: one common password against hundreds or thousands of accounts, then a wait before the next. Each account sees only one failure per round, so lockout never trips, and in a large population a few users will have chosen the password being tried, as two did here.\n\nThe pattern in the logs is the signature: failures spread evenly across accounts, the same password in each round, a pause between rounds, and a small group of source addresses. The defenses work across accounts: multi-factor authentication, screening new passwords against lists of common and breached ones, and monitoring for failures spread over many accounts from the same source.",
+      "followups": [
+        "Why doesn't lowering the lockout threshold stop spraying?",
+        "When does account lockout fail against brute force attacks?",
+        "How would credential stuffing look in these logs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how password attacks differ, and why password spraying was designed to get around account lockout.\n\nAll password attacks are guessing, but they guess in different shapes:\n\n| Attack | What is tried | Against |\n|---|---|---|\n| Brute force | Every possible combination | One account |\n| Dictionary | Common words and passwords and their variations | One account |\n| Password spraying | One common password per round | Many accounts |\n| Credential stuffing | Username and password pairs stolen from another site | The accounts those pairs belong to |\n\nAgainst a live sign-in page, brute force and dictionary attacks pile many failures onto one account, so lockout after a few failed attempts stops them. Spraying spreads its failures so thin that no account reaches the limit. In the chapter's example, Grizzly locks an account after five failures within 30 minutes, and an attacker who tries 10 common passwords against each of 2,000 accounts, one password per round with an hour between rounds, makes 20,000 guesses without locking anything.\n\nBear's logs show the same shape: one failed attempt on each of 1,800 accounts, all with the same password, within 20 minutes from a small group of addresses, then a second round two hours later with a different password. No account locked, yet two sign-ins succeeded. That is password spraying. Because it stays under the limit for any single account, its defenses work across accounts: multi-factor authentication, screening passwords against lists of common and breached passwords, and monitoring for failures spread over many accounts. See [Password Attacks](/isc/security/threats-and-attacks#password-attacks).",
+      "followups": [
+        "Does lockout help against an offline password attack?",
+        "Why do a few users always pick common passwords?",
+        "What monitoring would flag spraying as it happens?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00440.mcq-explain-choices": 1,
+    "MCQ-ISC-00440.mcq-concept": 1,
+    "MCQ-ISC-00440.mcq-remember": 1
+  }
+}

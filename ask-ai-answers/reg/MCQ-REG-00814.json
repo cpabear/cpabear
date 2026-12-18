@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00814",
+  "hash": "77650d322e0a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00814.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. Grizzly did not elect to close its books, so it allocates income per share, per day. $365,000 ÷ 365 = $1,000 a day, and $1,000 ÷ 1,000 shares = $1 per share per day. Dana held 400 shares for 120 days: $1 × 400 × 120 = $48,000.\n\n**$40,000.** This allocates the $100,000 actually earned through April 30: 40% × $100,000 = $40,000. That is the result of electing to close the books on the day of the sale. Grizzly made no election, so when the income was earned does not matter; every day of the year gets the same share.\n\n**$48,000.** This is the answer. Dana is treated as owning the shares through the day of the sale, April 30, so she gets 120 days of income on her 400 shares.\n\n**$98,000.** This is Lee's share, for the 245 days after the sale: $1 × 400 × 245 = $98,000. Lee is treated as owning the shares only from the day after the sale.\n\n**$146,000.** This is a full year's 40% share: 40% × $365,000 = $146,000. That would go to someone who held 400 shares all year. Neither Dana nor Lee did; the $146,000 is split between them, $48,000 + $98,000.\n\nThe $100,000 earned through April 30 is the fact that would matter only under the election, and it is there to tempt a closing-of-the-books answer.",
+      "followups": [
+        "Who must consent to closing the books on April 30?",
+        "Would separately stated items be allocated the same way?",
+        "How would a partnership allocate income after a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00814.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation allocates a year's income when a shareholder sells stock during the year.\n\nIn plain English, the default method ignores when the income was actually earned. It spreads every item evenly over the days of the year, and each day's amount over the shares outstanding that day. Whoever owned a share on a given day gets that day's slice.\n\nThe rules, as the chapter gives them:\n\n- Every item is allocated **per share, per day**.\n- A shareholder who sells is treated as owning the stock **on the day of the sale**, and the buyer from the next day.\n- If a shareholder's entire interest ends during the year, the corporation may instead elect, with the consent of the affected shareholders (the seller and the buyer), to **close its books** on the day of the sale and allocate to each period the income actually earned in it.\n\n| Method | Dana's share |\n|---|---:|\n| Per share, per day (the default, used here): $1 × 400 shares × 120 days | $48,000 |\n| Closing the books (not elected): 40% × $100,000 | $40,000 |\n\nGrizzly made no election, so Dana's K-1 reports $48,000, and Lee's reports $1 × 400 × 245 = $98,000. A reviewer checks the percentages and days in the software against the stock ledger and the date of the transfer, since a K-1 that gives the buyer a full year's share is a common error. See [Allocations when ownership changes](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
+      "followups": [
+        "Can Grizzly close its books if Dana sold only half her shares?",
+        "What does a reviewer compare the K-1 percentages against?",
+        "Is a partnership's default the same as an S corporation's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00814.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method.** No election to close the books, so allocate per share, per day.\n2. **Find the income per day.** $365,000 ÷ 365 days = $1,000 a day.\n3. **Find the income per share per day.** $1,000 ÷ 1,000 shares = $1.\n4. **Count Dana's days.** She is treated as owning the shares through the day of the sale: 120 days, as the stem gives.\n5. **Multiply.** $1 × 400 shares × 120 days = $48,000.\n6. **Check against Lee.** $1 × 400 × 245 = $98,000, and $48,000 + $98,000 = $146,000, which is 40% of $365,000. The two K-1s together carry exactly one 40% holder's full-year share.\n\nThe answer is $48,000. On the exam, when a question gives both the income earned before a sale and the full year's income, check whether the books were closed before you use the first number.",
+      "followups": [
+        "What if Grizzly had elected to close its books?",
+        "What if Dana had sold on March 31 instead?",
+        "How would the §179 deduction be split between them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00814.mcq-explain-choices": 1,
+    "MCQ-REG-00814.mcq-concept": 1,
+    "MCQ-REG-00814.mcq-steps": 1
+  }
+}

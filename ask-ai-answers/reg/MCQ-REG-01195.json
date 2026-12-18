@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01195",
+  "hash": "5a6d126406ae",
+  "answers": [
+    {
+      "id": "MCQ-REG-01195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,400. Under the Simplified Method, the tax-free part of each monthly payment is the employee's after-tax contributions divided by the expected number of payments for his age on the annuity starting date.\n\n**$21,880.** This uses the right monthly exclusion of $260 but takes it for twelve months: $25,000 - $3,120. Lou's annuity began on March 1, so he received only ten payments in 2026, and only ten exclusions are allowed.\n\n**$22,400.** This is the answer. Lou was 66 on the annuity starting date, so the table gives 210 payments, and $54,600 ÷ 210 = $260 a month is tax free. Ten payments × $260 = $2,600 excluded, and $25,000 - $2,600 = $22,400 is taxable.\n\n**$22,900.** This uses Lou's age when he retired, 65, and the 260-payment row: $54,600 ÷ 260 = $210 a month, or $2,100 excluded. The age that matters is his age on the annuity starting date, March 1, 2026, when he was 66.\n\n**$25,000.** This copies box 1 to the taxable line because the payer checked \"taxable amount not determined.\" That taxes Lou's own after-tax contributions a second time; part of each payment is a return of them.\n\nLou keeps excluding $260 a month, even if the pension later rises, until all $54,600 has been recovered. After that, every payment is fully taxable.",
+      "followups": [
+        "What happens after Lou recovers all $54,600?",
+        "How does a joint and survivor annuity change the computation?",
+        "What if the payer had computed box 2a itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a retiree recovers after-tax contributions to a pension under the Simplified Method.\n\nA pension from a qualified plan is taxable except for the employee's own after-tax contributions, which were already taxed. Those contributions come back a little at a time, not all at once. Under the Simplified Method, the tax-free amount of each monthly payment is the total after-tax contributions divided by an expected number of payments set by the retiree's age on the annuity starting date: for a single-life annuity, 260 for ages 61 to 65 and 210 for ages 66 to 70, for example. The tax-free amount stays the same each month until the whole investment has been recovered.\n\nOn review, the key document is Form 1099-R. Box 9b shows the after-tax contributions, and when the payer leaves box 2a blank and checks \"taxable amount not determined,\" the reviewer computes the taxable part. Copying box 1 taxes the retiree's own money twice.\n\nApplied to Lou: he retired at 65, but his annuity started on March 1, 2026, when he was 66, so the divisor is 210. His tax-free amount is $54,600 ÷ 210 = $260 a month. With ten payments in 2026, $2,600 is tax free and $25,000 - $2,600 = $22,400 is taxable.\n\nSee [Pensions With After-Tax Contributions](/reg/taxation-of-individuals/how-to-review-form-1040#pensions-with-after-tax-contributions).",
+      "followups": [
+        "Does a cost-of-living raise change Lou's tax-free amount?",
+        "What if Lou had started the pension at 55?",
+        "How is the pension shown on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the age on the annuity starting date.** Payments began March 1, 2026, when Lou was 66, not 65, his age at retirement.\n2. **Look up the expected payments.** Ages 66 to 70: 210 payments.\n3. **Compute the monthly tax-free amount.** $54,600 ÷ 210 = $260.\n4. **Count the 2026 payments.** March through December: 10 payments × $2,500 = $25,000.\n5. **Compute the exclusion.** 10 × $260 = $2,600.\n6. **Compute the taxable amount.** $25,000 - $2,600 = $22,400.\n\nThe taxable pension is $22,400. On the exam, read the annuity starting date carefully: it sets both the table row and the number of payments in the first year.",
+      "followups": [
+        "What if Lou's payments had started in January?",
+        "Does Lou's tax-free amount change once he turns 71?",
+        "How long will Lou exclude $260 a month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01195.mcq-explain-choices": 1,
+    "MCQ-REG-01195.mcq-concept": 1,
+    "MCQ-REG-01195.mcq-steps": 1
+  }
+}

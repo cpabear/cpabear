@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01271",
+  "hash": "59db41e883c7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12.00; $8.00. Within the relevant range, total fixed cost and variable cost per unit stay the same, so per unit, fixed cost moves with volume and variable cost does not.\n\n**$9.60; $8.00.** The variable cost per cooler is right, but this keeps fixed cost per cooler at last month's $96,000 ÷ 10,000 = $9.60. That treats fixed cost as if it shrank in total along with volume. Total fixed cost stays at $96,000, and spread over 8,000 coolers it is $12.00 each.\n\n**$9.60; $10.00.** This flips both behaviors. It holds fixed cost per cooler constant, and it holds total variable cost at $80,000 and divides it by 8,000 coolers. Those are exactly the two things that change when volume changes.\n\n**$12.00; $8.00.** This is the answer. Fixed cost: $96,000 ÷ 8,000 = $12.00 a cooler. Variable cost: $80,000 ÷ 10,000 = $8.00 a cooler, which holds at any volume in the range.\n\n**$12.00; $10.00.** The fixed cost per cooler is right, but this treats the $80,000 of variable cost as a fixed total. Making 2,000 fewer coolers cuts variable cost to 8,000 × $8.00 = $64,000, so the cost per cooler stays $8.00.\n\n| Cost | Total at 10,000 | Total at 8,000 | Per cooler at 10,000 | Per cooler at 8,000 |\n|---|---:|---:|---:|---:|\n| Fixed | $96,000 | $96,000 | $9.60 | $12.00 |\n| Variable | $80,000 | $64,000 | $8.00 | $8.00 |\n\nThe $40 selling price plays no part in the answer.",
+      "followups": [
+        "Why does fixed cost per unit rise when volume falls?",
+        "What happens to these costs outside the relevant range?",
+        "How would a step-fixed cost change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cost behavior, and in particular the difference between total behavior and per-unit behavior.\n\nThe idea: a fixed cost is a set amount for the period, like a lease, so it does not depend on how many units you make. A variable cost is incurred unit by unit, like materials, so each unit costs the same. Look at those two facts per unit and they flip: the same fixed total spread over fewer units means more fixed cost per unit, while variable cost per unit does not move.\n\nThe rule, within the relevant range:\n\n| Behavior | Total cost | Cost per unit |\n|---|---|---|\n| Fixed | Constant | Falls as volume rises, rises as volume falls |\n| Variable | Changes in proportion to volume | Constant |\n\nApplied to Grizzly: variable cost per cooler is $80,000 ÷ 10,000 = $8.00, and it stays $8.00 at 8,000 coolers. Fixed cost stays $96,000 in total, so per cooler it rises from $9.60 to $96,000 ÷ 8,000 = $12.00. The 8,000 coolers fall within the relevant range of 6,000 to 12,000, which is what lets you rely on these patterns; outside it, the fixed cost itself might change.\n\nThe chapter's section on [Fixed, Variable, and Mixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs) covers these behaviors, including mixed and step-fixed costs.",
+      "followups": [
+        "How do I split a mixed cost into its parts?",
+        "Why does total cost per unit rise at lower volume?",
+        "What is a step-fixed cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find variable cost per unit from last month.** $80,000 ÷ 10,000 coolers = $8.00 a cooler.\n2. **Check the relevant range.** 8,000 coolers is between 6,000 and 12,000, so total fixed cost and variable cost per unit both hold.\n3. **Spread total fixed cost over this month's volume.** $96,000 ÷ 8,000 = $12.00 a cooler.\n4. **Keep variable cost per unit.** It stays $8.00 a cooler; total variable cost becomes 8,000 × $8.00 = $64,000.\n5. **Answer in the order asked.** Fixed $12.00; variable $8.00.\n\nAs a check, total cost is $96,000 + $64,000 = $160,000, or $20.00 a cooler, up from $17.60. On the exam, write \"total\" or \"per unit\" beside every number before you compute, so you never divide the wrong one.",
+      "followups": [
+        "What would total cost per cooler be at 12,000 coolers?",
+        "How do I budget a mixed cost at a new volume?",
+        "Why is the selling price not needed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01271.mcq-explain-choices": 1,
+    "MCQ-BAR-01271.mcq-concept": 1,
+    "MCQ-BAR-01271.mcq-steps": 1
+  }
+}

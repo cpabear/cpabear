@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01487",
+  "hash": "f53b072d0985",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is occurrence; completeness. The direction of testing decides the assertion: starting from the records and going back to support tests occurrence, and starting from what actually happened and going forward to the records tests completeness.\n\n**Occurrence; completeness.** This is the answer. The first test selects payments from the payroll register and vouches them to personnel files and time records, asking whether each recorded payment went to a real employee for real work. The second selects approved time cards, a record of work actually done, and traces each one forward to the payroll register, asking whether the work was recorded.\n\n**Occurrence; occurrence.** The first half is right, but the second test starts outside the records. A test that begins with time cards can find work that never reached the register, which is a completeness question. It cannot find a fictitious payment, because a fictitious payment has no genuine time card to select.\n\n**Completeness; occurrence.** This reverses the directions. Vouching from the register tests occurrence, and tracing from time cards tests completeness.\n\n**Completeness; completeness.** The first test starts from the register, and selecting from the records can never reveal an item missing from them. It tests whether recorded payments are real, not whether all payments were recorded.\n\n| Test | Starts from | Goes to | Assertion |\n|---|---|---|---|\n| First | Payroll register | Personnel files, time records | Occurrence |\n| Second | Approved time cards | Payroll register | Completeness |",
+      "followups": [
+        "Which direction would catch payments to fictitious employees?",
+        "How would the auditor test completeness of sales?",
+        "Why must completeness tests start outside the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **direction of testing**, which the exam tests often.\n\nThe idea: where the auditor starts decides what it can find. Start from the books, and you can only examine items that were recorded, so you learn whether they are real. Start from evidence of what actually happened, and you can find events that never made it into the books.\n\nThe rule:\n\n- **Vouching** starts from recorded entries (ledgers, journals, registers) and goes back to supporting documents. It answers \"is this recorded item real?\" and tests existence or occurrence.\n- **Tracing** starts from source documents and goes forward to the recorded entries. It answers \"was this real event recorded?\" and tests completeness.\n\nThe sample must come from the right population: to test completeness, select from an independent source of what happened, such as shipping documents, receiving reports, or, here, time cards.\n\nApplied to Panda: the first test selects payments from the payroll register and examines personnel files and approved time records, so it vouches and tests occurrence. It is the test that would catch payments to fictitious employees. The second selects approved time cards and finds the payment in the register, so it traces and tests completeness, catching work that was never recorded. Together: occurrence; completeness.\n\nSee [Direction of Testing: Vouching and Tracing](/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing).",
+      "followups": [
+        "Which population tests completeness of purchases?",
+        "Does doubling a vouching sample help test completeness?",
+        "Which direction of test counts tests inventory existence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01487.mcq-explain-choices": 1,
+    "MCQ-AUD-01487.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01231",
+  "hash": "01fb6407b359",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,600,000. Contributed capital is what owners have invested in the company: capital stock (the par value of every class issued) plus additional paid-in capital.\n\n**$500,000.** This is capital stock alone, the $200,000 par of the preferred stock plus the $300,000 par of the common stock. It stops halfway: the $1,100,000 of APIC is also money owners paid in, just above par, so it belongs in contributed capital.\n\n**$1,400,000.** This leaves out the preferred stock: $300,000 + $1,100,000 = $1,400,000. Capital stock includes the par value of every class issued, preferred as well as common, so the $200,000 of preferred stock counts.\n\n**$1,510,000.** This subtracts the $90,000 of treasury stock from contributed capital. Treasury stock carried at cost is a single deduction at the end of the equity section, after retained earnings and AOCI, not a reduction of what owners paid in.\n\n**$1,600,000.** This is the answer: $200,000 + $300,000 + $1,100,000. The other three balances in the trial balance belong to equity but not to contributed capital.\n\n| Balance | Contributed capital? |\n|---|---|\n| Preferred and common stock | Yes |\n| Additional paid-in capital | Yes |\n| Retained earnings | No, earned capital |\n| AOCI | No, other comprehensive income |\n| Treasury stock | No, deducted from total equity |\n\nTotal stockholders' equity is $1,600,000 + $750,000 + $60,000 - $90,000 = $2,320,000.",
+      "followups": [
+        "How would a debit balance in AOCI change total equity?",
+        "Is stock subscriptions receivable deducted from contributed capital?",
+        "Where does treasury stock go under the par value method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the equity section is divided. Equity is not measured directly; it is the sum of components that show where the owners' claim came from. Some of it was paid in by owners, some was earned and kept, and some comes from other comprehensive income.\n\nThe rule: stockholders' equity = capital stock + APIC + retained earnings + AOCI - treasury stock. The first two components together are **contributed capital** (or paid-in capital), what owners have invested. Capital stock is the par or stated value of every class of shares issued, common and preferred, and APIC is the amount paid in above par. Retained earnings is **earned capital**. AOCI holds cumulative OCI items, and treasury stock is a deduction from the total.\n\nApplied to Polar:\n\n- Capital stock: $200,000 preferred + $300,000 common = $500,000\n- APIC: $1,100,000\n- Contributed capital: $500,000 + $1,100,000 = $1,600,000\n\nRetained earnings ($750,000), the credit balance in AOCI ($60,000), and treasury stock ($90,000) all affect total equity, which is $2,320,000, but none of them is contributed capital.\n\nThe chapter lays out the five components in [Components of Equity](/far/equity/stockholders-equity#components-of-equity).",
+      "followups": [
+        "Why is treasury stock not reported as an asset?",
+        "What items make up accumulated other comprehensive income?",
+        "What is the difference between par value and stated value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out capital stock.** Add the par value of every class issued: $200,000 preferred + $300,000 common = $500,000.\n2. **Add additional paid-in capital.** $500,000 + $1,100,000 = $1,600,000.\n3. **Set aside everything else.** Retained earnings ($750,000) is earned capital, AOCI ($60,000) is other comprehensive income, and treasury stock ($90,000) is deducted from total equity. None is contributed capital.\n4. **Check against total equity if asked.** $1,600,000 + $750,000 + $60,000 - $90,000 = $2,320,000.\n\nContributed capital is $1,600,000. On the exam, read which subtotal the question asks for, contributed capital or total equity, before adding anything.",
+      "followups": [
+        "What would total equity be if AOCI had a debit balance?",
+        "Does a stock dividend change total contributed capital?",
+        "How is treasury stock shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01231.mcq-explain-choices": 1,
+    "MCQ-FAR-01231.mcq-concept": 1,
+    "MCQ-FAR-01231.mcq-steps": 1
+  }
+}

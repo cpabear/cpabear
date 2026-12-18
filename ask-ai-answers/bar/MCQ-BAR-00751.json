@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00751",
+  "hash": "e0aa2d2cc989",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $352,742: the lease liability of $60,000 × 4.212364 = $252,742, plus the $100,000 by which the price falls short of fair value, which is treated as prepaid rent.\n\n**$152,742.** This subtracts the $100,000 shortfall from the right-of-use asset: $252,742 - $100,000. The direction is backward. A price below fair value means Grizzly has, in effect, paid some rent in advance, which increases the asset. Only a price above fair value creates a financial liability.\n\n**$252,742.** This is the lease liability alone. In a sale and leaseback at fair value, the right-of-use asset would equal it, but here the $100,000 shortfall is a prepayment of rent, added to the right-of-use asset.\n\n**$352,742.** This is the answer. Grizzly sold an $800,000 warehouse for $700,000, so it gave up $100,000 of value in exchange for its right to use the warehouse. That prepayment joins the $252,742 present value of the payments in the right-of-use asset.\n\n**$400,000.** This adds the $100,000 prepayment to the undiscounted payments: 5 × $60,000 = $300,000, plus $100,000. The lease liability, and so the right-of-use asset, is measured at present value.\n\nThe adjustment also fixes the gain. It is measured from fair value, $800,000 - $500,000 = $300,000, not from the $700,000 price.",
+      "followups": [
+        "Why is the gain $300,000 instead of $200,000?",
+        "What if the price had been $900,000?",
+        "Does the prepaid rent change the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the off-market adjustment when a seller-lessee sells below fair value.\n\nThe idea: if Grizzly accepts $100,000 less than the warehouse is worth, it is not giving that $100,000 away. It is getting something for it: a lease at a market rent that it has, in effect, partly paid already. So the shortfall belongs with the leaseback, as prepaid rent, rather than reducing the gain.\n\nThe rule: the seller-lessee adjusts so that the gain reflects fair value. A sale price below fair value, or lease payments below market, is treated as a prepayment of rent, added to the right-of-use asset. A price above fair value, or payments above market, is additional financing, recorded as a financial liability.\n\n| Item | Calculation | Amount |\n|---|---|--:|\n| Lease liability | $60,000 × 4.212364 | $252,742 |\n| Prepaid rent | $800,000 - $700,000 | 100,000 |\n| Right-of-use asset | | $352,742 |\n| Gain | $800,000 - $500,000 | $300,000 |\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 700,000\nDr. Right-of-Use Asset[a] 352,742\nCr. Warehouse[a] 500,000\nCr. Lease Liability[l] 252,742\nCr. Gain on Sale of Warehouse[g] 300,000\n```\n\nThe right-of-use asset is $352,742. See [Off-Market Terms](/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms).",
+      "followups": [
+        "What if the rent were above market instead?",
+        "How would Kodiak record the warehouse it bought?",
+        "What if Grizzly could repurchase at a fixed price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00751.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a sale.** Title passes, there is no repurchase option, and the leaseback is operating.\n2. **Compare the price with fair value.** $800,000 - $700,000 = $100,000 below fair value: prepaid rent.\n3. **Measure the lease liability.** The rent is market rent, paid at year-end, discounted at the 6% incremental borrowing rate: $60,000 × 4.212364 = $252,742.\n4. **Measure the right-of-use asset.** $252,742 + $100,000 = $352,742.\n5. **Check with the gain.** $800,000 - $500,000 = $300,000, and the entry balances: $700,000 + $352,742 = $500,000 + $252,742 + $300,000 = $1,052,742.\n\nThe answer is $352,742.\n\nOn the exam, let the direction decide the account: a price above fair value goes to a liability, a price below fair value goes into the right-of-use asset.",
+      "followups": [
+        "What gain would Grizzly report at a $700,000 fair value?",
+        "What if Grizzly paid the rent at the start of each year?",
+        "Why is the remaining 20-year life given?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00751.mcq-explain-choices": 1,
+    "MCQ-BAR-00751.mcq-concept": 1,
+    "MCQ-BAR-00751.mcq-steps": 1
+  }
+}

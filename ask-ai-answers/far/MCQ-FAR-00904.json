@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00904",
+  "hash": "b4ca83f6bc9f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00904.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. Each record is corrected for the errors on its own side, and both reach the same balance.\n\n**$83,100.** This takes the $900 duplicate invoice out of the ledger as well as the subledger: $84,000 - $900. The ledger recorded that invoice once, correctly, so it needs no entry. Only the subledger's second copy is deleted.\n\n**$84,000.** This is the answer. The ledger is wrong on two items. The customer payment credited to sales revenue left receivables $2,100 too high, and the credit memo that failed to post left them $1,500 too high: $87,600 - $2,100 - $1,500 = $84,000. The subledger is wrong on one, the duplicate invoice: $84,900 - $900 = $84,000.\n\n**$84,900.** This accepts the subledger as it stands. It still counts the invoice entered twice, an error on the subledger's side.\n\n**$85,500.** This reverses the credit memo in the subledger to make the records agree, instead of posting it to the ledger. The subledger becomes $84,900 - $900 + $1,500 = $85,500 and the ledger $87,600 - $2,100 = $85,500. The records agree, but both are wrong, because the customer is entitled to the credit.\n\nOnly the ledger's errors need an entry. The duplicate is deleted in the subledger.\n\n```journal\nDec 31, Year 2\nDr. Sales revenue[r] 2,100\nDr. Sales returns and allowances[cr] 1,500\nCr. Accounts receivable[a] 3,600\n```",
+      "followups": [
+        "Why does fixing the misposted payment reduce sales revenue?",
+        "What if the duplicate invoice were in the ledger instead?",
+        "Does the allowance change after these corrections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00904.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A subledger holds the detail behind a control account, so the two should agree. When they do not, the chapter reconciles them in two halves, the way a bank reconciliation is prepared: start each half with its own balance, correct it for the errors on its side, and show that both reach the same corrected balance. That balance is the one reported.\n\nThe work is deciding which record each error is in. The record that matches the source documents is right:\n\n| Item | Record that is wrong | Correction |\n|---|---|---|\n| Payment credited to sales revenue | Ledger | Reduce receivables $2,100 |\n| Credit memo that failed to post | Ledger | Reduce receivables $1,500 |\n| Invoice entered twice | Subledger | Delete the duplicate, $900 |\n\nThe customer paid, so that receivable is gone. The credit memo was approved, so the customer is entitled to it. The invoice was issued once, so the ledger's single posting is right.\n\nCorrected ledger: $87,600 - $2,100 - $1,500 = $84,000. Corrected subledger: $84,900 - $900 = $84,000. Their agreement shows the analysis is complete, and $84,000 is the receivable before the allowance.\n\nOnly the ledger's errors get journal entries; the subledger's duplicate is deleted where it occurred. Making the records agree by reversing the valid credit memo would be fixing the wrong record: both would show $85,500, and both would be wrong. See [Reconciling a Subledger to the General Ledger](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-a-subledger-to-the-general-ledger).",
+      "followups": [
+        "What usually causes a subledger and ledger to differ?",
+        "Why is agreement between the two records not proof?",
+        "How do I tell which record is wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00904.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by the record it affects.** The misposted payment and the failed credit memo are ledger errors. The duplicate invoice is a subledger error; the ledger recorded the invoice once, correctly.\n2. **Correct the ledger.** $87,600 - $2,100 (payment that should have reduced receivables) - $1,500 (credit memo never posted) = $84,000.\n3. **Correct the subledger.** $84,900 - $900 (second copy of the invoice) = $84,000.\n4. **Confirm the halves agree.** Both reach $84,000, so the three items explain the whole difference.\n5. **Report the corrected balance.** Accounts receivable, before the allowance for credit losses, is $84,000.\n\nOn the exam, check that the items explain the whole gap before you settle on a balance. Here the gap is $87,600 - $84,900 = $2,700, and the items net to $2,100 + $1,500 - $900 = $2,700.",
+      "followups": [
+        "What entry corrects the ledger for these two errors?",
+        "What if the credit memo had not been approved?",
+        "How would a manual entry to the control account show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00904.mcq-explain-choices": 1,
+    "MCQ-FAR-00904.mcq-concept": 1,
+    "MCQ-FAR-00904.mcq-steps": 1
+  }
+}

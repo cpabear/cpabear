@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00656",
+  "hash": "ce52a2186db5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00656.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it has disclosed any system incidents it knows of. In a SOC 2® engagement, management represents that it has disclosed known deviations, design deficiencies, instances of fraud or noncompliance, and system incidents that could affect the description or the controls.\n\n**That no deviations will occur in its controls during Year 2.** Representations cover the period and events up to the report date. No one can represent what will happen in a later period, and the Year 1 report says nothing about Year 2.\n\n**That it has disclosed any system incidents it knows of.** This is the answer. System incidents matter in SOC 2® because they can affect both the description, which discloses them, and the evaluation of whether the controls met the criteria. Management is in the best position to know about incidents, so the service auditor asks it to confirm in writing that it has disclosed them.\n\n**That every customer performed the complementary user entity controls.** CUECs operate at user entities. Polar's management cannot speak for what its customers do, and the opinion is conditioned on customers performing them instead.\n\n**That the service auditor's tests were enough to support the opinion.** Whether the evidence is sufficient is the service auditor's judgment. Management can confirm facts within its own knowledge and responsibilities, not the adequacy of someone else's work.\n\nEach wrong choice asks management to vouch for something outside its knowledge: the future, its customers, or the service auditor's judgment.",
+      "followups": [
+        "What if management refuses to give a requested representation?",
+        "As of what date is the letter dated?",
+        "Which representations appear only in SOC 2® engagements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00656.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what management's written representations cover, and what they cannot.\n\nThe idea: the representation letter is management confirming, in writing, the things only management can know for sure: that it stands by its assertion, that it gave the service auditor everything, and that it disclosed the problems it knows about. It is not a place for promises about the future or for statements about other people's actions.\n\nThe rule: the service auditor obtains written representations in every SOC 1® and SOC 2® engagement, dated as of the report date. Typical representations confirm that management:\n\n- reaffirms its assertion about the description and the controls;\n- accepts responsibility for the description, the assertion, and selecting the criteria;\n- has provided all relevant information and the access agreed to;\n- has disclosed any known deviations, design deficiencies, instances of fraud or noncompliance, and, in SOC 2®, system incidents that could affect the description or the controls; and\n- has disclosed events after the period, up to the report date, that could significantly affect its assertion.\n\nApplied to Polar:\n\n| Proposed representation | Within management's knowledge? |\n|---|---|\n| No deviations in Year 2 | No: it concerns the future |\n| Disclosed known system incidents | Yes |\n| Every customer performed the CUECs | No: it concerns the customers' actions |\n| The service auditor's tests were enough | No: it is the service auditor's judgment |\n\nSo the service auditor asks Polar's management to confirm that it has disclosed the system incidents it knows of. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
+      "followups": [
+        "Do subservice organizations ever provide representations too?",
+        "Does a SOC 1® letter mention system incidents?",
+        "How would a newly found incident from Year 1 be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00656.mcq-explain-choices": 1,
+    "MCQ-ISC-00656.mcq-concept": 1,
+    "MCQ-ISC-00656.mcq-remember": 1
+  }
+}

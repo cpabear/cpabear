@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00104",
+  "hash": "2d2c0cdf2d7e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar's change controls have been implemented as documented. A walkthrough follows one change through the process and compares what happened with the policy. When every step agrees, it shows the documented controls are in place, and no more than that.\n\n**Polar's change controls operated effectively throughout the year.** One change cannot show how the controls operated over a period. Operating effectiveness takes a sample of changes drawn from across the year, so the auditor can see whether the controls worked consistently.\n\n**Polar's change controls have been implemented as documented.** This is the answer. The auditor followed one payroll change from the request through the application owner's approval, testing in staging, deployment by the release manager, and monitoring afterward, and every step agreed with the documented policy. That is the usual way to confirm that controls are implemented. It also helps the auditor understand the process and spot gaps in its design.\n\n**No change reached production during the year without a ticket.** The change was selected from the change tracking system, so the walkthrough looked only at a change that went through the process. A change that bypassed the tracking system could never have been selected. Finding those takes a population drawn from the production system's own log of changes.\n\n**The developer who wrote the change has no access to production.** Seeing the release manager deploy this change shows who deployed it, not who could have. A developer might still hold access to production. Answering that takes an inspection of the access settings for the production environment.\n\nA walkthrough is a single, well-lit path through the process. It shows the path exists, not how often it is used or what happens off it.",
+      "followups": [
+        "Where should a sample for operating effectiveness come from?",
+        "What should the auditor do if a walkthrough step deviates?",
+        "How would the auditor inspect access to production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a walkthrough can and cannot show.\n\nThe idea in plain English: a walkthrough is one example traced from start to finish. One good example proves the process exists and works the way the policy says, at least once. It cannot prove the process always works, that nothing went around it, or who else could have acted.\n\nThe rule: a walkthrough selects a change from the change tracking system, follows it through the request, authorization, testing, environments, deployment, and monitoring, and compares what was observed with the documented policy. Any difference is a deviation to report. Each conclusion needs its own evidence:\n\n| Conclusion | Evidence needed |\n|---|---|\n| Controls are implemented as documented | A walkthrough of one change |\n| Controls operated throughout the period | A sample of changes drawn from across the period |\n| No change bypassed the process | A population drawn from the production system's own change log |\n| Developers cannot reach production | An inspection of production access settings |\n\nApplied to Polar, the auditor walked one payroll change from request through approval, staging tests, deployment by the release manager, and monitoring, and every step agreed with the policy. That supports only the first row: the controls have been implemented as documented. The change came from the tracking system, so it says nothing about changes outside it, and watching the release manager deploy it does not show who else had access. See [Walking Through the Change Management Process](/isc/information-systems/change-management#walking-through-the-change-management-process).",
+      "followups": [
+        "What are the steps of a change management walkthrough?",
+        "Why must the operating test sample cover the whole year?",
+        "What counts as a deviation in a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00104.mcq-explain-choices": 1,
+    "MCQ-ISC-00104.mcq-concept": 1,
+    "MCQ-ISC-00104.mcq-remember": 1
+  }
+}

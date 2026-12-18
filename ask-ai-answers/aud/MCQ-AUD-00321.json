@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00321",
+  "hash": "a26c2a8913d2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overstated; overstated. The entry moves $800,000 of routine repairs out of expense and into equipment, so it raises both Year 2 net income and total assets by $800,000.\n\n**No effect; overstated.** This treats the entry as a balance sheet reclassification. But the credit goes to repairs and maintenance expense, an income statement account. Removing $800,000 of expense raises net income.\n\n**Overstated; no effect.** This sees the income effect but misses the debit. Debiting equipment adds $800,000 to assets, so the entry changes both statements.\n\n**Overstated; overstated.** This is the answer. Routine repairs are expenses. Crediting the expense account removes $800,000 of expense, overstating Year 2 net income by $800,000, since the question says to ignore depreciation and income taxes. Debiting equipment adds $800,000 to an asset, overstating total assets by the same amount. The overstated income flows into retained earnings, so the balance sheet still balances.\n\n**Understated; overstated.** This reverses the effect of the credit. A credit to an expense account reduces expense, so net income goes up, not down.\n\nThe entry also has the marks of override: it was made at year-end, at the CFO's direction, with no explanation, outside the normal flow of transactions. Capitalizing costs that should be expenses is one of the purposes the chapter names for inappropriate journal entries, along with inflating revenue and understating liabilities.",
+      "followups": [
+        "Which characteristics would flag this entry in testing?",
+        "Why are year-end entries a focus of journal entry testing?",
+        "How else can journal entries inflate reported income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the three common methods of management override: recording inappropriate journal entries, often near the end of a period, to inflate revenue, capitalize costs that should be expenses, or understate liabilities. It also asks you to trace the entry's effect on the statements.\n\nThe accounting: routine repairs keep an asset working without adding to it, so they are expensed. Grizzly charged the $800,000 to repairs and maintenance expense during the year. The CFO's entry undoes that:\n\n| Side of the entry | Effect at December 31, Year 2 |\n|---|---|\n| Debit equipment, $800,000 | Total assets rise by $800,000, overstated |\n| Credit repairs and maintenance expense, $800,000 | Expense falls by $800,000, so net income rises by $800,000, overstated |\n\nIgnoring depreciation and income taxes, both are overstated by $800,000. The higher income closes to retained earnings, which keeps the balance sheet in balance.\n\nWhy it matters to the auditor: the entry has the profile override produces. It was recorded on December 31, at the CFO's direction, with no explanation, outside the normal flow of transactions. Entries recorded at the end of the period with little or no explanation are among the characteristics journal entry testing looks for, which is why the auditor always selects end-of-period entries for testing.\n\nSo the effect is overstated; overstated. See [Inappropriate Journal Entries](/aud/internal-control/limitations-of-controls-and-management-override#inappropriate-journal-entries).",
+      "followups": [
+        "What other characteristics mark a fraudulent entry?",
+        "How would the auditor find this entry in the listing?",
+        "Who would the auditor ask about this entry's purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00321.mcq-explain-choices": 1,
+    "MCQ-AUD-00321.mcq-concept": 1,
+    "MCQ-AUD-00321.mcq-remember": 1
+  }
+}

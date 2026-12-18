@@ -1,0 +1,1044 @@
+/* Blueprint guide. Colors come from the `.landing` tokens in src/css/custom.css.
+   Type stays at weight 600 or lighter, and blocks are separated by spacing
+   and hairline dividers rather than bordered cards. */
+
+.page {
+  overflow-x: clip;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.kicker {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-accent);
+}
+
+/* Hero: blueprint paper with a fine and a coarse grid */
+
+.hero {
+  color: var(--land-on-dark);
+  background-color: var(--land-blueprint);
+  background-image:
+    radial-gradient(60% 80% at 85% 40%, rgba(254, 249, 37, 0.08), transparent 70%),
+    linear-gradient(var(--land-grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--land-grid-major) 1px, transparent 1px),
+    linear-gradient(var(--land-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--land-grid) 1px, transparent 1px);
+  background-size:
+    auto,
+    120px 120px,
+    120px 120px,
+    24px 24px,
+    24px 24px;
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2rem, 4vw, 3rem);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: color-mix(in srgb, var(--land-on-dark) 80%, transparent);
+}
+
+.heroTitle {
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(2.6rem, 5.6vw, 4.6rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: var(--land-on-dark);
+  text-wrap: balance;
+}
+
+.heroAccent {
+  color: var(--cpab-highlight);
+}
+
+.heroSubtitle {
+  margin: 1.5rem 0 0;
+  max-width: 36rem;
+  font-size: clamp(1.05rem, 1.6vw, 1.18rem);
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--land-on-dark) 80%, transparent);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.primaryCta,
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.35rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.primaryCta {
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+}
+
+.primaryCta:hover {
+  color: var(--cpab-highlight-text);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.secondaryCta {
+  color: var(--land-on-dark);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.secondaryCta:hover {
+  color: var(--land-on-dark);
+  text-decoration: none;
+  border-color: var(--land-on-dark);
+}
+
+.primaryCta:focus-visible,
+.secondaryCta:focus-visible,
+.tab:focus-visible,
+.tocLink:focus-visible,
+.pathItem:focus-visible,
+.panelLink:focus-visible {
+  outline: 3px solid var(--cpab-highlight);
+  outline-offset: 3px;
+}
+
+.heroArt {
+  display: grid;
+  justify-items: center;
+}
+
+.heroArt img {
+  width: min(100%, 420px);
+  height: auto;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.3));
+}
+
+/* Key facts, laid out like the title block along the edge of a drawing:
+   one rule above, hairlines between the cells. */
+.titleBlock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.titleBlock > div {
+  padding: 1rem 1.25rem 0.25rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.titleBlock > div:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.titleBlock dt {
+  margin-bottom: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: color-mix(in srgb, var(--land-on-dark) 65%, transparent);
+}
+
+.titleBlock dd {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-on-dark);
+}
+
+/* Body layout: sticky contents list beside the main column */
+
+.layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  padding-block: clamp(3rem, 6vw, 4.5rem) clamp(4rem, 8vw, 6rem);
+}
+
+.toc {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1.5rem);
+  align-self: start;
+}
+
+.tocTitle {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-ink-3);
+}
+
+.toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-left: 1px solid var(--land-line);
+}
+
+.tocLink {
+  display: block;
+  margin-left: -1px;
+  padding: 0.35rem 0 0.35rem 0.9rem;
+  border-left: 2px solid transparent;
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--land-ink-2);
+  text-decoration: none;
+}
+
+.tocLink:hover {
+  color: var(--land-ink);
+  text-decoration: none;
+}
+
+.tocActive {
+  border-left-color: var(--cpab-highlight);
+  color: var(--land-ink);
+  font-weight: 600;
+}
+
+/* An explicit minmax(0, 1fr) column keeps the wide table from stretching
+   the column past the viewport; the table scrolls inside .tableWrap instead. */
+.main {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(3.5rem, 7vw, 5rem);
+}
+
+.main section,
+.main footer {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1.5rem);
+}
+
+.blockHeader {
+  max-width: 720px;
+  margin-bottom: 1.75rem;
+}
+
+.blockTitle {
+  margin: 0;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--land-ink);
+  text-wrap: balance;
+}
+
+.blockLead {
+  margin: 0.9rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--land-ink-2);
+}
+
+/* Testing in 2026: the one tinted panel on the page */
+
+.callout {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: center;
+  padding: 1.75rem 2rem 1.75rem 1.5rem;
+  border-radius: 20px;
+  background: var(--land-accent-soft);
+}
+
+.calloutArt {
+  width: 100%;
+  height: auto;
+}
+
+.calloutBody {
+  min-width: 0;
+  color: var(--land-ink-2);
+  line-height: 1.65;
+}
+
+.calloutBody p {
+  margin: 0 0 0.75rem;
+}
+
+.calloutTitle {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.3rem, 2.3vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  color: var(--land-ink);
+  text-wrap: balance;
+}
+
+.calloutList {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.calloutList strong {
+  color: var(--land-ink);
+}
+
+/* Exam structure: two columns joined by a plus sign */
+
+.path {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.pathLabel {
+  margin: 0;
+  padding-bottom: 0.7rem;
+  border-bottom: 1.5px solid var(--land-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-ink-2);
+}
+
+.pathList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pathList li {
+  border-bottom: 1px solid var(--land-line);
+}
+
+.pathItem {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0.75rem 0.25rem;
+  color: var(--land-ink);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.pathItem:hover {
+  color: var(--land-ink);
+  text-decoration: none;
+  background: color-mix(in srgb, var(--sec) 6%, transparent);
+}
+
+.pathArt {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.pathItem > span {
+  display: grid;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.pathItem strong {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: var(--sec);
+}
+
+.pathItem > span > span {
+  font-weight: 500;
+}
+
+.pathJoin {
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--land-ink);
+  color: var(--land-bg);
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+/* Section explorer: underline tabs above an open panel */
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-bottom: 1px solid var(--land-line);
+  margin-bottom: 2rem;
+}
+
+.tab {
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  margin-bottom: -1px;
+  padding: 0.75rem 0.25rem 0.85rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--land-ink-3);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.tab:hover {
+  color: var(--land-ink);
+}
+
+.tabActive {
+  color: var(--land-ink);
+  border-bottom-color: var(--sec);
+}
+
+.tabArt {
+  width: 48px;
+  height: 44px;
+  object-fit: contain;
+  margin-bottom: 0.3rem;
+  opacity: 0.55;
+  transition: opacity 0.15s ease;
+}
+
+.tab:hover .tabArt,
+.tabActive .tabArt {
+  opacity: 1;
+}
+
+.tabCode {
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.tabKind {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.panelHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.panelEyebrow {
+  margin: 0 0 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--sec);
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+.panelLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--land-bg);
+  background: var(--land-ink);
+  white-space: nowrap;
+}
+
+.panelLink:hover {
+  color: var(--land-bg);
+  text-decoration: none;
+}
+
+.factGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 1.5rem;
+  padding-block: 1rem;
+  border-block: 1px solid var(--land-line);
+}
+
+.fact {
+  padding: 0 1rem;
+  border-left: 1px solid var(--land-line);
+}
+
+.fact:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.fact dt {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--land-ink-3);
+}
+
+.fact dd {
+  margin: 0.2rem 0 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* MCQ testlets are solid, TBS testlets a light tint of the same color. */
+.testlets {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin: 0 0 2.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.testlet {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.testletMcq {
+  background: var(--sec);
+  color: var(--land-surface);
+}
+
+[data-theme="dark"] [data-section="far"] .testletMcq {
+  color: var(--cpab-on-green);
+}
+
+.testletTbs {
+  background: color-mix(in srgb, var(--sec) 16%, transparent);
+  color: var(--land-ink);
+}
+
+.testletNumber {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  opacity: 0.8;
+}
+
+.testletCount {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.panelColumns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 3rem;
+}
+
+.panelSubhead {
+  margin: 0 0 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-ink-3);
+}
+
+.rangeRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.95rem;
+}
+
+.rangeLabel {
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--land-ink-2);
+}
+
+.rangeValue {
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rangeTrack {
+  grid-column: 1 / -1;
+  position: relative;
+  height: 12px;
+  border-radius: 999px;
+  background-color: var(--land-surface-2);
+  /* Faint gridlines every 10 points on the 0-70 scale */
+  background-image: linear-gradient(90deg, var(--land-line) 1px, transparent 1px);
+  background-size: calc(100% / 7) 100%;
+}
+
+.rangeBand {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: var(--sec);
+}
+
+.axis {
+  position: relative;
+  height: 1rem;
+  margin-top: -0.35rem;
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--land-ink-3);
+}
+
+.axis span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+.axis span:first-child {
+  transform: none;
+}
+
+.axis span:last-child {
+  transform: translateX(-100%);
+}
+
+.panelChange {
+  margin: 2rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--land-line);
+  font-size: 0.97rem;
+  line-height: 1.6;
+  color: var(--land-ink-2);
+}
+
+.panelChange strong {
+  color: var(--land-ink);
+}
+
+/* Revision log, like the revision table on a drawing */
+
+.revisionsHead,
+.revision {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+}
+
+.revisionsHead {
+  padding-bottom: 0.6rem;
+  border-bottom: 1.5px solid var(--land-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-ink-3);
+}
+
+.revisionList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.revision {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--land-line);
+}
+
+.revisionCode {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--sec);
+}
+
+.revision p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--land-ink-2);
+}
+
+/* Key dates */
+
+.datesGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.datesArt {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 2rem);
+  width: 100%;
+  height: auto;
+}
+
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 1.75rem;
+  list-style: none;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.4rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background: var(--land-line);
+}
+
+.timelineItem {
+  position: relative;
+  padding-bottom: 1.75rem;
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.75rem + 0.03rem);
+  top: 0.3rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--cpab-highlight);
+  box-shadow: 0 0 0 4px var(--land-bg);
+}
+
+.timelineDate {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--land-accent);
+}
+
+.timelineTitle {
+  margin: 0.2rem 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.timelineItem p {
+  margin: 0;
+  max-width: 60ch;
+  line-height: 1.6;
+  color: var(--land-ink-2);
+}
+
+.note {
+  margin: 2.25rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--land-line);
+  max-width: 72ch;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--land-ink-2);
+}
+
+/* Comparison table: rows split by hairlines, no frame */
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.table thead,
+.table thead tr,
+.table tr {
+  border: 0;
+  background: transparent;
+}
+
+.table th,
+.table td {
+  padding: 0.8rem 1rem 0.8rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--land-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  padding-bottom: 0.6rem;
+  border-bottom: 1.5px solid var(--land-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-ink-3);
+}
+
+.table tbody th {
+  white-space: nowrap;
+}
+
+.tableCode {
+  font-weight: 600;
+  color: var(--sec);
+}
+
+.tableKind {
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--land-ink-3);
+}
+
+.muted {
+  color: var(--land-ink-3);
+}
+
+/* Skill levels as rising steps: each level is taller and a deeper yellow */
+
+.stairs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  align-items: end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stair {
+  padding: calc(1.1rem + var(--level) * 1.6rem) 1.1rem 1.25rem;
+  border-radius: 14px 14px 4px 4px;
+  background: color-mix(in srgb, var(--cpab-highlight) calc(14% + var(--level) * 9%), var(--land-bg));
+  color: var(--land-ink);
+}
+
+.stairLevel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--land-accent);
+}
+
+.stair h3 {
+  margin: 0.35rem 0 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.stair p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--land-ink-2);
+}
+
+/* Sources */
+
+.sources {
+  padding-top: 2rem;
+  border-top: 1px solid var(--land-line);
+  font-size: 0.92rem;
+  color: var(--land-ink-2);
+}
+
+.sourcesTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.sources ul {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+}
+
+.sources a {
+  color: var(--land-accent);
+}
+
+.sources p {
+  margin: 0;
+  color: var(--land-ink-3);
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .toc {
+    display: none;
+  }
+}
+
+@media (max-width: 996px) {
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heroArt img {
+    width: min(70%, 320px);
+  }
+
+  .titleBlock {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .titleBlock > div:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .path {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pathJoin {
+    justify-self: center;
+  }
+
+  .tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .factGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1rem;
+  }
+
+  .fact:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .panelColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .datesGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .datesArt {
+    display: none;
+  }
+
+  .stairs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .stair {
+    padding-top: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .callout {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.5rem 1.25rem;
+  }
+
+  .calloutArt {
+    width: 110px;
+  }
+
+  .testlets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testletTbs:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .revisionsHead,
+  .revision {
+    grid-template-columns: 4.25rem minmax(0, 1fr);
+  }
+
+  .stairs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryCta,
+  .secondaryCta,
+  .tab,
+  .tabArt,
+  .pathItem {
+    transition: none;
+  }
+
+  .primaryCta:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01457",
+  "hash": "6fa479d6ec4d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $640,000. A rollforward of property, plant, and equipment at cost adds what came in at cost and subtracts the cost of what went out, each line taken from its own source.\n\n**$560,000.** This leaves out the $80,000 warehouse. When a construction project is finished, its cost moves out of construction in progress and into property, plant, and equipment. The transfer is an increase line, and its source is the project ledger: without it, $500,000 + $120,000 - $60,000 = $560,000.\n\n**$590,000.** This subtracts the $50,000 of depreciation expense from cost. Depreciation never touches the cost account. It credits accumulated depreciation, a contra account with its own rollforward: beginning balance + depreciation - accumulated depreciation on assets sold or retired.\n\n**$640,000.** This is the answer: $500,000 + $120,000 of additions per vendor invoices + $80,000 transferred from construction in progress - $60,000 cost of the machine sold.\n\n**$680,000.** This subtracts the $20,000 of proceeds instead of the machine's $60,000 cost. A sale removes the asset's full cost from the cost account and its $45,000 of accumulated depreciation from the contra account. The proceeds are compared with the $15,000 carrying amount to give a $5,000 gain; they are not a rollforward line.\n\n| Item | In the cost rollforward? |\n|---|---|\n| Additions, $120,000 | Yes, an increase |\n| Transfer from construction in progress, $80,000 | Yes, an increase |\n| Cost of the machine sold, $60,000 | Yes, a decrease |\n| Depreciation, $50,000 | No, accumulated depreciation |\n| Proceeds, $20,000 | No, gain or loss |",
+      "followups": [
+        "What would the accumulated depreciation rollforward show here?",
+        "What if the ledger showed $655,000 at year-end?",
+        "Where does each PP&E rollforward line get its support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rollforward identity and where each line comes from. A rollforward tells an account's story for the period: where it started, what added to it, what took away from it, and where it ended.\n\nThe rule is beginning balance + increases - decreases = ending balance, with each line built from its own journal or source documents, not from the ledger account being tested. For property, plant, and equipment at cost, the chapter lists the sources: additions from invoices, transfers from construction in progress from the project ledger, and sales and retirements from bills of sale and retirement forms. Accumulated depreciation is a separate account with its own rollforward, increased by depreciation and reduced by sales and retirements.\n\nApplied to Grizzly:\n\n- Beginning cost: $500,000\n- Additions per vendor invoices: + $120,000\n- Warehouse transferred from construction in progress: + $80,000\n- Cost of the machine sold: - $60,000\n- Ending cost the sources support: $640,000\n\nThe depreciation expense and the $45,000 of accumulated depreciation on the machine belong in the other rollforward, and the $20,000 of proceeds only determines the gain. Grizzly then compares $640,000 with the ledger. If the two agree, the activity and the balance support each other; if not, the difference is where the investigation starts.\n\nSee [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "followups": [
+        "What sources support the accumulated depreciation rollforward?",
+        "Why not take additions from the ledger account itself?",
+        "What should Grizzly do if the ledger shows more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Cost at January 1 was $500,000, agreed to last year's closed ledger.\n2. **Add the increases, each from its source.** Equipment per vendor invoices: $500,000 + $120,000 = $620,000. Warehouse transferred from construction in progress per the project ledger: $620,000 + $80,000 = $700,000.\n3. **Subtract the decreases at cost.** The machine sold cost $60,000: $700,000 - $60,000 = $640,000.\n4. **Set aside what belongs elsewhere.** Depreciation ($50,000) and the machine's accumulated depreciation ($45,000) go in the accumulated depreciation rollforward. The proceeds ($20,000) give a gain of $20,000 - ($60,000 - $45,000) = $5,000.\n5. **Compare with the ledger.** The sources support $640,000.\n\nThe answer is $640,000. On the exam, sort every fact into the cost account, the contra account, or the income statement before adding anything.",
+      "followups": [
+        "How would a retirement with no proceeds change the rollforward?",
+        "Where would an impairment appear in these rollforwards?",
+        "What if the warehouse were still under construction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01457.mcq-explain-choices": 1,
+    "MCQ-FAR-01457.mcq-concept": 1,
+    "MCQ-FAR-01457.mcq-steps": 1
+  }
+}

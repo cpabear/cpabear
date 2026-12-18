@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01330",
+  "hash": "7c56d8611060",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Establish them with the audit committee, with a letter each year.\" For an issuer, the PCAOB's AS 1301 makes the audit committee the party with whom the auditor establishes the terms of the engagement, and the engagement letter is provided to the committee annually.\n\n**Agree them with Bear's CFO, as the firm did with Polar's.** This carries the AICPA approach over to an issuer. For Polar, a nonissuer, agreeing the terms with management is acceptable. For Bear, the audit committee, not the CFO, is the party.\n\n**Establish them with the audit committee, with a letter each year.** This is the answer. The firm records the terms in an engagement letter and provides it to Bear's audit committee annually.\n\n**Rely on last year's engagement letter, since the terms are unchanged.** Unchanged terms do not remove the annual requirement. The letter goes to the audit committee every year, so the committee sees the terms each year whether or not they changed.\n\n**Agree them with management or the audit committee, at the firm's choice.** This is close to the AICPA rule, under which the terms are agreed with management or those charged with governance. Under PCAOB standards there is no such choice: the audit committee is the auditor's counterpart.\n\n| | AICPA (Polar) | PCAOB (Bear) |\n|---|---|---|\n| Recipient of the communications | Those charged with governance | The audit committee |\n| Terms of the engagement | Agreed with management or those charged with governance | Established with the audit committee; engagement letter provided annually |",
+      "followups": [
+        "What other communications differ between AICPA and PCAOB?",
+        "Who are those charged with governance for a nonissuer?",
+        "Must the auditor discuss critical audit matters with the committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a difference between the AICPA and PCAOB communication standards: with whom the auditor sets the terms of the engagement.\n\nThe idea: in a public company, the audit committee oversees the audit. The PCAOB's standards make the audit committee the auditor's counterpart from the start, including on the terms of the engagement, rather than the managers whose statements are being audited.\n\nThe rule: under AICPA standards, the terms of the engagement are agreed with management or those charged with governance, and the auditor communicates with those charged with governance, which may be a board, an audit committee, or an owner-manager. Under AS 1301, the auditor establishes the terms with the audit committee and provides the engagement letter to the committee annually, and the audit committee receives the required communications.\n\nApplied here: Polar is a nonissuer, so agreeing the terms with its CFO is acceptable. Bear is an issuer, so the firm establishes the terms with Bear's audit committee and gives the committee an engagement letter this year, even though the terms have not changed since last year.\n\nSee [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
+      "followups": [
+        "How do the deficiency communication deadlines differ?",
+        "What accounting matters does the PCAOB add?",
+        "Is an integrated audit required for nonissuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01330.mcq-explain-choices": 1,
+    "MCQ-AUD-01330.mcq-concept": 1
+  }
+}

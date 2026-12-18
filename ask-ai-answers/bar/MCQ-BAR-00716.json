@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00716",
+  "hash": "7c68441a7c1f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $0. Under the current rules, the entire change in the fair value of a cash flow hedging instrument, other than any excluded components, goes to OCI. There is no separate ineffective portion.\n\n**$0; $4,000.** This accounts for the hedge as a fair value hedge: the swap's $40,000 gain and a $36,000 loss on the hedged item, both in earnings, net $4,000. In a cash flow hedge, the hedged item is not adjusted, and the swap's change goes to OCI.\n\n**$0; $40,000.** This puts the swap's whole change in earnings, as for a derivative not designated as a hedge. Panda designated a cash flow hedge that remains highly effective, so the change goes to OCI.\n\n**$36,000; $4,000.** This splits off a $4,000 ineffective portion, $40,000 - $36,000, and records it in earnings, as the rules before ASU 2017-12 required. That split is no longer made.\n\n**$40,000; $0.** This is the answer. All $40,000 goes to OCI, even though it exceeds the $36,000 change in the hedged cash flows. Nothing goes to Year 1 earnings, because no amounts are reclassified in Year 1. The $40,000 will be reclassified into interest expense as the hedged interest payments affect earnings.\n\nThe $36,000 invites the old calculation. Under the current rules it bears only on whether the hedge is highly effective ($40,000 ÷ $36,000 ≈ 111%, inside the 80% to 125% range), not on how the gain is split.",
+      "followups": [
+        "When will the $40,000 be reclassified to interest expense?",
+        "What if the hedge were no longer highly effective?",
+        "What are excluded components, and where do they go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cash flow hedge reports the hedging instrument's change in fair value, and a rule that changed with ASU 2017-12.\n\nA cash flow hedge protects against variability in future cash flows. Panda's pay-fixed, receive-variable swap locks in the interest on its variable-rate loan. Because the hedged interest payments have not happened yet, there is nothing in current earnings for the swap's gain to offset. So the swap's change in fair value waits in OCI, accumulates in AOCI, and is reclassified into earnings, in the same line as the hedged item, when the hedged interest affects earnings.\n\nThe rule today: the **entire** change in the fair value of the hedging instrument goes to OCI, other than any components excluded from the effectiveness assessment. Before ASU 2017-12, an \"ineffective portion\" was measured and recorded in earnings separately. That is no longer done.\n\n| Approach | OCI | Earnings |\n|---|--:|--:|\n| Before ASU 2017-12 | $36,000 | $4,000 ineffective portion |\n| Current rule | $40,000 | $0 |\n\nPanda's swap gained $40,000 while the hedged cash flows changed by $36,000. The hedge remains highly effective, so hedge accounting continues, and all $40,000 goes to OCI. No amounts were reclassified in Year 1, so Year 1 earnings show nothing from the swap. See [Cash Flow Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges).",
+      "followups": [
+        "How is the AOCI amount reclassified each year?",
+        "Why does a cash flow hedge not adjust the loan?",
+        "What does \"highly effective\" mean in numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00716.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the hedge.** A designated cash flow hedge that remains highly effective, with no excluded components.\n2. **Find the swap's change in fair value.** A $40,000 increase.\n3. **Apply the current rule.** The entire change goes to OCI. Do not split off the $4,000 difference from the $36,000 change in hedged cash flows; ineffectiveness is no longer measured separately.\n4. **Check for reclassifications.** None in Year 1, so nothing moves from AOCI to earnings.\n5. **Answer in the order asked.** OCI first, then earnings: $40,000; $0.\n\nThe answer is $40,000; $0.\n\nOn the exam, a cash flow hedge stem that gives both the derivative's change and the hedged cash flows' change is inviting the old ineffectiveness split. Under current GAAP, the derivative's whole change goes to OCI.",
+      "followups": [
+        "What entry records the swap's Year 1 change?",
+        "How would a fair value hedge report this gain?",
+        "What if the swap had lost $40,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00716.mcq-explain-choices": 1,
+    "MCQ-BAR-00716.mcq-concept": 1,
+    "MCQ-BAR-00716.mcq-steps": 1
+  }
+}

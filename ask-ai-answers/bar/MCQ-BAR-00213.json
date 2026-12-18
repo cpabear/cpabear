@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00213",
+  "hash": "c26b9c707965",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,872; $20,000. In a nominal analysis, the labor savings follow wages, so they get two years of wage growth by Year 2, while the depreciation tax savings are fixed in dollars by the machine's cost and do not change.\n\n**$80,000; $20,000.** This leaves the labor savings at today's wage rates. With an 11% nominal rate, the cash flows must be the dollars Polar will actually save, at the wages it will pay in Year 2.\n\n**$82,400; $20,000.** This applies only one year of wage growth: $80,000 × 1.03 = $82,400, which is the Year 1 saving. Wages rise beginning in Year 1, so by Year 2 they have risen twice.\n\n**$84,872; $20,000.** This is the answer. Labor savings: $80,000 × 1.03 × 1.03 = $84,872. Depreciation tax savings: $20,000, the same as every year.\n\n**$84,872; $21,218.** This gets the labor savings right but also inflates the depreciation tax savings: $20,000 × 1.03 × 1.03 = $21,218. Tax depreciation is based on what the $400,000 machine cost when Polar bought it, so the tax it saves stays $20,000 whatever happens to prices. Inflating it would overstate the project's value.",
+      "followups": [
+        "What would the Year 3 labor savings be?",
+        "Why don't depreciation tax savings keep up with inflation?",
+        "Would selling prices be inflated in a nominal analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which cash flows to inflate in a nominal analysis.\n\nThe idea: a nominal discount rate already includes expected inflation, so the cash flows discounted at it must be the dollars the company will actually receive or pay. But not every cash flow rises with prices. Some follow prices that will change, and some are fixed in dollars when the project starts.\n\nThe rule, from the chapter: inflate the amounts that follow prices, such as wages and selling prices, and leave amounts that are fixed in dollars, such as depreciation tax savings, as they are. Tax depreciation is based on what the asset cost when it was bought, so the tax it saves stays level in nominal dollars.\n\n| Cash flow | Follows prices? | Year 1 | Year 2 |\n|---|---|---:|---:|\n| Labor savings | Yes, rises with wages | $82,400 | $84,872 |\n| Depreciation tax savings | No, fixed by the machine's cost | $20,000 | $20,000 |\n\nLabor savings are $80,000 × 1.03 = $82,400 in Year 1 and $82,400 × 1.03 = $84,872 in Year 2. Depreciation saves $20,000 of tax every year. That is why the answer is $84,872; $20,000.\n\nGetting the split right matters in both directions. Leaving the labor savings at $80,000 would understate the project's value, and inflating the depreciation tax savings would overstate it. See [Inflation: Keep the Cash Flows and the Rate Consistent](/bar/business-analysis-prospective/planning-techniques#inflation-keep-the-cash-flows-and-the-rate-consistent).",
+      "followups": [
+        "What if the savings were already stated in nominal terms?",
+        "Why would inflating depreciation overstate the project's value?",
+        "Does the 11% rate change which amounts get inflated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00213.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the rate.** 11% is nominal, so every cash flow must be in nominal dollars, the amounts Polar will actually save.\n2. **Sort the cash flows.** Labor savings follow wage rates, so they rise with inflation. Depreciation tax savings come from the $400,000 cost, fixed when the machine is bought, so they do not.\n3. **Inflate the labor savings to Year 2.** Wages rise beginning in Year 1, so Year 2 gets two years of growth: $80,000 × 1.03 = $82,400 for Year 1, and $82,400 × 1.03 = $84,872 for Year 2.\n4. **Keep the depreciation tax savings level.** $20,000 in Year 2, as in every year.\n5. **Answer in the order asked.** Labor savings first, then depreciation tax savings: $84,872; $20,000.\n\nOn the exam, count the years of growth carefully: when growth starts in Year 1, a Year 2 amount gets two years of inflation.",
+      "followups": [
+        "What would the Year 5 labor savings be?",
+        "How would a real analysis treat the labor savings?",
+        "What happens if I inflate the depreciation tax savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00213.mcq-explain-choices": 1,
+    "MCQ-BAR-00213.mcq-concept": 1,
+    "MCQ-BAR-00213.mcq-steps": 1
+  }
+}

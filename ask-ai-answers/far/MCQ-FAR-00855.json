@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00855",
+  "hash": "34a1e3f605c5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00855.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.40. The debt-to-assets ratio is total liabilities ÷ total assets. Cub's total liabilities are $180,000 + $420,000 = $600,000, and because assets equal liabilities plus equity, its total assets are $600,000 + $900,000 = $1,500,000. The ratio is $600,000 ÷ $1,500,000 = 0.40.\n\n**0.28.** This counts only the long-term notes: $420,000 ÷ $1,500,000. Total liabilities include current liabilities too, so the numerator is $600,000.\n\n**0.40.** This is the answer. Creditors finance 40% of Cub's assets.\n\n**0.60.** This divides equity by total assets: $900,000 ÷ $1,500,000. That is the share of the assets that owners finance. The debt-to-assets ratio measures the share that creditors finance, the other 40%.\n\n**0.67.** This divides total liabilities by equity: $600,000 ÷ $900,000, which is the debt-to-equity ratio. The debt-to-assets ratio divides by total assets.\n\nThe stem gives no total assets, so the first step is to build them from the accounting equation. Once you have them, the two leverage ratios describe the same capital structure from different angles: 0.40 of assets, or 0.67 of equity.",
+      "followups": [
+        "How do debt-to-assets and debt-to-equity relate to each other?",
+        "Why does a lower debt-to-assets ratio mean less risk?",
+        "Is debt-to-assets a liquidity or a solvency ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00855.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The debt-to-assets ratio, also called the total debt ratio, measures how much of a company's assets are financed by creditors rather than owners. It is a solvency ratio: the more of the assets that debt finances, the more the company owes in interest and repayments over the long term, and the greater its financial risk.\n\nDebt-to-assets = total liabilities ÷ total assets\n\n\"Debt\" here means all liabilities, current and long-term, not just borrowings. Since total assets equal total liabilities plus equity, every dollar of assets is financed either by creditors or by owners:\n\n| Source | Cub's amount | Share of assets |\n|---|---:|---:|\n| Liabilities ($180,000 + $420,000) | $600,000 | 40% |\n| Stockholders' equity | 900,000 | 60% |\n| Total assets | $1,500,000 | 100% |\n\nThe ratio is $600,000 ÷ $1,500,000 = 0.40, so creditors finance 40% of Cub's assets and owners the other 60%. The debt-to-equity ratio, $600,000 ÷ $900,000 = 0.67, describes the same leverage from another angle. A lower debt-to-assets ratio means less risk. See [Debt-to-Assets Ratio](/far/specialized-reporting/financial-ratio-analysis#debt-to-assets-ratio).",
+      "followups": [
+        "How does debt-to-EBITDA differ from debt-to-assets?",
+        "Do current liabilities really count as debt here?",
+        "How would signing a long-term lease change this ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00855.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the liabilities.** Current liabilities of $180,000 + long-term notes of $420,000 = $600,000.\n2. **Build total assets from the accounting equation.** Liabilities + equity = $600,000 + $900,000 = $1,500,000.\n3. **Divide.** $600,000 ÷ $1,500,000 = 0.40.\n4. **Check the complement.** Equity ÷ assets = $900,000 ÷ $1,500,000 = 0.60, and 0.40 + 0.60 = 1.00.\n5. **Read the result.** Creditors finance 40% of Cub's assets and owners the other 60%.\n\nOn the exam, a solvency question often leaves out total assets. Add liabilities and equity to get them, and keep both current and long-term liabilities in the numerator.",
+      "followups": [
+        "What would Cub's debt-to-equity ratio be?",
+        "What if Cub repaid $100,000 of the notes with cash?",
+        "How does the equity multiplier relate to this ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00855.mcq-explain-choices": 1,
+    "MCQ-FAR-00855.mcq-concept": 1,
+    "MCQ-FAR-00855.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00879",
+  "hash": "88ce4ba3cbe8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00879.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$18,000 favorable; 2.0 points lower.\" The question asks for two measures of the same gross profit, one in dollars and one as a share of sales, and here they move in opposite directions.\n\n| | Budget | Actual |\n|---|---:|---:|\n| Sales revenue | $1,000,000 | $1,100,000 |\n| Cost of goods sold | 600,000 | 682,000 |\n| Gross profit | $400,000 | $418,000 |\n| Gross profit margin | 40.0% | 38.0% |\n\nGross profit is $418,000 - $400,000 = $18,000 above budget, a favorable variance. The margin is $400,000 ÷ $1,000,000 = 40.0% in the budget and $418,000 ÷ $1,100,000 = 38.0% in the actual results, 2.0 percentage points lower.\n\n**$18,000 favorable; 2.0 points lower.** This is the answer.\n\n**$18,000 favorable; 2.0 points higher.** The variance is right, but the margin fell. Sales rose 10% while cost of goods sold rose about 13.7% ($82,000 ÷ $600,000), so gross profit grew more slowly than sales and each dollar of sales earned less: 38.0% against 40.0%.\n\n**$18,000 unfavorable; 2.0 points lower.** The margin is right, but actual gross profit above budget raises income, so the variance is favorable even though the margin fell. The dollar label and the margin's direction are separate facts.\n\n**$82,000 unfavorable; 2.0 points lower.** The $82,000 is the cost of goods sold variance, $682,000 - $600,000, not the gross profit variance. Gross profit also reflects the $100,000 favorable sales variance, which more than offsets it: $100,000 F - $82,000 U = $18,000 F.\n\nHigher sales volume produced more gross profit even though costs grew faster than sales, which is how a favorable dollar variance can hide a weaker margin.",
+      "followups": [
+        "Why can a favorable variance come with a lower margin?",
+        "What was Bear's sales revenue variance?",
+        "Is a lower gross margin always a bad sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00879.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines variance analysis with the gross profit margin, and it shows why an analyst needs both.\n\nA **variance** compares actual results with the budget in dollars and labels the difference by its effect on income. Gross profit is a subtotal that reads like revenue: more than budget is favorable.\n\nThe **gross profit margin**, (net sales - cost of goods sold) ÷ net sales, measures gross profit per dollar of sales. It ignores volume entirely.\n\nThe two can disagree. When sales grow, gross profit dollars can rise even while each sale earns less, so the dollar variance is favorable and the margin falls. Bear shows exactly that:\n\n| | Budget | Actual | Variance |\n|---|---:|---:|---|\n| Sales revenue | $1,000,000 | $1,100,000 | $100,000 F |\n| Cost of goods sold | 600,000 | 682,000 | 82,000 U |\n| Gross profit | $400,000 | $418,000 | $18,000 F |\n| Gross profit margin | 40.0% | 38.0% | 2.0 points lower |\n\nSales rose 10%, but cost of goods sold rose $82,000 ÷ $600,000 ≈ 13.7%, faster than sales. The extra volume still added $18,000 of gross profit, but the margin slipped from 40.0% to 38.0%.\n\nSo the answer is \"$18,000 favorable; 2.0 points lower.\" The favorable variance says Bear beat its plan in dollars; the lower margin says where to look next, at pricing or costs. As the chapter puts it, a variance tells you where to look; it does not explain why results differed from plan. See [Reading Variances with Care](/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care).",
+      "followups": [
+        "How can netting variances hide a problem like this one?",
+        "Why do subtotals like gross profit read like revenue?",
+        "What gross profit would have kept a 40% margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00879.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute budgeted gross profit and margin.** $1,000,000 - $600,000 = $400,000, and $400,000 ÷ $1,000,000 = 40.0%.\n2. **Compute actual gross profit and margin.** $1,100,000 - $682,000 = $418,000, and $418,000 ÷ $1,100,000 = 38.0%.\n3. **Find the gross profit variance.** $418,000 - $400,000 = $18,000 above budget. More gross profit than planned raises income, so it is favorable.\n4. **Find the change in the margin.** 38.0% - 40.0% = 2.0 percentage points lower.\n5. **Answer in the order asked.** $18,000 favorable; 2.0 points lower.\n\nAs a check, the line variances net to the gross profit variance: the $100,000 favorable sales variance less the $82,000 unfavorable cost of goods sold variance is $18,000 favorable.\n\nOn the exam, a two-part question that pairs dollars with a percentage often expects them to point different ways. Work out each one on its own before matching a choice.",
+      "followups": [
+        "Does a favorable gross profit variance mean costs were controlled?",
+        "Why is the margin change stated in points, not percent?",
+        "What if actual sales had stayed at $1,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00879.mcq-explain-choices": 1,
+    "MCQ-FAR-00879.mcq-concept": 1,
+    "MCQ-FAR-00879.mcq-steps": 1
+  }
+}

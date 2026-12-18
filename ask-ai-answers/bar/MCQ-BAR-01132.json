@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01132",
+  "hash": "bc2e1dfd7e2e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01132.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $189,000; $120,000. The government-wide statements accrue interest for the nine months the bonds were outstanding and add the discount amortization, while the debt service fund records only the interest that came due during Year 1.\n\n**$171,000; $120,000.** This subtracts the discount amortization, $180,000 - $9,000, as for a premium. A discount means the city received less than it must repay, so the difference is extra interest cost, and its amortization increases interest expense.\n\n**$180,000; $120,000.** This accrues nine months of interest, $4,000,000 × 6% × 9/12 = $180,000, but leaves out the discount amortization. Government-wide, the $120,000 discount ($4,000,000 × 3%) is amortized into interest expense at $1,000 a month over the 120-month term, $9,000 for April through December.\n\n**$189,000; $120,000.** This is the answer. Government-wide: $180,000 of interest plus $9,000 of amortization = $189,000, with the $60,000 accrued since October 1 reported as interest payable. Debt service fund: only the October 1 payment, $4,000,000 × 6% × 6/12 = $120,000.\n\n**$189,000; $180,000.** This gets the government-wide amount right but accrues interest in the debt service fund too. Interest on general long-term debt is a fund expenditure when it is due, so the $60,000 for October through December waits until April 1, Year 2. The optional exception does not apply: the city provided no resources for that payment in Year 1, and the payment is due three months after year-end, not within one month.\n\nThe government-wide entries for Year 1:\n\n```journal\nOct 1, Year 1\nDr. Interest Expense[x] 126,000\nCr. Discount on Bonds Payable[cl] 6,000\nCr. Cash[a] 120,000\n```\n\n```journal\nDec 31, Year 1\nDr. Interest Expense[x] 63,000\nCr. Discount on Bonds Payable[cl] 3,000\nCr. Interest Payable[l] 60,000\n```",
+      "followups": [
+        "How does the capital projects fund record the bond discount?",
+        "What if the city had funded the April payment in December?",
+        "Where does the $60,000 of accrued interest get reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01132.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the same bond interest is reported under two measurement focuses.\n\nThe idea: the government-wide statements use the economic resources focus and full accrual, so they report the bonds as a liability and recognize interest as time passes, the way a business would. A governmental fund uses the current financial resources focus, so it carries no long-term debt and reports interest as an expenditure only when it is due.\n\n| Item | Government-wide | Governmental funds |\n|---|---|---|\n| Interest | Expense, accrued as incurred | Debt service fund expenditure, when due |\n| Discount | Reported with the bonds, amortized into interest expense | Not carried; an other financing use when the bonds were issued |\n\nThere is one optional exception to \"when due.\" If a government provides resources to its debt service fund during the year for debt service due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources. Bear City meets neither condition.\n\nApplied to Bear City for Year 1:\n\n- **Government-wide:** interest for April through December, $4,000,000 × 6% × 9/12 = $180,000, plus discount amortization of $120,000 ÷ 120 months × 9 months = $9,000, for interest expense of $189,000.\n- **Debt service fund:** only the October 1 payment, $4,000,000 × 6% × 6/12 = $120,000.\n\nThe $69,000 gap ($60,000 of accrued interest and $9,000 of amortization) shows up as two reconciling items between the fund and government-wide statements. The answer is $189,000; $120,000. See [Bonds: Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-governmental-fund-entries).",
+      "followups": [
+        "Why does a discount increase interest expense?",
+        "How would the effective interest method change the expense?",
+        "What will the debt service fund record in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01132.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the discount.** The bonds sold at 97, so the discount is $4,000,000 × 3% = $120,000.\n2. **Amortize it for Year 1.** Straight-line over 10 years is $120,000 ÷ 120 months = $1,000 a month. April 1 through December 31 is 9 months: $9,000.\n3. **Accrue interest government-wide.** $4,000,000 × 6% × 9/12 = $180,000: the $120,000 paid October 1 plus $60,000 accrued since then.\n4. **Add the amortization.** A discount adds to interest cost: $180,000 + $9,000 = $189,000.\n5. **Find the interest due in Year 1.** Only the October 1 payment falls in Year 1: $4,000,000 × 6% × 6/12 = $120,000. That is the debt service fund's expenditure.\n6. **Check the exception.** Early recognition of the April 1, Year 2, payment needs resources provided in Year 1 and a due date within one month of year-end. Neither holds, so nothing more is recorded in the fund.\n\nThe answer is $189,000; $120,000.\n\nOn the exam, solve each half of a \"respectively\" question in its own measurement focus: accrue for the government-wide statements, and ask \"what came due?\" for the fund.",
+      "followups": [
+        "What would Year 2 government-wide interest expense be?",
+        "What entry does the debt service fund make on October 1?",
+        "What if the bonds had sold at 103 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01132.mcq-explain-choices": 2,
+    "MCQ-BAR-01132.mcq-concept": 2,
+    "MCQ-BAR-01132.mcq-steps": 2
+  }
+}

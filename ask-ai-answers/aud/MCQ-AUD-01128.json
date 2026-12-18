@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01128",
+  "hash": "76cd63ccdcf8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Sloth Bear Advisors' cash-basis statements, which nothing requires it to use. Management's responsibility for determining that the framework is acceptable is described only when management has a choice of frameworks.\n\n**Sloth Bear Advisors' cash-basis statements, which nothing requires it to use.** This is the answer. No law, regulator, or agreement requires the cash basis, and Sloth Bear could have used GAAP, so its management chose the cash basis. Having made that choice, management is responsible for determining that the framework is acceptable in the circumstances. The engagement letter describes that responsibility, and the report's description of management's responsibilities includes it.\n\n**Grizzly Mutual's statutory-basis statements, which its insurance regulator requires.** The insurance regulator prescribes statutory accounting, so management had no choice of framework to make.\n\n**Polar Inc.'s statements under the provisions that its loan agreement requires.** The loan agreement prescribes the contractual basis, so management did not choose among frameworks. The auditor does need to understand any significant interpretations of the contract that management made, but that is a different requirement.\n\n**Bear City's regulatory-basis statements, which state law requires.** State law prescribes the regulatory basis, so management had no choice of framework.\n\nEach choice says who picked the framework: a regulator, a lender's agreement, state law, or management itself. Only management's own choice brings the added responsibility.",
+      "followups": [
+        "What else must the auditor understand before accepting?",
+        "Does Polar's report describe the statements' purpose?",
+        "Would Sloth Bear's report restrict its use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a rule that runs from acceptance through the report: when management chooses its framework, it is responsible for choosing an acceptable one.\n\nBefore accepting any engagement to audit special-purpose statements, the auditor obtains an understanding of the purpose of the statements, the intended users, and the steps management took to determine that the framework is acceptable in the circumstances. What follows depends on who picked the framework:\n\n| Who picked the framework | Engagement letter and report |\n|---|---|\n| A regulator, a law, or an agreement | Management follows the prescribed basis; no added responsibility for choosing it |\n| Management, which could have used another framework | The engagement letter describes management's responsibility for choosing an acceptable framework, and the report's description of management's responsibilities includes determining that it is acceptable in the circumstances |\n\nA prescribed framework is someone else's decision; a chosen one is management's.\n\nGrizzly Mutual's insurance regulator, Polar's loan agreement, and the state law that governs Bear City each prescribe a basis, so none of those managements made a choice. Nothing requires Sloth Bear's cash basis, and it could have used GAAP, so its management made the choice and takes on the responsibility. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "followups": [
+        "What does the engagement letter cover in these audits?",
+        "Which frameworks do regulators typically prescribe?",
+        "Where in the report does this responsibility appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01128.mcq-explain-choices": 1,
+    "MCQ-AUD-01128.mcq-concept": 1,
+    "MCQ-AUD-01128.mcq-remember": 1
+  }
+}

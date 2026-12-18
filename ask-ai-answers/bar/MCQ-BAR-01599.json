@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01599",
+  "hash": "6cbd713f5505",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is fair value hedge; recognized through earnings. A fixed-price firm commitment has a fair value exposure, and in a fair value hedge the hedged item's change in fair value from the hedged risk goes to earnings, offsetting the derivative.\n\n**Cash flow hedge; deferred in OCI.** This treats the contract as a forecasted transaction and puts the hedged item's change in OCI. A binding contract at a fixed price is a firm commitment, and its cash flows do not vary. And in a cash flow hedge, OCI holds the derivative's changes, not the hedged item's.\n\n**Cash flow hedge; not recognized.** The second half describes the hedged item in a cash flow hedge, but the first half is wrong. Grizzly's price is locked at $2.60 a gallon, so there is no variability in its cash flows to hedge. What changes is the value of the commitment as fuel prices move.\n\n**Fair value hedge; not recognized until delivery.** The kind of hedge is right, but the hedged item in a fair value hedge does not wait for delivery. Its change in fair value from the hedged risk is recognized, as an asset or liability, through earnings.\n\n**Fair value hedge; recognized through earnings.** This is right. If fuel prices fall, the commitment to pay $2.60 becomes unfavorable and loses value, while the forward to sell at $2.60 gains. Both changes go to earnings and largely offset.\n\n| Hedge | What is hedged | Hedged item |\n|---|---|---|\n| Fair value | Recognized asset or liability, or firm commitment | Adjusted for the hedged risk, through earnings |\n| Cash flow | Recognized asset or liability, or forecasted transaction | No adjustment |",
+      "followups": [
+        "What if the contract price floated with market prices?",
+        "Where does the forward's change in fair value go?",
+        "What is a net investment hedge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell a fair value hedge from a cash flow hedge. The idea: ask what the exposure is. If an item's cash flows are fixed, the risk is that its value changes, so the hedge is a fair value hedge. If the cash flows themselves will vary, the hedge is a cash flow hedge.\n\nThe rule, from the chapter's table:\n\n- **Fair value hedge:** hedges changes in the fair value of a recognized asset or liability, or a firm commitment. The derivative's change goes to earnings, and the hedged item's carrying amount is adjusted for the hedged risk, also through earnings.\n- **Cash flow hedge:** hedges variability in future cash flows of a recognized asset or liability, or a forecasted transaction. The derivative's change goes to OCI, and the hedged item is not adjusted.\n\nGrizzly signed a binding contract to buy fuel at $2.60 a gallon. Its cash outflow is fixed at 400,000 × $2.60 = $1,040,000, so there is no cash flow variability. But if fuel prices fall, Grizzly is stuck paying more than the market price, and the commitment loses value. That is a fair value exposure, so the forward to sell at $2.60 is a fair value hedge. The commitment's change in fair value from fuel prices is recognized through earnings, where it offsets the forward's change.\n\nHad Grizzly only expected to buy fuel at whatever the price turned out to be, that probable purchase would be a forecasted transaction, hedged in a cash flow hedge. See [Three Kinds of Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#three-kinds-of-hedges).",
+      "followups": [
+        "How is a forecasted transaction different from a firm commitment?",
+        "Where do cash flow hedge gains wait until reclassified?",
+        "Which swap would hedge fixed-rate debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01599.mcq-explain-choices": 1,
+    "MCQ-BAR-01599.mcq-concept": 1
+  }
+}

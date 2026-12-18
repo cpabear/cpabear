@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01578",
+  "hash": "5622c275c644",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $168,000; $33,000 loss. An equity method investor translates the foreign investee's statements first, then records its share of the translated net income in net income and its share of the translation adjustment in OCI.\n\n**$135,000; $0.** This nets Polar's share of the translation loss against its share of net income: $168,000 - $33,000. The translation adjustment does not belong in net income for an investor any more than for a parent. Polar's share goes to its own OCI.\n\n**$165,000; $30,000 loss.** This translates Bruin Italia's net income at the $1.10 year-end rate: 30% × €500,000 × $1.10 = $165,000. With income at the year-end rate, only the opening net assets show an exchange loss, 30% × $100,000 = $30,000. Income is translated at the $1.12 average rate, so it adds 30% × $10,000 = $3,000 to the loss.\n\n**$168,000; $33,000 loss.** This is the answer. Translated net income is €500,000 × $1.12 = $560,000, and Polar's 30% is $168,000. The investee's translation loss is €2,000,000 × ($1.15 - $1.10) = $100,000 on opening net assets plus €500,000 × ($1.12 - $1.10) = $10,000 on the year's income, $110,000 in all, and Polar's 30% is $33,000.\n\n**$168,000; $110,000 loss.** This records the investee's entire translation loss. Polar owns 30% of Bruin Italia, so it records 30% of the loss, as it records 30% of the income.\n\nThe $1.30 rate when Polar bought the shares plays no part. Both amounts adjust the investment account.",
+      "followups": [
+        "What journal entry records Polar's share of these amounts?",
+        "How would dividends from Bruin Italia be recorded?",
+        "What happens to the $33,000 if Polar sells the investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an equity method investor handles a foreign investee.\n\nThe idea in plain English: ASC 830 is not just for consolidated subsidiaries. Any foreign entity whose results a company reports must first be put into dollars under the same rules. Only then does the investor take its share.\n\nThe rule: the investor translates (or remeasures) the investee's statements into dollars, then applies the equity method to the dollar amounts. Its share of the investee's translated net income goes to its own net income as equity in earnings. Its share of the investee's translation adjustment goes to its own OCI. Both adjust the investment account (a loss reduces it), and dividends reduce the investment at the dollar amount received.\n\nApplied here: Bruin Italia's functional currency is the euro, so its statements are translated. Net income at the $1.12 average rate is $560,000, and Polar's 30% is $168,000 of equity in earnings. The translation adjustment is a $110,000 loss: $100,000 on the €2,000,000 of opening net assets as the euro fell from $1.15 to $1.10, plus $10,000 on the income as the euro fell from the $1.12 average to $1.10. Polar's 30% is a $33,000 loss in its OCI.\n\nSee [A Foreign Investee Under the Equity Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#a-foreign-investee-under-the-equity-method).",
+      "followups": [
+        "When does Polar release the $33,000 into net income?",
+        "What if Polar sold half of its Bruin Italia shares?",
+        "Would the answer differ if Bruin Italia were remeasured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate the investee's net income.** €500,000 × $1.12 average = $560,000.\n2. **Take Polar's share of income.** 30% × $560,000 = $168,000, to net income.\n3. **Compute the investee's loss on opening net assets.** €2,000,000 × ($1.15 - $1.10) = $100,000.\n4. **Add the loss on the year's income.** €500,000 × ($1.12 - $1.10) = $10,000.\n5. **Total the investee's adjustment.** $100,000 + $10,000 = $110,000 loss.\n6. **Take Polar's share.** 30% × $110,000 = $33,000 loss, to OCI.\n\nThe answer is $168,000; $33,000 loss. On the exam, translate the investee first, then apply the ownership percentage to each piece.",
+      "followups": [
+        "What is the investment's balance change after these entries?",
+        "Why use the average rate for Bruin Italia's income?",
+        "How do I check the $110,000 using ending net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01578.mcq-explain-choices": 1,
+    "MCQ-BAR-01578.mcq-concept": 1,
+    "MCQ-BAR-01578.mcq-steps": 1
+  }
+}

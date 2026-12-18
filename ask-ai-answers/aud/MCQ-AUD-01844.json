@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01844",
+  "hash": "d11e45401b2f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Year 2 and Year 1; Kodiak's CEO and CFO. Written representations cover all financial statements and all periods covered by the review report, and they come from members of management with appropriate responsibility for the statements, usually the chief executive officer and chief financial officer.\n\n**Year 2 and Year 1; Kodiak's CEO and CFO.** This is the answer. This year's report covers both years, so the letter covers both. The CEO and CFO are responsible for the statements and know the matters represented, so they sign, and the letter is dated as of the review report date.\n\n**Year 2 and Year 1; Kodiak's senior bookkeeper.** The periods are right, but the signer is wrong. A bookkeeper who records transactions may know the records well but is not a member of management with responsibility for preparing and fairly presenting the statements. Management's representations have to come from management.\n\n**Year 2 only; Kodiak's CEO and CFO.** The signers are right, but the periods are wrong. Last year's letter was dated as of last year's report, so its representations about Year 1 run only through that date. This year's report covers Year 1 again, as of a new date, so this year's letter must cover Year 1 too.\n\n**Year 2 only; Kodiak's senior bookkeeper.** Both parts are wrong: the letter leaves out a period the report covers, and the signer is not management.\n\n| Part | Rule | Kodiak |\n|---|---|---|\n| Periods | All periods covered by the review report | Year 2 and Year 1 |\n| Signers | Management responsible for the statements | CEO and CFO |\n| Date | Date of the review report | This year's report date |\n\nThe CEO's and CFO's travel may delay the letter, but it does not change who signs. Without the letter, the review cannot be completed and no review report is issued.",
+      "followups": [
+        "What does management represent in a review letter?",
+        "What if the CEO refuses to sign the letter?",
+        "Is a representation letter needed in a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the written representations that every review requires: which periods they cover and who gives them.\n\nThe idea: most of a review's evidence comes from oral inquiries of management. At the end, management puts its key answers in writing, which confirms them and makes its responsibilities explicit. Without the letter, the review cannot be completed.\n\nThe rule: the accountant requests written representations for all financial statements and all periods covered by the review report, from members of management with appropriate responsibility for the statements and knowledge of the matters concerned, usually the CEO and CFO. The letter is dated as of the date of the accountant's review report, so management's representations run through the same date as the accountant's conclusion. A compilation or a preparation engagement requires no representation letter.\n\nApplied to Kodiak: the review report covers the comparative Year 2 and Year 1 statements, so the letter covers both years, even though the firm obtained a letter on Year 1 last year. That earlier letter spoke only through last year's report date. The senior bookkeeper is not management with responsibility for the statements, so the CEO and CFO sign, and the letter carries the date of this year's review report.\n\nSee [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
+      "followups": [
+        "Why is the letter dated as of the report date?",
+        "Does management represent anything about going concern?",
+        "Who else might sign if Kodiak had no CFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01844.mcq-explain-choices": 1,
+    "MCQ-AUD-01844.mcq-concept": 1
+  }
+}

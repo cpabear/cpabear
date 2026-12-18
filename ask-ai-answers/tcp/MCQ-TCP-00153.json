@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00153",
+  "hash": "97f564be5633",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,000. The stock transfer to Kim is not a gift, and the gift to Casey gets only the annual exclusion.\n\n**$0.** This extends the marital deduction to the gift to Casey. The deduction is available only for a gift to a person who is the donor's spouse when the gift is made. Casey will not be Sam's spouse until 2027, so the December 2026 gift is an ordinary gift.\n\n**$81,000.** This is the answer. Sam transfers the stock under a written agreement settling marital and property rights, and the couple divorces within the 3-year period that begins 1 year before the agreement, so the transfer is treated as made for full value and is not a gift. The gift to Casey is cash, a present interest: $100,000 - $19,000 = $81,000.\n\n**$100,000.** This gives the gift to Casey no annual exclusion. Cash given outright is a present interest, and the exclusion is available for any donee, married to the donor or not, so the first $19,000 is excluded.\n\n**$662,000.** This treats the stock transfer to Kim as a taxable gift: $600,000 - $19,000 = $581,000, plus $81,000. It is true that no marital deduction is available, since the couple divorced on September 1 and the transfer came on October 1. But a transfer under a written settlement agreement, with a divorce inside the 3-year period, is not a gift at all.\n\nThe period runs from April 1, 2025, 1 year before the April 1, 2026, agreement, so the September 1, 2026, divorce falls well inside it.",
+      "followups": [
+        "What if the divorce had come in 2029?",
+        "Would the transfer be a gift without a written agreement?",
+        "Does the rule cover support payments for minor children?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that decide whether transfers around a marriage are taxable gifts: the §2516 rule for property settlements and the timing of the marital deduction.\n\nA transfer between spouses is normally sheltered by the unlimited marital deduction. Once a couple divorces, the deduction is gone, so a transfer made under the settlement after the decree would be a taxable gift if nothing else applied. Section 2516 fills that gap. A transfer under a **written agreement** settling marital and property rights is treated as made for full value, and so is not a gift, if the couple divorces within the **3-year period that begins 1 year before** the agreement. The rule also covers transfers for the reasonable support of the couple's minor children.\n\nThe marital deduction depends on marital status when the gift is made, so a gift to a future spouse is an ordinary gift.\n\n| Transfer | Treatment | Taxable gift |\n|---|---|---:|\n| $600,000 of stock to Kim under the April 1, 2026, agreement | Divorce on September 1, 2026, is inside the period that began April 1, 2025: not a gift | $0 |\n| $100,000 of cash to Casey | Not yet a spouse: annual exclusion only | 81,000 |\n| Total | | $81,000 |\n\nSee [Disclaimers and Divorce Settlements](/tcp/gift-taxation/#disclaimers-and-divorce-settlements).",
+      "followups": [
+        "When does Sam's 3-year period end?",
+        "What if Sam marries Casey and she is not a citizen?",
+        "Must Sam file Form 709 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the §2516 period.** It begins 1 year before the April 1, 2026, agreement, on April 1, 2025, and runs for 3 years.\n2. **Test the divorce date.** September 1, 2026, falls inside the period, and the stock passes under the written agreement. The $600,000 transfer is treated as made for full value: no gift.\n3. **Test the gift to Casey.** Casey is not Sam's spouse in December 2026, so there is no marital deduction. Cash given outright is a present interest, so the annual exclusion applies.\n4. **Compute Casey's taxable gift.** $100,000 - $19,000 = $81,000.\n5. **Add the taxable gifts.** $0 + $81,000 = $81,000.\n\nAnswer: $81,000.\n\nWhen a question involves a divorce, compare the date of each transfer with the date of the decree. A transfer after the divorce gets no marital deduction, so §2516 is what keeps it out of gift tax.",
+      "followups": [
+        "What if Sam gave Casey the cash after the wedding?",
+        "Would a transfer to Kim before the divorce be a gift?",
+        "How would the answer change with an oral agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00153.mcq-explain-choices": 1,
+    "MCQ-TCP-00153.mcq-concept": 1,
+    "MCQ-TCP-00153.mcq-steps": 1
+  }
+}

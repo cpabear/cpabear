@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00117",
+  "hash": "83e10381189a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,870. Each dollar of a sole proprietor's profit adds less than a dollar of taxable income, because the deductible half of self-employment tax and the QBI deduction both take a share: $20,000 - $1,413 - $3,717 = $14,870.\n\n**$14,870.** This is the answer. Self-employment tax: 15.3% × 92.35% × $20,000 = $2,826, half of which, $1,413, is deductible for AGI. Qualified business income: $20,000 - $1,413 = $18,587. QBI deduction: 20% × $18,587 = $3,717. Taxable income falls by $20,000 - $1,413 - $3,717 = $14,870.\n\n**$16,000.** This takes the QBI deduction on the full $20,000 and leaves out the deductible half of self-employment tax: $20,000 - 20% × $20,000. That deduction lowers both AGI and qualified business income.\n\n**$18,587.** This stops at AGI: $20,000 - $1,413. It leaves out the QBI deduction, which takes 20% of the remaining profit off taxable income.\n\n**$20,000.** This treats the whole profit as taxable income. The deductible half of self-employment tax and the QBI deduction both shrink it.\n\nThe deferral also moves the $2,826 of self-employment tax into 2027 without changing it, because Kendall stays below the wage base in both years.",
+      "followups": [
+        "How much income tax does the deferral save at 22%?",
+        "What if Kendall's earnings crossed the wage base?",
+        "Why does the QBI deduction depend on the SE tax deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a dollar of business profit adds less than a dollar of taxable income, which matters every time a plan moves a sole proprietor's income between years.\n\nThe idea: two deductions follow the profit automatically. Half of the self-employment tax on it is deductible for AGI, and the profit left after that deduction earns a 20% QBI deduction when no limit binds. So only about 74 cents of each dollar moved reaches taxable income, and the income tax is figured on that.\n\nThe self-employment tax on Kendall's $20,000 is 15.3% × 92.35% × $20,000 = $2,826.\n\n| Step | Amount |\n|---|---:|\n| Profit deferred | $20,000 |\n| Less the deductible half of self-employment tax ($2,826 ÷ 2) | (1,413) |\n| Qualified business income, and the drop in AGI | $18,587 |\n| Less the QBI deduction, 20% × $18,587 | (3,717) |\n| Drop in 2026 taxable income | $14,870 |\n\nThis is why the chapter says each extra $1,000 of Kelly's profit adds about $200 of income tax and NIIT even though the Bruins' bracket is 22%: the taxable part shrinks first. The deferral also moves the $2,826 of self-employment tax into 2027 without changing it, because Kendall is below the wage base in both years. See [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "followups": [
+        "How much self-employment tax does each $1,000 add?",
+        "Does the deferral change Kendall's NIIT?",
+        "How much income tax does this save at 12%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00117.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the self-employment tax on the $20,000.** 15.3% × 92.35% × $20,000 = $2,826.\n2. **Take the deductible half.** $2,826 ÷ 2 = $1,413. This lowers AGI.\n3. **Compute qualified business income.** $20,000 - $1,413 = $18,587.\n4. **Compute the QBI deduction.** 20% × $18,587 = $3,717.\n5. **Find the drop in taxable income.** $20,000 - $1,413 - $3,717 = $14,870.\n6. **Set the self-employment tax aside.** The $2,826 moves to 2027 with the income. Kendall is below the wage base in both years, so its amount does not change, and it does not enter the taxable income figure except through the deductible half.\n\nAnswer: $14,870.\n\nA quick check: for a sole proprietor below the wage base with no QBI limit binding, taxable income moves by about 74% of the profit moved.",
+      "followups": [
+        "What if Kendall deferred $40,000 instead?",
+        "Where does the $1,413 deduction appear in the projection?",
+        "What if Kendall were above the wage base in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00117.mcq-explain-choices": 1,
+    "MCQ-TCP-00117.mcq-concept": 1,
+    "MCQ-TCP-00117.mcq-steps": 1
+  }
+}

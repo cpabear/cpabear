@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00578",
+  "hash": "ac55302447e4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540. On a joint return, the $250,000 threshold applies to the couple's combined wages: ($220,000 + $90,000 - $250,000) × 0.9% = $540.\n\n**$0.** This measures each spouse's wages against the $250,000 joint threshold separately, and neither reaches it. On a joint return the threshold applies to the spouses' combined wages and SE income, $310,000 here.\n\n**$180.** This is the amount Grizzly withheld: 0.9% of Owen's wages above $200,000, or $20,000 × 0.9%. An employer withholds on wages it pays above $200,000 whatever the employee's filing status and without regard to the spouse's wages, so withholding does not measure the tax.\n\n**$360.** This is the balance still due with the return, $540 - $180, not the tax itself.\n\n**$540.** This is the answer. Combined wages of $310,000 exceed $250,000 by $60,000, and $60,000 × 0.9% = $540. The couple reports $540 on Form 8959, claims the $180 withheld as a payment, and pays $360 with the return.",
+      "followups": [
+        "What if Owen and Mae filed separately?",
+        "Does the employer match the 0.9% tax?",
+        "What if Mae earned only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the additional Medicare tax on a joint return, and why the amount withheld can differ from the tax.\n\nThe additional 0.9% Medicare tax applies to wages and self-employment income above a threshold fixed by statute:\n\n| Filing status | Threshold |\n|---|---:|\n| Married filing jointly | $250,000 |\n| Married filing separately | $125,000 |\n| All others | $200,000 |\n\nTwo rules pull apart:\n\n- **Withholding** is the employer's job, and the employer knows only its own employee's pay. It must withhold 0.9% on wages it pays above $200,000, whatever the employee's filing status. There is no employer match.\n- **The tax** is figured on the return. On a joint return, the $250,000 threshold applies to the spouses' combined wages and SE income.\n\nSo a couple can owe more than was withheld, or owe the tax when nothing was withheld. Grizzly withheld 0.9% × ($220,000 - $200,000) = $180, but the tax is 0.9% × ($310,000 - $250,000) = $540. The couple settles the $360 difference on Form 8959. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
+      "followups": [
+        "How does self-employment income fit into the threshold?",
+        "Is the additional Medicare tax deductible?",
+        "What threshold does a qualifying surviving spouse use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Combine the spouses' wages.** $220,000 + $90,000 = $310,000.\n2. **Use the joint threshold.** $310,000 - $250,000 = $60,000.\n3. **Apply the rate.** $60,000 × 0.9% = $540.\n4. **Treat withholding as a payment.** Grizzly withheld $180 (0.9% of Owen's $20,000 above $200,000). That pays part of the tax; it is not the tax.\n5. **Answer.** The tax is $540, and $540 - $180 = $360 is due with the return.\n\nWhen a question gives the amount withheld, it is usually there to tempt you. The tax comes from the threshold for the filing status, not from what the employer withheld.",
+      "followups": [
+        "What if Owen had earned $300,000 instead?",
+        "Where do they report the tax and the withholding?",
+        "What if their combined wages were $240,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00578.mcq-explain-choices": 1,
+    "MCQ-REG-00578.mcq-concept": 1,
+    "MCQ-REG-00578.mcq-steps": 1
+  }
+}

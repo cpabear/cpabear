@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01201",
+  "hash": "2066b62ab35d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,600 on line 3a and $4,000 on line 3b. Box 1a, total ordinary dividends, goes on line 3b, and box 1b, the qualified part of box 1a, goes on line 3a. The other boxes either sit inside box 1a or belong somewhere else.\n\n**$2,600; $4,000.** This is the answer. Box 1b, $2,600, goes on line 3a, and box 1a, $4,000, goes on line 3b. The qualified dividends and the section 199A dividends are both already counted in the $4,000.\n\n**$2,600; $4,700.** This adds box 5 to box 1a. Section 199A dividends, from real estate investment trusts, are part of box 1a; box 5 only flags them so the return can claim the QBI deduction on them.\n\n**$2,600; $6,600.** This adds box 1b to box 1a. Qualified dividends are a part of ordinary dividends, never an addition to them, so this counts $2,600 twice.\n\n**$3,500; $4,000.** This adds the $900 of capital gain distributions to qualified dividends. Both are taxed at capital gain rates, which makes the mix-up tempting, but box 2a is long-term capital gain, reported with capital gains, not on line 3a.\n\n| Box | Amount | Where it goes |\n|---|---:|---|\n| 1a, total ordinary dividends | $4,000 | Line 3b |\n| 1b, qualified dividends | $2,600 | Line 3a (part of 1a) |\n| 2a, capital gain distributions | $900 | Long-term capital gain |\n| 5, section 199A dividends | $700 | Part of 1a; QBI deduction |\n| 12, exempt-interest dividends | $500 | Line 2a, tax-exempt interest |",
+      "followups": [
+        "How is box 3, nondividend distributions, reported?",
+        "Is the $500 of exempt-interest dividends taxable?",
+        "Where do the capital gain distributions go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where each box of Form 1099-DIV lands on Form 1040.\n\nThe idea: a fund's Form 1099-DIV breaks one stream of payments into overlapping pieces. Some boxes are totals, some are parts of a total, and some are separate kinds of income. The reviewer has to know which is which, or the return counts the same dollars twice.\n\nThe rule, box by box:\n\n- **Box 1a**, total ordinary dividends, goes on line 3b.\n- **Box 1b**, qualified dividends, is part of box 1a and goes on line 3a, which shows how much is taxed at capital gain rates.\n- **Box 2a**, capital gain distributions, is long-term capital gain.\n- **Box 3**, nondividend distributions, is a return of capital that reduces basis.\n- **Box 5**, section 199A dividends from REITs, is part of box 1a and qualifies for the QBI deduction.\n- **Box 12**, exempt-interest dividends, goes on line 2a with other tax-exempt interest.\n\nApplied to Oren: line 3a is box 1b, $2,600, and line 3b is box 1a, $4,000. The $700 in box 5 and the $2,600 in box 1b are already inside the $4,000. The $900 in box 2a goes with capital gains, and the $500 in box 12 goes on line 2a and is not taxed.\n\nSee [Dividends on Form 1099-DIV](/reg/taxation-of-individuals/how-to-review-form-1040#dividends-on-form-1099-div) for the chapter's map of the form.",
+      "followups": [
+        "How much of Oren's dividends qualify for the QBI deduction?",
+        "What if box 3 exceeded Oren's basis in the shares?",
+        "Does the $500 in box 12 affect AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01201.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total ordinary dividends.** Box 1a is $4,000. It goes on line 3b as is.\n2. **Find qualified dividends.** Box 1b is $2,600. It goes on line 3a and is not added to line 3b.\n3. **Check box 5.** The $700 of section 199A dividends is already part of box 1a, so line 3b stays $4,000.\n4. **Route box 2a elsewhere.** The $900 of capital gain distributions is long-term capital gain, not a dividend, so it is not on line 3a.\n5. **Route box 12 elsewhere.** The $500 goes on line 2a as tax-exempt interest.\n\nThe answer is $2,600 on line 3a and $4,000 on line 3b. On the exam, ask of every box whether it is part of box 1a or separate before you add anything.",
+      "followups": [
+        "What total amount from this form is in gross income?",
+        "How does box 3 change a shareholder's basis?",
+        "Can box 1b ever be larger than box 1a?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01201.mcq-explain-choices": 1,
+    "MCQ-REG-01201.mcq-concept": 1,
+    "MCQ-REG-01201.mcq-steps": 1
+  }
+}

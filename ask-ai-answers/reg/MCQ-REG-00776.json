@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00776",
+  "hash": "a20bdbc49d31",
+  "answers": [
+    {
+      "id": "MCQ-REG-00776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 98: the 90 individuals, the grantor, the QSST's income beneficiary, and the ESBT's 6 potential current beneficiaries, or 90 + 1 + 1 + 6 = 98.\n\n**93.** This counts each trust as one shareholder: 90 + 1 + 1 + 1 = 93. That works for the grantor trust, which counts as its grantor, and the QSST, which counts as its one income beneficiary. It fails for the ESBT, where each potential current beneficiary counts toward the limit.\n\n**98.** This is the answer. The grantor trust is its living grantor (1), the QSST is its income beneficiary (1), and the ESBT is its 6 potential current beneficiaries, the individuals to whom the trustee may distribute income or principal now (6). With the 90 individuals, the total is 98. No one named is related to anyone else, and none of the trusts' grantors or beneficiaries owns stock directly, so no one is counted twice or folded into a family.\n\n**99.** This counts the ESBT itself as well as its 6 beneficiaries: 90 + 1 + 1 + 1 + 6 = 99. For the 100-shareholder limit, the potential current beneficiaries take the trust's place; the trust is not counted on top of them.\n\n**102.** This also counts the 4 remainder beneficiaries: 90 + 1 + 1 + 6 + 4 = 102. A remainder beneficiary who can receive nothing until the 6 current beneficiaries die is not a potential current beneficiary, so the 4 do not count yet.\n\nGrizzly is within the limit, with room for 2 more. If the 6 current beneficiaries died and the 4 took their place, the count would fall to 96.",
+      "followups": [
+        "What if the ESBT's trustee could also pay a charity?",
+        "Could an IRA be one of Grizzly's shareholders?",
+        "Why does a QSST count as only one shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how trusts count toward the 100-shareholder limit. A trust is a separate taxpayer, but for the 100-shareholder limit the Code looks through each allowed trust to the people who benefit from it, so a trust cannot be used to slip extra owners past the limit.\n\n| Trust | Counts as |\n|---|---|\n| Grantor trust | Its grantor, 1 |\n| QSST | Its one income beneficiary, 1 |\n| ESBT | Each potential current beneficiary |\n\nA potential current beneficiary is anyone entitled to, or eligible at the trustee's discretion for, a distribution now. A remainder beneficiary who can receive nothing yet does not count.\n\nApply it to Grizzly. The 90 individuals count as 90. The revocable living trust counts as its living grantor, 1. The QSST counts as its income beneficiary, 1. The ESBT's trustee may distribute to any of 6 individuals now, so it counts as 6; the 4 remainder beneficiaries wait until the 6 die and do not count. The total is 90 + 1 + 1 + 6 = 98, within the limit.\n\nThe ESBT is the one trust where the count depends on how many people the trustee could pay today, which is why it changes the count here. See [Trusts as shareholders](/reg/taxation-of-entities/s-corporation#trusts-as-shareholders).",
+      "followups": [
+        "How is an ESBT's income taxed compared with a QSST's?",
+        "Can an ESBT have a nonindividual beneficiary?",
+        "What if the grantor already owned shares directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00776.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the individuals who own stock directly.** 90.\n2. **Look through the grantor trust.** A revocable living trust with a living grantor counts as the grantor: 1.\n3. **Look through the QSST.** It counts as its one income beneficiary, who has elected: 1.\n4. **Look through the ESBT to its potential current beneficiaries.** The trustee may distribute income or principal to any of 6 individuals now: 6.\n5. **Leave out the remainder beneficiaries.** The 4 individuals can receive nothing until the 6 die, so they count as 0.\n6. **Do not count the ESBT itself.** Its beneficiaries take its place.\n7. **Add.** 90 + 1 + 1 + 6 = 98, which is within the 100-shareholder limit.\n\nOn the exam, check the stem for relationships and direct holdings before you add. Here the stem rules both out, so no person is folded into a family or counted twice.",
+      "followups": [
+        "What if the ESBT could pay 10 individuals instead?",
+        "When would the remainder beneficiaries start to count?",
+        "How would a trust holding stock under a will count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00776.mcq-explain-choices": 1,
+    "MCQ-REG-00776.mcq-concept": 1,
+    "MCQ-REG-00776.mcq-steps": 1
+  }
+}

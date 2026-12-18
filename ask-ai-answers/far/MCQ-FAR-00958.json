@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00958",
+  "hash": "3d430de7aaa2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00958.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Correct only the record that is wrong. Of the four items, only the invoice for goods shipped FOB shipping point is a liability Grizzly owed at year-end and has not recorded: $20,500 + $4,500 = $25,000.\n\n**$20,500.** This accepts the subledger as it stands. The goods shipped FOB shipping point on December 28 were Grizzly's from the moment they shipped, so it owed Panda for them at year-end, even though they arrived January 3.\n\n**$25,000.** This is the answer. The subledger's $20,500 plus the $4,500 invoice for goods Grizzly owned at year-end. Panda's side reaches the same figure: $34,800 - $6,000 - $2,700 - $1,100 = $25,000.\n\n**$26,100.** This also reverses the $1,100 debit memo to agree with Panda: $25,000 + $1,100. Grizzly returned the goods on December 27 and recorded the memo correctly; Panda has not yet issued its credit, which is a timing difference on Panda's side.\n\n**$27,700.** This also records the $2,700 invoice for goods shipped FOB destination: $25,000 + $2,700. Title passed when the goods arrived on January 4, so Grizzly did not own them, or owe for them, at December 31.\n\nThe $6,000 check mailed December 30 is a payment in transit: Grizzly recorded it correctly, and Panda will record it when it arrives. It needs no entry. Grizzly records the one missing invoice, and if the goods are inventory, adds them to the year-end count as goods in transit.",
+      "followups": [
+        "What if Panda had received the check by December 31?",
+        "Should Grizzly ask Panda for the credit memo?",
+        "Does the $4,500 invoice also change the inventory count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00958.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a vendor statement reconciliation: two records of the same balance, each corrected for its own items until they meet.\n\nEvery difference falls into one of a few kinds, and each kind has its own response:\n\n| Item | Kind | Corrected on |\n|---|---|---|\n| Check mailed December 30 | Payment in transit, Panda's timing | Panda's side |\n| FOB shipping point invoice, $4,500 | Unrecorded liability, Grizzly's error | Grizzly's subledger |\n| FOB destination invoice, $2,700 | Not a Year 2 liability | Panda's side |\n| Debit memo not yet credited, $1,100 | Panda's timing | Panda's side |\n\nSo the two halves work out to the same figure:\n\n| Grizzly's subledger | | Panda's statement | |\n|---|---:|---|---:|\n| Balance | $20,500 | Balance | $34,800 |\n| Add: FOB shipping point invoice | 4,500 | Less: check in transit | (6,000) |\n| | | Less: FOB destination invoice | (2,700) |\n| | | Less: debit memo not yet credited | (1,100) |\n| **Corrected** | **$25,000** | **Corrected** | **$25,000** |\n\nThe vendor statement is evidence, not the answer. Making the subledger agree with Panda would book Panda's timing items into Grizzly's records, such as reversing a valid debit memo. The rule is to correct only the record that is wrong. The chapter's Sun Bear Packaging reconciliation follows the same pattern in [Corrected Reconciliations and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-reconciliations-and-entries).",
+      "followups": [
+        "Why not just adjust the subledger to the vendor's balance?",
+        "How should Grizzly follow up on the debit memo?",
+        "What entry records the FOB shipping point invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00958.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the difference.** $34,800 - $20,500 = $14,300.\n2. **Classify each item.**\n   - Check mailed December 30: Panda's timing, no entry.\n   - FOB shipping point invoice, $4,500: Grizzly owned the goods at year-end and owes for them; record it.\n   - FOB destination invoice, $2,700: title passed January 4; a Year 3 purchase.\n   - Debit memo, $1,100: Grizzly recorded it correctly; Panda's timing.\n3. **Check that the items explain the difference.** $6,000 + $4,500 + $2,700 + $1,100 = $14,300.\n4. **Correct Grizzly's side.** $20,500 + $4,500 = $25,000.\n5. **Prove it from Panda's side.** $34,800 - $6,000 - $2,700 - $1,100 = $25,000.\n\nThe answer is $25,000.\n\nOn the exam, work both halves of the reconciliation. If they do not meet, an item is on the wrong side.",
+      "followups": [
+        "What if the FOB destination goods arrived December 31?",
+        "How would a duplicate invoice in the subledger show here?",
+        "What if the check had been mailed January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00958.mcq-explain-choices": 1,
+    "MCQ-FAR-00958.mcq-concept": 1,
+    "MCQ-FAR-00958.mcq-steps": 1
+  }
+}

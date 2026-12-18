@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00068",
+  "hash": "93c4bab8b0a8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,700: the $32,200 standard deduction plus the $1,500 cash gift to the church.\n\n**$32,200.** This allows no charitable deduction to a couple who does not itemize, which was the rule before 2026. Starting in 2026, non-itemizers can deduct up to $2,000 on a joint return for cash given directly to public charities.\n\n**$33,700.** This is the answer. Of the three gifts, only the $1,500 cash gift to the church qualifies for the non-itemizer deduction: it is cash, and it goes directly to a public charity. It is under the $2,000 joint limit, so all of it counts: $32,200 + $1,500 = $33,700.\n\n**$34,100.** This adds the $400 of clothing. The non-itemizer deduction covers only cash, so a gift of property, even to a public charity's thrift shop, is deductible only by a couple who itemizes.\n\n**$34,200.** This counts the $3,000 given to the donor-advised fund, which brings qualifying gifts to $4,500 and the deduction to the $2,000 cap. A DAF's sponsor is a public charity, but contributions to a DAF are excluded from the non-itemizer deduction.\n\nA DAF contribution pays off only in a year the donor itemizes, which is why the chapter pairs DAFs with bunching.",
+      "followups": [
+        "What if they had given the $3,000 directly to the church?",
+        "Would the couple do better to itemize this year?",
+        "How does a DAF help with bunching?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the non-itemizer charitable deduction that starts in 2026. A couple who takes the standard deduction can now also deduct cash gifts to charity, but the deduction is narrow:\n\n- Up to **$2,000** on a joint return ($1,000 otherwise),\n- Only **cash**,\n- Only gifts **directly to public charities**, and\n- **Not** contributions to a donor-advised fund.\n\n| Gift | Cash? | Directly to a public charity? | Counts? |\n|---|---|---|---|\n| $3,000 to a donor-advised fund | Yes | No, DAFs are excluded | No |\n| $1,500 to the church | Yes | Yes | Yes |\n| $400 of clothing to a thrift shop | No | Yes | No |\n\nOnly $1,500 qualifies, and it is under the $2,000 cap, so the couple deducts $32,200 + $1,500 = $33,700.\n\nThe planning lesson is about DAFs. A DAF contribution is deductible in full when made, but only by an itemizer. That makes a DAF the natural tool for bunching several years of gifts into one itemizing year, while in the standard-deduction years the couple gets the extra deduction only for cash given directly to charities. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "followups": [
+        "Do the DAF's later grants earn a deduction?",
+        "What is the standard deduction if one spouse is 65?",
+        "Can a DAF grant pay the couple's church pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00068.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the standard deduction.** $32,200 for a 2026 joint return.\n2. **Test each gift for the non-itemizer deduction.** It must be cash, given directly to a public charity, and not to a DAF.\n   - $3,000 to the DAF: excluded.\n   - $1,500 in cash to the church: qualifies.\n   - $400 of clothing: property, not cash; excluded.\n3. **Apply the cap.** Qualifying gifts are $1,500, under the $2,000 joint cap, so all $1,500 counts.\n4. **Add.** $32,200 + $1,500 = $33,700.\n\nAnswer: $33,700.\n\nOn the exam, sort each gift by what was given (cash or property) and to whom (directly to a public charity, or through a DAF) before applying the cap.",
+      "followups": [
+        "What if the clothing were sold and the cash given?",
+        "What is the cap for a single filer?",
+        "Would the DAF gift count in a year they itemize?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00068.mcq-explain-choices": 1,
+    "MCQ-TCP-00068.mcq-concept": 1,
+    "MCQ-TCP-00068.mcq-steps": 1
+  }
+}

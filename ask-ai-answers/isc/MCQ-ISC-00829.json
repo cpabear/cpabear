@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00829",
+  "hash": "852c80a9153a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00829.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the report describes and tests the IaaS provider's relevant controls. That is what the inclusive method means: the subservice organization's controls are part of the report.\n\n**It lists the IaaS provider's controls as assumed, without testing them.** That is the carve-out method. Under carve-out, the subservice organization's controls are left out, and the report lists the complementary subservice organization controls (CSOCs) the provider assumes the subservice organization performs. The mistake is mixing up the two methods.\n\n**Kodiak must also obtain the IaaS provider's own SOC report.** A customer needs the IaaS provider's own report when its SaaS provider's report carves the IaaS provider out. Here the report is inclusive, so the IaaS provider's controls are already covered.\n\n**It describes and tests the IaaS provider's relevant controls.** This is the answer. Under the inclusive method, the subservice organization's controls are described and tested in the report, so its assurance reaches the data center and hardware layers that the IaaS provider runs.\n\n**Kodiak must also obtain a bridge letter for the IaaS provider.** A bridge letter fills a gap in timing, from the end of the report period to a later date such as the customer's year-end. This report runs January 1 through December 31, Year 2, the same as Kodiak's fiscal year, so there is no gap to fill.\n\n| Method | Subservice organization's controls | What the customer also needs |\n|---|---|---|\n| Inclusive | Described and tested in the report | Nothing more for that layer |\n| Carve-out | Left out and listed as CSOCs | The subservice organization's own SOC report |",
+      "followups": [
+        "What does a bridge letter actually state?",
+        "What are complementary subservice organization controls?",
+        "Does Kodiak still need to perform any controls itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00829.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a SOC report treats a subservice organization. Many SaaS and PaaS providers run their services on an IaaS provider's data centers and hardware. That makes the IaaS provider a subservice organization of the SaaS provider, and a customer relying on the SaaS provider's SOC report must know whether the report reaches that layer.\n\nA SOC report treats a subservice organization in one of two ways:\n\n- Under the **inclusive method**, the subservice organization's controls are described and tested in the report.\n- Under the **carve-out method**, they are left out, and the report lists the complementary subservice organization controls (CSOCs) that the provider assumes the subservice organization performs. A customer relying on a carve-out report also needs assurance over the subservice organization, usually from its own SOC report.\n\nThe second gap to check is timing. A Type 2 report covers a stated period, and when it ends before the customer's year-end, the customer can ask for a bridge letter for the months in between.\n\nApplied to Kodiak: its SaaS payroll provider's report uses the inclusive method, so the IaaS provider's controls are described and tested in it. The report runs January 1 through December 31, Year 2, exactly Kodiak's fiscal year. Kodiak needs neither the IaaS provider's own report nor a bridge letter, though it must still perform the complementary user entity controls the report lists.\n\nSee [Reading a Provider's SOC Report](/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
+      "followups": [
+        "What if the report had used the carve-out method?",
+        "Why is a bridge letter weaker evidence than a report?",
+        "What if the report period ended September 30, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00829.mcq-explain-choices": 1,
+    "MCQ-ISC-00829.mcq-concept": 1
+  }
+}

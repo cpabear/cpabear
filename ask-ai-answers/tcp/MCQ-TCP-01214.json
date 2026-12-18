@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01214",
+  "hash": "7ee739d7698d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $45,000. Under §1041, no gain or loss is recognized on any transfer of property between spouses, even a sale for full value, and the receiving spouse takes the transferor's basis and holding period.\n\n**$0; $5,000.** Taylor's part is right, but this gives Rowan a $90,000 cost basis, so her gain is only $95,000 - $90,000. A spouse who acquires property from the other spouse is treated as receiving it by gift and takes Taylor's $50,000 basis, whatever she paid. The gain Taylor did not recognize is taxed to Rowan.\n\n**$0; $45,000.** This is the answer. Taylor recognizes none of his $40,000 gain, and Rowan's basis is his $50,000, so her 2027 gain is $95,000 - $50,000 = $45,000. It is long-term, because Taylor's holding period since 2018 carries over.\n\n**$40,000; $5,000.** This treats the sale as an ordinary taxable sale, on the reasoning that §267 disallows only losses, so a gain between related parties is taxed. A spouse is related under §267, but §267(g) defers to §1041, which covers gains as well as losses on transfers between spouses. Taylor recognizes nothing.\n\n**$40,000; $45,000.** This taxes Taylor's $40,000 gain and also gives Rowan his $50,000 basis, so the same $40,000 of appreciation would be taxed twice. Under §1041, the gain is deferred, not taxed and then carried over.\n\nRowan's U.S. citizenship matters: §1041 does not apply when the spouse receiving the property is a nonresident alien. Then Taylor would recognize $40,000, and Rowan's basis would be her $90,000 cost.",
+      "followups": [
+        "What if Rowan were a nonresident alien?",
+        "What if they had divorced three years before the sale?",
+        "What if Taylor sold the shares to his brother instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §1041, which governs every transfer of property between spouses. The idea: a married couple is treated as one economic unit, so moving property from one spouse to the other is not a taxable event, whether it is a gift or a sale for full value.\n\nThe rule:\n\n- No gain or loss is recognized on a transfer to a spouse, or to a former spouse if the transfer is incident to divorce.\n- The receiving spouse is treated as acquiring the property by gift: the transferor's basis carries over, whatever the property's value, and the holding period tacks on.\n- The rule does not apply when the receiving spouse is a nonresident alien.\n\nA spouse is a related party under §267, but §267(g) steps aside for §1041, which reaches gains as well as losses.\n\nTaylor sells shares with a $50,000 basis to Rowan for $90,000. He recognizes none of the $40,000 gain, even though he received cash. Rowan's basis is Taylor's $50,000, not her $90,000 cost, and her holding period goes back to 2018. When she sells for $95,000, she recognizes a $45,000 long-term capital gain: Taylor's deferred $40,000 plus the $5,000 of appreciation while she held the shares.\n\nSee [Sales Between Spouses](/tcp/property-transactions/related-party-transactions#sales-between-spouses).",
+      "followups": [
+        "How does §1041 treat a loss sale to a spouse?",
+        "When is a transfer to a former spouse incident to divorce?",
+        "Does the cash Rowan paid have any tax effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Taylor sells to his wife, a U.S. citizen, so §1041 applies, at a gain or a loss.\n2. **Taylor's 2026 gain.** Realized: $90,000 - $50,000 = $40,000. Recognized under §1041: $0.\n3. **Rowan's basis.** She takes Taylor's basis, $50,000, not her $90,000 cost.\n4. **Rowan's 2027 gain.** $95,000 - $50,000 = $45,000.\n5. **Character.** Taylor's holding period since 2018 tacks on, so the gain is long-term capital gain.\n\nThe answer is $0; $45,000. On the exam, when the buyer is a spouse, set §267 aside and use the carryover basis of §1041.",
+      "followups": [
+        "What would Rowan recognize selling the shares for $40,000?",
+        "Is the result the same if Taylor gave Rowan the shares?",
+        "What if the sale came six months after a divorce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01214.mcq-explain-choices": 1,
+    "MCQ-TCP-01214.mcq-concept": 1,
+    "MCQ-TCP-01214.mcq-steps": 1
+  }
+}

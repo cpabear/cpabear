@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00238",
+  "hash": "dd7d2abf8826",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Polar capitalizes avoidable interest, the 8% rate times weighted-average accumulated expenditures (WAAE), and the interest it earns on unspent loan proceeds does not reduce that amount.\n\n**$75,000.** This subtracts the $45,000 earned on the unspent proceeds: $120,000 - $45,000. Under U.S. GAAP, interest earned on temporarily invested borrowings is generally not offset against the interest capitalized. It is reported as investment income.\n\n**$120,000.** This is the answer. Avoidable interest is $1,500,000 × 8% = $120,000. Actual interest is $3,000,000 × 8% = $240,000, so the cap does not bind, and all $120,000 is capitalized. The other $120,000 is interest expense.\n\n**$195,000.** This capitalizes all the interest on the loan, net of the investment income: $240,000 - $45,000. It makes two mistakes: it capitalizes interest on the whole $3,000,000 rather than on WAAE, and it offsets the interest earned.\n\n**$240,000.** This capitalizes all $240,000 of interest on the construction loan. Only avoidable interest is capitalized. Polar borrowed $3,000,000, but its WAAE for the year was only $1,500,000; interest on the rest of the loan is expensed.",
+      "followups": [
+        "Why isn't the interest earned netted against capitalized interest?",
+        "What if WAAE had been larger than the loan?",
+        "When does Polar stop capitalizing interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two limits on capitalized interest: interest is capitalized only on money actually spent on the asset, and interest earned on the unspent proceeds does not reduce it.\n\n**Avoidable interest.** The amount capitalized is the interest Polar would not have incurred without the construction, measured on weighted-average accumulated expenditures (WAAE), not on the loan's face amount. Polar borrowed $3,000,000 up front, but WAAE for Year 2 was only $1,500,000, so avoidable interest is $1,500,000 × 8% = $120,000. That is under the $240,000 of interest actually incurred, the cap, so all of it is capitalized and the other $120,000 is expensed.\n\n**Interest earned.** A company often invests the unspent proceeds of a construction loan until it needs the cash. Under U.S. GAAP, the interest it earns is generally **not** subtracted from the interest capitalized; it is reported as investment income. So the $45,000 is income, and the building still carries $120,000 of interest.\n\n| Item | Treatment | Amount |\n|---|---|---:|\n| Avoidable interest | Capitalized in the building | $120,000 |\n| Rest of the interest incurred | Interest expense | $120,000 |\n| Interest earned on unspent proceeds | Investment income | $45,000 |\n\nSo Polar capitalizes $120,000. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "followups": [
+        "How is WAAE computed from the expenditure dates?",
+        "Why is capitalized interest capped at interest incurred?",
+        "What journal entry records Polar's Year 2 interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00238.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find WAAE.** The stem gives it: $1,500,000.\n2. **Apply the rate.** Polar's only debt is the 8% construction loan, so avoidable interest is $1,500,000 × 8% = $120,000.\n3. **Find actual interest, the cap.** $3,000,000 × 8% = $240,000.\n4. **Compare.** $120,000 is less than $240,000, so capitalize $120,000. The other $240,000 - $120,000 = $120,000 is interest expense.\n5. **Set aside the interest earned.** The $45,000 earned on unspent proceeds is investment income. It does not reduce the amount capitalized.\n\nThe answer is $120,000.\n\nInterest earned on an unspent construction loan is a favorite distractor. Under U.S. GAAP, keep it out of the computation.",
+      "followups": [
+        "What if Polar also had a 6% general loan?",
+        "Would a strike during construction change the answer?",
+        "How does capitalized interest reach the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00238.mcq-explain-choices": 1,
+    "MCQ-FAR-00238.mcq-concept": 1,
+    "MCQ-FAR-00238.mcq-steps": 1
+  }
+}

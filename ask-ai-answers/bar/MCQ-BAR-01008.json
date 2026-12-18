@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01008",
+  "hash": "1853730cc689",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 16.0%. The schedule of employer contributions relates what the employer actually contributed to covered payroll: $3,200,000 ÷ $20,000,000 = 16.0%.\n\n**15.0%.** This divides the actuarially determined contribution by covered payroll: $3,000,000 ÷ $20,000,000. The ADC is the amount the actuary calculates the employer should contribute. The ratio uses what it actually contributed.\n\n**16.0%.** This is the answer. Bear City contributed $3,200,000, and covered payroll was $20,000,000. The same row shows a contribution excess of $200,000: the ADC of $3,000,000 less contributions of $3,200,000.\n\n**21.5%.** This adds the employee contributions: ($3,200,000 + $1,100,000) ÷ $20,000,000 = 21.5%. Amounts withheld from employees' pay also go to the plan, but they belong to the employees, and the schedule reports only the employer's own contributions.\n\n**75.0%.** This is the net pension liability as a percentage of covered payroll, $15,000,000 ÷ $20,000,000, a ratio in the other schedule, the schedule of changes in the net pension liability.",
+      "followups": [
+        "How is the $200,000 excess shown in the schedule?",
+        "Why are employee contributions left out of this schedule?",
+        "Is this schedule measured at the plan's measurement date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the schedule of employer contributions shows and which amounts go into it.\n\nThe idea: the schedule of changes in the net pension liability shows the size of the shortfall. The schedule of employer contributions shows whether the employer is paying what its funding policy calls for. It is about the employer's own effort, so only the employer's contributions count.\n\nFor a single employer with actuarially determined contributions, each of the last ten fiscal years shows:\n\n| Column | Bear City, Year 5 |\n|---|--:|\n| Actuarially determined contribution (ADC) | $3,000,000 |\n| Contributions in relation to the ADC | 3,200,000 |\n| Contribution deficiency (excess) | (200,000) |\n| Covered payroll | 20,000,000 |\n| Contributions as a percentage of covered payroll | 16.0% |\n\nThe percentage is actual employer contributions ÷ covered payroll: $3,200,000 ÷ $20,000,000 = 16.0%. The $1,100,000 withheld from employees' pay is not part of the schedule, and the $15,000,000 net pension liability belongs to the other schedule. This schedule is measured as of the employer's fiscal year-end, here December 31, Year 5. See [The Schedule of Employer Contributions](/bar/governmental-financial-statements/required-supplementary-information#the-schedule-of-employer-contributions).",
+      "followups": [
+        "What if contributions were set by statute instead?",
+        "What does a contribution deficiency tell readers?",
+        "Where are the ADC's methods and assumptions disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01008.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the schedule.** Contributions as a percentage of covered payroll is in the schedule of employer contributions.\n2. **Pick the numerator.** Only the employer's actual contributions count: $3,200,000. Leave out the $1,100,000 of employee contributions and the $3,000,000 ADC.\n3. **Divide by covered payroll.** $3,200,000 ÷ $20,000,000 = 16.0%.\n4. **Check the rest of the row.** Contribution deficiency (excess): $3,000,000 - $3,200,000 = ($200,000), an excess.\n5. **Set aside the net pension liability.** The $15,000,000 belongs to the schedule of changes in the net pension liability.\n\nThe answer is 16.0%.\n\nOn the exam, ask two things about the numerator: whose money, and required or actual? This ratio uses the employer's money, actually contributed.",
+      "followups": [
+        "What if Bear City contributed exactly the ADC?",
+        "Which ratios does the other pension schedule show?",
+        "How do the two schedules' measurement dates differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01008.mcq-explain-choices": 1,
+    "MCQ-BAR-01008.mcq-concept": 1,
+    "MCQ-BAR-01008.mcq-steps": 1
+  }
+}

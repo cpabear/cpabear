@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00858",
+  "hash": "c0028709cd5d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclaim an opinion or withdraw from the engagement. The representation that management has provided all relevant information and access is one of the representations about management's responsibilities, and refusing it removes the foundation of the audit.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter properly presented in the statements. It cannot make up for a missing representation.\n\n**An unmodified opinion, because other evidence supports the amounts.** Clean results cannot replace this representation. The auditor tested what it was given, and management will not say it gave everything relevant, so the auditor cannot know what was withheld.\n\n**A qualified opinion because of a scope limitation.** A qualified opinion may fit when management refuses some other representation, depending on its importance. A refused responsibility representation calls for a stronger response.\n\n**Disclaim an opinion or withdraw.** This is the answer. Under AU-C 580, the representations about management's responsibilities are the premise on which the audit is conducted: that management has fulfilled its responsibility for preparing and fairly presenting the financial statements, that it has provided all relevant information and access as agreed, and that all transactions have been recorded. If management refuses any of them, the auditor disclaims an opinion or withdraws.\n\nThe fact that the procedures found no material misstatements is there to make an unmodified opinion look safe. It changes nothing, because the evidence may be incomplete in ways the auditor cannot see.",
+      "followups": [
+        "What if management refused a different representation instead?",
+        "Does the auditor discuss the refusal with management first?",
+        "How would an issuer's auditor respond to this refusal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the consequence of refusing a representation about management's responsibilities.\n\nAn audit rests on a premise: management takes responsibility for the financial statements and gives the auditor what it needs. The representation letter puts that premise in writing through three representations about management's responsibilities:\n\n- it has fulfilled its responsibility for preparing and fairly presenting the statements in accordance with the applicable framework;\n- it has provided the auditor with all relevant information and access, as agreed; and\n- all transactions have been recorded and are reflected in the statements.\n\nThe consequence of a refusal depends on which representation is refused:\n\n| Refused representation | Result |\n|---|---|\n| About management's responsibilities, or unreliable because of serious doubts about management's integrity | Disclaim an opinion or withdraw |\n| Any other requested representation | Evaluate its importance; may be a qualified opinion or a disclaimer |\n\nIn every case, the auditor first discusses the matter with management and reevaluates management's integrity and the reliability of other representations and evidence.\n\nKodiak's CEO and CFO refused the representation about information and access, one of the three responsibility representations. Without it, the auditor cannot rely on the completeness of anything it was given, however clean its results. So it must disclaim an opinion or withdraw, and a qualified opinion is not enough. See [Refusal to Provide Representations](/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations).",
+      "followups": [
+        "Are the responsibility representations limited by materiality?",
+        "What if only the CFO refused to sign?",
+        "When might refusing another representation still lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00858.mcq-explain-choices": 1,
+    "MCQ-AUD-00858.mcq-concept": 1,
+    "MCQ-AUD-00858.mcq-remember": 1
+  }
+}

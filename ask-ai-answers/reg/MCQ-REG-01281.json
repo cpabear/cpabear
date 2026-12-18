@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01281",
+  "hash": "670f5539e818",
+  "answers": [
+    {
+      "id": "MCQ-REG-01281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Form 2553 filed on November 2, 2026, with every shareholder's consent. An election takes effect for a tax year when it is filed during the preceding year or within 2 months and 15 days after the year begins, every shareholder consents, and, for a filing during the year itself, the corporation was eligible for the whole part of the year before the election.\n\n**Filed March 1, 2027, with consents from holders of 80%.** The timing is fine, but every shareholder who owns stock when the election is filed must consent. Consent from a majority, even a large one, is not enough, so the election is not valid.\n\n**Filed March 10, 2027, after a corporation sold its shares.** The timing and the consents are fine, but a corporation is not an eligible shareholder, and one owned Polar stock during January 2027. Because Polar was not eligible for the whole part of 2027 before the election, the election is treated as made for 2028.\n\n**Filed March 22, 2027.** For a calendar-year corporation, the deadline for the current year is March 15. A late election takes effect for the following year, 2028, unless the IRS grants relief for reasonable cause.\n\n**Filed November 2, 2026, with every shareholder's consent.** This is the answer. An election may be filed at any time during the year before it is to take effect, and Polar met every eligibility requirement, so the election covers all of 2027.\n\n| Filing | Problem | Takes effect |\n|---|---|---|\n| March 1, 2027, 80% consent | Not every shareholder consented | Not valid |\n| March 10, 2027 | Ineligible shareholder earlier in 2027 | January 1, 2028 |\n| March 22, 2027 | Late | January 1, 2028 |\n| November 2, 2026 | None | January 1, 2027 |",
+      "followups": [
+        "What deadline applies to a new corporation's first year?",
+        "Must a shareholder who sold before the filing also consent?",
+        "Can the IRS accept a late election for the current year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an S election takes effect. The idea is that an election can cover a whole tax year only if it is made in time, everyone who owns stock agrees, and the corporation qualified for the whole year.\n\nThe rule has three parts:\n\n1. **Timing.** File Form 2553 at any time during the preceding tax year or no later than 2 months and 15 days after the year begins (March 15 for a calendar-year corporation). A late election takes effect for the following year unless the IRS grants relief.\n2. **Consent.** Every shareholder who owns stock when the election is filed must consent. For an election filed during the year it is to cover, anyone who owned stock earlier in that year must also consent.\n3. **Eligibility before the election.** For an election filed during the year, the corporation must have been eligible for the whole part of the year before the election. If it was not, the election starts the next year.\n\nApplied to Polar: the November 2, 2026, filing is made during the preceding year, with every shareholder's consent, while Polar was eligible, so it takes effect on January 1, 2027. The March 1 filing fails the consent rule, the March 10 filing fails the eligibility rule because a corporation held stock in January, and the March 22 filing is late.\n\nThe chapter covers these rules in [Filing Form 2553](/reg/taxation-of-entities/s-corporation#filing-form-2553) and [Shareholder consent](/reg/taxation-of-entities/s-corporation#shareholder-consent).",
+      "followups": [
+        "What if Polar filed on March 15, 2027, instead?",
+        "Do holders of nonvoting shares have to consent too?",
+        "When does a new corporation's 2 months and 15 days start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01281.mcq-explain-choices": 1,
+    "MCQ-REG-01281.mcq-concept": 1
+  }
+}

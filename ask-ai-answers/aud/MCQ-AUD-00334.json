@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00334",
+  "hash": "0db14650070f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cost versus benefit. Honey would spend about $200,000 a year on a control to prevent cash shortages that average $15,000 a year, so it accepts the risk instead. An entity will not spend more on a control than the risk is worth.\n\n**Collusion among employees.** Collusion is two or more people working together to defeat a control. No one has defeated a control here; management chose not to adopt one.\n\n**Faulty judgment.** Faulty judgment is a wrong decision, for example one made under time pressure or with incomplete information. Honey's decision is a reasoned trade-off, and the numbers support it: the control would cost more than 13 times the average annual shortage ($200,000 ÷ $15,000 ≈ 13.3).\n\n**Management override.** Override is management bypassing a control that exists. This control never existed. Management declined to adopt it, openly and for a stated reason.\n\n**Cost versus benefit.** This is the answer. Internal control provides only reasonable assurance, partly because an entity weighs the cost of a control against the risk it addresses. Spending about $200,000 a year to prevent $15,000 of shortages would not make sense, so some risk is accepted.\n\nThe 40 concession stands are detail; the comparison of the two annual amounts decides the question. For the auditor, the consequence is practical: where an entity has decided not to control a risk, there is no control for the auditor to rely on.",
+      "followups": [
+        "How does the auditor respond where no control exists?",
+        "When would declining a control be faulty judgment instead?",
+        "What does reasonable assurance mean for internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost-benefit limitation, one of the five inherent limitations that keep internal control from providing more than reasonable assurance.\n\nThe idea: controls cost money, and so do the losses they prevent. A sensible entity adopts a control only when the protection is worth the price. Some risks are therefore accepted on purpose, and the system has a gap by design.\n\nThe rule: an entity will not spend more on a control than the risk is worth, so some risks are accepted.\n\n| Honey's choice | Annual amount |\n|---|---:|\n| Cost of a second count at all 40 stands | About $200,000 |\n| Average cash shortages | $15,000 |\n\nSpending about $200,000 to prevent $15,000 of losses would be a poor trade, so management accepts the small shortages. Checking the other limitations confirms the fit: nothing was defeated by people working together, so it is not collusion; nothing was bypassed, so it is not override; and the decision is reasoned and supported by the numbers, so it is not faulty judgment.\n\nWhy it matters to the auditor: an accepted risk is an uncontrolled risk. Where an entity has decided not to control a risk, there is no control for the auditor to rely on, so the auditor's evidence about that area has to come from its own procedures. See [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
+      "followups": [
+        "What other inherent limitations does internal control have?",
+        "Which limitation involves people working together?",
+        "Why can internal control give only reasonable assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00334.mcq-explain-choices": 1,
+    "MCQ-AUD-00334.mcq-concept": 1,
+    "MCQ-AUD-00334.mcq-remember": 1
+  }
+}

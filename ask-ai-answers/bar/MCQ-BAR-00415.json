@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00415",
+  "hash": "3d849cc9e50f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 49 days. DSO falls to 0.6 × 10 + 0.4 × 45 = 24 days, so the cash conversion cycle is 55 + 24 - 30 = 49 days.\n\n**49 days.** This is the answer. The cash conversion cycle is DIO + DSO - DPO. Inventory days and payables days do not change; only DSO does, to a weighted average of the two payment patterns.\n\n**52.5 days.** This averages 10 and 45 days without weighting them: (10 + 45) ÷ 2 = 27.5, and 55 + 27.5 - 30 = 52.5. Sixty percent of sales are paid on day 10 and only 40% on day 45, so DSO is 24 days.\n\n**70 days.** This is the cycle under the current terms, 55 + 45 - 30 = 70. The discount shortens DSO for the customers who take it.\n\n**79 days.** This is the new operating cycle, 55 + 24 = 79, the days from buying inventory to collecting cash. The cash conversion cycle subtracts the 30 days of credit that suppliers provide.\n\nThe bad debt rates are there to distract. They matter when weighing whether the discount is worth offering, but they do not enter the cycle.",
+      "followups": [
+        "What if 80% of sales took the discount?",
+        "How is the operating cycle different from the cash conversion cycle?",
+        "How would stretching payables change the cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in credit terms flows into the cash conversion cycle.\n\nThe cash conversion cycle is the number of days cash is tied up in operations: the days inventory sits (DIO), plus the days customers take to pay (DSO), minus the days suppliers wait to be paid (DPO).\n\nCash conversion cycle = DIO + DSO - DPO\n\nA cash discount changes only DSO. When customers split between two payment patterns, DSO is their weighted average, weighted by the share of sales that follows each pattern.\n\n| Item | Current terms | New terms |\n|---|---:|---:|\n| DIO | 55 | 55 |\n| DSO | 45 | 0.6 × 10 + 0.4 × 45 = 24 |\n| Less DPO | (30) | (30) |\n| Cash conversion cycle | 70 | 49 |\n\nThe cycle falls by 21 days, all from faster collections. Whether that is worth the discounts is a separate question, answered by comparing the carrying cost and bad debts saved with the cost of the discounts, as in [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy). The bad debt rate belongs to that profit test, not to the cycle.",
+      "followups": [
+        "How do I turn a shorter cycle into dollars?",
+        "What if discount takers paid late anyway?",
+        "How does just-in-time shorten the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00415.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **New DSO.** 0.6 × 10 = 6 days, and 0.4 × 45 = 18 days, so DSO = 6 + 18 = 24 days.\n2. **Unchanged parts.** DIO is 55 days and DPO is 30 days.\n3. **Cash conversion cycle.** 55 + 24 - 30 = 49 days.\n4. **Check the change.** The old cycle was 55 + 45 - 30 = 70 days, so the new terms shorten it by 21 days, the drop in DSO.\n\nThe answer is 49 days.\n\nOn the exam, weight DSO by the share of sales in each payment pattern, and leave out anything, like a bad debt rate, that is not a number of days.",
+      "followups": [
+        "What DSO would bring the cycle down to 40 days?",
+        "What if Polar also paid suppliers in 40 days?",
+        "Is the discount worth its cost to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00415.mcq-explain-choices": 1,
+    "MCQ-BAR-00415.mcq-concept": 1,
+    "MCQ-BAR-00415.mcq-steps": 1
+  }
+}

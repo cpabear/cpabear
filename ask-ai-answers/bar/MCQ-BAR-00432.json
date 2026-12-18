@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00432",
+  "hash": "32f2a12abbd0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a 10-year zero-coupon bond. Price sensitivity to interest rates is measured by duration, and this bond has the longest: it pays everything at maturity, so its duration is the full 10 years.\n\n**A 5-year zero-coupon bond.** A zero's duration equals its maturity, so this bond's duration is 5 years, half that of the 10-year zero. Being a zero stretches duration, but only as far as the bond's own maturity.\n\n**A 10-year bond with an 8% coupon.** Large coupons return much of the investment early, so this bond has the shortest duration of the three 10-year bonds. It is the least sensitive of them to rising rates, not the most.\n\n**A 10-year bond with a 4% coupon.** A lower coupon lengthens duration, so this bond is more sensitive than the 8% bond. But any coupon brings some cash before maturity, so its duration is still shorter than its 10-year maturity.\n\n**A 10-year zero-coupon bond.** This is the answer. Its duration of 10 years is the longest of the four, so a 1-point rise in rates hits it hardest, with a price drop of roughly 10 ÷ 1.06, or about 9.4%.\n\nAll four bonds yield 6% and have the same credit quality, so yield cannot separate them. Only maturity and coupon do.",
+      "followups": [
+        "How does a lower yield lengthen duration?",
+        "Why does a zero's duration equal its maturity?",
+        "How would the treasurer reduce interest rate risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a bond's duration longer, and so its price more sensitive to interest rates.\n\nThe idea: duration is the weighted-average time to receive a bond's cash flows. The later the cash arrives, the more a change in the discount rate moves its present value. So anything that pushes a bond's cash flows later lengthens its duration and widens its price swings.\n\nThe rule, from the chapter's table:\n\n| Feature | Effect on duration | Why |\n|---|---|---|\n| Longer maturity | Generally longer | The principal arrives later |\n| Lower coupon rate | Longer | Less cash arrives early |\n| Lower yield | Longer | Distant cash flows are discounted less |\n\nA **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equals its maturity. Any bond that pays coupons has a duration shorter than its maturity.\n\nAll four bonds yield 6%, so compare maturity and coupon. The 5-year zero's duration is 5 years. Among the 10-year bonds, the 8% coupon bond has the shortest duration, the 4% coupon bond a longer one but still under 10 years, and the zero the full 10 years. The 10-year zero has the longest duration of the four, which is why it is the answer. Its price would fall roughly 10 ÷ 1.06, about 9.4%, if rates rose 1 point. See [What Makes Duration Longer](/bar/business-analysis-prospective/economic-and-market-influences#what-makes-duration-longer).",
+      "followups": [
+        "How much would the 5-year zero's price fall?",
+        "What is modified duration for a zero?",
+        "Why do higher coupons make a bond less risky?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00432.mcq-explain-choices": 1,
+    "MCQ-BAR-00432.mcq-concept": 1,
+    "MCQ-BAR-00432.mcq-remember": 1
+  }
+}

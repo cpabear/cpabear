@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00171",
+  "hash": "9ecdc966b2f2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,581. Each unrelated employer withholds Social Security tax as though it were Ava's only employer, so together they withheld more than the tax on one wage base, and Ava claims the excess as a credit on her return.\n\n**$0.** This assumes that because each employer withheld correctly, nothing can be excess. Each employer did follow the rules for its own wages, but Ava owes Social Security tax on only $184,500 of combined wages. Her total withholding of $13,020 is more than the $11,439 she owes, so there is an excess to recover.\n\n**$1,581.** This is the answer. Bear withheld 6.2% × $120,000 = $7,440, and Polar withheld 6.2% × $90,000 = $5,580, for $13,020 in all. The most she owes is 6.2% × $184,500 = $11,439. Her credit is $13,020 - $11,439 = $1,581, which is the same as 6.2% × the $25,500 of combined wages above the wage base.\n\n**$3,162.** This doubles the excess by adding the employers' matching shares on the same $25,500 of wages. Each employer still owes its full match and cannot recover any of it. Ava's credit covers only the tax withheld from her own pay.\n\n**$5,580.** This treats everything Polar withheld as excess, as if the second employer should have withheld nothing. Only the tax on wages above the wage base is excess: $210,000 - $184,500 = $25,500, and 6.2% × $25,500 = $1,581.\n\nThe Medicare tax withheld plays no part in the credit. Medicare has no wage base, so the 1.45% applies to all $210,000, and none of it is excess.",
+      "followups": [
+        "Does Ava owe additional Medicare tax on $210,000 of wages?",
+        "Why can't Bear and Polar recover their extra match?",
+        "Where does Ava claim this credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the Social Security wage base works when one person has more than one employer.\n\nSocial Security tax of 6.2% applies to an employee's wages only up to the annual wage base, $184,500 for 2026. The cap is measured on the employee's total wages, but no employer knows what the others pay, so each unrelated employer withholds on its own wages as though it were the only one. An employee with two jobs whose combined wages pass the wage base ends up with too much withheld.\n\nThe fix runs through the employee's income tax return, and it helps only the employee:\n\n| Who | Tax paid on wages above the wage base | Recovered? |\n|---|---|---|\n| Ava | 6.2% withheld by each employer | Yes, as a credit on her return |\n| Bear and Polar | Each employer's full matching share | No |\n\nAva's combined wages are $120,000 + $90,000 = $210,000, which is $25,500 over the wage base. Her employers withheld $7,440 + $5,580 = $13,020, but her tax on one wage base is 6.2% × $184,500 = $11,439. She claims the $1,581 difference as a credit.\n\nMedicare is different: the 1.45% applies to all wages with no cap, so nothing withheld for Medicare is ever excess in this way. See [FICA](/reg/business-law/government-regulation-of-business#fica).",
+      "followups": [
+        "What would the credit be if Polar paid only $60,000?",
+        "How does the additional Medicare tax work with two jobs?",
+        "Is the employee's share of FICA ever deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00171.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what each employer withheld.** Bear: 6.2% × $120,000 = $7,440. Polar: 6.2% × $90,000 = $5,580. Total: $7,440 + $5,580 = $13,020.\n2. **Find the most Ava owes.** Social Security tax stops at the wage base: 6.2% × $184,500 = $11,439.\n3. **Subtract.** $13,020 - $11,439 = $1,581.\n4. **Check it another way.** Combined wages are $210,000, which is $25,500 over the wage base, and 6.2% × $25,500 = $1,581.\n5. **Leave out the employers' shares.** Bear and Polar each owe their full matching tax and cannot recover any of it, so the credit covers only the tax withheld from Ava's pay.\n\nThe answer is $1,581.\n\nOn the exam, the shortcut in step 4 works only when each employer's wages are below the wage base on their own. An employer that pays more than the wage base stops withholding at the base, so work it from what each employer actually withheld, as in steps 1 to 3.",
+      "followups": [
+        "What if Bear alone paid Ava $200,000?",
+        "Does any Medicare tax withheld count as excess?",
+        "What is the Social Security wage base for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00171.mcq-explain-choices": 1,
+    "MCQ-REG-00171.mcq-concept": 1,
+    "MCQ-REG-00171.mcq-steps": 1
+  }
+}

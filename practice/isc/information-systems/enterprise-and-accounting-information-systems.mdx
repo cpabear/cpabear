@@ -1,0 +1,333 @@
+---
+uid: isc-enterprise-and-accounting-information-systems-practice
+chapter: isc-enterprise-and-accounting-information-systems
+title: Enterprise and Accounting Information Systems Practice Set
+sidebar_label: Enterprise and Accounting Information Systems
+description: Practice questions on enterprise and accounting information systems for the ISC section of the CPA exam, grouped by the sections of the Enterprise and Accounting Information Systems chapter.
+---
+
+These questions practice the [Enterprise and Accounting Information Systems](/isc/information-systems/enterprise-and-accounting-information-systems) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
+
+These questions test [Enterprise Resource Planning (ERP) Systems](/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems).
+
+<MultipleChoice id="MCQ-ISC-00832">
+
+Panda Industries runs its business on an ERP system. Its cost accountant uses the system to set a standard cost for each product, to track the spending of each factory department as a cost center, and to compare the margins of its product lines as profit centers. The bills of materials that list each product's components are maintained by Panda's production engineers. Which ERP module supports the cost accountant's work?
+
+- Production planning
+  > Production planning holds the bills of materials, production schedules, and capacity plans the engineers maintain. It supplies quantities, but costing products and tracking cost and profit centers is not its work.
+- [o] Management accounting
+  > Management accounting covers cost centers, profit centers, and product costing, which is exactly what the cost accountant does.
+- Financial accounting
+  > Financial accounting covers the general ledger, payables, receivables, fixed assets, and financial reporting. It does not cost products or measure departments and product lines internally.
+- Sales and distribution
+  > Sales and distribution covers sales orders, pricing, shipping, billing, and customer records. It records the sales behind each product line's margin but does not cost products or track cost centers.
+
+An ERP system's modules all read from and write to one shared database, but each supports its own set of business functions. Management accounting covers cost centers, profit centers, and product costing: the internal view of what products and departments cost and earn. Production planning holds the engineers' bills of materials and schedules, financial accounting keeps the general ledger and prepares financial reports, and sales and distribution handles orders, pricing, and billing. Because the modules share data, the costing work draws on records from all of them, but it is done in management accounting.
+
+</MultipleChoice>
+
+## Master Data Controls {/* #master-data-controls */}
+
+These questions test [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).
+
+<MultipleChoice id="MCQ-ISC-00833">
+
+Kodiak Corp.'s master data team adds and changes vendor records in its ERP system, and it makes each change only after a purchasing manager approves a written request. The team files every approved request, about 60 a month, and the ERP system can print a report of every change made to the vendor master file. Kodiak wants a monthly control that would detect a vendor record changed without approval. Which procedure would best achieve this?
+
+- The master data team leader confirms in writing that every change was approved
+  > The team that makes the changes is not independent of them, so its own leader's confirmation adds no independent evidence.
+- Someone independent traces a sample of approved requests to the vendor file
+  > Starting from the approved requests shows that approved changes were made, but a change made with no request has no paper to select, so it is never tested.
+- [o] Someone independent traces each change on the system report to its approval
+  > The system-generated report lists every change actually made, so tracing each one to an approved request finds any change that has none.
+- The controller compares the count of vendors at the start and end of each month
+  > A count of vendors does not move when an existing record, such as a bank account, is changed, and an added vendor can offset a deleted one.
+
+One change to master data affects every later transaction that uses the record, so master data needs a detective control as well as approval before the change. The control starts from the population of changes actually made, the system-generated report of master data changes, and someone independent of the master data team traces each change to its approval. Starting from the approved requests tests the opposite direction: it confirms that approved changes were made, but an unapproved change has no request to select. A confirmation from the team that made the changes is not independent, and a vendor count misses changes to existing records.
+
+</MultipleChoice>
+
+## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
+
+These questions test [Accounting Information Systems (AIS)](/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais).
+
+<MultipleChoice id="MCQ-ISC-00834">
+
+At Grizzly Inc., each customer order is entered in the order entry system, and before the order can be released to the warehouse, a credit analyst compares the order total with the customer's credit limit less its unpaid balance. Customers pay by check to a lockbox, and Grizzly's treasury staff invests any cash not needed for the next week's payments. In which AIS business process does the credit analyst's review take place?
+
+- [o] Sales
+  > Sales covers order entry, credit approval, shipping, and billing. Approving credit before an order ships is part of selling to the customer.
+- Cash collections
+  > Cash collections covers receiving and depositing customers' payments and applying them to receivables. The credit review happens before anything has shipped or been billed.
+- Treasury
+  > Treasury covers cash forecasting, investments, and borrowing, such as investing the idle cash in the facts. It does not approve credit on individual customer orders.
+- General ledger and reporting
+  > The general ledger process records journal entries and prepares the trial balance and financial statements. An order awaiting credit approval has produced no entry yet.
+
+Each AIS business process has its own activities and records. Sales runs from order entry through credit approval, shipping, and billing, so a credit check that decides whether an order may ship belongs to sales, even though it looks at the customer's unpaid balance. Cash collections begins when the customer pays: receiving and depositing payments, such as the lockbox checks, and applying them to receivables. Treasury manages the company's own cash, investments, and borrowing. The lockbox and the investments in the facts belong to those processes, not to the credit review.
+
+</MultipleChoice>
+
+## Batch and Real-Time Processing {/* #batch-and-real-time-processing */}
+
+These questions test [Batch and Real-Time Processing](/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing).
+
+<MultipleChoice id="MCQ-ISC-00835">
+
+Polar Inc.'s web store updates inventory and customer balances in its master files as each order is entered, and the orders post to the general ledger in a nightly batch. Each night at midnight, the system copies the master files to a backup, and it logs every transaction with the user and the time. At 2 p.m. one day, a disk failure corrupts the master files after 1,800 orders have been entered since midnight. Which approach restores the master files to their correct state?
+
+- Restoring the master files from the midnight backup
+  > The backup holds the files as they stood at midnight. Restoring it alone loses the updates from the 1,800 orders entered since then.
+- Rebuilding the master files from the general ledger's balances
+  > The ledger is posted in a nightly batch, so it holds nothing from today's orders, and its account balances lack the item and customer detail the master files hold.
+- Comparing the record count of today's orders with the log
+  > A count comparison can show that records are missing, but it does not put anything back into the corrupted files.
+- [o] Restoring the backup and reapplying the logged transactions
+  > The backup brings the files back to midnight, and reapplying every transaction logged since then brings them up to the moment of the failure.
+
+In online real-time processing, each transaction updates the master files as soon as it is entered, so the files change all day and a backup captures them only at one moment. To rebuild them after a failure, Polar restores the most recent backup and then reapplies every transaction logged since it, here the 1,800 orders entered since midnight. That is why a real-time system keeps a log of each transaction, user, and time. A count comparison detects missing data but cannot replace it, and the general ledger, posted in a nightly batch, holds nothing from today.
+
+</MultipleChoice>
+
+## The Audit Trail {/* #the-audit-trail */}
+
+These questions test [The Audit Trail](/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail).
+
+<MultipleChoice id="MCQ-ISC-00836">
+
+Bear Co.'s ERP system assigns a unique number to every document, records the user ID and time of each entry and approval, logs every change to data after entry, and blocks edits to posted entries. Its billing, however, runs from a spreadsheet of the day's shipments that a clerk uploads each evening, and the invoices it creates carry no sales order or shipping document number. An auditor tracing recorded revenue back to shipments cannot tell which shipment an invoice bills. Which element of the audit trail is missing?
+
+- Unique identifiers for each transaction
+  > Every document already has a unique system-assigned number. The trouble is that an invoice does not point to the numbers of the records related to it.
+- User IDs and timestamps on each entry
+  > The system records who entered and approved each item and when. That shows who acted, not which shipment an invoice bills.
+- [o] Links between related records
+  > The audit trail needs the sales order, shipping document, invoice, and journal entry for one sale tied together. Bear's invoices are not tied to the shipments they bill.
+- Logs of changes made after entry
+  > Changes after entry are logged, and posted entries cannot be edited. Those protect records from alteration but do not connect an invoice to its shipment.
+
+An audit trail links every reported amount back to the transactions behind it and every transaction forward to where it was recorded. In an AIS it exists only if the system keeps it, through four elements: a unique identifier for each transaction, a record of who entered and approved it and when, links between related records, and logs of changes after entry. Bear has three of them. Its invoices, created from an uploaded spreadsheet, carry no reference to the sales order or shipping document, so the link from revenue to shipment is broken, and the auditor cannot tell whether every invoice bills a real shipment.
+
+</MultipleChoice>
+
+## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
+
+These questions test [Systems That Interact with ERP and AIS](/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais).
+
+<MultipleChoice id="MCQ-ISC-00837">
+
+Each afternoon, Bear Co.'s ERP system sends a payment file to its bank through an interface, and the bank returns a confirmation of the payments it received, which Bear compares with the file. On one day, the file Bear sent held 212 payments totaling \$1,846,300, including a single \$25,000 payment to Polar Inc. The bank's confirmation showed 213 payments totaling \$1,871,300. What does the comparison most likely show?
+
+- A payment was lost on the way to the bank
+  > A lost payment would leave the bank with fewer payments and a smaller total than Bear sent. The bank received more of both.
+- [o] A \$25,000 payment was duplicated or added on the way
+  > The bank received one more payment and \$25,000 more than Bear sent, the pattern of a single \$25,000 payment, such as Polar's, processed twice or inserted.
+- A payment's amount was altered on the way, with no payment added
+  > A changed amount would alter the dollar total but not the count of payments. Here the count rose by one as well.
+- The transfer was complete and accurate, since every payment arrived
+  > Every payment Bear sent may have arrived, but the bank also has one Bear did not send. An interface must deliver data without duplicating or adding to it.
+
+Every interface is a control point: data must arrive complete, accurate, and authorized, and must not be lost or duplicated on the way. Comparing record counts and control totals on both sides shows which of these failed. The bank received 213 - 212 = 1 more payment and \$1,871,300 - \$1,846,300 = \$25,000 more than Bear sent. One extra record worth exactly \$25,000 points to a single \$25,000 payment, such as the one to Polar, sent twice or added, which Bear must find and stop. A lost payment would lower both figures at the bank, and an altered amount would change the total but not the count.
+
+</MultipleChoice>
+
+## Electronic Data Interchange (EDI) {/* #electronic-data-interchange-edi */}
+
+These questions test [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).
+
+<MultipleChoice id="MCQ-ISC-00838">
+
+Bear Co. and Grizzly Inc. plan to exchange purchase orders, invoices, and payment remittances by EDI through a value-added network. Before the first transmission, they want to settle in writing which of them bears the loss if an order is garbled in transmission, how soon each document must be acknowledged, and which security methods each will use. Which EDI control are they putting in place?
+
+- [o] A trading partner agreement
+  > A trading partner agreement sets out each party's responsibilities in the exchange, such as who bears the loss from transmission errors, how documents are acknowledged, and what security each uses.
+- A value-added network
+  > A value-added network is the third-party provider that receives, stores, and forwards the partners' documents. Bear and Grizzly already plan to use one, and it does not assign their responsibilities.
+- An acknowledgment of each transmission
+  > Acknowledgments confirm that each transmission was received. The partners are deciding how soon acknowledgments must come, which is one term of a broader document.
+- Authentication of each trading partner
+  > Authentication confirms that a document comes from the partner it claims to come from. It is one of the security methods the partners will agree on, not the agreement itself.
+
+EDI removes the paper trail and most of the human review, so the partners must agree in advance how the exchange will work. A trading partner agreement does that: it sets out each party's responsibilities, such as who bears the loss from transmission errors, how quickly documents are acknowledged, and what security each uses. The other EDI controls, authentication, encryption in transit, acknowledgments, edit checks, and transaction logs, then operate under it. The value-added network is only the carrier that receives, stores, and forwards the documents.
+
+</MultipleChoice>
+
+## Blockchain {/* #blockchain */}
+
+These questions test [Blockchain](/isc/information-systems/enterprise-and-accounting-information-systems#blockchain).
+
+<MultipleChoice id="MCQ-ISC-00839">
+
+Grizzly Inc. settles payments with its suppliers on a permissioned blockchain, and its ERP system imports each settled payment through an interface every night. Grizzly's transfers on the blockchain are authorized with a private key, which the treasurer keeps in a file on a shared drive that all 30 accounting employees can open. Which risk does this arrangement create most directly?
+
+- Other members of the network could alter Grizzly's earlier payment records
+  > Each block carries a hash of the block before it, so changing an old record would break the chain and be obvious to everyone. Where Grizzly keeps its key does not change that.
+- The network could stop reaching consensus on which new blocks are valid
+  > The consensus mechanism is the network's set of rules for agreeing on new blocks. Where one member keeps its key does not affect it.
+- The interface could drop settled payments when importing them each night
+  > Dropped records are an interface risk, met by counts, totals, and reconciliations. It has nothing to do with who can open the key file.
+- [o] Any of the 30 employees could authorize transfers in Grizzly's name
+  > The private key authorizes Grizzly's transactions, so anyone who can read the file can send payments from Grizzly as if the treasurer had approved them.
+
+A blockchain protects its records once they are added: the hash links make a change to an old block obvious, and the consensus mechanism decides which new blocks are valid. It cannot tell whether the person using a private key is the one entitled to use it. Whoever holds Grizzly's private key can authorize Grizzly's transactions, so control over the key is one of the questions the chapter says still apply when an ERP system exchanges data with a blockchain. Grizzly's nightly interface needs its own controls too, but leaving the key where 30 people can read it is the direct risk here.
+
+</MultipleChoice>
+
+## Integrated Suites and Best-of-Breed Systems {/* #integrated-suites-and-best-of-breed-systems */}
+
+These questions test [Integrated Suites and Best-of-Breed Systems](/isc/information-systems/enterprise-and-accounting-information-systems#integrated-suites-and-best-of-breed-systems).
+
+<MultipleChoice id="MCQ-ISC-00840">
+
+Polar Inc. runs a specialized e-commerce platform beside its ERP system, and each keeps its own database. Customer names and shipping addresses are held in both. Customers update their addresses on the web store, while Polar's customer service staff update them in the ERP system, and the two copies now differ for about 8% of customers. Web orders reach the ERP system through an interface with daily record counts compared on both sides. Which control most directly addresses the differences?
+
+- [o] Naming one system the authoritative source of customer records
+  > With one authoritative copy, each change is made in one place and passed to the other system, so the two copies cannot drift apart.
+- Comparing daily counts of web orders sent and received over the interface
+  > Polar already compares counts, which show that orders crossed the interface complete. They do nothing to keep the two copies of each customer's record in agreement.
+- Running edit checks on each web order's product code and quantity
+  > Edit checks test the fields of each order as it arrives. A valid order can still ship to an out-of-date address.
+- Letting staff in each system correct the customer records they find wrong
+  > Updating both copies independently is what made them drift apart. More corrections in both places would continue the problem.
+
+A best-of-breed design gives each application its own database, so the same master data can be held in several places. Two kinds of control follow: interface controls for the transactions that cross between systems, and a decision about which system holds the authoritative copy of each master record. Polar has let both copies of its customer records be changed, so they have drifted apart. Naming one system as the source, with its changes sent to the other automatically, keeps them in agreement, as Kodiak does with employee records in the chapter's example. Order counts and edit checks protect the orders, not the customer records.
+
+</MultipleChoice>
+
+## Controls Over Processing Integrity {/* #controls-over-processing-integrity */}
+
+These questions test [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).
+
+<MultipleChoice id="MCQ-ISC-00841">
+
+Bear Co.'s accounts payable clerk prepares control totals for a batch of vendor invoices before they are keyed:
+
+| Invoice | Vendor Number | Amount |
+|---|---:|---:|
+| 7731 | 4102 | \$3,250 |
+| 7732 | 3817 | \$12,400 |
+| 7733 | 4102 | \$860 |
+| 7734 | 5530 | \$7,490 |
+
+What is the batch's hash total of vendor numbers?
+
+- 4
+  > This is the record count, the number of invoices in the batch. A hash total adds the values in a field rather than counting records.
+- 13,449
+  > This adds each vendor number only once. A hash total adds the field on every record, so vendor 4102 goes in twice, once for each of its invoices.
+- [o] 17,551
+  > Adding the vendor number on every invoice gives 4102 + 3817 + 4102 + 5530 = 17,551.
+- 24,000
+  > This adds the invoice amounts, which gives the batch's dollar total, \$24,000, not a hash total.
+
+Batch totals compare a control figure prepared before entry with the same figure computed after entry. A record count counts the documents (4), a dollar total adds a money field (\$3,250 + \$12,400 + \$860 + \$7,490 = \$24,000), and a hash total adds a field that has no meaning as a total, here the vendor numbers: 4102 + 3817 + 4102 + 5530 = 17,551. Every record's value goes in, so a vendor that appears twice is added twice. If an invoice were keyed under the wrong vendor number, the record count and the dollar total would still agree, but the hash total would not.
+
+</MultipleChoice>
+
+## Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
+
+These questions test [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).
+
+<MultipleChoice id="MCQ-ISC-00842">
+
+Honeycomb & Hollow LLP is performing a SOC 2® engagement on Kingfisher Industries' payroll processing service, with processing integrity in scope. Kingfisher keeps each client's submitted payroll files, the files from runs in progress, and the registers it returned in a storage system. Each night, a job compares every stored file's record count and control total with the figures logged when the file was created, and an operator investigates any difference. Which processing integrity criterion does this control most directly address?
+
+- PI1.2, which covers the completeness and accuracy of inputs
+  > PI1.2 is met by controls that check inputs as they are received, such as edit checks and batch totals. This control checks files after they are stored.
+- PI1.3, which covers processing that produces the intended results
+  > PI1.3 is met by controls over the processing itself, such as run-to-run totals. This control does not test how the files were processed, only whether they stay intact in storage.
+- PI1.4, which covers delivering output completely and on time
+  > PI1.4 is met by controls over output before and as it is delivered. The registers were already delivered, and this control checks the copies kept.
+- [o] PI1.5, which covers storing data completely and accurately
+  > PI1.5 covers the storage of inputs, items in processing, and outputs, which is exactly what the nightly comparison protects.
+
+The processing integrity criteria follow data through the system: PI1.1 defines and communicates specifications, PI1.2 covers inputs, PI1.3 processing, PI1.4 output, and PI1.5 the storage of inputs, items in processing, and outputs. Kingfisher's nightly job does not check data as it enters, as it is processed, or as it leaves. It checks that the files Kingfisher keeps (input files, files from runs in progress, and returned registers) stay complete and accurate while stored, by comparing their counts and totals with the figures logged when they were made. That is a PI1.5 control, and the service auditor would map it there.
+
+</MultipleChoice>
+
+## Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
+
+These questions test [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).
+
+<MultipleChoice id="MCQ-ISC-00843">
+
+Panda Industries' shipping system gives each shipping document the next number in sequence, and each invoice in its billing system records the number of the one shipping document it bills. During one week, the shipping system issued documents 8401 through 8600, an average of 40 a day. A sequence check of the shipping document numbers on that week's invoices finds 197 invoices, each citing a number in that range, and shipping document 8455 appears on two of them. How many gaps will the sequence check report?
+
+- 2
+  > This adjusts for the duplicate in the wrong direction. The second invoice for 8455 bills no new shipment, so it leaves one more number unbilled, not one fewer.
+- 3
+  > This subtracts the 197 invoices from the 200 documents issued but misses that two invoices cite the same document, so only 196 different documents were billed.
+- [o] 4
+  > 200 documents were issued, and the invoices cite 197 - 1 = 196 different ones, leaving 200 - 196 = 4 numbers with no invoice.
+- 5
+  > This adds the duplicate to the 4 gaps. The check reports the duplicate for investigation too, but as a duplicate, not a gap.
+
+A sequence check confirms that a series of system-assigned numbers has no gaps and no duplicates. The series here is the 200 shipping documents issued, 8401 through 8600 (8600 - 8401 + 1 = 200). The invoices cite 197 numbers, but 8455 appears twice, so they cover only 196 different documents. The check therefore reports 200 - 196 = 4 gaps, each possibly a shipment that was never billed, and 1 duplicate, possibly a shipment billed twice. It is a control only if someone investigates all five exceptions.
+
+</MultipleChoice>
+
+## Output Controls {/* #output-controls */}
+
+These questions test [Output Controls](/isc/information-systems/enterprise-and-accounting-information-systems#output-controls).
+
+<MultipleChoice id="MCQ-ISC-00844">
+
+Grizzly Inc.'s payroll register for a two-week period agrees in record count and total gross pay with the pay calculation run, and it is posted to a folder that only the payroll manager and the controller can open, with each opening logged. One hourly employee, who usually earns about \$2,800 a period, shows gross pay of \$28,000 because his pay rate was keyed as \$350 instead of \$35. Which output control is most likely to catch the error before the direct deposits are released?
+
+- [o] Scanning the register for unexpected amounts
+  > Someone reviewing the register for reasonableness would see gross pay ten times the employee's usual amount, even though the register agrees with its control totals.
+- Agreeing the register's count and total gross pay with the run
+  > Grizzly already does this, and the figures agreed: the calculation run used the wrong rate too, so the register matches it exactly.
+- Posting the register to an access-controlled folder
+  > This controls who can see the register. It says nothing about whether the figures in it are right.
+- Keeping an output log of who opens the register
+  > An output log records what was delivered to whom. It does not test any amount in the register.
+
+Output controls make sure output is complete and accurate and that it reaches only authorized people. Reconciling output to control totals shows that nothing was lost or changed between processing and output, but it cannot catch an error that went through processing intact: the \$350 rate produced \$28,000 in both the calculation run and the register. That is why someone also scans output for reasonableness, since a register that matches its control totals can still contain a figure no one would expect, here ten times the employee's usual \$2,800. The folder and the log protect distribution, not accuracy.
+
+</MultipleChoice>
+
+## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
+
+These questions test [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).
+
+<MultipleChoice id="MCQ-ISC-00845">
+
+In a walkthrough of Polar Inc.'s payroll process, the auditor traces one pay rate change from the request through approval, entry, and the next payroll run. Every step, document, and person matches Polar's narrative, and the change carries the payroll manager's documented approval, with her user ID and the date. Polar processed about 900 pay rate changes during the year. What does the walkthrough allow the auditor to conclude about the approval control?
+
+- It operated effectively for all 900 changes during the year
+  > One transaction cannot show how a control worked throughout a period. That takes tests of operating effectiveness over a sample of the year's changes.
+- [o] It is implemented as the narrative describes
+  > A walkthrough shows that the control exists and was performed as documented on the transaction traced, which is evidence that it is implemented.
+- Its documentation is out of date and needs revision
+  > The narrative matched every step, document, and person observed, so it is current.
+- It is missing from the design of the process
+  > The approval is in the narrative and was observed on the change traced, so the design includes it.
+
+A walkthrough traces a transaction from initiation through processing, recording, and reporting and compares each step with the documentation. When everything matches, as here, the documentation is current and the control is implemented: it exists and was performed on the transaction traced. A walkthrough does not show that a control operated throughout a period. To conclude on the approval of all 900 changes, the auditor would test a sample of them across the year. Out-of-date documentation and a missing control are conclusions for walkthroughs that find a difference, and this one found none.
+
+</MultipleChoice>
+
+## Improving the Performance of an AIS {/* #improving-the-performance-of-an-ais */}
+
+These questions test [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).
+
+<MultipleChoice id="MCQ-ISC-00846">
+
+Panda Industries' accounts payable clerks match 3,600 vendor invoices a month to purchase orders and receiving reports by hand, at about 5 minutes each. Panda plans a software bot that would match the invoices that agree and route the rest to a clerk. Panda expects 85% of the invoices to match automatically, and each exception would take a clerk about 8 minutes, since only the harder cases remain. The bot's license costs \$9,000 a year. How many hours of clerk time a month would the bot save?
+
+- 72 hours
+  > This is the clerk time that remains with the bot, 540 exceptions at 8 minutes each, not the time saved.
+- [o] 228 hours
+  > Matching by hand takes 3,600 × 5 = 18,000 minutes, or 300 hours. The 540 exceptions take 540 × 8 = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours.
+- 255 hours
+  > This takes 85% of the 300 hours, as if each exception still took 5 minutes. Exceptions take 8 minutes each, so the remaining work is 72 hours, not 45.
+- 300 hours
+  > This is all the clerk time spent now, as if the bot handled every invoice. Clerks still resolve the 540 exceptions.
+
+Measure the clerk time now, then the clerk time with the bot. Now: 3,600 × 5 minutes = 18,000 minutes, or 300 hours a month. With the bot, 15% of the invoices are exceptions: 3,600 × 15% = 540, at 8 minutes each = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours a month. The license cost matters when Panda weighs the savings against the cost, but not to the hours. Panda would also need the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
+
+</MultipleChoice>

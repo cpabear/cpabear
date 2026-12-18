@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00620",
+  "hash": "bc6c62f88145",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. A bargain purchase gain is the amount by which the fair value of the identifiable net assets, after the required reassessment, exceeds the consideration plus the noncontrolling interest.\n\n**$75,000.** This is the answer. The reassessment found a $40,000 warranty obligation, a liability assumed, so the identifiable net assets are $540,000 - $40,000 = $500,000. The consideration plus the noncontrolling interest is $340,000 + $85,000 = $425,000. The gain is $500,000 - $425,000 = $75,000, recognized in earnings on the acquisition date.\n\n**$115,000.** This uses the $540,000 measured before the reassessment: $540,000 - $425,000. The point of the reassessment is to catch items like the unrecorded warranty obligation, which reduces the identifiable net assets to $500,000.\n\n**$120,000.** This is the excess of the net assets' fair value over Sloth's carrying amount: $500,000 - $380,000. That amount is the step-up of Sloth's net assets to fair value, not a gain. The gain compares fair value with what was given for Sloth.\n\n**$160,000.** This compares Grizzly's $340,000 price with 100% of the identifiable net assets, $500,000 - $340,000, and leaves out the $85,000 noncontrolling interest. Grizzly bought 80%, so the other 20% must be counted at its fair value alongside the price.\n\nSloth's $380,000 carrying amount is there to distract: neither goodwill nor a bargain purchase gain uses book value.",
+      "followups": [
+        "Why must Grizzly reassess before recognizing the gain?",
+        "Why is the warranty recognized though Sloth never recorded it?",
+        "Is the gain reported in earnings or in other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bargain purchase, the rare case in which the goodwill formula comes out negative.\n\nGoodwill is the total fair value given for the acquiree, the consideration plus the noncontrolling interest at fair value, less the fair value of the identifiable net assets. When the net assets are worth more than what was given, the acquirer has made a bargain purchase. Because a bargain is unusual, it may signal a measurement mistake, so before recognizing anything the acquirer must:\n\n1. Reassess whether it has identified and measured all assets acquired and liabilities assumed correctly.\n2. Review the procedures used to measure the fair values.\n\nIf a bargain still exists, the acquirer recognizes the gain in earnings on the acquisition date.\n\nHere the reassessment did its job. Sloth's unrecorded $40,000 warranty obligation for past sales is a liability assumed, so the identifiable net assets fall from $540,000 to $500,000. Against $340,000 + $85,000 = $425,000 given for Sloth, the gain is $75,000. The combined effect on the consolidated statements:\n\n```journal\nJan 1, Year 1\nDr. Net identifiable assets[a] 500,000\nCr. Cash[a] 340,000\nCr. Noncontrolling interest[e] 85,000\nCr. Gain on bargain purchase[g] 75,000\n```\n\nSloth's $380,000 carrying amount plays no part. See [Goodwill and Bargain Purchases](/far/special-topics-and-transactions/business-combinations#goodwill-and-bargain-purchases).",
+      "followups": [
+        "What if the reassessment had found no missing liability?",
+        "How does a bargain purchase differ from recording goodwill?",
+        "What review must Grizzly perform besides the reassessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust the identifiable net assets for the reassessment.** $540,000 - $40,000 warranty obligation = $500,000.\n2. **Add up what was given for Sloth.** Consideration of $340,000 + noncontrolling interest at fair value of $85,000 = $425,000.\n3. **Compare.** $425,000 - $500,000 = -$75,000. A negative result means no goodwill: Grizzly has made a bargain purchase.\n4. **Measure the gain.** $500,000 - $425,000 = $75,000, recognized in earnings on January 1, Year 1.\n\nSloth's $380,000 carrying amount is not used anywhere.\n\nOn the exam, when the formula turns negative, look for a reassessment in the stem. Adjust the net assets first, then compute the gain.",
+      "followups": [
+        "What would goodwill be if Grizzly had paid $450,000?",
+        "Where is the gain on bargain purchase reported?",
+        "Why isn't Sloth's carrying amount used anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00620.mcq-explain-choices": 1,
+    "MCQ-FAR-00620.mcq-concept": 1,
+    "MCQ-FAR-00620.mcq-steps": 1
+  }
+}

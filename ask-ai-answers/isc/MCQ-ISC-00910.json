@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00910",
+  "hash": "8fc2ea1819ec",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00910.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the rule is applied, because the unique index refuses a duplicate TIN. What enforces uniqueness is the word `UNIQUE`, whether it appears as a constraint in the table definition or in `CREATE UNIQUE INDEX`.\n\n**Not applied, because TaxID has no `UNIQUE` constraint.** A unique index does the same job as a `UNIQUE` constraint: it refuses any value already in the index. Databases usually enforce primary keys and `UNIQUE` constraints by building exactly this kind of index. The mistake is thinking only a constraint in the table definition can enforce a rule.\n\n**Not applied, because an index only speeds up searches.** That is true of a plain index, such as `CREATE INDEX ix_vendor_tin ON Vendors (TaxID)`, which finds rows faster and still accepts two vendors with the same TIN. Kodiak's index is declared `UNIQUE`, which adds the refusal.\n\n**Applied, because the index refuses a duplicate TIN.** This is the answer. A second vendor with a TIN already in Vendors is refused.\n\n**Applied, and the index also requires every vendor to have a TIN.** A unique index, like a `UNIQUE` constraint, does not require a value. NULL means unknown, and two unknowns are not treated as equal, so in most databases any number of vendors can have no TIN. Requiring one takes `NOT NULL`.\n\n| Declaration | Refuses a duplicate TIN? | Requires a TIN? |\n|---|---|---|\n| `CREATE INDEX` | No | No |\n| `CREATE UNIQUE INDEX` | Yes | No |\n| `UNIQUE` constraint | Yes | No |\n| `NOT NULL UNIQUE` | Yes | Yes |",
+      "followups": [
+        "Why does a UNIQUE field accept more than one NULL?",
+        "How does a primary key differ from a UNIQUE constraint?",
+        "What query finds vendors that share a TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00910.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an index and a constraint, and what a unique index adds.\n\nAn index is a sorted lookup structure that lets the database find rows by a field's value without reading the whole table, the way a book's index finds a page. A plain index enforces nothing: it makes searches by TIN faster and still accepts two vendors with the same TIN. A unique index also refuses any value already in it, so it enforces uniqueness just as a `UNIQUE` constraint does. In fact, databases usually enforce primary keys and `UNIQUE` constraints by building such an index.\n\nSo when the dictionary calls a field unique and the schema shows only an index on it, the examiner looks for the word `UNIQUE`. Kodiak's listing has it: `CREATE UNIQUE INDEX ux_vendor_tin ON Vendors (TaxID)`. The dictionary's rule that no two vendors share a TIN is applied, even though the table definition declares TaxID with no constraint.\n\nTwo limits remain. A unique index, like a `UNIQUE` constraint, accepts NULLs, in most databases any number of them, so it does not make a TIN required; that takes `NOT NULL`. And declared is not the same as enforced, so the examiner still tests the data, grouping vendors by TaxID and keeping the groups with more than one row. See [Unique Keys, NULLs, and Indexes](/isc/data-management/relational-databases#unique-keys-nulls-and-indexes).",
+      "followups": [
+        "Can a table have several UNIQUE constraints but one primary key?",
+        "Why do most databases accept many NULLs in a UNIQUE field?",
+        "How should the schema change if every vendor needs a TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00910.mcq-explain-choices": 1,
+    "MCQ-ISC-00910.mcq-concept": 1
+  }
+}

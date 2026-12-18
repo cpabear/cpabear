@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00955",
+  "hash": "cbef825e14f7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00955.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. A goods received not invoiced (GRNI) accrual must be measured at the same cutoff as the payables balance it supplements: December 31. A list run on December 30 is wrong in both directions.\n\n**$10,500.** This removes the $3,200 of goods invoiced on December 31 but misses the $2,100 of goods received that day: $13,700 - $3,200 = $10,500. Goods received with no invoice at year-end are owed for, so they belong in the accrual.\n\n**$12,600.** This is the answer. Start from the December 30 list, remove the $3,200 already in accounts payable, and add the $2,100 received after the list was run: $13,700 - $3,200 + $2,100 = $12,600.\n\n**$13,700.** This accrues the list as run on December 30. By December 31, $3,200 of it was already in accounts payable, and $2,100 more had been received without an invoice.\n\n**$15,800.** This adds the December 31 receipt but keeps the goods invoiced that day: $13,700 + $2,100. That would count $3,200 in both GRNI and accounts payable.\n\nNone of the goods has been paid for, so nothing else comes out. If the goods are inventory, as in the chapter's exercise, Grizzly accrues:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 12,600\nCr. Accrued liabilities[l] 12,600\n```",
+      "followups": [
+        "Why must GRNI and payables share the same cutoff?",
+        "What happens to the GRNI accrual when invoices arrive?",
+        "What if the $2,100 goods were received January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00955.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a goods received not invoiced accrual is measured, and why its cutoff must match the payables balance.\n\n**The idea.** When goods arrive before their invoice, the company owns them and owes for them, but the payables system has nothing to record yet. So at year-end it accrues GRNI from its receiving reports that have no matched invoice. Together, accounts payable (invoiced) and GRNI (not yet invoiced) cover everything received and unpaid.\n\n**The rule.** For the two to fit together without gaps or overlap, the GRNI list must be run at the same cutoff as the payables balance. A list run a day early gets that day wrong both ways:\n\n| | Amount |\n|---|---:|\n| GRNI list, December 30 | $13,700 |\n| Less: invoice entered in payables December 31 | (3,200) |\n| Add: goods received December 31, not invoiced | 2,100 |\n| GRNI at December 31 | $12,600 |\n\nLeave the $3,200 in and it is counted in both GRNI and accounts payable. Leave the $2,100 out and a liability for owned goods is missing.\n\nThe chapter's exercise found the same double count: the GRNI list included a receiving report whose invoice was entered the next day, and the correct accrual was $10,500, not $13,700. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "Where do receiving reports come into the payables close?",
+        "How does GRNI affect the inventory count reconciliation?",
+        "Is GRNI accounts payable or an accrued liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00955.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the list as run.** $13,700 at December 30.\n2. **Remove what was invoiced before year-end.** The $3,200 invoice was entered in accounts payable on December 31, so it is no longer \"not invoiced\": $13,700 - $3,200 = $10,500.\n3. **Add what was received after the list was run.** $2,100 arrived December 31 with no invoice: $10,500 + $2,100 = $12,600.\n4. **Check for payments.** None of the goods has been paid for, so nothing else changes.\n\nThe answer is $12,600.\n\nOn the exam, roll any list forward to the balance sheet date: take out what moved into payables, and add what arrived after the list was run.",
+      "followups": [
+        "What if $1,000 of the listed goods had been paid?",
+        "What entry records the GRNI accrual?",
+        "What if the list had been run on January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00955.mcq-explain-choices": 1,
+    "MCQ-FAR-00955.mcq-concept": 1,
+    "MCQ-FAR-00955.mcq-steps": 1
+  }
+}

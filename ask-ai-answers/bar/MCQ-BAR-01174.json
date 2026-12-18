@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01174",
+  "hash": "63143d0abc0c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. In its own fund statements, the motor pool reports every billing for its services as operating revenue, whichever fund pays it: $520,000 + $80,000 = $600,000.\n\n**$80,000.** This eliminates the $520,000 billed to the general fund's departments, a step taken only when the government-wide statements are prepared. In the motor pool's own statement of revenues, expenses, and changes in fund net position, those billings are interfund services, operating revenue like any other sale.\n\n**$520,000.** This leaves out the $80,000 billed to the water utility. A sale of services to an enterprise fund is an interfund service too, revenue to the seller just as a sale to a governmental department is.\n\n**$600,000.** This is the answer: the billings to the general fund's departments ($520,000) and to the water utility ($80,000).\n\n**$900,000.** This adds the $300,000 transfer from the general fund: $600,000 + $300,000 = $900,000. A transfer is not a sale. Under GASB 103, a transfer into a proprietary fund that is restricted for capital assets, here new vehicles, is reported with the other nonoperating revenues.\n\nThe $100,000 loan from the water utility is not revenue at all. It must be repaid in Year 3, so the motor pool reports a liability, due to the water utility fund.",
+      "followups": [
+        "How are the $520,000 of billings eliminated government-wide?",
+        "How does the general fund report the $300,000 transfer?",
+        "What if the transfer were for operations instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between fund-level reporting and government-wide eliminations, using an internal service fund.\n\nThe idea: every fund keeps its own books as if it dealt with outsiders. The motor pool provides vehicles to other funds, and every billing is a sale of its services. Its fund statements report those sales as operating revenue, so they show whether its rates recover its costs. Only later, when the government-wide statements are prepared, are its billings to governmental departments eliminated, because its costs are already folded into governmental activities and keeping the billings would count them twice.\n\nFor the motor pool's own Year 2 statement:\n\n| Inflow | Kind | Reported as |\n|---|---|---|\n| Billings to general fund departments, $520,000 | Interfund service | Operating revenue |\n| Billings to the water utility, $80,000 | Interfund service | Operating revenue |\n| Transfer for new vehicles, $300,000 | Transfer restricted for capital assets | Other nonoperating revenue (GASB 103) |\n| Loan from the water utility, $100,000 | Interfund loan | Liability, due to the water utility fund |\n\nOperating revenues are $520,000 + $80,000 = $600,000. See [Eliminations in the Government-Wide Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements).",
+      "followups": [
+        "What happens to the motor pool's profit government-wide?",
+        "Where does the vehicle transfer appear government-wide?",
+        "How is the water utility's loan shown government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each inflow.** Billings to the general fund's departments and to the water utility are interfund services. The $300,000 from the general fund for vehicles is a transfer restricted for capital assets. The $100,000 from the water utility, repayable in Year 3, is an interfund loan.\n2. **Stay at the fund level.** Government-wide eliminations do not reach the motor pool's own statements, so the $520,000 stays in.\n3. **Remove the transfer.** Restricted for capital assets, it goes with the other nonoperating revenues.\n4. **Remove the loan.** It is a liability, due to the water utility fund.\n5. **Add the services.** $520,000 + $80,000 = $600,000.\n\nThe answer is $600,000.\n\nOn the exam, check which statement the question names. The statement of revenues, expenses, and changes in fund net position is the fund's own, where nothing is eliminated; the statement of activities is government-wide.",
+      "followups": [
+        "What does the general fund report for the $520,000?",
+        "How does the water utility report its $80,000 bill?",
+        "Which column holds the motor pool government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01174.mcq-explain-choices": 1,
+    "MCQ-BAR-01174.mcq-concept": 1,
+    "MCQ-BAR-01174.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01413",
+  "hash": "71e5721bf85a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000. With SOFR above the cap rate, the cap Bear bought pays it the difference, so the collar holds its cost at the cap rate plus the spread: 5% + 2% = 7% of $6,000,000.\n\n**$300,000.** This is 5% × $6,000,000, the floor rate plus the spread (3% + 2%). That is Bear's cost only when SOFR is at or below 3%, where the floor it sold requires it to pay the shortfall. At 6.5%, the floor pays nothing.\n\n**$420,000.** This is the answer. The loan costs 8.5% ($510,000), and the cap pays 6.5% - 5% = 1.5% ($90,000), for a net 7%.\n\n**$510,000.** This is the loan interest alone, (6.5% + 2%) × $6,000,000. It ignores the cap, which pays Bear whenever SOFR is above 5%.\n\n**$600,000.** This treats the cap payment as money Bear pays: 8.5% + 1.5% = 10%. Bear bought the cap, so the cap's seller pays Bear when SOFR rises above the cap rate.\n\n| SOFR | Loan | Cap | Floor | Net |\n|---|---:|---:|---:|---:|\n| 2% | 4.0% | 0 | 1.0% | 5.0% |\n| 4% | 6.0% | 0 | 0 | 6.0% |\n| 6.5% | 8.5% | (1.5%) | 0 | 7.0% |\n\nThe collar keeps Bear's cost between 5% and 7% with no premium, at the price of the savings when SOFR falls below 3%.",
+      "followups": [
+        "What would Bear pay if SOFR were 2%?",
+        "How does a collar differ from buying a cap alone?",
+        "Why is the collar called zero-cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an interest rate collar limits a variable-rate borrower's cost.\n\nThe idea: a cap is an option on a rate. The borrower pays a premium, and whenever the reference rate is above the cap rate, the seller pays the borrower the difference times the notional amount. A floor is the mirror image: its holder is paid when the rate is below the floor rate. A borrower that buys a cap and sells a floor has a collar. The floor's premium pays for part or all of the cap's, and when the two are equal the collar is zero-cost. In exchange, the borrower must pay the floor's buyer whenever the rate falls below the floor.\n\nThe rule: add every rate the borrower pays, including any premium, and subtract every rate it receives. For a collar on a SOFR + spread loan, the cost is SOFR + spread, but never more than the cap rate + spread and never less than the floor rate + spread.\n\nApplied to Bear: SOFR is 6.5%, above the 5% cap. The loan costs 8.5%, the cap pays 1.5%, and the floor costs nothing because SOFR is above 3%. The net is 7%, or $420,000 on $6,000,000: the ceiling the collar promised, 5% + 2%.\n\nThe chapter compares a cap, a collar, and a swap at three levels of SOFR in [Interest Rate Caps and Collars](/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars).",
+      "followups": [
+        "What is Bear's cost if SOFR stays at 4%?",
+        "How does a cap differ from a swap?",
+        "What does Bear give up by selling the floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01413.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loan rate.** SOFR + spread = 6.5% + 2% = 8.5%.\n2. **Check the cap.** SOFR of 6.5% is above the 5% cap, so the cap pays Bear 6.5% - 5% = 1.5%.\n3. **Check the floor.** SOFR of 6.5% is above the 3% floor, so Bear owes nothing on the floor.\n4. **Add any premium.** The collar is zero-cost, so there is none.\n5. **Net the rates.** 8.5% - 1.5% = 7%.\n6. **Apply to the notional.** 7% × $6,000,000 = $420,000.\n\nThe net interest cost is $420,000. On the exam, check the cap and the floor separately against SOFR; at most one of them pays in any period.",
+      "followups": [
+        "What if SOFR averaged 2.5% instead?",
+        "How would a $30,000 cap premium change the answer?",
+        "Who pays whom when SOFR falls below the floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01413.mcq-explain-choices": 1,
+    "MCQ-BAR-01413.mcq-concept": 1,
+    "MCQ-BAR-01413.mcq-steps": 1
+  }
+}

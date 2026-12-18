@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01071",
+  "hash": "eaf4b4d764a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $246,000. Comprehensive income is net income plus OCI. In the statement of changes in stockholders' equity, those are the net income row in the retained earnings column and the OCI rows in the AOCI column; the other rows are not income.\n\n**$196,000.** This subtracts the $50,000 of dividends declared. Dividends are distributions to owners. They reduce retained earnings, but they are not an expense, a loss, or an item of OCI.\n\n**$234,000.** This subtracts the $12,000 prior period adjustment. An error correction restates beginning retained earnings for an earlier year's income; it is not part of Year 2 net income or Year 2 comprehensive income.\n\n**$240,000.** This is net income alone. It leaves out the OCI that the AOCI column adds: $18,000 - $7,000 - $5,000 = $6,000.\n\n**$246,000.** This is the answer: $240,000 + $18,000 - $7,000 - $5,000. The reclassification belongs in OCI, because it removes a gain from AOCI in the year that gain enters net income.\n\n| Row | In Year 2 comprehensive income? |\n|---|---|\n| Prior period adjustment | No, it restates beginning retained earnings |\n| Net income | Yes |\n| Holding gain, translation loss, reclassification | Yes, as OCI |\n| Common stock issued | No, a transaction with owners |\n| Cash dividends declared | No, a transaction with owners |",
+      "followups": [
+        "How would the stock issuance appear in the cash flow statement?",
+        "What total OCI appears in the statement of comprehensive income?",
+        "How is the prior period adjustment shown in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of changes in stockholders' equity ties to the statement of comprehensive income.\n\nThe idea: the equity statement collects every reason equity changed. Some of those reasons are the period's performance (net income and OCI), and the rest are transactions with owners or corrections of earlier periods. Comprehensive income takes only the first group.\n\nThe rule, from the chapter's list of ties: net income in the retained earnings column must equal net income on the income statement, and OCI in the AOCI column must equal total OCI in the statement of comprehensive income. Stock issued and dividends are transactions with owners, and a prior period adjustment changes the beginning balance of retained earnings rather than flowing through current-period net income.\n\nApplied to Kodiak: net income is $240,000. The AOCI column's rows add up to $18,000 - $7,000 - $5,000 = $6,000 of OCI. Comprehensive income is $240,000 + $6,000 = $246,000. The $12,000 prior period adjustment, the $60,000 stock issuance, and the $50,000 of dividends stay out.\n\nSee [Connections to the Other Statements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#connections-to-the-other-statements).",
+      "followups": [
+        "Which of these rows appear in the statement of cash flows?",
+        "How do the ending balances tie to the balance sheet?",
+        "In consolidated statements, which net income goes to retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out net income.** $240,000, the retained earnings column's row for the year's earnings.\n2. **Pick out the OCI rows.** Holding gain $18,000, translation loss ($7,000), reclassification ($5,000).\n3. **Total the OCI.** $18,000 - $7,000 - $5,000 = $6,000.\n4. **Add them.** $240,000 + $6,000 = $246,000.\n5. **Set aside the rest.** The prior period adjustment restates the opening balance; the stock issued and the dividends are transactions with owners.\n\nComprehensive income is $246,000. On the exam, label each row of an equity statement as net income, OCI, owner transaction, or restatement before adding anything.",
+      "followups": [
+        "What if the reclassification were for a realized loss?",
+        "How would unpaid dividends affect the cash flow statement?",
+        "Does a prior period adjustment ever appear in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01071.mcq-explain-choices": 1,
+    "MCQ-FAR-01071.mcq-concept": 1,
+    "MCQ-FAR-01071.mcq-steps": 1
+  }
+}

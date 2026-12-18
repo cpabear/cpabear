@@ -1,0 +1,207 @@
+/* The ways into Ask AI: the panel toggle at the right end of the navbar
+   (and in the top right corner while the navbar is scrolled away), the
+   launcher at the bottom right of the page on desktop, and the "Ask AI"
+   button on practice questions. */
+
+/* The launcher: a pill fixed at the bottom right of every page, lined up
+   with Docusaurus's back-to-top button above it. It is set in the text color
+   with the page color for its label, so it reads in both modes without a
+   border, and a soft shadow lifts it off the text it floats over. Phones
+   have only the navbar toggle. */
+.launcher {
+  position: fixed;
+  right: 1.3rem;
+  bottom: 1.3rem;
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.75rem;
+  padding: 0 1.1rem 0 0.95rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--ifm-color-content);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 10%),
+    0 6px 18px rgb(0 0 0 / 16%);
+  color: var(--cpab-page-background);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--ifm-transition-fast),
+    box-shadow var(--ifm-transition-fast);
+}
+
+[data-theme="dark"] .launcher {
+  box-shadow: 0 6px 20px rgb(0 0 0 / 50%);
+}
+
+.launcher svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+}
+
+.launcher:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 2px 4px rgb(0 0 0 / 12%),
+    0 10px 24px rgb(0 0 0 / 18%);
+}
+
+.launcher:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 996px) {
+  .launcher {
+    display: none;
+  }
+}
+
+/* The panel toggle: a 2rem round icon button at the right end of the
+   navbar, after search, like the reader settings and search buttons, and as
+   far from search as search is from the settings button. On desktop it steps
+   out while the panel is open, since the panel's header then has the same
+   button, but keeps its place, so search does not slide under the pointer
+   that just opened the panel. */
+.navWrapper {
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 0 0 0 0.5rem;
+}
+
+@media (max-width: 996px) {
+  .navWrapper {
+    padding-left: 0.75rem;
+  }
+}
+
+.navToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navToggle:hover,
+.navToggle[aria-expanded="true"] {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.navToggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Desktop, while the navbar is scrolled away and the panel is closed: the
+   same button, fixed in the top right corner of the window where the
+   navbar's was, so it seems to stay put as the navbar slides away. It sits
+   on the page background with a hairline and a soft shadow, so it reads over
+   whatever scrolls under it, and fades in and out with the navbar. Phones
+   leave it out: there it would sit over the chapter text. */
+.cornerToggle {
+  position: fixed;
+  top: calc((var(--ifm-navbar-height) - 2rem) / 2);
+  right: var(--ifm-navbar-padding-horizontal);
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  background: var(--cpab-page-background);
+  box-shadow:
+    0 0 0 1px var(--cpab-hairline),
+    0 2px 8px rgb(0 0 0 / 8%);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--ifm-transition-fast),
+    visibility var(--ifm-transition-fast),
+    background-color var(--ifm-transition-fast);
+}
+
+[data-theme="dark"] .cornerToggle {
+  box-shadow:
+    0 0 0 1px var(--cpab-hairline),
+    0 2px 10px rgb(0 0 0 / 40%);
+}
+
+:global(html):has(:global(.navbar)[class*="navbarHidden"]) .cornerToggle {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 996px) {
+  .cornerToggle {
+    display: none;
+  }
+}
+
+@media print {
+  .launcher,
+  .cornerToggle {
+    display: none;
+  }
+}
+
+/* On a practice question: a text button in the link color, with no border,
+   that takes a soft gray on hover, like "Show answer".
+   Sizes are in em, so it follows the reader's text size. */
+.questionButton {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.385em;
+  margin: -0.3em 0;
+  padding: 0.25em 0.7em;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8571em;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.questionButton svg {
+  width: 1.0833em;
+  height: 1.0833em;
+  flex: none;
+}
+
+.questionButton:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.questionButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* In a multiple-choice question's label line, the icon stands alone on
+   narrow phones, so the line stays on one row. */
+@media (max-width: 480px) {
+  .compact {
+    padding: 0.25em 0.45em;
+  }
+
+  .compact .questionButtonText {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

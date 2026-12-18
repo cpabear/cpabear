@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00922",
+  "hash": "4802f2853b9f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,500. The allowance rolls forward like any account: beginning balance + credit loss expense + recoveries reinstated - write-offs = ending balance. $14,000 + $21,000 + $1,500 - write-offs = $18,000, so write-offs are $18,500.\n\n**$17,000.** This leaves out the recovery: $14,000 + $21,000 - $18,000. Reinstating a written-off account credits the allowance, so the allowance had $1,500 more to absorb write-offs.\n\n**$18,500.** This is the answer. The increases total $14,000 + $21,000 + $1,500 = $36,500, and $36,500 - $18,000 = $18,500 must have left the allowance as write-offs.\n\n**$21,000.** This assumes that write-offs equal credit loss expense, as under the direct write-off method. Under the allowance method, the expense sets the allowance's balance at year-end, and write-offs reduce the allowance during the year.\n\n**$26,500.** This reverses the beginning and ending balances: $18,000 + $21,000 + $1,500 - $14,000. The rollforward starts with the January 1 balance and ends with the December 31 balance.\n\nThe rise in gross receivables, from $300,000 to $350,000, is there to distract: the allowance rollforward does not use it.",
+      "followups": [
+        "How is the reinstatement of a written-off account recorded?",
+        "What if the allowance had a debit balance before adjustment?",
+        "How would I find write-offs from the receivables rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The allowance for credit losses is a contra-asset, and it rolls forward like any other account. Its increases and decreases each come from their own entries:\n\n| Allowance for credit losses | Year 2 |\n|---|---:|\n| Beginning balance, credit | $14,000 |\n| Add: credit loss expense | 21,000 |\n| Add: recoveries reinstated | 1,500 |\n| Less: write-offs | ? |\n| Ending balance, credit | $18,000 |\n\nEach line is an entry. Credit loss expense debits expense and credits the allowance. A write-off debits the allowance and credits receivables, with no effect on expense. A recovery is two entries: reinstate the account (debit receivables, credit the allowance), then record the collection (debit cash, credit receivables). The reinstatement is why recoveries are an increase line.\n\nSolving: $14,000 + $21,000 + $1,500 - write-offs = $18,000, so write-offs are $18,500.\n\nTwo ideas are being tested. First, under the allowance method, expense and write-offs are different numbers: expense is whatever brings the allowance to its required balance at year-end, while write-offs are the specific accounts given up during the year. Second, a recovery adds to the allowance and so increases what it could absorb.\n\nSolving for write-offs is the right way to answer when the figure is withheld. In a review, though, each line would come from its source, here the approved write-off list, and the result would be compared with the ledger. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "followups": [
+        "Why does a write-off leave net receivables unchanged?",
+        "What source supports the write-offs line in a review?",
+        "How is credit loss expense computed from an aging?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00922.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the allowance rollforward.** Beginning balance + credit loss expense + recoveries reinstated - write-offs = ending balance.\n2. **Fill in what is given.** $14,000 + $21,000 + $1,500 - write-offs = $18,000. The $1,500 recovery is an increase, because reinstating a written-off account debits receivables and credits the allowance before the cash is recorded.\n3. **Total the increases.** $14,000 + $21,000 + $1,500 = $36,500.\n4. **Solve for write-offs.** $36,500 - $18,000 = $18,500.\n5. **Set aside the extra fact.** The change in gross receivables does not enter the allowance rollforward.\n\nOn the exam, list the allowance's four movements before plugging numbers. Recoveries are the line most often left out, and they increase the allowance.",
+      "followups": [
+        "What if there had been no recoveries during Year 2?",
+        "How would Polar find the required year-end allowance?",
+        "What if expense were the missing figure instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00922.mcq-explain-choices": 1,
+    "MCQ-FAR-00922.mcq-concept": 1,
+    "MCQ-FAR-00922.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00223",
+  "hash": "c7592911e911",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Items that change the goods available go in before the ratio, in the columns they affect. Items that reduce the goods on hand after that come out of retail afterward, like sales.\n\n**$30,000.** This is the answer. Freight-in goes in cost only, and the purchase returns and the abnormal theft come out of both columns before the ratio. Cost: $30,000 + $165,000 - $5,000 + $4,000 - $14,000 = $180,000. Retail before markdowns: $50,000 + $270,000 - $8,000 + $8,000 - $20,000 = $300,000. The ratio is 60%. Ending inventory at retail is $300,000 - $6,000 - $244,000 = $50,000, and at cost it is $50,000 × 60% = $30,000.\n\n**$30,313.** This treats the theft like normal shrinkage, leaving its $14,000 cost in the cost column and subtracting its $20,000 retail only after the ratio: $194,000 ÷ $320,000 = 60.625%, times $50,000. An abnormal shortage comes out of both columns before the ratio, so it does not distort the normal cost-to-retail relationship.\n\n**$33,896.** This subtracts the purchase returns from cost but not from retail: $180,000 ÷ $308,000, times ending retail of $58,000. Goods sent back to suppliers leave both columns.\n\n**$42,438.** This ignores the theft entirely: $194,000 ÷ $320,000, times ending retail of $70,000. The stolen goods are no longer on hand, and as an abnormal shortage they come out of both columns before the ratio.\n\nThe $14,000 cost of the stolen goods is reported separately as a loss.",
+      "followups": [
+        "How would normal shrinkage of $2,000 change the answer?",
+        "Where are purchase discounts placed in the retail method?",
+        "What would the average cost version give here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where extra items go in the retail inventory method. The cost-to-retail ratio should show the normal relationship between what the goods available cost and what they are priced to sell for. So items that change the goods available go in before the ratio, in whichever columns they affect, and items that reduce the goods on hand once they are available come out of the retail column afterward, like sales.\n\n| Item | Cost column | Retail column | In the ratio? |\n|---|---|---|---|\n| Freight-in | Add | Nothing | Yes |\n| Purchase returns | Subtract | Subtract | Yes |\n| Abnormal shortage (theft, casualty) | Subtract | Subtract | Yes |\n| Net markups | Nothing | Add | Yes |\n| Net markdowns (conventional method) | Nothing | Subtract | No |\n| Normal shrinkage | Nothing | Subtract, like sales | No |\n\nAn abnormal shortage, such as goods stolen in a break-in, comes out of both columns because it is a one-time event, not part of the normal pricing pattern, and its cost is reported as a separate loss. Normal shrinkage, by contrast, is expected and comes out of retail only, after the ratio.\n\nFor Grizzly, goods available before markdowns are $180,000 at cost and $300,000 at retail, a 60% ratio. Ending inventory at retail is $300,000 - $6,000 - $244,000 = $50,000, and at cost it is $30,000. See [Returns, Discounts, and Shrinkage](/far/assets/inventory#returns-discounts-and-shrinkage).",
+      "followups": [
+        "Why are sales discounts ignored in the retail method?",
+        "How are employee discounts handled?",
+        "Why does the conventional method leave out markdowns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the cost column.** $30,000 + $165,000 - $5,000 returns + $4,000 freight-in - $14,000 theft = $180,000.\n2. **Build the retail column, before markdowns.** $50,000 + $270,000 - $8,000 returns + $8,000 markups - $20,000 theft = $300,000.\n3. **Compute the conventional ratio.** $180,000 ÷ $300,000 = 60%.\n4. **Find ending inventory at retail.** $300,000 - $6,000 markdowns - $244,000 sales = $50,000.\n5. **Convert to cost.** $50,000 × 60% = $30,000.\n6. **Report the theft.** The $14,000 cost of the stolen goods is a separate loss.\n\nOn the exam, \"abnormal\" means both columns, before the ratio; \"normal\" shrinkage means the retail column only, after the ratio.",
+      "followups": [
+        "What if the theft had been normal shrinkage instead?",
+        "What is Grizzly's cost of goods sold for Year 2?",
+        "How do sales returns enter the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00223.mcq-explain-choices": 1,
+    "MCQ-FAR-00223.mcq-concept": 1,
+    "MCQ-FAR-00223.mcq-steps": 1
+  }
+}

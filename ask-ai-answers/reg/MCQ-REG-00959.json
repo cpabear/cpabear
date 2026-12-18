@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00959",
+  "hash": "421b687d56f4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. A contract made without a license that only raises revenue is enforceable, so Cub recovers the full contract price, though it owes the city its fee and penalty.\n\n**$0.** This is the result for a regulatory license, one that protects the public by requiring proof of skill or character, such as an exam, experience, or a bond. A contract made without a regulatory license is unenforceable. This license has no such requirements: anyone who pays $200 gets it.\n\n**$11,000.** This limits Cub to the reasonable value of its work, as a court would in quasi-contract. But a quasi-contract recovery is needed only when the contract cannot be enforced. Because a missing revenue license does not affect the contract, Cub recovers the price it bargained for.\n\n**$11,700.** This subtracts the fee and the penalty from the price: $12,000 - $200 - $100 = $11,700. Cub owes those amounts to the city, not to Polar, and they do not reduce what Polar owes under the contract.\n\n**$12,000.** This is the answer. The license only raises revenue, so the contract is enforceable, and Polar owes the $12,000 price. Separately, Cub owes the city $300.\n\n| License | What it requires | Contract made without it |\n|---|---|---|\n| Regulatory | Proof of skill or character (exam, experience, bond) | Unenforceable; no recovery |\n| Revenue-raising | Only a fee | Enforceable; fee and penalty owed |",
+      "followups": [
+        "Can an unlicensed CPA collect fees from a client?",
+        "Would a bond requirement make this license regulatory?",
+        "When are covenants not to compete enforceable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a party who lacks a required license tries to enforce a contract.\n\nThe idea: some licenses exist to protect the public from unqualified people, and others exist only to collect money. The law refuses to help an unlicensed person only when the license was meant to protect the public.\n\nThe rule: if a license is **regulatory**, requiring proof of skill or character such as an exam, experience, or a bond, a contract made without it is unenforceable, and the unlicensed person cannot recover for the work, even work done well. If the license only **raises revenue**, so that anyone who pays the fee can get it, the contract is enforceable, although the person may owe the fee and a penalty.\n\nApplied here: the city's landscaping license requires no exam, experience, or bond. Anyone who pays $200 receives it, so its only purpose is revenue. Cub's lapse does not affect its contract with Polar, and Cub recovers the $12,000 contract price. The $11,000 reasonable value would matter only if the contract could not be enforced, and the $300 Cub owes the city is a matter between Cub and the city.\n\nSee [Licensing Statutes and Noncompete Agreements](/reg/business-law/contracts#licensing-statutes-and-noncompete-agreements) for an example of a regulatory license and the rules on covenants not to compete.",
+      "followups": [
+        "What if the license required passing a landscaping exam?",
+        "Is a contract with an illegal purpose void or voidable?",
+        "Can an unlicensed contractor recover in quasi-contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00959.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the issue.** Cub did the work without a required license, so the question is whether its contract with Polar is enforceable.\n2. **Classify the license.** Look at what it requires. There is no exam, no experience requirement, and no bond; anyone who pays $200 gets it. It only raises revenue.\n3. **Apply the rule.** A contract made without a revenue-raising license is enforceable. (Without a regulatory license, Cub would recover $0.)\n4. **Measure the recovery.** An enforceable contract gives Cub the contract price, $12,000. The $11,000 reasonable value is not used, because Cub does not need a quasi-contract recovery.\n5. **Set aside the city's claims.** Cub owes the city $200 + $100 = $300, but that is a separate debt. It does not reduce the $12,000 Polar owes.\n\nCub recovers $12,000. On the exam, classify the license by what it requires before you look at any amount.",
+      "followups": [
+        "What makes a license regulatory rather than revenue-raising?",
+        "Does doing the work well help an unlicensed contractor?",
+        "What if Cub had never held a license at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00959.mcq-explain-choices": 1,
+    "MCQ-REG-00959.mcq-concept": 1,
+    "MCQ-REG-00959.mcq-steps": 1
+  }
+}

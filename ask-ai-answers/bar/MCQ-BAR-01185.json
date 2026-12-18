@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01185",
+  "hash": "0a8a30a3043c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,800,000. An income tax is a derived tax revenue, recognized on the accrual basis in the period the income is earned, net of expected refunds: $6,000,000 + $500,000 + $700,000 - $400,000 = $6,800,000.\n\n**$6,100,000.** This applies the 60-day availability test, leaving out the $700,000 paid with returns in April: $6,800,000 - $700,000. That is the general fund's amount. The government-wide statements use the accrual basis, so the April balances, which are tax on Year 2 income, are Year 2 revenue too.\n\n**$6,300,000.** This leaves out the $500,000 withheld from December, Year 2, wages: $6,800,000 - $500,000. Those wages were earned in Year 2, so the tax on them is Year 2 revenue, whenever employers remit it.\n\n**$6,450,000.** This is the cash received during Year 2: $6,000,000 + $450,000. The $450,000 was withheld from December, Year 1, wages, so it was Year 1 revenue, and the total also ignores the January and April amounts and the refunds. Revenue follows the period in which the income was earned, not the period of collection.\n\n**$6,800,000.** This is the answer: tax on income earned in Year 2, $6,000,000 + $500,000 + $700,000 = $7,200,000, less the $400,000 of expected refunds of overwithholding, which is not revenue.",
+      "followups": [
+        "How would the general fund report the April payments?",
+        "What if a taxpayer paid estimated Year 3 tax in December?",
+        "Why is overwithholding not revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the derived tax revenue rule applies to an income tax.\n\nAn income tax falls on exchanges between other parties, an employer paying wages or a business earning profits, so it is a **derived tax revenue**. The underlying exchange is the earning of the income. On the accrual basis, the government recognizes revenue in the period taxpayers earn the income, net of the refunds it expects to pay on that income. When the cash arrives does not matter. Withholding that exceeds the tax due is not revenue, because the government expects to refund it.\n\n| Item | Income earned in | Year 2 government-wide |\n|---|---|--:|\n| Withheld from Year 2 wages, remitted in Year 2 | Year 2 | $6,000,000 |\n| Withheld from December, Year 2, wages, remitted January, Year 3 | Year 2 | 500,000 |\n| Balances paid with returns in April, Year 3 | Year 2 | 700,000 |\n| Expected refunds of Year 2 overwithholding | Year 2 | (400,000) |\n| Withheld from December, Year 1, wages, remitted January, Year 2 | Year 1 | 0 |\n| Income tax revenue | | $6,800,000 |\n\nThe general fund adds the availability test. With a 60-day period, the April payments are a deferred inflow of resources at year-end, so fund revenue would be $6,800,000 - $700,000 = $6,100,000. See [Income Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#income-taxes).",
+      "followups": [
+        "Was the $450,000 a receivable at the end of Year 1?",
+        "What if the expected refunds were $600,000?",
+        "Does the general fund also net the expected refunds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Income tax is derived tax revenue: revenue when the income is earned, net of expected refunds. Government-wide, no availability test applies.\n2. **Add the tax on Year 2 income.** Withheld and remitted in Year 2, $6,000,000 + December withholding remitted in January, $500,000 + balances paid in April, $700,000 = $7,200,000.\n3. **Subtract expected refunds.** $7,200,000 - $400,000 = $6,800,000.\n4. **Exclude Year 1 tax.** The $450,000 remitted in January, Year 2, was withheld from Year 1 wages, so it was Year 1 revenue.\n\nThe answer is $6,800,000.\n\nOn the exam, label each amount with the year the income was earned, then drop every amount from another year before you add.",
+      "followups": [
+        "What would the general fund report as income tax revenue?",
+        "What if the April balances were paid in February?",
+        "Does the availability period change the government-wide amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01185.mcq-explain-choices": 1,
+    "MCQ-BAR-01185.mcq-concept": 1,
+    "MCQ-BAR-01185.mcq-steps": 1
+  }
+}

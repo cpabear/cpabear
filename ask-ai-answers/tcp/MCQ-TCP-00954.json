@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00954",
+  "hash": "aacdae858b9b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $150,000. A corporation leaves one group and joins another at the end of the day its ownership changes, so each group's return includes its income for the part of the year it was a member.\n\n**$0; $150,000.** This sends Sloth Security's January to March income to a separate return of its own. That is what happens when a corporation was in no group before it joins one. Sloth Security was a member of the Panda group through March 31, so that income belongs on the Panda group's consolidated return.\n\n**$0; $210,000.** This gives the whole year to the group that owns Sloth Security at year-end. Membership is not decided once for the year. The year splits at the end of the day the stock changes hands.\n\n**$60,000; $150,000.** This is the answer. Sloth Security's time in the Panda group ends at the end of the day on March 31, so the Panda group includes the $60,000 earned through that day. From April 1, Sloth Security is a member of the Grizzly group, which includes the $150,000 earned from April 1 through December 31.\n\n**$210,000; $0.** This gives the whole year to the group that owned Sloth Security on January 1. Its income from April 1 on belongs on the Grizzly group's return.\n\nNo ratable election was made, so each part of the year uses Sloth Security's actual results. The $900,000 price Grizzly paid does not affect how Sloth Security's income is split.",
+      "followups": [
+        "What if the parties had made the ratable election?",
+        "Does Sloth Security take part of the Panda group's CNOL?",
+        "How long until Sloth Security could rejoin the Panda group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the end-of-day rule for a corporation that moves from one consolidated group to another.\n\nThe idea: a corporation's membership in a group starts and stops on a specific day, and its year is cut in two at that point. Income earned while it belonged to a group goes on that group's return; income earned afterward goes wherever it belongs next.\n\nThe rule: a corporation becomes or stops being a member at the end of the day its ownership changes, and its tax year ends then. Its income for the part of the year before it joins goes on its own separate return, or on another group's consolidated return if it was a member of one. Its income from the next day goes on the new group's return. Unless the parties elect to allocate items ratably, each part of the year uses the member's actual results.\n\nApplied here: Sloth Security leaves the Panda group and joins the Grizzly group at the end of the day on March 31, 2026. The Panda group's return includes its actual income through that day, $60,000, and the Grizzly group's return includes its actual income from April 1 through December 31, $150,000. Both groups use the calendar year, so Sloth Security does not change its tax year, and none of its 2026 income goes on a separate return.\n\nSee [Members Joining and Leaving](/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving).",
+      "followups": [
+        "What happens to deferred intercompany gains when a member leaves?",
+        "What if Sloth Security had a June 30 tax year?",
+        "Which group's common parent acts as agent for each part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00954.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the day membership changes.** Panda Industries sold the stock to Grizzly on March 31, 2026, so Sloth Security leaves the Panda group and joins the Grizzly group at the end of that day.\n2. **Check for a ratable election.** None was made, so each part of the year uses Sloth Security's actual results.\n3. **Assign January 1 through March 31.** Sloth Security was a Panda group member through March 31, so its $60,000 goes on the Panda group's return.\n4. **Assign April 1 through December 31.** From April 1 it is a Grizzly group member, so its $150,000 goes on the Grizzly group's return.\n5. **Check the total.** $60,000 + $150,000 = $210,000, Sloth Security's whole year, with nothing left for a separate return.\n\nThe answer is $60,000; $150,000. On the exam, mark the end-of-day date first, then ask which return covers each piece of the year.",
+      "followups": [
+        "What would change with a ratable election here?",
+        "What if Sloth Security had not been in any group before?",
+        "Does Grizzly's purchase price matter for this question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00954.mcq-explain-choices": 1,
+    "MCQ-TCP-00954.mcq-concept": 1,
+    "MCQ-TCP-00954.mcq-steps": 1
+  }
+}

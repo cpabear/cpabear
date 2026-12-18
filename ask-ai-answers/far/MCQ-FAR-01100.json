@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01100",
+  "hash": "727d2c4835e2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,140. Only book-side items, the ones the bank knew about and Grizzly did not, plus Grizzly's own errors, go into the adjusting entry.\n\n**$1,190.** This also adjusts the books for the $8,300 of deposits in transit and the $11,250 of outstanding checks ($4,140 + $8,300 - $11,250). Grizzly has already recorded those. They are bank-side items that adjust the balance per bank and clear on their own when the bank catches up.\n\n**$4,140.** This is the answer: the $5,250 the bank collected (the $5,000 note plus $250 of interest), less the $30 collection fee, the $900 NSF check, and the $180 by which Grizzly overstated a deposit.\n\n**$4,500.** This corrects the deposit error in the wrong direction. Grizzly recorded a $1,680 check as $1,860, so its books show $180 more cash than it received, and the correction subtracts $180. Adding it instead gives $5,250 - $30 - $900 + $180 = $4,500.\n\n**$5,040.** This leaves out the NSF check ($5,250 - $30 - $180). The bank charged the $900 back to Grizzly's account, so Grizzly must reduce cash and put the amount back in the customer's receivable.\n\nThe entry:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 4,140\nDr. Accounts receivable[a] 1,080\nDr. Bank service charge expense[x] 30\n    Cr. Notes receivable[a] 5,000\n    Cr. Interest income[r] 250\n```\n\nThe $1,080 debit to accounts receivable covers the $900 NSF check and the $180 the customer still owes after the misrecorded deposit.",
+      "followups": [
+        "Why don't deposits in transit need a journal entry?",
+        "How would a bank error be handled in the reconciliation?",
+        "What if Grizzly had already accrued the note's interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which reconciling items in a bank reconciliation need journal entries.\n\nThe idea: the bank and the company each know about items the other has not recorded yet. The reconciliation sorts every item by who does not know about it. The company can adjust only its own books, so only the items its books are missing, or got wrong, need an entry.\n\nThe rule:\n\n- Bank-side items adjust the balance per bank and need no entry: deposits in transit (add), outstanding checks (subtract), and bank errors.\n- Book-side items adjust the balance per books and need an entry: collections by the bank and interest earned (add), service charges and NSF checks (subtract), and errors in the company's books.\n\nApplied to Grizzly: the note collection ($5,000 plus $250 of interest) is an addition, and the $30 collection fee and the $900 NSF check are deductions. The deposit recorded as $1,860 instead of $1,680 overstated cash by $180, another deduction. The deposits in transit and outstanding checks stay on the bank side. The net adjustment is $5,250 - $30 - $900 - $180 = $4,140, and Grizzly debits accounts receivable for the $900 NSF check and the $180 the customer still owes.\n\nSee [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
+      "followups": [
+        "Why does an NSF check go back to accounts receivable?",
+        "How do you find deposits in transit from monthly totals?",
+        "What if the two adjusted balances do not agree?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the bank-side items.** Deposits in transit ($8,300) and outstanding checks ($11,250) are already in Grizzly's books. No entry.\n2. **Add what the bank collected.** The note and its interest: +$5,250.\n3. **Subtract what the bank charged.** The collection fee and the NSF check: $5,250 - $30 - $900 = $4,320.\n4. **Correct Grizzly's own error.** The deposit was recorded as $1,860 but was $1,680, so cash is overstated by $180: $4,320 - $180 = $4,140.\n5. **Answer.** The adjusting entry increases cash by $4,140.\n\nExam habit: before adding anything, label each item \"bank side\" or \"book side\"; only the book side reaches the general ledger.",
+      "followups": [
+        "Which account absorbs the $180 deposit error?",
+        "How is the collection fee recorded?",
+        "What if the bank had made the $180 error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01100.mcq-explain-choices": 1,
+    "MCQ-FAR-01100.mcq-concept": 1,
+    "MCQ-FAR-01100.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00355",
+  "hash": "a34722849a8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no effect; decrease. The draw adds $2,000,000 to both current assets and current liabilities, which leaves working capital unchanged but pulls a current ratio above 1.0 down toward 1.0.\n\n**Increase; increase.** This treats the draw as long-term debt, which would add cash to current assets without adding to current liabilities. Grizzly's draw is classified as a current liability.\n\n**No effect; increase.** Working capital is right, but equal additions to both sides raise a ratio only when it is below 1.0. Grizzly's current ratio is $6,000,000 ÷ $4,000,000 = 1.50, so it falls.\n\n**No effect; no effect.** Working capital does not change, but a ratio does when equal amounts are added to its numerator and denominator, unless it is exactly 1.0.\n\n**No effect; decrease.** This is the answer. Current assets rise to $6,000,000 + $2,000,000 = $8,000,000 and current liabilities to $4,000,000 + $2,000,000 = $6,000,000. Working capital stays at $8,000,000 - $6,000,000 = $2,000,000, and the current ratio falls from 1.50 to $8,000,000 ÷ $6,000,000 = 1.33.\n\nThe $10,000,000 of equity is there to distract. It bears on debt-to-equity, which the draw raises, not on either liquidity measure. And the weaker ratio does not mean weaker liquidity: a cash reserve drawn from a credit facility is one of the main defenses against liquidity risk.",
+      "followups": [
+        "What if the draw were classified as long-term debt?",
+        "When would equal additions raise the current ratio?",
+        "How does the draw affect debt-to-equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a transaction that adds the same amount to current assets and current liabilities affects two liquidity measures differently.\n\n**Working capital** is a difference: current assets - current liabilities. Adding $2,000,000 to both sides leaves it at $2,000,000.\n\n**The current ratio** is a quotient: current assets ÷ current liabilities. Adding the same amount to both sides pulls any ratio toward 1.0. A ratio above 1.0 falls, a ratio below 1.0 rises, and a ratio of exactly 1.0 stays put.\n\n| | Before | Draw | After |\n|---|---:|---:|---:|\n| Current assets | $6,000,000 | +2,000,000 | $8,000,000 |\n| Current liabilities | 4,000,000 | +2,000,000 | 6,000,000 |\n| Working capital | 2,000,000 | | 2,000,000 |\n| Current ratio | 1.50 | | 1.33 |\n\nGrizzly's ratio starts at 1.50, so it falls to 1.33.\n\nThe interpretation step matters. The ratio looks weaker, yet Grizzly is better protected. Liquidity risk is the risk of being unable to meet obligations as they come due, and a cash reserve and a revolving credit facility are among the main defenses against it. The draw also adds interest cost and raises debt-to-equity. See [Liquidity Risk](/bar/business-analysis-prospective/risk-management#liquidity-risk).",
+      "followups": [
+        "What are the other defenses against liquidity risk?",
+        "Why does a cash reserve lower liquidity risk?",
+        "How would repaying the draw change the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00355.mcq-explain-choices": 1,
+    "MCQ-BAR-00355.mcq-concept": 1,
+    "MCQ-BAR-00355.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01616",
+  "hash": "12757d0d4047",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $99,500. A CPI clause makes the rent a lease payment measured at the index level at commencement and recognized straight-line, and any later change in the index is income in the period it occurs.\n\n**$94,500.** This is the Year 2 rent as billed. In an operating lease, the lessor does not recognize rent as it is billed when the payments change over the term. The rent at the commencement CPI level, $380,000 in total, is spread evenly at $95,000 a year. Recognizing the billed amount mixes the rising schedule with the CPI increase.\n\n**$95,000.** This is the straight-line amount, but it stops there. The CPI was 5% above its commencement level at the end of Year 2, so Panda owed $4,500 more than the commencement-level rent of $90,000. That increase is a variable payment, recognized as income in Year 2, when the change occurs.\n\n**$99,500.** This is the answer: $95,000 of straight-line income plus the $4,500 the CPI added to the Year 2 rent.\n\n**$99,750.** This applies the 5% to the straight-line amount: $95,000 × 1.05. The variable income is the extra rent actually owed for the year, 5% of the $90,000 Year 2 rent, not 5% of an averaged figure.\n\nTwo facts do not matter. Polar's 2% inflation forecast is never built into the straight-line amount, because index-based payments are measured at the index level at commencement. And the $30,000 of depreciation is a separate expense, not a reduction of lease income.",
+      "followups": [
+        "How would Polar record the Year 2 lease income?",
+        "What if the rent were 2% of Panda's sales instead?",
+        "Would a CPI clause change a sales-type lease's net investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a lessor treats variable lease payments that depend on an index, such as the consumer price index (CPI).\n\n**The idea.** A lessor splits variable payments the same way a lessee does. Rent tied to an index or rate is a lease payment: the lessee owes it however it uses the asset, and only its amount floats with the index. Rent tied to the lessee's sales or usage is not a lease payment.\n\n**The rule.** Index-based payments are measured at the index level at commencement, with no forecast of later changes. In an operating lease, those lease payments are recognized straight-line over the lease term. When the index later moves, the extra (or reduced) rent is recognized as income in the period the change occurs.\n\n**Applied to Polar.** At the commencement CPI level, the four years of rent total $80,000 + $90,000 + $100,000 + $110,000 = $380,000, or $95,000 a year straight-line. By the end of Year 2, the CPI is 5% higher, so the Year 2 rent rose by 5% × $90,000 = $4,500, which is Year 2 income. Lease income for Year 2 is $95,000 + $4,500 = $99,500. Polar's expectation of 2% inflation stays out of the calculation.\n\nThe chapter's section on [Variable Lease Payments for a Lessor](/bar/technical-accounting-combinations-and-reporting/leases#variable-lease-payments-for-a-lessor) contrasts this with rent based on a share of the lessee's sales.",
+      "followups": [
+        "How does sales-based rent differ from CPI-based rent?",
+        "What happens if the CPI falls below its commencement level?",
+        "Does the lessee also measure CPI rent at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01616.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the lease payments at the commencement CPI level.** The rent schedule totals $80,000 + $90,000 + $100,000 + $110,000 = $380,000.\n2. **Straight-line it.** $380,000 ÷ 4 = $95,000 of lease income each year.\n3. **Find the CPI change for Year 2.** The CPI is 5% above commencement, so the Year 2 rent is $90,000 × 1.05 = $94,500, which is $94,500 - $90,000 = $4,500 above the commencement level.\n4. **Add the variable income for the period.** $95,000 + $4,500 = $99,500.\n5. **Set aside the rest.** The 2% inflation forecast is not built into the straight-line amount, and the $30,000 of depreciation is a separate expense.\n\nYear 2 lease income is $99,500. On the exam, separate the rent schedule at commencement from what the index adds later, and recognize the second only in its own year.",
+      "followups": [
+        "What deferred rent receivable does Polar report after Year 1?",
+        "What if the CPI were only 3% above commencement?",
+        "How is the receivable affected by the CPI increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01616.mcq-explain-choices": 1,
+    "MCQ-BAR-01616.mcq-concept": 1,
+    "MCQ-BAR-01616.mcq-steps": 1
+  }
+}

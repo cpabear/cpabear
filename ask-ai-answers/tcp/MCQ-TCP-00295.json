@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00295",
+  "hash": "be0ba2ed8812",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000 of long-term capital gain. When the land leaves the group in 2027, Cub Supply's deferred $100,000 gain and Kodiak Realty's own $20,000 loss both come in, and the character is set as if the two members were divisions of one corporation.\n\n**$20,000 of long-term capital loss.** This is only Kodiak Realty's own result: $230,000 - $250,000 = $20,000 loss. It forgets that Cub Supply's $100,000 gain was deferred, not erased. The matching rule takes that gain into account in the same year Kodiak Realty sells the land outside the group.\n\n**$80,000 of long-term capital gain.** This is the answer. Cub Supply takes its $100,000 gain ($250,000 - $150,000) into account, and Kodiak Realty reports its $20,000 loss: $100,000 - $20,000 = $80,000. That equals what a single corporation would have had, $230,000 - $150,000. Because the holding periods of S and B are added together, the land has been held since 2019, so both pieces are long-term.\n\n**$80,000 of short-term capital gain.** The amount is right, but the character uses Kodiak Realty's own holding period, from November 1, 2026, to March 1, 2027, about four months. On a single-corporation basis the holding periods are aggregated, and the land has been held for years.\n\n**$100,000 of long-term capital gain.** This takes Cub Supply's deferred gain into account but leaves out Kodiak Realty's $20,000 loss on its sale to the outsider. Both members' items count in 2027.\n\nThe statement that neither member is a dealer matters only for character: it confirms that the gain is capital rather than ordinary.",
+      "followups": [
+        "What if Cub Supply were a dealer in land?",
+        "Would anything be reported in 2026?",
+        "What if Kodiak Realty sold the land for $140,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule, the core of the intercompany transaction rules. The regulations call the selling member S and the buying member B, and treat them as divisions of a single corporation. Moving land from one division to another changes nothing for tax, so S's gain waits until the group does something that would have produced income for one corporation, here a sale to an outsider.\n\nThe precise rule: each year, S takes into account enough of its intercompany item to make up the difference between B's corresponding item and the recomputed corresponding item, the amount B would have reported if it had S's basis. Character is also set on a single-corporation basis, and the holding periods of S and B are added together.\n\n| | Amount |\n|---|---:|\n| Kodiak Realty's corresponding item: $230,000 - $250,000 | ($20,000) |\n| Recomputed corresponding item: $230,000 - $150,000 | $80,000 |\n| Difference, which Cub Supply takes into account | $100,000 |\n| Group's net gain in 2027 | $80,000 |\n\nCub Supply's whole $100,000 gain comes in because the land has left the group, and Kodiak Realty's $20,000 loss offsets part of it. As one corporation, the group bought the land in 2019 for $150,000 and sold it in 2027 for $230,000, a long-term capital gain of $80,000. See [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule).",
+      "followups": [
+        "What is the recomputed corresponding item, in plain terms?",
+        "How does the matching rule work for depreciable property?",
+        "Is an intercompany loss deferred the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find S's intercompany item.** Cub Supply's gain on the 2026 sale to Kodiak Realty: $250,000 - $150,000 = $100,000. The land stays in the group, so nothing is reported in 2026.\n2. **Find B's corresponding item.** Kodiak Realty's 2027 sale to the outsider: $230,000 - $250,000 = $20,000 loss.\n3. **Find the recomputed corresponding item.** If Kodiak Realty had Cub Supply's $150,000 basis: $230,000 - $150,000 = $80,000 gain.\n4. **Take S's item into account.** Cub Supply takes in the difference: $80,000 - (-$20,000) = $100,000, its whole gain.\n5. **Net the two members' items.** $100,000 - $20,000 = $80,000.\n6. **Set the character.** Add the holding periods together: the group has held the land since 2019. Neither member is a dealer, so the gain is long-term capital gain.\n\nAnswer: $80,000 of long-term capital gain.\n\nA quick check works on most land questions: the group's total equals the outside price less S's original basis, $230,000 - $150,000 = $80,000.",
+      "followups": [
+        "What if Kodiak Realty sold the land in 2026 instead?",
+        "How would a dealer member change the character?",
+        "What happens if Cub Supply leaves the group first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00295.mcq-explain-choices": 1,
+    "MCQ-TCP-00295.mcq-concept": 1,
+    "MCQ-TCP-00295.mcq-steps": 1
+  }
+}

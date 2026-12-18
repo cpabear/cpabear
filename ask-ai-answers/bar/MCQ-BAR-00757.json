@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00757",
+  "hash": "8d003b43d400",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00757.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda has exclusive use of a specified truck and decides its routes. A contract contains a lease if it conveys the right to control the use of an identified asset for a period of time, and only this situation meets every condition.\n\n**Panda has exclusive use of a specified truck and decides its routes.** This is the answer. The truck is an identified asset. With exclusive use, Panda obtains substantially all of its economic benefits, and by deciding the routes, Panda directs how and when it is used. Panda controls the truck's use, so the contract contains a lease.\n\n**Grizzly may swap in any truck from its fleet at any time and benefits from doing so.** A supplier's substitution right that it can exercise whenever it wants, and would benefit from exercising, is a substantive right. It means there is no identified asset, and without one there is no lease, however much Panda uses the trucks.\n\n**Grizzly's drivers choose the routes and schedules to deliver Panda's goods.** Here Grizzly, not Panda, directs how and when the trucks are used. Panda is buying a delivery service, not the right to control the use of a truck.\n\n**Panda's goods ride in a specified truck alongside other customers' goods.** The truck is specified, but Panda gets only part of its capacity. It does not obtain substantially all of the truck's economic benefits, so it does not control the truck's use.",
+      "followups": [
+        "What if Grizzly could swap trucks but gained nothing by it?",
+        "What would Panda record if the contract is a lease?",
+        "Does a three-year term matter to whether there is a lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00757.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first step in reading any agreement: does it contain a lease at all?\n\nThe idea: a lease gives the customer control over the use of a particular asset for a while. Many contracts involve assets, such as a delivery service that uses trucks, without giving the customer that control. Those are service contracts, not leases.\n\nThe rule: a contract contains a lease if it conveys the right to control the use of an **identified asset** for a period of time. That requires:\n\n1. **An identified asset.** If the supplier can substitute another asset whenever it wants and would benefit from doing so, there is no identified asset.\n2. **The right to obtain substantially all of its economic benefits.**\n3. **The right to direct its use.**\n\n| Situation | Identified asset? | Substantially all benefits? | Panda directs use? | Lease? |\n|---|---|---|---|---|\n| Exclusive specified truck, Panda picks routes | Yes | Yes | Yes | Yes |\n| Grizzly swaps any truck, and benefits | No | | | No |\n| Grizzly's drivers choose routes | | | No | No |\n| Shared specified truck | Yes | No | | No |\n\nOnly the first situation passes all three tests. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "followups": [
+        "What happens after I decide there is a lease?",
+        "How are maintenance services in a lease handled?",
+        "Does a serial number make an asset identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00757.mcq-explain-choices": 1,
+    "MCQ-BAR-00757.mcq-concept": 1,
+    "MCQ-BAR-00757.mcq-remember": 1
+  }
+}

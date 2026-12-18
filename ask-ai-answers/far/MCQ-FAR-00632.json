@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00632",
+  "hash": "03274a840eca",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00632.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. In-process research and development (IPR&D) acquired in a business combination is recognized at its acquisition-date fair value and is not amortized while the project is still in process.\n\n**$0.** This expenses the project as research and development, the rule for an entity's own research. IPR&D acquired in a business combination is different: it is recognized at fair value as an intangible asset, even though Sloth expensed its own costs.\n\n**$150,000.** This uses what Sloth spent on the project before the acquisition. Assets acquired in a business combination are measured at their acquisition-date fair value, whatever the acquiree spent on them.\n\n**$240,000.** This amortizes the asset over the product's expected 5-year life: $300,000 - ($300,000 ÷ 5) = $240,000. IPR&D is an indefinite-lived intangible until the project is completed or abandoned, so it is not amortized in Year 1. Amortization over the product's useful life starts only once the project is completed.\n\n**$300,000.** This is the answer: the acquisition-date fair value, unchanged at December 31, Year 1, because the project is still in process.\n\nThe $120,000 Sloth spent during Year 1 does not change the asset. Costs incurred after the acquisition are research and development expense in the consolidated income statement.",
+      "followups": [
+        "When does amortization of the IPR&D begin?",
+        "What happens to the asset if the project is abandoned?",
+        "Why doesn't Sloth's own spending set the asset's amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00632.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how in-process research and development (IPR&D) acquired in a business combination is treated, which differs sharply from an entity's own research.\n\n**Own research versus acquired IPR&D.** A company that does its own research expenses the costs as incurred. In a business combination, though, the acquirer has bought the project, and the acquisition method recognizes the assets acquired at fair value. So acquired IPR&D is recognized as an intangible asset at its acquisition-date fair value, whatever the acquiree spent or expensed.\n\n**Indefinite-lived while in process.** Until the project is completed or abandoned, the asset is an indefinite-lived intangible: not amortized, and tested for impairment instead. When the project is completed, the acquirer begins amortizing it over the product's useful life.\n\n**Later spending.** Costs the group incurs on the project after the acquisition are its own research, so they are research and development expense.\n\n| Item | Amount | Treatment |\n|---|---:|---|\n| Acquisition-date fair value | $300,000 | Intangible asset, not amortized while in process |\n| Sloth's spending before the acquisition | 150,000 | Already expensed by Sloth; not used |\n| Spending during Year 1 | 120,000 | Research and development expense |\n\nAt December 31, Year 1, the project is still in process, so Panda reports $300,000 of IPR&D. See [Identifiable Intangible Assets](/far/special-topics-and-transactions/business-combinations#identifiable-intangible-assets).",
+      "followups": [
+        "How will Panda amortize the IPR&D once the project is completed?",
+        "Where does IPR&D appear in the consolidated balance sheet?",
+        "Does the $120,000 of Year 1 spending affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00632.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize the IPR&D at acquisition.** Acquired IPR&D is an intangible asset at its acquisition-date fair value: $300,000. Sloth's $150,000 of earlier spending is irrelevant.\n2. **Decide whether to amortize.** The project is still in process at December 31, Year 1, so the asset is indefinite-lived: no amortization. The 5-year product life matters only after completion.\n3. **Treat the Year 1 spending.** The $120,000 spent after the acquisition is research and development expense, not an addition to the asset.\n4. **Report the balance.** $300,000 less $0 of amortization = $300,000.\n\nOn the exam, \"still in process\" at year-end means no amortization. Expect a distractor that amortizes over the product's expected life.",
+      "followups": [
+        "How much research and development expense does Panda report in Year 1?",
+        "What annual amortization starts once the project is completed?",
+        "Is acquired IPR&D tested for impairment while in process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00632.mcq-explain-choices": 1,
+    "MCQ-FAR-00632.mcq-concept": 1,
+    "MCQ-FAR-00632.mcq-steps": 1
+  }
+}

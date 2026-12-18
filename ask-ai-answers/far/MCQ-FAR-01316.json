@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01316",
+  "hash": "e3859a741389",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01316.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a gain in earnings, after reassessing its measurements. When the fair value of the identifiable net assets exceeds the consideration plus any noncontrolling interest, the acquirer first reassesses its work and then recognizes whatever excess remains as a gain on the acquisition date.\n\n**Pro rata reduction of the noncurrent assets.** Spreading the excess over the acquired assets would carry them below their fair values. The acquisition method measures every identifiable asset at fair value, so the bargain cannot be pushed into the asset amounts.\n\n**Deferred credit amortized to earnings.** The acquisition method has no deferred credit for a bargain. The gain is recognized at once, on the acquisition date, not spread over later years.\n\n**Increase in additional paid-in capital.** The bargain arises in an exchange with Sloth's former owners, who are not Grizzly's shareholders. A transaction with outsiders is not a capital contribution, so nothing goes to additional paid-in capital.\n\n**Gain in earnings, after reassessing.** Because a bargain is unusual, Grizzly must first check whether it identified all the assets acquired and liabilities assumed and measured them correctly, and review its measurement procedures. A missed liability, such as an unrecorded warranty obligation, would shrink the excess. If the full $80,000 remains, Grizzly records:\n\n```journal\nJan 1, Year 1\nDr. Net identifiable assets[a] 680,000\n    Cr. Cash[a] 600,000\n    Cr. Gain on bargain purchase[g] 80,000\n```\n\nThe $520,000 carrying amount and the reason Sloth's owners sold do not change the accounting; a quick sale only explains why a bargain was possible.",
+      "followups": [
+        "What if the reassessment finds a $30,000 unrecorded liability?",
+        "How does a noncontrolling interest change the bargain computation?",
+        "Is goodwill ever recorded alongside a bargain gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01316.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bargain purchase, the rare case where an acquirer pays less than the acquired net assets are worth.\n\nThe idea: goodwill is a residual. Normally the consideration plus the noncontrolling interest exceeds the fair value of the identifiable net assets, and the excess is goodwill. When the residual comes out negative, the acquirer got a bargain. Because that is unusual, the standard first asks whether the numbers are right before anyone books a gain.\n\nThe rule has two steps:\n\n1. **Reassess.** Check that all assets acquired and liabilities assumed have been identified and measured correctly, and review the procedures used to measure their fair values.\n2. **Recognize.** If a bargain still exists, recognize the excess as a gain in earnings on the acquisition date.\n\nApplied here: Grizzly paid $600,000 for all of Sloth, with no noncontrolling interest, and its first measurements put Sloth's identifiable net assets at $680,000. That is an $80,000 bargain on paper, plausible because the owners had to sell quickly. Grizzly reassesses, and if the $80,000 survives, it is a gain on bargain purchase in Year 1 earnings, with no goodwill recorded. Reducing the assets, deferring the credit, or crediting additional paid-in capital would each misstate the assets or the gain.\n\nSee [Goodwill and Bargain Purchases](/far/special-topics-and-transactions/business-combinations#goodwill-and-bargain-purchases).",
+      "followups": [
+        "Why must the acquirer reassess before recognizing the gain?",
+        "What if Grizzly had acquired only 80% of Sloth?",
+        "How is goodwill computed when there is no bargain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01316.mcq-explain-choices": 1,
+    "MCQ-FAR-01316.mcq-concept": 1,
+    "MCQ-FAR-01316.mcq-remember": 1
+  }
+}

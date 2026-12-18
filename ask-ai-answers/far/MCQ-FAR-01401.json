@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01401",
+  "hash": "025b5714aac6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is enterprise fund. An activity that charges outside users must be reported in an enterprise fund if any one of three criteria is met, and the council's pricing policy meets one of them.\n\n**General fund.** This applies the first criterion correctly but stops there. The bonds are backed by the city's full faith and credit and taxing power, so they are not secured solely by the center's net revenues, and the debt criterion fails. No law requires cost recovery either. But the third criterion, a pricing policy that sets fees to recover costs including capital costs, is met, and one criterion is enough.\n\n**Enterprise fund.** This is the answer. Rental rates are set to recover all of the center's costs, including depreciation of the building and equipment, which are capital costs. That pricing policy requires an enterprise fund.\n\n**Internal service fund.** An internal service fund provides goods or services to the government's own departments on a cost-reimbursement basis. The center rents its halls to outside businesses and community groups, so it is not an internal activity.\n\n**Capital projects fund.** A capital projects fund reports resources for acquiring or constructing capital assets of governmental activities. The question is where to report the operation of the center, a business-type activity financed by user charges.\n\n| Criterion requiring an enterprise fund | Met here? |\n|---|---|\n| Debt secured solely by the activity's net revenues | No, the bonds are general obligations |\n| Law or regulation requires cost recovery through fees | No |\n| Pricing policy recovers costs, including capital costs | Yes |",
+      "followups": [
+        "What if fees were set to cover only operating costs?",
+        "Could the city choose an enterprise fund for a pool?",
+        "Would revenue bonds alone have required an enterprise fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an enterprise fund is required rather than merely allowed.\n\nIn plain English, a government may run a business-like activity that charges the public through an enterprise fund. It must do so when the activity is really expected to pay its own way, including the cost of its buildings and equipment, and GASB gives three signs of that.\n\nThe rule: an activity must be reported in an enterprise fund if any one of these is true:\n\n1. It is financed with debt secured solely by a pledge of the net revenues from its fees and charges.\n2. Laws or regulations require its costs, including capital costs, to be recovered through fees.\n3. Its pricing policies set fees to recover its costs, including capital costs.\n\nApplied to Bear City's convention center: the general obligation bonds are backed by the city's full faith and credit, so the debt is not secured solely by the center's revenues, and the first test fails. No law imposes cost recovery, so the second fails. The council's pricing policy sets rental rates to recover all costs, including depreciation, so the third is met. One is enough: the center must be reported in an enterprise fund.\n\nThe criteria are in [Proprietary Funds (SE)](/far/specialized-reporting/governmental-accounting#proprietary-funds-se).",
+      "followups": [
+        "How does an internal service fund differ from an enterprise fund?",
+        "What measurement focus does the convention center use?",
+        "Where does the center appear in government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01401.mcq-explain-choices": 1,
+    "MCQ-FAR-01401.mcq-concept": 1,
+    "MCQ-FAR-01401.mcq-remember": 1
+  }
+}

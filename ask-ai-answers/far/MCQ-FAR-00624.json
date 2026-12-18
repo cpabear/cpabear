@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00624",
+  "hash": "d264f21538e8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Remeasurement to fair value works in both directions: the building is written down, the equipment written up, and the notes payable written up. Goodwill is the price less the net result.\n\n**$50,000.** This writes the equipment up but leaves the building at its $600,000 carrying amount: $250,000 + $600,000 + $230,000 - $230,000 = $850,000, and $900,000 - $850,000 = $50,000. An asset worth less than its carrying amount is written down to fair value, here $540,000.\n\n**$80,000.** This leaves the notes payable at their $200,000 carrying amount: $250,000 + $540,000 + $230,000 - $200,000 = $820,000, and $900,000 - $820,000 = $80,000. Liabilities assumed are measured at fair value too. Market rates have fallen from 8% to 6%, so the fixed-rate notes are worth $230,000.\n\n**$100,000.** This measures goodwill against the carrying amount of Sloth's net assets: $250,000 + $600,000 + $150,000 - $200,000 = $800,000, and $900,000 - $800,000 = $100,000. Goodwill is the excess over fair value.\n\n**$110,000.** This is the answer. Sloth's identifiable net assets at fair value are $250,000 + $540,000 + $230,000 - $230,000 = $790,000, and goodwill is $900,000 - $790,000 = $110,000.\n\nThe interest rates are not part of the computation, since the notes' fair value is given. They explain why the notes are worth more than their carrying amount.",
+      "followups": [
+        "How does the elimination entry record the notes' $30,000 increase?",
+        "What if market rates had risen above 8% instead?",
+        "Is the building write-down a loss in Grizzly's income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests that the acquisition method measures every identifiable asset and liability at fair value, whether that is above or below its carrying amount.\n\nMost examples step assets up, but the rule is fair value, not \"write up.\" An acquired asset worth less than its carrying amount, like Sloth's building, is written down, so line B of the elimination entry credits that asset. Liabilities assumed are measured at fair value too. Fixed-rate debt is worth more than its carrying amount when market rates have fallen since it was issued, because its 8% rate now beats the 6% market rate, and less when rates have risen. The elimination entry records a premium or a discount.\n\nA write-down of an asset and a write-up of a liability both reduce the identifiable net assets. With the price unchanged, each raises goodwill by the same amount.\n\n| Item | Carrying amount | Fair value | Effect on net assets |\n|---|---:|---:|---:|\n| Current assets | $250,000 | $250,000 | $0 |\n| Building | 600,000 | 540,000 | -60,000 |\n| Equipment | 150,000 | 230,000 | +80,000 |\n| Notes payable | (200,000) | (230,000) | -30,000 |\n| Net assets | $800,000 | $790,000 | -$10,000 |\n\nGoodwill is $900,000 - $790,000 = $110,000, which is $10,000 more than a comparison with book value would give. See [When Fair Value Reduces Net Assets](/far/special-topics-and-transactions/business-combinations#when-fair-value-reduces-net-assets).",
+      "followups": [
+        "Why does writing up a liability increase goodwill?",
+        "What if the notes' rate had matched the market rate?",
+        "Where does the premium on the notes appear in the entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00624.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure each item at fair value.** Current assets $250,000, building $540,000, equipment $230,000, notes payable $230,000.\n2. **Compute the identifiable net assets.** $250,000 + $540,000 + $230,000 - $230,000 = $790,000.\n3. **Subtract from the price.** Grizzly bought 100%, so there is no noncontrolling interest: $900,000 - $790,000 = $110,000 of goodwill.\n4. **Check against book value.** Carrying amounts give $250,000 + $600,000 + $150,000 - $200,000 = $800,000. The building's -$60,000, the equipment's +$80,000, and the notes' -$30,000 net to -$10,000, so goodwill is $100,000 + $10,000 = $110,000.\n\nOn the exam, list every item at fair value, with liabilities as negatives, rather than adding up only the step-ups. That way a write-down or a liability write-up cannot slip through.",
+      "followups": [
+        "What if Grizzly had acquired only 80% of Sloth?",
+        "Why do falling interest rates raise the notes' fair value?",
+        "How does the elimination entry record the building write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00624.mcq-explain-choices": 1,
+    "MCQ-FAR-00624.mcq-concept": 1,
+    "MCQ-FAR-00624.mcq-steps": 1
+  }
+}

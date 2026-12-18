@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00119",
+  "hash": "35caffd91ebe",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a finance data mart loaded from the warehouse. A mart is a subset of the warehouse focused on one function, so it gives finance only the general ledger, budget, and cost center data it uses, and its reports run faster against the smaller store.\n\n**A finance data mart loaded from the warehouse.** This is the answer. The mart holds just the data finance needs, so its reports run faster and are simpler to write. Because it is loaded from the warehouse, its figures come from the same integrated, structured data as the rest of the company's reporting and agree with it.\n\n**A data lake that holds the finance data in raw form.** A lake keeps raw data in its native format and applies structure only when the data is read. That suits exploration and machine learning, not fast, consistent monthly reporting. Taking finance data out of a structured warehouse and holding it raw would make reporting harder, not easier.\n\n**A second warehouse loaded directly from the ERP system.** A separate warehouse would repeat the ETL work the company already does, and because it is loaded on its own path, its figures could disagree with the main warehouse's. A mart drawn from the warehouse keeps one source.\n\n**A monthly spreadsheet export of the finance data.** A manual export is slow and uncontrolled, and it puts a copy of the data outside the warehouse's controls. It is not a governed store for reporting.\n\nThe CRM data and external market feeds in the warehouse are data the finance reports never use, which is exactly what a mart leaves out.",
+      "followups": [
+        "Could Polar build marts for sales and HR too?",
+        "What grain should the finance mart's fact table have?",
+        "Why not load the finance mart straight from the ERP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how organizations match a storage type to what they need to do with the data.\n\nThe chapter names three:\n\n| Storage type | What it is | Typical use |\n|---|---|---|\n| Data warehouse | A central repository of structured, integrated data from many sources | Enterprise-wide reporting and analytics on historical data |\n| Data lake | Raw data in its native format, structured only when read | Exploration and machine learning |\n| Data mart | A subset of a warehouse focused on one function or department | Faster, simpler reporting for finance, sales, or HR |\n\nThe idea behind a mart is focus. A warehouse is built to serve the whole company, so it carries data from every system, and a department that uses only a slice of it still runs its queries against all of it. A mart loaded from the warehouse holds just that slice, so queries are faster and simpler. Because it draws on the warehouse rather than the source systems, its figures still agree with everyone else's.\n\nPolar's situation matches the chapter's own example. The warehouse integrates ERP, CRM, and external market data; the finance reports use only general ledger, budget, and cost center data and run slowly against the whole warehouse. A finance data mart loaded from the warehouse fixes the speed without creating a second, competing source, which is why it is the answer. See [Data Storage Types](/isc/data-management/#data-storage-types).",
+      "followups": [
+        "When would a data lake be the right choice instead?",
+        "What makes a spreadsheet export an uncontrolled copy?",
+        "How does a mart stay in step with the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00119.mcq-explain-choices": 1,
+    "MCQ-ISC-00119.mcq-concept": 1,
+    "MCQ-ISC-00119.mcq-remember": 1
+  }
+}

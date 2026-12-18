@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00963",
+  "hash": "630d08d3d832",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00963.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An unmodified opinion, with the omission noted in the report.\" MD&A is required supplementary information, not part of the basic financial statements, so leaving it out does not change the opinion on those statements.\n\n**A qualified opinion, because required information is missing.** A qualification needs a material misstatement in the basic statements, or an inability to obtain evidence about them. MD&A is outside the basic statements, so its absence is neither.\n\n**An unmodified opinion, with the omission noted in the report.** This is the answer. The basic statements are presented fairly, so Honeycomb & Hollow LLP issues the opinion they deserve, unmodified. In the report's section on required supplementary information, it states that management has omitted MD&A, that GASB requires it and considers it an essential part of financial reporting, and that the opinion on the basic financial statements is not affected by the missing information.\n\n**An adverse opinion, because the financial report is incomplete.** An adverse opinion says the statements are materially misstated in a pervasive way. Here the basic financial statements are presented fairly; only RSI is missing.\n\n**A disclaimer of opinion, because procedures could not be applied.** A disclaimer arises when the auditor cannot obtain enough evidence about the basic statements to form an opinion at all. Being unable to apply procedures to missing RSI is described in the report's RSI section instead.",
+      "followups": [
+        "What if MD&A were presented but departed from GASB's requirements?",
+        "What limited procedures would the auditor apply to MD&A?",
+        "Would omitting the budgetary comparison schedule be handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00963.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a problem with required supplementary information affects the auditor's report.\n\nThe idea: the auditor's opinion is about the basic financial statements and nothing else. MD&A is required by GASB, but it is RSI, outside those statements. So whether MD&A is missing, flawed, or impossible to check, the statements themselves can still be presented fairly, and the opinion on them follows the statements alone.\n\nThe rule: when MD&A is omitted, the opinion on the basic financial statements is not modified. Instead, the report's section on required supplementary information states that management has omitted MD&A, that GASB requires it and considers it an essential part of financial reporting, and that the opinion is not affected. The same section handles two related problems:\n\n| Problem with MD&A | Where the auditor reports it | Effect on the opinion |\n|---|---|---|\n| Omitted | RSI section of the report | None |\n| Presented, but departs materially from GASB's requirements | RSI section of the report | None |\n| Auditor cannot complete the limited procedures | RSI section of the report | None |\n\nGrizzly County's basic statements are otherwise presented fairly, so the opinion is unmodified, and the RSI section notes the omission. That is why the answer is an unmodified opinion, with the omission noted in the report. See [When MD&A Is Omitted](/bar/governmental-financial-statements/managements-discussion-and-analysis#when-mda-is-omitted).",
+      "followups": [
+        "Why is MD&A RSI rather than a basic statement?",
+        "What does the RSI section say when MD&A is presented properly?",
+        "Who is responsible for preparing MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00963.mcq-explain-choices": 1,
+    "MCQ-BAR-00963.mcq-concept": 1,
+    "MCQ-BAR-00963.mcq-remember": 1
+  }
+}

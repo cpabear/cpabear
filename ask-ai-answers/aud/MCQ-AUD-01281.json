@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01281",
+  "hash": "8fcb47c27e42",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is issuing a fairness opinion on Kodiak's proposed merger. SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit services for an issuer audit client, and no safeguard, preapproval, or small fee makes one of them acceptable.\n\n**Advising on the state tax effects of a new plant.** This is tax planning, which is not on the prohibited list. With audit committee preapproval after the Rule 3524 communications, and as long as it is not a confidential or aggressive tax position transaction under Rule 3522, the auditor may provide it. The mistake is treating all tax advice as prohibited.\n\n**Preparing state franchise tax returns.** This is tax compliance, also not on the list. It is permitted once the audit committee preapproves it after the written description and discussion that Rule 3524 requires.\n\n**Issuing a fairness opinion.** This is the answer. Fairness opinions sit in the same prohibited category as appraisal and valuation services and contribution-in-kind reports, and the reason for the whole category is that the auditor would audit its own valuations. The service is banned outright for an issuer audit client.\n\n**Recommending improvements to controls over financial reporting.** A nonaudit service related to internal control over financial reporting is not prohibited. Before the audit committee preapproves it, Rule 3525 requires the firm to describe it in writing, discuss its potential effects on independence with the committee, and document the discussion. The mistake is confusing it with financial information systems design and implementation, which is prohibited.\n\nThe fee fact in the question does not help. The 5% figure belongs to the de minimis exception to preapproval, and it never makes a prohibited service acceptable.",
+      "followups": [
+        "Why is internal audit outsourcing prohibited for issuers?",
+        "What does Rule 3525 require before preapproval?",
+        "Which prohibited service makes the auditor the client's advocate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the services an issuer's auditor may not provide. For a nonissuer, the AICPA Code asks whether safeguards can reduce a threat to an acceptable level. For an issuer, the SEC skips that question for the most serious threats and bans the service.\n\nSection 201 of SOX, implemented by the SEC's rules, lists nine categories:\n\n- bookkeeping or other services related to the accounting records or financial statements;\n- financial information systems design and implementation;\n- appraisal or valuation services, fairness opinions, or contribution-in-kind reports;\n- actuarial services;\n- internal audit outsourcing;\n- management functions or human resources;\n- broker-dealer, investment adviser, or investment banking services;\n- legal services and expert services unrelated to the audit; and\n- any other service the PCAOB determines by regulation is impermissible.\n\nServices not on the list, most notably tax compliance and tax planning, remain permitted if the audit committee preapproves them and they stay outside the PCAOB's specific tax prohibitions. Nonaudit services related to internal control over financial reporting are also permitted, after the communications Rule 3525 requires.\n\nApplied to Kodiak: the fairness opinion falls in the valuation category, so it impairs independence no matter what the audit committee approves or how small the fee. The state tax advice, the franchise tax returns, and the controls recommendations are not on the list.\n\nThe chapter's section on [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide) gives the reason for each category.",
+      "followups": [
+        "Can an issuer's auditor provide actuarial services with preapproval?",
+        "What does Rule 3524 require before tax services?",
+        "What tax services does the PCAOB prohibit for issuer clients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01281.mcq-explain-choices": 1,
+    "MCQ-AUD-01281.mcq-concept": 1
+  }
+}

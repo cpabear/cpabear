@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00978",
+  "hash": "eaa798d1e797",
+  "answers": [
+    {
+      "id": "MCQ-REG-00978.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500. Ben's wages, earned 8 months before filing, are outside the 180-day priority window, so they are a general unsecured claim that shares in what is left after the priority claims.\n\n**$0.** This treats wages earned before the window as worthless. Losing priority does not erase a claim; Ben's $5,000 simply moves down to rank with the trade creditors.\n\n**$2,500.** This is the answer. The priority claims, administrative expenses of $20,000, Ava's wages of $6,000, and taxes of $14,000, total $40,000 and are paid in full first. That leaves $60,000 for general unsecured claims of $115,000 + $5,000 = $120,000, or 50 cents on the dollar. Ben receives 50% × $5,000 = $2,500.\n\n**$3,125.** This divides the $100,000 among all $160,000 of claims at 62.5%, as though every unsecured claim ranked equally. Priority claims are paid in full before general unsecured claims receive anything.\n\n**$5,000.** This gives Ben's wages priority. Wages have priority only if earned within 180 days before filing, and then only up to $17,150 per person. Ben's are within the cap but outside the window.\n\n| Class | Claims | Paid |\n|---|---:|---:|\n| Administrative expenses | $20,000 | $20,000 |\n| Priority wages (Ava) | 6,000 | 6,000 |\n| Priority taxes | 14,000 | 14,000 |\n| General unsecured | 120,000 | 60,000 |",
+      "followups": [
+        "What if Ben's wages had been earned 3 months before filing?",
+        "How would a $25,000 recent wage claim be treated?",
+        "Where do domestic support obligations rank in this order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00978.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order in which a Chapter 7 trustee pays unsecured claims.\n\nThe idea: there is rarely enough to pay everyone, so the Bankruptcy Code ranks claims. Each class is paid in full before the next class receives anything, and whatever reaches the last class, general unsecured claims, is shared pro rata.\n\nThe rule: secured creditors are paid first from their collateral. Unsecured claims then follow a statutory order, simplified: domestic support obligations, administrative expenses, gap claims in an involuntary case, wages earned within 180 days before filing (up to $17,150 per person), contributions to employee benefit plans, consumer deposits, certain taxes, and then general unsecured claims. Any part of a claim that does not qualify for priority, such as wages above the cap, is a general unsecured claim.\n\nApplied here: administrative expenses, Ava's recent wages, and the priority taxes total $40,000 and are paid in full. Ben's wages were earned 8 months before filing, outside the window, so his $5,000 joins the $115,000 of trade claims. The $60,000 left pays $120,000 of general claims at 50%, so Ben receives $2,500.\n\nThe full ranking is in [Distribution of the Debtor's Property](/reg/business-law/debtor-creditor-relationships#distribution-of-the-debtors-property).",
+      "followups": [
+        "How is a secured creditor's deficiency treated?",
+        "What are gap claims in an involuntary case?",
+        "Does Panda get a discharge after liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00978.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Ben's claim.** Earned 8 months before filing, outside the 180-day window: general unsecured.\n2. **Total the priority claims.** $20,000 + $6,000 + $14,000 = $40,000.\n3. **Find what is left for general claims.** $100,000 - $40,000 = $60,000.\n4. **Total the general unsecured claims.** $115,000 + $5,000 = $120,000.\n5. **Compute the payout rate.** $60,000 / $120,000 = 50%.\n6. **Apply it to Ben.** 50% × $5,000 = $2,500.\n\nThe answer is $2,500. On the exam, test each wage claim against both the 180-day window and the per-person cap before ranking it.",
+      "followups": [
+        "What would the trade creditors receive in total?",
+        "How would a $20,000 recent wage claim be split?",
+        "What if the taxes were not entitled to priority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00978.mcq-explain-choices": 1,
+    "MCQ-REG-00978.mcq-concept": 1,
+    "MCQ-REG-00978.mcq-steps": 1
+  }
+}

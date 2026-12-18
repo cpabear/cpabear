@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00104",
+  "hash": "e7d0215ac0b8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $252,000. Under weighted average, the 18,000 units completed are costed at the blended $14.00 per unit, which already includes the cost of beginning inventory.\n\n**$252,000.** This is the answer. Units completed are 2,000 + 20,000 - 4,000 = 18,000. Equivalent units are 18,000 + 4,000 = 22,000 for materials and 18,000 + (4,000 × 25%) = 19,000 for conversion. Costs per equivalent unit are ($8,800 + $101,200) ÷ 22,000 = $5.00 and ($4,400 + $166,600) ÷ 19,000 = $9.00, so the transfer is 18,000 × $14.00 = $252,000.\n\n**$265,200.** This adds the $13,200 of beginning inventory cost ($8,800 + $4,400) to the units transferred out a second time: $252,000 + $13,200. Weighted average already puts it in the numerator of the cost per equivalent unit. Adding beginning cost separately is a FIFO step.\n\n**$280,000.** This costs the 20,000 units started instead of the 18,000 completed: 20,000 × $14.00. Of the units started, 4,000 are still in process.\n\n**$281,000.** This transfers out all the costs to account for, $13,200 + $101,200 + $166,600, and leaves nothing in ending work in process. Ending work in process holds (4,000 × $5.00) + (1,000 × $9.00) = $29,000.",
+      "followups": [
+        "What entry records the transfer out?",
+        "Why is beginning inventory cost not added separately?",
+        "What does the $14.00 blend together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full weighted average production cost report, ending with the cost transferred out.\n\nWeighted average treats beginning work in process as if it belonged to the current month. Its costs join April's costs in one pool, and its earlier work joins April's work in one count. Every unit completed then leaves at the same blended cost per equivalent unit.\n\n| Step | Materials | Conversion |\n|---|---:|---:|\n| Units completed: 2,000 + 20,000 - 4,000 | 18,000 | 18,000 |\n| Ending work in process: 4,000 × 100%; 4,000 × 25% | 4,000 | 1,000 |\n| **Equivalent units** | **22,000** | **19,000** |\n| Costs: beginning + April | $110,000 | $171,000 |\n| **Cost per equivalent unit** | **$5.00** | **$9.00** |\n\nThen the assignment:\n\n- Transferred out: 18,000 × ($5.00 + $9.00) = $252,000.\n- Ending work in process: (4,000 × $5.00) + (1,000 × $9.00) = $29,000.\n- Total: $252,000 + $29,000 = $281,000, all the costs to account for.\n\nBecause the $13,200 of beginning cost is already in the pool, it is never added again to the units transferred out. That separate step belongs to FIFO, which keeps beginning inventory's costs apart. See [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
+      "followups": [
+        "How does FIFO handle the $13,200 of beginning cost?",
+        "Why does ending work in process count fully for materials?",
+        "What if conversion were 50% complete at April 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count units completed.** 2,000 + 20,000 - 4,000 = 18,000.\n2. **Compute equivalent units.** Materials, added at the start: 18,000 + 4,000 = 22,000. Conversion: 18,000 + (4,000 × 25%) = 19,000.\n3. **Total the costs to account for.** Materials: $8,800 + $101,200 = $110,000. Conversion: $4,400 + $166,600 = $171,000.\n4. **Compute costs per equivalent unit.** Materials: $110,000 ÷ 22,000 = $5.00. Conversion: $171,000 ÷ 19,000 = $9.00. Total: $14.00.\n5. **Cost the units transferred out.** 18,000 × $14.00 = $252,000.\n6. **Check.** Ending work in process: (4,000 × $5.00) + (1,000 × $9.00) = $29,000, and $252,000 + $29,000 = $281,000, the total of all four cost figures.\n\nThe answer is $252,000.\n\nOn the exam, step 6 is worth the 20 seconds: if the two assignments do not add up to the costs to account for, an equivalent unit count is off.",
+      "followups": [
+        "How does the five-step report apply here?",
+        "Which costs would FIFO keep separate here?",
+        "What if materials were added at the end instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00104.mcq-explain-choices": 1,
+    "MCQ-BAR-00104.mcq-concept": 1,
+    "MCQ-BAR-00104.mcq-steps": 1
+  }
+}

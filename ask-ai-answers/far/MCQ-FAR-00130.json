@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00130",
+  "hash": "aa36e155a2d6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Cash paid for interest and for income taxes.\" The indirect method's operating section starts from net income and shows only adjustments to it, so the interest and income taxes actually paid are buried inside net income. Both must be disclosed separately, in the statement or in the notes.\n\n**Cash paid for interest and for income taxes.** This is the answer. Interest paid is disclosed net of amounts capitalized. An entity using the direct method shows both as lines of its operating section, but under the indirect method nothing on the face of the statement reveals them.\n\n**Cash received from customers and paid to suppliers.** These are lines of the direct method. An entity that uses the indirect method does not have to report them.\n\n**Depreciation expense and gains on sales of equipment.** These already appear in the operating section under the indirect method, as adjustments to net income: depreciation added back and gains subtracted.\n\n**Purchases of equipment and proceeds from selling it.** These are investing activities, reported on separate lines on the face of the statement whichever method the entity uses for its operating section.\n\nBear must also disclose its significant noncash investing and financing activities and its policy for deciding which items are cash equivalents, but neither of those is among the choices.",
+      "followups": [
+        "How is cash paid for interest computed from interest expense?",
+        "What extra schedule does the direct method require?",
+        "Why is capitalized interest left out of the disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each method for the operating section leaves unsaid, and the disclosure that fills the gap. The two methods reach the same net cash from operating activities, but they show it differently:\n\n| | Direct method | Indirect method |\n|---|---|---|\n| Operating section shows | Cash receipts and payments, such as cash from customers and to suppliers | Net income and adjustments to it |\n| Interest and income taxes paid | Lines of the operating section | Disclosed separately |\n| Extra schedule required | Reconciliation of net income to operating cash flows | None |\n\nUnder the indirect method, interest and income taxes paid sit inside net income as accrual amounts, mixed with amortization, deferred taxes, and changes in payables. A reader cannot see the cash paid, so the entity discloses cash paid for interest, net of amounts capitalized, and cash paid for income taxes.\n\nEvery entity, whichever method it uses, also discloses significant noncash investing and financing activities and its policy for deciding which items are cash equivalents. Depreciation, gains, and equipment purchases and sales already appear on the face of the statement, so they need no separate disclosure. See [Supplemental Disclosures](/far/financial-statement-presentation/statement-of-cash-flows#supplemental-disclosures).",
+      "followups": [
+        "What noncash activities must Bear disclose?",
+        "How is income taxes paid computed from tax expense?",
+        "Which investments count as cash equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00130.mcq-explain-choices": 1,
+    "MCQ-FAR-00130.mcq-concept": 1,
+    "MCQ-FAR-00130.mcq-remember": 1
+  }
+}

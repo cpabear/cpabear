@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00062",
+  "hash": "0b6efef55c9a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120. Morgan's extension let her file after April 15 without a failure-to-file penalty, but it did not extend the time to pay. She paid only $42,000 ÷ $50,000 = 84% by April 15, short of the 90% needed for the presumption of reasonable cause, so the failure-to-pay penalty runs on the $8,000 balance.\n\n**$0.** This treats the extension as an extension to pay, or assumes the reasonable cause presumption applies. Reasonable cause is presumed only if at least 90% of the tax was paid by the original due date, which here would be 90% × $50,000 = $45,000. Morgan paid $42,000.\n\n**$120.** This is the answer. The $8,000 was unpaid from April 15 to July 10, which is 2 months and 25 days. A partial month counts as a full month, so the penalty runs for 3 months: 0.5% × 3 × $8,000 = $120.\n\n**$750.** This applies the 0.5% rate for 3 months to the full $50,000 of tax: 0.5% × 3 × $50,000. The $42,000 withheld counts as paid on time, so the penalty applies only to the $8,000 balance.\n\n**$1,200.** This applies the 5% monthly failure-to-file rate: 5% × 3 × $8,000. Morgan filed on July 10, within her extension, so no failure-to-file penalty applies. Only the failure-to-pay penalty does.\n\nMorgan also owes interest on the $8,000 from April 15 to July 10, but interest is not a penalty and is not part of the question.",
+      "followups": [
+        "What if her employer had withheld $46,000 instead?",
+        "Does a corporation get the same 90% presumption?",
+        "How is interest on the $8,000 computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an extension of time to file and an extension of time to pay.\n\nIn plain English, an individual who files Form 4868 gets 6 more months to **file**, but no more time to **pay**. Any tax unpaid after the original due date draws interest, and the failure-to-pay penalty runs on it from April 15 until it is paid.\n\nThe regulations soften this. For an individual with an automatic extension, **reasonable cause is presumed** for the extension period, and no failure-to-pay penalty applies, if both of these are true:\n\n1. The tax paid by the original due date, through withholding, estimated payments, and any payment sent with the extension request, is at least **90%** of the tax shown on the return.\n2. The balance is paid with the return, filed by the extended due date.\n\n| Test | Morgan |\n|---|---|\n| Paid at least 90% by April 15? | No: $42,000 ÷ $50,000 = 84% |\n| Balance paid with a timely extended return? | Yes, on July 10 |\n\nMorgan fails the first test, so the presumption is lost and the ordinary failure-to-pay penalty applies: 0.5% per month or partial month on the $8,000 unpaid. April 15 to July 10 is 2 months and 25 days, which counts as 3 months, so the penalty is 0.5% × 3 × $8,000 = $120. Because she filed within the extension, there is no failure-to-file penalty. See [Extensions and the Failure-to-Pay Penalty](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty).",
+      "followups": [
+        "When is an extended individual return due?",
+        "Does interest stop if the presumption applies?",
+        "What is the rate after a notice of intent to levy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00062.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a failure-to-file penalty.** Morgan had an automatic extension and filed on July 10, before the extended due date. No failure-to-file penalty.\n2. **Test the 90% presumption.** Required by April 15: 90% × $50,000 = $45,000. Paid by April 15: $42,000 withheld, or $42,000 ÷ $50,000 = 84%. The presumption of reasonable cause does not apply.\n3. **Find the unpaid tax.** $50,000 - $42,000 = $8,000. Withholding counts as paid on time.\n4. **Count the months.** April 15 to July 10 is 2 months and 25 days. A partial month counts as a full month: 3 months.\n5. **Compute the penalty.** 0.5% × 3 × $8,000 = $120.\n\nThe answer is $120.\n\nOn the exam, test the 90% rule first in any extension question. If it fails, compute the 0.5% penalty on the balance from April 15; if it passes and the balance came with a timely return, the penalty is $0, but interest still runs.",
+      "followups": [
+        "What if Morgan had not requested an extension?",
+        "What if she had paid the $8,000 on May 1?",
+        "Would an installment agreement lower the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00062.mcq-explain-choices": 1,
+    "MCQ-REG-00062.mcq-concept": 1,
+    "MCQ-REG-00062.mcq-steps": 1
+  }
+}

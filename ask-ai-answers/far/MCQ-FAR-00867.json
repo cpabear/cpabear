@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00867",
+  "hash": "4b2b7efaf7db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00867.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.67. Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, operating leases included. Cub's ten-year lease adds $600,000 to both sides: total liabilities become $1,800,000 + $600,000 = $2,400,000 and total assets $3,000,000 + $600,000 = $3,600,000, so the debt-to-assets ratio is $2,400,000 ÷ $3,600,000 = 0.67.\n\n**0.60.** This leaves the operating lease off the balance sheet: $1,800,000 ÷ $3,000,000, the ratio before the lease. An operating lease longer than 12 months is recorded on the balance sheet, just as a finance lease is.\n\n**0.67.** This is the answer. The ratio rises from 0.60 to 0.67.\n\n**0.80.** This adds the lease liability but not the right-of-use asset: $2,400,000 ÷ $3,000,000. The lease adds the same $600,000 to both sides of the balance sheet.\n\n**2.00.** This divides total liabilities by equity: $2,400,000 ÷ $1,200,000, which is the debt-to-equity ratio. Equity stays at $3,000,000 - $1,800,000 = $1,200,000, because recording the lease adds equal assets and liabilities. The debt-to-assets ratio divides by total assets.\n\nThe $600,000 of current liabilities and the $60,000 current portion are there to distract: the whole lease liability counts as a liability, current part and all. They matter for a different ratio. The $60,000 raises current liabilities while the right-of-use asset is noncurrent, so the lease also lowers Cub's current ratio.",
+      "followups": [
+        "How does the lease change Cub's debt-to-equity ratio?",
+        "Why does a new lease lower the current ratio?",
+        "Would a finance lease change this ratio differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00867.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease. Signing a lease therefore shows up in the leverage ratios.\n\nThe entry at commencement adds the same amount to each side:\n\n```journal\nDec 31, Year 2\nDr. Right-of-use asset[a] 600,000\nCr. Lease liability[l] 600,000\n```\n\nBecause assets and liabilities rise together and equity does not change, the ratios that compare liabilities with assets or equity go up:\n\n| | Before the lease | After the lease |\n|---|---:|---:|\n| Total assets | $3,000,000 | $3,600,000 |\n| Total liabilities | 1,800,000 | 2,400,000 |\n| Equity | 1,200,000 | 1,200,000 |\n| Debt-to-assets | 0.60 | 0.67 |\n| Debt-to-equity | 1.50 | 2.00 |\n\nThe lease affects liquidity too. The $60,000 due within a year is a current liability, while the right-of-use asset is noncurrent, so the current ratio falls.\n\nSo the answer is 0.67: the operating lease adds $600,000 to liabilities and assets alike, which pushes the debt-to-assets ratio up from 0.60. The lease's classification matters for the income statement and EBITDA, not for this balance sheet ratio. See [Leases and the Ratios](/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios).",
+      "followups": [
+        "Which leases can stay off the balance sheet?",
+        "How does lease classification affect EBITDA?",
+        "Why is the right-of-use asset noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00867.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Put the lease on the balance sheet.** It runs ten years, longer than 12 months, so Cub records a $600,000 right-of-use asset and a $600,000 lease liability, even though it is an operating lease.\n2. **Update total liabilities.** $1,800,000 + $600,000 = $2,400,000. The whole liability counts, the $60,000 current portion included.\n3. **Update total assets.** $3,000,000 + $600,000 = $3,600,000.\n4. **Divide.** $2,400,000 ÷ $3,600,000 = 0.67.\n\nThe $600,000 of current liabilities before the lease is not needed for this ratio.\n\nOn the exam, a lease longer than 12 months adds to both total assets and total liabilities, whatever its classification. Adding the same amount to the top and bottom of a ratio below 1.0, such as debt-to-assets, pushes it up toward 1.0.",
+      "followups": [
+        "What would Cub's debt-to-equity ratio be after the lease?",
+        "How would the lease change Cub's current ratio?",
+        "What if the lease liability were $900,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00867.mcq-explain-choices": 1,
+    "MCQ-FAR-00867.mcq-concept": 1,
+    "MCQ-FAR-00867.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00469",
+  "hash": "71db0c841620",
+  "answers": [
+    {
+      "id": "MCQ-REG-00469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,400. The state income tax and home property tax, $28,000 + $15,000 = $43,000, are personal itemized deductions limited to the $40,400 cap on Schedule A. The $6,000 of property tax on the rental house is an expense of the rental activity, deducted on Schedule E with no cap: $40,400 + $6,000 = $46,400.\n\n**$16,000.** This applies the $10,000 cap in effect before 2025 to the personal taxes: $10,000 + $6,000 = $16,000. OBBBA raised the cap to $40,400 for 2026, and Paula's $200,000 of MAGI is far below the $505,000 phase-down threshold.\n\n**$40,400.** This puts the rental property tax under the SALT cap with the personal taxes. The cap applies only to taxes claimed as personal itemized deductions. Taxes paid in a trade or business or rental activity are deducted on Schedule C, E, or F with no cap.\n\n**$46,400.** This is the answer: $40,400 on Schedule A plus $6,000 on Schedule E.\n\n**$49,000.** This deducts every tax in full: $43,000 + $6,000. The income tax and home property tax are personal itemized deductions, so the cap limits them to $40,400.",
+      "followups": [
+        "What if Paula's MAGI were $600,000?",
+        "What if the second house were her vacation home?",
+        "Is a later state income tax refund taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reach of the SALT cap: it limits personal itemized deductions only.\n\nThe cap ($40,400 for 2026, phasing down above $505,000 of MAGI) applies to the combined deduction for state and local income (or sales), real property, and personal property taxes claimed on Schedule A. Taxes paid in a trade or business or a rental activity are different. They are expenses of that activity, deducted on Schedule C, E, or F, with no cap.\n\nThe same kind of tax can land on either side, depending on the property it is paid on:\n\n| Tax | Amount | Where deducted | Cap |\n|---|---:|---|---|\n| State income tax | $28,000 | Schedule A | Shares the $40,400 cap |\n| Real property tax on her home | 15,000 | Schedule A | Shares the $40,400 cap |\n| Real property tax on the rental house | 6,000 | Schedule E | No cap |\n\nThe Schedule A taxes total $43,000, more than the cap, and Paula's $200,000 of MAGI is below the phase-down threshold, so $40,400 is allowed. The rental tax adds $6,000 on Schedule E, for $46,400 in all. A pass-through entity tax works on the same principle: the entity deducts the tax in computing its income, so it never reaches the owners' Schedule A cap. See [The SALT Cap](/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap).",
+      "followups": [
+        "What is the SALT cap for 2027?",
+        "Which entities can elect a pass-through entity tax?",
+        "Are business property taxes on Schedule C capped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00469.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate personal taxes from rental taxes.** Personal: state income tax ($28,000) and property tax on her home ($15,000). Rental: property tax on the rented house ($6,000).\n2. **Total the personal taxes.** $28,000 + $15,000 = $43,000.\n3. **Find the cap.** For 2026, $40,400. Paula's MAGI of $200,000 is below $505,000, so there is no phase-down.\n4. **Apply the cap on Schedule A.** The lesser of $43,000 or $40,400: $40,400.\n5. **Deduct the rental tax on Schedule E.** $6,000, with no cap.\n6. **Combine.** $40,400 + $6,000 = $46,400.\n\nThe answer is $46,400. On the exam, sort each property tax by the property it is paid on before applying the cap: tax on a rental or business property never counts against it.",
+      "followups": [
+        "What if Paula's home property tax were $10,000?",
+        "What if Paula's MAGI were $555,000?",
+        "Is the cap halved for a married person filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00469.mcq-explain-choices": 1,
+    "MCQ-REG-00469.mcq-concept": 1,
+    "MCQ-REG-00469.mcq-steps": 1
+  }
+}

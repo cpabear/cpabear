@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00404",
+  "hash": "741974c7d58f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is observing the supervisor compare a current load with its bill of lading. When a control leaves no documentary evidence, there is nothing to inspect, so the auditor corroborates inquiry by watching the control performed on a current transaction.\n\n**Asking the dock supervisor to describe how she compares each load.** This is inquiry alone. It helps the auditor understand the control, but inquiry never establishes that a control is implemented.\n\n**Observing the supervisor compare a current load with its bill of lading.** This is the answer. Watching her compare a current load with its bill of lading before the truck leaves shows that the control exists and is being used. One observation shows implementation, not that she compared every load all year; that would take a test of operating effectiveness.\n\n**Inspecting a sample of bills of lading for the supervisor's initials.** The comparison leaves no initials or other record, so there is nothing to inspect, and unmarked bills of lading would show nothing either way.\n\n**Reading the job description that assigns the comparison to the supervisor.** A job description shows that the control was designed, not that anyone performs it.",
+      "followups": [
+        "Why isn't inquiry alone ever enough?",
+        "Could the auditor reperform the comparison instead?",
+        "What would show the comparison happened all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the evidence a control leaves shapes the procedure used to confirm that it is implemented.\n\nA control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. Which one fits depends on what the control leaves behind.\n\n| What the control leaves | Natural procedure |\n|---|---|\n| A signature, initials, an approval record, or a log | Inspection |\n| No record at all | Observation |\n\nPanda's dock supervisor compares each outgoing load with its bill of lading before the truck leaves, but the comparison leaves no signature or other record. Inspecting bills of lading would find nothing, and nothing would prove nothing. A job description shows only that the control was designed, and asking her to describe the comparison is inquiry. So the auditor watches her compare a current load with its bill of lading.\n\nThat establishes implementation: the control exists and is being used. It does not show that she compared every load all year, which would take a test of operating effectiveness. See [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
+      "followups": [
+        "Why doesn't a job description show implementation?",
+        "What does a walkthrough usually include for each control?",
+        "What risk does the dock comparison address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00404.mcq-explain-choices": 1,
+    "MCQ-AUD-00404.mcq-concept": 1,
+    "MCQ-AUD-00404.mcq-remember": 1
+  }
+}

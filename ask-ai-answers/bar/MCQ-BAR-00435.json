@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00435",
+  "hash": "a655d4fbf7d7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($12,500). Cub's net exposure is £400,000 - £650,000 = -£250,000, a net liability position, and the pound rose $1.30 - $1.25 = $0.05, so Cub loses £250,000 × $0.05 = $12,500.\n\n**($32,500).** This is the loss on the payables alone: 650,000 × $0.05 = $32,500. The stronger pound also raises the dollar value of the receivables, by 400,000 × $0.05 = $20,000, which offsets part of the loss.\n\n**($12,500).** This is the answer. The receivables bring in $20,000 more and the payables cost $32,500 more, a net loss of $32,500 - $20,000 = $12,500.\n\n**$12,500.** The amount is right, but the direction is reversed. Cub owes more pounds than it is owed, so a stronger pound hurts it. A net asset position would have gained.\n\n**$20,000.** This is the gain on the receivables alone. Cub's larger pound payables lose more than that, so the net result is a loss.\n\nCub could have hedged the net position by buying £250,000 forward. A forward on the full £650,000 of payables would overhedge, because the receivables already cover £400,000 of them.",
+      "followups": [
+        "What if the pound had fallen to $1.20?",
+        "Why does a forward on the gross payables overhedge?",
+        "What if receivables and payables were equal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests net transaction exposure: why a company that both sells and buys in a currency is exposed only on the difference.\n\nThe idea: when a foreign currency moves, it changes the dollar value of receivables and payables in that currency in the same direction. A stronger pound makes Cub's pound receivables worth more but its pound payables cost more. The two sides partly cancel, and only the net amount is at risk.\n\nThe rule: net exposure = foreign currency assets - foreign currency liabilities. The gain or loss is approximately the net exposure × the change in the exchange rate.\n\n| Net position | Currency strengthens | Currency weakens |\n|---|---|---|\n| Net asset (\"long\") | Gain | Loss |\n| Net liability (\"short\") | Loss | Gain |\n\nCub's net exposure is £400,000 - £650,000 = -£250,000, a net liability position. The pound strengthened by $0.05, so Cub loses £250,000 × $0.05 = $12,500. By side: the receivables gain $20,000, the payables lose $32,500, and the net is the same ($12,500). That is why the answer is a $12,500 loss.\n\nMeasuring the net position also sizes the hedge. Cub would buy £250,000 forward to cover the net liability, not £650,000, just as the chapter's Grizzly example sells €1,200,000 forward rather than its full €3,000,000 of receivables. See [Measuring Net Transaction Exposure](/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure).",
+      "followups": [
+        "How does a forward contract fix the exchange rate?",
+        "What does a \"long\" currency position mean?",
+        "Is net exposure measured separately for each currency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00435.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net exposure.** £400,000 - £650,000 = -£250,000, a net liability.\n2. **Find the change in the rate.** $1.30 - $1.25 = +$0.05 per pound.\n3. **Multiply.** -£250,000 × $0.05 = -$12,500.\n4. **Check side by side.** Receivables: 400,000 × $0.05 = $20,000 gain. Payables: 650,000 × $0.05 = $32,500 loss. Net: $20,000 - $32,500 = -$12,500.\n5. **Confirm the direction.** A net liability position loses when the currency strengthens.\n\nThe answer is ($12,500).\n\nOn the exam, net the two sides before you apply the rate change. Choices built from one side alone, here $20,000 and ($32,500), are the usual distractors.",
+      "followups": [
+        "What if the rate had moved to $1.35?",
+        "How big a forward contract would hedge Cub fully?",
+        "What if the payables were £300,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00435.mcq-explain-choices": 1,
+    "MCQ-BAR-00435.mcq-concept": 1,
+    "MCQ-BAR-00435.mcq-steps": 1
+  }
+}

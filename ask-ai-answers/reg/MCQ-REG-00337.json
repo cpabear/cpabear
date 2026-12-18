@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00337",
+  "hash": "c49163ebafe2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,600. An SUV over 6,000 pounds is limited to $32,000 of Section 179 expense, Polar elected out of bonus depreciation, and MACRS applies to the $75,000 - $32,000 = $43,000 left: $43,000 × 20% = $8,600. The total is $32,000 + $8,600 = $40,600.\n\n**$15,000.** This applies the 20% MACRS rate to the full cost, $75,000 × 20%, and leaves out Section 179. Polar elected the largest Section 179 amount allowed, and that $32,000 comes first, leaving $43,000 for MACRS.\n\n**$32,000.** This stops after Section 179. The remaining $43,000 of basis is still depreciated under MACRS in the first year.\n\n**$40,600.** This is the answer. Section 179 first ($32,000), then bonus depreciation (none, because Polar elected out for 5-year property), then MACRS on the $43,000 left ($8,600).\n\n**$75,000.** This expenses the whole cost under Section 179. An SUV over 6,000 pounds is limited to $32,000 of Section 179 expense for 2026. Bonus depreciation could have covered the rest, but Polar elected out of it.\n\nThe 6,800-pound weight works in Polar's favor in one way: the SUV is not a passenger automobile, so the annual depreciation caps do not apply. And because employees use it only for business, the 50% business-use rule for listed property is no obstacle.",
+      "followups": [
+        "What if the vehicle weighed 5,500 pounds?",
+        "What is the heavy SUV Section 179 limit for 2027?",
+        "What if employees used the SUV only 40% for business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the special treatment of heavy SUVs and the order in which Section 179, bonus depreciation, and MACRS apply.\n\n**Heavy SUVs.** A sport utility vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual depreciation caps (the luxury auto limits) do not apply. Its Section 179 deduction, however, is limited to a separate indexed amount, $32,000 for 2026. It is still listed property, but at 100% business use that rule changes nothing.\n\n**Order.** When more than one provision applies to the same asset:\n\n1. Section 179 first, on the amount elected\n2. Bonus depreciation on the remaining basis\n3. Regular MACRS on whatever basis is left\n\n| Step | Computation | Deduction |\n|---|---|---:|\n| Section 179 | Limit for an SUV over 6,000 pounds | $32,000 |\n| Bonus depreciation | Elected out for 5-year property | 0 |\n| MACRS, 5-year, half-year convention | ($75,000 - $32,000) × 20% | 8,600 |\n| Total | | $40,600 |\n\nWithout the election out, 100% bonus depreciation would have covered the remaining $43,000, and Polar could have deducted the full $75,000 in 2026. See [Listed Property and Vehicles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles).",
+      "followups": [
+        "Why is a heavy SUV not subject to the luxury auto caps?",
+        "Is a heavy SUV still listed property?",
+        "What would Polar's 2027 MACRS deduction be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the vehicle.** At 6,800 pounds, the SUV is not a passenger automobile: no annual caps, but a $32,000 Section 179 limit for 2026.\n2. **Check business use.** 100%, so listed property rules allow Section 179, bonus depreciation, and regular MACRS.\n3. **Take Section 179 first.** The largest amount allowed is $32,000, and business income is well above that.\n4. **Find the basis left.** $75,000 - $32,000 = $43,000.\n5. **Apply bonus depreciation.** Polar elected out for 5-year property: $0.\n6. **Apply MACRS.** The SUV is the only property placed in service, in April, so the half-year rate applies: $43,000 × 20% = $8,600.\n7. **Add.** $32,000 + $8,600 = $40,600.\n\nThe answer is $40,600. On the exam, a heavy SUV escapes the luxury auto caps but not the separate Section 179 limit, so compute what is left after Section 179 and run it through bonus or MACRS.",
+      "followups": [
+        "What if the SUV had cost $30,000?",
+        "What if Polar elected no Section 179 at all?",
+        "What if Polar had not elected out of bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00337.mcq-explain-choices": 1,
+    "MCQ-REG-00337.mcq-concept": 1,
+    "MCQ-REG-00337.mcq-steps": 1
+  }
+}

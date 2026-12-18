@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00765",
+  "hash": "293d72703ee4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Liability relief is boot received, but cash the client pays offsets it, and the gain recognized is the net boot received.\n\n**$100,000.** This is the answer. The other party assumed Bear's $200,000 mortgage, which is boot received. Bear paid $100,000 in cash, which is netted against it: $200,000 - $100,000 = $100,000 of net boot received. That is less than the $500,000 realized gain, so $100,000 is recognized.\n\n**$200,000.** This treats all of the liability relief as boot and ignores the cash Bear paid. Cash the client pays is netted against the liabilities it is relieved of.\n\n**$300,000.** This adds the cash Bear paid to the liability relief: $200,000 + $100,000. Cash paid is boot given, which offsets boot received rather than adding to it.\n\n**$500,000.** This is the whole realized gain: $700,000 + $200,000 - $300,000 - $100,000 = $500,000. In a like-kind exchange, gain is recognized only to the extent of net boot received.\n\nThe warehouse's basis is $300,000 + $100,000 of cash + $100,000 of gain - $200,000 of liability relief = $300,000, which is also its $700,000 FMV less the $400,000 deferred gain.",
+      "followups": [
+        "Why does cash paid offset liability relief?",
+        "How would exchange expenses change the boot?",
+        "What extra filing does a related-party exchange need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how boot is netted in a like-kind exchange when both a liability and cash change hands.\n\nGain in a like-kind exchange is recognized only to the extent of net boot received. Boot includes cash and other property received, and liabilities the other party assumed or paid off, netted against liabilities the client assumed and cash it paid. A mortgage the other party takes over works like cash received, and cash the client pays in the same exchange gives part of that back.\n\n| Bear's exchange | Amount |\n|---|---:|\n| Warehouse received (FMV) | $700,000 |\n| Mortgage assumed by the other party | 200,000 |\n| Cash Bear paid | (100,000) |\n| Adjusted basis of the office building | (300,000) |\n| Realized gain | $500,000 |\n| Net boot received: $200,000 - $100,000 | $100,000 |\n| Gain recognized: lesser of the two | $100,000 |\n\nThe deferred gain, $500,000 - $100,000 = $400,000, is carried into the warehouse's basis: $700,000 - $400,000 = $300,000. The reviewer ties the mortgage and the cash to the closing statements for both properties and checks that the warehouse goes on the depreciation schedule at that carryover basis, not at its price.\n\nThe answer is $100,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
+      "followups": [
+        "Why is the warehouse recorded at $300,000, not $700,000?",
+        "What if Bear had taken on a mortgage on the warehouse?",
+        "What deadlines apply if the exchange were deferred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00765.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the realized gain.** FMV received $700,000 + liability relief $200,000 - cash paid $100,000 - basis $300,000 = $500,000.\n2. **Find boot received.** The $200,000 mortgage the other party assumed.\n3. **Net the boot.** Subtract the $100,000 of cash Bear paid: $200,000 - $100,000 = $100,000.\n4. **Recognize the lesser.** Lesser of the $500,000 realized or the $100,000 net boot: $100,000.\n5. **Check the new basis.** $300,000 + $100,000 + $100,000 - $200,000 = $300,000.\n\nAnswer: $100,000.\n\nNet the boot before comparing it with the realized gain: the liability Bear gave up, less the cash it paid. A choice that adds the two together has the netting backward.",
+      "followups": [
+        "What if Bear had paid $200,000 in cash?",
+        "What if the other party had paid off Bear's mortgage?",
+        "Where does the recognized gain go on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00765.mcq-explain-choices": 1,
+    "MCQ-TCP-00765.mcq-concept": 1,
+    "MCQ-TCP-00765.mcq-steps": 1
+  }
+}

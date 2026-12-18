@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00715",
+  "hash": "34a761fae654",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $20,000 loss. When an available-for-sale debt security is the hedged item in a fair value hedge, the part of its change in fair value caused by the hedged risk goes to earnings, and only the rest stays in OCI.\n\n**$20,000 loss.** This is the answer. The $20,000 decline from the widening of the issuer's credit spread is not the hedged risk, so it follows the usual available-for-sale rule and goes to OCI. The swap's $58,000 gain and the bonds' $60,000 benchmark-rate loss both go to earnings, a net $2,000 loss there.\n\n**$22,000 loss.** This treats the swap as a cash flow hedge and nets everything in OCI: $80,000 - $58,000 = $22,000. In a fair value hedge, the swap's change goes to earnings, and so does the hedged part of the bonds' change.\n\n**$60,000 loss.** This reverses the two parts, keeping the $60,000 from the hedged risk in OCI. The hedge rule sends the change caused by the hedged risk to earnings; only the unhedged $20,000 stays in OCI.\n\n**$80,000 loss.** This applies the usual available-for-sale rule to the whole decline, as if there were no hedge. Because the bonds are the hedged item in a fair value hedge, the $60,000 from the benchmark rate goes to earnings, where it offsets the swap's gain.\n\nWhichever rule applies, the bonds are carried at fair value on the balance sheet. The hedge changes only where the $60,000 is reported.",
+      "followups": [
+        "How are the bonds reported on the balance sheet?",
+        "What if the credit spread had narrowed instead?",
+        "Where is the $2,000 net loss presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when two rules meet: the usual rule for available-for-sale debt securities, which sends unrealized gains and losses to OCI, and fair value hedge accounting, which sends the hedged item's change in fair value from the hedged risk to earnings.\n\nThe hedge rule wins for the hedged risk, and the usual rule covers the rest:\n\n| Part of the change | Where it goes |\n|---|---|\n| Bonds' change caused by the hedged risk (the benchmark rate) | Earnings, in the same line as the swap |\n| Bonds' other changes (such as the issuer's credit spread) | OCI, under the usual available-for-sale rule |\n| Swap's change in fair value | Earnings |\n\nThe reason is the offset. Bear's pay-fixed swap gains when rates rise, just as the fixed-rate bonds lose. If the bonds' rate-driven loss stayed in OCI while the swap's gain went to earnings, the hedge would create the very mismatch it exists to prevent.\n\nFor Bear in Year 2:\n\n```journal\nDec 31, Year 2\nDr. Interest Rate Swap[a] 58,000\nCr. Gain on Interest Rate Swap[g] 58,000\n```\n\n```journal\nDec 31, Year 2\nDr. Loss on Hedged Investment[lo] 60,000\nDr. Other Comprehensive Income[oci] 20,000\nCr. Available-for-Sale Debt Securities[a] 80,000\n```\n\nEarnings take a net $2,000 loss, and OCI takes the $20,000 credit-related loss. The bonds are carried at fair value either way. See [Hedging an Available-for-Sale Debt Security](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-an-available-for-sale-debt-security).",
+      "followups": [
+        "Why does a pay-fixed swap gain when rates rise?",
+        "What would OCI show without the hedge?",
+        "Does the swap's gain ever go to OCI here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00715.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the hedged risk.** Bear designated the swap as a fair value hedge of the bonds' benchmark interest rate risk.\n2. **Split the bonds' $80,000 decline.** Benchmark rate: $60,000. Issuer's credit spread: $20,000.\n3. **Send the hedged part to earnings.** The $60,000 loss goes to earnings, where it offsets the swap.\n4. **Send the swap's change to earnings.** In a fair value hedge, the $58,000 gain also goes to earnings. Net in earnings: $58,000 - $60,000 = $2,000 loss.\n5. **Leave the rest in OCI.** The $20,000 credit-spread loss follows the usual available-for-sale rule.\n6. **Total OCI.** Only the $20,000 loss.\n\nThe answer is a $20,000 loss.\n\nOn the exam, a fair value hedge of an available-for-sale security splits the security's change: the hedged risk to earnings, everything else to OCI. The swap itself never touches OCI in a fair value hedge.",
+      "followups": [
+        "What entries record Year 2 for the bonds and swap?",
+        "What if the swap had gained exactly $60,000?",
+        "How does this differ from hedging fixed-rate debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00715.mcq-explain-choices": 1,
+    "MCQ-BAR-00715.mcq-concept": 1,
+    "MCQ-BAR-00715.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00601",
+  "hash": "12960b21c757",
+  "answers": [
+    {
+      "id": "MCQ-REG-00601.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,350. With the municipal bond interest added, Olga's provisional income is $22,000 + $5,000 + $8,000 = $35,000, above the $34,000 second base amount for a single filer. The taxable amount is the lesser of 85% of the benefits or 85% of the excess over $34,000 plus $4,500.\n\n**$2,500.** This is the draft's figure, computed without the $5,000 of municipal bond interest. Provisional income would then be $22,000 + $8,000 = $30,000, between the base amounts, giving 50% × ($30,000 - $25,000) = $2,500. Tax-exempt interest is excluded from gross income, but it counts in provisional income.\n\n**$5,000.** This uses the right provisional income with the wrong formula: 50% × ($35,000 - $25,000) = $5,000. The 50% formula applies only between the base amounts. At $35,000, Olga is above $34,000, so the 85% formula applies.\n\n**$5,350.** This is the answer. 85% × ($35,000 - $34,000) = $850, plus the smaller of 50% of the benefits ($8,000) or $4,500, gives $850 + $4,500 = $5,350. That is less than the $13,600 cap, so $5,350 is taxable.\n\n**$13,600.** This is 85% × $16,000, the most that can ever be taxable. The taxable amount is the lesser of that cap or what the formula gives, and here the formula gives less.\n\nThe correction shows why a reviewer checks line 2a even though it sits outside total income: $5,000 of interest that is itself tax-exempt raises gross income by $5,350 - $2,500 = $2,850 through the benefits.",
+      "followups": [
+        "What would the base amounts be on a joint return?",
+        "Does the senior deduction change this computation?",
+        "Why is municipal bond interest reported outside total income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00601.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the link between tax-exempt interest and the taxation of Social Security benefits, and why a line outside total income still matters in a review.\n\nSocial Security benefits become partly taxable once **provisional income** passes a base amount. Provisional income is AGI before the benefits, plus tax-exempt interest, plus half of the benefits. For a single filer:\n\n| Provisional income | Taxable benefits |\n|---|---|\n| Under $25,000 | None |\n| $25,000 to $34,000 | Lesser of 50% of benefits or 50% of the excess over $25,000 |\n| Over $34,000 | Lesser of 85% of benefits or 85% of the excess over $34,000, plus the smaller of 50% of benefits or $4,500 |\n\nMunicipal bond interest is excluded from gross income and goes on line 2a, outside total income. But provisional income includes it, so leaving it off understates taxable benefits.\n\nFor Olga, provisional income is $20,000 + $2,000 + $5,000 + ($16,000 × 50%) = $35,000, above $34,000. The 85% formula gives 85% × $1,000 + $4,500 = $5,350, less than the cap of 85% × $16,000 = $13,600. Without the interest, provisional income was $30,000, and the draft found $2,500.\n\nSo $5,350 of Olga's benefits is taxable, and the $5,000 of tax-exempt interest raised her gross income by $2,850 through her benefits. See [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
+      "followups": [
+        "What if the municipal interest were $1,000 instead?",
+        "Can more than 85% of benefits ever be taxable?",
+        "Which box of Form SSA-1099 feeds this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00601.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find AGI before the benefits.** Pension $20,000 + taxable interest $2,000 = $22,000. There are no adjustments.\n2. **Add tax-exempt interest.** The $5,000 from box 8: $22,000 + $5,000 = $27,000.\n3. **Add half of the benefits.** 50% × $16,000 = $8,000, so provisional income is $27,000 + $8,000 = $35,000.\n4. **Place it against the base amounts.** For a single filer they are $25,000 and $34,000. At $35,000, Olga is above the second, so use the 85% formula.\n5. **Apply the formula.** 85% × ($35,000 - $34,000) = $850. Add the smaller of 50% of the benefits ($8,000) or $4,500: $850 + $4,500 = $5,350.\n6. **Apply the cap.** 85% × $16,000 = $13,600. The lesser of $5,350 and $13,600 is $5,350.\n\nOn the exam, compute provisional income first and place it against both base amounts before choosing a formula. A result just above $34,000, like Olga's, is where the 50% formula tempts.",
+      "followups": [
+        "What if Olga's pension were $10,000 lower?",
+        "What was the draft's provisional income?",
+        "Is the municipal bond interest itself ever taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00601.mcq-explain-choices": 1,
+    "MCQ-REG-00601.mcq-concept": 1,
+    "MCQ-REG-00601.mcq-steps": 1
+  }
+}

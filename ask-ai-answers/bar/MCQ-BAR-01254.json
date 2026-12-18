@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01254",
+  "hash": "b2baf89f1d54",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.20. Trace the sale through each account: a receivable comes in, inventory goes out, and current liabilities do not change. Then ask which of those accounts the quick ratio counts.\n\n**0.90.** This is the quick ratio before the sale, $180,000 ÷ $200,000. It treats the sale as having no effect because inventory is not a quick asset. But the $60,000 receivable that replaces the inventory is a quick asset.\n\n**1.00.** This adds only the $20,000 gross profit to quick assets, as if the $40,000 of inventory had to come out of them: ($180,000 + $60,000 - $40,000) ÷ $200,000. Inventory was never in quick assets, so nothing comes out.\n\n**1.20.** This is the answer. Quick assets rise by the full $60,000 receivable to $240,000, current liabilities stay at $200,000, and $240,000 ÷ $200,000 = 1.20.\n\n**1.60.** This is the current ratio after the sale. Current assets rise by the net $20,000, from $300,000 to $320,000, and $320,000 ÷ $200,000 = 1.60. The quick ratio leaves out the $80,000 of current assets that are not quick assets, such as the inventory still on hand.\n\n| Ratio | Before the sale | After the sale |\n|---|---:|---:|\n| Current ratio | $300,000 ÷ $200,000 = 1.50 | $320,000 ÷ $200,000 = 1.60 |\n| Quick ratio | $180,000 ÷ $200,000 = 0.90 | $240,000 ÷ $200,000 = 1.20 |",
+      "followups": [
+        "How would a cash sale change the answer?",
+        "What if the inventory had been sold at a loss?",
+        "How does the sale affect working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the routine for tracing a transaction to the statements and the ratios: which accounts are affected, in which direction, and what that does to each ratio.\n\nA sale of inventory on account touches three accounts. Accounts receivable increase by the selling price, $60,000. Inventory decreases by its cost, $40,000. The difference, $20,000 of gross profit, flows through the income statement into retained earnings. With income taxes ignored and no cash paid, current liabilities do not change.\n\nNow apply the ratio definitions. The current ratio counts all current assets, so it picks up only the net change of $20,000 and rises from 1.50 to 1.60. The quick ratio counts cash, short-term investments, and net receivables but not inventory, so it picks up the whole $60,000 receivable and loses nothing: it rises from 0.90 to 1.20.\n\nThat is why the quick ratio moved more than the current ratio. The sale turned an asset the quick ratio ignores into one it counts, and at a profit, into a larger one. The same logic in reverse explains the chapter's example of buying inventory on account, which lowers the quick ratio because a current liability arrives with no quick asset beside it.\n\nSee [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "followups": [
+        "Why does paying a payable raise a current ratio above 1.0?",
+        "How would income taxes on the profit change the ratios?",
+        "How does the sale affect inventory turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01254.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the starting quick ratio.** $180,000 ÷ $200,000 = 0.90.\n2. **Record the sale's effect on quick assets.** The new receivable adds $60,000. The inventory that leaves was never a quick asset, so nothing is subtracted: $180,000 + $60,000 = $240,000.\n3. **Check current liabilities.** The sale is on account and taxes are ignored, so they stay at $200,000.\n4. **Compute the new quick ratio.** $240,000 ÷ $200,000 = 1.20.\n5. **Compare the current ratio.** ($300,000 + $60,000 - $40,000) ÷ $200,000 = 1.60, a smaller rise because the inventory leaves current assets.\n\nThe answer is 1.20. On the exam, list the accounts a transaction touches, then ask which of them each ratio counts.",
+      "followups": [
+        "What was Kodiak's working capital after the sale?",
+        "What if the customer had paid in cash?",
+        "How would a sale at cost change the quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01254.mcq-explain-choices": 1,
+    "MCQ-BAR-01254.mcq-concept": 1,
+    "MCQ-BAR-01254.mcq-steps": 1
+  }
+}

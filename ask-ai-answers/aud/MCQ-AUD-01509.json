@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01509",
+  "hash": "73145aaee8a5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 70 invoices. A dual-purpose sample must be large enough for both of its objectives, so it is the larger of the two sample sizes, not their sum or average.\n\n**50 invoices.** This is the sample the control test needs, but the test of details needs 70. A sample of 50 would leave the test of details 20 invoices short, so the auditor would have to select more anyway.\n\n**60 invoices.** This averages 50 and 70. An average is too small for the test of details, which needs 70. Each objective sets a floor, and the sample must clear both.\n\n**70 invoices.** This is the answer. Seventy invoices meet the test of details exactly and exceed the 50 the control test needs. Testing more items than a control test requires is fine; it simply gives more evidence about the deviation rate.\n\n**120 invoices.** This adds the two sample sizes, as if the auditor drew one sample for each test. The point of a dual-purpose test is that each invoice selected serves both: the auditor inspects it for the credit approval and agrees its details to the shipping document and customer order.\n\nAfter the test, the two results are evaluated separately: missing approvals are control deviations, measured as a rate against the tolerable rate, and wrong amounts are monetary misstatements. If the control test finds too many deviations, the auditor reconsiders whether 70 invoices is still enough for the test of details. The 18,000 invoices in the population do not affect the sample size here.",
+      "followups": [
+        "What if the control test needed 90 invoices instead?",
+        "How are deviations and misstatements in the sample evaluated?",
+        "What if the control test finds too many deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests dual-purpose tests: one sample used for a test of controls and a substantive test of details at the same time.\n\nIn plain English: when the same documents can show both whether a control worked and whether the amounts are right, the auditor can save time by examining each document once for both purposes. The efficiency comes with two conditions.\n\nThe rule from the chapter:\n\n- The sample must be large enough for **both** objectives.\n- The results are **evaluated separately**: a missing approval is a control deviation, and a wrong amount is a monetary misstatement. One can occur without the other.\n\nIf the control test reveals deviations, the auditor also reconsiders whether the planned substantive testing is still enough.\n\nApplied to Bear: the control test needs 50 invoices and the test of details needs 70. A single sample has to satisfy both, so the smallest sample that works is 70, the larger of the two. The auditor inspects each of the 70 for the supervisor's credit approval and agrees each one's amount, date, and customer to the shipping document and customer order. Fifty would shortchange the test of details, an average of 60 would too, and 120 would give up the efficiency the test exists for.\n\nSee [Dual-Purpose Tests](/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests).",
+      "followups": [
+        "Can one invoice be both a deviation and a misstatement?",
+        "Why must the two results be evaluated separately?",
+        "What would a dual-purpose test of purchases look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the sample size for each objective.** The control test needs 50 invoices; the test of details needs 70 at the planned level of control risk.\n2. **Apply the dual-purpose rule.** One sample serves both tests, so it must be large enough for each. It cannot be smaller than either requirement.\n3. **Take the larger size.** The larger of 50 and 70 is 70. Check: 70 is at least 50 for the control test, and 70 equals the 70 the test of details needs.\n4. **Rule out the traps.** Adding the sizes, 50 + 70 = 120, assumes two separate samples. Averaging them, (50 + 70) ÷ 2 = 60, leaves the test of details 70 - 60 = 10 short. Using 50 leaves it 70 - 50 = 20 short.\n5. **Ignore the noise.** The 18,000 invoices in the population do not enter the computation.\n\nThe smallest sample is 70 invoices. Exam habit: in a dual-purpose test, size the sample to the larger requirement, then evaluate deviations and misstatements separately.",
+      "followups": [
+        "What if the test of details needed only 40 invoices?",
+        "How would 4 deviations in 70 invoices be evaluated?",
+        "When might a dual-purpose sample need to grow later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01509.mcq-explain-choices": 1,
+    "MCQ-AUD-01509.mcq-concept": 1,
+    "MCQ-AUD-01509.mcq-steps": 1
+  }
+}

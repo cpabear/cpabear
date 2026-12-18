@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00085",
+  "hash": "6a90bbf69d19",
+  "answers": [
+    {
+      "id": "MCQ-REG-00085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the CPA is liable for the losses that a timely warning to Kodiak would have prevented. A CPA engaged only to prepare a return has no general duty to search for theft, but one who notices signs of a problem during the work must tell the client.\n\n**Not liable, because she was engaged only to prepare the return.** This states the general limit and stops there. A limited engagement means she had no duty to go looking for theft, but it does not let her ignore what she actually saw. Once she noticed large checks to an unknown payee with no supporting invoices, she had a duty to tell Kodiak.\n\n**Not liable, because she recorded the checks in her working papers.** Noting a problem is not telling the client about it. Her working papers did nothing to warn Kodiak. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, the accountants had noted the missing invoices in their working papers too, and the court still held them liable for not telling the client.\n\n**Liable for the losses that a timely warning to Kodiak would have prevented.** This is the answer. Saying nothing about unexplained checks fell below the standard of a reasonably competent practitioner, which is the breach. Her silence let the office manager keep stealing for six more months, and those thefts are the losses her breach caused.\n\n**Liable for every theft by the office manager, including those before the engagement began.** This overstates the damages. Negligence damages are the losses the breach caused. Thefts that happened before the engagement, or before she could have warned Kodiak, would have happened no matter what she did, so her silence did not cause them.",
+      "followups": [
+        "What if nothing in the bank statements had looked unusual?",
+        "Did 1136 Tenants involve a written engagement letter?",
+        "Must the CPA investigate the checks herself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to the scope-of-engagement limit: a CPA must report the signs of a problem she actually notices.\n\nThe general rule protects CPAs in limited engagements. A CPA hired only to prepare returns has not agreed to audit the books, so she has no duty to search for errors or theft beyond what the return work involves. But the law does not let her look away from what she sees. If signs of a problem turn up during the work, such as missing invoices or unexplained payments, she must tell the client, even if investigating them is outside the engagement.\n\nThe leading case is *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s. Accountants who said they had been hired only to write up the books had noted missing invoices in their working papers. The court held them liable for not telling the client, because the invoices would have exposed the managing agent's theft.\n\nKodiak's facts track that case. Each negligence element lines up:\n\n| Element | Kodiak's facts |\n|---|---|\n| Duty | To tell Kodiak about the unexplained checks she noticed |\n| Breach | She recorded them in her working papers but said nothing |\n| Causation and damages | The thefts over the next six months, which a warning would have stopped |\n\nThe thefts that had already happened were not caused by her silence, so they are not part of her liability. See [The Scope of the Engagement](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#the-scope-of-the-engagement).",
+      "followups": [
+        "How does an engagement letter define a CPA's duties?",
+        "Could Kodiak's own lax controls reduce its recovery?",
+        "What other signs of a problem trigger the duty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00085.mcq-explain-choices": 1,
+    "MCQ-REG-00085.mcq-concept": 1,
+    "MCQ-REG-00085.mcq-remember": 1
+  }
+}

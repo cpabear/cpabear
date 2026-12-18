@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00247",
+  "hash": "e5edafbb3f5b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00247.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $174,000. The inner join drops the open invoices of customers with no contact and repeats Grizzly Inc.'s invoices once for each of its two contacts.\n\n**$99,000.** This drops invoices 5006 (customer 104, $7,000) and 5007 (customer 199, $4,000), which is right, but counts Grizzly's invoices only once: $18,000 + $75,000 + $6,000 = $99,000. Grizzly has two rows in CustomerContacts, Jin Park and Lee Chen, and an inner join pairs each invoice with every matching row, so each Grizzly invoice comes back twice.\n\n**$110,000.** This is the total of all six open invoices in Invoices, as if the join changed nothing. The join changes the population in both directions: it drops the invoices with no matching contact and repeats those with two.\n\n**$174,000.** This is the answer. Polar's invoice 5003 ($18,000) and Panda's invoice 5008 ($6,000) match one contact each. Grizzly's invoices 5002 ($45,000) and 5005 ($30,000) each match two contacts, so $75,000 is counted as $150,000. Invoices 5006 and 5007 match no contact and drop out. $18,000 + $150,000 + $6,000 = $174,000.\n\n**$185,000.** This doubles Grizzly's invoices but keeps the $11,000 of invoices for customers 104 and 199. An inner join returns only rows that match in both tables, so those two invoices are gone.\n\nSam Tan, Sun Bear Sporting's contact, has no effect on the total: Sun Bear has no invoices, so that contact row has nothing to pair with. The result is both incomplete ($11,000 missing) and overstated ($75,000 counted twice), and reconciling it to the $110,000 of open invoices in Invoices exposes both errors.",
+      "followups": [
+        "Why does Sun Bear's contact not change the total?",
+        "How would joining to Customers avoid the duplication?",
+        "What total would a left join from Invoices return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00247.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways an inner join changes a population: it drops rows that have no match, and it repeats rows that match more than once.\n\nAn inner join returns only rows that have a match in both tables, and it pairs each row with every matching row on the other side. When the column joined to is unique, as a primary key is, each invoice finds at most one partner, and the only risk is losing unmatched rows. CustomerID is unique in Customers, but not in CustomerContacts, where Grizzly Inc. appears twice.\n\n| Open invoice | Customer | Contacts | Rows returned | Amount in the total |\n|---:|---|---:|---:|---:|\n| 5002 | Grizzly Inc. (102) | 2 | 2 | $90,000 |\n| 5003 | Polar Inc. (101) | 1 | 1 | $18,000 |\n| 5005 | Grizzly Inc. (102) | 2 | 2 | $60,000 |\n| 5006 | Kodiak Partners (104) | 0 | 0 | $0 |\n| 5007 | Customer 199 | 0 | 0 | $0 |\n| 5008 | Panda Industries (103) | 1 | 1 | $6,000 |\n| Total | | | 6 | $174,000 |\n\nNotice that the row count comes to 6, the same as the number of open invoices, because the two rows lost and the two rows added cancel out. Only the control total, $174,000 against $110,000, shows that something is wrong. That is why the chapter pairs the two checks: before trusting a total built on a join, confirm that the column joined to is unique in the second table, and reconcile both the record count and the control total to the source. See [Inner Joins](/isc/data-management/sql-joins-and-query-review#inner-joins).",
+      "followups": [
+        "How can I check that a join column is unique?",
+        "Why did the row count fail to reveal the problem?",
+        "Would a CustomerContacts primary key prevent this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00247.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the open invoices.** `WHERE i.Status = 'Open'` keeps 5002 (102, $45,000), 5003 (101, $18,000), 5005 (102, $30,000), 5006 (104, $7,000), 5007 (199, $4,000), and 5008 (103, $6,000). They total $110,000.\n2. **Count each customer's contacts.** Customer 101: 1. Customer 102: 2. Customer 103: 1. Customer 104: 0. Customer 199: 0. (Customer 105 has a contact but no invoices.)\n3. **Drop the invoices with no match.** 5006 and 5007 have no contact: $7,000 + $4,000 = $11,000 leaves the result.\n4. **Repeat the invoices with two matches.** Grizzly's $45,000 + $30,000 = $75,000 appears twice: 2 × $75,000 = $150,000.\n5. **Add the rows.** $18,000 (Polar) + $150,000 (Grizzly) + $6,000 (Panda) = $174,000.\n6. **Check against the source.** $110,000 - $11,000 + $75,000 = $174,000.\n\nOn the exam, when the joined table can hold more than one row per key, count the matches for each row before you add anything.",
+      "followups": [
+        "What if Panda also had two contacts?",
+        "How would reconciling to Invoices expose both errors?",
+        "Which rows would a left join from Invoices add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00247.mcq-explain-choices": 1,
+    "MCQ-ISC-00247.mcq-concept": 1,
+    "MCQ-ISC-00247.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00888",
+  "hash": "8593f5619acc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00888.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,200,000: $2,000,000 + $5,000,000 - $2,200,000 - $4,000,000 + $1,500,000 - $100,000.\n\n**$2,200,000.** This is the answer. Capital outlay is added and depreciation subtracted, because the government-wide statements capitalize assets and expense them over time. Bond proceeds are subtracted and principal repaid is added, because government-wide they change a liability, not net position. The increase in accrued interest is subtracted, as an expense the funds have not yet recorded.\n\n**$2,300,000.** This leaves out the $100,000 increase in accrued interest: $2,200,000 + $100,000. Government-wide, interest expense accrues as it is incurred, so the increase reduces the change in net position. The funds will not record that interest until it is due.\n\n**$4,400,000.** This leaves out depreciation: $2,200,000 + $2,200,000. Depreciation is never recorded in the funds, which reported the full cost of the capital assets as expenditures when they were bought, so it is subtracted in the reconciliation.\n\n**$6,200,000.** This leaves the $4,000,000 of bond proceeds in: $2,200,000 + $4,000,000. In the funds the proceeds are an other financing source that raised fund balance. Government-wide, issuing bonds creates a liability rather than an inflow, so the other financing source is subtracted.",
+      "followups": [
+        "What if unavailable revenue had also increased?",
+        "Why is principal repaid added back?",
+        "Where does an internal service fund fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00888.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities.\n\nThe idea: the funds and the government-wide statements see capital assets and long-term debt in opposite ways. The funds treat buying an asset as spending and borrowing as an inflow. The government-wide statements treat buying an asset as trading cash for another asset, and borrowing as taking on a liability. The reconciliation undoes the fund treatment and applies the full accrual one.\n\n| Item | Funds | Government-wide | Reconciling effect |\n|---|---|---|--:|\n| Net change in fund balances | | | $2,000,000 |\n| Capital outlay | Expenditure | Capital asset | 5,000,000 |\n| Depreciation | Not recorded | Expense | (2,200,000) |\n| Bond proceeds | Other financing source | Liability | (4,000,000) |\n| Principal repaid | Expenditure | Reduces the liability | 1,500,000 |\n| Increase in accrued interest | Not recorded until due | Expense | (100,000) |\n| Change in net position | | | $2,200,000 |\n\nA quick check on the logic: capital assets net of depreciation rose by $5,000,000 - $2,200,000 = $2,800,000, and bonds payable rose by $4,000,000 - $1,500,000 = $2,500,000. Those two net to $300,000, and the $100,000 of accrued interest brings the total adjustment to $200,000 on top of the $2,000,000. See [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
+      "followups": [
+        "How does a decrease in unavailable revenue affect this?",
+        "Where does pension expense above contributions go?",
+        "Would a transfer between governmental funds be reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00888.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** $2,000,000.\n2. **Capital assets.** Add capital outlay, capitalized government-wide: $2,000,000 + $5,000,000 = $7,000,000. Subtract depreciation, never recorded in the funds: $7,000,000 - $2,200,000 = $4,800,000.\n3. **Long-term debt.** Subtract bond proceeds, a liability government-wide: $4,800,000 - $4,000,000 = $800,000. Add principal repaid, a reduction of the liability government-wide: $800,000 + $1,500,000 = $2,300,000.\n4. **Accrued interest.** Subtract the increase, an expense the funds have not recorded: $2,300,000 - $100,000 = $2,200,000.\n\nThe answer is $2,200,000.\n\nOn the exam, pair the items: capital outlay with depreciation, and bond proceeds with principal repaid. Each pair undoes one fund-basis habit, and dropping half a pair is the usual source of a wrong choice.",
+      "followups": [
+        "What if accrued interest had decreased instead?",
+        "Why isn't depreciation recorded in the funds?",
+        "How do the bonds affect the fund balance reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00888.mcq-explain-choices": 1,
+    "MCQ-BAR-00888.mcq-concept": 1,
+    "MCQ-BAR-00888.mcq-steps": 1
+  }
+}

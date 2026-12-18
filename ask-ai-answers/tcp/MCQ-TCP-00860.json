@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00860",
+  "hash": "8ef61e0132bd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is harvesting a $10,000 long-term capital loss. The NIIT is 3.8% of the lesser of net investment income or MAGI over $250,000, so only a move that shrinks the smaller of the two can lower it.\n\nHere net investment income is $30,000, while MAGI exceeds the threshold by $420,000 - $250,000 = $170,000. The NIIT is 3.8% × $30,000 = $1,140, and net investment income is the amount that matters.\n\n**Harvesting a $10,000 long-term loss.** This is the answer. The loss nets against the long-term gains, so net investment income falls to $20,000 and the NIIT to $760, a saving of $380. It also lowers MAGI and saves income tax on the gains it offsets.\n\n**An additional $15,000 pretax 401(k) deferral.** The deferral lowers MAGI to $405,000, but that is still $155,000 over the threshold, far more than the $30,000 of investment income. The mistake is assuming anything that lowers MAGI lowers the NIIT; that is true only when MAGI over the threshold is the smaller amount.\n\n**Postponing the Roth conversion.** IRA income is not net investment income, so moving it to 2027 changes only MAGI, which falls to $400,000. The NIIT is still figured on the $30,000.\n\n**Giving $12,000 to charity.** A charitable deduction is an itemized deduction taken after AGI, and it is not allocable to investment income. It lowers neither of the two amounts the NIIT compares.\n\n| Move | Net investment income | MAGI over $250,000 | NIIT |\n|---|---:|---:|---:|\n| None | $30,000 | $170,000 | $1,140 |\n| Loss harvest | $20,000 | $160,000 | $760 |\n| 401(k) deferral | $30,000 | $155,000 | $1,140 |\n| Postponed conversion | $30,000 | $150,000 | $1,140 |",
+      "followups": [
+        "What if their MAGI were only $260,000 instead?",
+        "Would switching to municipal bonds reduce their NIIT?",
+        "Does the wash sale rule affect the bond fund harvest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the net investment income tax is measured, and which planning moves can lower it.\n\n**The idea.** The NIIT is a 3.8% surtax on investment income for higher-income taxpayers. It does not simply tax all investment income above a threshold: it compares two amounts and taxes the smaller one. So before recommending a move, find which amount is smaller.\n\n**The rule.** The NIIT is 3.8% of the lesser of net investment income or MAGI above $250,000 for a joint return ($200,000 single), thresholds that are not indexed. When investment income is the smaller amount, reduce it: harvest losses, hold municipal bonds, or spread a gain with an installment sale. When MAGI above the threshold is smaller, anything that lowers MAGI helps, including a deferred invoice or a pretax retirement contribution. IRA income, such as a Roth conversion, is not investment income, but it raises MAGI.\n\n**Applied here.** Avery and Blair have $30,000 of net investment income and MAGI $170,000 over the threshold, so the tax is 3.8% × $30,000 = $1,140. Only cutting investment income helps. A $10,000 harvested loss drops it to $20,000 and the tax to $760. The 401(k) deferral and the postponed conversion lower MAGI, but MAGI stays far above $280,000, so neither changes the tax. A charitable gift affects neither amount.\n\nSee [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "How does a Roth conversion affect the NIIT for lower-income clients?",
+        "Is a mutual fund's capital gain distribution investment income?",
+        "Can an installment sale lower the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00860.mcq-explain-choices": 1,
+    "MCQ-TCP-00860.mcq-concept": 1
+  }
+}

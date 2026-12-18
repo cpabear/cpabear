@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01441",
+  "hash": "11e3fd983fb2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,500. Just-in-time trades lower holding costs on a smaller inventory for higher prices, more frequent deliveries, and more stockouts, and the inventory freed is measured in days of cost of goods sold.\n\n**$64,500.** This is the answer. Polar's cost of goods sold is $18,250,000 ÷ 365 = $50,000 a day, so cutting 25 days cuts inventory by $1,250,000. Holding that inventory costs 15% a year (9% for the money and 6% for storage, insurance, and shrinkage), or $187,500. The added costs are $73,000 of higher prices, $30,000 of deliveries, and $20,000 of stockouts, $123,000 in all: $187,500 - $123,000 = $64,500.\n\n**$84,500.** This leaves out the $20,000 of added stockout costs. Holding less inventory means running short more often, and that cost belongs in the analysis; it is the estimate that deserves the closest look.\n\n**$132,500.** This charges the 0.4% price increase only on the $1,250,000 of inventory removed, $5,000. Suppliers raise prices on everything Polar buys: 0.4% × $18,250,000 = $73,000.\n\n**$139,500.** This converts the 25 days using sales per day, $25,550,000 ÷ 365 = $70,000, which makes the inventory cut $1,750,000. Inventory is carried at cost, so a day of inventory is a day of cost of goods sold, $50,000.\n\n| Item | Annual amount |\n|---|---:|\n| Cost of money saved (9% × $1,250,000) | $112,500 |\n| Storage, insurance, and shrinkage saved (6%) | 75,000 |\n| Higher prices (0.4% × $18,250,000) | (73,000) |\n| Orders and deliveries | (30,000) |\n| Added stockouts | (20,000) |\n| Net annual benefit | $64,500 |",
+      "followups": [
+        "What conditions does just-in-time need to work?",
+        "How much could stockouts rise before JIT stops paying?",
+        "How does a lower DIO change the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cost-benefit analysis of just-in-time inventory. JIT aims to receive goods only as they are needed, so very little inventory is held. It needs reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs, often higher prices, and more exposure to supply disruptions.\n\nThe rule: find the drop in average inventory, apply the full holding cost rate to it (the cost of the money tied up plus storage, insurance, and shrinkage), and subtract the added costs: higher prices on all purchases, more frequent orders and deliveries, and the expected cost of added stockouts.\n\nFor Polar, a day of inventory is a day of cost of goods sold, $18,250,000 ÷ 365 = $50,000, so cutting DIO from 70 to 45 days cuts inventory by 25 × $50,000 = $1,250,000. At 15% a year, that saves $187,500. The added costs are $73,000 of higher prices (0.4% of all purchases), $30,000 of deliveries, and $20,000 of stockouts. The net benefit is $64,500 a year, and the change frees $1,250,000 of cash. The benefit rests on the estimates, especially stockouts, since a supplier failure can stop sales.\n\nSee [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
+      "followups": [
+        "Why does a lower cost per order support JIT?",
+        "What risks make the stockout estimate so important?",
+        "How did Panda's JIT proposal compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01441.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of goods sold per day.** $18,250,000 ÷ 365 = $50,000.\n2. **Inventory freed.** (70 - 45) × $50,000 = $1,250,000.\n3. **Holding cost saved.** (9% + 6%) × $1,250,000 = $187,500.\n4. **Higher prices.** 0.4% × $18,250,000 = $73,000.\n5. **Other added costs.** $30,000 + $20,000 = $50,000.\n6. **Net benefit.** $187,500 - $73,000 - $50,000 = $64,500.\n\nThe answer is $64,500. On the exam, convert days of inventory with cost of goods sold, not sales, and apply a price increase to all purchases.",
+      "followups": [
+        "What if Polar's cost of capital were 12%?",
+        "What price increase would wipe out the benefit?",
+        "How much cash does the change free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01441.mcq-explain-choices": 1,
+    "MCQ-BAR-01441.mcq-concept": 1,
+    "MCQ-BAR-01441.mcq-steps": 1
+  }
+}

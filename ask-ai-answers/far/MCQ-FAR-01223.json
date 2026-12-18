@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01223",
+  "hash": "fd7198e27516",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. When bonds are issued between interest dates, the buyers pay the interest accrued since the last interest date, and the issuer's expense covers only the time the bonds were outstanding.\n\n**$16,000.** This is the accrued interest the buyers paid on May 1: $600,000 × 8% × 4/12. Bear records it as interest payable, not expense, and returns it to the buyers in the June 30 payment.\n\n**$24,000.** This counts only the December 31 payment. The June 30 payment of $24,000 is not all a refund: $16,000 settles the payable for January through April, but $8,000 covers May and June, when the bonds were outstanding, and is Bear's expense.\n\n**$32,000.** This is the answer: eight months of interest, May 1 to December 31, $600,000 × 8% × 8/12 = $32,000. The same figure comes from the cash: $48,000 paid less $16,000 received at issuance.\n\n**$48,000.** This is the cash Bear paid in Year 1, two full semiannual payments of $24,000. It ignores the $16,000 the buyers paid Bear at issuance, which is returned to them, not an expense.\n\n| Date | Interest received (paid) | Interest payable | Interest expense |\n|---|--:|--:|--:|\n| May 1 | +$16,000 | +$16,000 | |\n| June 30 | -$24,000 | -$16,000 | $8,000 |\n| December 31 | -$24,000 | | $24,000 |\n| Year 1 total | | | $32,000 |",
+      "followups": [
+        "What cash does Bear receive on May 1?",
+        "Why do the buyers pay accrued interest at issuance?",
+        "What if the bonds sold at a premium on May 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bonds issued between interest payment dates.\n\nThe idea: bonds pay a full coupon on each interest date, no matter when a holder bought them. So when Bear sells bonds on May 1, four months after the bonds' date, the buyers pay Bear the four months of interest accrued so far. On June 30, Bear pays them a full six months, and the buyers end up with interest only for the time they held the bonds. Bear, in turn, bears interest cost only from the issue date.\n\nThe rule: at issuance, the issuer debits cash for the price plus accrued interest and credits interest payable for the accrued interest. On the next interest date, the payment first settles that payable, and only the rest is interest expense.\n\nFor Bear:\n\n- May 1: accrued interest received, $600,000 × 8% × 4/12 = $16,000, credited to interest payable.\n- June 30: pays $24,000; $16,000 settles the payable and $8,000 is expense.\n- December 31: pays $24,000, all expense.\n- Year 1 interest expense: $8,000 + $24,000 = $32,000, eight months of interest.\n\nThe chapter walks through Kodiak Partners' March 1 issue in [Bonds Issued Between Interest Dates](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates).",
+      "followups": [
+        "How does Bear record the May 1 issue?",
+        "What if Bear's fiscal year ended on October 31?",
+        "Is the accrued interest received ever revenue to Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Months outstanding in Year 1.** May 1 to December 31 is eight months.\n2. **Interest expense.** $600,000 × 8% × 8/12 = $32,000.\n3. **Check with the cash.** Bear received $600,000 × 8% × 4/12 = $16,000 of accrued interest on May 1 and paid $24,000 on June 30 and again on December 31: $48,000 - $16,000 = $32,000.\n\nInterest expense for Year 1 is $32,000. On the exam, count months from the issue date, not the bonds' date, and treat accrued interest received as a payable.",
+      "followups": [
+        "What journal entry does Bear make on June 30?",
+        "How much cash did Bear receive on May 1?",
+        "What if the bonds were issued on March 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01223.mcq-explain-choices": 1,
+    "MCQ-FAR-01223.mcq-concept": 1,
+    "MCQ-FAR-01223.mcq-steps": 1
+  }
+}

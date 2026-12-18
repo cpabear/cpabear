@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00005",
+  "hash": "0339bb426231",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $30,000. A nonqualified option with no readily ascertainable value produces nothing at grant. At exercise, the bargain element is wages to Casey, and Kodiak deducts the same amount.\n\n**$0; $0.** This gives the options ISO treatment, with no income at exercise and no deduction for the employer. Casey's options are nonqualified, so the exercise is a taxable event for both sides.\n\n**$25,000; $25,000.** This measures the compensation at the sale: ($40 - $15) × 1,000 = $25,000. Compensation is fixed at exercise. The later drop from $45 to $40 does not reduce the wages already reported; it is a capital loss.\n\n**$30,000; $0.** This gets Casey's income right but denies Kodiak a deduction, which is the rule for an ISO. With a nonqualified option, the employer deducts what the employee reports as wages.\n\n**$30,000; $30,000.** This is the answer. The bargain element at exercise is ($45 - $15) × 1,000 = $30,000. Casey reports it as wages for 2026, subject to withholding and FICA, and Kodiak deducts $30,000 in the same year.\n\nThe sale 14 months later is there to distract: it is a separate capital transaction and does not remeasure the compensation. Casey's basis is the $45,000 value at exercise, so selling for $40,000 gives a $5,000 loss, long-term because the holding period started at exercise and ran more than 1 year.",
+      "followups": [
+        "What if Casey had sold the shares for $60 instead?",
+        "Is the $30,000 subject to FICA as well as income tax?",
+        "How would ISOs have changed Kodiak's deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a nonqualified stock option is taxed, for the employee and for the employer.\n\nIn plain English, a nonqualified option is taxed like a cash bonus paid in stock. When the employee exercises, the discount, the bargain element, is pay. The employer has paid compensation, so it deducts it. After that, the shares are an ordinary investment.\n\nThe rules, for an option with no readily ascertainable value at grant (the usual case):\n\n| Event | Employee | Employer |\n|---|---|---|\n| Grant | Nothing | Nothing |\n| Exercise | Bargain element is wages, subject to withholding and FICA | Deducts the same amount |\n| Sale | Capital gain or loss: sale price minus value at exercise | Nothing |\n\nCasey's bargain element is ($45 - $15) × 1,000 = $30,000, so Casey reports $30,000 of wages and Kodiak deducts $30,000. Casey's basis is $45,000, and the sale for $40,000 produces a $5,000 long-term capital loss, which does not reduce the compensation. That is why the answer is $30,000; $30,000.\n\nContrast an ISO, which gives the employee no regular income at exercise and the employer no deduction. See [Nonqualified Stock Options (NQSOs)](/tcp/individual-compliance-and-tax-planning/#nonqualified-stock-options-nqsos).",
+      "followups": [
+        "When does Casey's holding period for the shares start?",
+        "How does a disqualifying ESPP sale compare with this?",
+        "Can an option that fails the ISO rules become nonqualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00005.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grant.** The options have no readily ascertainable value, so nothing happens for either party.\n2. **Exercise in 2026.** Bargain element = ($45 - $15) × 1,000 = $30,000. Casey reports $30,000 of wages.\n3. **Employer's deduction.** Kodiak deducts the same $30,000 in the same year.\n4. **Basis and holding period.** Casey's basis is $15,000 paid + $30,000 of income = $45,000, the value at exercise. The holding period starts at exercise.\n5. **Sale 14 months later.** $40,000 - $45,000 = $5,000 long-term capital loss. It does not change the compensation.\n6. **Answer in the order asked.** Compensation, then deduction: $30,000; $30,000.\n\nWhen a question asks for \"total\" compensation and describes a later sale, the sale is there to tempt you to remeasure. Compensation on a nonqualified option is fixed at exercise.",
+      "followups": [
+        "What if Casey sold the shares 10 months after exercise?",
+        "What if Kodiak had granted restricted stock instead?",
+        "How would a stock price of $10 at sale change things?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00005.mcq-explain-choices": 1,
+    "MCQ-TCP-00005.mcq-concept": 1,
+    "MCQ-TCP-00005.mcq-steps": 1
+  }
+}

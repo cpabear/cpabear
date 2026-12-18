@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01288",
+  "hash": "13858a2ad0f2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. In a lease between entities under common control, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term.\n\n**$12,000.** This spreads the $300,000 over the building's 25-year remaining economic life. The improvements are a separate asset with their own useful life, 20 years to the group, and that is the period used.\n\n**$15,000.** This is the answer: $300,000 ÷ 20 years. Panda and Polar are owned by the same parent, so the common control exception applies, and the five-year lease term does not cut the period short as long as Panda controls the use of the building.\n\n**$30,000.** This amortizes over 10 years, the lease term plus the renewal period. The renewal is not reasonably certain, so it would not be part of the lease term anyway. In a common control lease, the lease term does not set the period at all.\n\n**$60,000.** This amortizes over the five-year lease term, which is the rule for a lease with an unrelated landlord: the shorter of the useful life and the remaining lease term. The common control exception replaces that rule here.\n\nIf Panda later stops controlling the use of the building, the improvements that remain are accounted for as a transfer between entities under common control, through equity.",
+      "followups": [
+        "What happens to the improvements if Panda stops using the building?",
+        "How would an unrelated lessee amortize these improvements?",
+        "Can a private company rely on a common control lease's written terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how leasehold improvements are amortized, and the exception for leases between companies under common control. The idea: an unrelated tenant gives up its improvements when the lease ends, so it uses them up over the lease. When the landlord and the tenant share a parent, the improvements stay within the group after the lease ends, so the group keeps their benefit.\n\nThe rule: improvements a lessee makes to leased property are normally amortized over the shorter of their useful life and the remaining lease term. For leases between entities under common control, the lessee amortizes them over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If it stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.\n\nApplied to Panda: Panda and Polar are subsidiaries of the same parent, so the exception applies. The improvements have a 20-year useful life to the group, so Year 1 amortization is $300,000 ÷ 20 = $15,000. The five-year term, the renewal option, and the building's 25-year life do not change it.\n\nThe chapter covers this in [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
+      "followups": [
+        "Does a renewal option ever lengthen the amortization period?",
+        "How are tenant improvement allowances treated?",
+        "Which entities may use a common control arrangement's written terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01288.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for common control.** Panda and Polar are owned by the same parent, so the common control exception applies.\n2. **Pick the period.** Use the improvements' useful life to the common control group, 20 years. Set aside the five-year lease term, the renewal option, and the building's 25-year life.\n3. **Compute.** $300,000 ÷ 20 = $15,000.\n\nYear 1 amortization is $15,000. For contrast, with an unrelated landlord the period would be the shorter of 20 years and the five-year lease term, giving $300,000 ÷ 5 = $60,000. On the exam, check who the landlord is before choosing the period.",
+      "followups": [
+        "What if the renewal were reasonably certain?",
+        "What is the improvements' carrying amount at the end of Year 5?",
+        "What if Panda stopped controlling the building in Year 6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01288.mcq-explain-choices": 1,
+    "MCQ-FAR-01288.mcq-concept": 1,
+    "MCQ-FAR-01288.mcq-steps": 1
+  }
+}

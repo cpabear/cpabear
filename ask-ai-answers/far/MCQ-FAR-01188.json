@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01188",
+  "hash": "74f35e166575",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. When a better estimate replaces the minimum of a range, the liability moves to the new estimate, and the change is recognized in the period it happens.\n\n**$0.** This waits for the suit to settle before changing the accrual. The accrual is always the current best estimate, or the minimum of the range when there is no best estimate. Once counsel names $350,000, the old $200,000 minimum is no longer the right measure, so Bear adjusts it in Year 2.\n\n**$150,000.** Bear accrued the $200,000 minimum in Year 1 because no amount in the range was better than another. In Year 2 counsel names $350,000 as most likely, so the liability rises to $350,000, and the $150,000 increase is a Year 2 litigation loss.\n\n**$300,000.** This raises the accrual to the top of the range: $500,000 - $200,000 = $300,000. The top of the range is never accrued just because it is the most that could happen; Bear accrues the best estimate and discloses the rest.\n\n**$350,000.** This records the whole new estimate as a Year 2 loss. Bear already recognized $200,000 of it in Year 1, so recording $350,000 more would put $550,000 of loss behind a $350,000 liability.\n\nThe Year 1 statements are not restated: the minimum was the correct accrual on the information available then. Bear's Year 2 note discloses a reasonably possible additional loss of up to $500,000 - $350,000 = $150,000. The $900,000 demand is not an estimate of the loss.",
+      "followups": [
+        "What if counsel's best estimate fell to $150,000?",
+        "Is the Year 2 increase a change in estimate?",
+        "How would Bear record the Year 2 adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a loss contingency is measured when counsel gives a range, and what happens when the estimate improves.\n\nThe idea: when the size of a probable loss is uncertain, the books carry the best number available today and move it as better information arrives.\n\nThe rule:\n\n- If one amount within the range is a better estimate than any other, accrue that **best estimate**.\n- If no amount is better than any other, accrue the **minimum** and disclose the possible additional loss.\n- Never accrue the midpoint just because it is in the middle.\n- When new information changes the estimate, adjust the liability in that period. It is a change in estimate, not a correction of the earlier year.\n\nApplied to Bear: at the end of Year 1, the range was $200,000 to $500,000 with no best estimate, so Bear accrued $200,000. In Year 2, depositions let counsel name $350,000 as the most likely amount, so the liability should be $350,000. The adjustment is $350,000 - $200,000 = $150,000, reported as litigation loss in Year 2:\n\n```journal\nDec 31, Year 2\nDr. Litigation loss[lo] 150,000\n    Cr. Litigation liability[l] 150,000\n```\n\nBear now discloses up to $150,000 of possible additional loss, the distance from $350,000 to the top of the range.\n\nThe chapter works through ranges in [Measuring a Range of Loss](/far/liabilities/contingencies-and-commitments#measuring-a-range-of-loss).",
+      "followups": [
+        "Why is the midpoint never used by default?",
+        "Is a litigation liability ever discounted?",
+        "What if the suit settles for $320,000 in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01188.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 1 accrual.** Probable, range $200,000 to $500,000, no best estimate: accrue the minimum, $200,000.\n2. **Find the Year 2 measure.** Counsel now names $350,000 as most likely, so the liability should be $350,000.\n3. **Compute the adjustment.** $350,000 - $200,000 = $150,000.\n4. **Place it in time.** The new estimate came from Year 2 depositions, so the $150,000 is a change in estimate, reported in Year 2. Year 1 is not restated.\n5. **Ignore the demand.** The $900,000 sought is not an estimate.\n\nThe answer is $150,000. On the exam, when an accrual changes, compute the new liability first, then subtract what is already on the books; the difference is the current period's loss.",
+      "followups": [
+        "What would Bear disclose at the end of Year 2?",
+        "What if counsel had named $350,000 in Year 1?",
+        "How is a settlement below the accrual recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01188.mcq-explain-choices": 1,
+    "MCQ-FAR-01188.mcq-concept": 1,
+    "MCQ-FAR-01188.mcq-steps": 1
+  }
+}

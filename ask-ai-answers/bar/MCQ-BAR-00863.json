@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00863",
+  "hash": "8359713756b2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00863.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $5,000,000. Grizzly County refinanced the bond anticipation notes on a long-term basis before issuing its Year 2 statements, so the notes are general long-term liabilities, reported only government-wide, and the fund reports their proceeds as an other financing source.\n\n**$0; $5,000,000.** This is the answer. Bond anticipation notes are fund liabilities unless the government has taken all legal steps to refinance them and shown that it can do so on a long-term basis. Selling the 20-year bonds in February, Year 3, before the statements were issued, shows both.\n\n**$0; $10,000,000.** This also counts the $5,000,000 of bonds sold in February, Year 3: $5,000,000 + $5,000,000. That sale is a Year 3 transaction. For Year 2 it serves only as evidence that the notes qualify as long-term debt.\n\n**$5,000,000; $0.** This treats the notes as ordinary short-term borrowing, a fund liability. That would be right if the county had not arranged the refinancing. It had, so the notes are general long-term liabilities, which no governmental fund reports.\n\n**$5,000,000; $5,000,000.** This reports the notes both ways. A governmental fund reports a borrowing as a fund liability if it is short-term, or as an other financing source if it is general long-term debt, never both: the other financing source exists because the liability is left out of the fund.\n\nThe $1,200,000 spent on construction is a capital outlay expenditure and does not change either amount.",
+      "followups": [
+        "What if the bonds were sold after the statements were issued?",
+        "How does a tax anticipation note differ from this?",
+        "What else shows the ability to refinance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00863.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when short-term notes are treated as long-term debt in a governmental fund.\n\nThe idea: a governmental fund leaves long-term debt to the government-wide statements and reports the cash it brings in as an other financing source, while short-term debt, repaid from the fund's own current resources, is a fund liability. Bond anticipation notes look short-term (six months here), but they are often just a bridge to long-term bonds. If the bridge is already secured, their substance is long-term debt.\n\nThe rule: bond anticipation notes are fund liabilities **unless** the government has taken all legal steps to refinance them and has shown that it can do so on a long-term basis, for example by:\n\n- selling the long-term bonds after year-end but before the financial statements are issued, or\n- signing a financing agreement that clearly permits the refinancing.\n\nNotes that meet the criteria are general long-term liabilities, and the fund reports their proceeds as an other financing source, as it would bond proceeds.\n\n| Capital projects fund, Year 2 | Refinancing shown | Refinancing not shown |\n|---|--:|--:|\n| Notes payable at December 31 | $0 | $5,000,000 |\n| Other financing sources | $5,000,000 | $0 |\n\nGrizzly County sold the 20-year bonds in February, Year 3, before issuing its Year 2 statements, and used the proceeds to repay the notes, so the first column applies: $0; $5,000,000. See [Short-Term Notes](/bar/governmental-financial-statements/governmental-funds-financial-statements#short-term-notes).",
+      "followups": [
+        "How do the government-wide statements report these notes?",
+        "Does the $1,200,000 of construction change anything?",
+        "What entry records the notes in November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00863.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the borrowing.** Six-month bond anticipation notes: short-term on their face, so they are fund liabilities unless the refinancing criteria are met.\n2. **Test the criteria.** Grizzly County sold 20-year bonds in February, Year 3, before issuing its Year 2 statements, and used the proceeds to repay the notes. That shows the legal steps and the ability to refinance long-term.\n3. **Reclassify the notes.** They are general long-term liabilities, reported only government-wide. Notes payable in the fund: $0.\n4. **Report the proceeds.** The $5,000,000 received in November, Year 2, is an other financing source.\n5. **Set aside the rest.** The $1,200,000 of construction is a capital outlay expenditure. The February bond sale belongs to Year 3; it only supports the classification.\n\nThe answer is $0; $5,000,000.\n\nOn the exam, a borrowing appears in a governmental fund one way or the other, never both. A choice that shows the same amount as a liability and as a financing source can be crossed out.",
+      "followups": [
+        "What entry records the note proceeds in November?",
+        "What if the county had signed a financing agreement instead?",
+        "How would the reconciliation treat the $5,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00863.mcq-explain-choices": 1,
+    "MCQ-BAR-00863.mcq-concept": 1,
+    "MCQ-BAR-00863.mcq-steps": 1
+  }
+}

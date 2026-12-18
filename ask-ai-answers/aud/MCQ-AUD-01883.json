@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01883",
+  "hash": "dd58428c4d68",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01883.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management's acceptance of responsibility for compliance and the related controls. Before accepting an AT-C 315 engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.\n\n**A written assertion that Panda's controls over compliance are effective.** This has the wrong subject. An assertion about the effectiveness of internal control over compliance belongs to an examination of those controls, which follows the general examination standard, AT-C 205. In an examination of compliance, the practitioner requests an assertion about whether Panda complied with the agency's requirements.\n\n**A representation that Panda had no instances of noncompliance in Year 2.** This confuses a precondition with an outcome. Management must evaluate whether Panda complied, but that evaluation may find noncompliance, and reporting noncompliance is part of what an examination does. The CPA does not need a clean result before taking the engagement.\n\n**Its acceptance of responsibility for compliance and related controls.** This is right. Compliance is the principal objective, so the engagement falls under AT-C 315, and its starting point is a responsible party that owns compliance and internal control over compliance. Without that acceptance, the engagement cannot go forward.\n\n**An engagement to audit Panda's Year 2 financial statements as well.** Being the financial statement auditor matters only for a report under AU-C 806, which is a by-product of the audit. An AT-C 315 examination stands on its own, so another firm can audit Panda's statements.",
+      "followups": [
+        "What if management later refuses a written assertion?",
+        "Can the CPA perform a review of Panda's compliance instead?",
+        "Which standard covers an examination of controls over compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01883.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the starting conditions for a compliance attestation engagement under AT-C 315.\n\nThe idea: an attestation engagement reports on something another party is responsible for. Before a CPA examines whether an entity followed a set of rules, someone at the entity has to own those rules: take responsibility for following them, for the controls that keep them followed, and for judging whether they were.\n\nThe rule: when compliance is the principal objective, the engagement falls under AT-C 315, and the practitioner may examine compliance or perform agreed-upon procedures on compliance or on internal control over compliance. A review is not permitted. Before accepting, the practitioner needs the responsible party to:\n\n- accept responsibility for the entity's compliance with the specified requirements,\n- accept responsibility for its internal control over compliance, and\n- evaluate whether the entity complied.\n\nIn an examination, the practitioner then requests a written assertion about compliance.\n\nApplied to Panda: the state agency wants an examination of compliance with its reporting requirements, so AT-C 315 applies. Panda's management must accept responsibility for compliance and for the related controls before the CPA accepts. It does not matter that another firm audits Panda's statements, and Panda does not have to have complied: noncompliance is what the examination would report.\n\nSee [Compliance Attestation (AT-C 315)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-attestation-at-c-315).",
+      "followups": [
+        "What does management's written assertion state in an examination?",
+        "How do agreed-upon procedures on compliance differ from an examination?",
+        "Why does AU-C 806 require the CPA to be the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01883.mcq-explain-choices": 1,
+    "MCQ-AUD-01883.mcq-concept": 1
+  }
+}

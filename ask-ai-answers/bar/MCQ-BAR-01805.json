@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01805",
+  "hash": "c2d603d79995",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01805.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $560,000. A proprietary fund reports its whole claims liability: every claim that is probable and reasonably estimable, including claims incurred but not reported.\n\n**$70,000.** This reports only the settled claims that are due and unpaid. That limit, claims that have matured, applies to governmental funds, which use the current financial resources measurement focus. The bus system is an enterprise fund, so like the government-wide statements it reports the full liability.\n\n**$450,000.** This includes the settled and other reported claims but leaves out the $110,000 of claims incurred but not reported. The accidents behind those claims happened before year-end, so a liability exists at the statement date even though no one has filed yet. Self-insured governments usually estimate these claims from experience.\n\n**$560,000.** This is the answer: $70,000 + $380,000 + $110,000. Each part is probable and reasonably estimable at December 31, Year 2.\n\n**$760,000.** This adds the passenger's $200,000 lawsuit. A loss that is only reasonably possible fails the probable test, so it is disclosed in the notes rather than recognized.\n\n| Item | Recognized by the bus system? |\n|---|---|\n| Settled claims due | Yes |\n| Other reported claims, probable | Yes |\n| Incurred but not reported | Yes |\n| Reasonably possible lawsuit | No, disclosed |\n\nIf the same claims belonged to the general fund, the fund would report only the $70,000 that has matured, and the government-wide statements would report the full $560,000.",
+      "followups": [
+        "How would the general fund report these same claims?",
+        "What if the passenger's loss were probable within a range?",
+        "Are claim adjustment expenses part of the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01805.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a self-insured government recognizes and reports claims. A government that self-insures pays losses from its own resources, so it must estimate what it already owes for accidents that have happened.\n\nThe recognition rule is the familiar contingency test: recognize a liability when it is probable that a liability has been incurred at the statement date and the amount can be reasonably estimated. Use the best estimate within a range, or the minimum when no amount is better than another. Disclose a loss that is only reasonably possible. The liability includes claims incurred but not reported, because the events have already happened, and claim adjustment expenses specific and incremental to particular claims.\n\nWhere the liability is reported depends on the fund. Governmental funds report only matured claims, those settled and due. The government-wide statements and proprietary funds report the whole liability.\n\nApplied here: the bus system is an enterprise fund, a proprietary fund, so it reports the settled claims ($70,000), the other reported claims ($380,000), and the claims incurred but not reported ($110,000), for $560,000. The reasonably possible lawsuit goes in the notes.\n\nSee [Claims and Judgments](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#claims-and-judgments).",
+      "followups": [
+        "How is a probable loss within a range measured?",
+        "Are risk management staff salaries included in claims liabilities?",
+        "What does the general fund report for unsettled claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01805.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the fund type.** The bus system is an enterprise fund, so it reports the whole claims liability, not only matured claims.\n2. **Include matured claims.** Settled and due: $70,000.\n3. **Add other probable, estimable claims.** Reported claims at the best estimate: $70,000 + $380,000 = $450,000.\n4. **Add claims incurred but not reported.** The accidents happened before year-end: $450,000 + $110,000 = $560,000.\n5. **Exclude reasonably possible losses.** The passenger's $200,000 lawsuit is disclosed, not recognized.\n\nThe liability is $560,000. On the exam, check the fund type first: it tells you whether to stop at the matured claims.",
+      "followups": [
+        "What would the government-wide statements report for these claims?",
+        "How are claims incurred but not reported usually estimated?",
+        "What if the lawsuit loss became probable at $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01805.mcq-explain-choices": 1,
+    "MCQ-BAR-01805.mcq-concept": 1,
+    "MCQ-BAR-01805.mcq-steps": 1
+  }
+}

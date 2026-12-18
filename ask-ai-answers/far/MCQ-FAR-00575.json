@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00575",
+  "hash": "8feaa196f5e1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. A deferred tax liability at year-end rests on the whole cumulative difference between the equipment's book basis and its tax basis.\n\n**$2,100.** This is the change during Year 2, not the balance. In Year 2, book depreciation of $50,000 exceeded tax depreciation of $40,000 by $10,000, and $10,000 × 21% = $2,100 is the decrease in the liability, a deferred tax benefit.\n\n**$12,600.** This is the answer. Book depreciation is $400,000 ÷ 8 = $50,000 a year, so the book basis is $400,000 - $100,000 = $300,000. The tax basis is $400,000 - $120,000 - $40,000 = $240,000. The $60,000 excess of book basis over tax basis will be taxed as it reverses: $60,000 × 21% = $12,600.\n\n**$14,700.** This is the liability at the end of Year 1: ($120,000 - $50,000) × 21% = $70,000 × 21%. It ignores Year 2, when tax depreciation was $10,000 less than book depreciation, so part of the difference reversed.\n\n**$16,800.** This adds Year 2's $10,000 to Year 1's $70,000: $80,000 × 21%. In Year 2 tax depreciation was smaller than book depreciation, so the $10,000 reduces the cumulative difference instead of adding to it.\n\nThe $320,000 fair value is there to distract: neither the book basis nor the tax basis uses it.",
+      "followups": [
+        "What entry records the Year 2 change in the liability?",
+        "When will the rest of the difference reverse?",
+        "What if tax depreciation were $60,000 in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a deferred tax liability arises from depreciation and how it is measured.\n\nWhen a company deducts depreciation faster on its tax return than in its books, it pays less tax now and more later, once the tax deductions run out while book depreciation continues. That postponed tax is a deferred tax liability. The chapter's balance sheet approach measures it at each year-end: compare the asset's book basis with its tax basis, and multiply the difference by the enacted rate for the years it reverses. When an asset's book basis exceeds its tax basis, the difference is a future taxable amount.\n\nGrizzly's equipment, with $50,000 of book depreciation a year:\n\n| Date | Book basis | Tax basis | Difference | DTL at 21% |\n|---|--:|--:|--:|--:|\n| Dec 31, Year 1 | $350,000 | $280,000 | $70,000 | $14,700 |\n| Dec 31, Year 2 | $300,000 | $240,000 | $60,000 | $12,600 |\n\nIn Year 2 the difference began to reverse: tax depreciation of $40,000 was $10,000 less than book depreciation, so the liability fell by $2,100. The balance sheet reports the year-end figure, $12,600, and the change goes to deferred tax expense as a benefit:\n\n```journal\nDec 31, Year 2\nDr. Deferred tax liability[l] 2,100\nCr. Income tax expense[x] 2,100\n```\n\nFair value plays no part, because neither basis is measured at fair value. See [Deferred Tax Liability](/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-liability).",
+      "followups": [
+        "Why does the liability fall when the difference reverses?",
+        "How does a deferred tax asset arise instead?",
+        "What if a new tax rate were enacted in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute book depreciation.** $400,000 ÷ 8 = $50,000 a year.\n2. **Find the book basis at December 31, Year 2.** $400,000 - ($50,000 × 2) = $300,000.\n3. **Find the tax basis.** $400,000 - $120,000 - $40,000 = $240,000.\n4. **Compare the bases.** $300,000 - $240,000 = $60,000. The asset's book basis is higher, so the difference will be taxable as it reverses: a deferred tax liability.\n5. **Apply the rate.** $60,000 × 21% = $12,600.\n\nOn the exam, compute the balance from the bases, then the change if the question asks for expense. Here the liability was $70,000 × 21% = $14,700 at the end of Year 1, so Year 2 has a $2,100 deferred tax benefit, and both of those amounts appear among the choices.",
+      "followups": [
+        "What is Grizzly's deferred tax expense or benefit for Year 2?",
+        "What would the liability be at the end of Year 3?",
+        "Why doesn't the $320,000 fair value matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00575.mcq-explain-choices": 1,
+    "MCQ-FAR-00575.mcq-concept": 1,
+    "MCQ-FAR-00575.mcq-steps": 1
+  }
+}

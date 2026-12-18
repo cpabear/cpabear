@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00133",
+  "hash": "0312a2d80c55",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. A loss suspended while Sun Bear Sporting was passive first offsets the activity's own 2026 income, then keeps its passive character for other passive income.\n\n**$8,000.** This lets the suspended loss offset only the other passive income. Under §469(f), a loss from a former passive activity first offsets that activity's own income for the year, even though that income is now nonpassive.\n\n**$20,000.** This stops after the activity's own income. The $36,000 - $20,000 = $16,000 left is still a passive loss, so it can offset the $8,000 of net income from the limited partnership.\n\n**$28,000.** This is the answer. The suspended loss offsets Sun Bear Sporting's $20,000 of income, then $8,000 of other passive income: $20,000 + $8,000 = $28,000. The remaining $36,000 - $28,000 = $8,000 stays suspended.\n\n**$36,000.** This treats the suspended loss as nonpassive now that Ellis materially participates. Material participation changes how the activity is treated from 2026 on, not the losses suspended while it was passive. What is left after the activity's income and other passive income cannot offset Ellis's $90,000 of wages.",
+      "followups": [
+        "When can Ellis use the last $8,000?",
+        "What if Sun Bear Sporting had a 2026 loss instead?",
+        "Is Ellis's $20,000 share of income nonpassive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to suspended losses when a passive activity becomes nonpassive, a \"former passive activity.\"\n\nIn plain English, starting to work in a business changes how its future income and losses are treated. It does not wash the old suspended losses clean. They stay passive losses, with one break: they can offset the activity's own income, even though that income is now nonpassive.\n\nThe rule in §469(f): a suspended loss from a former passive activity can offset that activity's income for the current year. Any loss left keeps its passive character: it offsets passive income from other activities, and the rest stays suspended until the activity produces more income or is sold in a fully taxable disposition. It cannot offset wages, portfolio income, or other nonpassive income.\n\n| Ellis, 2026 | Suspended loss used | Left |\n|---|---:|---:|\n| Start of year | | $36,000 |\n| Against Sun Bear Sporting's own income | $20,000 | 16,000 |\n| Against other passive income | 8,000 | 8,000 |\n| Against wages | 0 | 8,000 |\n\nEllis deducts $28,000. The 700 hours make the business nonpassive for 2026, which is why its $20,000 of income is nonpassive, but the old losses reach Ellis's wages only through more income from Sun Bear Sporting or a sale. See [When an Activity Stops Being Passive](/tcp/passive-activity-and-at-risk-loss-limitations/#when-an-activity-stops-being-passive).",
+      "followups": [
+        "Which test makes Sun Bear Sporting nonpassive in 2026?",
+        "Would selling the interest release the last $8,000?",
+        "What if Ellis had no other passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Sun Bear Sporting for 2026.** Ellis works 700 hours, more than 500, so it is nonpassive this year: a former passive activity with $36,000 of suspended losses.\n2. **Offset the activity's own income first.** $36,000 - $20,000 = $16,000 left.\n3. **Offset other passive income.** The $16,000 keeps its passive character, so it absorbs the $8,000 from the limited partnership: $16,000 - $8,000 = $8,000 left.\n4. **Stop at nonpassive income.** The last $8,000 cannot offset the $90,000 of wages, so it stays suspended.\n5. **Add the deductible parts.** $20,000 + $8,000 = $28,000.\n\nAnswer: $28,000.\n\nOn the exam, the wages are bait: a former passive activity's suspended losses never jump straight to wages.",
+      "followups": [
+        "What if Ellis's share of income were $40,000?",
+        "How would a fully taxable sale change the result?",
+        "Does the limited partnership income stay passive to Ellis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00133.mcq-explain-choices": 1,
+    "MCQ-TCP-00133.mcq-concept": 1,
+    "MCQ-TCP-00133.mcq-steps": 1
+  }
+}

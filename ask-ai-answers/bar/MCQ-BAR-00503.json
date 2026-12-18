@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00503",
+  "hash": "0b07bf95166b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Collection was not probable at inception, so the arrangement fails Step 1, and Panda can treat cash it receives as revenue only after one of three events. The third has occurred: Panda has transferred the 4 machines the $50,000 relates to, has stopped delivering with no obligation to deliver more, and the $50,000 is nonrefundable.\n\n**$0.** This waits for one of the first two events: no remaining obligation with all or substantially all of the consideration received, or a terminated contract. Neither has happened. But the third event is an equal alternative, and Panda meets it.\n\n**$50,000.** This is the answer: the nonrefundable cash received for goods already transferred, and nothing more.\n\n**$60,000.** This adds the $10,000 deposit. Panda must refund the deposit if it does not deliver all 10 machines, and it has stopped delivering, so the deposit is refundable. Consideration that is refundable stays a liability.\n\n**$200,000.** This applies the five-step model as if a contract existed: 4 machines × $50,000 = $200,000. Because collection was not probable at inception, there is no contract under Step 1. Revenue is limited to nonrefundable consideration received, not the price of what was delivered.\n\nThe net effect on Panda's books for Year 1:\n\n```journal\nYear 1\nDr. Cash[a] 60,000\nCr. Revenue[r] 50,000\nCr. Refundable Deposit[l] 10,000\n```",
+      "followups": [
+        "When would the $10,000 deposit become revenue?",
+        "What if Panda had to keep delivering despite the defaults?",
+        "How is the $50,000 recorded before Panda stops delivering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to cash received under an arrangement that fails Step 1 because collection is not probable.\n\nThe idea: the five-step model assumes the seller expects to be paid. When it does not, the model does not apply, and cash in hand is not revenue just because it is in hand. The seller waits until the cash is clearly its own to keep and it owes nothing more for it.\n\nThe rule: consideration received is a liability until one of three events occurs, and each requires the consideration to be nonrefundable:\n\n| Event | Met by Panda? |\n|---|---|\n| No remaining obligation to transfer, and all or substantially all of the consideration received | No: only $50,000 of the $500,000 price is nonrefundable cash in hand |\n| The contract has been terminated | No |\n| Control of the goods the consideration relates to has transferred, and the seller has stopped transferring with no obligation to transfer more | Yes, for the $50,000 |\n\nPanda delivered 4 machines, received $50,000 for them that it keeps whatever happens, and has stopped delivering with no obligation to deliver more while Kodiak is in default. So the $50,000 becomes revenue. The $10,000 deposit fails the nonrefundable test, because Panda must return it when it does not deliver all 10 machines, so it remains a liability.\n\nPanda keeps reassessing the arrangement. If the criteria were met later, it would apply the five-step model from that date. For Year 1, revenue is $50,000. See [Arrangements That Fail Step 1](/bar/technical-accounting-assets-and-revenue/revenue-recognition#arrangements-that-fail-step-1).",
+      "followups": [
+        "What if Kodiak's finances recovered in Year 2?",
+        "How does this differ from a contract whose collectibility later fails?",
+        "What if the contract were formally terminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00503.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test Step 1.** Collection of substantially all of the price was not probable at inception, so there is no contract. Cash received is a liability until one of three events occurs.\n2. **Check the first event.** The price is 10 × $50,000 = $500,000, and Panda has received only $60,000, of which $50,000 is nonrefundable. Substantially all has not been received.\n3. **Check the second event.** The contract has not been terminated.\n4. **Check the third event.** Panda transferred the 4 machines, received $50,000 for them that is nonrefundable, and has stopped delivering with no obligation to deliver more. Met for the $50,000.\n5. **Test the deposit.** The $10,000 is refundable if Panda does not deliver all 10 machines. Panda has stopped, so it stays a liability.\n6. **Set aside the contract price.** 4 × $50,000 = $200,000 would be revenue only under a valid contract.\n7. **Total.** $50,000.\n\nThe answer is $50,000.\n\nOn the exam, when a stem says collection is not probable at inception, stop pricing the goods delivered. List the cash received and sort it into nonrefundable and refundable.",
+      "followups": [
+        "What if the $10,000 deposit were nonrefundable?",
+        "What if Panda had collected $480,000 nonrefundable?",
+        "What entry records the $60,000 when Kodiak pays it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00503.mcq-explain-choices": 1,
+    "MCQ-BAR-00503.mcq-concept": 1,
+    "MCQ-BAR-00503.mcq-steps": 1
+  }
+}

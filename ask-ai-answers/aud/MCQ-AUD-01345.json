@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01345",
+  "hash": "510748a06303",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 145 hours. The time budget is built from last year's actual hours, not last year's budget, and adjusted for what has changed.\n\n**115 hours.** This starts from last year's budget of 100 hours: 100 + 25 - 10 = 115. Last year's budget was 30 hours short. The actual 130 hours show what the work really took, and that is the base.\n\n**130 hours.** This rolls last year's actual hours forward with no changes. That is the danger in a recurring audit: carrying last year's work forward without updating it for what has changed. Here the new warehouse adds work and the one-time conversion review drops out.\n\n**145 hours.** This is the answer: 130 + 25 - 10 = 145. Start from actual hours, add the 25 hours for the new warehouse, and remove the 10 hours that will not recur.\n\n**155 hours.** This adds the new warehouse, 130 + 25 = 155, but forgets to remove the 10 hours spent on last year's one-time review of the system conversion. Hours that will not recur come out of the base.\n\nThe $150 billing rate is a distractor. It would matter for the fee, but the question asks for hours.\n\n| Step | Hours |\n|---|---|\n| Last year's actual hours | 130 |\n| Add: new warehouse | +25 |\n| Less: one-time conversion review | -10 |\n| Year 2 budget | 145 |",
+      "followups": [
+        "What happens if actual hours run over this budget?",
+        "Is the budget set by staff level as well as area?",
+        "How does the client assistance request list support the plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the time budget is built in a recurring audit. Most audits start from last year's plan, and the time budget is one of two documents that keep the plan practical, along with the client assistance request list.\n\nThe rule: the time budget sets the hours planned for each area and each staff level. It is built from **last year's actual hours** and **adjusted for changes**. During the audit, actual hours are compared with the budget, so an overrun can flag a problem.\n\nWhy actual hours and not last year's budget? The budget was only an estimate; the actual hours show what the work took. And why adjust? Simply rolling last year forward is the danger in a recurring audit. New locations, new systems, acquisitions, changes in personnel, and last year's findings all change the work.\n\nApplied to Polar: last year's inventory work took 130 hours, against a budget of 100. The new warehouse adds 25 hours. The 10 hours spent on a one-time review of the inventory system conversion will not recur, so they come out. The Year 2 budget is 130 + 25 - 10 = 145 hours. The $150 billing rate affects the fee, not the hours.\n\nSee [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
+      "followups": [
+        "What changes should the prior-year plan be updated for?",
+        "What does the client assistance request list contain?",
+        "Why compare actual hours with the budget during the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01345.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** The budget is built from last year's actual hours, not last year's budget: 130 hours.\n2. **Add new work.** The new warehouse adds 25 hours: 130 + 25 = 155 hours.\n3. **Remove work that will not recur.** Last year's one-time conversion review took 10 hours: 155 - 10 = 145 hours.\n4. **Ignore the noise.** Last year's 100-hour budget and the $150 billing rate do not enter the computation.\n\nThe budget is 145 hours. On the exam, start from what the work actually took last year, then list each change as a plus or a minus before you add anything up.",
+      "followups": [
+        "What if last year's actual hours were below budget?",
+        "How would a new accounting system change the budget?",
+        "What should the team do if actual hours run over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01345.mcq-explain-choices": 1,
+    "MCQ-AUD-01345.mcq-concept": 1,
+    "MCQ-AUD-01345.mcq-steps": 1
+  }
+}

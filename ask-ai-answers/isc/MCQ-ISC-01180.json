@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01180",
+  "hash": "bebc1cc894f8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the weekly alert review set against a 1-hour response commitment. A Type 1 examination covers the suitability of design and implementation as of a date. It has no tests of operation, so it is designed to find design deficiencies, not operating deviations.\n\n**Access removed late for 3 of 25 departures sampled from January to September.** Drawing a sample of instances from across months is a test of operating effectiveness. Late removals would be operating deviations, and a Type 1 report includes no such tests.\n\n**Alerts reviewed weekly against a commitment to respond in 1 hour.** This is the answer. A weekly review could never get alerts answered within an hour, however carefully it is performed. A control too infrequent for its commitment is a design deficiency, and a design deficiency goes straight to the opinion on design in a Type 1 report.\n\n**No sign-off on the weekly firewall review in 2 of the 5 weeks sampled.** A review skipped or left undocumented in some weeks is an operating deviation. Finding it requires testing weeks across a period, which belongs to a Type 2 examination.\n\n**Disk encryption switched off for six weeks in the spring of Year 2.** A setting switched off for part of the year is a suitably designed control that did not operate for a time. That is an operating deviation, and a Type 1 report, speaking as of September 30, does not test operation during the year.\n\n| Report | Covers | Can report |\n|---|---|---|\n| Type 1 | Design and implementation as of a date | Design deficiencies |\n| Type 2 | Design plus operating effectiveness for a period | Design deficiencies and operating deviations |\n\nThe 64 controls in the description do not affect the answer.",
+      "followups": [
+        "How does a design deficiency affect a Type 2 opinion?",
+        "What procedures support a Type 1 design conclusion?",
+        "Why is a service organization's first report often a Type 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a Type 1 report covers compared with a Type 2 report.\n\n**The idea.** A Type 1 report is a snapshot: on one date, is the system described fairly, and are the controls designed well enough and in place? A Type 2 report is a film: over a whole period, did the controls actually work?\n\n**The rule.** A Type 1 report covers design and implementation as of a date. It has no tests of operation and so no operating deviations, but a design deficiency goes straight to the design opinion. A Type 2 report covers a period and adds operating effectiveness. There, a design deficiency affects both parts of the opinion for its criterion, because a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.\n\n**Applied here.** Panda's examination is a Type 1 as of September 30, Year 2. Of the four findings, only the weekly alert review is a design problem: a review once a week cannot meet a 1-hour response commitment even if performed perfectly. The late access removals, the missing firewall sign-offs, and the six weeks without encryption are all instances of controls not operating during the year. Finding them takes tests of operation over a period, which only a Type 2 examination includes.\n\nSee [Type 1 and Type 2 Engagements](/isc/soc-engagements/evaluating-soc-2-controls#type-1-and-type-2-engagements).",
+      "followups": [
+        "Why does a design deficiency reach both Type 2 opinions?",
+        "Would a Type 2 report find the encryption gap?",
+        "How would the alert review finding affect Panda's opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01180.mcq-explain-choices": 1,
+    "MCQ-ISC-01180.mcq-concept": 1
+  }
+}

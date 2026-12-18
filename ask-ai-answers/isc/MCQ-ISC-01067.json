@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01067",
+  "hash": "5827362a3e9c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rule-based access control. A firewall's rule list is the standard example of rules an administrator sets and applies to every request, whoever makes it.\n\n**Attribute-based access control.** ABAC decides each request by weighing a policy against attributes of the user, the resource, the action, and the environment, such as a manager's department and approval limit or a device's health. Polar's firewall does not weigh who the user is or what job they hold; it runs every connection through the same fixed list of rules.\n\n**Discretionary access control.** Under DAC, the owner of each resource decides who may use it. Polar's rules are set centrally by the network administrator, and no resource owner grants anyone access.\n\n**Rule-based access control.** This is the answer. The network administrator writes the rules (allow web traffic to the web server, allow email to the mail gateway, block everything else), and the firewall applies them to every incoming connection, whoever sends it.\n\n**Role-based access control.** Role-based access control attaches permissions to job roles, as Polar's accounting system does with Staff Accountant and Controller. The firewall never looks at anyone's role. The trap is the abbreviation: rule-based and role-based access control are both sometimes written RBAC, so read the scenario, not the acronym.\n\nThe accounting system's roles are in the question to tempt you toward role-based access control. They describe a different system.",
+      "followups": [
+        "When does ABAC work better than role-based access control?",
+        "Why does ABAC suit zero trust designs?",
+        "What is the main drawback of attribute-based access control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between rule-based access control and the models it is most often confused with.\n\nIn plain English: some access decisions depend on who you are or what job you hold. Others depend only on a rule that applies to everyone. A firewall does not care about your job title; it checks each connection against its list and lets it through or not.\n\nThe rule: **rule-based access control** applies rules an administrator sets to every request, whoever makes it, such as a firewall's rule list or a rule that no one may sign in to the payroll system on weekends. **Role-based access control** attaches permissions to job roles. **Attribute-based access control** evaluates a policy against attributes of the user, resource, action, and environment. **Discretionary access control** lets each resource's owner decide. Rule-based and role-based access control are both sometimes abbreviated RBAC.\n\nApplied to Polar: the network administrator wrote an ordered list (allow web traffic to the web server, allow email to the mail gateway, block everything else), and the firewall checks every incoming connection against the same list. That is rule-based. The accounting system's job roles are role-based, but they belong to a different system and do not decide what the firewall allows.\n\nThe chapter's section on [Rule-Based and Attribute-Based Access Control](/isc/security/mitigation#rule-based-and-attribute-based-access-control) explains when ABAC replaces a long list of roles.",
+      "followups": [
+        "How would ABAC handle a manager moving to another region?",
+        "Why would role-based access control need so many roles?",
+        "Which authorization model do most business systems use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01067.mcq-explain-choices": 1,
+    "MCQ-ISC-01067.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00017",
+  "hash": "3cc89702e7b9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; decrease.\" Buying inventory on account adds $50,000 to current assets and $50,000 to current liabilities, but only the current ratio counts the new asset.\n\n**Decrease; decrease.** This is the answer. The current ratio goes from $400,000 ÷ $200,000 = 2.0 to $450,000 ÷ $250,000 = 1.8: adding the same amount to both sides pulls a ratio above 1.0 toward 1.0. The quick ratio goes from $240,000 ÷ $200,000 = 1.2 to $240,000 ÷ $250,000 = 0.96: inventory is not a quick asset, so only the denominator grows.\n\n**Decrease; no effect.** The current ratio is right, but the quick ratio changes too. Inventory stays out of the numerator, yet the new account payable is a current liability and enlarges the denominator.\n\n**No effect; decrease.** This confuses the current ratio with working capital. Working capital stays at $200,000 ($400,000 - $200,000 before, $450,000 - $250,000 after), because equal changes cancel in a difference. They do not cancel in a ratio unless it is exactly 1.0.\n\n**Increase; no effect.** This records the new inventory but not the payable that came with it. Both sides of the current ratio rise by $50,000, and the payable also lowers the quick ratio.",
+      "followups": [
+        "What if Bear paid cash for the inventory instead?",
+        "Why does working capital stay the same here?",
+        "When would an equal increase raise the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one transaction moves two liquidity ratios, depending on which items each ratio counts.\n\nThe idea: a ratio and a difference respond differently to equal changes on both sides. Working capital, current assets minus current liabilities, does not change when both rise by the same amount. A ratio does change, unless it is exactly 1.0: adding equal amounts to the numerator and denominator pulls any ratio toward 1.0, so a ratio above 1.0 falls and one below 1.0 rises.\n\nThe chapter's routine: name the accounts, the direction, and then the effect on each measure. Bear's purchase debits inventory and credits accounts payable, both for $50,000.\n\n| Measure | Before | After | Effect |\n|---|---:|---:|---|\n| Current ratio | $400,000 ÷ $200,000 = 2.0 | $450,000 ÷ $250,000 = 1.8 | Decrease |\n| Quick ratio | $240,000 ÷ $200,000 = 1.2 | $240,000 ÷ $250,000 = 0.96 | Decrease |\n| Working capital | $200,000 | $200,000 | No effect |\n\nThe current ratio falls because it started above 1.0. The quick ratio falls for a different reason: inventory is not a quick asset, so the numerator stays at $240,000 while the payable enlarges the denominator. Any new current liability that brings no quick asset with it lowers the quick ratio. So the answer is \"Decrease; decrease.\" See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "followups": [
+        "How would paying the $50,000 payable later affect the ratios?",
+        "Why does an equal change pull a ratio toward 1.0?",
+        "Which current assets count as quick assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00017.mcq-explain-choices": 1,
+    "MCQ-BAR-00017.mcq-concept": 1,
+    "MCQ-BAR-00017.mcq-remember": 1
+  }
+}

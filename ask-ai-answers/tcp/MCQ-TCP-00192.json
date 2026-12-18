@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00192",
+  "hash": "3d56b3536b08",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400. Starting in 2026, a 529 plan can pay up to $20,000 a year of K-12 expenses tax-free, and only the earnings share of the excess is taxable.\n\n**$0.** This treats all K-12 tuition as a qualified expense. The K-12 benefit has a yearly cap of $20,000, so $26,000 - $20,000 = $6,000 of the withdrawal is a nonqualified distribution.\n\n**$2,400.** This is the answer. Earnings are $40,000 ÷ $100,000 = 40% of the account. The $6,000 above the $20,000 limit is nonqualified, and its earnings portion, $6,000 × 40% = $2,400, is ordinary income. The other $3,600 is a tax-free return of contributions.\n\n**$6,000.** This taxes the whole excess. Only its earnings portion is taxable; the contributions come back tax-free because they were made with after-tax dollars.\n\n**$6,400.** This uses the old $10,000 K-12 limit: $26,000 - $10,000 = $16,000 nonqualified, and $16,000 × 40% = $6,400. Starting in 2026, the limit is $20,000.\n\nThe $2,400 also bears a $240 additional tax, which the question does not ask about. The son received no scholarships, so that exception does not apply.",
+      "followups": [
+        "What K-12 costs besides tuition can a 529 pay?",
+        "What if Harper had withdrawn exactly $20,000?",
+        "How is a 529 contribution treated for gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annual limit on K-12 expenses paid from a 529 plan, and how the part above it is taxed.\n\nIn plain English, 529 plans were built for college, but they can also pay for elementary and secondary school, up to a yearly cap. Anything above the cap is treated like money spent on something unqualified: the contributions inside it still come back tax-free, and only its share of the account's earnings is taxed.\n\nThe rules from the chapter:\n\n1. K-12 expenses qualify up to **$20,000 a year starting in 2026** (it was $10,000).\n2. Every distribution is part contributions and part earnings, in the same proportion as the whole account.\n3. The earnings portion of a nonqualified distribution is ordinary income plus a 10% additional tax.\n\n| Harper's 2026 withdrawal | Amount |\n|---|---:|\n| Withdrawn for high school tuition | $26,000 |\n| K-12 limit | (20,000) |\n| Nonqualified excess | $6,000 |\n| Earnings share ($40,000 ÷ $100,000) | 40% |\n| Included in gross income ($6,000 × 40%) | $2,400 |\n| Tax-free return of contributions | $3,600 |\n\nSo the answer is $2,400, which also bears a $240 additional tax. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "followups": [
+        "Which K-12 costs qualify since July 2025?",
+        "Can 529 money pay for a credential program?",
+        "What can a family do with unused 529 money?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the K-12 limit for the year.** $20,000 for 2026.\n2. **Find the nonqualified excess.** $26,000 - $20,000 = $6,000.\n3. **Find the earnings share of the account.** $40,000 ÷ $100,000 = 40%.\n4. **Compute the taxable earnings.** $6,000 × 40% = $2,400 of ordinary income.\n5. **Find the tax-free part of the excess.** $6,000 - $2,400 = $3,600, a return of contributions.\n\nAnswer: $2,400.\n\nThe $2,400 also bears the 10% additional tax, $240, since no scholarship or other exception applies. On the exam, watch the year: the $10,000 limit applies before 2026.",
+      "followups": [
+        "What if the account held $50,000 of earnings?",
+        "What if the withdrawal had been in 2025?",
+        "How does the whole $26,000 split between earnings and contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00192.mcq-explain-choices": 1,
+    "MCQ-TCP-00192.mcq-concept": 1,
+    "MCQ-TCP-00192.mcq-steps": 1
+  }
+}

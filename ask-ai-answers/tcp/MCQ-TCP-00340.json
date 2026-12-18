@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00340",
+  "hash": "c9c45f36edd5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $30,000. An S corporation recognizes gain, but not loss, when it distributes property. Bear Co.'s $20,000 decline in value goes unrecognized, the distribution reduces Jordan's basis by the land's FMV, and he takes the land at FMV.\n\n**$20,000; $30,000.** This lets Bear Co. recognize the $50,000 - $30,000 = $20,000 loss, which passes through and reduces Jordan's basis to $50,000 before the $30,000 distribution brings it to $20,000. A corporation does not recognize a loss on distributing property, so nothing passes through.\n\n**$20,000; $50,000.** This applies the partnership rules: a carryover $50,000 basis in the land, and stock basis reduced by that amount, $70,000 - $50,000 = $20,000. An S corporation shareholder takes distributed property at FMV, and the distribution reduces stock basis by FMV.\n\n**$40,000; $30,000.** This is the answer. No loss is recognized, the distribution reduces Jordan's basis by the land's $30,000 FMV, from $70,000 to $40,000, and he takes the land at $30,000.\n\n**$40,000; $50,000.** This gets stock basis right but keeps Bear Co.'s $50,000 basis in the land, as if the unrecognized loss were saved in it. The shareholder's basis is FMV, so the $20,000 loss disappears.\n\nNo one ever deducts that loss. Bear Co. could have kept it by selling the land, passing the loss through, and distributing the cash.",
+      "followups": [
+        "Would a liquidating distribution let Bear Co. recognize the loss?",
+        "How would selling the land first change Jordan's result?",
+        "What if the land had risen in value instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the asymmetry in S corporation property distributions: gain is recognized, loss is not.\n\nWhen an S corporation distributes appreciated property, it recognizes gain as if it sold the property at FMV, and the gain passes through. When the property has fallen in value, the corporation recognizes **no** loss. Either way, the distribution reduces stock basis by the property's FMV, and the shareholder takes the property at FMV.\n\n| Item | Appreciated property | Property that has fallen in value |\n|---|---|---|\n| Corporation's gain or loss | Gain recognized; passes through | Loss not recognized |\n| Reduction in stock basis | FMV | FMV |\n| Shareholder's basis in the property | FMV | FMV |\n\nFor Jordan, no loss passes through, so his basis stays at $70,000 until the distribution reduces it by $30,000, to $40,000. He takes the land at $30,000. Because his basis in the land steps down to FMV, the $20,000 decline is never deducted by anyone: not by Bear Co., and not by Jordan if he later sells. The answer is $40,000; $30,000.\n\nThe practical lesson: an S corporation holding property that has lost value should sell it and distribute the cash, so the loss passes through to the shareholders. See [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
+      "followups": [
+        "Does a liquidation treat the loss differently?",
+        "What if Jordan's stock basis were only $20,000?",
+        "Is the result the same for a partnership distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00340.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare FMV with basis.** The land's FMV is $30,000 and Bear Co.'s basis is $50,000, so it has a $20,000 decline in value.\n2. **Decide what Bear Co. recognizes.** On a nonliquidating distribution, gain only, never loss. Nothing passes through, and Jordan's basis stays at $70,000.\n3. **Reduce stock basis by the distribution at FMV.** $70,000 - $30,000 = $40,000. Bear Co. has never been a C corporation, so there is no AE&P layer, and the distribution is tax-free.\n4. **Set Jordan's basis in the land.** FMV: $30,000.\n5. **Answer in the order asked.** Stock basis first, then the land: $40,000; $30,000.\n\nWatch the order in this question: it asks for stock basis first, then the land, the reverse of many property-distribution questions.",
+      "followups": [
+        "What if the land's FMV were $80,000 instead?",
+        "Must Jordan attach Form 7203 for this year?",
+        "What would a partnership distribution have given Jordan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00340.mcq-explain-choices": 1,
+    "MCQ-TCP-00340.mcq-concept": 1,
+    "MCQ-TCP-00340.mcq-steps": 1
+  }
+}

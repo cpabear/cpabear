@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00697",
+  "hash": "fdc0c0498d64",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00697.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inside, since incident reports from customers arrive through it. The portal is how customers tell Panda about outages and security problems, which the communication and incident response criteria depend on, so it is needed to meet Panda's commitments.\n\n**Outside, since the portal is software licensed from another company.** Who wrote the software does not decide the boundaries. The software component of a system includes application programs and system software whether the service organization wrote them or licensed them. Licensed software needed to provide the service or meet the commitments is a component of the system.\n\n**Outside, since it is not part of the product customers buy.** The boundaries cover what is needed to provide the services and meet the commitments, not only the product customers see. Panda's incident response starts with the reports that arrive through the portal.\n\n**Outside, as long as the description says so clearly.** Saying clearly that a function is outside suits functions that really are outside, such as invoicing user entities. A component needed to meet the commitments cannot be moved outside by a statement in the description.\n\n**Inside, since incident reports from customers arrive through it.** This is the answer. The chapter's common trap applies directly: a component that receives incident reports or reaches customer data is almost never outside. Criterion CC2.3 and the incident response criteria depend on the channel through which customers report problems, just as the client service line is inside in the chapter's Bear Co. example.\n\nIf management insisted on placing the portal outside, the service auditor would evaluate the misstatement under DC3 and, if it were material, modify the opinion on the description.",
+      "followups": [
+        "What if the portal handled only billing questions?",
+        "Why is Bear Co.'s client service line inside its system?",
+        "What does criterion CC2.3 have to do with the portal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00697.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the test for a system's boundaries when management offers reasons that sound practical but miss the point.\n\nThe idea: the boundaries mark what a SOC 2® report covers. If a component the commitments depend on is drawn outside, the report seems to cover those commitments while leaving out part of what makes them work. So the boundaries follow what the service needs, not who built a component or how the company thinks of its product.\n\nThe rule: the boundaries are the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. One question decides each item: is it needed to provide the service or to meet the commitments? A function that truly lies outside can be named as outside when users might be confused, but a component the commitments depend on stays inside.\n\n| Management's reason | Does it decide the boundaries? |\n|---|---|\n| \"We license it; we did not write it\" | No: licensed software is still software in the system |\n| \"It is not part of the product\" | No: the test is the services and the commitments, not the product |\n| \"We will say clearly that it is outside\" | No: that works only for functions that really are outside |\n\nThe help desk portal is the channel through which customers report outages and suspected security problems, and it routes each report to Panda's incident response team. Panda's security and availability commitments depend on hearing about problems, which criterion CC2.3 and the incident response criteria address. So the portal is inside, since incident reports from customers arrive through it. See [Common Traps](/isc/soc-engagements/the-system-description#common-traps).",
+      "followups": [
+        "Which tools that help operate controls are inside?",
+        "Does the portal need to be described under DC3?",
+        "Can licensed software ever lie outside the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00697.mcq-explain-choices": 1,
+    "MCQ-ISC-00697.mcq-concept": 1,
+    "MCQ-ISC-00697.mcq-remember": 1
+  }
+}

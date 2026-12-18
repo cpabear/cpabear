@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00948",
+  "hash": "6b7835986362",
+  "answers": [
+    {
+      "id": "MCQ-REG-00948.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The duty of accounting.\" An agent must keep the principal's money and property separate from its own and account for everything received, and putting the principal's collections in a personal account breaks that duty even if every dollar is later paid over.\n\n**The duty of care.** Care asks whether the agent used the skill and care a reasonable agent would use. Nothing in the facts suggests Morgan worked carelessly: she collected the accounts and paid Polar the full $20,000.\n\n**The duty of loyalty.** Loyalty forbids self-dealing, secret profits, and competing with the principal. Morgan made nothing from Polar's money, because her account pays no interest, and she paid all of it to Polar. There was no profit at Polar's expense.\n\n**The duty of accounting.** This is the answer. The duty requires an agent to keep the principal's property separate and to account for all money received. Depositing Polar's $20,000 in her personal checking account mixed it with her own funds. Paying Polar in full on June 30 does not undo the breach; it only means Polar lost nothing from it.\n\n**The duty of notification.** Notification requires the agent to tell the principal all material facts about the agency. Morgan reported each collection the day she received it.\n\n| Duty | What it requires | Did Morgan keep it? |\n|---|---|---|\n| Loyalty | No self-dealing or secret profits | Yes |\n| Obedience | Follow reasonable, lawful instructions | Yes |\n| Care | Reasonable skill and care | Yes |\n| Accounting | Keep property separate and account for it | No |\n| Notification | Tell the principal material facts | Yes |",
+      "followups": [
+        "What if Morgan had earned interest on Polar's money?",
+        "Which duty forbids an agent from competing with the principal?",
+        "Must an agent obey an unlawful instruction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00948.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the agent's fiduciary duties, and in particular the duty of accounting. In plain English, an agent handles the principal's business as a trustee would: the principal's money stays the principal's, in plain view, never mixed with the agent's own.\n\nThe rule: an agent is a fiduciary and owes the principal five duties. Loyalty: act solely in the principal's interest, with no self-dealing, secret profits, or competition. Obedience: follow reasonable and lawful instructions. Care: use the skill and care of a reasonable agent. Accounting: keep the principal's property separate and account for all money and property received. Notification: tell the principal all material facts relating to the agency.\n\nApplied here: Morgan collected $20,000 for Polar and put it in her personal checking account until the end of the month. That mixed Polar's money with her own, which breaches the duty of accounting, even though she meant to pay it over and did. Her other conduct kept the remaining duties: she reported each collection the day she got it, contacted only the customers Polar named, earned nothing on the money, and did the work competently.\n\nThe chapter's table of duties is in [The Agent's Duties](/reg/business-law/agency#the-agents-duties).",
+      "followups": [
+        "What counts as a secret profit?",
+        "How does the duty of notification apply to a better offer?",
+        "What if Polar's instructions had been unlawful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00948.mcq-explain-choices": 1,
+    "MCQ-REG-00948.mcq-concept": 1
+  }
+}

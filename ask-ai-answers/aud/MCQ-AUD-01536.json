@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01536",
+  "hash": "1a4d1a7eab02",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01536.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Consider intent and evaluate cutoff controls for a deficiency. Correcting the amount is only part of evaluating the results; the pattern of the errors matters too.\n\n**Consider intent and evaluate cutoff controls.** This is the answer. The 96 errors all fall in the last four days of December, the pattern an attempt to pull revenue into Year 2 would produce. The auditor considers whether they were intentional, which bears on the assessment of fraud risk. The errors also got past Kodiak's cutoff controls, so the auditor evaluates that weakness as a possible deficiency in internal control.\n\n**Nothing further, since management recorded the correction.** The correction fixes the $1.1 million, but it does not answer why the errors happened or whether they were deliberate. A misstatement that exceeds tolerable misstatement of $450,000 and clusters at year-end calls for more than a correcting entry.\n\n**Project the 96 errors to the rest of the population.** Projection extends a sample's results to the part of the population the sample did not cover. The match covered all 41,000 sales, so the 96 errors are every cutoff error the analysis found. There is nothing left to project to.\n\n**Reperform the match on a sample of December sales.** A full-population match using data the auditor tested and found reliable already covers every December sale. A sample would add less evidence, not more, and does nothing about intent or controls.\n\nThis mirrors the chapter's Grizzly Inc. case, where a $1.3 million cutoff error clustered at year-end led the auditor to consider intent and evaluate the cutoff controls.",
+      "followups": [
+        "How is a control deficiency evaluated for severity?",
+        "What should the workpapers document for this ADA?",
+        "Which assertions did the Grizzly revenue analysis address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01536.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the pieces of an ADA come together in a revenue audit, especially the last step: evaluating the results and concluding.\n\nThe idea: finding and correcting a misstatement is not the end of the work. The auditor also asks what the errors say about the client: whether someone meant them, and whether the controls that should have caught them work.\n\nThe chapter's Grizzly Inc. case shows the full arc. Descriptive analytics summarized sales by month and customer and showed a December spike. Diagnostic drilling found large orders in the last week of the year, a cutoff risk. A full-population match to shipping records found $1.3 million recorded in December but shipped in January, above tolerable misstatement of $500,000. Management corrected it, and because the errors clustered at year-end, the auditor also considered whether they were intentional and evaluated the weakness in cutoff controls as a possible deficiency. The workpapers recorded the objective, the data source and reliability testing, the technique, the results, and the conclusion.\n\nKodiak's facts follow the same path: 96 sales totaling $1.1 million in the last four days of December, above tolerable misstatement of $450,000, corrected by management. The remaining steps are the same: consider intent and evaluate the cutoff controls. Projection and resampling do not apply, because the match covered every sale using reliable data.\n\nSee [Putting It Together: Auditing Revenue at Grizzly Inc.](/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc).",
+      "followups": [
+        "Which analytics category found the December spike?",
+        "What does the documentation of an ADA include?",
+        "Why did customer concentration raise a valuation risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01536.mcq-explain-choices": 1,
+    "MCQ-AUD-01536.mcq-concept": 1
+  }
+}

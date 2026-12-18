@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00068",
+  "hash": "623bd522116b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. With the price, variable cost per unit, and fixed costs unchanged, the increase in operating income is the CM ratio times the increase in sales, and Kodiak's CM ratio is 50%.\n\n**$15,000.** This raises operating income by 10%, 10% × $150,000, as if every cost grew with sales. Fixed costs stay put, so operating income grows faster than sales.\n\n**$30,000.** This treats all of cost of goods sold as variable. Variable costs of $600,000 + $100,000 = $700,000 give a CM ratio of 30%, and 30% × $100,000 = $30,000. The $200,000 of fixed manufacturing overhead in cost of goods sold does not grow with sales.\n\n**$40,000.** This uses the gross margin ratio, ($1,000,000 - $600,000) ÷ $1,000,000 = 40%. That treats all of cost of goods sold as variable and all of selling and administrative expense as fixed, so it misclassifies both the fixed overhead and the commissions.\n\n**$50,000.** This is the answer. Variable costs are $600,000 - $200,000 = $400,000 of manufacturing cost plus $100,000 of commissions, $500,000 in all. The contribution margin is $1,000,000 - $500,000 = $500,000, a CM ratio of 50%. Sales rise 10%, or $100,000, so operating income rises 50% × $100,000 = $50,000, to $200,000.",
+      "followups": [
+        "What are Kodiak's total fixed costs?",
+        "Why can't the gross margin ratio predict operating income?",
+        "What would a 10% drop in volume do to income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the contribution format income statement exists. A traditional statement groups costs by function, cost of goods sold and then selling and administrative, and each line mixes fixed and variable costs. So it cannot show how income will respond when volume changes. The contribution format regroups the same costs by behavior.\n\nKodiak's Year 2 both ways:\n\n| Traditional format | Amount |\n|---|---:|\n| Sales | $1,000,000 |\n| Cost of goods sold ($400,000 variable, $200,000 fixed) | 600,000 |\n| Gross margin | $400,000 |\n| Selling and administrative ($100,000 variable, $150,000 fixed) | 250,000 |\n| Operating income | $150,000 |\n\n| Contribution format | Amount |\n|---|---:|\n| Sales | $1,000,000 |\n| Variable costs ($400,000 manufacturing, $100,000 commissions) | 500,000 |\n| Contribution margin | $500,000 |\n| Fixed costs ($200,000 manufacturing, $150,000 selling and administrative) | 350,000 |\n| Operating income | $150,000 |\n\nThe rule: within the relevant range, with the price and fixed costs unchanged, the change in operating income equals the CM ratio times the change in sales. Kodiak's CM ratio is $500,000 ÷ $1,000,000 = 50%, so 10% more units at the same price, $100,000 more sales, add $50,000 of operating income.\n\nThe 40% gross margin ratio cannot do this job, because cost of goods sold includes $200,000 of fixed overhead that does not grow, and selling expenses include $100,000 of commissions that do. See [The Contribution Format Income Statement](/bar/business-analysis-historical/managerial-and-cost-accounting#the-contribution-format-income-statement).",
+      "followups": [
+        "Why does operating income grow faster than sales here?",
+        "Where do sales commissions go in each format?",
+        "What is Kodiak's breakeven point in sales dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00068.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split cost of goods sold.** $600,000 - $200,000 of fixed overhead = $400,000 variable.\n2. **Find the variable selling cost.** Commissions, $100,000. The other $250,000 - $100,000 = $150,000 of selling and administrative expense is fixed.\n3. **Total the variable costs.** $400,000 + $100,000 = $500,000.\n4. **Compute the CM ratio.** ($1,000,000 - $500,000) ÷ $1,000,000 = 50%.\n5. **Find the change in sales.** 10% more units at the same price: 10% × $1,000,000 = $100,000.\n6. **Multiply.** 50% × $100,000 = $50,000.\n\nThe answer is $50,000.\n\nCheck: Year 3 contribution margin is 50% × $1,100,000 = $550,000. Less fixed costs of $200,000 + $150,000 = $350,000, operating income is $200,000, which is $50,000 more than Year 2's $150,000.\n\nOn the exam, regroup a traditional income statement by behavior before you predict anything from a change in volume.",
+      "followups": [
+        "What if Kodiak's fixed costs rose $20,000 in Year 3?",
+        "Why does income rise by more than 10%?",
+        "What is Kodiak's margin of safety in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00068.mcq-explain-choices": 1,
+    "MCQ-BAR-00068.mcq-concept": 1,
+    "MCQ-BAR-00068.mcq-steps": 1
+  }
+}

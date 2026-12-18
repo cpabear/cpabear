@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00188",
+  "hash": "0a2a1cbe5625",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No effect; no effect.\" Under the allowance method, a write-off removes an account the allowance already provided for. Gross receivables and the allowance fall together, and no expense is recorded.\n\n**Decreases; decreases.** This treats the write-off as creating credit loss expense and reducing the receivable, as the direct write-off method would. Under the allowance method, the expense was recognized when the allowance was established, so the write-off itself touches no income statement account.\n\n**Decreases; no effect.** This sees that gross receivables fall by $4,000 but misses that the allowance falls by the same $4,000. Net receivables are gross less the allowance, so they do not change.\n\n**No effect; decreases.** This gets the balance sheet right but records an expense. The write-off debits the allowance, a contra-asset on the balance sheet, not credit loss expense.\n\n**No effect; no effect.** This is the answer. The entry is:\n\n```journal\nMar 15, Year 2\nDr. Allowance for credit losses[ca] 4,000\nCr. Accounts receivable[a] 4,000\n```\n\nBoth accounts drop by $4,000. If gross receivables were, say, $100,000 before the write-off, net receivables would be $100,000 - $12,000 = $88,000 before and $96,000 - $8,000 = $88,000 after.\n\nThe $12,000 allowance balance is there to distract. It only shows the allowance can absorb the write-off; any balance gives the same two answers.",
+      "followups": [
+        "When does credit loss expense get recorded, then?",
+        "What if Polar later collects the $4,000?",
+        "What if the write-off exceeded the allowance balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a write-off does under the allowance method.\n\nThe idea in plain English: Polar already recorded the expected loss when it built the allowance, in the period of the sale. When a specific customer later goes out of business, the loss is not new. Polar is only naming which account the allowance was for.\n\nThe rule: a write-off removes the specific account from both receivables and the allowance. It does **not** create credit loss expense.\n\n| Account | Before | Write-off | After |\n|---|---:|---:|---:|\n| Accounts receivable | Gross | - $4,000 | Gross - $4,000 |\n| Allowance for credit losses | $12,000 | - $4,000 | $8,000 |\n| Net receivables | Gross - $12,000 | No change | Gross - $12,000 |\n\nSince gross receivables and the allowance fall by the same amount, net receivables stay the same, and since the entry debits the allowance rather than an expense, net income is unaffected:\n\n```journal\nMar 15, Year 2\nDr. Allowance for credit losses[ca] 4,000\nCr. Accounts receivable[a] 4,000\n```\n\nCredit loss expense comes only from the adjustment that brings the allowance to its required balance. So the answer is no effect on net receivables and no effect on net income. See [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
+      "followups": [
+        "How does a recovery of a written-off account work?",
+        "How does the year-end adjustment set credit loss expense?",
+        "What would the direct write-off method record instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00188.mcq-explain-choices": 1,
+    "MCQ-FAR-00188.mcq-concept": 1,
+    "MCQ-FAR-00188.mcq-remember": 1
+  }
+}

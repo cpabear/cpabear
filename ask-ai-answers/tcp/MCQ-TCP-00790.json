@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00790",
+  "hash": "9a667770a6b2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000 short-term capital gain. Casey's $55,000 realized gain is cut by Morgan's $30,000 disallowed loss, and Casey's holding period starts on June 1, 2026, so he has held the land only 9 months.\n\n**$25,000 long-term capital gain.** This gets the amount right but adds Morgan's holding period, which ran from 2015. Casey's basis is his own $120,000 cost, not Morgan's basis, so Morgan's holding period does not carry over.\n\n**$25,000 ordinary income.** This treats the gain as ordinary because the land came from a related party. The rule that turns gain into ordinary income, §1239, reaches only depreciable property sold between persons it treats as related, such as an owner and a controlled entity. Land held as an investment is a capital asset, so its gain is capital.\n\n**$25,000 short-term capital gain.** This is the answer. Morgan's loss, $120,000 - $150,000 = ($30,000), is disallowed because Casey is his son. Casey's realized gain is $175,000 - $120,000 = $55,000, reduced by the $30,000 to $25,000. Casey held the land from June 1, 2026, to March 1, 2027, 9 months, so the gain is short-term.\n\n**$55,000 short-term capital gain.** This forgets Morgan's disallowed loss. Because Casey sells to an unrelated buyer at a gain, the disallowed loss reduces that gain.",
+      "followups": [
+        "What if Casey had sold on July 1, 2027?",
+        "How would a wash sale treat the holding period?",
+        "What if Morgan had sold the land to his wife?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two limits on the buyer's benefit after a related party sale: the size of the benefit and the buyer's holding period.\n\nIn plain English, the buyer from a related party starts fresh. Its basis is what it paid, and because nothing carries over from the seller's basis, nothing carries over from the seller's holding period either. The seller's disallowed loss is the only thing that travels, and it can only shrink a later gain.\n\nThe rules:\n\n1. A loss on a sale to a related party, here a son, is disallowed to the seller.\n2. The buyer's basis is its cost, and its holding period starts on the day it buys the property.\n3. If the buyer later sells to an unrelated party at a gain, the seller's disallowed loss reduces the gain.\n\n| Item | Amount |\n|---|---:|\n| Casey's amount realized | $175,000 |\n| Casey's basis (his cost) | (120,000) |\n| Realized gain | $55,000 |\n| Less: Morgan's disallowed loss | (30,000) |\n| Recognized gain | $25,000 |\n\nCasey held the land from June 1, 2026, to March 1, 2027, 9 months. Morgan's ownership since 2015 does not count, so the $25,000 is short-term capital gain. A wash sale works differently: there the disallowed loss goes into the new shares' basis, and the old holding period tacks on. See [The Buyer's Holding Period and Later Gifts](/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts).",
+      "followups": [
+        "Why doesn't Morgan's holding period carry over to Casey?",
+        "What if Casey gave the land to his daughter instead?",
+        "How long must Casey hold for long-term treatment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00790.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the relationship.** Casey is Morgan's son, a lineal descendant, so they are related under §267.\n2. **Compute Morgan's loss.** $120,000 - $150,000 = ($30,000), disallowed.\n3. **Set Casey's basis.** His cost, $120,000.\n4. **Compute Casey's realized gain.** $175,000 - $120,000 = $55,000.\n5. **Apply the disallowed loss.** $55,000 is more than $30,000, so Casey recognizes $55,000 - $30,000 = $25,000.\n6. **Find the holding period.** It starts on Casey's purchase, June 1, 2026. To March 1, 2027, is 9 months, not more than one year.\n7. **State the character.** The land is an investment, a capital asset, held short-term: $25,000 short-term capital gain.\n\nAnswer: $25,000 short-term capital gain.\n\nWhen a question gives the seller's purchase year, ask whether it matters. After a §267 sale it does not: the buyer's clock starts at the purchase.",
+      "followups": [
+        "What if Casey sold the land for $140,000?",
+        "Would §1239 apply if Casey bought a building instead?",
+        "Does Morgan's 2015 purchase date matter for anything here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00790.mcq-explain-choices": 1,
+    "MCQ-TCP-00790.mcq-concept": 1,
+    "MCQ-TCP-00790.mcq-steps": 1
+  }
+}

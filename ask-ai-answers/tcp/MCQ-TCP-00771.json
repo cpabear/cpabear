@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00771",
+  "hash": "bd79c755e68f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00771.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $86,000. Once the machine's §1245 recapture and the warehouse's §291 amount come out of §1231, the net §1231 gain is $214,000, and only that much of the $300,000 carryover can be used.\n\n**$0.** This is the draft's result: a $330,000 net §1231 gain absorbs the whole $300,000 carryover. Recapture and the §291 amount are ordinary income, and ordinary income cannot absorb a corporation's capital loss carryover.\n\n**$70,000.** This removes the machine's recapture but leaves out the §291 amount: $150,000 + $80,000 = $230,000 of §1231 gain, and $300,000 - $230,000 = $70,000. A corporation that sells a straight-line building at a gain reports 20% of the lesser of the gain or the depreciation as ordinary income.\n\n**$86,000.** This is the answer. The machine's $100,000 gain is less than its $140,000 of depreciation, so all of it is §1245 recapture. The warehouse has no §1250 recapture, but §291 makes 20% × $80,000 (the lesser of the $80,000 gain or the $100,000 of depreciation) = $16,000 ordinary, leaving $64,000 of §1231 gain. The net §1231 gain is $150,000 + $64,000 = $214,000, and the carryover left is $300,000 - $214,000 = $86,000.\n\n**$150,000.** This treats the whole warehouse gain as ordinary, leaving only the land's $150,000 as §1231 gain, so $300,000 - $150,000 = $150,000 carries over. Section 291 makes only 20% of the lesser amount ordinary.\n\nCub pays the same 21% on ordinary income and capital gain, so the correction does not change the rate. It changes how much capital gain there is for the carryover to absorb.",
+      "followups": [
+        "Where does the §291 amount go on Form 4797?",
+        "What if Cub had a nonrecaptured §1231 loss from 2023?",
+        "How long can Cub carry the remaining $86,000 forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00771.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests why the character of a corporation's gains still matters, even though a corporation pays one tax rate on all its income.\n\nIn plain English, a C corporation's capital losses can offset only capital gains. A net §1231 gain counts as capital gain, but recapture is ordinary income. So when a reviewer moves gain from §1231 to ordinary, the tax rate stays the same, but less of the capital loss carryover can be used, and more of it carries forward.\n\nThe rules:\n\n1. **§1245** makes gain on equipment ordinary up to the depreciation taken.\n2. **§1250** recapture is zero for a straight-line building, but **§291** makes 20% of the lesser of the gain or the depreciation ordinary for a corporation.\n3. What is left is **§1231 gain**. With no lookback, a net §1231 gain is long-term capital gain, which can absorb a capital loss carryover.\n\n| Asset | Gain | Ordinary | §1231 |\n|---|---:|---:|---:|\n| Land | $150,000 | $0 | $150,000 |\n| Machine | $100,000 | $100,000 | $0 |\n| Warehouse | $80,000 | $16,000 | $64,000 |\n| Total | $330,000 | $116,000 | $214,000 |\n\nThe corrected net §1231 gain of $214,000 uses that much of the $300,000 carryover, so $86,000 carries to 2027. Panda's carryover runs into the same limit in Exercise 2's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution-1), where $52,000 goes unused.",
+      "followups": [
+        "Can Cub deduct any capital loss against ordinary income?",
+        "Would an individual seller have a §291 amount?",
+        "How does the correction change Cub's taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00771.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the machine's gain.** Gain $100,000, depreciation $140,000. The lesser, $100,000, is §1245 recapture: all ordinary.\n2. **Check the warehouse for §1250 recapture.** It was depreciated straight-line, so there is none.\n3. **Compute the §291 amount.** Lesser of the $80,000 gain or the $100,000 of depreciation = $80,000; 20% × $80,000 = $16,000 ordinary.\n4. **Find the warehouse's §1231 gain.** $80,000 - $16,000 = $64,000.\n5. **Net the §1231 gains.** Land $150,000 + warehouse $64,000 = $214,000. With no §1231 losses from 2021 through 2025, there is no lookback, so all of it is long-term capital gain.\n6. **Apply the capital loss carryover.** Only capital gain absorbs it, so $214,000 of the $300,000 is used.\n7. **Compute the carryover to 2027.** $300,000 - $214,000 = $86,000.\n\nAnswer: $86,000.\n\nIn a corporation's disposition question, check every building sold at a gain for a §291 amount, even when the depreciation was straight-line and §1250 recapture is zero.",
+      "followups": [
+        "What if the machine's gain exceeded its depreciation?",
+        "What if the warehouse were sold to Cub's 80% owner?",
+        "Why is the land's gain all §1231 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00771.mcq-explain-choices": 2,
+    "MCQ-TCP-00771.mcq-concept": 2,
+    "MCQ-TCP-00771.mcq-steps": 2
+  }
+}

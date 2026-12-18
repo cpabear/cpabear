@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00415",
+  "hash": "dbde3ef87568",
+  "answers": [
+    {
+      "id": "MCQ-REG-00415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $6,000. Ada reports 30% of each partnership item, with its own character, whether or not cash is distributed: 30% × $200,000 = $60,000 of ordinary income and 30% × $20,000 = $6,000 of long-term capital gain.\n\n**$60,000; $6,000.** This is the answer. Her $3,000 share of the municipal bond interest stays tax-exempt, and the $40,000 distribution is not income.\n\n**$63,000; $6,000.** This adds Ada's $3,000 share of the municipal bond interest (30% × $10,000) to ordinary income. Items keep their character when they pass through, so tax-exempt interest stays tax-exempt on her return.\n\n**$66,000; $0.** This folds the $6,000 capital gain into ordinary income. Each item keeps its character, so Ada's share of the gain is long-term capital gain on her return.\n\n**$100,000; $6,000.** This adds the $40,000 distribution to her share of ordinary income. A partner is taxed on her share of the income whether or not cash is distributed, so taxing the distribution as well would count the same income twice. The distribution reduces her basis in the partnership instead.",
+      "followups": [
+        "How does the $40,000 distribution affect Ada's basis?",
+        "What if Kodiak also paid Ada a guaranteed payment?",
+        "Does an S corporation shareholder report income the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how income from a pass-through entity reaches an owner's return.\n\nIn plain English, the partnership's income flows through to the partners, who report their shares on their own returns. Two rules follow:\n\n1. **Share, not cash.** Each partner reports her share of the income whether or not any cash is distributed. A distribution is not income; it reduces her basis in the partnership.\n2. **Character carries through.** Each item keeps the character it had in the partnership: ordinary income stays ordinary, capital gain stays capital gain, and tax-exempt interest stays tax-exempt.\n\n| Kodiak's item | Ada's 30% | On Ada's return |\n|---|---:|---|\n| Ordinary business income, $200,000 | $60,000 | Ordinary income |\n| Long-term capital gain, $20,000 | 6,000 | Long-term capital gain |\n| Municipal bond interest, $10,000 | 3,000 | Tax-exempt |\n| Cash distribution | 40,000 | Not income; reduces basis |\n\nSo Ada reports $60,000 of ordinary income and $6,000 of long-term capital gain. The same rules apply to S corporation shareholders and to members of an LLC taxed as a partnership. See [Income From Pass-Through Entities](/reg/taxation-of-individuals/gross-income#income-from-pass-through-entities).",
+      "followups": [
+        "Where does Ada find these amounts each year?",
+        "What if Kodiak distributed nothing at all to Ada?",
+        "Would qualified dividends keep their character too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00415.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take 30% of the ordinary business income.** 30% × $200,000 = $60,000.\n2. **Take 30% of the capital gain, keeping its character.** 30% × $20,000 = $6,000 of long-term capital gain.\n3. **Take 30% of the municipal interest, keeping its character.** 30% × $10,000 = $3,000, still tax-exempt, so it belongs in neither amount.\n4. **Set aside the distribution.** The $40,000 is not income; it reduces Ada's basis.\n5. **Answer in the order asked.** Ordinary income first, then capital gain: $60,000; $6,000.\n\nOn the exam, set the distribution aside before you start: partners are taxed on their shares of income, not on the cash they take out.",
+      "followups": [
+        "What if Ada owned 25% instead of 30%?",
+        "What if Kodiak had a $20,000 long-term capital loss instead?",
+        "Does Ada report the $3,000 of municipal interest at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00415.mcq-explain-choices": 1,
+    "MCQ-REG-00415.mcq-concept": 1,
+    "MCQ-REG-00415.mcq-steps": 1
+  }
+}

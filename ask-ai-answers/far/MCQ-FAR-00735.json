@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00735",
+  "hash": "cb430e0d9545",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00735.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000: interest and dividends, realized gains, and unrealized gains total $80,000, less $6,000 of outside fees and $4,000 of direct internal investment cost.\n\n**$45,000.** This leaves out the $25,000 of unrealized gains: $70,000 - $25,000. That treats them as if they went to other comprehensive income. An NFP has no other comprehensive income, so unrealized gains are part of investment return in the statement of activities.\n\n**$70,000.** This is the answer. $40,000 + $15,000 + $25,000 = $80,000, less $6,000 + $4,000 = $10,000 of investment expenses: $70,000.\n\n**$74,000.** This nets only the outside adviser's fees: $80,000 - $6,000. Investment return is also net of direct internal investment expenses, such as the salary of a staff member whose only job is managing the investments.\n\n**$80,000.** This reports investment return gross. An NFP reports investment return net of external and direct internal investment expenses.\n\nBecause no donor or law restricted the investments, the $70,000 is reported in the without donor restrictions column.",
+      "followups": [
+        "What if a donor had restricted the investment income?",
+        "What if the securities had an unrealized loss instead?",
+        "How are investments in debt securities measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00735.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP reports investment return.\n\n**Measurement.** NFPs report investments in debt securities and in equity securities with readily determinable fair values at fair value.\n\n**No other comprehensive income.** A business may report some unrealized gains in other comprehensive income. An NFP has none, so realized and unrealized gains and losses all go in the statement of activities as part of investment return.\n\n**Net of investment expenses.** Investment return is reported net of external and direct internal investment expenses. External expenses are fees paid to outside advisers and managers. Direct internal expenses are the NFP's own costs of managing the investments, such as the salary of a staff member whose job is managing them.\n\n**Classification.** Investment return is without donor restrictions unless a donor or the law restricts it.\n\nFor Bruin:\n\n| Item | Amount |\n|---|---:|\n| Interest and dividends | $40,000 |\n| Realized gains | 15,000 |\n| Unrealized gains | 25,000 |\n| Less: outside adviser's fees | (6,000) |\n| Less: investment staff salary | (4,000) |\n| Investment return | $70,000 |\n\nNo donor restricted these investments, so the $70,000 is reported in the without donor restrictions column. See [Investments](/far/specialized-reporting/not-for-profit-accounting#investments).",
+      "followups": [
+        "How does a business report unrealized gains differently?",
+        "Is the investment staff salary also shown as an expense?",
+        "How would endowment returns be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00735.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gather the investment income.** Interest and dividends, $40,000.\n2. **Add all gains, realized and unrealized.** An NFP has no other comprehensive income, so both go in the statement of activities: $40,000 + $15,000 + $25,000 = $80,000.\n3. **Subtract external investment expenses.** The outside adviser's fees: $80,000 - $6,000 = $74,000.\n4. **Subtract direct internal investment expenses.** The salary of the staff member whose only job is managing the investments: $74,000 - $4,000 = $70,000.\n5. **Classify.** No donor or law restricted the investments, so the return is without donor restrictions.\n\nInvestment return is $70,000.\n\nOn the exam, count the expenses as carefully as the income. \"Net of external and direct internal investment expenses\" means both outside fees and in-house investment staff come out.",
+      "followups": [
+        "What if half the gains were on endowment investments?",
+        "How would a $10,000 unrealized loss change the total?",
+        "How is investment return shown in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00735.mcq-explain-choices": 1,
+    "MCQ-FAR-00735.mcq-concept": 1,
+    "MCQ-FAR-00735.mcq-steps": 1
+  }
+}

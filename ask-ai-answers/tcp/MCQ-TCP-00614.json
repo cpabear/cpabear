@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00614",
+  "hash": "8e80f410be3d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00614.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. When a partnership distributes contributed property to another partner within 7 years, the contributor recognizes the precontribution gain, even though he receives nothing.\n\n**$0.** This assumes a partner who receives nothing has nothing to report. That is the loophole §704(c)(1)(B) closes. Without it, Alex could contribute appreciated land, let Kodiak hand it to Sam, and never be taxed on the gain he brought in. The land was contributed in 2023 and distributed in 2026, well within 7 years.\n\n**$30,000.** This is the appreciation after the contribution: $150,000 - $120,000 = $30,000. That later gain is not taxed now. The rule reaches only the built-in gain that existed when Alex contributed the land.\n\n**$50,000.** This is the answer. Alex's precontribution gain is FMV $120,000 - basis $70,000 = $50,000. Because Kodiak distributed the land to Sam within 7 years of the contribution, Alex recognizes that $50,000 in 2026.\n\n**$80,000.** This taxes all of the land's appreciation, before and after the contribution: $150,000 - $70,000 = $80,000. Alex recognizes only the $50,000 that existed at contribution. The $30,000 that arose while Kodiak held the land was never his alone.\n\nSam's $200,000 outside basis does not affect Alex's gain. It matters only for Sam's basis in the land, which takes Kodiak's basis after the adjustment because Sam's outside basis is larger.",
+      "followups": [
+        "What basis does Sam take in the land?",
+        "What if Kodiak had waited until 2031 to distribute it?",
+        "What if Kodiak had distributed the land back to Alex?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00614.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 7-year rule of **§704(c)(1)(B)** for contributed property that goes to another partner.\n\nThe idea is to protect §704(c). A contribution of appreciated property defers the gain, and §704(c) reserves that gain for the contributor when the partnership sells. But a partnership could avoid a sale altogether by handing the property to another partner in a tax-free distribution. The built-in gain would then move to someone else. The 7-year rule treats that distribution as the moment to tax the contributor.\n\nThe rule: if contributed property is distributed to another partner within 7 years of the contribution, the contributing partner recognizes his remaining precontribution gain or loss, as if the property had been sold for its value. Appreciation after the contribution is not taxed now. Then two bases go up by the gain recognized:\n\n| Effect of the distribution to Sam | Amount |\n|---|---:|\n| Alex's precontribution gain ($120,000 - $70,000) | $50,000 |\n| Kodiak's basis in the land ($70,000 + $50,000) | 120,000 |\n| Sam's basis in the land (lesser of $120,000 or his $200,000 outside basis) | 120,000 |\n\nAlex's outside basis also rises by $50,000. The $30,000 of later appreciation stays in the land's basis gap and falls to Sam when he sells. The planning point: wait 7 years, or distribute the property back to its contributor. See [Nonliquidating Distributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#nonliquidating-distributions).",
+      "followups": [
+        "How does §737 relate to this 7-year rule?",
+        "Does the rule also apply to a built-in loss?",
+        "Why does Kodiak's basis in the land go up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00614.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing.** Contributed in 2023, distributed in 2026: within 7 years.\n2. **Check who receives the property.** Sam, a partner other than the contributor, so §704(c)(1)(B) applies.\n3. **Measure the precontribution gain.** FMV at contribution $120,000 - basis $70,000 = $50,000.\n4. **Set aside the later appreciation.** $150,000 - $120,000 = $30,000 is not taxed to Alex now.\n5. **Recognize the gain.** Alex reports $50,000 in 2026, though he receives nothing.\n6. **Adjust the bases.** Alex's outside basis rises by $50,000, and Kodiak's basis in the land rises to $120,000, which Sam takes.\n\nAnswer: $50,000.\n\nWhen a question says a partner \"receives nothing,\" look for contributed property moving to someone else within 7 years. The contributor's gain is fixed at the contribution date, whatever the property is worth when it is distributed.",
+      "followups": [
+        "What if Sam's outside basis had been $90,000?",
+        "What does Sam report if he sells the land for $150,000?",
+        "What if Alex had contributed the land in 2018?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00614.mcq-explain-choices": 1,
+    "MCQ-TCP-00614.mcq-concept": 1,
+    "MCQ-TCP-00614.mcq-steps": 1
+  }
+}

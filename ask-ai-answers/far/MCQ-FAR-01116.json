@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01116",
+  "hash": "95121c50872a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Lower; lower. FIFO leaves the newest costs in ending inventory, and when prices are falling, the newest costs are the lowest.\n\n**Higher; higher.** This is the result when prices are rising, the case the usual memory aid covers. Polar's costs have fallen, so the newest costs that FIFO leaves in ending inventory are the lowest, and both effects reverse.\n\n**Higher; lower.** This gets net income right but ending inventory wrong. It also breaks the link between the two: goods available for sale are the same under either method, so a higher ending inventory would mean a lower cost of goods sold and a higher net income, not a lower one.\n\n**Lower; higher.** This gets ending inventory right but reverses its effect on income. The lower ending inventory leaves more of the goods available in cost of goods sold, which lowers net income.\n\n**Lower; lower.** This is the answer. FIFO keeps the newest, lowest costs in inventory and sends the oldest, highest costs to cost of goods sold. LIFO does the opposite, so compared with LIFO, FIFO shows lower inventory and lower income.\n\nPolar started Year 2 with no inventory, so its goods available for sale are simply its Year 2 purchases, the same under either method. That is what ties the two effects together.\n\n| Prices | FIFO ending inventory | FIFO net income |\n|---|---|---|\n| Rising | Higher than LIFO | Higher than LIFO |\n| Falling | Lower than LIFO | Lower than LIFO |",
+      "followups": [
+        "How would weighted average compare with FIFO here?",
+        "What if Polar's costs had risen instead?",
+        "Why must ending inventory and net income move together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the choice of cost flow method affects the financial statements, and in which direction.\n\nThe idea: for a given period, goods available for sale, beginning inventory plus purchases, are the same under every method. The method only decides how that total is split between ending inventory and cost of goods sold. FIFO leaves the newest costs in ending inventory and sends the oldest to cost of goods sold; LIFO does the reverse. So the direction of prices decides the result. When prices rise, FIFO gives the highest ending inventory and the highest net income, LIFO the lowest of both, and weighted average falls in between.\n\nPolar's costs fell during Year 2, from $40 to $31 a unit. The newest costs are now the lowest, so FIFO's ending inventory is lower than LIFO's. Polar had no beginning inventory, so its goods available, its Year 2 purchases, are fixed, and the lower inventory means more cost in cost of goods sold, and so lower net income. The two effects move in the same direction.\n\nSee [Comparing the Methods](/far/assets/inventory#comparing-the-methods).",
+      "followups": [
+        "Which method gives the middle results when prices fall?",
+        "Why do LIFO companies disclose a LIFO reserve?",
+        "What is a LIFO liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01116.mcq-explain-choices": 1,
+    "MCQ-FAR-01116.mcq-concept": 1,
+    "MCQ-FAR-01116.mcq-remember": 1
+  }
+}

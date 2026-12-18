@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01151",
+  "hash": "264924464b83",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01151.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the sale of delivery trucks for cash. It fails every route to deferral: it was voluntary, trucks are not real property, and no gain went into a qualified opportunity fund.\n\n**Exchange of investment land for a rental building.** Land held for investment and a rental building are both real property held for business or investment, so they are like kind. A deferred exchange through a qualified intermediary that meets the 45-day and 180-day deadlines is a valid §1031 exchange, and gain is recognized only to the extent of net boot received. It is not fully taxable.\n\n**Sale of a warehouse under threat of condemnation.** A sale under threat of condemnation is treated as a condemnation, so it is an involuntary conversion. Polar reinvested the proceeds in a similar warehouse and elected §1033, so the gain is deferred.\n\n**Sale of stock with the gain invested in a fund.** The sale was voluntary and for cash, but investing an amount equal to the capital gain in a qualified opportunity fund within 180 days defers the gain. The investment does not need to be like kind to the stock.\n\n**Sale of delivery trucks for cash.** This is the answer. Section 1033 does not apply, because Polar chose to sell. Section 1031 does not apply either: since the Tax Cuts and Jobs Act, it covers only real property, and in any case a sale followed by a separate purchase is not an exchange. Buying new trucks a month later does not change the result. The whole gain is taxed, and the new trucks take a cost basis.",
+      "followups": [
+        "Could Polar have traded the trucks in instead?",
+        "What makes a threat of condemnation real?",
+        "What if Polar had sold the trucks at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01151.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the chapter's framework for deciding whether a disposition is taxable or nontaxable.\n\nThe idea: a cash sale ends an investment and is taxed. The Code defers gain only in a few defined situations, where the investment has changed form rather than ended, or where Congress wants to steer money somewhere. When reviewing a transaction, check those situations in order.\n\nThe framework asks three questions:\n\n1. Was the property involuntarily converted (casualty, theft, condemnation, or sale under threat of condemnation)? If so, gain is deferred to the extent the proceeds were reinvested in qualifying property within the replacement period and the owner elected §1033.\n2. If not, was business or investment real property exchanged for like-kind real property, directly or through a qualified intermediary within the deadlines? If so, gain is recognized only to the extent of net boot received.\n3. If neither applies, the disposition is a taxable sale, unless a capital gain was reinvested in a qualified opportunity fund.\n\nApplied to Polar: the warehouse sale under threat of condemnation passes the first question. The land-for-building exchange passes the second. The stock sale fails both but is rescued by the fund. The truck sale fails all three: it was voluntary, trucks are personal property, and no gain went into a fund. So it is the one that is fully taxable.\n\nThe chapter sets out the framework in [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "followups": [
+        "How does a principal residence sale fit this framework?",
+        "Why does buying replacement trucks not make it an exchange?",
+        "What if Polar received cash boot in the land exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01151.mcq-explain-choices": 2,
+    "MCQ-TCP-01151.mcq-concept": 2
+  }
+}

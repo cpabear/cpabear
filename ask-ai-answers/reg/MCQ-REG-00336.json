@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00336",
+  "hash": "712ce1c833ea",
+  "answers": [
+    {
+      "id": "MCQ-REG-00336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,003. Bonus depreciation applies automatically, and Grizzly elected out only for 7-year property. The computers, 5-year property, get 100% bonus depreciation, $40,000, and the furniture gets regular MACRS, $70,000 × 14.29% = $10,003: $40,000 + $10,003 = $50,003.\n\n**$18,003.** This applies the election out to the computers too: $40,000 × 20% = $8,000, plus $10,003 for the furniture. An election out covers only the class of property for which it is made, so the 5-year computers still get bonus depreciation.\n\n**$40,000.** This stops after the bonus depreciation on the computers. Electing out of bonus depreciation for the furniture does not leave it with nothing: it is depreciated under regular MACRS, $10,003 in 2026.\n\n**$50,003.** This is the answer. The computers were acquired in April 2026, after January 19, 2025, so their rate is 100%. The furniture, with no bonus, takes the first-year 7-year rate of 14.29%.\n\n**$110,000.** This gives bonus depreciation to both assets: $40,000 + $70,000. Grizzly elected out for 7-year property, so the furniture gets regular MACRS instead.",
+      "followups": [
+        "Could Grizzly elect out for the computers but not other 5-year property?",
+        "What would the furniture's 2027 deduction be?",
+        "Can bonus depreciation create a net operating loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the election out of bonus depreciation works. Bonus depreciation is the default: it applies automatically to eligible property unless the taxpayer opts out. And the opt-out is not asset by asset. A taxpayer that does not want bonus depreciation must **elect out for an entire class of property for the year**, such as all 5-year property or all 7-year property.\n\nThat means one taxpayer can have bonus depreciation on one class and regular MACRS on another in the same year:\n\n| Asset | Class | Election out? | 2026 deduction |\n|---|---|---|---:|\n| Computers | 5-year | No | $40,000 (100% bonus) |\n| Office furniture | 7-year | Yes | $10,003 (MACRS: $70,000 × 14.29%) |\n| Total | | | $50,003 |\n\nThe computers were acquired after January 19, 2025, so the bonus rate is 100%, and nothing is left for MACRS. The furniture skips bonus depreciation and goes straight to regular MACRS at the half-year rate for 7-year property.\n\nContrast Section 179, which runs the other way: it applies only when elected, and the election is made asset by asset. See [The Rule](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-rule).",
+      "followups": [
+        "Is office furniture eligible for bonus depreciation at all?",
+        "Does bonus depreciation have a dollar limit?",
+        "What if the computers had been bought under a 2024 contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00336.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify each asset's class.** Computers: 5-year. Office furniture: 7-year.\n2. **Apply the election out by class.** Grizzly elected out for 7-year property only, so the computers keep bonus depreciation and the furniture does not.\n3. **Computers: bonus depreciation.** Acquired in April 2026, after January 19, 2025, so 100%: $40,000. Nothing is left for MACRS.\n4. **Furniture: regular MACRS.** Half-year convention, first-year rate 14.29%: $70,000 × 14.29% = $10,003.\n5. **Add.** $40,000 + $10,003 = $50,003.\n\nThe answer is $50,003. On the exam, read an election out of bonus depreciation as narrowly as it is written: it reaches only the classes it names, for that year.",
+      "followups": [
+        "What if Grizzly had elected out for both classes?",
+        "What if Grizzly had also elected Section 179 for the furniture?",
+        "How much of the furniture's cost remains after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00336.mcq-explain-choices": 1,
+    "MCQ-REG-00336.mcq-concept": 1,
+    "MCQ-REG-00336.mcq-steps": 1
+  }
+}

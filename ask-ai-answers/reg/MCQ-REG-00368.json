@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00368",
+  "hash": "19920353bcdf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $510,000. Domestic research costs paid in 2026 are deductible in full unless the taxpayer elects to amortize them, and foreign research costs are amortized over 15 years from the midpoint of the year paid: $500,000 + ($300,000 ÷ 15 × ½) = $500,000 + $10,000 = $510,000.\n\n**$60,000.** This applies the rule for 2022 through 2024, which amortized domestic research costs over 5 years from the midpoint of the year: $500,000 ÷ 5 × ½ = $50,000, plus $10,000 for the foreign costs. Domestic research costs paid in 2026 are deductible currently.\n\n**$510,000.** This is the answer. Panda makes no election to amortize its domestic costs, so it deducts all $500,000, and the foreign costs give half a year of 15-year amortization, $10,000.\n\n**$520,000.** This takes a full year of amortization on the foreign costs, $300,000 ÷ 15 = $20,000. Amortization begins at the midpoint of the year the costs are paid, so 2026 gets half a year.\n\n**$800,000.** This deducts the foreign research costs too. Only domestic research costs may be deducted currently; foreign research costs are amortized over 15 years.\n\nThat Panda claims no research credit simply keeps the credit out of the computation.",
+      "followups": [
+        "What if Panda elected to amortize its domestic costs?",
+        "Where does the $10,000 go on the schedule?",
+        "Does the midpoint rule apply to elected domestic amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current treatment of research costs, which depends on where the research is done.\n\n| Research costs | Treatment | Amortization begins |\n|---|---|---|\n| Domestic (§174A) | Deductible currently, or elect to amortize over at least 60 months | Month benefits are first realized, if elected |\n| Foreign (§174) | Amortized over 15 years | Midpoint of the year paid or incurred |\n\nDomestic research costs paid in 2022 through 2024 were amortized over 5 years, but costs paid in 2026 are deductible in full unless the taxpayer elects to amortize them. Foreign research costs have no current-deduction option.\n\nFor Panda:\n\n- **Domestic:** no election, so the $500,000 is deducted in full.\n- **Foreign:** $300,000 ÷ 15 = $20,000 a year, and only half a year for 2026, because amortization starts at the midpoint of the year: $10,000.\n\nThe total is $500,000 + $10,000 = $510,000. The $10,000 is amortization, so on the schedule it belongs with the intangibles, not with depreciation. See [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
+      "followups": [
+        "What will Panda's 2027 foreign research amortization be?",
+        "What if the foreign costs had been $600,000?",
+        "Which research costs can never be deducted currently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate domestic from foreign.** $500,000 of domestic research and $300,000 of foreign research.\n2. **Domestic costs.** Paid in 2026, with no election to amortize: deducted in full, $500,000.\n3. **Foreign costs, full year.** $300,000 ÷ 15 = $20,000.\n4. **Foreign costs, first year.** Amortization begins at the midpoint of the year paid: $20,000 × ½ = $10,000.\n5. **Add.** $500,000 + $10,000 = $510,000.\n\nThe answer is $510,000. On the exam, watch the year: the 5-year amortization of domestic research applied to costs paid in 2022 through 2024, not to costs paid in 2026.",
+      "followups": [
+        "Are research costs reported with depreciation on Form 4562?",
+        "How long can elected domestic amortization run?",
+        "What if Panda's foreign research were paid in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00368.mcq-explain-choices": 1,
+    "MCQ-REG-00368.mcq-concept": 1,
+    "MCQ-REG-00368.mcq-steps": 1
+  }
+}

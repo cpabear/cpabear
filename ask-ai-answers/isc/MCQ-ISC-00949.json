@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00949",
+  "hash": "ff2ea83a49bd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00949.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. `UPPER` puts every description in capitals before `LIKE` compares it, and `%` on both sides finds ADJ anywhere, including inside words that have nothing to do with adjustments.\n\n**$0.** This reads `'%ADJ%'` as if it were `'ADJ%'`, which finds only descriptions that begin with ADJ, and none of these does. The leading `%` lets any characters, or none, come before ADJ.\n\n**$5,000.** This counts only entry 1201, whose ADJUSTMENT is typed in capitals, as if the case-sensitive comparison still applied to the original text. `UPPER` turns adj., readjust, and adjacent into capitals first, so they match too.\n\n**$9,200.** This leaves out entry 1203, reasoning that \"adjacent\" is not an adjustment. That is true, but `LIKE` matches letters, not meanings. ADJACENT contains ADJ, so it is returned. That is the noise a short stem sweeps in.\n\n**$10,000.** This is the answer: entries 1201 ($5,000), 1202 ($1,200), 1203 ($800), and 1204 ($3,000).\n\n| Entry | Description in capitals | Contains ADJ? |\n|---|---|---|\n| 1201 | YEAR-END ADJUSTMENT, WAGES | Yes |\n| 1202 | INVENTORY ADJ. PER COUNT | Yes |\n| 1203 | RECLASS TO ADJACENT COST CENTER | Yes |\n| 1204 | READJUST BONUS ACCRUAL | Yes |\n| 1205 | NULL | Unknown |\n| 1206 | PLUG TO CLEAR SUSPENSE | No |\n\nNote what the search misses: the $20,000 entry with no description and the $9,000 plug. Keyword tests supplement tests based on amounts, accounts, users, and timing; they do not replace them.",
+      "followups": [
+        "Why search for a stem rather than a whole word?",
+        "What if I use LOWER with a pattern in capitals?",
+        "How should I test entries with no description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00949.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests keyword searches of journal entry descriptions, a common part of journal entry testing for top-side adjustments and management override.\n\nIn SQL the search is a `LIKE` pattern applied after `UPPER` (or `LOWER`). `%` matches any characters, or none, so `'%ADJ%'` finds ADJ anywhere in the text. `UPPER` puts the description in capitals first, so it does not matter whether someone typed adj., ADJ, or Adjust, even in a database like Kodiak's that compares text with case sensitivity.\n\nEach part of the pattern trades completeness against noise. Leaving off the leading `%` finds only descriptions that begin with the stem. Leaving out `UPPER` makes the result depend on how each person typed. And a stem that is too short sweeps in unrelated words.\n\nHere, entries 1201, 1202, and 1204 are real adjustments, caught despite their different capitals and the \"re\" in front of readjust. Entry 1203 is returned too, because ADJACENT contains ADJ, and someone must clear it by hand. The total is $10,000. Meanwhile the search cannot see entry 1205, $20,000 with a NULL description, or entry 1206, a plug that only a different keyword would find. No keyword search finds an entry whose description is blank, NULL, or uninformative. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
+      "followups": [
+        "Which other keywords do journal entry tests search for?",
+        "How do I search for several keywords at once?",
+        "Why does a NULL description fail the LIKE test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00949.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply UPPER to each description.** Case no longer matters.\n2. **Test each for ADJ anywhere.**\n   - 1201, ADJUSTMENT: yes, $5,000.\n   - 1202, ADJ.: yes, $1,200.\n   - 1203, ADJACENT: yes, $800.\n   - 1204, READJUST: yes, $3,000.\n   - 1205, NULL: unknown, not returned.\n   - 1206, PLUG: no.\n3. **Add the matches.** $5,000 + $1,200 + $800 + $3,000 = $10,000.\n\nThe answer is $10,000. On the exam, rewrite each value the way the function changes it, then apply the pattern letter by letter.",
+      "followups": [
+        "What would 'ADJ%' return instead?",
+        "What if UPPER were left out here?",
+        "How do I keep noise like adjacent out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00949.mcq-explain-choices": 1,
+    "MCQ-ISC-00949.mcq-concept": 1,
+    "MCQ-ISC-00949.mcq-steps": 1
+  }
+}

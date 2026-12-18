@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00233",
+  "hash": "2be1f10a9758",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $452,000. Land is recorded at every cost needed to acquire it and make it ready for use. Costs that belong to the building or to land improvements go to those accounts instead.\n\n**$452,000.** This is the answer. Purchase price $400,000, title insurance and legal fees $6,000, back taxes assumed $9,000, razing the old building net of salvage ($30,000 - $5,000 = $25,000), and grading and draining $12,000: $400,000 + $6,000 + $9,000 + $25,000 + $12,000 = $452,000.\n\n**$457,000.** This adds the full $30,000 razing cost and ignores the $5,000 of salvage proceeds. The cost of removing an old building is reduced by whatever the demolition recovers, so only $25,000 goes to the land.\n\n**$477,000.** This adds the $25,000 of architect's fees. Those fees are for designing the new factory, so they are part of the building's cost, not the land's.\n\n**$497,000.** This adds the $45,000 parking lot. Paving is a land improvement, recorded in its own account and depreciated because it wears out. Land itself is never depreciated, which is why the two are kept apart.\n\nNote the back taxes: they were the seller's, but Bear assumed them as part of getting the land, so they are a cost of the land, not Bear's tax expense.",
+      "followups": [
+        "Why is land never depreciated?",
+        "Would a fence around the site be a land improvement?",
+        "How are property taxes after the purchase treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to divide the costs of a building site among three accounts: land, land improvements, and buildings. The split matters because land is never depreciated (its useful life is unlimited), while land improvements and buildings are.\n\n**Land** takes every cost needed to acquire it and make it ready for use: the purchase price, closing costs such as title and legal fees, liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.\n\n**Land improvements**, such as parking lots, fences, lighting, and irrigation systems, wear out, so they go in a separate account and are depreciated.\n\n**The building** takes the costs of the structure itself, including the architect's fees for designing it.\n\n| Account | Bear's costs |\n|---|---|\n| Land | $400,000 + $6,000 + $9,000 + ($30,000 - $5,000) + $12,000 = $452,000 |\n| Land improvements | Parking lot, $45,000 |\n| Building | Architect's fees, $25,000 |\n\nRazing the old building is a land cost because Bear had to clear the site to use it, and the salvage proceeds reduce that cost. So the land is recorded at $452,000. See [Land and Land Improvements](/far/assets/property-plant-and-equipment#land-and-land-improvements).",
+      "followups": [
+        "Why do assumed back taxes count as a land cost?",
+        "What journal entry records the parking lot?",
+        "Is grading ever a land improvement instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the purchase price.** $400,000.\n2. **Add closing costs.** Title insurance and legal fees, $6,000.\n3. **Add obligations assumed.** The seller's back taxes that Bear took on, $9,000.\n4. **Add site preparation, net of salvage.** Razing, $30,000 - $5,000 salvage = $25,000; grading and draining, $12,000.\n5. **Leave out what belongs elsewhere.** The $25,000 of architect's fees go to the new factory building, and the $45,000 parking lot goes to land improvements.\n6. **Add.** $400,000 + $6,000 + $9,000 + $25,000 + $12,000 = $452,000.\n\nThe answer is $452,000.\n\nOn the exam, sort every item into land, land improvements, or building before adding. Anything that wears out (paving, fences, lighting) is a land improvement, and anything for the structure belongs to the building.",
+      "followups": [
+        "How is the parking lot depreciated?",
+        "What if Bear bought the land and a building for one price?",
+        "What journal entry records these land costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00233.mcq-explain-choices": 1,
+    "MCQ-FAR-00233.mcq-concept": 1,
+    "MCQ-FAR-00233.mcq-steps": 1
+  }
+}

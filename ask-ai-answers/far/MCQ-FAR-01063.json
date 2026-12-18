@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01063",
+  "hash": "7cf4c7c66ed3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $109,000. Income taxes paid start with income tax expense, remove the deferred part that involved no cash, and adjust for what Bear owed or prepaid.\n\n**$85,000.** This subtracts the $12,000 increase in the deferred tax asset: $84,000 + $10,000 + $3,000 - $12,000. The deferred tax benefit lowered income tax expense without bringing in any cash, so total expense understates the taxes currently due. The increase in the deferred tax asset is added.\n\n**$96,000.** This is current tax expense alone. It correctly removes the deferred benefit, but it ignores the balance sheet: Bear also paid off the $10,000 it owed at the start of the year and had paid $3,000 in advance by year-end.\n\n**$106,000.** This handles the deferred tax asset and the payable but leaves out the $3,000 of prepaid income taxes: $84,000 + $10,000 + $12,000. An increase in prepaid taxes means more cash went out than the expense shows, so it is added.\n\n**$109,000.** This is the answer: $84,000 + $12,000 + $10,000 + $3,000.\n\n| Item | Amount |\n|---|---:|\n| Income tax expense | $84,000 |\n| Add increase in deferred tax asset | 12,000 |\n| Add decrease in income taxes payable | 10,000 |\n| Add increase in prepaid income taxes | 3,000 |\n| Income taxes paid | $109,000 |",
+      "followups": [
+        "How would an increase in a deferred tax liability be handled?",
+        "Why must income taxes paid be disclosed under the indirect method?",
+        "What if income taxes payable had increased by $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the computation of income taxes paid, which an entity discloses under the indirect method and reports as its own line under the direct method.\n\nThe idea: income tax expense mixes taxes due now with deferred amounts, and the balance sheet shows what was still owed or paid in advance. Cash paid is what actually left, so you strip out the deferred part and adjust for those balances.\n\nThe rule, using the increase in each balance (a decrease enters as a negative number):\n\nIncome taxes paid = income tax expense - increase in taxes payable - increase in deferred tax liability + increase in deferred tax asset + increase in prepaid taxes.\n\nAn increase in a deferred tax asset is added because it reduced tax expense without bringing in cash. A decrease in taxes payable is added because Bear paid down an old balance. An increase in prepaid taxes is added because cash went out ahead of the expense.\n\nApplied to Bear:\n\n- Expense: $84,000.\n- Deferred tax asset increase: + $12,000, giving the $96,000 of current tax expense.\n- Taxes payable fell from $10,000 to $0: + $10,000.\n- Prepaid taxes rose from $0 to $3,000: + $3,000.\n\nIncome taxes paid are $109,000. The chapter's formula and its example are in [Computing Income Taxes Paid](/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid).",
+      "followups": [
+        "Does the indirect method adjust for the deferred tax asset too?",
+        "How is cash paid for interest computed?",
+        "Where are income taxes paid classified in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01063.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with income tax expense.** $84,000.\n2. **Remove the deferred part.** The $12,000 increase in the deferred tax asset reduced expense with no cash, so add it: $84,000 + $12,000 = $96,000, the current tax expense.\n3. **Adjust for taxes payable.** It fell from $10,000 to $0, so Bear paid $10,000 more: $96,000 + $10,000 = $106,000.\n4. **Adjust for prepaid taxes.** They rose from $0 to $3,000, so $3,000 more went out: $106,000 + $3,000 = $109,000.\n\nIncome taxes paid are $109,000. Exam habit: get to current tax expense first, then ask of each tax balance whether Bear paid more or less than it owed.",
+      "followups": [
+        "What if Bear had a $12,000 increase in a deferred tax liability?",
+        "How would the answer change if taxes payable rose to $10,000?",
+        "Does the prepaid tax increase affect the indirect method too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01063.mcq-explain-choices": 1,
+    "MCQ-FAR-01063.mcq-concept": 1,
+    "MCQ-FAR-01063.mcq-steps": 1
+  }
+}

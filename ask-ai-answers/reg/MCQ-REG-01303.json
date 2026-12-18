@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01303",
+  "hash": "651edd1ffb88",
+  "answers": [
+    {
+      "id": "MCQ-REG-01303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $0. An accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income, and who counts as related depends on the kind of entity.\n\n**$0; $0.** This treats every Polar shareholder as related, the rule §267(e) applies to S corporations and partnerships. For most C corporations, a shareholder is related only if he or she owns more than 50% of the stock, so Polar's 10% shareholder is not related, and the bonus is deductible when accrued.\n\n**$20,000; $0.** This is the answer. For Polar, only the 60% shareholder is related, so the $6,000 of interest waits until 2027, but the $20,000 bonus to the 10% shareholder, paid within 2½ months after year end, is deductible for 2026. For Bear, every shareholder is related, so both accruals are deductible in 2027, when paid.\n\n**$20,000; $20,000.** This applies the more-than-50% test to Bear as well. For an S corporation, every shareholder is related, however small the interest, so the bonus to Bear's 10% shareholder is deductible only when paid.\n\n**$26,000; $26,000.** This deducts every accrual for 2026, ignoring the related party rule. The interest owed to each 60% shareholder is deferred under either test, because a 60% shareholder is related to both corporations.\n\n| Accrual | Polar (C corporation) | Bear (S corporation) |\n|---|---|---|\n| $20,000 bonus, 10% shareholder | Deducted 2026 | Deducted 2027 |\n| $6,000 interest, 60% shareholder | Deducted 2027 | Deducted 2027 |",
+      "followups": [
+        "How are guaranteed payments accrued to partners treated?",
+        "What if Polar paid the bonus on April 30, 2027?",
+        "Why does the payee's accounting method matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an accrual-method business may deduct amounts it owes its owners at year end.\n\nNormally an accrual-method business deducts an expense in the year it is incurred, even if it pays later. Section 267(a)(2) makes an exception for amounts owed to a related person who uses the cash method: the payer deducts the amount only on the day the payee includes it in income, which for a cash-method individual is the day it is paid. The payer's deduction waits for the payee's income.\n\nWho is related differs by entity:\n\n- **Most C corporations:** a shareholder is related only if he or she owns more than 50% of the stock.\n- **S corporations and partnerships:** §267(e) treats every shareholder or partner as related, however small the interest.\n\nA bonus to someone who is not related is deductible when accrued if it is paid within 2½ months after year end; paid later, it is deferred compensation, deductible when paid.\n\nApplied here, everything was paid February 1, 2027. Polar deducts the $20,000 bonus to its 10% shareholder for 2026, but its $6,000 of interest to the 60% shareholder waits until 2027. Bear's two payees are both related, so Bear deducts nothing for 2026. The answer is $20,000; $0.\n\nSee [Amounts owed to owners at year end](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
+      "followups": [
+        "Are guaranteed payments to partners subject to this rule?",
+        "Does the rule apply to rent owed to a partner?",
+        "What if the payee used the accrual method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Polar's related payees.** C corporation: related only above 50%. The 60% lender is related; the 10% shareholder is not.\n2. **Identify Bear's related payees.** S corporation: every shareholder is related, so both payees are.\n3. **Apply the deferral.** Amounts owed to related cash-method payees are deductible when paid, February 1, 2027.\n4. **Check the unrelated bonus.** Polar's $20,000 bonus was paid within 2½ months after year end, so it is deductible for 2026.\n5. **Total each.** Polar: $20,000. Bear: $0.\n6. **Answer.** $20,000; $0.\n\nExam habit: list each accrual with the payee's ownership and payment date, then test related status for that kind of entity.",
+      "followups": [
+        "What if Bear's bonus went to an employee with no stock?",
+        "Would a partnership deduct rent accrued to a 5% partner?",
+        "When does Bear deduct the $6,000 of interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01303.mcq-explain-choices": 1,
+    "MCQ-REG-01303.mcq-concept": 1,
+    "MCQ-REG-01303.mcq-steps": 1
+  }
+}

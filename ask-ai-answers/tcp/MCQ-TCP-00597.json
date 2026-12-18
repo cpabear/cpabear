@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00597",
+  "hash": "a72b5051cee8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,200. The C year capital loss carryforward reduces the $150,000 of built-in gain to $120,000, 21% of that is $25,200, and the C year business credit carryforward reduces the tax by $5,000.\n\n**$20,200.** This is the answer. Only the $150,000 of built-in gain is subject to the tax; the other $40,000 of the $190,000 gain arose after conversion. The $30,000 capital loss carryforward reduces the gain taxed to $120,000, and 21% × $120,000 = $25,200. The $5,000 credit carryforward then reduces the tax: $25,200 - $5,000 = $20,200.\n\n**$24,150.** This subtracts the $5,000 credit from the gain before applying the rate: 21% × ($120,000 - $5,000) = 21% × $115,000. A credit is not a deduction. A business credit carryforward reduces the tax itself, dollar for dollar.\n\n**$25,200.** This applies the capital loss carryforward but leaves out the credit carryforward. Business credit carryforwards from C corporation years reduce the built-in gains tax.\n\n**$26,500.** This is 21% × $150,000 = $31,500, less the $5,000 credit. It leaves out the capital loss carryforward. Capital loss carryforwards from C years, like NOLs, reduce the net recognized built-in gain that is taxed.\n\nThe sale is within the recognition period, 2023 through 2027, and the $150,000 is well within the $400,000 of NUBIG and the $300,000 of taxable income. These carryforwards cannot pass through to the shareholders, so the built-in gains tax is often their only use.",
+      "followups": [
+        "Why can't the shareholders use the C year carryforwards?",
+        "What if the carryforward were an NOL instead?",
+        "How much NUBIG remains after this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how carryforwards from a corporation's C years reduce the built-in gains tax, and the difference between a deduction and a credit.\n\nIn plain English, when a C corporation elects S status, its unused NOLs, capital losses, and business credits from the C years cannot pass through to the shareholders. They stay with the corporation, and the one place they still work is against the built-in gains tax, the corporate tax on gain that also comes from the C years.\n\nThe rule applies each carryforward at its own step:\n\n| Step | Polar's figures |\n|---|---:|\n| Recognized built-in gain | $150,000 |\n| Less: C year capital loss carryforward (reduces the gain) | (30,000) |\n| Gain taxed | $120,000 |\n| Tax at 21% | $25,200 |\n| Less: C year business credit carryforward (reduces the tax) | (5,000) |\n| Built-in gains tax | $20,200 |\n\nNOL and capital loss carryforwards are deductions: they come off the gain before the 21% rate. Business credit carryforwards are credits: they come off the tax after it. Getting that order wrong is the usual error. The $40,000 of gain that arose after conversion stays outside the computation entirely, and the $150,000 fits within NUBIG and taxable income.\n\nBecause the carryforwards have no other use once the corporation is an S corporation, a sale of built-in gain property while they remain available can cost less tax than it first appears. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "followups": [
+        "What if the credit carryforward were $30,000?",
+        "Do the shareholders report the full $190,000 gain?",
+        "Does NUBIG limit the gain before the carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00597.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Polar converted January 1, 2023, so the period runs through 2027. The 2026 sale is inside it.\n2. **Find the recognized built-in gain.** The stem gives it: $150,000 of the $190,000 gain.\n3. **Check the limits.** $150,000 is within the $400,000 of NUBIG and the $300,000 of taxable income.\n4. **Subtract the capital loss carryforward.** $150,000 - $30,000 = $120,000.\n5. **Apply the rate.** 21% × $120,000 = $25,200.\n6. **Subtract the credit carryforward from the tax.** $25,200 - $5,000 = $20,200.\n\nAnswer: $20,200.\n\nLosses come off the gain, credits come off the tax. Apply the rate between the two.",
+      "followups": [
+        "What if the capital loss carryforward were $160,000?",
+        "What if Polar's taxable income were $100,000?",
+        "What if the sale had been in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00597.mcq-explain-choices": 1,
+    "MCQ-TCP-00597.mcq-concept": 1,
+    "MCQ-TCP-00597.mcq-steps": 1
+  }
+}

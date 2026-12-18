@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00821",
+  "hash": "0764dd016555",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to rebuild the image with the fixed library, scan it, and redeploy. Containers are normally not patched in place: the fix goes into a new image, and the running containers are replaced with ones built from it.\n\n**Sign in to each running container and update the library in place.** This treats each container like a long-lived server. With containers, the image is what gets controlled. A running container is normally replaced, not patched in place, so the controls focus on building, scanning, and deploying a fixed image.\n\n**Apply the fix to each container's own operating system.** Containers do not have their own operating systems. They run as isolated processes on the host's shared operating system. The mistake is confusing containers with virtual machines, each of which runs its own operating system.\n\n**Patch the hypervisor that the containers run under.** A hypervisor runs virtual machines. Containers share the host's operating system instead, and in any case the flaw is in a library inside the application's image, not in any layer beneath it.\n\n**Rebuild the image with the fixed library, scan it, and redeploy.** This is the answer. Grizzly builds a new image that includes the fixed library, scans it for known vulnerabilities, and has the orchestration software replace the 25 running containers with new ones built from that image.\n\nThe fully patched hosts are there to mislead. Patching the hosts protects the shared kernel, but the vulnerable library travels inside the image, so only a new image removes it.",
+      "followups": [
+        "Why do containers share the host's kernel?",
+        "What does orchestration software like Kubernetes do?",
+        "Where should container images come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how containers are patched and why the controls focus on images. A container packages an application with only the libraries and settings it needs and runs it as an isolated process on a shared operating system. Unlike a virtual machine, it has no operating system of its own, so it starts in seconds, and the same image runs the same way on a laptop, in testing, and in production.\n\nThat design changes patching. A running container is normally not patched in place. Instead, the fix goes into the image, and the running containers are replaced with new ones built from the updated image. The controls therefore center on images: they should come from a trusted source, be scanned for known vulnerabilities, and be rebuilt when their components are patched. The host still matters too, because every container on it shares its kernel, so the host's operating system must be kept patched.\n\nApplied to Grizzly: the vulnerable library is inside the expense application's image. Grizzly's patched hosts and kernel do not touch it. Grizzly rebuilds the image with the fixed library, scans it, and uses its orchestration software to replace all 25 containers across the 3 hosts with new ones built from the fixed image.\n\nSee [Containers](/isc/information-systems/it-infrastructure#containers).",
+      "followups": [
+        "How is a container different from a virtual machine?",
+        "What happens if a container has too many privileges?",
+        "How should an auditor test patching for containers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00821.mcq-explain-choices": 1,
+    "MCQ-ISC-00821.mcq-concept": 1
+  }
+}

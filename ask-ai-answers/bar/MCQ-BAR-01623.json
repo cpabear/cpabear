@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01623",
+  "hash": "5a34f6ea58f8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $199,636. A termination option that the lessee is reasonably certain not to exercise does not shorten the lease term, so Bear measures all five payments, and the penalty is not a lease payment.\n\n**$128,855.** This measures only the three years before the termination date and leaves out the penalty: $50,000 × 2.577097. The noncancelable period is three years, but the lease term also includes periods covered by a termination option Bear is reasonably certain not to exercise.\n\n**$144,731.** This measures the lease as if Bear will terminate: three payments plus the $20,000 penalty discounted three periods ($128,855 + $15,877). That is the treatment when the lessee is reasonably certain to terminate, the reverse of these facts.\n\n**$189,539.** This discounts the five payments at the 10% implicit rate: $50,000 × 3.790787. A lessee uses the implicit rate only when it can readily determine it. Bear cannot, so it uses its 8% incremental borrowing rate.\n\n**$199,636.** This is the answer: $50,000 × 3.992710 at Bear's 8% incremental borrowing rate.\n\nBear's reason for staying is an economic incentive, the cost of moving a press built into its production line, which is the kind of evidence that supports \"reasonably certain.\" The 5-period present value of $1 factors are not needed, because there is no residual amount or penalty at the end of Year 5.",
+      "followups": [
+        "How would the liability change if Bear were likely to terminate?",
+        "What if Bear also had a renewal option it would use?",
+        "When must Bear reassess whether it will terminate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how options in a lease agreement set the lease term, and through it the lease liability.\n\n**The idea.** A lease's term is not simply the period written in the contract. It is the period the lessee is realistically committed to, judged by its economic incentives. A termination option that Bear will not use does not shorten that commitment.\n\n**The rule.** The lease term is the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise, plus periods covered by an option to terminate that the lessee is reasonably certain not to exercise. A termination penalty is a lease payment only when the term reflects the lessee terminating. The liability is the present value of the lease payments at the rate implicit in the lease if readily determinable, otherwise at the incremental borrowing rate.\n\n**Applied to Bear.** The noncancelable period is three years, but Bear is reasonably certain not to terminate, so the term is five years and the $20,000 penalty is left out. Bear cannot readily determine the 10% implicit rate, so it discounts at 8%: $50,000 × 3.992710 = $199,636.\n\nSee [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee) for the five questions to ask of any agreement.",
+      "followups": [
+        "What facts make a lessee reasonably certain about an option?",
+        "When is a termination penalty a lease payment?",
+        "How are renewal options treated in the lease term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01623.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** The noncancelable period is 3 years. Bear is reasonably certain not to terminate, so add the 2 years after the termination date: 5 years.\n2. **List the lease payments.** Five payments of $50,000. The $20,000 penalty is out, because the term does not reflect terminating.\n3. **Pick the discount rate.** Bear cannot readily determine the 10% implicit rate, so it uses its 8% incremental borrowing rate.\n4. **Discount.** $50,000 × 3.992710 (ordinary annuity, 8%, 5 periods) = $199,635.50, or $199,636.\n\nThe lease liability is $199,636. On the exam, settle the term and the rate before you reach for the factor table, since most wrong answers come from those two choices.",
+      "followups": [
+        "What is Bear's interest expense for Year 1?",
+        "What if Bear could readily determine the 10% rate?",
+        "How would the liability change if Bear will terminate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01623.mcq-explain-choices": 1,
+    "MCQ-BAR-01623.mcq-concept": 1,
+    "MCQ-BAR-01623.mcq-steps": 1
+  }
+}

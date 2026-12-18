@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00355",
+  "hash": "1c2e1b972e91",
+  "answers": [
+    {
+      "id": "MCQ-REG-00355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Goodwill and a covenant not to compete signed in connection with buying a business are both Section 197 intangibles, amortized straight-line over 180 months from the month acquired: ($300,000 + $60,000) ÷ 180 = $2,000 a month, for October through December, or $6,000.\n\n**$6,000.** This is the answer. Polar acquired both on October 1, so 2026 has 3 months: 3 × $2,000 = $6,000.\n\n**$8,750.** This amortizes the covenant over its four-year term, $60,000 ÷ 48 × 3 = $3,750, and adds $5,000 for the goodwill ($300,000 ÷ 180 × 3). A covenant signed in connection with buying a business is amortized over 15 years, however short its term.\n\n**$12,000.** This applies a half-year convention to a full year's amortization: $24,000 × ½. Section 197 amortization runs by the month, starting with the month of acquisition, with no convention.\n\n**$24,000.** This is a full year's amortization: $360,000 ÷ 15. Polar acquired the intangibles on October 1, so 2026 includes only three months.\n\nOn the schedule, both belong with amortization, not depreciation.",
+      "followups": [
+        "Where is Section 197 amortization deducted on Form 1120?",
+        "What other intangibles fall under Section 197?",
+        "Is purchased software also a Section 197 intangible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Section 197 amortization: which intangibles it covers, over what period, and when it begins.\n\nIn plain English, when a business buys another business's assets, intangibles such as goodwill, customer lists, trade names, and the seller's promise not to compete are written off evenly over 15 years, whatever their real or legal life.\n\nThe rule: a Section 197 intangible is amortized straight-line over 180 months, beginning with the month it is acquired. There is no half-year or mid-month convention; amortization runs month by month. A covenant not to compete entered into in connection with buying a business is a Section 197 intangible, so it is amortized over 15 years even if it lasts only four.\n\n| Intangible | Cost | Period | Starts |\n|---|---:|---|---|\n| Goodwill | $300,000 | 180 months | October 2026 |\n| Covenant not to compete, four-year term | 60,000 | 180 months | October 2026 |\n| Total | $360,000 | | |\n\nTogether they amortize at $360,000 ÷ 180 = $2,000 a month, and Polar held them for October, November, and December: 3 × $2,000 = $6,000. Both go on the schedule as amortization, reported on Form 4562-B, not as depreciation. See [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
+      "followups": [
+        "How are start-up costs amortized compared with goodwill?",
+        "Do Section 197 intangibles count in the 40% test?",
+        "What is Polar's 2027 amortization for these intangibles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00355.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the intangibles.** Goodwill and a covenant not to compete signed with the purchase of a business are both Section 197 intangibles: 180 months, straight-line, from the month acquired.\n2. **Set aside the covenant's four-year term.** Section 197 fixes 15 years however long the covenant lasts.\n3. **Add the costs.** $300,000 + $60,000 = $360,000.\n4. **Compute the monthly amount.** $360,000 ÷ 180 = $2,000.\n5. **Count the months.** Acquired October 1: October, November, and December = 3 months.\n6. **Compute 2026 amortization.** 3 × $2,000 = $6,000.\n\nThe answer is $6,000. On the exam, a covenant's stated term is a classic distractor: when the covenant comes with the purchase of a business, its term never sets the period.",
+      "followups": [
+        "What if the purchase had closed on October 31?",
+        "How is a purchased customer list amortized?",
+        "What if Polar had bought only the goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00355.mcq-explain-choices": 1,
+    "MCQ-REG-00355.mcq-concept": 1,
+    "MCQ-REG-00355.mcq-steps": 1
+  }
+}

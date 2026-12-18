@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00317",
+  "hash": "c22d09d5a6ae",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $400,000. Den Builders' dividend reduces Cub Supply's basis in the Den Builders stock by $60,000. That reduction tiers up to Bear Co., but Cub Supply's excluded dividend is tax-exempt income that increases Bear Co.'s basis in Cub Supply by the same $60,000, so the two offset.\n\n**$90,000; $340,000.** Cub Supply's basis is right, but this tiers up the $60,000 reduction and forgets the other side: $400,000 - $60,000. Cub Supply excludes the dividend from income, and an excluded intercompany dividend counts as tax-exempt income, which increases Bear Co.'s basis in the Cub Supply stock by $60,000.\n\n**$90,000; $400,000.** This is the answer. Cub Supply: $150,000 - $60,000 = $90,000. Bear Co.: $400,000 - $60,000 tiered up + $60,000 of tax-exempt income = $400,000. Cash moved from one lower-tier member to another, and the chain as a whole is worth no more or less.\n\n**$90,000; $460,000.** This counts Cub Supply's $60,000 of tax-exempt income, $400,000 + $60,000, but does not tier up the $60,000 reduction in Cub Supply's basis in the Den Builders stock. The adjustments start at the lowest tier and carry up, so both effects reach Bear Co.\n\n**$150,000; $400,000.** Bear Co.'s basis is right, but this treats the excluded dividend as having no effect on basis at all. A distribution reduces the owner's basis in the paying member's stock, here Cub Supply's basis in Den Builders.\n\nOnly a distribution from Cub Supply itself to Bear Co. would reduce Bear Co.'s basis in Cub Supply.",
+      "followups": [
+        "What if Cub Supply passed the $60,000 on to Bear Co.?",
+        "Why is an excluded dividend treated as tax-exempt income?",
+        "What if Den Builders' dividend exceeded Cub Supply's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a dividend moving between two lower-tier members affects the bases up the chain.\n\nIn plain English, Den Builders paid cash to its owner, Cub Supply. Den Builders is now worth $60,000 less, but Cub Supply is holding $60,000 more cash. At Cub Supply's level, its investment in Den Builders went down. At Bear Co.'s level, nothing changed: Cub Supply, with its subsidiary, is worth exactly what it was.\n\nThe rules from the chapter:\n\n1. A distribution reduces the owner's basis in the paying member's stock.\n2. Adjustments are made from the lowest tier up, so that reduction carries up to the parent.\n3. The receiving member excludes the intercompany dividend, and an excluded intercompany dividend is tax-exempt income, which increases the parent's basis in the receiving member's stock.\n\n| Effect | Cub Supply's basis in Den Builders | Bear Co.'s basis in Cub Supply |\n|---|---:|---:|\n| Start of 2026 | $150,000 | $400,000 |\n| Dividend paid by Den Builders | (60,000) | (60,000) tiered up |\n| Cub Supply's tax-exempt income | | 60,000 |\n| End of 2026 | $90,000 | $400,000 |\n\nCash moving between lower tiers does not change the parent's basis. Only a distribution from Cub Supply to Bear Co. would reduce it. See [Tiered Subsidiaries](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#tiered-subsidiaries).",
+      "followups": [
+        "How does lower-tier income tier up to Bear Co.?",
+        "Why are adjustments made from the lowest tier up?",
+        "Would a Cub Supply dividend to Bear Co. be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00317.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust the lowest tier first.** Den Builders paid Cub Supply $60,000, so Cub Supply's basis in Den Builders falls: $150,000 - $60,000 = $90,000.\n2. **Tier the change up.** The $60,000 reduction carries into Bear Co.'s adjustment to its basis in Cub Supply: -$60,000.\n3. **Add Cub Supply's own items.** Cub Supply excluded the dividend, which is tax-exempt income: +$60,000.\n4. **Check for distributions to Bear Co.** Cub Supply paid none: $0.\n5. **Compute Bear Co.'s ending basis.** $400,000 - $60,000 + $60,000 = $400,000.\n\nAnswer: $90,000; $400,000.\n\nA chain question with a dividend between lower tiers is built to test whether you see both sides. Look for the offset before you compute: the paying member's owner loses basis and gains the same amount as tax-exempt income.",
+      "followups": [
+        "What if Den Builders also earned $100,000 that year?",
+        "What if Den Builders had a $40,000 loss the group used?",
+        "How is the dividend treated in CTI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00317.mcq-explain-choices": 1,
+    "MCQ-TCP-00317.mcq-concept": 1,
+    "MCQ-TCP-00317.mcq-steps": 1
+  }
+}

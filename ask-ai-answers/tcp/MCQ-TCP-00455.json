@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00455",
+  "hash": "1dc44fcaa41c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Distributions of $80,000 exceed DNI of $60,000, so the tier rules decide who is taxed. Dana's required payment takes DNI first, and Sam and Pat share what is left in proportion to their distributions.\n\n**$15,000.** This is the answer. Dana's $40,000 is first tier and carries out $40,000 of DNI, leaving $60,000 - $40,000 = $20,000. Sam's $30,000 is $30,000 / $40,000 = 75% of the second-tier distributions, so he gets $20,000 × 75% = $15,000.\n\n**$20,000.** This gives Sam all of the DNI left after Dana, as if second-tier distributions were filled in order with Sam first. The $20,000 is shared pro rata among all second-tier distributions, so Pat takes $5,000 of it.\n\n**$22,500.** This shares DNI pro rata among all $80,000 of distributions: $60,000 × $30,000 / $80,000 = $22,500. It skips the first tier. Income required to be distributed currently carries out DNI before any discretionary distribution does.\n\n**$30,000.** This treats Sam's whole distribution as income. A beneficiary reports no more than the DNI assigned to him, so $15,000 of Sam's $30,000 is a tax-free distribution of corpus.\n\nThe full split is Dana $40,000, Sam $15,000, and Pat $5,000, which adds back to the $60,000 of DNI.",
+      "followups": [
+        "What if Dana's required payment were $60,000?",
+        "How much does Pat report from her $10,000?",
+        "What is the trust's distribution deduction here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tier system, which decides who is taxed when a complex trust distributes more than its DNI.\n\nDNI caps what the beneficiaries report in total. When distributions exceed it, some beneficiaries must be taxed on less than they received, and the tiers decide which:\n\n- **First tier:** income required to be distributed currently. It carries out DNI first.\n- **Second tier:** every other distribution, such as discretionary payments and distributions of corpus. These share whatever DNI is left, pro rata.\n\nA beneficiary never reports more than the DNI assigned to him or her; the rest of the distribution is tax-free corpus.\n\n| Beneficiary | Tier | Distribution | DNI carried out |\n|---|---|---:|---:|\n| Dana | First | $40,000 | $40,000 |\n| Sam | Second | 30,000 | 15,000 |\n| Pat | Second | 10,000 | 5,000 |\n| Total | | $80,000 | $60,000 |\n\nDana's required $40,000 uses $40,000 of DNI. The remaining $20,000 is split between Sam and Pat in the ratio of their distributions, 30 to 10. Sam's share is $20,000 × 30/40 = $15,000, all taxable interest, and the other $15,000 he receives is corpus. See [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions).",
+      "followups": [
+        "Does a distribution of corpus count as second tier?",
+        "What if DNI included tax-exempt interest?",
+        "Does a charitable gift take part in the tiers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00455.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare distributions with DNI.** $40,000 + $30,000 + $10,000 = $80,000, more than the $60,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's $40,000 is income required to be paid each year. It carries out $40,000 of DNI.\n3. **Find the DNI left.** $60,000 - $40,000 = $20,000.\n4. **Total the second tier.** Sam $30,000 + Pat $10,000 = $40,000.\n5. **Find Sam's share.** $30,000 / $40,000 = 75%.\n6. **Allocate.** $20,000 × 75% = $15,000, all taxable interest, because DNI is all interest.\n\nThe answer is $15,000. Pat gets $5,000, and the rest of Sam's and Pat's distributions is tax-free corpus.\n\nOn the exam, check first whether distributions exceed DNI. If they do not, each distribution carries out DNI equal to its full amount; if they do, fill the first tier before prorating anything.",
+      "followups": [
+        "What if DNI had been $90,000 instead?",
+        "How much tax-free corpus does Pat receive?",
+        "Why does Dana's payment come ahead of Sam's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00455.mcq-explain-choices": 1,
+    "MCQ-TCP-00455.mcq-concept": 1,
+    "MCQ-TCP-00455.mcq-steps": 1
+  }
+}

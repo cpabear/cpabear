@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01385",
+  "hash": "8b5b0e83a59b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to investigate further, for example by confirming the shipping date with the carrier. Records are generally accepted as genuine, but conditions suggesting that a document has been altered call for more work.\n\n**Accept the document, given six years of experience.** Professional skepticism means recognizing that a material misstatement due to fraud could exist regardless of past experience with management's honesty and integrity. A good history with Grizzly's management is no reason to overlook a date changed in a different ink.\n\n**Accept the document, because auditors are not experts in authentication.** Auditors are not expected to be experts in authenticating documents, and they generally accept records as genuine. That is the starting point, not the end. When conditions suggest a document is not authentic or has been altered, the auditor investigates further.\n\n**Conclude that Grizzly committed fraud and withdraw.** This jumps ahead. The auditor does not make legal determinations of whether fraud occurred, and one altered date has not yet shown even that there is a misstatement. Withdrawal is considered only when a fraud raises doubts about whether the audit can continue, for example because management will not take appropriate action.\n\n**Investigate further.** This is the answer. Evidence from the carrier, a third party, shows when the goods actually left. Other shipping records can help too. If the goods shipped on January 3, Year 3, the $85,000 sale belongs in Year 3, and the auditor then considers whether the misstatement may be intentional and what that means for management's integrity.\n\nThe altered date sits right at year-end, which is where improper cutoff, one of the common ways to manipulate revenue, would show up.",
+      "followups": [
+        "What if the carrier confirms the January 3 date?",
+        "How should skepticism shape the team's fraud discussion?",
+        "When would the auditor consider withdrawing from the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests professional skepticism as it applies to documents.\n\nThe idea: the auditor trusts records by default, because an audit could not work otherwise, but that trust ends when something about a document looks wrong. A questioning mind notices the signs and follows them up, whatever the auditor's history with the client.\n\nThe rule: the auditor approaches the audit with a questioning mind, recognizing that a material misstatement due to fraud could exist regardless of past experience with the honesty and integrity of management. Records and documents are generally accepted as genuine, but if conditions suggest a document is not authentic or has been altered, the auditor investigates further.\n\nApplied to Grizzly: the bill of lading's shipping date appears to have been changed, in a different ink, from January 3, Year 3, to December 29, Year 2. That change moves an $85,000 sale into Year 2, the kind of improper cutoff that inflates revenue. It is a condition that suggests alteration, so the auditor cannot simply accept the document. Six clean years do not change this, and the auditor does not leap to a conclusion of fraud either. It investigates, for example by confirming the shipping date with the carrier, before deciding whether there is a misstatement and whether it may be intentional.\n\nSee [1. Maintain Professional Skepticism](/aud/audit-planning-and-risk-assessment/fraud-risk#1-maintain-professional-skepticism).",
+      "followups": [
+        "What does the auditor do if a misstatement seems intentional?",
+        "Why is revenue recognition presumed to be a fraud risk?",
+        "Does skepticism mean assuming management is dishonest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01385.mcq-explain-choices": 1,
+    "MCQ-AUD-01385.mcq-concept": 1
+  }
+}

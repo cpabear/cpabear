@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00553",
+  "hash": "30e51b5bbd4f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,100. Iris's AMTI is $520,000, which is $20,000 above the $500,000 phase-out threshold, and the exemption shrinks by 50 cents for each dollar of excess: $90,100 - 50% × $20,000 = $80,100.\n\n**$70,100.** This also adds back the $20,000 of mortgage interest, which puts AMTI at $540,000 and cuts the exemption by 50% × $40,000 = $20,000. Interest on debt used to buy the home stays deductible for the AMT, so it needs no adjustment.\n\n**$77,600.** This also adds the $5,000 of interest on the city's general obligation bonds, for AMTI of $525,000 and a reduction of 50% × $25,000 = $12,500. General obligation bond interest stays tax-exempt for the AMT; only private activity bond interest is a preference.\n\n**$80,100.** This is the answer. AMTI = $420,000 + $25,000 (state and local taxes) + $15,000 (private activity bond interest) + $60,000 (incentive stock option bargain element) = $520,000. The exemption is $90,100 - 50% × ($520,000 - $500,000) = $80,100.\n\n**$85,100.** This gets AMTI right but uses the old phase-out rate of 25 cents per dollar: $90,100 - 25% × $20,000. Starting in 2026, the exemption shrinks by 50 cents for each dollar over the threshold.",
+      "followups": [
+        "What if Iris had sold the ISO shares by year-end?",
+        "How is the tentative minimum tax computed from here?",
+        "Are charitable contributions deductible for the AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two pieces of the AMT: which items change alternative minimum taxable income (AMTI), and how the exemption phases out.\n\nThe AMT is a parallel tax. It starts with regular taxable income and adds back the adjustments and preferences that the regular tax allows but the AMT does not. The result is AMTI. An exemption then shelters part of AMTI, but it shrinks for high-income taxpayers.\n\n| Item in Iris's facts | AMT treatment |\n|---|---|\n| $25,000 of state and local taxes | Added back |\n| $20,000 of interest on the mortgage used to buy her home | Still deductible; no adjustment |\n| $15,000 of private activity bond interest | Added back (a preference) |\n| $5,000 of general obligation bond interest | Stays tax-exempt; no adjustment |\n| $60,000 ISO bargain element, shares held at year-end | Added back |\n\nAMTI = $420,000 + $25,000 + $15,000 + $60,000 = $520,000.\n\nStarting in 2026, the exemption shrinks by 50 cents for each dollar of AMTI above the threshold, $500,000 for a single filer in 2026. Iris is $20,000 over, so she loses $10,000 of the $90,100 exemption, leaving $80,100. See [Alternative Minimum Tax (AMT)](/reg/taxation-of-individuals/tax-computation-and-credits#alternative-minimum-tax-amt).",
+      "followups": [
+        "At what AMTI would Iris's exemption reach zero?",
+        "Does the ISO adjustment create a minimum tax credit?",
+        "What AMT rates apply after the exemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00553.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with regular taxable income.** $420,000.\n2. **Add the AMT adjustments and preferences.** State and local taxes, $25,000; private activity bond interest, $15,000; the ISO bargain element on shares still held, $60,000.\n3. **Leave alone the items the AMT also allows.** The interest on the mortgage used to buy the home stays deductible, and the general obligation bond interest stays exempt.\n4. **Compute AMTI.** $420,000 + $25,000 + $15,000 + $60,000 = $520,000.\n5. **Measure the excess over the threshold.** $520,000 - $500,000 = $20,000.\n6. **Reduce the exemption.** 50% × $20,000 = $10,000, so $90,100 - $10,000 = $80,100.\n\nOn AMT questions, sort every item into \"add back\" or \"leave alone\" before adding anything. The wrong choices are usually built from one misplaced item.",
+      "followups": [
+        "What is Iris's tentative minimum tax?",
+        "How does the joint-return phase-out threshold differ?",
+        "What if the ISO bargain element were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00553.mcq-explain-choices": 1,
+    "MCQ-REG-00553.mcq-concept": 1,
+    "MCQ-REG-00553.mcq-steps": 1
+  }
+}

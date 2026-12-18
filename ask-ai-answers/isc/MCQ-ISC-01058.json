@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01058",
+  "hash": "015b7cb28730",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a minimum operating system version and current updates. Each BYOD risk has its own policy response, and the risk here is an outdated device: the attacker used a flaw the phone's maker had already fixed in an update the employee never installed.\n\n**A passcode of at least ten digits.** A passcode protects the data on a phone that is lost or stolen, when someone holding it tries to unlock it. This attacker came in through a software flaw, not by guessing the passcode, so a longer passcode would not have stopped the attack.\n\n**A minimum operating system version and current updates.** This is the answer. The policy response to outdated or insecure devices is to require a minimum operating system version and current updates before granting access. The employee's phone would have been refused access to work data until she installed the update that fixed the flaw.\n\n**Access only through approved apps.** This response keeps corporate data out of apps the organization has not approved, such as a free note-taking app that stores data on its maker's servers. The flaw was in the phone's operating system, which every app runs on, so limiting access to approved apps would not have closed it.\n\n**A written statement of what Polar can see.** A clear statement of what the organization can and cannot see or erase answers employees' privacy concerns and makes them more willing to enroll. It does not make an outdated phone any safer.\n\nPolar's existing controls (the passcode, encryption, the managed container, and remote wipe) were all in place and still did not help, because each one answers a different risk.",
+      "followups": [
+        "What does containerization protect against on a personal phone?",
+        "What is a selective wipe, and when is it used?",
+        "Why do employees resist enrolling their phones in MDM?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a BYOD policy matches each risk of personal devices to its own response.\n\nIn plain English: when employees use their own phones for work, the organization controls those phones less than its own equipment, so the policy has to make up for it. It sets conditions a phone must meet before it gets near work data.\n\nThe chapter pairs each risk with a response:\n\n| BYOD risk | Policy response |\n|---|---|\n| Lost or stolen device | Encryption, a passcode, and remote wipe |\n| Personal and work data mixed | Containerization |\n| Outdated or insecure devices | A minimum operating system version and current updates before access |\n| Unapproved apps reaching corporate data | Access only through approved apps |\n| Employee privacy concerns | A clear statement of what the organization can and cannot see or erase |\n\nPolar already had the first two rows covered. The attack came through a flaw that the phone's maker had fixed eight months earlier, which makes it an outdated-device problem. Only the third row answers it: a phone missing current updates is refused access until its owner installs them, so the flaw would have been closed before the phone could reach Polar's data.\n\nThe chapter's section on [BYOD and Mobile Devices](/isc/security/mitigation#byod-and-mobile-devices) covers each response, including the selective wipe that containerization makes possible.",
+      "followups": [
+        "How does a selective wipe differ from a full wipe?",
+        "What should a BYOD policy say about employee privacy?",
+        "Where do BYOD rules fit in an acceptable use policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01058.mcq-explain-choices": 1,
+    "MCQ-ISC-01058.mcq-concept": 1
+  }
+}

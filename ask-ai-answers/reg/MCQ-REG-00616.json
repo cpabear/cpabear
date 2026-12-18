@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00616",
+  "hash": "d0e66fa30bb3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; long-term. Inherited shares take a basis equal to their fair market value at the date of death, $40,000, so the gain is $43,000 - $40,000 = $3,000. Inherited property is long-term whatever the actual holding period.\n\n**$3,000; long-term.** This is the answer. Lena held the shares for less than six months, from March 3 to August 20, but property acquired from a decedent is treated as held more than one year.\n\n**$3,000; short-term.** This uses the right basis but measures Lena's holding period from her uncle's death. Inherited property is always long-term.\n\n**$31,000; long-term.** This uses the uncle's $12,000 cost as basis: $43,000 - $12,000. Taking over the previous owner's basis is the general rule for gifts. Inherited property takes its value at the date of death instead.\n\n**$43,000; short-term.** This is the draft's figure, which treats the blank basis as zero and uses the actual holding period. A noncovered security still has a basis, and when the broker does not report it, the taxpayer must supply it.\n\nThe uncle's 2009 purchase date and $12,000 cost are there to distract: neither matters for inherited property. Lena reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS (box E), entering the $40,000 basis herself.",
+      "followups": [
+        "What if her uncle had given her the shares instead?",
+        "What does box E on Form 8949 mean?",
+        "What if Lena had sold the shares for $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis and holding period of inherited shares, and why a broker's Form 1099-B often cannot be relied on for them.\n\nForm 1099-B reports the proceeds of each sale and, for a covered security (generally stock acquired in 2011 or later), the basis as well. Lena's uncle bought these shares in 2009, so they are noncovered, and the broker left the basis blank. A draft that treats the blank as zero taxes the whole proceeds.\n\nBrokers also may not know the basis rules that apply to the taxpayer:\n\n| How the shares were acquired | Basis | Holding period |\n|---|---|---|\n| Inherited | Fair market value at the date of death | Always long-term |\n| Gift | Generally the donor's basis | Generally the donor's, tacked on |\n\nLena inherited, so her basis is the $40,000 value on March 3, 2026, and her gain is $43,000 - $40,000 = $3,000. It is long-term automatically, even though she sold within six months.\n\nShe reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the $40,000 basis herself. The correction cuts the draft's $43,000 gain by $40,000 and changes its character from short-term to long-term. See [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
+      "followups": [
+        "What is a covered security?",
+        "What if the broker had reported a wrong basis?",
+        "Would the answer change if the uncle had paid $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00616.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify how Lena acquired the shares.** By inheritance from her uncle, who died on March 3, 2026.\n2. **Find the basis.** Fair market value at the date of death: $40,000. The uncle's $12,000 cost does not carry over.\n3. **Compute the gain.** $43,000 proceeds - $40,000 basis = $3,000.\n4. **Find the holding period.** Inherited property is treated as held more than one year, so the gain is long-term, even though Lena held the shares only from March to August.\n5. **Answer in the order asked.** $3,000; long-term.\n6. **Report it.** Form 8949, long-term with basis not reported to the IRS (box E), with Lena entering the $40,000 basis herself.\n\nOn the exam, the word \"inherited\" settles the holding period before you look at a single date. The dates in such a question are there to tempt a short-term answer.",
+      "followups": [
+        "What if Lena had sold for $38,000?",
+        "Who supplies the basis for a noncovered security?",
+        "How much does the correction reduce Lena's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00616.mcq-explain-choices": 1,
+    "MCQ-REG-00616.mcq-concept": 1,
+    "MCQ-REG-00616.mcq-steps": 1
+  }
+}

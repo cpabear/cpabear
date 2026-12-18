@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00836",
+  "hash": "f7112d114c4e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a disclaimer of opinion, because of a pervasive scope limitation. Management's refusal to evaluate going concern leaves the auditor without sufficient appropriate evidence, and when the possible effects of a scope limitation are pervasive, the auditor disclaims an opinion.\n\n**An unmodified opinion with a going concern section.** A going concern section accompanies an unmodified opinion when the auditor has concluded that substantial doubt remains and the disclosure is adequate. Here the auditor cannot reach any conclusion about going concern, so it has no basis for an unmodified opinion.\n\n**A disclaimer of opinion, because of a pervasive scope limitation.** This is the answer. The recurring losses and the covenant violation called for an evaluation, the auditor requested one, and management refused. Without it, the auditor cannot obtain sufficient appropriate evidence about going concern. That is a scope limitation, and because the auditor judges its possible effects pervasive, it disclaims.\n\n**A qualified opinion, because the possible effects are material.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The auditor judged these effects to be pervasive, which moves the answer to a disclaimer.\n\n**An adverse opinion, because management refused the auditor's request.** An adverse opinion responds to misstatements that are material and pervasive. A refusal to provide an evaluation limits the evidence; it does not show that anything in the statements is wrong. Missing evidence leads to a qualified opinion or a disclaimer, never to an adverse opinion.\n\nThe smooth inventory count is there to distract. It gives evidence about inventory, not about whether Panda can meet its obligations.",
+      "followups": [
+        "What if the possible effects were not pervasive?",
+        "Should the auditor prepare the evaluation itself?",
+        "How is a scope limitation different from inadequate disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when management will not evaluate going concern at all.\n\nUnder ASC 205-40, management must evaluate whether conditions raise substantial doubt. For a nonissuer, AU-C 570 has the auditor evaluate management's evaluation. So if conditions have been identified and management has made no evaluation, the auditor requests one. The evaluation stays management's; the auditor does not prepare it.\n\nIf management is unwilling, the auditor considers the implications for its report. Without management's evaluation, it may be unable to obtain sufficient appropriate evidence about going concern. That is a **scope limitation**, and scope limitations are graded by pervasiveness:\n\n| Problem | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Scope limitation (not enough evidence) | Qualified opinion | Disclaimer of opinion |\n| Misstatement (including inadequate disclosure) | Qualified opinion | Adverse opinion |\n\nPanda's recurring losses and covenant violation are the kind of conditions that call for an evaluation. The auditor asked, management refused, and the auditor cannot obtain enough evidence without it. It judges the possible effects pervasive, so the report is a disclaimer of opinion. An adverse opinion would require a misstatement, and a going concern section would require a conclusion the auditor cannot reach. See [When Management's Evaluation Falls Short](/aud/completing-the-audit-and-reporting/going-concern#when-managements-evaluation-falls-short).",
+      "followups": [
+        "What conditions call for a going concern evaluation?",
+        "Does the auditor ever disclaim for multiple uncertainties?",
+        "What should the auditor request before modifying anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00836.mcq-explain-choices": 1,
+    "MCQ-AUD-00836.mcq-concept": 1,
+    "MCQ-AUD-00836.mcq-remember": 1
+  }
+}

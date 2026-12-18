@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00747",
+  "hash": "493e14bda68c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Kodiak intended to refinance and showed its ability by issuing long-term bonds after year-end but before its statements were issued. The amount excluded from current liabilities is limited to the proceeds of the new debt, $1,500,000.\n\n**$0.** This treats every note due within a year as current. GAAP makes an exception for a short-term obligation the entity will replace with long-term financing, and Kodiak met it for $1,500,000 by issuing 10-year bonds on February 10, before the statements were issued.\n\n**$500,000.** This reverses the split. The $500,000 is the part of the note repaid with cash on hand, so it was never refinanced on a long-term basis and stays current. The part replaced by the bonds is the noncurrent part.\n\n**$1,500,000.** This is the answer. The bonds were issued before the note was repaid and before the statements were issued, and their proceeds replaced $1,500,000 of the note. That amount is excluded from current liabilities, and the remaining $2,000,000 - $1,500,000 = $500,000 is current.\n\n**$2,000,000.** This excludes the whole note because Kodiak intended to refinance it all. But the amount excluded cannot exceed the proceeds of the long-term financing, and Kodiak paid $500,000 of the note with its own cash.\n\nThe trustee's confirmation is the kind of evidence the auditor gathers about ability: it confirms the bond issue and its terms. It does not change the amount.",
+      "followups": [
+        "What if Kodiak had repaid the note before issuing the bonds?",
+        "How would a financing agreement work instead of a bond issue?",
+        "What does the auditor check about the dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception for short-term debt expected to be refinanced.\n\nA note due within a year is normally a current liability, because it will use current resources. But if the entity will replace it with long-term financing, it will not use current resources at all, and GAAP reflects that. A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and demonstrates its ability to do so before the statements are issued, in one of two ways:\n\n- **Actual refinancing:** issuing long-term debt or equity securities after the balance sheet date.\n- **A financing agreement:** one that clearly permits long-term refinancing, does not expire within a year of the balance sheet date, cannot be canceled by the lender during that year, is not in violation, and is with a lender that can honor it.\n\nEither way, the amount excluded cannot exceed the proceeds of the new securities or the amount available under the agreement. And if the entity repaid the note from its own cash before it raised the long-term financing, the exception does not apply.\n\nIntent is easy to assert, so the auditor's work goes into ability: reading the new instrument, confirming terms with the trustee or lender, and checking that the dates fall before issuance.\n\nKodiak issued $1,500,000 of bonds on February 10 and used the proceeds, plus $500,000 of cash, to repay the note on February 12. The bonds came first, so the exception applies, but only up to their proceeds: $1,500,000 noncurrent and $500,000 current. See [Short-Term Debt Expected to Be Refinanced](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#short-term-debt-expected-to-be-refinanced).",
+      "followups": [
+        "Why is intent alone not enough to reclassify the note?",
+        "Can issuing stock count as refinancing the note?",
+        "How does the auditor judge a lender's ability to honor an agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00747.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check intent and ability.** Kodiak intends to refinance, and it showed ability by issuing 10-year bonds on February 10, Year 2.\n2. **Check the timing.** The bonds were issued before the note was repaid (February 12) and before the Year 1 statements were issued, so the exception can apply.\n3. **Cap the amount at the proceeds.** The bonds raised $1,500,000, so at most $1,500,000 of the note is excluded from current liabilities.\n4. **Split the note.** Noncurrent: $1,500,000. Current: $2,000,000 - $1,500,000 = $500,000, the part repaid with cash on hand.\n5. **Confirm the evidence.** The trustee's confirmation of the bond issue supports the refinancing.\n\nKodiak reports $1,500,000 of the note as noncurrent.\n\nOn the exam, the noncurrent amount is the smaller of the note and the new long-term financing, and only if that financing came first. Cash on hand never makes a note noncurrent.",
+      "followups": [
+        "What if the bonds raised $2,500,000 instead?",
+        "What if the bonds were issued after the statements were issued?",
+        "Where does the $500,000 appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00747.mcq-explain-choices": 1,
+    "MCQ-AUD-00747.mcq-concept": 1,
+    "MCQ-AUD-00747.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01367",
+  "hash": "03bc1b57385f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Material, because it exceeds the level set for that disclosure.\" When users care about a particular account or disclosure at a smaller amount than the statements as a whole, the auditor sets a lower materiality level for it, and misstatements of that item are judged against that level.\n\n**Material, exceeds the level for that disclosure.** This is the answer. Polar's investors follow its research and development spending closely, so Honeycomb set a $100,000 level for that disclosure. The $150,000 misstatement exceeds it, so it is material to the disclosure, even though it is only 7.5% of the $2,000,000 overall materiality.\n\n**Immaterial, far below overall materiality.** This uses the wrong yardstick. Overall materiality applies to the statements as a whole. The whole point of the separate level is that smaller misstatements of this disclosure would influence Polar's investors.\n\n**Immaterial, no change to total expenses or net income.** A misclassification leaves the totals alone but still misstates the amounts it moves between. Here one of those amounts is the very figure investors follow, so the misstatement can influence their decisions.\n\n**Immaterial, PCAOB standards set no separate levels.** This mixes up two PCAOB points. AS 2105 does not use the term \"performance materiality,\" but it does require a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor. Materiality for particular items applies to issuers as well as nonissuers.",
+      "followups": [
+        "Does a particular-item level need its own performance materiality?",
+        "What other items do users judge at lower amounts?",
+        "What does AS 2105 call performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests materiality for particular items: a lower materiality level for an account or disclosure that users care about at a smaller amount than the statements as a whole.\n\nIn plain English, overall materiality is one yardstick for the whole set of statements, but users do not weigh every number equally. A drug developer's investors may scrutinize its research and development spending far more closely than its office supplies. An error in that one disclosure can mislead them even if it would be small for the statements overall.\n\nThe rule: when misstatements smaller than overall materiality could reasonably influence users' decisions about particular classes of transactions, account balances, or disclosures, the auditor sets a lower materiality level for those items, and a performance materiality for each that is lower still. The chapter's examples are related party transactions, executive compensation, and a key disclosure in a regulated industry. For issuers, PCAOB AS 2105 has the same requirement.\n\nApplied to Polar: overall materiality is $2,000,000, but Honeycomb set $100,000 for the research and development disclosure. Polar recorded $150,000 of those costs as general and administrative expense, so the disclosure is understated by $150,000. Net income is unaffected, and the amount is only $150,000 ÷ $2,000,000 = 7.5% of overall materiality, but it exceeds the $100,000 level, so it is material to the disclosure.\n\nSee [Materiality for Particular Items](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-particular-items) for the rule and the chapter's related party example.",
+      "followups": [
+        "How would the auditor set performance materiality for this disclosure?",
+        "Does setting this lower level change overall materiality?",
+        "Can a misclassification be material when net income is unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01367.mcq-explain-choices": 1,
+    "MCQ-AUD-01367.mcq-concept": 1
+  }
+}

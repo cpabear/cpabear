@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00003",
+  "hash": "ca2b5b2fa130",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $36,000. Revenue follows the service performed, and the cash flow follows the cash collected.\n\n**$0; $36,000.** This recognizes no revenue until the 12 months of monitoring end. Sloth earns $36,000 / 12 = $3,000 a month as it provides the service, so two months, November and December, are earned in Year 1.\n\n**$6,000; $6,000.** This gets the revenue right but reports only the earned portion as cash. The statement of cash flows reports the full $36,000 as an operating inflow when Sloth collects it, however much is earned by then.\n\n**$6,000; $36,000.** This is the answer. Revenue is $36,000 × 2/12 = $6,000, and the operating cash inflow is the $36,000 collected on November 1, Year 1.\n\n**$36,000; $36,000.** This treats the cash receipt as revenue. The $30,000 for the 10 months of Year 2 has not been earned, so it is unearned revenue, a liability, at December 31, Year 1.\n\nAt year-end Sloth records the two months earned:\n\n```journal\nDec 31, Year 1\nDr. Unearned revenue[l] 6,000\nCr. Service revenue[r] 6,000\n```",
+      "followups": [
+        "Where does the remaining $30,000 appear at year-end?",
+        "What if Sloth billed monthly instead of collecting upfront?",
+        "Is the unearned revenue a current liability here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one transaction reaches different statements at different times. The income statement runs on accrual accounting, while the statement of cash flows runs on cash.\n\n- **Statement of cash flows:** reports cash when it changes hands. Sloth collected $36,000 on November 1, Year 1, so that is a Year 1 operating inflow.\n- **Income statement:** reports revenue as it is earned. Monitoring is earned evenly, $3,000 a month, so Year 1 has two months: $6,000.\n- **Balance sheet:** carries what is not yet earned as unearned revenue, a liability for service Sloth still owes: $30,000 at December 31, Year 1.\n\nThe entries show the flow. The collection:\n\n```journal\nNov 1, Year 1\nDr. Cash[a] 36,000\nCr. Unearned revenue[l] 36,000\n```\n\nAnd the two months earned by year-end:\n\n```journal\nDec 31, Year 1\nDr. Unearned revenue[l] 6,000\nCr. Service revenue[r] 6,000\n```\n\nThe chapter's study habit fits here: for every transaction, ask what the journal entry is and which statements change right now. See [The Financial Statements Work Together](/far/introduction-and-conceptual-framework/introduction#the-financial-statements-work-together).",
+      "followups": [
+        "Why is cash collected in advance an operating activity?",
+        "How does a prepaid expense mirror unearned revenue?",
+        "What happens to the unearned revenue in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00003.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly revenue.** The contract covers 12 months for $36,000: $36,000 / 12 = $3,000 a month.\n2. **Count the months earned in Year 1.** Monitoring began November 1, so November and December are earned: 2 months.\n3. **Compute Year 1 revenue.** 2 × $3,000 = $6,000.\n4. **Find the cash inflow.** The statement of cash flows reports cash when it is collected. All $36,000 came in on November 1, Year 1, as an operating inflow.\n5. **Check the rest.** $36,000 - $6,000 = $30,000 is unearned revenue at December 31, Year 1, a liability for the 10 months of Year 2.\n6. **Answer in the order asked.** The question says \"respectively,\" so revenue comes first, then cash: $6,000; $36,000.\n\nOn two-part questions, match each amount to the item the question names first and second before you look at the choices.",
+      "followups": [
+        "What if the contract had started on October 1?",
+        "What adjusting entry does Sloth record at year-end?",
+        "Would the cash basis report different revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00003.mcq-explain-choices": 1,
+    "MCQ-FAR-00003.mcq-concept": 1,
+    "MCQ-FAR-00003.mcq-steps": 1
+  }
+}

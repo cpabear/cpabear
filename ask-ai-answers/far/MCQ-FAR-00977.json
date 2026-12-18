@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00977",
+  "hash": "789355693fcc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00977.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The current portion of long-term debt is the principal due within one year of the balance sheet date, so by December 31, Year 3, and both of Bear's debts have an installment due by then.\n\n**$20,000.** This counts only the supplier note's first installment, due July 1, Year 3. The term loan pays $100,000 every December 31, and the installment due December 31, Year 3, is also within one year, so it is current too.\n\n**$100,000.** This counts only the term loan's installment and leaves out the note. The note's first $20,000 installment is due July 1, Year 3, six months after the balance sheet date, so it is current as well.\n\n**$120,000.** This is the answer: $100,000 due on the term loan on December 31, Year 3, plus $20,000 due on the note on July 1, Year 3. The rest, $700,000 + $180,000 = $880,000, is reported as long-term debt, less current portion.\n\n**$300,000.** This treats the whole $200,000 note as current because Bear issued it during Year 2, and adds it to the term loan's $100,000. When a note was issued does not matter; what matters is when each payment is due. Only the first of the ten installments falls within one year, and the other nine, $180,000, are long-term.\n\nThe 6% interest rates, and the fact that interest is paid through December 31, Year 2, are there to distract. Interest already paid leaves nothing payable, and accrued interest would be a separate current liability in any case, not part of the current portion of long-term debt.",
+      "followups": [
+        "What if the note's first installment were due in Year 4?",
+        "How does Note 4 show the current portion?",
+        "Where is the remaining $880,000 reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00977.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a balance sheet splits debt between current and noncurrent liabilities. A classified balance sheet separates what is due soon from what is due later, so readers can judge whether Bear can meet its near-term obligations from its current assets.\n\nThe rule: debt is a current liability to the extent it is due within one year of the balance sheet date (or the operating cycle, if longer). Installment debt is split. The installments due in the next year are the **current portion of long-term debt**, and the rest stays in long-term debt.\n\nAt December 31, Year 2, Bear's two debts split like this:\n\n| Debt | Balance | Due within one year | Long-term |\n|---|---:|---:|---:|\n| Term loan | $800,000 | $100,000 on December 31, Year 3 | $700,000 |\n| Supplier note | 200,000 | $20,000 on July 1, Year 3 | 180,000 |\n| Total | $1,000,000 | $120,000 | $880,000 |\n\nThat is why the current portion is $120,000. When the note was issued has nothing to do with it, and neither do the interest rates: each payment is classified by when it falls due. Bear's balance sheet shows exactly this split, $120,000 among current liabilities and $880,000 as long-term debt, less current portion, and Note 4 reconciles the two to the $1,000,000 total. See [Balance Sheets](/far/financial-statement-presentation/sample-financial-statements#balance-sheets).",
+      "followups": [
+        "Why does the current portion matter to lenders?",
+        "What will the current portion be at December 31, Year 3?",
+        "Is accrued interest part of the current portion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00977.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each debt and its payment schedule.** The term loan has $800,000 left, payable $100,000 each December 31. The supplier note is $200,000, payable $20,000 each July 1, starting in Year 3.\n2. **Set the one-year window.** The balance sheet date is December 31, Year 2, so anything due by December 31, Year 3, is current.\n3. **Find the term loan's current installment.** The payment due December 31, Year 3, falls inside the window: $100,000.\n4. **Find the note's current installment.** The first payment, on July 1, Year 3, falls inside the window: $20,000. The next one, on July 1, Year 4, does not.\n5. **Add them.** $100,000 + $20,000 = $120,000.\n6. **Check the long-term remainder.** ($800,000 - $100,000) + ($200,000 - $20,000) = $700,000 + $180,000 = $880,000, and $120,000 + $880,000 = $1,000,000, the total debt.\n\nThe current portion of long-term debt is $120,000.\n\nOn the exam, a question about classifying principal does not need the interest rate. Interest that is accrued and unpaid at year-end is reported separately, as interest payable.",
+      "followups": [
+        "What if the whole term loan were due in Year 5?",
+        "How would unpaid interest at year-end be reported?",
+        "Does a longer operating cycle change the one-year rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00977.mcq-explain-choices": 1,
+    "MCQ-FAR-00977.mcq-concept": 1,
+    "MCQ-FAR-00977.mcq-steps": 1
+  }
+}

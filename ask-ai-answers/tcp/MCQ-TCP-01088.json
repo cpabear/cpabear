@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01088",
+  "hash": "188e15afdf5d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is selling on November 2 and buying back on December 10. The wash sale rule disallows a loss when substantially identical stock is acquired within 30 days before or after the sale, so only a plan that stays outside that window lets Bear deduct the loss in 2026.\n\n**Sell November 2, buy back December 10.** This is the answer. The repurchase comes 38 days after the sale, outside the window. Bear deducts the $50,000 loss ($150,000 basis - $100,000 price) against its $90,000 land gain, saving 21% × $50,000 = $10,500, and owns Polar stock again by mid-December.\n\n**Sell December 1, buy back December 20.** The repurchase comes 19 days after the sale, within 30 days. The loss is disallowed and added to the basis of the new shares.\n\n**Buy more shares November 20, sell the old ones December 1.** The window runs 30 days before the sale too. Buying identical shares 11 days before selling the old ones is a wash sale, even though Bear never goes without the stock.\n\n**Sell December 15, buy back January 10, 2027.** The window does not stop at year-end. The repurchase comes 26 days after the sale, so the loss is disallowed and cannot offset the 2026 gain.\n\nA closing note: the price of staying outside the window is 38 days without the stock. For a gain, the rule does not apply at all, so Bear could sell appreciated stock and buy it back the next day.",
+      "followups": [
+        "What is Bear's basis in the shares after a wash sale?",
+        "Can Bear buy a similar but different stock right away?",
+        "Why does the wash sale rule not apply to gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the wash sale rule from the loss side. The idea: a corporation cannot sell stock at a loss to claim a deduction while keeping, in substance, the same investment. If it buys the stock back too soon, or buys more just before selling, the loss is put off.\n\nThe rule (§1091): if a corporation sells stock or securities at a loss and acquires substantially identical stock or securities within 30 days before or after the sale, the loss is disallowed. It is added to the basis of the new shares, so it is deferred rather than lost, but it cannot offset this year's gains. To harvest a loss and stay invested, the corporation must wait more than 30 days to buy back, or buy something that is not substantially identical. The rule disallows only losses, so a gain can be harvested and the stock bought back at once.\n\nApplied to Bear: the November 2 sale and December 10 repurchase are 38 days apart, outside the window, so the $50,000 loss offsets the $90,000 land gain. The other plans fall within 30 days before or after a sale, including the one that crosses into 2027.\n\nSee [Harvesting Gains Without Giving Up the Investment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment).",
+      "followups": [
+        "How does harvesting a gain use an expiring carryforward?",
+        "When can Bear use a loss disallowed as a wash sale?",
+        "What is Bear's net capital gain under the winning plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01088.mcq-explain-choices": 1,
+    "MCQ-TCP-01088.mcq-concept": 1
+  }
+}

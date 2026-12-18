@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01359",
+  "hash": "1b5fa8bde53e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,141. A higher price raises the outlay today, but it also raises depreciation, and the extra depreciation saves tax every year, so the NPV falls by less than the extra cost.\n\n**($336).** This adds the extra $50,000 to the investment but keeps the depreciation tax shield at its quoted amount, $100,000 × 25% = $25,000 a year. At $550,000, depreciation is $110,000 a year and saves $27,500 of tax. Leaving out that extra $2,500 a year understates the NPV by $9,477 and wrongly shows the decision flipping.\n\n**$9,141.** At $550,000, the annual cash flow is $160,000 × 75% + $110,000 × 25% = $120,000 + $27,500 = $147,500. Its present value is $147,500 × 3.790787 = $559,141, and $559,141 - $550,000 = $9,141.\n\n**$12,164.** This gets the extra shield right, $2,500 a year, but adds all five years of it, $12,500, as if Polar received it today. It arrives over five years and is worth only $2,500 × 3.790787 = $9,477 today.\n\n**$44,698.** This lowers the NPV by 10%, as if the NPV moved in proportion to the price. The investment is a fixed outlay subtracted from the present value of the cash flows, so a 10% rise in it takes a much larger share of a small NPV.\n\n| Item | At the quote | At 10% more |\n|---|---:|---:|\n| Investment | $500,000 | $550,000 |\n| Annual depreciation | $100,000 | $110,000 |\n| Annual cash flow | $145,000 | $147,500 |\n| NPV | $49,664 | $9,141 |",
+      "followups": [
+        "What if the savings fell 10% instead?",
+        "At what price would the NPV be exactly zero?",
+        "Why does depreciation affect cash flow at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one-at-a-time sensitivity analysis: change a single assumption, hold every other assumption at its base value, and see how far the result moves.\n\nThe idea is to find out how much the decision depends on each estimate. If a small miss on one assumption erases most of the NPV, that assumption deserves checking before the company commits.\n\nThe rule is to rebuild the NPV with only the one changed input, following it through every place it enters the formula. The price of an asset enters twice: once as the outlay today, and once through depreciation, which saves tax each year at the tax rate.\n\nFor Polar, a 10% higher price adds $50,000 to the outlay. Depreciation rises from $100,000 to $110,000 a year, so the tax shield rises by $2,500 a year, worth $2,500 × 3.790787 = $9,477 today. The NPV falls by $50,000 - $9,477 = $40,523, from $49,664 to $9,141. A 10% change in the price wipes out about 82% of the NPV, so the price is an assumption Polar should pin down, though on its own it does not flip the decision.\n\nThe chapter's Bear Co. table shows the same pattern: a 10% higher investment lowers its NPV by about 44%. See [One Assumption at a Time](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#one-assumption-at-a-time).",
+      "followups": [
+        "Why do volume and savings tie in the chapter's table?",
+        "How does a tornado table improve on a 10% test?",
+        "Does a higher discount rate always lower the NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01359.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the new price.** $500,000 × 1.10 = $550,000.\n2. **Recompute depreciation.** $550,000 ÷ 5 = $110,000 a year.\n3. **Find the after-tax savings.** $160,000 × 75% = $120,000 a year. The savings do not depend on the price.\n4. **Find the tax shield.** $110,000 × 25% = $27,500 a year.\n5. **Add them for the annual cash flow.** $120,000 + $27,500 = $147,500.\n6. **Discount the cash flow.** $147,500 × 3.790787 = $559,141.\n7. **Subtract the investment.** $559,141 - $550,000 = $9,141.\n\nThe NPV is $9,141. As a check, it fell by $50,000 - $2,500 × 3.790787 = $40,523 from the base of $49,664. On the exam, follow a changed input through every line it touches before you discount.",
+      "followups": [
+        "How much would a 10% lower price raise the NPV?",
+        "How do I find the price where the NPV is zero?",
+        "Why isn't depreciation itself a cash outflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01359.mcq-explain-choices": 1,
+    "MCQ-BAR-01359.mcq-concept": 1,
+    "MCQ-BAR-01359.mcq-steps": 1
+  }
+}

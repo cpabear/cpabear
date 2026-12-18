@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00927",
+  "hash": "6374921b772d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in the Basis for Opinion section. The issuer report has no separate section on the auditor's responsibilities; its Basis for Opinion section carries the description of the audit, including the reasonable assurance sentence.\n\n**In a separate Auditor's Responsibilities section.** That is the nonissuer layout under AU-C 700, where the auditor's responsibilities get a section of their own, near the end of the report. The issuer report is more compact and has no such section.\n\n**In the Opinion on the Financial Statements section.** The first section identifies the statements audited (\"We have audited the accompanying balance sheets\") and states the opinion (\"In our opinion, the financial statements present fairly\"). The description of the audit comes next.\n\n**In the Basis for Opinion section.** This is the answer. The section's second paragraph reads: \"We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud.\" The same section also states management's and the auditor's responsibilities, the firm's PCAOB registration and independence, and what the audits included.\n\n**In the Critical Audit Matters section.** That section describes particular matters from the current audit, such as the goodwill impairment assessment for Bear's Retail reporting unit, and how the audit addressed them. The general description of the audit appears earlier, in Basis for Opinion.",
+      "followups": [
+        "What else does the issuer Basis for Opinion section contain?",
+        "How does the nonissuer report word reasonable assurance?",
+        "What follows Basis for Opinion in the issuer report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the issuer report packs into one section what the nonissuer report spreads over three.\n\nIn plain English: both reports tell readers who is responsible for the statements, what standards the audit followed, and what reasonable assurance means. The nonissuer report does it in Basis for Opinion plus two full responsibility sections. The issuer report does it all in Basis for Opinion, in three short paragraphs:\n\n1. **Responsibilities and registration.** The statements are management's responsibility; the auditor's is to express an opinion on them. The firm is registered with the PCAOB and required to be independent under the securities laws and the SEC's and PCAOB's rules.\n2. **Standards and reasonable assurance.** The audits were conducted under PCAOB standards, which require the firm to plan and perform the audit to obtain reasonable assurance about whether the statements are free of material misstatement, whether due to error or fraud. For Bear, this paragraph also says no audit of internal control was required or performed.\n3. **What the audits included.** Assessing and responding to risks, examining evidence on a test basis, evaluating accounting principles, estimates, and presentation, and the conclusion that the audits provide a reasonable basis for the opinion.\n\n| Report | Where reasonable assurance is described |\n|---|---|\n| Nonissuer | Auditor's Responsibilities for the Audit of the Financial Statements |\n| Issuer | Basis for Opinion |\n\nSo for Bear as an issuer, the reasonable assurance statement is in Basis for Opinion. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "followups": [
+        "How does the issuer report state the firm's independence?",
+        "Does the issuer report mention going concern responsibilities?",
+        "Where does the issuer report put critical audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00927.mcq-explain-choices": 1,
+    "MCQ-AUD-00927.mcq-concept": 1,
+    "MCQ-AUD-00927.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01171",
+  "hash": "33f83cb8f9d4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the newly issued shares of a C corporation that makes bicycles. Qualified small business stock (QSBS) must be stock of a domestic C corporation, acquired at original issuance, in a qualified business, from a corporation whose gross assets were within the limit when the stock was issued. Every corporation here has $70 million of gross assets and meets the 80% active use test, so the question turns on the other requirements.\n\n**Bought from a founder.** The bicycle maker is a qualified business, but QSBS must be acquired at original issuance, directly from the corporation, for money, property, or services. Shares bought from another shareholder, even a founder, are not QSBS in Dana's hands.\n\n**S corporation that makes bicycles.** The shares are newly issued and the business is manufacturing, but only stock of a C corporation can be QSBS.\n\n**C corporation that runs an accounting firm.** The shares are newly issued C corporation stock, but most service businesses, including health, law, accounting, and consulting, cannot be qualified businesses.\n\n**Newly issued shares of a C corporation that makes bicycles.** This is the answer. It meets every test: a domestic C corporation, original issuance, manufacturing as a qualified business, and $70 million of gross assets, within the $75,000,000 limit for stock issued after July 4, 2025 (indexed to $77,390,000 for 2027).\n\nThe $70 million figure is the point to watch. For older stock, the limit was $50,000,000, so a candidate who remembers only the old limit would reject every choice.",
+      "followups": [
+        "What exclusion applies if Dana holds the bicycle shares 4 years?",
+        "Can stock received for services be QSBS?",
+        "What was the gross assets limit for older stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes stock qualified small business stock under §1202. The exclusion is generous, up to 100% of the gain, so the Code limits it to a narrow kind of investment: new money put into a small, active C corporation that is not a service business.\n\nThe rule: QSBS is stock of a domestic C corporation acquired at original issuance for money, property, or services. When the stock was issued, the corporation's gross assets must not have exceeded the limit: $75,000,000 for stock issued after July 4, 2025 (indexed after 2026; $77,390,000 for 2027), and $50,000,000 for older stock. At least 80% of its assets must be used in an active qualified business, and most service businesses, such as health, law, accounting, and consulting, cannot qualify. Only a noncorporate taxpayer can claim the exclusion.\n\nApplied to Dana's four blocks, each from a corporation with $70 million of gross assets:\n\n| Block | C corporation? | Original issuance? | Qualified business? |\n|---|---|---|---|\n| Bicycle maker, bought from a founder | Yes | No | Yes |\n| Bicycle maker, S corporation | No | Yes | Yes |\n| Accounting firm | Yes | Yes | No |\n| Bicycle maker, newly issued | Yes | Yes | Yes |\n\nOnly the last block passes every test, and its $70 million of gross assets is within the limit for stock issued in 2027.\n\nSee [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
+      "followups": [
+        "How long must Dana hold the shares for a full exclusion?",
+        "Can a C corporation shareholder claim the §1202 exclusion?",
+        "How does the per-issuer cap limit the exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01171.mcq-explain-choices": 1,
+    "MCQ-TCP-01171.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01267",
+  "hash": "e067205dbd80",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The firm sues Ursa's CEO, alleging she deceived it about sales.\" Litigation that puts the firm and the client's present management on opposite sides creates an adverse interest threat, and the interpretation on actual or threatened litigation treats a firm's suit against present management for fraud or deceit as impairing independence.\n\n**The firm sues Ursa's CEO, alleging she deceived it.** This is the answer. A firm that accuses the client's CEO of deceiving it cannot be expected to judge her financial statements objectively, and she cannot be expected to be candid with the firm.\n\n**Ursa's CEO criticizes the audit, but the firm judges a lawsuit unlikely.** A threat of litigation impairs independence only when management expresses an intention to sue over the attest work and the firm concludes that a claim is probable. Criticism that the firm judges unlikely to become a suit does not meet that test.\n\n**Ursa's shareholders sue Ursa and the firm together.** When the client and the firm are co-defendants in a suit brought by others, such as a shareholder class action, they are on the same side, so the suit does not by itself impair independence.\n\n**Ursa sues the firm over an immaterial bill for consulting work.** A dispute that has nothing to do with the attest work, for an amount not material to the firm or to Ursa, ordinarily does not impair independence.\n\n| Litigation | Impairs independence? |\n|---|---|\n| Present management sues the firm over its attest work | Yes |\n| Firm sues present management for fraud or deceit | Yes |\n| Management threatens a suit over the attest work, and a claim is probable | Yes |\n| Firm and client are co-defendants | Not by itself |\n| Immaterial dispute unrelated to the attest work | Ordinarily not |",
+      "followups": [
+        "When is a threatened suit enough to impair independence?",
+        "Which threat does litigation with a client create?",
+        "What if the consulting dispute were material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the interpretation on actual or threatened litigation between a firm and its attest client.\n\nThe idea: an auditor and a client who are fighting each other in court cannot have the relationship an audit needs. The auditor may lose objectivity, and management may stop being candid. That is an adverse interest threat, the clearest one in the Code.\n\nThe rule: independence is impaired when:\n\n- the client's present management starts litigation against the firm alleging deficiencies in its attest work;\n- the firm starts litigation against present management alleging fraud or deceit; or\n- management expresses an intention to sue the firm over deficiencies in its attest work, and the firm concludes that a claim is probable.\n\nOther litigation is weighed more calmly. A dispute unrelated to the attest work, such as a quarrel over a bill for a nonattest service, ordinarily does not impair independence when the amount is not material to the firm or the client. A shareholder class action naming both the client and the firm as defendants does not by itself impair independence, because the two are on the same side.\n\nApplied to Ursa: the firm's suit against Ursa's CEO alleging deceit is a suit by the firm against present management for fraud or deceit, so independence is impaired. The CEO's criticism, with a suit judged unlikely, is not a probable claim. The shareholder suit makes the firm and Ursa co-defendants, and the consulting dispute is immaterial and unrelated to the audit.\n\nThe rule and an example are in [Actual or Threatened Litigation](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation).",
+      "followups": [
+        "What if the CEO had already hired a law firm?",
+        "Why does litigation create an adverse interest threat?",
+        "Does a suit against a predecessor auditor matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01267.mcq-explain-choices": 1,
+    "MCQ-AUD-01267.mcq-concept": 1
+  }
+}

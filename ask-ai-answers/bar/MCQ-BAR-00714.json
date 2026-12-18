@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00714",
+  "hash": "410015b7abe6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,026,000. In a fair value hedge, the note's carrying amount is adjusted for the change in its fair value caused by the hedged risk, the benchmark interest rate: $2,000,000 + $26,000 = $2,026,000.\n\n**$1,974,000.** This moves the adjustment the wrong way: $2,000,000 - $26,000. When market rates fall, Grizzly's 6% fixed-rate debt becomes costlier than the market, so its fair value rises. The hedge adjustment increases the liability, with a loss in earnings that offsets the swap's gain.\n\n**$2,000,000.** This leaves the note at its original carrying amount, as in a cash flow hedge, where the hedged item is not adjusted. In a fair value hedge, the hedged item's carrying amount is adjusted for the hedged risk.\n\n**$2,026,000.** This is the answer: the note's $2,000,000 carrying amount plus the $26,000 increase in fair value from the fall in the benchmark rate.\n\n**$2,034,000.** This adjusts the note for its whole $34,000 change in fair value. Grizzly hedged only benchmark interest rate risk, so the $8,000 from the narrowing of its own credit spread is not recorded. The note is not carried at fair value; it is carried at its amortized cost plus the hedge adjustments.\n\nThe swap's $25,000 is not the adjustment either. The swap and the hedged item are measured separately, and here they differ by $1,000, which adds to interest expense.",
+      "followups": [
+        "What happens to the $8,000 credit spread change?",
+        "How does the hedge change Grizzly's interest cost in Year 2?",
+        "What if market rates had risen instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the mechanics of a fair value hedge, which protects a recognized asset or liability against changes in its fair value.\n\nGrizzly's 6% fixed-rate note has a fair value exposure: when market rates fall, its fixed payments become worth more, so its fair value rises. The receive-fixed, pay-SOFR swap gains at the same time, because Grizzly still receives 6% while it will pay a lower variable rate.\n\nIn a fair value hedge, both sides go to earnings:\n\n1. The swap is carried at fair value, with its change in earnings.\n2. The hedged item's carrying amount is adjusted for the change in its fair value **caused by the hedged risk**, also through earnings.\n3. Both are presented in the same line as the hedged item's earnings effect, here interest expense.\n\nGrizzly hedged the benchmark rate only, so only the $26,000 from the fall in the benchmark rate adjusts the note. The $8,000 from Grizzly's narrower credit spread is not hedged and is not recorded.\n\n```journal\nDec 31, Year 1\nDr. Interest Rate Swap[a] 25,000\nCr. Gain on Interest Rate Swap[g] 25,000\n```\n\n```journal\nDec 31, Year 1\nDr. Loss on Hedged Note Payable[lo] 26,000\nCr. Note Payable[l] 26,000\n```\n\nThe swap's $25,000 gain and the note's $26,000 loss net to $1,000 of extra interest expense, and the note's carrying amount is $2,000,000 + $26,000 = $2,026,000. See [Fair Value Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#fair-value-hedges).",
+      "followups": [
+        "Why does the swap gain when rates fall?",
+        "Is the note now carried at fair value?",
+        "What entries would a rise in rates produce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00714.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the hedge.** A receive-fixed swap designated as a fair value hedge of the note's benchmark interest rate risk. The note's carrying amount will be adjusted for that risk only.\n2. **Find the direction.** Rates fell, so the fixed-rate note's fair value rose. An increase in a liability's fair value increases its carrying amount.\n3. **Pick the hedged part of the change.** Of the $34,000 increase, $26,000 came from the benchmark rate and $8,000 from Grizzly's credit spread. Only the $26,000 is recorded.\n4. **Adjust the note.** $2,000,000 + $26,000 = $2,026,000.\n5. **Record the swap separately.** The swap is an asset at its $25,000 fair value, with a $25,000 gain in earnings. Net effect on interest expense: $26,000 - $25,000 = $1,000 increase.\n\nThe answer is $2,026,000.\n\nOn the exam, the hedge adjustment comes from the hedged item's own change for the hedged risk, not from the swap's change. When a stem gives both, use the hedged item's number for the hedged item.",
+      "followups": [
+        "How would a cash flow hedge treat this note?",
+        "What happens to the $26,000 adjustment later?",
+        "What would the shortcut method record here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00714.mcq-explain-choices": 1,
+    "MCQ-BAR-00714.mcq-concept": 1,
+    "MCQ-BAR-00714.mcq-steps": 1
+  }
+}

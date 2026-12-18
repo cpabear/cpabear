@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00639",
+  "hash": "f6ba4efc2377",
+  "answers": [
+    {
+      "id": "MCQ-REG-00639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,250. Lia is not an active participant, but Max is, so her deduction phases out over the higher range for the spouse of an active participant, $242,000 to $252,000. MAGI of $245,000 is $3,000 into that $10,000 range.\n\n**$0.** This applies the $129,000 to $149,000 range for an active participant, as the draft did. At $245,000, that range would leave nothing. But Lia is not covered by a plan herself; only Max is. A contributor whose spouse is the active participant uses the higher range.\n\n**$2,250.** This is the part of the deduction that is lost: $7,500 × $3,000 ÷ $10,000 = $2,250. The question asks for the deduction that remains, so subtract it from $7,500.\n\n**$5,250.** This is the answer: $7,500 × ($252,000 - $245,000) ÷ $10,000 = $5,250, an adjustment on Schedule 1. The other $2,250 stays on Form 8606 as a nondeductible contribution, which gives Lia basis.\n\n**$7,500.** This treats Lia as if neither spouse were covered. The deduction escapes the phase-out only when neither spouse is an active participant. Max's 401(k) puts Lia in a phase-out too, just a higher one.\n\nThe correction lowers AGI by $5,250, so the reviewer then rechecks every deduction that depends on AGI.",
+      "followups": [
+        "What if the couple's MAGI had been $255,000?",
+        "Why does Nina get no IRA deduction in Exercise 1?",
+        "What does the basis on Form 8606 do later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how active participant status sets the IRA deduction for a married couple.\n\nIn plain English, a traditional IRA contribution is fully deductible when neither spouse has a retirement plan at work. Once either spouse is covered, the deduction shrinks as the couple's income rises. The phase-out starts much higher for a spouse who is not covered herself.\n\n| Who contributes | 2026 joint MAGI phase-out (given in the question) |\n|---|---|\n| An active participant | $129,000 to $149,000 |\n| Not an active participant, but the spouse is | $242,000 to $252,000 |\n| Neither spouse is an active participant | No phase-out |\n\nWithin a range, the deduction falls evenly: contribution × (top of range - MAGI) ÷ width of range.\n\nLia is not covered, but Max is, so she uses the middle row: $7,500 × ($252,000 - $245,000) ÷ $10,000 = $7,500 × 70% = $5,250. That is her deduction, on Schedule 1. The other $2,250 stays nondeductible on Form 8606, where it gives her basis so it is not taxed again when withdrawn.\n\nThe draft applied the active participant range to the wrong spouse. The chapter's Exercise 1 runs the same test: Nina, whose husband Owen is the active participant, also uses the $242,000 to $252,000 range, but the couple's MAGI of $638,437 is above it, so her whole contribution is correctly nondeductible.",
+      "followups": [
+        "What if both Lia and Max were active participants?",
+        "How does Form W-2 show that Max is an active participant?",
+        "Which deductions change when AGI falls by $5,250?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00639.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which range applies.** Start with the contributor's own coverage. Lia is not an active participant, but her spouse Max is, so she uses the $242,000 to $252,000 range, not the $129,000 to $149,000 range.\n2. **Place MAGI in the range.** $245,000 - $242,000 = $3,000 into a range $252,000 - $242,000 = $10,000 wide, or 30% of the way through.\n3. **Compute the reduction.** $7,500 × 30% = $2,250.\n4. **Compute the deduction.** $7,500 - $2,250 = $5,250. As a check: $7,500 × ($252,000 - $245,000) ÷ $10,000 = $7,500 × 70% = $5,250.\n5. **Sort the contribution.** $5,250 is an adjustment on Schedule 1. The other $2,250 stays on Form 8606 as a nondeductible contribution, which gives Lia basis.\n\nThe answer is $5,250.\n\nWhen a question gives two phase-out ranges, it is usually testing which one applies. Settle that before computing anything, and make sure the answer is what remains, not what is lost.",
+      "followups": [
+        "What if their MAGI had been $240,000?",
+        "Is Max's own IRA deduction phased out too?",
+        "Does the IRA deduction affect the medical expense floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00639.mcq-explain-choices": 1,
+    "MCQ-REG-00639.mcq-concept": 1,
+    "MCQ-REG-00639.mcq-steps": 1
+  }
+}

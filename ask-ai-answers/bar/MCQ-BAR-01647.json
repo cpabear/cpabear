@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01647",
+  "hash": "91a1e7c70524",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. Net appreciation in fair value is the change in the investment balance that purchases and sales do not explain: $11,200,000 - $10,000,000 - $3,000,000 + $2,500,000 = $700,000.\n\n**$700,000.** This is the answer. The balance rose $1,200,000, but $3,000,000 of investments came in through purchases and $2,500,000 left through sales. What remains is the change in fair value, realized on the investments sold and unrealized on those still held, which plans report as one line.\n\n**$1,000,000.** This adds the $300,000 of interest and dividends to the $700,000. They are investment income too, and they appear with net appreciation under investment income, but on their own line. Because they were received in cash and not reinvested, they never entered the investment balance at all.\n\n**$1,200,000.** This is the whole change in the investment balance, $11,200,000 - $10,000,000. It treats every dollar of growth as appreciation, ignoring that the plan bought $3,000,000 of investments and sold $2,500,000.\n\n**$1,700,000.** This reverses the purchases and sales: $11,200,000 - $10,000,000 + $3,000,000 - $2,500,000. Purchases raise the balance without any change in fair value, so they are subtracted. Sales remove investments from the balance at their proceeds, so the proceeds are added back to find the appreciation.\n\n| Rollforward | Amount |\n|---|---|\n| Investments, December 31 | $11,200,000 |\n| Less investments, January 1 | (10,000,000) |\n| Less purchases | (3,000,000) |\n| Add proceeds from sales | 2,500,000 |\n| Net appreciation in fair value | $700,000 |",
+      "followups": [
+        "Are realized and unrealized gains reported on separate lines?",
+        "What if the plan had reinvested its dividends?",
+        "Where does net appreciation appear on the statement of changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests net appreciation in fair value, the investment line on the statement of changes in net assets available for benefits.\n\nThe idea: because plan investments are carried at fair value, every change in their value during the year is part of the plan's activity. Some of that change is realized, on investments the plan sold, and some is unrealized, on investments it still holds. A plan does not split them; it reports one figure.\n\nThe rule: net appreciation (depreciation) in fair value combines realized gains and losses on investments sold during the year with unrealized gains and losses on investments still held, and plans generally report it as a single line among the additions. Interest, dividends, and rents are reported on their own lines. Ending net assets equal beginning net assets plus additions minus deductions.\n\nApplied here: the investment balance moves for three reasons. Purchases add $3,000,000, sales remove $2,500,000 at their proceeds, and changes in fair value do the rest. So net appreciation is $11,200,000 - $10,000,000 - $3,000,000 + $2,500,000 = $700,000. The $300,000 of interest and dividends was not reinvested, so it never touched the investment balance and is a separate addition. Total investment income is $700,000 + $300,000 = $1,000,000.\n\nThe chapter explains additions and deductions in [Statement of Changes in Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits).",
+      "followups": [
+        "What are the deductions on the statement of changes?",
+        "How is a year of net depreciation reported?",
+        "What if the investment balance had fallen during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01647.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the change in the balance.** $11,200,000 - $10,000,000 = $1,200,000.\n2. **Take out purchases.** Buying investments raises the balance without any appreciation: $1,200,000 - $3,000,000 = ($1,800,000).\n3. **Add back sales proceeds.** Sales removed $2,500,000 from the balance: ($1,800,000) + $2,500,000 = $700,000.\n4. **Leave out interest and dividends.** The $300,000 was received in cash and not reinvested, so it is a separate addition, not appreciation.\n\nNet appreciation in fair value is $700,000. On the exam, roll the investment account forward: beginning balance, plus purchases, minus sales proceeds, plus net appreciation, equals the ending balance, then solve for the missing piece.",
+      "followups": [
+        "What if dividends had been reinvested in the funds?",
+        "How would a net loss in fair value be shown?",
+        "What is total investment income for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01647.mcq-explain-choices": 1,
+    "MCQ-BAR-01647.mcq-concept": 1,
+    "MCQ-BAR-01647.mcq-steps": 1
+  }
+}

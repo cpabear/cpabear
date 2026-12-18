@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00654",
+  "hash": "97cb471428a4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Kodiak's functional currency is the euro, its local currency, so its statements are translated and the $50,000 translation adjustment goes to other comprehensive income. The noncontrolling interest shares in it, so Polar's share is 80% × $50,000 = $40,000.\n\n**$0.** This treats the adjustment as a remeasurement gain in net income, which would leave no OCI to attribute. Remeasurement applies when the functional currency is the parent's currency or the economy is highly inflationary. Kodiak's functional currency is its local currency, so its statements are translated, and the adjustment goes to OCI.\n\n**$10,000.** This is the noncontrolling interest's share: 20% × $50,000 = $10,000. Polar's share is the other 80%.\n\n**$40,000.** This is the answer: 80% × $50,000 = $40,000 is attributed to Polar, and the other $10,000 to the NCI.\n\n**$50,000.** This attributes the whole adjustment to Polar. The translation adjustment is part of Kodiak's comprehensive income, which is shared with the NCI, so 20% of it belongs to the NCI.\n\nKodiak's $300,000 of net income is there to distract. The question asks only about other comprehensive income, and net income is attributed separately.",
+      "followups": [
+        "What if Kodiak's functional currency were the U.S. dollar?",
+        "How much comprehensive income is attributed to the NCI?",
+        "What happens to the adjustment if Polar sells Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: how a foreign subsidiary's statements are expressed in the parent's currency, and how comprehensive income is attributed to the noncontrolling interest.\n\n**Translation or remeasurement.** The method depends on the subsidiary's functional currency, the currency of the primary economic environment in which it operates:\n\n| Functional currency | Method | Where the adjustment goes |\n|---|---|---|\n| The subsidiary's local currency | Translated at current rates | Other comprehensive income |\n| The parent's currency, or the economy is highly inflationary | Remeasured | Net income |\n\nKodiak's functional currency is the euro, its local currency, so its statements are translated, and the $50,000 adjustment is OCI.\n\n**Attribution.** Comprehensive income, not just net income, is attributed between the parent and the NCI, and the NCI shares in the translation adjustment. The outside owners hold 20% of Kodiak, so 20% of the gain from translating its statements is theirs.\n\n| | Total | NCI (20%) | Polar (80%) |\n|---|--:|--:|--:|\n| Translation adjustment (OCI) | $50,000 | $10,000 | $40,000 |\n\nOCI attributable to Polar Co. is $40,000. Kodiak's $300,000 of net income is attributed in the same proportions, but it is net income, so it does not enter the OCI amount. See [Foreign Subsidiaries](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#foreign-subsidiaries).",
+      "followups": [
+        "Does translation come before the intercompany eliminations?",
+        "What if Kodiak operated in a highly inflationary economy?",
+        "Where does the NCI's $10,000 share accumulate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00654.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide translation or remeasurement.** Kodiak's functional currency is the euro, its local currency, so its statements are translated, and the translation adjustment goes to OCI, not net income.\n2. **Identify the OCI.** The translation adjustment is a $50,000 gain. Polar has no OCI of its own.\n3. **Attribute it.** The NCI shares in the translation adjustment: 20% × $50,000 = $10,000 to the NCI, and 80% × $50,000 = $40,000 to Polar.\n4. **Set aside the net income.** Kodiak's $300,000 of net income goes through net income, so it does not change the OCI amount.\n\nThe answer is $40,000.\n\nWhen a foreign subsidiary is not wholly owned, split the translation adjustment between the parent and the NCI just as you split net income. A choice equal to the full adjustment is the usual trap.",
+      "followups": [
+        "What if the adjustment were a $50,000 loss?",
+        "What if Polar owned 60% of Kodiak?",
+        "What is Polar's share of Kodiak's net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00654.mcq-explain-choices": 1,
+    "MCQ-BAR-00654.mcq-concept": 1,
+    "MCQ-BAR-00654.mcq-steps": 1
+  }
+}

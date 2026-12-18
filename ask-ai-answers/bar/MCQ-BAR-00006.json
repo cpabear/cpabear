@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00006",
+  "hash": "37de56bc6239",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.00x. Times interest earned divides earnings before interest and taxes (EBIT) by interest expense. Working back from net income, EBIT = $300,000 + $100,000 + $80,000 = $480,000, and $480,000 ÷ $80,000 = 6.00x.\n\n**3.75x.** This divides net income by interest: $300,000 ÷ $80,000. Net income is after interest and taxes, so it understates the earnings available to pay interest. Interest is paid before taxes and before the owners' share.\n\n**5.00x.** This divides earnings before taxes by interest: ($300,000 + $100,000) ÷ $80,000 = $400,000 ÷ $80,000. Taxes were added back, but interest was not. The ratio asks how many times interest is covered by the earnings before that interest.\n\n**6.00x.** This is the answer: $480,000 ÷ $80,000 = 6.00x.\n\n**6.75x.** This also adds back the $60,000 of depreciation: $540,000 ÷ $80,000. That is coverage measured on EBITDA. Times interest earned uses EBIT, which is after depreciation.\n\nThe $150,000 of principal repayments is there to distract. Principal is not interest and not an expense, so it does not enter the ratio. A broader measure of total debt service would include it.",
+      "followups": [
+        "Is 6.00x a comfortable interest coverage ratio?",
+        "How do loan covenants use times interest earned?",
+        "How would more borrowing affect Grizzly's coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests times interest earned, the solvency ratio that measures how comfortably operating earnings cover interest.\n\nThe idea: interest is paid out of earnings before taxes are computed and before anything is left for the owners. So the right measure of what is available to pay it is earnings before both interest and taxes, EBIT. The ratio says how many times over those earnings could pay the year's interest.\n\nThe rule: Times interest earned = EBIT ÷ Interest expense.\n\nQuestions often give net income rather than EBIT, so rebuild it from the bottom of the income statement:\n\n| Item | Amount |\n|---|---:|\n| Net income | $300,000 |\n| Add: income tax expense | 100,000 |\n| Earnings before taxes | $400,000 |\n| Add: interest expense | 80,000 |\n| EBIT | $480,000 |\n\nThen $480,000 ÷ $80,000 = 6.00x, the answer. Grizzly earns six dollars of operating income for each dollar of interest.\n\nTwo items stay out. Depreciation is an operating expense already deducted in reaching EBIT, so it is not added back; adding it gives EBITDA. Principal repayments are not an expense at all; they reduce the debt. A lender would compare 6.00x with any minimum coverage ratio written into the loan covenants. See [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
+      "followups": [
+        "How do debt-to-equity and times interest earned differ?",
+        "Why is depreciation not added back for this ratio?",
+        "Where would the principal repayments appear in cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00006.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from net income.** $300,000.\n2. **Add back income tax expense.** $300,000 + $100,000 = $400,000, earnings before taxes.\n3. **Add back interest expense.** $400,000 + $80,000 = $480,000, EBIT.\n4. **Leave depreciation and principal alone.** Depreciation is already deducted in EBIT; principal is not an expense.\n5. **Divide by interest expense.** $480,000 ÷ $80,000 = 6.00x.\n6. **Interpret.** Grizzly earns six dollars of operating income for each dollar of interest. A lender would compare that with any minimum coverage in its loan covenants.\n\nThe answer is 6.00x.\n\nOn the exam, write EBIT = net income + taxes + interest before you look at the choices. The wrong choices stop a step short (3.75x, 5.00x) or go a step too far (6.75x).",
+      "followups": [
+        "What would coverage be if interest expense were $120,000?",
+        "How does EBITDA coverage differ from times interest earned?",
+        "Why use EBIT rather than net income here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00006.mcq-explain-choices": 1,
+    "MCQ-BAR-00006.mcq-concept": 1,
+    "MCQ-BAR-00006.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01118",
+  "hash": "d61a49d6c522",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. During the post-termination transition period, a cash distribution is applied against stock basis only to the extent of AAA; any excess is a distribution by a C corporation, a dividend to the extent of E&P.\n\n**$0.** This treats the whole $50,000 as a tax-free return of Riley's $80,000 stock basis, as if Grizzly were still an S corporation with no AE&P. The transition period shelters cash only up to AAA, which is $30,000.\n\n**$20,000.** This is the answer. The August distribution falls within the transition period, which runs through December 31, 2027. The first $30,000 does not exceed AAA, so it reduces Riley's basis tax-free. The other $20,000 is a C corporation distribution, and Grizzly's $100,000 of E&P makes it a dividend.\n\n**$30,000.** This reverses the two layers, treating the AAA part as the dividend. AAA tracks income already taxed to the shareholder while the corporation was an S corporation, which is why that part comes out tax-free; only the $20,000 beyond it is a dividend.\n\n**$50,000.** This treats the whole distribution as a dividend because Grizzly became a C corporation on January 1, 2027. That result applies only after the transition period ends. During it, cash comes first from AAA.\n\n| Part of the distribution | Amount | Tax result | Riley's basis after |\n|---|---:|---|---:|\n| Up to AAA | $30,000 | Tax-free | $50,000 |\n| Excess over AAA | 20,000 | Dividend | 50,000 |\n| Total | $50,000 | | |\n\nGrizzly's AAA is now used up, and its E&P falls to $80,000. Any distribution after the transition period is a dividend to the extent of E&P.",
+      "followups": [
+        "When exactly does Grizzly's transition period end?",
+        "How can Riley use suspended losses during this period?",
+        "What if the distribution had been land instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests distributions during the post-termination transition period. The idea: when an S election ends, the shareholders may still have AAA, income that was taxed to them while the corporation was an S corporation but never paid out. The transition period gives them a short window to take that money out tax-free before the C corporation rules take over completely.\n\nThe rules:\n\n- **Length.** The period generally runs for 1 year after the last day of the last S year, or until the due date of the last S return, including extensions, if later.\n- **Cash distributions** during the period are applied against stock basis to the extent of AAA, tax-free.\n- **Anything beyond AAA**, and any distribution after the period, follows the C corporation rules: a dividend to the extent of E&P.\n\nApplied to Riley: Grizzly's last S year was 2026, so the period runs through December 31, 2027, later than the March 15, 2027, due date of the last S return. The August distribution falls within it. The first $30,000, equal to AAA, reduces Riley's stock basis from $80,000 to $50,000, tax-free. The other $20,000 is a dividend out of Grizzly's E&P. Had Grizzly kept the distribution to $30,000, Riley would have had no dividend at all.\n\nThe chapter's table of transition period rules is in [The Post-Termination Transition Period](/tcp/entity-tax-planning/tax-planning-for-s-corporations#the-post-termination-transition-period).",
+      "followups": [
+        "What happens to AAA left after the period ends?",
+        "Can suspended losses be deducted during this period?",
+        "Why is the period's end tied to the return's due date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the transition period.** The later of December 31, 2027 (1 year after the last S year) or March 15, 2027 (the last S return's due date): December 31, 2027.\n2. **Place the distribution.** August 2027 falls within the period.\n3. **Apply AAA.** The first $30,000 is applied against basis, tax-free: $80,000 - $30,000 = $50,000.\n4. **Treat the excess under the C corporation rules.** $50,000 - $30,000 = $20,000, a dividend because $100,000 of E&P covers it.\n\nRiley has $20,000 of dividend income. On the exam, find the period's end date first, then split the distribution at AAA.",
+      "followups": [
+        "What if the distribution came in January 2028?",
+        "How would a $30,000 distribution be taxed?",
+        "Does the dividend reduce Riley's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01118.mcq-explain-choices": 1,
+    "MCQ-TCP-01118.mcq-concept": 1,
+    "MCQ-TCP-01118.mcq-steps": 1
+  }
+}

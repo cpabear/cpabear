@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01028",
+  "hash": "953d04793637",
+  "answers": [
+    {
+      "id": "MCQ-REG-01028.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. A stock split brings no new investment, so the old basis is spread over the old and new shares together.\n\n**($500).** This uses the original basis per share, $30,000 ÷ 400 = $75, for the new shares: 100 × $75 = $7,500, and $7,000 - $7,500 = ($500). After the split, the same $30,000 covers 600 shares, so each share's basis falls to $50.\n\n**$2,000.** This is the answer. The $30,000 basis divided by 600 shares is $50 a share. The 100 shares sold have a basis of $5,000, and $7,000 - $5,000 = $2,000.\n\n**$2,500.** This uses the $45 market price just after the split as the new shares' basis: 100 × $45 = $4,500, and $7,000 - $4,500 = $2,500. Fair market value becomes basis only for a taxable stock dividend, which is included in income. A split is not income, so it brings no new basis.\n\n**$7,000.** This gives the new shares a zero basis because Morgan paid nothing for them. The new shares do get basis, but it comes out of the old shares rather than from a new payment.\n\nThe gain is long-term: the holding period of the new shares includes the time Morgan held the old ones, which began in 2021.",
+      "followups": [
+        "What if the new shares had been preferred stock instead?",
+        "What is Morgan's basis in his remaining 500 shares?",
+        "When does a stock dividend become taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01028.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis of shares received in a **stock split**. A split cuts the same company into more pieces. Morgan owns the same share of Kodiak before and after; he just holds more shares. Because he invested nothing new and received nothing he did not already own, the split is not income, and it creates no new basis.\n\nThe rule: the basis of the shares already owned is spread over the old and new shares together. When the new shares are the same class as the old, divide total basis by the total number of shares. When they are a different class, such as preferred paid on common, the old basis is allocated by relative fair market value instead. Either way, the new shares' holding period includes the time the old shares were held.\n\nApplied to Morgan: a 3-for-2 split turns 400 shares into 600. His $30,000 basis now covers 600 shares, $50 each. The 100 new shares he sells have a basis of $5,000, so selling them for $7,000 gives a $2,000 gain. It is long-term because his holding period reaches back to 2021, even though he received these particular shares only eight months before the sale. The $45 price just after the split does not matter.\n\nSee [Stock Dividends and Stock Splits](/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits).",
+      "followups": [
+        "How is basis split between preferred and common shares?",
+        "Does a split restart the holding period?",
+        "What basis does a taxable stock dividend take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01028.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares after the split.** 400 × 3 ÷ 2 = 600 shares.\n2. **Spread the basis.** $30,000 ÷ 600 = $50 a share.\n3. **Find the basis of the shares sold.** 100 × $50 = $5,000.\n4. **Find the amount realized.** 100 × $70 = $7,000.\n5. **Compute the gain.** $7,000 - $5,000 = $2,000.\n6. **Classify it.** The new shares' holding period includes the old shares' holding period since 2021, so the gain is long-term.\n\nMorgan's gain is $2,000. On the exam, ignore the market price on the split date; a split only redistributes the basis the shareholder already has.",
+      "followups": [
+        "What if Morgan sold 100 of his original shares instead?",
+        "How would a 20% stock dividend change the computation?",
+        "What is the basis per share after a 2-for-1 split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01028.mcq-explain-choices": 1,
+    "MCQ-REG-01028.mcq-concept": 1,
+    "MCQ-REG-01028.mcq-steps": 1
+  }
+}

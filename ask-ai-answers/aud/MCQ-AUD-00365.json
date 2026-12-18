@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00365",
+  "hash": "51a9c75f5032",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the price master file that the ERP uses to price every sales order. No entry comes from the price file itself, but every order and invoice takes its price from it, which makes it an indirect data flow.\n\n**The nightly posting of invoices to sales revenue and accounts receivable.** Invoice postings carry data that becomes recorded amounts, so this is a direct flow, the textbook example of one.\n\n**The price master file that the ERP uses to price every sales order.** This is the answer. An indirect flow supplies data that other steps rely on. The price file never produces a journal entry, so it is easy to miss, yet a wrong or stale price in it would misstate thousands of sales. That is why the auditor maps it along with the flows that post.\n\n**The application of lockbox receipts to customers' open invoices.** Applying cash to invoices changes the recorded receivables, customer by customer, so it is a direct flow.\n\n**The month-end entry that records the estimated sales returns.** A journal entry becomes an amount in the statements, so this is a direct flow. The amount is an estimate, which may make it feel less direct, but how the amount is arrived at does not change the fact that the entry itself is recorded. The data behind the estimate, such as a report of past returns, would be the indirect flow.",
+      "followups": [
+        "What other master files are indirect flows?",
+        "How could a stale price file be caught?",
+        "Is the aging report an indirect flow for the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between direct and indirect data flows, which the blueprint asks candidates to identify and document.\n\nA **direct** data flow carries data that becomes an amount in the financial statements: an invoice posting to revenue, cash applied to a receivable, a journal entry. An **indirect** data flow supplies data that other steps rely on, without producing an entry of its own. The chapter's examples:\n\n- The price master file that sets every invoice price\n- The credit limits that drive the credit check\n- The aging used to estimate the allowance\n- The sales-by-product report behind the revenue disaggregation note\n\nIndirect flows are easy to miss precisely because no journal entry comes from them. But their reach is wide: a single error in a master file repeats in every transaction that uses it, so a stale price file can misstate thousands of sales before anyone notices.\n\nAt Grizzly, the invoice postings, the lockbox cash application, and the sales returns entry all turn into recorded amounts, so they are direct flows. The price master file only feeds the pricing of each order, which makes it the indirect flow. See [Direct and Indirect Data Flows](/aud/internal-control/business-processes-and-walkthroughs#direct-and-indirect-data-flows).",
+      "followups": [
+        "Why does the auditor map hand-offs as well?",
+        "Who should be able to change the price master file?",
+        "Can a report behind a disclosure be an indirect flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00365.mcq-explain-choices": 1,
+    "MCQ-AUD-00365.mcq-concept": 1,
+    "MCQ-AUD-00365.mcq-remember": 1
+  }
+}

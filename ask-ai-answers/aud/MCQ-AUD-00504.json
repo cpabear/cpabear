@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00504",
+  "hash": "557d26aa0c38",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6%. Three orders were not approved as designed: two approved only after the goods were ordered, and one approved by a buyer with no approval authority. 3 ÷ 50 = 6%.\n\n**2%.** This counts only the buyer's approval, 1 ÷ 50 = 2%. The two late approvals are deviations too. The control requires approval before the order is placed, because that is when it can still stop an unauthorized purchase. An approval given after the goods were ordered cannot prevent anything.\n\n**6%.** This is the answer. A deviation is a failure to perform the control as designed, judged by when, by whom, and by what means it was applied. The two late approvals fail on timing, and the buyer's approval fails on who gave it: 2 + 1 = 3 deviations, and 3 ÷ 50 = 6%.\n\n**8%.** This adds the backup manager's approval, 4 ÷ 50 = 8%. Kodiak's policy designates the backup to approve orders while the purchasing manager is away, and the purchasing manager was on vacation. That order was approved exactly as designed.\n\n**10%.** This counts every order with anything unusual, 5 ÷ 50 = 10%, including the backup's approval and the approval entered in the purchasing system. Kodiak's policy allows an approval to be signed on the order or entered in the system, so the missing signature is not a deviation either.\n\nBecause 6% is above the 5% tolerable rate, the auditor cannot rely on the control as planned and evaluates the deviations as a possible control deficiency.",
+      "followups": [
+        "Would a late approval matter if every order was legitimate?",
+        "Is a 6% rate a control deficiency by itself?",
+        "What happens to substantive testing of purchases now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as a deviation in a test of controls.\n\nA deviation is a failure to perform the control **as designed**. So the auditor does not ask only whether an approval exists. It looks at how the control was applied at relevant times, how consistently, **by whom**, and **by what means**, and measures each item against the control as the entity designed it, including the exceptions its policy allows.\n\nKodiak's design has four parts: the purchasing manager approves, a designated backup may approve while the manager is away, approval comes before the order is placed, and it may be signed or entered in the system. Measured against that design:\n\n| Order | Design element | Deviation? |\n|---|---|---|\n| 2 approved after the goods were ordered | Timing: before the order | Yes |\n| 1 approved by a buyer without authority | By whom: an authorized approver | Yes |\n| 1 approved by the backup during the manager's vacation | By whom: backup allowed by policy | No |\n| 1 approved in the system without a signature | By what means: system approval allowed | No |\n\nThat gives 3 deviations in 50 orders, 6%. The timing matters because an approval after ordering cannot prevent an unauthorized purchase, and authority matters because only an authorized approver gives the approval the control requires. Since 6% exceeds the 5% tolerable rate, the control cannot be relied on as planned, control risk goes up, and the deviations are evaluated as a possible control deficiency. See [Evaluating Operating Effectiveness and Deviations](/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations).",
+      "followups": [
+        "Could the buyer's approval suggest deliberate circumvention?",
+        "Why does the nature and cause of deviations matter?",
+        "How would the answer change without the backup policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write down the control as designed.** The purchasing manager, or the designated backup while the manager is away, approves each order over $5,000 before it is placed, by signature or in the purchasing system.\n2. **Classify each exception.**\n   - Two approved only after the goods were ordered: deviations, because the approval came too late to stop the purchase.\n   - One approved by a buyer with no authority: a deviation, because the wrong person approved.\n   - One approved by the backup during the manager's vacation: not a deviation, because the policy allows it.\n   - One approved in the system with no signature: not a deviation, because the policy allows system approval.\n3. **Count the deviations.** 2 + 1 = 3.\n4. **Compute the rate.** 3 ÷ 50 = 6%.\n5. **Compare with the tolerable rate.** 6% is above 5%, so the auditor cannot rely on the control as planned and evaluates the deviations as a possible control deficiency.\n\nThe sample deviation rate is 6%.\n\nOn the exam, test each exception against three questions from the stem's policy: approved by the right person, at the right time, by an allowed means? Anything the policy permits is not a deviation, however unusual it looks.",
+      "followups": [
+        "What if the backup approved while the manager was working?",
+        "Would three deviations in 100 orders support reliance?",
+        "Which assertion does this purchase approval address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00504.mcq-explain-choices": 1,
+    "MCQ-AUD-00504.mcq-concept": 1,
+    "MCQ-AUD-00504.mcq-steps": 1
+  }
+}

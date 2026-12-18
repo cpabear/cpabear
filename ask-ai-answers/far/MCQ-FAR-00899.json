@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00899",
+  "hash": "1f190e380516",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00899.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,000. Supplies are a deferred expense: the account holds what Panda has received, and the year-end count shows what remains. $3,200 + $18,500 - $2,700 = $19,000 was used.\n\n**$17,500.** This counts only the supplies Panda has paid for: $19,000 - $1,500. The $1,500 still owed is a payable, but those supplies were received and available for use like the rest. Whether Panda has paid for them does not change what it used.\n\n**$19,000.** This is the answer. Supplies available for use were $3,200 + $18,500 = $21,700, and $2,700 remained at year-end, so $21,700 - $2,700 = $19,000 was used.\n\n**$21,000.** This adds the $2,000 of supplies on order: $19,000 + $2,000. Panda had not received them by December 31, so they were not available for use in Year 2 and are not in the account.\n\n**$21,700.** This is the unadjusted balance of the account, all the supplies available for use. The $2,700 counted at year-end is still an asset and stays in supplies on hand.\n\n```journal\nDec 31, Year 2\nDr. Supplies expense[x] 19,000\nCr. Supplies on hand[a] 19,000\n```",
+      "followups": [
+        "What if Panda debited purchases to supplies expense instead?",
+        "What balance does supplies on hand show after the adjustment?",
+        "How is the $1,500 still owed reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00899.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a deferred expense where the amount used is measured by a count rather than by time.\n\nPanda debits every supplies purchase to supplies on hand, an asset. During the year, supplies get used without any entry. So at year-end the account shows everything available for use, and the adjusting entry moves the part used up to expense, just as an adjustment moves expired insurance out of prepaid insurance. The count tells Panda what remains, and supplies used are the beginning balance plus supplies received, less the ending count:\n\n| Item | Amount |\n|---|--:|\n| Supplies on hand, January 1 | $3,200 |\n| Supplies received and recorded | 18,500 |\n| Available for use | 21,700 |\n| Counted at December 31 | (2,700) |\n| Supplies expense | $19,000 |\n\nTwo facts in the question do not change the answer. The $1,500 still unpaid affects accounts payable, not what was used. And the $2,000 of supplies on order had not arrived, so they were never available for use. Expense follows what was consumed, not what was paid for or ordered. See [Deferred Expense](/far/accounting-basics/adjusting-journal-entries#deferred-expense).",
+      "followups": [
+        "How is this like the prepaid insurance adjustment?",
+        "What if Panda's count missed a box of supplies?",
+        "When would the ordered supplies be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00899.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Beginning balance.** $3,200 in supplies on hand at January 1, Year 2.\n2. **Add supplies received.** $18,500, including the $1,500 still unpaid. What matters is receipt, not payment. Available for use: $3,200 + $18,500 = $21,700.\n3. **Leave out supplies on order.** The $2,000 ordered on December 28 had not arrived and was not recorded.\n4. **Subtract the year-end count.** $21,700 - $2,700 = $19,000 used.\n5. **Record the adjustment.** Debit supplies expense and credit supplies on hand for $19,000, leaving the account at $2,700.\n\nSupplies expense for Year 2 is $19,000.\n\nOn the exam, treat supplies like inventory: beginning balance plus what was received, less what is left, equals what was used.",
+      "followups": [
+        "What if the count had found $3,500 on hand?",
+        "What if Panda never made this adjustment?",
+        "How would a missed supplies adjustment affect Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00899.mcq-explain-choices": 1,
+    "MCQ-FAR-00899.mcq-concept": 1,
+    "MCQ-FAR-00899.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00770",
+  "hash": "4b33c98f053e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,038; contribution revenue with donor restrictions. The discount unwinds by the interest method, 6% of the pledge's carrying amount, and the increase is contribution revenue in the pledge's original class.\n\n**$10,900; contribution revenue with donor restrictions.** The reporting is right, but the amount spreads the discount evenly over three years: ($300,000 - $267,301) ÷ 3 = $32,699 ÷ 3 = $10,900. The discount is accreted with the interest method, so each year's accretion is 6% of the carrying amount at the start of the year.\n\n**$16,038; investment return without donor restrictions.** The amount is right, but accretion on a pledge is not interest or investment income. It is the passage of time bringing the gift closer to its full value, so it is reported as contribution revenue, in the same class as the original pledge.\n\n**$16,038; contribution revenue with donor restrictions.** This is the answer. Accretion for Year 2 is $267,301 × 6% = $16,038. The pledge is for the education program, so the accretion is contribution revenue with donor restrictions, like the pledge itself.\n\n**$18,000; contribution revenue with donor restrictions.** This applies 6% to the $300,000 face amount. Accretion is based on the pledge's present value, the $267,301 Grizzly has recognized so far.\n\n```journal\nDec 31, Year 2\nDr. Discount on pledges receivable[ca] 16,038\nCr. Contributions with donor restrictions[r] 16,038\n```",
+      "followups": [
+        "What is the pledge's carrying amount after the Year 2 payment?",
+        "Why isn't accretion reported as interest income?",
+        "How much accretion will Grizzly report in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the discount on a multi-year pledge after the pledge is recorded.\n\nIn plain English, a pledge recorded at present value is worth more each year as its payment dates approach. That increase is not a new gift and not interest on a loan; it is the original gift growing toward the amount the donor promised.\n\nThe rules:\n\n- **Amount.** The discount is accreted with the interest method: the discount rate times the pledge's carrying amount.\n- **Reporting.** The increase is contribution revenue, not interest or investment income, in the pledge's original class.\n\nFor Grizzly, the pledge was recorded at $267,301, with a discount of $300,000 - $267,301 = $32,699. In Year 2:\n\n- Accretion: $267,301 × 6% = $16,038.\n- Class: with donor restrictions, because the gift is for the education program.\n- When Polar pays the first $100,000 on December 31, Year 2, the carrying amount becomes $267,301 + $16,038 - $100,000 = $183,339.\n\n```journal\nDec 31, Year 2\nDr. Discount on pledges receivable[ca] 16,038\nCr. Contributions with donor restrictions[r] 16,038\n```\n\nThe chapter shows the same entry for Panda's pledge: 5% of the $258,704 carrying amount, $12,935, credited to contributions with donor restrictions. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
+      "followups": [
+        "Where is the remaining discount shown on the statement?",
+        "What if the pledge were for general operations?",
+        "Does accretion change total net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00770.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount at the start of Year 2.** The pledge was recorded at $267,301 on December 31, Year 1.\n2. **Apply the discount rate.** $267,301 × 6% = $16,038. Use the carrying amount, not the $300,000 face amount, and not an even share of the discount.\n3. **Decide how to report it.** Accretion on a pledge is contribution revenue, not investment return.\n4. **Pick the class.** It follows the original pledge, which is restricted to the education program: with donor restrictions.\n5. **Answer in the order asked.** $16,038; contribution revenue with donor restrictions.\n\nOn the exam, two choices often share the right amount and differ only in the label. For pledges, the label is always contribution revenue in the pledge's class.",
+      "followups": [
+        "What entry records the Year 2 accretion?",
+        "What is the total discount over the pledge's life?",
+        "What if Grizzly expected to collect only 95%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00770.mcq-explain-choices": 1,
+    "MCQ-FAR-00770.mcq-concept": 1,
+    "MCQ-FAR-00770.mcq-steps": 1
+  }
+}

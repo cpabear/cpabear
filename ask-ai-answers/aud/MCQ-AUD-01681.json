@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01681",
+  "hash": "647c7d6e73bd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01681.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is her personal financial statement showing $1,200,000 of unpledged marketable securities. Owner support mitigates conditions only if the owner both intends and is able to provide it, and this is the only choice that speaks to ability.\n\n**Her confirmation of the letter's terms.** Confirming the terms directly with the supporter is a sound procedure, but it adds to the evidence of intent, which the signed letter already shows. It says nothing about whether she has the money.\n\n**Management's written representation.** Management's representations about the support add to the evidence but cannot replace it. They come from Cub's management, not from the supporter's own resources, so they do not show ability.\n\n**$3,000,000 of real estate pledged on other loans.** The larger figure is the trap. Real estate is illiquid, and assets already pledged against other loans are not free to fund Cub. A letter backed only by illiquid real estate that is already pledged is not enough.\n\n**$1,200,000 of unpledged marketable securities.** This is the answer. Marketable securities can be turned into cash, and unpledged ones are free of other claims. $1,200,000 exceeds the $800,000 of projected shortfalls, so the auditor has evidence that she can deliver what she has promised.\n\nWith the signed letter showing intent and the securities showing ability, the support can count toward alleviating the doubt, as long as it is probable that it will be provided and will mitigate the conditions within the look-ahead period.",
+      "followups": [
+        "What if the shortfalls were projected at $1,500,000?",
+        "How would a parent in default affect this analysis?",
+        "Must Cub's notes still describe the conditions if alleviated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01681.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates a plan that depends on support from an owner or parent.\n\n**The idea.** A promise of help is only as good as the person or company making it. The auditor needs to know both that the supporter means to help and that the supporter can.\n\n**The rule.** Support from an owner, parent, or other party mitigates the conditions only if the supporter both **intends** and is **able** to provide it, so the auditor gathers evidence of each:\n\n- **Intent:** usually a written commitment, such as a signed support letter, whose terms the auditor may confirm with the supporter directly\n- **Ability:** the supporter's own financial position, meaning its financial statements, its cash and other liquid resources, and the other demands on them\n\nManagement's written representations about the support add to this evidence but cannot replace it. As with any plan, it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period.\n\n**Applied here.** Cub's owner-manager signed a letter, which shows intent. For ability, the auditor looks at her own resources against the $800,000 of projected shortfalls. $1,200,000 of unpledged marketable securities is liquid and free of other claims, so it shows ability. $3,000,000 of real estate pledged on other loans is larger but neither liquid nor free, so it would not.\n\nSee [Support from an Owner or Parent](/aud/completing-the-audit-and-reporting/going-concern#support-from-an-owner-or-parent).",
+      "followups": [
+        "Can a parent's support letter alone alleviate substantial doubt?",
+        "What other demands on her resources should the auditor consider?",
+        "How is a parent's ability to pay usually evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01681.mcq-explain-choices": 1,
+    "MCQ-AUD-01681.mcq-concept": 1
+  }
+}

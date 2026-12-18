@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01598",
+  "hash": "f6db73910ae6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01598.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is each quarter, by confirming that nothing important has changed. Effectiveness is assessed at inception and whenever the entity reports, at least every three months, and after a quantitative first test it may be assessed qualitatively.\n\n**At inception only.** The highly effective requirement is not a one-time check. A hedge must be expected to be highly effective at inception and on an ongoing basis, so a strong first regression does not end the testing.\n\n**Each quarter, confirming nothing important has changed.** This is right. Bear reports quarterly, so it assesses each quarter. Its first assessment was quantitative, its documentation elects qualitative assessments when the facts support them, and nothing important has changed, so a qualitative review is enough.\n\n**Once a year, confirming nothing important has changed.** The method is right, but the timing is wrong. The entity assesses effectiveness whenever it reports financial statements or earnings, and at least every three months, not once a year.\n\n**Each quarter, recording any ineffective portion.** This mixes up assessing effectiveness with a rule that no longer applies. The ineffective portion of a cash flow hedge is no longer measured and recorded separately; the entire change in the hedging instrument's fair value goes to OCI.\n\n| Assessment | When | How |\n|---|---|---|\n| First | At inception | Usually quantitative, such as a regression analysis |\n| Later | Each reporting date, at least every three months | Qualitative, if the facts support it |",
+      "followups": [
+        "What range of offset counts as highly effective?",
+        "When can the shortcut method skip testing altogether?",
+        "What happens if the hedge stops being highly effective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01598.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ongoing assessment of hedge effectiveness. A hedge qualifies only if it is expected to be highly effective in offsetting the hedged risk, in practice offsetting about 80% to 125%. That expectation has to hold for as long as the hedge is in place, so it is checked repeatedly, not only at the start.\n\nThe rules:\n\n- **When.** At the inception of the hedge, and again whenever the entity reports financial statements or earnings, at least every three months.\n- **How at first.** Usually quantitatively, for example with a regression analysis or a comparison of the dollar changes in the derivative and the hedged item.\n- **How afterward.** If the facts support an expectation that the hedge will stay highly effective, the entity may elect to assess it qualitatively, by confirming that nothing important has changed.\n\nBear ran a regression at inception showing the hedge highly effective, and its documentation elects qualitative assessments afterward. Bear reports quarterly, and nothing important changed in Year 1. So each quarter, Bear assesses effectiveness qualitatively. Once a year is too seldom, and recording an ineffective portion is a rule that no longer applies to cash flow hedges.\n\nFor an interest rate swap whose terms mirror a recognized interest-bearing asset or liability, the shortcut method goes further and lets the entity assume the hedge is perfectly effective. See [Assessing Effectiveness and the Shortcut Method](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#assessing-effectiveness-and-the-shortcut-method).",
+      "followups": [
+        "What conditions does the shortcut method require?",
+        "Why is the ineffective portion no longer recorded separately?",
+        "How is hedge accounting discontinued when effectiveness fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01598.mcq-explain-choices": 1,
+    "MCQ-BAR-01598.mcq-concept": 1
+  }
+}

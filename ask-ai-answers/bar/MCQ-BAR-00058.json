@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00058",
+  "hash": "334ee1ba761c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27.50. Within the relevant range, total fixed cost stays at $200,000 and variable cost per unit stays at $15.00, so at 16,000 units each unit carries $15.00 of variable cost and $200,000 ÷ 16,000 = $12.50 of fixed cost.\n\n**$15.00.** This is the variable cost per unit alone: ($500,000 - $200,000) ÷ 20,000 = $15.00. It leaves out each unit's share of the fixed cost.\n\n**$25.00.** This is the cost per unit at 20,000 units, $500,000 ÷ 20,000, held constant as if every cost were variable. At 16,000 units the same $200,000 of fixed cost is spread over fewer units, so fixed cost per unit rises from $10.00 to $12.50.\n\n**$27.50.** This is the answer: $15.00 + $12.50. In total, 16,000 × $15.00 = $240,000 of variable cost plus $200,000 of fixed cost is $440,000, and $440,000 ÷ 16,000 = $27.50.\n\n**$31.25.** This divides the whole $500,000 by 16,000 units, as if every cost were fixed. Making 4,000 fewer units saves 4,000 × $15.00 = $60,000 of variable cost, so total cost falls to $440,000.\n\nThe relevant range of 15,000 to 30,000 units only confirms that 16,000 units is inside it, so the fixed cost and the variable rate still hold.",
+      "followups": [
+        "What would cost per unit be at 25,000 units?",
+        "What if Panda made only 12,000 units?",
+        "Why does fixed cost per unit rise as volume falls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between how a cost behaves in total and how it behaves per unit. As the chapter's exam tip puts it, on a per-unit basis the behavior flips.\n\n| Cost | In total | Per unit |\n|---|---|---|\n| Fixed | Stays the same within the relevant range | Falls as volume rises, rises as volume falls |\n| Variable | Changes in proportion to volume | Stays the same |\n\nPanda's $500,000 at 20,000 units is $200,000 fixed and $300,000 variable, so variable cost is $300,000 ÷ 20,000 = $15.00 a unit. At 16,000 units, inside the 15,000 to 30,000 relevant range:\n\n- Variable cost per unit stays at $15.00.\n- Fixed cost stays at $200,000 in total, but per unit it rises from $200,000 ÷ 20,000 = $10.00 to $200,000 ÷ 16,000 = $12.50.\n\nCost per unit is $15.00 + $12.50 = $27.50, up from $25.00. The whole increase comes from the fixed cost being spread over fewer units. That is why $25.00, which assumes per-unit cost never changes, and $31.25, which assumes total cost never changes, both miss: each treats a mixed total as if it had only one behavior.",
+      "followups": [
+        "Why does the relevant range matter here?",
+        "Is a per-unit cost useful for budgeting a new volume?",
+        "How does a mixed cost behave per unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00058.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the cost.** Variable cost is $500,000 - $200,000 = $300,000 at 20,000 units.\n2. **Find the variable rate.** $300,000 ÷ 20,000 = $15.00 a unit.\n3. **Check the range.** 16,000 units is within 15,000 to 30,000, so fixed cost stays at $200,000 and the rate stays at $15.00.\n4. **Rebuild total cost at 16,000 units.** $200,000 + (16,000 × $15.00) = $200,000 + $240,000 = $440,000.\n5. **Divide by the units.** $440,000 ÷ 16,000 = $27.50.\n\nThe answer is $27.50.\n\nAs a check, $15.00 of variable cost plus $200,000 ÷ 16,000 = $12.50 of fixed cost also gives $27.50. On the exam, rebuild the total cost at the new volume before dividing; never carry a per-unit cost from one volume to another.",
+      "followups": [
+        "What would total cost be at 30,000 units?",
+        "How would a step-fixed cost change this computation?",
+        "Why can't I use the $25.00 at the new volume?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00058.mcq-explain-choices": 1,
+    "MCQ-BAR-00058.mcq-concept": 1,
+    "MCQ-BAR-00058.mcq-steps": 1
+  }
+}

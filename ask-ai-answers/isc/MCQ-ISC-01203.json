@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01203",
+  "hash": "fb0c6f54d6f9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Operating deviation; operating effectiveness only.\" The design would have met the 24-hour requirement if it worked; it stopped working for 3 weeks, and with nothing else in place, CC6.2 is not met.\n\n**Design deficiency; design and operating effectiveness.** This treats a systematic cause as a design flaw. Ask whether the control, performed perfectly, would meet the criterion: automatic disabling within 24 hours, backed by a daily alert for failures, would. A broken interface after an upgrade and alerts sent to an unwatched mailbox are failures to operate, not flaws in what was designed.\n\n**Operating deviation; design and operating effectiveness.** The classification is right, but the opinion effect is not. Operating deviations reach only the opinion on operating effectiveness. The opinion on design asks whether the control would meet the criterion if performed as described, and here it would.\n\n**Operating deviation; operating effectiveness only.** This is the answer. Five deviations in 25 far exceed what the sample can tolerate, the cause touched every termination in the 3-week window, 2 privileged users kept access, and no other described control would have removed access in time. CC6.2 is not met, so the opinion on operating effectiveness is qualified for that criterion.\n\n**Operating deviation; neither, since no account was used.** Whether harm occurred is not the test. Twenty-two departing users kept access for up to 3 weeks, 2 of them with privileged access, and no control stopped them. That the sign-in logs show no use is good fortune, not a control.\n\nThe description already discloses the failure, so the opinion on the description is not in question here.",
+      "followups": [
+        "Why examine all 22 terminations instead of extending the sample?",
+        "What would the basis for qualified opinion paragraph say?",
+        "Could a quarterly access review have met CC6.2 here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a failure with a systematic cause, and which opinion it reaches.\n\nThe idea: a systematic cause, one that hits every item it touches, can feel like a design problem. It is not, if the control as designed would have worked. The test is always the same question: if this control were performed perfectly every time, would it meet the criterion?\n\nThe rule: an operating deviation is an instance in which a suitably designed control did not operate as designed, including one that was switched off or broken for a time. When deviations exceed the tolerable rate and no other control addresses the risk in time, the criterion is not met, and only the opinion on operating effectiveness is modified. A design deficiency would also modify the opinion on design.\n\nApplied to Grizzly: automatic disabling within 24 hours, with a daily failure alert, is a suitable design for CC6.2. After the HR upgrade the interface rejected every termination for 3 weeks, and the alerts went unread, so both parts failed to operate. Because the cause was known and bounded, the service auditor examined all 22 terminations in the window instead of extending the sample. With 5 deviations in 25, 2 privileged users left active, and nothing else in time, CC6.2 is not met. That no account was used does not change the conclusion.\n\nThe chapter's [Case 3: Security](/isc/soc-engagements/soc-2-control-cases#case-3-security) walks through the same pattern at Polar Inc.",
+      "followups": [
+        "Which other criteria does a failed HR upgrade call into question?",
+        "How should the results entry describe the 22 terminations?",
+        "Why can't collecting laptops stand in for disabling access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01203.mcq-explain-choices": 1,
+    "MCQ-ISC-01203.mcq-concept": 1
+  }
+}

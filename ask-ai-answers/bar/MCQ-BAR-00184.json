@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00184",
+  "hash": "1150a6bc7f62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the cash budget, showing monthly receipts and payments. The financial budget shows what the operating plans mean for cash and financial position, and it is made up of the cash budget, the budgeted balance sheet, and the budgeted statement of cash flows.\n\n**The cash budget.** This is the answer. It projects receipts and payments month by month and shows whether Bear will need to borrow, which makes it the main tool for short-term cash management.\n\n**The production budget.** This plans the units to make each month, so it belongs to the operating budget, which covers revenue, production, and operating expenses. It feeds the cash budget, but it is not part of the financial budget.\n\n**The plan to replace a packaging line.** A long-term investment in plant and equipment belongs to the capital budget. The cash paid for the new equipment will appear in the cash budget in the month it is paid, but the investment plan itself is capital budgeting.\n\n**The selling and administrative expense budget.** Selling and administrative costs are operating expenses, so their budget is part of the operating budget, along with the sales, production, materials, labor, and overhead budgets.\n\nThe word \"financial\" can mislead: every budget is stated in dollars, but the financial budget is the narrow group that shows cash and financial position.",
+      "followups": [
+        "Where does the equipment payment appear in the cash budget?",
+        "Why does the sales budget come first?",
+        "What does the budgeted balance sheet draw on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three types of budget and what each covers. The idea is a sequence. The operating budget says what the company will sell, make, and spend. The financial budget shows what those plans do to cash and the balance sheet. The capital budget plans the long-term investments that sit apart from the year's operations.\n\n| Budget type | Scope | Bear's budgets in the choices |\n|---|---|---|\n| Operating budget | Revenue, production, and operating expense plans | Production budget; selling and administrative expense budget |\n| Financial budget | Cash budget, budgeted balance sheet, budgeted statement of cash flows | Cash budget |\n| Capital budget | Long-term investments in plant, equipment, and other capital assets | Packaging line replacement |\n\nThe master budget links them. The sales budget drives production, production drives the materials, labor, and overhead budgets, and all of these, with selling and administrative costs, feed the cash budget. The cash budget in turn feeds the pro forma income statement and balance sheet.\n\nSo the cash budget, with its monthly receipts and payments, is the only choice that belongs to the financial budget. See [Budgeting Overview](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budgeting-overview).",
+      "followups": [
+        "What are the four jobs a budget does?",
+        "How does the cash budget show a need to borrow?",
+        "Which budget does the production budget start from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00184.mcq-explain-choices": 1,
+    "MCQ-BAR-00184.mcq-concept": 1,
+    "MCQ-BAR-00184.mcq-remember": 1
+  }
+}

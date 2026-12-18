@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00755",
+  "hash": "a4a88bfadd0c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. When Bruin earned the accreditation on April 20, Year 2, the barrier was overcome, and the whole promise became contribution revenue at once, the part already advanced and the part still to be paid.\n\n**$0.** This waits until Polar pays the rest on January 15, Year 3. Once the barrier is overcome, the promise is unconditional and is recognized in full, paid or not. The unpaid amount becomes a receivable.\n\n**$50,000.** This recognizes only the advance Bruin already held. Overcoming the barrier also turns the unpaid $100,000 into an unconditional promise, which is recognized as a receivable and revenue in Year 2.\n\n**$100,000.** This recognizes only the unpaid part, as if the $50,000 advance had been revenue in Year 1. Until April 20, Year 2, the advance was a refundable advance, a liability, so it becomes revenue in Year 2 too.\n\n**$150,000.** This is the answer. On April 20, Year 2, the $50,000 refundable advance becomes revenue, and the $100,000 still to be paid becomes a receivable and revenue: $50,000 + $100,000 = $150,000.\n\n```journal\nApr 20, Year 2\nDr. Refundable advance[l] 50,000\nDr. Pledges receivable[a] 100,000\nCr. Contributions without donor restrictions[r] 50,000\nCr. Contributions with donor restrictions[r] 100,000\n```\n\nThe gift is for general operations, so the $50,000 is without donor restrictions. The $100,000 receivable is with donor restrictions until it is collected, because its cash arrives in Year 3.",
+      "followups": [
+        "Why is the unpaid $100,000 time-restricted?",
+        "What did Bruin record when the advance arrived?",
+        "What entry does Bruin make when Polar pays in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an NFP overcomes the barrier in a conditional promise.\n\nIn plain English, a conditional promise sits off the books, except for any cash advanced, which is a liability, until the NFP clears the hurdle. The moment it does, the donor's whole promise becomes a gift, all at once, whether or not the donor has paid.\n\nThe rule: a conditional promise becomes revenue in the period the barrier is overcome, and the whole promise is recognized then. The refundable advance moves from liabilities to contribution revenue, and any amount the donor has not yet paid becomes a receivable and revenue.\n\nMeeting the condition settles the timing, not the class. Once a promise is unconditional, its class follows the usual rules. Polar's gift is for general operations, so the advance is without donor restrictions. The unpaid $100,000 will be collected in a later year, so it carries an implied time restriction until then, like any other pledge.\n\nFor Bruin:\n\n| Date | What happens | Revenue |\n|---|---|---|\n| December, Year 1 | $50,000 advance received; a refundable advance | $0 |\n| April 20, Year 2 | Accreditation earned; barrier overcome | $150,000 |\n| January 15, Year 3 | Polar pays $100,000; the receivable is collected | $0 |\n\nSo Year 2 contribution revenue is $150,000. See [When the Barrier Is Overcome](/far/specialized-reporting/nfp-statement-of-financial-position#when-the-barrier-is-overcome).",
+      "followups": [
+        "What if Bruin had missed the September 30 deadline?",
+        "What if Polar's gift had been for a new building?",
+        "Would a pledge due within Year 2 still be time-restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00755.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the condition.** The promise is payable only if the literacy program earns accreditation by September 30, Year 2, and any advance must be returned. That is a barrier plus a right of return, so the promise is conditional.\n2. **Treat Year 1.** The $50,000 advance is a refundable advance, a liability. The other $100,000 is only disclosed. Revenue in Year 1: $0.\n3. **Find when the barrier is overcome.** Bruin earned the accreditation on April 20, Year 2, so the promise becomes unconditional in Year 2.\n4. **Recognize the whole promise.** The $50,000 advance moves from liabilities to revenue, and the unpaid $100,000 becomes a receivable and revenue: $50,000 + $100,000 = $150,000.\n5. **Ignore the payment date for revenue.** Polar's payment on January 15, Year 3, only collects the receivable.\n\nContribution revenue for Year 2 is $150,000.\n\nOn the exam, a conditional promise is recognized in full in the period its barrier is overcome. The cash dates decide only how much is a receivable.",
+      "followups": [
+        "How is the $150,000 split between the two classes?",
+        "Where is the $100,000 receivable reported at year-end?",
+        "What if accreditation came in Year 3 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00755.mcq-explain-choices": 1,
+    "MCQ-FAR-00755.mcq-concept": 1,
+    "MCQ-FAR-00755.mcq-steps": 1
+  }
+}

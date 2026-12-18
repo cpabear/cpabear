@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00680",
+  "hash": "9941c6d4cd9a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"User entities disable portal access of their staff who leave.\" Bear Co.'s access controls depend on each client doing this, because only the client knows when its own payroll clerk leaves. That makes it a control the system's design assumes user entities perform, which is what a CUEC is.\n\n**Bear Co.'s IT team removes access of Bear Co. staff who leave.** This is a real control, but it is Bear Co.'s own, performed by its own people. It belongs under DC5 with Bear Co.'s other controls. CUECs are controls performed by user entities.\n\n**Kingfisher restricts physical access to the data center it runs.** This control is complementary too, but it is assumed at a carved-out subservice organization, not at user entities. That makes it a complementary subservice organization control (CSOC), presented under DC7.\n\n**User entities pay Bear Co.'s invoices within 30 days of receipt.** Paying fees is a contractual obligation, not a control. It has no bearing on whether Bear Co.'s commitments and requirements for security and availability are met, so it does not belong among the CUECs.\n\n**User entities disable portal access of their staff who leave.** This is the answer. Bear Co. cannot know when a client's employee leaves, so the system's access controls work only if each client disables that person's portal account. Management assumed this in designing the system, and it is necessary, with Bear Co.'s controls, to meet the commitments and requirements.",
+      "followups": [
+        "How do CUECs differ from user entity responsibilities?",
+        "When is the DC6 list of CUECs considered adequate?",
+        "Why can't Bear Co. perform this control itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a complementary user entity control (CUEC) is and how it differs from the other controls a description presents.\n\nThe idea: a service organization's system is designed around assumptions about what its customers will do. Bear Co. controls the payroll portal, but it has no way to know when a client's own payroll clerk quits. If the client does not disable that clerk's account, a former employee can still reach payroll data, however well Bear Co.'s own controls work. So the design assumes clients do it, and the description tells them.\n\nThe rule: DC6 asks for the CUECs, controls that management, in designing the system, assumed user entities would implement, and that are necessary, with the service organization's controls, to meet the commitments and requirements. DC6 is met if the CUECs are complete, accurately described, and relevant. CUECs are narrower than user entity responsibilities, such as supplying accurate data, which are usually communicated in contracts and manuals. Contractual duties such as paying fees are not controls at all.\n\n| Item on Bear Co.'s draft list | Who performs it | Where it belongs |\n|---|---|---|\n| Bear Co. removes its departing staff's access | Bear Co. | DC5, Bear Co.'s own controls |\n| Kingfisher restricts physical access | Carved-out subservice organization | DC7, as a CSOC |\n| Clients pay invoices within 30 days | User entities | Not a control |\n| Clients disable portal access of departing staff | User entities | DC6, a CUEC |\n\nOnly the last item is a control that user entities perform and that the system's design depends on. See [DC5 and DC6: Controls and CUECs](/isc/soc-engagements/the-system-description#dc5-and-dc6-controls-and-cuecs).",
+      "followups": [
+        "What other controls are typical CUECs for a payroll service?",
+        "How must the description present CSOCs under carve-out?",
+        "Where are user entity responsibilities usually communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00680.mcq-explain-choices": 1,
+    "MCQ-ISC-00680.mcq-concept": 1,
+    "MCQ-ISC-00680.mcq-remember": 1
+  }
+}

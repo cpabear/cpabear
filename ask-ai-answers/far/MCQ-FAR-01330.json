@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01330",
+  "hash": "2f63d3939a32",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $134,000. Consolidation restores intercompany equipment to its original cost and accumulated depreciation, then adds the group's depreciation since the sale, based on the group's book value.\n\n**$44,000.** This is the group's depreciation since the sale, 2 × $22,000, without Bear's $90,000 of accumulated depreciation at the date of the sale. The worksheet reinstates that original accumulated depreciation, along with the original $200,000 cost.\n\n**$56,000.** This is Polar's accumulated depreciation: two years at $140,000 ÷ 5 = $28,000. Polar's amounts rest on a price that includes Bear's $30,000 unrealized gain. To the group, nothing was sold.\n\n**$112,000.** This is $90,000 plus one year of the group's depreciation. By December 31, Year 2, the group has used the equipment for two full years since the January 1, Year 1, sale.\n\n**$134,000.** This is the answer: $90,000 + 2 × $22,000, where $22,000 is the group's $110,000 book value spread over the 5 remaining years.\n\n| | Polar's books | Consolidated |\n|---|---:|---:|\n| Equipment | $140,000 | $200,000 |\n| Accumulated depreciation | 56,000 | 134,000 |\n| Carrying amount | $84,000 | $66,000 |\n\nThe $18,000 difference in carrying amounts is the gain not yet realized: $30,000 - 2 × $6,000. The 80% ownership plays no part, since the whole gain is eliminated.",
+      "followups": [
+        "What is consolidated depreciation expense on this equipment for Year 2?",
+        "What is the elimination entry in the year of the sale?",
+        "What if Polar sold the equipment to an outsider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how consolidation handles a depreciable asset sold within the group.\n\nThe idea: to the group, an intercompany sale of equipment never happened. The equipment should appear as if Bear still owned it: at Bear's original cost, with Bear's accumulated depreciation, depreciated over its remaining life on the group's book value.\n\nThe rule: the worksheet (1) eliminates the unrealized gain and restores the asset and its accumulated depreciation to their original amounts, and (2) eliminates each year the excess depreciation the buyer records on the higher price it paid. The gain is realized gradually through the lower consolidated depreciation.\n\nApplied here: Bear's book value at the sale was $200,000 - $90,000 = $110,000, so its gain was $140,000 - $110,000 = $30,000. The group depreciates $110,000 over 5 years, $22,000 a year; Polar records $28,000, so $6,000 of excess is eliminated each year. After two years, consolidated accumulated depreciation is $90,000 + $44,000 = $134,000, and the carrying amount is $66,000, against Polar's $84,000. The $18,000 difference is the gain still unrealized.\n\nSee [Intercompany Land and Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets).",
+      "followups": [
+        "How is intercompany land treated differently from equipment?",
+        "What entry eliminates the excess depreciation each year?",
+        "Who bears the gain elimination when the subsidiary sells?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01330.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the group's book value at the sale.** $200,000 - $90,000 = $110,000.\n2. **Compute the group's annual depreciation.** $110,000 ÷ 5 = $22,000.\n3. **Count the years since the sale.** January 1, Year 1, to December 31, Year 2, is two years: 2 × $22,000 = $44,000.\n4. **Restore the original accumulated depreciation.** $90,000 + $44,000 = $134,000.\n5. **Check against Polar's books.** Polar: 2 × $28,000 = $56,000 on a $140,000 cost, a carrying amount of $84,000. Consolidated carrying amount: $200,000 - $134,000 = $66,000. The $18,000 difference equals the $30,000 gain less 2 × $6,000 realized.\n\nConsolidated accumulated depreciation is $134,000. On the exam, rebuild the asset as if the seller had kept it: original cost, original accumulated depreciation, then the group's depreciation.",
+      "followups": [
+        "What would accumulated depreciation be at the end of Year 5?",
+        "How much of the gain is realized in Year 2?",
+        "Does the 80% ownership change the elimination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01330.mcq-explain-choices": 1,
+    "MCQ-FAR-01330.mcq-concept": 1,
+    "MCQ-FAR-01330.mcq-steps": 1
+  }
+}

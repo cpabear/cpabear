@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00899",
+  "hash": "7980814284f5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00899.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Tuition and medical payments made directly to the school or provider are not gifts, whoever the student or patient is, and political contributions are not subject to gift tax. Only the money handed to a person is an ordinary gift.\n\n**$0.** This treats the $30,000 reimbursement as an excluded medical payment because it covered doctor bills. The exclusion requires payment directly to the medical care provider. Money given to Jordan is a gift to Jordan, whatever he does with it.\n\n**$11,000.** This is the answer. The only gift is the $30,000 reimbursement, and Jordan's $19,000 annual exclusion leaves $11,000 taxable. The hospital payment, the high school tuition, and the political contribution are all outside the gift tax.\n\n**$20,000.** This treats the $28,000 of high school tuition as a gift, as if the exclusion covered only colleges: $9,000 taxable plus Jordan's $11,000. Tuition paid directly to an educational institution is excluded, and a private high school qualifies.\n\n**$61,000.** This treats the hospital payment as a gift because Jordan is a friend rather than a relative: $50,000 + $30,000 - $19,000. The medical exclusion applies to direct payments for anyone's care.\n\n| Payment | Treatment |\n|---|---|\n| $50,000 to the hospital for Jordan | Not a gift: paid directly to the provider |\n| $28,000 to the niece's high school | Not a gift: tuition paid directly to the school |\n| $20,000 to a political organization | Not subject to gift tax |\n| $30,000 to Jordan | Gift: $30,000 - $19,000 = $11,000 taxable |",
+      "followups": [
+        "Would paying the niece's books to the school count?",
+        "What if Lee had paid Jordan's doctors instead?",
+        "Does the hospital payment use Jordan's annual exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00899.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exclusions for tuition and medical payments, and the direct-payment rule that makes them work.\n\nThe idea: paying a relative's or a friend's school or hospital bill is generous, but the Code does not treat it as a gift at all, as long as the money goes straight to the institution. These payments are unlimited and leave the annual exclusion free for other gifts.\n\nThe rule (§2503(e)): tuition paid directly to an educational institution, and medical expenses paid directly to a medical care provider, are not gifts. The tuition exclusion covers tuition only, not books, room, or board. Neither exclusion depends on the relationship between the payer and the student or patient. A check to the student or patient, even one used to pay the bill, is an ordinary gift. Contributions to a political organization are also not subject to gift tax.\n\nApplied to Lee: the $50,000 he paid the hospital for Jordan's surgery is excluded, though Jordan is a friend. The $28,000 he paid the private high school is excluded tuition. The $20,000 political contribution is not subject to gift tax. The $30,000 he gave Jordan for bills Jordan had already paid is an ordinary gift, and after Jordan's $19,000 exclusion, $11,000 is taxable.\n\nSee [Tuition and Medical Payments](/tcp/gift-taxation#tuition-and-medical-payments).",
+      "followups": [
+        "Is room and board paid to a college also excluded?",
+        "Does Lee need to file Form 709 for 2026?",
+        "Would a check to the niece for tuition be excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00899.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the direct medical payment.** The $50,000 paid to the hospital is not a gift, whoever the patient is.\n2. **Remove the direct tuition payment.** The $28,000 paid to the high school is not a gift.\n3. **Remove the political contribution.** The $20,000 is not subject to gift tax.\n4. **Identify what remains.** The $30,000 paid to Jordan is an ordinary gift, though it reimbursed medical bills.\n5. **Apply the annual exclusion.** $30,000 - $19,000 = $11,000.\n\nLee's taxable gifts are $11,000. On the exam, ask of each payment who received the check: a school or provider means no gift; a person means an ordinary gift.",
+      "followups": [
+        "What if the reimbursement were only $15,000?",
+        "Does Lee report the hospital payment on Form 709?",
+        "How would gift splitting change this if Lee were married?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00899.mcq-explain-choices": 1,
+    "MCQ-TCP-00899.mcq-concept": 1,
+    "MCQ-TCP-00899.mcq-steps": 1
+  }
+}

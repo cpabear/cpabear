@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01113",
+  "hash": "af10aca63d3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $432,000; $156,000. Goods in transit belong to whoever holds title under the shipping terms, and a buyer owes for goods only once it owns them.\n\n**$410,000; $134,000.** This treats goods in transit as the buyer's only after they arrive. That leaves the Polar goods out of inventory and their payable unrecorded, and it removes the Grizzly payable. But Polar shipped FOB shipping point, so title passed to Bear on December 28, and Bear owned, and owed for, those goods at year-end.\n\n**$432,000; $156,000.** This is the answer. The $22,000 Polar shipment goes into both inventory ($410,000 + $22,000 = $432,000) and payables. The $16,000 Grizzly payable comes out, since those goods were still Grizzly's: $150,000 + $22,000 - $16,000 = $156,000.\n\n**$432,000; $172,000.** This handles the Polar shipment correctly but leaves the Grizzly payable in place. Bear recorded it when the invoice arrived, but under FOB destination, title and the obligation pass only when Bear receives the goods on January 4.\n\n**$448,000; $172,000.** This treats both shipments as Bear's, adding $38,000 to inventory and keeping the Grizzly payable. Goods shipped FOB destination remain the seller's until they arrive.\n\n| Shipment | Terms | Bear's at December 31? | Inventory | Payables |\n|---|---|---|---|---|\n| Polar | FOB shipping point | Yes | +$22,000 | +$22,000 |\n| Grizzly | FOB destination | No | No change | -$16,000 |",
+      "followups": [
+        "How would Grizzly report the goods it shipped to Bear?",
+        "What if the Polar goods were shipped FOB destination?",
+        "Do consigned goods follow the same title rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ownership of goods in transit, and how ownership drives both inventory and the related payable.\n\nThe idea: inventory belongs to whoever holds title, wherever the goods happen to be. For goods in transit, the shipping terms decide when title passes. Under FOB shipping point, title passes when the seller hands the goods to the carrier, so goods in transit at year-end belong to the buyer. Under FOB destination, title passes when the buyer receives them, so they still belong to the seller. The buyer's liability follows the same moment: it owes for goods once it owns them, not when an invoice happens to arrive.\n\nBear's count missed both shipments, and its payables were recorded on the wrong dates. The Polar goods, shipped FOB shipping point on December 28, became Bear's in transit: add $22,000 to inventory, for $432,000, and $22,000 to payables. The Grizzly goods, shipped FOB destination, stayed Grizzly's until January 4. They rightly stay out of inventory, and the $16,000 payable Bear recorded early comes out. Payables are $150,000 + $22,000 - $16,000 = $156,000.\n\nThe rules are in [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "followups": [
+        "How does a cutoff error affect cost of goods sold?",
+        "Who owns consigned goods sitting in a retailer's store?",
+        "What would change if Bear used a perpetual system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the records.** Inventory of $410,000, from the count, and accounts payable of $150,000.\n2. **Polar shipment, FOB shipping point.** Title passed on December 28, so the goods are Bear's. Inventory: $410,000 + $22,000 = $432,000. Payables: $150,000 + $22,000 = $172,000.\n3. **Grizzly shipment, FOB destination.** Title passes on arrival, January 4, so the goods are not Bear's at year-end. They were not in the count, so inventory stays at $432,000.\n4. **Reverse the early payable.** Bear recorded $16,000 on December 30, before it owned the goods: $172,000 - $16,000 = $156,000.\n\nInventory is $432,000, and accounts payable is $156,000. On the exam, decide ownership first, then make inventory and payables follow it together.",
+      "followups": [
+        "What entry reverses the Grizzly payable?",
+        "How did these errors affect Year 2 net income?",
+        "What if the Grizzly goods had been in the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01113.mcq-explain-choices": 1,
+    "MCQ-FAR-01113.mcq-concept": 1,
+    "MCQ-FAR-01113.mcq-steps": 1
+  }
+}

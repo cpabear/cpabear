@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01817",
+  "hash": "23bcfbeced73",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Other basis. A basis that no regulator, agreement, or tax return prescribes, built on a definite set of logical, reasonable criteria applied to all material items, is the other basis, and a price-level-adjusted basis is the usual example.\n\n**Contractual basis.** A contractual basis follows the financial reporting provisions of an agreement with a third party other than a regulator, such as a loan agreement that tells the borrower how to compute certain amounts. Cub's loan agreement only asks for audited statements; it sets no accounting rules. A lender receiving the statements does not, by itself, make the basis contractual.\n\n**Regulatory basis.** A regulatory basis is one that a regulatory agency requires entities under its jurisdiction to use, such as the statutory accounting that insurers file. Cub's management chose its basis, and no agency prescribed it.\n\n**Tax basis.** The tax basis follows the rules the entity uses, or expects to use, on its income tax return. Cub's return uses the accrual method, and it does not restate amounts for changes in the general purchasing power of the dollar, so the statements are not on the tax basis.\n\n**Other basis.** This is the answer. Cub applies the same criteria to every material item, restating each for changes in purchasing power. That is a definite set of logical, reasonable criteria applied to all material items, the definition of the other basis.\n\n| Framework | Where its rules come from |\n|---|---|\n| Cash basis | Cash received and paid, with modest modifications |\n| Tax basis | The entity's income tax return |\n| Regulatory basis | A regulator with jurisdiction over the entity |\n| Contractual basis | An agreement with a third party other than a regulator |\n| Other basis | Logical, reasonable criteria applied to all material items |\n\nBecause the other basis is a special-purpose framework, the audit and the report follow AU-C 800.",
+      "followups": [
+        "Does an other-basis report need a restricted-use alert?",
+        "Is FRF for SMEs also an other basis?",
+        "Which frameworks were once called OCBOA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to sort a non-GAAP basis into one of AU-C 800's five special-purpose frameworks. The quickest way is to ask where the accounting rules come from.\n\nA special-purpose framework is a financial reporting framework other than GAAP that is one of five bases:\n\n- **Cash basis:** revenues when cash is received and expenses when cash is paid, often with modest modifications.\n- **Tax basis:** the basis the entity uses, or expects to use, on its income tax return.\n- **Regulatory basis:** a basis a regulatory agency requires entities under its jurisdiction to use.\n- **Contractual basis:** a basis the entity uses to comply with an agreement with a third party other than a regulator.\n- **Other basis:** a definite set of logical, reasonable criteria applied to all material items, such as a price-level-adjusted basis.\n\nCub's rules do not come from cash flows, from its tax return (which uses the accrual method), from a regulator, or from its loan agreement, which asks for audited statements but sets no accounting provisions. Management chose a price-level-adjusted basis and applies it consistently to every material item, which fits the other basis. Like the other four, it is audited and reported on under AU-C 800, with a Basis of Accounting paragraph and, since it is neither contractual nor regulatory, no restricted-use alert.\n\nThe chapter's section on [The Five Special-Purpose Frameworks](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks) lists each basis with its typical users.",
+      "followups": [
+        "How does a modified cash basis differ from the pure cash basis?",
+        "Would loan agreement accounting rules make the basis contractual?",
+        "How is the opinion on other-basis statements worded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01817.mcq-explain-choices": 1,
+    "MCQ-AUD-01817.mcq-concept": 1
+  }
+}

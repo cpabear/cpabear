@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00412",
+  "hash": "9763a90ce7d1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $128,000. One correction removes a liability, and two add liabilities the draft left out; the net is a decrease.\n\n**$68,000.** This removes the $200,000 reserve and adds the $42,000 guarantee liability but accrues the full $90,000 of expected warranty claims: $200,000 - $42,000 - $90,000 = $68,000. The $60,000 already paid settled part of the obligation, so the warranty liability is $90,000 - $60,000 = $30,000.\n\n**$122,000.** This removes the reserve and adds the warranty liability but keeps the whole $48,000 fee as the guarantee liability: $200,000 - $48,000 - $30,000 = $122,000. The guarantee began July 1, Year 1, so 6 of its 48 months had passed by December 31. $48,000 × 6/48 = $6,000 is earned, and $42,000 remains.\n\n**$128,000.** This is the answer:\n\n| Correction | Effect on liabilities |\n|---|---:|\n| Recession reserve reversed | ($200,000) |\n| Guarantee liability: $48,000 × 42/48 | 42,000 |\n| Warranty liability: $90,000 - $60,000 | 30,000 |\n| Net decrease | ($128,000) |\n\n**$170,000.** This removes the reserve and adds the warranty liability but records no guarantee liability because default is remote: $200,000 - $30,000 = $170,000. A guarantee of an unrelated party's debt is recognized at inception at the fee received, however unlikely payment is.\n\nThe remote chance of default affects only whether Bear will ever have to pay; it does not excuse recognizing or disclosing the guarantee.",
+      "followups": [
+        "How do these corrections change pretax income?",
+        "What if the guarantee were for a subsidiary's loan?",
+        "How could the board show the recession risk properly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three items a controller finds when reviewing a draft balance sheet, each governed by a different rule.\n\n**A general business risk is not a liability.** A possible recession next year is not a contingency at all, because no condition exists at year-end that obligates Bear to anyone. The board's $200,000 \"reserve\" is reversed, whatever the board directs. If the board wants the risk visible, it can appropriate retained earnings within equity.\n\n**A guarantee is a liability from the first day.** A guarantee of an unrelated party's debt is recognized at inception at the fair value of the obligation to stand ready, and an arm's-length fee is that fair value, even when default is remote. The liability is then reduced as Bear is released from risk. Six of the 48 months had passed by December 31, so $42,000 of the fee the draft took into income still belongs in the liability:\n\n```journal\nDec 31, Year 1\nDr. Other income[r] 42,000\nCr. Guarantee liability[l] 42,000\n```\n\n**Warranty costs belong to the year of sale.** The expected $90,000 is accrued at the sale, and the $60,000 of claims paid reduces the liability, leaving $30,000.\n\nThe net change in liabilities is $42,000 + $30,000 - $200,000, a decrease of $128,000, which is the answer. See [Corrected Accruals and Note](/far/liabilities/commitments-and-warranties#corrected-accruals-and-note).",
+      "followups": [
+        "How does the guarantee liability decline in Year 2?",
+        "What disclosure does the guarantee require?",
+        "What if the board's reserve were for a filed lawsuit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00412.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recession reserve.** A possible recession is a general business risk, not a liability. Remove it: liabilities decrease $200,000.\n2. **Guarantee.** The $48,000 fee is the initial liability for a four-year (48-month) guarantee that began July 1, Year 1. Months passed by December 31: 6. Earned: $48,000 × 6/48 = $6,000. Remaining: $48,000 - $6,000 = $42,000. The draft had no liability, so liabilities increase $42,000.\n3. **Warranty.** Expected claims of $90,000 less $60,000 paid = $30,000 still owed. The draft had none, so liabilities increase $30,000.\n4. **Net the changes.** $42,000 + $30,000 - $200,000 is a net decrease of $128,000.\n\nThe answer is $128,000.\n\nOn the exam, track the sign of each correction. A question that asks for a net decrease usually mixes items that move the total in opposite directions.",
+      "followups": [
+        "What does each correction do to pretax income?",
+        "What if the guarantee began on October 1?",
+        "How much guarantee income does Bear report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00412.mcq-explain-choices": 1,
+    "MCQ-FAR-00412.mcq-concept": 1,
+    "MCQ-FAR-00412.mcq-steps": 1
+  }
+}

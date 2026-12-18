@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00612",
+  "hash": "5c2184ddde21",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $60,000. Only the part of a minimum that the percentage share does not cover is a guaranteed payment.\n\n**$0; $80,000.** This treats the whole minimum as distributive share. Riley's 25% share of Kodiak's income comes to only $60,000, so $20,000 of her $80,000 has to come from somewhere other than her share of the profits. That top-up is fixed without regard to income, which makes it a guaranteed payment.\n\n**$20,000; $55,000.** This gets the guaranteed payment right but then applies the 25% to the income left after deducting it: 25% × ($240,000 - $20,000) = $55,000. The agreement computes Riley's share before guaranteed payments, and her distributive share stays at that $60,000. On this reading she would also receive only $75,000, short of her guaranteed minimum.\n\n**$20,000; $60,000.** This is the answer. Riley's share computed before guaranteed payments is 25% × $240,000 = $60,000, which is $80,000 - $60,000 = $20,000 short of her minimum. The $20,000 shortfall is a guaranteed payment. Kodiak deducts it, leaving $220,000 of ordinary income, of which $60,000 is Riley's distributive share and $160,000 goes to the other partners.\n\n**$80,000; $0.** This treats the whole minimum as a guaranteed payment. The minimum is only a floor under her percentage share; the part the percentage covers is still distributive share.\n\nRiley's $50,000 outside basis is there to distract. It does not affect how the $80,000 is split, although only the $60,000 distributive share will increase it.",
+      "followups": [
+        "What if Kodiak's income had been $400,000?",
+        "Why does the split matter for the QBI deduction?",
+        "How does the $20,000 guaranteed payment affect Riley's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to split a **minimum guaranteed amount** between a guaranteed payment and a distributive share.\n\nPartnership agreements often promise a working partner a percentage of income but not less than a floor. The question is which part of what she receives is a guaranteed payment and which part is her share of profits. The answer, from Reg. §1.707-1(c): only the part of the minimum that the percentage share does not cover is a guaranteed payment.\n\nThe rule works in three steps:\n\n1. Compute the partner's share as if there were no guaranteed payment.\n2. If that share meets the minimum, all of it is distributive share. If it falls short, the shortfall is a guaranteed payment.\n3. The partnership deducts the guaranteed payment before dividing its income, and the partner's distributive share stays at the amount first computed.\n\n| Kodiak, 2026 | Amount |\n|---|---:|\n| Ordinary income before guaranteed payments | $240,000 |\n| Riley's 25% share | 60,000 |\n| Guaranteed payment ($80,000 - $60,000) | 20,000 |\n| Ordinary income after the guaranteed payment | 220,000 |\n| Riley's distributive share | 60,000 |\n| Other partners' share ($220,000 - $60,000) | 160,000 |\n\nThe labels matter. The $20,000 guaranteed payment is not qualified business income, and the $60,000 distributive share is the part that increases Riley's outside basis. See [Minimum Guaranteed Amounts](/tcp/entity-tax-planning/tax-planning-for-partnerships#minimum-guaranteed-amounts).",
+      "followups": [
+        "What if Riley were a limited partner?",
+        "Who bears the cost of Riley's $20,000 top-up?",
+        "How much ordinary income does Riley report in all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the percentage share before guaranteed payments.** 25% × $240,000 = $60,000.\n2. **Compare it with the minimum.** $80,000 - $60,000 = $20,000 short.\n3. **Label the shortfall.** The $20,000 is a guaranteed payment.\n4. **Deduct the guaranteed payment at the partnership level.** $240,000 - $20,000 = $220,000 of ordinary income to divide.\n5. **Keep Riley's distributive share at the first computation.** $60,000; the other partners take $220,000 - $60,000 = $160,000.\n6. **Check the total.** $20,000 + $60,000 = $80,000, Riley's minimum.\n7. **Answer in the order asked.** Guaranteed payment, then distributive share: $20,000; $60,000.\n\nAnswer: $20,000; $60,000.\n\nNever apply the partner's percentage to income after the guaranteed payment in a minimum guarantee problem. If your two pieces do not add up to the minimum, something went wrong.",
+      "followups": [
+        "What if Kodiak's income had been $200,000?",
+        "What if Riley's percentage were 30% instead?",
+        "What if the minimum were $100,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00612.mcq-explain-choices": 1,
+    "MCQ-TCP-00612.mcq-concept": 1,
+    "MCQ-TCP-00612.mcq-steps": 1
+  }
+}

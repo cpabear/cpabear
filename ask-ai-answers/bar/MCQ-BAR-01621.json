@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01621",
+  "hash": "49fc220195d5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $315,000; $451,266. In a failed sale and leaseback, the seller-lessee keeps the asset and keeps depreciating it, and it treats the cash received as a loan, splitting each payment between interest and repayment.\n\n**$315,000; $416,266.** The equipment is right, but the liability is reduced by the whole $83,734 payment. The first $35,000 of the payment is interest on the $500,000 at 7%, so only $48,734 repays the liability.\n\n**$315,000; $451,266.** This is the answer. The equipment is $360,000 - $45,000 = $315,000, and the liability is $500,000 - ($83,734 - $35,000) = $451,266.\n\n**$315,000; $500,000.** This leaves the liability at the cash received, as if the payments were rent. In a failed sale, Polar's \"lease\" payments are loan payments, and part of each one reduces the liability.\n\n**$360,000; $451,266.** The liability is right, but the equipment is not depreciated. Polar keeps the equipment on its books after a failed sale, so it keeps depreciating it, $45,000 a year.\n\nWhy the sale fails: the leaseback runs for the equipment's entire remaining economic life, which makes it a finance lease, and a finance leaseback means Polar never gave up control. Kodiak's title does not change that. Polar's Year 1 income statement shows $35,000 of interest expense and $45,000 of depreciation, with no gain.",
+      "followups": [
+        "How would Kodiak report this arrangement?",
+        "What would the liability be at the end of Year 2?",
+        "What gain would Polar recognize if this were a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a failed sale and leaseback from the seller-lessee's side.\n\n**The idea.** Selling an asset and leasing it back for its whole life is, in substance, borrowing against the asset. The seller-lessee still controls the asset, so the accounting treats the deal as the loan it really is.\n\n**The rule.** The transfer is not a sale if the leaseback is a finance lease, or if the seller-lessee has a disqualifying repurchase option. In a failed sale, neither party records a sale or purchase. The seller-lessee keeps the asset on its books, keeps depreciating it, and records the cash received as a financial liability. Its \"lease\" payments are split between interest expense and repayment, like payments on a loan.\n\n**Applied to Polar.** An eight-year leaseback of equipment with an eight-year remaining life is a finance lease, so the transfer fails. Polar keeps the equipment and depreciates it to $360,000 - $45,000 = $315,000. It records a $500,000 financial liability; the first payment covers $500,000 × 7% = $35,000 of interest and repays $83,734 - $35,000 = $48,734, leaving $451,266.\n\nSee [When the Transfer Is Not a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale) for the entry at commencement.",
+      "followups": [
+        "What other facts would make a sale and leaseback fail?",
+        "Does Polar record a right-of-use asset in a failed sale?",
+        "How does the buyer-lessor record a failed sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01621.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether there is a sale.** The leaseback covers the equipment's entire remaining life, so it is a finance lease, and the transfer is not a sale.\n2. **Keep and depreciate the equipment.** $360,000 - $45,000 = $315,000.\n3. **Record the cash as a financial liability.** $500,000.\n4. **Split the first payment.** Interest: $500,000 × 7% = $35,000. Repayment: $83,734 - $35,000 = $48,734.\n5. **Compute the year-end liability.** $500,000 - $48,734 = $451,266.\n\nThe answer is $315,000; $451,266. On the exam, once a sale fails, work the problem as a loan secured by an asset the seller still owns.",
+      "followups": [
+        "What total expense does Polar report for Year 1?",
+        "What would the liability be after Year 2's payment?",
+        "Would a fair-value repurchase option change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01621.mcq-explain-choices": 1,
+    "MCQ-BAR-01621.mcq-concept": 1,
+    "MCQ-BAR-01621.mcq-steps": 1
+  }
+}

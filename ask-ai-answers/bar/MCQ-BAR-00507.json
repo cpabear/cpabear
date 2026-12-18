@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00507",
+  "hash": "d9bdc965c459",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $568,000: the $500,000 fixed fee plus the expected value of the incentive fee, $68,000.\n\n**$500,000.** This leaves the incentive fee out, as if the constraint excluded it. Kodiak has concluded that it is probable a significant reversal of its estimate will not occur, so the estimate goes into the transaction price.\n\n**$560,000.** This adds a simple average of the four possible fees: ($0 + $40,000 + $80,000 + $120,000) ÷ 4 = $60,000. An average treats every outcome as equally likely. The expected value weights each outcome by its probability.\n\n**$568,000.** This is the answer. Expected value: $0 × 10% + $40,000 × 30% + $80,000 × 40% + $120,000 × 20% = $0 + $12,000 + $32,000 + $24,000 = $68,000. Transaction price: $500,000 + $68,000 = $568,000.\n\n**$580,000.** This adds the most likely amount, $80,000, the fee with the highest probability. The most likely amount suits a fee with only two possible outcomes, such as a bonus that is earned or not. Kodiak's fee has four possible outcomes, and Kodiak has many similar contracts to draw on, so the expected value better predicts what it will receive.\n\nThe $68,000 is not one of the four possible fees, and that is not a problem: across many similar contracts, it is about what Kodiak earns on average.",
+      "followups": [
+        "What if the fee could only be $0 or $120,000?",
+        "What would make the constraint limit this estimate?",
+        "Is the estimate updated after the contract starts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to estimate variable consideration, the first half of Step 3's work with an uncertain fee. The second half is the constraint.\n\nThe idea: when part of a price depends on future events, the seller does not wait to see what happens. It estimates the amount now, using whichever of two methods better predicts what it will receive.\n\n| Method | How it works | Best used when |\n|---|---|---|\n| Expected value | Probability-weighted sum of the possible amounts | Many possible outcomes, often across many similar contracts |\n| Most likely amount | The single most likely amount | Only two possible outcomes, such as a bonus earned or not |\n\nThe estimate is then included only to the extent it is probable that a significant reversal of cumulative revenue will not occur.\n\nKodiak's incentive fee has four possible outcomes, and Kodiak's estimate comes from many similar contracts, so expected value fits:\n\n$0 × 10% + $40,000 × 30% + $80,000 × 40% + $120,000 × 20% = $68,000\n\nKodiak has concluded that a significant reversal probably will not occur, so the constraint does not cut the estimate, and the full $68,000 is included. Transaction price: $500,000 + $68,000 = $568,000.\n\nAn expected value need not be an amount the seller can actually receive on one contract. With a portfolio of similar contracts, it is what the seller receives on average, which is why it suits this fee better than the most likely amount. See [Estimating Variable Consideration](/bar/technical-accounting-assets-and-revenue/revenue-recognition#estimating-variable-consideration).",
+      "followups": [
+        "When is the most likely amount the better method?",
+        "How does the constraint work if reversal is likely?",
+        "What if Kodiak had no similar contracts to draw on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00507.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method.** Four possible fees and many similar contracts: expected value.\n2. **Weight each outcome.** $0 × 10% = $0. $40,000 × 30% = $12,000. $80,000 × 40% = $32,000. $120,000 × 20% = $24,000.\n3. **Check the probabilities.** 10% + 30% + 40% + 20% = 100%, so every outcome is covered.\n4. **Add the weighted amounts.** $0 + $12,000 + $32,000 + $24,000 = $68,000.\n5. **Apply the constraint.** Kodiak concludes a significant reversal probably will not occur, so all $68,000 is included.\n6. **Add the fixed fee.** $500,000 + $68,000 = $568,000.\n\nThe answer is $568,000.\n\nOn the exam, a table of outcomes and probabilities usually comes with two ready-made distractors: the most likely amount and the plain average. Decide which method the facts call for before you compute.",
+      "followups": [
+        "What if the four outcomes were each 25% likely?",
+        "How would Kodiak record a later change in the estimate?",
+        "Does the $68,000 go to revenue all at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00507.mcq-explain-choices": 1,
+    "MCQ-BAR-00507.mcq-concept": 1,
+    "MCQ-BAR-00507.mcq-steps": 1
+  }
+}

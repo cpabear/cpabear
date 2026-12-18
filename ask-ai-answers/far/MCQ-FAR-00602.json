@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00602",
+  "hash": "ef2167250e3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,400. The earliest period presented is Year 2, so the cumulative effect goes to retained earnings at January 1, Year 2. It covers every year before Year 2, which is the $18,000 inventory difference at December 31, Year 1, net of tax: $18,000 × (1 - 20%) = $14,400, a decrease.\n\n**$5,600.** This is the after-tax effect of Year 2 alone: the difference grew from $18,000 to $25,000 during Year 2, and $7,000 × 80% = $5,600. Year 2's own effect is shown by restating the Year 2 statements, through cost of goods sold. It is not part of the adjustment to opening retained earnings.\n\n**$14,400.** This is the answer. By January 1, Year 2, weighted-average would have reduced cumulative pretax income by $18,000, the inventory difference at that date. Net of the 20% tax rate, retained earnings falls by $14,400, from $600,000 as previously reported to $585,600 restated.\n\n**$18,000.** This is the right cumulative effect before tax. The adjustment to opening retained earnings is reported net of tax.\n\n**$20,000.** This uses the $25,000 difference at December 31, Year 2, net of tax: $25,000 × 80% = $20,000. That is the cumulative effect at January 1, Year 3, which would be the adjustment if Year 3 were the only year presented. Because Year 2 is presented, the adjustment goes to the start of Year 2.\n\nThe $600,000 balance is not needed for the answer. It gives restated retained earnings at January 1, Year 2, but the question asks only for the adjustment.",
+      "followups": [
+        "How is Year 2 cost of goods sold restated?",
+        "What if Polar presented only Year 3?",
+        "What does Polar disclose about this change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests retrospective application of a change in accounting principle. The idea is to make every period presented look as if the new principle had always been used, so a reader can compare them.\n\nThe rule has two parts:\n\n1. Restate each prior period presented under the new principle.\n2. Put the effect on all periods before the earliest one presented into the beginning retained earnings of that earliest period, net of tax.\n\nSo the date of the cumulative-effect adjustment depends on which years are presented, not on the date of the change. Polar changes on January 1, Year 3, but it presents Year 2 and Year 3, so the adjustment goes to January 1, Year 2.\n\nWhat had accumulated by then? An inventory difference at a date equals the cumulative difference in cost of goods sold, and so in pretax income, up to that date. At December 31, Year 1, weighted-average inventory would have been $18,000 lower, so cumulative pretax income through Year 1 would have been $18,000 lower. Net of 20% tax, that is $14,400, and restated retained earnings at January 1, Year 2, is $600,000 - $14,400 = $585,600.\n\nThe rest of the difference, $25,000 - $18,000 = $7,000, arose in Year 2 and appears in restated Year 2 cost of goods sold, not in the opening adjustment. See [Changes in Accounting Principle](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle).",
+      "followups": [
+        "What entry does Polar record on January 1, Year 3?",
+        "Why is the adjustment made net of tax?",
+        "How would a change to LIFO differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the earliest period presented.** The Year 3 statements present Year 2 and Year 3, so the earliest is Year 2. The cumulative effect adjusts retained earnings at January 1, Year 2.\n2. **Find the pretax cumulative effect at that date.** January 1, Year 2, is the same moment as December 31, Year 1. Weighted-average inventory would have been $18,000 lower then, so cumulative pretax income through Year 1 would have been $18,000 lower.\n3. **Take off the tax.** $18,000 × (1 - 0.20) = $14,400.\n4. **Set the direction.** Lower inventory means higher cost of goods sold and lower income, so retained earnings decreases by $14,400.\n5. **Check with the balance.** Restated retained earnings at January 1, Year 2, is $600,000 - $14,400 = $585,600. The $600,000 is not needed for the answer itself.\n\nThe $25,000 difference at December 31, Year 2, is the trap: it is the cumulative effect at the start of Year 3. On the exam, use the inventory difference at the date just before the earliest period presented.",
+      "followups": [
+        "How much does restated Year 2 net income change?",
+        "What if Polar presented Years 1 through 3?",
+        "Why does the inventory difference equal the income difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00602.mcq-explain-choices": 1,
+    "MCQ-FAR-00602.mcq-concept": 1,
+    "MCQ-FAR-00602.mcq-steps": 1
+  }
+}

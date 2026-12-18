@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01147",
+  "hash": "6525b5e4cdf8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A guaranteed payment is ordinary income to the partner who receives it, whether the partnership deducts it or must capitalize it, and the partnership figures ordinary business income after the guaranteed payments it deducts.\n\n**$55,000.** This gives Cole half of the $110,000 and treats his guaranteed payments as advances against that share. Guaranteed payments are set without regard to partnership income and are income to Cole on their own; the partnership deducts or capitalizes them before the partners split what is left.\n\n**$70,000.** This leaves out the $20,000 construction payment because Kodiak capitalizes it: $30,000 + $40,000. Capitalizing changes only Kodiak's side; Cole still has $20,000 of ordinary income for his services.\n\n**$80,000.** This lets Kodiak deduct both payments, so its ordinary business income becomes $60,000 and Cole's half $30,000: $50,000 + $30,000. A guaranteed payment for a capital item is capitalized, so only the $30,000 for managing the business reduces ordinary business income.\n\n**$90,000.** This is the answer. Kodiak's ordinary business income is $110,000 - $30,000 = $80,000, and Cole's half is $40,000. He adds both guaranteed payments: $30,000 + $20,000 + $40,000 = $90,000.\n\n| Payment | Cole | Kodiak |\n|---|---|---|\n| $30,000 for managing the business | Ordinary income | Deducted |\n| $20,000 for supervising construction | Ordinary income | Capitalized into the warehouse |",
+      "followups": [
+        "How much of Cole's income is self-employment income?",
+        "What if Kodiak's income before the payments were only $20,000?",
+        "What does Dina report from Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two sides of a guaranteed payment. Under §707(c), a guaranteed payment is a payment to a partner for services or for the use of capital that is determined without regard to partnership income. It is treated much like a payment to an outsider: income to the partner, and a cost to the partnership.\n\nThe rule has a side for each party:\n\n- **Partner:** ordinary income on Schedule E, included in the partner's tax year in which the partnership's year ends. A payment for services is also self-employment income.\n- **Partnership:** deductible in computing ordinary business income, or capitalized if it is for a capital item.\n\nThe two sides do not have to match. Capitalizing a payment changes only the partnership's deduction, not the partner's income.\n\nApplied to Cole: the $30,000 for managing the business is deducted, but the $20,000 for supervising construction of the warehouse is capitalized as part of the building's cost. Kodiak's ordinary business income is $110,000 - $30,000 = $80,000, split equally, so Cole's share is $40,000. Cole reports both guaranteed payments as ordinary income: $30,000 + $20,000 + $40,000 = $90,000.\n\nSee [Guaranteed Payments](/reg/taxation-of-individuals/pass-through-entity-reporting#guaranteed-payments).",
+      "followups": [
+        "Are both of Cole's payments self-employment income?",
+        "What if Cole were a limited partner instead?",
+        "Can a guaranteed payment create a partnership loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each guaranteed payment at the partnership.** The $30,000 for management is deducted. The $20,000 for construction is capitalized.\n2. **Compute ordinary business income.** $110,000 - $30,000 = $80,000.\n3. **Find Cole's share.** $80,000 × 50% = $40,000.\n4. **Add his guaranteed payments.** Both are ordinary income to him: $30,000 + $20,000 = $50,000.\n5. **Total.** $50,000 + $40,000 = $90,000.\n6. **Check against the other partner.** Dina reports $40,000. Together, $90,000 + $40,000 = $130,000, which is the $110,000 before guaranteed payments plus the $20,000 that Kodiak capitalized instead of deducting.\n\nCole reports $90,000. On the exam, treat the partner's side and the partnership's side of a guaranteed payment as two separate questions.",
+      "followups": [
+        "How would the answer change if both payments were deductible?",
+        "What is Cole's self-employment income from Kodiak?",
+        "In which year does Cole report a guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01147.mcq-explain-choices": 1,
+    "MCQ-REG-01147.mcq-concept": 1,
+    "MCQ-REG-01147.mcq-steps": 1
+  }
+}

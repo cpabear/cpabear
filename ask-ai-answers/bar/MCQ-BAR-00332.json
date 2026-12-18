@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00332",
+  "hash": "5830b2c3b170",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the product recall, rated medium likelihood and high impact. On the heat map, it is the only one of the four risks in the significant band; the other three fall in the monitor band.\n\n**A strike at a supplier, high likelihood and low impact.** A heat map weighs both dimensions. High likelihood with low impact lands in the monitor band: the strike will probably happen, but it would matter little.\n\n**A flood at the main plant, low likelihood and high impact.** This is the mirror image of the strike. A severe event that is unlikely also lands in the monitor band, the same as the strike.\n\n**A product recall, medium likelihood and high impact.** This is the answer. It is at least medium on both dimensions and high on impact, which puts it in the significant band, above the other three. It needs attention first.\n\n**A departure of key staff, medium likelihood and medium impact.** Medium on both dimensions lands in the monitor band too. The product recall is just as likely and would matter more, so it is more severe.\n\n| Risk | Likelihood | Impact | Band |\n|---|---|---|---|\n| Supplier strike | High | Low | Monitor |\n| Plant flood | Low | High | Monitor |\n| Product recall | Medium | High | Significant |\n| Key staff departure | Medium | Medium | Monitor |\n\nOnly a risk rated high on both dimensions would reach the critical band, and none of these does.",
+      "followups": [
+        "What would make a risk critical on the heat map?",
+        "Why is medium on both dimensions only a monitor risk?",
+        "How does a portfolio view change these priorities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how COSO assesses a risk's severity. Within the Performance component, management rates each risk on two dimensions: **likelihood**, how probable the event is, and **impact**, how much it would matter. Neither alone says how serious a risk is. A near-certain event that costs little and a catastrophe that almost never happens can deserve about the same attention.\n\nA heat map puts the two together:\n\n| | Low Impact | Medium Impact | High Impact |\n|---|---|---|---|\n| **High Likelihood** | Monitor | Significant | Critical |\n| **Medium Likelihood** | Low | Monitor | Significant |\n| **Low Likelihood** | Low | Low | Monitor |\n\nSeverity rises toward the top right corner. Placing Grizzly's four risks:\n\n- The supplier strike (high, low) and the flood (low, high) sit in opposite corners of the map, both in the monitor band.\n- Key staff leaving (medium, medium) sits in the center, also monitor.\n- The product recall (medium, high) sits in the significant band.\n\nSo the recall is the most severe of the four and should be dealt with first. The ranking then feeds the next steps of the Performance component: prioritizing risks with further criteria and choosing responses. See [Identifying and Assessing Risks](/bar/business-analysis-prospective/risk-management#identifying-and-assessing-risks).",
+      "followups": [
+        "What techniques help identify risks in the first place?",
+        "Can two risks in the same band get different priorities?",
+        "What is a portfolio view of risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00332.mcq-explain-choices": 1,
+    "MCQ-BAR-00332.mcq-concept": 1,
+    "MCQ-BAR-00332.mcq-remember": 1
+  }
+}

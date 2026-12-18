@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01761",
+  "hash": "f7acb965168f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01761.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the port authority whose board majority the city appoints and whose bonds it guarantees. It is a component unit that meets no blending criterion, so it is discretely presented.\n\n**Golf corporation with the council as its board.** The corporation is a component unit, but it is blended, not discretely presented. Its governing body is substantively the same as the city's, and the city funds its operating deficits, a financial burden. A substantively identical governing body plus a financial benefit or burden relationship is a blending criterion, even though the corporation serves the public and repays its own debt.\n\n**Museum foundation whose board majority the city appoints.** Appointing a voting majority is not enough by itself. With no ability to impose its will and no financial benefit or burden, the city is not financially accountable, so the foundation is a related organization, disclosed in the notes.\n\n**Fire district with an elected, fiscally independent board.** The district is legally separate, its voters elect its board, and it needs no other government's approval for its budget, taxes, or debt. It meets all three criteria for a primary government, so it is outside Bear City's reporting entity.\n\n**Port authority with a city-appointed majority and city-guaranteed bonds.** This is the answer. Majority appointment plus the guarantee, a financial burden, makes the city financially accountable, so the authority is a component unit. Its board is not the council, it serves the public, and it repays its own bonds from its own revenues, so it meets none of the blending criteria and is discretely presented.\n\n| Organization | Component unit? | Reporting |\n|---|---|---|\n| Golf corporation | Yes | Blended |\n| Museum foundation | No | Related organization, notes only |\n| Fire district | No | Separate primary government |\n| Port authority | Yes | Discretely presented |",
+      "followups": [
+        "What if the city could remove the museum board at will?",
+        "How would the golf corporation appear in the fund statements?",
+        "What if the city repaid the port authority's bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01761.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the full reporting entity analysis that the chapter's Bear City example walks through: first whether an organization is a component unit, then how it is presented.\n\nThe idea: each organization connected to the city ends up in one of a few places. It may be part of the reporting entity as a blended or discretely presented component unit, disclosed as a related organization, or left out entirely as a separate government.\n\nThe rule, in the chapter's order:\n\n1. **Is it legally separate?** All four here are.\n2. **Is the city financially accountable, or would leaving it out be misleading?** Financial accountability means a voting majority plus the ability to impose will or a financial benefit or burden, or fiscal dependency plus a benefit or burden.\n3. **If it is a component unit, does it meet any blending criterion?** If not, it is discretely presented.\n\nApplied to the four organizations:\n\n- **Golf corporation:** the council is its board and the city funds its deficits, so it is a component unit, blended under the same-governing-body criterion.\n- **Museum foundation:** majority appointment without control or a financial tie makes it a related organization.\n- **Fire district:** elected, legally separate, and fiscally independent, so it is a primary government of its own.\n- **Port authority:** majority appointment plus a guarantee makes it a component unit, and with its own board, public service, and self-repaid debt, it meets no blending criterion. It is the one discretely presented.\n\nSee [Example: Bear City](/bar/governmental-financial-statements/financial-reporting-entity#example-bear-city).",
+      "followups": [
+        "Where would the port authority appear in the statements?",
+        "What if the mayor appointed the golf corporation's board instead?",
+        "Do related organizations appear anywhere in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01761.mcq-explain-choices": 1,
+    "MCQ-BAR-01761.mcq-concept": 1
+  }
+}

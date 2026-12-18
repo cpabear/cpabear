@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00165",
+  "hash": "a45357bcd3e1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. A subsequent event is recognized only if it gives evidence about a condition that existed at the balance sheet date. The lawsuit and the bankrupt customer's financial difficulties both existed at December 31, Year 1: $60,000 + $80,000 = $140,000.\n\n**$60,000.** This adjusts for the lawsuit ($210,000 - $150,000) but not for the bankruptcy. The customer's financial difficulties began before year-end, so the bankruptcy is evidence that the $80,000 receivable was already uncollectible at December 31, Year 1.\n\n**$140,000.** This is the answer. The lawsuit arose in Year 1, and the settlement shows the liability was $210,000, not $150,000, so Kodiak recognizes another $60,000. The customer's bankruptcy confirms a credit loss of $80,000 on a receivable that had no allowance.\n\n**$190,000.** This also recognizes the $50,000 owed by the customer hit by the flood: $140,000 + $50,000. That customer was financially sound at year-end, and the flood that left it unable to pay happened in February. The condition arose after the balance sheet date, so Kodiak discloses it, if material, but does not adjust.\n\n**$440,000.** This also recognizes the $50,000 receivable and the $300,000 fire loss: $140,000 + $50,000 + $300,000. The warehouse was intact at December 31, Year 1, so the fire is a nonrecognized subsequent event, disclosed with an estimate of its effect rather than recorded.\n\nThe adjusting entries:\n\n```journal\nDec 31, Year 1\nDr. Loss from litigation[lo] 60,000\nCr. Estimated liability from litigation[l] 60,000\n```\n\n```journal\nDec 31, Year 1\nDr. Credit loss expense[x] 80,000\nCr. Allowance for credit losses[ca] 80,000\n```",
+      "followups": [
+        "How should Kodiak describe the fire in its notes?",
+        "Does the subsequent events period end on March 1?",
+        "What if the settlement had been $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two types of subsequent events under ASC 855.\n\nSubsequent events happen after the balance sheet date but before the statements are issued (or available to be issued). Some of them tell you more about the world as it was at year-end; others describe something new. The statements should show year-end as it really was, so only the first kind changes them.\n\n| Type | The condition | Treatment |\n|---|---|---|\n| Recognized | Existed at the balance sheet date | Adjust the financial statements |\n| Nonrecognized | Arose after the balance sheet date | Disclose the nature and an estimate of the effect; do not adjust |\n\nThe key question for each event is whether the underlying condition existed at the balance sheet date.\n\nApplied to Kodiak:\n\n- **Lawsuit settled for $210,000:** the claim arose in Year 1, and the settlement is better evidence of the liability. Recognize $210,000 - $150,000 = $60,000 more.\n- **Bankruptcy from difficulties that began before year-end:** the receivable was already impaired at December 31, Year 1. Recognize the $80,000 credit loss.\n- **Flood at a customer that was sound at year-end:** the customer could pay at December 31; the flood created a new condition. Disclose, if material.\n- **Fire at Kodiak's warehouse:** the warehouse was intact at year-end. Disclose the $300,000 loss.\n\nTwo of the events look alike: both are customers that cannot pay. What separates them is when the cause arose. The total recognized is $60,000 + $80,000 = $140,000. See [Subsequent Events (ASC 855)](/far/financial-statement-presentation/notes-to-financial-statements#subsequent-events-asc-855).",
+      "followups": [
+        "Is an acquisition after year-end ever recognized?",
+        "Must Kodiak disclose the date it evaluated subsequent events?",
+        "Would the flood loss ever be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask one question of each event.** Did the condition exist at December 31, Year 1?\n2. **Lawsuit.** Yes, the suit was filed in Year 1. The settlement of $210,000 replaces the $150,000 estimate: $210,000 - $150,000 = $60,000 of additional loss.\n3. **Bankrupt customer.** Yes, its difficulties began before year-end, and no allowance was provided. Recognize an $80,000 credit loss.\n4. **Customer hit by the flood.** No, the customer was sound at year-end, and the flood came in February. Disclose if material; recognize $0.\n5. **Warehouse fire.** No, the warehouse was intact at year-end. Disclose the $300,000 uninsured loss; recognize $0.\n6. **Add the recognized amounts.** $60,000 + $80,000 = $140,000.\n\nThe answer is $140,000.\n\nOn the exam, two events with the same result, such as two customers that cannot pay, can be treated differently. Look for the words that place the cause before or after year-end.",
+      "followups": [
+        "What if the flood had happened in December, Year 1?",
+        "What if the fire had happened on December 30, Year 1?",
+        "What if Kodiak had a $30,000 allowance for that customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00165.mcq-explain-choices": 1,
+    "MCQ-FAR-00165.mcq-concept": 1,
+    "MCQ-FAR-00165.mcq-steps": 1
+  }
+}

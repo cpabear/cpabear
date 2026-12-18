@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00867",
+  "hash": "a93b347590dc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00867.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the payment module patch on the payment website. Patches are prioritized by two factors, the severity of the vulnerability and the importance of the affected system, and this patch is the only one high on both.\n\n**Database patch on the general ledger server.** The general ledger is important, but the vulnerability is low in severity. The patch was also released first, on Monday, but release order is not a prioritization factor.\n\n**Web server patch on the payment website.** It affects the same important system as the answer, but its vulnerability is only medium in severity. With a critical vulnerability open on the same website, the medium one waits.\n\n**Operating system patch on the developers' test server.** The vulnerability is critical, but a developers' test server matters far less to the business than the system customers pay through. Severity alone does not set priority.\n\n**Payment module patch on the payment website.** This is the answer: a critical vulnerability on an important, customer-facing system. It goes first.\n\n| Patch | Severity | System importance | Priority |\n|---|---|---|---|\n| Payment module | Critical | High | First |\n| Web server | Medium | High | Later |\n| Operating system | Critical | Low | Later |\n| Database | Low | High | Later |\n\nPrioritizing decides the order, not whether the other steps happen. The payment module patch is still tested in a non-production environment, scheduled for a window that limits disruption, deployed, validated, and documented. If attackers were already exploiting the flaw, the emergency change process could shorten the testing, with documentation and review after deployment.",
+      "followups": [
+        "What are the steps of patch management?",
+        "What happens after the patch is deployed?",
+        "When may a patch use the emergency change process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00867.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests patch management, and specifically the prioritizing step.\n\nThe idea: there are always more patches than time, and unpatched systems are a favorite target of attackers. So the team has to decide which exposure to close first, and the answer depends both on how bad the flaw is and on what it would hurt.\n\nThe rule: patch management typically runs through seven steps: monitoring vendor releases and advisories, prioritizing each patch, testing it in a non-production environment, scheduling deployment, deploying, validating that it installed and the system works, and documenting the result. Prioritizing ranks each patch by the severity of the vulnerability and the importance of the affected systems.\n\nApplied to Grizzly: rank each patch on both factors. The database patch is low in severity. The web server patch is medium in severity. The operating system patch is critical, but on a developers' test server of little importance to the business. The payment module patch is critical on the customer payment website, so it is high on both factors and goes first. The release days in the table are irrelevant: a patch released on Monday is not more urgent for being early. Even the top patch is still tested before deployment and validated afterward.\n\nSee [Patch Management](/isc/information-systems/change-management#patch-management).",
+      "followups": [
+        "Why test a patch in a non-production environment first?",
+        "What if the vendor never releases a patch?",
+        "What does validating a patch involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00867.mcq-explain-choices": 1,
+    "MCQ-ISC-00867.mcq-concept": 1
+  }
+}

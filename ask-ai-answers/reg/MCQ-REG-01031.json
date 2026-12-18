@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01031",
+  "hash": "9eba9d50390f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $34,000. A transfer of property to a spouse produces no gain or loss, even when the spouse pays for it, and the spouse takes the transferor's adjusted basis.\n\n**$0; $7,000.** Ben's part is right, but this gives his wife a cost basis equal to the $45,000 she paid: $52,000 - $45,000 = $7,000. Between spouses, the transferor's basis carries over whether the property is given or sold, so her basis is Ben's $18,000.\n\n**$0; $34,000.** This is the answer. Ben recognizes nothing, and his wife's basis is his $18,000, so her sale for $52,000 gives a gain of $52,000 - $18,000 = $34,000.\n\n**$27,000; $7,000.** This treats the sale between spouses as an ordinary taxable sale: Ben recognizes $45,000 - $18,000 = $27,000, and his wife gets a $45,000 cost basis. The total gain, $34,000, is the same, but it is taxed too early and partly to the wrong spouse. A transfer between spouses is not a taxable event.\n\n**$27,000; $34,000.** This taxes the $27,000 of appreciation twice: Ben recognizes it on the transfer, and his wife recognizes it again because she carries over his basis. The two rules go together: Ben has no gain, so the appreciation stays in the carryover basis and is taxed once, when his wife sells.\n\nBen's holding period also tacks on to his wife's, so her gain is long-term if their combined holding period is more than a year.",
+      "followups": [
+        "What if the shares had been worth less than Ben's basis?",
+        "Does the rule also cover transfers to a former spouse?",
+        "How would a gift to Ben's son be treated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests **transfers between spouses**. The idea: moving property from one spouse to the other is not a taxable event, even when one pays the other. The tax on any built-in gain or loss waits until the property is sold to someone outside the marriage.\n\nThe rule: the transferor recognizes no gain or loss on a transfer to a spouse, or to a former spouse as part of a divorce, and the spouse takes the transferor's adjusted basis in every case. The transferor's holding period tacks on. Unlike an ordinary gift, there is no dual basis rule, so a built-in loss also carries over.\n\nApplied to Ben: he sells shares with an $18,000 basis to his wife for $45,000. With anyone else, he would have a $27,000 gain; with his wife, he recognizes nothing, and the cash she paid does not give her a cost basis. Her basis is his $18,000. When she sells to an unrelated buyer for $52,000, she recognizes $34,000: the $27,000 that built up while Ben held the shares plus the $7,000 that built up while she held them. The appreciation is taxed once, to her.\n\nSee [Transfers Between Spouses](/reg/property-transactions/determination-of-basis#transfers-between-spouses).",
+      "followups": [
+        "What happens to a built-in loss transferred to a spouse?",
+        "Does Ben's holding period carry over to his wife?",
+        "Would a transfer under a divorce work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01031.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transfer.** Ben sells the shares to his wife, a transfer between spouses.\n2. **Ben's gain.** No gain or loss is recognized on a transfer to a spouse, even for cash: $0.\n3. **His wife's basis.** She takes Ben's adjusted basis, $18,000, not the $45,000 she paid.\n4. **His wife's gain.** $52,000 - $18,000 = $34,000.\n5. **Check the total.** The appreciation from $18,000 to $52,000 is $34,000, taxed once.\n\nThe answer is $0; $34,000. On the exam, when property moves between spouses, ignore what was paid and carry the transferor's basis forward.",
+      "followups": [
+        "What if his wife sold the shares for $15,000?",
+        "Is his wife's gain long-term or short-term?",
+        "Is the $45,000 Ben received taxable to him?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01031.mcq-explain-choices": 1,
+    "MCQ-REG-01031.mcq-concept": 1,
+    "MCQ-REG-01031.mcq-steps": 1
+  }
+}

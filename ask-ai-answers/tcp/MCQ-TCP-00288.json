@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00288",
+  "hash": "cd3c102b459f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Co., as the agent for every member of the group. The common parent is the sole agent for each member in all matters relating to the group's tax for a consolidated return year, including examinations and notices.\n\n**Bear Co., as the agent for every member of the group.** This is the answer. Bear Co. files and signs the return, requests extensions, deals with the IRS in examinations, receives notices, and claims refunds for the whole group. The notice of deficiency goes to Bear Co.\n\n**Kodiak Realty, whose deductions gave rise to the deficiency.** The member whose items caused the adjustment does not deal with the IRS about the group's return. Its depreciation is part of the group's return, and Bear Co. acts for the group. Kodiak Realty's own officers and tax staff do not change that, though Kodiak Realty stays liable for the whole tax.\n\n**Each member, for the share of the deficiency it caused.** This mixes up agency with a tax-sharing agreement. The IRS deals only with the common parent, and each member is liable for the whole tax, not a share.\n\n**Bear Co. and Kodiak Realty, each acting for itself.** Members do not act for themselves in matters relating to the group's return. Bear Co. is the sole agent for all of them.\n\nAgency and liability run on separate tracks: Bear Co. speaks for the group, and every member, Kodiak Realty included, can be made to pay the group's entire 2026 tax.",
+      "followups": [
+        "Can the IRS collect the deficiency from Kodiak Realty?",
+        "Who claims a refund if the group overpaid?",
+        "Does Bear Co. also request extensions for every member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the common parent's role as the group's agent.\n\nThe idea: the IRS deals with a consolidated group the way it deals with one taxpayer, through one voice. That voice is the common parent, whichever member's items are at issue and however well staffed the other members are.\n\nThe rule: the common parent is the sole agent for every member in all matters relating to the group's tax for the year. It files, signs, requests extensions, deals with the IRS in examinations, receives notices, and claims refunds.\n\nAgency is a separate question from liability:\n\n| Question | Answer in a consolidated group |\n|---|---|\n| Who deals with the IRS and receives notices? | The common parent alone |\n| Who is liable for the group's tax? | Every member during any part of the year, each for the entire tax |\n\nApplied here: the deficiency comes entirely from Kodiak Realty's depreciation, and Kodiak Realty has its own officers and tax staff, but the IRS still examines the return through Bear Co. and sends Bear Co. the notice of deficiency. Kodiak Realty does not act for itself, yet it remains severally liable for the group's entire 2026 tax. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
+      "followups": [
+        "Does a tax-sharing agreement change who is liable?",
+        "What if Kodiak Realty left the group in 2027?",
+        "Who signs the group's consolidated return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00288.mcq-explain-choices": 1,
+    "MCQ-TCP-00288.mcq-concept": 1,
+    "MCQ-TCP-00288.mcq-remember": 1
+  }
+}

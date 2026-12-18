@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00392",
+  "hash": "5159be96d393",
+  "answers": [
+    {
+      "id": "MCQ-REG-00392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500. The bank, Treasury, and corporate bond interest is taxable on the federal return: $1,500 + $2,000 + $1,000 = $4,500. Interest on state and local bonds, including the city's private activity bonds, is excluded under §103.\n\n**$2,500.** This leaves out the $2,000 of Treasury interest: $1,500 + $1,000. Treasury interest is exempt from state income tax, not federal tax. On the federal return it is fully taxable.\n\n**$4,500.** This is the answer. It counts the certificate of deposit ($1,500), the Treasury notes ($2,000), and the corporate bonds ($1,000), and leaves out both kinds of municipal bond interest.\n\n**$5,300.** This adds the $800 of private activity bond interest: $4,500 + $800. That interest can be an AMT preference, but for the regular tax it is excluded like other municipal bond interest.\n\n**$8,300.** This includes all of the interest: $4,500 + $3,000 + $800. Interest on bonds issued by a state or a city is excluded from gross income.",
+      "followups": [
+        "Why can private activity bond interest matter for the AMT?",
+        "Would Omar's state tax the Treasury interest?",
+        "Is savings interest taxable when credited or when withdrawn?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which interest is taxable, and the trap is that the federal and state rules run in opposite directions for government bonds.\n\nIn plain English, the federal government does not tax interest on state and local bonds, and the states do not tax interest on U.S. Treasury obligations. Ordinary interest, such as bank interest and corporate bond interest, is fully taxable on the federal return.\n\n| Interest from | Federal gross income |\n|---|---|\n| Bank deposits, CDs, corporate bonds | Taxable |\n| U.S. Treasury obligations | Taxable (but exempt from state income tax) |\n| State and local bonds | Excluded under §103 |\n| Tax-exempt private activity bonds | Excluded under §103 (but can be an AMT preference) |\n\nOmar's federal gross income from interest is $1,500 + $2,000 + $1,000 = $4,500. The $3,000 on his state's general obligation bonds and the $800 on the city's private activity bonds stay out, although the $800 may be added back in computing the AMT. See [Interest](/reg/taxation-of-individuals/gross-income#interest).",
+      "followups": [
+        "Does municipal bond interest affect how Social Security is taxed?",
+        "Are credit union \"dividends\" taxed as interest?",
+        "How is interest split when a bond is bought between interest dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item as taxable or excluded on the federal return.**\n2. **Certificate of deposit at Kodiak Bank.** Taxable: $1,500.\n3. **U.S. Treasury notes.** Taxable federally (they are exempt only from state income tax): $2,000.\n4. **State general obligation bonds.** Excluded under §103: $0.\n5. **City private activity bonds.** Excluded for the regular tax, though possibly an AMT preference: $0.\n6. **Panda corporate bonds.** Taxable: $1,000.\n7. **Add the taxable items.** $1,500 + $2,000 + $1,000 = $4,500.\n\nOn the exam, read whether the question asks about the federal or the state return; Treasury interest flips between them.",
+      "followups": [
+        "What if the CD interest were credited on December 31?",
+        "Is the $800 ever added back for any tax?",
+        "Are qualified dividends taxed at the same rates as interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00392.mcq-explain-choices": 1,
+    "MCQ-REG-00392.mcq-concept": 1,
+    "MCQ-REG-00392.mcq-steps": 1
+  }
+}

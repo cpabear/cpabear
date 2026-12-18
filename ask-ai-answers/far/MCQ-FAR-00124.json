@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00124",
+  "hash": "1e209db52049",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $137,000. Income taxes paid = income tax expense - increase in income taxes payable - increase in the deferred tax liability. Taxes payable decreased, so its change enters as a negative number: $150,000 - (-$12,000) - $25,000 = $137,000.\n\n**$137,000.** This is the answer. Put another way, Polar paid its $125,000 of current tax expense for Year 2 and also paid down $12,000 of the taxes it owed at the start of the year: $125,000 + $12,000 = $137,000.\n\n**$150,000.** This reports total income tax expense as the amount paid. The $25,000 of deferred expense used no cash, and Polar also paid $12,000 more than its current expense by reducing income taxes payable.\n\n**$162,000.** This leaves the deferred tax expense in: $150,000 + $12,000. The $25,000 increase in the deferred tax liability is expense Polar has not paid and will not pay until the temporary differences reverse.\n\n**$187,000.** This adds the increase in the deferred tax liability instead of subtracting it: $150,000 + $12,000 + $25,000. A growing deferred tax liability means the expense exceeded the taxes currently due, so it is subtracted.\n\nThe $60,000 of interest paid is there to distract. It is a separate disclosure and does not enter the income tax computation.",
+      "followups": [
+        "What if Polar had a deferred tax asset increase instead?",
+        "How would prepaid income taxes change the computation?",
+        "Where is income taxes paid shown under the direct method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the computation of income taxes paid, which an entity must disclose under the indirect method and shows as a line of its own under the direct method. It works the way interest paid does: start with income tax expense, remove the part that used no cash, and adjust for the change in what is owed.\n\n| Change | Effect on taxes paid | Why |\n|---|---|---|\n| Deferred tax liability increases | Subtract | Deferred expense used no cash |\n| Deferred tax asset increases | Add | It reduced expense without bringing in cash |\n| Income taxes payable increases | Subtract | Expense not yet paid |\n| Income taxes payable decreases | Add | Paid off taxes owed from earlier |\n| Prepaid income taxes increase | Add | More cash went out than the expense shows |\n\nFor Polar, the deferred tax liability grew by $25,000, which is exactly the deferred tax expense, so the cash side starts from the $125,000 of current expense. Income taxes payable fell from $30,000 to $18,000, so Polar paid $12,000 more than its current expense:\n\n$150,000 - $25,000 + $12,000 = $137,000\n\nThe same answer comes from current expense alone: $125,000 + $12,000 = $137,000. See [Computing Income Taxes Paid](/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid).",
+      "followups": [
+        "Why is income taxes paid an operating cash flow?",
+        "What if income taxes payable had increased by $12,000?",
+        "How does a deferred tax liability affect the indirect method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with income tax expense.** $150,000.\n2. **Remove the noncash deferred part.** The $25,000 of deferred tax expense, matched by the $25,000 increase in the deferred tax liability, used no cash: $150,000 - $25,000 = $125,000, the current expense.\n3. **Adjust for income taxes payable.** It fell from $30,000 to $18,000, a $12,000 decrease, meaning Polar paid off taxes owed from earlier: $125,000 + $12,000 = $137,000.\n4. **Ignore the interest.** The $60,000 of interest paid is a separate disclosure.\n\nIncome taxes paid are $137,000.\n\nOn the exam, a growing liability (taxes payable or a deferred tax liability) means less cash paid than the expense, so subtract it; a shrinking one means more cash paid, so add it.",
+      "followups": [
+        "What if the deferred tax liability had decreased by $25,000?",
+        "How is cash paid for interest computed?",
+        "Does the income tax note break down taxes paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00124.mcq-explain-choices": 1,
+    "MCQ-FAR-00124.mcq-concept": 1,
+    "MCQ-FAR-00124.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00914",
+  "hash": "08147924b31d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The dictionary says Amount is signed, with credit memos negative, so a plain total of all five rows already nets the credit memos against the invoices.\n\n**$16,000.** This totals every row, getting $18,000, and then subtracts the $2,000 of credit memos again. The credit memos were already taken out by their negative signs, so this deducts them twice.\n\n**$18,000.** This is the answer: $10,000 + $6,000 - $1,500 + $4,000 - $500 = $18,000. That is $20,000 of invoices less $2,000 of credit memos, which is what net sales means.\n\n**$20,000.** This totals only the invoices, $10,000 + $6,000 + $4,000. That is gross sales. Credit memos record returns and allowances, which reduce sales, so net sales must take them out.\n\n**$22,000.** This subtracts the credit memo total from the invoice total as if credit memos were stored as positive amounts: $20,000 - (-$2,000) = $22,000. Subtracting a negative number adds it, so the credit memos increase sales instead of reducing them. This is the mistake the dictionary entry prevents.\n\n| Approach | Computation | Result |\n|---|---|---|\n| Total of all rows | $20,000 - $2,000 | $18,000 |\n| Total, then subtract credit memos again | $18,000 - $2,000 | $16,000 |\n| Invoices only | $10,000 + $6,000 + $4,000 | $20,000 |\n| Invoices minus credit memo total | $20,000 - (-$2,000) | $22,000 |\n\nThe entry's note that amounts exclude sales tax matters when the totals are compared with sales tax returns, but it does not change this computation.",
+      "followups": [
+        "What if Panda stored credit memos as positive amounts?",
+        "Which dictionary element tells whether amounts include sales tax?",
+        "What other questions does the dictionary answer before a query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the ways an auditor uses the data dictionary before running any query: to learn which date drives cutoff, whether amounts are signed, what each code means, and whom to ask. Getting any of these wrong produces a query that runs without error and returns the wrong answer.\n\nThe idea is simple: the same transaction can be stored in different ways. One system keeps credit memos as positive amounts and relies on a type code to say they reduce sales. Another stores them as negative amounts, so that a plain total nets them. Nothing in the numbers alone says which convention a table uses; the dictionary does.\n\nPanda's entry settles it: Amount is positive for invoices (TranType INV) and negative for credit memos (TranType CM), before sales tax. So net sales is simply the total of Amount: $10,000 + $6,000 - $1,500 + $4,000 - $500 = $18,000. That is $20,000 of invoices less $2,000 of credit memos.\n\nAn auditor who assumed the other convention would subtract the credit memo total and get $20,000 - (-$2,000) = $22,000, overstating sales by the very credit memos that should reduce them. One who let the signs net the credit memos and then deducted them again would get $16,000.\n\nThe entry also states that amounts exclude sales tax, which matters when the totals are compared with tax returns. See [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
+      "followups": [
+        "Where are codes like INV and CM explained?",
+        "What three comparisons does an examiner make with the dictionary?",
+        "Which date should drive a revenue cutoff test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00914.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the dictionary first.** Amount is signed: invoices are positive, credit memos negative.\n2. **Total the invoices.** $10,000 + $6,000 + $4,000 = $20,000.\n3. **Total the credit memos.** -$1,500 - $500 = -$2,000.\n4. **Add the two totals.** $20,000 + (-$2,000) = $18,000. Because the credit memos carry their own minus sign, adding them deducts them.\n5. **Check with a plain total.** $10,000 + $6,000 - $1,500 + $4,000 - $500 = $18,000, the same figure, as it should be for a signed field.\n\nNet sales are $18,000. On the exam, check how a field is signed before you add or subtract anything, so you never deduct a negative amount.",
+      "followups": [
+        "What would a total of credit memos alone return?",
+        "What if credit memos were stored as positive amounts?",
+        "How would gross sales be computed from this table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00914.mcq-explain-choices": 1,
+    "MCQ-ISC-00914.mcq-concept": 1,
+    "MCQ-ISC-00914.mcq-steps": 1
+  }
+}

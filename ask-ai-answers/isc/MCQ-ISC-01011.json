@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01011",
+  "hash": "b854d8233de2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a Community Profile. CSF 2.0 uses that term for a shared baseline of outcomes that a sector or other group develops for organizations with similar needs.\n\n**A Community Profile.** This is the answer. The association, working with its members, published outcomes that carriers with similar risks and needs should aim for. That is a sector's shared baseline, which is exactly what a Community Profile is.\n\n**A Current Profile.** A Current Profile describes the Core outcomes one organization achieves now. Grizzly has already prepared its own. The association's set does not describe any one carrier's present posture; it serves the whole group.\n\n**A Target Profile.** This is the closest wrong answer. A Target Profile describes the outcomes one organization wants to achieve, and Grizzly will likely build its Target Profile by drawing on the association's set. But the set itself belongs to the sector, not to Grizzly. The mistake is to confuse the source of a target with the target.\n\n**An Informative Reference.** Informative References are NIST's online mappings that show how Core outcomes relate to other standards, guidelines, and regulations, such as the controls in SP 800-53. They link outcomes to other documents; they do not set which outcomes a group should aim for.\n\n| Term | Whose? | Describes |\n|---|---|---|\n| Current Profile | One organization | Outcomes it achieves now |\n| Target Profile | One organization | Outcomes it wants to achieve |\n| Community Profile | A sector or other group | Shared baseline for similar organizations |",
+      "followups": [
+        "How does Grizzly use its Current and Target Profiles together?",
+        "Can a Profile cover only part of an organization?",
+        "How do Profiles differ from Tiers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the kinds of Organizational Profiles in CSF 2.0.\n\n**The idea.** A Profile describes an organization's cybersecurity posture in terms of the Core's outcomes: which outcomes it achieves, or wants to. Organizations in the same industry often face the same threats and rules, so it makes sense for them to agree on a common starting point instead of each building one from scratch.\n\n**The rule.** A Current Profile describes the Core outcomes an organization is achieving now. A Target Profile describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes Community Profiles: shared baselines that a sector or other group develops for organizations with similar needs.\n\n**Applied here.** The freight carriers' association, working with its members, published a set of outcomes for carriers with similar risks and needs. That is a Community Profile. Grizzly already has its Current Profile. When it decides what to pursue over the next three years, it can use the Community Profile as a starting point for its own Target Profile, adjust it to its own circumstances, and compare the result with its Current Profile to find the gaps that become its action plan.\n\nSee [Organizational Profiles](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organizational-profiles) for how the Profiles fit together.",
+      "followups": [
+        "What are the five steps for creating a Profile?",
+        "What goes into the action plan after a gap analysis?",
+        "Do Profiles tell an organization which Tier to reach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01011.mcq-explain-choices": 1,
+    "MCQ-ISC-01011.mcq-concept": 1
+  }
+}

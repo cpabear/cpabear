@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00819",
+  "hash": "b1b8c81cdbef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Market risk disclosures in Item 7A.\" Smaller reporting companies get scaled disclosures, and of the 10-K items FAR focuses on, Item 7A is the one they may leave out entirely.\n\n**Management's report on internal control.** Management's report on internal control over financial reporting is required in every 10-K except a newly public company's first. Cub has been a registrant for five years, so it must include the report. What Cub may skip, as a non-accelerated filer, is the auditor's attestation on that report, which is a different document.\n\n**Management's discussion and analysis.** MD&A, Item 7, is required of every registrant. A smaller reporting company may scale it down, but it may not leave it out.\n\n**The audited statement of cash flows.** The statement of cash flows is part of the audited financial statements in Item 8. A smaller reporting company presents two years of it instead of three, but it must present it.\n\n**Market risk disclosures in Item 7A.** This is the answer. Item 7A, Quantitative and Qualitative Disclosures About Market Risk, describes the company's exposure to interest rates, foreign currency exchange rates, commodity prices, and equity prices, and how it manages them. Smaller reporting companies may omit this item.",
+      "followups": [
+        "What does Item 7A disclose for larger companies?",
+        "Does the 10-Q have a market risk item too?",
+        "Who must include the auditor's attestation on internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"scaled disclosure\" means for a smaller reporting company. The idea is that a small company gets a lighter version of the 10-K, not a 10-K with its core missing. Almost every item is still there, sometimes in a shorter form, and only a few may be dropped.\n\nFor the items FAR focuses on, here is how a smaller reporting company like Cub is treated:\n\n| 10-K item | Smaller reporting company |\n|---|---|\n| Item 7, MD&A | Required, though it may be scaled down |\n| Item 7A, market risk | May be omitted |\n| Item 8, audited financial statements | Required, with two years of each statement (other companies present three years of all but the balance sheet) |\n| Management's report on internal control | Required in every 10-K after the first |\n| Auditor's attestation on internal control | Not required of a non-accelerated filer |\n\nTwo separate labels are at work. Smaller reporting company status decides the scaled disclosures, such as dropping Item 7A. Filer category (here, non-accelerated) decides the filing deadline and whether the auditor attests to internal control.\n\nSo Cub keeps MD&A, its audited statements (including the statement of cash flows), and management's report on internal control. The one item it may omit is the market risk disclosure in Item 7A. See [Form 10-K (Annual Report)](/far/specialized-reporting/public-company-reporting#form-10-k-annual-report).",
+      "followups": [
+        "What does MD&A cover in Item 7?",
+        "Is a newly public company's first 10-K different?",
+        "Why do larger filers get shorter 10-K deadlines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00819.mcq-explain-choices": 1,
+    "MCQ-FAR-00819.mcq-concept": 1,
+    "MCQ-FAR-00819.mcq-remember": 1
+  }
+}

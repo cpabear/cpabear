@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00930",
+  "hash": "f9689af39501",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000,000. Only the pension plan and the school districts' share of the investment pool are held for others in qualifying trusts: $40,000,000 + $12,000,000 = $52,000,000.\n\n**$52,000,000.** This is the answer. The pension plan, which the county administers through a qualifying trust, goes in a pension trust fund, and the school districts' share of the pool goes in an investment trust fund.\n\n**$54,000,000.** This adds the $2,000,000 pass-through grant. A pass-through grant is fiduciary only when the government is a cash conduit. Because the county selects and monitors the nonprofits, it has administrative involvement, so the grant belongs in a governmental fund, usually a special revenue fund.\n\n**$55,000,000.** This adds the $3,000,000 park endowment. Its earnings support the county's own program, so it is a permanent fund, not a fiduciary fund.\n\n**$60,000,000.** This adds the county's own $8,000,000 share of the investment pool. Only the external participants' share is fiduciary; the county's share stays in the funds that own it.",
+      "followups": [
+        "Which fund reports the county's own pool share?",
+        "What would make the federal grant a fiduciary activity?",
+        "Why is the park endowment a permanent fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the boundary of fiduciary activity: what a government holds for others versus what is its own.\n\nThe idea: fiduciary funds report only resources held for individuals, organizations, or other governments. Anything the government uses for its own programs, or is closely involved in directing, belongs in its governmental or proprietary funds, even if it looks trust-like or passes through to others.\n\n| Resource | Fiduciary? | Where it goes |\n|---|---|---|\n| Pension plan, county-administered, qualifying trust | Yes | Pension trust fund, $40,000,000 |\n| School districts' share of the pool, qualifying trust | Yes | Investment trust fund, $12,000,000 |\n| County's own share of the pool | No | The county's own funds |\n| Federal grant to nonprofits the county selects and monitors | No: administrative involvement | Governmental fund, usually a special revenue fund |\n| Endowment whose earnings maintain county parks | No: supports the county's own program | Permanent fund |\n\nTotal fiduciary net position is $40,000,000 + $12,000,000 = $52,000,000. See [What Fiduciary Funds Do Not Include](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#what-fiduciary-funds-do-not-include).",
+      "followups": [
+        "What makes a pass-through grant a cash conduit?",
+        "Is the employer's pension contribution ever fiduciary?",
+        "What else stays out of fiduciary funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00930.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each item:** is it held for others, or is it the county's own?\n2. **Pension plan, $40,000,000.** Administered by the county through a qualifying trust: fiduciary, in a pension trust fund.\n3. **School districts' share of the pool, $12,000,000.** The external portion, held in a qualifying trust: fiduciary, in an investment trust fund.\n4. **County's own share of the pool, $8,000,000.** The county's own resources: not fiduciary.\n5. **Federal grant, $2,000,000.** The county selects and monitors the recipients, which is administrative involvement: not fiduciary.\n6. **Park endowment, $3,000,000.** The earnings maintain county parks, the county's own program: a permanent fund, not fiduciary.\n7. **Add the fiduciary items.** $40,000,000 + $12,000,000 = $52,000,000.\n\nThe answer is $52,000,000.\n\nOn the exam, work a list question like this item by item. Each wrong choice here adds exactly one item that fails the test.",
+      "followups": [
+        "What if the county only forwarded the federal grant?",
+        "Which two statements report the $52,000,000?",
+        "What caption labels the pension plan's net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00930.mcq-explain-choices": 1,
+    "MCQ-BAR-00930.mcq-concept": 1,
+    "MCQ-BAR-00930.mcq-steps": 1
+  }
+}

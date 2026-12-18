@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00219",
+  "hash": "0b7d9bb38660",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unfavorable sales mix variance. Moon Bear sold the budgeted number of tents at budgeted prices, and its costs matched the budget. The only thing left that can lower operating income is the proportion of the two tents sold.\n\n**An unfavorable sales mix variance.** This is the answer. The Summit earns $110 a tent and the Scout $40, so each Summit replaced by a Scout gives up $110 - $40 = $70 of contribution margin. A shift of 1,200 tents toward the Scout, 15% of the 8,000, would cost 1,200 × $70 = $84,000, exactly the shortfall.\n\n**An unfavorable sales price variance.** Moon Bear sold at its budgeted selling prices, so the price variance is zero.\n\n**An unfavorable sales quantity variance.** The quantity variance measures selling more or fewer units in total, at the budgeted mix. Moon Bear sold exactly the 8,000 tents it planned, so it is zero.\n\n**An unfavorable fixed overhead spending variance.** Fixed costs matched the budget, so there is no spending variance on them.",
+      "followups": [
+        "How does the sales volume variance split into mix and quantity?",
+        "What if Moon Bear had also sold fewer tents?",
+        "Could a mix shift ever raise operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what it means when a company hits its unit target but misses its profit target.\n\nThe idea: a budget's operating income depends on units sold, prices, costs, and the mix of products. If units, prices, and costs all come in on budget and income still falls short, the mix must have changed. With two products, selling more of the low-margin product and less of the high-margin one lowers the weighted-average contribution margin, and with it, income.\n\nThe rule: the chapter says that when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the effect after the fact, splitting the sales volume variance into two parts:\n\n| Variance | Measures | Moon Bear |\n|---|---|---|\n| Sales quantity | Total units above or below budget, at the budgeted mix | Zero: 8,000 tents as planned |\n| Sales mix | A shift in the proportion of products, at the actual total units | $84,000 unfavorable |\n\nEach Summit replaced by a Scout costs $110 - $40 = $70 of contribution margin, so an $84,000 shortfall means $84,000 ÷ $70 = 1,200 tents, 15 percentage points of the mix, moved from the Summit to the Scout. With prices and costs also on budget, nothing else can explain it, so the answer is an unfavorable sales mix variance. See [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
+      "followups": [
+        "How is the sales mix variance computed?",
+        "Does the mix shift also change Moon Bear's breakeven?",
+        "What would cause a favorable mix variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00219.mcq-explain-choices": 1,
+    "MCQ-BAR-00219.mcq-concept": 1,
+    "MCQ-BAR-00219.mcq-remember": 1
+  }
+}

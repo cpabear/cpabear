@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01471",
+  "hash": "b72b6a158e83",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Each indefinite-lived trademark is tested on its own, by comparing its carrying amount with its fair value, and only Brook fails.\n\n**$0.** This applies the ASC 360 recoverability test for finite-lived long-lived assets. Both trademarks would pass it: Alpine's $1,200,000 of undiscounted cash flows exceed $600,000, and Brook's $480,000 exceed $450,000. An indefinite-lived intangible has no recoverability step, so the undiscounted cash flows are irrelevant.\n\n**$50,000.** This tests the two trademarks as one: $1,050,000 of carrying amount against $1,000,000 of fair value. That lets Alpine's $80,000 cushion absorb part of Brook's $130,000 shortfall. The trademarks serve unrelated product lines managed separately, so each is tested at the individual asset level.\n\n**$130,000.** This is the answer. Brook: $450,000 - $320,000 = $130,000. Alpine's $680,000 fair value exceeds its $600,000 carrying amount, so it has no loss, and no write-up either.\n\n**$180,000.** This measures Brook's loss from its $500,000 original cost: $500,000 - $320,000. After the Year 1 write-down, $450,000 became Brook's new basis, and impairment losses are never reversed, so the Year 2 loss is measured from $450,000.\n\n| | Alpine | Brook |\n|---|---:|---:|\n| Carrying amount | $600,000 | $450,000 |\n| Fair value | $680,000 | $320,000 |\n| Loss | $0 | $130,000 |",
+      "followups": [
+        "What entry records Brook's impairment loss?",
+        "What if Brook's fair value recovers next year?",
+        "When does the qualitative assessment let Kodiak skip this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment test for an indefinite-lived intangible other than goodwill.\n\nAn asset that is never amortized needs some check that its carrying amount is still supported. The check is simple: what is the asset worth today? If its fair value is below what is on the books, the difference is a loss.\n\nThe rule (ASC 350-30):\n\n- The test is done at the **individual asset** level.\n- Impairment loss = carrying amount - fair value, if positive.\n- There is no recoverability step with undiscounted cash flows, unlike the ASC 360 test for finite-lived assets.\n- An optional qualitative assessment may come first; Kodiak skipped it.\n- The written-down amount is the new basis, and a loss is never reversed.\n\nApplied to Kodiak: Alpine and Brook serve unrelated product lines, so each is tested alone. Alpine's fair value exceeds its carrying amount: no loss, and no write-up. Brook's carrying amount is $450,000, the basis left after its Year 1 write-down from $500,000. Its fair value is $320,000, so the loss is $130,000, and $320,000 becomes Brook's carrying amount for future tests.\n\nThe chapter's section [Impairment of Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles) shows a trademark write-down with its journal entry.",
+      "followups": [
+        "How does the goodwill impairment test differ from this one?",
+        "What must the qualitative assessment conclude to skip the test?",
+        "Is Brook amortized after the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01471.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each trademark separately.** They serve unrelated product lines, so there is no combining.\n2. **Ignore the undiscounted cash flows.** The indefinite-lived test compares carrying amount with fair value directly.\n3. **Alpine.** Fair value $680,000 - carrying amount $600,000 = $80,000 above. No loss, and no write-up.\n4. **Brook.** Use its current carrying amount, $450,000, not its $500,000 cost. $450,000 - $320,000 = $130,000 loss.\n5. **Add the losses.** $0 + $130,000 = $130,000.\n\nThe impairment loss is $130,000. On the exam, cross out undiscounted cash flows when the asset is indefinite-lived, and always start from the current carrying amount.",
+      "followups": [
+        "What are Brook's and Alpine's carrying amounts after the test?",
+        "What if Brook's fair value were $460,000?",
+        "How would a finite-lived trademark be tested instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01471.mcq-explain-choices": 1,
+    "MCQ-BAR-01471.mcq-concept": 1,
+    "MCQ-BAR-01471.mcq-steps": 1
+  }
+}

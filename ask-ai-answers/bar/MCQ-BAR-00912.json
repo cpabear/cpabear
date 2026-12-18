@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00912",
+  "hash": "0a440c63ef34",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00912.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,600,000. Operating expenses are everything outside GASB 103's nonoperating categories: salaries and benefits, purchased water, and depreciation, $2,100,000 + $1,600,000 + $900,000 = $4,600,000.\n\n**$4,600,000.** This is the answer. Salaries, purchased water, and depreciation are the costs of running the utility, and none falls in a nonoperating category. Depreciation is operating even though it uses no cash.\n\n**$4,850,000.** This adds the $250,000 transfer out: $4,600,000 + $250,000 = $4,850,000. A payment in lieu of taxes sounds like an operating cost, but it is a transfer to the General Fund, and under GASB 103 all transfers not restricted for capital are subsidies. It is reported as a noncapital subsidy, below operating income.\n\n**$5,000,000.** This adds the $400,000 of interest expense: $4,600,000 + $400,000 = $5,000,000. Financing expenses are one of GASB 103's five nonoperating categories, even when the revenue bonds paid for the utility's core plant.\n\n**$5,500,000.** This adds both the interest and the $500,000 of principal: $4,600,000 + $400,000 + $500,000 = $5,500,000. That mirrors a governmental fund's debt service expenditures. In a proprietary fund, interest is a nonoperating expense, and paying principal reduces revenue bonds payable, so it is not an expense at all.",
+      "followups": [
+        "Where does the payment in lieu of taxes appear exactly?",
+        "Would interest ever be an operating expense?",
+        "How does the principal payment show in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00912.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 103 sorts a proprietary fund's outflows into operating expenses, nonoperating items, and things that are not expenses at all.\n\nThe idea: GASB 103 defines what is **nonoperating** with a closed list, and everything else is operating. The list covers subsidies (including all other transfers), contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses. Ordinary running costs, including depreciation, fall outside the list, so they are operating.\n\nSorting the water utility's items:\n\n| Item | Amount | Where it goes |\n|---|--:|---|\n| Salaries and benefits | $2,100,000 | Operating expense |\n| Purchased water | 1,600,000 | Operating expense |\n| Depreciation | 900,000 | Operating expense |\n| Interest expense on revenue bonds | 400,000 | Other nonoperating: financing |\n| Transfer out as a payment in lieu of taxes | 250,000 | Noncapital subsidy |\n| Principal paid on revenue bonds | 500,000 | Not an expense: reduces the liability |\n\nTotal operating expenses: $2,100,000 + $1,600,000 + $900,000 = $4,600,000. The chapter's water utility example treats its own transfer to the General Fund, a payment in lieu of taxes, the same way, as a noncapital subsidy. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "followups": [
+        "Why did GASB 103 replace each government's own policy?",
+        "Is depreciation ever reported below operating income?",
+        "How would a governmental fund report these same items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00912.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the operating costs.** Salaries and benefits, purchased water, and depreciation are costs of running the utility.\n2. **Remove the financing item.** Interest expense on revenue bonds is a financing expense, nonoperating under GASB 103.\n3. **Remove the transfer.** The payment in lieu of taxes is a transfer to the General Fund, a noncapital subsidy reported below operating income.\n4. **Remove the principal.** Paying principal reduces revenue bonds payable; it is not an expense.\n5. **Add the operating expenses.** $2,100,000 + $1,600,000 + $900,000 = $4,600,000.\n\nThe answer is $4,600,000.\n\nOn the exam, run each line through GASB 103's five nonoperating categories. Whatever fits none of them, and is a true expense, is operating.",
+      "followups": [
+        "What would operating income be with $5,500,000 of revenues?",
+        "Where does the transfer out go in the cash flow statement?",
+        "What if the transfer out were restricted for capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00912.mcq-explain-choices": 1,
+    "MCQ-BAR-00912.mcq-concept": 1,
+    "MCQ-BAR-00912.mcq-steps": 1
+  }
+}

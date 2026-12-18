@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00226",
+  "hash": "81858dcc23f1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 14,500 units. The contribution margin is $50 - $30 = $20 a unit. With one shift, the target would call for ($180,000 + $50,000) ÷ $20 = 11,500 units, more than the 10,000 one shift can make. So Panda needs the second shift, fixed costs step up to $180,000 + $60,000 = $240,000, and the target calls for ($240,000 + $50,000) ÷ $20 = 14,500 units, within the second shift's 20,000-unit capacity.\n\n**9,000 units.** This is breakeven with one shift, $180,000 ÷ $20. It covers fixed costs but earns no profit.\n\n**11,500 units.** This uses one shift's fixed costs. But one shift can make only 10,000 units, earning at most 10,000 × $20 - $180,000 = $20,000. Producing 11,500 takes the second shift, whose $60,000 must be covered too.\n\n**12,000 units.** This is breakeven with two shifts, $240,000 ÷ $20. It leaves out the $50,000 profit target.\n\n**14,500 units.** This is the answer. To check: 14,500 × $20 - $240,000 = $290,000 - $240,000 = $50,000.",
+      "followups": [
+        "What is Panda's breakeven with two shifts?",
+        "What if the target were $15,000 of operating income?",
+        "Why check the answer against capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the relevant range and step fixed costs, one of the assumptions behind breakeven.\n\nThe idea: fixed costs are fixed only within a range of activity. Panda's $180,000 covers one shift, which can make up to 10,000 units. To make more, Panda must add a second shift, and fixed costs jump to a new level. A CVP answer is valid only if it lands inside the range whose fixed costs it used.\n\nThe rule: the chapter assumes fixed costs stay fixed within the relevant range and notes that a second shift would add a step. When an answer falls outside the range its costs came from, recompute with the fixed costs of the range it falls in.\n\n| | Capacity | Fixed costs | Units for $50,000 of income | Within capacity? |\n|---|---:|---:|---:|---|\n| One shift | 10,000 | $180,000 | 11,500 | No |\n| Two shifts | 20,000 | $240,000 | 14,500 | Yes |\n\nWith one shift, the most Panda can earn is 10,000 × $20 - $180,000 = $20,000, short of the target. With two shifts, ($240,000 + $50,000) ÷ $20 = 14,500 units, which two shifts can make, so 14,500 is the answer. See [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "followups": [
+        "What other CVP assumptions could a stem break?",
+        "Above what income target does Panda need the second shift?",
+        "Does the second shift change Panda's breakeven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00226.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution margin.** $50 - $30 = $20 a unit.\n2. **Try one shift.** ($180,000 + $50,000) ÷ $20 = 11,500 units.\n3. **Check capacity.** One shift makes at most 10,000 units, so 11,500 is outside its relevant range. At full capacity, one shift earns only 10,000 × $20 - $180,000 = $20,000.\n4. **Step up the fixed costs.** $180,000 + $60,000 = $240,000 with two shifts.\n5. **Recompute.** ($240,000 + $50,000) ÷ $20 = 14,500 units.\n6. **Check capacity again.** 14,500 is within the 20,000 units two shifts can make.\n\nThe answer is 14,500 units.\n\nOn the exam, whenever a stem gives capacity limits, compare every answer with the range whose fixed costs you used before you pick it.",
+      "followups": [
+        "What if two shifts could make only 14,000 units?",
+        "How would a $40,000 target change the answer?",
+        "What is the most income two shifts can earn?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00226.mcq-explain-choices": 1,
+    "MCQ-BAR-00226.mcq-concept": 1,
+    "MCQ-BAR-00226.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00415",
+  "hash": "9e6b85f992ad",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $83,000. Three liabilities make up the total: the assurance-type warranty liability, the unearned revenue on the extended warranties, and the estimated premium liability.\n\n**$47,000.** This recognizes all of the extended warranty revenue at the sale and leaves no liability for it: $38,000 + $0 + $9,000. An extended warranty sold separately is a service-type warranty, earned over its coverage. Its 24 months of coverage began July 1, Year 1, and only 6 had passed by December 31, so 18 months remain unearned.\n\n**$59,000.** This uses the extended warranty revenue already earned, $48,000 × 6/24 = $12,000, as the liability: $38,000 + $12,000 + $9,000. The liability is the unearned part, $48,000 × 18/24 = $36,000.\n\n**$78,000.** This nets the $5,000 of toys on hand against the premium liability: $38,000 + $36,000 + ($9,000 - $5,000). The toys are premiums inventory, an asset. The liability for premiums still to be claimed is reported in full.\n\n**$83,000.** This is the answer:\n\n| Liability | Amount |\n|---|---:|\n| Assurance-type warranty ($60,000 - $22,000) | $38,000 |\n| Unearned extended warranty revenue ($48,000 × 18/24) | 36,000 |\n| Estimated premium liability ($25,000 - $16,000) | 9,000 |\n| Total | $83,000 |\n\nThe assurance warranty and the premiums are accrued as costs at the sale and reduced as claims are paid and premiums sent.",
+      "followups": [
+        "How much extended warranty revenue is recognized in Year 1?",
+        "Where do the $5,000 of toys appear?",
+        "What are Year 1 warranty and premium expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the chapter's three estimated liabilities from sales: assurance-type warranties, service-type warranties, and premiums. Two work the same way, and one works differently.\n\n**Costs accrued at the sale.** An assurance-type warranty and a premium offer under the cost-accrual approach both create a probable future cost when the sale is made. The full expected cost is expensed in the year of sale, and the liability is reduced as claims are paid or premiums sent. So the year-end liability is the expected cost less what has gone out:\n\n- Warranty: $60,000 - $22,000 = $38,000\n- Premiums: $25,000 - $16,000 = $9,000\n\n**Revenue deferred over coverage.** An extended warranty sold separately is a service-type warranty, a separate performance obligation. The cash received is a contract liability, unearned warranty revenue, recognized over the coverage period. Coverage of 24 months began July 1, Year 1, so 6 months are earned and 18 remain: $48,000 × 18/24 = $36,000.\n\n**Gross presentation.** Premium toys on hand are inventory, an asset. They do not reduce the premium liability.\n\nTotal liabilities: $38,000 + $36,000 + $9,000 = $83,000, which is the answer. See [Premiums and Warranties](/far/liabilities/commitments-and-warranties#premiums-and-warranties).",
+      "followups": [
+        "How is a mixed warranty treated if it can't be separated?",
+        "What if the extended warranties were sold on October 1?",
+        "Why aren't the toys netted against the premium liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00415.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Assurance-type warranty.** The expected cost is accrued at the sale, less claims paid: $60,000 - $22,000 = $38,000.\n2. **Extended warranties.** Sold July 1, Year 1, covering 24 months. Months passed by December 31: 6. Unearned: $48,000 × 18/24 = $36,000.\n3. **Premiums.** The expected net cost is accrued at the sale, less the net cost of premiums sent: $25,000 - $16,000 = $9,000.\n4. **Leave the toys on hand alone.** The $5,000 of toys is premiums inventory, an asset; it does not reduce the liability.\n5. **Add.** $38,000 + $36,000 + $9,000 = $83,000.\n\nThe answer is $83,000.\n\nOn the exam, label each item as a cost to accrue, revenue to defer, or an asset before you add anything. Distractors usually net an asset against a liability or treat unearned revenue as earned.",
+      "followups": [
+        "What warranty revenue does Grizzly report for Year 1?",
+        "What if the toys on hand cost $9,000?",
+        "How much warranty expense does Grizzly report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00415.mcq-explain-choices": 1,
+    "MCQ-FAR-00415.mcq-concept": 1,
+    "MCQ-FAR-00415.mcq-steps": 1
+  }
+}

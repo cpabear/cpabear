@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00231",
+  "hash": "6343b5296835",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. Each item that moves value from Polar to Riley for her benefit as a shareholder, rather than for her services, is a constructive dividend, measured by what she would have paid an outsider.\n\n**$17,000.** This counts the cabin and the bills, $9,000 + $8,000, but leaves out the car. A sale to a shareholder below FMV is a constructive dividend of the bargain element, $40,000 - $25,000 = $15,000, even though Riley paid something.\n\n**$23,000.** This counts the car and the bills, $15,000 + $8,000, but leaves out the cabin. A shareholder's personal use of corporate property is a constructive dividend equal to its fair rental value.\n\n**$29,000.** This measures the cabin by Polar's $6,000 of depreciation: $15,000 + $6,000 + $8,000. The constructive dividend is what Riley's family would have paid to rent it, its $9,000 fair rental value. Polar's cost does not set the amount.\n\n**$32,000.** This is the answer: the car's $15,000 bargain element + the cabin's $9,000 fair rental value + the $8,000 of personal bills = $32,000.\n\nThe $150,000 salary is there to distract. It is reasonable for Riley's services, so it stays deductible compensation, and none of it is a dividend. Polar loses its $8,000 travel deduction, because a constructive dividend is not deductible.",
+      "followups": [
+        "What if Riley's salary had been unreasonably high?",
+        "How would Riley be taxed if Polar had no E&P?",
+        "Why does Polar lose the travel deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **constructive dividends**: payments that are dividends in substance though no dividend was declared.\n\nThe idea: in a closely held corporation, owners can take value out in many forms besides a declared dividend. When a payment serves the shareholder rather than the business, the IRS treats it as a dividend. It is taxed under the usual layers (a dividend to the extent of E&P, then a return of capital, then capital gain), and the corporation cannot deduct it, whatever it called the payment.\n\nEach kind of transaction has its own measure:\n\n| Transaction | Constructive dividend | Riley |\n|---|---|---:|\n| Sale of property below FMV | FMV minus the price paid | $15,000 |\n| Personal use of corporate property | Fair rental value | 9,000 |\n| Payment of personal expenses | The amount paid | 8,000 |\n| Salary above reasonable compensation | The excess | 0 |\n| Total | | $32,000 |\n\nEach measure is what Riley would have paid an outsider: the price gap on the car ($40,000 - $25,000), the rent on the cabin, and the bills themselves. Polar's own cost, such as its $6,000 of depreciation on the cabin, does not set the amount. The salary is reasonable for full-time work, so none of it is recharacterized. Polar has ample E&P, so the full $32,000 is a dividend. See [Constructive Dividends](/tcp/entity-tax-compliance/c-corporations#constructive-dividends).",
+      "followups": [
+        "What if Polar charged Riley $5,000 for the cabin?",
+        "Does Polar have to declare anything for these to count?",
+        "How would excess rent paid to Riley be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** The salary is reasonable, so it is compensation. The car, the cabin, and the bills benefit Riley as a shareholder.\n2. **Measure the car.** Bargain element: $40,000 FMV - $25,000 paid = $15,000.\n3. **Measure the cabin.** Fair rental value, not Polar's cost: $9,000.\n4. **Measure the personal bills.** The amount paid: $8,000.\n5. **Check E&P.** Polar has ample E&P, so each item is a dividend in full.\n6. **Add.** $15,000 + $9,000 + $8,000 = $32,000.\n\nAnswer: $32,000.\n\nFor each benefit, ask what the shareholder would have paid an outsider for it. That amount, not the corporation's cost, is the constructive dividend.",
+      "followups": [
+        "What if the salary were $50,000 above reasonable?",
+        "What if Riley paid $40,000 for the car?",
+        "What if Polar's E&P were only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00231.mcq-explain-choices": 1,
+    "MCQ-TCP-00231.mcq-concept": 1,
+    "MCQ-TCP-00231.mcq-steps": 1
+  }
+}

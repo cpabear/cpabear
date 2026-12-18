@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01158",
+  "hash": "16f788524bf2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $42,000. A gift does not release suspended passive losses. They are added to the basis of the property in the donee's hands, and no one ever deducts them as losses.\n\n**$0; $42,000.** This is the answer. Omar deducts nothing, and his son takes Omar's $30,000 adjusted basis plus the $12,000 of suspended losses: $42,000.\n\n**$0; $50,000.** This treats the gift like a transfer at death. At death, the heir's basis steps up to fair market value, and the suspended losses are deductible on the final return only to the extent they exceed the step-up. A gift works differently: the donee takes the donor's basis, increased by the suspended losses.\n\n**$12,000; $30,000.** This treats the gift like a fully taxable sale of the entire interest to an unrelated party, the one disposition that releases all of the suspended losses. A gift is not a taxable sale, so the losses stay with the property instead.\n\n**$12,000; $42,000.** This counts the losses twice, once as a deduction for Omar and again as basis for his son. They go to one place only: the son's basis.\n\n| Disposition | Suspended losses |\n|---|---|\n| Fully taxable sale of entire interest to an unrelated party | Deductible in full |\n| Sale to a related party | Stay suspended until the buyer sells to an unrelated party |\n| Gift | Added to the donee's basis |\n| Death | Deductible to the extent they exceed the step-up in basis |\n\nOmar's $190,000 modified AGI explains why the losses were suspended in the first place: it is above $150,000, so he has no rental allowance.",
+      "followups": [
+        "What if Omar had sold the house to his son?",
+        "How would the losses be treated if Omar died instead?",
+        "What if Omar sold only half of his interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to suspended passive losses when the owner disposes of the activity, and in particular by gift. The idea is that suspended losses are released only when the economic result of the activity is final, which happens when the owner sells his entire interest to an outsider in a taxable sale. Other dispositions keep the losses from being deducted right away, or at all.\n\nThe rule: a fully taxable sale of the entire interest to an unrelated party releases all suspended losses that year. A sale to a related party leaves them suspended until the related buyer sells to an unrelated party. A gift adds the suspended losses to the basis of the interest in the donee's hands, and no one ever deducts them as losses. At death, they are deductible on the final return only to the extent they exceed the step-up in basis.\n\nApplied to Omar: he gives the rental house to his son, so none of the $12,000 is deductible in 2026. Instead, the son's basis is Omar's $30,000 adjusted basis plus $12,000, or $42,000. The son benefits from the losses only indirectly, through a smaller gain when he sells.\n\nThe chapter lists each kind of disposition in [Disposing of a Passive Activity](/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity).",
+      "followups": [
+        "Why does a sale to a relative not free the losses?",
+        "Can a partial sale use the losses against its gain?",
+        "Can the son deduct the $12,000 when he sells?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the disposition.** Omar gives the house to his son. A gift is not a fully taxable sale to an unrelated party, so it does not release suspended losses.\n2. **Find Omar's deduction.** None of the $12,000 is deductible: $0.\n3. **Start the son's basis.** A donee starts from the donor's adjusted basis: $30,000.\n4. **Add the suspended losses.** $30,000 + $12,000 = $42,000.\n5. **Set aside the fair market value.** The $50,000 value would be the basis of an heir after a death; a donee starts from the donor's basis instead.\n\nThe answer is $0; $42,000. On the exam, name the kind of disposition first: a sale to an outsider, a sale to a relative, a gift, and a death each has its own rule.",
+      "followups": [
+        "What if Omar had sold the house to an unrelated buyer?",
+        "How would Omar's death have changed the answer?",
+        "Why could Omar not use the rental allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01158.mcq-explain-choices": 1,
+    "MCQ-REG-01158.mcq-concept": 1,
+    "MCQ-REG-01158.mcq-steps": 1
+  }
+}

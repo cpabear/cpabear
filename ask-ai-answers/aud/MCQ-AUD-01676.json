@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01676",
+  "hash": "c8d61ef97f23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement of substantial doubt within one year after March 1, Year 2. When management's plans do not alleviate substantial doubt, ASC 205-40 requires the notes to say that it exists, measured from the date the statements are issued.\n\n**Assets restated to their estimated liquidation values.** Substantial doubt does not change the basis of accounting. Polar's statements stay on the going concern basis; the liquidation basis applies only when liquidation is imminent, and nothing suggests that it is. That is why an auditor's going concern section notes that the statements do not include any adjustments that might result from the outcome of the uncertainty.\n\n**Its plans, with no statement that substantial doubt exists.** This is the disclosure for the other case, when management's plans alleviate the doubt. Then the notes describe the conditions, management's evaluation, and the plans that alleviated the doubt, and they do not say substantial doubt exists. Polar's plan relies on investors it has not identified, and management itself concludes that it does not alleviate the doubt.\n\n**A statement of substantial doubt within one year after December 31, Year 1.** This measures from the balance sheet date, the starting point AS 2415 uses for an issuer's auditor. ASC 205-40 measures one year after the date the financial statements are issued (or available to be issued).\n\n**A statement of substantial doubt within one year after March 1, Year 2.** This is the answer. Along with the principal conditions, management's evaluation of their significance, and the plans intended to mitigate the conditions, the notes must state that there is substantial doubt about Polar's ability to continue as a going concern within one year after March 1, Year 2, the issuance date.\n\n| Outcome of the plans | Notes describe | Statement that substantial doubt exists? |\n|---|---|---|\n| Alleviate the doubt | Conditions, evaluation, plans that alleviated it | No |\n| Do not alleviate it | Conditions, evaluation, plans intended to mitigate | Yes, within one year after issuance |",
+      "followups": [
+        "What would the notes say if the investors were committed?",
+        "How does the auditor report when this disclosure is adequate?",
+        "What if Polar's notes left out the substantial doubt statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the notes must say when management's plans do not resolve substantial doubt.\n\n**The idea.** Once conditions raise substantial doubt, users need to know about it whether or not management has a fix. How much the notes say depends on whether the fix works. If the plans remove the doubt, the notes explain the problem and the fix. If they do not, the notes must also say plainly that the doubt remains.\n\n**The rule.** Under ASC 205-40, once conditions raise substantial doubt, the notes give users enough to understand:\n\n1. The principal conditions or events that raised substantial doubt, before considering management's plans\n2. Management's evaluation of their significance to the entity's ability to meet its obligations\n3. Management's plans\n\nWhen the plans do not alleviate the doubt, the notes also state that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). The statements remain on the going concern basis; substantial doubt alone does not call for liquidation values.\n\n**Applied here.** Polar's recurring losses and its $3,500,000 loan due in August, Year 2, raise substantial doubt, and a share offering to investors not yet identified does not alleviate it. So Polar's notes describe the conditions, management's evaluation, and the plans intended to mitigate the conditions, and they state that substantial doubt exists within one year after March 1, Year 2, the issuance date. The auditor then evaluates whether that disclosure is adequate.\n\nSee [What Management Must Disclose](/aud/completing-the-audit-and-reporting/going-concern#what-management-must-disclose).",
+      "followups": [
+        "When would Polar's plans count as alleviating the doubt?",
+        "Would Polar's disclosure period differ if it were an issuer?",
+        "What opinion results if the disclosure is inadequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01676.mcq-explain-choices": 1,
+    "MCQ-AUD-01676.mcq-concept": 1
+  }
+}

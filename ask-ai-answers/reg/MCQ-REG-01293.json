@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01293",
+  "hash": "66e397fc8057",
+  "answers": [
+    {
+      "id": "MCQ-REG-01293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the startup that plans to sell preferred stock to a venture fund organized as a partnership. S status suits closely held businesses with eligible owners that want liability protection, pass-through taxation, and a payroll tax advantage. It is a poor fit for owners who need more than one class of stock, more than 100 shareholders, or investors such as partnerships, corporations, or nonresident aliens.\n\n**The startup selling preferred stock to a partnership fund.** This is the answer. The plan breaks two eligibility rules at once. Preferred stock has a preferred right to dividends or liquidation proceeds, so it is a second class of stock, and a partnership is not an eligible shareholder. The startup could not keep S status once the fund invested.\n\n**The family bakery with 12 U.S. citizen owners.** This is the business S status is designed for: a small group of eligible owners who want limited liability and one level of tax.\n\n**The consulting firm whose owners want only their salaries to bear payroll taxes.** In an S corporation, only wages bear Social Security and Medicare taxes, while the rest of the income passes through without them. That is an advantage over a partnership or sole proprietorship, provided the owners pay themselves reasonable compensation.\n\n**The retailer whose owner wants early losses to pass through.** Losses pass through to S corporation shareholders, up to their stock and debt basis, so the owner can deduct them on her own return.",
+      "followups": [
+        "Could the fund buy nonvoting common stock instead?",
+        "Why does the IRS insist on reasonable compensation?",
+        "How many shareholders can an S corporation have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an S corporation is a good choice of entity. The idea is a trade: S status gives a corporation pass-through taxation and a payroll tax advantage while it keeps limited liability, but in exchange it must keep to strict ownership rules. A business is a good fit when it can live within those rules and a poor fit when its plans break them.\n\nThe chapter's guidance:\n\n- **Good fit:** a closely held business that wants liability protection, pass-through taxation (including pass-through of losses, up to basis), and the payroll tax advantage over a sole proprietorship or partnership, because only wages, not all income, bear employment taxes.\n- **Poor fit:** owners who need more than one class of stock, more than 100 shareholders, or investors such as partnerships, corporations, or nonresident aliens.\n\nApplied to the four businesses: the bakery, the consulting firm, and the retailer each want one of the benefits and can meet the rules. The startup plans to issue preferred stock, a second class of stock, to a fund organized as a partnership, an ineligible shareholder. Either fact alone would end an S election, so S status is a poor fit for it.\n\nThe chapter covers this in [When businesses choose an S corporation](/reg/taxation-of-entities/s-corporation#when-businesses-choose-an-s-corporation) and compares the entity's strengths and limits in [Advantages and disadvantages](/reg/taxation-of-entities/s-corporation#advantages-and-disadvantages).",
+      "followups": [
+        "Why is raising capital harder for an S corporation?",
+        "What happens when an ineligible investor buys S stock?",
+        "Must the consulting firm pay its owners reasonable salaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01293.mcq-explain-choices": 1,
+    "MCQ-REG-01293.mcq-concept": 1
+  }
+}

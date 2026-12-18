@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01129",
+  "hash": "d4157cff0cba",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $392,000. Government-wide, interest expense is the cash interest less the premium amortization, and the issuance costs are a separate expense.\n\n**$392,000.** This is the answer. The cash interest is $8,000,000 × 5% = $400,000 for the year, $200,000 on each of June 30 and December 31. The premium is $8,000,000 × 1% = $80,000, amortized at $80,000 ÷ 10 = $8,000 a year. Interest expense is $400,000 - $8,000 = $392,000.\n\n**$400,000.** This is the cash interest, with no amortization. Government-wide, the premium is reported with the bonds and amortized as a reduction of interest expense, so expense runs below the cash paid.\n\n**$401,000.** This amortizes the $90,000 of issuance costs into interest expense over the 10-year term, $9,000 a year, the way FASB requires a business to: $392,000 + $9,000. Under GASB, issuance costs other than prepaid insurance are expensed when incurred, so the whole $90,000 is a Year 2 expense, reported apart from interest.\n\n**$408,000.** This adds the amortization, as for a discount: $400,000 + $8,000. A premium means the city received more than face, which lowers its interest cost over the life of the bonds. A discount is the one that raises it.",
+      "followups": [
+        "What would interest expense be if the bonds sold at 99?",
+        "How does the debt service fund report this interest?",
+        "What happens to prepaid bond insurance under GASB?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the government-wide statements account for a bond premium and for issuance costs.\n\nAt the government-wide level, bonds are liabilities and interest is accrued as it is incurred. A premium is reported with the bonds and amortized as a reduction of interest expense, because the extra cash received at issuance is paid back to bondholders through interest coupons above the market rate. GASB requires the effective interest method, but straight-line amortization is allowed when the results are not materially different, as here. Bond issuance costs, other than prepaid insurance, are expensed when incurred.\n\nThat last rule is where GASB parts from FASB:\n\n| Item | GASB, government-wide | FASB, business |\n|---|---|---|\n| Premium or discount | With the bonds, amortized into interest expense | Same |\n| Issuance costs | Expensed when incurred (other than prepaid insurance) | Deducted from the debt, amortized into interest expense |\n\nFor Bear City, the $80,000 premium is amortized at $4,000 per semiannual payment, so each payment's entry is:\n\n```journal\nJun 30, Year 2\nDr. Interest Expense[x] 196,000\nDr. Premium on Bonds Payable[l] 4,000\nCr. Cash[a] 200,000\n```\n\nThe same entry on December 31 brings Year 2 interest expense to $196,000 × 2 = $392,000. The $90,000 of underwriting and legal fees is a separate Year 2 expense. See [Bonds: Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-government-wide-entries).",
+      "followups": [
+        "How would the capital projects fund record these bonds?",
+        "What is the bonds' carrying amount at December 31, Year 2?",
+        "When does effective interest amortization differ from straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01129.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash interest.** $8,000,000 × 5% = $400,000 for the year, paid as $200,000 on June 30 and $200,000 on December 31.\n2. **Find the premium.** The bonds sold at 101, so the premium is $8,000,000 × 1% = $80,000.\n3. **Amortize it straight-line.** $80,000 ÷ 10 years = $8,000 a year ($4,000 at each payment).\n4. **Reduce interest expense by the amortization.** $400,000 - $8,000 = $392,000.\n5. **Keep the issuance costs out.** The $90,000 of underwriting and legal fees is expensed in Year 2 as its own item. It is not deferred and not part of interest expense.\n\nThe answer is $392,000.\n\nOn the exam, a premium lowers interest expense and a discount raises it. If a choice moves interest expense the wrong way by exactly the amortization, it has the sign reversed.",
+      "followups": [
+        "How much premium remains unamortized at the end of Year 2?",
+        "Would the issuance costs appear in a governmental fund?",
+        "How is the premium reported in a governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01129.mcq-explain-choices": 1,
+    "MCQ-BAR-01129.mcq-concept": 1,
+    "MCQ-BAR-01129.mcq-steps": 1
+  }
+}

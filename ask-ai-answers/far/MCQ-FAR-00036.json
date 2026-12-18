@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00036",
+  "hash": "cb007ba34c3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $473,000. Accrual-basis revenue is cash collected plus the increase in receivables plus the decrease in unearned revenue. Here receivables fell and unearned revenue rose, so both adjustments are subtracted: $500,000 - $15,000 - $12,000 = $473,000.\n\n**$473,000.** This is the answer. Receivables fell $60,000 - $45,000 = $15,000, so part of the cash collected in Year 2 paid for revenue earned in Year 1. Unearned revenue rose $20,000 - $8,000 = $12,000, cash collected for services Kodiak has not yet performed. Neither amount is Year 2 revenue.\n\n**$497,000.** This adds the $12,000 increase in unearned revenue: $500,000 - $15,000 + $12,000. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.\n\n**$503,000.** This adds the $15,000 decrease in receivables: $500,000 + $15,000 - $12,000. Collecting old receivables brings in cash for Year 1 revenue, so a decrease in receivables is subtracted.\n\n**$527,000.** This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue: $500,000 + $15,000 + $12,000. Both changes mean some of the Year 2 cash was not Year 2 revenue, so both are subtracted.\n\nThe $300,000 paid for operating expenses is there to distract. It relates to expenses, not revenue.",
+      "followups": [
+        "What if receivables had increased by $15,000 instead?",
+        "Why is unearned revenue a liability rather than revenue?",
+        "What entry records cash collected in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting revenue from the cash basis to the accrual basis.\n\nUnder the accrual basis, revenue is recognized when a performance obligation is satisfied; under the cash basis, when cash is received. Two balances explain the difference:\n\n- **Accounts receivable** hold revenue earned but not yet collected. An increase is added to cash collected. A decrease means this year's cash paid for last year's revenue, so it is subtracted.\n- **Unearned revenue** holds cash collected before it is earned. A decrease means cash from an earlier year was earned this year, so it is added. An increase means this year's cash is not yet earned, so it is subtracted.\n\nThe chapter's formula is revenue = cash collected + increase in receivables + decrease in unearned revenue, with the signs flipping when the changes go the other way.\n\nFor Kodiak, both changes run the other way:\n\n| | Amount |\n|---|---:|\n| Cash collected from customers | $500,000 |\n| Less decrease in receivables ($60,000 - $45,000) | (15,000) |\n| Less increase in unearned revenue ($20,000 - $8,000) | (12,000) |\n| Accrual-basis revenue | $473,000 |\n\nSee [Accrual Basis vs. Cash Basis](/far/introduction-and-conceptual-framework/conceptual-framework#accrual-basis-vs-cash-basis).",
+      "followups": [
+        "How does the expense conversion mirror this one?",
+        "Can I solve this with a T-account for receivables?",
+        "What does a decrease in unearned revenue mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00036.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash collected.** $500,000.\n2. **Adjust for receivables.** They fell from $60,000 to $45,000, a $15,000 decrease. That cash paid for Year 1 revenue, so subtract it: $500,000 - $15,000 = $485,000.\n3. **Adjust for unearned revenue.** It rose from $8,000 to $20,000, a $12,000 increase. That cash is for services Kodiak has not yet performed, so subtract it: $485,000 - $12,000 = $473,000.\n4. **Leave out the payments.** The $300,000 paid for operating expenses has nothing to do with revenue.\n\nRevenue under the accrual basis is $473,000.\n\nRather than memorizing signs, ask of each change: did this year's cash include amounts that were not this year's revenue (subtract), or did this year's revenue include amounts not collected this year (add)?",
+      "followups": [
+        "What would cash-basis net income be here?",
+        "What if unearned revenue had fallen to $2,000?",
+        "How do I remember which changes to add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00036.mcq-explain-choices": 1,
+    "MCQ-FAR-00036.mcq-concept": 1,
+    "MCQ-FAR-00036.mcq-steps": 1
+  }
+}

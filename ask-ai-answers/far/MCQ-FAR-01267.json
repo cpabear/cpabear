@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01267",
+  "hash": "d25908c7f698",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda estimates forfeitures instead of recognizing them as they occur. Share-based consideration payable to a customer is measured under the stock compensation guidance, with three clarifications for awards that vest on the customer's purchases.\n\n**Selling expense.** This treats the warrants as a marketing cost. Consideration payable to a customer, in cash or in equity, reduces the transaction price unless it pays for a distinct good or service. Panda receives nothing distinct, so the warrants reduce revenue.\n\n**Service conditions.** Vesting that depends on the customer's purchases, including purchases by the customer's own customers, is a performance condition, not a service condition. The award vests because the customer buys, not because time passes.\n\n**Variable consideration constraint.** The constraint limits estimates of variable consideration in revenue recognition, but it does not apply to share-based consideration payable to a customer. The warrants are measured under the stock compensation guidance instead.\n\n**Estimates forfeitures.** This is the answer. For these awards, the entity must estimate forfeitures; it cannot instead recognize them as they occur.\n\nThe three points together: purchase-based vesting is a performance condition, forfeitures are estimated, and the constraint does not apply. Awards to employees and other nonemployees are unaffected by these clarifications.",
+      "followups": [
+        "How is a slotting fee paid to a retailer recorded?",
+        "What if the warrants paid for a distinct service?",
+        "Does this guidance change accounting for employee stock options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests share-based consideration payable to a customer. Some sellers pay customers in equity instead of cash, for example warrants that vest as the customer buys more. Economically, this is a price cut paid in stock, so it is treated like other consideration payable to a customer.\n\nThe rule: payments to a customer reduce the transaction price unless they buy a distinct good or service from the customer. When the payment is in equity, the award is measured under the stock compensation guidance (ASC 718) and still reduces the transaction price. Recent guidance clarifies three points for these awards: vesting conditions based on the customer's purchases, including purchases by the customer's own customers, are performance conditions; the entity must estimate forfeitures rather than recognize them as they occur; and the variable consideration constraint does not apply.\n\nPanda's warrants vest as the customer's purchases reach set amounts, and Panda receives nothing distinct in return. So the warrants reduce Panda's revenue from the customer, the purchase targets are performance conditions, the constraint is not applied, and Panda estimates how many warrants will be forfeited. That last point is the one among the choices that is true.\n\nSee [Consideration Payable to a Customer](/far/special-topics-and-transactions/revenue-recognition#consideration-payable-to-a-customer).",
+      "followups": [
+        "How is a payment above a service's fair value treated?",
+        "What if the fair value of the service cannot be estimated?",
+        "Are cooperative advertising allowances revenue reductions too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01267.mcq-explain-choices": 1,
+    "MCQ-FAR-01267.mcq-concept": 1,
+    "MCQ-FAR-01267.mcq-remember": 1
+  }
+}

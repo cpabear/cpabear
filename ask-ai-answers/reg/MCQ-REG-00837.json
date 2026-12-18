@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00837",
+  "hash": "4719cfe8795e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $246,000; $228,000. Page 1 deducts the officers' compensation, the other wages, all of the depreciation (bonus depreciation included), and half of the customer meals: $500,000 - $120,000 - $80,000 - $50,000 - $4,000 = $246,000. Line 18 adds the capital gain and subtracts the §179 deduction and the contributions: $246,000 + $12,000 - $20,000 - $10,000 = $228,000.\n\n**$226,000; $228,000.** This deducts the §179 expense on page 1: $246,000 - $20,000 = $226,000. It is separately stated, so it reduces line 18 but not ordinary business income. Line 18 comes out the same either way, which is why this choice gets line 18 right.\n\n**$241,000; $223,000.** This deducts the $5,000 penalty on page 1: $246,000 - $5,000 = $241,000, and line 18 falls with it to $223,000. A penalty paid to a government is never deductible (§162(f)); it goes on Schedule K, line 16c.\n\n**$246,000; $223,000.** This gets ordinary business income right but subtracts the penalty in computing line 18: $228,000 - $5,000 = $223,000. Nondeductible expenses on line 16c are not part of the line 18 total.\n\n**$246,000; $228,000.** This is the answer. The penalty and the other $4,000 of meals are nondeductible, reported on line 16c, and the $3,000 of tax-exempt interest goes on line 16a. Neither affects ordinary business income or line 18.\n\nThe bonus depreciation is a check of the classification rules: it stays in the $50,000 deducted on page 1, while the $20,000 of §179 comes off.",
+      "followups": [
+        "Why does line 18 ignore the tax-exempt interest?",
+        "What would Schedule M-1 add back for the penalty?",
+        "How would AAA treat the nondeductible meals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two totals a reviewer computes on Form 1120-S: ordinary business income on page 1, and the income total on Schedule K, line 18, that Schedule M-1 reconciles to.\n\nIn plain English, page 1 holds only items every shareholder treats the same way. Line 18 then reaches further: it takes ordinary business income and adds and subtracts every separately stated income and deduction item. Items that are not income or deductions at all, such as tax-exempt interest and nondeductible expenses, stay out of both.\n\n| Item | Page 1 | Line 18 |\n|---|---:|---:|\n| Gross profit | $500,000 | |\n| Compensation of officers | (120,000) | |\n| Other salaries and wages | (80,000) | |\n| Depreciation, bonus included | (50,000) | |\n| Deductible half of customer meals | (4,000) | |\n| Ordinary business income | $246,000 | $246,000 |\n| Net long-term capital gain | | 12,000 |\n| §179 deduction | | (20,000) |\n| Cash charitable contributions | | (10,000) |\n| Schedule K, line 18 | | $228,000 |\n\nLeft out of both: the $5,000 penalty and the other $4,000 of meals (nondeductible, line 16c), and the $3,000 of tax-exempt interest (line 16a).\n\nThe key distinction: moving an item between page 1 and Schedule K changes ordinary business income but not line 18, while making an item nondeductible changes both. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
+      "followups": [
+        "Why does bonus depreciation stay on page 1?",
+        "What if the penalty had been deducted on the draft?",
+        "Do nondeductible expenses reduce the shareholders' stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00837.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Page 1: gross profit, officer compensation, other wages, depreciation (bonus included), and deductible meals. Separately stated: §179, contributions, capital gain. Nondeductible: the penalty and half of the meals. Excluded: tax-exempt interest.\n2. **Split the meals.** $8,000 × 50% = $4,000 deductible on page 1; $4,000 nondeductible.\n3. **Compute ordinary business income.** $500,000 - $120,000 - $80,000 - $50,000 - $4,000 = $246,000.\n4. **Add the separately stated income.** $246,000 + $12,000 = $258,000.\n5. **Subtract the separately stated deductions.** $258,000 - $20,000 - $10,000 = $228,000.\n6. **Leave the rest out of line 18.** The $5,000 penalty, the $4,000 of nondeductible meals, and the $3,000 of tax-exempt interest.\n\nThe answer is $246,000; $228,000. On the exam, a quick check: line 18 should equal ordinary business income plus the separately stated income items minus the separately stated deductions, with nothing nondeductible or tax-exempt in it.",
+      "followups": [
+        "What if the meals were entertainment instead?",
+        "How would $6,000 of investment interest change line 18?",
+        "How would the K-1s split these items between shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00837.mcq-explain-choices": 1,
+    "MCQ-REG-00837.mcq-concept": 1,
+    "MCQ-REG-00837.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01219",
+  "hash": "759709d2ae59",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A state agency that regulates payroll service providers.\" Regulators are among the specified parties of a SOC 2® report, but a SOC 1® report is limited to the service organization's management, user entities, and their auditors.\n\n**An employer that used the payroll system during Year 2.** User entities of the system during some or all of the period are specified parties of both reports. Because it fits both, it does not answer the question.\n\n**A state agency that regulates payroll service providers.** This is the answer. The SOC 2® restricted use paragraph names regulators, along with business partners subject to risks arising from interactions with the system, practitioners serving user entities and business partners, and prospective user entities and business partners. A SOC 1® report names none of these.\n\n**A fund deciding whether to buy Bear Co.'s shares.** Investors are specified parties of neither report. Readers without a connection to the system, or the background to use a restricted report, are who a SOC 3® report is for.\n\n**The auditor of an employer that used the system during Year 2.** A user auditor is a specified party of the SOC 1® report, and a SOC 2® report names practitioners providing services to user entities, so this auditor fits both.\n\n| Party | SOC 1® | SOC 2® |\n|---|---|---|\n| Service organization management | Yes | Yes |\n| User entities during the period | Yes | Yes |\n| User entities' auditors | Yes | Yes, as practitioners serving them |\n| Business partners, prospective users, regulators | No | Yes |\n| Investors, the general public | No | No (SOC 3® instead) |",
+      "followups": [
+        "What knowledge must SOC 2® specified parties have?",
+        "Can Bear Co. post its SOC 2® report online?",
+        "Why is a SOC 1® report's circle narrower?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the specified parties of a SOC 2® report and how they compare with a SOC 1® report's.\n\nThe idea: both reports are restricted, because using them well takes knowledge of the system, its controls, and their limits. But more kinds of readers have a stake in a service organization's security, availability, and the other categories than in its effect on financial reporting, so a SOC 2® report's circle is wider.\n\nThe rule: the restricted use paragraph in the AICPA's illustrative SOC 2® report names management of the service organization; user entities during some or all of the period (or as of the date, in a Type 1 report); business partners subject to risks arising from interactions with the system; practitioners providing services to those user entities and business partners; prospective user entities and business partners; and regulators. They must have sufficient knowledge and understanding to use the report, and the paragraph states that the report is not intended to be used by anyone else. A SOC 1® report names only the service organization's management, user entities, and their auditors.\n\nApplied here: an employer that used the system, and its auditor, fit both reports. A regulator of payroll providers fits only the SOC 2® report. An investor fits neither; a SOC 3® report is meant for readers like it.\n\nSee [Restricted Use of a SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#restricted-use-of-a-soc-2-report).",
+      "followups": [
+        "What is in a SOC 3® report?",
+        "Can a prospective customer receive the SOC 2® report?",
+        "Who counts as a business partner subject to system risks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01219.mcq-explain-choices": 1,
+    "MCQ-ISC-01219.mcq-concept": 1
+  }
+}

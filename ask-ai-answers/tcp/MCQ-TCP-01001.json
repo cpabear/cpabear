@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01001",
+  "hash": "d0cb7def1dfd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A guaranteed payment is ordinary income to the partner whether the partnership deducts it or must capitalize it, and capitalizing it leaves the partnership's ordinary income, and so every partner's share, higher.\n\n**$30,000.** This leaves out the guaranteed payment because Kodiak does not deduct it. The partnership's treatment does not decide the partner's. Dana performed services and was paid a fixed amount for them, so the $60,000 is ordinary income to her either way.\n\n**$60,000.** This treats the payment like a minimum guaranteed amount, as if Dana's 30% share counted toward a $60,000 floor. Her agreement pays her a fixed amount without regard to Kodiak's income, so she reports the whole payment and her full distributive share on top of it.\n\n**$72,000.** This reduces Kodiak's income by the payment: $60,000 + 30% × ($100,000 - $60,000). That would be right if Kodiak could deduct the payment, as most partnerships deduct guaranteed payments. This one is part of the cost of the warehouse, so it is capitalized, and Kodiak's ordinary income stays $100,000.\n\n**$90,000.** This is the answer: the $60,000 guaranteed payment plus Dana's 30% share of $100,000, $30,000.\n\nThe $20,000 distribution is not income to Dana; it reduces her outside basis. The capitalized payment becomes part of the warehouse's cost, which Kodiak will recover over time, so the partners still benefit from it later.",
+      "followups": [
+        "Is Dana's guaranteed payment subject to self-employment tax?",
+        "How would a §707(a) payment to Dana differ?",
+        "When is a guaranteed payment reported if Kodiak's year differs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a guaranteed payment for services is taxed when the partnership must capitalize it. The idea: a partner who works for the partnership as a partner, for a fixed payment set without regard to partnership income, receives a guaranteed payment under §707(c). The payment is treated like a salary for income purposes: the partner has ordinary income, and the partnership treats it as a business cost under its normal rules.\n\nThe rule, from the chapter's table:\n\n- To the partner, a guaranteed payment is **ordinary income**, included in the partner's year in which the partnership's year ends, and subject to self-employment tax.\n- The partnership **deducts it unless it must be capitalized**.\n\nApplied to Dana: her $60,000 for supervising construction of the warehouse is a guaranteed payment, so it is ordinary income to her. Because the work is part of building an asset, Kodiak adds the $60,000 to the warehouse's cost instead of deducting it. Kodiak's ordinary income therefore stays $100,000, and Dana's 30% distributive share is $30,000. She reports $60,000 + $30,000 = $90,000. When the payment is deductible, as it usually is, it lowers the partnership's income and every partner's share, which is the case the chapter works through.\n\nSee [Services Performed by a Partner](/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner).",
+      "followups": [
+        "What if Kodiak could deduct Dana's payment?",
+        "Does the guaranteed payment change Dana's outside basis?",
+        "What makes a payment a §707(a) payment instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01001.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the payment.** A fixed amount for services as a partner is a guaranteed payment, ordinary income to Dana.\n2. **Decide whether Kodiak deducts it.** It is part of the warehouse's cost, so Kodiak capitalizes it.\n3. **Find Kodiak's ordinary income.** With no deduction for the payment, it stays $100,000.\n4. **Figure Dana's share.** 30% × $100,000 = $30,000.\n5. **Add the payment.** $60,000 + $30,000 = $90,000.\n6. **Set aside the distribution.** The $20,000 reduces basis and is not income.\n\nDana reports $90,000. On the exam, decide whether the partnership deducts the payment before figuring the partners' shares.",
+      "followups": [
+        "How would Dana's income change if Kodiak deducted it?",
+        "How does a guaranteed payment affect the other partners?",
+        "Is the $20,000 distribution ever taxable to Dana?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01001.mcq-explain-choices": 1,
+    "MCQ-TCP-01001.mcq-concept": 1,
+    "MCQ-TCP-01001.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00573",
+  "hash": "014c8df0f48c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $478,200. Intraperiod tax allocation charges continuing operations with the tax on continuing operations alone, and reports the discontinued operations net of their own tax.\n\n**$446,700.** This charges continuing operations with the whole year's tax: ($580,000 + $150,000) × 21% = $153,300, and $600,000 - $153,300 = $446,700. The $31,500 of tax on the discontinued operations' income is reported with them, below income from continuing operations.\n\n**$474,000.** This taxes the $20,000 of municipal bond interest: $600,000 × 21% = $126,000, and $600,000 - $126,000 = $474,000. That interest is never taxable, so the tax on continuing operations is 21% of $580,000.\n\n**$478,200.** This is the answer. Continuing operations have $600,000 - $20,000 = $580,000 of taxable income, so their tax is $580,000 × 21% = $121,800, and income from continuing operations is $600,000 - $121,800 = $478,200. The municipal bond interest stays in the $600,000 of pretax income; it is simply not taxed.\n\n**$596,700.** This is net income: $478,200 plus income from discontinued operations, net of tax, of $150,000 - $31,500 = $118,500. The question asks for the subtotal above the discontinued operations.",
+      "followups": [
+        "How would a loss from discontinued operations change this?",
+        "Where does the $31,500 of tax appear on the income statement?",
+        "What is Grizzly's total tax for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests intraperiod tax allocation: splitting one year's income tax among the items that caused it.\n\nThe year's total tax is not reported as one amount. Income from continuing operations carries its own tax, shown as income tax expense. Discontinued operations, OCI items, and items charged directly to equity are each reported net of their own tax. The tax on continuing operations is computed first, as if nothing else had happened, and the rest of the year's tax goes to the other items.\n\nFor Grizzly, continuing operations have $600,000 - $20,000 of nontaxable municipal bond interest = $580,000 of taxable income, so their tax is $580,000 × 21% = $121,800. The discontinued operations bear $150,000 × 21% = $31,500. The income statement reads:\n\n| Line | Amount |\n|---|--:|\n| Income from continuing operations before income taxes | $600,000 |\n| Income tax expense | (121,800) |\n| Income from continuing operations | 478,200 |\n| Income from discontinued operations, net of tax of $31,500 | 118,500 |\n| Net income | $596,700 |\n\nThe total tax is still $121,800 + $31,500 = $153,300, but each part sits beside the income that caused it. That keeps income from continuing operations, the figure readers use to predict future results, free of tax on activities that are ending. See [Intraperiod Tax Allocation](/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation).",
+      "followups": [
+        "How is tax on an OCI item allocated?",
+        "What if the discontinued operations had a pretax loss?",
+        "Does a prior period adjustment carry its own tax too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00573.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Isolate continuing operations.** Pretax income from continuing operations is $600,000. Set the discontinued operations aside for now.\n2. **Find their taxable income.** Remove the never-taxable municipal bond interest: $600,000 - $20,000 = $580,000.\n3. **Compute their tax.** $580,000 × 21% = $121,800.\n4. **Subtract it from pretax income.** $600,000 - $121,800 = $478,200 of income from continuing operations.\n5. **Check the rest of the statement.** Discontinued operations: $150,000 - ($150,000 × 21%) = $150,000 - $31,500 = $118,500, net of tax. Net income is $478,200 + $118,500 = $596,700, and the total tax, $121,800 + $31,500 = $153,300, equals ($580,000 + $150,000) × 21%.\n\nOn the exam, compute the tax on continuing operations first, as if the other items did not exist. Every other line, including net income, shows up among the choices.",
+      "followups": [
+        "What if the municipal interest were $50,000 instead?",
+        "How would a $100,000 discontinued loss affect net income?",
+        "Why isn't the municipal interest removed from pretax income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00573.mcq-explain-choices": 1,
+    "MCQ-FAR-00573.mcq-concept": 1,
+    "MCQ-FAR-00573.mcq-steps": 1
+  }
+}

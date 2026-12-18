@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01799",
+  "hash": "41931c089081",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $51,300,000. Net capital assets are cost less accumulated depreciation and amortization, so they rise with additions and fall with depreciation, amortization, and the carrying amount of assets disposed of.\n\n**$50,300,000.** This leaves out the $1,000,000 of donated land. The government-wide statements record a donated capital asset at acquisition value, with capital grants and contributions revenue, even though no cash was paid. It is an addition like any purchase.\n\n**$50,700,000.** This subtracts the vehicles' full $800,000 cost. A disposal removes the cost from the cost line and the $600,000 of accumulated depreciation from the accumulated depreciation line, so net capital assets fall only by the $200,000 carrying amount.\n\n**$51,250,000.** This subtracts the $250,000 sale price instead of the carrying amount. The price received is cash, not a reduction in capital assets. The $50,000 by which the price exceeds the carrying amount is a gain on the sale.\n\n**$51,300,000.** The beginning $50,000,000, plus $3,000,000 of equipment and $1,000,000 of donated land, less $2,500,000 of depreciation and amortization and the $200,000 carrying amount of the vehicles sold.\n\n| Item | Effect on capital assets, net |\n|---|--:|\n| Beginning balance | $50,000,000 |\n| Equipment bought | +3,000,000 |\n| Donated land | +1,000,000 |\n| Depreciation and amortization | -2,500,000 |\n| Vehicles sold ($800,000 - $600,000) | -200,000 |\n| Ending balance | $51,300,000 |\n\nThe $85,000,000 replacement cost and the developer's $600,000 cost do not enter the calculation.",
+      "followups": [
+        "How is the gain on the vehicle sale reported?",
+        "Do land and construction in progress affect accumulated depreciation?",
+        "Are lease assets included in capital assets, net?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to calculate net capital assets, here by rolling the balance forward through a year.\n\nThe idea: capital assets, net, is the book value of everything the government owns or has the right to use, after subtracting how much has been used up. Each event in the year either adds to that book value or takes from it.\n\nThe rule: net capital assets equal historical cost less accumulated depreciation and amortization, across every class. So:\n\n- **Additions** at cost, or at acquisition value for donated assets, increase the balance.\n- **Depreciation and amortization** decrease it.\n- **Disposals** decrease it by the asset's carrying amount (cost less accumulated depreciation), not by its cost or the price received.\n\nApplied to Grizzly County: start at $50,000,000. Add the $3,000,000 of equipment and the $1,000,000 of donated land. Subtract $2,500,000 of depreciation and amortization. The vehicles sold carried $800,000 - $600,000 = $200,000, so subtract that. The result is $50,000,000 + $3,000,000 + $1,000,000 - $2,500,000 - $200,000 = $51,300,000. Replacement cost never enters, because capital assets are reported at historical cost.\n\nThe chapter's table of classes and the common errors are in [Calculating Net Capital Assets](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#calculating-net-capital-assets).",
+      "followups": [
+        "Which classes have no accumulated depreciation?",
+        "How does an impairment loss change net capital assets?",
+        "What does the capital asset note's rollforward show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01799.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** $50,000,000.\n2. **Add purchases.** $50,000,000 + $3,000,000 = $53,000,000.\n3. **Add donations at acquisition value.** $53,000,000 + $1,000,000 = $54,000,000.\n4. **Subtract depreciation and amortization.** $54,000,000 - $2,500,000 = $51,500,000.\n5. **Find the carrying amount of assets sold.** $800,000 - $600,000 = $200,000.\n6. **Subtract it.** $51,500,000 - $200,000 = $51,300,000.\n\nCapital assets, net, are $51,300,000. On the exam, take a disposal out at its carrying amount, and keep the sale price for the gain or loss.",
+      "followups": [
+        "What gain or loss does the vehicle sale produce?",
+        "Why isn't the donated land recorded at the developer's cost?",
+        "What if the vehicles had been fully depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01799.mcq-explain-choices": 1,
+    "MCQ-BAR-01799.mcq-concept": 1,
+    "MCQ-BAR-01799.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00344",
+  "hash": "39e0780e3f01",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000: accounts payable of $90,000, the $200,000 of the note not refinanced, the $60,000 term loan installment due in Year 3, and $10,000 of accrued interest.\n\n**$160,000.** This excludes the whole $500,000 note: $90,000 + $60,000 + $10,000. The exclusion cannot exceed the amount actually refinanced. The stock raised $300,000, and Panda paid the other $200,000 with cash from operations, a current asset, so that $200,000 stays current.\n\n**$300,000.** This treats the whole term loan as noncurrent: $90,000 + $200,000 + $10,000. The $60,000 installment due September 30, Year 3, falls within one year of the balance sheet date, so it is the current portion of long-term debt. Only the other $180,000 is noncurrent.\n\n**$350,000.** This leaves out the $10,000 of accrued interest: $90,000 + $200,000 + $60,000. Interest owed at year-end is a current liability, reported as interest payable, even though it is not part of the debt's principal.\n\n**$360,000.** This is the answer. Issuing stock on January 20, Year 3, after year-end but before the statements were issued on March 5, demonstrates the ability to refinance $300,000 of the note. That $300,000 is noncurrent. Current liabilities are $90,000 + $200,000 + $60,000 + $10,000 = $360,000.\n\nThe refinanced $300,000 is still a liability at December 31, Year 2. It is reported as noncurrent, not moved into equity, even though stock was used to refinance it.",
+      "followups": [
+        "Why isn't the refinanced $300,000 reported in equity?",
+        "What if Panda had issued the stock after March 5?",
+        "How much is reported as noncurrent liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines three classification rules from the chapter.\n\n**Refinancing a short-term obligation.** A short-term obligation can be excluded from current liabilities if the company intends to refinance it on a long-term basis and shows the ability to do so before the statements are issued, by actually refinancing or by signing a qualifying financing agreement. Issuing equity counts as refinancing, because the obligation will be replaced without using current assets. The exclusion is limited to the amount refinanced, and any part paid with current assets stays current.\n\n**Current portion of long-term debt.** Installments due within one year of the balance sheet date are current, even though the loan as a whole is long-term.\n\n**Accrued interest.** Interest owed at year-end is a current liability on its own line.\n\nApplied to Panda at December 31, Year 2:\n\n| Item | Current | Noncurrent |\n|---|---:|---:|\n| Accounts payable | $90,000 | |\n| Note: refinanced with stock proceeds | | $300,000 |\n| Note: paid with cash from operations | 200,000 | |\n| Term loan: installment due September 30, Year 3 | 60,000 | |\n| Term loan: later installments | | 180,000 |\n| Accrued interest | 10,000 | |\n| Total | $360,000 | $480,000 |\n\nThe $300,000 refinanced with stock is still a liability at year-end, reported as noncurrent rather than as equity. Total current liabilities are $360,000. See [Current vs. Non-Current Classification](/far/liabilities/current-liabilities-and-contingencies#current-vs-non-current-classification).",
+      "followups": [
+        "Could a financing agreement have shown the ability instead?",
+        "What if Panda paid the note before issuing stock?",
+        "How does a covenant violation change classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00344.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Accounts payable.** $90,000, current.\n2. **Note payable, $500,000.** Panda intended to refinance it and issued $300,000 of stock on January 20, Year 3, before issuing its statements on March 5. Exclude $300,000. The $200,000 paid with operating cash stays current: $200,000.\n3. **Term loan, $240,000.** The installment due September 30, Year 3, is within one year: $60,000 current. The other $180,000 is noncurrent.\n4. **Accrued interest.** Owed at year-end: $10,000 current.\n5. **Add the current amounts.** $90,000 + $200,000 + $60,000 + $10,000 = $360,000.\n\nThe answer is $360,000. On the exam, split every refinanced obligation into the part replaced by long-term financing (noncurrent) and the part paid with current assets (current), and do not forget accrued interest, which sits outside the debt's principal.",
+      "followups": [
+        "What if the stock had raised $500,000?",
+        "What if the term loan's first installment were due in Year 4?",
+        "Would a vendor debit balance reduce accounts payable here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00344.mcq-explain-choices": 1,
+    "MCQ-FAR-00344.mcq-concept": 1,
+    "MCQ-FAR-00344.mcq-steps": 1
+  }
+}

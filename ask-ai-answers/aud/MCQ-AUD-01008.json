@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01008",
+  "hash": "a730371eb3ea",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is fraud, of any amount, committed by a member of senior management. AS 2201 lists four indicators of a material weakness, and fraud by senior management is one of them, whatever its size.\n\n**Retrospective adjustment for a voluntary change in accounting principle.** This looks like the restatement indicator, but it is not. Applying a new accounting principle retrospectively is not the correction of an error. The indicator is a restatement of previously issued financial statements to correct a material misstatement, which shows that controls once let a material error through.\n\n**An immaterial misstatement that the company's own controls detected and corrected.** This is evidence that the controls work. The indicator is the opposite case: a material misstatement found by the auditor that the company's controls would not have caught. This finding fails on both points, since it is immaterial and the company caught it.\n\n**A deficiency over an account with only a remote chance of misstatement.** A material weakness requires at least a reasonable possibility of a material misstatement, meaning a likelihood that is more than remote. A remote chance falls below that line, so this deficiency is not even a candidate for a material weakness on likelihood alone.\n\n**Fraud, of any amount, by senior management.** This is the answer. Even a small fraud at the top calls the control environment and the tone at the top into question, and those affect how well every other control works. That is why the indicator has no size threshold.\n\nAn indicator points strongly toward a material weakness; the auditor then evaluates the deficiency's severity.",
+      "followups": [
+        "Why does the size of senior management fraud not matter?",
+        "How does ineffective audit committee oversight show a weakness?",
+        "What is the difference between remote and reasonably possible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indicators of a material weakness: findings that point strongly toward a material weakness even before the auditor works through likelihood and magnitude.\n\nAS 2201 classifies deficiencies at three levels. A **deficiency** is a control that does not allow management or employees, in the normal course of their work, to prevent or detect misstatements on a timely basis. A **significant deficiency** is less severe than a material weakness but merits the attention of those who oversee financial reporting. A **material weakness** is a deficiency, or combination, such that there is a reasonable possibility, meaning more than remote, that a material misstatement will not be prevented or detected on a timely basis.\n\nSome findings are strong evidence of that last level. The four indicators are:\n\n1. Fraud of any magnitude by senior management.\n2. A restatement of previously issued financial statements to correct a material misstatement.\n3. A material misstatement in the current period, found by the auditor, that the company's controls would not have detected.\n4. Ineffective oversight of financial reporting and ICFR by the audit committee.\n\nOnly the senior management fraud at Grizzly matches the list. The retrospective change in principle corrects no error, the misstatement the controls caught shows them working, and a remote chance is below the reasonable possibility a material weakness requires. See [Classifying Control Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#classifying-control-deficiencies).",
+      "followups": [
+        "Does an indicator automatically make the deficiency a material weakness?",
+        "Can several small deficiencies add up to a material weakness?",
+        "Who hears about a significant deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01008.mcq-explain-choices": 1,
+    "MCQ-AUD-01008.mcq-concept": 1,
+    "MCQ-AUD-01008.mcq-remember": 1
+  }
+}

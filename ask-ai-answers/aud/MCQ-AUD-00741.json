@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00741",
+  "hash": "45a247a0d362",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. Two items were owed at December 31 and left off the listing: the December legal services and the goods shipped FOB shipping point before year-end. $22,000 + $30,000 = $52,000.\n\n**$22,000.** This includes only the legal services. Those were performed in December, so they are a year-end liability even though the bill came January 10. But it misses the goods shipped FOB shipping point on December 29. Under those terms Bear owned the goods once they shipped, so it owed for them at year-end even though they arrived January 4.\n\n**$52,000.** This is the answer. Both items were owed at December 31 and neither is on the listing: $22,000 for services received in December, and $30,000 for goods that became Bear's on December 29.\n\n**$61,000.** This also adds the $9,000 of December rent: $52,000 + $9,000 = $61,000. The rent is already on the year-end listing, so adding it again would count it twice. Its January payment supports a recorded liability rather than revealing a missing one.\n\n**$68,000.** This also adds the $16,000 of goods shipped FOB destination: $52,000 + $16,000 = $68,000. Under FOB destination, the seller owned the goods until they arrived on January 3, so Bear owed nothing for them at year-end.\n\nThe $14,000 of advertising is in none of the choices, and rightly so: the campaign ran in January, so it is a Year 2 expense.",
+      "followups": [
+        "What entry would the auditor propose for the $52,000?",
+        "What if the legal services had been performed in January?",
+        "How far after year-end should the auditor examine payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the search for unrecorded liabilities when the payments after year-end are a mix of Year 1 and Year 2 items.\n\nThe search starts with evidence outside the payables ledger, here the January disbursements, and asks, for each payment, when the services were received or the goods became Bear's. A liability exists at December 31 if Bear had received the services or owned the goods by then, whatever the invoice date. For goods in transit, the shipping terms decide ownership: under FOB shipping point the buyer owns the goods once they ship, and under FOB destination only when they arrive. Then the auditor checks whether the liability is already on the listing.\n\n| Payment | Bear's by December 31? | On the listing? | Unrecorded |\n|---|---|---|---|\n| Legal services performed in December | Yes | No | $22,000 |\n| Goods, FOB shipping point, shipped December 29 | Yes | No | $30,000 |\n| Goods, FOB destination, arrived January 3 | No | No | $0 |\n| December rent | Yes | Yes | $0 |\n| January advertising campaign | No | No | $0 |\n\nThe unrecorded liabilities are $22,000 + $30,000 = $52,000.\n\nNotice that the invoice and receipt dates mislead in both directions. The legal bill is dated January 10 and the FOB shipping point goods arrived January 4, yet both are Year 1 liabilities. The FOB destination goods shipped December 30, yet they belong to Year 2. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "followups": [
+        "Why does the search start outside the payables ledger?",
+        "Which assertion does the search for unrecorded liabilities test?",
+        "How do purchases cutoff tests overlap with this search?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00741.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask one question of each payment.** Did Bear receive the services, or own the goods, by December 31?\n2. **Legal services, $22,000.** Performed in December, so yes. Not on the listing, so unrecorded.\n3. **Goods FOB shipping point, $30,000.** Shipped December 29, and Bear owned them from shipment, so yes. Not on the listing, so unrecorded.\n4. **Goods FOB destination, $16,000.** Bear owned them only on arrival, January 3, so no.\n5. **December rent, $9,000.** Owed at year-end, but already on the listing, so nothing to add.\n6. **Advertising, $14,000.** The campaign ran in January, so no.\n7. **Add the unrecorded items.** $22,000 + $30,000 = $52,000.\n\nThe auditor proposes adding $52,000 to accounts payable.\n\nOn the exam, work a table like this one row at a time and check two things for each: was it owed at year-end, and is it already recorded. A choice that adds a recorded item counts it twice.",
+      "followups": [
+        "What if the FOB destination goods arrived December 31?",
+        "Where would the $30,000 of goods appear at year-end?",
+        "Is the rent payment useful evidence for anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00741.mcq-explain-choices": 1,
+    "MCQ-AUD-00741.mcq-concept": 1,
+    "MCQ-AUD-00741.mcq-steps": 1
+  }
+}

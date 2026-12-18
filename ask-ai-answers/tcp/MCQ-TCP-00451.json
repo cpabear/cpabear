@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00451",
+  "hash": "59039aa5d7d4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. In its final year the trust distributes everything it holds, gains included, so the $50,000 gain is part of DNI and carries out to Sam with its long-term character.\n\n**$0.** This applies the usual rule that a gain allocated to corpus is taxed to the trust. That rule rests on the income beneficiaries never receiving the gain. In its final year the trust distributes all of its property to Sam, so the gain realized that year is actually distributed and belongs in DNI.\n\n**$50,000.** This is the answer. DNI is the $20,000 of interest plus the $50,000 gain, or $70,000. Sam's $600,000 distribution is far more than DNI, so it carries out all of it, and each class keeps its character: $20,000 of interest and $50,000 of long-term capital gain.\n\n**$70,000.** This treats all of DNI as capital gain. Each class of income keeps its character, so $20,000 of what Sam reports is interest.\n\n**$580,000.** This taxes everything Sam receives except the interest: $600,000 - $20,000. A beneficiary is taxed only on DNI. The other $600,000 - $70,000 = $530,000 is corpus and reaches Sam tax-free.\n\nThe trust's $70,000 distribution deduction leaves it with no taxable income.",
+      "followups": [
+        "Would the trust have paid tax on the gain in 2025?",
+        "What if the trust had an unused capital loss carryover?",
+        "Does the trust file a Form 1041 for its final year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third situation in which capital gains are part of DNI: termination.\n\nNormally a gain allocated to corpus stays out of DNI and is taxed to the trust, because the income beneficiaries never receive it. When a trust ends, though, the trustee distributes everything it holds. A gain realized in the final year is then actually distributed, so it goes into DNI, carries out to the beneficiary, and keeps its character. The instrument's allocation of gains to corpus does not change this; termination is what carries the gain out.\n\n| Item | Amount |\n|---|---:|\n| Taxable interest | $20,000 |\n| Long-term capital gain, realized and distributed in the final year | 50,000 |\n| DNI | $70,000 |\n\nSam's $600,000 distribution exceeds DNI, so he is taxed on all $70,000 of DNI and no more. The character rule then splits it: $20,000 of interest and $50,000 of long-term capital gain. The remaining $530,000 is a tax-free distribution of corpus, and the trust deducts $70,000 and has no taxable income.\n\nHad the trust sold the stock in an earlier year, while it could still accumulate, the gain would have stayed in corpus and been taxed to the trust. See [When Capital Gains Are Part of DNI](/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni).",
+      "followups": [
+        "What if the trust's final-year deductions exceeded its income?",
+        "How would two equal remaindermen split the gain?",
+        "What if the trustee had distributed a gain in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the final year.** Sam turns 35 in December 2026, and the trust distributes all of its property to him. A gain realized in the final year is actually distributed, so it goes into DNI despite the instrument's allocation to corpus.\n2. **Compute DNI.** There are no expenses. Taxable income before the distribution deduction is $20,000 + $50,000 - $100 = $69,900, and DNI adds back the $100 with nothing subtracted for the gain: $70,000.\n3. **Compare the distribution with DNI.** $600,000 exceeds $70,000, so all of DNI carries out to Sam, the only beneficiary.\n4. **Split DNI by character.** $20,000 of taxable interest and $50,000 of long-term capital gain.\n5. **Treat the rest as corpus.** $600,000 - $70,000 = $530,000, tax-free.\n\nSam reports $50,000 of long-term capital gain.\n\nWhen a trust terminates, put that year's gains into DNI before doing anything else. The rest of the computation is the usual one.",
+      "followups": [
+        "What if the trust had $5,000 of trustee fees?",
+        "Would the answer change if gains were allocated to income?",
+        "What if Sam had a sister sharing the property equally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00451.mcq-explain-choices": 1,
+    "MCQ-TCP-00451.mcq-concept": 1,
+    "MCQ-TCP-00451.mcq-steps": 1
+  }
+}

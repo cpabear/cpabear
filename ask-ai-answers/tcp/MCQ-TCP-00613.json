@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00613",
+  "hash": "fdb675b55a1e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. In a distribution of cash and property, the cash comes first, and the property takes the lesser of its inside basis or the outside basis that is left.\n\n**$25,000.** This is the answer. The $15,000 of cash is less than Alex's $40,000 outside basis, so it is tax-free and reduces his basis to $40,000 - $15,000 = $25,000. The land then takes the lesser of Grizzly's $45,000 inside basis or that $25,000. Alex recognizes no gain, and his outside basis falls to zero.\n\n**$40,000.** This applies the outside basis limit before the cash: the lesser of $45,000 or $40,000. The cash in the same distribution reduces outside basis first, so only $25,000 is left for the land.\n\n**$45,000.** This carries over Grizzly's inside basis with no limit. In a nonliquidating distribution, property can never take more basis than the partner's remaining outside basis. Giving the land $45,000 would create $20,000 of basis Alex does not have.\n\n**$55,000.** This is the land's FMV, the basis a shareholder takes in property a corporation distributes. A partner takes a carryover basis, limited by outside basis, and the FMV plays no part.\n\nThe facts that Grizzly bought the land, that Alex contributed only cash, and that Grizzly has no hot assets are there to rule out the 7-year rules and §751(b), so only the basic distribution rule applies.",
+      "followups": [
+        "What if Alex sells the land for $55,000?",
+        "What if the cash distributed had been $45,000?",
+        "Would Alex recognize a loss on this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis a partner takes in property from a **nonliquidating distribution**, and the order when cash comes with it.\n\nIn plain English, a distribution is tax-free to the extent the partner has basis to cover it. Outside basis is a budget. The cash spends from it first, dollar for dollar. The property then carries over the partnership's basis, but only as far as the remaining budget allows. If the budget runs out, the property takes a reduced basis instead of the partner recognizing gain.\n\nThe rules:\n\n1. Cash up to outside basis is tax-free and reduces basis.\n2. Property then takes the **lesser** of its inside basis or the remaining outside basis.\n3. No gain or loss is recognized on the property.\n\n| Alex's distribution | Outside basis | Basis taken |\n|---|---:|---:|\n| Before the distribution | $40,000 | |\n| Cash | (15,000) | $15,000 |\n| Land: lesser of $45,000 or $25,000 | (25,000) | 25,000 |\n| After the distribution | $0 | |\n\nThe lower basis defers gain rather than forgiving it. If Alex later sells the land for its $55,000 value, he recognizes $55,000 - $25,000 = $30,000 of gain: the $10,000 the land had appreciated inside Grizzly plus the $20,000 of basis it could not carry over. See [Nonliquidating Distributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#nonliquidating-distributions).",
+      "followups": [
+        "Why does cash come before the land?",
+        "How would a liquidating distribution change Alex's basis in the land?",
+        "What if the land had an inside basis of $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00613.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with outside basis.** $40,000.\n2. **Apply the cash first.** $15,000 is less than $40,000, so no gain: $40,000 - $15,000 = $25,000 left.\n3. **Find the land's carryover basis.** Grizzly's inside basis is $45,000.\n4. **Apply the limit.** The land takes the lesser of $45,000 or the $25,000 left: $25,000.\n5. **Close out outside basis.** $25,000 - $25,000 = $0. Alex recognizes no gain or loss.\n6. **Ignore the FMV.** The $55,000 value does not enter the basis computation.\n\nAnswer: $25,000.\n\nIn a property distribution, run the outside basis down in order: cash, then property. The property's basis is whatever is left, never more than the partnership's own basis.",
+      "followups": [
+        "What if Alex's outside basis had been $70,000?",
+        "What if Grizzly had distributed only the land?",
+        "What is the land's holding period in Alex's hands?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00613.mcq-explain-choices": 1,
+    "MCQ-TCP-00613.mcq-concept": 1,
+    "MCQ-TCP-00613.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00174",
+  "hash": "c6f83caf530b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,652. Ava's self-employment tax is $80,000 × 92.35% × 15.3% = $11,304, and a self-employed person deducts half of it in computing AGI.\n\n**$0.** This applies the rule for employees, who cannot deduct their share of FICA. A self-employed person pays both halves of Social Security and Medicare and deducts half of the self-employment tax in computing AGI.\n\n**$5,652.** This is the answer. The tax base is $80,000 × 92.35% = $73,880. The tax is $73,880 × 15.3% = $11,303.64, or $11,304 rounded. Half of $11,304 is $5,652.\n\n**$6,120.** This skips the 92.35% step and applies 15.3% to the full $80,000 of profit, giving $12,240, then deducts half. The tax applies to only 92.35% of net self-employment earnings.\n\n**$11,304.** This is the full self-employment tax. Only half is deductible, the half that corresponds to an employer's share of FICA.\n\nThe $4,000 of savings account interest is there to distract. It is investment income, not self-employment income, so it does not enter the computation. Her $73,880 tax base is also well below the $184,500 Social Security wage base for 2026, so the full 15.3% applies.",
+      "followups": [
+        "Why is only half of the tax deductible?",
+        "Does a statutory employee get this deduction too?",
+        "Is the deduction taken above or below the line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how self-employment tax works and how much of it a self-employed person may deduct.\n\nAn employee and an employer each pay 7.65% of the employee's wages for Social Security and Medicare. A self-employed person is both, so she pays both halves herself as self-employment tax. Two adjustments keep her on the same footing as an employee and employer:\n\n| | Employee | Self-employed person |\n|---|---|---|\n| Rate | 7.65%, with the employer paying another 7.65% | 15.3% |\n| Base | Wages | 92.35% of net self-employment earnings |\n| Deduction for the tax | None for the employee's share | Half of the self-employment tax, in computing AGI |\n\nThe deductible half corresponds to the employer's share of FICA, which an employer deducts as a business expense. The 92.35% factor is 100% minus 7.65%, which reflects that an employer's share never counts as part of an employee's wages.\n\nFor Ava, net self-employment earnings are her $80,000 net profit. The interest is not self-employment income. Her tax is $80,000 × 92.35% × 15.3% = $11,304, and she deducts half, $5,652, in computing AGI. See [Self-Employment Tax](/reg/business-law/government-regulation-of-business#self-employment-tax).",
+      "followups": [
+        "Does an independent contractor pay self-employment tax?",
+        "Who pays self-employment tax: statutory employees or nonemployees?",
+        "What would the deduction be on $50,000 of profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net self-employment earnings.** Ava's consulting profit is $80,000. Her $4,000 of interest is investment income, so leave it out.\n2. **Apply the 92.35% factor.** $80,000 × 92.35% = $73,880.\n3. **Check the wage base.** $73,880 is below the $184,500 Social Security wage base for 2026, so the full 15.3% applies.\n4. **Compute the tax.** $73,880 × 15.3% = $11,303.64, or $11,304 rounded.\n5. **Take half.** $11,304 ÷ 2 = $5,652. This is her deduction in computing AGI.\n\nThe answer is $5,652.\n\nOn the exam, the 92.35% step is the one most often skipped. When a question gives you that factor, use it before the rate.",
+      "followups": [
+        "How does this compare with an employee's FICA?",
+        "Does Ava owe FUTA on her own earnings?",
+        "Why doesn't the interest count as self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00174.mcq-explain-choices": 1,
+    "MCQ-REG-00174.mcq-concept": 1,
+    "MCQ-REG-00174.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01316",
+  "hash": "369d57965571",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01316.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is practical capacity. The denominator level sets the fixed overhead rate, and only practical capacity makes the production volume variance measure the capacity the plant could use, after unavoidable downtime, but leaves idle.\n\n**Theoretical capacity.** This assumes the plant runs at full speed with no downtime at all, an ideal it never reaches. The volume variance would count maintenance, setups, and holidays as idle capacity, even though that downtime cannot be avoided.\n\n**Normal capacity utilization.** This is the average demand expected over several years. Because it is set to expected demand, the same fixed overhead is spread over fewer hours, giving a higher rate. The cost of capacity the plant has but does not use is buried in that rate instead of showing up in the volume variance.\n\n**Master-budget capacity utilization.** This is the demand expected for the current period, the level Panda Industries uses in the chapter. It has the same weakness as normal capacity utilization: it measures the variance against expected demand, not against what the plant could do.\n\n**Practical capacity.** This is the answer. It is the output the plant can achieve after unavoidable downtime. Because it usually exceeds expected demand, output tends to fall short of it, and the production volume variance shows the cost of the capacity left idle, which managers can act on.\n\n| Denominator level | Based on |\n|---|---|\n| Theoretical capacity | Full speed, no downtime |\n| Practical capacity | Full speed less unavoidable downtime |\n| Normal capacity utilization | Average demand expected over several years |\n| Master-budget capacity utilization | Demand expected this period |",
+      "followups": [
+        "Does the denominator level change the spending variance?",
+        "How does a larger denominator change the fixed overhead rate?",
+        "Why does variable costing have no production volume variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01316.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the choice of denominator level shapes the production volume variance. The fixed overhead rate is budgeted fixed overhead divided by a denominator level of activity, chosen before the period begins. The larger the denominator, the lower the rate, and when output falls short of the denominator, the larger the volume variance.\n\nThe chapter names four denominators:\n\n- **Theoretical capacity:** full speed with no downtime, an ideal never reached.\n- **Practical capacity:** full speed after unavoidable downtime such as maintenance, setups, and holidays.\n- **Normal capacity utilization:** average demand expected over several years.\n- **Master-budget capacity utilization:** demand expected for the current period.\n\nThe argument for practical capacity is that its volume variance shows the cost of capacity the business has but does not use, which managers can act on. A denominator set to expected demand buries that cost in a higher rate.\n\nApplied to Bear: the controller wants the variance to show capacity the plant could use after unavoidable downtime but leaves idle. That is the definition of practical capacity. Theoretical capacity would overstate the idle capacity by counting downtime no plant can avoid, and the two demand-based levels would hide it. The spending variance would be the same under any choice, because it compares actual fixed overhead with the budget, which the denominator does not change.\n\nSee [The Denominator Level and Variable Costing](/bar/business-analysis-historical/variance-analysis#the-denominator-level-and-variable-costing).",
+      "followups": [
+        "What would Panda's volume variance be under practical capacity?",
+        "Why does a demand-based denominator hide idle capacity?",
+        "Does variable costing need a denominator level at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01316.mcq-explain-choices": 1,
+    "MCQ-BAR-01316.mcq-concept": 1
+  }
+}

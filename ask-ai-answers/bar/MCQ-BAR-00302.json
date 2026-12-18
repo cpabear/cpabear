@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00302",
+  "hash": "b66bedadd0dd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00302.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,475. The initial outlay is the $200,000 machine plus $20,000 of inventory, $220,000. Depreciation is $200,000 ÷ 4 = $50,000 a year, so the annual after-tax cash flow is ($150,000 - $70,000) × 75% + $50,000 × 25% = $60,000 + $12,500 = $72,500. NPV = $72,500 × 3.169865 + $20,000 × 0.683013 - $220,000 = $229,815 + $13,660 - $220,000 = $23,475.\n\n**$9,815.** This counts the $20,000 of inventory as an outlay at the start but never gets it back: $229,815 - $220,000. Working capital tied up by a project is recovered when the project ends, so the $20,000 returns at the end of Year 4, worth $13,660 today.\n\n**$23,475.** This is the answer, with the inventory going out at the start and coming back, discounted, at the end.\n\n**$29,815.** This leaves the working capital out altogether: $229,815 - $200,000. Recovering it at the end without discounting gives the same result, since $20,000 out and $20,000 back would cancel. They do not cancel in present value: the money is tied up for four years, and its recovery is worth only $13,660, a cost of $6,340.\n\n**$47,249.** This ignores income taxes: $80,000 × 3.169865 = $253,589, plus $13,660, less $220,000. Kodiak pays 25% tax on the $80,000 of added pretax cash flow, $20,000 a year, and the depreciation tax shield of $12,500 offsets only part of it.",
+      "followups": [
+        "Why isn't the inventory taxed when it is recovered?",
+        "What if the inventory were never recovered?",
+        "How would a salvage value change the terminal cash flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00302.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to build a project's cash flows from revenues, costs, and depreciation, including working capital.\n\nThe chapter sorts the cash flows into three groups:\n\n| Group | What goes in it | Kodiak |\n|---|---|---:|\n| Initial outlay | Purchase price plus added working capital | $220,000 today |\n| Annual operating cash flows | Cash revenues less cash expenses, after tax, plus the depreciation tax shield | $72,500 a year |\n| Terminal cash flows | After-tax salvage and recovered working capital | $20,000 at the end of Year 4 |\n\nThe annual flow comes from one formula:\n\n$$\\text{Cash Flow} = (\\text{Revenues} - \\text{Cash Expenses}) \\times (1 - T) + \\text{Depreciation} \\times T$$\n\nFor Kodiak: $80,000 × 75% + $50,000 × 25% = $72,500. Depreciation is not a cash outflow, but it is deductible, so it saves $12,500 of tax a year.\n\nWorking capital is different. The added inventory is neither depreciated nor taxed: it leaves at the start and comes back at the end. Its cost to the project is the time value of money tied up for four years, which the discounting captures.\n\nNPV = $72,500 × 3.169865 + $20,000 × 0.683013 - $220,000 = $229,815 + $13,660 - $220,000 = $23,475. See [Estimating the Cash Flows](/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows).",
+      "followups": [
+        "Does adding depreciation back to net income give $72,500?",
+        "Why does depreciation affect cash flow at all?",
+        "What other items count as working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00302.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find depreciation.** $200,000 ÷ 4 = $50,000 a year.\n2. **Compute the annual after-tax cash flow.** ($150,000 - $70,000) × (1 - 25%) + $50,000 × 25% = $60,000 + $12,500 = $72,500. Check: net income is ($80,000 - $50,000) × 75% = $22,500, and $22,500 + $50,000 = $72,500.\n3. **Set the initial outlay.** Machine $200,000 + inventory $20,000 = $220,000.\n4. **Discount the annual flows.** $72,500 × 3.169865 = $229,815.\n5. **Discount the inventory recovery.** $20,000 × 0.683013 = $13,660 at the end of Year 4.\n6. **Net them.** $229,815 + $13,660 - $220,000 = $23,475.\n\nThe answer is $23,475.\n\nOn the exam, working capital appears twice: once as an outflow at the start and once as an inflow at the end, untaxed both times.",
+      "followups": [
+        "What is the NPV if the tax rate were 30%?",
+        "How does the net income check work here?",
+        "Why is the recovery discounted with the single-sum factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00302.mcq-explain-choices": 1,
+    "MCQ-BAR-00302.mcq-concept": 1,
+    "MCQ-BAR-00302.mcq-steps": 1
+  }
+}

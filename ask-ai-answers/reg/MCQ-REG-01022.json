@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01022",
+  "hash": "9118280b31f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear must accept, because Polar cured within the time for performance. The perfect tender rule let Bear reject the wrong printers, but the seller's right to cure let Polar fix the problem before June 30.\n\n**Bear may refuse, the first delivery did not conform.** The defect justified rejecting the first delivery, not the second. When the buyer rejects before the time for performance has expired, the seller may notify the buyer and deliver conforming goods within the contract period. Polar did both.\n\n**Bear may refuse, rejecting the first delivery canceled the contract.** Rejecting nonconforming goods is not the same as ending the contract. While time for performance remains, the seller may still cure.\n\n**Bear must accept only if the first delivery substantially performed.** Substantial performance is the common law standard. Under the UCC, a buyer may reject for any nonconformity, and the question after rejection is whether the seller cured in time, not how close the first delivery came.\n\n**Bear must accept, Polar cured in time.** This is the answer. Bear rejected on June 11, Polar gave notice on June 12, and it tendered Model LX printers on June 25, five days before the June 30 deadline. Finding a lower price elsewhere is no ground to refuse a conforming delivery.",
+      "followups": [
+        "What if Polar's cure had come after June 30?",
+        "When can a buyer revoke acceptance of goods?",
+        "How are cover damages measured if the seller never cures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the perfect tender rule and the seller's right to cure, which softens it.\n\n**The idea.** The UCC holds sellers to a strict standard: the goods must conform exactly. To keep that strictness from wiping out deals over fixable mistakes, it gives sellers a chance to make things right while there is still time.\n\n**The rule.** Under the perfect tender rule, if the goods fail to conform in any respect, the buyer may reject all of them, accept all of them, or accept any commercial units and reject the rest. This differs from the common law, where substantial performance satisfies a contract. But if the buyer rejects nonconforming goods before the time for performance has expired, the seller may notify the buyer and deliver conforming goods within the contract period.\n\n**Applied here.**\n\n- Polar delivered the wrong model on June 10, so Bear could reject, and did on June 11.\n- The contract ran until June 30, so time for performance remained.\n- Polar notified Bear on June 12 and tendered conforming Model LX printers on June 25.\n\nPolar cured within the contract period, so Bear must accept the printers, whatever price it has since found elsewhere.\n\nSee [Buyer's Remedies](/reg/business-law/sales-article-of-the-ucc#buyers-remedies).",
+      "followups": [
+        "How does perfect tender work in an installment contract?",
+        "Can a buyer accept some units and reject the rest?",
+        "What damages can a buyer recover for accepted defective goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01022.mcq-explain-choices": 1,
+    "MCQ-REG-01022.mcq-concept": 1
+  }
+}

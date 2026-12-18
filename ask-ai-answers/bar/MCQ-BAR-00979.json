@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00979",
+  "hash": "9ed13d4e3d2c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In the notes to RSI, beside the condition schedules.\" GASB 103 moved the discussion of infrastructure reported under the modified approach out of MD&A and into the notes to RSI, next to the schedules of condition assessments and preservation costs.\n\n**In MD&A's capital asset and long-term financing section.** GASB 34 placed this discussion in MD&A, but GASB 103 moved it out. That MD&A section still covers significant capital asset additions and disposals, not the condition of modified approach infrastructure.\n\n**In the notes to RSI, beside the condition schedules.** This is the answer. Under the modified approach, Grizzly County presents RSI schedules of its recent condition assessments and of estimated and actual preservation costs. The discussion of significant changes in the roads' assessed condition, and of differences between estimated and actual preservation costs, goes in the notes to RSI beside those schedules.\n\n**In the summary of significant accounting policies note.** That note says the county uses the modified approach. The analysis of condition and preservation costs goes with the RSI schedules, not in the basic statements' notes.\n\n**In the operating information of the statistical section.** The statistical section's operating information includes capital asset statistics, but GASB requires the modified approach discussion as part of the RSI. The statistical section is neither RSI nor audited.",
+      "followups": [
+        "What other topic did GASB 103 move out of MD&A?",
+        "What RSI schedules does the modified approach require?",
+        "What does MD&A's capital asset section still cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the two topics GASB 103 moved out of MD&A.\n\nThe idea: under GASB 34, MD&A had eight required topics, including a discussion of infrastructure reported under the modified approach. GASB 103 replaced those eight topics with five sections and placed the modified approach discussion where its numbers are: beside the RSI schedules that report the roads' condition and preservation costs. The explanation now sits next to the data it explains.\n\nThe rule: a government using the modified approach presents RSI schedules of recent condition assessments and of estimated and actual preservation costs. Discussion of significant changes in assessed condition and of differences between estimated and actual preservation costs goes in the notes to RSI, beside those schedules. Budget variance analysis moved the same way, to the notes to RSI beside the budgetary comparison schedules.\n\n| Topic | Under GASB 34 | Under GASB 103 |\n|---|---|---|\n| Modified approach infrastructure discussion | MD&A | Notes to RSI, beside the condition schedules |\n| Budget variance analysis | MD&A | Notes to RSI, beside the budgetary comparison schedules |\n\nSo Grizzly County discusses its road network's condition and preservation costs in the notes to RSI. See [The Five Required Sections](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-five-required-sections).",
+      "followups": [
+        "What are MD&A's five sections under GASB 103?",
+        "Is the modified approach mentioned in the accounting policies note?",
+        "Do older study materials still list eight MD&A topics?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00979.mcq-explain-choices": 1,
+    "MCQ-BAR-00979.mcq-concept": 1,
+    "MCQ-BAR-00979.mcq-remember": 1
+  }
+}

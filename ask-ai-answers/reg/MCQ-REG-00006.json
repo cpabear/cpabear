@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00006",
+  "hash": "18d7ae817dcc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the penalties reasonably likely to apply and how disclosure could avoid them. Circular 230 requires a practitioner to tell the client about any penalties reasonably likely to apply to a return position and about any chance to avoid them by disclosure.\n\n**The penalties reasonably likely to apply and how disclosure could avoid them.** This is the answer. The deduction has a reasonable basis but not substantial authority, so without disclosure Polar risks the accuracy-related penalty. The CPA has concluded that disclosing it on Form 8275 would avoid that penalty, and the advice must say so.\n\n**Nothing about penalties, because the position has a reasonable basis.** A reasonable basis is the floor that lets the CPA advise the position at all. Clearing that floor does not end the CPA's duties: the duty to explain likely penalties and the effect of disclosure is separate, and it still applies.\n\n**That the deduction is unlikely to be challenged, because Polar is rarely audited.** Written advice may not take into account the chance that a return will not be audited or that an issue will not be raised. The eight years without an examination is in the stem to tempt you; the CPA must leave it out of the analysis.\n\n**That the CPA must disclose the position to the IRS if Polar does not.** Disclosure is Polar's choice, made on its own return. Circular 230 does not require the CPA to report a client's position to the IRS.\n\nThe $200,000 size of the payment does not change any of these rules.",
+      "followups": [
+        "What if the position lacked even a reasonable basis?",
+        "What else must written advice do under Circular 230?",
+        "How does disclosure on Form 8275 protect the preparer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a practitioner owes a client when advising on a return position. In plain English, the practitioner may advise a position only if it has some legitimate support, and then must be candid about the risk: what penalties the client could face, and how to avoid them.\n\nThe rule has three parts:\n\n- **The floor.** A practitioner may not willfully, recklessly, or through gross incompetence sign a return, or advise a client to take a position, that lacks a reasonable basis or that would expose the preparer to the Code's penalty for an unreasonable position.\n- **The warning.** The practitioner must tell the client about any penalties reasonably likely to apply to the position and explain how disclosure could avoid them.\n- **Honest written advice.** Written advice must rest on reasonable factual and legal assumptions, consider all relevant facts the practitioner knows or should know, relate the law to those facts, and ignore the chance that a return will not be audited or an issue will not be raised.\n\nPolar's deduction clears the floor, since it has a reasonable basis. But without substantial authority it is exposed to the accuracy-related penalty unless it is disclosed, so the CPA must explain that penalty and how disclosing on Form 8275 would avoid it. Polar's eight years without an examination cannot enter the advice. See [Return Positions and Written Advice](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#return-positions-and-written-advice).",
+      "followups": [
+        "Is a tax shelter position held to a higher standard?",
+        "Do the AICPA's tax standards set a different floor?",
+        "Can the CPA sign a return taking this position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00006.mcq-explain-choices": 1,
+    "MCQ-REG-00006.mcq-concept": 1,
+    "MCQ-REG-00006.mcq-remember": 1
+  }
+}

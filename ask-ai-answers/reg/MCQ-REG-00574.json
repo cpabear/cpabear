@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00574",
+  "hash": "99f2881c73d9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00574.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. The lifetime learning credit is 20% of up to $10,000 of expenses per return, $2,000 here, and the couple's MAGI is halfway through the $20,000 phase-out range, so half of the credit is left.\n\n**$0.** This treats the credit as lost once MAGI passes $160,000. The credit phases out gradually between $160,000 and $180,000, and at $170,000 the couple is only halfway through.\n\n**$1,000.** This is the answer. Expenses are $7,000 + $6,000 = $13,000, limited to $10,000 for the return. The credit before the phase-out is 20% × $10,000 = $2,000. The phase-out is ($170,000 - $160,000) ÷ $20,000 = 50%. The credit is $2,000 × 50% = $1,000.\n\n**$1,300.** This applies 20% to all $13,000 of tuition, $2,600, and then halves it. The $10,000 expense limit applies to the whole return, not to each student, so the two spouses share one limit.\n\n**$2,000.** This is the credit before the phase-out. MAGI of $170,000 is inside the joint range, so the credit is cut in half.",
+      "followups": [
+        "What if their MAGI were $165,000?",
+        "Do job-skills courses qualify for this credit?",
+        "What if only Gus had taken courses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00574.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two features of the lifetime learning credit: its per-return limit and its phase-out.\n\n**Per return, not per student.** The lifetime learning credit is 20% of up to $10,000 of qualified expenses, so at most $2,000 per return, however many students the return covers. The American opportunity credit, by contrast, is up to $2,500 per student. A couple who both take courses therefore share one $10,000 limit.\n\n**Phase-out.** Both education credits phase out between MAGI of $160,000 and $180,000 on a joint return ($80,000 to $90,000 single), ranges fixed by statute. The credit is reduced by the fraction of the range the MAGI has entered.\n\n| Step | Gus and Ivy |\n|---|---:|\n| Tuition paid: $7,000 + $6,000 | $13,000 |\n| Expenses allowed, per-return limit | $10,000 |\n| Credit before phase-out: 20% × $10,000 | $2,000 |\n| Fraction of range entered: $10,000 ÷ $20,000 | 50% |\n| Credit: $2,000 × 50% | $1,000 |\n\nThe credit is nonrefundable, so it can only reduce their tax. See [Education Credits](/reg/taxation-of-individuals/tax-computation-and-credits#education-credits).",
+      "followups": [
+        "Can one student claim both education credits?",
+        "What reduces qualified expenses for these credits?",
+        "What if their MAGI were $180,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00574.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the qualified expenses.** $7,000 + $6,000 = $13,000.\n2. **Apply the per-return limit.** The lifetime learning credit uses at most $10,000 per return.\n3. **Compute the credit before the phase-out.** 20% × $10,000 = $2,000.\n4. **Find how far MAGI is into the range.** $170,000 - $160,000 = $10,000 of a $20,000 range: 50%.\n5. **Reduce the credit.** $2,000 × (100% - 50%) = $1,000.\n6. **Answer.** $1,000, a nonrefundable credit, so it can only reduce their tax.\n\nWhen two people on one return both take courses, ask whether the credit's limit is per student or per return before adding anything up.",
+      "followups": [
+        "What if each spouse paid $4,000 instead?",
+        "When would the phase-out take the credit to zero?",
+        "When do tuition payments made with a student loan count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00574.mcq-explain-choices": 1,
+    "MCQ-REG-00574.mcq-concept": 1,
+    "MCQ-REG-00574.mcq-steps": 1
+  }
+}

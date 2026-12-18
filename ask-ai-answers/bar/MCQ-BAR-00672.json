@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00672",
+  "hash": "576bc2db4fd1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00672.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Selling 70% takes Bear from control to significant influence, so it deconsolidates Sun Bear, remeasures the retained 30% to fair value, and releases the entire CTA into the gain.\n\n**$40,000.** This subtracts the CTA as if it were a debit balance: $700,000 + $300,000 - $900,000 - $60,000 = $40,000. A credit CTA is an accumulated translation gain, so releasing it increases the gain on the sale.\n\n**$100,000.** This leaves the CTA in AOCI: $700,000 + $300,000 - $900,000 = $100,000. When Bear loses control of the foreign entity, the entire CTA is released into net income as part of the gain.\n\n**$142,000.** This releases only 70% of the CTA: $100,000 + 70% × $60,000 = $100,000 + $42,000 = $142,000. A pro rata release is the rule for a partial sale of an equity method investment. Losing control of a subsidiary releases all of it, even though Bear keeps an equity method interest.\n\n**$160,000.** This is the answer: the $700,000 received plus the $300,000 fair value of the retained interest, less the $900,000 carrying amount, plus the entire $60,000 credit CTA. $700,000 + $300,000 - $900,000 + $60,000 = $160,000.\n\n```journal\nJul 1, Year 3\nDr. Cash[a] 700,000\nDr. Investment in Sun Bear GmbH[a] 300,000\nDr. AOCI (Translation Adjustment)[e] 60,000\nCr. Net Assets of Sun Bear GmbH[a] 900,000\nCr. Gain on Sale of Sun Bear GmbH[g] 160,000\n```",
+      "followups": [
+        "What does Year 3 OCI show for this release?",
+        "What if Bear had sold only 20% and kept control?",
+        "Why is the retained 30% recorded at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00672.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the cumulative translation adjustment is released into net income.\n\nThe idea: while Bear holds Sun Bear, the CTA is an unrealized effect of exchange rates on its investment, so it waits in AOCI. It becomes part of net income when that investment ends: when it is sold, when the foreign entity is completely or substantially completely liquidated, or when Bear loses control.\n\nLoss of control is treated as a sale of the whole subsidiary: Bear gives up Sun Bear's net assets and receives cash and a new, smaller investment, recorded at fair value. It releases the entire CTA, even though it keeps an equity method investment.\n\n| Event | CTA released into net income |\n|---|---|\n| Sale of the entire investment | All of it |\n| Loss of control, even if the parent keeps an interest | All of it |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Partial sale of an equity method investment | A pro rata share |\n\nBear goes from 100% to 30%, so control is lost and all $60,000 is released: $700,000 + $300,000 - $900,000 + $60,000 = $160,000.\n\nYear 3 OCI shows a $60,000 reclassification adjustment, a negative item that takes the accumulated gain back out of OCI as it enters net income. Without it, the same exchange gain would be counted twice in comprehensive income. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "followups": [
+        "How does the sale change Year 3 comprehensive income?",
+        "What if the CTA had been a $60,000 debit?",
+        "Do dividends from Sun Bear release any of the CTA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00672.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether control is lost.** 100% - 70% = 30%, which gives significant influence but not control. Bear deconsolidates Sun Bear.\n2. **Add what Bear receives and keeps.** Cash of $700,000 plus the retained 30% at fair value, $300,000: $1,000,000.\n3. **Subtract the carrying amount.** $1,000,000 - $900,000 = $100,000.\n4. **Release the CTA.** Losing control releases all of it. It is a credit, an accumulated gain, so it adds: $100,000 + $60,000 = $160,000.\n5. **Note the OCI side.** Year 3 OCI shows a $60,000 reclassification adjustment.\n\nThe answer is $160,000.\n\nOn the exam, ask two questions in order: is control kept or lost (none or all of the CTA), and is the CTA a credit or a debit (it adds to or subtracts from the gain).",
+      "followups": [
+        "What if the retained 30% were worth $250,000?",
+        "How much CTA is released if Bear keeps 60%?",
+        "What if Sun Bear were substantially liquidated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00672.mcq-explain-choices": 1,
+    "MCQ-BAR-00672.mcq-concept": 1,
+    "MCQ-BAR-00672.mcq-steps": 1
+  }
+}

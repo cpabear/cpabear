@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00492",
+  "hash": "c06d07cf79d4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $200,000. Cub paid Polar personally, so no assets came into the partnership. Kodiak only moves half of Polar's capital to Cub, and total capital stays the same.\n\n**$40,000; $200,000.** This is the answer. Half of Polar's $80,000 capital is $40,000, transferred to Cub at book value. Kodiak's assets and total capital do not change:\n\n```journal\nDr. Polar, Capital[e] 40,000\nCr. Cub, Capital[e] 40,000\n```\n\n**$54,000; $270,000.** This treats the $70,000 as a contribution to the partnership under the bonus method: total capital of $200,000 + $70,000 = $270,000, and Cub's interest, half of Polar's 40%, is 20% × $270,000 = $54,000. Cub paid Polar, not the partnership, so nothing came in.\n\n**$70,000; $270,000.** This credits Cub with the price paid and adds it to partnership capital. The price is a private matter between Cub and Polar. The partnership records only a transfer at book value.\n\n**$70,000; $350,000.** This applies the goodwill method: if $70,000 buys a 20% interest, the business is worth $70,000 ÷ 20% = $350,000. A purchase from an existing partner brings no assets into the partnership, so no goodwill is recorded.\n\nPolar's $30,000 profit on the sale ($70,000 - $40,000) is Polar's own and does not appear on Kodiak's books. The equal profit-and-loss ratio does not matter either, since the partnership itself gains or loses nothing.",
+      "followups": [
+        "What is Polar's capital balance after the sale?",
+        "What if Cub paid the $70,000 to Kodiak instead?",
+        "Why isn't Polar's $30,000 gain on Kodiak's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first fork in admitting a new partner: does the newcomer buy an interest from an existing partner, or contribute assets to the partnership? The accounting is completely different.\n\n| | Buying from a partner | Contributing to the partnership |\n|---|---|---|\n| Who gets the cash | The selling partner, personally | The partnership |\n| Partnership assets | No change | Increase |\n| Total capital | No change | Increases |\n| Entry | Transfer between capital accounts at book value | Bonus or goodwill method when the price and the share differ |\n\nWhen the buyer pays the seller, the deal is between two individuals. The partnership's only job is to record who now owns the capital, so it moves the seller's book value to the buyer, whatever price they agreed on. The bonus and goodwill methods apply only when assets come into the partnership.\n\nCub pays Polar $70,000 for half of Polar's interest, so Kodiak records:\n\n```journal\nDr. Polar, Capital[e] 40,000\nCr. Cub, Capital[e] 40,000\n```\n\nCub's capital is $40,000, Polar's falls to $40,000, Bear's stays $120,000, and total capital remains $200,000. Polar's $30,000 gain on the sale is personal. That is why the answer is $40,000; $200,000. See [Admitting a New Partner](/far/equity/partnerships#admitting-a-new-partner).",
+      "followups": [
+        "What if Cub paid only $30,000 for the interest?",
+        "How would a contribution by Cub be recorded instead?",
+        "Who records Polar's gain on the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00492.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who receives the money.** Cub paid Polar \"of Cub's own money.\" The cash goes to Polar personally, not to Kodiak.\n2. **Decide what changes on Kodiak's books.** No partnership assets come in, so total capital is unchanged at $200,000. No bonus or goodwill is computed.\n3. **Compute the capital transferred.** One-half of Polar's $80,000 = $40,000.\n4. **Record the transfer.** Debit Polar, Capital $40,000; credit Cub, Capital $40,000.\n5. **Answer in the order asked.** Cub's capital is $40,000, and total capital is $200,000: $40,000; $200,000.\n\nThe $70,000 price is not used. Polar's $70,000 - $40,000 = $30,000 gain is a personal matter between Polar and Cub.\n\nOn the exam, first ask who received the cash. If it was a partner, the price is irrelevant and the entry is a transfer at book value.",
+      "followups": [
+        "What are all three capital balances after the purchase?",
+        "What if Cub paid Kodiak $70,000 under the bonus method?",
+        "Why isn't goodwill recorded on this purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00492.mcq-explain-choices": 1,
+    "MCQ-FAR-00492.mcq-concept": 1,
+    "MCQ-FAR-00492.mcq-steps": 1
+  }
+}

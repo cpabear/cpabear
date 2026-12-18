@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00437",
+  "hash": "10675af1fb29",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36. With idle capacity, the order displaces no regular sales, so the lowest acceptable price is just the cost the order adds: $34 of variable manufacturing cost plus $10,000 ÷ 5,000 = $2 of logo setup per jacket.\n\n**$34.** This covers the variable manufacturing cost but leaves out the $10,000 logo setup, which the order adds: $2 a jacket. At $34, Polar would be $10,000 worse off.\n\n**$36.** This is the answer. At $36 the order exactly covers the costs it adds, so operating income is unchanged; any higher price increases it.\n\n**$42.** This adds the $6 sales commission: $34 + $2 + $6 = $42. Polar would not pay a commission on this order, and only costs the order actually adds are relevant.\n\n**$51.** This adds the $15 of fixed overhead per jacket: $34 + $2 + $15 = $51. Polar incurs that overhead whether or not it accepts the order, so it is irrelevant, even though it is part of the full cost per jacket.\n\nThe $80 regular price is there to distract. With idle capacity, no regular sales are lost, so no contribution margin is given up and the regular price does not enter the minimum.",
+      "followups": [
+        "What if Polar were at full capacity?",
+        "Why is fixed overhead irrelevant to a special order?",
+        "How much would the order earn at $50 a jacket?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests special order pricing when the company has idle capacity.\n\nThe idea: a special order is worth taking if it brings in more than it adds to costs. Whether it has a hidden cost depends on capacity. With idle capacity, the order uses resources that would otherwise sit unused, so it displaces nothing and has no opportunity cost.\n\nThe rule: minimum price per unit = incremental cost per unit + contribution margin lost per unit. With idle capacity, the second term is zero. Relevant costs are the variable costs the order adds and any costs specific to it, such as special packaging or a setup. Fixed overhead incurred anyway is irrelevant, and so is any cost the order avoids.\n\n| Cost per jacket | Amount | Relevant? |\n|---|---:|---|\n| Variable manufacturing cost | $34 | Yes: the order adds it |\n| Logo setup ($10,000 ÷ 5,000) | $2 | Yes: specific to the order |\n| Sales commission | $6 | No: not paid on this order |\n| Fixed manufacturing overhead | $15 | No: incurred either way |\n| Contribution margin lost | $0 | Idle capacity |\n| Minimum price | $36 | |\n\nAt $36 the order adds exactly as much revenue as cost, which is why $36 is the answer. The chapter's Bear Co. notebook example makes the same point: with idle capacity, the $2 of fixed overhead per notebook is irrelevant, and any price above the incremental cost adds to income. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
+      "followups": [
+        "Why is the setup cost relevant but the overhead not?",
+        "What would the minimum be at full capacity?",
+        "Why isn't the $80 regular price relevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00437.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check capacity.** Polar has idle capacity, so the order displaces no regular sales and no contribution margin is lost.\n2. **Start with the variable manufacturing cost.** $34 a jacket.\n3. **Add the order's own setup.** $10,000 ÷ 5,000 = $2 a jacket.\n4. **Leave out what the order does not add.** The $6 commission is not paid on this order, and the $15 of fixed overhead does not change.\n5. **Add up the minimum.** $34 + $2 = $36.\n6. **Check the total.** At $36, revenue is 5,000 × $36 = $180,000, and added costs are 5,000 × $34 + $10,000 = $180,000, so operating income does not change.\n\nThe answer is $36.\n\nOn the exam, read the capacity sentence first. It decides whether lost contribution margin belongs in the minimum price.",
+      "followups": [
+        "What if the setup cost were $25,000?",
+        "What if the ski club wanted 10,000 jackets?",
+        "What if the club also wanted $3 of special packaging?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00437.mcq-explain-choices": 1,
+    "MCQ-BAR-00437.mcq-concept": 1,
+    "MCQ-BAR-00437.mcq-steps": 1
+  }
+}

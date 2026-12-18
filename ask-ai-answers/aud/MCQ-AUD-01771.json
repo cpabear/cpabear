@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01771",
+  "hash": "afe88e6a23d5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is February 26, Year 3, for both reports. Separate reports in an integrated audit must bear the same date, and no report may be dated before the auditor has sufficient appropriate evidence for its opinion.\n\n**December 31, Year 2; February 26, Year 3.** December 31 is the date as of which the ICFR opinion speaks, not the date of the report. The opinion covers ICFR at year-end, but the report is dated when the audit work supports it, and it must match the date of the report on the statements.\n\n**February 20, Year 3; February 26, Year 3.** This dates each report when its own evidence was complete, which might seem sensible for two separate documents. But the two audits are performed together and end together, so the reports must bear the same date, whether combined or separate.\n\n**February 26, Year 3; February 26, Year 3.** Both reports need one date, and that date cannot be earlier than the day the auditor had sufficient appropriate evidence for both opinions. The ICFR evidence was complete on February 20, but the financial statement evidence was not complete until February 26, so February 26 is the date for both.\n\n**March 2, Year 3; March 2, Year 3.** The reports do share a date, which is right, but the date is wrong. A report is dated when the auditor has obtained sufficient appropriate evidence for its opinion, not when the company files its annual report.\n\n| Date | What it is |\n|---|---|\n| December 31, Year 2 | The as-of date of the ICFR opinion |\n| February 20, Year 3 | ICFR evidence complete |\n| February 26, Year 3 | All evidence complete: the date of both reports |\n| March 2, Year 3 | Bear's filing date |\n\nBecause the reports are separate, each also refers to the other.",
+      "followups": [
+        "What does each separate report say about the other?",
+        "What if Honeycomb issued one combined report instead?",
+        "What does an adverse separate ICFR report say about the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the dating of reports in an integrated audit.\n\nThe idea: the audit of ICFR and the audit of the financial statements are one engagement with two opinions. They are planned together and finished together, so their reports carry one date, whether they are printed as one report or two.\n\nThe rule: the auditor may issue a combined report containing both opinions or separate reports. Either way, the reports must be dated the same date. When they are separate, each refers to the other, and an adverse ICFR report also states whether the material weakness affected the opinion on the financial statements. A report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence to support its opinion.\n\nApplied to Bear: Honeycomb had the evidence for the ICFR opinion on February 20, Year 3, but the evidence for the financial statement opinion only on February 26, Year 3. A shared date can be no earlier than the later of the two, so both reports are dated February 26, Year 3. December 31, Year 2, is the as-of date of the ICFR opinion, and March 2, Year 3, is Bear's filing date; neither is a report date.\n\nThe chapter's section [Combined or Separate Reports](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#combined-or-separate-reports) covers both forms of reporting.",
+      "followups": [
+        "Why does the ICFR opinion speak as of year-end?",
+        "Can the two opinions differ, such as unmodified and adverse?",
+        "What does a combined report contain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01771.mcq-explain-choices": 1,
+    "MCQ-AUD-01771.mcq-concept": 1
+  }
+}

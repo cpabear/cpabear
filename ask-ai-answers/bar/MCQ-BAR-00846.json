@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00846",
+  "hash": "3aca32fed12a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00846.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,440,000. Total expenses on the full accrual basis are the current expenditures, interest paid, the increase in accrued interest, and depreciation: $12,000,000 + $600,000 + $40,000 + $1,800,000 = $14,440,000.\n\n**$12,640,000.** This converts the interest but leaves out the $1,800,000 of depreciation: $12,000,000 + $600,000 + $40,000. On the full accrual basis, depreciation is an expense of the functions that use the assets.\n\n**$14,440,000.** This is the answer. Capital outlay is capitalized, principal is removed, depreciation is added, and interest is accrued. The accrual is the increase in accrued interest: $140,000 - $100,000 = $40,000.\n\n**$15,640,000.** This expenses the $3,000,000 of capital outlay instead of recording depreciation: $12,000,000 + $600,000 + $40,000 + $3,000,000. Government-wide, the outlay becomes a capital asset, and only depreciation reaches expenses.\n\n**$15,940,000.** This keeps the $1,500,000 principal payment as an expense: $14,440,000 + $1,500,000. Government-wide, a principal payment reduces the bond liability; it is not an expense.\n\nThe $2,000,000 of bond proceeds is there to distract. Government-wide, the proceeds become a liability and never affect expenses.",
+      "followups": [
+        "Why is only the change in accrued interest added?",
+        "What happens to the $3,000,000 of capital outlay?",
+        "How would beginning net position be computed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00846.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting governmental fund expenditures to full accrual expenses, the core step in preparing the government-wide statements.\n\nThe idea: a governmental fund records what it spent this year, including spending on assets that will last for decades and repayments of debt. A full accrual expense is the cost of resources used up this year. So some expenditures drop out, and some costs the fund never recorded come in.\n\nThe chapter's checklist, applied to Grizzly County:\n\n| Item | Fund amount | Full accrual treatment | Expense |\n|---|---:|---|---:|\n| Current expenditures | $12,000,000 | Expense | $12,000,000 |\n| Capital outlay | 3,000,000 | Capitalize as a capital asset | 0 |\n| Debt service principal | 1,500,000 | Reduce bonds payable | 0 |\n| Debt service interest | 600,000 | Expense | 600,000 |\n| Increase in accrued interest | 0 | Accrue ($140,000 - $100,000) | 40,000 |\n| Depreciation | 0 | Expense | 1,800,000 |\n| Total | | | $14,440,000 |\n\nThe bond proceeds, an other financing source in the fund, become a liability and play no part in expenses. Two of the worksheet entries:\n\n```journal\nDr. Bonds Payable[l] 1,500,000\nCr. Expenditures: Debt Service Principal[xp] 1,500,000\n```\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Accrued Interest Payable[l] 40,000\n```\n\nSee [Step 1: Convert to Full Accrual](/bar/governmental-financial-statements/government-wide-financial-statements#step-1-convert-to-full-accrual).",
+      "followups": [
+        "What entry capitalizes the capital outlay?",
+        "How do bond proceeds become a liability on the worksheet?",
+        "Which functions get the depreciation expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00846.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Keep the current expenditures.** The $12,000,000 of general government and public safety costs are expenses on both bases, since there are no other differences.\n2. **Remove the capital outlay.** The $3,000,000 becomes a capital asset.\n3. **Remove the principal payment.** The $1,500,000 reduces bonds payable.\n4. **Accrue interest.** Interest paid of $600,000 plus the increase in accrued interest, $140,000 - $100,000 = $40,000, gives interest expense of $640,000.\n5. **Add depreciation.** $1,800,000.\n6. **Ignore the bond proceeds.** The $2,000,000 becomes a liability and does not touch expenses.\n7. **Total.** $12,000,000 + $640,000 + $1,800,000 = $14,440,000.\n\nThe answer is $14,440,000.\n\nOn the exam, run the chapter's checklist every time: capitalize capital outlay, add depreciation, remove principal payments, accrue interest, and turn bond proceeds into a liability.",
+      "followups": [
+        "What if accrued interest had fallen during the year?",
+        "By how much do net capital assets increase?",
+        "How much do bonds payable change during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00846.mcq-explain-choices": 1,
+    "MCQ-BAR-00846.mcq-concept": 1,
+    "MCQ-BAR-00846.mcq-steps": 1
+  }
+}

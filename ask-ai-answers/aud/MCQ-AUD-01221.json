@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01221",
+  "hash": "12539b3324a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. Total federal awards expended of $30 million fall in the $1,000,000 to $34 million tier, so the Type A threshold is $1,000,000, and the auditor risk-assesses Type B programs that exceed 25% of it: 25% × $1,000,000 = $250,000.\n\n**$187,500.** This takes 25% of $750,000, the minimum Type A threshold before the 2024 revision: 25% × $750,000 = $187,500. Under the current table, the threshold for $30 million of expenditures is $1,000,000.\n\n**$225,000.** This applies the 3% rate: 3% × $30,000,000 = $900,000, and 25% × $900,000 = $225,000. The 3% rate now applies only when total expenditures exceed $34 million. Before the 2024 revision it began above $25 million, which is why older materials would give this amount.\n\n**$250,000.** This is the answer: 25% of the $1,000,000 Type A threshold. Type B programs at or below $250,000 are not risk-assessed.\n\n**$1,000,000.** This is the Type A threshold itself. Every Type B program is at or below it by definition, so it cannot be the cutoff for assessing them. The cutoff is a quarter of the threshold.\n\nThe $9 million largest program, the 22 programs, and Polar's low-risk auditee status do not enter the computation. Low-risk status lowers the coverage requirement in Step 4 to 20%, but it does not change either threshold.",
+      "followups": [
+        "How many high-risk Type B programs must the auditor identify?",
+        "What happens to Type B programs under $250,000?",
+        "Would the cutoff change if Polar were not low risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Step 3 of major program determination: which Type B programs the auditor must risk-assess. Small programs are not worth assessing one by one, so the Uniform Guidance sets a floor tied to the Type A threshold.\n\nThe rules:\n\n- The auditor performs risk assessments only on Type B programs that exceed **25% of the Type A threshold**. Smaller Type B programs are not risk-assessed.\n- The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs** found in Step 2.\n\nSo Step 3 depends on Step 1. For Polar:\n\n1. Total federal awards expended of $30 million fall in the $1,000,000 to $34 million tier, so the Type A threshold is $1,000,000.\n2. The risk-assessment floor is 25% × $1,000,000 = $250,000.\n\nType B programs above $250,000 (and at or below $1,000,000, or they would be Type A) get a risk assessment; those at or below $250,000 do not.\n\nPolar's low-risk auditee status matters only in Step 4, where coverage drops from 40% to 20% of total federal awards expended. It changes neither the Type A threshold nor the 25% floor, and the size of the largest program plays no part. The answer is $250,000. See [Step 3: Identify High-Risk Type B Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-3-identify-high-risk-type-b-programs).",
+      "followups": [
+        "Is there a cap on high-risk Type B programs?",
+        "What if Polar had expended $40 million instead?",
+        "Are low-risk Type A programs ever tested anyway?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01221.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total federal awards expended.** $30,000,000.\n2. **Set the Type A threshold (Step 1).** $30 million falls in the $1,000,000 to $34 million tier, so the threshold is $1,000,000.\n3. **Apply the 25% floor (Step 3).** 25% × $1,000,000 = $250,000.\n4. **Ignore the distractors.** The $9 million largest program and the 22 programs do not enter the computation, and low-risk auditee status affects only the coverage percentage in Step 4.\n\nThe auditor must risk-assess each Type B program that expends more than $250,000.\n\nOn the exam, compute the Type A threshold first, every time; the Type B floor is always a quarter of it. And check the tier against the current table: the flat $1,000,000 now runs to $34 million.",
+      "followups": [
+        "What if Polar had spent $50 million in total?",
+        "Is a program of exactly $250,000 risk-assessed?",
+        "What coverage must Polar's major programs reach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01221.mcq-explain-choices": 1,
+    "MCQ-AUD-01221.mcq-concept": 1,
+    "MCQ-AUD-01221.mcq-steps": 1
+  }
+}

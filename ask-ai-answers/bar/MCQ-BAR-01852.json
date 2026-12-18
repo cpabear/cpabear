@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01852",
+  "hash": "c8f17d411428",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000; $6,110,000. The final budget is the original budget plus every amendment, and the budgetary comparison schedule shows both.\n\n**$6,000,000; $6,110,000.** This is the answer. The original column keeps the $6,000,000 the council first adopted. The final column adds the $150,000 police increase and subtracts the $40,000 library cut. The $80,000 move from parks to streets changes which department holds the authority, not the total.\n\n**$6,000,000; $6,150,000.** This adds the police increase but forgets the library decrease. An amendment can lower an appropriation as well as raise it, and the final budget reflects every amendment, in either direction.\n\n**$6,000,000; $6,190,000.** This treats the $80,000 moved from parks to streets as new money: $6,000,000 + $150,000 + $80,000 - $40,000. A transfer between appropriations debits the parks appropriation and credits the streets appropriation, so total appropriations do not change.\n\n**$6,110,000; $6,110,000.** This writes the amended budget over the original. Under GASB 103, the schedule presents the original and the final budget side by side, with a variance between them, so the original column keeps the amount first adopted.\n\n| Change | Effect on total appropriations |\n|---|---:|\n| Original budget | $6,000,000 |\n| Police increase | +150,000 |\n| Parks to streets transfer | 0 |\n| Library decrease | -40,000 |\n| Final budget | $6,110,000 |\n\nActual expenditures of $6,050,000 go in the schedule's actual column, where they are compared with the final budget.",
+      "followups": [
+        "What variances does the budgetary comparison schedule show?",
+        "How is the library decrease recorded in the ledger?",
+        "Does the parks-to-streets move need council approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how amendments build the final budget, and how the budgetary comparison schedule reports the original and final budgets.\n\n**The idea.** The budget adopted at the start of the year is rarely the budget at the end. The governing body amends it as circumstances change: adding money for one department, cutting another, or moving authority between them. The ledger records each change, so by year-end it holds the final budget. The original budget still matters, though, because readers want to see how far the plan moved.\n\n**The rule.** Each amendment is recorded as its own entry for the net change only. The final budget is the original budget plus all amendments. A transfer between appropriations debits one department's appropriation and credits another's, so it changes the detail but not the total. Under GASB 103, the budgetary comparison schedule, presented as required supplementary information, shows both the original and the final budget, with a variance from original to final budget and another from final budget to actual.\n\n**Applied here.** Bear City's original appropriations were $6,000,000. The police increase adds $150,000 and the library cut subtracts $40,000. The $80,000 moved from parks to streets leaves the total alone. Final appropriations are $6,110,000, so the schedule reports $6,000,000 as original and $6,110,000 as final appropriations.\n\nSee [Budget Amendments and the Final Budget](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget).",
+      "followups": [
+        "How is a budget amendment recorded in the ledger?",
+        "Why does the schedule need a reconciliation to GAAP?",
+        "What entry records the move from parks to streets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01852.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the original budget.** Original appropriations are $6,000,000, which is the original column.\n2. **Add the increases.** The police department gains $150,000: $6,000,000 + $150,000 = $6,150,000.\n3. **Subtract the decreases.** The library loses $40,000: $6,150,000 - $40,000 = $6,110,000.\n4. **Check transfers between departments.** The $80,000 from parks to streets debits one appropriation and credits another, so the total stays $6,110,000.\n5. **Set aside actual results.** Expenditures of $6,050,000 belong in the actual column, not in either budget column.\n\nThe schedule reports $6,000,000 as original and $6,110,000 as final appropriations. On the exam, sort each change into new money, a cut, or a move, and change the total only for the first two.",
+      "followups": [
+        "What is the variance between final budget and actual here?",
+        "What if the council had also raised estimated revenues?",
+        "How do these amendments affect Budgetary Fund Balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01852.mcq-explain-choices": 1,
+    "MCQ-BAR-01852.mcq-concept": 1,
+    "MCQ-BAR-01852.mcq-steps": 1
+  }
+}

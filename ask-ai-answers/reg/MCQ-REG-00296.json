@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00296",
+  "hash": "f9d743f2214d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Alex and Morgan's capital items net to a $10,000 loss, and a joint return, like a single one, may deduct only $3,000 of a net capital loss against ordinary income each year.\n\n**$3,000.** This is the answer. Short-term: $4,000 - $1,000 = $3,000 net gain. Long-term: $2,000 - $15,000 = $13,000 net loss. Across the groups: $3,000 - $13,000 = a $10,000 net capital loss. They deduct $3,000 and carry the other $7,000 forward as a long-term capital loss, with no expiration.\n\n**$6,000.** This doubles the limit because two spouses are on the return. The $3,000 limit applies per return, including a joint return. Spouses who file separately get $1,500 each, so the couple's total is the same $3,000 either way.\n\n**$10,000.** This is the full net capital loss. Only $3,000 of it is deductible against ordinary income this year; the remaining $10,000 - $3,000 = $7,000 carries forward.\n\n**$13,000.** This is the net long-term loss before the groups are netted against each other. The $3,000 net short-term gain absorbs part of it first, and even the resulting $10,000 is subject to the $3,000 limit.\n\nTheir $140,000 of other taxable income is there to distract. The $3,000 limit is fixed by statute and does not depend on income.",
+      "followups": [
+        "What if Alex and Morgan filed separate returns?",
+        "How will the $7,000 carryforward be used next year?",
+        "Does the $3,000 limit ever change with inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Capital losses offset capital gains in full. The limit applies only to what is left after all the netting, the **net capital loss**: an individual may deduct up to **$3,000** of it against ordinary income each year (**$1,500** if married filing separately). The rest carries forward indefinitely and keeps its character as short-term or long-term.\n\nThe order matters: finish the netting, then apply the limit.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Net short-term | $4,000 - $1,000 | $3,000 gain |\n| Net long-term | $2,000 - $15,000 | $13,000 loss |\n| Net across groups | $3,000 - $13,000 | $10,000 loss |\n| Deducted this year | The limit | $3,000 |\n| Carried forward | $10,000 - $3,000 | $7,000 long-term |\n\nThe carryforward is long-term because the only group that ended in a net loss was the long-term group.\n\nTwo features of the limit decide this question. It applies per return, not per person, so a joint return gets $3,000, not $6,000. And it is a fixed dollar amount set by statute, not tied to income, so the couple's $140,000 of other taxable income does not change it. Alex and Morgan deduct $3,000.",
+      "followups": [
+        "How is a C corporation's net capital loss treated instead?",
+        "What if both groups had ended in a net loss?",
+        "Can capital losses offset capital gains without any limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00296.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the short-term items.** $4,000 - $1,000 = $3,000 net short-term gain.\n2. **Net the long-term items.** $2,000 - $15,000 = $13,000 net long-term loss.\n3. **Net across the groups.** $3,000 - $13,000 = $10,000 net capital loss.\n4. **Apply the limit.** A joint return may deduct $3,000 against ordinary income.\n5. **Carry forward the rest.** $10,000 - $3,000 = $7,000, as a long-term capital loss.\n\nThe answer is $3,000. When a question involves a married couple, check the filing status before you apply the limit: $3,000 on a joint return, the same as for a single filer, and $1,500 on each separate return.",
+      "followups": [
+        "Why is the carryforward long-term rather than short-term?",
+        "What if the long-term loss had been only $5,000?",
+        "Does the couple's $140,000 of income affect anything here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00296.mcq-explain-choices": 1,
+    "MCQ-REG-00296.mcq-concept": 1,
+    "MCQ-REG-00296.mcq-steps": 1
+  }
+}

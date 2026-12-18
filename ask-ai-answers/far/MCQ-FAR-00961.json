@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00961",
+  "hash": "3d37e30d3050",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,000. An invoice received after year-end but before the financial statements are issued shows the amount of a liability that existed at the balance sheet date. It is a recognized subsequent event, so the year-end accrual is adjusted to it, for the December services only.\n\n**$0.** This waits for the invoice. Bear received the legal services in December, so it owed for them at December 31, whenever the bill arrived.\n\n**$25,000.** This keeps the attorneys' estimate. The invoice arrived on February 10, before the statements were issued on March 5, and it shows the amount owed at year-end, so the accrual is adjusted to it.\n\n**$31,000.** This is the answer. The invoice is evidence of the liability that existed at December 31 for December services, $31,000, and it arrived in time to be used.\n\n**$35,000.** This accrues the whole invoice. The $4,000 for January services is an expense and a liability of Year 3, because the services had not been received by December 31.\n\nBear raises the accrual by $31,000 - $25,000 = $6,000 and records the extra amount as Year 2 legal fees:\n\n```journal\nDec 31, Year 2\nDr. Legal fees expense[x] 6,000\nCr. Accrued liabilities[l] 6,000\n```",
+      "followups": [
+        "What if the invoice had arrived on March 20?",
+        "How is the $4,000 for January services recorded?",
+        "Why isn't the $6,000 a change in estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to true up an accrual when the invoice that settles it arrives after year-end. The answer turns on one date: when the financial statements are issued, or available to be issued.\n\nAn accrual is an estimate, and the invoice rarely matches it to the dollar. What happens to the difference depends on timing:\n\n| Invoice arrives | Treatment |\n|---|---|\n| After year-end, before the statements are issued | Recognized subsequent event: adjust the year-end accrual |\n| After the statements are issued, estimate was reasonable | Change in accounting estimate: record the difference in the new period |\n\nThe invoice here arrived on February 10 and the statements were issued on March 5, so it falls in the first row. It is better evidence of a liability that existed at December 31, so the accrual moves from the $25,000 estimate to the invoiced amount for December services.\n\nOnly the December services count. The $4,000 for January services is a Year 3 liability, because Bear had not received those services by year-end. So the accrued legal fees are $31,000, and Year 2 legal fees rise by $6,000. See [Truing Up Accruals](/far/accounting-basics/reconciling-inventory-ppe-and-payables#truing-up-accruals).",
+      "followups": [
+        "What if the attorneys' estimate had been $40,000?",
+        "When would the difference be an error instead?",
+        "How did the chapter's electricity example work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00961.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the invoice date with the issue date.** The invoice arrived February 10; the statements were issued March 5. It arrived first, so it adjusts the year-end accrual.\n2. **Keep only the services received by December 31.** Of the $35,000, $31,000 is for December. The $4,000 for January belongs to Year 3.\n3. **Set the accrual.** Accrued legal fees at December 31, Year 2: $31,000.\n4. **Find the adjustment.** $31,000 - $25,000 = $6,000 more legal fees expense in Year 2.\n\nThe answer is $31,000.\n\nOn the exam, when an invoice shows up between year-end and the issue date, check two things: whether it arrived before issuance, and how much of it is for services before year-end.",
+      "followups": [
+        "What if the statements were issued on February 1?",
+        "What if the invoice had been only $22,000?",
+        "What entry does Bear record in Year 3 for January services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00961.mcq-explain-choices": 1,
+    "MCQ-FAR-00961.mcq-concept": 1,
+    "MCQ-FAR-00961.mcq-steps": 1
+  }
+}

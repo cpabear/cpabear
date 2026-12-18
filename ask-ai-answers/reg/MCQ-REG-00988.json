@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00988",
+  "hash": "99648d496361",
+  "answers": [
+    {
+      "id": "MCQ-REG-00988.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,200. Polar offered coverage to all of its full-time employees, so it can owe only the unaffordable-coverage payment, and that payment can never exceed what Polar would have owed for offering no coverage at all.\n\n**$83,500.** This applies the $3,340 no-offer amount to the 25 employees who received a credit: 25 × $3,340. The unaffordable-coverage payment uses the larger §4980H(b) amount, $5,010 for each employee who receives a credit, and the no-offer amount comes in only as the cap, figured on all full-time employees minus 30.\n\n**$100,200.** This is the answer. The unaffordable-coverage payment is 25 × $5,010 = $125,250. The cap is the no-offer amount, (60 - 30) × $3,340 = $100,200. Polar pays the lower figure.\n\n**$125,250.** This computes the unaffordable-coverage payment correctly but forgets the cap. With so many employees receiving credits, the cap binds.\n\n**$225,450.** This adds the no-offer amount to the unaffordable-coverage amount: $100,200 + $125,250. The two payments do not stack. An employer that offers coverage to at least 95% of its full-time employees cannot owe the no-offer payment at all.\n\n| Computation | Amount |\n|---|---:|\n| Unaffordable-coverage payment, 25 × $5,010 | $125,250 |\n| Cap: no-offer amount, (60 - 30) × $3,340 | $100,200 |\n| Payment, the lower of the two | $100,200 |\n\nThe 15 employees with unaffordable offers who did not receive a premium tax credit add nothing, because the payment is triggered only by employees who receive a credit.",
+      "followups": [
+        "What if Polar offered coverage to only 50 employees?",
+        "Which forms does Polar use to report its coverage offers?",
+        "How long does the IRS have to assess this payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00988.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the employer shared responsibility payment under §4980H, and in particular the cap on the unaffordable-coverage version.\n\nThe idea: an applicable large employer is expected to offer its full-time employees health coverage that is affordable and provides minimum value. If it does not, and an employee ends up with a premium tax credit on an exchange, the employer pays. The law makes sure that offering poor coverage never costs more than offering none.\n\nThe rule: there are two versions, and they do not stack.\n\n- **No offer of coverage:** an ALE that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the §4980H(a) amount for each full-time employee, minus the first 30.\n- **Unaffordable or below minimum value:** an ALE that offers coverage owes the larger §4980H(b) amount for each full-time employee who receives a premium tax credit, but never more than the no-offer amount.\n\nEither way, the payment is triggered only when at least one full-time employee buys exchange coverage and receives a credit.\n\nApplied to Polar: it offered coverage to all 60 full-time employees, so only the (b) payment can apply: 25 × $5,010 = $125,250. The cap is (60 - 30) × $3,340 = $100,200, so Polar pays $100,200.\n\nSee [The Employer Mandate](/reg/business-law/government-regulation-of-business#the-employer-mandate).",
+      "followups": [
+        "Does an individual owe a penalty for having no coverage?",
+        "What if only 10 employees received a credit?",
+        "How does an employer become an applicable large employer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00988.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which payment can apply.** Polar offered coverage to all of its full-time employees, at least 95%, so the no-offer payment cannot apply. Only the unaffordable-coverage payment can.\n2. **Count the employees who trigger it.** Only those who receive a premium tax credit: 25. The other 15 with unaffordable offers trigger nothing.\n3. **Compute the unaffordable-coverage payment.** 25 × $5,010 = $125,250.\n4. **Compute the cap.** The no-offer amount on all full-time employees minus 30: (60 - 30) × $3,340 = 30 × $3,340 = $100,200.\n5. **Take the lower amount.** $100,200 is less than $125,250, so Polar pays $100,200.\n\nThe answer is $100,200. On the exam, whenever the unaffordable-coverage payment applies, compute the no-offer amount as a cap and compare.",
+      "followups": [
+        "At how many credit recipients does the cap start to bind?",
+        "What would Polar owe if it offered no coverage?",
+        "Do the 15 employees without credits ever matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00988.mcq-explain-choices": 2,
+    "MCQ-REG-00988.mcq-concept": 2,
+    "MCQ-REG-00988.mcq-steps": 2
+  }
+}

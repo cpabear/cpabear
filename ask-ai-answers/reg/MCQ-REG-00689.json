@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00689",
+  "hash": "ea87d807e898",
+  "answers": [
+    {
+      "id": "MCQ-REG-00689.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $2,000. The $3,000 charged off on the client's receivable and the $5,000 supplier loan are business bad debts on Schedule C. The $2,000 personal loan is a nonbusiness bad debt, a short-term capital loss on Schedule D.\n\n**$5,000; $2,000.** This allows no deduction for the receivable because it is only partly worthless. A business bad debt is deductible when it becomes wholly or partly worthless, to the extent charged off. The client will pay 70 cents on the dollar, so $10,000 × 30% = $3,000 will never be paid, and Sarah charged off exactly that.\n\n**$8,000; $0.** This disallows the loan to the friend. A nonbusiness bad debt is deductible once it is wholly worthless, as a short-term capital loss. The friend's loan is wholly worthless, so the $2,000 is deductible on Schedule D.\n\n**$8,000; $2,000.** This is the answer. Schedule C: $3,000 + $5,000 = $8,000. Schedule D: $2,000.\n\n**$10,000; $0.** This puts the friend's loan on Schedule C as a business bad debt: $8,000 + $2,000. A personal loan is a nonbusiness bad debt, which never goes on Schedule C.\n\nThe receivable has basis because Sarah uses the accrual method and included the $10,000 in income in 2025. A cash-method owner would have no deduction for it.",
+      "followups": [
+        "What if the friend's loan were only partly worthless?",
+        "What if Sarah used the cash method?",
+        "What if the client later paid more than expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00689.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question reviews the bad debt rules: which debts are deductible, when, and where.\n\nA bad debt deduction needs basis. An accrual-method owner who included a fee in income has basis in the receivable; anyone who lends cash has basis in the loan. Then the purpose of the debt decides the rest:\n\n| | Business bad debt | Nonbusiness bad debt |\n|---|---|---|\n| Examples | Receivable already in income; loan to a supplier, customer, or employee for a business reason | Personal loan to a friend or relative |\n| When deductible | When wholly or partly worthless, to the extent charged off | Only when wholly worthless |\n| Where and how | Ordinary deduction on Schedule C | Short-term capital loss on Schedule D |\n\nApplied to Sarah:\n\n- **Client receivable:** included in 2025 income under the accrual method, so it has basis. The bankruptcy settlement pays 70%, so $10,000 × 30% = $3,000 is partly worthless and charged off: business bad debt.\n- **Supplier loan:** made to keep a key supplier in business, wholly worthless: $5,000 business bad debt.\n- **Friend's loan:** personal and wholly worthless: $2,000 short-term capital loss.\n\nSchedule C: $3,000 + $5,000 = $8,000. Schedule D: $2,000. Had the friend's loan been only partly worthless, it would not be deductible yet. See [Bad Debts](/reg/taxation-of-entities/sole-proprietorship#bad-debts).",
+      "followups": [
+        "Why can't a cash-method owner deduct an unpaid fee?",
+        "When does a partly worthless personal loan become deductible?",
+        "Is a loan to an employee a business bad debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00689.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Client receivable.** Sarah uses the accrual method and included the $10,000 in 2025 income, so it has basis. The client pays 70 cents on the dollar: $10,000 × (100% - 70%) = $3,000 is worthless. A business debt is deductible when partly worthless, to the extent charged off: $3,000.\n2. **Supplier loan.** Made for a business reason and wholly worthless: $5,000.\n3. **Schedule C total.** $3,000 + $5,000 = $8,000.\n4. **Friend's loan.** Personal, so a nonbusiness bad debt. It is wholly worthless, so it is deductible as a short-term capital loss: $2,000 on Schedule D.\n5. **Answer in the order asked.** Schedule C, then Schedule D: $8,000; $2,000.\n\nOn the exam, partial worthlessness is the dividing line between the two kinds of bad debt. A business debt is deductible as it partly fails; a nonbusiness debt waits until it is wholly worthless.",
+      "followups": [
+        "What if the client had settled for 40 cents on the dollar?",
+        "What if the supplier loan had been only half worthless?",
+        "What if the supplier loan had been to a customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00689.mcq-explain-choices": 1,
+    "MCQ-REG-00689.mcq-concept": 1,
+    "MCQ-REG-00689.mcq-steps": 1
+  }
+}

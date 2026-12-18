@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00797",
+  "hash": "0bc8f2cb82f6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In governmental activities.\" Internal service funds are proprietary funds, but because they mainly serve the government's own governmental departments, their assets and liabilities are generally folded into governmental activities in the government-wide statements.\n\n**In governmental activities.** This is the answer. The warehouse sells supplies at cost to the police, fire, and parks departments, all governmental activities. Its balances are generally reported with the activities it supports.\n\n**In business-type activities.** This assumes that every proprietary fund goes to business-type activities. Business-type activities report the enterprise funds, which charge outside users. An internal service fund lands there only when it mainly serves enterprise funds, and this warehouse serves governmental departments.\n\n**In a separate internal service column.** The government-wide statements present governmental activities and business-type activities, not individual fund types. Internal service balances are merged into one of the two. A separate internal service column belongs to the proprietary fund statements, not the government-wide statements.\n\n**Nowhere; they are excluded like fiduciary funds.** Only fiduciary funds are excluded from the government-wide statements, because their resources belong to others. The warehouse's supplies, cash, and payables belong to Bear City.",
+      "followups": [
+        "When would an internal service fund go in business-type activities?",
+        "Where does the warehouse appear in the fund statements?",
+        "What measurement focus does the warehouse use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the fund statements and the government-wide statements line up. The two sets of statements group a government's funds differently:\n\n| Fund | Fund statements | Government-wide statements |\n|---|---|---|\n| Governmental funds | Governmental fund statements | Governmental activities |\n| Enterprise funds | Proprietary fund statements | Business-type activities |\n| Internal service funds | Proprietary fund statements | Generally governmental activities |\n| Fiduciary funds | Fiduciary fund statements | Excluded |\n\nInternal service funds are the one category that changes sides. In the fund statements they are proprietary funds, reported beside the enterprise funds, because they charge for goods and services and keep business-style books on the economic resources focus and the accrual basis. In the government-wide statements, which show the government as a whole, what matters is whom the fund serves. An internal service fund exists to supply the government's own departments, and those departments are mostly governmental activities, so its assets and liabilities are generally folded into governmental activities. Only one that mainly serves enterprise funds goes to business-type activities.\n\nBear City's warehouse buys supplies in bulk and sells them at cost to the police, fire, and parks departments. All three are governmental activities, so the warehouse's assets and liabilities are reported in governmental activities in the statement of net position. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "followups": [
+        "What if the warehouse sold mostly to other towns?",
+        "Why are fiduciary funds left out of the government-wide statements?",
+        "How do internal service funds differ from enterprise funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00797.mcq-explain-choices": 1,
+    "MCQ-FAR-00797.mcq-concept": 1,
+    "MCQ-FAR-00797.mcq-remember": 1
+  }
+}

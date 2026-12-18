@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00850",
+  "hash": "181a8a0d8d09",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200. Once 85% of a retiree's Social Security benefits is taxable, extra income cannot make any more of them taxable, so the next dollar costs only the bracket rate.\n\n**$1,020.** This taxes only 85% of the IRA distribution, as if the 85% limit applied to it. The limit applies only to the benefits; the $10,000 distribution is fully taxable, at 12%.\n\n**$1,200.** This is the answer. Provisional income is already $100,000, far above the $44,000 second base amount, and the formula gives more than 85% of the benefits, so taxable benefits are capped at $34,000. The distribution adds only its own $10,000 of taxable income, taxed at 12%.\n\n**$1,800.** This makes 50 cents of benefits taxable for each dollar distributed, the rate that applies between the two base amounts, $32,000 and $44,000: 12% × $15,000. Sasha and Rowan are far above both, and their benefits are already capped.\n\n**$2,220.** This makes 85 cents of benefits taxable for each dollar distributed, the rate in the 85% zone: 12% × $18,500. That zone ends once 85% of the benefits is taxable, which is already the case here.\n\nThe trap is applying the 22.2% effective rate that the chapter shows for the 85% zone in the 12% bracket without first checking whether the benefits have reached their cap.",
+      "followups": [
+        "What if their pension were only $40,000?",
+        "Does tax-exempt interest count in provisional income?",
+        "How would a Roth IRA withdrawal affect their taxable benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Social Security benefits change the marginal rate, and where that effect ends.\n\nFor a retiree who collects Social Security, extra income can do double duty: it is taxed itself, and it can make more of the benefits taxable. Benefits become taxable as provisional income (AGI before the benefits, plus tax-exempt interest, plus half the benefits) passes two base amounts, $32,000 and $44,000 on a joint return. Between them, each extra dollar makes 50 cents of benefits taxable; above the second, 85 cents. But no more than 85% of the benefits can ever be taxable. Once that cap is reached, the extra layer disappears and the next dollar costs only the bracket rate.\n\nHere, provisional income is $80,000 + $20,000 = $100,000. The formula gives 85% × ($100,000 - $44,000) + $6,000 = $53,600, more than 85% of the $40,000 of benefits, so taxable benefits are capped at $34,000. The IRA distribution raises provisional income but cannot raise taxable benefits. Taxable income goes from $81,800 to $91,800, all in the 12% bracket, so the distribution costs $1,200, a 12% rate rather than the 22.2% that applies inside the 85% zone.\n\nSee [Social Security Benefits and the Marginal Rate](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#social-security-benefits-and-the-marginal-rate).",
+      "followups": [
+        "What are the base amounts for a single filer?",
+        "Why does the 85% zone cost 22.2% in the 12% bracket?",
+        "How does a Roth conversion before benefits begin help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00850.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute provisional income.** $80,000 pension + 50% × $40,000 = $100,000.\n2. **Apply the formula.** 85% × ($100,000 - $44,000) = $47,600, plus the smaller of half the benefits ($20,000) or $6,000: $47,600 + $6,000 = $53,600.\n3. **Apply the cap.** 85% × $40,000 = $34,000 is smaller, so $34,000 of benefits is taxable.\n4. **Recheck with the distribution.** Provisional income rises to $110,000, and the formula rises further, but the cap still holds taxable benefits at $34,000.\n5. **Find taxable income.** Before: $80,000 + $34,000 - $32,200 = $81,800. After: $91,800, still below $100,800.\n6. **Price the change.** 12% × $10,000 = $1,200.\n\nThe distribution adds $1,200. On the exam, check the 85% cap before applying the 1.85 multiplier.",
+      "followups": [
+        "What if only half of their benefits were taxable?",
+        "How would municipal bond interest change provisional income?",
+        "What if the distribution pushed them into the 22% bracket?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00850.mcq-explain-choices": 1,
+    "MCQ-TCP-00850.mcq-concept": 1,
+    "MCQ-TCP-00850.mcq-steps": 1
+  }
+}

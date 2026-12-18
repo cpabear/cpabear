@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00473",
+  "hash": "f1950fb796f8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00473.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The intangibles election subsumes the $300,000 of customer relationships and the $100,000 noncompetition agreement into goodwill: $800,000 + $400,000 = $1,200,000, amortized over 10 years.\n\n**$120,000.** This is the answer. Goodwill without the election: $3,000,000 - $2,200,000 = $800,000. Subsumed intangibles: $300,000 + $100,000 = $400,000. Goodwill: $800,000 + $400,000 = $1,200,000. Year 1 amortization: $1,200,000 ÷ 10 = $120,000.\n\n**$140,000.** This also subsumes the $200,000 customer list: ($1,200,000 + $200,000) ÷ 10 = $140,000. Customer-related intangibles that can be sold or licensed separately are still recognized apart from goodwill.\n\n**$160,000.** This also subsumes the $400,000 trade name: ($1,200,000 + $400,000) ÷ 10 = $160,000. The election covers only customer-related intangibles that cannot be sold or licensed separately and noncompetition agreements; a trade name is neither.\n\n**$180,000.** This subsumes every identifiable intangible: $800,000 + $1,000,000 = $1,800,000, and $1,800,000 ÷ 10 = $180,000. The customer list and the trade name are still recognized separately under the election.",
+      "followups": [
+        "How is the trade name accounted for after the acquisition?",
+        "Could Polar make the intangibles election without amortizing goodwill?",
+        "What is goodwill's carrying amount at December 31, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00473.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the private company alternative for identifiable intangible assets acquired in a business combination.\n\nA private company that elects the goodwill alternative may also elect not to recognize certain intangibles separately in a business combination, subsuming them into goodwill instead. The election covers two kinds:\n\n- Customer-related intangibles that cannot be sold or licensed apart from the business\n- Noncompetition agreements\n\nEverything else is still recognized separately, including customer-related intangibles that can be sold or licensed on their own, and trade names. The link between the elections runs one way: a company that makes the intangibles election must also amortize goodwill, but a company that amortizes goodwill need not make the intangibles election.\n\n| Intangible | Fair value | Treatment |\n|---|---:|---|\n| Customer relationships, not separable | $300,000 | Subsumed into goodwill |\n| Customer list, separable | 200,000 | Recognized separately |\n| Noncompetition agreement | 100,000 | Subsumed into goodwill |\n| Trade name | 400,000 | Recognized separately |\n\nGoodwill is ($3,000,000 - $2,200,000) + $300,000 + $100,000 = $1,200,000, and Year 1 amortization is $1,200,000 ÷ 10 = $120,000. See [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill).",
+      "followups": [
+        "What would goodwill be for a public business entity?",
+        "When is Polar's goodwill tested for impairment?",
+        "Could Polar amortize goodwill over fewer than 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00473.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute goodwill before the election.** $3,000,000 - $2,200,000 = $800,000.\n2. **Sort the intangibles.** Subsumed: the customer relationships that cannot be sold or licensed separately ($300,000) and the noncompetition agreement ($100,000). Recognized separately: the customer list that can be sold or licensed ($200,000) and the trade name ($400,000).\n3. **Add the subsumed intangibles to goodwill.** $800,000 + $300,000 + $100,000 = $1,200,000.\n4. **Amortize.** $1,200,000 ÷ 10 = $120,000 for Year 1.\n\nThe answer is $120,000.\n\nOn the exam, test each intangible against the election's two categories; \"can be sold or licensed separately\" keeps a customer intangible out of goodwill.",
+      "followups": [
+        "What identifiable net assets does Polar recognize after the election?",
+        "What is goodwill's carrying amount at the end of Year 2?",
+        "Is the noncompetition agreement amortized on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00473.mcq-explain-choices": 1,
+    "MCQ-BAR-00473.mcq-concept": 1,
+    "MCQ-BAR-00473.mcq-steps": 1
+  }
+}

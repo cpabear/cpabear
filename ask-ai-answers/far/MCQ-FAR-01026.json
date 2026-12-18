@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01026",
+  "hash": "d67d37056067",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell. Panda's fair value less costs to sell, $650,000, is above the $600,000 carrying amount, so there is no write-down and no write-up, and the loss is the operating loss net of tax.\n\n**$22,500.** This writes the net assets up to $650,000 and books a $50,000 gain: ($80,000 - $50,000) × 75%. A gain on a component held for sale is recognized only up to the losses previously recognized, and Panda recognized none. The lower-of rule never lets a component rise above its carrying amount before any impairment.\n\n**$60,000.** This is the answer. The operating loss of $80,000 less the 25% tax benefit of $20,000 is $60,000.\n\n**$80,000.** This is the pretax loss. Both parts of discontinued operations, the results of operations and any gain or loss on disposal, are reported net of tax.\n\n**$82,500.** This treats the $30,000 of expected costs to sell as a loss now: ($80,000 + $30,000) × 75%. Costs to sell enter only into fair value less costs to sell, the amount compared with the carrying amount. Because $650,000 is above $600,000, they produce no loss.\n\n| Measure | Amount |\n|---|---:|\n| Carrying amount | $600,000 |\n| Fair value less costs to sell ($680,000 - $30,000) | 650,000 |\n| Lower of the two | 600,000 |\n| Impairment loss | 0 |",
+      "followups": [
+        "What if fair value less costs to sell were $550,000?",
+        "When can a component held for sale recognize a gain?",
+        "Is depreciation recorded on the division after September 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a component held for sale is measured, and what that means for the loss from discontinued operations.\n\nThe idea: a component about to be sold should not sit on the balance sheet at more than its sale will bring in, net of the costs of selling it. But classifying it as held for sale is not a reason to write it up either: the measurement moves in one direction only.\n\nThe rules:\n\n- A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell. Any write-down is an impairment loss in discontinued operations.\n- If fair value less costs to sell later increases, a gain is recognized, but only up to the losses previously recognized.\n- The results of discontinued operations, the income or loss from operations and any gain or loss on disposal, are reported net of tax.\n\nApplied to Panda: fair value less costs to sell is $680,000 - $30,000 = $650,000, above the $600,000 carrying amount, so the division stays at $600,000. There is no impairment loss, and no gain, because no loss was recognized before. The loss from discontinued operations is the $80,000 operating loss less the $20,000 tax benefit, or $60,000.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "followups": [
+        "What entry records an impairment of a component held for sale?",
+        "How is a later recovery in fair value limited?",
+        "Can the disposal loss be shown in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01026.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute fair value less costs to sell.** $680,000 - $30,000 = $650,000.\n2. **Compare with the carrying amount.** $650,000 is above $600,000, so the lower of the two is the $600,000 carrying amount.\n3. **Record no write-down and no write-up.** With no earlier losses, no gain can be recognized either.\n4. **Take the operating loss.** The division's pretax loss is $80,000.\n5. **Apply the tax.** $80,000 × 25% = $20,000 benefit, so $80,000 - $20,000 = $60,000.\n\nThe loss from discontinued operations, net of tax, is $60,000. On the exam, always compute fair value less costs to sell and compare it with the carrying amount before booking anything.",
+      "followups": [
+        "What if fair value were $620,000 instead?",
+        "How would the answer change without income taxes?",
+        "Where does the $60,000 appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01026.mcq-explain-choices": 1,
+    "MCQ-FAR-01026.mcq-concept": 1,
+    "MCQ-FAR-01026.mcq-steps": 1
+  }
+}

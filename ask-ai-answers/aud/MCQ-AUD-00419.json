@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00419",
+  "hash": "a54969a0c384",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. Because accounting accounts for the numerical sequence of the move tickets each week and investigates every gap, every transfer the tickets represent reaches the finished goods records.\n\n**Existence.** Existence asks whether recorded goods are really there, and it is addressed by comparing the records with the goods, as in a physical count. Accounting for the sequence looks the other way, for transfers that were never recorded.\n\n**Completeness.** This is the answer. A missing ticket number means a transfer of completed units may never have been recorded. Investigating every gap makes sure all completed units reach the finished goods records.\n\n**Accuracy, valuation, and allocation.** The sequence check counts tickets; it does not test the quantities or costs on each one. Standard costs and the investigation of variances address those.\n\n**Rights and obligations.** Whether Kodiak owns the goods is not in question. The control is about whether each transfer is recorded.",
+      "followups": [
+        "How would existence of finished goods be tested?",
+        "Why should someone independent account for the sequence?",
+        "What controls address the cost of finished goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the inventory and production process with the assertions a control addresses.\n\nCompleteness asks whether everything that should be recorded was recorded. The challenge is that an omission leaves no trace in the records. Prenumbered documents solve that by creating a trace: if every movement of goods needs a document, and every document has a number in an unbroken sequence, then a gap in the numbers points to a movement that may never have been recorded. Someone independent accounts for the full sequence and investigates each gap.\n\nKodiak uses this for the move from production to finished goods. Completed units go to the warehouse on prenumbered move tickets, and accounting accounts for the sequence weekly and investigates any missing number. Every completed unit that moved should have a ticket, so a complete sequence means every transfer reached the finished goods records.\n\nExistence works in the opposite direction:\n\n| Assertion | Question | Control |\n|---|---|---|\n| Completeness | Is everything that happened in the records? | Account for prenumbered documents |\n| Existence | Is everything in the records really there? | Compare the records with a physical count |\n\nThe sequence check does not test the quantities or costs on each ticket, which standard costs and variance reviews address, and ownership is not in question. So the control most directly addresses completeness. See [Controls in the Inventory and Production Process](/aud/internal-control/controls-in-business-processes#controls-in-the-inventory-and-production-process).",
+      "followups": [
+        "Do materials requisitions work the same way?",
+        "Who should keep the perpetual inventory records?",
+        "What do differences between counts and records lead to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00419.mcq-explain-choices": 1,
+    "MCQ-AUD-00419.mcq-concept": 1,
+    "MCQ-AUD-00419.mcq-remember": 1
+  }
+}

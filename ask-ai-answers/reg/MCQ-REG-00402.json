@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00402",
+  "hash": "41670214b471",
+  "answers": [
+    {
+      "id": "MCQ-REG-00402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000: the $25,000 of punitive damages, the $15,000 of emotional distress damages, and the $4,000 of unemployment compensation. The compensatory damages for the broken arm and the alimony under the 2020 decree are excluded.\n\n**$19,000.** This excludes the $25,000 of punitive damages because the lawsuit was about a physical injury: $15,000 + $4,000. Punitive damages are always taxable, even in a physical injury case.\n\n**$29,000.** This excludes the $15,000 of emotional distress damages: $25,000 + $4,000. Only damages for a personal physical injury or physical sickness are excluded, and Tara's distress came from harassment, with no physical injury or sickness.\n\n**$40,000.** This excludes the $4,000 of unemployment compensation: $25,000 + $15,000. Unemployment compensation is fully taxable.\n\n**$44,000.** This is the answer. $25,000 + $15,000 + $4,000 = $44,000.\n\nNo choice includes the alimony, and the reason is its date: alimony is income only under a divorce or separation instrument executed before 2019, and Tara's decree is from 2020.",
+      "followups": [
+        "What if Tara's decree had been executed in 2017?",
+        "Would back pay from her former employer be taxable?",
+        "Are damages for a physical sickness excluded too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a group of inclusions and exclusions, centered on damages.\n\nFor damages, the question is what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded under §104(a)(2). Everything else is taxable:\n\n| Item | Rule | Tara |\n|---|---|---:|\n| Compensatory damages for a physical injury | Excluded | $0 |\n| Punitive damages | Always taxable, even in a physical injury case | 25,000 |\n| Emotional distress not caused by a physical injury | Taxable | 15,000 |\n| Unemployment compensation | Fully taxable | 4,000 |\n| Alimony under an instrument executed after 2018 | Not income | 0 |\n| Gross income | | $44,000 |\n\nTwo traps sit in the damages. Punitive damages do not compensate for the injury at all; they punish the defendant, so the physical injury exclusion never reaches them. And emotional distress damages are excluded only when the distress comes from a physical injury or sickness; Tara's came from harassment.\n\nAlimony turns on the date of the divorce or separation instrument: income under one executed before 2019, not income under a later one. See [Other Common Inclusions](/reg/taxation-of-individuals/gross-income#other-common-inclusions).",
+      "followups": [
+        "When are emotional distress damages excluded?",
+        "What if part of an award reimbursed deducted medical expenses?",
+        "Are prizes and awards taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00402.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compensatory damages for the broken arm, $60,000.** Damages for a personal physical injury are excluded under §104(a)(2): $0.\n2. **Punitive damages, $25,000.** They punish the defendant rather than compensate for the injury, so they are always taxable: include $25,000.\n3. **Emotional distress damages, $15,000.** The distress came from harassment, with no physical injury or sickness behind it: include $15,000.\n4. **Unemployment compensation, $4,000.** Fully taxable: include $4,000.\n5. **Alimony, $12,000.** Income only under an instrument executed before 2019, and Tara's decree is from 2020: $0.\n6. **Add.** $25,000 + $15,000 + $4,000 = $44,000.\n\nOn the exam, split any lawsuit award into its pieces and test each one; a single lawsuit can produce both excluded and taxable amounts.",
+      "followups": [
+        "What if the alimony decree had been executed in 2018?",
+        "What if Tara had also received damages for lost profits?",
+        "How are gambling winnings and losses treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00402.mcq-explain-choices": 1,
+    "MCQ-REG-00402.mcq-concept": 1,
+    "MCQ-REG-00402.mcq-steps": 1
+  }
+}

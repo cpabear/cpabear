@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00549",
+  "hash": "ed54453d1466",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. The 12-month rule lets Polar deduct a prepayment when made if the benefit ends by the earlier of 12 months after it begins or December 31, 2027, the end of the tax year after payment. The property insurance and the service contract pass: $36,000 + $12,000 = $48,000. The other two are capitalized, and only one month of the cyber policy, $48,000 × 1/24 = $2,000, falls in 2026. $48,000 + $2,000 = $50,000.\n\n**$50,000.** This is the answer. As insurance and a service contract, the two qualifying payments also meet economic performance when paid, which an accrual-method corporation needs.\n\n**$68,000.** This also deducts the $18,000 liability insurance. Its coverage runs from March 1, 2027, to February 29, 2028, past the end of 2027, so it fails the second limit and is capitalized. Its coverage has not started in 2026, so nothing is deducted that year.\n\n**$96,000.** This deducts the cyber insurance in full: $36,000 + $12,000 + $48,000. Its coverage runs 24 months, more than 12, so it is capitalized and deducted over the coverage period, $2,000 a month.\n\n**$114,000.** This deducts every payment in the year paid: $36,000 + $12,000 + $18,000 + $48,000. Payments whose benefits run past either limit must be capitalized.",
+      "followups": [
+        "Should Polar prepay these if rates fall in 2027?",
+        "What if the property insurance began January 1, 2027?",
+        "How is the capitalized cyber policy deducted in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 12-month rule for prepaid expenses, a tool for moving a deduction into the current year.\n\nIn plain English, a payment for something that lasts beyond the year is normally capitalized and deducted over the period it covers. The 12-month rule makes an exception for short prepayments: if the benefit is brief and ends soon, the whole payment is deducted when made.\n\nThe rules:\n\n1. A payment need not be capitalized if the benefit does not extend beyond the **earlier** of 12 months after the benefit begins or the end of the tax year after the year of payment.\n2. A payment that fails either limit is capitalized and deducted over the period it covers.\n3. An accrual-method corporation must also meet the economic performance test, which insurance and service contracts meet when paid.\n\n| Payment | Within 12 months of its start? | Ends by December 31, 2027? | 2026 deduction |\n|---|---|---|---:|\n| Property insurance, $36,000 | Yes | Yes | $36,000 |\n| Service contract, $12,000 | Yes | Yes | 12,000 |\n| Liability insurance, $18,000 | Yes | No | 0 |\n| Cyber insurance, $48,000 | No | No | 2,000 |\n| Total | | | $50,000 |\n\nThe cyber policy is capitalized and deducted at $2,000 a month, one month in 2026. In planning, the rule follows the basic timing rule: prepay qualifying expenses in December when rates are about to fall. See [Prepaid Expenses and the 12-Month Rule](/tcp/entity-tax-planning/tax-planning-for-c-corporations#prepaid-expenses-and-the-12-month-rule).",
+      "followups": [
+        "Why does the economic performance test matter here?",
+        "What if the service contract ran through March 2028?",
+        "What if the cyber policy covered only 12 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00549.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the two limits.** Payment on December 1, 2026; the end of the next tax year is December 31, 2027. Each benefit must end by the earlier of 12 months after it starts or that date.\n2. **Property insurance.** December 1, 2026, to November 30, 2027: 12 months, ending in 2027. Deduct $36,000.\n3. **Service contract.** January 1 to June 30, 2027: 6 months, ending in 2027. Deduct $12,000.\n4. **Liability insurance.** Ends February 29, 2028, after December 31, 2027. Capitalize it. Coverage starts in March 2027, so $0 in 2026.\n5. **Cyber insurance.** 24 months, more than 12. Capitalize it and deduct monthly: $48,000 ÷ 24 = $2,000 for December 2026.\n6. **Add.** $36,000 + $12,000 + $0 + $2,000 = $50,000.\n\nAnswer: $50,000.\n\nA capitalized prepayment is not worth zero in the year paid. If its coverage has started, deduct the months that fall in the year.",
+      "followups": [
+        "How much does Polar deduct for these payments in 2027?",
+        "Why does the service contract qualify though it starts in 2027?",
+        "What if the property insurance ran 13 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00549.mcq-explain-choices": 1,
+    "MCQ-TCP-00549.mcq-concept": 1,
+    "MCQ-TCP-00549.mcq-steps": 1
+  }
+}

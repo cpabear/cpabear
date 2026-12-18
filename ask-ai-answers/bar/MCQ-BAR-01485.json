@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01485",
+  "hash": "5b19e06c1ed5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $510,000. Under ASC 985-20, every cost incurred to establish technological feasibility is research and development, and a company without a detailed program design reaches feasibility only with a tested working model.\n\n**$250,000.** This expenses the payroll product's $180,000 and the budgeting product's $70,000 of design and planning, but capitalizes the $260,000 of budgeting coding because management had committed to funding it. A funding commitment starts capitalization for internal-use software under ASC 350-40. Software to be sold waits for technological feasibility, and the budgeting product has no working model yet.\n\n**$330,000.** This expenses all of the budgeting product's costs but capitalizes the $180,000 of coding and testing that produced the payroll product's working model. That work is how the payroll product established technological feasibility, so it is research and development.\n\n**$510,000.** This is the answer: $180,000 for the payroll product's working model plus $70,000 + $260,000 for the budgeting product, which never reached feasibility in Year 1.\n\n**$750,000.** This also expenses the $240,000 of payroll coding and testing from April through July, as if capitalization waited for general release. General release is when capitalization stops. Costs between technological feasibility on March 31 and release on August 1 are capitalized.\n\nThe $50,000 of customer support after release is expensed too, but as a support cost, not research and development.\n\n| Cost | Treatment |\n|---|---|\n| Payroll working model, $180,000 | Research and development |\n| Payroll coding after the model, $240,000 | Capitalized |\n| Payroll customer support, $50,000 | Expensed, not research and development |\n| Budgeting design and planning, $70,000 | Research and development |\n| Budgeting coding, $260,000 | Research and development |",
+      "followups": [
+        "When will Bear start capitalizing the budgeting product's costs?",
+        "What if Bear used detailed program designs instead?",
+        "When does amortization of the payroll product begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the central milestone of ASC 985-20. Until a company has shown that a product can be built to meet its design specifications, its development spending is research with no assurance of a product to sell, so it is expensed as research and development under ASC 730.\n\nThe rule: technological feasibility is established when the company completes either a detailed program design or, if it does not use one, a working model that has been tested and confirmed to be consistent with the product design. Costs before that point are research and development. Costs from feasibility until the product is available for general release are capitalized. Costs after release are expensed, and amortization begins.\n\nApplying it to Bear's two products:\n\n- **Payroll product.** The working model on March 31 established feasibility. The $180,000 before it is research and development; the $240,000 from then until the August 1 release is capitalized.\n- **Budgeting product.** Bear was still coding its working model at year-end, so it has not reached feasibility. All $330,000 is research and development. Management's funding commitment matters only for internal-use software.\n\nResearch and development expense is $180,000 + $330,000 = $510,000.\n\nSee [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "followups": [
+        "Why is so little capitalized for many software products?",
+        "Is customer support after release research and development?",
+        "What if the budgeting product were for Bear's own use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01485.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each product's feasibility date.** No detailed program designs, so feasibility comes with a tested working model. Payroll: March 31. Budgeting: not yet reached.\n2. **Classify the payroll product's costs.** Working model, $180,000: research and development. April through July, $240,000: capitalized. Support after release, $50,000: expensed, but not research and development.\n3. **Classify the budgeting product's costs.** Design and planning, $70,000, and coding, $260,000: both before feasibility, so research and development.\n4. **Add the research and development.** $180,000 + $70,000 + $260,000 = $510,000.\n\nResearch and development expense is $510,000. On the exam, check each product separately for feasibility, and ignore funding commitments for software to be sold.",
+      "followups": [
+        "How much does Bear capitalize for the payroll product?",
+        "What happens to budgeting costs once feasibility arrives?",
+        "Where is research and development expense presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01485.mcq-explain-choices": 1,
+    "MCQ-BAR-01485.mcq-concept": 1,
+    "MCQ-BAR-01485.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01098",
+  "hash": "81798dca4c3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Each entity sets a policy for which qualifying investments it treats as cash equivalents, and the policy can narrow the category but never widen it.\n\n**$50,000.** This is the answer: the $30,000 checking account plus the $20,000 of Treasury bills bought November 20 with less than three months to maturity. Those bills meet the definition and fall within Polar's policy.\n\n**$60,000.** This adds the $10,000 Treasury bill bought September 1, perhaps because the policy names Treasury bills and the bill matures within two months of year-end. Polar bought it with six months to run, so it fails the three-month test, and no policy can make a non-qualifying investment a cash equivalent.\n\n**$65,000.** This adds the $15,000 of commercial paper. The paper does meet the definition, with about five weeks to run when bought, but Polar's policy reports all commercial paper as short-term investments. An entity may leave qualifying investments out of cash equivalents this way.\n\n**$75,000.** This counts every investment that matures within three months of December 31 ($50,000 + $15,000 + $10,000). It ignores both the policy and the original maturity test.\n\n| Investment | Meets the definition? | Within Polar's policy? | Cash equivalent? |\n|---|---|---|---|\n| Treasury bills bought Nov 20 | Yes | Yes | Yes |\n| Commercial paper bought Dec 10 | Yes | No | No |\n| Treasury bill bought Sep 1 | No | Yes | No |",
+      "followups": [
+        "How would Polar account for a change in this policy?",
+        "Must Polar disclose its cash equivalents policy?",
+        "Where does Polar report the commercial paper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cash equivalents policy: who decides which qualifying investments go into cash and cash equivalents.\n\nThe idea: the three-month test sets the outer limit of what may be a cash equivalent. Within that limit, each company decides which investments it treats as cash equivalents, depending on how it uses them, and tells readers its choice.\n\nThe rule: under ASC 230, an entity sets and discloses a policy for which short-term, highly liquid investments that meet the definition it treats as cash equivalents. A policy can narrow the category but never widen it: an investment bought with more than three months to maturity is never a cash equivalent. A change in the policy is a change in accounting principle, applied retrospectively.\n\nApplied to Polar:\n\n- The Treasury bills bought November 20 meet the definition and are covered by the policy, so they are cash equivalents.\n- The commercial paper meets the definition, but the policy reports all commercial paper as short-term investments, so it is left out.\n- The Treasury bill bought September 1 had six months to run when bought. It fails the definition, and the policy cannot bring it in.\n\nCash and cash equivalents are $30,000 + $20,000 = $50,000, and the other $25,000 is reported as short-term investments.\n\nSee [The Cash Equivalents Policy](/far/assets/cash-and-receivables#the-cash-equivalents-policy).",
+      "followups": [
+        "Why would a company exclude qualifying investments?",
+        "Is a policy change applied prospectively or retrospectively?",
+        "Do money market funds usually qualify as cash equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash.** The adjusted checking balance is $30,000.\n2. **Apply the definition to each investment.** Count the months from purchase to maturity. Treasury bills: November 20 to February 10, under three months, so they qualify. Commercial paper: December 10 to January 15, about five weeks, so it qualifies. Treasury bill: September 1 to February 28, about six months, so it does not.\n3. **Apply the policy to what qualifies.** The policy takes Treasury bills only, so the November bills stay in and the commercial paper goes to short-term investments.\n4. **Add.** $30,000 + $20,000 = $50,000.\n5. **Answer.** Cash and cash equivalents are $50,000; short-term investments are $15,000 + $10,000 = $25,000.\n\nExam habit: test the definition first, then the policy. The policy can only remove items that pass the test.",
+      "followups": [
+        "What if the policy covered all qualifying investments?",
+        "How does the restatement work if Polar changes its policy?",
+        "Where would the September Treasury bill be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01098.mcq-explain-choices": 1,
+    "MCQ-FAR-01098.mcq-concept": 1,
+    "MCQ-FAR-01098.mcq-steps": 1
+  }
+}

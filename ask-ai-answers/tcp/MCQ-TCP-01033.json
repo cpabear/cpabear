@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01033",
+  "hash": "4fcc78d32192",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. A partner who contributes mortgaged property is relieved of the whole debt, a deemed distribution of money, and picks up her share of the same debt as a partnership liability, a deemed contribution of money. Only the net relief reduces her basis.\n\n**$16,000.** This subtracts the whole $24,000 of relief and stops: $40,000 - $24,000 = $16,000. It never adds back Kim's $6,000 share of the mortgage as a partnership liability. This is the error in Grizzly's draft schedule, which subtracted Jamie's $20,000 of relief but missed his $10,000 share.\n\n**$22,000.** This is the answer: $40,000 - $24,000 + $6,000 = $22,000. The net relief is $18,000, the 75% of the mortgage now shared by the other partners.\n\n**$40,000.** This takes the lot's basis and ignores the mortgage. When Kodiak takes the lot subject to the debt, Kim no longer bears it alone. The shift of 75% of it to the other partners is treated as a distribution of money to her, and it reduces her basis.\n\n**$46,000.** This adds Kim's $6,000 share of the mortgage but never subtracts the $24,000 she was relieved of. Both sides of the change count: the decrease in her individual liabilities and the increase in her share of partnership liabilities.\n\n| Item | Amount |\n|---|---:|\n| Adjusted basis of the lot | $40,000 |\n| Relief of the mortgage | (24,000) |\n| 25% share as a partnership liability | 6,000 |\n| Outside basis | $22,000 |\n\nThe lot's $40,000 FMV and the other partners' $48,000 of cash do not enter the computation. Because the net relief is less than Kim's basis, she recognizes no gain.",
+      "followups": [
+        "What if Kim's profit share were 50% instead?",
+        "Would Kim recognize gain if net relief exceeded her basis?",
+        "Where does the deemed distribution appear on Kim's K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a partner's outside basis reflects debt that moves into the partnership with contributed property.\n\nThe idea: a partner's basis includes her share of the partnership's debts, because she is treated as having put in money for them. When she contributes property subject to her own mortgage, two things happen at once. She is relieved of the mortgage, which is treated as a distribution of money to her, and she takes on a share of the same mortgage as a partnership liability, which is treated as a contribution of money. Only the difference, the net relief, changes her basis.\n\nThe rules:\n\n- Contributed property brings its adjusted basis into outside basis (§722), whatever its FMV.\n- A decrease in a partner's liabilities is a deemed distribution of money, and an increase is a deemed contribution of money (§752).\n- Nonrecourse debt is shared by profit shares when, as here, the mortgage is below the property's basis and the property has no built-in gain, so the special tiers for contributed property give nothing extra.\n- Net relief in excess of outside basis would be gain under §731.\n\nApplied to Kim: $40,000 of basis, less $24,000 of relief, plus her 25% share of $6,000, is $22,000. The net relief of $18,000 is less than $40,000, so there is no gain.\n\nExercise 2 makes the same correction for Jamie's lot in the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1).",
+      "followups": [
+        "How is a loan from a partner allocated among partners?",
+        "Does refinancing recourse debt change a partner's basis?",
+        "How would §357(c) treat this contribution to an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01033.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the contributed property.** Adjusted basis of the lot: $40,000. Its FMV does not matter.\n2. **Subtract the relief.** Kodiak takes the lot subject to the $24,000 mortgage: $40,000 - $24,000 = $16,000.\n3. **Add Kim's share of the mortgage as a partnership liability.** 25% × $24,000 = $6,000, so $16,000 + $6,000 = $22,000.\n4. **Check for gain.** Net relief is $24,000 - $6,000 = $18,000, less than the $40,000 basis, so there is no §731 gain.\n\nThe answer is $22,000. On the exam, write the liability as two lines, relief out and share in, so you never record only one side.",
+      "followups": [
+        "How would a 40% profit share change her basis?",
+        "What happens to Kim's basis when Kodiak repays the mortgage?",
+        "Does the lot's FMV ever matter to Kim's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01033.mcq-explain-choices": 1,
+    "MCQ-TCP-01033.mcq-concept": 1,
+    "MCQ-TCP-01033.mcq-steps": 1
+  }
+}

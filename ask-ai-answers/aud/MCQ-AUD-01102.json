@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01102",
+  "hash": "b62901fe9fef",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to issue no review report, because the review cannot be completed. Written representations from management are a required part of the review. When management will not provide them, the review is incomplete, and an incomplete review is not a basis for any review report.\n\n**Express a qualified conclusion that describes the scope limitation.** A review report is modified for a departure from the applicable framework, not for a scope limitation. There is no qualified conclusion or disclaimer for a scope limitation in a review.\n\n**Issue no review report, because the review cannot be completed.** This is the answer. The auditor communicates the reasons to management and those charged with governance and considers what the refusal means for the annual audit, including how far it can rely on management's other representations.\n\n**Issue an unmodified review report, because no modifications were identified.** Clean results from analytical procedures and inquiries are not enough. Without the representations, the review is incomplete, however clean the other results look.\n\n**Replace the representations with confirmations and other audit procedures.** Audit procedures cannot stand in for management's written representations, which are required in their own right. Gathering other evidence would not make the review complete.",
+      "followups": [
+        "What does the refusal mean for the year-end audit?",
+        "Whom does the auditor tell why no report was issued?",
+        "What else could make a review incomplete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a review cannot be finished. The idea is that a review gives limited assurance only because the auditor completes a defined set of procedures. Take one away and there is no basis for any conclusion, clean or modified.\n\nThe rule: a review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor does not issue a review report. It communicates the reasons to management and those charged with governance.\n\n| Scope problem | Audit | Review of interim information |\n|---|---|---|\n| Auditor cannot complete the work | Qualified opinion or disclaimer of opinion | No review report |\n\nWritten representations are one of the core review procedures, along with analytical procedures, inquiries, reading minutes, and agreeing the information to the records. Grizzly's CFO refuses to sign them, so the review cannot be completed, even though the analytical procedures and inquiries found nothing. The auditor issues no report and explains why to management and those charged with governance. It also considers what the refusal means for the annual audit, including management's other representations. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
+      "followups": [
+        "What do the written representations in a review cover?",
+        "What if management also refused to record a needed adjustment?",
+        "Can the auditor issue a report once the CFO signs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01102.mcq-explain-choices": 1,
+    "MCQ-AUD-01102.mcq-concept": 1,
+    "MCQ-AUD-01102.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00895",
+  "hash": "172d9ea57512",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April 1, 2028. A qualified disclaimer must be delivered within 9 months after the transfer that created the interest or, if later, within 9 months after the person disclaiming turns 21.\n\n**November 1, 2026.** This is 9 months after the grandmother's death on February 1, 2026, the deadline for a beneficiary who is already 21. Casey was 19 at the death, so the second period applies too, and the later deadline controls.\n\n**April 15, 2027.** This is the due date of a 2026 gift tax return. The disclaimer deadline has nothing to do with Form 709; it is measured from the transfer that created the interest or from the disclaimant's 21st birthday.\n\n**July 1, 2027.** This is Casey's 21st birthday, the date the second period starts, not the date it ends. The period runs for 9 months after that birthday.\n\n**April 1, 2028.** This is the answer: 9 months after July 1, 2027. It is later than November 1, 2026, so it is Casey's deadline.\n\nMeeting the deadline is not enough on its own. The refusal must be irrevocable, unqualified, and in writing; Casey must not accept the land or any of its rent before disclaiming; and the land must pass without Casey's direction, here to the brother under the will. If all of that holds, Casey is treated as never having received the land and makes no gift to the brother. If Casey instead took the land and later deeded it to the brother, that would be a gift.",
+      "followups": [
+        "What if Casey had collected a year of rent first?",
+        "Could Casey disclaim and send the land to a cousin?",
+        "Is a transfer under a divorce agreement ever a gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing rule for a qualified disclaimer, the way a beneficiary can refuse property and let it pass to the next person in line without making a gift.\n\nThe idea: if you accept property and then give it to someone, you have made a gift. If you refuse it in time and in the right way, the law treats the property as never having been yours, so when it goes to the next beneficiary, you have given nothing.\n\nThe rule (§2518): the refusal must be irrevocable, unqualified, and in writing, and it must be delivered within 9 months after the transfer that created the interest or, if later, 9 months after the disclaimant turns 21. The disclaimant must not have accepted the property or its benefits, and the property must pass, without the disclaimant's direction, to someone else.\n\nApplied to Casey: the interest was created at the grandmother's death on February 1, 2026, so the first deadline is November 1, 2026. Casey turns 21 on July 1, 2027, so the second deadline is April 1, 2028. The later date controls, which gives a young beneficiary time to decide as an adult. As long as Casey takes no rent and the land passes to the brother under the will, the disclaimer is qualified.\n\nSee [Disclaimers and Divorce Settlements](/tcp/gift-taxation#disclaimers-and-divorce-settlements).",
+      "followups": [
+        "Can a surviving spouse disclaim and still benefit?",
+        "What happens if Casey misses the deadline?",
+        "How does the divorce settlement exception work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00895.mcq-explain-choices": 1,
+    "MCQ-TCP-00895.mcq-concept": 1
+  }
+}

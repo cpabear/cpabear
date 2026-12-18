@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01258",
+  "hash": "d828196e8898",
+  "answers": [
+    {
+      "id": "MCQ-REG-01258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear Tech may elect partnership status effective January 1, 2027. The 60-month limit follows an election that changes an LLC's classification, and an election that takes effect on the day the LLC is formed is not a change.\n\n**Effective January 1, 2027.** This is the answer. Bear Tech's Form 8832 took effect on March 1, 2025, the date it was formed, so it set the LLC's first classification rather than changing one. Nothing bars a new election, so Bear Tech can file a new Form 8832 to be taxed as a partnership from January 1, 2027.\n\n**Only by filing Form 2553.** Form 2553 elects S corporation status, and filing it is treated as electing corporate classification at the same time. It cannot make an LLC a partnership. An LLC taxed as a corporation elects partnership status on Form 8832.\n\n**Not before March 1, 2030.** This starts the 60 months with Bear Tech's first election. That would be right if the election had changed its classification, for example from a partnership to a corporation a year after formation. An election effective on the date of formation does not start the 60 months.\n\n**Never, since the election is permanent.** A classification election is not permanent. Even after an election that changes an LLC's classification, the 60-month rule only delays the next change.\n\nOne caution: the new election is itself a change, from corporation to partnership. It is treated as a complete liquidation of the corporation, which is generally taxable, and it starts a 60-month period of its own.",
+      "followups": [
+        "How is Bear Tech's change to a partnership taxed?",
+        "When could Bear Tech change again after becoming a partnership?",
+        "What if Bear Tech had elected corporate status in 2026 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 60-month limit on classification elections and its exception for new LLCs.\n\nThe idea: an LLC can pick its tax classification, but it cannot switch back and forth from year to year. Once it changes its classification by election, it has to wait before changing again. The limit is aimed at changes, so an LLC's choice of classification at the moment it is formed does not count.\n\nThe rule: after an LLC changes its classification by election, it generally cannot change again for 60 months after the election takes effect. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.\n\nApplied here: Bear Tech elected to be taxed as a C corporation effective March 1, 2025, the day it was formed. That election set its first classification, so no 60-month period is running. In November 2026, it can file Form 8832 to be taxed as a partnership effective January 1, 2027. That election is a real change, from corporation to partnership, so it is treated as a liquidation of the corporation, generally a taxable event, and Bear Tech could not change again for 60 months after it.\n\nSee [Elections](/reg/taxation-of-entities/limited-liability-company#elections).",
+      "followups": [
+        "Which form does an LLC file to elect S status?",
+        "What if Bear Tech had started as a partnership?",
+        "What if Bear Tech later dropped to one member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01258.mcq-explain-choices": 1,
+    "MCQ-REG-01258.mcq-concept": 1
+  }
+}

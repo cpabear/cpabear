@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00606",
+  "hash": "667a806a0379",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat it as a misstatement in evaluating the sample. An unanswered confirmation normally sends the auditor to alternative procedures, such as examining cash received after year-end and shipping documents. Here the flood destroyed both, so neither the designed procedure nor a suitable alternative can be performed, and AU-C 530 requires the auditor to treat the item as a misstatement in a test of details.\n\n**Replace it with another randomly selected balance.** Replacement is for an item to which the procedure does not apply, such as a properly voided check in a test of whether payments were approved. This customer's balance is exactly what the test is about; the auditor simply cannot complete the work on it.\n\n**Exclude it and project from the rest.** Dropping the item leaves it untested while the projection treats the sample as if it had been fully examined. The balance the auditor could not support would quietly disappear from the evaluation.\n\n**Count it as correct.** The absence of evidence of misstatement is not evidence that the balance is right. Treating an untested item as correct would let the one balance the auditor could not support count in favor of a clean conclusion.\n\n**Treat it as a misstatement.** This is the answer. Counting the balance as misstated keeps the evaluation honest about what the auditor could not verify. The auditor also considers whether the reason the item could not be tested has implications for the risk of fraud.",
+      "followups": [
+        "What alternative procedures follow an unanswered confirmation?",
+        "What if the flood had spared the shipping documents?",
+        "Could an excuse about lost records point to fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a selected item cannot be tested as planned. A sample supports a conclusion only if the items selected are actually evaluated, so AU-C 530 gives two rules for items that do not fit the plan:\n\n| Situation | Example | Treatment |\n|---|---|---|\n| The procedure does not apply to the item | A properly voided check in a test of whether payments were approved | Perform the procedure on a replacement item |\n| The procedure applies, but neither it nor a suitable alternative can be performed | The supporting documents have been lost | Treat the item as a deviation (test of controls) or a misstatement (test of details) |\n\nAn unanswered confirmation is not, by itself, an item that cannot be tested. The auditor turns to alternative procedures, such as examining cash received after year-end and the documents behind it. Only when no suitable alternative works does the item count as a misstatement. The auditor also considers whether the reason an item could not be tested points to a risk of fraud.\n\nFor Sloth Security, the customer ignored two confirmation requests, and the flood destroyed the records of cash received after year-end and the shipping documents for that customer. The confirmation applies to this balance, so replacement is off the table, and no alternative procedure is left. So the auditor treats the balance as a misstatement in evaluating the sample. See [What Counts as a Misstatement or Deviation](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-a-misstatement-or-deviation).",
+      "followups": [
+        "Why is a voided check replaced instead of counted?",
+        "What counts as a suitable alternative procedure?",
+        "In a control test, what does an untestable item become?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00606.mcq-explain-choices": 1,
+    "MCQ-AUD-00606.mcq-concept": 1,
+    "MCQ-AUD-00606.mcq-remember": 1
+  }
+}

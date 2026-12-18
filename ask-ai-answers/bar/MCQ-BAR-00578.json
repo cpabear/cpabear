@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00578",
+  "hash": "cdbdca0c2da9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. Only the work that comes before commercial production and aims at new knowledge or a new product is R&D: the laboratory research, the prototypes, and the pilot plant.\n\n**$550,000.** This is the answer: laboratory salaries $250,000 + preproduction prototypes $180,000 + pilot plant $120,000 = $550,000. Searching for a new material is research, and prototypes and a pilot plant too small for economical commercial production are development work that happens before production starts.\n\n**$595,000.** This adds the routine quality control testing: $550,000 + $45,000 = $595,000. Testing products already in commercial production supports ongoing operations; it does not search for anything new.\n\n**$620,000.** This adds the customer modification: $550,000 + $70,000 = $620,000. Adapting an existing product to one customer's specifications is customization within a continuing commercial activity, not R&D.\n\n**$640,000.** This adds the engineering follow-through: $550,000 + $90,000 = $640,000. Engineering work in an early phase of commercial production is production start-up, applying a known design to production rather than experimenting.\n\nThe three excluded costs, $45,000 + $70,000 + $90,000 = $205,000, are still expensed, but as production or contract costs, not as R&D.",
+      "followups": [
+        "Would a pilot plant big enough for commercial production count?",
+        "Why are prototypes R&D but engineering follow-through isn't?",
+        "Is market testing of the new battery R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where R&D ends and commercial production begins.\n\nThe idea: R&D is the search for new knowledge and the work of turning it into a design for a new product or process. Once commercial production starts, work on the product supports operations, serves customers, or refines what already exists. That work may look technical, but it is not R&D.\n\nThe rule: ASC 730 includes laboratory research, designing, building, and testing preproduction prototypes, and building and operating a pilot plant that is not of a scale economically feasible for commercial production. It excludes, among others:\n\n| Activity | Why it is not R&D |\n|---|---|\n| Routine quality control testing during commercial production | Supports ongoing operations |\n| Engineering follow-through in an early phase of commercial production | Production start-up, not experimentation |\n| Adapting an existing product to a particular customer's requirements | Customization within a continuing commercial activity |\n\nExcluded costs still have to be accounted for: they are expensed or capitalized under other GAAP.\n\nPolar's first three costs all come before commercial production: $250,000 + $180,000 + $120,000 = $550,000 of R&D expense. The last three come after it or serve one customer, so they are left out. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
+      "followups": [
+        "Is troubleshooting a production line breakdown R&D?",
+        "Does designing molds ever count as R&D?",
+        "How are the excluded costs reported instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the line.** R&D stops when commercial production begins. Sort each cost as before or after that line.\n2. **Before the line: R&D.**\n   - Laboratory staff searching for a new battery material: $250,000\n   - Preproduction prototypes: $180,000\n   - Pilot plant too small for economical commercial production: $120,000\n3. **After the line, or for one customer: not R&D.**\n   - Engineering follow-through in early commercial production: $90,000\n   - Modifying an existing product for one customer: $70,000\n   - Routine quality control in commercial production: $45,000\n4. **Add the R&D costs.** $250,000 + $180,000 + $120,000 = $550,000.\n\nThe answer is $550,000.\n\nOn the exam, look for the words \"commercial production,\" \"existing product,\" and \"customer.\" They usually mark a cost that falls outside R&D, while \"preproduction\" and \"pilot\" mark one inside it.",
+      "followups": [
+        "Would designing a new battery factory be R&D?",
+        "Would a seasonal design change to the battery count?",
+        "Is legal work on a battery patent application R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00578.mcq-explain-choices": 1,
+    "MCQ-BAR-00578.mcq-concept": 1,
+    "MCQ-BAR-00578.mcq-steps": 1
+  }
+}

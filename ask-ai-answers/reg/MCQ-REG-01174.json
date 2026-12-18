@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01174",
+  "hash": "e7cbda8f1d90",
+  "answers": [
+    {
+      "id": "MCQ-REG-01174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the preschool tuition for her 3-year-old. The credit pays for care that lets a parent work, and nursery school and preschool count as care, while schooling from kindergarten on does not.\n\n**Kindergarten tuition.** Once a child reaches kindergarten, the cost of schooling is not care, even though school hours free the parent to work. Tuition for kindergarten or any higher grade does not count.\n\n**Payments to her 20-year-old daughter.** Payments to anyone the taxpayer or spouse can claim as a dependent do not count, even when the person really provides care. The bar on paying the taxpayer's own child under 19 is a separate rule; Nina's daughter is over 19 but is still her dependent, so the payments fail.\n\n**Overnight camp.** A day camp counts as care, but a camp where the child stays overnight does not, whatever its cost or length.\n\n**Preschool tuition.** This is the answer. Nursery school and preschool are treated as care for a child below kindergarten age, so the tuition for her 3-year-old counts.\n\n| Payment | Counts? | Rule |\n|---|---|---|\n| Kindergarten tuition | No | Schooling from kindergarten on is not care |\n| Payments to dependent daughter | No | No payments to the taxpayer's dependent |\n| Overnight camp | No | Only a day camp counts |\n| Preschool tuition | Yes | Nursery school and preschool are care |\n\nNina's AGI of $58,000 puts her in the 35% range, but it does not affect which payments qualify. The qualifying ones are then capped at $3,000 or $6,000, depending on the number of qualifying children.",
+      "followups": [
+        "Can Nina pay her own mother for after-school care?",
+        "Does a summer day camp count as care?",
+        "What if her son were 13 instead of 9?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which payments count as care expenses for the child and dependent care credit.\n\nThe idea: the credit is for care that lets a parent work or look for work, not for everything a child costs. So the question for each payment is whether it buys care, and whether the person paid is someone the family may pay.\n\nThe rules:\n\n- **Care counts, inside or outside the home:** a babysitter or nanny, a day care center, before- and after-school programs, and a day camp.\n- **Schooling is not care once a child reaches kindergarten.** Nursery school and preschool count; tuition for kindergarten or a higher grade does not.\n- **An overnight camp does not count,** even though a day camp does.\n- **Some family members cannot be paid:** the taxpayer's spouse, anyone the taxpayer or spouse can claim as a dependent, and the taxpayer's own child under 19 at year-end. Other relatives, such as a grandparent who is not a dependent, can be paid.\n\nApplied to Nina: the preschool tuition for her 3-year-old is care. The kindergarten tuition is schooling. The overnight camp is excluded by name. Her 20-year-old daughter is past the under-19 bar, but she is Nina's dependent, so payments to her do not count either.\n\nThe chapter lists these limits, with a worked example, in [Which Care Expenses Qualify](/reg/taxation-of-individuals/tax-computation-and-credits#which-care-expenses-qualify).",
+      "followups": [
+        "Do payments to a grandparent living in the home count?",
+        "How much of the preschool tuition can Nina claim?",
+        "Does care for a disabled dependent parent qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01174.mcq-explain-choices": 1,
+    "MCQ-REG-01174.mcq-concept": 1
+  }
+}

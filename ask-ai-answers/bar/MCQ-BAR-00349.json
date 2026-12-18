@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00349",
+  "hash": "a2dea6aba306",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is residual risk. The 3% chance is what remains after Polar responds by qualifying a second supplier.\n\n**Residual risk.** This is the answer. Residual risk is the risk that remains after management's response. Polar acted, by adding a second supplier, and the 3% chance is what is left.\n\n**Inherent risk.** Inherent risk is the risk before management takes any action to change its likelihood or impact. That is the 10% chance with a single supplier, not the 3% after the response.\n\n**Tolerance.** Tolerance is the acceptable range of variation in performance around a specific business objective. Polar's tolerance is the CFO's limit that no supply disruption may halt production for more than five days. It is a limit management sets, not the exposure that remains.\n\n**Risk appetite.** Risk appetite is the board's broad statement of the types and amount of risk the entity is willing to accept in pursuit of value. It does not measure any specific remaining exposure.\n\nQualifying a second supplier is a reduce response, because it lowers the likelihood of the event. Polar next compares the residual risk with its tolerance, the five-day limit, to decide whether a further response is needed.",
+      "followups": [
+        "Why is adding a second supplier a reduce response?",
+        "What if the residual risk breached the five-day tolerance?",
+        "How would Polar avoid this risk entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between inherent and residual risk, and how both relate to the limits an entity sets.\n\nThe idea: every risk has a \"before\" and an \"after.\" **Inherent risk** is the risk before management takes any action to change its likelihood or impact. **Residual risk** is the risk that remains after management's response. The response is what moves a risk from one to the other.\n\n| Stage | Polar's supply risk |\n|---|---|\n| Inherent risk | 10% chance a year of a disruption that halts production |\n| Response | Qualify a second supplier (reduce: lowers the likelihood) |\n| Residual risk | 3% chance a year |\n| Tolerance to compare against | No disruption may halt production for more than five days |\n\nTolerance and risk appetite are a different kind of term. They are limits the entity chooses: the board's broad appetite and management's specific tolerances. Inherent and residual risk measure exposure. ERM compares the exposure with the limits; if the residual risk still falls outside tolerance, management needs a further response.\n\nSo the 3% chance that remains after the second supplier is residual risk. See [Basic Risk Concepts](/bar/business-analysis-prospective/risk-management#basic-risk-concepts).",
+      "followups": [
+        "Who sets tolerances, and who sets the risk appetite?",
+        "What responses could lower the residual risk further?",
+        "How does risk capacity relate to these terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00349.mcq-explain-choices": 1,
+    "MCQ-BAR-00349.mcq-concept": 1,
+    "MCQ-BAR-00349.mcq-remember": 1
+  }
+}

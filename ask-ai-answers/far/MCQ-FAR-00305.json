@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00305",
+  "hash": "2796df1b5e7c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00305.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Airtime paid in December for commercials scheduled to air in January.\" Communication costs are expensed when the advertising runs, so airtime paid in advance is prepaid advertising until it is used.\n\n**Airtime paid in December for commercials scheduled to air in January.** This is the answer. The commercials have not aired at December 31, Year 1, so the airtime has not been used. Grizzly reports the payment as prepaid advertising, an asset, and expenses it in January.\n\n**Production of a commercial completed in December that will first air in March.** Grizzly's policy is to expense production costs as incurred, so this cost is expensed in Year 1 even though the commercial has not aired. Only a company that expenses production costs the first time the advertising takes place would defer it until March.\n\n**A December campaign expected to win customers for the next three years.** Advertising is expensed even when it is expected to bring in customers for years. The customer relationships it builds are internally developed intangibles, which are not capitalized.\n\n**Magazine space for an advertisement that ran in the December issue.** The advertisement has run, so the space has been used. Its cost is expensed in Year 1.",
+      "followups": [
+        "What if Grizzly deferred production costs until first airing?",
+        "Why doesn't advertising create a customer list asset?",
+        "Can Grizzly change its production cost policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00305.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how advertising costs are timed under ASC 720-35, and why the only asset advertising can leave behind is a prepayment.\n\nThe idea: advertising does not create an intangible asset. The brands and customer relationships it builds are internally developed, so they are never capitalized. What remains is a timing question, and the answer depends on the kind of cost:\n\n| Kind of cost | Examples | When expensed |\n|---|---|---|\n| Producing | Filming a commercial, designing a print ad | As incurred, or the first time the advertising takes place, by policy |\n| Communicating | Television airtime, magazine space | When the advertising runs |\n\nBecause communication costs wait for the advertising to run, airtime paid before the commercials air is **prepaid advertising**, an asset, until it is used. Production costs can be an asset only under the first-time-it-runs policy.\n\nApplied to Grizzly at December 31, Year 1:\n\n- January airtime, paid in December: not yet used, so prepaid advertising.\n- Commercial produced in December: Grizzly's policy is as incurred, so expensed.\n- Campaign to win customers for three years: expensed, because its benefits are an internally developed intangible.\n- December magazine space: the ad ran, so expensed.\n\nOnly the airtime is an asset. See [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
+      "followups": [
+        "When does Grizzly expense the prepaid airtime?",
+        "Is any advertising ever capitalized as an asset?",
+        "What if airtime covered both December and January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00305.mcq-explain-choices": 1,
+    "MCQ-FAR-00305.mcq-concept": 1,
+    "MCQ-FAR-00305.mcq-remember": 1
+  }
+}

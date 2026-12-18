@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01127",
+  "hash": "7145685153d9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. Tax-basis statements use the methods of the tax return, MACRS depreciation and the direct write-off method for bad debts: $1,500,000 - $900,000 - $260,000 - $20,000 = $320,000.\n\n**$305,000.** This deducts the $35,000 of GAAP credit loss expense instead of the $20,000 written off: $1,500,000 - $900,000 - $260,000 - $35,000 = $305,000. On the tax basis, bad debts are generally deducted only when specific accounts are written off.\n\n**$320,000.** This is the answer. It uses MACRS depreciation of $260,000 and deducts the $20,000 of accounts written off, with no deduction for distributions and no income tax for a partnership.\n\n**$415,000.** This is GAAP net income, with straight-line depreciation and the GAAP credit loss expense: $1,500,000 - $900,000 - $150,000 - $35,000 = $415,000. Tax-basis statements follow the methods of the tax return, not GAAP.\n\n**$430,000.** This mixes the bases, using straight-line depreciation with the tax-basis write-offs: $1,500,000 - $900,000 - $150,000 - $20,000 = $430,000. Tax-basis statements use the depreciation method on the return, MACRS.\n\nThe $200,000 of distributions to partners is there to distract. Distributions are not expenses, so they do not reduce net income. And because Kodiak is a partnership that pays no income tax, there is no tax expense to subtract.",
+      "followups": [
+        "Why aren't distributions to partners an expense?",
+        "Would a cash-method return change the revenue figure?",
+        "What does Note 1 say about these differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the income tax basis measures net income: it follows the methods the entity uses on its tax return, item by item, even where GAAP differs.\n\n| Item | Tax basis | GAAP |\n|---|---|---|\n| Depreciation | MACRS: $260,000 | Straight-line: $150,000 |\n| Bad debts | Direct write-off: $20,000 | Expected-loss model: $35,000 |\n| Deferred taxes | Not recorded | Recorded for temporary differences |\n\nTwo other items in the stem stay out of net income on either basis. Distributions to partners are not expenses. And as a partnership, Kodiak pays no income tax, so there is no tax expense.\n\nKodiak uses the accrual method on its partnership return, so revenue of $1,500,000 is the starting point, and the tax-basis expenses are the $900,000 of other operating expenses, MACRS depreciation, and the accounts written off:\n\n$1,500,000 - $900,000 - $260,000 - $20,000 = $320,000\n\nGAAP net income would be $1,500,000 - $900,000 - $150,000 - $35,000 = $415,000, but Kodiak's statements are measured against the tax basis. Note 1 would describe these differences from GAAP without quantifying them. See [Tax Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#tax-basis).",
+      "followups": [
+        "Is Section 179 expensing allowed on the tax basis?",
+        "Does the report quantify the $95,000 difference from GAAP?",
+        "What title fits Kodiak's statement of revenues and expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** Kodiak prepares its statements on the income tax basis, using the accrual method from its partnership return, so each item follows the return.\n2. **Start with revenue.** $1,500,000.\n3. **Subtract operating expenses other than depreciation and bad debts.** $1,500,000 - $900,000 = $600,000.\n4. **Subtract tax depreciation.** The return uses MACRS: $600,000 - $260,000 = $340,000. The $150,000 straight-line figure is GAAP.\n5. **Subtract bad debts on the direct write-off method.** $340,000 - $20,000 = $320,000. The $35,000 expected-loss figure is GAAP.\n6. **Leave out distributions and income tax.** The $200,000 of distributions to partners is not an expense, and a partnership pays no income tax.\n\nKodiak reports net income of $320,000.\n\nOn the exam, a list that gives a GAAP figure and a tax figure for the same item is a sorting test: pick the column the framework calls for and stay in it on every line.",
+      "followups": [
+        "What if Kodiak had recorded the $35,000 allowance?",
+        "How should the opinion describe the framework?",
+        "Does a tax-basis report restrict who may use it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01127.mcq-explain-choices": 1,
+    "MCQ-AUD-01127.mcq-concept": 1,
+    "MCQ-AUD-01127.mcq-steps": 1
+  }
+}

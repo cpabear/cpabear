@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00158",
+  "hash": "6247b861056d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400 unfavorable. The yield variance prices the extra total input, beyond what the standard allows for the output, at the weighted-average standard price of the standard mix.\n\n**$1,000 unfavorable.** This is the whole materials quantity variance: puree (14,000 - 14,000) × $3.00 = $0, and syrup (7,000 - 6,000) × $1.00 = $1,000 U, where 14,000 and 6,000 are each input's share of the 20,000 pounds allowed. It combines the $2,400 unfavorable yield variance with a $1,400 favorable mix variance, so it answers a broader question than the one asked.\n\n**$2,000 unfavorable.** This prices the 1,000 extra pounds at a simple average of the two prices, ($3.00 + $1.00) ÷ 2 = $2.00. The recipe is 70% puree, so the weighted-average standard price is 70% × $3.00 + 30% × $1.00 = $2.40.\n\n**$2,400 unfavorable.** This is the answer. The standard input allowed for 18,000 pounds of sorbet is 18,000 ÷ 90% = 20,000 pounds. Polar used 14,000 + 7,000 = 21,000 pounds, so the yield variance is (21,000 - 20,000) × $2.40 = $2,400 unfavorable.\n\n**$7,200 unfavorable.** This compares the 21,000 pounds of input with the 18,000 pounds of output: 3,000 × $2.40. It ignores the 90% standard yield, which already expects 1 pound in 10 to be lost. The yield variance compares actual input with the standard input allowed, 20,000 pounds.",
+      "followups": [
+        "What was Polar's materials mix variance for July?",
+        "Why does the yield variance use the standard mix price?",
+        "Was the shift toward more syrup worth it overall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the split of the materials quantity variance into a mix variance and a yield variance, which applies when a product blends inputs that can substitute for each other.\n\nThe **mix variance** asks whether the blend followed the recipe. The **yield variance** asks whether the total input was right for the output achieved:\n\nYield variance = (Total AQ - Total SQ allowed) × Standard weighted-average price per unit of input\n\nTwo details make it work. The standard quantity allowed comes from the standard yield: output ÷ yield rate. And the price is the weighted average at the standard mix, so a change in proportions cannot leak into the yield variance; that stays in the mix variance.\n\n| Item | Amount |\n|---|---:|\n| Standard input allowed, 18,000 ÷ 90% | 20,000 lbs |\n| Actual input, 14,000 + 7,000 | 21,000 lbs |\n| Weighted-average standard price, 70% × $3.00 + 30% × $1.00 | $2.40 |\n| Yield variance, 1,000 × $2.40 | $2,400 U |\n| Mix variance, (14,000 - 14,700) × $3.00 + (7,000 - 6,300) × $1.00 | $1,400 F |\n| Materials quantity variance | $1,000 U |\n\nThe blend with more of the cheap syrup saved $1,400, but it took 1,000 more pounds of input to make the same sorbet, which cost $2,400. The yield variance, the one the question asks for, is $2,400 unfavorable. See [Materials Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances).",
+      "followups": [
+        "Who should answer for an unfavorable yield variance?",
+        "Does the same split work for labor hours?",
+        "Where would a change in puree prices show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the standard input allowed.** 18,000 pounds of output ÷ 90% standard yield = 20,000 pounds of input.\n2. **Add the actual input.** 14,000 pounds of puree + 7,000 pounds of syrup = 21,000 pounds.\n3. **Compute the weighted-average standard price.** 70% × $3.00 + 30% × $1.00 = $2.10 + $0.30 = $2.40 a pound.\n4. **Price the difference.** (21,000 - 20,000) × $2.40 = $2,400. Polar used more input than allowed, so the variance is unfavorable.\n\nThe answer is $2,400 unfavorable.\n\nOn the exam, a quick check is to compute the mix variance too: (14,000 - 14,700) × $3.00 + (7,000 - 6,300) × $1.00 = $1,400 favorable. Mix and yield together should equal the materials quantity variance, $1,000 unfavorable, which is itself one of the wrong choices.",
+      "followups": [
+        "Why divide the output by 90% instead of multiplying?",
+        "What does the $1,400 favorable mix variance mean?",
+        "What if Polar had used exactly 20,000 pounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00158.mcq-explain-choices": 1,
+    "MCQ-BAR-00158.mcq-concept": 1,
+    "MCQ-BAR-00158.mcq-steps": 1
+  }
+}

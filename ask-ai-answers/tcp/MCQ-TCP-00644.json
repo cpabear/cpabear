@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00644",
+  "hash": "93ee5c9830eb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00644.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is five properties worth $1,600,000 in total, identified in writing on day 40. An identification must be in writing within 45 days after the transfer, and it must meet either the three-property rule or the 200% rule.\n\n**Five properties worth $1,600,000, in writing on day 40.** This is the answer. Five properties are more than the three-property rule allows, but the 200% rule allows any number of properties whose total FMV does not exceed 200% of the relinquished property's FMV: $900,000 × 200% = $1,800,000. The $1,600,000 total is within that, and the identification is in writing and on time.\n\n**Four properties worth $2,000,000, in writing on day 30.** The timing and form are fine, but four properties are more than three, so the 200% rule must be met, and $2,000,000 exceeds $1,800,000. This identification meets neither rule.\n\n**Three properties of any total value, in writing on day 50.** The number is fine: the three-property rule has no value limit. But day 50 is after the 45-day identification period ends.\n\n**Two properties worth $1,000,000, by phone on day 20.** The number, value, and timing all work, but the identification must be in writing.\n\nUrsa's plan to buy just one property does not change the test. The rules limit what Ursa identifies, not what it ends up buying.",
+      "followups": [
+        "What if the five properties totaled $1,900,000?",
+        "By when must Ursa receive the replacement property?",
+        "What if the proceeds went into Ursa's own account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00644.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the identification rules for a deferred exchange.\n\nIn a deferred exchange, the taxpayer gives up its property first, so the law makes it commit to a replacement quickly and to a short list. Otherwise a taxpayer could keep its options open indefinitely while the qualified intermediary holds the cash.\n\nThe rules:\n\n- **Form and timing:** identify the replacement property in writing within 45 days after transferring the relinquished property.\n- **Number and value:** meet either test:\n  - the **three-property rule**: up to 3 properties of any value, or\n  - the **200% rule**: any number of properties whose total FMV does not exceed 200% of the relinquished property's FMV.\n\nFor Ursa, 200% of $900,000 is $1,800,000.\n\n| Identification | Written within 45 days? | 3 or fewer? | $1,800,000 or less? | Valid? |\n|---|---|---|---|---|\n| Five, $1,600,000, day 40 | Yes | No | Yes | Yes |\n| Four, $2,000,000, day 30 | Yes | No | No | No |\n| Three, any value, day 50 | No | Yes | Not needed | No |\n| Two, $1,000,000, by phone, day 20 | No | Yes | Yes | No |\n\nOnly the five-property list passes every test that applies to it. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "followups": [
+        "Is a list of three $1,000,000 properties valid?",
+        "What happens if day 45 passes with no list?",
+        "Does the 200% cap use FMV or adjusted basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00644.mcq-explain-choices": 1,
+    "MCQ-TCP-00644.mcq-concept": 1,
+    "MCQ-TCP-00644.mcq-remember": 1
+  }
+}

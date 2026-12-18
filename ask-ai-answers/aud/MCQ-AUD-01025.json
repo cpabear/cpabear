@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01025",
+  "hash": "5f16f6922069",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01025.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a draft of the auditor's report, with its critical audit matters. AS 1301 requires the auditor of an issuer to provide the audit committee with a draft of its report, including the critical audit matters, and to discuss it. AU-C 260 has no such requirement.\n\n**Disagreements with management, whether or not they were resolved.** AU-C 260 requires this too. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike, because even one resolved in the auditor's favor shows how management approaches its reporting.\n\n**A draft of the auditor's report, with its critical audit matters.** This is the answer. Critical audit matters are a PCAOB requirement, and AS 1301 has the auditor share the draft report containing them with Polar's audit committee and discuss it. It belongs with the other communications only issuer audits call for, such as the company's critical accounting policies and practices and its critical accounting estimates.\n\n**Significant difficulties encountered in performing the audit.** Significant difficulties, such as long delays in getting information, an unreasonably short deadline, or management's unwillingness to provide its going concern evaluation, are significant findings under AU-C 260 as well.\n\n**Uncorrected misstatements other than those that are clearly trivial.** Both sets of standards require the auditor to communicate uncorrected misstatements, and in both the cutoff is clearly trivial, not materiality.\n\nThe three wrong choices are the shared core of significant findings, which is what makes them sound like extra issuer requirements. They are required for Kodiak's audit committee too.",
+      "followups": [
+        "What counts as a significant difficulty in the audit?",
+        "Must Polar's auditor communicate its related party evaluation?",
+        "Does AU-C 260 require communicating significant unusual transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01025.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests where the audit committee communications for issuers and nonissuers overlap and where they part. Both sets of standards exist for the same reason: the audit committee oversees financial reporting and can do so only if the auditor tells it what the audit found. So they share a core of significant findings. AS 1301 then adds items that only issuer audits call for.\n\n| Communication | AU-C 260 (Kodiak, nonissuer) | AS 1301 (Polar, issuer) |\n|---|---|---|\n| Disagreements with management, resolved or not | Required | Required |\n| Significant difficulties encountered | Required | Required |\n| Uncorrected misstatements, other than clearly trivial ones | Required | Required |\n| Significant unusual transactions, difficult or contentious consultations, and management's consultations with other accountants | Required | Required |\n| Critical accounting policies and practices, and critical accounting estimates | Not required | Required |\n| A draft of the auditor's report, including the critical audit matters, discussed with the committee | Not required | Required |\n\nAU-C 260 requires a few of its items, including management's consultations with other accountants, only when someone charged with governance does not also manage the entity, as is usual where there is an audit committee.\n\nThe fourth row is the one to watch. Several items on the issuer list sound like PCAOB extras but are communicated under AU-C 260 as well. The draft report is different: critical audit matters exist only under PCAOB standards, and AS 1301 has the auditor provide the draft report containing them to the audit committee and discuss it. AS 1301 also asks for the auditor's evaluation of the company's related party transactions.\n\nSo the communication Polar's committee must receive and Kodiak's need not is the draft report with its critical audit matters. See [Additional Communications for Issuers](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).",
+      "followups": [
+        "What must an issuer's auditor say about alternative accounting treatments?",
+        "When are corrected misstatements communicated to a nonissuer's committee?",
+        "What independence communications does an issuer's auditor make?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01025.mcq-explain-choices": 2,
+    "MCQ-AUD-01025.mcq-concept": 2,
+    "MCQ-AUD-01025.mcq-remember": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01212",
+  "hash": "e9ea4b9e5047",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,230,000. Federal awards expended include direct and pass-through grants spent, noncash assistance at fair market value, and, for a loan program, new loans plus beginning balances of earlier loans that still carry compliance requirements.\n\n**$930,000.** This counts the new loans but leaves out the $300,000 beginning balance of earlier loans: $420,000 + $260,000 + $150,000 + $100,000 = $930,000. A loan program counts both, because the earlier loans still carry compliance requirements. The mistake also flips the conclusion, since $930,000 is below the $1,000,000 threshold.\n\n**$1,230,000.** This is the answer: $420,000 + $260,000 + $150,000 + $100,000 + $300,000 = $1,230,000. Each item is a federal award Bruin expended during the year: the direct grants, the state's pass-through grant, the food commodities at fair market value when received, the new loans, and the beginning balance of loans with continuing compliance requirements.\n\n**$1,410,000.** This adds the $180,000 Bruin earned as a vendor of training services under a city's federal award: $1,230,000 + $180,000 = $1,410,000. Payments earned as a contractor selling goods or services under someone else's award are not federal awards to the vendor.\n\n**$1,730,000.** This adds the $500,000 unspent balance of the grant awarded late in the year: $1,230,000 + $500,000 = $1,730,000. The test is federal awards expended, not awarded, so money not yet spent does not count.\n\nAt $1,230,000, Bruin meets the $1,000,000 threshold and needs a single audit.",
+      "followups": [
+        "What if the state treated Bruin as a contractor instead?",
+        "Would the unspent $500,000 count once Bruin spends it?",
+        "How does the SEFA show loan balances outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into federal awards expended, the amount that decides whether a single audit is required. The test looks at the federal assistance the entity used during its fiscal year, in whatever form it came.\n\nThe chapter's counting rules:\n\n| Item | Counts? | How |\n|---|---|---|\n| Grants received directly from federal agencies | Yes | Amount expended |\n| Grants received through a pass-through entity, as a subrecipient | Yes | Amount expended |\n| Noncash assistance, such as food commodities | Yes | Fair market value when received |\n| Federal loan program | Yes | New loans made during the year plus beginning balances of earlier loans that still carry compliance requirements |\n| Fees earned as a contractor (vendor) | No | Payment for goods or services, not a federal award |\n| Awarded but unspent amounts | No | Not expended |\n\nFor Bruin: $420,000 + $260,000 + $150,000 + $100,000 + $300,000 = $1,230,000. The $180,000 of vendor fees and the $500,000 unspent balance are left out.\n\nNotice that two of the items, the commodities and the earlier loans, involve no cash spent this year, yet they decide the outcome. Without them, Bruin's total would be $420,000 + $260,000 + $100,000 = $780,000, below the threshold. With them, $1,230,000 is at least $1,000,000, so Bruin needs a single audit. See [When Is a Single Audit Required?](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required)",
+      "followups": [
+        "Why do old loan balances still count each year?",
+        "How is a subrecipient different from a contractor?",
+        "What if Bruin had expended exactly $1,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the grants expended.** Direct grants of $420,000 plus the state's pass-through grant of $260,000: $420,000 + $260,000 = $680,000. Pass-through money counts the same as direct money.\n2. **Add noncash assistance.** The food commodities count at fair market value when received: $680,000 + $150,000 = $830,000.\n3. **Add the loan program.** Count the new loans and the beginning balance of earlier loans that still carry compliance requirements: $100,000 + $300,000 = $400,000, so $830,000 + $400,000 = $1,230,000.\n4. **Leave out what is not an expended award.** The $180,000 of vendor fees is payment for services, not a federal award to Bruin. The $500,000 unspent balance has not been expended.\n5. **Compare with the threshold.** $1,230,000 is at least $1,000,000, so Bruin needs a single audit.\n\nThe answer is $1,230,000.\n\nOn the exam, sort each line into \"expended federal award\" or \"not\" before adding anything. The lines to drop are usually the unspent award and the vendor income.",
+      "followups": [
+        "What if the earlier loans had no continuing compliance requirements?",
+        "Does the state also count the pass-through grant?",
+        "Does donated federal property count the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01212.mcq-explain-choices": 1,
+    "MCQ-AUD-01212.mcq-concept": 1,
+    "MCQ-AUD-01212.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00523",
+  "hash": "44603621af3c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00523.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. The loss runs through the hurdles in order, and each one passes along only what it allows. Basis lets $40,000 of the $60,000 through, the amount at risk lets $25,000 of that through, and the passive activity rules let the $25,000 offset only Kai's $10,000 of passive income. The other $25,000 - $10,000 = $15,000 is suspended under the passive rules.\n\n**$15,000.** This is the answer. It is the part of the loss that cleared basis and at risk but found no passive income to absorb it. The wages cannot absorb it, because passive losses offset only passive income.\n\n**$20,000.** This is the part the basis hurdle stops: $60,000 - $40,000. That amount is suspended under the basis limit, not the passive rules, and it never reaches the passive test this year.\n\n**$30,000.** This skips the at-risk hurdle and runs the $40,000 that clears basis straight into the passive test: $40,000 - $10,000. Kai has only $25,000 at risk, so the at-risk rules suspend $15,000 of the $40,000 first.\n\n**$50,000.** This applies the passive limit to the whole loss: $60,000 - $10,000. That figure happens to equal the total of all three suspended layers ($20,000 + $15,000 + $15,000), but only $15,000 of it is suspended under the passive rules.\n\nThe $120,000 of wages is there to tempt a deduction against nonpassive income. Kai is a limited partner who does not participate, so the loss is passive, and the stem takes the excess business loss limit, the fourth hurdle, out of play.",
+      "followups": [
+        "When does the $20,000 basis layer become deductible?",
+        "What if Kai materially participated in Polar?",
+        "How does Kai's amount at risk increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00523.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a loss from a partnership or S corporation is limited. A pass-through loss must clear four hurdles, in order: basis, at risk, passive activity, and excess business loss. Each hurdle sees only the part of the loss that cleared the one before it. A part stopped at one hurdle is suspended under that hurdle and tested again in a later year; it never reaches the next hurdle that year.\n\nEach test asks a narrower question. Basis limits the loss to Kai's tax investment in the partnership. At risk limits it to what Kai could actually lose. The passive rules ask whether Kai runs the activity, and if not, they confine the loss to passive income.\n\n| Hurdle | Loss reaching it | Allowed | Suspended |\n|---|---:|---:|---:|\n| 1. Basis ($40,000) | $60,000 | $40,000 | $20,000 |\n| 2. At risk ($25,000) | 40,000 | 25,000 | 15,000 |\n| 3. Passive (passive income $10,000) | 25,000 | 10,000 | 15,000 |\n\nKai is a limited partner who does not participate, so the partnership is passive and the $25,000 that reaches the third hurdle can offset only the $10,000 of passive income, not the wages. That is why $15,000 is suspended under the passive activity rules. Each layer comes back later under its own hurdle: the basis layer when Kai has new basis, the at-risk layer when the amount at risk grows, and the passive layer when Kai has passive income or disposes of the interest. See [Pass-Through Losses: The Four Hurdles](/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles).",
+      "followups": [
+        "Why is basis tested before the amount at risk?",
+        "What income counts as passive income for Kai?",
+        "Which hurdle sends its excess into an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00523.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the loss.** Polar allocates Kai a $60,000 ordinary loss.\n2. **Hurdle 1, basis.** Basis is $40,000, so $40,000 clears and $60,000 - $40,000 = $20,000 is suspended under the basis limit.\n3. **Hurdle 2, at risk.** Only the $40,000 that cleared basis is tested. Kai has $25,000 at risk, so $25,000 clears and $40,000 - $25,000 = $15,000 is suspended under the at-risk rules.\n4. **Hurdle 3, passive activity.** Kai does not participate, so the $25,000 is a passive loss. It offsets the $10,000 of passive income from the other activity, and $25,000 - $10,000 = $15,000 is suspended. The wages absorb nothing.\n5. **Hurdle 4.** The stem says the excess business loss limit does not apply, so the $10,000 is deductible.\n6. **Check the layers.** $20,000 + $15,000 + $15,000 suspended + $10,000 deducted = $60,000.\n\nThe answer is $15,000.\n\nOn the exam, build the hurdles as a column and carry only the allowed amount down to the next line. The wrong choices are usually what one skipped hurdle produces.",
+      "followups": [
+        "What if Kai had $30,000 of passive income?",
+        "What happens to Kai's suspended losses on a sale?",
+        "Why can't the wages absorb the passive loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00523.mcq-explain-choices": 1,
+    "MCQ-REG-00523.mcq-concept": 1,
+    "MCQ-REG-00523.mcq-steps": 1
+  }
+}

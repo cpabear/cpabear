@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00142",
+  "hash": "f476a919935a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an indicator of a material weakness in internal control. AU-C 265 lists fraud, whether or not material, on the part of senior management as an indicator of a material weakness. The CFO's personal travel, recorded as sales expense and supported by altered receipts, is exactly that.\n\n**A clearly trivial matter with no bearing on internal control.** The $8,000 is trivial to the financial statements, but that answers a different question. Fraud by senior management matters for what it shows about the control environment: a senior officer was willing and able to override controls. That bears directly on internal control, whatever the amount.\n\n**An indicator of a material weakness in internal control.** This is the answer. The indicator applies to fraud on the part of senior management \"whether or not material,\" so the small amount does not take the matter off the list. The auditor still evaluates the severity of the deficiency, but it does so with this indicator in mind, and it communicates the fraud to those charged with governance.\n\n**A deficiency at most, since the amount is far below materiality.** Severity does not depend on the size of the misstatement that actually occurred, and for this indicator size is expressly irrelevant. Comparing $8,000 with $300,000 materiality misses the point of the indicator.\n\n**A significant deficiency only if the CFO repeats the conduct.** Nothing makes the evaluation wait for a second instance. Fraud by senior management, even once and in a small amount, is an indicator of a material weakness.\n\nThe $300,000 materiality and the \"clearly trivial\" label are in the stem to pull the analysis toward size. For this indicator, the question is who committed the fraud, not how much it was.",
+      "followups": [
+        "What are the other indicators of a material weakness?",
+        "Does an indicator automatically make it a material weakness?",
+        "Who must the auditor tell about the CFO's fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indicators of a material weakness, and in particular the one that ignores size. In plain English, some findings say so much about the people at the top, or about how well the controls work, that the auditor treats them as strong signs of a material weakness even before weighing the details.\n\nUnder AU-C 265, and under AS 2201 for issuers, the indicators are:\n\n- **fraud, whether or not material, on the part of senior management;**\n- a restatement of previously issued financial statements to correct a material misstatement due to fraud or error;\n- a material misstatement of the financial statements under audit, identified by the auditor, in circumstances indicating that internal control would not have detected and corrected it; and\n- ineffective oversight of financial reporting and internal control by those charged with governance.\n\nAn indicator does not end the analysis; the auditor still evaluates the severity of the deficiency. But fraud by senior management matters even when the amount is small, because it shows that the people who set the tone at the top are willing and able to override controls.\n\nAt Grizzly, the CFO had $8,000 of personal travel recorded as sales expense and covered it with altered receipts. That is fraud by a member of senior management. Its size, trivial against $300,000 of materiality, is beside the point. So the auditor views it as an indicator of a material weakness, evaluates the deficiency with that in mind, and communicates the fraud to those charged with governance. See [Indicators of a Material Weakness](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness).",
+      "followups": [
+        "Why does tone at the top matter so much here?",
+        "Is a corrected material misstatement also an indicator?",
+        "When must fraud involving management be communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00142.mcq-explain-choices": 1,
+    "MCQ-AUD-00142.mcq-concept": 1,
+    "MCQ-AUD-00142.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00457",
+  "hash": "aacf4ce72d07",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Conversions use the book value method: the preferred stock's carrying amount becomes the amount recorded for the common stock, and no gain or loss is recognized.\n\n**$20,000.** This carries the preferred stock's $20,000 of APIC straight over to common APIC and credits Common Stock with the preferred's $200,000 of par. Common Stock is credited only with the par of the common shares actually issued: 2,000 × 5 = 10,000 shares × $10 = $100,000. The rest of the carrying amount goes to APIC.\n\n**$100,000.** This moves only the $200,000 par of the preferred stock and leaves its $20,000 of APIC behind: $200,000 - $100,000 = $100,000. The conversion retires the preferred stock completely, so its whole carrying amount transfers.\n\n**$120,000.** This is the answer. The preferred's carrying amount is 2,000 × $110 = $220,000: $200,000 of par plus $20,000 of APIC. The common shares take $100,000 of par, and the remaining $220,000 - $100,000 = $120,000 is APIC.\n\n**$200,000.** This records the common shares at their market value, 10,000 × $30 = $300,000, and credits APIC for $300,000 - $100,000 = $200,000. The book value method ignores market value, so the $30 price is there to distract.\n\n```journal\nDr. Preferred Stock[e] 200,000\nDr. APIC (Preferred)[e] 20,000\nCr. Common Stock[e] 100,000\nCr. APIC (Common)[e] 120,000\n```",
+      "followups": [
+        "Why is no gain or loss recognized on a conversion?",
+        "What if each preferred share converted into eight common shares?",
+        "Does the conversion change total stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record the conversion of preferred stock into common stock.\n\nIn plain English, a conversion swaps one kind of ownership for another. No cash comes in and nothing leaves the company, so there is nothing new to measure. The capital the preferred stockholders paid in simply becomes capital attributed to common stock.\n\nThe rule is the **book value method**: remove the preferred stock's carrying amount (its par plus its APIC), credit Common Stock for the par of the common shares issued, and credit APIC for the rest. Market value is not used, and no gain or loss is recognized.\n\nFor Panda:\n\n| Item | Amount |\n|---|---:|\n| Preferred par, 2,000 × $100 | $200,000 |\n| Preferred APIC, 2,000 × ($110 - $100) | 20,000 |\n| **Carrying amount moved to common** | **$220,000** |\n| Common par, 10,000 × $10 | (100,000) |\n| **APIC (Common)** | **$120,000** |\n\nTotal stockholders' equity does not change; $220,000 just moves from the preferred accounts to the common accounts. The $30 market price of the common would matter only if the conversion were measured at fair value, which the book value method does not do. See [Converting Preferred to Common](/far/equity/stockholders-equity#converting-preferred-to-common).",
+      "followups": [
+        "How is convertible preferred classified before conversion?",
+        "Where does the preferred stock's APIC go?",
+        "Would a market-value approach create a gain or loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the preferred stock's carrying amount.** Par: 2,000 × $100 = $200,000. APIC: 2,000 × ($110 - $100) = $20,000. Total: $220,000.\n2. **Count the common shares issued.** 2,000 × 5 = 10,000 shares.\n3. **Compute the common stock's par.** 10,000 × $10 = $100,000.\n4. **Credit the rest to APIC (Common).** $220,000 - $100,000 = $120,000.\n5. **Ignore the market price.** The book value method does not use the $30 price, and no gain or loss arises.\n\nThe answer is $120,000.\n\nOn the exam, a market price in a conversion question is almost always a distractor. Start from the preferred stock's original issue price, not today's stock price.",
+      "followups": [
+        "What journal entry records this conversion?",
+        "What if the preferred had been issued at par?",
+        "How does conversion affect the number of common shares outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00457.mcq-explain-choices": 1,
+    "MCQ-FAR-00457.mcq-concept": 1,
+    "MCQ-FAR-00457.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00953",
+  "hash": "0e624778748a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00953.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the return is timely, but interest runs on the $90,000. The common parent's single Form 7004 extends the whole group's return by 6 months, but it extends only the time to file, not the time to pay.\n\n**The return is timely, but interest runs on the $90,000.** This is the answer. Bear Co. filed Form 7004 by April 15, 2027, with the list of members, so the return was due October 15, 2027, and filing it on October 4 is timely. The tax itself was still due April 15, so the $90,000 paid on October 4 bears interest from April 15, and penalties for paying late can apply as well.\n\n**The return is timely, and no interest is owed on the $90,000.** This treats Form 7004 as an extension of time to pay. It extends only the time to file. Tax not paid by the original due date bears interest and penalties.\n\n**The return is late, because each member needed its own Form 7004.** The common parent is the sole agent for every member in matters relating to the group's tax, including requesting extensions. One Form 7004, with each member's name, address, and employer identification number attached, extends the whole consolidated return. A member needs its own Form 7004 only for a separate return outside the group, such as a short-period return after it leaves.\n\n**The return is late, because Form 7004 was due by March 15.** March 15 is the original due date for a calendar-year partnership or S corporation. A calendar-year C corporation's return, and so its Form 7004, is due April 15, and Bear Co. filed on April 13.",
+      "followups": [
+        "What if Bear Co. had filed Form 7004 on April 20?",
+        "Does the extension cover a member that left during 2026?",
+        "How must the group pay estimated tax for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00953.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a consolidated group extends its return, and what an extension does and does not do.\n\nThe idea: because the group files one return, it gets one extension, requested by the common parent for everyone. Like every corporate extension, it gives more time to file the return, not more time to pay the tax.\n\nThe rule: the common parent extends the consolidated return for the whole group by filing one Form 7004 by the return's original due date, with a list of every member's name, address, and employer identification number attached. The extension is automatic and runs 6 months, so a calendar-year group's return, due April 15, is extended to October 15. Tax not paid by April 15 still bears interest and penalties.\n\nApplied here: Bear Co. filed Form 7004 on April 13, 2027, before the April 15 due date, with the list of members, so the group's 2026 return was due October 15, 2027. Filing it on October 4 is timely. But the $90,000 balance was due on April 15, so it bears interest, and penalties for paying late, from April 15 until October 4. The estimated tax payments matter only for the separate penalty for underpaying estimated tax, which the facts rule out.\n\nSee [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax), which also covers a member that leaves during the year.",
+      "followups": [
+        "How could the group have avoided the interest?",
+        "When is a departing member's short-period return due?",
+        "When must a group pay estimated tax on a consolidated basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00953.mcq-explain-choices": 1,
+    "MCQ-TCP-00953.mcq-concept": 1
+  }
+}

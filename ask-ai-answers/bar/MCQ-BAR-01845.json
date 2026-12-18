@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01845",
+  "hash": "729156e243dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01845.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. A governmental fund's OPEB expenditure is the amount paid plus the change in amounts that have matured and remain unpaid, and a claim is an expenditure only to the extent a settlement is due and payable at year-end.\n\n**$385,000.** This takes the $35,000 that matured in Year 1 out of the $420,000 paid but leaves out the $15,000 that matured in Year 2 and is still unpaid. Matured benefits are expenditures of the year they come due, paid or not: $385,000 + $15,000 = $400,000.\n\n**$400,000.** This is the answer. OPEB expenditure is $420,000 + $15,000 - $35,000 = $400,000, and the lawsuit adds nothing, because no settlement amount is due and payable at year-end.\n\n**$490,000.** This adds the $90,000 estimated loss on the lawsuit. The claim is probable, but it is not expected to be settled until Year 4, so no amount is due and payable at year-end. It is a general long-term liability, reported only in the government-wide statements.\n\n**$610,000.** This is the OPEB expense measured under GASB 75 for the government-wide statements. It reflects the cost of benefits employees earned, not the flow of current resources, so it does not appear in a governmental fund. It includes nothing for the lawsuit, which is right for the fund, but it uses the wrong measure for OPEB.\n\nThe pattern is the same for pensions, OPEB, and claims: the fund reports what has come due, and the government-wide statements report the full cost as it is incurred.",
+      "followups": [
+        "How would unpaid pension contributions at year-end be treated?",
+        "When does a lawsuit become a fund expenditure?",
+        "Where is the $90,000 estimated loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01845.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund measures OPEB and claims, two long-term obligations it recognizes only as they mature.\n\nThe idea: OPEB and lawsuits create obligations that will be paid over many years or at some uncertain future date. A governmental fund reports only claims on its current resources, so it waits until amounts come due. The government-wide statements report the full cost.\n\nThe rule: a governmental fund's pension or OPEB expenditure equals the amounts paid plus the change in amounts that have matured and remain unpaid. Claims and judgments are expenditures to the extent the settlement is due and payable at year-end. Government-wide, OPEB expense is measured under GASB 75.\n\nApplied here:\n\n- **OPEB.** Bear paid $420,000. The matured, unpaid amount fell from $35,000 at the end of Year 1 to $15,000 at the end of Year 2, a $20,000 decrease: $420,000 - $20,000 = $400,000.\n- **Lawsuit.** The $90,000 probable loss is expected to be settled in Year 4, so nothing is due and payable at year-end, and the fund records no expenditure.\n\nTotal general fund expenditures are $400,000. The $610,000 of OPEB expense and the estimated lawsuit liability belong in the government-wide statements.\n\nSee [Pensions, OPEB, and Claims](/bar/governmental-transactions-and-items/expenditures-and-expenses#pensions-opeb-and-claims).",
+      "followups": [
+        "What if the lawsuit settlement were due December 31?",
+        "Would a pension plan follow the same rule?",
+        "Why is the $35,000 not a Year 2 expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01845.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with OPEB paid.** $420,000.\n2. **Remove amounts that matured in Year 1.** The $35,000 due at the end of Year 1 was a Year 1 expenditure: $420,000 - $35,000 = $385,000.\n3. **Add amounts that matured in Year 2 but are unpaid.** $385,000 + $15,000 = $400,000.\n4. **Test the lawsuit.** Nothing is due and payable at year-end, since settlement is expected in Year 4, so the fund expenditure is $0.\n5. **Set aside the government-wide figure.** The $610,000 of OPEB expense is the accrual measure, not the fund's.\n\nTotal general fund expenditures are $400,000. On the exam, write the formula first: paid + ending matured unpaid - beginning matured unpaid.",
+      "followups": [
+        "How would pension contributions due at year-end be handled?",
+        "What if part of a settlement were due at year-end?",
+        "Where does the lawsuit liability appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01845.mcq-explain-choices": 1,
+    "MCQ-BAR-01845.mcq-concept": 1,
+    "MCQ-BAR-01845.mcq-steps": 1
+  }
+}

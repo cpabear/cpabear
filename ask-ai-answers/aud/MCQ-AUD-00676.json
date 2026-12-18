@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00676",
+  "hash": "9235f88ae298",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a forecast showing Panda must sell investments to repay a loan. When an available-for-sale debt security's fair value is below its amortized cost, the entire decline goes to earnings if the entity intends to sell the security or more likely than not will be required to sell it before it recovers its amortized cost. A forecast that requires selling investments to repay a loan is evidence of a likely forced sale.\n\n**An issuer that has made every interest payment on time.** Timely payments bear on whether there is a credit loss at all, and they suggest there is none. They say nothing about whether Panda will have to sell the bond.\n\n**A fair value that has been below amortized cost for one month.** How long the decline has lasted does not, by itself, send it to earnings. The tests are intent to sell, a likely forced sale, and the size of any credit loss.\n\n**A committee resolution approving holding the bond to maturity.** This points the other way. A decision to hold supports the conclusion that Panda will not sell, which keeps the part of the decline not caused by credit out of earnings.\n\n**A forecast showing Panda must sell investments to repay a loan.** This is the answer. Panda has not decided to sell, but if it more likely than not will be required to sell before recovery, the result is the same as if it intended to: the entire decline to fair value goes to earnings.",
+      "followups": [
+        "Where else would the auditor look for a forced sale?",
+        "What happens to the decline if Panda will hold the bond?",
+        "How does the auditor test management's stated intent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two triggers that send the whole decline in an available-for-sale debt security to earnings, and the evidence the auditor reads for them.\n\nWhen fair value falls below amortized cost, the default is a split: the credit loss goes to earnings through an allowance, and the rest goes to other comprehensive income. The split gives way to full recognition in earnings when either of two things is true:\n\n| Trigger | Evidence the auditor reads |\n|---|---|\n| The entity intends to sell the security | Investment committee and board minutes, inquiry of management, a written representation |\n| The entity more likely than not will be required to sell it before it recovers its amortized cost | Cash flow forecasts, debt maturities, and covenants |\n\nThe second trigger matters because intent alone is not enough. An entity can truly want to hold a bond and still be forced to sell it to pay its debts, so the auditor looks past the minutes and the representation to the entity's cash needs.\n\nPanda has not decided to sell, so the first trigger is not met. A forecast showing that Panda must sell investments to repay a loan meets the second: a sale is likely to be forced. That finding would mean the entire decline belongs in earnings. Timely interest payments, a one-month decline, and a resolution to hold do not. See [Credit Losses on Debt Securities](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#credit-losses-on-debt-securities).",
+      "followups": [
+        "How is the credit loss measured when neither trigger applies?",
+        "Can the credit loss exceed the decline to fair value?",
+        "What written representation covers intent to sell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00676.mcq-explain-choices": 1,
+    "MCQ-AUD-00676.mcq-concept": 1,
+    "MCQ-AUD-00676.mcq-remember": 1
+  }
+}

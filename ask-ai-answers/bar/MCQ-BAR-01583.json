@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01583",
+  "hash": "65d5f58e8b70",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Under the temporal method only monetary items are exposed to the rate, so the gain comes from the net monetary position, with each piece measured from the rate when it arose to the year-end rate.\n\n**$16,000.** This takes the C$200,000 equipment payment out of the position from January 1: -C$200,000 × ($0.75 - $0.70) = -$10,000, giving $20,000 + $6,000 - $10,000. But the cash left the position on October 1, when the rate was $0.74, so it missed only $0.01 of the rise.\n\n**$24,000.** This is the answer. The opening net monetary asset gains C$400,000 × $0.05 = $20,000. The net inflow from operations, received evenly, gains C$300,000 × ($0.75 - $0.73) = $6,000. The equipment payment gives up C$200,000 × ($0.75 - $0.74) = $2,000 of gain it would have earned. Total: $24,000.\n\n**$25,000.** This applies the full year's change to the ending position: (C$400,000 + C$300,000 - C$200,000) × $0.05 = $25,000. That treats money received during the year as if it had been held since January 1. Only the opening position was exposed all year.\n\n**$26,000.** This ignores the equipment purchase: $20,000 + $6,000. Spending Canadian dollars on equipment turns a monetary item into a nonmonetary one, which keeps its historical rate, so those C$200,000 stopped gaining on October 1.\n\nThe inventory of C$150,000 is nonmonetary and plays no part. Kodiak Canada holds more Canadian dollars than it owes, and the Canadian dollar rose, so the result is a gain.",
+      "followups": [
+        "What if Kodiak Canada had a net monetary liability instead?",
+        "Would buying inventory in October change the gain too?",
+        "How does this compare with the balancing-figure method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the shortcut for the remeasurement gain or loss: computing it from the net monetary position instead of building the whole remeasured balance sheet.\n\nThe idea: under the temporal method, nonmonetary items keep their historical rates and never gain or lose. Only monetary items, cash and amounts to be received or paid in a fixed number of currency units, move with the rate. So the gain or loss is the exchange effect on the net monetary position over the year.\n\nThe rule: multiply each part of the net monetary position by the change in rate from when it arose to year-end. The opening position is exposed for the whole year. Net flows from operations, received and paid evenly, are exposed from the average rate. A purchase of equipment or inventory takes currency out of the position at the rate on its date and removes that exposure from then on.\n\nApplied here:\n\n| Source | Calculation | Effect |\n|---|---|---:|\n| Opening net monetary asset | C$400,000 × ($0.75 - $0.70) | $20,000 |\n| Operations | C$300,000 × ($0.75 - $0.73) | 6,000 |\n| Equipment, October 1 | -C$200,000 × ($0.75 - $0.74) | (2,000) |\n| Remeasurement gain | | $24,000 |\n\nA net monetary asset gains when the local currency strengthens, so the direction checks out.\n\nThe chapter works the same method for Panda in [Computing the Remeasurement Gain or Loss Directly](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#computing-the-remeasurement-gain-or-loss-directly).",
+      "followups": [
+        "Why does the inventory not affect the gain?",
+        "What if the Canadian dollar had weakened instead?",
+        "How is the translation adjustment checked the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01583.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the opening net monetary position.** Monetary assets exceed monetary liabilities by C$400,000, a net monetary asset.\n2. **Opening position, exposed all year.** C$400,000 × ($0.75 - $0.70) = $20,000 gain.\n3. **Operations, received evenly.** C$300,000 × ($0.75 - $0.73) = $6,000 gain.\n4. **Equipment purchase, removed on October 1.** -C$200,000 × ($0.75 - $0.74) = -$2,000.\n5. **Add.** $20,000 + $6,000 - $2,000 = $24,000.\n\nThe remeasurement gain is $24,000, reported in net income. Exam habit: give every flow its own starting rate, and leave the nonmonetary items out.",
+      "followups": [
+        "What is Kodiak Canada's ending net monetary position?",
+        "Would dividends paid in Canadian dollars change the gain?",
+        "How do I check the sign of the result quickly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01583.mcq-explain-choices": 1,
+    "MCQ-BAR-01583.mcq-concept": 1,
+    "MCQ-BAR-01583.mcq-steps": 1
+  }
+}

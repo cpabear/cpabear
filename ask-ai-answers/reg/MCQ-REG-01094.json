@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01094",
+  "hash": "02045a490da3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,750. The exclusion ratio applies only until the annuitant has recovered the whole investment; after that, every payment is fully taxable.\n\n**$1,500.** This applies the 75% ratio to all twelve 2026 payments, excluding $375 × 12 = $4,500 and taxing $1,500. But only $2,250 of Bo's investment was left to recover, so the ratio stops working partway through the year.\n\n**$2,250.** This is the unrecovered investment, the part of the year's payments that is excluded. Treating it as the taxable part reverses the split.\n\n**$3,750.** This is the answer. Bo had $72,000 - $69,750 = $2,250 left to recover. The first six payments exclude $375 each, or $2,250, and the last six are fully taxable. Of the $6,000 received, $6,000 - $2,250 = $3,750 is ordinary income.\n\n**$6,000.** This treats all of the 2026 payments as fully taxable, as if Bo had already recovered his investment. He still had $2,250 to recover at the start of the year.\n\nBo has outlived his 16-year life expectancy, which runs out in mid-2026: 16 years is 192 payments, he had received 186 by the end of 2025, and the 192nd comes in June 2026. From July 2026 on, the full $500 a month is taxable.",
+      "followups": [
+        "What if Bo had died in 2025 instead?",
+        "How is the exclusion ratio computed?",
+        "Does a qualified plan annuity use the same method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exclusion ratio for a commercial annuity bought with after-tax dollars. The idea is that each payment is partly the buyer's own money coming back and partly income, and the tax law splits every payment the same way until all of the money is back.\n\nThe rule: the exclusion ratio is the investment in the contract divided by the expected return (for a life annuity, the annual payment times the life expectancy from the IRS tables). That fraction of each payment is excluded, and the rest is ordinary income. The ratio is fixed, with an adjustment at each end. Once the annuitant has recovered the whole investment by outliving the life expectancy, every later payment is fully taxable. If the annuitant dies first, the unrecovered investment is deductible on the final return.\n\nBo's ratio is $72,000 / ($500 × 12 × 16) = $72,000 / $96,000 = 75%, or $375 a payment. By the end of 2025 he had recovered $69,750, leaving $2,250, which the first six 2026 payments use up. So $2,250 of 2026's $6,000 is excluded and $3,750 is taxable.\n\nSee [Annuities and the Exclusion Ratio](/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio).",
+      "followups": [
+        "What is the simplified method?",
+        "How much would Bo include in 2027?",
+        "What happens if an annuitant dies before full recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the ratio.** $72,000 / ($500 × 12 × 16) = $72,000 / $96,000 = 75%, or $375 a payment.\n2. **Find the investment left.** $72,000 - $69,750 = $2,250.\n3. **Count the payments it covers.** $2,250 / $375 = 6 payments.\n4. **Compute the 2026 exclusion.** 6 × $375 = $2,250; the last six payments exclude nothing.\n5. **Compute the payments received.** 12 × $500 = $6,000.\n6. **Compute the taxable amount.** $6,000 - $2,250 = $3,750.\n\nThe answer is $3,750. On the exam, whenever an annuitant has lived a long time, check how much investment is left before applying the ratio.",
+      "followups": [
+        "What if Bo had excluded only $66,000 by 2025?",
+        "How much would be taxable in 2027?",
+        "What if Bo had died in March 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01094.mcq-explain-choices": 1,
+    "MCQ-REG-01094.mcq-concept": 1,
+    "MCQ-REG-01094.mcq-steps": 1
+  }
+}

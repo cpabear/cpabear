@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00926",
+  "hash": "0af807ad6bbd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00926.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000,000. The net pension liability is the total pension liability less fiduciary net position, with investments at fair value: $90,000,000 - ($72,000,000 + $4,500,000 - $1,500,000) = $90,000,000 - $75,000,000 = $15,000,000.\n\n**$0.** The plan's statements report no liability for benefits to be paid in the future, but the question asks about the notes. Under GASB 67, the notes disclose the net pension liability, measured from the actuary's total pension liability.\n\n**$13,500,000.** This subtracts total assets of $72,000,000 + $4,500,000 = $76,500,000 rather than fiduciary net position: $90,000,000 - $76,500,000 = $13,500,000. The plan's $1,500,000 of liabilities reduce the resources available to pay benefits.\n\n**$15,000,000.** This is the answer. Fiduciary net position is $75,000,000, and the total pension liability is $90,000,000.\n\n**$21,000,000.** This measures fiduciary net position with investments at cost: $66,000,000 + $4,500,000 - $1,500,000 = $69,000,000, and $90,000,000 - $69,000,000 = $21,000,000. The plan reports investments at fair value.\n\nCovered payroll of $30,000,000 does not enter the net pension liability. It is used in a related ratio in the RSI: $15,000,000 ÷ $30,000,000 = 50%.",
+      "followups": [
+        "What funded ratio would the notes report here?",
+        "Who reports the net pension liability on the face of statements?",
+        "What RSI schedules does the plan present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00926.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a pension plan measures and reports its net pension liability.\n\nThe idea: a pension plan's statements show what it owns and what it owes now, such as benefits already due. They do not show the larger obligation for benefits members have earned but will be paid in the future. That obligation, the **total pension liability**, is measured actuarially as the present value of projected benefit payments attributable to members' past service. What the plan has set aside to pay it is its **fiduciary net position**.\n\nThe rule:\n\n- Net pension liability = total pension liability - fiduciary net position.\n- Fiduciary net position comes from the statement of fiduciary net position: assets, with investments at fair value, less liabilities.\n- Under GASB 67, a single-employer plan reports the net pension liability in its notes, not on the face of its statements, along with fiduciary net position as a percentage of the total pension liability. Grizzly County, as employer, reports the net pension liability in its government-wide statements.\n\nFor Grizzly's plan:\n\n| | Amount |\n|---|--:|\n| Investments, at fair value | $72,000,000 |\n| Other assets | 4,500,000 |\n| Liabilities | (1,500,000) |\n| Fiduciary net position | $75,000,000 |\n| Total pension liability | $90,000,000 |\n| Net pension liability | $15,000,000 |\n\nFiduciary net position is 83.3% of the total pension liability ($75,000,000 ÷ $90,000,000). See [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
+      "followups": [
+        "What does the plan's RSI show about covered payroll?",
+        "Why isn't the total pension liability on the plan's statements?",
+        "What is the money-weighted rate of return schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00926.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure investments at fair value.** Use $72,000,000, not the $66,000,000 cost.\n2. **Compute fiduciary net position.** $72,000,000 + $4,500,000 - $1,500,000 = $75,000,000.\n3. **Subtract from the total pension liability.** $90,000,000 - $75,000,000 = $15,000,000.\n4. **Set aside covered payroll.** The $30,000,000 is used only in the RSI ratio: $15,000,000 ÷ $30,000,000 = 50%.\n\nThe answer is $15,000,000.\n\nOn the exam, a net pension liability question usually hinges on fiduciary net position: investments at fair value, and liabilities subtracted. Both mistakes appear among the choices.",
+      "followups": [
+        "What is fiduciary net position as a percentage here?",
+        "What if the investments' fair value had been $66,000,000?",
+        "Where does Grizzly County report this liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00926.mcq-explain-choices": 1,
+    "MCQ-BAR-00926.mcq-concept": 1,
+    "MCQ-BAR-00926.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00252",
+  "hash": "e43919a5ee66",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. An involuntary conversion is a disposal: depreciation is recorded up to the date of the fire, and the gain is the insurance proceeds minus book value, even though the proceeds went toward a replacement.\n\nAnnual depreciation is ($150,000 - $10,000) / 10 = $14,000. From January 1, Year 1, to September 30, Year 4, is three years and nine months.\n\n**$0.** This defers the gain because the proceeds were reinvested in a replacement machine, which the tax law allows. Under U.S. GAAP, the gain or loss on an involuntary conversion is recognized even if the proceeds buy replacement property.\n\n**$12,000.** This stops depreciation at December 31, Year 3: book value $150,000 - $42,000 = $108,000, and $120,000 - $108,000 = $12,000. Depreciation for the nine months of Year 4 before the fire, $14,000 × 9/12 = $10,500, must be recorded first.\n\n**$22,500.** This is the answer. Accumulated depreciation at September 30, Year 4, is $14,000 × 3.75 = $52,500, so book value is $150,000 - $52,500 = $97,500, and the gain is $120,000 - $97,500 = $22,500.\n\n**$26,000.** This records a full year of depreciation for Year 4: book value $150,000 - $56,000 = $94,000, and $120,000 - $94,000 = $26,000. The machine was in service for only nine months of Year 4.\n\nThe $135,000 replacement machine is a separate purchase, recorded at its own cost. It does not affect the gain.",
+      "followups": [
+        "What journal entry records the fire and the insurance payment?",
+        "What if the insurer had paid only $90,000?",
+        "How is the replacement machine recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to account for an **involuntary conversion**, such as the destruction of an asset by fire. The idea: losing an asset to a fire and collecting insurance is, in accounting terms, the same as selling it. The insurance proceeds take the place of sale proceeds.\n\nThe disposal rule from the chapter: first record depreciation up to the disposal date. Then remove the asset's cost and accumulated depreciation, and recognize a gain or loss for the difference between the proceeds and book value. Under U.S. GAAP, the gain or loss is recognized even if the proceeds are reinvested in replacement property, although the tax law may let a company defer such a gain.\n\nFor Panda's machine:\n\n- Annual depreciation: ($150,000 - $10,000) / 10 = $14,000.\n- Accumulated depreciation through September 30, Year 4, three years and nine months: $14,000 × 3.75 = $52,500.\n- Book value: $150,000 - $52,500 = $97,500.\n- Gain: $120,000 - $97,500 = $22,500.\n\n```journal\nDr. Cash (insurance proceeds)[a] 120,000\nDr. Accumulated depreciation[ca] 52,500\nCr. Equipment[a] 150,000\nCr. Gain on involuntary conversion[g] 22,500\n```\n\nThe replacement machine is a separate purchase, recorded at its $135,000 cost. So Panda reports a $22,500 gain. See [Disposals](/far/assets/property-plant-and-equipment#disposals).",
+      "followups": [
+        "What if the fire had happened on March 31, Year 4?",
+        "How is a fully depreciated asset scrapped for nothing recorded?",
+        "Why doesn't reinvesting the proceeds defer the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00252.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute annual depreciation.** ($150,000 - $10,000) / 10 = $14,000.\n2. **Count the time in service.** January 1, Year 1, to September 30, Year 4: three full years plus nine months, or 3.75 years.\n3. **Find accumulated depreciation at the fire.** $14,000 × 3 = $42,000, plus $14,000 × 9/12 = $10,500, for $52,500.\n4. **Find book value.** $150,000 - $52,500 = $97,500.\n5. **Compute the gain.** $120,000 insurance proceeds - $97,500 = $22,500.\n6. **Leave the replacement out.** The $135,000 machine is a separate purchase.\n\nThe answer is $22,500.\n\nIn any disposal question, bring depreciation up to the disposal date before computing book value. A choice that skips the partial year is almost always waiting.",
+      "followups": [
+        "What if the insurer had paid $95,000?",
+        "What entry records the Year 4 depreciation before the fire?",
+        "Is the gain recognized if Panda never replaces the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00252.mcq-explain-choices": 1,
+    "MCQ-FAR-00252.mcq-concept": 1,
+    "MCQ-FAR-00252.mcq-steps": 1
+  }
+}

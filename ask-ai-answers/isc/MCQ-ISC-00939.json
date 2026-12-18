@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00939",
+  "hash": "12d44c6d0512",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4; $24,000. `WHERE` decides which rows are in the query, and the `CASE` inside `SUM` only decides what each of those rows adds; it removes none of them.\n\n**2; $24,000.** The open amount is right, but this counts only the two open invoices, as if the `CASE` filtered rows the way `WHERE` does. `CASE` computes a value for every row, here 0 for the paid and disputed invoices, so `COUNT(*)` still counts all four.\n\n**4; $24,000.** This is the answer. `WHERE CustomerID IN (101, 103)` keeps invoices 5001, 5003, 5004, and 5008. The `CASE` gives the open ones their amounts, $18,000 and $6,000, and the others 0, so the sum is $24,000.\n\n**4; $33,500.** This counts disputed invoice 5004 as open, adding its $9,500. A disputed invoice has not been paid, but the `CASE` tests for the exact value Open, so 5004 falls to the `ELSE` and adds 0.\n\n**6; $99,000.** This reads `IN (101, 103)` as the range 101 to 103, which would add customer 102's invoices 5002 and 5005, both open. `IN` matches only the values listed, so customer 102 is not in the query.\n\n| Invoice | Customer | Status | Amount | CASE value |\n|---:|---:|---|---:|---:|\n| 5001 | 101 | Paid | $12,000 | $0 |\n| 5003 | 101 | Open | $18,000 | $18,000 |\n| 5004 | 103 | Disputed | $9,500 | $0 |\n| 5008 | 103 | Open | $6,000 | $6,000 |",
+      "followups": [
+        "How would I add a column for the amount not open?",
+        "What if the CASE had no ELSE 0?",
+        "Why does BETWEEN 101 AND 103 differ from IN here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests using `CASE` to total by condition. The idea: instead of filtering rows out, you keep every row and decide, row by row, what it contributes to a total. That lets one query show a count of everything beside a total of only some of it.\n\nThe rules:\n\n- `CASE` tests its `WHEN` conditions in order and returns the result of the first true one, or the `ELSE` value if none is true (NULL if there is no `ELSE`).\n- `CASE` computes a value; it never removes a row. Only `WHERE` and `HAVING` do that.\n- Wrapped in `SUM`, as in `SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END)`, it adds the amounts of the rows that meet the condition and 0 for the rest.\n\nApplied here, `WHERE CustomerID IN (101, 103)` keeps four invoices: 5001 (Paid, $12,000), 5003 (Open, $18,000), 5004 (Disputed, $9,500), and 5008 (Open, $6,000). `COUNT(*)` counts all four. The `CASE` turns 5003 and 5008 into their amounts and the other two into 0, so OpenAmount is $18,000 + $6,000 = $24,000.\n\nA second conditional column for everything not open would show $21,500, and the two would reconcile to the $45,500 of all four invoices. See [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).",
+      "followups": [
+        "What happens to a row that fits no WHEN?",
+        "Why does the order of WHEN conditions matter?",
+        "Can I combine this CASE total with GROUP BY CustomerID?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00939.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply `WHERE`.** `CustomerID IN (101, 103)` keeps invoices 5001, 5003, 5004, and 5008. Customer 102 is not listed, so 5002 and 5005 are out.\n2. **Count the rows.** `COUNT(*)` = 4. The `CASE` does not remove any of them.\n3. **Compute the `CASE` for each row.**\n   - 5001, Paid: 0.\n   - 5003, Open: $18,000.\n   - 5004, Disputed: 0.\n   - 5008, Open: $6,000.\n4. **Sum the `CASE` values.** $0 + $18,000 + $0 + $6,000 = $24,000.\n\nThe query returns 4 and $24,000. On the exam, filter with `WHERE` first, then evaluate the `CASE` on every row that remains.",
+      "followups": [
+        "What would SUM(Amount) return for the same rows?",
+        "What would COUNT(*) be without the WHERE clause?",
+        "What if the CASE tested Status <> 'Paid' instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00939.mcq-explain-choices": 1,
+    "MCQ-ISC-00939.mcq-concept": 1,
+    "MCQ-ISC-00939.mcq-steps": 1
+  }
+}

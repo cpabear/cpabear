@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00734",
+  "hash": "ab624f2e8525",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00734.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. For each difference between the vendor statement and Bear's records, the auditor asks which side is right at year-end.\n\n**$60,000.** This accepts Bear's listing as it stands. But the goods shipped FOB shipping point on December 28, so Bear owned them at year-end and owed for them. The $10,000 invoice is a liability Bear should have recorded.\n\n**$70,000.** This is the answer. Starting from Bear's side: $60,000 + $10,000 unrecorded invoice = $70,000. Starting from Polar's side: $85,000 - $15,000 payment in transit = $70,000. The two reconciliations meet at the same balance.\n\n**$85,000.** This accepts Polar's statement. Bear mailed and recorded the $15,000 payment on December 29, so at year-end the debt was already reduced, and Polar's balance is too high by that amount until it records the check on January 3. A payment in transit is a timing difference on Polar's side, not an error in Bear's records.\n\n**$95,000.** This adds the unrecorded invoice to Polar's balance: $85,000 + $10,000 = $95,000. But Polar billed the $10,000 on December 30, so its statement already includes it. The invoice is missing from Bear's records, not from Polar's, and adding it to Polar's figure counts it twice.",
+      "followups": [
+        "Why is a vendor statement weaker evidence than a confirmation?",
+        "What if the goods had shipped FOB destination?",
+        "What entry does Bear need for the $10,000 invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00734.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor reconciles a vendor statement to the client's records. A vendor statement lists what the vendor believes it is owed, so reconciling it to the client's balance can bring an unrecorded invoice to light.\n\nMost differences are timing differences, and each one is resolved by asking which side has it right at year-end:\n\n| Difference | Who is right at December 31? | Effect on Bear's balance |\n|---|---|---|\n| $15,000 payment mailed December 29, recorded by Polar January 3 | Bear: the payment was made and recorded | None; a payment in transit needs no entry |\n| $10,000 invoice for goods shipped FOB shipping point December 28, not recorded by Bear | Polar: Bear owned the goods once they shipped | Add $10,000 |\n\nSo the correct balance is $60,000 + $10,000 = $70,000. Working from the other side gives the same figure: $85,000 - $15,000 = $70,000. When both reconciliations agree, the auditor knows every difference has been explained.\n\nThe chapter adds a caution about this evidence. A vendor statement is mailed to the client, which could alter it or hold back one that shows an unwelcome balance, so it is weaker than a confirmation, which goes from the auditor to the vendor and back without passing through the client's hands. See [Vendor Statements](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements).",
+      "followups": [
+        "When would the auditor confirm instead of using vendor statements?",
+        "Is the unrecorded invoice a misstatement or a timing difference?",
+        "How do purchases cutoff tests relate to this invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00734.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gap.** Polar's statement shows $85,000 and Bear's listing $60,000: $85,000 - $60,000 = $25,000 to explain.\n2. **Take the payment.** Bear mailed and recorded $15,000 on December 29; Polar recorded it January 3. Bear's side is right, so no entry. This explains $15,000 of the gap.\n3. **Take the invoice.** Polar billed $10,000 on December 30 for goods shipped FOB shipping point on December 28. Bear owned the goods at year-end, so Polar's side is right and Bear must add $10,000. This explains the other $10,000: $15,000 + $10,000 = $25,000.\n4. **Correct Bear's balance.** $60,000 + $10,000 = $70,000.\n5. **Check from Polar's side.** $85,000 - $15,000 = $70,000.\n\nBear should report $70,000 owed to Polar.\n\nOn the exam, reconcile from both sides. If they do not meet, a difference has been counted on the wrong side, which is how $95,000 arises.",
+      "followups": [
+        "Why does a payment in transit need no adjusting entry?",
+        "What if Bear received the goods on December 31?",
+        "How would a blank confirmation from Polar help here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00734.mcq-explain-choices": 1,
+    "MCQ-AUD-00734.mcq-concept": 1,
+    "MCQ-AUD-00734.mcq-steps": 1
+  }
+}

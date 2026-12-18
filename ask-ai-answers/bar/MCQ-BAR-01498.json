@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01498",
+  "hash": "d0632504c884",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000. Shares or options a seller grants to a customer that vest on the customer's purchases are consideration payable to a customer with a performance condition under Topic 718, so they reduce revenue only if it is probable that the customer will meet the purchase target.\n\n**$1,680,000.** This deducts the warrants' full $120,000 grant-date fair value from Year 1 revenue. Vesting is not probable, so no part of the award reduces revenue, let alone all of it.\n\n**$1,756,800.** This deducts a share of the fair value tied to Year 1 purchases: $1,800,000 ÷ $5,000,000 × $120,000 = $43,200. That pattern assumes Polar will reach the target. Panda concluded that reaching it is not probable, so the award does not reduce revenue.\n\n**$1,764,000.** This deducts a probability-weighted value, $120,000 × 30% = $36,000, as if the warrants were ordinary variable consideration estimated under Topic 606. Under ASU 2025-04, a purchase-based vesting condition is a performance condition under Topic 718, and Topic 718 alone decides whether the award reduces revenue; the Topic 606 constraint does not apply.\n\n**$1,800,000.** This is the answer. Polar has a 30% chance of reaching the target, so vesting is not probable, and Panda recognizes the full $1,800,000 of sales as revenue. It reassesses the probability at the end of each period.\n\n| Approach | Deduction | Revenue |\n|---|---:|---:|\n| Full fair value | $120,000 | $1,680,000 |\n| Share for purchases to date | $43,200 | $1,756,800 |\n| Probability-weighted | $36,000 | $1,764,000 |\n| Topic 718, vesting not probable | $0 | $1,800,000 |",
+      "followups": [
+        "What if reaching the target becomes probable in Year 2?",
+        "How are shares received from a customer measured?",
+        "Must Panda estimate forfeitures on the warrants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests shares or options a seller grants to a customer, under ASU 2025-04. The idea: equity awards to a customer are a price reduction in another form, like a rebate paid in warrants instead of cash. But when they vest only if the customer buys enough, the accounting asks the question Topic 718 asks of a performance award: is vesting probable?\n\nThe rule: consideration payable to a customer, including equity instruments the seller grants, reduces the transaction price unless it pays for a distinct good or service. If the award vests based on the customer's purchases, the vesting condition is a performance condition under Topic 718, so the award reduces revenue only if it is probable that the customer will meet the purchase target. Topic 718 alone decides that probability; the Topic 606 constraint on variable consideration does not apply. The seller must also estimate forfeitures rather than account for them as they occur.\n\nPanda's warrants vest only if Polar buys $5,000,000 of products by the end of Year 2. With a 30% chance of reaching the target, vesting is not probable, so the warrants do not reduce revenue, and Panda recognizes the full $1,800,000. A probability-weighted deduction of $36,000 would apply Topic 606 thinking to an award that Topic 718 governs.\n\nSee [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "followups": [
+        "How is a slotting fee paid to a retailer treated?",
+        "When is a payment to a customer an expense instead?",
+        "How does ASU 2025-07 treat shares received from customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the warrants.** Equity instruments granted to a customer are consideration payable to a customer. These buy no distinct good or service from Polar.\n2. **Identify the vesting condition.** The warrants vest only if Polar buys $5,000,000 of products, a purchase-based condition, which is a performance condition under Topic 718.\n3. **Assess probability under Topic 718.** A 30% chance is not probable, so the award does not reduce revenue. Do not deduct $120,000 × 30% = $36,000; probability weighting and the Topic 606 constraint do not apply.\n4. **Measure revenue.** Sales with control passed: $1,800,000. Reduction for the warrants: $0. Revenue: $1,800,000 - $0 = $1,800,000.\n5. **Plan to reassess.** Panda revisits the probability at each period end.\n\nRevenue is $1,800,000. On the exam, when a customer award vests on purchases, ask first whether vesting is probable.",
+      "followups": [
+        "What would change if vesting were probable at year-end?",
+        "How would a cash rebate to Polar be treated instead?",
+        "Does this rule apply to awards granted to employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01498.mcq-explain-choices": 1,
+    "MCQ-BAR-01498.mcq-concept": 1,
+    "MCQ-BAR-01498.mcq-steps": 1
+  }
+}

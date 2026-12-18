@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00965",
+  "hash": "01974d65ce93",
+  "answers": [
+    {
+      "id": "MCQ-REG-00965.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear may treat the contract as breached and sue Cub now. A clear statement, before performance is due, that a party will not perform is an anticipatory repudiation, and the other party need not wait for the performance date.\n\n**Treat the contract as breached and sue now.** This is the answer. Cub's March 15 letter says plainly that it will not build the warehouse. That is an anticipatory repudiation, so Bear may treat the contract as breached at once, sue for damages, and arrange for another builder.\n\n**Wait until June 1 to sue.** It is true that Cub owes no performance until June 1, but an anticipatory repudiation removes the need to wait. Bear may act on Cub's clear refusal now rather than lose months before it can sue or hire a substitute.\n\n**No claim, because Cub withdrew before performance was due.** This confuses a contract with an offer. An offer may be revoked before it is accepted, but this contract was formed on February 1. After that, a refusal to perform is a breach, not a withdrawal.\n\n**Only remedy is an order requiring Cub to build.** Specific performance is available only when money damages are inadequate because the subject matter is unique, such as land or a rare item. Other builders in the area could do the work, so damages, such as the extra cost of hiring another builder, are an adequate remedy.",
+      "followups": [
+        "How would Bear's damages be measured here?",
+        "What if Cub's letter only said it might not perform?",
+        "Does substantial performance apply to a construction contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00965.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests anticipatory repudiation, a breach that happens before performance is due.\n\nThe idea: once a party clearly says it will not perform, the other party should not have to wait for the performance date before doing anything. It can treat the deal as broken and protect itself.\n\nThe rule: an **anticipatory repudiation** is a clear statement, before performance is due, that a party will not perform. It lets the other party treat the contract as breached and sue immediately. The remedies are the usual ones for breach. Because building a warehouse is work other builders can do, the remedy here is damages rather than specific performance, which is available only when the subject matter is unique.\n\nApplied here: Bear and Cub formed their contract on February 1, with work to begin June 1. On March 15, Cub wrote that it had taken a larger project and would not build the warehouse. That is a clear refusal before performance was due, so Bear need not wait until June 1. It may sue Cub now and hire another builder, recovering compensatory damages such as the extra cost of the substitute.\n\nSee [Conditions and the Standard of Performance](/reg/business-law/contracts#conditions-and-the-standard-of-performance) for anticipatory repudiation, substantial performance, and material breach, and [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach) for measuring damages.",
+      "followups": [
+        "What separates substantial performance from a material breach?",
+        "Does Bear have to mitigate after the repudiation?",
+        "What is a condition subsequent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00965.mcq-explain-choices": 1,
+    "MCQ-REG-00965.mcq-concept": 1
+  }
+}

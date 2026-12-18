@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00150",
+  "hash": "562e390b8b3a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $5,000 increase. Immaterial variances are closed to cost of goods sold: unfavorable variances, which are debit balances, increase it, and favorable variances, which are credit balances, decrease it.\n\n**$5,000 increase.** This is the answer. The variances net to $6,000 + $3,000 - $4,000 = $5,000 unfavorable, a net debit, which closes into cost of goods sold and raises it.\n\n**$5,000 decrease.** The net amount is right, but the direction is reversed. A net unfavorable balance means actual costs exceeded standard, so closing it adds to cost of goods sold.\n\n**$9,000 increase.** This closes only the unfavorable variances, $6,000 + $3,000. The $4,000 favorable labor efficiency variance is a credit balance, and closing it reduces cost of goods sold.\n\n**$13,000 increase.** This treats the favorable variance as unfavorable and adds all three: $6,000 + $4,000 + $3,000. A favorable variance reduces cost of goods sold when it is closed.\n\nThe closing entry credits the two unfavorable variances, debits the favorable one, and debits cost of goods sold for the net:\n\n```journal\nClose immaterial variances\nDr. Cost of Goods Sold[x] 5,000\nDr. Labor Efficiency Variance[var] 4,000\nCr. Materials Price Variance[var] 6,000\nCr. Variable Overhead Spending Variance[var] 3,000\n```",
+      "followups": [
+        "How would material variances be handled instead?",
+        "Why is an unfavorable variance a debit balance?",
+        "What happens to Polar's Year 2 operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how variance accounts are closed at year-end when they are immaterial.\n\nUnder standard costing, cost of goods sold carries standard cost during the year, and the variance accounts collect the differences from actual. At year-end those accounts are closed. When the net variances are immaterial, the usual practice is to close them all to cost of goods sold, which brings it close to actual cost.\n\nThe direction follows from the entries that created the variances:\n\n- An **unfavorable** variance (actual cost above standard) is a **debit** balance. Closing it debits cost of goods sold, increasing it.\n- A **favorable** variance is a **credit** balance. Closing it credits cost of goods sold, decreasing it.\n\nFor Polar:\n\n| Variance | Balance | Effect on cost of goods sold |\n|---|---|---:|\n| Materials price | $6,000 U (debit) | +$6,000 |\n| Labor efficiency | $4,000 F (credit) | -$4,000 |\n| Variable overhead spending | $3,000 U (debit) | +$3,000 |\n| Net | $5,000 U (debit) | +$5,000 |\n\nCost of goods sold rises by $5,000, and Year 2 operating income falls by the same amount. If the net variances were material, they would be prorated among work in process, finished goods, and cost of goods sold instead. See [Disposing of Variances at Period-End](/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end).",
+      "followups": [
+        "What is the closing entry for these variances?",
+        "When would Polar prorate instead of closing to COGS?",
+        "Does closing the variances change inventory balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00150.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sign each variance.** Unfavorable is a debit (+), favorable a credit (-): materials price +$6,000, labor efficiency -$4,000, variable overhead spending +$3,000.\n2. **Net them.** $6,000 - $4,000 + $3,000 = $5,000, a net debit, or unfavorable.\n3. **Close to cost of goods sold.** The variances are immaterial, so the net debit goes to cost of goods sold, which rises by $5,000.\n\nThe answer is a $5,000 increase.\n\nOn the exam, net the variances with their signs before closing. The wrong choices here come from reversing the direction, dropping the favorable variance, or adding it as if it were unfavorable.",
+      "followups": [
+        "What if labor efficiency had been $4,000 unfavorable?",
+        "What if the net variance were material?",
+        "How does closing affect gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00150.mcq-explain-choices": 1,
+    "MCQ-BAR-00150.mcq-concept": 1,
+    "MCQ-BAR-00150.mcq-steps": 1
+  }
+}

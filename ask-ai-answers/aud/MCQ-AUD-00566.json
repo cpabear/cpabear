@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00566",
+  "hash": "14bfaaab788b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is only together with other substantive procedures for the same accounts. Polar is an issuer, so PCAOB AS 2310 applies, and it never lets negative confirmations be the only substantive procedure.\n\n**As the only substantive procedure, because all four conditions are met.** The facts do meet the four AICPA conditions: a low assessed risk with controls tested and found effective, a large number of small, similar balances, very few expected exceptions, and no reason to expect customers to ignore the requests. But those conditions come from the AICPA standards for nonissuers. AS 2310 has no such exception.\n\n**Only together with other substantive procedures.** This is the answer. AS 2310 permits negative requests for an issuer but treats them as weak evidence, because silence does not show that anyone checked the balance. The auditor combines them with other substantive procedures for the same accounts, such as examining cash received after year-end.\n\n**Not at all, because a positive request to every customer is required.** AS 2310 does not forbid negative requests or require a positive request to every customer. It limits how much the auditor can rely on negative requests.\n\n**Only after telling the audit committee.** The audit committee communication in AS 2310 concerns a significant risk involving cash or receivables that the auditor addressed without confirmation or direct access. It has nothing to do with choosing negative requests.\n\nThe detail in the stem is there to make the AICPA conditions look satisfied. The word that decides the question is \"issuer.\"",
+      "followups": [
+        "Why is silence weak evidence in a negative confirmation?",
+        "What other procedures pair well with negative requests?",
+        "Would the answer change if Polar were a nonissuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far each set of standards lets the auditor rely on negative confirmations.\n\nA negative confirmation asks the customer to respond only if it disagrees. Silence counts as agreement, and that is the weakness: the auditor cannot tell whether a customer checked the balance and agreed, or never opened the request. The two standard setters handle that weakness differently.\n\n| | AICPA (nonissuers) | PCAOB AS 2310 (issuers) |\n|---|---|---|\n| Negative confirmations alone | Allowed when all four conditions are met | Never |\n| Negative confirmations with other substantive procedures | Allowed | Allowed |\n\nThe four AICPA conditions are a low assessed risk with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances or transactions, a very low expected exception rate, and no known reason for recipients to disregard the requests.\n\nApplied to Polar: its 4,000 accounts, each under $3,000, meet every AICPA condition, so for a nonissuer the negative requests could stand alone. But Polar is an issuer. Under AS 2310 the auditor may still send negative requests, but only together with other substantive procedures for the same accounts, such as examining subsequent cash receipts. See [Negative Confirmations](/aud/audit-evidence-and-procedures/external-confirmations#negative-confirmations).",
+      "followups": [
+        "What are the four AICPA conditions, in plain terms?",
+        "Can a nonissuer's auditor mix positive and negative requests?",
+        "How does AS 2310 treat an issuer's receivables generally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00566.mcq-explain-choices": 1,
+    "MCQ-AUD-00566.mcq-concept": 1,
+    "MCQ-AUD-00566.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00487",
+  "hash": "af3026988158",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Kodiak's agreement states a ratio for profits and says nothing about losses, so losses are shared in the profit ratio: 40% × $60,000 = $24,000.\n\n**$24,000.** This is the answer. Polar's 40% profit share also governs losses, so Polar absorbs $24,000 and Bear absorbs 60% × $60,000 = $36,000.\n\n**$30,000.** This splits the loss equally, $60,000 ÷ 2. Equal sharing is the rule only when the agreement is silent on both profits and losses. Kodiak's agreement states a profit ratio, and that ratio carries over to losses.\n\n**$36,000.** This divides the loss in the ratio of beginning capital: Polar's $150,000 is 60% of the $250,000 total, and 60% × $60,000 = $36,000. Capital balances affect the division only when the agreement says so, for example through interest on capital.\n\n**$40,000.** This divides the loss by time worked. Polar works full-time and Bear half-time, so Polar's share would be 1 ÷ 1.5, or two-thirds: 2/3 × $60,000 = $40,000. Time devoted to the business affects the division only when the agreement provides for it, for example through salary allowances.\n\nThe capital balances and the time each partner works are there to distract. The agreement uses neither one.",
+      "followups": [
+        "What if the agreement said nothing about profits either?",
+        "How would salary allowances change a loss allocation?",
+        "What entry closes the net loss to capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fallback rules for sharing profits and losses. Partners share profits and losses as their partnership agreement says. When the agreement leaves something out, two rules fill the gap:\n\n| What the agreement says | How profits and losses are shared |\n|---|---|\n| Nothing about profits or losses | Equally, regardless of capital balances or time worked |\n| A ratio for profits, nothing about losses | Losses follow the profit ratio |\n\nPartners who agreed how to share success are presumed to share a loss the same way. Capital balances and hours worked do not enter the division on their own. They matter only through terms the agreement includes, such as interest on capital or salary allowances.\n\nKodiak's agreement divides profits 60% to Bear and 40% to Polar and says nothing about losses, so the $60,000 net loss is divided 60:40 when it is closed to the capital accounts:\n\n```journal\nDec 31, Year 2\nDr. Bear, Capital[e] 36,000\nDr. Polar, Capital[e] 24,000\nCr. Income Summary[clr] 60,000\n```\n\nPolar absorbs $24,000, even though Polar has the larger capital balance and works twice as many hours as Bear. See [Dividing Profits and Losses](/far/equity/partnerships#dividing-profits-and-losses).",
+      "followups": [
+        "What if the agreement set a separate ratio for losses?",
+        "How do interest allowances work when there is a net loss?",
+        "When do capital balances affect the division?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00487.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the agreement.** Profits: 60% to Bear, 40% to Polar. Losses: not mentioned.\n2. **Pick the rule.** When an agreement states a ratio for profits but not for losses, losses are shared in the profit ratio. Equal sharing applies only when the agreement is silent on both.\n3. **Set aside the other facts.** Capital balances ($100,000 and $150,000) and time worked (half-time and full-time) are not terms of the agreement, so they do not affect the division.\n4. **Apply Polar's share.** 40% × $60,000 = $24,000.\n5. **Check.** Bear absorbs 60% × $60,000 = $36,000, and $36,000 + $24,000 = $60,000.\n\nPolar's share of the loss is $24,000.\n\nOn the exam, find the agreement's sharing terms first. Facts about capital and hours matter only if the agreement turns them into interest or salary allowances.",
+      "followups": [
+        "What would Polar's capital be after the loss?",
+        "How would a $20,000 salary allowance to Polar change this?",
+        "What if Kodiak had a $60,000 profit instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00487.mcq-explain-choices": 1,
+    "MCQ-FAR-00487.mcq-concept": 1,
+    "MCQ-FAR-00487.mcq-steps": 1
+  }
+}

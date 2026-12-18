@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01035",
+  "hash": "e0472e54e9c7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,450,000. An equity interest in a joint venture is measured like an equity method investment: cost, plus the participant's share of the increases in net position, less distributions. It is not remeasured to fair value.\n\n**$6,000,000.** This leaves the investment at its cost. The investment is adjusted each year for the county's share of the change in the joint venture's net position, whether or not that share is distributed, and for the distributions it receives.\n\n**$6,450,000.** This is the answer. Share of the increases: 30% × ($2,000,000 + $1,000,000) = $900,000. Distributions: $300,000 + $150,000 = $450,000. Investment: $6,000,000 + $900,000 - $450,000 = $6,450,000.\n\n**$6,900,000.** This adds the $900,000 share of the increases but does not subtract the $450,000 of distributions: $6,000,000 + $900,000 = $6,900,000. A distribution returns part of the county's interest in cash, so it reduces the investment.\n\n**$7,000,000.** This remeasures the investment to the appraiser's estimate. An equity interest in a joint venture is not remeasured to fair value, so the appraisal is there to distract.",
+      "followups": [
+        "Would a proprietary fund holding the interest report it too?",
+        "What if the authority's net position decreased in Year 2?",
+        "What do the notes say about the joint venture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government measures its **equity interest in a joint venture**.\n\nThe idea: the county owns a share of the authority's net resources. As the authority's net position grows, the county's share grows with it, and when the authority pays the county cash, part of that share has been taken out. The investment tracks the county's share, not what someone would pay for it.\n\nThe rule: a participating government reports its equity interest as an investment, an asset, in its government-wide statement of net position, and in a proprietary fund if one holds the interest. The measurement works like the equity method:\n\n- record the initial investment at cost,\n- increase it each year by the government's share of the joint venture's increase in net position (or decrease it by its share of a decrease), whether or not that share is distributed, and\n- reduce it by the distributions received.\n\nThe investment is not remeasured to fair value.\n\n| | Amount |\n|---|--:|\n| Cost, January 1, Year 1 | $6,000,000 |\n| Share of Year 1 increase: 30% × $2,000,000 | 600,000 |\n| Year 1 distribution | (300,000) |\n| Share of Year 2 increase: 30% × $1,000,000 | 300,000 |\n| Year 2 distribution | (150,000) |\n| Investment, December 31, Year 2 | $6,450,000 |\n\nThe $7,000,000 appraisal does not change the reported amount. See [Reporting an Equity Interest in a Joint Venture](/bar/governmental-financial-statements/financial-reporting-entity#reporting-an-equity-interest-in-a-joint-venture).",
+      "followups": [
+        "What is an equity interest, exactly?",
+        "Why do distributions reduce the investment?",
+        "Does the county report its share of the authority's debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01035.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at cost.** The county paid $6,000,000 on January 1, Year 1.\n2. **Add the county's share of the increases in net position.** 30% × ($2,000,000 + $1,000,000) = 30% × $3,000,000 = $900,000. The share counts whether or not it was distributed.\n3. **Subtract the distributions.** $300,000 + $150,000 = $450,000.\n4. **Compute the balance.** $6,000,000 + $900,000 - $450,000 = $6,450,000.\n5. **Set aside the appraisal.** The investment is not remeasured to fair value, so the $7,000,000 estimate does not change it.\n\nThe answer is $6,450,000.\n\nOn the exam, treat a joint venture equity interest like an equity method investment from FAR: share of the increase in, distributions out, and no fair value.",
+      "followups": [
+        "What if the net position fell by $500,000 in Year 2?",
+        "Is a distribution from the joint venture revenue to the county?",
+        "Where does the county report the investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01035.mcq-explain-choices": 1,
+    "MCQ-BAR-01035.mcq-concept": 1,
+    "MCQ-BAR-01035.mcq-steps": 1
+  }
+}

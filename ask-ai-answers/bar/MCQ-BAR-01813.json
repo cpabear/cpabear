@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01813",
+  "hash": "1d2e88b6d2c4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01813.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is June 30, Year 1. Under GASB 68, the net pension liability is measured as of a date no earlier than the end of the employer's prior fiscal year, applied consistently from period to period.\n\n**June 30, Year 0.** This reaches back two years, as if the measurement date followed the actuary's two-year valuation cycle. The two are separate rules: actuarial valuations are needed at least every two years, but the liability itself must be measured as of a date no earlier than the end of the prior fiscal year.\n\n**June 30, Year 1.** This is the answer. Kodiak's prior fiscal year ended on June 30, Year 1, so that is the earliest measurement date allowed for its statements for the year ended June 30, Year 2.\n\n**July 1, Year 1.** This treats the measurement date as if it had to fall within the current fiscal year. The rule says no earlier than the end of the prior fiscal year, so June 30, Year 1, itself is allowed, one day earlier.\n\n**June 30, Year 2.** This is the current fiscal year-end, the latest date Kodiak may use, not the earliest. Measuring the liability at the fiscal year-end is permitted but not required.\n\nWhen the measurement date is the prior year-end, contributions the employer makes after that date are reported as deferred outflows of resources. They reduce the net pension liability at the next measurement date.",
+      "followups": [
+        "How are contributions after the measurement date reported?",
+        "How often must the actuary value the plan?",
+        "Does the same measurement date rule apply to OPEB?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01813.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing rules for measuring the net pension liability. An employer's statements need a pension liability, but the plan's figures and the actuary's work can take time to prepare. GASB 68 therefore lets the employer use a measurement date somewhat earlier than its reporting date.\n\nThe rules: the net pension liability is measured as of a date no earlier than the end of the employer's prior fiscal year, consistently applied, and actuarial valuations are performed at least every two years. The other measurement rules sit beside these: the entry age actuarial cost method; projected benefit payments that include projected salary increases, additional service, and automatic cost-of-living adjustments; and a single discount rate that blends the long-term expected rate of return with a 20-year, tax-exempt municipal bond rate.\n\nApplied to Kodiak: for the fiscal year ended June 30, Year 2, the prior fiscal year ended June 30, Year 1, so that is the earliest measurement date. The two-year valuation cycle does not change the answer. If Kodiak uses June 30, Year 1, its contributions during fiscal Year 2 come after the measurement date and are reported as deferred outflows of resources.\n\nSee [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement) under Net Pension Liability (GASB 68).",
+      "followups": [
+        "What discount rate measures the total pension liability?",
+        "What does the entry age method do?",
+        "Which cost-of-living adjustments go into projected benefit payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01813.mcq-explain-choices": 1,
+    "MCQ-BAR-01813.mcq-concept": 1
+  }
+}

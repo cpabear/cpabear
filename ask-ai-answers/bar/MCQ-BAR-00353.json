@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00353",
+  "hash": "0264d7dad4f2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,080,000. With the euro at $1.06, buying at the market is cheaper than exercising at $1.10, so Bear lets the option lapse: €1,000,000 × $1.06 = $1,060,000, plus the $20,000 premium it already paid.\n\n**$1,060,000.** This buys the euros at the $1.06 spot rate but leaves out the $20,000 premium (€1,000,000 × $0.02). Bear paid the premium whether or not it uses the option, so it is part of the total cost.\n\n**$1,080,000.** This is the answer: $1,060,000 + $20,000 = $1,080,000.\n\n**$1,110,000.** This is the cost under the forward contract: €1,000,000 × $1.11. Bear chose the option, so the forward rate does not apply.\n\n**$1,120,000.** This exercises the option, €1,000,000 × $1.10 = $1,100,000, and adds the premium. Bear has the right, not the obligation, to buy at $1.10, and the market rate of $1.06 is lower, so it would not exercise.\n\nThe option caps Bear's cost: however strong the euro gets, Bear pays at most $1,100,000 + $20,000 = $1,120,000. With the euro weaker, as here, the option beat the forward by $1,110,000 - $1,080,000 = $30,000.",
+      "followups": [
+        "Why does the premium count if the option lapses?",
+        "At what spot rate is the forward cheaper?",
+        "What would Bear pay if the euro rose to $1.20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a currency option hedges a foreign-currency payable. Bear owes €1,000,000 and fears a stronger euro, which would make the euros cost more in dollars. An **option to buy** euros at $1.10 sets a ceiling on Bear's cost while leaving it free to buy at the market if the euro falls. The premium, $0.02 per euro or $20,000, is the price of that flexibility, and Bear pays it whether or not it exercises.\n\nThe rule: exercise only when the option's rate beats the market rate. For an option to buy, that means exercising when the spot rate is above the option's rate and letting it lapse when the spot rate is below.\n\n| Spot when due | Exercise? | Cost of euros | Premium | Total |\n|---|---|---:|---:|---:|\n| $1.06 | No | $1,060,000 | $20,000 | $1,080,000 |\n| $1.15 | Yes, at $1.10 | 1,100,000 | 20,000 | 1,120,000 |\n\nThe forward at $1.11 would cost $1,110,000 whatever happens. It is cheaper than the option when the euro ends above $1.09, and the option is cheaper below that, as here. At $1.06, Bear lets the option lapse and pays $1,080,000 in total. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
+      "followups": [
+        "How does an option to sell euros differ?",
+        "What is the most the option can cost Bear?",
+        "How could a natural hedge protect Bear instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00353.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the premium.** €1,000,000 × $0.02 = $20,000, already paid.\n2. **Decide whether to exercise.** The option lets Bear buy at $1.10; the market sells at $1.06. The market is cheaper, so Bear lets the option lapse.\n3. **Compute the cost of the euros.** €1,000,000 × $1.06 = $1,060,000.\n4. **Add the premium.** $1,060,000 + $20,000 = $1,080,000.\n5. **Set aside the forward.** Bear chose the option, so the $1.11 forward rate does not enter the calculation.\n\nThe answer is $1,080,000.\n\nOn the exam, the premium counts whether or not the option is exercised. Only the decision to exercise depends on the spot rate.",
+      "followups": [
+        "What would Bear pay if the spot rate were $1.14?",
+        "Why would Bear choose the option over the forward?",
+        "Is buying a currency option a share response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00353.mcq-explain-choices": 1,
+    "MCQ-BAR-00353.mcq-concept": 1,
+    "MCQ-BAR-00353.mcq-steps": 1
+  }
+}

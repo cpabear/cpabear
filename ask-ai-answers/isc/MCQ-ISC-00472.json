@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00472",
+  "hash": "2172e4d18447",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is adding anomaly-based detection to the IDS. A zero-day attack has no signature yet, so only a method that does not depend on signatures can catch it, and Kodiak has accepted the extra false alarms that come with it.\n\n**Updating the signature database every hour instead of daily.** Faster updates add new signatures sooner, but a zero-day attack is one for which no signature exists yet. However often the database is refreshed, there is nothing in it for that attack to match.\n\n**Replacing the IDS with an inline IPS that uses the same signatures.** An IPS can block what it detects, where an IDS only alerts. But with the same signatures it still recognizes only known attacks, so it would miss the zero-day techniques just as the IDS does.\n\n**Adding anomaly-based detection to the IDS.** This is the answer. Anomaly-based detection learns what normal behavior looks like and flags departures from it. It can catch some new attacks that no signature describes, at the cost of more false positives, which Kodiak's security team has said it can live with.\n\n**Adding a second sensor that uses the same signatures.** A second sensor watches more of the network, but it compares traffic with the same list of known patterns. It misses the same new attacks in more places.\n\nThree of the choices do more of the same thing: more updates, more blocking, more sensors, all built on signatures. Kodiak's problem is the method, not its speed or reach.",
+      "followups": [
+        "Why does anomaly-based detection produce more false positives?",
+        "Should Kodiak keep its signature-based detection too?",
+        "What is a zero-day attack, exactly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two detection methods that intrusion detection and prevention systems use, and the trade-off between them.\n\n**Signature-based detection** compares traffic with known attack patterns. It works well against known threats and produces few false alarms, but it can only recognize an attack someone has already described. A zero-day attack, one for which no signature exists yet, passes straight through.\n\n**Anomaly-based detection** learns what normal behavior looks like and flags departures from it. Because it does not need a description of the attack, it can catch some new (zero-day) attacks. The price is more false positives, because unusual legitimate activity, such as a month-end batch job or a new system, also looks like a departure from normal.\n\n| Method | Catches | Misses | False alarms |\n|---|---|---|---|\n| Signature-based | Known attacks | New attacks with no signature | Fewer |\n| Anomaly-based | Some new attacks | Attacks that look normal | More |\n\nKodiak's IDS uses only signatures, and attackers in its industry are using techniques for which no signatures exist. Updating signatures faster, switching to an IPS, or adding a sensor all keep the same method. Adding anomaly-based detection adds a different method that can see what signatures cannot, and Kodiak has accepted its cost. That is why adding anomaly-based detection best addresses the concern. See [Intrusion Detection and Prevention](/isc/security/mitigation#intrusion-detection-and-prevention).",
+      "followups": [
+        "Can an IPS use anomaly-based detection to block attacks?",
+        "Why do signatures produce fewer false alarms?",
+        "Should Kodiak keep updating its signatures daily?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00472.mcq-explain-choices": 1,
+    "MCQ-ISC-00472.mcq-concept": 1,
+    "MCQ-ISC-00472.mcq-remember": 1
+  }
+}

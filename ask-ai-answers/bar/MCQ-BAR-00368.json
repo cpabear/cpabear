@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00368",
+  "hash": "f3fb73403f93",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $580,000. With the days figures unchanged, each balance grows with its daily amount. Sales per day rise from $18,250,000 ÷ 365 = $50,000 to $60,000, an increase of $10,000. Cost of goods sold per day rises from $10,950,000 ÷ 365 = $30,000 to $36,000, an increase of $6,000.\n\n**$420,000.** This converts the whole 70-day cycle (60 + 40 - 30) at the increase in cost of goods sold per day: 70 × $6,000 = $420,000. The 40 days of receivables grow with sales per day, $10,000 more each.\n\n**$580,000.** This is the answer. Receivables rise by 40 × $10,000 = $400,000, inventory by 60 × $6,000 = $360,000, and payables by 30 × $6,000 = $180,000, which suppliers fund. Net: $400,000 + $360,000 - $180,000 = $580,000.\n\n**$700,000.** This converts the whole 70-day cycle at the increase in sales per day: 70 × $10,000 = $700,000. Days of inventory and payables grow with cost of goods sold per day, $6,000 more each.\n\n**$760,000.** This leaves out the payables: $400,000 + $360,000 = $760,000. Buying 20% more from suppliers on the same 30-day terms raises accounts payable by $180,000, which funds part of the growth.\n\nAs a check, the net investment rises from $2,000,000 + $1,800,000 - $900,000 = $2,900,000 to $2,400,000 + $2,160,000 - $1,080,000 = $3,480,000, the same 20% growth as sales. The 7% bank line rate is there to distract: it would price the financing, about $40,600 a year, but the question asks only for the added investment.",
+      "followups": [
+        "How should Sun Bear finance this added investment?",
+        "Why does a profitable growing company run short of cash?",
+        "Could growth ever release cash instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why sales growth uses cash even when every sale is profitable.\n\nThe idea: if a company keeps the same days figures as it grows, its receivables, inventory, and payables all grow in proportion to sales. Receivables and inventory are money the company must put up; payables are money suppliers put up. When the first two outweigh the third, growth needs more financing.\n\nThe rule: added investment = DSO × increase in sales per day + (DIO - DPO) × increase in cost of goods sold per day.\n\n| Item | Days | Increase per day | Increase in balance |\n|---|---:|---:|---:|\n| Receivables | 40 | $10,000 of sales | $400,000 |\n| Inventory | 60 | $6,000 of cost | 360,000 |\n| Less: payables | 30 | $6,000 of cost | (180,000) |\n| Net investment | | | $580,000 |\n\nSales per day rise 20%, from $50,000 to $60,000, and cost of goods sold per day from $30,000 to $36,000. The net investment grows from $2,900,000 to $3,480,000, the same 20% as sales.\n\nThe added investment lasts as long as the higher sales do. That makes it a permanent need, so the matching principle calls for long-term money to finance it rather than the bank line. That is why the answer is $580,000. See [Sales Growth and the Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle).",
+      "followups": [
+        "When does growth release cash instead of using it?",
+        "What would the $580,000 cost on the bank line?",
+        "How could shorter collections offset the growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find today's daily amounts.** Sales per day: $18,250,000 ÷ 365 = $50,000. Cost of goods sold per day: $10,950,000 ÷ 365 = $30,000.\n2. **Find the increases.** 20% growth adds $50,000 × 20% = $10,000 of sales per day and $30,000 × 20% = $6,000 of cost per day.\n3. **Receivables.** 40 days × $10,000 = $400,000 more.\n4. **Inventory.** 60 days × $6,000 = $360,000 more.\n5. **Payables.** 30 days × $6,000 = $180,000 more, funded by suppliers.\n6. **Net.** $400,000 + $360,000 - $180,000 = $580,000.\n\nThe answer is $580,000.\n\nA quick check: today's net investment is 40 × $50,000 + 60 × $30,000 - 30 × $30,000 = $2,900,000, and 20% of it is $580,000. When sales and cost of goods sold grow at the same rate with unchanged days, the net investment grows at that rate too.",
+      "followups": [
+        "What if growth were 10% instead?",
+        "What if DSO were 50 days instead of 40?",
+        "Why does matching call for long-term money here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00368.mcq-explain-choices": 1,
+    "MCQ-BAR-00368.mcq-concept": 1,
+    "MCQ-BAR-00368.mcq-steps": 1
+  }
+}

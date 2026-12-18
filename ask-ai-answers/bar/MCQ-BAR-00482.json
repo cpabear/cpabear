@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00482",
+  "hash": "6edc538c4c2f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000. Polar capitalizes only the outside programmers' fees and the direct payroll, $300,000 + $180,000 = $480,000, and amortizes it from July 1: $480,000 ÷ 4 × 6/12 = $60,000. The carrying amount is $480,000 - $60,000 = $420,000.\n\n**$360,000.** This takes a full year of amortization, $480,000 ÷ 4 = $120,000, leaving $360,000. Amortization begins when the software is ready for its intended use, July 1, so Year 1 has only six months.\n\n**$420,000.** This is the answer: the right cost, $480,000, less six months of straight-line amortization, $60,000.\n\n**$480,000.** This records no amortization for Year 1. Amortization starts on July 1, when the system was ready for its intended use, not at the start of the next year.\n\n**$507,500.** This capitalizes the overhead, training, and data conversion because they were incurred during development: $480,000 + $40,000 + $25,000 + $35,000 = $580,000, less $580,000 ÷ 4 × 6/12 = $72,500 of amortization. All three are expensed whenever they occur.\n\nThe $30,000 spent evaluating vendors and technologies is in no choice. It is preliminary project stage work, expensed before capitalization begins.",
+      "followups": [
+        "What if the system went into service in October instead?",
+        "Would interest during development add to the $480,000?",
+        "How would an impairment change Year 2 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules for internal-use software: what goes into its cost, and when amortization begins.\n\n**What is capitalized.** Once the preliminary stage is over and management has committed to funding the project, only three kinds of cost are capitalized: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Overhead, training, and data conversion are expensed even when they are incurred during development, and the $30,000 of vendor and technology evaluation is preliminary stage work. Polar's cost is $300,000 + $180,000 = $480,000.\n\n**How it is amortized.** Amortization begins when the software is ready for its intended use, whether or not it has been placed in service. It is straight-line over the useful life unless another systematic and rational basis better reflects how the software is used.\n\n| | Amount |\n|---|--:|\n| Capitalized cost | $480,000 |\n| Annual amortization, $480,000 ÷ 4 | $120,000 |\n| Year 1 amortization, July 1 to December 31, $120,000 × 6/12 | $60,000 |\n| Carrying amount, December 31, Year 1 | $420,000 |\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense[x] 60,000\nCr. Accumulated Amortization (Software)[ca] 60,000\n```\n\nSee [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization).",
+      "followups": [
+        "Where is the amortization reported on the income statement?",
+        "Why is data conversion expensed during development?",
+        "When would Polar test the software for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00482.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop the preliminary cost.** The $30,000 of evaluating vendors and technologies came before capitalization began, so it is expensed.\n2. **Keep the qualifying costs.** Outside programmers' fees $300,000 (external direct costs) + direct payroll $180,000 = $480,000.\n3. **Expense the rest.** Overhead $40,000, training $25,000, and data conversion $35,000, $100,000 in all, are expensed although incurred during development.\n4. **Compute annual amortization.** $480,000 ÷ 4 = $120,000.\n5. **Prorate for Year 1.** Amortization starts on July 1, when the system was ready for its intended use: $120,000 × 6/12 = $60,000.\n6. **Find the carrying amount.** $480,000 - $60,000 = $420,000.\n\nThe answer is $420,000.\n\nOn the exam, a carrying amount question hides two traps, the cost and the start date, so settle the capitalized cost before you touch amortization.",
+      "followups": [
+        "What entry records Year 1 amortization?",
+        "What would Year 2 amortization be?",
+        "What if the system had been ready on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00482.mcq-explain-choices": 1,
+    "MCQ-BAR-00482.mcq-concept": 1,
+    "MCQ-BAR-00482.mcq-steps": 1
+  }
+}

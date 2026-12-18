@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01581",
+  "hash": "d45575759ae5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Customer L. Selected dollars are spaced exactly one interval apart, so any item whose recorded amount is at least the interval must contain one of them, wherever the random start falls.\n\n**Customer K.** K's range runs from $17,001 to $24,000, and $24,000 is a multiple of the $12,000 interval. But the selected dollars are the random start plus whole intervals, not the multiples of the interval themselves. The $24,000th dollar is selected only if the random start is exactly $12,000, and any start of $5,000 or less skips K entirely.\n\n**Customer L.** This is the answer. L's $12,500 balance covers dollars $24,001 to $36,500, a range wider than the $12,000 interval. Whatever the start, one selected dollar falls between $24,001 and $36,000, inside L's range.\n\n**Customer M.** At $11,800, M is just short of the interval, and just short is enough to miss. With a random start of $400, the selected dollars include $36,400 (in L) and $48,400 (in N), on either side of M's range of $36,501 to $48,300.\n\n**Customer N.** This looks at the cumulative total column. N sits highest in the running total, at $51,300, but its own recorded amount is only $3,000, so most random starts skip it.\n\n| Customer | Recorded | At least $12,000? | Certain to be selected? |\n|---|---:|---|---|\n| K | $7,000 | No | No |\n| L | $12,500 | Yes | Yes |\n| M | $11,800 | No | No |\n| N | $3,000 | No | No |",
+      "followups": [
+        "What is the chance that Customer M is selected?",
+        "How does the auditor choose the random start?",
+        "Why does PPS not need a separate stratification step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how PPS selects items from a running total, and why large items are certain to be selected.\n\nThe idea: PPS treats every recorded dollar as a sampling unit. The auditor lines the items up in a running (cumulative) total, so each item covers a block of dollars, and then picks dollars at even spacing. An item is selected when a picked dollar lands in its block.\n\nThe rule: the selected dollars are the random start, the start plus one interval, the start plus two intervals, and so on. Each item covers the dollars from just after the previous item's cumulative total up to its own. Because the selected dollars are exactly one interval apart, any item at least as large as the interval must contain one of them, whatever the random start. A smaller item is selected only for some starts, with a chance in proportion to its size.\n\nApplied to Sloth: the interval is $12,000. Customer L covers $24,001 to $36,500, a block of $12,500, so it contains a selected dollar under every possible start. Customers K, M, and N are smaller than the interval, and for each of them some starts put the selected dollars on either side of its block. Customer M, at $11,800, comes close but can still be skipped. This is how PPS automatically tests every large item without a separate stratification step.\n\nSee [Selecting the Sample](/aud/audit-sampling/sampling-for-substantive-tests#selecting-the-sample).",
+      "followups": [
+        "What does a customer's range in the running total mean?",
+        "Why is PPS poor at finding understatements?",
+        "How would a misstatement in Customer L be evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01581.mcq-explain-choices": 1,
+    "MCQ-AUD-01581.mcq-concept": 1
+  }
+}

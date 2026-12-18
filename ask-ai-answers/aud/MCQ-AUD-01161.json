@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01161",
+  "hash": "7c0a4ed0387f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"We are not aware of any material modifications that should be made.\" A review report gives its conclusion in negative-assurance form: the accountant is not aware of any material modifications that should be made for the statements to be in accordance with the applicable framework.\n\n**The statements present fairly, in all material respects, Polar's financial position.** This is positive assurance, the wording of an audit opinion. A review is substantially less in scope than an audit, and its report states that no opinion is expressed.\n\n**We do not express an opinion, a conclusion, or any form of assurance.** This is compilation report wording. A review report does express a conclusion, which gives limited assurance.\n\n**We are not aware of any material modifications that should be made.** This is the answer. The full conclusion reads: \"Based on our review, we are not aware of any material modifications that should be made to the accompanying financial statements in order for them to be in accordance with accounting principles generally accepted in the United States of America.\"\n\n**We were not required to be independent of Polar for this engagement.** A review requires independence, and the report states that the accountant is required to be independent and to meet other ethical requirements.",
+      "followups": [
+        "What title does a review report carry?",
+        "What does the review report say about its scope?",
+        "How would a material departure change the conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wording that marks each level of assurance, and the review report's place among them. A review under AR-C 90 gives limited assurance, built mainly from inquiry and analytical procedures. That is more than a compilation and much less than an audit, and each report's key sentence says exactly that much:\n\n| Engagement | Assurance | Key wording |\n|---|---|---|\n| Audit | Reasonable | An opinion that the statements present fairly, in all material respects |\n| Review | Limited | \"We are not aware of any material modifications that should be made\" |\n| Compilation | None | No opinion, conclusion, or any assurance |\n\nThe review report is titled with the word \"independent,\" describes management's and the accountant's responsibilities, states that a review is substantially less in scope than an audit and that no opinion is expressed, states that the accountant is required to be independent and to meet other ethical requirements, and gives the negative-assurance conclusion. It is dated no earlier than the date the accountant obtained sufficient review evidence.\n\nPolar's review found no material departures, and management signed the representation letter, so the review is complete and the conclusion is unmodified. The report includes the statement that the accountant is not aware of any material modifications that should be made. See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
+      "followups": [
+        "What happens if the accountant is not independent of Polar?",
+        "How does a review report handle going concern doubt?",
+        "Does a review report ever include a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01161.mcq-explain-choices": 1,
+    "MCQ-AUD-01161.mcq-concept": 1,
+    "MCQ-AUD-01161.mcq-remember": 1
+  }
+}

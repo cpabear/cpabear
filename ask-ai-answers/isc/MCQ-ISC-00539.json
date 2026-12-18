@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00539",
+  "hash": "109a6e15c316",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is encrypt them with AES and store the keys separately. Polar needs two things at once: stored numbers that a thief cannot read, and the ability to read each number again when it sends a refund. Only a reversible method with a protected key gives both.\n\n**Encrypt them with AES and store the keys separately.** This is the answer. AES, the current symmetric standard, makes the numbers unreadable without the key. Polar holds the key, so it can decrypt an account number when a refund is due. Keeping the keys apart from the database means a stolen copy of the database is only ciphertext.\n\n**Hash them with MD5 and keep only the hash value.** MD5 is broken, since attackers can create collisions, but that is the lesser problem. Hashing is one-way: the account number cannot be recovered from its hash, so Polar would have no way to send a refund to the account.\n\n**Hash them with SHA-256 and keep only the hash value.** This fixes the algorithm but not the method. SHA-256 is the current hashing standard, yet its hash still cannot be turned back into the account number. The choice is there to catch candidates who know MD5 is weak and stop thinking there.\n\n**Mask all but the last four digits of each stored number.** Static masking permanently replaces the hidden digits in the stored data. It suits screens, reports, and test data, where no one needs the full number, but Polar needs the whole account number to pay a refund.\n\nThe question to ask first is whether the entity must read the data again. If it must, hashing and static masking are out, whatever the algorithm.",
+      "followups": [
+        "When is hashing the right choice for stored data?",
+        "Why must the keys be stored apart from the data?",
+        "Would tokenization also work for the account numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between encryption and hashing, and how to choose between them for stored data.\n\n**Encryption** is reversible. It turns plaintext into ciphertext with a key, and anyone with the right key can turn it back. **Hashing** is one-way. It turns any input into a fixed-length hash, and the input cannot be recovered from it. That makes hashing a tool for checking integrity (has the data changed?), or for checking a value without keeping it, as with passwords, but not for data the entity must read again.\n\n| Need | Method |\n|---|---|\n| Read the data again later | Encryption, with the keys protected and stored apart |\n| Only check that data is unchanged, or that an entered value matches | Hashing, with a current algorithm such as SHA-256 |\n| Show part of a value, never needing the whole | Masking |\n\nPolar's need sits in the first row. It must send refunds to each customer's bank account, so it must be able to read the full account number again. It also wants a stolen copy of the database to be useless. AES encryption does both, provided the keys are kept separately: the thief gets ciphertext without the key, and Polar, which holds the key, decrypts a number when it pays a refund.\n\nHashing with either MD5 or SHA-256 destroys the ability to read the number, and static masking discards most of its digits. The answer is to encrypt the numbers with AES and store the keys separately.",
+      "followups": [
+        "Why is MD5 no longer acceptable?",
+        "What does key management require beyond separate storage?",
+        "How do salted hashes protect stored passwords?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00539.mcq-explain-choices": 1,
+    "MCQ-ISC-00539.mcq-concept": 1,
+    "MCQ-ISC-00539.mcq-remember": 1
+  }
+}

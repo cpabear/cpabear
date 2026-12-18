@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00925",
+  "hash": "fe38eb4782dc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Lee. For a 401(k), the beneficiary designation on file with the plan overrides the will, and because federal law governs employer plans, a divorce does not undo it.\n\n**Children, because the later will overrides the form.** The order in which the documents were signed does not matter. A beneficiary designation on a retirement account overrides the will whenever the will was signed, so a newer will cannot redirect the 401(k).\n\n**Children, because state law revoked the designation.** Many states revoke a former spouse's designation at divorce for IRAs and life insurance, but federal law governs employer plans, so the 401(k) form on file controls. Even for an IRA, a client should update the form rather than rely on state law.\n\n**Dana's estate, through probate.** An account with a beneficiary designation on file passes to the named beneficiary outside the will and outside probate. It would go through probate only if the estate itself were the named beneficiary.\n\n**Lee.** This is the answer. The form names Lee, the form overrides the will, and federal law keeps the divorce from revoking the designation. The 401(k) goes to Lee without probate, though it is still included in Dana's gross estate.\n\nThe lesson is the one the chapter warns about: review beneficiary forms after every marriage, divorce, or birth of a child. One updated form would have carried out Dana's wishes.",
+      "followups": [
+        "What if this were an IRA instead of a 401(k)?",
+        "Which assets pass under the will?",
+        "What happens when an IRA names the estate as beneficiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea: some assets do not follow the will at all. Retirement accounts, life insurance, and payable-on-death and transfer-on-death accounts go to whoever is named on their own beneficiary form, and that form wins over anything the will says.\n\nThe rules:\n\n- Beneficiary designations on retirement accounts, life insurance, and POD or TOD accounts override the will.\n- Federal law governs employer plans, so for a 401(k) the form controls even after a divorce. For IRAs and life insurance, many states revoke a former spouse's designation automatically at divorce, but no client should rely on that instead of updating the form.\n- Assets that pass by designation avoid probate but are still included in the gross estate.\n\nApplied to Dana: the will leaves everything to the children, but the 401(k) does not pass under the will. Its form still names Lee, the former spouse, and because the 401(k) is an employer plan, no state divorce rule changes that. Lee receives the account outside probate, and its value is still part of Dana's gross estate. The mistake was failing to update the form after the divorce.\n\nSee [Beneficiary Designations](/tcp/personal-financial-planning#beneficiary-designations).",
+      "followups": [
+        "How do POD and TOD designations work?",
+        "What should a client review after a divorce?",
+        "Do assets passing by designation avoid estate tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00925.mcq-explain-choices": 1,
+    "MCQ-TCP-00925.mcq-concept": 1
+  }
+}

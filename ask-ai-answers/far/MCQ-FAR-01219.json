@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01219",
+  "hash": "ee2390119335",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a deduction from the debt, and the fees increase the effective rate. Debt issue costs are presented as a direct deduction from the carrying amount of the debt, like a discount, and amortized to interest expense over the debt's life.\n\n**Deduction from the debt; increases the rate.** This is the answer. Grizzly receives $1,000,000 but nets the $25,000 of fees against the bonds, so the bonds start at $975,000. Grizzly still repays $1,000,000 and pays the coupon on that face amount, so the rate that equates those payments with $975,000 is above the coupon rate. Amortizing the $25,000 adds to interest expense each year.\n\n**Deduction from the debt; no effect.** The presentation is right, but the fees do not bypass interest. They are amortized to interest expense by the effective interest method, so they raise the cost of the borrowing above the coupon rate.\n\n**Deferred asset; increases the rate.** The effect on the rate is right, but the presentation is not. The chapter's rule is that debt issue costs are a direct deduction from the carrying amount of the debt, not a deferred asset, so the balance sheet shows the net amount borrowed.\n\n**Expense when paid; no effect.** Expensing the fees at issuance would put the whole cost in Year 1. The fees are part of the cost of borrowing over the bonds' 10-year life, so they are spread over that life through interest expense.\n\n| | Discount | Debt issue costs |\n|---|---|---|\n| Presented as | Deduction from face | Deduction from carrying amount |\n| Amortized to | Interest expense | Interest expense |\n| Effect on effective rate | Above the coupon rate | Raises it further |",
+      "followups": [
+        "How do issue costs affect the loss on an early call?",
+        "What journal entry records the payment of the fees?",
+        "How is interest expense computed with issue costs included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how debt issue costs are reported. Legal, accounting, and underwriting fees are part of the cost of borrowing: Grizzly pays them to get the money, so in effect it receives less than it borrowed.\n\nThe rule: debt issue costs are presented as a direct deduction from the carrying amount of the debt, just like a discount, not as a deferred asset. They are amortized to interest expense over the life of the debt using the effective interest method. Because the net amount Grizzly received is smaller while the payments it owes are the same, the effective rate of the borrowing rises.\n\nGrizzly's bonds were issued at par, so without the fees the effective rate would equal the coupon rate. With the fees, the bonds start at a net carrying amount of $1,000,000 - $25,000 = $975,000:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 975,000\nDr. Debt issue costs[cl] 25,000\n    Cr. Bonds payable[l] 1,000,000\n```\n\nThe effective rate becomes the rate that discounts the bond payments to $975,000, a little above the coupon rate, and the $25,000 flows into interest expense over the 10 years. The chapter shows the same effect on its Grizzly bonds, where $12,000 of fees raises the rate from 5% to about 5.33% per half-year, in [Carrying Value and Issue Costs](/far/liabilities/long-term-liabilities-and-bonds#carrying-value-and-issue-costs).",
+      "followups": [
+        "Why are issue costs not shown as an asset?",
+        "How do issue costs change the gain on a bond retirement?",
+        "Do issue costs change the cash interest Grizzly pays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01219.mcq-explain-choices": 1,
+    "MCQ-FAR-01219.mcq-concept": 1,
+    "MCQ-FAR-01219.mcq-remember": 1
+  }
+}

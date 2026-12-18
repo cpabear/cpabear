@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01121",
+  "hash": "00251fa960e5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the SOC 1® Type 2 examination of Bear Co.'s payroll controls. In a SOC 1® engagement, controls are evaluated against control objectives specified by service organization management, not against the Trust Services Criteria.\n\n**A SOC 2® Type 2 examination of Polar Inc.'s security controls.** The Trust Services Criteria are the measuring stick in every SOC 2® engagement, and the common criteria, CC1 through CC9, are the complete criteria for security. The mistake is forgetting that SOC 2® is built on the criteria.\n\n**A SOC 3® examination of Kodiak Corp.'s availability controls.** A SOC 3® report addresses the same Trust Services categories as a SOC 2® report and uses the same criteria; it leaves out the detailed description and tests so it can be general use. The mistake is assuming a shorter report uses different criteria.\n\n**A SOC 1® Type 2 examination of Bear Co.'s payroll controls.** This is the answer. SOC 1® engagements address controls relevant to user entities' internal control over financial reporting, are performed under AT-C section 320, and measure controls against the control objectives that management specifies, such as an objective that payroll changes are authorized.\n\n**An examination of Grizzly Inc.'s accounts payable confidentiality controls.** The criteria are not limited to service organizations or to whole entities. A practitioner can use them for controls at any level, including a single function such as accounts payable. The mistake is thinking the criteria belong only to SOC 2® reports.\n\n| Engagement | Criteria for the controls |\n|---|---|\n| SOC 1® | Control objectives specified by management |\n| SOC 2® and SOC 3® | Trust Services Criteria |\n| SOC for Cybersecurity | Trust Services Criteria or another suitable framework |",
+      "followups": [
+        "Who issues the Trust Services Criteria?",
+        "Can the Trust Services Criteria apply to a supply chain system?",
+        "What makes a control objective reasonable in a SOC 1® engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the Trust Services Criteria are used, and the one kind of SOC engagement that does not use them.\n\nThe Trust Services Criteria are a measuring stick for controls over security, availability, processing integrity, confidentiality, and privacy, issued by the AICPA's Assurance Services Executive Committee. They are not tied to one kind of report or one kind of entity. A SOC 1® engagement asks a different question, whether controls achieve objectives relevant to financial reporting, so it needs a different measuring stick.\n\nThe rule: the Trust Services Criteria are the criteria in SOC 2® and SOC 3® engagements and can serve as control criteria in SOC for Cybersecurity. A practitioner can also use them for controls within a service organization's system, a system that produces or distributes products, or controls at any level of an entity, from the whole entity to a single function. A SOC 1® engagement, performed under AT-C section 320, evaluates controls against control objectives specified by service organization management.\n\nApplied here: Polar's SOC 2® examination, Kodiak's SOC 3® examination, and the examination of Grizzly's accounts payable all use the Trust Services Criteria. Bear Co.'s SOC 1® payroll examination uses control objectives instead.\n\nSee [The Trust Services Criteria](/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria).",
+      "followups": [
+        "Why does a SOC 2® report always cover security?",
+        "How do SOC 2® and SOC 3® reports differ?",
+        "Who specifies the control objectives in a SOC 1® engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01121.mcq-explain-choices": 1,
+    "MCQ-ISC-01121.mcq-concept": 1
+  }
+}

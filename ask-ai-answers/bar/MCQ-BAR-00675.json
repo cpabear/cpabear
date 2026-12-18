@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00675",
+  "hash": "e6e344613439",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00675.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $62,800 gain. Each euro of Polar Nederland's net assets is exposed from the time it arrives until year-end: the opening net assets all year, the income from the average rate, and the new stock from April 1.\n\n**$54,800 gain.** This leaves out the stock issued on April 1: $50,000 on the opening net assets plus $4,800 on the income. The €100,000 came in at $1.12 and was worth $1.20 a euro by year-end, which adds €100,000 × $0.08 = $8,000 to the gain.\n\n**$58,000 gain.** This translates net income at the year-end rate, so the income adds nothing to the adjustment: $50,000 + $8,000 = $58,000. Income is translated at the $1.14 average rate, and the euro's rise to $1.20 adds €80,000 × $0.06 = $4,800.\n\n**$62,800 gain.** This is the answer: €500,000 × ($1.20 - $1.10) = $50,000 on the opening net assets, plus €80,000 × ($1.20 - $1.14) = $4,800 on the income, plus €100,000 × ($1.20 - $1.12) = $8,000 on the new stock. $50,000 + $4,800 + $8,000 = $62,800.\n\n**$68,000 gain.** This applies the full year's rate change to ending net assets: €680,000 × $0.10 = $68,000. The income and the new stock came in during the year, at $1.14 and $1.12, so they were exposed only to the rise from those rates.\n\nThe $1.30 rate for the original stock is there to distract. It sets that stock's dollar amount in equity, which is the same at both ends of the year, so it does not affect the year's adjustment.",
+      "followups": [
+        "At what rate is the April 1 stock shown in equity?",
+        "Why is the adjustment a gain this year?",
+        "What if Polar Nederland had a net loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00675.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the translation adjustment when net assets change during the year from more than income.\n\nThe idea: the translation adjustment measures how much the dollar value of Bear's euro investment changed because the rate moved. A euro counts from the moment it joins Polar Nederland's net assets. Opening net assets were there all year. Income arrived evenly, at the average rate. New capital arrived on its issue date, at that date's rate, which is also the historical rate the new stock keeps in equity.\n\nThe rule: ending net assets at the year-end rate, opening net assets at the opening rate, income at the average rate, and stock issued at the rate when issued. The adjustment is the balancing figure.\n\n| | Dollars |\n|---|--:|\n| Opening net assets, €500,000 × $1.10 | $550,000 |\n| Net income, €80,000 × $1.14 | 91,200 |\n| Stock issued April 1, €100,000 × $1.12 | 112,000 |\n| Translation adjustment (the plug) | 62,800 |\n| Ending net assets, €680,000 × $1.20 | $816,000 |\n\nThe euro strengthened from $1.10 to $1.20, and Polar Nederland's net assets are positive, so the adjustment is a gain in OCI. A stock issue works like income in this computation: one more inflow of euros, translated at its own rate and exposed for the rest of the year. See [Example: Bear Co. Translates Grizzly Ltd.](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#example-bear-co-translates-grizzly-ltd).",
+      "followups": [
+        "How would a dividend be treated in this table?",
+        "Why isn't the new stock translated at the year-end rate?",
+        "Where does this gain appear in Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00675.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find ending net assets in euros.** €500,000 + €80,000 + €100,000 = €680,000.\n2. **Translate ending net assets at the year-end rate.** €680,000 × $1.20 = $816,000.\n3. **Translate opening net assets at the January 1 rate.** €500,000 × $1.10 = $550,000.\n4. **Translate net income at the average rate.** €80,000 × $1.14 = $91,200.\n5. **Translate the new stock at its issue-date rate.** €100,000 × $1.12 = $112,000.\n6. **Solve for the plug.** $816,000 - $550,000 - $91,200 - $112,000 = $62,800, a gain.\n7. **Check by components.** $50,000 + $4,800 + $8,000 = $62,800.\n\nThe answer is a $62,800 gain.\n\nOn the exam, list every inflow and outflow of the subsidiary's net assets during the year, each with its own rate. Anything missing from the list shows up as an error in the plug.",
+      "followups": [
+        "What if the new stock were issued on December 31?",
+        "How much of Bear's AOCI comes from this year?",
+        "Would the $1.30 rate ever enter the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00675.mcq-explain-choices": 1,
+    "MCQ-BAR-00675.mcq-concept": 1,
+    "MCQ-BAR-00675.mcq-steps": 1
+  }
+}

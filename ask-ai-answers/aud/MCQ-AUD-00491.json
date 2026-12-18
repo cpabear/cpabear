@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00491",
+  "hash": "d71c3defd115",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is checking that holds were placed on customers listed on sampled reports. A review control works only if the reviewer acts on what the review finds, so the best evidence is the follow-up the review is supposed to produce.\n\n**Inspecting a sample of weekly reports for the initials.** Initials show that the credit manager looked at each report. They do not show that the customers over their limits were stopped. A sign-off alone never shows that a review worked, so inspecting initials is not enough to test a review control.\n\n**Asking the credit manager how each report is reviewed.** Inquiry alone is never sufficient evidence of operating effectiveness. The credit manager's description is a useful start, but it has to be corroborated with evidence of what was actually done.\n\n**Checking that holds were placed on listed customers.** This is the answer. The auditor selects a sample of weekly reports, picks customers listed on them, and checks the order system for a hold that stayed in place until the balance was paid down. That shows the credit manager acted on what the report showed, which is the whole point of the review. Because the review works from a system report, the auditor also determines whether it needs evidence that the report lists every customer over its limit, an indirect control.\n\n**Confirming year-end balances of customers over their limits.** Confirmation is a substantive test of whether the balances exist. It gives no evidence about whether the credit manager reviewed the weekly reports and placed holds during the year.",
+      "followups": [
+        "What evidence would show the system report is complete?",
+        "What is an indirect control in AU-C 330?",
+        "Should the auditor sample weekly reports or individual customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to test a management review control.\n\nMany important controls are reviews: someone looks at a report and acts on what it shows. The looking is easy to document with initials. The acting is what makes the control work. So a sign-off shows that someone looked at the report, but not that the review would catch or stop a problem, and inspecting sign-offs is not enough.\n\nThe chapter sets out how to test a review instead:\n\n1. Find out what the reviewer looks for and what triggers follow-up.\n2. Select items that met those criteria and inspect how the reviewer investigated and resolved them.\n3. Judge whether the review is precise enough to detect a misstatement that could be material.\n4. Because most reviews work from system reports, determine whether evidence is needed that the report is complete and accurate. AU-C 330 calls the controls the review depends on, such as IT general controls over the report, indirect controls.\n\nFor Kodiak, the trigger is a customer whose balance exceeds its credit limit, and the follow-up is a hold on new orders until the balance comes down. So the auditor samples weekly reports, takes customers listed on them, and checks the order system for the holds. That tests the action the auditor is relying on for the valuation of receivables. The initials, the credit manager's description, and year-end confirmations each miss that action. See [Testing Management Review Controls](/aud/audit-evidence-and-procedures/tests-of-controls#testing-management-review-controls).",
+      "followups": [
+        "How does the auditor judge a review's precision?",
+        "Why does this review relate to the valuation assertion?",
+        "What if a customer on the report had no hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00491.mcq-explain-choices": 1,
+    "MCQ-AUD-00491.mcq-concept": 1,
+    "MCQ-AUD-00491.mcq-remember": 1
+  }
+}

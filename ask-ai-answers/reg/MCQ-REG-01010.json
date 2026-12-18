@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01010",
+  "hash": "fc41fa549a3a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a contract was formed on the terms of Kodiak's offer alone. Grizzly's reply was an acceptance, and the offer's clause limiting acceptance to its terms kept the new delivery term out.\n\n**No contract, the reply added a term.** This applies the common law mirror image rule, which the UCC rejects. Under UCC §2-207, a definite and timely expression of acceptance is an acceptance even if it adds terms, unless it is expressly conditioned on the offeror's agreement to them. \"We accept your offer\" is not conditioned on anything.\n\n**No contract, the offer limited acceptance to its terms.** The limiting clause does not stop a contract from forming. It is one of the three exceptions that keep an added term out of a contract between merchants. The mistake is treating the clause as turning Grizzly's reply into a rejection.\n\n**Contract on Kodiak's terms alone.** This is the answer. A contract formed when Grizzly accepted, and because the offer expressly limited acceptance to its terms, the delivery term did not become part of it. Kodiak could still agree to the term, but it said nothing.\n\n**Contract including the delivery term unless Kodiak objects.** This is the usual result between merchants for a minor term, and it would be right if the offer had no limiting clause. The clause is a separate exception, so the term stays out without any objection from Kodiak.",
+      "followups": [
+        "What if Grizzly were not a merchant?",
+        "What counts as a material alteration of the contract?",
+        "What if Grizzly's reply had made acceptance conditional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the battle of the forms under UCC §2-207: what happens when an acceptance adds a term the offer did not have.\n\n**The idea.** Businesses trade forms that rarely match. The UCC lets a contract form anyway, then sorts out which added terms are in it.\n\n**The rule.** A definite and timely expression of acceptance is an acceptance even if it adds or changes terms, unless it is expressly conditioned on the offeror's agreement. What happens to the added terms depends on the parties:\n\n- Between merchants, added terms become part of the contract unless (1) the offer expressly limits acceptance to its terms, (2) the new terms materially alter the contract, or (3) the offeror objects within a reasonable time.\n- If either party is not a merchant, added terms are only proposals and become part of the contract only if the offeror agrees.\n\n**Applied here.** Kodiak and Grizzly are both merchants, and Grizzly's \"We accept your offer\" was unconditional, so a contract formed. The delivery term was minor and Kodiak never objected, so the second and third exceptions do not apply. But the first one does: Kodiak's offer stated that acceptance was limited to its terms. That alone keeps the delivery term out, and the contract is on Kodiak's terms.\n\nSee [Acceptance and the Battle of the Forms](/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms).",
+      "followups": [
+        "Would an added arbitration clause become part of the contract?",
+        "How does a seller accept by shipping goods?",
+        "Does Kodiak's silence ever accept a non-merchant's proposal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01010.mcq-explain-choices": 1,
+    "MCQ-REG-01010.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00203",
+  "hash": "618d806e9fe7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar may collect from Ben, because it never agreed to release him. Under RUPA, dissociation does not by itself end a partner's liability for partnership obligations incurred before he left, and only the creditor's agreement, with the continuing partners, can release him.\n\n**Polar may collect from Ben, because it never agreed to release him.** This is the answer. Grizzly bought the equipment in March, while Ben was a partner, so he became jointly and severally liable for the $45,000. Withdrawing in June did not change that, and Polar never agreed to release him. When Grizzly cannot pay, Polar may collect from Ben, who may then recover from the partnership under the buyout.\n\n**Polar may collect only $15,000 from Ben, his one-third share.** A share of the debt is at most a matter between the partners. To a creditor, each partner is jointly and severally liable for the whole obligation, so Ben's exposure to Polar is the full $45,000.\n\n**Polar may not collect from Ben, because his partners agreed to pay the debt.** The buyout agreement binds Ben, Ava, Cal, and the partnership, but Polar was not a party to it. What it gives Ben is a right to be repaid by the partnership if Polar collects from him.\n\n**Polar may not collect from Ben, because Polar was told he had withdrawn.** Notice of dissociation matters for obligations incurred after a partner leaves, where it cuts off the departed partner's liability to outsiders. This debt arose in March, before Ben withdrew, so notice does not touch it.",
+      "followups": [
+        "What if Grizzly had bought the equipment in July?",
+        "How could Ben have been released from this debt?",
+        "Must Polar try Grizzly's assets before Ben's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the liability of a partner who leaves a general partnership that continues.\n\nIn plain English, leaving the partnership does not erase debts a partner was already liable for. The continuing partners can promise to pay them, but that promise is among the partners; the creditor never agreed to it.\n\nUnder RUPA:\n\n| Obligation | Departed partner liable? |\n|---|---|\n| Incurred before dissociation | Yes, unless the creditor agrees, with the continuing partners, to release him |\n| Incurred after dissociation | Generally no, except for two years to a party who reasonably believes he is still a partner and has no notice of the departure |\n\nA statement of dissociation filed with the state shortens that two-year exposure, because outsiders are treated as having notice 90 days after it is filed. That only matters for the second row.\n\nGrizzly's $45,000 purchase from Polar happened in March, while Ben was a partner, so it sits in the first row. Ava and Cal agreed with Ben that the partnership would pay the debt, and Polar was told he had left, but Polar never agreed to release him. So Polar may collect from Ben when Grizzly cannot pay, and Ben may then recover from the partnership. See [Liability of a Dissociated Partner](/reg/business-law/business-structures#liability-of-a-dissociated-partner).",
+      "followups": [
+        "Does Ben's withdrawal dissolve Grizzly Partners?",
+        "What is a statement of dissociation?",
+        "What if a new supplier thought Ben was still a partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00203.mcq-explain-choices": 1,
+    "MCQ-REG-00203.mcq-concept": 1,
+    "MCQ-REG-00203.mcq-remember": 1
+  }
+}

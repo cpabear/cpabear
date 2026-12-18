@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01654",
+  "hash": "9a2c140bc9d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion because of the scope limitation. A lawyer's refusal to furnish the requested information is a scope limitation, and with possible effects that are material but not pervasive, the auditor qualifies the opinion.\n\n**Unmodified with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter that is properly accounted for, disclosed, and supported by sufficient appropriate evidence. It is not a substitute for evidence the auditor could not get. Without the lawyer's response or other evidence, an unmodified opinion is not available.\n\n**Qualified opinion.** This is the answer. The refusal is a limitation on the scope of the audit sufficient to preclude an unmodified opinion when other procedures cannot fill the gap. The $400,000 suit is well above the $150,000 materiality, so the possible effects are material, but they are confined to one suit and small against $9,000,000 of equity, so they are not pervasive.\n\n**Adverse opinion.** An adverse opinion is for misstatements that are material and pervasive: the auditor has the evidence and concludes the statements are wrong. A scope limitation does not lead to an adverse opinion, because the auditor does not know whether the statements are misstated.\n\n**Disclaimer of opinion.** A disclaimer fits a scope limitation whose possible effects are material and pervasive, such as a refusal about a lawsuit that could exceed the entity's equity. Here the effects are material but not pervasive.\n\n| Possible effects | Scope limitation | Misstatement |\n|---|---|---|\n| Material, not pervasive | Qualified | Qualified |\n| Material and pervasive | Disclaimer | Adverse |",
+      "followups": [
+        "What if management refused to let the auditor contact the lawyer?",
+        "Is a lawyer's agreed materiality threshold a scope limitation?",
+        "What if the lawyer said the outcome was too uncertain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a lawyer's refusal to respond affects the auditor's report.\n\nThe idea: the letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation. If the lawyer will not provide the information, and nothing else can supply it, the auditor is missing evidence it needs, and the report has to reflect that.\n\nThe rule:\n\n- A lawyer's refusal to furnish the requested information, in writing or orally, is a scope limitation sufficient to preclude an unmodified opinion when the evidence cannot be obtained another way.\n- The auditor then modifies the opinion as for any scope limitation: qualified if the possible effects are material but not pervasive, and a disclaimer if they are material and pervasive.\n- Not every limit counts. A response limited to an agreed materiality threshold, or a lawyer's inability to evaluate an outcome because of inherent uncertainty, is not a scope limitation.\n\nApplied to Bear: the outside firm refuses to give any information about the $400,000 suit, and the auditor has no other way to get it. The amount is material against $150,000 materiality but confined to one matter and small against $9,000,000 of equity, so the auditor expresses a qualified opinion.\n\nSee [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#effect-on-the-auditors-report).",
+      "followups": [
+        "When would this refusal lead to a disclaimer instead?",
+        "When does an emphasis-of-matter paragraph point to a lawsuit?",
+        "How does a refusal imposed by management differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01654.mcq-explain-choices": 1,
+    "MCQ-AUD-01654.mcq-concept": 1
+  }
+}

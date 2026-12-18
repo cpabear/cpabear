@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00720",
+  "hash": "8da6ab14bf3e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evaluating whether the related criteria were met despite the failure. The disclosure fixes the description; it does nothing for the control failure behind the outage.\n\n**Evaluating whether the related criteria were met despite the failure.** This is the answer. The failover configuration was not updated when the database changed, so the outage points to two questions about the controls: whether A1.2 (recovery infrastructure) was met, and whether CC8.1 (changes) was met, since a database upgrade went through without the related failover configuration being updated. If either was not met, the opinions on design or operating effectiveness are modified, even though the opinion on the description is not.\n\n**Nothing, since the disclosure corrects both the description and the controls.** Disclosure corrects only the description. Telling users about the outage does not change the fact that a control failed during the period, and that failure still bears on the opinions on the controls.\n\n**Qualifying the opinion on the description because of the outage.** Once the incident is properly disclosed under DC4, with its nature, timing, extent, and disposition, the description meets that criterion. The outage no longer gives any reason to modify the opinion on the description.\n\n**Requiring Polar to lower the availability commitment it describes.** DC2 asks for the commitments Polar actually made. Rewriting the commitment to fit what happened would misstate it. The incident disclosure is what shows users that the commitment was missed.\n\nThis is the chapter's \"disclosure does not cure\" trap: a disclosed incident can still come with a modified opinion on the controls.",
+      "followups": [
+        "How would a failed criterion change the opinions here?",
+        "What disposition did Polar disclose for the outage?",
+        "Could the description opinion be unmodified with adverse control opinions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between disclosing an incident and evaluating the control failure behind it.\n\nThe idea: a SOC 2® Type 2 report gives three separate opinions: on the description, on design, and on operating effectiveness. An incident touches more than one of them. The description has to tell users the incident happened. The controls have to be judged on whether they met the criteria despite it. Fixing the first does not settle the second.\n\nThe rule: DC4 requires the description to disclose system incidents, those that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a commitment, with their nature, timing, extent, and disposition. Separately, the service auditor evaluates whether the criteria related to the failure were met.\n\n| Step | Subject | Polar's outage |\n|---|---|---|\n| Disclose the incident | The description (DC4) | Done at the service auditor's request |\n| Evaluate the failure | The controls | Still to do: A1.2 (recovery infrastructure) and CC8.1 (changes) |\n\nPolar's failover did not work because its configuration had not been updated after a database upgrade, and Polar Ledger was down nine hours. Adding the DC4 disclosure makes the description right on that point. What remains is to evaluate whether A1.2 and CC8.1 were met; if not, the opinions on design or operating effectiveness are modified even though the opinion on the description is not. See [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
+      "followups": [
+        "Why does a failover problem point to change management?",
+        "Would Polar's new failover tests change the evaluation?",
+        "What makes the outage a system incident under DC4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00720.mcq-explain-choices": 1,
+    "MCQ-ISC-00720.mcq-concept": 1,
+    "MCQ-ISC-00720.mcq-remember": 1
+  }
+}

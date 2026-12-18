@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00353",
+  "hash": "a1f53c08006d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kingfisher must designate a representative established in France or Germany. Kingfisher is covered by the GDPR because it offers goods to people in the EU, it has no establishment there, its processing is not occasional, and Article 27 requires the representative to be established in a member state where the data subjects are.\n\n**Kingfisher needs no EU representative, because it has no EU establishment.** This reverses the rule. A representative is required precisely because an organization covered by the GDPR has no establishment in the EU. An organization established in the EU never needs one, because it can already be reached there.\n\n**Kingfisher is exempt, because it processes no special categories of data.** The exemption for private organizations requires all three conditions: the processing is occasional, it does not include large-scale processing of special categories or criminal conviction data, and it is unlikely to result in a risk to people's rights and freedoms. Kingfisher meets the second, but daily sales for three years are not occasional, so the exemption fails.\n\n**Kingfisher must designate a representative established in France or Germany.** This is the answer. Prices in euros and delivery to EU addresses show that Kingfisher offers goods to people in the EU, so the GDPR applies. Its customers are in France and Germany, so its representative, designated in writing, must be established in one of those two member states.\n\n**Kingfisher must designate a representative, which may be established anywhere in the EU.** The first half is right, but the location is too broad. The representative must be established in one of the member states where the data subjects are, not in any EU country Kingfisher prefers.",
+      "followups": [
+        "Does appointing a representative protect Kingfisher from lawsuits?",
+        "Could one representative in Germany serve the French customers too?",
+        "What makes processing \"occasional\" under the exemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Article 27, which gives the GDPR a point of contact inside the EU for organizations that have none.\n\nThe idea: when the GDPR reaches a company with no EU presence, supervisory authorities and data subjects still need someone in the EU to address. So the company must designate one.\n\nThe rule has four parts:\n\n- **Who:** a controller or processor that is subject to the GDPR because it offers goods or services to people in the EU or monitors their behavior there, but has no establishment in the EU.\n- **What:** it must designate in writing a representative in the EU, which authorities and data subjects can address in addition to or instead of the organization, on any issue related to the processing. Legal action can still be brought against the organization directly.\n- **Where:** the representative must be established in one of the member states where the data subjects are.\n- **Exemptions:** a public authority or body, and an organization whose processing is occasional, does not include large-scale processing of special categories or criminal data, and is unlikely to result in a risk to people's rights and freedoms. All three conditions must hold.\n\nKingfisher sells daily to customers in France and Germany, with euro prices and EU delivery, so the GDPR reaches it through the targeting branch. It has no EU establishment. Its processing is continuous, not occasional, so the exemption fails even though it handles no special categories. Its customers are in France and Germany, so that is where the representative must be. See [Representatives of Organizations Outside the EU](/isc/regulations-standards-and-frameworks/#representatives-of-organizations-outside-the-eu).",
+      "followups": [
+        "Do public authorities need an EU representative?",
+        "What if Kingfisher opened an office in Paris?",
+        "What does the GDPR call Kingfisher: controller or processor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00353.mcq-explain-choices": 1,
+    "MCQ-ISC-00353.mcq-concept": 1,
+    "MCQ-ISC-00353.mcq-remember": 1
+  }
+}

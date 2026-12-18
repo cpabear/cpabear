@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00010",
+  "hash": "62a8698cec43",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00010.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000; ($6,000). Harper sold 3 months after buying, a disqualifying disposition, so the full discount at purchase is ordinary income, with no limit to the actual gain, and the drop after purchase is a capital loss.\n\n**$0; $10,000.** This treats the whole $44,000 - $34,000 = $10,000 gain as capital gain. An ESPP sale produces ordinary income for the discount, and a sale this soon after purchase uses the full discount at purchase.\n\n**$6,000; $4,000.** This applies the qualifying-disposition rule: ordinary income is the lesser of the $10,000 gain or the grant-date discount, ($40 - $34) × 1,000 = $6,000, leaving $4,000 of capital gain. Harper sold within 1 year after the purchase and within 2 years after the grant, so the sale is disqualifying.\n\n**$10,000; $0.** This limits the ordinary income to the $10,000 actual gain, the rule for a disqualifying ISO disposition. A disqualifying ESPP disposition has no such limit.\n\n**$16,000; ($6,000).** This is the answer. Ordinary income is the value at purchase minus the price paid: ($50 - $34) × 1,000 = $16,000, reported as wages for 2026, and Panda deducts it. Basis becomes $34,000 + $16,000 = $50,000, the value at purchase, so the sale for $44,000 gives a $50,000 - $44,000 = $6,000 short-term capital loss.\n\nThe $40 grant-date value set the $34 price, but in a disqualifying disposition it does not measure the income.",
+      "followups": [
+        "What if Harper had held the shares until 2028?",
+        "Why is there no limit to the actual gain here?",
+        "How would an ISO sale with these numbers be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00010.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests a disqualifying sale of ESPP stock and how it differs from a disqualifying ISO sale.\n\nIn plain English, an ESPP rewards employees who keep the shares. Sell early and the whole discount received at purchase is treated as pay, measured on the purchase date. Whatever the stock does afterward is a separate investment result.\n\nThe rules for a sale within 2 years after the grant date or within 1 year after the purchase:\n\n- Ordinary income is the full discount at purchase, the value at purchase minus the price paid, even if the shares later sell for less.\n- Basis becomes the value at purchase, so any later change is capital gain or loss.\n- The employer deducts the ordinary income.\n\nThe contrast this question tests:\n\n| Disqualifying sale | Ordinary income | Limited to the actual gain? |\n|---|---|---|\n| ISO | Bargain element at exercise | Yes |\n| ESPP | Discount at purchase | No |\n\nHarper's discount at purchase is ($50 - $34) × 1,000 = $16,000 of ordinary income. Basis is $50,000, and the sale brings $44,000, a $6,000 short-term capital loss. Had the ISO limit applied, ordinary income would have been only $10,000, but it does not. That is why the answer is $16,000; ($6,000). See [Employee Stock Purchase Plans (ESPPs)](/tcp/individual-compliance-and-tax-planning/#employee-stock-purchase-plans-espps).",
+      "followups": [
+        "What if the stock had risen to $60 by the sale?",
+        "How is a qualifying ESPP sale taxed instead?",
+        "Does an ESPP purchase create an AMT adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00010.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the sale.** Purchase June 30, 2026; sale October 1, 2026, 3 months later. That fails the 1-year test (and the 2-year test from January 1, 2026), so the sale is disqualifying.\n2. **Ordinary income.** Value at purchase minus price paid: ($50 - $34) × 1,000 = $16,000. There is no limit to the actual gain.\n3. **Basis.** $34,000 + $16,000 = $50,000.\n4. **Capital gain or loss.** $44,000 - $50,000 = ($6,000), short-term because Harper held the shares 3 months.\n5. **Check.** $16,000 - $6,000 = $10,000, the cash profit of $44,000 - $34,000.\n\nAnswer: $16,000; ($6,000).\n\nIn a disqualifying ESPP sale, compute ordinary income first from the purchase-date value, then let the capital gain or loss absorb whatever the stock did afterward.",
+      "followups": [
+        "What if Harper had sold on July 15, 2027?",
+        "When would the $40 grant-date value matter?",
+        "Does Panda Industries get a deduction here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00010.mcq-explain-choices": 2,
+    "MCQ-TCP-00010.mcq-concept": 2,
+    "MCQ-TCP-00010.mcq-steps": 2
+  }
+}

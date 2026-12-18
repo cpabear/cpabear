@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01046",
+  "hash": "ea936e61d1af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a noncurrent liability, with the clause disclosed in the notes.\" A subjective acceleration clause does not make debt current by itself; the treatment depends on how likely acceleration is.\n\n**Current, because the clause makes the note callable.** This treats the clause like a demand feature. A note payable on demand is current because the lender can call it at any time. A subjective acceleration clause lets the lender call the note only if, in its judgment, Grizzly's condition deteriorates, and the clause alone does not make the debt current.\n\n**Current, because of the Year 2 net loss.** This reads one small loss as making acceleration likely. What makes acceleration likely is recurring losses or liquidity problems. Grizzly had years of profits, has adequate cash and a clean payment record, and management judges acceleration not likely.\n\n**Noncurrent, with no disclosure.** Leaving the clause undisclosed is right only when acceleration is remote: a strong borrower whose lender has not accelerated loans with similar clauses. Grizzly's loss makes acceleration possible, so the clause must be disclosed.\n\n**Noncurrent, with the clause disclosed.** This is the answer. Acceleration falls between likely and remote, so the $750,000 note stays a noncurrent liability and the notes describe the clause.\n\n| Likelihood of acceleration | Treatment |\n|---|---|\n| Likely (recurring losses, liquidity problems) | Current liability |\n| In between | Noncurrent, clause disclosed |\n| Remote | Noncurrent, no disclosure |",
+      "followups": [
+        "How is a covenant violation different from this clause?",
+        "What if Grizzly had three years of losses?",
+        "Is a note payable on demand ever noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a subjective acceleration clause affects the classification of long-term debt.\n\n**The idea.** Classification turns on the lender's rights, not on what the borrower expects. A lender holding a demand note can call it any day, so the note is current. A subjective acceleration clause is weaker: the lender can call the loan only if, in its own judgment, the borrower's financial condition deteriorates. Unlike a covenant, it sets no measurable test, so the question becomes how likely the lender is to use it.\n\n**The rule.** The clause alone does not make debt current. If recurring losses or liquidity problems make acceleration likely, the debt is a current liability. If acceleration is remote, because the borrower is strong and the lender has not accelerated loans with similar clauses, the debt is noncurrent with no disclosure. Anything in between leaves the debt noncurrent with the clause disclosed.\n\n**Applied here.** Grizzly's note is due in Year 7. It had one small loss year after many profitable ones, has adequate cash, and has made every payment on time. That is not the pattern of recurring losses or liquidity problems that makes acceleration likely, but the loss does make acceleration more than remote. Management's judgment, possible but not likely, places it in between, so Grizzly reports the $750,000 note as noncurrent and discloses the clause.\n\nSee [Demand Notes and Acceleration Clauses](/far/financial-statement-presentation/balance-sheet#demand-notes-and-acceleration-clauses).",
+      "followups": [
+        "Why is a demand note current if never called?",
+        "How does a lender's waiver affect a covenant violation?",
+        "Would the note be current if acceleration were likely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01046.mcq-explain-choices": 1,
+    "MCQ-FAR-01046.mcq-concept": 1,
+    "MCQ-FAR-01046.mcq-remember": 1
+  }
+}

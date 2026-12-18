@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01343",
+  "hash": "979c4bbec932",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the reporting objectives. In the overall audit strategy, reporting deadlines and the key dates for communications with management and those charged with governance are grouped as the reporting objectives.\n\n**The scope of the audit.** Scope covers the financial reporting framework, industry-specific reporting requirements, and the locations or components to be covered. The stem mentions Bear's use of U.S. GAAP and its lack of foreign operations, both scope facts, which may pull you toward this choice. The two dates, though, are deadlines, not scope.\n\n**The significant factors.** These are materiality, areas of higher risk, and significant changes in the entity, its industry, or its reporting. A delivery deadline does not change what could be misstated, so it is not a significant factor.\n\n**The resources to be used.** Resources cover who is assigned, which specialists are used, when the work is done, and how much time each area gets. The deadline will drive when the work is done and how many people are needed, so this choice is tempting. But the deadline itself is the reporting objective; the resources decision is the response to it.\n\n**The reporting objectives.** This is the answer. The bank's 90-day deadline is a reporting deadline, and the March 10 audit committee meeting is a key date for communicating with those charged with governance. Both are reporting objectives.",
+      "followups": [
+        "How do reporting objectives affect the timing of fieldwork?",
+        "What other matters count as significant factors?",
+        "Is the overall audit strategy updated during the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the overall audit strategy contains. The strategy sets the scope, timing, and direction of the audit, the \"what and why,\" before the audit plan sets out the \"how.\"\n\nIn establishing the strategy, the auditor considers:\n\n- **Scope**: the financial reporting framework, industry-specific reporting requirements, and the locations or components covered\n- **Reporting objectives**: reporting deadlines and key dates for communications with management and those charged with governance\n- **Significant factors**: materiality, areas of higher risk, and significant changes\n- **Preliminary activities and prior knowledge**: the results of the preliminary activities and knowledge from other work for the entity\n- **Resources**: people, specialists, timing, hours, and direction, supervision, and review\n- **Work of others**: internal audit, an auditor's specialist, or other audit firms\n\nBear's facts fall into these groups. The 90-day deadline in its loan agreement is a reporting deadline, and the March 10 audit committee meeting is a key date for communicating with those charged with governance. Both are reporting objectives. The U.S. GAAP framework and the absence of foreign operations are scope facts, included as background. Once the reporting objectives are known, they shape the resources decision: how many people the auditor needs, and when the work must happen to meet the dates.\n\nSee [Overall Audit Strategy](/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy).",
+      "followups": [
+        "How does the strategy differ from the audit plan?",
+        "Where does using internal auditors' work fit in?",
+        "Would a new subsidiary change the strategy's scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01343.mcq-explain-choices": 1,
+    "MCQ-AUD-01343.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01198",
+  "hash": "e97c2942910f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion on operating effectiveness for A1.2. Under the inclusive method, Kingfisher's failure is a deviation within Bear's examination, and it is evaluated and reported like one of Bear's own.\n\n**No effect on the opinion, which is conditioned on CSOCs.** Conditioning the opinion on complementary subservice organization controls is the carve-out method. Under the inclusive method, Kingfisher's relevant controls are in Bear's description, Kingfisher's management gives its own assertion, and the service auditor tests those controls.\n\n**An exception in the results, with an unmodified opinion.** Many unmodified reports list exceptions, but only when the criterion is still met. Here no other control at Bear or Kingfisher addresses the risk in time, so A1.2 is not met and the opinion must be modified.\n\n**A qualified opinion on operating effectiveness for A1.2.** This is the answer. The generator testing control was suitably designed and was not performed for five months, so these are operating deviations. They leave A1.2 unmet in a way confined to that criterion, so the opinion on operating effectiveness is qualified, just as it would be for a failure at Bear. The results also report the deviations.\n\n**Qualified opinions on both design and operation for A1.2.** Both opinions are modified for a design deficiency. Kingfisher's control would meet A1.2 if performed; it simply was not performed, which affects only operating effectiveness.",
+      "followups": [
+        "How would this differ under the carve-out method?",
+        "How many months does a monthly control's sample cover?",
+        "Could a control at Bear have kept A1.2 met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a failure at a subservice organization is treated when the vendor is presented by the inclusive method. The first question about any failure at a vendor is how the vendor is presented.\n\n- **Carve-out method:** the vendor's controls are excluded, the opinion is conditioned on the complementary subservice organization controls (CSOCs), and the service auditor tests the service organization's monitoring of the vendor.\n- **Inclusive method:** the vendor's relevant controls are part of the description, its management provides its own written assertion, and the service auditor tests its controls along with the service organization's.\n\nUnder the inclusive method, a failure at the vendor is a deviation within the examination. The service auditor investigates its nature and cause, evaluates it with all the controls that address the criterion wherever they are performed, and reports it in the results. If the criterion is not met because of it, the opinion is modified just as for a failure at the service organization itself.\n\nApplied to Bear: Kingfisher's monthly generator test is in Bear's description and was skipped for five months. No other control at Bear or Kingfisher meets A1.2 in time, so A1.2 is not met. The control was suitably designed, so only the opinion on operating effectiveness is modified, and because the problem is confined to A1.2, it is qualified.\n\nSee [Deviations at an Included Subservice Organization](/isc/soc-engagements/evaluating-soc-2-controls#deviations-at-an-included-subservice-organization).",
+      "followups": [
+        "What would the service auditor test under the carve-out method?",
+        "How should the results describe the skipped generator tests?",
+        "Would one missed monthly test fail the control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01198.mcq-explain-choices": 1,
+    "MCQ-ISC-01198.mcq-concept": 1
+  }
+}

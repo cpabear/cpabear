@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01789",
+  "hash": "38354a4d62f8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01789.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is In writing to management, telling the audit committee it has done so. In an integrated audit, PCAOB standards require the auditor to communicate all the deficiencies it identified to management in writing and to tell the audit committee that it has done so.\n\n**Orally or in writing to management, at the auditor's choice.** This applies the nonissuer rule. Under AU-C 265, other deficiencies that merit management's attention may be communicated orally or in writing. In an integrated audit of an issuer, they go to management in writing.\n\n**In writing to management, telling the audit committee it has done so.** This is the answer. The six lesser deficiencies go to management in writing, and the audit committee is told that the communication was made.\n\n**In writing to the audit committee, within 60 days after report release.** This brings a nonissuer rule into an issuer's audit. The 60-day deadline, measured from the report release date, applies to a nonissuer's significant deficiencies and material weaknesses. An issuer's auditor communicates significant deficiencies and material weaknesses before the report is issued, and the lesser deficiencies go to management.\n\n**In the auditor's report on internal control, with the significant deficiency.** The report on internal control describes material weaknesses, which lead to an adverse opinion. Significant deficiencies and lesser deficiencies are communicated separately, in writing.\n\n| Deficiency at an issuer | Communicated to | How and when |\n|---|---|---|\n| Material weakness | Management and audit committee, and described in the adverse report | In writing, before the report is issued |\n| Significant deficiency | Management and audit committee | In writing, before the report is issued |\n| Other deficiencies | Management, with the audit committee told | In writing |",
+      "followups": [
+        "When must a nonissuer's auditor communicate significant deficiencies?",
+        "Can the auditor state that no significant deficiencies were found?",
+        "What must a nonissuer's written communication include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01789.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an issuer's auditor communicates control deficiencies.\n\nThe idea: everyone responsible for internal control needs to know what is wrong with it. Management runs the controls, so it hears about every problem the auditor finds. The audit committee oversees management, so it hears directly about the serious ones and is told that the rest have gone to management.\n\nThe rule: under PCAOB standards, the auditor communicates significant deficiencies and material weaknesses in writing to management and the audit committee before the auditor's report is issued. In an integrated audit, it also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Material weaknesses are also described in the adverse report on internal control. For a nonissuer under AU-C 265, significant deficiencies and material weaknesses go in writing to those charged with governance no later than 60 days after the report release date, and lesser deficiencies that merit management's attention may go to management orally or in writing.\n\nApplied to Polar: the significant deficiency goes in writing to management and the audit committee before the report is issued. The six other deficiencies go to management in writing, and Honeycomb & Hollow tells the audit committee that it has made that communication.\n\nSee [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-deficiencies) for the nonissuer and issuer rules side by side.",
+      "followups": [
+        "Why can't the auditor report that no significant deficiencies exist?",
+        "When is communicating to management considered inappropriate?",
+        "What is the report release date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01789.mcq-explain-choices": 1,
+    "MCQ-AUD-01789.mcq-concept": 1
+  }
+}

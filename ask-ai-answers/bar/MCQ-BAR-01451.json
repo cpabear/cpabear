@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01451",
+  "hash": "79f435912b39",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a rise in the price of Polar's jackets. A change in a product's own price moves buyers along its demand curve and changes the quantity demanded; a change in anything else shifts the whole curve and changes demand.\n\n**A rise in the incomes of jacket buyers.** Income is one of the forces that shift demand. Buyers with more income want a different number of jackets at every price, so the whole curve moves. That is a change in demand, not a move along the curve.\n\n**A fall in the price of competing fleece pullovers.** Pullovers are a substitute for jackets. When they get cheaper, some buyers switch to them at every jacket price, so demand for jackets decreases and the curve shifts left.\n\n**A rise in the price of Polar's jackets.** This is the answer. The demand curve already shows how many jackets buyers want at each jacket price. A higher price simply moves buyers to a different point on the same curve, where they want fewer jackets. Only the quantity demanded changes.\n\n**Buyers' expectation of higher jacket prices next year.** Expectations shift demand. Buyers who expect prices to rise want more jackets now at every current price, so the curve shifts right.\n\n| Change | What it does |\n|---|---|\n| The product's own price | Moves buyers along the curve (quantity demanded) |\n| Incomes, prices of related goods, tastes, expectations, number of buyers | Shifts the curve (demand) |\n\nThe $80 price is just Polar's current point on the curve.",
+      "followups": [
+        "What shifts the supply curve instead of demand?",
+        "How would a complement's price change affect jacket demand?",
+        "What happens to equilibrium when demand shifts right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a change in quantity demanded and a change in demand. The two sound alike but describe different things.\n\nIn plain English, a demand curve answers one question: at each price of this product, how much do buyers want? When the product's own price changes, the answer is already on the curve, so buyers just move to another point on it. When anything else changes, the whole set of answers changes, so the curve itself moves.\n\nThe rule from the chapter:\n\n- A change in the product's own price changes the **quantity demanded**, a movement along the curve.\n- A change in buyers' incomes, the prices of substitutes and complements, tastes, expectations, or the number of buyers changes **demand**, a shift of the whole curve.\n\nApplied to Polar: a rise in buyers' incomes, cheaper fleece pullovers (a substitute), and an expectation of higher prices next year all change how many jackets buyers want at every price, so each one shifts the curve. A rise in the price of Polar's own jackets leaves the curve where it is and moves buyers along it to a smaller quantity.\n\nThe supply side works the same way: the product's own price moves sellers along the supply curve, while input costs, technology, the number of sellers, and taxes or subsidies shift it. See [Shifts in Supply and Demand](/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand).",
+      "followups": [
+        "Why does an expected price increase raise demand today?",
+        "Is a change in tastes a shift or a movement?",
+        "How does a subsidy affect the supply curve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01451.mcq-explain-choices": 1,
+    "MCQ-BAR-01451.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01757",
+  "hash": "8fd0a52ae923",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01757.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to withhold the separate report on the schedule. When supplementary information is materially misstated, management will not revise it, and a separate report on it was planned, the auditor withholds that report.\n\n**Qualify the opinion on the financial statements.** The income statement correctly includes the $350,000 of rent in general and administrative expenses, so the statements are fairly presented. The error is only in the schedule, and a misstated schedule does not change the opinion on the statements.\n\n**Withhold the separate report on the schedule.** This is the answer. The firm uses the $200,000 materiality for the statements as a whole, and the $350,000 omission exceeds it, so the schedule is materially misstated in relation to the statements. Management refuses to revise it, and the firm was engaged to issue a separate report, so the firm withholds that report.\n\n**Issue the report, stating no opinion.** Saying that it is inappropriate to express, and the auditor does not express, an opinion on supplementary information is the response when the opinion on the financial statements is adverse or a disclaimer. Bear's opinion is unmodified, so that rule does not apply.\n\n**Issue the report with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to something appropriately presented or disclosed. A schedule that leaves out $350,000 of expenses is misstated, the opposite of appropriately presented.\n\n| Where the opinion on the schedule appears | Response to an uncorrected material misstatement |\n|---|---|\n| Other-matter paragraph in the report on the statements | Modify the \"in relation to\" opinion and describe the misstatement |\n| Planned separate report | Withhold the separate report |",
+      "followups": [
+        "What if the opinion were in an other-matter paragraph instead?",
+        "How would a qualified opinion on the statements change this?",
+        "What if the omitted rent were only $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01757.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor reports when supplementary information is materially misstated. In plain English: the \"in relation to\" opinion is the auditor's word that the schedule holds up against the audited statements. If the schedule does not, and management will not fix it, the auditor either says so in the opinion or does not put its name to the schedule at all.\n\n**The rule.** The auditor reports on supplementary information either in an other-matter paragraph in its report on the financial statements or in a separate report. If it concludes that the information is materially misstated and management will not revise it, the auditor modifies the \"in relation to\" opinion and describes the misstatement or, if a separate report on the information was planned, withholds that report. Materiality is the same as for the financial statements as a whole. A misstated schedule does not by itself affect the opinion on the statements.\n\n**Applied here.** Bear's schedule leaves out $350,000 of office rent, more than the $200,000 materiality for the statements as a whole, so it is materially misstated in relation to them. Management refuses to revise it. Because the firm was engaged to issue a separate report on the schedule, it withholds that report. The income statement includes the rent correctly, so the unmodified opinion on the statements stands.\n\nSee [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
+      "followups": [
+        "What happens if the statements get an adverse opinion?",
+        "How is a qualified opinion carried into the schedule's opinion?",
+        "When can the firm withdraw from reporting on the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01757.mcq-explain-choices": 1,
+    "MCQ-AUD-01757.mcq-concept": 1
+  }
+}

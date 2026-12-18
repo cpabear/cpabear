@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00203",
+  "hash": "1628eed62ec2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8,500 units. The policy sets both inventory levels. April's ending inventory is 25% of May's sales, 25% × 10,000 = 2,500 units. April's beginning inventory is March's ending inventory, which under the same policy was 25% of April's sales, 25% × 8,000 = 2,000 units. Production is 8,000 + 2,500 - 2,000 = 8,500 units.\n\n**7,500.** This reverses the inventory adjustment: 8,000 - 2,500 + 2,000 = 7,500. Desired ending inventory is added, because it must be produced, and beginning inventory is subtracted, because it is already on hand.\n\n**8,000.** This budgets production equal to April sales. Under the policy, inventory rises from 2,000 to 2,500 units, so Polar must make 500 units more than it sells.\n\n**8,500.** This is the answer: April sales plus 25% of May sales, less the 25% of April sales already on hand.\n\n**10,500.** This adds the 2,500 units of desired ending inventory but does not subtract the 2,000 units on hand at the start of April: 8,000 + 2,500 = 10,500.\n\nThe $40 selling price is there to distract. It belongs in the sales budget; the production budget is in units.",
+      "followups": [
+        "What would May's production be if June sales were 12,000?",
+        "What if the policy were 20% of next month's sales?",
+        "How does this production figure feed the materials budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the production budget when inventory is set by a policy rather than given as a number. The production budget works out how many units to make, allowing for the inventory the company wants on hand at the end of the period:\n\nRequired production = Budgeted sales + Desired ending inventory - Beginning inventory\n\nA policy stated as a percentage of next month's sales sets both inventory figures. April's ending inventory depends on May's sales. April's beginning inventory is March's ending inventory, which the same policy tied to April's sales. Because the stem says March 31 inventory met the policy, it can be computed rather than given.\n\n| Item | Computation | Units |\n|---|---|--:|\n| April sales | Given | 8,000 |\n| Add: desired ending inventory | 25% × 10,000 May sales | 2,500 |\n| Less: beginning inventory | 25% × 8,000 April sales | (2,000) |\n| Required production | | 8,500 |\n\nWith sales rising from April to May, the policy builds inventory by 500 units, so production exceeds sales. The answer is 8,500 units. See [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "What if March 31 inventory had been 1,500 units?",
+        "Why do rising sales push production above sales?",
+        "How would the sales budget use the $40 price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find April's desired ending inventory.** 25% × May sales of 10,000 = 2,500 units.\n2. **Find April's beginning inventory.** March 31 met the policy, so it was 25% × April sales of 8,000 = 2,000 units.\n3. **Compute required production.** 8,000 + 2,500 - 2,000 = 8,500 units.\n4. **Skip the price.** $40 a unit matters to the sales budget, not to the units produced.\n\nThe answer is 8,500 units.\n\nOn the exam, when inventory is a percentage of next month's sales, each month's beginning inventory uses that same month's sales. April's beginning inventory comes from April's sales, not March's.",
+      "followups": [
+        "What happens to production when next month's sales fall?",
+        "How would I budget production for a whole quarter?",
+        "What if Polar wanted 30% of next month's sales on hand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00203.mcq-explain-choices": 1,
+    "MCQ-BAR-00203.mcq-concept": 1,
+    "MCQ-BAR-00203.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00137",
+  "hash": "d6337a45ed9f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to tell the audit committee about the change and the reasons for it. AS 1301 requires the auditor of an issuer to communicate to the audit committee any significant changes to the planned audit strategy or to the significant risks initially identified, together with the reasons for the changes.\n\n**Nothing further, because the CFO agreed to the new approach.** Management's agreement does not replace the communication. The audit committee oversees the audit on the basis of the strategy it was shown at planning, so it is the committee that needs to know the strategy has changed. The CFO is not the audience.\n\n**Ask the audit committee to approve the change before the firm applies it.** The audit strategy is the auditor's responsibility. The committee is told about significant changes and the reasons for them; it is not asked for permission, and the firm does not wait for approval before adjusting its procedures.\n\n**Tell the audit committee about the change and the reasons for it.** This is the answer. At planning, the partner said the firm would rely on Grizzly's inventory controls and saw no significant risk in inventory. Abandoning that reliance and shifting to substantially more year-end substantive testing is a significant change, not a routine adjustment. The firm explains it to the committee, with the reason (the controls at the largest warehouse did not operate for most of the year), in a timely manner and before the report is issued.\n\n**Describe the change in a paragraph in the auditor's report.** The auditor's report does not describe how the audit strategy changed. The change is communicated privately to the audit committee.\n\nSeparately, the failed controls are deficiencies whose severity the firm must evaluate, and any significant deficiency or material weakness must be communicated in writing before the report is issued.",
+      "followups": [
+        "Does moving fieldwork by a week need to be reported?",
+        "Must the failed inventory controls be communicated too?",
+        "Does the change communication have to include procedure details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor of an issuer tells the audit committee when the audit plan changes. In plain English, the committee oversees the audit based on the plan it was shown, so when that plan changes in a significant way, the committee hears about it and hears why.\n\nThe rule in AS 1301: the auditor communicates to the audit committee any **significant changes** to the planned audit strategy or to the significant risks initially identified, together with the **reasons** for the changes. Three limits shape it:\n\n- **Significant only.** Routine adjustments, such as moving fieldwork by a week, are not covered.\n- **Information, not permission.** The strategy is the auditor's responsibility, so the committee is told, not asked to approve, and management's agreement does not take the place of telling the committee.\n- **Timing and detail.** Like the other AS 1301 communications, it is made in a timely manner and before the report is issued, and like the original overview it leaves out details that would make the procedures predictable.\n\nPlans change for reasons like the one in this question: tests of controls show that a control the team meant to rely on did not work.\n\nAt Grizzly, the partner told the committee the firm would rely on inventory controls and saw no significant inventory risk. November testing showed the controls at the largest warehouse did not operate for most of the year, and the firm moved to substantially more substantive testing at year-end. That is a significant change to the strategy, so the firm tells the committee about it and the reasons. See [When the Plan Changes](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#when-the-plan-changes).",
+      "followups": [
+        "What did the original planning overview cover under AS 1301?",
+        "What if a new significant risk appeared during fieldwork?",
+        "When are control deficiencies due to the committee for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00137.mcq-explain-choices": 1,
+    "MCQ-AUD-00137.mcq-concept": 1,
+    "MCQ-AUD-00137.mcq-remember": 1
+  }
+}

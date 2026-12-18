@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00890",
+  "hash": "6b051b6f97ce",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00890.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. An excess business loss becomes part of the NOL, and the NOL deduction is the lesser of the NOL available and 80% of taxable income computed without the NOL deduction.\n\n**$18,000.** This deducts 80% of taxable income, $72,000, as if that figure were the deduction itself: $90,000 - $72,000. The 80% figure is only a ceiling. Remy has just $60,000 of NOL, so the deduction cannot exceed $60,000.\n\n**$30,000.** This is the answer. The ceiling is 80% × $90,000 = $72,000, and the NOL is $60,000, so the deduction is $60,000. Taxable income is $90,000 - $60,000 = $30,000, and nothing carries to 2028.\n\n**$42,000.** This limits the deduction to 80% of the NOL: 80% × $60,000 = $48,000, and $90,000 - $48,000 = $42,000. The 80% applies to taxable income figured without the NOL deduction, not to the NOL.\n\n**$90,000.** This treats the carryforward as still a business loss that can offset only business income, of which Remy has none in 2027. Once the excess business loss becomes part of the NOL, the §172 rules apply, and an NOL can offset wages, subject only to the 80% limit. The NOL deduction is also not counted when the next year's excess business loss is figured.",
+      "followups": [
+        "What if Remy's NOL were $100,000 instead?",
+        "Can the NOL be carried back to an earlier year?",
+        "How does the QBI deduction affect the 80% limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00890.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to an excess business loss after the year it arises.\n\nThe idea: the excess business loss limit only delays a deduction. The disallowed amount turns into a net operating loss, and from then on it follows the general NOL rules, not the business loss rules, so it can offset wages and investment income.\n\nThe rule: an excess business loss becomes part of the taxpayer's NOL under §172. An NOL arising after 2020 generally cannot be carried back (farming losses are the main exception) but carries forward indefinitely. Each year, the NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. Whatever the limit blocks carries forward again. The NOL deduction is not counted when figuring the next year's excess business loss.\n\nApplied to Remy: the $60,000 excess business loss from 2026 is Remy's NOL for 2027. Taxable income before the NOL deduction is $90,000, so the ceiling is 80% × $90,000 = $72,000. The NOL is smaller than the ceiling, so all $60,000 is deducted, even though Remy has no business income. Taxable income is $30,000, and nothing is left to carry to 2028.\n\nSee [The Carryforward as a Net Operating Loss](/tcp/passive-activity-and-at-risk-loss-limitations#the-carryforward-as-a-net-operating-loss).",
+      "followups": [
+        "Why does a large NOL still leave some taxable income?",
+        "Does the excess business loss limit apply to the NOL again?",
+        "Which losses can still be carried back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00890.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the NOL.** The 2026 excess business loss, $60,000, is Remy's only NOL carryforward.\n2. **Find the 80% ceiling.** 80% × $90,000 of taxable income before the NOL deduction = $72,000. Remy has no QBI deduction to add back.\n3. **Pick the smaller amount.** The lesser of the $60,000 NOL and the $72,000 ceiling = $60,000.\n4. **Compute taxable income.** $90,000 - $60,000 = $30,000.\n5. **Find any carryforward.** $60,000 - $60,000 = $0 left for 2028.\n\nThe answer is $30,000. On the exam, compare the NOL with the 80% ceiling and deduct the smaller.",
+      "followups": [
+        "What if Remy's taxable income before the NOL were $50,000?",
+        "Is the NOL deduction limited to business income?",
+        "Does it matter that the income is all wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00890.mcq-explain-choices": 1,
+    "MCQ-TCP-00890.mcq-concept": 1,
+    "MCQ-TCP-00890.mcq-steps": 1
+  }
+}

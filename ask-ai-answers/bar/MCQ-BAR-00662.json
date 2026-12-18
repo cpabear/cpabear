@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00662",
+  "hash": "cd1a8d043884",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00662.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $100,000 decrease. The rates are quoted in pounds per dollar, so you divide the pound amounts by them, and a rising quote means the pound weakened.\n\n**$0.** Polar Holdings' net assets did not change in pounds, but their value in dollars did, because the rate moved. Translating them at the year-end rate captures that change in OCI. The effect would be $0 only if the rate had not changed.\n\n**$57,600 increase.** This multiplies the pound amounts by the quotes, as if they were dollars per pound: £720,000 × 0.80 - £720,000 × 0.72 = $576,000 - $518,400 = $57,600. These are indirect quotes, pounds per dollar, so the pound amounts must be divided by them.\n\n**$100,000 increase.** The amount is right, but the direction is reversed. A rise from £0.72 to £0.80 per dollar means each dollar buys more pounds, so the pound weakened, and the same pounds are worth fewer dollars.\n\n**$100,000 decrease.** This is the answer. The net assets were worth £720,000 ÷ 0.72 = $1,000,000 on January 1 and £720,000 ÷ 0.80 = $900,000 on December 31. With no income, dividends, or stock issued, the whole $100,000 decrease is the translation adjustment, a loss in OCI.\n\nThe weighted-average rate of 0.75 is there to distract. There are no revenues or expenses to translate.",
+      "followups": [
+        "How do I convert an indirect quote to a direct one?",
+        "What if the quote had fallen to £0.65 per dollar?",
+        "Why does this loss go to OCI, not net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00662.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to read an exchange rate quote before using it.\n\nA rate can be quoted two ways, and each flips both the arithmetic and the meaning of a change:\n\n| Quote | States | To get dollars | A rising quote means |\n|---|---|---|---|\n| Direct | Dollars per unit of foreign currency, such as $1.25 per pound | Multiply | The foreign currency strengthened |\n| Indirect | Foreign currency per dollar, such as £0.80 per dollar | Divide | The foreign currency weakened |\n\nThe two are reciprocals: £0.80 per dollar is 1 ÷ 0.80 = $1.25 per pound. Converting indirect quotes to direct ones before you start avoids both mistakes.\n\nHere the quotes are pounds per dollar, so they are indirect. At January 1, £720,000 ÷ 0.72 = $1,000,000. At December 31, £720,000 ÷ 0.80 = $900,000, the same as £720,000 × $1.25. The quote rose, so the pound weakened, and Polar Holdings' unchanged pounds are worth $100,000 less.\n\nUnder the current rate method, that change in the dollar value of the net assets is the translation adjustment. Polar Holdings had no income, dividends, or stock issued, so nothing else explains the change, and the full $100,000 is a loss in OCI. See [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
+      "followups": [
+        "Is the year-end rate here the same as $1.25 per pound?",
+        "How does a weaker pound affect Bear's AOCI balance?",
+        "How would I translate income using indirect quotes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00662.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the quote.** Pounds per dollar is an indirect quote, so divide by it.\n2. **Translate the opening net assets.** £720,000 ÷ 0.72 = $1,000,000.\n3. **Translate the ending net assets.** £720,000 ÷ 0.80 = $900,000.\n4. **Find the change.** $900,000 - $1,000,000 = -$100,000.\n5. **Assign it.** With no income, dividends, or stock issued, the whole change is the translation adjustment, reported in OCI.\n6. **Check the direction.** The quote rose from £0.72 to £0.80 per dollar, so the pound weakened. Positive net assets in a weaker currency give a loss.\n\nThe answer is a $100,000 decrease.\n\nOn the exam, turn an indirect quote into a direct one first: 1 ÷ 0.80 = $1.25 per pound. Then multiply, and read a rising rate as a stronger currency.",
+      "followups": [
+        "What is the January 1 rate as a direct quote?",
+        "How would income during the year change the adjustment?",
+        "What if Polar Holdings had net liabilities instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00662.mcq-explain-choices": 1,
+    "MCQ-BAR-00662.mcq-concept": 1,
+    "MCQ-BAR-00662.mcq-steps": 1
+  }
+}

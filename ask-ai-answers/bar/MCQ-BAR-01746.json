@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01746",
+  "hash": "0939e16d5e5e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01746.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. The contribution deficiency (excess) is the actuarially determined contribution (ADC) less the employer's own contributions, for the fiscal year just ended.\n\n**($1,050,000).** This adds the $1,400,000 of employee contributions to the county's $4,250,000 and compares the total with the ADC: $4,600,000 - $5,650,000. Contributions withheld from employees' pay go to the plan, but they belong to the employees and are not part of this schedule.\n\n**($350,000).** This subtracts in the wrong direction: $4,250,000 - $4,600,000. The column is the ADC less actual contributions. The county paid less than the ADC, which is a deficiency, a positive amount in the column.\n\n**($150,000).** This uses the year ended June 30, Year 4: $4,300,000 - $4,450,000. That year ends on the plan's measurement date, which governs the schedule of changes in the net pension liability. The contributions schedule is measured as of the county's most recent fiscal year-end, June 30, Year 5.\n\n**$350,000.** This is the answer: $4,600,000 - $4,250,000 for the year ended June 30, Year 5.\n\nThe row for that year in the schedule reads:\n\n| Column | Amount |\n|---|---|\n| Actuarially determined contribution | $4,600,000 |\n| Contributions in relation to the ADC | $4,250,000 |\n| Contribution deficiency (excess) | $350,000 |\n| Covered payroll | $28,000,000 |\n| Contributions as a percentage of covered payroll | 15.2% |\n\nThe row for the year ended June 30, Year 4, shows a $150,000 excess.",
+      "followups": [
+        "How is contributions as a percentage of covered payroll computed?",
+        "What if contributions were set by statute instead?",
+        "What goes in the notes to RSI about the ADC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01746.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the schedule of employer contributions and the date it is measured as of.\n\nThe idea: the schedule shows whether the employer is paying what its funding policy calls for. Each year's row compares what the actuary says the employer should contribute with what it actually put in.\n\nThe rule: for a single or agent employer whose contributions are actuarially determined, the schedule presents for each of the last ten fiscal years the actuarially determined contribution (ADC), the contributions in relation to the ADC, the contribution deficiency (excess), which is the ADC less actual contributions, covered payroll, and contributions as a percentage of covered payroll. Only the employer's contributions count; amounts withheld from employees' pay are theirs. The schedule is measured as of the employer's fiscal year-end, while the schedule of changes in the net pension liability is measured as of the plan's measurement date, which may be as much as a year earlier.\n\nApplied to Grizzly County: the most recent row is the year ended June 30, Year 5, even though the net pension liability is measured as of June 30, Year 4. The ADC of $4,600,000 less the county's $4,250,000 gives a $350,000 deficiency. The $1,400,000 of employee contributions stays out.\n\nSee [The Schedule of Employer Contributions](/bar/governmental-financial-statements/required-supplementary-information#the-schedule-of-employer-contributions).",
+      "followups": [
+        "Why can the measurement date differ from fiscal year-end?",
+        "What does a cost-sharing employer's contributions schedule compare?",
+        "Where is the discount rate sensitivity disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01746.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right year.** The contributions schedule is measured as of the county's most recent fiscal year-end, so use the year ended June 30, Year 5, not the measurement-date year.\n2. **Take the ADC.** $4,600,000.\n3. **Take the employer's own contributions.** $4,250,000. Leave out the $1,400,000 of employee contributions.\n4. **Subtract.** $4,600,000 - $4,250,000 = $350,000. The result is positive, so it is a deficiency.\n5. **Check the ratio in the same row.** $4,250,000 ÷ $28,000,000 = about 15.2% of covered payroll.\n\nThe answer is $350,000. Exam habit: compute the deficiency (excess) as ADC minus actual, so a positive number always means the employer paid too little.",
+      "followups": [
+        "What would the Year 4 row show?",
+        "How would an excess appear in the column?",
+        "Which schedule uses the June 30, Year 4, date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01746.mcq-explain-choices": 1,
+    "MCQ-BAR-01746.mcq-concept": 1,
+    "MCQ-BAR-01746.mcq-steps": 1
+  }
+}

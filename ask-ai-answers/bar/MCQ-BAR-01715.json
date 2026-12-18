@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01715",
+  "hash": "c492f662a40a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000,000; $2,400,000. The long-term liabilities rollforward reports the principal owed, and its due-within-one-year column is the principal payable in the next year. The debt service schedule ties to both.\n\n**$24,000,000; $2,400,000.** This is the answer. The schedule's total principal, $24,000,000, is the principal still owed at June 30, Year 2, which is the bonds' ending balance. The fiscal Year 3 principal, $2,400,000, is the amount due within one year.\n\n**$24,000,000; $3,500,000.** The ending balance is right, but the amount due within one year takes the fiscal Year 3 total, which includes $1,100,000 of interest. Interest for periods after June 30, Year 2, has not yet been incurred, so it is not part of the liability.\n\n**$30,000,000; $2,400,000.** This takes the ending balance from the schedule's total column, which adds $6,000,000 of future interest to the $24,000,000 of principal. The rollforward reports the bonds' principal, not the cash the county will pay over their life.\n\n**$30,000,000; $3,500,000.** This makes the interest mistake twice, using total debt service for both amounts.\n\nThe unused $5,000,000 line of credit is disclosed in the long-term liabilities note, but nothing has been borrowed on it, so it adds nothing to either amount.\n\n| Schedule figure | Ties to |\n|---|---|\n| Total principal, $24,000,000 | Ending balance in the rollforward |\n| Year 3 principal, $2,400,000 | Due within one year |\n| Interest, $6,000,000 | Neither: not yet a liability |",
+      "followups": [
+        "How would the statement of net position show these bonds?",
+        "What other terms of the debt must be disclosed?",
+        "Where is the legal debt margin reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the two main schedules in the long-term liabilities note fit together.\n\nThe rollforward tells the reader how much the government owes and how much of it comes due soon. The schedule of debt service requirements tells the reader what cash will go out, year by year, to pay that debt, including interest that has not been incurred yet. Because the schedule looks forward, its totals are larger than the liability.\n\nThe rule: the long-term liabilities note rolls forward each type of long-term liability (beginning balance, increases, decreases, ending balance) and shows the amount due within one year, separately for governmental and business-type activities. It also shows principal and interest for each of the next five years, then in five-year blocks. The schedule's total principal ties to the ending balance, and the first year's principal ties to the amount due within one year. The due-within-one-year column matters because the statement of net position may show long-term liabilities on just two lines.\n\nApplied to Grizzly County, the schedule shows $24,000,000 of principal and $6,000,000 of interest. The bonds' ending balance is $24,000,000, and $2,400,000 of it is due within one year, which leaves $21,600,000 due in more than one year. The $6,000,000 of interest is a future cost, not a liability at June 30, Year 2.\n\nSee [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "followups": [
+        "Why does the rollforward need a due-within-one-year column?",
+        "How are direct borrowings disclosed in this note?",
+        "Can compensated absences show only a net change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01715.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the ending balance.** The rollforward reports principal owed, which is the schedule's total principal: $24,000,000.\n2. **Check the total.** $2,400,000 + $2,500,000 + $2,600,000 + $2,700,000 + $2,800,000 + $11,000,000 = $24,000,000.\n3. **Find the amount due within one year.** It is the next fiscal year's principal: $2,400,000 for fiscal Year 3.\n4. **Set aside the interest.** The $6,000,000 of interest, including fiscal Year 3's $1,100,000, is not owed yet, so it is in neither amount.\n5. **Ignore the line of credit.** Nothing has been drawn on it, so it is not a liability.\n\nThe answer is $24,000,000; $2,400,000. On the exam, read a debt service schedule's principal column for the liability and its total column only for future cash flows.",
+      "followups": [
+        "What amount is due in more than one year?",
+        "How would a new bond issue change the rollforward?",
+        "What does the note disclose about pledged revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01715.mcq-explain-choices": 1,
+    "MCQ-BAR-01715.mcq-concept": 1,
+    "MCQ-BAR-01715.mcq-steps": 1
+  }
+}

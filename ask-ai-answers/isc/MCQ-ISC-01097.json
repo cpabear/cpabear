@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01097",
+  "hash": "fb537a325671",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is C1.1. The confidentiality criteria cover both ends of confidential information's life: C1.1 keeps it protected, including from erasure, until its retention period ends, and C1.2 disposes of it once that period ends.\n\n**C1.1, since the files had to be kept for the full period.** This is the answer. C1.1 covers identifying and maintaining confidential information, including setting how long it is retained and protecting it until then. Polar's policy sets seven years, and the script erased 12 clients' files after two. Those files were not maintained for their retention period.\n\n**C1.2, since the script disposed of the files.** Deletion sounds like disposal, which is why this is tempting. But C1.2 covers disposing of confidential information once its retention period ends, and Polar's disposal of files older than seven years works. The failure is not in disposal but in keeping files safe until their time came.\n\n**P4, since the files were deleted before they should have been.** P4 does cover use, retention, and disposal, but of personal information. These files hold business plans and pricing with no personal information, so the privacy criteria do not apply. Retention of confidential business data belongs to C1.\n\n**None, since deleting files early leaves less data to breach.** Less data does mean less to breach, but a retention period exists because legal, contractual, and business needs require the data. Losing clients' files five years early breaks Polar's commitments to them, just as keeping files too long would.\n\n| Criterion | Covers | Polar's result |\n|---|---|---|\n| C1.1 | Maintaining and protecting until the period ends | Files erased five years early |\n| C1.2 | Disposing once the period ends | Working |",
+      "followups": [
+        "Would keeping files past seven years be a C1.2 finding?",
+        "How do design deficiencies differ from operating deviations?",
+        "Does a legal hold create a C1.2 deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two SOC 2® confidentiality criteria and what each one covers.\n\nIn plain English, confidential information has a life span set by its retention period. Two things can go wrong: it can disappear too soon, before the entity is done needing it, or it can linger too long, after it should have been destroyed. The confidentiality category has one criterion for each end.\n\nThe rule from the chapter:\n\n- **C1.1:** the entity identifies and maintains confidential information to meet its confidentiality objectives, including setting how long it is retained and protecting it until then. The chapter notes that this includes protecting it from erasure during its retention period.\n- **C1.2:** the entity disposes of confidential information to meet its confidentiality objectives, once its retention period ends.\n\nPrivacy criterion P4 covers retention and disposal too, but only for personal information.\n\nApplied to Polar: its policy keeps client files seven years and then deletes them. Files older than seven years are deleted on schedule, so C1.2 is working. But a cleanup script erased 12 clients' files after only two years, so Polar failed to maintain them for their retention period, a C1.1 finding. The files contain no personal information, so P4 does not apply.\n\nSee [Confidentiality (C1)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-c1).",
+      "followups": [
+        "Which privacy criterion covers keeping personal data too long?",
+        "What makes a SOC 2 finding a design deficiency?",
+        "Why does classification come before retention controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01097.mcq-explain-choices": 1,
+    "MCQ-ISC-01097.mcq-concept": 1
+  }
+}

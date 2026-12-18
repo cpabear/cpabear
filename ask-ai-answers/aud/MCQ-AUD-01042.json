@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01042",
+  "hash": "d5787ca69e43",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,000. Only uncorrected misstatements that change pretax income go into the income total: $70,000 + $40,000 + $55,000 = $165,000.\n\n**$110,000.** This leaves out the $55,000 projected misstatement: $70,000 + $40,000 = $110,000. A projected misstatement is the auditor's best estimate of the misstatement in the receivables population, and it is accumulated and evaluated like the factual ones. Because it carries sampling risk, the true amount could be even larger.\n\n**$165,000.** This is the answer: the inventory pricing errors ($70,000), the understated accrued liabilities ($40,000), and the projected overstatement of receivables and revenue ($55,000). All three are uncorrected, and all three overstate pretax income.\n\n**$255,000.** This adds the $90,000 cutoff error that management corrected: $165,000 + $90,000. A corrected misstatement no longer affects the financial statements, so it is not part of the evaluation. The auditor still keeps it on record, because a misstatement the controls missed may reveal a control deficiency.\n\n**$315,000.** This adds the $150,000 freight misclassification: $165,000 + $150,000. Moving freight-out from cost of sales to selling expenses changes two expense lines but not pretax income, so it is evaluated against the lines it affects rather than added to the income total.\n\nThe $15,000 clearly trivial threshold removes nothing here, since every item exceeds it. The $165,000 is about 41% of materiality ($165,000 ÷ $400,000), so the auditor next turns to qualitative factors before concluding.",
+      "followups": [
+        "What qualitative factors could make $165,000 material?",
+        "How is the freight misclassification evaluated on its own?",
+        "Why keep the corrected cutoff error on the working paper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor builds the total that is compared with materiality on the summary of uncorrected misstatements.\n\nThe idea is to measure how wrong the statements are as they will be issued. Two kinds of items on the auditor's list do not belong in the pretax income total:\n\n- **Corrected misstatements.** Once management records the correction, the statements are no longer misstated by it. The working paper usually lists corrected items in a separate section, because they show where the entity's controls failed, but they are not part of this evaluation.\n- **Classification misstatements.** A misclassification between two income statement lines changes those lines but not net income. It is evaluated against the lines it affects rather than added to misstatements that change income.\n\nEverything else that is uncorrected counts, whatever its type: factual, judgmental, or projected. A projected misstatement counts in full, and it carries sampling risk, so the true amount could be larger.\n\n| Item | Uncorrected? | Changes pretax income? | In the total |\n|---|---|---|---|\n| Inventory pricing errors | Yes | Yes | $70,000 |\n| Accrued liabilities understated | Yes | Yes | $40,000 |\n| Receivables and revenue, projected | Yes | Yes | $55,000 |\n| December revenue for January shipments | No | Yes | None |\n| Freight-out in cost of sales | Yes | No | None |\n\nThe total is $165,000, about 41% of the $400,000 materiality. Quantitatively that is well below materiality, so the auditor considers qualitative factors, such as a covenant or bonus target the misstatements help Bear meet, before concluding they are immaterial. See [Example: Summary of Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements).",
+      "followups": [
+        "Does the summary also track effects on assets and liabilities?",
+        "Why does a projected misstatement count in full?",
+        "What does management represent about this summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop corrected items.** The $90,000 cutoff error was corrected by management, so the statements are no longer misstated by it. It stays on record but out of the total.\n2. **Drop items that do not change pretax income.** The $150,000 freight-out misclassification moves a cost between cost of sales and selling expenses. Pretax income is unchanged, so it is evaluated against those two lines instead.\n3. **Check the clearly trivial threshold.** Every remaining item exceeds $15,000, so none drops out.\n4. **Check the direction of each remaining item.** Overstated inventory, understated accrued liabilities, and overstated receivables and revenue all overstate pretax income, so they add together.\n5. **Add them, projection included.** $70,000 + $40,000 + $55,000 = $165,000.\n6. **Compare with materiality.** $165,000 ÷ $400,000 ≈ 41%, well below materiality, so the auditor turns to qualitative factors.\n\nThe auditor compares $165,000 with materiality.\n\nOn the exam, run every list through two filters before adding: is it still uncorrected, and does it change the total being tested?",
+      "followups": [
+        "What if one item had understated pretax income instead?",
+        "Would the freight misclassification ever be material on its own?",
+        "Could sampling risk push the true total above materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01042.mcq-explain-choices": 1,
+    "MCQ-AUD-01042.mcq-concept": 1,
+    "MCQ-AUD-01042.mcq-steps": 1
+  }
+}

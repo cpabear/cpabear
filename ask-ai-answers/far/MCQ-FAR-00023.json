@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00023",
+  "hash": "acf6d168cca2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00023.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Profit on selling a forklift used in its warehouse.\" Panda's central operations are making, selling, installing, and repairing appliances; selling a piece of warehouse equipment is not one of them.\n\n**Amounts billed for installing appliances in customers' homes.** Installation is one of the services Panda provides as part of its central operations, so the amounts billed are revenue.\n\n**Fees for repairing appliances under service contracts.** Repair services are another of Panda's regular activities, so the fees are revenue too.\n\n**Profit on selling a forklift used in its warehouse.** This is the answer. Panda uses the forklift to run its business; it is not in the business of selling forklifts. The excess of the price over the forklift's carrying amount is a gain, reported net rather than as gross revenue.\n\n**Proceeds from selling toasters to retail stores.** Selling appliances is Panda's main business, so these proceeds are revenue.\n\nWhat decides each choice is the nature of the activity, not its effect on net assets. A profitable toaster sale and a profitable forklift sale both increase equity, but only one comes from what Panda is in business to do.",
+      "followups": [
+        "How is the gain on the forklift calculated?",
+        "Why is a gain reported net instead of gross?",
+        "Would a loss on the forklift be an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00023.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between revenues and gains. Under Chapter 4 of SFAC No. 8:\n\n- **Revenues** are inflows or other enhancements of assets (or settlements of liabilities) from delivering or producing goods, rendering services, or carrying out other activities.\n- **Gains** are increases in equity from transactions and other events and circumstances, except those that result from revenues or investments by owners.\n\nGains are now defined by what they are not. Chapter 4 dropped the old phrases \"ongoing major or central operations\" for revenues and \"peripheral or incidental\" for gains, but the familiar distinction holds, because the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations. So the dividing line is the nature of the activity, not its effect on net assets. A gain is also reported net, as the excess of the proceeds over the carrying amount.\n\nPanda manufactures, sells, installs, and repairs appliances. Toaster sales, installation billings, and repair fees all come from those central operations, so they are revenue. The forklift is equipment Panda uses in its warehouse, and selling it is outside those operations, so the profit is a gain. The chapter's own example is the same: for Bear Co., a retailer, selling merchandise produces revenue, while selling a delivery truck at a profit produces a gain. See [Income Statement Elements](/far/introduction-and-conceptual-framework/conceptual-framework#income-statement-elements).",
+      "followups": [
+        "What makes a loss different from an expense?",
+        "How would a forklift dealer classify this sale?",
+        "What phrases did Chapter 4 drop from the definitions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00023.mcq-explain-choices": 1,
+    "MCQ-FAR-00023.mcq-concept": 1,
+    "MCQ-FAR-00023.mcq-remember": 1
+  }
+}

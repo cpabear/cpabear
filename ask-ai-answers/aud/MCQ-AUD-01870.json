@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01870",
+  "hash": "cc10ff2d1660",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01870.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kodiak's name and the award numbers it assigned. For awards received through a pass-through entity, the SEFA gives the name of the pass-through entity and the award number that entity assigned, so each award can be traced to its source.\n\n**The Type A threshold and the major programs.** These are the auditor's results, not the auditee's. They appear in the summary of the auditor's results, the first part of the schedule of findings and questioned costs, which the auditor prepares.\n\n**The unspent balance of each award.** The SEFA reports federal awards expended during the period, the same measure used for the $1,000,000 threshold. The only year-end balances it shows are those outstanding on loan and loan guarantee programs.\n\n**The questioned costs found in each program.** Questioned costs come out of the auditor's testing and are reported in the federal award findings of the schedule of findings and questioned costs.\n\n**Kodiak's name and the award numbers.** This is the answer. Polar receives some research awards as a subrecipient of Kodiak College, so its SEFA must identify Kodiak and the award numbers Kodiak assigned.\n\n| Item | Where it appears | Prepared by |\n|---|---|---|\n| Programs by agency, Assistance Listing Numbers, amounts expended | SEFA | Auditee |\n| Pass-through entity's name and award number | SEFA | Auditee |\n| Amounts passed through to subrecipients | SEFA | Auditee |\n| Type A threshold, major programs | Summary of the auditor's results | Auditor |\n| Questioned costs | Federal award findings | Auditor |",
+      "followups": [
+        "What opinion does the auditor give on the SEFA?",
+        "Does the SEFA show the de minimis indirect cost rate?",
+        "What was the Assistance Listing Number formerly called?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01870.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the schedule of expenditures of federal awards (SEFA) contains and who prepares it.\n\nThe idea: the SEFA is the map of the auditee's federal money. It lists every federal award the auditee expended during the period, so the auditor and federal agencies can see the programs, their size, and where the money came from and went.\n\nThe rule: the auditee prepares the SEFA, and the auditor audits it. It shows each federal program, grouped by federal agency, with its Assistance Listing Number; for awards received through a pass-through entity, the name of that entity and the award number it assigned; total federal awards expended for each program; amounts passed through to subrecipients; balances outstanding on loan and loan guarantee programs; and notes on significant accounting policies and whether the auditee elected the de minimis indirect cost rate. The auditor reports on whether the SEFA is fairly stated in relation to the financial statements as a whole.\n\nApplied to Polar: its research awards from Kodiak College come through a pass-through entity, so the SEFA names Kodiak and gives the award numbers Kodiak assigned. The Type A threshold, the major programs, and questioned costs come from the auditor's work, so they belong in the auditor's schedule of findings and questioned costs, not in Polar's SEFA.\n\nSee [The Schedule of Expenditures of Federal Awards (SEFA)](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-schedule-of-expenditures-of-federal-awards-sefa).",
+      "followups": [
+        "How does an in-relation-to opinion differ from a stand-alone opinion?",
+        "Where does Polar show amounts passed through to subrecipients?",
+        "What does the summary of the auditor's results include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01870.mcq-explain-choices": 1,
+    "MCQ-AUD-01870.mcq-concept": 1
+  }
+}

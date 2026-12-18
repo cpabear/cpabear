@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00388",
+  "hash": "805ff91d1b98",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $240,000. The liability is Grizzly's undiscounted best estimate, and Polar's confirmed indemnity is a separate receivable for 40% of it.\n\n**$360,000; $0.** This nets Polar's share against the liability: $600,000 - $240,000 = $360,000. A recovery from another party is a separate asset, and the liability is measured on its own. Grizzly's obligation runs to the state, while Polar owes Grizzly, so the two are reported gross.\n\n**$518,303; $207,321.** This discounts both amounts: $600,000 × 0.863838 = $518,303 and $240,000 × 0.863838 = $207,321. A remediation accrual is not discounted unless the amount and timing of the payments are fixed or reliably determinable. The schedule here is not yet fixed.\n\n**$600,000; $0.** The liability is right, but this leaves out the indemnity. Polar's written confirmation, and its creditworthiness, make the recovery probable, so Grizzly recognizes it as a separate asset.\n\n**$600,000; $240,000.** This is the answer. Grizzly accrues its $600,000 best estimate, undiscounted, and recognizes 40% × $600,000 = $240,000 as a receivable from Polar. The receivable does not exceed the loss recognized.\n\nThe present value factor is there to distract. The net expense is $600,000 - $240,000 = $360,000.",
+      "followups": [
+        "What if Polar had not confirmed it would pay?",
+        "When could the remediation liability be discounted?",
+        "Why is being named a responsible party enough for probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question joins three rules from the chapter.\n\n**Remediation is a loss contingency.** When a company associated with a site, such as its owner, is named a potentially responsible party (PRP), an unfavorable outcome is presumed probable. Grizzly owns the site, so its $600,000 best estimate is accrued.\n\n**No discounting without fixed timing.** A remediation accrual is not discounted unless the amount and timing of the payments are fixed or reliably determinable. A schedule that is not yet fixed fails that test, so the 0.863838 factor is not used.\n\n**Recoveries are separate assets.** An indemnity from another party works like insurance. It is recognized when probable, only up to the loss recognized, and reported gross, because the conditions for offsetting require amounts owed between the same two parties. Polar's written confirmation and creditworthiness make the recovery probable.\n\n```journal\nDec 31, Year 1\nDr. Environmental remediation expense[x] 360,000\nDr. Receivable from Polar[a] 240,000\nCr. Environmental remediation liability[l] 600,000\n```\n\nThe balance sheet shows a $600,000 liability and a $240,000 receivable; the income statement shows a net expense of $360,000. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "How is a remediation liability different from an ARO?",
+        "What if Polar's share exceeded the loss recognized?",
+        "Which costs go into the $600,000 estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00388.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the accrual.** Grizzly owns the site and was named a PRP, so the loss is presumed probable. Its best estimate is $600,000.\n2. **Decide whether to discount.** The payment schedule is not fixed, so no. Liability: $600,000.\n3. **Decide whether to recognize the indemnity.** Polar, which is creditworthy, confirmed in writing that it will pay, so the recovery is probable.\n4. **Compute the receivable.** 40% × $600,000 = $240,000. It does not exceed the $600,000 loss recognized.\n5. **Report gross.** Liability $600,000 and receivable $240,000, not a net $360,000.\n6. **Answer in the order asked.** $600,000; $240,000.\n\nThe net expense is $600,000 - $240,000 = $360,000. On the exam, a present value factor in a remediation or litigation question is a trap unless the question says the payments are fixed in amount and timing.",
+      "followups": [
+        "What if the payment schedule were fixed by agreement?",
+        "What if Polar's confirmation came after year-end?",
+        "How much expense does Grizzly report net?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00388.mcq-explain-choices": 1,
+    "MCQ-FAR-00388.mcq-concept": 1,
+    "MCQ-FAR-00388.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00610",
+  "hash": "a20c840d5741",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $292,000. Restatement presents Year 2 as if the truck had been capitalized from the start, so Year 2 bears the $8,000 of depreciation it should have recorded.\n\n**$284,000.** This charges Year 2 with two years of missed depreciation: $300,000 - 2 × $8,000. Year 1's depreciation belongs to Year 1. Year 1 is not presented, so its effect reaches the comparative statements only through retained earnings at January 1, Year 2.\n\n**$292,000.** This is the answer. Annual depreciation is $40,000 ÷ 5 = $8,000. Year 2 as reported recorded none on the truck, so restated Year 2 net income is $300,000 - $8,000 = $292,000.\n\n**$300,000.** This leaves Year 2 as previously reported and puts the whole correction into opening retained earnings. That is how the correction works when only the current year is presented. When Year 2 is presented for comparison, its statements are restated too.\n\n**$332,000.** This adds the $40,000 cost back to Year 2 income and then deducts Year 2's depreciation: $300,000 + $40,000 - $8,000. The truck was charged to Year 1 expense, not Year 2, so adding back the cost corrects Year 1, and that correction reaches the comparative statements through opening retained earnings.\n\nThe $50,000 of Year 3 depreciation on other assets is there to distract. It is Year 3 data, and the error does not change it.",
+      "followups": [
+        "How much does retained earnings at January 1, Year 2, change?",
+        "How much truck depreciation does Polar record for Year 3?",
+        "What entry does Polar record in its Year 3 books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an error correction works when comparative statements are presented.\n\nRestatement presents every period as if the error had never happened. Each prior year presented is corrected line by line, and only the effect on years before the earliest one presented goes into that year's opening retained earnings.\n\nFor an asset charged to expense, the year of purchase gets back the cost it expensed, less its own depreciation, and each later year is charged with the depreciation it missed. Polar's truck works out like this:\n\n| Year | As reported | Correct | Where the difference shows |\n|---|---|---|---|\n| Year 1 | $40,000 expense | $8,000 depreciation | Retained earnings at January 1, Year 2, up $32,000 |\n| Year 2 | No expense for the truck | $8,000 depreciation | Year 2 net income, down $8,000 |\n| Year 3 | Not yet recorded | $8,000 depreciation | Year 3 depreciation expense |\n\nYear 1 is not presented, so its $40,000 - $8,000 = $32,000 understatement of income goes into retained earnings at January 1, Year 2. Year 2 is presented, so its own error, the missing $8,000 of depreciation, is corrected in its income: $300,000 - $8,000 = $292,000.\n\nThe key is to keep each year's effect in its own year. See [Correcting an Asset Charged to Expense](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense).",
+      "followups": [
+        "What if Polar presented only Year 3?",
+        "Why isn't the $40,000 added back to Year 2 income?",
+        "What does Polar disclose about the restatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00610.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Annual depreciation on the truck.** $40,000 ÷ 5 = $8,000.\n2. **Identify Year 2's own error.** The cost was charged to Year 1, so Year 2 recorded no expense for the truck at all. It missed $8,000 of depreciation.\n3. **Restate Year 2 net income.** $300,000 - $8,000 = $292,000.\n4. **Send Year 1's effect to retained earnings.** Year 1 should have recorded $8,000 of depreciation instead of the $40,000 expense, so its income was understated by $32,000. Year 1 is not presented, so that $32,000 increases retained earnings at January 1, Year 2. It does not touch Year 2 income.\n5. **Set aside the distractor.** The $50,000 of Year 3 depreciation on other assets has nothing to do with the error or with Year 2.\n\nRestated Year 2 net income is $292,000.\n\nOn the exam, when comparative statements are presented, list each year's own effect separately. Only the years before the earliest one presented go to opening retained earnings.",
+      "followups": [
+        "What is the truck's carrying amount at December 31, Year 3?",
+        "How would income taxes change the restatement?",
+        "What if the truck had a $5,000 salvage value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00610.mcq-explain-choices": 1,
+    "MCQ-FAR-00610.mcq-concept": 1,
+    "MCQ-FAR-00610.mcq-steps": 1
+  }
+}

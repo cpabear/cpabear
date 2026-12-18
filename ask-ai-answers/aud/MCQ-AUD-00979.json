@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00979",
+  "hash": "a900ddf4b34e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the paragraph must state that the opinion is not modified with respect to the matter. Under AU-C 706, an emphasis-of-matter paragraph appears in its own section with a heading that includes \"Emphasis of Matter,\" refers to the matter and the note that discloses it, and states that the opinion is not modified.\n\n**State that the opinion is not modified with respect to the matter.** This is the answer. The statement keeps readers from mistaking a paragraph that draws attention to Bear's related party transactions for a qualification.\n\n**Appear in the Opinion section, directly after the opinion paragraph.** The paragraph goes in a separate section of the report, with a heading that includes the term \"Emphasis of Matter,\" not inside the Opinion section.\n\n**Add details about the transactions that Note 7 does not include.** The paragraph refers to the matter and to the note where it is disclosed; it does not add to the disclosure. Providing information about the entity that the notes do not contain is management's job. If Note 7 lacked required information, the answer would be a modified opinion, not a fuller emphasis paragraph.\n\n**Explain why the auditor does not consider it a key audit matter.** Honeycomb & Hollow has not been engaged to report key audit matters, so there is nothing to explain. Where key audit matters are reported, a matter that is one of them is described in that section instead of in an emphasis-of-matter paragraph.\n\nProperly disclosed significant related party transactions are one of the matters the auditor may choose to emphasize. Including the paragraph is optional here; what it must contain, once included, is not.",
+      "followups": [
+        "What if Note 7 left out required related party details?",
+        "Where would the matter go if key audit matters were reported?",
+        "Must the auditor discuss the paragraph with governance first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the required content of an emphasis-of-matter paragraph. Think of it as a pointer with a reassurance attached: it sends readers to a note, and it tells them the opinion has not changed.\n\nUnder AU-C 706, every emphasis-of-matter paragraph:\n\n1. Appears in a **separate section** of the report, with a heading that includes the term \"Emphasis of Matter.\"\n2. Clearly **refers to the matter** and to the note where it is disclosed.\n3. States that the auditor's **opinion is not modified** with respect to the matter.\n\nWhat it does not do matters as much. It adds no information the statements lack, since that would make the auditor the source of management's disclosure, and it never stands in for a modified opinion. If the auditor were reporting key audit matters and Bear's transactions were one of them, they would be described in the key audit matters section instead.\n\nFor Bear Co., Note 7 discloses the related party transactions as GAAP requires, the auditor may choose to emphasize them, and once it does, the paragraph must state that the opinion is not modified with respect to the matter. See [Emphasis-of-Matter Paragraphs (Nonissuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers).",
+      "followups": [
+        "Is an emphasis paragraph on related parties ever required?",
+        "How is an other-matter paragraph's content different?",
+        "Can a qualified report also contain this paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00979.mcq-explain-choices": 1,
+    "MCQ-AUD-00979.mcq-concept": 1,
+    "MCQ-AUD-00979.mcq-remember": 1
+  }
+}

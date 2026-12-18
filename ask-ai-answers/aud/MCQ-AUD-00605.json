@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00605",
+  "hash": "05c1c2c45836",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800. What counts as a misstatement depends on the objective of the procedure, and here the objective is the existence of total receivables at December 31, Year 1. Only a difference that means recorded receivables did not exist at year-end counts.\n\n**$1,800.** This is the answer. An invoice billed for goods that were never shipped is a receivable that never existed, so the $1,800 overstates receivables and is projected to the population.\n\n**$4,300.** This adds the misposted payment: $1,800 + $2,500 = $4,300. Posting one customer's payment to another customer's account leaves one balance too high and the other too low by the same $2,500, so total receivables are unchanged. It is not a misstatement for this test. The auditor still follows it up, because it may point to a control problem or to fraud and may affect the aging used for the allowance for credit losses.\n\n**$5,800.** This adds the payment in transit: $1,800 + $4,000 = $5,800. The customer mailed the payment on December 29, but Kodiak did not receive it until January 3, so the receivable still existed at year-end. The difference is only one of timing.\n\n**$8,300.** This counts every difference: $4,000 + $2,500 + $1,800 = $8,300. It skips the step of defining a misstatement in light of the test's objective before testing begins.",
+      "followups": [
+        "How should the auditor follow up the misposted payment?",
+        "When would a payment in transit be a misstatement?",
+        "How is the $1,800 projected to the population?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor defines a misstatement. A confirmation reply that disagrees with the books shows a difference, not automatically a misstatement. Whether it counts depends on what the procedure is meant to prove.\n\nThe rule: the auditor defines a misstatement (or, in a test of controls, a deviation) in light of the objective of the procedure, and does so before testing begins. Here the objective is the existence of total receivables at December 31, Year 1, so a difference counts only if it means recorded receivables were not real at year-end.\n\n| Difference | Did the recorded receivables exist at year-end? | Misstatement for existence? |\n|---|---|---|\n| Payment mailed December 29, received January 3 | Yes, Kodiak had not been paid by year-end | No, timing only |\n| Payment posted to the wrong customer | Yes, the total is unchanged | No, though it is followed up |\n| Invoice for goods never shipped | No | Yes, $1,800 |\n\nThe misposting still matters elsewhere: it may point to a control problem or to fraud, and it may distort the aging used for the allowance for credit losses. It is just not projected as an existence misstatement. So the auditor projects $1,800 to the population. See [What Counts as a Misstatement or Deviation](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-a-misstatement-or-deviation).",
+      "followups": [
+        "Would the misposting matter in a test of valuation?",
+        "What happens when a customer does not reply?",
+        "Why define a misstatement before testing begins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00605.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the objective.** The test is for the existence of total receivables at December 31, Year 1. A difference is a misstatement only if recorded receivables did not exist at year-end.\n2. **Test the payment in transit, $4,000.** Mailed December 29, received January 3. Kodiak had not received the cash at year-end, so the receivable existed. Not a misstatement.\n3. **Test the misposting, $2,500.** One customer's balance is too high and another's too low by the same amount, so total receivables are right. Not a misstatement for existence; set it aside for follow-up.\n4. **Test the unshipped invoice, $1,800.** No goods were shipped, so the receivable never existed. Misstatement.\n5. **Add the misstatements.** $0 + $0 + $1,800 = $1,800, the amount projected to the population.\n\nThe wrong totals come from adding differences that do not count: $1,800 + $2,500 = $4,300, $1,800 + $4,000 = $5,800, and all three, $8,300.\n\nOn the exam, ask of each difference whether it changes the total the assertion is about before you add anything.",
+      "followups": [
+        "What if Kodiak had received the payment on December 30?",
+        "Does the misposting suggest a fraud risk?",
+        "What is a misstatement called in a test of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00605.mcq-explain-choices": 1,
+    "MCQ-AUD-00605.mcq-concept": 1,
+    "MCQ-AUD-00605.mcq-steps": 1
+  }
+}

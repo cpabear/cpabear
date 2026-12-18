@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00694",
+  "hash": "61c59aaddb4c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is general accounting's comparison of the remittance list with the deposit. The cashier handles the checks but never records them, so a stolen check cannot be hidden in the records. The deposit simply comes up short of the remittance list, and the one control that compares those two catches it.\n\n**Accounts receivable's posting of the remittance list.** The customer's account is credited from the remittance list, which includes the stolen check, so the account shows the payment and looks correct. Posting never looks at the cash that was actually deposited.\n\n**The monthly subsidiary ledger reconciliation.** Both ledgers are posted from the same remittance list, so they still agree. The difference is between the list and the cash in the bank, which this reconciliation does not touch.\n\n**General accounting's comparison of the remittance list with the deposit.** This is the answer. The list shows every check the mail clerk received, and the deposit is missing one. The comparison reveals the shortfall.\n\n**Monthly statements mailed to customers.** The customer's account was credited from the remittance list, so its statement shows the payment, and the customer has nothing to report.\n\nThe design is what makes this work: the mail clerk's list is the independent record of what came in, and it goes to the people who post and to the people who check the deposit, never back to the cashier.",
+      "followups": [
+        "What stops a receivables clerk from writing off paid balances?",
+        "Why must receipts be deposited intact each day?",
+        "What scheme would customer statements help detect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the revenue cycle separates handling cash from recording it, and which comparison exposes a theft by someone who handles only the cash.\n\nWhen payments arrive, the person opening the mail lists them on a remittance list. The checks go to the cashier for deposit intact each day, a copy of the list goes to accounts receivable for posting to customer accounts, and another copy goes to general accounting to compare against the deposit. Because the person who handles the cash never records it, a theft shows up as a difference between the deposit and the postings.\n\n| Record | Built from | Affected by the stolen check? |\n|---|---|---|\n| Customer accounts and subsidiary ledger | Remittance list | No: shows the full payment |\n| General ledger | Remittance list | No: agrees with the subsidiary ledger |\n| Customer statements | Customer accounts | No: show the payment |\n| Bank deposit | The checks the cashier actually deposits | Yes: short by one check |\n\nEvery record built from the remittance list stays correct, so controls that compare those records with each other, or show them to customers, find nothing. Only the deposit carries the theft, so only a comparison of the deposit with the list reveals it. At Kodiak, that is general accounting's comparison. See [Controls in the Revenue Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#controls-in-the-revenue-cycle).",
+      "followups": [
+        "How would lapping differ if the cashier could post?",
+        "Who should approve write-offs of customer accounts?",
+        "What does general accounting reconcile each month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00694.mcq-explain-choices": 1,
+    "MCQ-AUD-00694.mcq-concept": 1,
+    "MCQ-AUD-00694.mcq-remember": 1
+  }
+}

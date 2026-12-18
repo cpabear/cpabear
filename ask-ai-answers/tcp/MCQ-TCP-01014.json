@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01014",
+  "hash": "8d0d074a0d18",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Schedule E, Supplemental Income and Loss. A basis correction is traced to the place on the return where the changed amount is reported, and an S corporation shareholder deducts his share of the corporation's loss on Schedule E.\n\n**Form 6198.** Form 6198 applies the at-risk limit, which sees only the loss that cleared the basis limit. Sam's whole investment is at risk, so the at-risk limit does not bind, and the $5,000 the basis limit now suspends never reaches it.\n\n**Form 8582.** Form 8582 applies the passive activity limit. Sam materially participates in Grizzly's business, so his loss is nonpassive and does not pass through it.\n\n**Form 8949.** This is where the other correction goes. Rebuilt in the right order, the distribution exceeds stock basis by $3,000, and that excess is capital gain reported on Form 8949 and Schedule D. It is not where the loss is reported.\n\n**Schedule E.** This is the answer. The loss Sam deducts from Grizzly falls by $5,000 on Schedule E, and the $5,000 is carried forward on Form 7203, treated as a loss of 2027.\n\n| Correction | Where it goes |\n|---|---|\n| $3,000 distribution in excess of stock basis | Capital gain on Form 8949 and Schedule D |\n| $5,000 less loss allowed | Smaller loss on Schedule E |\n| $5,000 suspended loss | Carryforward on Form 7203 |",
+      "followups": [
+        "Why do distributions reduce stock basis before losses?",
+        "When would Form 6198 change too?",
+        "How is the suspended $5,000 used next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the last step of a basis review: trace each correction to the return. A basis schedule is a worksheet; what matters is what it changes on the return. A basis error almost always changes something reported: a gain on Form 8949, a loss on Schedule E, or a carryforward.\n\nThe rule behind this correction is the order of the adjustments in Reg. §1.1367-1(f): increases, then nondividend distributions, then nondeductible expenses, then losses and deductions. Because basis never goes below zero, the order decides what is taxable and what is deductible. When a draft runs the loss before the distribution, it overstates the deductible loss and understates the gain.\n\nHere, rebuilding the order shows a $3,000 distribution in excess of stock basis, which is capital gain, and $5,000 less loss allowed under the basis limit. The gain goes on Form 8949, the deductible loss on Schedule E falls by $5,000, and the $5,000 carries forward on Form 7203 under the basis limit. Sam materially participates and is fully at risk, so the passive activity and at-risk forms are not involved. The reviewer notes each form and amount.\n\nSee [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule) and [S Corporation Stock Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-stock-basis).",
+      "followups": [
+        "What are the four steps of a basis review?",
+        "Which items does the K-1 support directly?",
+        "What changes if Sam did not materially participate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01014.mcq-explain-choices": 1,
+    "MCQ-TCP-01014.mcq-concept": 1
+  }
+}

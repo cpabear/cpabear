@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01234",
+  "hash": "cd7e83996cc2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,500,000; $6,300,000. The budgetary comparison schedule measures actual amounts the same way as the budget, which counts open orders as expenditures. The GAAP-basis statement never does.\n\n**$6,300,000; $6,300,000.** This ignores the budgetary basis. Because Bear City's budget treats outstanding encumbrances as expenditures, the budgetary comparison schedule includes them, so that actual amounts are measured the same way as the budget they are compared with.\n\n**$6,300,000; $6,500,000.** This reverses the two bases. The $200,000 of outstanding orders counts as expenditures only on the budgetary basis. In the GAAP statement, an open purchase order is never an expenditure.\n\n**$6,500,000; $6,300,000.** This is the answer. The schedule adds the outstanding encumbrances to GAAP expenditures: $6,300,000 + $200,000 = $6,500,000. The statement of revenues, expenditures, and changes in fund balances reports only the $6,300,000 of GAAP-basis expenditures.\n\n**$6,500,000; $6,500,000.** This treats the outstanding encumbrances as GAAP expenditures. An open purchase order is not an expenditure or a liability in the GAAP statements, because nothing has been received.\n\nThe fact that no encumbrances were outstanding at the beginning of the year keeps the adjustment simple: only the $200,000 at year-end needs adding. The $200,000 difference is one of the items in the reconciliation of budgetary amounts to GAAP.",
+      "followups": [
+        "How is the $200,000 shown in fund balance?",
+        "Is the $200,000 a liability in the GAAP balance sheet?",
+        "Why does the schedule use the budgetary basis at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the budgetary basis and the GAAP basis for outstanding encumbrances.\n\nThe idea: a budgetary comparison is only meaningful if the actual figures are measured the same way as the budget. Some governments budget on a basis that counts an open purchase order as used authority, an expenditure, because the money is promised. GAAP takes a different view: nothing has been received, so nothing is owed, and there is no expenditure yet.\n\nThe rule: an outstanding encumbrance is **never** an expenditure or a liability in the GAAP-basis statement of revenues, expenditures, and changes in fund balances. It **can** appear as an expenditure in the budgetary comparison schedule if the government's budgetary basis treats it that way. The difference is one reason the schedule needs a reconciliation to GAAP.\n\n| Report | Basis | Expenditures |\n|---|---|--:|\n| Budgetary comparison schedule | Budgetary: open orders count | $6,300,000 + $200,000 = $6,500,000 |\n| Statement of revenues, expenditures, and changes in fund balances | GAAP: open orders never count | $6,300,000 |\n\nIn the GAAP balance sheet, the $200,000 of open orders is not a liability; it is reported within fund balance, in the classification of the resources that will pay for it. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "followups": [
+        "Is the budgetary comparison schedule part of the basic statements?",
+        "When are the open orders recorded as GAAP expenditures?",
+        "Does the budgetary basis change reported fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with GAAP expenditures.** $6,300,000. This is what the statement of revenues, expenditures, and changes in fund balances reports, because outstanding encumbrances are never GAAP expenditures.\n2. **Apply the budgetary basis.** Bear City's budget treats encumbrances outstanding at year-end as expenditures, so add them for the schedule: $6,300,000 + $200,000 = $6,500,000.\n3. **Check the beginning of the year.** No encumbrances were outstanding at the start, so nothing from the prior year needs adjusting.\n4. **Answer in the order asked.** Budgetary schedule first, GAAP statement second: $6,500,000; $6,300,000.\n\nOn the exam, read the order of a two-part answer carefully. Here the two amounts differ only by which report gets which, so reversing them lands on a wrong choice.",
+      "followups": [
+        "What if the budget used the GAAP basis instead?",
+        "Do the open orders reduce the available appropriation?",
+        "What happens to the $200,000 of orders in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01234.mcq-explain-choices": 1,
+    "MCQ-BAR-01234.mcq-concept": 1,
+    "MCQ-BAR-01234.mcq-steps": 1
+  }
+}

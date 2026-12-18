@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01168",
+  "hash": "f31888fec297",
+  "answers": [
+    {
+      "id": "MCQ-REG-01168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. Net capital gain and qualified dividends are taxed at 0%, 15%, or 20%, stacked on top of ordinary income, and net capital gain is long-term gain net of any short-term loss.\n\n**$0.** This puts the gain and dividends at the bottom of taxable income, where all $28,000 would fit inside the 0% range. The stacking rule works the other way: ordinary income fills the lower brackets first. Ed and Flo's ordinary income of $122,000 already passes the $98,900 top of the 0% range, so none of the gain or dividends gets the 0% rate.\n\n**$4,200.** This is the answer. Net capital gain is $30,000 - $8,000 = $22,000, and with $6,000 of qualified dividends, $28,000 is taxed at 15%: $28,000 × 15% = $4,200.\n\n**$5,400.** This taxes the whole $30,000 long-term gain plus the dividends at 15%: $36,000 × 15%. It forgets that the $8,000 short-term loss on stock held five months is netted against the long-term gain. Net capital gain is net long-term capital gain minus any net short-term capital loss.\n\n**$6,160.** This taxes the $28,000 at the couple's 22% marginal rate on ordinary income. That rate is given for the ordinary income only; net capital gain and qualified dividends keep their lower rates.\n\n| Layer | Amount | Rate | Tax |\n|---|---:|---|---:|\n| Ordinary income | $122,000 | Ordinary schedule | Not asked |\n| Net capital gain and qualified dividends | $28,000 | 15% | $4,200 |\n\nThe 20% rate does not apply, because taxable income of $150,000 is far below $613,700.",
+      "followups": [
+        "What if their ordinary income were only $80,000?",
+        "How is unrecaptured §1250 gain taxed?",
+        "Would a net short-term gain get the 15% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two ideas: what counts as net capital gain, and where it sits in the rate schedule.\n\nIn plain English, long-term capital gains and qualified dividends get lower rates, but only after short-term losses have been netted against the long-term gains, and only for the part of income that lands in the right range. The lower rates are 0%, 15%, and 20%, with breakpoints set by taxable income.\n\nThe rules:\n\n- **Net capital gain** is net long-term capital gain minus any net short-term capital loss. Short-term gain, by contrast, is taxed at ordinary rates.\n- **Stacking.** Net capital gain and qualified dividends are stacked on top of ordinary income, so ordinary income fills the lower brackets first. Only the part of the preferential income that falls below the 0% breakpoint is taxed at 0%.\n- **Breakpoints.** For 2026, the 0% rate applies up to taxable income of $98,900 on a joint return, and the 20% rate applies above $613,700.\n\nApplied to Ed and Flo: the $8,000 loss on stock held five months is short-term, so net capital gain is $30,000 - $8,000 = $22,000. Adding the $6,000 of qualified dividends gives $28,000 of preferential income. Ordinary income is $150,000 - $28,000 = $122,000, already above $98,900, so no room is left at 0%, and the top of the stack, $150,000, is below $613,700. All $28,000 is taxed at 15%, or $4,200.\n\nThe chapter covers these rates, including the 25% and 28% maximums, in [Net Capital Gain and Qualified Dividends](/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends).",
+      "followups": [
+        "How are collectibles gains taxed differently?",
+        "What happens if part of the gain falls below $98,900?",
+        "Do qualified dividends keep their rates in the AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01168.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the capital gains and losses.** The $30,000 gain is long-term (four years) and the $8,000 loss short-term (five months). Net capital gain: $30,000 - $8,000 = $22,000.\n2. **Add the qualified dividends.** $22,000 + $6,000 = $28,000 taxed at the lower rates.\n3. **Find ordinary income.** $150,000 - $28,000 = $122,000.\n4. **Check the 0% range.** Ordinary income of $122,000 already exceeds $98,900, so none of the $28,000 is taxed at 0%.\n5. **Check the 20% range.** Taxable income of $150,000 is below $613,700, so none of it is taxed at 20%.\n6. **Apply 15%.** $28,000 × 15% = $4,200.\n\nThe tax on the net capital gain and qualified dividends is $4,200. On the exam, net the gains and losses first, then stack the result on top of ordinary income before reading any breakpoint.",
+      "followups": [
+        "What if their taxable income were $110,000 instead?",
+        "What if the loss were on stock held two years?",
+        "How would a net short-term gain be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01168.mcq-explain-choices": 1,
+    "MCQ-REG-01168.mcq-concept": 1,
+    "MCQ-REG-01168.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00983",
+  "hash": "613327bd9548",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00983.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000; $0. A loss suspended by the basis limit carries forward and is treated as a loss of the next year, so it comes after that year's income and distributions in the ordering.\n\n**$0; $2,000.** This leaves the 2025 loss unused even though Sam has basis again. Suspended losses carry forward indefinitely and are deductible as soon as basis allows, so the $2,000 of basis left after the distribution absorbs $2,000 of the loss.\n\n**$1,000; $0.** This leaves out the $1,000 of tax-exempt interest. Tax-exempt income increases stock basis just as ordinary income does, so basis rises to $5,000, not $4,000, before the distribution.\n\n**$2,000; $0.** This is the answer. Basis rises from zero to $5,000 with the ordinary income and tax-exempt interest, falls to $2,000 with the $3,000 distribution, and the carried loss uses the remaining $2,000. Sam's basis ends at zero, and $6,000 of the loss stays suspended.\n\n**$5,000; $0.** This deducts the carried loss before the distribution. The loss would use all $5,000 of basis, and the $3,000 distribution would then exceed zero basis and be capital gain. The ordering puts distributions ahead of losses, carried losses included, so the distribution is tax-free and only $2,000 of loss is allowed.\n\n| Step | Basis |\n|---|---:|\n| Beginning | $0 |\n| Ordinary income and tax-exempt interest | +$5,000 |\n| Distribution | -$3,000 |\n| Carried loss, limited to basis | -$2,000 |\n| Ending | $0 |",
+      "followups": [
+        "What happens to the $6,000 still suspended?",
+        "Would a loan from Sam to Grizzly change the answer?",
+        "Do suspended losses pass to a buyer of Sam's stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00983.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of stock basis adjustments when a loss from an earlier year is waiting to be used. Basis cannot go below zero, so the order decides which items get the basis that is available.\n\nThe rule: each year, stock basis is adjusted in this order:\n\n1. contributions and all income items, including tax-exempt income (increase);\n2. distributions that are not dividends (decrease);\n3. nondeductible expenses that are not capital expenditures (decrease);\n4. losses and deductions (decrease).\n\nA loss that exceeds basis is suspended and carries forward indefinitely. In the next year it is treated as a loss of that year, so it enters at step 4. Suspended losses are personal to the shareholder and do not pass to a buyer of the stock.\n\nApplied to Sam: step 1 raises basis from zero by $4,000 of ordinary income and $1,000 of tax-exempt interest, to $5,000. Step 2 takes out the $3,000 distribution, tax-free, leaving $2,000. Grizzly has no nondeductible expenses, so step 4 comes next: the $8,000 carried loss can use only the $2,000 left. Sam deducts $2,000, his basis ends at zero, and $6,000 carries to 2027. Putting distributions before losses is what keeps the distribution tax-free.\n\nSee [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "followups": [
+        "Where does a nondeductible penalty fit in the order?",
+        "How does a charitable gift of property reduce basis?",
+        "Can debt basis absorb a suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00983.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** Sam's stock basis is $0, and he has no debt basis because he made no loans.\n2. **Add income items.** $4,000 ordinary income + $1,000 tax-exempt interest = $5,000. Basis: $0 + $5,000 = $5,000.\n3. **Subtract the distribution.** $5,000 - $3,000 = $2,000. The distribution is within basis, so it is tax-free.\n4. **Subtract nondeductible expenses.** None this year.\n5. **Apply losses last, including the carryover.** The $8,000 suspended loss is treated as a 2026 loss and is limited to the $2,000 of basis left. Deductible loss: $2,000. Basis: $2,000 - $2,000 = $0.\n6. **Carry the rest forward.** $8,000 - $2,000 = $6,000 stays suspended.\n\nThe answer is $2,000; $0. On the exam, write the four steps in order every time, and slot any carried loss in with the year's losses.",
+      "followups": [
+        "What if Grizzly had also paid a nondeductible penalty?",
+        "Would the distribution be taxable if it were $6,000?",
+        "What if Sam contributed $10,000 of cash during 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00983.mcq-explain-choices": 1,
+    "MCQ-TCP-00983.mcq-concept": 1,
+    "MCQ-TCP-00983.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00134",
+  "hash": "d03e1e549992",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is consistency; resolve which system's status is right. The same 85 customers carry different statuses in the two systems, active in one and closed in the other, and consistency asks whether the same data agrees across systems.\n\n**Completeness; fill in the missing statuses from the ERP.** Completeness asks whether all required values are present. Every one of the 85 customers has a status in both systems, so nothing is missing. And copying the ERP's status over the CRM's would assume the ERP is right, which nobody has checked.\n\n**Consistency; resolve which system's status is right.** This is the answer. The data disagrees across systems, which is a consistency failure whatever its format and however many times each customer appears. The analyst must find out which status is right before using either, usually from the system that owns customer status, correct the other, and fix the interface or process that let them drift apart.\n\n**Uniqueness; merge the customer records held twice.** Uniqueness asks whether each real-world item is recorded only once. None of the 85 customers appears more than once in either system, so there is nothing to merge.\n\n**Validity; reject the status codes that break format rules.** Validity asks whether a value fits its required format and allowed values. \"Active\" and \"closed\" are both allowed, so neither breaks a rule. The values are valid; they just disagree.\n\nThe stem rules out three dimensions on purpose: a valid customer number and a status in both systems (validity and completeness), and no customer appearing twice (uniqueness).",
+      "followups": [
+        "Could both systems' statuses be wrong at once?",
+        "Why profile each source before combining the data?",
+        "How would fixing the interface prevent this next time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **consistency** dimension of data quality, and how to tell it apart from its neighbors.\n\nThe idea: when the same fact lives in two systems, the two copies can drift apart. Consistency asks whether the same data agrees across systems and records. The chapter's own example of a failure is the one in this question: a customer active in the CRM system but closed in the ERP system.\n\nThe way to name the dimension is to rule out the others with the facts:\n\n| Dimension | Question it asks | Panda's finding |\n|---|---|---|\n| Completeness | Are all required values present? | Yes: every customer has a status in both systems |\n| Uniqueness | Is each item recorded only once? | Yes: none appears twice in either system |\n| Validity | Do values fit the allowed format and values? | Yes: \"active\" and \"closed\" are allowed |\n| Consistency | Does the same data agree across systems? | No: 85 customers disagree |\n\nThe fix follows from the dimension. A consistency failure means at least one system is wrong, so the analyst finds out which status is right, usually from the system that owns customer status, corrects the other, and fixes the interface or process that let them drift apart. Agreement alone would not prove accuracy, since both systems could be wrong. So the answer is consistency; resolve which system's status is right. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "followups": [
+        "What does profiling a data source involve?",
+        "How is consistency different from accuracy?",
+        "Why does integration tend to expose quality problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00134.mcq-explain-choices": 1,
+    "MCQ-ISC-00134.mcq-concept": 1,
+    "MCQ-ISC-00134.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01691",
+  "hash": "c728e08a400f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01691.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain written representations from management for the review. Written representations go with assurance, and a review of interim financial information provides limited assurance, so the accountant obtains them as an auditor does.\n\n**Rely on the CFO's oral answers.** A review gives no opinion, but it does give limited assurance, and it rests largely on management's answers to inquiries. Written representations put those answers on record. Oral answers are what the representations confirm, not a replacement for them.\n\n**Obtain the representations only at year-end.** The annual representation letter supports the audit of the annual financial statements. The review of the quarter ended June 30 is a separate engagement with its own report, and the accountant needs representations for it.\n\n**Obtain the representations from the audit committee instead.** Representations come from management, which is responsible for the interim financial information. The accountant may also ask those charged with governance for representations when appropriate, but they add to management's rather than replace them.\n\n**Obtain written representations from management for the review.** This is the answer. Management takes responsibility for the interim financial information and confirms that it has provided all relevant information, the same logic as in an audit.\n\n| Engagement | Assurance | Representation letter? |\n|---|---|---|\n| Audit | Reasonable | Yes |\n| Review of interim financial information | Limited | Yes |\n| Review under the SSARSs | Limited | Yes |\n| Attestation examination or review | Reasonable or limited | Yes, from the responsible party |\n| Compilation or preparation | None | No |\n\nThe $84,000,000 of quarterly revenue is background.",
+      "followups": [
+        "Who signs representations in an attestation examination?",
+        "Why does a compilation need no representation letter?",
+        "What do representations in a review typically confirm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01691.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which engagements other than audits call for written representations.\n\nThe idea: any engagement that gives assurance relies in part on what management says about the subject matter. Wherever the accountant gives assurance, it asks management to take responsibility in writing. Where it gives none, there is no assurance for the representations to support.\n\nThe rule: written representations are not limited to audits. Accountants obtain them in reviews of financial statements under the SSARSs and in reviews of interim financial information, and practitioners obtain them from the responsible party in attestation examinations and reviews. The content follows the same logic as in an audit: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.\n\nApplied to Grizzly: a review of quarterly financial information consists mainly of inquiries and analytical procedures and ends in a review report rather than an opinion, but it still provides limited assurance. So the CFO's argument fails: the accountant obtains written representations from management for the quarter, apart from the annual audit's letter. The size of the quarter's revenue makes no difference.\n\nSee [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
+      "followups": [
+        "Does a preparation engagement ever need representations?",
+        "Who is the responsible party in an attestation engagement?",
+        "How does a review differ from a compilation in assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01691.mcq-explain-choices": 1,
+    "MCQ-AUD-01691.mcq-concept": 1
+  }
+}

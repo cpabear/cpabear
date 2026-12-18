@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01282",
+  "hash": "17fe61ed3b51",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is setting up procedures for anonymous accounting complaints. Section 301 of SOX puts the audit committee, not management, in charge of the auditor relationship and gives it specific duties.\n\n**Setting up complaint procedures.** This is the answer. The audit committee of a listed company must establish procedures for handling complaints about accounting, internal control, and auditing matters, including confidential, anonymous submissions by employees. Employees need a channel that does not run through the managers they may be reporting on.\n\n**Delegating preapproval to the CFO.** The committee may delegate preapproval to one or more of its own members, who report back to the full committee, but never to management. Small services are no exception: the only relief for small items is the de minimis exception, and even that requires the committee's approval before the audit is completed.\n\n**Letting the CFO set the fee.** The audit committee is directly responsible for appointing, compensating, and overseeing the auditor, and the auditor reports directly to it. If the CFO set the fee, management would again control the auditor's pay, which is the arrangement Section 301 was written to end.\n\n**Approving prohibited services with safeguards.** The nine prohibited categories are banned outright. Safeguards cannot cure them, and the committee cannot approve them. The mistake is borrowing the AICPA's conceptual framework, which asks whether safeguards reduce a threat to an acceptable level.\n\nThe facts about the committee's size and quarterly meetings do not change any of this. Its members must be independent, which Grizzly's are.",
+      "followups": [
+        "Who may the audit committee delegate preapproval authority to?",
+        "What must the auditor tell the audit committee each year?",
+        "What does the de minimis exception to preapproval require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the audit committee's role under SOX. Before SOX, management often chose the auditor, negotiated its fee, and decided what other services to buy from it. That made the auditor's client the people whose numbers it was auditing. Section 301 moved the relationship to the audit committee.\n\nThe rule for a listed company's audit committee:\n\n- it is directly responsible for appointing, compensating, and overseeing the auditor, and the auditor reports directly to it;\n- its members must be independent;\n- it must establish procedures for handling complaints about accounting, internal control, and auditing matters, including confidential, anonymous submissions by employees; and\n- it must preapprove every audit service and every permitted nonaudit service, engagement by engagement or through detailed policies, and may delegate that authority only to its own members, never to management.\n\nThe PCAOB adds communication rules: Rules 3524 and 3525 before preapproving tax and internal control services, and Rule 3526 before an initial engagement and at least annually.\n\nApplied to Grizzly: setting up the complaint procedures is the committee's own duty. Delegating preapproval to the CFO and letting the CFO set the fee would hand back to management what Section 301 gave the committee, and no one can approve a prohibited service.\n\nThe chapter's section on [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role) covers the preapproval rules and the PCAOB's communications in detail.",
+      "followups": [
+        "What does Rule 3526 require before an initial engagement?",
+        "Can preapproval be given through standing policies?",
+        "Who must the auditor report to under Section 301?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01282.mcq-explain-choices": 1,
+    "MCQ-AUD-01282.mcq-concept": 1
+  }
+}

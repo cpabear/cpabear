@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01205",
+  "hash": "f80378b8176c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A debt service fund recognizes principal and interest on general long-term debt as expenditures when they are due. Nothing was due in Year 2, and the optional exception for early-next-year payments does not apply, because Bear had not provided any resources for the January 1 payment.\n\n**$0.** This is the answer. The first interest payment is due January 1, Year 3, and the first principal installment July 1, Year 3. The exception lets a government accrue debt service due no more than one month after year-end, but only if it has already provided the resources to the debt service fund. The January 1 payment falls within the month, but Bear had transferred nothing, so the fund records no Year 2 expenditure.\n\n**$120,000.** This accrues six months of interest: $4,000,000 × 6% × 6/12 = $120,000. That is the right interest expense for the government-wide statements, which accrue interest from July 1 to December 31. A governmental fund does not accrue interest between payment dates.\n\n**$240,000.** This charges a full year of interest: $4,000,000 × 6% = $240,000. The bonds were outstanding for only six months of Year 2, so even an accrual would be $120,000, and none of it was due.\n\n**$400,000.** This treats the installment due July 1, Year 3, like the current portion of a business's long-term debt. In a governmental fund, the bonds are general long-term debt reported only in the government-wide statements, and principal becomes an expenditure when it comes due.\n\nThe bond issue itself produces no expenditure either: the $4,000,000 of proceeds is an other financing source of the capital projects fund.",
+      "followups": [
+        "What if Bear had transferred resources in December?",
+        "How do the government-wide statements report the accrued interest?",
+        "When does the debt service fund record its first expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a governmental fund recognizes debt service.\n\nThe idea: a governmental fund measures current financial resources, and long-term debt is not paid from this year's resources until a payment falls due. So the fund waits for the due date. The rule is that principal and interest on general long-term debt are expenditures, usually of the debt service fund, **when due**, and interest is not accrued between payment dates.\n\nThere is one optional exception. If the government has **already provided resources** to the debt service fund for principal and interest due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end. Both conditions must be met.\n\n| Bear City, Year 2 | Debt service fund | Governmental activities |\n|---|--:|--:|\n| Interest accrued July 1 to December 31 | $0 (due January 1, Year 3) | $120,000 expense |\n| Principal due July 1, Year 3 | $0 (not due) | Part of $4,000,000 bonds payable |\n\nThe January 1, Year 3, interest payment falls within one month of year-end, but Bear had transferred no resources for it, so the exception does not apply. Nothing came due in Year 2, so the fund reports $0, while the government-wide statements accrue $4,000,000 × 6% × 6/12 = $120,000 of interest expense. See [Debt Service](/bar/governmental-transactions-and-items/expenditures-and-expenses#debt-service).",
+      "followups": [
+        "Why doesn't a governmental fund accrue interest between payment dates?",
+        "Would the July 1 principal ever qualify for the exception?",
+        "Where are the bonds reported if not in a fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the payment dates.** Interest: each January 1 and July 1, starting January 1, Year 3. Principal: first $400,000 installment July 1, Year 3.\n2. **Check what was due in Year 2.** Nothing. The bonds were issued July 1, Year 2, and the first payment is due January 1, Year 3.\n3. **Check the optional exception.** The January 1 payment is within one month of year-end, so it could be accrued, but only if resources had already been provided to the debt service fund. Bear had transferred none, so the exception does not apply. The July 1 principal is six months away and could never qualify.\n4. **Conclude for the fund.** Debt service expenditures for Year 2 are $0.\n5. **Note the government-wide figure.** $4,000,000 × 6% × 6/12 = $120,000 of interest expense accrues in Year 2.\n\nThe answer is $0.\n\nOn the exam, test the exception with two questions: is the payment due within one month after year-end, and has the government already put the money in the debt service fund? Both must be yes.",
+      "followups": [
+        "What would the answer be with a $120,000 December transfer?",
+        "How much interest is due on January 1, Year 3?",
+        "Does the capital projects fund record any expenditure for the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01205.mcq-explain-choices": 1,
+    "MCQ-BAR-01205.mcq-concept": 1,
+    "MCQ-BAR-01205.mcq-steps": 1
+  }
+}

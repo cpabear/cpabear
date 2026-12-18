@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00506",
+  "hash": "521286031c96",
+  "answers": [
+    {
+      "id": "MCQ-REG-00506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,348. QBI starts with Rhea's $80,000 of Schedule C net profit and is reduced by the deductions on her own return that come from the business: half of her SE tax and her self-employed health insurance. $80,000 - $5,652 - $9,000 = $65,348.\n\n**$59,696.** This subtracts all $11,304 of SE tax: $80,000 - $11,304 - $9,000. Only the half that Rhea deducts as an adjustment to income, $11,304 / 2 = $5,652, reduces QBI. The other half is not deductible at all, so it cannot reduce QBI.\n\n**$65,348.** This is the answer. The deduction for half of SE tax and the self-employed health insurance deduction are adjustments to income on Schedule 1. Neither appears on Schedule C, but both are attributable to the landscaping business, so both reduce QBI.\n\n**$71,000.** This subtracts the $9,000 health insurance deduction but not the $5,652 deduction for half of SE tax: $80,000 - $9,000. The SE tax arises from the business's profit, so its deductible half comes from the business too.\n\n**$80,000.** This takes QBI straight from Schedule C. Because these deductions sit on Schedule 1 rather than on Schedule C, a return that stops at Schedule C overstates QBI, and with it the deduction.\n\nThe $2,000 of interest from Rhea's personal savings account is there to distract. It is investment income, not QBI, so it neither adds to QBI nor changes how the deductions are applied.",
+      "followups": [
+        "Where does Rhea deduct her health insurance premiums?",
+        "Why doesn't the savings interest count as QBI?",
+        "How is the QBI deduction figured from $65,348?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a gap between the forms and the rule. The QBI shown on Schedule C or a K-1 is not always the amount the owner uses, because some deductions that come from the business are taken on the owner's own return.\n\nThe rule: these deductions reduce QBI to the extent they are attributable to the business:\n\n- the deduction for half of self-employment tax\n- the self-employed health insurance deduction\n- the deduction for contributions to a SEP, SIMPLE, or other qualified retirement plan\n\nThey are adjustments to income on Schedule 1, so they never appear on Schedule C or the K-1. An owner with more than one business spreads each one over the businesses in proportion to the income from each that went into figuring it. Rhea has only one business, so all of each deduction belongs to it.\n\n| Item | Amount |\n|---|---:|\n| Schedule C net profit | $80,000 |\n| Less half of SE tax ($11,304 / 2) | (5,652) |\n| Less self-employed health insurance | (9,000) |\n| QBI | $65,348 |\n\nHer $2,000 of savings account interest is investment income and stays out of QBI. Her QBI is $65,348. See [Deductions That Reduce Qualified Business Income](/reg/taxation-of-individuals/pass-through-entity-reporting#deductions-that-reduce-qualified-business-income).",
+      "followups": [
+        "What if Rhea ran two businesses?",
+        "Does the health insurance deduction reduce SE income too?",
+        "Which retirement plan contributions reduce QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00506.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the business's net profit.** Schedule C shows $80,000.\n2. **Halve the SE tax.** The deductible half is $11,304 / 2 = $5,652.\n3. **Find the other business-related adjustments.** The self-employed health insurance deduction is $9,000. The question gives no retirement plan contribution.\n4. **Check how many businesses there are.** Rhea has only one, so each deduction is attributable to the landscaping business in full.\n5. **Subtract.** $80,000 - $5,652 - $9,000 = $65,348.\n6. **Leave out the interest.** The $2,000 from her personal savings is investment income, not QBI.\n\nThe answer is $65,348.\n\nOn the exam, when a QBI question gives SE tax as a total, halve it before you subtract. Only the deductible half reduces QBI.",
+      "followups": [
+        "What if Rhea also made a $10,000 SEP contribution?",
+        "Would a partner's QBI be reduced the same way?",
+        "What if the SE tax had been $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00506.mcq-explain-choices": 1,
+    "MCQ-REG-00506.mcq-concept": 1,
+    "MCQ-REG-00506.mcq-steps": 1
+  }
+}

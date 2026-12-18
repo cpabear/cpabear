@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00986",
+  "hash": "56249264dea8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00986.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The year's income restores Kim's debt basis before the repayment, and a partial repayment of a loan with reduced basis is gain in proportion to the reduction.\n\n**$4,000.** This restores debt basis to $16,000 but then subtracts all of it from the $20,000 repaid. A partial repayment does not recover all the basis first. Each dollar repaid carries the same fraction of basis as the loan as a whole: $16,000 / $40,000 = 40%.\n\n**$12,000.** This is the answer. Debt basis is $10,000 + $6,000 = $16,000 immediately before the repayment, 40% of the $40,000 note, so 60% of each dollar repaid is gain: $20,000 × 60% = $12,000. The gain is capital because the loan is evidenced by a note.\n\n**$15,000.** This prorates correctly but uses the $10,000 of debt basis left at the end of 2025: 25% basis, so 75% of $20,000 = $15,000. In a year the loan is repaid, the year's net income restores debt basis first, effective immediately before the repayment.\n\n**$20,000.** This treats the whole repayment as income, as if Kim had no basis in the note. She still has debt basis, and part of it comes back tax-free with every dollar repaid.\n\n| | Debt basis | Share of the note | Gain on $20,000 |\n|---|---:|---:|---:|\n| Before 2026 income | $10,000 | 25% | $15,000 |\n| After 2026 income | $16,000 | 40% | $12,000 |",
+      "followups": [
+        "What is Kim's debt basis in the remaining $20,000 balance?",
+        "Would the gain be ordinary without a written note?",
+        "What if Cub had distributed cash during 2026 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00986.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an S corporation repays a shareholder loan whose basis earlier losses reduced. The loan's basis went down because Kim deducted losses against it. If the corporation repays more than the reduced basis, the difference is the deduction coming back, so it is taxed.\n\nThe rules: in a later year, net income restores debt basis first, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. A full repayment is gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole. The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.\n\nApplied to Kim: Cub's $6,000 of 2026 income restores her debt basis from $10,000 to $16,000 just before the November repayment. Her basis is 40% of the $40,000 note, so 40% of the $20,000 repaid ($8,000) is a tax-free return of basis and 60% ($12,000) is capital gain. She keeps $8,000 of basis in the $20,000 still owed.\n\nSee [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "followups": [
+        "What if Cub repaid the whole $40,000 note?",
+        "How does an open account advance differ from a note?",
+        "Can restored debt basis ever exceed the loan's face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00986.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with reduced debt basis.** $10,000 at the end of 2025 on a $40,000 note.\n2. **Restore debt basis with the year's net income.** $10,000 + $6,000 = $16,000, effective immediately before the repayment. It stays below the $40,000 face, so nothing goes to stock basis.\n3. **Find the basis fraction.** $16,000 / $40,000 = 40%.\n4. **Split the repayment.** Basis recovered: $20,000 × 40% = $8,000. Gain: $20,000 - $8,000 = $12,000.\n5. **Characterize the gain.** The loan is evidenced by a note, so the $12,000 is capital gain.\n6. **Carry the remaining basis.** $16,000 - $8,000 = $8,000 of debt basis on the $20,000 still owed.\n\nThe answer is $12,000. On the exam, restore debt basis before you compute any repayment gain, then prorate.",
+      "followups": [
+        "How would a later repayment of the last $20,000 be taxed?",
+        "Is the 5% interest on the note part of the gain?",
+        "What if Cub had a loss in 2026 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00986.mcq-explain-choices": 1,
+    "MCQ-TCP-00986.mcq-concept": 1,
+    "MCQ-TCP-00986.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00175",
+  "hash": "826f88e1ebb0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,400: the checking account, petty cash, the commercial paper, and the money market fund. Each investment is tested by its maturity when Polar bought it, and restricted cash stays out.\n\n**$70,400.** This leaves out the $20,000 of commercial paper because the issuer sold it with a nine-month term. Original maturity is measured from the date the holder buys the investment, not the date it was issued. Polar bought the paper on December 15 with two months to its February 15 maturity, so it is a cash equivalent. Dropping it gives $90,400 - $20,000 = $70,400.\n\n**$90,400.** This is the answer: $62,000 + $400 + $20,000 + $8,000 = $90,400. The checking balance is already the adjusted balance from the reconciliation, petty cash is currency on hand, the commercial paper had two months left when Polar bought it, and Polar's policy treats the money market fund as a cash equivalent.\n\n**$100,400.** This adds the $10,000 compensating balance ($90,400 + $10,000). Cash legally restricted under a loan agreement is not free for immediate use, so Polar reports it separately as restricted cash.\n\n**$115,400.** This adds the $25,000 certificate of deposit because only three months remain at December 31 ($90,400 + $25,000). The test looks at the maturity when Polar bought it, six months on October 1, so the certificate is a short-term investment however close it gets to maturity.\n\nThe nine-month issue term is there to distract: what the paper's term was before Polar owned it does not matter.",
+      "followups": [
+        "Where does Polar report the compensating balance?",
+        "What if Polar bought the certificate on November 1?",
+        "Could Polar's policy exclude the money market fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as cash and what counts as a cash equivalent.\n\n**Cash** is currency, coins, and demand deposits available for immediate use and free from material restriction. **Cash equivalents** are short-term, highly liquid investments readily convertible to known amounts of cash and so near maturity that interest rate changes barely affect their value. In practice, that means an **original maturity of three months or less, measured from the date the entity buys the investment**. Not the issue date, and not the balance sheet date.\n\nApplied to Polar's items:\n\n| Item | Test | Treatment |\n|---|---|---|\n| Checking, adjusted balance | Demand deposit | Cash, $62,000 |\n| Petty cash | Currency on hand | Cash, $400 |\n| Commercial paper | Two months to maturity when bought December 15 | Cash equivalent, $20,000 |\n| Money market fund | Qualifies, and Polar's policy includes it | Cash equivalent, $8,000 |\n| Compensating balance | Legally restricted under a loan agreement | Restricted cash, reported separately |\n| Certificate of deposit | Six months to maturity when bought October 1 | Short-term investment |\n\nThe commercial paper and the certificate show why the purchase date matters. The paper had a nine-month life, but Polar held it only for its last two months, so it qualifies. The certificate will mature three months after year-end, but Polar bought it with six months left, so it never qualifies.\n\nAdding the cash and the cash equivalents gives $62,000 + $400 + $20,000 + $8,000 = $90,400. See [Cash and Cash Equivalents](/far/assets/cash-and-receivables#cash-and-cash-equivalents).",
+      "followups": [
+        "Why is a post-dated customer check not cash?",
+        "How are postage stamps classified?",
+        "Is restricted cash current or noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00175.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash on hand and in the bank.** The checking account is already the adjusted balance, $62,000, and petty cash is $400: $62,000 + $400 = $62,400.\n2. **Test the commercial paper by its maturity when Polar bought it.** December 15, Year 2, to February 15, Year 3, is two months, three months or less, so it is a cash equivalent: $20,000. Ignore the nine-month issue term.\n3. **Check the money market fund against Polar's policy.** The policy treats it as a cash equivalent: $8,000.\n4. **Test the certificate of deposit the same way.** Polar bought it October 1 with six months to maturity, more than three months, so it is a short-term investment. Leave it out.\n5. **Remove restricted cash.** The $10,000 compensating balance is legally restricted under a loan agreement, so it is reported separately as restricted cash. Leave it out.\n6. **Add.** $62,400 + $20,000 + $8,000 = $90,400.\n\nOn the exam, write down the purchase date and the maturity date of every investment and count the months between them. The balance sheet date never enters the test.",
+      "followups": [
+        "What if the commercial paper was bought November 1?",
+        "How would the statement of cash flows total differ?",
+        "Does a nine-month issue term ever matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00175.mcq-explain-choices": 1,
+    "MCQ-FAR-00175.mcq-concept": 1,
+    "MCQ-FAR-00175.mcq-steps": 1
+  }
+}

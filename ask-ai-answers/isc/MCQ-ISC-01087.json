@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01087",
+  "hash": "087741eab537",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is backing up the key in a second module. Data encrypted under a lost key cannot be recovered, so key management requires every key to be backed up securely and separately.\n\n**Replacing the key more often than once a year.** Rotation replaces keys on a schedule so that any one key protects a limited amount of data. More frequent rotation might have left less data under the failed key, but whatever was encrypted under the latest key would still be lost with its only copy. Rotation limits exposure; it does not create a spare.\n\n**Requiring dual control for every use of the key.** Kingfisher already had this: two members of the security team must act together. Dual control, like split knowledge, protects against one person misusing a key. It does nothing when the hardware holding the key fails.\n\n**Backing up the key in a second module.** This is the answer. A secure, separate backup of each key, for example in a second hardware security module at a recovery site, is what lets an organization decrypt its data after the first module fails. The backup must be protected as carefully as the original.\n\n**Storing the key apart from the records it protects.** Kingfisher already did this too, by keeping the key in the module. Storing keys apart from the data keeps a stolen copy of the data unreadable. It addresses theft of the data, not loss of the key.\n\nKingfisher's practices were sound on generation, storage, access, and rotation. It missed one stage of the key's life, and that one stage cost it the archive.",
+      "followups": [
+        "Why should data be re-encrypted when a key is compromised?",
+        "What is the difference between split knowledge and dual control?",
+        "What must happen to backup keys when data is destroyed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests key management: protecting encryption keys through their whole life.\n\nIn plain English, encryption moves the problem. Instead of protecting the data, you now protect the key, and that cuts both ways: anyone who gets the key can read the data, and if you lose the key, you cannot read it either.\n\nThe rule from the chapter covers each stage of a key's life:\n\n- **Generate** keys randomly, at the length the algorithm calls for.\n- **Distribute** them only through protected channels.\n- **Store** them apart from the data, in a key management system or a hardware security module.\n- **Rotate** them on a schedule, and at once when a compromise is suspected.\n- **Back them up** securely and separately, because data encrypted under a lost key cannot be recovered.\n- **Destroy** them when no longer needed, along with every backup copy.\n\nKey management also relies on separation of duties, split knowledge, and dual control.\n\nApplied to Kingfisher: it generated the key in a module, stored it apart from the records, required two people to use it, and rotated it every year. But it never backed up the current key, so when the module failed, the records encrypted under that key were gone for good. A copy in a second module at a recovery site, as in the chapter's Bear Co. example, would have prevented the loss.\n\nSee [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
+      "followups": [
+        "What does a hardware security module do?",
+        "Why shouldn't database administrators control the encryption keys?",
+        "When should a key be rotated outside the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01087.mcq-explain-choices": 1,
+    "MCQ-ISC-01087.mcq-concept": 1
+  }
+}

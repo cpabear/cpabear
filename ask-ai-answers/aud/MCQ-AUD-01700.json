@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01700",
+  "hash": "2db26c5cca83",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01700.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honeycomb may not make reference to the other firm's report on Kodiak. One condition for making reference is that the referred-to auditor's report is not restricted as to use, and this report is restricted.\n\n**May make reference, since audited under GAAS.** An audit under standards that permit reference, such as GAAS or PCAOB standards, is one condition, not the only one. All of them must be met: independence, competence, an unrestricted report, and suitable standards. Meeting three of the four is not enough.\n\n**May not make reference.** This is right. The restriction on the report's use rules out reference, however independent and competent the other firm is and whatever framework Kodiak uses.\n\n**May make reference if it qualifies its opinion.** This confuses making reference with modifying the opinion. Making reference divides responsibility but is not a modification, and a qualification would not cure a condition that the other firm's report fails.\n\n**May make reference if its report names the other firm.** Naming a referred-to auditor is allowed only when that firm agrees and its report is presented with the group auditor's. Naming the firm does nothing about the restriction on its report.\n\nSo Honeycomb needs another route to evidence about Kodiak. It can involve the other firm in the group audit as a component auditor, a member of the engagement team whose work Honeycomb directs, supervises, and reviews, or it can perform the work on Kodiak itself. Either way, the group report does not mention the other firm. Kodiak's 20% share of revenues does not change the answer.",
+      "followups": [
+        "What changes when Honeycomb involves the other firm instead?",
+        "Which auditing standards allow a group auditor to make reference?",
+        "What does a group report say when reference is made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01700.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions a group auditor must confirm before making reference to another firm's audit report on a component.\n\nThe idea: making reference means relying on another firm's separate report on a component, instead of directing that firm's work, and telling readers so. Because the group auditor does not supervise the other firm, it must be satisfied that the other report is one it can properly rely on and point readers to.\n\nThe rule under SAS 149: before making reference, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards. If the component uses a different framework from the group's, two more conditions apply. If any condition fails, reference is not available, and the group auditor instead involves the other firm in the group audit as a component auditor, part of the engagement team, or does the work itself.\n\nApplied to Panda: the other firm is independent and competent, audited Kodiak under GAAS, and Kodiak uses Panda's framework. But its report on Kodiak is restricted as to use, so one condition fails, and Honeycomb may not make reference. If it involves the other firm, it directs, supervises, and reviews the firm's work and communicates the work to be done and the materiality to use, and the group report does not mention the other firm.\n\nSee [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149) for both approaches.",
+      "followups": [
+        "Is making reference a modification of the group opinion?",
+        "What two-way communications does the group auditor expect?",
+        "How does aggregation risk affect component performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01700.mcq-explain-choices": 1,
+    "MCQ-AUD-01700.mcq-concept": 1
+  }
+}

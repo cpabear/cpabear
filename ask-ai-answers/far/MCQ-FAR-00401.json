@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00401",
+  "hash": "08b67ef0939f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $12,000. The warranty rollforward separates the cost of new sales from revisions of old estimates.\n\n**$12,000; $30,000.** This swaps the two lines. The $30,000 accrued for e-bikes sold in Year 2 is for warranties issued during the period. The $12,000 increase is for e-bikes sold before Year 2, so it is a change in estimate for preexisting warranties.\n\n**$30,000; $0.** This leaves out the revision, as if a change in estimate waited until the extra claims are paid. Kodiak increased the liability by $12,000 in Year 2, charging warranty expense, so the change appears in the Year 2 reconciliation.\n\n**$30,000; $12,000.** This is the answer. The $30,000 accrual for Year 2 sales is presented as accruals for warranties issued during the period, and the $12,000 increase for earlier sales is shown on its own line as a change in estimate for preexisting warranties.\n\n**$42,000; $0.** This folds the revision into accruals for new warranties: $30,000 + $12,000. Total Year 2 warranty expense is indeed $42,000, but the reconciliation keeps the two apart so readers can see that $12,000 of it revises earlier estimates.\n\nThe full rollforward reads $90,000 + $30,000 + $12,000 - $70,000 = $62,000 at December 31, Year 2. The 5,000 e-bikes sold are background: the accrual for them is already given as $30,000.",
+      "followups": [
+        "Does the $12,000 change Kodiak's Year 1 statements?",
+        "Where do claims paid appear in the reconciliation?",
+        "What if the estimate for earlier sales had decreased?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the warranty disclosure: the **tabular reconciliation**, or rollforward, of the warranty liability that the notes present for each period.\n\nThe notes describe the company's warranty accounting and reconcile the liability from its beginning balance to its ending balance:\n\n| Line | Kodiak, Year 2 |\n|---|---:|\n| Beginning balance | $90,000 |\n| Accruals for warranties issued during the period | 30,000 |\n| Changes in estimates for preexisting warranties | 12,000 |\n| Payments (claims paid) | (70,000) |\n| Ending balance | $62,000 |\n\nThe two middle lines are kept apart because they tell a reader different things. Accruals for warranties issued are the cost of this period's sales. A change in estimate revises an earlier year's accrual. It is recognized in the current period's warranty expense as a change in accounting estimate, without restating the earlier year. Combined, the lines would suggest that all $42,000 of Year 2 warranty expense came from Year 2 sales, overstating the cost of current warranties and hiding that earlier estimates were too low.\n\nSo Kodiak presents $30,000 as accruals for warranties issued and $12,000 as changes in estimates for preexisting warranties. See [Changes in Warranty Estimates](/far/liabilities/commitments-and-warranties#changes-in-warranty-estimates).",
+      "followups": [
+        "Why isn't Year 1 restated for the $12,000?",
+        "How much warranty expense does Kodiak report for Year 2?",
+        "What else does the warranty note describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00401.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the accrual for warranties issued.** Warranties issued during Year 2 are those on e-bikes sold in Year 2. Kodiak accrued $30,000 for them.\n2. **Identify the change in estimate.** The $12,000 increase relates to e-bikes sold before Year 2, so it is a change in estimate for preexisting warranties.\n3. **Keep them on separate lines.** The reconciliation does not combine them, even though both are Year 2 warranty expense ($30,000 + $12,000 = $42,000).\n4. **Check the rollforward.** $90,000 + $30,000 + $12,000 - $70,000 = $62,000.\n5. **Answer in the order asked.** Accruals, then changes in estimates: $30,000; $12,000.\n\nOn the exam, label each number by the year of the sales it relates to before you place it in a rollforward.",
+      "followups": [
+        "What is Kodiak's warranty liability at year-end?",
+        "How would a $12,000 decrease appear instead?",
+        "Does the rollforward split claims paid by year of sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00401.mcq-explain-choices": 1,
+    "MCQ-FAR-00401.mcq-concept": 1,
+    "MCQ-FAR-00401.mcq-steps": 1
+  }
+}

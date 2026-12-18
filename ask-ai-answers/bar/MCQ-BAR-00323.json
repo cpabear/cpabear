@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00323",
+  "hash": "0c9f2216d31b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.67 years. Payback uses after-tax cash flows. Depreciation is $120,000 ÷ 4 = $30,000 a year, so the annual cash flow is $50,000 × (1 - 25%) + $30,000 × 25% = $37,500 + $7,500 = $45,000. The flows are even, so payback is $120,000 ÷ $45,000 = 2.67 years.\n\n**1.78 years.** This adds the full $30,000 of depreciation to the after-tax savings: $120,000 ÷ ($37,500 + $30,000) = $120,000 ÷ $67,500. Depreciation is not a cash inflow. What it adds to cash is the tax it saves, $30,000 × 25% = $7,500. (Adding depreciation back works only when starting from net income, which already has depreciation subtracted.)\n\n**2.40 years.** This uses the savings before tax: $120,000 ÷ $50,000. Lower operating costs raise taxable income, so Cub pays tax on the savings and keeps less than $50,000 a year.\n\n**2.67 years.** This is the answer, using the full after-tax cash flow of $45,000.\n\n**3.20 years.** This uses the after-tax savings of $37,500 alone: $120,000 ÷ $37,500. It leaves out the $7,500 of tax that depreciation saves each year, which is real cash Cub keeps.\n\nThe 10% required return is there to distract. Simple payback does not discount, so the rate is not needed.",
+      "followups": [
+        "What is this system's discounted payback period?",
+        "How does net income plus depreciation give $45,000?",
+        "What does payback ignore about this system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: building after-tax cash flows, and the payback period.\n\n**Payback** is the time it takes to recover the investment from the project's cash flows. When the flows are even, it is a single division:\n\n$$\\text{Payback} = \\frac{\\text{Initial investment}}{\\text{Annual cash flow}}$$\n\nThe catch is the denominator. Payback uses **cash flows**, and an exam question that gives pretax savings and depreciation expects you to build the after-tax cash flow first:\n\n$$\\text{Cash Flow} = \\text{Savings} \\times (1 - T) + \\text{Depreciation} \\times T$$\n\nDepreciation is not a cash outflow, but it is deductible, so it shields part of the savings from tax. For Cub:\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| After-tax savings | $50,000 × 75% | $37,500 |\n| Depreciation tax shield | $30,000 × 25% | 7,500 |\n| Annual cash flow | | $45,000 |\n\nPayback = $120,000 ÷ $45,000 = 2.67 years.\n\nSimple payback ignores the time value of money, so the 10% required return plays no part. It also ignores everything after the cost is recovered. It is a liquidity and risk screen, not a measure of value. See [Payback Period](/bar/business-analysis-prospective/investment-alternatives#payback-period).",
+      "followups": [
+        "Why is payback called a liquidity screen?",
+        "What would the system's NPV be at 10%?",
+        "How does payback work when cash flows are uneven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00323.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find depreciation.** $120,000 ÷ 4 = $30,000 a year.\n2. **Tax the savings.** $50,000 × (1 - 25%) = $37,500.\n3. **Add the depreciation tax shield.** $30,000 × 25% = $7,500.\n4. **Find the annual cash flow.** $37,500 + $7,500 = $45,000.\n5. **Divide.** The flows are even, so payback = $120,000 ÷ $45,000 = 2.67 years.\n\nThe answer is 2.67 years.\n\nOn the exam, when a payback question mentions a tax rate, it wants after-tax cash flows, depreciation shield included. The required return is a distractor unless the question asks for discounted payback.",
+      "followups": [
+        "What if Cub's tax rate were 40%?",
+        "How would accelerated tax depreciation shorten payback?",
+        "What is the system's accounting rate of return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00323.mcq-explain-choices": 1,
+    "MCQ-BAR-00323.mcq-concept": 1,
+    "MCQ-BAR-00323.mcq-steps": 1
+  }
+}

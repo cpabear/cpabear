@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00970",
+  "hash": "63a66ee8247a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00970.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask how she handles a payment that matches no invoice, and trace one. A walkthrough asks each person what they do when something is wrong and traces a real transaction for each significant variation, and an unmatched payment is a variation the narrative does not describe.\n\n**Record that the step agrees.** One payment that matched exactly shows only the normal path. Recording agreement now would mark the step as examined when the payments most likely to depart from the narrative have not been seen.\n\n**Ask for written confirmation.** A written statement is still inquiry. People describe a process the way it is supposed to work, so the clerk confirming the narrative says nothing about what she actually does with an unmatched payment.\n\n**Ask how she handles an unmatched payment, and trace one.** This is the walkthrough technique at work. Asking what she does when something is wrong brings out the exception path, and tracing a real unmatched payment lets the reviewer inspect the evidence: where the payment was posted, who decided how to apply it, and whether anyone approved it.\n\n**Test a sample of 25 payments.** Testing a sample over the period is a test of operating effectiveness, which comes after the walkthrough. It answers how consistently a control worked, not how the unmatched path works, and a sample of mostly matched payments might not include one.",
+      "followups": [
+        "What goes in each row of the reconciliation table?",
+        "How should I find the cause of a difference?",
+        "Why is inquiry alone not enough in a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00970.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a walkthrough finds the process as it really runs. Documentation usually describes the normal path. The differences between documentation and practice tend to hide in exceptions: what people do when a document is missing, an amount does not agree, or a payment fits nowhere.\n\nThe walkthrough has four steps. The reviewer lists each step, document, system, and control the documentation describes; selects a real transaction, or one for each significant variation; at each step asks the person who performs it what they do and what they do when something is wrong, and inspects the evidence; and records each difference and its cause. Inquiry alone is not enough, because people describe a process the way it is supposed to work. Observation and inspection show what actually happens.\n\nApplied to Bear: the reviewer has seen one matched payment, which shows the normal path. The narrative is silent on payments that match no open invoice, so that path is a significant variation the reviewer has not seen. The next move is to ask the clerk how she handles one and trace an actual example, inspecting where it was posted and who decided how to apply it. Any difference goes into the reconciliation table with its cause, found by asking rather than guessing.\n\nSee [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
+      "followups": [
+        "How many transactions should a walkthrough trace?",
+        "What does a walkthrough show about operating effectiveness?",
+        "How is process mining different from a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00970.mcq-explain-choices": 1,
+    "MCQ-ISC-00970.mcq-concept": 1
+  }
+}

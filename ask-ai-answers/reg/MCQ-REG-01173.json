@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01173",
+  "hash": "2bf52ea544e8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800. Starting in 2026, the credit rate stays at 35% until AGI reaches $150,000 on a joint return, then falls 1 percentage point for each $4,000 of additional AGI, to a floor of 20%.\n\n**$1,500.** This drops the rate 1 point for each $2,000 above $150,000, which gives 10 points and a 25% rate: $6,000 × 25%. The $2,000 step applies to other filers above $75,000. On a joint return the step is $4,000, so the rate falls only 5 points.\n\n**$1,800.** This is the answer. AGI is $170,000 - $150,000 = $20,000 above the threshold, or 5 steps of $4,000, so the rate is 35% - 5% = 30%. Eligible expenses are capped at $6,000: $6,000 × 30% = $1,800.\n\n**$2,100.** This applies 35% to the $6,000 limit. The 35% rate lasts only until AGI reaches $150,000 on a joint return, and Gabe and Iona are $20,000 above it.\n\n**$2,400.** This gets the 30% rate right but applies it to all $8,000 paid. Eligible expenses are capped at $6,000 for two or more qualifying individuals, however much the couple spends.\n\n| Step | Result |\n|---|---|\n| Eligible expenses: least of $8,000, the $6,000 limit, and the lower earner's wages | $6,000 |\n| AGI over $150,000 | $20,000 |\n| Rate: 35% less 1 point per $4,000 | 30% |\n| Credit | $1,800 |\n\nThe earned income limit does not bind, since each spouse earns more than $70,000, and no employer assistance reduces the $6,000 limit.",
+      "followups": [
+        "At what AGI would the rate reach the 20% floor?",
+        "How does employer dependent care assistance change the limit?",
+        "What rate applies to a single parent with $83,000 of AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the child and dependent care credit as OBBBA reshaped it starting in 2026.\n\nIn plain English, the credit returns a percentage of what a working family pays for care, and the percentage shrinks as income rises. Lower-income families get up to 50%, a broad middle gets 35%, and higher-income families slide down toward 20%.\n\nThe rules:\n\n- Eligible expenses are capped at $3,000 for one qualifying individual or $6,000 for two or more, cannot exceed the earned income of the lower-earning spouse, and are reduced by excluded employer-provided dependent care assistance.\n- The rate is 50% for AGI of $15,000 or less, drops 1 point for each $2,000 (or part) above that until it reaches 35%, and stays at 35% until AGI reaches $75,000 ($150,000 on a joint return).\n- Above that, it drops 1 point for each $2,000 ($4,000 on a joint return) of additional AGI, but never below 20%.\n- The credit is nonrefundable.\n\nApplied to Gabe and Iona: they paid $8,000 for two children, so eligible expenses are capped at $6,000; both earn more than that, and there is no employer assistance. Their AGI is $20,000 over the $150,000 joint threshold, which is 5 steps of $4,000, so the rate is 30%. The credit is $6,000 × 30% = $1,800.\n\nThe chapter sets out the rate schedule in [Child and Dependent Care Credit](/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit).",
+      "followups": [
+        "What is the largest credit a family can get?",
+        "What if only one child were under 13?",
+        "Can a couple with one nonworking spouse claim the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expense limit.** Two qualifying children: $6,000.\n2. **Apply the other limits.** The $8,000 paid exceeds $6,000; each spouse earns more than $70,000; there is no employer assistance. Eligible expenses: $6,000.\n3. **Find the AGI over the joint threshold.** $170,000 - $150,000 = $20,000.\n4. **Count the steps.** $20,000 ÷ $4,000 = 5 points.\n5. **Set the rate.** 35% - 5% = 30%, above the 20% floor.\n6. **Compute the credit.** $6,000 × 30% = $1,800.\n\nThe credit is $1,800. On the exam, check the filing status before choosing the step: $4,000 for a joint return above $150,000, and $2,000 for other returns above $75,000.",
+      "followups": [
+        "What would the credit be at AGI of $250,000?",
+        "How would $2,000 of employer assistance change the credit?",
+        "How is the rate set for AGI under $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01173.mcq-explain-choices": 1,
+    "MCQ-REG-01173.mcq-concept": 1,
+    "MCQ-REG-01173.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00430",
+  "hash": "62ff6e1c1333",
+  "answers": [
+    {
+      "id": "MCQ-REG-00430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $0. On a separate return, Ann's 7.5% floor is measured on her own AGI: $9,000 - (7.5% × $40,000) = $9,000 - $3,000 = $6,000. And because Ann itemizes, Ben must itemize too, so his standard deduction is $0.\n\n**$0; $0.** This measures Ann's floor on the couple's combined AGI: 7.5% × ($40,000 + $100,000) = $10,500, more than her $9,000 of expenses. That is the floor a joint return would use. On a separate return, each spouse's floor uses that spouse's own AGI.\n\n**$5,000; $0.** This gets Ben right but uses a 10% floor: $9,000 - (10% × $40,000) = $9,000 - $4,000 = $5,000. The floor for medical expenses is 7.5% of AGI.\n\n**$6,000; $0.** This is the answer. Ann's floor is 7.5% × $40,000 = $3,000, so she deducts $9,000 - $3,000 = $6,000. Ben gets no standard deduction because Ann itemizes, so he deducts only his $6,000 of itemized deductions.\n\n**$6,000; $16,100.** This gets Ann right but gives Ben the married filing separately standard deduction. When one spouse filing separately itemizes, the other must itemize as well, even when the standard deduction would be larger. Ben loses $16,100 - $6,000 = $10,100 of deductions as a result.\n\nTwo facts in the stem are background only. Ann's $14,000 of other itemized deductions explains why she itemizes, and Ben's $100,000 of AGI matters only to the combined-AGI mistake. Ben's $6,000 of itemized deductions happens to equal Ann's medical deduction; the two are unrelated.",
+      "followups": [
+        "What would Ann deduct on a joint return?",
+        "What else does married filing separately give up?",
+        "Could Ben take the standard deduction if Ann didn't itemize?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two consequences of filing separately that pull in opposite directions.\n\n**The benefit: a lower medical floor.** Medical expenses are deductible only to the extent they exceed 7.5% of AGI. On a separate return, the floor is measured on that spouse's own AGI, so when the spouse with large medical expenses has the smaller income, the separate floor can be far lower than the joint one. That is one of the reasons married filing separately can still make sense.\n\n**The cost: the itemizing rule.** If one spouse filing separately itemizes, the other must itemize too. A spouse with few itemized deductions loses the standard deduction, even when it would be larger.\n\n| Item | Ann | Ben |\n|---|---|---|\n| AGI | $40,000 | $100,000 |\n| Medical floor, 7.5% of own AGI | $3,000 | Not asked |\n| Deductible medical expenses | $9,000 - $3,000 = $6,000 | Not asked |\n| Standard deduction | Itemizes | $0, because Ann itemizes |\n\nOn a joint return the floor would be 7.5% × $140,000 = $10,500, more than Ann's $9,000, so none of her medical expenses would be deductible. Filing separately gets her $6,000. Ben pays for it: he deducts his $6,000 of itemized deductions instead of the $16,100 standard deduction. Whether the couple comes out ahead overall is a separate comparison; the question asks only for the two amounts, $6,000 and $0. See [5. Married Filing Separately (MFS)](/reg/taxation-of-individuals/filing-status#5-married-filing-separately-mfs).",
+      "followups": [
+        "When else does filing separately make sense?",
+        "Is the capital loss limit also cut for separate filers?",
+        "Can Ann and Ben switch to a joint return later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00430.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Ann's floor on her own AGI.** On a separate return, 7.5% × $40,000 = $3,000.\n2. **Compute Ann's deductible medical expenses.** $9,000 - $3,000 = $6,000.\n3. **Confirm that Ann itemizes.** Her itemized deductions are $6,000 of medical expenses plus $14,000 of others, $20,000, more than the $16,100 standard deduction, and the stem says she itemizes.\n4. **Apply the itemizing rule to Ben.** When one spouse filing separately itemizes, the other must itemize too, so Ben's standard deduction is $0.\n5. **Note what Ben deducts instead.** His $6,000 of itemized deductions, $16,100 - $6,000 = $10,100 less than the standard deduction would have given him.\n6. **Answer in the order asked.** Ann's medical deduction first, then Ben's standard deduction: $6,000; $0.\n\nOn the exam, when a married filing separately question states the standard deduction and says one spouse itemizes, the amount is there to tempt you: the other spouse's standard deduction is $0.",
+      "followups": [
+        "What if Ann's AGI were $80,000?",
+        "What if neither spouse itemized?",
+        "Is Ben's medical floor also based on his own AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00430.mcq-explain-choices": 1,
+    "MCQ-REG-00430.mcq-concept": 1,
+    "MCQ-REG-00430.mcq-steps": 1
+  }
+}

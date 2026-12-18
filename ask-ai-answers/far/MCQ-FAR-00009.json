@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00009",
+  "hash": "404dbf54c6b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the balance sheet, within accumulated other comprehensive income. The question asks for the cumulative decline, $20,000, not the decline during Year 2.\n\n**Income statement, as a loss in net income.** Unrealized gains and losses on AFS debt securities like these bypass net income. They are other comprehensive income (OCI).\n\n**Balance sheet, within accumulated other comprehensive income.** This is the answer. AOCI is the running total of OCI, and it sits in stockholders' equity on the balance sheet. Panda has no other OCI items, so its AOCI is the $20,000 cumulative decline.\n\n**Statement of comprehensive income, as other comprehensive income.** This statement shows only the period's OCI, the $8,000 decline during Year 2, not the running total since the securities were bought.\n\n**Statement of cash flows, as an operating activity.** A change in fair value involves no cash, so nothing appears among the cash flows.\n\nThe pair to keep straight: OCI is the flow for the period, shown in the statement of comprehensive income ($8,000). AOCI is the balance, shown in equity on the balance sheet ($20,000) and rolled forward in the AOCI column of the statement of changes in stockholders' equity.",
+      "followups": [
+        "How does AOCI roll forward from Year 1 to Year 2?",
+        "Why do AFS debt securities skip net income?",
+        "How much of the decline happened in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between other comprehensive income (OCI) and accumulated other comprehensive income (AOCI), and which statement shows each.\n\n- **OCI is a flow.** It is the period's nonowner changes in equity that bypass net income, such as unrealized gains and losses on AFS debt securities. It appears in the statement of comprehensive income, one period at a time.\n- **AOCI is a balance.** It is the running total of OCI, and it sits in stockholders' equity on the balance sheet, beside retained earnings. The statement of changes in stockholders' equity rolls it forward.\n\nThe relationship mirrors net income and retained earnings: one period's flow, then the balance it builds.\n\nPanda's securities are $20,000 below their amortized cost, net of tax: $12,000 of that decline arose in Year 1 and $8,000 in Year 2. So:\n\n| Amount | Where it appears |\n|---|---|\n| $8,000 decline during Year 2 | Statement of comprehensive income, as OCI |\n| $20,000 cumulative decline | Balance sheet, in AOCI |\n\nNeither amount is in net income, and neither is a cash flow, because no cash moved. See [How the Statements Articulate](/far/introduction-and-conceptual-framework/introduction#how-the-statements-articulate).",
+      "followups": [
+        "How is retained earnings like AOCI?",
+        "What other items are reported in OCI?",
+        "When does OCI move into net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00009.mcq-explain-choices": 1,
+    "MCQ-FAR-00009.mcq-concept": 1,
+    "MCQ-FAR-00009.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00877",
+  "hash": "62c1d965ee87",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00877.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Withholding is treated as paid evenly through the year, so extra withholding in December is split equally among all four installments, including the fourth.\n\nThe required annual payment is the lesser of 90% × $60,000 = $54,000 or 110% × $40,000 = $44,000, so each installment is $11,000. Each of the first three has $6,000 of withholding plus a $4,000 estimate, $10,000, or $1,000 short.\n\n**$0.** This uses 100% of the 2025 tax, $40,000, or $10,000 per installment, which Sydney already meets. Sydney's 2025 AGI of $190,000 exceeded $150,000, so the prior-year test is 110%.\n\n**$1,000.** This adds one installment's shortfall. But $1,000 of extra withholding is spread over four installments, $250 each, which leaves each of the first three $750 short.\n\n**$3,000.** This adds the three shortfalls together. Spread over four installments, $3,000 adds only $750 to each, because a quarter goes to the fourth installment.\n\n**$4,000.** This is the answer. Spread evenly, $4,000 adds $1,000 to each installment, bringing each of the first three to $11,000.\n\nAfter the extra withholding, Sydney's withholding counts as $7,000 per quarter, so a $4,000 estimate on January 15, 2027, completes the $44,000. Sydney will still owe $16,000 with the return, without a penalty.",
+      "followups": [
+        "Why can't a January estimate fix the first three installments?",
+        "What if Sydney's 2025 AGI had been $140,000?",
+        "Could more December withholding replace the January estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00877.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests sizing a year-end fix for underpaid estimated tax installments, as the Bruins' fourth-quarter estimate does.\n\n**The idea.** The underpayment penalty is figured separately on each quarterly installment, so a shortfall early in the year keeps costing until it is covered. Estimated payments count only when made, but withholding is treated as paid evenly through the year. That makes December withholding the tool that can reach back and fill earlier installments.\n\n**The rule.** The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax, or 110% if last year's AGI exceeded $150,000, paid in four equal installments. Withholding counts one quarter toward each installment, whenever it is withheld. A payment above an installment's required amount carries forward to the next.\n\n**Applied here.** Sydney's required annual payment is $44,000, or $11,000 per installment, because 110% of the 2025 tax is less than 90% of the 2026 tax. Withholding of $24,000 counts as $6,000 a quarter, and with the $4,000 estimates each of the first three installments is $1,000 short. Extra withholding is spread over all four, so it takes $4,000 to add $1,000 to each. The Bruins needed $1,800 of extra withholding for a $450 shortfall the same way.\n\nSee [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
+      "followups": [
+        "How does an overpaid installment carry forward?",
+        "What changes if the plan lowers this year's tax?",
+        "How much will Sydney owe with the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00877.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Required annual payment.** The lesser of 90% × $60,000 = $54,000 or 110% × $40,000 = $44,000: $44,000.\n2. **Each installment.** $44,000 ÷ 4 = $11,000.\n3. **What each early installment has.** Withholding of $24,000 ÷ 4 = $6,000, plus the $4,000 estimate: $10,000.\n4. **Shortfall per installment.** $11,000 - $10,000 = $1,000.\n5. **Gross it up for even crediting.** Extra withholding is split four ways: $1,000 × 4 = $4,000.\n\nSydney needs $4,000 of extra December withholding. On the exam, multiply a per-installment shortfall by four when you fix it with withholding.",
+      "followups": [
+        "What January payment would Sydney still need?",
+        "What if Sydney paid a $3,000 estimate on January 15 instead?",
+        "Does the 110% rule depend on this year's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00877.mcq-explain-choices": 1,
+    "MCQ-TCP-00877.mcq-concept": 1,
+    "MCQ-TCP-00877.mcq-steps": 1
+  }
+}

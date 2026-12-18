@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01678",
+  "hash": "58c2b8ad102d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01678.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sending a letter of inquiry to Panda's legal counsel. Each procedure that surfaces going concern problems tends to reveal a particular kind of problem, and litigation that could produce a judgment the entity cannot pay comes to light through inquiry of the entity's lawyers.\n\n**Sending a letter of inquiry to Panda's legal counsel.** This is the answer. The lawyers know of pending and threatened lawsuits and can describe their status and likely outcome. A product liability claim larger than Panda can pay is exactly what this inquiry is meant to find.\n\n**Reviewing Panda's loan agreements for covenant violations.** This is a strong going concern procedure, but it finds a different problem: defaults, covenant violations, and maturities within the coming year. A loan agreement does not tell the auditor that a lawsuit is pending.\n\n**Comparing Panda's gross margin with the prior year's.** Analytical procedures reveal trends such as recurring losses, falling margins, and weakening liquidity ratios. A lawsuit that has not yet produced a judgment does not show up in a margin comparison.\n\n**Confirming Bear's agreement to fund Panda's shortfalls.** Confirmation of support arrangements gives evidence about a source of cash that may mitigate going concern problems. It looks at a possible way out, not at a threat such as litigation.\n\n| Procedure | What it usually reveals |\n|---|---|\n| Analytical procedures | Recurring losses, falling margins, weak liquidity |\n| Review of debt agreements | Defaults, covenant violations, coming maturities |\n| Review of subsequent events | Lost customers, missed payments after year-end |\n| Reading minutes | Matters the board and its committees discussed |\n| Inquiry of lawyers | Litigation that could produce an unpayable judgment |\n| Confirmation | Arrangements to provide or maintain financial support |",
+      "followups": [
+        "Could reading board minutes also reveal the lawsuit?",
+        "Which procedure would reveal a missed loan payment in January?",
+        "Must the auditor design procedures just for going concern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01678.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how going concern problems usually come to the auditor's attention.\n\n**The idea.** The auditor rarely runs a special test for going concern. Problems show up through work the auditor is already doing for other purposes, so the skill is knowing which ordinary procedure is likely to reveal which kind of problem.\n\n**The rule.** The procedures that most often surface going concern problems are:\n\n- Analytical procedures that reveal recurring losses, falling margins, or deteriorating liquidity ratios\n- Review of subsequent events, such as a lost customer or a missed payment in January\n- Review of debt agreements for defaults, covenant violations, and maturities within the coming year\n- Reading minutes of the board and its committees\n- Inquiry of the entity's lawyers about litigation that could produce a judgment the entity cannot pay\n- Confirmation of arrangements with related or third parties to provide or maintain financial support\n\n**Applied here.** The problem in the question is a pending lawsuit that could produce a judgment Panda cannot pay. Of the procedures offered, only the inquiry of Panda's legal counsel is aimed at litigation. The loan review would catch a default, the margin comparison a negative trend, and the confirmation of Bear's support a possible way out, but none of them is designed to find a lawsuit. Once found, the lawsuit is one condition the auditor weighs with any others, in the aggregate, before turning to management's plans.\n\nSee [Procedures That Surface Going Concern Problems](/aud/completing-the-audit-and-reporting/going-concern#procedures-that-surface-going-concern-problems).",
+      "followups": [
+        "What should the auditor do once the lawsuit is identified?",
+        "Is a large pending lawsuit enough for substantial doubt?",
+        "How would confirming Bear's support help Panda's evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01678.mcq-explain-choices": 1,
+    "MCQ-AUD-01678.mcq-concept": 1
+  }
+}

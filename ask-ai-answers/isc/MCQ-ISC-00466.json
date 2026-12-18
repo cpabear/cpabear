@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00466",
+  "hash": "fe6723b71221",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is DMZ; internal network. The web server has to face the internet, so it goes in the perimeter network. The database only needs to talk to the web server, so it stays inside, behind another firewall.\n\n**Internal network; internal network.** To reach a web server on the internal network, internet traffic has to be let into the internal network itself. An attacker who takes control of the web server is then already inside, right next to the database, which is exactly the damage Bear wants to limit.\n\n**DMZ; DMZ.** The DMZ is for services the public must reach. The database server needs to talk only to the web server, so putting it in the DMZ exposes the customer and order data to the same internet-facing risks as the web server. An attacker who controls the web server would reach the data without crossing another firewall.\n\n**DMZ; internal network.** This is the answer. A DMZ is a perimeter network between the internet and the internal network. Firewalls let internet traffic reach only the DMZ, and let the web server reach the internal database only through the one connection it needs. If the web server is compromised, the attacker still has to get past another firewall to reach the data.\n\n**Air-gapped network; internal network.** An air gap is complete physical isolation from other networks. It suits highly sensitive systems such as industrial controls, but a web server that must accept connections from anyone on the internet cannot be air-gapped: no internet traffic could reach it at all.\n\nThe design is segmentation at work. Each zone has its own access rules, so an attacker who gets into one zone cannot move freely to the others.",
+      "followups": [
+        "What does lateral movement mean in this setting?",
+        "Could Bear put the web server on a VLAN instead?",
+        "Where would an email server for customers go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests network segmentation, and the DMZ in particular.\n\nThe idea is to stop treating the network as one open space. Segmentation divides it into smaller zones, each with its own access rules, so that an attacker who gets into one zone cannot move freely to the others (lateral movement). The chapter lists four techniques:\n\n| Technique | What it does |\n|---|---|\n| VLANs | Separate traffic logically on the same physical network |\n| DMZ | A perimeter network between the internet and the internal network, for public-facing services |\n| Air gap | Complete physical isolation from other networks |\n| Microsegmentation | A security policy around each individual workload, common in the cloud |\n\nA DMZ solves a specific problem: some systems, such as web and email servers, must accept connections from anyone, which makes them the most exposed systems an organization runs. Putting them in their own zone means firewalls let internet traffic reach only the DMZ, and let DMZ servers reach internal systems only through the connections they need.\n\nBear's web server is public-facing, so it belongs in the DMZ. Its database holds customer and order data and needs to talk only to the web server, so it stays on the internal network. If an attacker takes control of the web server, segmentation leaves another firewall between the attacker and the data. That is why the answer is DMZ; internal network. See [Segmentation and Isolation](/isc/security/mitigation#segmentation-and-isolation).",
+      "followups": [
+        "How does microsegmentation differ from a DMZ?",
+        "Why are VLANs called a logical separation?",
+        "What other controls should protect the web server itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00466.mcq-explain-choices": 1,
+    "MCQ-ISC-00466.mcq-concept": 1,
+    "MCQ-ISC-00466.mcq-remember": 1
+  }
+}

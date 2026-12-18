@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00582",
+  "hash": "83a6d9c8bd53",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,800. Current tax is the tax on whatever income the NOL deduction cannot shelter, and under current federal law the deduction is limited to 80% of taxable income computed before it.\n\n**$0.** This lets the $500,000 carryforward shelter all $400,000 of Year 2 income. The NOL deduction is capped at $400,000 × 80% = $320,000, so $80,000 of income stays taxable even though plenty of loss remains.\n\n**$16,800.** This is the answer. Panda deducts $320,000 of the NOL, leaving $400,000 - $320,000 = $80,000 of taxable income, and current tax is $80,000 × 21% = $16,800.\n\n**$67,200.** This is the part of the deferred tax asset Panda uses up: $320,000 × 21%. Using the carryforward reduces the deferred tax asset, which is deferred tax expense, not current tax.\n\n**$84,000.** This is total income tax expense: $16,800 current plus $67,200 deferred, the same as $400,000 × 21%. The question asks only for the current part.\n\nAfter Year 2, $500,000 - $320,000 = $180,000 of the loss carries forward, and the deferred tax asset is $105,000 - $67,200 = $37,800, which equals $180,000 × 21%.\n\n```journal\nDec 31, Year 2\nDr. Income tax expense[x] 84,000\nCr. Income taxes payable[l] 16,800\nCr. Deferred tax asset[a] 67,200\n```",
+      "followups": [
+        "How long can the remaining $180,000 be carried forward?",
+        "Can a current-law NOL be carried back to earlier years?",
+        "What if Panda's Year 2 income were $700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a net operating loss carryforward works under current federal law, and how it splits income tax expense into current and deferred parts.\n\nAn NOL arises when deductions exceed gross income. Under current federal law, a loss from a tax year beginning after 2020 generally cannot be carried back. It is carried forward indefinitely, but the NOL deduction in any year cannot exceed **80% of taxable income** computed before the deduction. So even a large carryforward leaves 20% of each year's income taxable.\n\nBecause the carryforward will reduce future taxes, it is recorded as a deferred tax asset in the loss year, here $500,000 × 21% = $105,000. In Year 2, Panda may deduct $400,000 × 80% = $320,000 of the loss, and two things happen:\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Current tax on the income the NOL cannot shelter | ($400,000 - $320,000) × 21% | $16,800 |\n| Deferred tax asset used up (deferred tax expense) | $320,000 × 21% | 67,200 |\n| Total income tax expense | | $84,000 |\n\nTotal expense is 21% of the $400,000 earned, as it should be: the NOL's benefit was recognized in Year 1, when the deferred tax asset was recorded. Year 2's current tax, the amount actually owed on the return, is $16,800. See [Net Operating Losses](/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses).",
+      "followups": [
+        "When does an NOL deferred tax asset need a valuation allowance?",
+        "How were losses before 2018 treated differently?",
+        "Why is total expense still 21% of Year 2 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NOL deduction limit.** 80% of taxable income before the deduction: $400,000 × 80% = $320,000.\n2. **Compare with the carryforward.** Panda has $500,000 available, more than the limit, so it deducts $320,000.\n3. **Compute taxable income after the deduction.** $400,000 - $320,000 = $80,000.\n4. **Compute current tax.** $80,000 × 21% = $16,800.\n5. **Separate the deferred part.** The carryforward used reduces the deferred tax asset by $320,000 × 21% = $67,200, which is deferred tax expense. Total expense is $16,800 + $67,200 = $84,000.\n\nOn the exam, apply the 80% limit before anything else whenever the stem says the loss is subject to current federal law. Then keep \"current\" and \"total\" apart, since both amounts show up among the choices.",
+      "followups": [
+        "What deferred tax asset remains at the end of Year 2?",
+        "What if the carryforward were only $200,000?",
+        "What journal entry records Panda's Year 2 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00582.mcq-explain-choices": 1,
+    "MCQ-FAR-00582.mcq-concept": 1,
+    "MCQ-FAR-00582.mcq-steps": 1
+  }
+}

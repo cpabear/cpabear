@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01019",
+  "hash": "09252c89ad47",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,800,000. Add every item that changes the total pension liability, with its sign: $2,800,000 + $4,200,000 + $600,000 - $500,000 + $1,200,000 - $3,500,000 = $4,800,000.\n\n**$3,600,000.** This leaves out the $1,200,000 change of assumptions: $4,800,000 - $1,200,000 = $3,600,000. A change in actuarial assumptions changes the total pension liability and has its own line in the schedule.\n\n**$4,800,000.** This is the answer: service cost, interest, the change of benefit terms, and the change of assumptions, less the experience difference and the benefit payments.\n\n**$5,800,000.** This adds the $500,000 experience difference instead of subtracting it: $4,800,000 + $500,000 + $500,000 = $5,800,000. It is in parentheses because actual experience reduced the liability compared with what was expected.\n\n**$8,300,000.** This leaves out the benefit payments: $4,800,000 + $3,500,000 = $8,300,000. Paying benefits settles part of the liability, so the payments reduce the total pension liability as well as plan fiduciary net position.\n\nThe employer contributions of $2,500,000 and net investment income of $3,000,000 are there to distract. They change plan fiduciary net position, not the total pension liability.",
+      "followups": [
+        "Why does a change of assumptions get its own line?",
+        "How would the notes to RSI treat the new assumptions?",
+        "Which items change plan fiduciary net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which items change the total pension liability and which change plan fiduciary net position.\n\nThe idea: the schedule of changes in the net pension liability rolls two balances forward. The total pension liability is what the employer has promised. Plan fiduciary net position is what the plan holds to pay it. Each item belongs to one side, except benefit payments, which belong to both.\n\n| Total pension liability | Plan fiduciary net position |\n|---|---|\n| Service cost | Employer contributions |\n| Interest | Employee contributions |\n| Changes of benefit terms | Net investment income |\n| Differences between expected and actual experience | Administrative expense |\n| Changes of assumptions | |\n| Benefit payments | Benefit payments |\n\nChanges of benefit terms, experience differences, and changes of assumptions can go either way. A figure in parentheses, such as Bear City's $500,000 experience difference, reduces the liability.\n\nFor Bear City's Year 6:\n\n| Item | Amount |\n|---|--:|\n| Service cost | $2,800,000 |\n| Interest | 4,200,000 |\n| Changes of benefit terms | 600,000 |\n| Differences between expected and actual experience | (500,000) |\n| Changes of assumptions | 1,200,000 |\n| Benefit payments | (3,500,000) |\n| Net change in total pension liability | $4,800,000 |\n\nThe $2,500,000 of employer contributions and $3,000,000 of net investment income belong on the plan fiduciary net position side. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
+      "followups": [
+        "What makes the experience difference negative?",
+        "Are earlier years restated for the assumption change?",
+        "Why do benefit payments reduce both balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01019.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Service cost, interest, changes of benefit terms, experience differences, changes of assumptions, and benefit payments change the total pension liability. Employer contributions and net investment income change plan fiduciary net position, so set them aside.\n2. **Add the increases.** $2,800,000 + $4,200,000 + $600,000 + $1,200,000 = $8,800,000.\n3. **Subtract the decreases.** The experience difference is in parentheses, a decrease of $500,000, and benefit payments are $3,500,000: $8,800,000 - $500,000 - $3,500,000 = $4,800,000.\n\nThe answer is $4,800,000.\n\nOn the exam, read the parentheses. Each wrong choice here comes from one line handled wrong: a line dropped or a sign reversed.",
+      "followups": [
+        "What if benefit terms had been reduced instead?",
+        "Where do employer contributions show up in the schedule?",
+        "What is the ending liability if it began at $60,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01019.mcq-explain-choices": 1,
+    "MCQ-BAR-01019.mcq-concept": 1,
+    "MCQ-BAR-01019.mcq-steps": 1
+  }
+}

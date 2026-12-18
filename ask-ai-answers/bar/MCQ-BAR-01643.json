@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01643",
+  "hash": "b34af8e050c9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01643.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fully benefit-responsive investment contract. Plan investments are reported at fair value, and a defined contribution plan's one exception among its investments is a fully benefit-responsive investment contract, measured at contract value.\n\n**Collective trust at net asset value.** This is the tempting wrong answer, because the trust is shown outside the three levels of the fair value hierarchy. But net asset value is a practical expedient for measuring fair value, not a different measurement basis. The trust is still reported at fair value; it is simply not categorized by level.\n\n**Fully benefit-responsive investment contract.** This is the answer. A defined contribution plan measures such a contract, for example a guaranteed investment contract in a stable value fund, at contract value: the amount participants would receive if they transacted under the contract.\n\n**Real estate partnership valued with unobservable inputs.** Unobservable inputs place the measurement in Level 3, the least observable level, but it is still fair value. The mistake is thinking that a hard-to-value investment leaves the fair value basis.\n\n**Grizzly Inc. common stock traded on an exchange.** A quoted price in an active market makes this a Level 1 investment, reported at fair value. Holding the sponsor's own stock does not change how the plan measures it.\n\n| Investment | Measured at | Hierarchy |\n|---|---|---|\n| Collective trust | Fair value, using net asset value | Not categorized |\n| Fully benefit-responsive contract | Contract value | Not applicable |\n| Real estate partnership | Fair value | Level 3 |\n| Exchange-traded stock | Fair value | Level 1 |\n\nParticipant loans are also not at fair value, but they are notes receivable from participants, not investments.",
+      "followups": [
+        "How are participant loans measured in a 401(k) plan?",
+        "Why are NAV investments left out of the hierarchy?",
+        "What makes a corporate bond a Level 2 investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01643.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a plan measures its investments, and the exception for fully benefit-responsive investment contracts.\n\nThe idea: a plan's statements answer whether its assets can pay the benefits, so investments are measured at what they are worth today, fair value, and changes in fair value are part of the plan's activity for the year. A fully benefit-responsive contract is different because participants transact under it at contract value, so that is the amount that matters to them.\n\nThe rule: plan investments are reported at fair value under ASC 820. Quoted prices in active markets are Level 1, observable inputs are Level 2, and unobservable inputs are Level 3. Investments such as hedge funds and collective trusts may be measured at net asset value as a practical expedient, and those are not categorized in the hierarchy. A defined contribution plan has two exceptions to fair value: fully benefit-responsive investment contracts at contract value, and participant loans, which are notes receivable at unpaid principal plus accrued interest rather than investments.\n\nApplied here: the collective trust, the real estate partnership, and the Grizzly stock are all at fair value, whether through net asset value, Level 3 inputs, or a Level 1 quoted price. Only the fully benefit-responsive investment contract is at another amount, contract value.\n\nThe chapter lists the measurement rules in [Measuring Plan Assets](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets).",
+      "followups": [
+        "What does contract value mean for a stable value fund?",
+        "Are changes in fair value reported as additions?",
+        "Which pension plan investments are usually Level 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01643.mcq-explain-choices": 1,
+    "MCQ-BAR-01643.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00770",
+  "hash": "c47bacc6966e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. Taxable income before the NOL deduction is $425,000, after a $25,000 charitable deduction and a $50,000 DRD. The 2023 NOL arose after 2017, so it may offset only 80% of that: 80% × $425,000 = $340,000, leaving $85,000.\n\n**$25,000.** This deducts the whole $400,000 NOL: $425,000 - $400,000 = $25,000. An NOL that arose after 2017 may offset only 80% of taxable income, figured after the charitable deduction and the DRD.\n\n**$45,000.** This applies the 80% limit to taxable income before the DRD: 80% × $475,000 = $380,000, and $425,000 - $380,000 = $45,000. The NOL deduction comes last, after the DRD, so the 80% applies to $425,000.\n\n**$84,000.** This deducts all $30,000 of contributions: $500,000 - $30,000 - $50,000 = $420,000, and $420,000 - (80% × $420,000) = $84,000. From 2026, contributions are deductible only above 1% of taxable income before the charitable deduction and the DRD, here 1% × $500,000 = $5,000.\n\n**$85,000.** This is the answer. Taxable income before the charitable deduction and the DRD is $900,000 - $500,000 + $100,000 = $500,000. The charitable deduction is $30,000 - $5,000 = $25,000 (under the $50,000 cap), leaving $475,000. The DRD is 50% × $100,000 = $50,000, leaving $425,000. The NOL deduction is $340,000, and $400,000 - $340,000 = $60,000 of the NOL carries forward.",
+      "followups": [
+        "What is Bear's 2026 tax at 21%?",
+        "What if the NOL had arisen in 2016?",
+        "Does the DRD limit bind at any point here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a corporation applies its special deductions, with an NOL carryforward added at the end. Each limit is measured at a different point, so the order decides the answer:\n\n1. Compute taxable income before the charitable deduction and the DRD.\n2. Apply the charitable floor (1%) and cap (10%) to that amount.\n3. Compute the DRD, testing its limit against taxable income after the charitable deduction.\n4. Deduct the NOL last. A post-2017 NOL is limited to 80% of taxable income before the NOL deduction.\n\n| Step | Amount |\n|---|---:|\n| $900,000 - $500,000 + $100,000 | $500,000 |\n| Charitable: $30,000 - $5,000 floor (cap $50,000) | (25,000) |\n| Taxable income before the DRD | 475,000 |\n| DRD: 50% × $100,000 (limit 50% × $475,000 = $237,500 does not bind) | (50,000) |\n| Taxable income before the NOL deduction | 425,000 |\n| NOL: 80% × $425,000 (less than the $400,000 available) | (340,000) |\n| Taxable income | $85,000 |\n\nBear's 2023 NOL is a post-2017 NOL, so it carries forward indefinitely but can offset only 80% of taxable income in any year. Bear pays tax on $85,000 and carries $60,000 of the NOL to 2027. See [Putting it together](/reg/taxation-of-entities/c-corporation#putting-it-together).",
+      "followups": [
+        "Why does the NOL deduction come last?",
+        "What if Bear owned 30% of the payer?",
+        "How does a pre-2018 NOL change the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00770.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Taxable income before the charitable deduction and the DRD.** $900,000 - $500,000 + $100,000 = $500,000.\n2. **Charitable floor and cap.** Floor: 1% × $500,000 = $5,000. Cap: 10% × $500,000 = $50,000. Deduction: $30,000 - $5,000 = $25,000.\n3. **Taxable income before the DRD.** $500,000 - $25,000 = $475,000.\n4. **DRD.** Bear owns 10%, so 50% × $100,000 = $50,000. The limit, 50% × $475,000 = $237,500, does not bind.\n5. **Taxable income before the NOL deduction.** $475,000 - $50,000 = $425,000.\n6. **NOL deduction.** The 2023 NOL is post-2017: 80% × $425,000 = $340,000, less than the $400,000 available.\n7. **Taxable income.** $425,000 - $340,000 = $85,000. The other $60,000 of the NOL carries forward.\n\nOn the exam, compute the 80% limit only after every other deduction is in. Each wrong choice here comes from one step done out of order or one rule skipped.",
+      "followups": [
+        "What if the NOL carryforward were $300,000?",
+        "What if Bear had given $40,000 to charity?",
+        "What if Bear's operating expenses were $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00770.mcq-explain-choices": 1,
+    "MCQ-REG-00770.mcq-concept": 1,
+    "MCQ-REG-00770.mcq-steps": 1
+  }
+}

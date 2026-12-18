@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01069",
+  "hash": "0df618657866",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a C corporation. Working through the chapter's decision factors in order, the fund's form rules out an S corporation, and the plan to reinvest profits for years and go public points to a C corporation.\n\n**An S corporation.** Two facts rule it out. A partnership such as Ursa Ventures is not an eligible shareholder; only individuals who are U.S. citizens or residents, estates, certain trusts, and certain exempt organizations are. And a preferred interest would be a second class of stock, while an S corporation can have only one (differences in voting rights alone are allowed).\n\n**A general partnership.** It accepts any owner and allows flexible ownership, but every general partner is personally liable for the business's debts, which the founders want to avoid. Its partners are also taxed each year on profits the business keeps.\n\n**An LLC taxed as a partnership.** This solves the liability problem and accepts any owner, so it is the strongest wrong answer. But its members are taxed each year at their own rates on profits the business keeps and reinvests. For a business that will reinvest everything for a decade and then go public, that is the wrong fit.\n\n**A C corporation.** This is the answer. It can have any kind of owner and more than one class of stock, protects every owner, and taxes reinvested profits at only 21%, with the second tax deferred until profits are distributed or the stock is sold. It is also the standard structure for a company that goes public.\n\nThe decision factors table puts it simply: when most profits will be reinvested for years or the business plans to go public, a C corporation's 21% rate and unlimited classes of stock fit best.",
+      "followups": [
+        "When would a multi-member LLC be the better choice?",
+        "How does the accumulated earnings tax affect reinvested profits?",
+        "Could the founders' stock qualify for the §1202 exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's decision factors: an ordered set of questions that points a client to the right entity.\n\nThe idea: no entity wins every time. Each one solves some problems and creates others, so the chapter has you work through the client's facts in order, and the first factor that clearly applies usually drives the answer.\n\nThe rule, in the chapter's order:\n\n1. Will any owner be a nonresident alien, a corporation, or a partnership? Then an S corporation is not available.\n2. Will the business have losses in its early years? Then choose a pass-through, preferably a partnership if it will borrow.\n3. Do the owners want to reduce self-employment tax on active income? Then an S corporation.\n4. Will most profits be reinvested for years, or will the business go public? Then a C corporation, for its 21% rate and unlimited classes of stock.\n5. Do the owners want flexible profit splits or to distribute appreciated property later? Then a partnership.\n\nApplied here: Ursa Ventures, a partnership, rules out an S corporation, and its preferred interest would be a second class of stock anyway. The business expects profits, not losses, so the second factor does not apply. The founders will reinvest everything for ten years and hope to go public, which is the fourth factor: a C corporation, which also gives every owner limited liability.\n\nSee [Decision Factors](/tcp/entity-tax-planning/formation-and-liquidation#decision-factors).",
+      "followups": [
+        "Which entity fits owners expecting early losses and heavy borrowing?",
+        "Why is a partnership better for distributing appreciated property?",
+        "When does an S corporation beat a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01069.mcq-explain-choices": 1,
+    "MCQ-TCP-01069.mcq-concept": 1
+  }
+}

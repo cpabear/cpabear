@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00330",
+  "hash": "e9d1d7997945",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. December receipts of $212,000 include the tax, so they are 106% of sales: $212,000 ÷ 1.06 = $200,000 of sales, and $212,000 - $200,000 = $12,000 of tax, all still owed to the state at December 31.\n\n**$0.** This treats the tax as part of Cub's revenue. Sales tax is collected for the state and held in trust, so it is never revenue. It is a liability from the moment it is collected until Cub remits it on January 15, Year 2.\n\n**$12,000.** This is the answer. The tax collected in December is $200,000 × 6% = $12,000, and none of it has been remitted by year-end.\n\n**$12,720.** This takes 6% of the total receipts: $212,000 × 6%. The receipts already include the tax, so the tax is 6/106 of them, not 6%. Taking 6% of a total that already includes tax charges tax on the tax.\n\n**$21,000.** This adds November's $9,000 to December's $12,000. Cub remitted November's tax on December 15, so it is no longer owed at year-end.",
+      "followups": [
+        "What entry corrects sales recorded at the gross $212,000?",
+        "Why is sales tax never revenue to the seller?",
+        "What if Cub remitted December's tax on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests sales taxes collected from customers.\n\nIn plain English: when Cub sells a ticket, it collects the price plus the state's tax. The price is Cub's revenue. The tax belongs to the state, and Cub only holds it until it sends it in. So the tax is a liability, not revenue.\n\nThe rule: sales taxes collected are held in trust for the government. They are a liability, sales taxes payable, from the moment of collection until remitted. When receipts include the tax, split them by dividing by one plus the rate:\n\nSales = Receipts ÷ (1 + tax rate)\n\nApplied to Cub's December receipts: $212,000 ÷ 1.06 = $200,000 of sales, and $12,000 of tax. Recorded correctly:\n\n```journal\nDecember, Year 1\nDr. Cash[a] 212,000\nCr. Sales revenue[r] 200,000\nCr. Sales taxes payable[l] 12,000\n```\n\nNovember's $9,000 was remitted on December 15, so the only balance left at December 31 is December's tax. Sales taxes payable is $12,000, paid to the state on January 15, Year 2. If Cub had credited the full $212,000 to sales, it would fix the records by debiting sales revenue and crediting sales taxes payable for $12,000. See [Sales Taxes](/far/liabilities/current-liabilities-and-contingencies#sales-taxes).",
+      "followups": [
+        "How is sales tax different from payroll withholding?",
+        "What if the rate were 8% instead?",
+        "Does remitting the tax create an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00330.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize that receipts include the tax.** $212,000 is sales plus 6% tax, or 106% of sales.\n2. **Find sales.** $212,000 ÷ 1.06 = $200,000.\n3. **Find the tax collected.** $212,000 - $200,000 = $12,000. Check: $200,000 × 6% = $12,000.\n4. **Subtract anything remitted.** December's tax is not due until January 15, Year 2. November's $9,000 was remitted December 15 and is gone.\n5. **Answer.** Sales taxes payable at December 31, Year 1: $12,000.\n\nOn the exam, watch for the word \"including.\" When a total includes tax, divide by one plus the rate; multiplying the total by the rate overstates the tax.",
+      "followups": [
+        "What if receipts excluded the sales tax?",
+        "How much revenue should Cub report for December?",
+        "What if Cub remitted quarterly instead of monthly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00330.mcq-explain-choices": 1,
+    "MCQ-FAR-00330.mcq-concept": 1,
+    "MCQ-FAR-00330.mcq-steps": 1
+  }
+}

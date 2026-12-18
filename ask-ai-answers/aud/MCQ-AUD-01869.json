@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01869",
+  "hash": "5fa279f4d9e1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01869.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report on the program's compliance with its requirements. A program-specific audit covers one program and reports on three things about it: its financial statements, internal control over it, and compliance with its requirements.\n\n**Report on the program's compliance.** This is the answer. Compliance with the program's requirements is one of the three subjects of the auditor's reporting in a program-specific audit, alongside the program's financial statements (at a minimum, a schedule of its expenditures) and internal control over the program.\n\n**Opinion on the council's financial statements as a whole.** That belongs to a single audit, which starts from an audit of the entity's financial statements. A program-specific audit does not audit the entity's statements; the auditor reports on the program's own financial statements instead.\n\n**Risk-based approach to identify major programs.** Major program determination is how a single audit chooses which programs to test. A program-specific audit is available only because the auditee has one federal program, so there is nothing to choose among.\n\n**Omit internal control over the program.** The narrower scope does not drop internal control. The auditor still reports on internal control over the program, just as it reports on the program's statements and its compliance.\n\nThe council's $2,100,000 of total expenses does not matter. The election depends on two facts: Cub expends federal awards under only one federal program, and that program's grant agreement does not require a financial statement audit.",
+      "followups": [
+        "What extra conditions apply to a program-specific audit of R&D?",
+        "What if Cub also spent $50,000 under a second program?",
+        "What if the grant agreement required a financial statement audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01869.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a program-specific audit is and how it differs from a single audit.\n\nThe idea: a single audit is built for entities with many federal programs. It audits the entity's financial statements and then chooses major programs to test. An entity with just one federal program does not need that machinery, so the Uniform Guidance lets it audit the one program instead.\n\nThe rule: an auditee that expends federal awards under only one federal program may elect a program-specific audit, but only if the program's statutes, regulations, and award terms do not require a financial statement audit. Research and development adds conditions: all the R&D awards must come from the same agency (or the same agency and pass-through entity), which must approve the election in advance. In a program-specific audit, the auditor does not audit the entity's financial statements or select major programs. It reports on the program's financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with the program's requirements.\n\nApplied to Cub Arts Council: it expends $1,300,000 under one arts education program whose grant agreement does not require a financial statement audit, so it may elect the program-specific audit. The auditor then reports on that program's compliance, along with its statements and internal control, and does not give an opinion on the council's financial statements or pick major programs.\n\nSee [Program-Specific Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#program-specific-audits).",
+      "followups": [
+        "Can an entity below $1,000,000 elect a program-specific audit?",
+        "Who must approve a program-specific audit of R&D?",
+        "Why does a second federal program rule out the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01869.mcq-explain-choices": 1,
+    "MCQ-AUD-01869.mcq-concept": 1
+  }
+}

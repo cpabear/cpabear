@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00454",
+  "hash": "46b72aa7a5ec",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 444,000 shares. Shares outstanding are shares issued less shares in treasury, and a 2-for-1 split doubles both counts.\n\n**222,000.** This is the right count before the split: 230,000 issued less 8,000 in treasury. It ignores the October split, which doubles the shares outstanding.\n\n**436,000.** This leaves out the August reissuance: (230,000 - 12,000) × 2 = 436,000. Reissued treasury shares are outstanding again, so only 12,000 - 4,000 = 8,000 shares were in treasury when the split took effect.\n\n**444,000.** This is the answer. Shares issued rose to 200,000 + 30,000 = 230,000. Treasury holds 12,000 - 4,000 = 8,000, so 230,000 - 8,000 = 222,000 were outstanding before the split, and 222,000 × 2 = 444,000 after it.\n\n**460,000.** This doubles all 230,000 issued shares. That is the number of shares issued after the split, but it includes the treasury shares, which double too, to 16,000. Treasury shares are issued but not outstanding: 460,000 - 16,000 = 444,000.\n\nThe 1,000,000 authorized shares and the $25, $28, and $31 prices are there to distract. Authorized shares are only the ceiling on issuance, and prices change dollar amounts, not share counts.",
+      "followups": [
+        "How many shares are in treasury after the split?",
+        "What would a 10% stock dividend do to these counts?",
+        "What does Polar report as its common stock balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three share counts every corporation reports and how each transaction moves them.\n\n- **Authorized:** the most shares the charter lets the corporation issue. It is a ceiling, not a balance.\n- **Issued:** shares the corporation has sold or otherwise distributed. They stay issued until they are retired.\n- **Outstanding:** issued shares held by stockholders. Shares outstanding = shares issued - treasury shares.\n\nEach kind of transaction moves the counts differently:\n\n| Transaction | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Treasury stock purchase | No change | Decrease |\n| Treasury stock reissuance | No change | Increase |\n| Stock dividend | Increase | Increase |\n| Stock split | Multiply | Multiply |\n| Retirement of treasury shares | Decrease | No change |\n\nPolar's year runs through four of these. The February issuance raises both counts to 230,000. The May buyback and August reissuance leave issued at 230,000 and a net 8,000 in treasury, so 222,000 are outstanding. The 2-for-1 split then doubles everything, the treasury shares included, giving 460,000 issued, 16,000 in treasury, and 444,000 outstanding.\n\nOutstanding shares matter because dividends, voting rights, and book value per share all use them. See [Authorized, Issued, and Outstanding Shares](/far/equity/stockholders-equity#authorized-issued-and-outstanding-shares).",
+      "followups": [
+        "Why does retiring treasury shares leave outstanding unchanged?",
+        "Which count does the Common Stock account use?",
+        "Do treasury shares receive dividends or vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with January 1.** 200,000 issued and outstanding.\n2. **February 1 issuance.** 200,000 + 30,000 = 230,000 issued and outstanding.\n3. **May 1 reacquisition.** Issued stays 230,000. Treasury: 12,000. Outstanding: 230,000 - 12,000 = 218,000.\n4. **August 1 reissuance.** Treasury: 12,000 - 4,000 = 8,000. Outstanding: 230,000 - 8,000 = 222,000.\n5. **October 1 split.** A 2-for-1 split doubles each count: 460,000 issued, 16,000 in treasury, and 222,000 × 2 = 444,000 outstanding.\n\nPolar reports 444,000 shares outstanding.\n\nA running table with columns for issued, treasury, and outstanding keeps the counts straight. The prices in a question like this never change a share count, so you can skip them.",
+      "followups": [
+        "What if the split had happened before the buyback?",
+        "How would retiring the treasury shares change the counts?",
+        "What is the par value per share after the split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00454.mcq-explain-choices": 1,
+    "MCQ-FAR-00454.mcq-concept": 1,
+    "MCQ-FAR-00454.mcq-steps": 1
+  }
+}

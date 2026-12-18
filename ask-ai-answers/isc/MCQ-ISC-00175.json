@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00175",
+  "hash": "e04082d399b1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that each row a clerk adds widens the codes the database will accept. The foreign key accepts any code that is in ChartOfAccounts, so whoever can add rows decides what the database accepts.\n\n**Each row a clerk adds widens the codes the database will accept.** This is the answer. The foreign key refuses a journal line for any account not in the lookup table and accepts one for any account that is. An accounts payable clerk could add an account and then post entries to it, defeating the control the lookup table was meant to provide.\n\n**Each row a clerk adds changes the table definition without approval.** Adding a row changes data, not the schema. That is the very advantage of a lookup table over a `CHECK`: a new value needs no change to the table definition. The risk lies in who may change the data.\n\n**Each row a clerk adds breaks referential integrity for existing lines.** Referential integrity means every foreign key value matches a parent row. The existing journal lines still point to accounts that exist. A new account adds a valid target and takes nothing away.\n\n**Each row a clerk adds deletes the lines posted to existing accounts.** Adding a row deletes nothing. And if anyone tried to delete an account that lines still use, the foreign key's `RESTRICT` rule would refuse it.\n\nThe point to carry away: a lookup table moves the control from the schema into the data, so access to the data becomes the control. Only the controller's staff should add accounts, with each addition logged and reviewed like any other change to master data, and Panda should review the accounts the clerks have added so far.",
+      "followups": [
+        "How would an auditor review the accounts already added?",
+        "Would a CHECK list avoid this access risk?",
+        "Who else should not be able to add accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a lookup table really controls, and where the control moves when one is used.\n\nA lookup table holds one row for each allowed value, and the field that uses the values is a foreign key to it, so the database refuses any value not on the list. Panda's JournalLines.AccountCode refers to ChartOfAccounts, so no line can be posted to an account that is not in that table.\n\nThe catch: the foreign key accepts any code that is in the table. It does not ask who added the row or whether the controller approved it. The design moves the control from the schema to the data:\n\n| Design | Who decides what the database accepts |\n|---|---|\n| `CHECK` listing the codes | Whoever can change the table definition |\n| Lookup table with a foreign key | Whoever can add rows to the lookup table |\n\nThat is why the chapter says that, because a new row in a lookup table widens what the database accepts, only the data's owner should be able to add one, and additions should be logged and reviewed like any other change to master data.\n\nAt Panda, every accounts payable clerk can add rows to ChartOfAccounts. A clerk could create an account and post entries to it, and the foreign key would accept them. So the access matters because each row a clerk adds widens the codes the database will accept. Panda should remove the clerks' right and review the accounts added so far. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
+      "followups": [
+        "Why is adding a row not a schema change?",
+        "What else does a ChartOfAccounts row usually store?",
+        "Can a clerk delete an account that has postings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00175.mcq-explain-choices": 1,
+    "MCQ-ISC-00175.mcq-concept": 1,
+    "MCQ-ISC-00175.mcq-remember": 1
+  }
+}

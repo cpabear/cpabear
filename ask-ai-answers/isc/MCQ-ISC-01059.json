@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01059",
+  "hash": "0a73040084d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is risk assessment. The Trust Services Criteria's common criteria follow COSO's *Internal Control - Integrated Framework*, whose five components are the control environment, risk assessment, control activities, information and communication, and monitoring activities. The other three choices are components of COSO's enterprise risk management framework, the one *Managing Cyber Risk in a Digital Age* applies.\n\n**Governance and culture.** This is an enterprise risk management component: the board oversees cyber risk, and leadership builds a culture in which security is everyone's job. It is tempting because Grizzly uses the cyber risk guide too, but the question asks about the internal control framework, where board oversight and the tone at the top fall under the control environment.\n\n**Performance.** Also an enterprise risk management component, the one in which cyber risks are identified, assessed, prioritized, and given responses. Because it includes assessing risks, it sounds like risk assessment, but it is not one of the internal control framework's five components.\n\n**Risk assessment.** This is the answer. It is one of the internal control framework's five components, the groups under which the common criteria restate that framework's 17 principles.\n\n**Review and revision.** The enterprise risk management component for watching for changes, such as new technology or new threats, and improving the approach. The internal control framework's similar component is monitoring activities, but the name review and revision belongs to the other framework.\n\n| Framework | Its five components |\n|---|---|\n| *Internal Control - Integrated Framework* (Trust Services Criteria) | Control environment, risk assessment, control activities, information and communication, monitoring activities |\n| Enterprise risk management (*Managing Cyber Risk in a Digital Age*) | Governance and culture, strategy and objective-setting, performance, review and revision, information, communication, and reporting |",
+      "followups": [
+        "How many principles does the internal control framework have?",
+        "Which ERM component covers setting the cyber risk appetite?",
+        "Why is cyber risk treated as a business risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which COSO framework is which. Two COSO frameworks come up for cyber risk, each with five components, and the exam expects you to keep their components apart.\n\nThe idea: *Managing Cyber Risk in a Digital Age* is a guide for assessing cyber risk as a business risk. It applies the five components of COSO's enterprise risk management (ERM) framework: governance and culture, strategy and objective-setting, performance, review and revision, and information, communication, and reporting. Separately, the Trust Services Criteria restate the 17 principles of COSO's *Internal Control - Integrated Framework* in their common criteria, grouped under that framework's five components: the control environment, risk assessment, control activities, information and communication, and monitoring activities. Those components apply to cybersecurity controls just as they apply to financial reporting controls.\n\nThe rule for the question: when it asks about the Trust Services Criteria's common criteria, use the internal control framework's components. Grizzly uses both frameworks, which is the trap. Governance and culture, performance, and review and revision all come from the ERM framework, so only risk assessment fits.\n\nThe chapter's section on [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk) lays out what each ERM component means for cyber risk.",
+      "followups": [
+        "Which ERM component covers reporting cyber risk to the board?",
+        "Which internal control principle calls for general controls over technology?",
+        "Which COSO guide covers cloud computing risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01059.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the internal control framework's five components with CRIME:\n\n- **C**ontrol environment\n- **R**isk assessment\n- **I**nformation and communication\n- **M**onitoring activities\n- **E**xisting control activities (the E stands in for control activities)\n\nIf a choice does not fit CRIME, it is not one of the components the Trust Services Criteria's common criteria are grouped under. Governance and culture, performance, and review and revision fail the test: they belong to the enterprise risk management framework that *Managing Cyber Risk in a Digital Age* applies, whose components sound more like running a business (strategy, performance, review). Risk assessment is the R in CRIME.",
+      "followups": [
+        "What are the five ERM components applied to cyber risk?",
+        "Which ERM component is most like monitoring activities?",
+        "How do the Trust Services Criteria use COSO's principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01059.mcq-explain-choices": 1,
+    "MCQ-ISC-01059.mcq-concept": 1,
+    "MCQ-ISC-01059.mcq-remember": 1
+  }
+}

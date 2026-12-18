@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00506",
+  "hash": "b3ce9c792ce1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. With no agreed ratio, the loss on realization is shared equally. Panda pays in its resulting deficiency, so Bear and Polar each receive their full balances.\n\n**$24,000.** This allocates the $90,000 loss in the ratio of capital balances: Polar's $60,000 is 40% of $150,000, so $60,000 - 40% × $90,000 = $24,000. With no agreed ratio, partners share profits and losses equally, whatever their capital balances.\n\n**$25,000.** This assumes Panda cannot pay its $10,000 deficiency, so Bear and Polar absorb it equally, $5,000 each: $30,000 - $5,000. Panda is personally solvent and contributes the $10,000, so Bear and Polar keep their full balances.\n\n**$28,000.** This distributes the $70,000 of cash in the ratio of the original capital balances: 40% × $70,000 = $28,000. After the loss is allocated, cash goes out according to the final capital balances.\n\n**$30,000.** This is the answer. The loss is $180,000 - $90,000 = $90,000, or $30,000 each. Polar's capital falls to $60,000 - $30,000 = $30,000. Panda's falls to $20,000 - $30,000 = -$10,000, and Panda pays that in, so the $70,000 of cash ($10,000 + $90,000 - $40,000 + $10,000) pays Bear $40,000 and Polar $30,000.",
+      "followups": [
+        "How does Panda's payment change the cash available?",
+        "What entry records the loss on the sale?",
+        "What if the agreement had set a 50:30:20 ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules: the default for sharing profits and losses, and what happens when a solvent partner has a capital deficiency in liquidation.\n\n**Silent agreement.** If the partnership agreement says nothing about how profits and losses are shared, partners share them equally, regardless of capital balances or time devoted to the business. That rule covers gains and losses on realization too, so Kodiak's $90,000 loss is $30,000 each.\n\n**Deficiency of a solvent partner.** A capital deficiency is a debit balance after losses are allocated, and the partner owes it to the partnership. If the partner can pay, it contributes cash to bring its account to zero, and the other partners keep their full balances. Only when the partner cannot pay do the others absorb the deficiency.\n\n| Partner | Capital before | Loss (equal) | Balance | Panda pays | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $70,000 | ($30,000) | $40,000 | | $40,000 |\n| Polar | 60,000 | (30,000) | 30,000 | | 30,000 |\n| Panda | 20,000 | (30,000) | (10,000) | $10,000 | 0 |\n| Total | $150,000 | ($90,000) | $60,000 | $10,000 | $70,000 |\n\nCash after the sale and the liabilities is $10,000 + $90,000 - $40,000 = $60,000, and Panda's $10,000 brings it to $70,000, matching the final balances. Polar receives $30,000. See [Capital Deficiencies](/far/equity/partnerships#capital-deficiencies).",
+      "followups": [
+        "What ratio applies if the agreement covers only profits?",
+        "Why don't capital balances set the loss shares here?",
+        "What if Panda could not pay anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00506.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on realization.** $180,000 - $90,000 = $90,000.\n2. **Choose the sharing ratio.** The agreement is silent, so profits and losses are shared equally: $30,000 each.\n3. **Update the balances.** Bear $70,000 - $30,000 = $40,000. Polar $60,000 - $30,000 = $30,000. Panda $20,000 - $30,000 = -$10,000.\n4. **Handle Panda's deficiency.** Panda is solvent and pays $10,000, bringing its account to zero.\n5. **Compute the cash to distribute.** $10,000 + $90,000 - $40,000 + $10,000 = $70,000.\n6. **Distribute by the final balances.** Bear $40,000, Polar $30,000. Check: $40,000 + $30,000 = $70,000.\n\nPolar receives $30,000.\n\nOn the exam, look for two facts before computing: the sharing ratio, or the lack of one, and whether a deficient partner can pay.",
+      "followups": [
+        "What if Panda were personally insolvent?",
+        "What if the noncash assets sold for $150,000?",
+        "What entry pays out the final cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00506.mcq-explain-choices": 1,
+    "MCQ-FAR-00506.mcq-concept": 1,
+    "MCQ-FAR-00506.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00389",
+  "hash": "5d197b03beaa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is capacity. The customer is not generating cash from its operations and is borrowing to meet payroll, which puts its ability to pay in doubt.\n\n**Character.** Character is the customer's willingness to pay, judged from its payment history, credit reports, and trade references. Ten years of paying Grizzly on time is strong evidence of good character, so this is not the concern.\n\n**Capital.** Capital is the financial cushion, measured by equity and the debt-to-equity ratio. The customer's equity is large relative to its debt, which is a strength.\n\n**Conditions.** Conditions are how the economy and the customer's industry are likely to affect it. A growing industry is a favorable condition.\n\n**Capacity.** This is the answer. Capacity is the ability to pay from the cash the business generates, judged from cash flow from operations and debt service coverage. Two years of negative operating cash flow, and drawing on a bank line to cover payroll, show that this ability is weak. If the bank tightens credit, the customer may be unable to pay Grizzly however willing it is.\n\nThe long, clean payment record is what makes the question tempting: it speaks to character, not capacity. Grizzly might hold the limit where it is or ask for collateral before raising it.",
+      "followups": [
+        "How could Grizzly protect itself if it raises the limit?",
+        "What evidence shows capacity besides operating cash flow?",
+        "How does capital differ from capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five Cs of credit, the framework credit managers use to decide whether one customer meets the company's credit standards.\n\nEach C answers a different question, so a customer can be strong on some and weak on others:\n\n| C | Question it answers | This customer |\n|---|---|---|\n| Character | Will it try to pay? | Strong: ten years paid on time |\n| Capacity | Can it pay from the cash its business generates? | Weak: negative operating cash flow, borrowing for payroll |\n| Capital | How large a financial cushion does it have? | Strong: equity large relative to debt |\n| Collateral | What secures the debt if it does not pay? | Not mentioned |\n| Conditions | How will the economy and its industry affect it? | Favorable: a growing industry |\n\nThe key distinction is between character and capacity. Character is about willingness to pay, and capacity is about ability. A customer with a spotless record can still fail to pay if its operations stop producing cash, and that is this customer's position: it is funding payroll from its bank line, which can be cut off. So capacity is the analyst's main concern. Collateral is the C Grizzly could lean on to offset it, by asking for security before raising the limit. See [Setting Credit Standards: The Five Cs of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit).",
+      "followups": [
+        "How do the five Cs relate to credit standards?",
+        "What would weak character look like?",
+        "Can strong collateral make up for weak capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00389.mcq-explain-choices": 1,
+    "MCQ-BAR-00389.mcq-concept": 1,
+    "MCQ-BAR-00389.mcq-remember": 1
+  }
+}

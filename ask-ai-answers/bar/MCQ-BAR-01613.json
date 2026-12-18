@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01613",
+  "hash": "f3e2d12040d3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. When collection is not probable at the commencement of a sales-type lease, the lessor keeps the asset and records payments received as a deposit liability, which becomes lease income once the contract is terminated and the payments are nonrefundable.\n\n**$0.** This leaves the $70,000 in the deposit liability. The liability stays only until collection becomes probable or the contract ends. Here the contract is terminated, Panda has repossessed the equipment with no further obligation, and the payments are nonrefundable, so the liability comes off as lease income.\n\n**$70,000.** This is the answer. Panda received two payments of $35,000, recorded each as a deposit liability, and recognizes the $70,000 balance as lease income on December 31, Year 3.\n\n**$99,108.** This adds the $29,108 selling profit ($124,108 - $95,000). Because collection was not probable, Panda never derecognized the equipment or recognized a sale. The equipment stayed on its books and is now back in its hands, so there is no selling profit to recognize.\n\n**$105,000.** This adds the $35,000 payment Sloth missed. The deposit liability holds only payments received, so only they become lease income.\n\nThe entry on termination:\n\n```journal\nDec 31, Year 3\nDr. Deposit Liability[l] 70,000\nCr. Lease Income[r] 70,000\n```",
+      "followups": [
+        "What if collection became probable in Year 2?",
+        "How would an operating lease handle doubtful collection?",
+        "Why doesn't doubtful collection change the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a sales-type lease when collection is not probable.\n\nThe idea: a lessor that doubts it will be paid should not book a sale and a profit it may never realize. So it treats the lease payments it receives as money held, not earned, until the doubt is resolved one way or the other.\n\nThe rule: collectibility plays no part in the five sales-type criteria, so the lease is still sales-type. But if collection of the payments (plus any amount needed to satisfy a residual value guarantee) is not probable at commencement, the lessor does not derecognize the asset or recognize a selling profit. It records each payment received as a deposit liability. The liability stays until one of two things happens:\n\n- Collection becomes probable. The lessor then derecognizes the asset and records the net investment and the selling profit or loss as of that date.\n- The contract is terminated, or the lessor repossesses the asset with no further obligation to the lessee, and the payments received are nonrefundable. The lessor then recognizes the deposit liability as lease income.\n\nApplied to Panda: the 80% term makes the lease sales-type, but doubtful collection kept the equipment on Panda's books and put the Year 1 and Year 2 payments in a $70,000 deposit liability. Termination with nonrefundable payments on December 31, Year 3, turns that liability into $70,000 of lease income.\n\nSee [When Collection Is Not Probable](/bar/technical-accounting-combinations-and-reporting/leases#when-collection-is-not-probable).",
+      "followups": [
+        "What would Panda record if collection became probable instead?",
+        "How does doubtful collection affect a direct financing lease?",
+        "What happens to the equipment on Panda's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01613.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify.** Four of five years is 80% of the economic life: sales-type.\n2. **Apply the collectibility rule.** Collection is not probable, so Panda keeps the equipment and recognizes no selling profit or interest.\n3. **Build the deposit liability.** Payments received: $35,000 in Year 1 + $35,000 in Year 2 = $70,000.\n4. **Leave out the missed payment.** Sloth did not pay on December 31, Year 3, so nothing is added.\n5. **Check the release conditions.** Contract terminated, equipment repossessed, no further obligation, payments nonrefundable: all met.\n6. **Recognize the income.** The $70,000 deposit liability becomes lease income in Year 3.\n\nThe answer is $70,000. On the exam, when collection is not probable in a sales-type lease, track only the cash received; nothing reaches income until the doubt is resolved.",
+      "followups": [
+        "What if the payments were refundable?",
+        "What entry would Panda make on December 31, Year 1?",
+        "How would the answer differ for an operating lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01613.mcq-explain-choices": 1,
+    "MCQ-BAR-01613.mcq-concept": 1,
+    "MCQ-BAR-01613.mcq-steps": 1
+  }
+}

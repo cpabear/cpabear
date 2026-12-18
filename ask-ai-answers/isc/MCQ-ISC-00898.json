@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00898",
+  "hash": "25514ecb95c0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2. ManagerID refers to EmployeeID in the same table, so two rules apply to it: as a foreign key, every value must match an existing employee or be NULL, and `CHECK (ManagerID <> EmployeeID)` keeps anyone from being his or her own manager.\n\n**1.** This catches only one of the two problems: the treasurer (13), recorded as the treasurer's own manager, or the buyer (15), whose manager, 19, is not in the table. Each row breaks a different rule, and both count.\n\n**2.** This is the answer. Row 13 breaks the `CHECK`, because its ManagerID equals its EmployeeID. Row 15 breaks the foreign key, because no employee 19 exists. Every other row passes both rules.\n\n**3.** This also counts the chief executive's NULL. A foreign key may be NULL where the design allows a missing link, and the person at the top of the hierarchy has no manager to point to. For a NULL, the `CHECK` condition is unknown, so the row passes.\n\n**4.** This also counts the payables clerk (12) and the payroll clerk (14) because both report to the controller (11). A foreign key need not be unique: one manager with many direct reports is the one-to-many relationship working as designed.\n\nBoth problem rows matter for approvals. The treasurer could approve his or her own expense reports, because the system routes them to the manager, and the buyer's reports would be routed to someone who is not in the table.",
+      "followups": [
+        "How would an auditor find two employees managing each other?",
+        "Why must ManagerID allow NULL?",
+        "How does a chart of accounts use a self-referencing key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests self-referencing relationships and the integrity rules that apply to them.\n\nA foreign key can refer to its own table. A manager is an employee too, so ManagerID holds the EmployeeID of another row in Employees. The relationship is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies, such as the reporting lines along which approvals are routed.\n\nThe usual rules apply. Every ManagerID must match an existing employee, so an approval cannot be routed to someone who is not in the table. The field must allow NULL, because the chief executive has no manager. And because the field and the key it refers to sit in the same row, `CHECK (ManagerID <> EmployeeID)` stops anyone from being recorded as his or her own manager. For a NULL the condition is unknown, and the row passes, as it should.\n\nApplied to Polar's rows: the chief executive's NULL passes both rules, and the controller managing two clerks is the one-to-many relationship at work. The treasurer's row names the treasurer as manager, breaking the `CHECK`, and the buyer's row names employee 19, who does not exist, breaking the foreign key. Two rows break a rule. Because Polar never declared the rules, the database accepted both rows, and only a query of the data finds them.\n\nSee [Self-Referencing Relationships](/isc/data-management/relational-databases#self-referencing-relationships).",
+      "followups": [
+        "Would the CHECK catch two employees who manage each other?",
+        "Where do the buyer's expense reports go today?",
+        "How do I query for ManagerIDs that match no employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00898.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the two rules.** Foreign key: each ManagerID matches an EmployeeID in the table or is NULL. `CHECK`: ManagerID differs from the row's own EmployeeID.\n2. **List the employees who exist.** The table holds employees 10, 11, 12, 13, 14, and 15.\n3. **Test each row against both rules.** Row 10: NULL, passes both. Row 11: manager 10 exists, passes. Row 12: manager 11 exists, passes. Row 13: manager 13 equals its own EmployeeID, fails the `CHECK`. Row 14: manager 11 exists, passes. Row 15: manager 19 is not in the table, fails the foreign key.\n4. **Count the failures.** Rows 13 and 15: 2 rows.\n\nThe answer is 2. On the exam, test each row against each rule separately, and remember that a NULL and a repeated foreign key value are both allowed.",
+      "followups": [
+        "What if the chief executive's ManagerID were 10?",
+        "Could Polar declare the rules now without fixing the data?",
+        "How should Polar correct the buyer's row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00898.mcq-explain-choices": 1,
+    "MCQ-ISC-00898.mcq-concept": 1,
+    "MCQ-ISC-00898.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00002",
+  "hash": "087d0dc681f6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statement of changes in stockholders' equity. Each statement answers a different question, and only this one reconciles the beginning and ending balance of each equity account.\n\n**Statement of financial position, equity section.** The balance sheet shows each equity account's balance at the reporting date. Comparing two years gives the net change, but not the issuance, treasury stock purchase, dividend, and change in accumulated other comprehensive income (AOCI) behind it.\n\n**Statement of cash flows, financing activities.** Financing activities show the cash received from issuing stock and paid for treasury stock. The dividend payable in January, Year 3, is not a Year 2 cash flow, and the unrealized loss on the AFS debt securities involves no cash at all.\n\n**Statement of comprehensive income.** This statement reports net income and other comprehensive income, including the unrealized loss. But stock issuances, treasury stock, and dividends are transactions with owners, and they never pass through comprehensive income.\n\n**Statement of changes in stockholders' equity.** This is the answer. It shows each equity account's change for the year: contributed capital rises for the stock issued, treasury stock grows for the shares bought back, retained earnings rise for net income and fall for the dividend declared, and AOCI falls for the unrealized loss.",
+      "followups": [
+        "How does AOCI roll forward in this statement?",
+        "Where do treasury stock purchases appear in cash flows?",
+        "When does a declared dividend reduce retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each financial statement is for. A complete set of GAAP statements has five statements plus the notes, and each answers its own question:\n\n| Statement | Question it answers |\n|---|---|\n| Balance sheet | What does the entity own and owe at the reporting date? |\n| Income statement | How much did it earn during the period? |\n| Statement of comprehensive income | Which nonowner changes in equity bypassed net income? |\n| Statement of cash flows | Where did cash come from, and where did it go? |\n| Statement of changes in stockholders' equity | How did each equity account change during the period? |\n\nThe question asks how each of Grizzly's equity accounts changed during the year, which is the last row almost word for word. That statement brings together two kinds of change: transactions with owners (Grizzly's stock issuance, treasury stock purchase, and dividend declared) and comprehensive income (net income into retained earnings, and the unrealized loss into AOCI).\n\nEach of the other statements catches only a piece. The balance sheet has the year-end balances, the statement of comprehensive income has only the nonowner changes, and the statement of cash flows has only the cash side, which leaves out the dividend Grizzly does not pay until Year 3. See [A Complete Set of Financial Statements](/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements).",
+      "followups": [
+        "Can the income statement and comprehensive income be combined?",
+        "Are the notes part of the financial statements?",
+        "What's the difference between OCI and AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00002.mcq-explain-choices": 1,
+    "MCQ-FAR-00002.mcq-concept": 1,
+    "MCQ-FAR-00002.mcq-remember": 1
+  }
+}

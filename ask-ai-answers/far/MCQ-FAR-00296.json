@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00296",
+  "hash": "7ea5c1e56e3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A trademark that a new competitor now limits to five more years of cash flows.\" Indefinite-lived intangibles are not amortized, but Bear reassesses their lives each period, and once something limits a life, the asset becomes finite-lived and is amortized.\n\n**Goodwill recognized when Bear acquired a business in Year 1.** Bear is a public business entity, and public companies do not amortize goodwill. They test it for impairment at the reporting unit level at least annually. Only private companies may elect to amortize goodwill, over 10 years or less.\n\n**A broadcast license it can renew at little cost and intends to renew indefinitely.** Nothing legal, regulatory, or economic limits how long the license will produce cash flows, so it stays indefinite-lived and is not amortized. It is tested for impairment at least annually instead.\n\n**A trademark whose fair value fell below its carrying amount during Year 2.** A drop in fair value calls for an impairment loss that writes the trademark down to fair value. It does not by itself limit the trademark's life, so the trademark keeps being tested, not amortized.\n\n**A trademark that a new competitor now limits to five more years of cash flows.** This is the answer. Competition is one of the factors that can limit an intangible's life. The reassessment shows the trademark is now finite-lived, so Bear tests it for impairment and then amortizes it prospectively over the five years that remain.",
+      "followups": [
+        "How does Bear amortize the trademark after the change?",
+        "What if Bear were a private company?",
+        "Which factors can make an intangible's life finite?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between indefinite-lived and finite-lived intangibles, and what happens when an asset crosses it.\n\nThe idea: an intangible is amortized because its benefits run out. If nothing limits how long it will produce cash flows, there is no period to spread its cost over, so it is not amortized. That changes as soon as something does limit it.\n\nThe rules:\n\n- An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. A trademark the entity intends and is able to renew, or a broadcast license renewable at little cost, fits.\n- Indefinite-lived intangibles are **not amortized**. They are tested for impairment at least annually by comparing carrying amount with fair value.\n- Each period the entity **reassesses** whether the life is still indefinite. If a factor now limits it, the asset is tested for impairment and then amortized prospectively over its remaining useful life.\n- An impairment loss alone does not make a life finite.\n- Public companies do not amortize goodwill; only private companies may elect to.\n\nOf Bear's four assets, only the trademark that a new competitor limits to five more years has a life that something now limits. The impaired trademark lost value, but nothing limits how long it will produce cash flows. The broadcast license is still renewable indefinitely, and Bear's goodwill stays unamortized because Bear is a public business entity. See [Indefinite-Lived Intangibles and Goodwill](/far/assets/intangible-assets#indefinite-lived-intangibles-and-goodwill).",
+      "followups": [
+        "How is an indefinite-lived intangible tested for impairment?",
+        "What if the broadcast license became costly to renew?",
+        "Is goodwill impairment ever reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00296.mcq-explain-choices": 1,
+    "MCQ-FAR-00296.mcq-concept": 1,
+    "MCQ-FAR-00296.mcq-remember": 1
+  }
+}

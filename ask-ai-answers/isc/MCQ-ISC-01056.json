@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01056",
+  "hash": "5f5a663f0bb1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Assume breach.\" Zero trust designs as if an attacker is already inside, so it protects and watches traffic inside the network, not only at its edge.\n\n**Verify explicitly.** This idea means authenticating and authorizing every request using all available signals: identity, device health, location, and the resource requested. Bear already does part of this with multi-factor authentication. But the proposal is not about checking requests; it is about protecting and watching traffic between servers. The mistake is picking the best-known zero trust idea rather than the one that fits.\n\n**Assume breach.** This idea means designing as if an attacker is already inside, using segmentation, encryption, and continuous monitoring to limit the damage. It answers the manager directly: traffic inside the data center needs protection because Bear does not assume the inside is free of attackers. If one gets in, encryption keeps the traffic unreadable, and monitoring gives Bear a chance to catch the intruder.\n\n**Use least privilege.** This idea grants the minimum access, for the minimum time. It governs what each user or system may do. Encrypting and monitoring traffic does not change anyone's access, so it is not what supports the proposal.\n\n**Need to know.** Need to know limits which information each person can see. Encryption protects confidentiality, which can make the two look related, but here it protects the traffic from an intruder, not from employees who lack a business need. The mistake is linking encryption to the access principle about information.",
+      "followups": [
+        "What is the castle and moat approach?",
+        "Is zero trust a product Bear can buy?",
+        "How does verifying explicitly treat users in the office?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Traditional security drew a hard perimeter and trusted everyone inside it, the \"castle and moat\" approach. Its weakness is that once an attacker crosses the moat, they can move freely. Zero trust drops the idea of a trusted inside. This question tests one of its three ideas.\n\nThe rule: zero trust rests on three ideas.\n\n- **Verify explicitly.** Authenticate and authorize every request using all available signals: identity, device health, location, and the resource requested.\n- **Use least privilege.** Grant the minimum access, for the minimum time.\n- **Assume breach.** Design as if an attacker is already inside, using segmentation, encryption, and continuous monitoring to limit the damage.\n\nZero trust is an approach to architecture, not a product.\n\nApplied to Bear: the manager's question, why protect traffic that never leaves the data center, is a castle-and-moat question. It assumes that being inside means being safe. Assume breach rejects that assumption. Multi-factor authentication makes it harder to get in, but an attacker could still enter another way, such as through malware on a server. If that happens, encrypted internal traffic stays unreadable, and continuous monitoring gives Bear a chance to spot the intruder and limit the damage. The proposal applies assume breach directly.\n\nThe chapter's section on [Zero Trust](/isc/security/mitigation#zero-trust) explains the three ideas and how they differ from the traditional approach.",
+      "followups": [
+        "How does zero trust treat remote users compared with office users?",
+        "What does minimum access for the minimum time mean?",
+        "How does segmentation support the assume breach idea?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01056.mcq-explain-choices": 1,
+    "MCQ-ISC-01056.mcq-concept": 1
+  }
+}

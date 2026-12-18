@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01538",
+  "hash": "ad22b15ac2a2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01538.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate its response to the audit committee. Under AS 2310, when the auditor responds to a significant risk involving cash or receivables without confirming or using direct access, it tells the audit committee how it responded.\n\n**Express a qualified opinion because of a scope limitation.** This treats the lack of confirmations as a failure to obtain evidence. AS 2310 expects cases where confirmation and direct access are not feasible: the auditor then performs other substantive procedures, including tests of details that obtain external evidence indirectly. Comparing cash received after year-end with remittance advices and shipping documents is exactly that, and nothing in the facts says it fell short.\n\n**Send negative requests to the same customers as well.** Under AS 2310, negative confirmations are only ever used together with other substantive procedures, never as the only evidence. Here they would add nothing: retailers that do not answer requests as a matter of policy will stay silent, and their silence would be read as agreement.\n\n**Obtain management's written representation that the receivables exist.** A representation comes from management, so it is internal evidence and cannot carry a significant risk. It is not what AS 2310 asks for when confirmation is not used.\n\n**Communicate its response to the audit committee.** This is the answer. The existence of the receivables is a significant risk, and the auditor addressed it without confirmation or direct access, which triggers the communication.\n\nThe 30% of total assets is background. It shows the balance matters, but it does not change the requirement.",
+      "followups": [
+        "What if no significant risk had been identified?",
+        "What does direct access to an external source mean?",
+        "Can negative confirmations ever be used in an issuer audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01538.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the PCAOB's confirmation requirement for receivables in an issuer audit, including what happens when confirmation is not possible.\n\nThe idea: the PCAOB wants evidence about receivables that comes from outside the company. Confirmation is the usual route, direct access to the outside party's records is the alternative, and when neither works the auditor still looks for outside evidence indirectly. When a significant risk is handled without either, the audit committee hears about it.\n\nThe rule: under AS 2310, the auditor of an issuer should:\n\n- Confirm accounts receivable or use direct access to information held by a knowledgeable external source.\n- If neither is feasible, perform other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts and comparing them with remittance advices and shipping documents.\n- If it responds to a significant risk involving cash or receivables without confirming or using direct access, communicate that response to the audit committee.\n\nApplied to Polar: its large retailer customers do not answer confirmation requests, and no direct access is available, so the auditor turned to subsequent cash receipts matched to remittance advices and shipping documents. That meets the substantive requirement. But the existence of the receivables is a significant risk, and it was addressed without confirmation or direct access, so the auditor also communicates its response to the audit committee.\n\nSee [Issuers: PCAOB AS 2310](/aud/audit-evidence-and-procedures/external-confirmations#issuers-pcaob-as-2310).",
+      "followups": [
+        "Does AS 2310 also require confirming cash held by banks?",
+        "What evidence counts as obtained indirectly from outside sources?",
+        "How does the AICPA presumption differ for nonissuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01538.mcq-explain-choices": 1,
+    "MCQ-AUD-01538.mcq-concept": 1
+  }
+}

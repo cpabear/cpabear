@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00032",
+  "hash": "e7b4db504c46",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is undue influence. The CFO is using the prospect of future work to pressure the auditor into dropping a write-down it believes is needed, and pressure from the client that could make the auditor subordinate its judgment is undue influence.\n\n**Undue influence.** This is the answer. An undue influence threat is the threat that a member will subordinate his or her judgment to someone associated with the client because of that person's attempts to coerce or exercise excessive influence. Threatening to replace the firm, or to withhold future engagements, unless the auditor accepts management's accounting is the standard example.\n\n**Self-interest.** The firm's hope for the consulting fees is in the background, and on its own that hope is a self-interest consideration. But the CFO's statement turns it into leverage over an audit conclusion, and the Code classifies a client's threat to withhold work over a disagreement as undue influence.\n\n**Familiarity.** Familiarity comes from a long or close relationship that makes the auditor too sympathetic to the client. Nothing in the facts describes such a relationship.\n\n**Adverse interest.** Adverse interest arises when the firm's and the client's interests are opposed, as in litigation between them. The CFO is pressuring the firm, not opposing it in a dispute.\n\nThe firm identifies the threat, evaluates its significance, and considers safeguards, such as consulting the audit committee. It does not drop a write-down it believes is needed.",
+      "followups": [
+        "How should the firm respond to the CFO's pressure?",
+        "When would the consulting fees create a self-interest threat?",
+        "Can fee dependency create undue influence too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell the undue influence threat from the self-interest threat, two threats that often appear in the same set of facts.\n\n- **Self-interest** is the threat that the member could benefit from an interest in, or relationship with, the client, such as owning its shares or depending on it for a large share of the firm's fees.\n- **Undue influence** is the threat that pressure from the client or others causes the member to subordinate judgment. The chapter's example is a CEO who threatens to replace the firm unless the auditor accepts an aggressive accounting position.\n\nThe difference is where the push comes from. Self-interest sits with the firm: its own stake might tilt its judgment even if no one says a word. Undue influence comes from the client: someone uses that stake, or anything else, as leverage to change the auditor's conclusion.\n\nAt Grizzly, Honeycomb hopes to win a large consulting project. That hope alone is a self-interest consideration. But the CFO has turned it into pressure: drop the inventory write-down or lose the chance at the project. That is an attempt to coerce the auditor into subordinating its judgment on an audit issue, which is undue influence.\n\nThe firm names the threat, evaluates its significance, and considers safeguards, such as raising the matter with the audit committee, but it does not give up a write-down it believes is needed. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "followups": [
+        "What other client actions create undue influence?",
+        "Which threat does owning client stock create?",
+        "How does fee dependency fit into these threats?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00032.mcq-explain-choices": 1,
+    "MCQ-AUD-00032.mcq-concept": 1,
+    "MCQ-AUD-00032.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01189",
+  "hash": "ddfd6d994923",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Effective; reported as an exception.\" One deviation in 40 with an isolated cause supports the review, and the missed day is still reported, because every deviation goes in the results.\n\n**Effective; reported as an exception.** This is the answer. When a sample of 25 finds one deviation with an isolated cause, the service auditor may test 15 more items and evaluate all 40 together. Nothing else turned up, so the review is supported: at 90% confidence, 1 deviation in 40 shows a population deviation rate of no more than 9.4%, within the roughly 10% the sample sizes are built to tolerate. The results still report the deviation, with the 40 days tested.\n\n**Effective; omitted as within the tolerable rate.** The conclusion is right, but this leaves the deviation out of the results. Every deviation is reported, even when the criterion is still met. Materiality decides the opinion, not whether a deviation is disclosed, because a deviation that does not change the opinion may still matter to a particular user.\n\n**Not effective; reported as an exception.** This treats any deviation in a daily control as fatal. That rule applies to samples of 1 or 2, which cannot absorb a deviation. A sample of 25 can absorb one with an isolated cause if 15 more items come back clean.\n\n**Not effective; omitted from the results.** This makes both mistakes: it fails a control that the extended sample supports, and then it leaves the deviation out of the results. Whatever the conclusion, the deviation is reported.\n\nA result written properly would read: \"For 1 of the 40 days sampled, there was no evidence that the backup job report was reviewed.\"",
+      "followups": [
+        "What if the 15 extra days found another deviation?",
+        "Should the results mention that the analyst was sick?",
+        "When is a deviation's cause systematic rather than isolated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two separate decisions that are easy to merge: whether a control operated effectively, and whether a deviation is reported.\n\nThe first is a sampling judgment. Samples are planned on the expectation of no deviations. If a sample of 25 finds one deviation with an isolated cause, the service auditor may test 15 more items and evaluate all 40 together, and the control is supported only if nothing else turns up. The logic is statistical: at 90% confidence, 1 deviation in 40 shows a population deviation rate of no more than 9.4%, inside the roughly 10% the sample sizes are built to tolerate.\n\nThe second is a reporting rule. The results state the extent of testing, including the number of items tested, and the number and nature of the deviations, even if the criterion was still met. Materiality decides the opinion, not whether a deviation is disclosed.\n\nApplied to Polar's daily backup review: one missed day with an isolated cause, a sick analyst, followed by 15 clean days, supports the review. The results still report it: \"For 1 of the 40 days sampled, there was no evidence that the backup job report was reviewed.\"\n\nSee [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes) and [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "followups": [
+        "What does 2 deviations in 40 leave open?",
+        "Why does testing 15 more items help?",
+        "Does an exception like this change the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01189.mcq-explain-choices": 1,
+    "MCQ-ISC-01189.mcq-concept": 1
+  }
+}

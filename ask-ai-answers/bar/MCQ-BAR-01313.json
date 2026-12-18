@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01313",
+  "hash": "0445cfc4e29d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01313.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,260 credit; $3,000 debit. In the entry, Work in Process gets the standard cost allowed, Wages Payable gets the actual payroll, and the variances absorb the difference: unfavorable ones as debits, favorable ones as credits.\n\n**$1,200 credit; $3,000 debit.** The efficiency variance is right, but the rate variance is computed on the 3,000 standard hours (3,000 × $0.40). The rate variance applies to the 3,150 hours actually worked and paid: 3,150 × $0.40 = $1,260.\n\n**$1,260 credit; $2,940 debit.** The rate variance is right, but the efficiency variance prices the 150 extra hours at the actual $19.60 rate. It uses the standard rate: 150 × $20.00 = $3,000.\n\n**$1,260 credit; $3,000 debit.** This is the answer. Polar paid $0.40 less than standard on 3,150 hours, a $1,260 favorable rate variance, credited. It worked 150 hours more than the 3,000 allowed, a $3,000 unfavorable efficiency variance, debited.\n\n**$1,260 debit; $3,000 credit.** The amounts are right, but the sides are reversed. A favorable variance reduces cost, so it is a credit; an unfavorable variance adds cost, so it is a debit, like the extra cost it stands for.\n\nThe entry:\n\n```journal\nJuly direct labor\nDr. Work in Process[a] 60,000\nDr. Labor Efficiency Variance[var] 3,000\nCr. Labor Rate Variance[var] 1,260\nCr. Wages Payable[l] 61,740\n```\n\nThe debits and the credits each total $63,000, the 3,150 actual hours at the $20.00 standard rate. That check catches a side error quickly.",
+      "followups": [
+        "Why does Work in Process get standard cost, not actual?",
+        "What happens to these variance accounts at year-end?",
+        "How would the entry look if both variances were favorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01313.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how labor variances are recorded in a standard costing system. Work in Process is charged with standard cost, so every unit carries the same labor cost however much the crew was paid or however long it took. The actual payroll is owed regardless, so the gap between the two goes to the variance accounts.\n\nThe rule: debit Work in Process for standard hours allowed × standard rate, credit Wages Payable for the actual payroll, and record each variance on the side that balances the entry. An unfavorable variance is a debit, because it adds cost beyond standard, and a favorable variance is a credit. Labor cannot be stored, so the rate variance is always measured on the hours actually worked; there is no choice between purchase and use as there is for materials.\n\nApplied to Polar: 1,500 units × 2 hours = 3,000 standard hours, so Work in Process is debited 3,000 × $20.00 = $60,000. Wages Payable is credited $61,740. The rate variance is 3,150 × ($19.60 - $20.00) = -$1,260, favorable, so it is a credit. The efficiency variance is (3,150 - 3,000) × $20.00 = $3,000, unfavorable, so it is a debit. Debits of $63,000 equal credits of $63,000.\n\nSee [Recording Labor Variances](/bar/business-analysis-historical/variance-analysis#recording-labor-variances).",
+      "followups": [
+        "What is the debit to Work in Process here?",
+        "How are materials variances recorded differently?",
+        "Why do the debits equal actual hours at the standard rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01313.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Standard hours allowed.** 1,500 × 2 = 3,000 hours.\n2. **Rate variance.** 3,150 × ($19.60 - $20.00) = -$1,260, favorable, so a credit.\n3. **Efficiency variance.** (3,150 - 3,000) × $20.00 = $3,000, unfavorable, so a debit.\n4. **Work in Process.** 3,000 × $20.00 = $60,000, a debit.\n5. **Check the entry.** Debits: $60,000 + $3,000 = $63,000. Credits: $1,260 + $61,740 = $63,000.\n\nThe answer is $1,260 credit; $3,000 debit. On the exam, find each variance's sign first, then record it: unfavorable is a debit and favorable is a credit.",
+      "followups": [
+        "What if the crew had been paid $20.40 an hour?",
+        "Why is the rate variance based on 3,150 hours?",
+        "Where does the $63,000 check come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01313.mcq-explain-choices": 1,
+    "MCQ-BAR-01313.mcq-concept": 1,
+    "MCQ-BAR-01313.mcq-steps": 1
+  }
+}

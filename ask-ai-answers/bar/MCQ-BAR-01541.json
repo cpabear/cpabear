@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01541",
+  "hash": "79adf4f6cc48",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 1, Year 1, when Polar obtains control. The acquisition date is the date the acquirer obtains control, usually the closing date, and every fair value in the acquisition entry is measured on that date.\n\n**January 1, Year 1.** This uses the date from which the agreement gives Polar the benefit of Kodiak's profits. That is an economic arrangement between the buyer and the sellers, not the transfer of control, and it does not move the acquisition date.\n\n**February 1, Year 1.** Signing the agreement commits the parties, but it does not give Polar control of Kodiak. The shareholders still have to approve, and the shares change hands only at closing. Measuring at February 1 would use the $3,100,000 fair value, a value from three months before Polar controls anything.\n\n**April 15, Year 1.** Shareholder approval removes an obstacle to the deal, but Polar still does not hold the shares or direct Kodiak's activities. Control passes two weeks later.\n\n**May 1, Year 1.** This is the answer. On May 1, Polar pays the cash, receives the shares, and obtains control, so May 1 is the acquisition date. Kodiak's identifiable assets and liabilities are measured at their fair values on that date, $3,250,000 net.\n\nA quick test for any acquisition-date question: on which date can the buyer first direct the acquiree? Signing dates, approval dates, and effective dates for sharing profits are distractors unless control passes on them.",
+      "followups": [
+        "Why is Polar the acquirer in this deal?",
+        "What if Polar paid with its own shares instead?",
+        "How would a later change in Kodiak's asset values be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second step of the acquisition method: determining the acquisition date.\n\nIn plain English, an acquirer accounts for a business from the moment it takes charge of it. Everything before that, from signing to the shareholder vote, is preparation.\n\nThe rule: the acquisition date is the date the acquirer obtains control of the acquiree, usually the closing date. It matters because it is the measurement date for every fair value in the entry: the identifiable assets, the liabilities assumed, any noncontrolling interest, and the consideration transferred, including any shares issued. Changes in value after that date are post-acquisition events, not part of the acquisition accounting.\n\nApplied to Polar: the agreement is signed on February 1, the shareholders approve on April 15, and the agreement shares out profits from January 1, but Polar pays the cash, receives the shares, and obtains control only on May 1. May 1 is the acquisition date, so Polar measures Kodiak's identifiable net assets at their $3,250,000 fair value on that date. Because Polar pays the cash and obtains control, it is also the acquirer, the first step of the method.\n\nThe chapter covers both steps in [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
+      "followups": [
+        "How is the acquirer identified in a share exchange?",
+        "What is a reverse acquisition?",
+        "Are shares issued measured on the announcement date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01541.mcq-explain-choices": 1,
+    "MCQ-BAR-01541.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01571",
+  "hash": "5381e8f4bff0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01571.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Increase; little or no effect. A lower acceptable risk of assessing control risk too low means a higher confidence level, which calls for a larger sample, while the size of a large population barely affects the sample.\n\n**Decrease; increase.** Both parts are wrong. Lowering the acceptable risk from 10% to 5% raises confidence from 90% to 95%, and higher confidence requires more items, not fewer. And growing a population from 40,000 to 60,000 items does not meaningfully increase the sample.\n\n**Decrease; little or no effect.** The population part is right, but the risk part is reversed. The risk of assessing control risk too low is the risk that the sample makes the control look more effective than it is. Accepting less of that risk means the auditor needs more evidence, which means a larger sample.\n\n**Increase; increase.** The risk part is right, but this treats population size as a driver of sample size. In attribute sampling it has little effect except for very small populations, so the extra 20,000 returns barely change the sample.\n\n**Increase; little or no effect.** This is the answer. Confidence moves in the same direction as sample size, and population size matters only when the population is very small.\n\n| Factor | Change here | Effect on sample size |\n|---|---|---|\n| Risk of assessing control risk too low | 10% to 5% (confidence 90% to 95%) | Increase |\n| Population size | 40,000 to 60,000 | Little or no effect |\n| Tolerable and expected rates | Unchanged | None |",
+      "followups": [
+        "How does a lower tolerable rate change the sample?",
+        "What if the expected rate rose to 2%?",
+        "What if the expected rate reached the tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01571.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the factors that drive the size of an attribute sample.\n\nThe idea: the auditor needs enough items to be confident that the control's true deviation rate is no higher than it can tolerate. Anything that demands more confidence, or leaves less room between what the auditor expects and what it can tolerate, demands more items. The number of items in a large population does not, because a random sample of a given size tells the auditor about as much about 60,000 items as about 40,000.\n\nThe rule, from the chapter's table:\n\n- **Confidence level** (1 minus the risk of assessing control risk too low): higher confidence, larger sample.\n- **Tolerable deviation rate**: lower tolerable rate, larger sample.\n- **Expected population deviation rate**: higher expected rate, larger sample.\n- **Population size**: little effect, except for very small populations.\n\nConfidence and the expected rate move in the same direction as sample size; the tolerable rate moves in the opposite direction.\n\nApplied to Honey: lowering the acceptable risk of assessing control risk too low from 10% to 5% raises confidence from 90% to 95%, so the sample increases. The population rising from 40,000 to 60,000 returns has little or no effect. The 6% tolerable rate and 1% expected rate did not change, so they do not move the sample here.\n\nSee [Factors That Drive Sample Size](/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size).",
+      "followups": [
+        "Why does planned reliance affect the tolerable rate?",
+        "How much does doubling the tolerable rate shrink the sample?",
+        "Do I need to memorize the sampling table sizes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01571.mcq-explain-choices": 1,
+    "MCQ-AUD-01571.mcq-concept": 1
+  }
+}

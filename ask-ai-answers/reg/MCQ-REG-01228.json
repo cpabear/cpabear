@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01228",
+  "hash": "7df65919ec14",
+  "answers": [
+    {
+      "id": "MCQ-REG-01228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,200. Gross receipts include every fee the business earns, less refunds, plus the fair market value of property received for services, whether or not anyone files an information return.\n\n**$33,200.** This leaves out the $14,000 Nora received through the payment platform. For 2026, a platform files Form 1099-K only when a seller has more than $20,000 of payments and more than 200 transactions, so Nora got no form for her $14,000 from 150 transactions. A missing form does not change what is income: the fees were earned in the business, and Nora must report them from her own records.\n\n**$46,000.** This leaves out the camera lens. Bartering is a sale for property instead of cash: when a client pays for a portrait session with a lens, Nora has income equal to the lens's $1,200 fair market value.\n\n**$47,200.** This is the answer: $48,000 of fees, less $2,000 of refunds, plus $1,200 for the lens. Refunds to dissatisfied clients are allowances that reduce gross receipts, the way returns reduce sales.\n\n**$57,200.** This adds the $10,000 Nora moved from her personal savings into the business account. That money did not come from a customer; it was already hers. Because the owner and the business are the same taxpayer, moving her own money into the business has no tax effect at all.\n\n| Item | Income? | Amount |\n|---|---|---:|\n| Fees, including platform payments | Yes | $48,000 |\n| Refunds to clients | Reduces income | -$2,000 |\n| Lens received in barter | Yes, at fair market value | $1,200 |\n| Transfer from personal savings | No | $0 |",
+      "followups": [
+        "Is a refund of an expense I deducted last year income?",
+        "Are loan proceeds to the business income?",
+        "What if a client paid with services instead of property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as gross receipts on Schedule C. The idea is simple: everything the business earns from customers is income, in whatever form it arrives and whether or not anyone reports it to the IRS. Money the business did not earn, such as the owner's own savings, is not.\n\nThe rule: gross receipts include sales less returns and allowances, fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments after 2025, a payment platform files Form 1099-K only when a seller has more than $20,000 of payments and more than 200 transactions, so many small sellers receive no form. Fewer forms do not mean less income.\n\nApplied to Nora:\n\n- The $48,000 of fees is income, including the $14,000 from the platform that issued no form.\n- The $2,000 of refunds reduces gross receipts, like returns and allowances.\n- The lens is barter income at its $1,200 fair market value.\n- The $10,000 from her own savings is not income. The owner and the business are the same person, so she has only moved her own money.\n\nIncome is $48,000 - $2,000 + $1,200 = $47,200.\n\nThe chapter lists these items in [Income](/reg/taxation-of-entities/sole-proprietorship#income).",
+      "followups": [
+        "When must a business file Form 1099-NEC for 2026?",
+        "Is a recovered amount I deducted before taxable again?",
+        "Is barter income subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the receipts and ask whether each was earned.** The fees and the lens were earned in the business; the transfer from savings was not. The refunds reduce the fees.\n2. **Start with the fees.** All $48,000 counts, including the $14,000 from the platform. No Form 1099-K was required, but the fees are still income.\n3. **Subtract refunds.** $48,000 - $2,000 = $46,000.\n4. **Add barter income at fair market value.** $46,000 + $1,200 = $47,200.\n5. **Drop the owner's own money.** The $10,000 transfer from personal savings is not income.\n\nNora includes $47,200 in income on Schedule C. On the exam, ignore whether an information return was filed and ask only whether the business earned the amount.",
+      "followups": [
+        "What if Nora used the accrual method instead?",
+        "Would the lens's cost to the client matter?",
+        "Where does Schedule C net profit go on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01228.mcq-explain-choices": 1,
+    "MCQ-REG-01228.mcq-concept": 1,
+    "MCQ-REG-01228.mcq-steps": 1
+  }
+}

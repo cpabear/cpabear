@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01425",
+  "hash": "5184ee9e86df",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01425.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2.65. Under the if-converted method, a convertible instrument that the issuer may settle in cash or shares is presumed to be settled in shares, so the notes are included if they are dilutive, whatever Kodiak says it intends.\n\n**$2.65.** This is the answer. Assume conversion on January 1: add back the after-tax interest, $4,000,000 × 3% × (1 - 0.25) = $90,000, and add the 100,000 conversion shares. ($1,500,000 + $90,000) ÷ (500,000 + 100,000) = $1,590,000 ÷ 600,000 = $2.65.\n\n**$2.70.** This adds back the $120,000 of interest before tax: $1,620,000 ÷ 600,000. Had the notes been converted, Kodiak would have saved the interest but lost its tax deduction, paying $30,000 more tax. Only the after-tax $90,000 is added back.\n\n**$3.00.** This is basic EPS, $1,500,000 ÷ 500,000, which leaves the notes out because Kodiak plans to settle any conversion in cash. For diluted EPS, an instrument that may be settled in cash or shares is presumed settled in shares, and management's stated intent does not change that. The notes are dilutive, so they are included.\n\n**$3.18.** This adds back the $90,000 of after-tax interest but not the shares: $1,590,000 ÷ 500,000. The if-converted method changes both parts of the fraction, because the interest goes away only if the notes become 100,000 shares.\n\nThe notes' $4,300,000 market value plays no part in any of these computations.",
+      "followups": [
+        "What if the notes had been issued on July 1?",
+        "How would issuing the notes at a discount change the add-back?",
+        "When would the notes be antidilutive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01425.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the if-converted method for convertible debt, and the rule for instruments that may be settled in cash or shares.\n\nThe idea: diluted EPS shows what EPS would have been if every dilutive security had become common stock. For convertible notes, that means imagining the conversion happened at the start of the year: there would have been no interest expense, and there would have been more shares. When the issuer may settle in either cash or shares, diluted EPS presumes it settles in shares.\n\nThe rule: the if-converted method assumes conversion at the beginning of the period, or at issuance if later. For convertible bonds, the numerator adds back the after-tax interest expense, and the denominator adds the conversion shares. Convertible instruments that the issuer may settle in cash or shares are presumed to be settled in shares. A security is included only if its incremental EPS is below EPS before including it.\n\nApplied to Kodiak: the notes are presumed settled in shares despite the stated cash intent. After-tax interest is $4,000,000 × 3% × 0.75 = $90,000, and the notes add 100,000 shares, $0.90 per incremental share, below basic EPS of $3.00. Diluted EPS is $1,590,000 ÷ 600,000 = $2.65.\n\nSee [If-Converted Method (Convertible Securities)](/far/specialized-reporting/public-company-reporting#if-converted-method-convertible-securities).",
+      "followups": [
+        "How is convertible preferred stock handled differently?",
+        "What if the notes were converted during the year?",
+        "How do bonds issued at a premium change the add-back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01425.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basic EPS.** $1,500,000 ÷ 500,000 = $3.00.\n2. **Decide whether the notes count.** Kodiak may settle in cash or shares, so share settlement is presumed. Its cash intent does not matter.\n3. **Numerator add-back.** Interest: $4,000,000 × 3% = $120,000. After tax: $120,000 × (1 - 0.25) = $90,000.\n4. **Denominator add-back.** 100,000 shares, outstanding all year, so no weighting.\n5. **Test for dilution.** $90,000 ÷ 100,000 = $0.90 per incremental share, below $3.00, so the notes are dilutive.\n6. **Diluted EPS.** ($1,500,000 + $90,000) ÷ (500,000 + 100,000) = $1,590,000 ÷ 600,000 = $2.65.\n\nDiluted EPS is $2.65. On the exam, ignore management's intent and market values: the if-converted method needs only the after-tax interest and the conversion shares.",
+      "followups": [
+        "What if the tax rate had been 21%?",
+        "How would conversion on October 1 change the computation?",
+        "How would stock options change the ranking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01425.mcq-explain-choices": 1,
+    "MCQ-FAR-01425.mcq-concept": 1,
+    "MCQ-FAR-01425.mcq-steps": 1
+  }
+}

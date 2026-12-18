@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00795",
+  "hash": "9da938c69a95",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Harper owns 55% of Kodiak counting her son's shares, so Kodiak is her controlled entity, and §1239 makes her entire gain on the depreciable building ordinary.\n\n**$0.** This treats Kodiak as unrelated, so the gain is §1231 gain, and for an individual a straight-line building has no §1250 recapture. But §1239 measures control with the §267(c) attribution rules: Harper owns 20% directly and 35% through her son, 55% in all.\n\n**$18,000.** This applies §291: 20% × $90,000 of depreciation. Section 291 applies only when a corporation sells real property, and Harper is an individual. Section 1239 applies in any case.\n\n**$90,000.** This treats the part of the gain that reflects depreciation as ordinary. For an individual selling a straight-line building, that part is unrecaptured §1250 gain, still capital. Section 1239 is what makes the gain ordinary, and it reaches all of it.\n\n**$120,000.** This is the answer. The building's gain is $330,000 - $210,000 = $120,000. Kodiak is Harper's controlled entity and will use the building in its business, so it is depreciable in Kodiak's hands, and the whole $120,000 is ordinary income.\n\nThe land is there to distract. Its $70,000 price equals its basis, so it produces no gain, and §1239 would not reach it anyway, because land is not depreciable.",
+      "followups": [
+        "What if Harper's sister owned the 35% instead?",
+        "What if Harper's son owned only 30%?",
+        "Can Harper use the installment method on this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §1239 when control comes partly through family attribution.\n\nIn plain English, §1239 turns the whole gain on a sale of depreciable property to a controlled entity into ordinary income, so an owner cannot cash in appreciation at capital gain rates while her company depreciates the higher basis. Whether the buyer is \"controlled\" counts the shares the seller owns through family, the same way §267 does.\n\nThe rules:\n\n- A controlled entity includes a corporation in which the seller owns more than 50% of the value of the stock, counting constructive ownership.\n- Control is measured with the §267(c) attribution rules other than the partner rule. Family attribution counts.\n- The property must be depreciable in the buyer's hands.\n\n| Test | Harper's facts | Met? |\n|---|---|---|\n| Control | 20% directly + 35% through her son = 55% | Yes |\n| Depreciable by the buyer | Kodiak will use the building in its business | Yes |\n| Gain | $330,000 - $210,000 = $120,000 | Yes |\n\nSo the entire $120,000 gain on the building is ordinary income, not §1231 gain. Without §1239, an individual's straight-line building has no recapture: $90,000 of the gain would be unrecaptured §1250 gain and all of it §1231 gain. The land is not depreciable and was sold at its basis, so it adds nothing. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "followups": [
+        "Does the partner rule count for §1239 control?",
+        "What if Harper sold the building directly to her son?",
+        "Would a trust for Harper's benefit be related under §1239?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00795.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure Harper's control of Kodiak.** 20% directly + 35% from her son (family attribution under §267(c)) = 55%.\n2. **Test it.** 55% is more than 50%, so Kodiak is Harper's controlled entity, and the two are related under §1239.\n3. **Split the sale by asset.** Building: $330,000 price, $210,000 adjusted basis. Land: $70,000 price, $70,000 basis.\n4. **Compute the building's gain.** $330,000 - $210,000 = $120,000.\n5. **Check the land.** $70,000 - $70,000 = $0, and land is not depreciable, so §1239 does not reach it.\n6. **Apply §1239.** The building is depreciable in Kodiak's hands, so all $120,000 is ordinary income.\n\nAnswer: $120,000.\n\nFor §1239, count family shares just as you would for §267, but leave out a business partner's shares.",
+      "followups": [
+        "How would the gain be taxed without §1239?",
+        "What if the land had been sold at a gain too?",
+        "Does Kodiak depreciate the building from a $330,000 basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00795.mcq-explain-choices": 1,
+    "MCQ-TCP-00795.mcq-concept": 1,
+    "MCQ-TCP-00795.mcq-steps": 1
+  }
+}

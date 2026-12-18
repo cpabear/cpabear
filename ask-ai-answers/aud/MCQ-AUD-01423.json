@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01423",
+  "hash": "4fd211de4c2c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that management's bonuses depend on an aggressive earnings target. Intense pressure to meet targets is one of the conditions that raise the risk of override above the usual level, and it calls for changes beyond the three required procedures.\n\n**CEO and CFO have each led Panda for more than ten years.** New management is a condition that raises override risk. Long-serving management is not, so this fact does not by itself push the risk higher.\n\n**Audit committee meets privately with the auditor each quarter.** This is a sign of active oversight by the board. Weak oversight raises the risk of override; strong oversight works against it.\n\n**Bonuses depend on an aggressive earnings target.** This is the answer. When management's own pay depends on reaching a number, it has a strong incentive to reach it by any means, including overriding controls. The auditor responds by adjusting the nature, timing, and extent of procedures.\n\n**Journal entry controls tested with no exceptions.** Override goes around controls that otherwise operate effectively, so clean control tests say nothing about whether management bypassed them. This fact neither lowers the risk nor gives a reason to expand procedures.\n\nWith the risk elevated, the auditor might rely more on evidence from independent outside sources such as confirmations, add unpredictable tests, move more work to year-end, test more journal entries, and rely less on controls that are vulnerable to override.",
+      "followups": [
+        "Which changes alter the nature rather than the extent of procedures?",
+        "Why does elevated override risk shift work toward year-end?",
+        "When should the auditor rely less on controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the risk of management override shapes the overall audit strategy.\n\nThe idea: the risk of override exists on every audit, so every audit gets the three required procedures. But the level of the risk varies. When the people at the top have more reason or more room to override controls, the auditor has to do more than the minimum.\n\nThe rule: the three required procedures are a floor, not a ceiling. When the risk of override is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor adjusts:\n\n- **Nature:** more evidence from independent outside sources, such as confirmations, and more unpredictability.\n- **Timing:** more work at or near year-end, when override is most likely, and some procedures without advance notice.\n- **Extent:** larger samples and wider journal entry testing, to more accounts, locations, or periods.\n\nIf controls are vulnerable to override, the auditor may also rely less on them and take a more substantive approach.\n\nApplied to Panda: bonuses tied to an aggressive earnings target are intense pressure to meet a target, a clear reason to judge the risk elevated. Long-serving management and an active audit committee point toward a normal risk, and clean tests of journal entry controls do not touch override, because override bypasses controls that work.\n\nSee [Effect on the Overall Audit Strategy](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-overall-audit-strategy).",
+      "followups": [
+        "How do confirmations change the nature of procedures?",
+        "What does unpredictability look like in practice?",
+        "Are the three required procedures ever enough on their own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01423.mcq-explain-choices": 1,
+    "MCQ-AUD-01423.mcq-concept": 1
+  }
+}

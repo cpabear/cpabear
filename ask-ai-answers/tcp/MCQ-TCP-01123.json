@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01123",
+  "hash": "f3e87f482bd4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,400. Section 724 keeps contributed inventory ordinary for 5 years, and §704(c) decides how much of that ordinary gain goes to the contributing partner.\n\n**$0.** This gives the gain the partnership's character. Bruin holds the lot as an investment, but the lot was inventory in Jordan's hands, and §724 makes gain on contributed inventory ordinary if the partnership disposes of it within 5 years. Bruin sold after three years.\n\n**$15,000.** This allocates only the built-in gain ($50,000 - $35,000) to Jordan. Jordan also takes 20% of the $12,000 of appreciation after the contribution, and that part is ordinary too, because §724 covers the whole gain on the disposition, not just the built-in part.\n\n**$17,400.** This is the answer: $15,000 of built-in gain plus 20% × $12,000 = $2,400, all of it ordinary.\n\n**$27,000.** This gives Jordan the whole $62,000 - $35,000 = $27,000 gain. The character rule applies to the whole gain, but the allocation rule reserves only the built-in gain for Jordan. The $12,000 that arose while Bruin held the lot is shared, and the other partners take $9,600 of it.\n\nNote the contrast with depreciated capital assets: for a capital asset with a built-in loss, §724 keeps only the loss up to the built-in loss capital. For contributed inventory, the whole gain or loss within 5 years is ordinary.",
+      "followups": [
+        "What if Bruin sold the lot six years later?",
+        "How are contributed unrealized receivables treated?",
+        "Who reports the other $9,600 of ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question combines two rules about contributed property: §704(c) decides who is taxed on a built-in gain, and §724 decides its character.\n\nThe idea: without §724, a partner could turn ordinary income into capital gain by contributing property to a partnership that holds it for a different purpose. A dealer could contribute a lot held for sale to a partnership that holds it as an investment and let the partnership sell it for capital gain.\n\nThe rule: §724 ties character to the property as it was in the contributor's hands. Gain or loss on contributed inventory items is ordinary if the partnership disposes of them within 5 years after the contribution. Contributed unrealized receivables stay ordinary whenever they are disposed of, and built-in losses on capital assets stay capital for 5 years.\n\nApplied here: the lot was inventory to Jordan, a dealer, and Bruin sold it after three years, so the whole $27,000 gain is ordinary, even though Bruin held it as an investment. Section 704(c) then allocates the $15,000 built-in gain to Jordan and shares the $12,000 of later appreciation 20/80. Jordan's ordinary income is $15,000 + $2,400 = $17,400.\n\nSee [Character of Contributed Property (§724)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-contributed-property-724).",
+      "followups": [
+        "Does the 5-year rule apply to contributed receivables?",
+        "What if the lot had a built-in loss instead?",
+        "How does §735 mirror this rule for distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01123.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bruin's basis.** Carryover from Jordan: $35,000.\n2. **Total gain.** $62,000 - $35,000 = $27,000.\n3. **Character.** Contributed inventory sold within 5 years, so all $27,000 is ordinary under §724.\n4. **Built-in gain.** $50,000 - $35,000 = $15,000, allocated to Jordan.\n5. **Later appreciation.** $27,000 - $15,000 = $12,000; Jordan's 20% share is $2,400.\n6. **Jordan's ordinary income.** $15,000 + $2,400 = $17,400.\n\nThe answer is $17,400. On the exam, settle character first (§724), then allocation (§704(c)), and keep the two questions separate.",
+      "followups": [
+        "What would the other partners report?",
+        "What if Bruin were a dealer in lots?",
+        "What if the sale came after five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01123.mcq-explain-choices": 1,
+    "MCQ-TCP-01123.mcq-concept": 1,
+    "MCQ-TCP-01123.mcq-steps": 1
+  }
+}

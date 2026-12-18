@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00441",
+  "hash": "e8756ed5fd2f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000,000. An EBITDA multiple gives enterprise value: $2,500,000 × 7 = $17,500,000. Equity value is enterprise value minus debt plus cash: $17,500,000 - $4,000,000 + $500,000 = $14,000,000.\n\n**$14,000,000.** This is the answer. It is what is left for the shareholders after the lenders' $4,000,000 claim, plus the $500,000 of cash that comes with the company.\n\n**$17,500,000.** This is enterprise value, the value of the whole business to all capital providers, lenders and shareholders together. The question asks for the value of the equity, so the lenders' claim comes out and the cash goes in.\n\n**$18,000,000.** This adds the cash but does not subtract the debt: $17,500,000 + $500,000. The lenders' $4,000,000 claim comes ahead of the shareholders', so it reduces the value of the equity.\n\n**$22,000,000.** This adds the debt as well as the cash: $17,500,000 + $4,000,000 + $500,000. Adding debt is the step for moving from equity value to enterprise value. Moving from enterprise value to equity value runs the other way: subtract debt, add cash.\n\nThe $20,000,000 of revenue is there to distract. The comparable multiple is a multiple of EBITDA, so it is applied to EBITDA, not revenue.",
+      "followups": [
+        "What would Grizzly compare the $14,000,000 with?",
+        "How does a DCF valuation differ from a multiple?",
+        "Does the debt change the competitor's enterprise value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests valuing an acquisition target with a comparable multiple, and the difference between enterprise value and equity value.\n\nThe idea: EBITDA is earnings before interest, so it belongs to everyone who finances the business, lenders as well as shareholders. A multiple of EBITDA therefore values the whole business, however it is financed: its enterprise value. Grizzly is buying the shares, so it needs the shareholders' part, which is what remains after the lenders are paid, plus any cash that comes with the company.\n\nThe rules:\n\n- Enterprise value = EBITDA × industry multiple.\n- Equity value = enterprise value - debt + cash.\n\n| | Amount |\n|---|---:|\n| Enterprise value ($2,500,000 × 7) | $17,500,000 |\n| Less debt | (4,000,000) |\n| Add cash | 500,000 |\n| Equity value | $14,000,000 |\n\nThat is why the answer is $14,000,000. The chapter's Sloth Security example has the same shape: $4,000,000 of EBITDA × 8 = $32,000,000 of enterprise value, less $5,000,000 of debt plus $1,000,000 of cash, gives $28,000,000 of equity.\n\nGrizzly would then compare the $14,000,000, plus a realistic estimate of synergies, with the price the sellers ask for their shares. See [Valuing an Acquisition Target](/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target).",
+      "followups": [
+        "Why does EBITDA give enterprise value rather than equity value?",
+        "What if comparable companies traded at 6 times EBITDA?",
+        "How are synergies weighed against the asking price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00441.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the right base.** The multiple is 7 times EBITDA, so use the $2,500,000 of EBITDA and ignore revenue.\n2. **Compute enterprise value.** $2,500,000 × 7 = $17,500,000.\n3. **Subtract the debt.** $17,500,000 - $4,000,000 = $13,500,000.\n4. **Add the cash.** $13,500,000 + $500,000 = $14,000,000.\n\nThe answer is $14,000,000.\n\nOn the exam, remember the direction: from enterprise value to equity value, subtract debt and add cash; from equity value to enterprise value, add debt and subtract cash.",
+      "followups": [
+        "What if the competitor had $1,000,000 of cash?",
+        "What is the enterprise value if equity is worth $20,000,000?",
+        "Is enterprise value always larger than equity value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00441.mcq-explain-choices": 1,
+    "MCQ-BAR-00441.mcq-concept": 1,
+    "MCQ-BAR-00441.mcq-steps": 1
+  }
+}

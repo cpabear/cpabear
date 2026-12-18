@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00366",
+  "hash": "463855f4a2c2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the clerk's keying of spreadsheet totals into billing. That is the hand-off, where data moves between people and systems, and hand-offs are where transactions get lost, duplicated, or changed.\n\n**The warehouse system's recording of each shipment.** This is where the data originates, not where it is most at risk. When the warehouse system records a shipment, no data moves between people or systems.\n\n**The clerk's keying of spreadsheet totals into billing.** This is the answer. The shipment data leave the warehouse system as an export, sit in a spreadsheet where the clerk adds freight charges, and are then keyed by hand into a second system. A shipment can be dropped from the export, a row pasted twice, or a total mistyped, and nothing automatic shows that every shipment arrived intact. A spreadsheet re-keyed by hand is the riskiest kind of hand-off, so the auditor looks here for a control, such as a comparison of shipment counts and totals in the warehouse system with the invoices created.\n\n**The billing system's automatic posting to the ledger.** An automated posting inside one system works the same way every time. The stem's note that it has run without error for years points the same way: this step is less likely to fail than a manual transfer between systems.\n\n**The ledger's summary of sales for the financial statements.** Summarizing ledger balances changes no underlying shipment data and involves no transfer between people or systems.",
+      "followups": [
+        "What control would catch a shipment that never got invoiced?",
+        "Are automated interfaces between systems hand-offs too?",
+        "Which assertion is at risk if shipments are lost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where in a data flow misstatements are most likely to arise.\n\nA misstatement can arise only where data is created, changed, moved, or summarized. Among those points, the auditor pays special attention to the **hand-offs**, where data moves between people or systems: a nightly interface, a file upload, or a spreadsheet re-keyed into another system. Inside one system, data follow the same logic every time. At a hand-off, the data leave one set of controls and enter another, and transactions can be lost, duplicated, or changed on the way.\n\nKodiak's flow, step by step:\n\n1. The warehouse system records each shipment. The data are created inside one system.\n2. The clerk exports the day's shipments to a spreadsheet. The data move from a system to a person.\n3. The clerk adds freight charges. The data are changed by hand.\n4. The clerk keys the totals into billing. The data move from a person to a second system.\n5. Billing creates the invoices and posts them to the general ledger automatically, inside one system.\n\nSteps 2 through 4 are one manual hand-off, and the keying at its end is where a shipment can vanish or double with nothing to flag it. So the auditor looks there for a control, such as comparing shipment counts and totals in the warehouse system with the invoices created. See [Direct and Indirect Data Flows](/aud/internal-control/business-processes-and-walkthroughs#direct-and-indirect-data-flows).",
+      "followups": [
+        "How would the auditor document this flow?",
+        "What probing question fits this hand-off?",
+        "Does the freight charge step add its own risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00366.mcq-explain-choices": 1,
+    "MCQ-AUD-00366.mcq-concept": 1,
+    "MCQ-AUD-00366.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00109",
+  "hash": "896b9b531346",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; increase.\" Activity-based costing charges setups and inspections to the flavors that cause them, which moves cost from vanilla to the seasonal flavors.\n\n**Increase; decrease.** This reverses the shift. The labor hour rate charges vanilla with 85% of the setup and inspection costs, although vanilla causes only 40% of them, so ABC moves cost away from vanilla, not toward it.\n\n**No change; increase.** ABC does not change total overhead, only how it is assigned. Any cost it adds to the seasonal flavors has to come off another product, and here that product is vanilla.\n\n**Decrease; no change.** This is the same error from the other side. Cost that ABC takes off vanilla has to land somewhere, and the seasonal flavors, which cause most of the setups and inspections, receive it.\n\n**Decrease; increase.** This is the answer. Under the plantwide rate, vanilla's long runs pay for part of the seasonal flavors' setups and inspections. ABC ends that: vanilla's reported cost per gallon falls, and the small-batch seasonal flavors' rises by the same total.",
+      "followups": [
+        "Why does a labor hour rate favor the seasonal flavors?",
+        "Would ABC change Polar's total overhead cost?",
+        "How could the old costs mislead Polar's pricing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the usual effect of moving from one volume-based rate to activity-based costing: overhead shifts from high-volume, simple products to low-volume, complex ones.\n\nThe idea: a rate per direct labor hour charges each product overhead in proportion to its labor hours, as if labor caused every overhead cost. Setups and inspections are not caused by labor. They happen once per batch, and a small batch needs as many as a large one. So a product made in many small batches causes far more of them than its labor hours suggest.\n\n| Polar | Share of labor hours | Share of setups and inspections |\n|---|---:|---:|\n| Vanilla (long runs) | 85% | 40% |\n| Seasonal flavors (small batches) | 15% | 60% |\n\nUnder the plantwide rate, vanilla bears 85% of the setup and inspection costs but causes only 40%, while the seasonal flavors bear 15% but cause 60%. ABC assigns those costs by the number of setups and inspections, so they move to the seasonal flavors.\n\nTotal overhead does not change; ABC only redistributes it. Whatever the seasonal flavors gain, vanilla loses: vanilla's cost per gallon decreases, and the seasonal flavors' increases. In the chapter's Grizzly Industries example, the same shift moved high-volume Product A's overhead from $216,000 to $114,000. See [Worked Example: Grizzly Industries](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-grizzly-industries).",
+      "followups": [
+        "Why is the per-gallon change larger for the seasonal flavors?",
+        "What pricing mistakes follow from the old rate?",
+        "Does ABC shift cost when products use activities proportionally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00109.mcq-explain-choices": 1,
+    "MCQ-BAR-00109.mcq-concept": 1,
+    "MCQ-BAR-00109.mcq-remember": 1
+  }
+}

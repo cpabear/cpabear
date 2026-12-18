@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00681",
+  "hash": "5351ad22600b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00681.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $239,500. Under the temporal method, cost of goods sold is remeasured in pieces, each at the historical rate of the inventory it came from: $40,000 + $270,000 - $70,500 = $239,500.\n\n**$235,000.** This remeasures ending inventory at the $0.050 year-end rate: MXN 1,500,000 × $0.050 = $75,000, and $40,000 + $270,000 - $75,000 = $235,000. Inventory carried at cost is nonmonetary, so it keeps the $0.047 rate from the fourth quarter, when it was bought.\n\n**$239,500.** This is the answer. Beginning inventory: MXN 1,000,000 × $0.040 = $40,000. Purchases: MXN 6,000,000 × $0.045 = $270,000. Less ending inventory: MXN 1,500,000 × $0.047 = $70,500. Each layer keeps its own historical rate.\n\n**$247,500.** This finds cost of goods sold in pesos, MXN 1,000,000 + MXN 6,000,000 - MXN 1,500,000 = MXN 5,500,000, and remeasures all of it at the $0.045 average rate. That treats cost of goods sold like an ordinary expense. But part of it is the beginning inventory, bought at $0.040, and the temporal method follows the rates of the goods actually sold.\n\n**$275,000.** This uses the year-end rate for everything: MXN 5,500,000 × $0.050. The year-end rate is for monetary items such as cash and payables. Even translation, which uses the current rate for the balance sheet, puts expenses at the average rate.\n\nThe FIFO fact tells you which goods are left at year-end: the latest ones, bought in the fourth quarter at $0.047. The same $70,500 appears as inventory in the remeasured balance sheet.",
+      "followups": [
+        "What rate does ending inventory take on the balance sheet?",
+        "How is depreciation expense remeasured under this method?",
+        "What if Panda's functional currency were the peso?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00681.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the temporal method remeasures cost of goods sold.\n\nThe idea: remeasurement aims for the dollar amounts Panda would have recorded had it kept its books in dollars from the start. Dollar books would record each purchase of inventory at its dollar cost on the day it was bought, and that cost would follow the goods until they were sold. So cost of goods sold is not a fresh expense at this year's rates. It is the historical dollar cost of the goods that left.\n\nThe rule: monetary items take the current rate, nonmonetary items take historical rates, revenues and most expenses take the average rate, and cost of goods sold, depreciation, and amortization take the historical rates of the related assets. Cost of goods sold is built in pieces:\n\n| Piece | Pesos | Rate | Dollars |\n|---|--:|---|--:|\n| Beginning inventory | MXN 1,000,000 | $0.040 historical | $40,000 |\n| Purchases, made evenly | 6,000,000 | $0.045 average | 270,000 |\n| Less: ending inventory | (1,500,000) | $0.047 historical | (70,500) |\n| Cost of goods sold | MXN 5,500,000 | | $239,500 |\n\nPurchases spread evenly through the year take the average rate because it stands in for the rates on the many purchase dates. Under FIFO, the goods on hand at year-end are the last ones bought, in the fourth quarter at $0.047. The $0.050 year-end rate never enters, because inventory at cost is nonmonetary. So cost of goods sold is $239,500. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "followups": [
+        "Why does the average rate work for the purchases?",
+        "How would translation convert cost of goods sold?",
+        "Which other expenses follow historical rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00681.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method.** Panda's books are in pesos and its functional currency is the dollar, so it is remeasured with the temporal method. Cost of goods sold follows the historical rates of the inventory sold.\n2. **Remeasure beginning inventory.** MXN 1,000,000 × $0.040 = $40,000.\n3. **Remeasure purchases.** They were made evenly, so the average rate stands in for their dates: MXN 6,000,000 × $0.045 = $270,000.\n4. **Remeasure ending inventory.** Under FIFO, the goods on hand are the last bought, in the fourth quarter: MXN 1,500,000 × $0.047 = $70,500.\n5. **Combine.** $40,000 + $270,000 - $70,500 = $239,500.\n6. **Sanity check.** Goods sold in pesos are MXN 1,000,000 + MXN 6,000,000 - MXN 1,500,000 = MXN 5,500,000, at an effective rate of $239,500 ÷ 5,500,000 ≈ $0.0435, between the beginning inventory's $0.040 and the purchases' $0.045, as it should be.\n\nThe answer is $239,500.\n\nOn the exam, the year-end rate in a cost of goods sold question is usually there to tempt you: under the temporal method, it applies only to monetary items.",
+      "followups": [
+        "What amount is ending inventory on the remeasured balance sheet?",
+        "What if purchases were not made evenly?",
+        "Does inventory affect the remeasurement gain or loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00681.mcq-explain-choices": 1,
+    "MCQ-BAR-00681.mcq-concept": 1,
+    "MCQ-BAR-00681.mcq-steps": 1
+  }
+}

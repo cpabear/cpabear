@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00237",
+  "hash": "4e5fdd14b9cb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one row: 0, NULL, and NULL. No invoice exceeds $50,000, so `COUNT(*)` counts nothing and returns 0, while `SUM` and `MAX` have no values to work on and return NULL.\n\n**One row: 0, NULL, and NULL.** This is the answer. The largest invoice in the sample is $45,000, so `WHERE Amount > 50000` keeps no rows. A query with aggregate functions and no `GROUP BY` still returns one row. In it, `COUNT` reports that it counted and found nothing, while `SUM` and `MAX` report that there was nothing to add or compare.\n\n**One row: 0, 0, and 0.** This treats an empty total as zero, which is how a report or spreadsheet may display it. But `SUM` and `MAX` return NULL when no rows qualify; only `COUNT` returns 0.\n\n**One row: NULL, NULL, and NULL.** `COUNT` never returns NULL. Counting no rows gives 0, so it is the one aggregate that reports an empty result as a number.\n\n**No rows, because no invoice qualifies.** That is what happens when the query has a `GROUP BY`, since no rows form no groups. Without one, aggregate functions always return a single row, even over an empty input.\n\nA blank total proves nothing by itself. Here the result is right, because no invoice is that large, but the same blank would appear if the filter had been mistyped. A reviewer should check the count and the filter before concluding that no such items exist.",
+      "followups": [
+        "How would COALESCE(SUM(Amount), 0) change the result?",
+        "What would the query return with GROUP BY CustomerID added?",
+        "How can I check that a filter matches real values?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what aggregate functions return when the filter leaves nothing to aggregate.\n\nThe idea: when `WHERE` keeps no rows, a query with aggregates and no `GROUP BY` still produces one result row, because it asked for one summary of the filtered table, even an empty one. Each function then reports on nothing in its own way:\n\n| Function | Over no rows | Why |\n|---|---|---|\n| `COUNT(*)` | 0 | It counted and found nothing |\n| `SUM`, `AVG`, `MIN`, `MAX` | NULL | There is nothing to add, average, or compare |\n\nWith `GROUP BY`, it changes again: no rows means no groups, so the result has no rows at all.\n\nThe largest of Bear Co.'s invoices is $45,000, so `WHERE Amount > 50000` keeps none of the eight. The one result row shows `COUNT(*)` as 0 and both `SUM(Amount)` and `MAX(Amount)` as NULL. That is why the answer is one row: 0, NULL, and NULL.\n\nThe difference matters when the result is used. A report may show the NULL as a blank, and a spreadsheet may read it as zero, so an empty result can look like a clean one. Yet a filter that matches nothing is as likely to be wrong, through a misspelled status or a code the system does not use, as right. Before concluding that nothing exists, check the values the column actually holds, for example with `SELECT DISTINCT`. See [Aggregates Over No Rows](/isc/data-management/sql-queries#aggregates-over-no-rows).",
+      "followups": [
+        "What does AVG return when no rows qualify?",
+        "How would a misspelled status produce the same blank?",
+        "What happens when the NULL total is used in arithmetic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00237.mcq-explain-choices": 1,
+    "MCQ-ISC-00237.mcq-concept": 1,
+    "MCQ-ISC-00237.mcq-remember": 1
+  }
+}

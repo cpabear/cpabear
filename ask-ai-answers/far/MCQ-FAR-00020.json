@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00020",
+  "hash": "5a210648a797",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Panda is consistent, but its statements are harder to compare with Kodiak's.\" Consistency is about using the same methods for the same items; comparability is the goal it serves, and different methods for similar items work against it.\n\n**The two companies' statements are comparable, because each company is consistent.** Consistency within each company makes each company's own periods comparable. It does not make Panda comparable with Kodiak, because the two use different depreciation methods for similar vehicles.\n\n**Comparability requires Kodiak to adopt the straight-line method next year.** Comparability is not uniformity. GAAP permits either method, and comparability does not require every entity to use the same one.\n\n**Consistency is the goal, and comparability is a means of achieving it.** This reverses the relationship. The framework calls comparability the goal and consistency a means of achieving it.\n\n**Panda is consistent, but its statements are harder to compare with Kodiak's.** This is the answer. Panda has used straight-line every year since it was formed, which is consistency, so its own years compare well. Because Kodiak uses double-declining-balance for similar vehicles, a reader comparing the two companies must allow for the difference, which is why disclosing the depreciation policy matters.",
+      "followups": [
+        "When may a company change its depreciation method?",
+        "Why doesn't GAAP require one depreciation method for everyone?",
+        "Where does a company disclose its depreciation method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how comparability, consistency, and uniformity relate.\n\n- **Comparability** is an enhancing characteristic: users can identify similarities and differences between entities or between periods. It never applies to a single item, because a comparison needs at least two.\n- **Consistency** means using the same methods for the same items, either from period to period within one entity or in a single period across entities. Comparability is the goal, and consistency helps achieve it.\n- **Uniformity** is not required. For information to be comparable, like things must look alike and different things must look different, and forcing unlike items into one method would hide real differences. But permitting different methods for the same kind of item makes comparison harder.\n\nBecause consistency serves comparability, an entity may change an accounting principle only when a new standard requires it or the new principle is preferable.\n\nPanda's unchanged straight-line policy makes its own statements consistent from year to year. Kodiak depreciates similar vehicles on the double-declining-balance method, which charges more depreciation in a vehicle's early years than straight-line does. A reader comparing the two must adjust for that, yet neither company has to change, since both methods are acceptable. That is why the answer is that Panda is consistent, but its statements are harder to compare with Kodiak's. See [Comparability and Consistency](/far/introduction-and-conceptual-framework/conceptual-framework#comparability-and-consistency).",
+      "followups": [
+        "How does double-declining-balance change early-year depreciation?",
+        "Is consistency a qualitative characteristic itself?",
+        "How do accounting policy notes help comparability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00020.mcq-explain-choices": 1,
+    "MCQ-FAR-00020.mcq-concept": 1,
+    "MCQ-FAR-00020.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01037",
+  "hash": "b1b77938b17a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a blended component unit. The authority is legally separate, so it is analyzed as a component unit, and its board is the county commission and county staff run it, which meets the same-governing-body blending criterion.\n\n**As a discretely presented component unit.** This would follow if the authority's board and management were separate from the county's, since it serves the public and repays its own debt. But a governing body substantively the same as the county's, together with operational responsibility by county management, requires blending. Serving the public and repaying its own debt only mean it fails two other blending criteria, and one criterion met is enough.\n\n**As a blended component unit.** This is the answer. First, it is a component unit: the county commission serves as its board, and county staff manage its day-to-day operations, so the county can impose its will. Second, it is blended: its governing body is substantively the same as the county's, and the county's management has operational responsibility for it.\n\n**As a related organization, with note disclosure only.** A related organization is one for which the primary government is not financially accountable. The county appoints the whole board and controls the authority's management, so it can impose its will and is financially accountable.\n\n**As part of the primary government, not as a component unit.** The authority is legally separate, so it is a component unit rather than part of the primary government itself. Blending reports it as though it were part of the county, but it remains a component unit.",
+      "followups": [
+        "What if the authority had its own managers?",
+        "How would the authority's funds appear in the county's statements?",
+        "Does serving the public ever prevent blending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first blending criterion, which GASB 61 tightened: **same governing body, plus a link**.\n\nThe idea: when the government's own officials sit as an organization's board and its own staff run the organization, the organization is the government in all but legal form. Readers should see it as part of the government, so it is blended.\n\nThe rule: a component unit is blended if its governing body is substantively the same as the primary government's **and** either:\n\n- there is a financial benefit or burden relationship, **or**\n- the primary government's management has operational responsibility for the component unit.\n\nAny one of the four blending criteria is enough. The others (exclusive benefit, debt repaid by the primary government, sole corporate member) need not be met as well.\n\n| Step | Grizzly County Housing Authority |\n|---|---|\n| Legally separate? | Yes: analyze it as a potential component unit |\n| Component unit? | Yes: the county appoints the board and controls management, so it can impose its will |\n| Same governing body? | Yes: the county commission is the board |\n| Plus a link? | Yes: county staff manage day-to-day operations |\n| Presentation | Blended |\n\nThe authority serves the public and repays its bonds from rents and federal subsidies, so it fails the exclusive benefit and debt criteria. That does not matter, because it meets the first. See [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
+      "followups": [
+        "Would a financial burden work in place of county staff?",
+        "Which funds would the authority's activities go into?",
+        "What did GASB 61 change about the same-board test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01037.mcq-explain-choices": 1,
+    "MCQ-BAR-01037.mcq-concept": 1,
+    "MCQ-BAR-01037.mcq-remember": 1
+  }
+}

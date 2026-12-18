@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01381",
+  "hash": "9faff762163e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.33. The degree of financial leverage is the percentage change in EPS divided by the percentage change in EBIT, and Bear's EPS rose 40% while its EBIT rose 30%.\n\nFirst the three changes: sales rose $300,000 ÷ $2,000,000 = 15%, EBIT rose $120,000 ÷ $400,000 = 30%, and EPS rose $0.90 ÷ $2.25 = 40%.\n\n**0.75.** This divides the change in EBIT by the change in EPS, 30% ÷ 40%, which turns the ratio upside down. With fixed interest to pay, EPS moves more than EBIT, so DFL is above 1.0; a result below 1.0 is a sign the ratio is inverted.\n\n**1.33.** This is the answer: 40% ÷ 30% = 1.33. The formula at Year 1's level confirms it: EBIT ÷ (EBIT - interest) = $400,000 ÷ ($400,000 - $100,000) = 1.33. The $100,000 of fixed interest is what makes EPS swing more than EBIT.\n\n**2.00.** This is the degree of operating leverage, 30% ÷ 15%: how much EBIT moves for a change in sales. Fixed operating costs create it. DFL picks up where DOL ends, from EBIT to EPS.\n\n**2.67.** This is the degree of total leverage, 40% ÷ 15%: how much EPS moves for a change in sales. It equals DOL × DFL = 2.00 × 1.33. DFL alone leaves out the step from sales to EBIT.\n\n| Measure | Change in | Divided by change in | Result |\n|---|---|---|--:|\n| DOL | EBIT (30%) | Sales (15%) | 2.00 |\n| DFL | EPS (40%) | EBIT (30%) | 1.33 |\n| DTL | EPS (40%) | Sales (15%) | 2.67 |",
+      "followups": [
+        "What would Bear's DFL be with no interest expense?",
+        "How would DTL predict the effect of a 10% sales drop?",
+        "Does DFL change as EBIT grows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the degree of financial leverage: how strongly earnings per share respond to a change in operating income.\n\nThe idea: interest is a fixed cost. When EBIT rises, interest stays the same, so the whole increase flows to pretax income, which is a smaller base than EBIT. EPS therefore rises by a larger percentage than EBIT. The more interest, the bigger the swing, in both directions.\n\nThe rule: DFL = percentage change in EPS ÷ percentage change in EBIT. At a given level of EBIT, it can also be computed as EBIT ÷ (EBIT - interest expense). It is the second link in a chain: DOL (sales to EBIT) × DFL (EBIT to EPS) = DTL (sales to EPS).\n\nApplied to Bear: EBIT rose from $400,000 to $520,000, or 30%. EPS rose from $2.25 to $3.15, or 40%. DFL = 40% ÷ 30% = 1.33. The formula gives the same answer: $400,000 ÷ ($400,000 - $100,000) = 1.33. The sales figures belong to the other two measures: sales rose 15%, so DOL was 30% ÷ 15% = 2.0, and DTL was 40% ÷ 15% = 2.67, which is 2.0 × 1.33.\n\nSee [Operating and Financial Leverage](/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage).",
+      "followups": [
+        "How do preferred dividends change the DFL formula?",
+        "What creates operating leverage?",
+        "Why is DFL measured at the starting level of EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01381.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Percentage change in EBIT.** ($520,000 - $400,000) ÷ $400,000 = $120,000 ÷ $400,000 = 30%.\n2. **Percentage change in EPS.** ($3.15 - $2.25) ÷ $2.25 = $0.90 ÷ $2.25 = 40%.\n3. **Divide the EPS change by the EBIT change.** 40% ÷ 30% = 1.33.\n4. **Check with the formula.** EBIT ÷ (EBIT - interest) = $400,000 ÷ ($400,000 - $100,000) = $400,000 ÷ $300,000 = 1.33.\n5. **Leave sales aside.** Sales feed DOL and DTL, not DFL.\n\nDFL is 1.33. On the exam, measure each percentage change from the earlier year, and keep the pairs straight: DOL is sales to EBIT, DFL is EBIT to EPS, and DTL is sales to EPS.",
+      "followups": [
+        "What was Bear's degree of operating leverage?",
+        "Why measure the changes from Year 1, not Year 2?",
+        "How would more interest change Bear's DFL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01381.mcq-explain-choices": 1,
+    "MCQ-BAR-01381.mcq-concept": 1,
+    "MCQ-BAR-01381.mcq-steps": 1
+  }
+}

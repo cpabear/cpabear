@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00173",
+  "hash": "70cca9854b7b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20. Fourteen vendors have a TaxID of ten spaces and six have the placeholder 00-0000000, and none of the 20 has a real TIN on file.\n\n**0.** This trusts the query for NULLs. `NOT NULL` refuses only NULL, and ten spaces and 00-0000000 are both values, so both pass the constraint and the query without supplying a TIN.\n\n**14.** This counts the blank TINs and stops there. 00-0000000 has the shape of a TIN, which is why every constraint that does not test the actual number accepts it, but it is nobody's TIN. It is a placeholder a clerk typed to get past a required field.\n\n**20.** This is the answer: 14 blank + 6 placeholder = 20 vendors with no usable TIN.\n\n**22.** This also counts the two vendors that share 36-1234567. They do have a TIN on file. Sharing one is a different finding, a possible duplicate vendor, which belongs to the duplicate-vendor test.\n\nThe fix is to obtain the missing TINs, then add a `CHECK` that refuses blank and all-space values and tests the format. A format check alone would still accept 00-0000000, so vendor setup should also require evidence of the TIN, such as the vendor's Form W-9.",
+      "followups": [
+        "What query finds blank TINs as well as NULLs?",
+        "Why does counting by TaxID expose placeholders?",
+        "What should happen to the two vendors sharing a TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a missing value and a value that only looks present.\n\n`NOT NULL` requires a value, and in most databases an empty string, a string of spaces, and a placeholder are all values. (Oracle is the main exception: it stores an empty string as NULL.) So when a field is required before the real value is known, clerks type something that fits. A TaxID of ten spaces, or 00-0000000, satisfies `NOT NULL` and makes the vendor look complete to any test that searches only for NULLs.\n\nThe examiner's test for missing values therefore covers blanks as well as NULLs:\n\n```sql\nSELECT VendorID, VendorName\nFROM Vendors\nWHERE TaxID IS NULL OR TRIM(TaxID) = '';\n```\n\nand counts how often each value occurs, with `GROUP BY` and `COUNT(*)`, which brings placeholders to the top of the list. Kodiak's count does exactly that:\n\n| TaxID | Vendors | Usable TIN? |\n|---|---:|---|\n| (ten spaces) | 14 | No: blank |\n| 00-0000000 | 6 | No: placeholder |\n| 36-1234567 | 2 | Yes, but a possible duplicate |\n\nSo 14 + 6 = 20 vendors have no usable TIN. The pair sharing 36-1234567 belongs to a different test. A `CHECK` such as `CHECK (TRIM(TaxID) <> '')` stops blanks, and a format check stops malformed entries, but only evidence such as a Form W-9 stops a well-formed placeholder. See [Blank Is Not NULL](/isc/data-management/relational-databases#blank-is-not-null).",
+      "followups": [
+        "Would Oracle treat the blank TINs differently?",
+        "Why can't a format check catch 00-0000000?",
+        "What does a shared TIN suggest about the vendor file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with what the NULL query shows.** It returns no rows, so every vendor has some TaxID value. That proves little, because `NOT NULL` accepts blanks and placeholders.\n2. **Find the blanks.** Ten spaces is a value, but no TIN was entered: 14 vendors.\n3. **Find the placeholders.** 00-0000000 has a TIN's shape but is nobody's number: 6 vendors.\n4. **Set aside real TINs that repeat.** 36-1234567 is held by 2 vendors. They have a TIN, so they are not counted here; they go to the duplicate-vendor test.\n5. **Leave the rest alone.** Every other TaxID belongs to a single vendor, and nothing in the stem marks those as blank or placeholder values.\n6. **Add.** 14 + 6 = 20 vendors with no usable TIN.\n\nOn a \"how many are missing\" question, list every form missing data can take (NULL, blank, placeholder) before adding, and keep a separate finding, such as a shared value, out of the total.",
+      "followups": [
+        "How would the count change if TaxID allowed NULL?",
+        "What query would list the 14 blank vendors?",
+        "Is a shared TIN always a duplicate vendor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00173.mcq-explain-choices": 1,
+    "MCQ-ISC-00173.mcq-concept": 1,
+    "MCQ-ISC-00173.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00211",
+  "hash": "180bfc58b5f5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. In a derivative suit, the shareholder enforces a claim that belongs to the corporation, so the whole $200,000 judgment is paid to Grizzly. Ivy benefits only indirectly, through the value of her shares.\n\n**$0.** This is the answer. The CEO's self-dealing cost Grizzly $200,000, and the claim belongs to Grizzly. Ivy brought the suit only because the board rejected her demand. The recovery restores Grizzly, and the value of her shares with it. Separately, if the suit substantially benefited Grizzly, the court may order Grizzly to pay Ivy's reasonable expenses, including attorney's fees, but that is not part of the judgment.\n\n**$40,000.** This treats the suit as a direct suit for Ivy's own loss. The $40,000 drop in her shares' value reflects the injury to Grizzly, and paying Grizzly repairs it.\n\n**$50,000.** This gives Ivy her 25% ownership share of the judgment: 25% × $200,000 = $50,000. A derivative recovery is not divided among the shareholders. It goes to the corporation, and the shareholders benefit through the value of their shares.\n\n**$200,000.** This pays the recovery to the shareholder who sued. Ivy enforced Grizzly's claim, not her own, so the recovery belongs to Grizzly.\n\nIvy's $40,000 estimate is there to distract. It measures her indirect loss, which a derivative recovery repairs by paying the corporation.",
+      "followups": [
+        "What if Ivy had sued for her $40,000 directly?",
+        "Could Ivy sue without first making a demand?",
+        "When can the court award Ivy her attorney's fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who receives the recovery in a derivative suit.\n\nA derivative suit lets a shareholder enforce a claim that belongs to the corporation, usually against directors or officers who harmed it, when the board will not act. Because the claim is the corporation's, the recovery is the corporation's too. The shareholder who sues stands in for the corporation; she is not suing for herself.\n\nUnder the RMBCA:\n\n1. The shareholder must have owned shares when the wrong occurred.\n2. She makes a written demand that the corporation take suitable action.\n3. She waits 90 days before suing, unless the corporation rejects the demand sooner, as Grizzly's board did, or waiting would cause irreparable injury.\n4. Any recovery goes to the corporation. If the suit substantially benefits the corporation, the court may order it to pay the shareholder's reasonable expenses, including attorney's fees.\n\nThe logic is simple once the injury is clear. The CEO's contract cost Grizzly $200,000, and Ivy's shares fell only because Grizzly was worth less. Paying the $200,000 to Grizzly repairs the harm to every shareholder at once, including Ivy with her 25%. Paying any part to Ivy would give her Grizzly's money ahead of the other shareholders. So none of the judgment is paid to Ivy. See [Derivative Suits](/reg/business-law/business-structures#derivative-suits).",
+      "followups": [
+        "How does a derivative suit differ from a direct suit?",
+        "Which duty did the CEO breach by steering the contract?",
+        "What if Grizzly's board had never answered the demand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00211.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the suit.** The CEO's self-dealing cost Grizzly $200,000. Grizzly was injured, and Ivy lost only through the value of her shares, so the claim is Grizzly's and the suit is derivative.\n2. **Check the procedure.** Ivy made a written demand, and the board rejected it, so she did not have to wait 90 days to sue.\n3. **Apply the recovery rule.** In a derivative suit, the recovery goes to the corporation, not to the shareholder who sued and not to the shareholders by ownership percentage.\n4. **Compute Ivy's amount.** All $200,000 is paid to Grizzly, so Ivy receives $0. Her $40,000 estimated loss and her 25% × $200,000 = $50,000 ownership share both point to the wrong payee.\n5. **Note what Ivy can get.** If the suit substantially benefited Grizzly, the court may order Grizzly to pay her reasonable expenses, including attorney's fees, separately from the judgment.\n\nThe amount of the judgment paid to Ivy is $0.\n\nOn the exam, once a question says \"derivative suit,\" the recovery goes to the corporation, whatever the shareholder lost.",
+      "followups": [
+        "How much does Grizzly receive from the judgment?",
+        "Who decides whether Ivy's expenses are paid?",
+        "What if the CEO's conduct only hurt Ivy's voting rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00211.mcq-explain-choices": 1,
+    "MCQ-REG-00211.mcq-concept": 1,
+    "MCQ-REG-00211.mcq-steps": 1
+  }
+}

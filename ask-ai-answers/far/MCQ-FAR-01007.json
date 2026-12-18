@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01007",
+  "hash": "0c96f560c427",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000 understated; $40,000 overstated. Accruing more than the best estimate to be safe shifts income from Year 1 to Year 2: the extra expense in Year 1 comes back as lower expense in Year 2 when the unneeded liability is reversed.\n\n**No effect; no effect.** This looks only at the two years together. Total warranty expense over both years is $90,000 either way ($130,000 - $40,000), but each year on its own is misstated by $40,000.\n\n**$40,000 understated; no effect.** This gets Year 1 right but forgets that the excess has to go somewhere. When Polar reverses the unneeded $40,000 of the liability in Year 2, it credits warranty expense, so Year 2 expense is $40,000 lower than it would have been under the best estimate.\n\n**$40,000 understated; $40,000 overstated.** This is the answer. Year 1 expense is $130,000 instead of the $90,000 best estimate, so Year 1 income is $40,000 too low. Year 2 records a $40,000 reduction in expense that a neutral estimate would never have needed, so Year 2 income is $40,000 too high.\n\n**$40,000 overstated; $40,000 understated.** This reverses the directions. More expense means less income, so the extra accrual lowers Year 1 income, and its reversal raises Year 2 income.\n\n| Expense | Best estimate | Controller's accrual | Effect on income |\n|---|---:|---:|---|\n| Year 1 warranty expense | $90,000 | $130,000 | $40,000 understated |\n| Year 2 expense on Year 1 claims | $0 | ($40,000) | $40,000 overstated |\n\nThis reversal is one reason the framework treats conservatism as a bias that conflicts with neutrality. The $3,000,000 of sales does not enter the computation.",
+      "followups": [
+        "Why did the FASB leave conservatism out of the framework?",
+        "Which GAAP rules treat gains and losses differently on purpose?",
+        "What if Polar had recorded only $70,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a controller picks a higher liability to be safe, it feels prudent, but it is still a thumb on the scale. And the bias does not stay put: income pushed out of one year reappears in a later one.\n\nThe rule: neutral information is free from bias in selection or presentation, in either direction. The current framework does not include conservatism or prudence as a qualitative characteristic or a constraint, because a deliberate tilt toward understatement is inconsistent with neutrality. An understatement also tends to reverse: assets or income understated this year usually mean income overstated in a later year, when the item is used up, sold, or settled. Neutral reporting records the best estimate.\n\nApplied here: Polar's best estimate is $90,000, but it records $130,000. Year 1 expense is $40,000 too high, so Year 1 income is understated by $40,000. In Year 2 the claims cost exactly $90,000, and the extra $40,000 of liability is reversed, reducing Year 2 expense and overstating Year 2 income by $40,000. Over the two years the totals match, which is why the bias misleads: it moves income between periods instead of reporting each period faithfully.\n\nSome standards are asymmetric on purpose, such as not recognizing gain contingencies until they are realized, but those are specific rules, not a general license to lean low. See [Neutrality and Conservatism](/far/introduction-and-conceptual-framework/conceptual-framework#neutrality-and-conservatism).",
+      "followups": [
+        "Is writing inventory down to NRV a form of conservatism?",
+        "Why are gain contingencies not recognized until realized?",
+        "How does understating an asset affect a later year's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01007.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the excess.** Recorded liability of $130,000 - best estimate of $90,000 = $40,000 too much.\n2. **Year 1 effect.** The extra $40,000 is warranty expense, so Year 1 pretax income is understated by $40,000.\n3. **Year 2 settlement.** Polar pays $90,000 against the liability. That reduces the liability and cash, not income, under either approach.\n4. **Year 2 reversal.** The remaining $130,000 - $90,000 = $40,000 is reversed against warranty expense:\n\n   ```journal\n   Dr. Warranty Liability[l] 40,000\n   Cr. Warranty Expense[x] 40,000\n   ```\n\n   Year 2 expense is $40,000 lower than under the best estimate, so Year 2 pretax income is overstated by $40,000.\n5. **Skip the noise.** The $3,000,000 of sales is not needed.\n\nThe answer is $40,000 understated; $40,000 overstated. Exam habit: when an estimate is padded, follow the excess to the year it reverses, because an error that lowers one year's income raises a later year's.",
+      "followups": [
+        "What if the claims had cost $120,000 instead?",
+        "Is retained earnings misstated at the end of Year 2?",
+        "How does the extra accrual affect Year 1 liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01007.mcq-explain-choices": 1,
+    "MCQ-FAR-01007.mcq-concept": 1,
+    "MCQ-FAR-01007.mcq-steps": 1
+  }
+}

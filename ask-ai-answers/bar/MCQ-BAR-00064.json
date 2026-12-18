@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00064",
+  "hash": "afac9678c531",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. The averages must first be turned back into total costs, because each average includes a share of fixed cost.\n\n**$22,000.** This is the answer. The totals are 2,000 × $9.00 = $18,000 and 3,200 × $7.50 = $24,000. The variable rate is ($24,000 - $18,000) ÷ (3,200 - 2,000) = $6,000 ÷ 1,200 = $5.00 an order, and fixed cost is $18,000 - ($5.00 × 2,000) = $8,000. The budget is $8,000 + ($5.00 × 2,800) = $22,000.\n\n**$22,400.** This interpolates the average in a straight line: 2,800 orders is two thirds of the way from 2,000 to 3,200, so the average is taken as two thirds of the way from $9.00 to $7.50, or $8.00, and 2,800 × $8.00 = $22,400. Average cost does not change in a straight line with volume; total cost does, which is why the high-low method works with totals.\n\n**$23,100.** This multiplies 2,800 orders by the mean of the two averages, ($9.00 + $7.50) ÷ 2 = $8.25. Each average includes a share of fixed cost, so neither one, nor their mean, is a variable rate.\n\n**$25,200.** This treats the $9.00 average at 2,000 orders as a variable rate: 2,800 × $9.00. That average includes $8,000 ÷ 2,000 = $4.00 an order of fixed cost, which does not grow with the number of orders.\n\nThe $120 average sale is there to distract: the shipping cost formula does not depend on revenue.",
+      "followups": [
+        "What is the average shipping cost per order at 2,800?",
+        "Why can't I subtract the two averages directly?",
+        "What if a month fell outside the relevant range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the high-low method when the data come as averages per unit rather than as totals.\n\nThe idea: the average cost per unit of a mixed cost falls as volume rises, because the same fixed cost is spread over more units. So the gap between two averages mixes two effects, the variable cost and the thinning of fixed cost, and it is not the variable rate. The high-low formula works only on total cost, which moves in a straight line with activity within the relevant range.\n\nThe rule: multiply each average by its activity level to get total cost, then apply the high-low method to the totals.\n\n| | Orders | Average cost | Total cost |\n|---|---:|---:|---:|\n| Low month | 2,000 | $9.00 | $18,000 |\n| High month | 3,200 | $7.50 | 24,000 |\n| Difference | 1,200 | | $6,000 |\n\nThe variable rate is $6,000 ÷ 1,200 = $5.00 an order, and fixed cost is $18,000 - $10,000 = $8,000 a month; the high month confirms it, $24,000 - $16,000 = $8,000. For 2,800 orders, total cost is $8,000 + ($5.00 × 2,800) = $22,000. That is about $7.86 an order, a figure that neither given average, nor any simple blend of them, would produce. See [High-Low With Per-Unit Data](/bar/business-analysis-historical/managerial-and-cost-accounting#high-low-with-per-unit-data).",
+      "followups": [
+        "Why does average cost fall as orders rise?",
+        "How would I budget a month with 3,000 orders?",
+        "Does this work when the data are per machine hour?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the averages to totals.** 2,000 × $9.00 = $18,000; 3,200 × $7.50 = $24,000.\n2. **Find the variable rate.** ($24,000 - $18,000) ÷ (3,200 - 2,000) = $6,000 ÷ 1,200 = $5.00 an order.\n3. **Find the fixed cost.** $18,000 - ($5.00 × 2,000) = $18,000 - $10,000 = $8,000. Check with the high month: $24,000 - ($5.00 × 3,200) = $24,000 - $16,000 = $8,000.\n4. **Budget 2,800 orders.** $8,000 + ($5.00 × 2,800) = $8,000 + $14,000 = $22,000.\n\nThe answer is $22,000.\n\nSkip the $120 average sale; nothing in the cost formula uses it. On the exam, when cost data are given \"per unit,\" \"per order,\" or as an average, your first move is to multiply back to totals.",
+      "followups": [
+        "What is Sun Bear's cost formula for shipping?",
+        "Why doesn't the $120 average sale matter here?",
+        "What would 3,200 orders cost under the formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00064.mcq-explain-choices": 1,
+    "MCQ-BAR-00064.mcq-concept": 1,
+    "MCQ-BAR-00064.mcq-steps": 1
+  }
+}

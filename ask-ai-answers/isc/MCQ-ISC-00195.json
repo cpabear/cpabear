@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00195",
+  "hash": "148f3904bd4a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the delete is refused, so the account should be marked inactive. `RESTRICT` refuses to delete a parent row that child rows still point to, and 40 journal lines point to account 6150.\n\n**The account and its 40 lines are deleted, which clears the account.** That is what `CASCADE` would do, and it would erase posted entries and their audit trail along with the account. The key declares `RESTRICT`.\n\n**The account is deleted, and the 40 lines keep 6150 as orphans.** With foreign key enforcement on, the database does not leave orphans. It refuses the delete while lines still refer to 6150.\n\n**The delete is refused, so the account should be marked inactive.** This is the answer. A lookup table is a parent table, and `RESTRICT` protects it like any other. Marking the account inactive, with a field such as an InactiveDate, keeps every past posting tied to a real account.\n\n**The delete is refused, so the 40 lines should be deleted first.** The first half is right; the remedy is wrong. Deleting posted lines to clear the way destroys the general ledger's history. Accounts with postings are deactivated, never deleted.\n\nOne caution: the foreign key never reads an inactive marker. It tests only whether the parent row exists, and a deactivated account still exists, so it would accept new lines posted to 6150. The general ledger system, or a trigger, must refuse postings to inactive accounts, and the auditor can query for lines dated after the account was retired.",
+      "followups": [
+        "What is a trigger, and how would it help here?",
+        "How would the auditor find postings after retirement?",
+        "Why is CASCADE wrong for a master file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: a foreign key's delete rule, and how master records are retired instead of deleted.\n\n**The delete rule.** ChartOfAccounts is a lookup table, which makes it a parent table, and JournalLines.AccountCode is a foreign key to it. The referential action decides what happens when someone deletes a parent that children still point to:\n\n| Action | Deleting account 6150, with 40 lines posted |\n|---|---|\n| `RESTRICT` | Refused |\n| `CASCADE` | The account and its 40 lines are deleted |\n| `SET NULL` | Fails: AccountCode is `NOT NULL` |\n\nKodiak's key declares `RESTRICT`, so the delete is refused. That is the safe rule for financial records: customers, vendors, and accounts that have transactions should be deactivated, never deleted.\n\n**Deactivation.** The usual design adds a field that marks the record inactive, such as an InactiveDate that is NULL while the record is in use. The record stays, its history still joins to it, and screens and reports select the active records. But a foreign key tests only whether the parent row exists, and an inactive account still exists, so the application or a trigger has to refuse new postings to it. Because either can be bypassed or switched off, the examiner also tests the data.\n\nSo the delete is refused, and the account should be marked inactive. See [Deactivating Instead of Deleting](/isc/data-management/relational-databases#deactivating-instead-of-deleting).",
+      "followups": [
+        "When is ON DELETE CASCADE the right choice?",
+        "What would a query for late postings look like?",
+        "Why is a dormant record a fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00195.mcq-explain-choices": 1,
+    "MCQ-ISC-00195.mcq-concept": 1,
+    "MCQ-ISC-00195.mcq-remember": 1
+  }
+}

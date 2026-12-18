@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00235",
+  "hash": "72e9fe2aa3f1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Volume is the only driver of costs.\" CVP sorts every cost into fixed or variable with the number of units. Moon Bear's setup and inspection costs rise with batches and styles, not tents, so the formula misstates them.\n\n**The sales mix of the products stays constant.** Nothing in the study concerns how many of each tent Moon Bear sells. It concerns what causes two costs to rise.\n\n**Units produced during the period equal units sold.** The study says nothing about building up or drawing down inventory. It is about cost drivers.\n\n**The selling price is the same at every volume.** The study is about costs, not prices. Nothing suggests Moon Bear must cut prices to sell more tents.\n\n**Volume is the only driver of costs.** This is the answer. A cost that rises with batches or styles is not fixed, since it grows when Moon Bear runs more batches or adds a style, and it is not variable per tent either: making more tents in the same batches would not raise it, while making the same tents in more, smaller batches would. When a fact pattern breaks an assumption like this, the chapter says to recompute rather than adjust the old answer.",
+      "followups": [
+        "Which CVP assumption does a second shift call into question?",
+        "What does \"recompute rather than adjust\" mean here?",
+        "Why does production equaling sales matter for CVP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of CVP's simplifying assumptions: that the number of units is the only thing that drives costs.\n\nThe idea: CVP sorts costs into two bins. Variable costs rise in step with units; fixed costs do not move at all. That works only if units are what make costs change. Some costs follow other activities. Setup costs rise with the number of production runs, and inspection costs with the number of batches or styles. A company that makes the same number of tents in more, smaller batches, or in more styles, spends more on these activities, though its unit count has not moved.\n\nThe rule: the chapter lists the assumptions behind breakeven: linear revenue and costs within the relevant range, a clean split between fixed and variable costs, a constant sales mix, volume as the only cost driver, and production equal to sales. When a fact pattern breaks one, recompute rather than adjust the old answer.\n\n| Assumption | What would break it |\n|---|---|\n| Price is the same at every volume | Price cuts needed to sell more |\n| Fixed costs stay fixed | A second shift or new equipment |\n| Constant sales mix | Buyers shift between products |\n| Volume is the only cost driver | Costs that follow batches, setups, or styles |\n| Production equals sales | Building up or drawing down inventory |\n\nMoon Bear's cost study fits the fourth row. Its setup and inspection costs depend on batches and styles, so treating them as fixed, or as variable per tent, misstates them, and the breakeven point from the standard formula cannot be relied on. See [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "followups": [
+        "Which assumption does a price cut on every unit break?",
+        "What fact would break the constant sales mix assumption?",
+        "Is a breakeven point useless once an assumption breaks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00235.mcq-explain-choices": 1,
+    "MCQ-BAR-00235.mcq-concept": 1,
+    "MCQ-BAR-00235.mcq-remember": 1
+  }
+}

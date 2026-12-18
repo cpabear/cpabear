@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01067",
+  "hash": "aacfa8ed1c8c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. The Total column must equal both the beginning total plus every row and the sum of the ending balances across the bottom row, so a single missing row can be solved for.\n\n**$100,000.** This adds back only the $30,000 of dividends paid instead of the $40,000 declared. Equity is reduced when a dividend is declared; the $10,000 still unpaid sits in dividends payable, a liability, and has already reduced equity.\n\n**$110,000.** This is the answer. The bottom row sums to $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000, so equity rose by $150,000 from $900,000. Of that, $90,000 came from the stock issued and $10,000 from OCI, while dividends took away $40,000 and treasury stock $20,000. Net income is $150,000 - $90,000 - $10,000 + $40,000 + $20,000 = $110,000.\n\n**$120,000.** This treats the $10,000 of OCI as part of net income. OCI has its own row in the AOCI column, so it explains $10,000 of the increase in equity on its own.\n\n**$200,000.** This adds the $45,000 treasury stock balance across the bottom row instead of deducting it, which makes ending equity $1,140,000. Treasury stock is a deduction from equity in the statement and on the balance sheet.\n\n| Total column | Amount |\n|---|---:|\n| January 1, Year 2 | $900,000 |\n| Net income (solved for) | 110,000 |\n| Other comprehensive income | 10,000 |\n| Common stock issued | 90,000 |\n| Cash dividends declared | (40,000) |\n| Treasury stock purchased | (20,000) |\n| December 31, Year 2 | $1,050,000 |",
+      "followups": [
+        "How would I find the ending retained earnings instead?",
+        "Why must the bottom row equal the Total column?",
+        "Does a stock dividend change the Total column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cross-check built into a complete statement of changes in stockholders' equity.\n\nThe idea: the statement is a grid. Each column is one component of equity, and each row is one kind of transaction. Because every amount sits in one row and one column, the grid has to balance both ways, which makes it a tool for finding errors and missing amounts.\n\nThe rule: each column foots to its ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Treasury stock is a negative column, deducted in both directions.\n\nApplied to Grizzly: across the bottom row, ending equity is $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000. Down the Total column, $900,000 + net income + $10,000 of OCI + $90,000 of stock issued - $40,000 of dividends declared - $20,000 of treasury stock must also reach $1,050,000. The known rows bring the total to $940,000, so net income is $1,050,000 - $940,000 = $110,000. The unpaid $10,000 of dividends does not matter, because declaring the dividend already reduced equity.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#a-complete-statement).",
+      "followups": [
+        "What if Grizzly had reissued treasury stock instead?",
+        "How does net income here tie to the income statement?",
+        "How would a prior period adjustment change this check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sum the bottom row.** $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000.\n2. **Find the total change.** $1,050,000 - $900,000 = $150,000.\n3. **Remove the known increases.** Stock issued and OCI: $150,000 - $90,000 - $10,000 = $50,000.\n4. **Add back the known decreases.** Dividends declared and treasury stock bought: $50,000 + $40,000 + $20,000 = $110,000.\n5. **Ignore the unpaid dividend.** The $10,000 still payable is part of the $40,000 declared and already counted.\n\nNet income is $110,000. On the exam, write the Total column out row by row and solve for the one missing amount.",
+      "followups": [
+        "How would I check the retained earnings column here?",
+        "Does dividends payable appear anywhere in the statement?",
+        "What if the dividends had been stock dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01067.mcq-explain-choices": 1,
+    "MCQ-FAR-01067.mcq-concept": 1,
+    "MCQ-FAR-01067.mcq-steps": 1
+  }
+}

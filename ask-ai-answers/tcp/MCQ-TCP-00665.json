@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00665",
+  "hash": "816112e76a26",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to sell the land for cash to an unrelated buyer, then buy the other land. Only a taxable sale, kept separate from the purchase and made to someone outside the related party rules, lets Bear recognize its loss.\n\n**Sell the land for cash to an unrelated buyer, then buy the other land.** This is the answer. A sale for cash followed by a separate purchase is not an exchange, so §1031 does not apply, and Bear recognizes its $500,000 - $380,000 = $120,000 loss in 2027.\n\n**Exchange the land directly with the owner of the other parcel.** This is a like-kind exchange: investment land for investment land. Section 1031 is mandatory when its requirements are met, so the $120,000 loss is deferred and added to the new land's basis, which becomes $380,000 + $120,000 = $500,000.\n\n**Transfer the land to a qualified intermediary, which buys the other land.** A deferred exchange through a QI is still a §1031 exchange, so the loss is deferred just the same.\n\n**Sell the land for cash to Bear's sole shareholder, then buy the other land.** This avoids §1031, but §267 disallows a loss on a sale to a shareholder who owns more than 50% of the corporation's stock. A sole shareholder owns 100%.",
+      "followups": [
+        "Why can't Bear simply elect out of §1031?",
+        "What if the buyer owned 40% of Bear's stock?",
+        "Which shareholders make a sale fall under §267?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a feature of §1031 that works against a taxpayer with a loss: it is not elective.\n\nSection 1031 applies whenever its requirements are met, to losses as well as gains. A taxpayer that exchanges real property worth less than its basis cannot recognize the loss; the loss is deferred in full and increases the basis of the new property. So a taxpayer that wants the deduction must avoid an exchange altogether: sell the property for cash in a taxable sale and buy the replacement in a separate transaction. And the buyer must not be a related party, because §267 disallows a loss on a sale to, for example, a shareholder who owns more than 50% of the seller.\n\n| Bear's approach | §1031 applies? | The $120,000 loss |\n|---|---|---|\n| Direct exchange | Yes | Deferred; new land's basis $500,000 |\n| Exchange through a qualified intermediary | Yes | Deferred |\n| Cash sale to its sole shareholder | No | Disallowed under §267 |\n| Cash sale to an unrelated buyer, separate purchase | No | Recognized |\n\nThis is the trap the chapter flags: when a like-kind exchange involves property worth less than its basis, the answer is no loss recognized. See [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
+      "followups": [
+        "Does §1033 ever defer a loss?",
+        "What if Bear's land had a gain instead?",
+        "Why doesn't using a QI turn it into a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00665.mcq-explain-choices": 1,
+    "MCQ-TCP-00665.mcq-concept": 1,
+    "MCQ-TCP-00665.mcq-remember": 1
+  }
+}

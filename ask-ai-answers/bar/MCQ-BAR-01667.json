@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01667",
+  "hash": "714af4d0a4c0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01667.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Capital projects fund. A governmental fund's type follows what its resources must be spent on, and this gift must be spent, principal included, on building a capital facility.\n\n**Permanent fund.** A permanent fund holds resources that are legally restricted so that only the earnings, not the principal, may be spent, for the government's programs or its residents. The foundation expects the whole $2,000,000 to be spent on the pavilion, so nothing has to be kept intact. The mistake is treating any donor-restricted gift as a permanent fund.\n\n**Private-purpose trust fund.** A private-purpose trust fund holds resources in trust for others, such as escheat property held for its owners. A gift the city receives is the city's own resource: under GASB 84 it comes from a voluntary nonexchange transaction, which is never a fiduciary activity, so it belongs in a governmental fund whatever it pays for. The mistake is reaching for a trust fund because a donor is involved.\n\n**Special revenue fund.** Special revenue funds report the proceeds of specific revenue sources restricted or committed to purposes other than debt service or capital projects. Building a pavilion is a capital project, which the definition carves out. The mistake is stopping at \"restricted resources\" without checking the purpose.\n\n**Capital projects fund.** This is the answer. Capital projects funds account for resources restricted, committed, or assigned to acquire or build capital facilities and other capital assets. Until the city spends the gift, it is restricted fund balance, because the foundation, an outside party, imposed the constraint.\n\n| Fund | What it is for | Fits this gift? |\n|---|---|---|\n| Permanent | Principal kept intact; earnings spent | No: the principal is spent |\n| Private-purpose trust | Resources held in trust for others | No: a gift is the city's own |\n| Special revenue | Restricted or committed revenue for purposes other than debt service or capital projects | No: a capital project |\n| Capital projects | Resources to acquire or build capital assets | Yes |",
+      "followups": [
+        "What if the foundation required the principal kept intact?",
+        "How is the unspent gift classified in fund balance?",
+        "When does a government use a capital projects fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01667.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose among the five governmental fund types. Each type is defined by what its resources must be used for, so identify the purpose first, then the fund.\n\nThe rule, from the chapter:\n\n- **General fund:** all financial resources not accounted for in another fund.\n- **Special revenue funds:** restricted or committed revenue sources for purposes other than debt service or capital projects.\n- **Debt service funds:** resources for principal and interest on general long-term debt.\n- **Capital projects funds:** resources restricted, committed, or assigned to acquire or build capital facilities and other capital assets.\n- **Permanent funds:** resources whose principal must stay intact, with only the earnings spent, for the government's programs or its residents.\n\nTwo neighboring rules rule out the tempting wrong answers. A permanent fund requires the principal to be kept intact. A private-purpose trust fund is a fiduciary fund, for resources held in trust for others, and a gift the city receives never goes there: GASB 84 excludes voluntary nonexchange transactions, such as donations, from fiduciary activities.\n\nApplied to Bear City: the foundation requires the whole gift, principal included, to be spent on a pavilion in the city's park. That is a capital asset for the city's own use, so the gift goes in a capital projects fund. Because an outside party restricted it, the unspent amount is restricted fund balance. Had the foundation required the city to keep the $2,000,000 intact and spend only the earnings on park upkeep, a permanent fund would be the answer.\n\nThe chapter compares all five in [The Five Governmental Fund Types](/bar/governmental-financial-statements/governmental-funds-financial-statements#the-five-governmental-fund-types).",
+      "followups": [
+        "Can the general fund account for a capital project?",
+        "What makes a fund a special revenue fund?",
+        "How do permanent funds differ from private-purpose trust funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01667.mcq-explain-choices": 2,
+    "MCQ-BAR-01667.mcq-concept": 2
+  }
+}

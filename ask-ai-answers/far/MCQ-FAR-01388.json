@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01388",
+  "hash": "9487c2ac63fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,000 of contribution revenue and $4,500 of dues received in advance. Dues worth more than the benefits they buy are split: the value of the benefits is exchange revenue earned over the membership, and the excess is a contribution recognized when received.\n\n**$0; $18,750.** This treats all $75,000 as dues for benefits, earned over 12 months, leaving three months unearned: $75,000 × 3/12 = $18,750. But members get only $60 of benefits for their $250. The other $190 each is a gift.\n\n**$42,750; $4,500.** The liability is right, but this spreads the contribution over the membership year too: $57,000 × 9/12 = $42,750. A contribution is not earned by performing; it is recognized in full when received, on April 1.\n\n**$57,000; $4,500.** This is the answer. The contribution part is ($250 - $60) × 300 = $57,000. The exchange part is $60 × 300 = $18,000, earned evenly: by December 31, nine months have passed, so $13,500 is dues revenue and $18,000 × 3/12 = $4,500 is still owed in benefits.\n\n**$57,000; $13,500.** The contribution is right, but this swaps the earned and unearned parts of the exchange. April through December is nine months, so the earned part is $13,500 and the liability is $4,500.\n\n| Part | Amount | Recognized |\n|---|---:|---|\n| Contribution | $57,000 | April 1, Year 1 |\n| Dues earned in Year 1 | 13,500 | April through December, Year 1 |\n| Dues received in advance at year-end | 4,500 | Year 2 |\n| Total received | $75,000 | |",
+      "followups": [
+        "Which class does the $57,000 contribution belong to?",
+        "What entry records the $13,500 earned by year-end?",
+        "What if the benefits were worth about $250?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to split membership dues that are partly a purchase and partly a gift.\n\nThe idea: a guardian member who pays $250 for $60 of benefits is buying $60 of benefits and donating the rest. Each piece follows its own revenue rule.\n\nThe rule: when dues are well above the value of the benefits, the NFP splits them.\n\n- The part equal to the fair value of the benefits is **exchange revenue**, earned over the membership period under ASC 606. Until it is earned, it is dues received in advance, a contract liability.\n- The excess is a **contribution**, recognized when received, without donor restrictions unless the member restricts it.\n\nApplied to Grizzly: 300 members paid $75,000. The exchange part is 300 × $60 = $18,000, and the contribution part is $75,000 - $18,000 = $57,000. Memberships began April 1, so by December 31 nine of 12 months have passed: $13,500 of the exchange part is earned, and $4,500 remains a liability. The members restricted nothing, so the $57,000 is without donor restrictions.\n\n```journal\nApr 1, Year 1\nDr. Cash[a] 75,000\n    Cr. Contributions without donor restrictions[r] 57,000\n    Cr. Dues received in advance[l] 18,000\n```\n\nGrizzly's regular dues in the worked example are entirely an exchange, because their benefits are worth about what members pay. See [Dues That Exceed the Value of Benefits](/far/specialized-reporting/nfp-statement-of-financial-position#dues-that-exceed-the-value-of-benefits).",
+      "followups": [
+        "What total revenue does Grizzly report from guardian members?",
+        "How is the $4,500 shown on the statement?",
+        "What if a member restricted the excess to cub care?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01388.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the total received.** 300 × $250 = $75,000.\n2. **Split off the exchange part.** 300 × $60 = $18,000.\n3. **Compute the contribution part.** $75,000 - $18,000 = $57,000, recognized on April 1.\n4. **Count the months passed.** April through December is 9 of 12 months.\n5. **Earn the exchange part.** $18,000 × 9/12 = $13,500 earned.\n6. **Find the liability.** $18,000 - $13,500 = $4,500 of dues received in advance.\n\nThe answer is $57,000; $4,500. On the exam, split the payment first, then prorate only the exchange part.",
+      "followups": [
+        "What is Grizzly's total membership revenue for Year 1?",
+        "When is the $4,500 earned?",
+        "What if memberships began on October 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01388.mcq-explain-choices": 1,
+    "MCQ-FAR-01388.mcq-concept": 1,
+    "MCQ-FAR-01388.mcq-steps": 1
+  }
+}

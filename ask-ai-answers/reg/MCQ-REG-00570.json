@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00570",
+  "hash": "75714107d179",
+  "answers": [
+    {
+      "id": "MCQ-REG-00570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,124. The tentative minimum tax is $56,548, and the AMT is only its excess over the $48,424 regular tax.\n\n**$8,124.** This is the answer. AMTI of $400,000 is far below the $1,000,000 phase-out threshold, so the full $140,200 exemption applies: $400,000 - $140,200 = $259,800. The $100,000 of qualified dividends in that amount is taxed at 15%, or $15,000. The other $159,800 is below the $244,500 breakpoint, so all of it is taxed at 26%, or $41,548. The TMT is $15,000 + $41,548 = $56,548, and the AMT is $56,548 - $48,424 = $8,124.\n\n**$19,430.** This taxes the dividends at the AMT's 26% and 28% rates along with everything else: 26% × $244,500 + 28% × $15,300 = $67,854, and $67,854 - $48,424 = $19,430. Qualified dividends keep their 15% rate in the TMT.\n\n**$45,686.** This leaves out the exemption, so $300,000 is taxed at 26% and 28% ($79,110) and the dividends at 15% ($15,000), for a TMT of $94,110 and an AMT of $94,110 - $48,424 = $45,686. AMTI of $400,000 is well under the $1,000,000 threshold, so the full $140,200 exemption is allowed.\n\n**$56,548.** This is the tentative minimum tax itself. The AMT is the TMT minus the regular tax, if positive.",
+      "followups": [
+        "Does this AMT create a minimum tax credit?",
+        "What if their AMTI were $1,100,000?",
+        "What if they had sold the ISO shares in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AMT is computed once AMTI is known. The AMT is a parallel tax: the taxpayer computes a tentative minimum tax (TMT) and pays the AMT only to the extent the TMT exceeds the regular tax.\n\n1. **AMTI.** Here $400,000: the $300,000 of regular taxable income plus the $100,000 incentive stock option bargain element. The mortgage interest and charitable contributions need no adjustment, because the AMT allows them too.\n2. **Minus the exemption.** It phases out only above the threshold, and $400,000 is far below $1,000,000, so the full $140,200 applies.\n3. **AMT rates.** Qualified dividends and net capital gain keep their lower rates. The rest is taxed at 26% up to $244,500 and 28% above that.\n4. **AMT = TMT - regular tax**, if positive.\n\n| Piece of the $259,800 | Rate | Tax |\n|---|---:|---:|\n| Qualified dividends, $100,000 | 15% | $15,000 |\n| Rest, $159,800, all below $244,500 | 26% | 41,548 |\n| TMT | | $56,548 |\n| Less regular tax | | (48,424) |\n| AMT | | $8,124 |\n\nSee [Alternative Minimum Tax (AMT)](/reg/taxation-of-individuals/tax-computation-and-credits#alternative-minimum-tax-amt).",
+      "followups": [
+        "Which itemized deductions are added back for the AMT?",
+        "How does the exemption phase out above $1,000,000?",
+        "Can this AMT be recovered in a later year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00570.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with AMTI.** Given as $400,000: $300,000 of regular taxable income plus the $100,000 ISO bargain element.\n2. **Check the exemption phase-out.** $400,000 is below the $1,000,000 threshold, so the full $140,200 applies.\n3. **Subtract the exemption.** $400,000 - $140,200 = $259,800.\n4. **Split out the qualified dividends.** $100,000 × 15% = $15,000.\n5. **Tax the rest at AMT rates.** $259,800 - $100,000 = $159,800, all below $244,500, so 26% × $159,800 = $41,548.\n6. **Compute the TMT.** $15,000 + $41,548 = $56,548.\n7. **Subtract the regular tax.** $56,548 - $48,424 = $8,124.\n\nOn the exam, check whether the question asks for the TMT or the AMT before you choose. The TMT is almost always one of the choices.",
+      "followups": [
+        "When would part of the rest be taxed at 28%?",
+        "What if the bargain element were $200,000?",
+        "What is the 2026 AMT exemption for a single filer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00570.mcq-explain-choices": 1,
+    "MCQ-REG-00570.mcq-concept": 1,
+    "MCQ-REG-00570.mcq-steps": 1
+  }
+}

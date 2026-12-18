@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01282",
+  "hash": "320a555d33f4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $61,000. A service firm's engagement is its job, so it carries the professional labor and other costs traced to it, plus overhead applied at the predetermined rate, here 80% of professional labor cost.\n\n**$34,600.** This adds the $33,000 of professional labor and the $1,600 of travel but leaves out overhead. Under normal costing, every job carries applied overhead, and an audit engagement is no exception.\n\n**$50,600.** This builds an hourly rate, $2,400,000 ÷ 60,000 hours = $40, and charges the engagement 400 hours × $40 = $16,000 of overhead. The firm's base is professional labor cost, so its rate is a percentage applied to the engagement's labor dollars. Partner hours cost more, so they carry more overhead than staff hours.\n\n**$59,400.** This includes labor and overhead ($33,000 + $26,400) but leaves out the $1,600 of travel. Costs traced directly to an engagement are part of its cost, just as direct materials are part of a factory job.\n\n**$61,000.** This is the answer: $33,000 of labor, $26,400 of overhead at 80%, and $1,600 of travel.\n\n| Cost | Computation | Amount |\n|---|---|---:|\n| Partner time | 100 × $150 | $15,000 |\n| Staff time | 300 × $60 | $18,000 |\n| Overhead | 80% × $33,000 | $26,400 |\n| Travel | Traced | $1,600 |\n| Engagement cost | | $61,000 |\n\nThe $84,000 fee is revenue and plays no part in the cost; it leaves a margin of $23,000.",
+      "followups": [
+        "Why do service firms use job order rather than process costing?",
+        "What if the firm applied overhead per professional hour?",
+        "How would the firm handle underapplied overhead at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests job order costing in a service firm.\n\nJob order costing tracks costs to individual jobs when each job is distinct and the customer pays for that job. A CPA firm fits: each audit or consulting engagement is a job, and its main cost is professional time. An engagement's cost is built the same way as a factory job's: the costs traced to it from time records and receipts, plus overhead applied at a predetermined rate, because overhead such as rent and support staff cannot be traced.\n\nThe predetermined rate is estimated overhead divided by the estimated allocation base, and it is applied to the job's actual use of that same base. When the base is labor cost, the rate is a percentage of labor dollars.\n\nFor Honeycomb & Hollow:\n\n- Rate: $2,400,000 ÷ $3,000,000 = 80% of professional labor cost\n- Labor traced to the audit: (100 × $150) + (300 × $60) = $33,000\n- Overhead applied: 80% × $33,000 = $26,400\n- Travel traced to the audit: $1,600\n- Engagement cost: $61,000\n\nThe 60,000 professional hours would matter only if the firm used hours as its base, and the fee is revenue, not cost.\n\nSee [Job Order Costing](/bar/business-analysis-historical/costing-methods#job-order-costing) for where job order costing fits, and [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate) for rates set on labor cost.",
+      "followups": [
+        "What does normal costing mean for this engagement?",
+        "When should a rate use hours instead of labor cost?",
+        "Is the travel cost overhead or a direct cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the rate on the stated base.** $2,400,000 ÷ $3,000,000 = 80% of professional labor cost.\n2. **Total the engagement's labor.** Partners: 100 × $150 = $15,000. Staff: 300 × $60 = $18,000. Total: $33,000.\n3. **Apply overhead to the labor dollars.** 80% × $33,000 = $26,400.\n4. **Add costs traced to the engagement.** Travel of $1,600.\n5. **Total.** $33,000 + $26,400 + $1,600 = $61,000.\n6. **Skip what is not cost.** The 60,000 hours are not the base, and the $84,000 fee is revenue.\n\nThe engagement cost $61,000. On the exam, find the base the rate was built on first, then apply the rate to the job's use of that same base.",
+      "followups": [
+        "What would overhead be if partners worked all 400 hours?",
+        "How would the engagement cost change on an hourly base?",
+        "What is the engagement's margin as a percentage of the fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01282.mcq-explain-choices": 1,
+    "MCQ-BAR-01282.mcq-concept": 1,
+    "MCQ-BAR-01282.mcq-steps": 1
+  }
+}

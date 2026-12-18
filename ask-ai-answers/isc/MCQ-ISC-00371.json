@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00371",
+  "hash": "4854c5db6903",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat it as a permitted incidental disclosure, since reasonable safeguards were used. The physician's conversation with the patient was permitted, and what the roommate overheard despite the curtain, the quiet voice, and the limited discussion is incident to that permitted disclosure.\n\n**As a permitted incidental disclosure, since reasonable safeguards were used.** This is the answer. The Privacy Rule permits uses and disclosures incident to an otherwise permitted use or disclosure, such as being overheard despite reasonable safeguards. Talking with a patient about her own diagnosis is permitted, and drawing the curtain, speaking quietly, and sharing no more than the discussion requires are reasonable safeguards, with the information limited to what was needed.\n\n**As a breach, which Grizzly Health must report to the patient within 60 days.** A breach is an acquisition, access, use, or disclosure of PHI that the Privacy Rule does not permit. An incidental disclosure despite reasonable safeguards is permitted, so it is not a breach, and there is nothing to report.\n\n**As a disclosure that required the patient's written authorization.** Authorization is needed only for uses and disclosures the rule does not otherwise permit, such as marketing. Talking with a patient about her own care is permitted, and so is what others overhear despite reasonable safeguards.\n\n**As a permitted disclosure, because she had a chance to agree or object.** She was given no such chance, and none was needed. The opportunity to agree or object covers disclosures such as a hospital directory listing or talking with family members involved in her care, not a roommate who overhears.",
+      "followups": [
+        "What if the physician had discussed it loudly in the hallway?",
+        "Are incidental disclosures listed in an accounting of disclosures?",
+        "What does the minimum necessary standard have to do with this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests incidental disclosures, one of the six situations in which the Privacy Rule permits use or disclosure of PHI without authorization.\n\nThe idea: health care happens in shared spaces. Patients share rooms, waiting areas are open, and conversations can be overheard. If every overheard word were a violation, providers could hardly talk to patients. So the rule accepts that some disclosures will happen as a by-product of permitted activity, as long as the covered entity took reasonable care.\n\nThe rule: a covered entity may use or disclose PHI **incident to** an otherwise permitted use or disclosure, such as being overheard despite reasonable safeguards. Three things need to be true:\n\n1. The underlying use or disclosure is permitted.\n2. The covered entity used reasonable safeguards.\n3. It limited the information to what was needed.\n\nAt Grizzly Health, the physician was discussing a patient's diagnosis with the patient herself, which is permitted. The physician drew the curtain and spoke quietly, which are reasonable safeguards in a semi-private room, and shared no more than the discussion required. The roommate overheard anyway. That is an incidental disclosure, permitted by the rule.\n\nBecause it is permitted, it is not a breach, which by definition is a use or disclosure the Privacy Rule does not permit, and no authorization or notice is needed. See [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks/#permitted-uses-and-disclosures).",
+      "followups": [
+        "Which disclosures need an opportunity to agree or object?",
+        "What are the six permitted situations without authorization?",
+        "Is a hospital directory listing an incidental disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00371.mcq-explain-choices": 1,
+    "MCQ-ISC-00371.mcq-concept": 1,
+    "MCQ-ISC-00371.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00239",
+  "hash": "a00136db498b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Royalties from a Canadian company for a patent used only in Canada.\" Each kind of income has its own source rule, and only the royalties point abroad.\n\n**Royalties for a patent used only in Canada.** This is the answer. Royalties are sourced where the property is used. The patent is used only in Canada, so the royalties are foreign-source. The payer's being Canadian is not what decides it.\n\n**Interest on a U.S. corporation's bonds held by the London office.** Interest is sourced by the residence of the payer. A U.S. corporation pays it, so it is U.S.-source, wherever Bear Co. keeps the bonds.\n\n**Fees for engineering work done in Ohio for a German customer.** Compensation for services is sourced where the services are performed. The work was done in Ohio, so the fees are U.S.-source, wherever the customer is.\n\n**Dividends from a U.S. company that earns all its income in Mexico.** Dividends are sourced by the paying corporation's country of incorporation. The payer is a U.S. company, so the dividends are U.S.-source, wherever it earns its income.\n\nEach wrong choice adds a foreign fact that the source rule for that income ignores: the bonds' location, the customer's country, or where the payer does business.",
+      "followups": [
+        "How are rents from a building in Mexico sourced?",
+        "Why does sourcing matter to a U.S. corporation?",
+        "How is income from selling inventory sourced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **source rules**: how the tax law decides which country income comes from.\n\nFor a U.S. corporation like Bear Co., which is taxed on its worldwide income, sourcing matters mainly for the foreign tax credit limitation, which allows a credit only up to the U.S. tax on foreign-source income. For a foreign corporation, sourcing decides whether the United States can tax the income at all.\n\nThe rules look at a different fact for each kind of income:\n\n| Income | Source | Bear Co.'s item | Result |\n|---|---|---|---|\n| Rents and royalties | Where the property is located or used | Patent used in Canada | Foreign |\n| Interest | Residence of the payer | U.S. corporation's bonds | U.S. |\n| Compensation for services | Where the services are performed | Work done in Ohio | U.S. |\n| Dividends | Country of incorporation of the payer | U.S. company | U.S. |\n\nThe skill is to look only at the fact the rule names. Where the bonds are held, where the customer is, and where the dividend payer earns its money are all foreign facts, but none of them is the fact its rule asks about. Only the patent's place of use is abroad, so only the royalties are foreign-source. See [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
+      "followups": [
+        "What if Bear Co.'s engineers did the work in Germany?",
+        "How is purchased inventory sourced?",
+        "How would a foreign corporation's U.S. royalties be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00239.mcq-explain-choices": 1,
+    "MCQ-TCP-00239.mcq-concept": 1,
+    "MCQ-TCP-00239.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00061",
+  "hash": "e0bcbaa8831f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5 years; 2 years. The SEC's rotation rules give the lead engagement partner at most five consecutive years and a five-year time-out, and other audit partners with significant responsibility for the engagement at most seven consecutive years and a two-year time-out.\n\n**2 years; 2 years.** Two years is right for the other audit partner, but not for the lead. The lead engagement partner, like the engagement quality review partner, must stay off for five years.\n\n**2 years; 5 years.** This reverses the two time-outs. Five years applies to the lead engagement partner and two years to other audit partners. The question says \"respectively,\" so the lead partner's time-out comes first.\n\n**5 years; 2 years.** This is the answer. The lead engagement partner has reached the five-year limit and must sit out five years. The other audit partner has reached the seven-year limit and must sit out two.\n\n**5 years; 5 years.** This applies the lead partner's time-out to every audit partner. Other audit partners with significant responsibility need only two years off.\n\nThe years each partner has served, five and seven, are not distractors: they confirm that each has hit the limit for his or her role. The time-out, not the years served, is what the question asks for.",
+      "followups": [
+        "What about the engagement quality review partner?",
+        "What if the other partner had served only six years?",
+        "Which threat does partner rotation limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEC's partner rotation rules for issuer audits.\n\nThe idea: long association with a client creates a familiarity threat. A partner who has led the same audit for many years may come to accept management's explanations too easily. Rotation brings a fresh set of eyes at regular intervals, and the time-out keeps the old relationship from simply resuming.\n\nThe rule sets a maximum term and a time-out for each partner role:\n\n| Partner role | Maximum consecutive years | Time-out before returning |\n|---|---|---|\n| Lead engagement partner | 5 | 5 years |\n| Engagement quality review partner (the rule's concurring partner) | 5 | 5 years |\n| Other audit partners with significant responsibility | 7 | 2 years |\n\nThe pattern is that the partners with the most influence over the audit's conclusions, the lead partner who runs it and the reviewer who checks it, have the shorter term and the longer time-out.\n\nApplied to Kodiak: the lead engagement partner has served five consecutive years, the maximum for that role, so the time-out is five years. The other audit partner has served seven consecutive years, the maximum for that role, so the time-out is two years. In the order the question asks, that is 5 years; 2 years.\n\nThe AICPA has no mandatory rotation for nonissuer engagements, although a firm's system of quality management must address the familiarity threat that long association creates. See [Partner Rotation](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation).",
+      "followups": [
+        "Does a nonissuer audit require partner rotation?",
+        "What is the cooling-off rule for joining an issuer client?",
+        "Do the rotation rules cover audit managers too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the client.** Kodiak Partners is an issuer, so the SEC's rotation rules apply.\n2. **Classify each partner.** The first is the lead engagement partner. The second is another audit partner with significant responsibility for the engagement.\n3. **Recall the pairs.** Lead and engagement quality review partners: 5 years on, 5 years off. Other audit partners: 7 years on, 2 years off.\n4. **Confirm each has hit the limit.** The lead partner has served 5 consecutive years, the maximum of 5. The other partner has served 7, the maximum of 7. Both must rotate off now.\n5. **Read off the time-outs.** Lead: 5 years. Other audit partner: 2 years.\n6. **Answer in the order asked.** The question says \"respectively,\" lead first: 5 years; 2 years.\n\nOn the exam, memorize the rotation rules as two pairs, 5 and 5, and 7 and 2, and check which role each partner holds before matching a number to it.",
+      "followups": [
+        "Must the lead partner rotate off after four years?",
+        "How do I keep the two rotation pairs straight?",
+        "Can the other audit partner return after one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00061.mcq-explain-choices": 1,
+    "MCQ-AUD-00061.mcq-concept": 1,
+    "MCQ-AUD-00061.mcq-steps": 1
+  }
+}

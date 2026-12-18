@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01168",
+  "hash": "7a10ffdb6cc8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $1,400. Under the gross method, payables are recorded at the full invoice price, and a purchase discount is recorded only when an invoice is actually paid within the discount period.\n\n**$49,000; $0.** This is the net method's result. Under the net method, the $50,000 of unpaid invoices would be carried at 98%, or $49,000, and discounts taken are never recorded separately, so there is no purchase discounts balance. Polar uses the gross method.\n\n**$49,000; $2,400.** This records the $1,000 discount on the unpaid invoices at year-end because Polar expects to pay in time, reducing the payable and adding the discount to December's total. Under the gross method, a discount is recognized when the invoice is paid within the discount period. Polar paid on January 3, Year 2, so that discount belongs to January.\n\n**$50,000; $1,400.** This is the answer. The $50,000 of unpaid invoices stays at invoice price, and December's purchase discounts are 2% of the $70,000 Polar paid within the discount period in December.\n\n**$50,000; $2,400.** This keeps the payable at gross but computes discounts on all $120,000 of December purchases. Only invoices paid within the discount period earn a discount, and in December that was $70,000 of them.\n\n| At December 31, Year 1 | Gross method (Polar) | Net method |\n|---|---:|---:|\n| Accounts payable | $50,000 | $49,000 |\n| Purchase discounts for December | $1,400 | None recorded |",
+      "followups": [
+        "How would Polar record the January 3 payment?",
+        "Why is the net method considered theoretically better?",
+        "What if Polar paid the $50,000 after the discount period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gross method of recording purchases with cash discount terms. Terms of 2/10, n/30 let the buyer take 2% off if it pays within 10 days; otherwise the full amount is due in 30 days. The gross method records what the invoice says and waits to see whether the discount is earned.\n\nThe rule: under the gross method, the purchase and the payable are recorded at the full invoice price. The discount is recognized only if payment is made within the discount period, with a credit to purchase discounts when the invoice is paid. Under the net method, by contrast, the purchase is recorded at the net amount, and a missed discount is recorded as purchase discounts lost, a financing expense.\n\nApplied to Polar: December's purchases of $120,000 were recorded at invoice price. Polar paid $70,000 of invoices in time during December, so it recorded $70,000 × 2% = $1,400 of purchase discounts that month. The other $50,000 was unpaid at December 31 and stays at its full invoice price, even though Polar paid it within the discount period on January 3. The $1,000 discount on those invoices is recorded in January, when the payment is made.\n\nThe chapter's section on [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable) shows the journal entries for both methods side by side.",
+      "followups": [
+        "What entry records a payment within the discount period?",
+        "How does the net method record a missed discount?",
+        "What does a supplier finance program change for the buyer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01168.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Polar uses the gross method: payables at full invoice price, and discounts recorded only when an invoice is paid in time.\n2. **Compute December's discounts.** Invoices paid within the discount period in December: $70,000 × 2% = $1,400.\n3. **Find the unpaid invoices.** $120,000 - $70,000 = $50,000 still owed at December 31.\n4. **Value the payable.** Under the gross method it stays at invoice price: $50,000.\n5. **Place the remaining discount.** The $50,000 × 2% = $1,000 discount is recorded when Polar pays on January 3, Year 2, so it is a January item.\n\nAccounts payable $50,000; purchase discounts $1,400. On the exam, read the method first, then record a gross method discount only in the period the invoice is paid.",
+      "followups": [
+        "What would the net method report as accounts payable?",
+        "What if Polar paid the $50,000 on January 15?",
+        "What net cost of inventory does Polar record for December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01168.mcq-explain-choices": 1,
+    "MCQ-FAR-01168.mcq-concept": 1,
+    "MCQ-FAR-01168.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00336",
+  "hash": "4d2b7fbe4375",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. A self-insurer accrues claims for loss events that occurred before the balance sheet date, reported or not, when the loss is probable and reasonably estimable: $60,000 of filed claims + $25,000 of claims incurred but not reported = $85,000.\n\n**$60,000.** This includes only the claims already filed. The injuries behind the other $25,000 also happened in Year 1, and Sloth can estimate them from experience. Claims incurred but not reported (IBNR) are accrued too, because the loss event has already occurred.\n\n**$70,000.** This accrues the premium Sloth chose not to pay. A self-insurer's liability comes from its own loss events, not from the cost of insurance it did not buy. The $70,000 is there to distract.\n\n**$85,000.** This is the answer: $60,000 + $25,000, all for injuries that occurred before December 31, Year 1.\n\n**$175,000.** This adds the $90,000 expected for Year 2 injuries. Those injuries have not happened, so no past event has created an obligation, however predictable the cost. Choosing to self-insure does not create a liability for future losses.",
+      "followups": [
+        "What entry records Sloth's year-end accrual?",
+        "Can Sloth accrue a reserve for future injuries?",
+        "How does Sloth estimate claims not yet reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a self-insurer may and may not accrue.\n\nIn plain English: a company that self-insures has chosen to carry its own risk instead of buying insurance. Choosing to bear a risk is not an obligation. Until an injury, fire, or accident actually happens, no one has a claim against the company. Once it happens, the company owes for it, whether or not the claim has been filed yet.\n\nThe rules:\n\n- **Before a loss event:** no liability, however likely future losses seem. There is no past event.\n- **After a loss event:** the ordinary loss contingency rules apply. Claims for events before the balance sheet date are accrued when the loss is probable and reasonably estimable, including claims **incurred but not reported (IBNR)**.\n\nApplied to Sloth at December 31, Year 1:\n\n| Item | Loss event occurred? | Accrue? |\n|---|---|---|\n| Filed claims for Year 1 injuries | Yes | $60,000 |\n| Estimated unfiled claims for Year 1 injuries | Yes | 25,000 |\n| Expected Year 2 injuries | No | 0 |\n| Cost of commercial insurance | Not a loss | 0 |\n| Liability | | $85,000 |\n\n```journal\nDec 31, Year 1\nDr. Workers' compensation expense[x] 85,000\nCr. Self-insurance liability[l] 85,000\n```\n\nSee [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
+      "followups": [
+        "Would a self-insured warehouse fire be handled the same way?",
+        "What if the unreported claims couldn't be estimated?",
+        "How are self-insured medical claims handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00336.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loss events that have occurred.** Year 1 injuries, before December 31, Year 1.\n2. **Add the reported claims.** $60,000 filed and unpaid.\n3. **Add the IBNR claims.** $25,000 estimated for Year 1 injuries not yet reported. They are probable and estimable from experience. Running total: $60,000 + $25,000 = $85,000.\n4. **Exclude future losses.** The $90,000 for Year 2 injuries relates to events that have not happened.\n5. **Ignore the insurance quote.** The $70,000 premium is not a loss Sloth has suffered.\n\nThe answer is $85,000. On the exam, sort each amount by one question: has the injury, fire, or accident already happened? If yes, and the loss is probable and estimable, accrue it, filed or not. If no, accrue nothing.",
+      "followups": [
+        "What if $10,000 of filed claims were already paid?",
+        "What if the unreported claims were only reasonably possible?",
+        "What would Year 2 expense include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00336.mcq-explain-choices": 1,
+    "MCQ-FAR-00336.mcq-concept": 1,
+    "MCQ-FAR-00336.mcq-steps": 1
+  }
+}

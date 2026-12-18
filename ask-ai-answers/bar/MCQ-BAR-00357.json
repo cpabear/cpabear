@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00357",
+  "hash": "6cc65713e7eb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.80. The quick ratio counts only cash, short-term investments, and receivables: ($300,000 + $200,000 + $700,000) ÷ $1,500,000 = $1,200,000 ÷ $1,500,000 = 0.80.\n\n**0.67.** This leaves out the Treasury bills: ($300,000 + $700,000) ÷ $1,500,000 = 0.67. Treasury bills maturing in 60 days are short-term investments, which are quick assets along with cash and receivables.\n\n**0.80.** This is the answer. Cash, Treasury bills, and receivables total $1,200,000, divided by $1,500,000 of current liabilities.\n\n**0.87.** This adds the $100,000 of prepaid expenses: $1,300,000 ÷ $1,500,000 = 0.87. Prepayments are used up as the services are received, not turned into cash, so they are not quick assets.\n\n**1.60.** This is the current ratio: $2,400,000 ÷ $1,500,000 = 1.60. It includes the $1,100,000 of inventory and the prepaid expenses, which the quick ratio leaves out because they must be sold or used up before they provide cash.\n\nThe $2,000,000 of long-term debt is there to distract. It is not a current liability, so it enters neither ratio.",
+      "followups": [
+        "Why does inventory count for the current ratio but not quick?",
+        "What does a 1.60 current ratio beside a 0.80 quick suggest?",
+        "How would paying suppliers with cash change Polar's quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the quick ratio measures and which current assets it leaves out.\n\nThe current ratio asks whether all current assets cover current liabilities. The quick ratio asks a stricter question: could the company pay its current liabilities without selling inventory? So it counts only assets that are cash or will turn into cash on their own:\n\nQuick ratio = (cash + short-term investments + receivables) ÷ current liabilities\n\n| Polar's item | Amount | Quick asset? |\n|---|---:|---|\n| Cash | $300,000 | Yes |\n| Treasury bills maturing in 60 days | 200,000 | Yes, a short-term investment |\n| Accounts receivable | 700,000 | Yes |\n| Inventory | 1,100,000 | No, it must be sold first |\n| Prepaid expenses | 100,000 | No, it is used up, not collected |\n\nQuick assets are $1,200,000 and current liabilities $1,500,000, so the quick ratio is 0.80. The long-term debt is not a current liability and stays out.\n\nRead beside the current ratio of $2,400,000 ÷ $1,500,000 = 1.60, the result tells a story: Polar looks well covered on the broad measure, but it depends on selling its inventory to pay all of its current liabilities. That is why the answer is 0.80. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
+      "followups": [
+        "Is a quick ratio below 1.0 always a warning sign?",
+        "What is Polar's working capital?",
+        "Would buying inventory with cash change the quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00357.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the quick assets.** Cash $300,000, Treasury bills maturing in 60 days $200,000 (a short-term investment), and accounts receivable $700,000.\n2. **Leave out the other current assets.** Inventory ($1,100,000) must be sold before it provides cash, and prepaid expenses ($100,000) are used up, not collected.\n3. **Add the quick assets.** $300,000 + $200,000 + $700,000 = $1,200,000.\n4. **Find current liabilities.** $1,500,000. The $2,000,000 of long-term debt is not current, so it does not enter.\n5. **Divide.** $1,200,000 ÷ $1,500,000 = 0.80.\n\nThe answer is 0.80.\n\nAs a check, adding back the inventory and prepaid expenses gives the current ratio: $2,400,000 ÷ $1,500,000 = 1.60. On the exam, the current ratio is often among the choices in a quick ratio question, so make sure inventory is out.",
+      "followups": [
+        "What if Polar used $200,000 of cash to pay suppliers?",
+        "Why aren't prepaid expenses counted as quick assets?",
+        "How would collecting receivables change the quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00357.mcq-explain-choices": 1,
+    "MCQ-BAR-00357.mcq-concept": 1,
+    "MCQ-BAR-00357.mcq-steps": 1
+  }
+}

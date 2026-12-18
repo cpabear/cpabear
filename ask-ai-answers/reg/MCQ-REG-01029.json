@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01029",
+  "hash": "0cb57c5925ea",
+  "answers": [
+    {
+      "id": "MCQ-REG-01029.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. With an applicable financial statement, Polar may deduct items costing up to $5,000 each under the de minimis safe harbor, while items above the limit and improvements to property are capitalized in full.\n\n**$85,000.** This capitalizes only the $1,000 by which each server exceeds $5,000 (5 × $1,000 = $5,000), plus the $80,000 HVAC system. The limit is a ceiling, not an allowance: an item that costs more than $5,000 does not qualify at all, so the whole $6,000 of each server is capitalized.\n\n**$110,000.** This is the answer: $30,000 for the servers plus $80,000 for the HVAC system.\n\n**$122,000.** This also capitalizes the $12,000 of painting. Repainting keeps the offices in their ordinary operating condition, so it is deducted as a repair, like patching and cleaning.\n\n**$155,000.** This applies the $2,500 limit and capitalizes the $45,000 of laptops too. The $2,500 limit is for a taxpayer without an applicable financial statement. Polar has audited financial statements and a written policy, so its limit is $5,000, and the $4,500 laptops qualify.\n\n| Item | Treatment | Capitalized |\n|---|---|---:|\n| Chairs, $180 each | Deducted ($200 or less) | $0 |\n| Laptops, $4,500 each | Deducted (de minimis) | 0 |\n| Servers, $6,000 each | Over $5,000 | 30,000 |\n| New HVAC system | Improvement | 80,000 |\n| Repainting | Repair | 0 |\n| Total | | $110,000 |",
+      "followups": [
+        "What if Polar had no audited financial statements?",
+        "What written policy does the safe harbor require?",
+        "When is a cost an improvement rather than a repair?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01029.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a cost must be **capitalized** into basis and when it may be **expensed**. The idea: a cost that creates or improves an asset is recovered over time through depreciation, while a cost that only keeps property running is deducted now. Two simplifying rules let a business deduct small items even though they would otherwise be assets.\n\nThe rules:\n\n- **Improvements** that better, restore, or adapt property, such as a new roof or HVAC system, are capitalized. **Repairs** such as painting, patching, and cleaning are deducted.\n- **Materials and supplies** may be deducted if an item costs $200 or less or lasts 12 months or less.\n- The **de minimis safe harbor**, an annual election, lets a taxpayer deduct items costing up to $5,000 per item or invoice if it has an applicable financial statement and a written policy at the start of the year, or up to $2,500 without one. The items must also be expensed on the books. The limit is a ceiling: an item above it does not qualify at all.\n\nApplied to Polar: it has audited statements, so its limit is $5,000. The $180 chairs and the $4,500 laptops are deducted. The $6,000 servers are over the limit, so all $30,000 is capitalized. The new HVAC system is an improvement, $80,000, and the painting is a repair. Polar capitalizes $110,000.\n\nSee [Capitalize or Expense?](/reg/property-transactions/determination-of-basis#capitalize-or-expense).",
+      "followups": [
+        "Can Polar deduct part of each server's cost?",
+        "Does the safe harbor apply per item or per invoice?",
+        "Is replacing an entire roof always capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01029.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's limit.** Audited statements and a written policy at the start of the year give a $5,000 de minimis limit per item.\n2. **Test each item against it.**\n   - Chairs at $180: $200 or less, deducted.\n   - Laptops at $4,500: under $5,000, deducted.\n   - Servers at $6,000: over $5,000, capitalized in full: 5 × $6,000 = $30,000.\n3. **Classify the building work.** Replacing the entire HVAC system is an improvement: capitalize $80,000. Repainting is a repair: deduct $12,000.\n4. **Add the capitalized amounts.** $30,000 + $80,000 = $110,000.\n\nPolar capitalizes $110,000. On the exam, settle the taxpayer's limit first, then compare each item's own cost with it, all or nothing.",
+      "followups": [
+        "How would the answer change with a $2,500 limit?",
+        "What if each server cost exactly $5,000?",
+        "How is the $110,000 recovered over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01029.mcq-explain-choices": 1,
+    "MCQ-REG-01029.mcq-concept": 1,
+    "MCQ-REG-01029.mcq-steps": 1
+  }
+}

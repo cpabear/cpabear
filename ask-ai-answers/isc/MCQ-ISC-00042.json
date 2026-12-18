@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00042",
+  "hash": "2a4792bfc413",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is PI1.1, which covers defining and communicating processing specifications. Kingfisher's document tells clients what it processes and how: the file layout and field definitions, the deadlines, and the specifications of the registers it returns.\n\n**PI1.1, defining and communicating processing specifications.** This is the answer. PI1.1 asks the entity to define what it processes and communicate the data definitions and product and service specifications. A document that sets out field definitions, deadlines, and report specifications for every client, kept current as the service changes, is exactly that.\n\n**PI1.2, controls over the completeness and accuracy of inputs.** The document tells clients how inputs must look, which is what makes this choice tempting. But PI1.2 is met by controls that check the inputs received, such as edit checks and batch totals. Telling clients the required format does not test a single file.\n\n**PI1.4, delivering output completely, accurately, and on time.** The document describes the payroll registers Kingfisher returns, but PI1.4 is met by controls over the output itself, such as reconciling it to input before delivery. Describing a report is not checking it.\n\n**PI1.5, storing inputs and outputs completely and accurately.** PI1.5 concerns how inputs, items in processing, and outputs are stored. Publishing specifications to clients has nothing to do with storage.\n\nThe key distinction is between defining the specifications and checking data against them. The document mentions inputs and outputs, but it defines rather than checks, so it belongs to PI1.1.",
+      "followups": [
+        "Which PI criterion would a batch total review support?",
+        "What does PI1.3 cover in a payroll service?",
+        "Which criterion covers storing client payroll files?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five processing integrity criteria and how they follow the flow of data through a system.\n\nProcessing integrity means system processing is complete, valid, accurate, timely, and authorized. When it is in scope in a SOC 2® engagement, the service auditor adds five criteria to the common criteria, and they run in order:\n\n| Criterion | Stage | In plain English |\n|---|---|---|\n| PI1.1 | Specifications | The entity defines and communicates what it processes: data definitions and product and service specifications |\n| PI1.2 | Inputs | Controls over inputs make them complete and accurate |\n| PI1.3 | Processing | Controls over processing produce the intended results |\n| PI1.4 | Outputs | Output is delivered completely, accurately, and on time, in line with specifications |\n| PI1.5 | Storage | Inputs, items in processing, and outputs are stored completely and accurately |\n\nPI1.1 comes first because the other four measure data against something. Before input controls can reject a malformed file, or output can be delivered in line with specifications, the specifications have to exist and be communicated.\n\nKingfisher's document gives every client the file layout and field definitions, the deadlines, and the specifications of the registers it returns, and it is updated whenever the service changes. It mentions inputs and outputs, but it does not check any input or output; it defines what they should be. That is why it most directly addresses PI1.1. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
+      "followups": [
+        "Which Kingfisher controls would map to PI1.2?",
+        "Why does PI1.4 mention delivery in line with specifications?",
+        "Do the common criteria still apply alongside these five?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00042.mcq-explain-choices": 1,
+    "MCQ-ISC-00042.mcq-concept": 1,
+    "MCQ-ISC-00042.mcq-remember": 1
+  }
+}

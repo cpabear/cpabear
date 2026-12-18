@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01059",
+  "hash": "48a6a90a3e16",
+  "answers": [
+    {
+      "id": "MCQ-REG-01059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,000. When more than one provision applies to the same asset, the order is Section 179 first, then bonus depreciation on the remaining basis, then regular MACRS on what is left. Kodiak's December 2024 contract puts the equipment on the old phase-down schedule, so its bonus rate for 2026 is 20%.\n\n**$140,000.** This skips bonus depreciation: $100,000 of Section 179 plus $200,000 × 20% of MACRS. Kodiak did not elect out, and property acquired before January 20, 2025, still gets 20% when placed in service in 2026.\n\n**$172,000.** This is the answer: $100,000 of Section 179, then $200,000 × 20% = $40,000 of bonus depreciation, then $160,000 × 20% = $32,000 of MACRS.\n\n**$180,000.** This takes the right Section 179 and bonus amounts but applies MACRS to $200,000 instead of $160,000. Each step reduces the basis for the next, so MACRS applies only to the basis left after both Section 179 and bonus depreciation.\n\n**$188,000.** This reverses the first two steps: bonus depreciation of $300,000 × 20% = $60,000, then Section 179 of $100,000, then MACRS on the $140,000 left, $28,000. Section 179 comes first, and bonus depreciation applies to the basis left after it.\n\n| Step | Basis | Deduction | Basis left |\n|---|---:|---:|---:|\n| Section 179 | $300,000 | $100,000 | $200,000 |\n| Bonus, 20% | $200,000 | $40,000 | $160,000 |\n| MACRS, 20% | $160,000 | $32,000 | $128,000 |\n| Total | | $172,000 | |",
+      "followups": [
+        "What if Kodiak had signed the contract in 2025?",
+        "What is the equipment's 2027 MACRS deduction?",
+        "Why does the order of the steps matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Section 179, bonus depreciation, and regular MACRS fit together on one asset. Each provision takes a slice of the cost, and each later step works only on the basis the earlier steps left.\n\nThe rule, from the chapter, is a fixed order:\n\n1. Section 179 first, on the amount elected\n2. Bonus depreciation on the remaining basis\n3. Regular MACRS on whatever basis is left\n\nThe bonus rate itself depends on the acquisition date. A written binding contract signed before January 20, 2025, makes the property a pre-2025 acquisition, which gets 20% bonus depreciation when placed in service in 2026.\n\nApplied to Kodiak: the equipment cost $300,000. Section 179 expenses $100,000, leaving $200,000. Bonus depreciation takes 20% of that, $40,000, leaving $160,000. MACRS takes the first-year rate of 20% on the $160,000, or $32,000. The first-year deduction is $172,000, and the $128,000 left is recovered through MACRS in later years. Had Kodiak signed the contract after January 19, 2025, 100% bonus depreciation would have covered the whole $200,000 left after Section 179.\n\nSee [Combining Section 179, Bonus, and MACRS](/reg/property-transactions/cost-recovery-depreciation-and-amortization#combining-section-179-bonus-and-macrs) in the chapter.",
+      "followups": [
+        "Does Section 179 count toward the mid-quarter test?",
+        "Why use Section 179 when bonus depreciation is 100%?",
+        "What limits apply to Kodiak's Section 179 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01059.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the bonus rate.** The contract was signed December 5, 2024, so the equipment is a pre-2025 acquisition. Placed in service in 2026, it gets 20%.\n2. **Apply Section 179 first.** $100,000 expensed; $300,000 - $100,000 = $200,000 left.\n3. **Apply bonus depreciation.** $200,000 × 20% = $40,000; $200,000 - $40,000 = $160,000 left.\n4. **Apply MACRS.** $160,000 × 20% = $32,000.\n5. **Add the three.** $100,000 + $40,000 + $32,000 = $172,000.\n\nThe answer is $172,000. On the exam, write down the basis left after each step, so each later step starts from the right number.",
+      "followups": [
+        "What basis is left for 2027 and later?",
+        "What if Kodiak elected out of bonus depreciation?",
+        "How would 100% bonus change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01059.mcq-explain-choices": 1,
+    "MCQ-REG-01059.mcq-concept": 1,
+    "MCQ-REG-01059.mcq-steps": 1
+  }
+}

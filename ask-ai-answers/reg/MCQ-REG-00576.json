@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00576",
+  "hash": "0a359cc90f57",
+  "answers": [
+    {
+      "id": "MCQ-REG-00576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,217. SE tax is figured per person, not per business, so Lars combines his two businesses: ($50,000 - $6,000) × 92.35% = $40,634, and $40,634 × 15.3% = $6,217.\n\n**$6,217.** This is the answer. Combined net profit is $50,000 - $6,000 = $44,000, and net earnings from self-employment are $44,000 × 92.35% = $40,634. With no wages, all of it is under the $184,500 wage base, so the full 15.3% applies: $6,217.\n\n**$6,732.** This skips the 92.35% factor and applies 15.3% to the full $44,000. SE tax is computed on 92.35% of net earnings from self-employment.\n\n**$6,923.** This adds the $5,000 of dividends to self-employment income: $49,000 × 92.35% × 15.3%. Dividends are investment income, not self-employment income.\n\n**$7,065.** This ignores the snow removal loss and taxes the landscaping profit alone: $50,000 × 92.35% × 15.3%. A taxpayer with more than one business combines their profits and losses before computing SE tax, so one business's loss reduces the tax on the other.\n\nThe dividends are there to distract. Half of the SE tax, $3,109, is an adjustment to income on Schedule 1.",
+      "followups": [
+        "What if the snow removal loss were $50,000?",
+        "Does a general partner's share count as SE income?",
+        "Would Lars's dividends ever face a Medicare surtax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that self-employment tax is figured per person, not per business.\n\nA taxpayer who runs more than one business adds up the net profit or loss of each one, including a general partner's share of partnership income or loss, and applies the 92.35% factor and the 15.3% rate to the combined total. So a loss in one business reduces the SE tax on another. Only self-employment income goes into the total; investment income such as dividends does not.\n\n| Item | Amount |\n|---|---:|\n| Landscaping net profit | $50,000 |\n| Snow removal net loss | (6,000) |\n| Combined net profit | $44,000 |\n| Net earnings: × 92.35% | $40,634 |\n| SE tax: × 15.3% | $6,217 |\n\nLars has no wages, so his $40,634 is well under the Social Security wage base, and the full 15.3% applies.\n\nThe per-person rule cuts the other way for married couples: each spouse figures SE tax on his or her own Schedule SE, so one spouse's loss cannot reduce the other's. See [Several Businesses and Self-Employed Spouses](/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses).",
+      "followups": [
+        "What if Lars's wife owned the snow removal business?",
+        "Does the $400 minimum apply per business or per person?",
+        "Does the half-SE-tax deduction reduce the SE tax base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00576.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Combine the businesses.** SE tax is figured per person, so the snow removal loss offsets the landscaping profit: $50,000 - $6,000 = $44,000.\n2. **Leave out the dividends.** They are investment income, not self-employment income.\n3. **Apply the 92.35% factor.** $44,000 × 92.35% = $40,634.\n4. **Check the wage base.** Lars has no wages, and $40,634 is below $184,500, so the full 15.3% applies.\n5. **Compute SE tax.** $40,634 × 15.3% = $6,217.\n\nHalf of it, $3,109, is an adjustment to income on Schedule 1, but that deduction does not reduce the SE tax itself. On the exam, net every business the taxpayer owns before applying the 92.35% factor, and keep investment income out of the total.",
+      "followups": [
+        "What if Lars also earned $170,000 of wages?",
+        "When is no SE tax due at all?",
+        "What if the snow removal business had a profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00576.mcq-explain-choices": 1,
+    "MCQ-REG-00576.mcq-concept": 1,
+    "MCQ-REG-00576.mcq-steps": 1
+  }
+}

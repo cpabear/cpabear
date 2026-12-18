@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00977",
+  "hash": "790cb1d5ad76",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00977.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $435,000. When the land leaves the group, the buying member reports its own gain or loss from its cost, the selling member takes its deferred gain into account, and both join the group's capital netting along with every other member's capital items.\n\n**$400,000.** This leaves out Salmon Logistics' $70,000 deferred gain. Without it, the capital items are Sun Bear Sporting's $10,000 loss and Grizzly's $25,000 loss, a net capital loss that cannot be deducted. But the land left the group in 2027, so the matching rule takes the $70,000 into account now.\n\n**$435,000.** This is the answer. Capital items: $70,000 - $10,000 - $25,000 = $35,000 of consolidated capital gain net income. CTI: $400,000 + $35,000 = $435,000.\n\n**$445,000.** This leaves out Sun Bear Sporting's own $10,000 loss. Its basis is its $160,000 cost, not Salmon Logistics' $90,000, so it has a loss of $150,000 - $160,000 on the outside sale.\n\n**$460,000.** This leaves out Grizzly's $25,000 capital loss. Capital gains and losses are netted on group totals, so Grizzly's loss offsets the gain on the land even though Grizzly had nothing to do with the land.\n\n| Capital item | Amount |\n|---|---:|\n| Salmon Logistics' deferred gain, as seller | $70,000 |\n| Sun Bear Sporting's own loss, as buyer | ($10,000) |\n| Grizzly's loss on stock | ($25,000) |\n| Consolidated capital gain net income | $35,000 |\n\nThe land's net $60,000 equals $150,000 - $90,000, what a single corporation would have reported. All the items are long-term, since the holding periods are added together.",
+      "followups": [
+        "What did the group report on the land in 2026?",
+        "What if Sun Bear Sporting sold the land for $200,000?",
+        "How does the $70,000 gain affect Grizzly's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00977.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the year an intercompany sale of land is completed, as in the chapter's worked case for 2027.\n\n**The idea.** While the land stays in the group, nothing is reported on it. The year it leaves, the group reports the whole gain a single corporation would have had, split between the two members.\n\n**The rule.** When the buying member sells outside the group, it reports its own gain or loss, measured from what it paid. The selling member takes its deferred gain into account in the same year. Both are capital items here (character is set as for one corporation, with holding periods added together), and they are netted with the other members' capital gains and losses on group totals.\n\n**Applied here.** Salmon Logistics' gain was $160,000 - $90,000 = $70,000, deferred in 2026. In 2027, Sun Bear Sporting sells for $150,000 and reports a $10,000 loss. Salmon Logistics takes its $70,000 into account. Netted with Grizzly's $25,000 capital loss, the group has $35,000 of consolidated capital gain net income, and CTI is $400,000 + $35,000 = $435,000. The land contributes a net $60,000, the same as $150,000 - $90,000 for a single corporation.\n\nThe chapter's worked case does the same computation in [2027: The Land Leaves the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2027-the-land-leaves-the-group).",
+      "followups": [
+        "What if the outside price were below $90,000?",
+        "Would the gain be long-term if Salmon bought in 2026?",
+        "What if Sun Bear Sporting sold the land to Grizzly instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00977.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Buyer's own result.** Sun Bear Sporting: $150,000 - $160,000 = ($10,000).\n2. **Seller's deferred gain.** Salmon Logistics: $160,000 - $90,000 = $70,000, taken into account in 2027.\n3. **Net the group's capital items.** $70,000 - $10,000 - $25,000 = $35,000.\n4. **Compute CTI.** $400,000 + $35,000 = $435,000.\n5. **Check the land.** $70,000 - $10,000 = $60,000 = $150,000 - $90,000.\n\nCTI is $435,000. On the exam, in the year property leaves the group, list both members' items and then net every member's capital items together.",
+      "followups": [
+        "What if Grizzly's capital loss were $80,000?",
+        "What did the group report in 2026?",
+        "How would a §1231 gain change the netting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00977.mcq-explain-choices": 2,
+    "MCQ-TCP-00977.mcq-concept": 2,
+    "MCQ-TCP-00977.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00351",
+  "hash": "3602ee5f0ac3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $104,973. Contract costs that continue after the cease-use date with no economic benefit are recognized at that date at fair value, generally the present value of the remaining payments. The payments come at the end of each year, so the ordinary annuity factor applies: $40,000 × 2.624316 = $104,973.\n\n**$104,973.** This is the answer. The relocation is not yet incurred, so the contract is the only exit cost liability at December 31, Year 1.\n\n**$112,321.** This uses the annuity due factor, $40,000 × 2.808018, as if the first payment were due on December 31, Year 1, the cease-use date. The first payment is due December 31, Year 2, a full year later, so the payments form an ordinary annuity.\n\n**$120,000.** This records the undiscounted payments, 3 × $40,000. ASC 420 measures the liability at fair value, generally the present value of the remaining payments.\n\n**$134,973.** This adds the $30,000 relocation: $104,973 + $30,000. Other exit costs, such as moving equipment, are recognized when incurred. The move happens in March, Year 2, so it is a Year 2 cost.",
+      "followups": [
+        "What accretion expense does Panda record in Year 2?",
+        "What would the liability be after the first payment?",
+        "When does the relocation cost become a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests how ASC 420 measures and times two kinds of exit costs.\n\nIn plain English: once Panda stops using the office, the data service contract gives it nothing, but Panda still has to pay for it. That cost is part of exiting the office, and Panda owes it now. Moving the equipment is different: Panda has not done it yet, so nothing is owed.\n\nThe rules:\n\n| Cost | Recognized | Measured |\n|---|---|---|\n| Contract costs that continue with no economic benefit | At the cease-use date | Fair value, generally the present value of the remaining payments, less expected recoveries |\n| Other associated costs, such as relocation | When incurred | Fair value, in the period incurred |\n\nApplied to Panda at December 31, Year 1, the cease-use date:\n\n- **Contract.** Three $40,000 payments, the first a year away, form an ordinary annuity: $40,000 × 2.624316 = $104,973.\n- **Relocation.** Incurred in March, Year 2: nothing at year-end.\n\nAfter recognition, the liability grows by accretion expense as the payment dates draw closer: $104,973 × 7% = $7,348 in Year 2, before the first payment. The exit cost liability at December 31, Year 1, is $104,973. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "followups": [
+        "How would expected sublease income affect the liability?",
+        "What if the payment estimate changes later?",
+        "Why don't leases use this ASC 420 measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00351.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cease-use date.** December 31, Year 1. Contract costs with no further benefit are recognized then.\n2. **Lay out the payments.** $40,000 on December 31 of Years 2, 3, and 4. The first is one period away, so this is an ordinary annuity.\n3. **Pick the factor.** Ordinary annuity, 3 periods, 7%: 2.624316.\n4. **Compute the liability.** $40,000 × 2.624316 = $104,972.64, or $104,973.\n5. **Check the relocation.** It will be incurred in March, Year 2: $0 now.\n6. **Answer.** Exit cost liability at December 31, Year 1: $104,973.\n\nOn the exam, draw a quick timeline before choosing a factor. Payments that start a full period after the measurement date call for the ordinary annuity factor; payments that start on it call for the annuity due factor.",
+      "followups": [
+        "What if the first payment were due December 31, Year 1?",
+        "What entry records the contract liability?",
+        "Is the accretion expense capitalized as interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00351.mcq-explain-choices": 1,
+    "MCQ-FAR-00351.mcq-concept": 1,
+    "MCQ-FAR-00351.mcq-steps": 1
+  }
+}

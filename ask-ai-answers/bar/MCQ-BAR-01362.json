@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01362",
+  "hash": "935eb66610a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($51,248). A worst-case scenario changes every assumption its story moves, all at once, and the NPV is computed with all of them.\n\n**($51,248).** In the recession, the savings are 7,000 × $18 = $126,000, less the $30,000 contract, or $96,000 before tax and $72,000 after tax. Depreciation of $400,000 ÷ 5 = $80,000 saves $20,000 of tax. The annual cash flow is $92,000, worth $92,000 × 3.790787 = $348,752, and $348,752 - $400,000 = ($51,248).\n\n**($36,084).** This leaves out income taxes, discounting the $96,000 of pre-tax savings net of the contract: $96,000 × 3.790787 - $400,000. The savings are taxed at 25%, and depreciation gives back only $20,000 of that tax each year.\n\n**($11,444).** This moves volume to 7,000 units but keeps the saving at $20 a unit: ($140,000 - $30,000) × 75% + $20,000 = $102,500 a year. That is a one-at-a-time sensitivity result, not the scenario, which also cuts the saving to $18.\n\n**$51,104.** This cuts the saving to $18 but keeps volume at 9,000 units: ($162,000 - $30,000) × 75% + $20,000 = $119,000 a year. Again only one assumption moves.\n\nThe shift in mix is a fact the NPV does not use. The machine saves the same amount on each product, so the mix changes operating income but not the savings. A scenario can include assumptions that matter for the budget but not for the decision.\n\n| Case | Volume | Saving | NPV |\n|---|---:|---:|---:|\n| Base | 9,000 | $20 | $102,279 |\n| Worst | 7,000 | $18 | ($51,248) |",
+      "followups": [
+        "Why doesn't the mix shift change the NPV?",
+        "How would a best case be built here?",
+        "How do I weigh the scenarios by probability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what-if scenario analysis: building a case around a coherent story, such as a recession, and changing every assumption that story moves at the same time.\n\nThe idea is that real outcomes do not move one assumption at a time. A recession lowers volume, softens wages, and pushes buyers toward cheaper products all at once. Sensitivity analysis freezes everything but one input; a scenario lets the inputs move together, so it shows what a bad year really looks like.\n\nThe rule: write down each assumption under the scenario, then compute the result with all of them. Keep the assumptions that do not change, such as a fixed-price contract, at their base values, and note which changed assumptions affect the decision and which only affect the budget.\n\nFor Grizzly, the recession moves volume to 7,000 units and the saving to $18. Savings are $126,000 less the $30,000 contract, or $72,000 after tax, plus the $20,000 depreciation tax shield, for $92,000 a year and an NPV of ($51,248). The base case is $102,279, so the decision does not survive the worst case. The mix shift lowers operating income but leaves the NPV alone, because the saving is the same on both products. Changing only one assumption would have shown a much milder result, ($11,444) or $51,104.\n\nSee [Base, Best, and Worst Cases](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases).",
+      "followups": [
+        "What is the main weakness of scenario analysis?",
+        "Does a negative worst case mean Grizzly should reject?",
+        "How do scenarios and sensitivity analysis work together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01362.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the worst-case assumptions.** Volume 7,000 units, saving $18 a unit, contract $30,000 (fixed price); the mix does not affect the savings.\n2. **Compute pre-tax savings net of the contract.** 7,000 × $18 = $126,000; $126,000 - $30,000 = $96,000.\n3. **Take out tax.** $96,000 × 75% = $72,000.\n4. **Add the depreciation tax shield.** $400,000 ÷ 5 = $80,000; $80,000 × 25% = $20,000. Cash flow = $92,000.\n5. **Discount.** $92,000 × 3.790787 = $348,752.\n6. **Subtract the investment.** $348,752 - $400,000 = ($51,248).\n\nThe worst-case NPV is ($51,248). On the exam, change every assumption the scenario names before computing, and skip the ones that do not touch the cash flow.",
+      "followups": [
+        "What is the base-case NPV of the machine?",
+        "What volume would make the worst case break even?",
+        "How would a per-unit contract change the worst case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01362.mcq-explain-choices": 1,
+    "MCQ-BAR-01362.mcq-concept": 1,
+    "MCQ-BAR-01362.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00272",
+  "hash": "57f505d3f76f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no one may deduct it, because Jordan's basis is the $250,000 value at death. Inherited property takes a basis equal to its fair market value at the date of death, so the land's basis steps down from $400,000 to $250,000. Jordan's sale at $250,000 produces no gain or loss, and the $150,000 decline simply disappears.\n\n**No one may deduct it, because Jordan's basis is the $250,000 value at death.** This is the answer. The step-down is the mirror of the more familiar step-up: appreciation before death escapes income tax, and a decline before death is never deductible by the decedent, her estate, or the heir.\n\n**Jordan deducts it as a long-term capital loss in the year he sells the land.** This gives Jordan his mother's $400,000 cost as his basis, the carryover rule for gifts. An heir's basis is the value at the date of death, so his result is $250,000 - $250,000 = $0. Inherited property is always long-term, but here there is no loss to label.\n\n**Jordan may deduct it only if the executor elects the alternative valuation date.** The election only changes the date on which the estate's property is valued, and it is allowed only if it lowers both the gross estate and the estate tax. It can lower the heir's basis, but it never turns a decline in value into an income tax deduction.\n\n**His mother's final return deducts it as a capital loss in the year of her death.** Death is not a sale or exchange, so the mother realized no loss. Had she sold the land before she died, she would have had a capital loss; holding it until death means the loss is gone.",
+      "followups": [
+        "What if the land had been worth $600,000 at death?",
+        "What if his mother had given Jordan the land instead?",
+        "Is Jordan's holding period long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of inherited property and what happens to a decline in value before death.\n\nProperty acquired from a decedent takes a new basis equal to its fair market value at the date of death (or at the alternative valuation date, if the executor elects it). The rule is usually described by its favorable side, the step-up, but it runs both ways:\n\n| Value at death compared with the decedent's basis | Heir's basis | What happens to the difference |\n|---|---|---|\n| Higher (step-up) | Value at death | The appreciation is never taxed as income |\n| Lower (step-down) | Value at death | The decline is never deductible by anyone |\n\nJordan's mother paid $400,000, and the land was worth $250,000 when she died, so Jordan's basis steps down to $250,000. No loss arises at death, because death is not a sale or exchange, and Jordan's sale at $250,000 produces none either. The $150,000 decline is gone for good. Only a sale by his mother before her death could have produced a deductible capital loss.\n\nGifts work differently: a donee takes the donor's basis, and the dual basis rule limits a loss to the decline after the gift. An heir simply takes the value at death. See [Basis Is FMV at Death](/reg/property-transactions/determination-of-basis#basis-is-fmv-at-death).",
+      "followups": [
+        "Why can't the mother's estate deduct the loss?",
+        "How does the step-up work for appreciated property?",
+        "Does the alternative valuation date change Jordan's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00272.mcq-explain-choices": 1,
+    "MCQ-REG-00272.mcq-concept": 1,
+    "MCQ-REG-00272.mcq-remember": 1
+  }
+}

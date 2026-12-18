@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00814",
+  "hash": "a3122270725e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00814.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a building sold to a trust his late father set up for him. A taxpayer and a trust in which he is a beneficiary are related under §1239, and the building is depreciable by the trust.\n\n**A rental building sold to his sister for its fair market value.** Siblings selling directly to each other are not related under §1239, even though they are related under §267. The gain keeps its normal character.\n\n**Land sold to a corporation whose stock he owns entirely.** The corporation is Ellis's controlled entity, but §1239 applies only to property that is depreciable in the buyer's hands, and land is not.\n\n**A warehouse sold to a corporation in which he owns 50% of the stock.** A controlled entity is one in which Ellis owns more than 50% of the stock. At exactly 50%, with no related person owning more, the corporation is not his controlled entity.\n\n**A building sold to a trust his late father set up for him.** This is the answer. Section 1239 treats a taxpayer and a trust in which the taxpayer (or the taxpayer's spouse) is a beneficiary, other than a remote contingent interest, as related persons. The trust will depreciate the building, so all of Ellis's gain is ordinary income.",
+      "followups": [
+        "What if Ellis owned 51% of the warehouse buyer?",
+        "Would §267 disallow a loss on a sale to his sister?",
+        "What if the trust's beneficiary were Ellis's wife?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00814.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests §1239's three requirements and its own list of related persons, which differs from §267's.\n\nIn plain English, §1239 targets one move: selling an appreciated asset to an insider who will depreciate it, so the seller gets capital gain while the buyer gets ordinary deductions. Its list of insiders is built around entities and fiduciary relationships, not family alone.\n\n| Requirement | What it means |\n|---|---|\n| Sale at a gain | Losses are left to §267 |\n| Depreciable by the buyer | Land never qualifies |\n| Related under §1239 | A person and a controlled entity (more than 50%), two entities controlled by the same person, a taxpayer and a trust in which the taxpayer or spouse is a beneficiary, an executor and a beneficiary of an estate |\n\n| Ellis's sale | Missing piece |\n|---|---|\n| Rental building to his sister | Related persons: siblings selling directly are not covered |\n| Land to his wholly owned corporation | Depreciable property |\n| Warehouse to a 50% owned corporation | Control: 50% is not more than 50% |\n| Building to a trust for his benefit | None: all three are met |\n\nEllis is a beneficiary of his late father's trust, so he and the trust are related, and the building will be depreciable by the trust. His gain is ordinary income. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "followups": [
+        "How is control measured for §1239?",
+        "What if Ellis's interest in the trust were remote?",
+        "What if Ellis's son owned another 10% of that corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00814.mcq-explain-choices": 2,
+    "MCQ-TCP-00814.mcq-concept": 2,
+    "MCQ-TCP-00814.mcq-remember": 1
+  }
+}

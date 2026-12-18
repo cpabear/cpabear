@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00342",
+  "hash": "01724d7d1bbb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to recode it as 15-year land improvements. Paving, curbs, and fencing are not land. They wear out, so they are depreciable land improvements: 15-year property under the 150% declining balance method.\n\n**Keep it as land with no depreciation.** This accepts the very input the message asks the reviewer to confirm. Land itself is never depreciable, but the invoice shows the $90,000 paid for paving, curbs, and fencing on land Polar already owned. Leaving them coded as land loses the deduction.\n\n**Recode it as 15-year land improvements.** This is the answer. Land improvements are 15-year property, and like other property with a recovery period of 20 years or less, they qualify for bonus depreciation. Polar acquired them in 2026 and did not elect out for 15-year property, so the 100% allowance applies and the full $90,000 is deductible in 2026.\n\n**Recode it as 39-year nonresidential real property.** The 39-year class is for buildings and their structural components. A parking lot is not part of a building, and land improvements have their own 15-year class.\n\n**Recode it as qualified improvement property.** Qualified improvement property is an improvement to the interior of a nonresidential building. A parking lot is outside any building, so it cannot be QIP, even though QIP is also 15-year property.\n\nThe reviewer corrects the class code and reruns the schedule rather than suppressing the message.",
+      "followups": [
+        "Can land improvements be expensed under Section 179?",
+        "What other costs count as land improvements?",
+        "What if a flagged addition really were land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between land and land improvements, and how a reviewer works a software message.\n\nLand never wears out, so it is never depreciable. What is built on it often does wear out: paving, curbs, fences, sidewalks, and landscaping. These are land improvements, depreciable 15-year property under the 150% declining balance method. Because their recovery period is 20 years or less, they are eligible for bonus depreciation, which is 100% for property acquired after January 19, 2025.\n\n| Item | Class | Bonus depreciation |\n|---|---|---|\n| Land | Not depreciable | No |\n| Land improvements (paving, curbs, fences) | 15-year, 150% DB | Yes |\n| Building and its structural components | 39-year, straight-line | No |\n| Interior improvements to a building (QIP) | 15-year, straight-line | Yes |\n\nSoftware flags an addition classed as land so the reviewer confirms that it really is land. The method is the same for every message: find the asset and amount, trace them to the source document, apply the rule, and correct the input that caused the problem. Polar's invoice shows paving, curbs, and fencing, so the reviewer recodes the $90,000 as 15-year land improvements and reruns the schedule. With no election out, the full $90,000 is deducted in 2026. See [Validation Checks and Diagnostics](/reg/property-transactions/how-to-review-a-depreciation-schedule#validation-checks-and-diagnostics).",
+      "followups": [
+        "What if Polar had elected out for 15-year property?",
+        "Why isn't a parking lot qualified improvement property?",
+        "What other diagnostics flag inputs that look wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00342.mcq-explain-choices": 1,
+    "MCQ-REG-00342.mcq-concept": 1,
+    "MCQ-REG-00342.mcq-remember": 1
+  }
+}

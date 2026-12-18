@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00494",
+  "hash": "938e4ddfd771",
+  "answers": [
+    {
+      "id": "MCQ-REG-00494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. Only the $5,000 hospital bill counts. Medical expenses are deducted in the year paid, so the 2025 surgery that Tess paid for in 2026 is a 2026 expense. The floor is 7.5% × $40,000 = $3,000, leaving $5,000 - $3,000 = $2,000.\n\n**$2,000.** This is the answer. The dental bill and the premiums were paid with money that was never taxed, so they drop out.\n\n**$3,200.** This adds the $1,200 of premiums: $5,000 + $1,200 - $3,000 = $3,200. Health insurance premiums are a medical expense when paid with after-tax dollars. Premiums withheld before taxes under a cafeteria plan are already excluded from Tess's income, so they are not deductible.\n\n**$4,000.** This adds the $2,000 dental bill: $5,000 + $2,000 - $3,000 = $4,000. Tess paid it with a tax-free HSA distribution, and an expense paid with tax-free HSA money is not also deductible.\n\n**$5,000.** This deducts the hospital bill without the floor. Only medical expenses above 7.5% of AGI are deductible.\n\nThe November 2025 date of the surgery is there to tempt a candidate to push the bill back to 2025. Payment, not care, sets the year.",
+      "followups": [
+        "What if Tess paid the dentist from her checking account?",
+        "Could Tess have deducted the hospital bill on her 2025 return?",
+        "Do after-tax premiums for her employer's plan count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Medical expenses are an itemized deduction for unreimbursed costs paid for the taxpayer, spouse, and dependents, but only the amount above **7.5% of AGI**. Two ideas decide which of Tess's costs count.\n\n**Timing.** Expenses are deducted in the year **paid**, whenever the care was provided. Tess's November 2025 surgery, paid for in February 2026, is a 2026 expense.\n\n**Money already tax free.** Costs paid with money that was never taxed already had their tax break, so they are not deducted again. Premiums count as medical expenses only when paid with after-tax dollars, and a bill paid with a tax-free HSA distribution does not count.\n\n| Cost | Paid with | Deductible? |\n|---|---|---|\n| $5,000 hospital bill | Her own after-tax money | Yes |\n| $2,000 dental bill | Tax-free HSA distribution | No |\n| $1,200 health plan premiums | Pay withheld before taxes under a cafeteria plan | No |\n\nThe deductible expenses are $5,000. The floor is 7.5% × $40,000 = $3,000, so Tess deducts $5,000 - $3,000 = $2,000. See [Medical and Dental Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses).",
+      "followups": [
+        "Which medical costs never qualify?",
+        "How do travel and lodging for medical care count?",
+        "What if Tess's AGI were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00494.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the year.** Medical expenses count in the year paid. Tess paid the hospital in February 2026, so the bill is a 2026 expense.\n2. **Remove the HSA-paid bill.** The $2,000 dental bill was paid with a tax-free HSA distribution: not deductible.\n3. **Remove the pretax premiums.** The $1,200 was excluded from income under a cafeteria plan: not deductible.\n4. **Total the deductible expenses.** $5,000.\n5. **Compute the floor.** 7.5% × $40,000 = $3,000.\n6. **Subtract.** $5,000 - $3,000 = $2,000.\n\nThe answer is $2,000. On the exam, ask how each medical cost was paid: a cost paid with pretax or tax-free money never counts, and the year of payment, not the year of care, sets the timing.",
+      "followups": [
+        "What if Tess had paid the hospital in December 2025?",
+        "What if Tess's AGI were $20,000?",
+        "What if Tess paid the $1,200 of premiums after taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00494.mcq-explain-choices": 1,
+    "MCQ-REG-00494.mcq-concept": 1,
+    "MCQ-REG-00494.mcq-steps": 1
+  }
+}

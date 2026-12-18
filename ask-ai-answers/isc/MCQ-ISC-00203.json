@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00203",
+  "hash": "2d2462f74a22",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that UnitPrice is the price charged on that invoice, a fact about the line. It depends on both InvoiceID and ProductID, so it is not a copy of ListPrice, even when the two amounts agree.\n\n**It is the price charged on that invoice, a fact about the line.** This is the answer. ListPrice in Products is what Bear currently asks for a product; UnitPrice in InvoiceLines is what Bear billed for that product on that invoice. The two can differ, and they must not move together: when the Trail Tent's list price rises from $400 to $420, invoices 5001 to 5003 must still show the $400 they billed. If invoices were priced from Products, the increase would rewrite them.\n\n**It is part of the table's primary key, so it cannot be moved.** The key is (InvoiceID, ProductID). UnitPrice is a non-key field, so where it belongs depends on what it means, not on the key.\n\n**It depends on ProductID alone, a dependency second normal form allows.** This gets the rule backward twice. A field that depends on part of a composite key is a partial dependency, which second normal form forbids; if UnitPrice did depend on ProductID alone, it would have to move to Products. And the price charged does not depend on the product alone, since one product can be billed at different prices on different invoices.\n\n**It keeps the table from having no fields outside its key.** The normal forms do not require any non-key fields. UnitPrice stays because of what it records, not to fill the table.\n\nThe lesson: repeated values are not always redundancy. Ask whether the field describes the record it sits in.",
+      "followups": [
+        "How could sample rows show ProductID doesn't determine UnitPrice?",
+        "Is Quantity also a fact about the whole key?",
+        "How does BuyerName differ from UnitPrice as a copied value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between redundancy and a value that only looks repeated.\n\nThe idea: normalization removes fields that describe something other than the record they sit in. A field can match a value stored elsewhere and still describe its own record. UnitPrice and ListPrice often hold the same number, but they answer different questions: ListPrice says what Bear asks for a product today, and UnitPrice says what Bear charged for it on one invoice.\n\nThe rule is second normal form's test: every non-key field must depend on the whole key. Determining UnitPrice takes both the invoice and the product. The product alone gives only the current list price, and one product can be billed at different prices on different invoices.\n\n| Field | Table | Depends on | Changes when the list price changes? |\n|---|---|---|---|\n| ListPrice | Products | ProductID | Yes |\n| UnitPrice | InvoiceLines | InvoiceID and ProductID | No |\n\nApplied to Bear, the Trail Tent was billed at $400 on invoices 5001 to 5003. If UnitPrice were dropped and invoices read their price from Products, next year's increase to $420 would change those invoices after the fact, and the record of what customers were charged would be wrong. So UnitPrice stays in InvoiceLines because it is the price charged on that invoice, a fact about the line. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "followups": [
+        "Which fields in Bear's 1NF table depended on ProductID alone?",
+        "Would a stored LineTotal be redundant in InvoiceLines?",
+        "Do foreign keys count as redundancy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00203.mcq-explain-choices": 1,
+    "MCQ-ISC-00203.mcq-concept": 1,
+    "MCQ-ISC-00203.mcq-remember": 1
+  }
+}

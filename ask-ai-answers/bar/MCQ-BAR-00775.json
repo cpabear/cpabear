@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00775",
+  "hash": "74c44858b20d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The quantitative disclosures about market risk.\" They are Regulation S-K Item 305 (Form 10-K Item 7A). Every other choice is part of the financial statements, which Regulation S-X governs.\n\n**The balance sheets at the two most recent year-ends.** Which financial statements are presented, and for which periods, is a Regulation S-X matter. The two-year-end rule for balance sheets is an S-X rule.\n\n**The quantitative disclosures about market risk.** This is the answer. Item 305 calls for quantitative and qualitative disclosures about Bear's exposure to changes in rates and prices. They contain numbers, but they are disclosures around the financial statements, not part of them.\n\n**The notes to the consolidated financial statements.** The notes are part of the financial statements, so their form and content fall under Regulation S-X.\n\n**The schedule of valuation and qualifying accounts.** Supporting schedules, such as valuation and qualifying accounts, are covered by Regulation S-X Article 12.\n\nThe word \"quantitative\" is the bait in this question. The line between the two regulations is not numbers versus words: it is whether an item belongs to the financial statements (with their notes and supporting schedules) or sits around them.",
+      "followups": [
+        "Which Regulation S-K item covers MD&A?",
+        "What does Regulation S-X Article 4 cover?",
+        "Is the auditor independence rule in S-X or S-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dividing line between Regulation S-X and Regulation S-K.\n\nThe two regulations split an SEC filing in two. Regulation S-X sets the form and content of the financial statements: which statements, for which periods, their line items, their notes, and the supporting schedules. Regulation S-K sets the requirements for the nonfinancial-statement parts of the filing, the disclosures that give context to the numbers.\n\n| Regulation S-X (the financial statements) | Regulation S-K (around them) |\n|---|---|\n| Required statements and periods (Article 3) | Description of business (Item 101) |\n| Form, order, and terminology (Article 4) | Risk factors (Item 105) |\n| Interim statements (Article 10) | MD&A (Item 303) |\n| Supporting schedules (Article 12) | Market risk (Item 305, Form 10-K Item 7A) |\n\nThe test is where an item sits, not whether it has numbers. S-K disclosures can be heavily quantitative, and market risk is the clearest example: it measures Bear's exposure to changes in rates and prices, yet it lives outside the financial statements.\n\nApplied to Bear's 10-K, the balance sheets, the notes, and the schedule of valuation and qualifying accounts are all part of the financial statements, so S-X governs them. The quantitative disclosures about market risk are the one item around the statements, which is why they are the answer.",
+      "followups": [
+        "Does Item 305 also call for qualitative disclosures?",
+        "Which S-K item covers related-person transactions?",
+        "Where does executive compensation fit, S-X or S-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00775.mcq-explain-choices": 1,
+    "MCQ-BAR-00775.mcq-concept": 1,
+    "MCQ-BAR-00775.mcq-remember": 1
+  }
+}

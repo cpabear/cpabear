@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01080",
+  "hash": "6238824c6766",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in Grizzly's separate statements, not in the consolidated statements. ASC 850 excuses transactions eliminated in preparing consolidated statements from disclosure in those statements, but the subsidiary's own statements still disclose them.\n\n**In both sets of statements.** This ignores the consolidation exclusion. In the consolidated statements, Panda and Grizzly are reported as one entity, and the $600,000 of sales is eliminated, so there is no transaction left to disclose there.\n\n**In the consolidated statements, not Grizzly's.** This reverses the rule. The elimination happens in consolidation. Grizzly's separate statements eliminate nothing, and they show $600,000 of purchases from its parent.\n\n**In Grizzly's separate statements, not the consolidated statements.** This is the answer. Grizzly's statements present Grizzly alone, so its purchases from Panda are transactions with a related party. Grizzly discloses the relationship, a description of the purchases, the $600,000 amount, and any amount it owes Panda at year-end.\n\n**In neither, because the prices were normal.** Related party transactions are disclosed whatever their terms. Normal prices matter only to a statement that the transactions were on terms equivalent to arm's length, which Grizzly may make only if it can support it, and the disclosure is still required.\n\n| Statements | Sales eliminated? | Disclose? |\n|---|---|---|\n| Panda's consolidated | Yes | No |\n| Grizzly's separate | No | Yes |",
+      "followups": [
+        "Are officers' salaries disclosed as related party transactions?",
+        "When must common control be disclosed without any transactions?",
+        "Could Grizzly state the sales were at arm's length?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the consolidation exclusion in related party disclosures. The idea: related party disclosures warn readers about dealings between the reporting entity and parties that may not act at arm's length. In consolidated statements, a parent's sales to its subsidiary happen inside the reporting entity and are eliminated, so there is nothing to warn about. In the subsidiary's own statements, the parent is an outside party that controls it, and the warning matters.\n\nThe rule: ASC 850 does not require disclosure, in consolidated statements, of transactions that are eliminated in preparing them. The subsidiary's own separate statements still disclose those transactions, along with the nature of the relationship. Other exclusions are compensation arrangements, expense allowances, and similar items in the ordinary course of business. Terms do not matter: a transaction at normal prices is still disclosed.\n\nApplied here: Panda's consolidated statements eliminate the $600,000 of intercompany sales and need not disclose them. Grizzly's separate statements, which go to its lender, report $600,000 of purchases from its parent, so Grizzly discloses the relationship, the purchases, and any balance owed to Panda.\n\nSee [Exclusions and Common Control](/far/financial-statement-presentation/notes-to-financial-statements#exclusions-and-common-control).",
+      "followups": [
+        "Must Grizzly disclose that Panda controls it?",
+        "Are officers' bonuses a related party disclosure?",
+        "When is common control disclosed without any transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01080.mcq-explain-choices": 1,
+    "MCQ-FAR-01080.mcq-concept": 1,
+    "MCQ-FAR-01080.mcq-remember": 1
+  }
+}

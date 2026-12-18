@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01466",
+  "hash": "f5bf32790a91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control is effectively designed but not placed in operation since June. The design is sound; no one has performed it for months.\n\n**Not effectively designed, because the report goes to a mailbox no one reads.** This treats a failure to perform the control as a flaw in its design. The design, a daily review of a complete and accurate report by an independent supervisor who accrues or clears each item, would work if someone did it. The report reaching an unread mailbox is what happened in practice, after the supervisor left.\n\n**Effectively designed and implemented, because the ERP still produces the report.** Producing the report is only the first step. The control is the review: someone reading the report and accruing or clearing each item. Since June, no one has done that, so the control is not in use.\n\n**Effectively designed, but not placed in operation since June.** This is the answer. A control is placed in operation if it exists and the entity is using it. Sloth has not used this one since June, so it is a deficiency in operation affecting the completeness of payables and the related costs.\n\n**Not effectively designed, because a detective review cannot address completeness.** Detective controls can address completeness when they start from the population that should be recorded. This report starts from goods received and looks for missing invoices, exactly the right direction.\n\nThe Bear Co. case reached the same kind of conclusion for its unbilled shipments review (C5), which went unreviewed after the billing supervisor left.",
+      "followups": [
+        "How should the auditor respond to this deficiency?",
+        "Could the review be relied on if it resumes?",
+        "Why test the report before relying on the review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a design deficiency and a failure to place a control in operation, using the reasoning of the Bear Co. case.\n\nThe idea: two separate questions decide whether a control works. First, if someone did it as described, would it catch the problem? Second, is anyone actually doing it? A control can pass the first and fail the second, and people leaving without their duties being reassigned is a common way for that to happen.\n\nThe rule: a control is effectively designed if, operated as prescribed, it could prevent or detect a material misstatement. It is placed in operation if it exists and the entity is using it. A properly designed control that does not operate as designed is a deficiency in operation. Control risk for the affected assertions is then at the maximum, and the auditor changes its substantive procedures in response.\n\nApplied to Sloth: the review starts from goods received, the population that should be recorded, uses a complete and accurate report, and is assigned to someone independent of purchasing and receiving. Its design is sound. But the supervisor left in June, the report has gone to an unread mailbox since, and no one has reviewed it. That is a deficiency in operation over the completeness of payables. The auditor keeps control risk for completeness at the maximum and expands its search for unrecorded liabilities at year-end. This mirrors the Bear Co. conclusion on C5, where the unbilled shipments report went to the former supervisor's old email address.\n\nSee [Solution](/aud/internal-control/controls-in-business-processes#solution).",
+      "followups": [
+        "How serious is a deficiency like this one?",
+        "Why can't the reconciliation catch what the review missed?",
+        "Does fixing the control in November help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01466.mcq-explain-choices": 1,
+    "MCQ-AUD-01466.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01723",
+  "hash": "76ec1bd07e5b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01723.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the restriction suggests the client may be hiding something from the auditor. A limitation the client chooses raises questions that a fire does not, which is why the standards treat client-imposed restrictions more severely.\n\n**A departure from GAAP.** A restriction concerns evidence, not accounting. Bear's receivables may be fairly stated; the firm simply cannot find out. That makes the restriction a scope limitation, which leads to a qualified opinion or a disclaimer, never an adverse opinion.\n\n**Always pervasive.** How far the possible effects reach depends on what was restricted, not on who restricted it. A restriction on confirming some customers' balances can be material but confined to receivables and revenue.\n\n**No alternative procedures.** For a nonissuer, AU-C 705 has the auditor try alternative procedures after asking management to remove the limitation and telling those charged with governance if it refuses. Who imposed the limitation does not rule them out.\n\n**The client may be hiding something.** This is the answer. A client that limits the audit raises questions about what it does not want the auditor to see. The restriction can affect the auditor's assessment of fraud risks and its decision whether to continue the engagement. A fire raises no such question about management's motives.\n\nThe difference shows up in the rules. For an issuer, AS 3105 says the auditor generally should disclaim an opinion when the client's restrictions significantly limit the scope of the audit. For a nonissuer, AU-C 705 sets out steps, and the opinion then follows the possible effects.",
+      "followups": [
+        "What steps does AU-C 705 require when management refuses?",
+        "Can the restriction be explained in a note instead?",
+        "When may the auditor withdraw from the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01723.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the source of a scope limitation matters. The idea: a fire that destroys records is bad luck, but a controller who forbids the auditor to confirm receivables has made a choice, and the auditor has to ask why.\n\nThe chapter states the rule this way. A restriction imposed by the client is treated more severely than a limitation caused by circumstances, because a client that limits the audit raises questions about what it does not want the auditor to see. The restriction may affect the auditor's assessment of fraud risks and its decision whether to continue the engagement.\n\nThe standards then differ by type of entity:\n\n- **Issuers (AS 3105).** When restrictions imposed by the client significantly limit the scope of the audit, the auditor generally should disclaim an opinion.\n- **Nonissuers (AU-C 705).** The auditor asks management to remove the limitation, tells those charged with governance if management refuses, and tries alternative procedures. If they fail, the opinion is qualified when the possible effects are material but not pervasive, and the auditor disclaims or withdraws when they are pervasive.\n\nEither way, the limitation is described in the auditor's report, not in a note.\n\nApplied to Bear: the controller's restriction raises the possibility of concealment, which the fire does not. That is the partner's point.\n\nSee [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
+      "followups": [
+        "What opinion would an issuer get for this restriction?",
+        "What happens after management refuses to lift the restriction?",
+        "Why can't the scope be explained in a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01723.mcq-explain-choices": 1,
+    "MCQ-AUD-01723.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01377",
+  "hash": "b7987c9f4c9b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Year 1; Year 3. A restriction affects classification, not timing: the unconditional pledge is revenue when made, and the restriction is released only when the donor's purpose is met.\n\n**Year 1; Year 2.** The revenue year is right, but this releases the gift when the pledge is collected. Collection ends the implied time restriction that comes with cash due later, but the donor also restricted the gift to the Year 3 camp, and that purpose is met only when Bruin runs the camp.\n\n**Year 1; Year 3.** This is the answer. Bruin recognizes $50,000 of contribution revenue with donor restrictions in Year 1, when the pledge is made, and releases it in Year 3, when it runs the camp.\n\n**Year 2; Year 3.** The release year is right, but this waits for the cash to recognize revenue. An unconditional pledge is recognized as a receivable and revenue when it is made, even though the cash comes later.\n\n**Year 3; Year 3.** This defers the revenue until the restriction is met. Contributions with donor restrictions are recognized in the period they are received or unconditionally pledged, not deferred, and a release later moves them to without donor restrictions.\n\n| Year | Event | Effect |\n|---|---|---|\n| Year 1 | Pledge made | Revenue with donor restrictions, $50,000 |\n| Year 2 | Cash collected | Receivable becomes cash; no release |\n| Year 3 | Camp held | $50,000 released from restrictions |",
+      "followups": [
+        "What if the donor had named no purpose for the gift?",
+        "Can a gift spent when received bypass the restricted column?",
+        "How does the release appear on the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a restricted contribution is recognized and when its restriction is released.\n\n**The idea.** A donor's restriction does not make a gift any less the NFP's. It only limits how or when the NFP may use it. So the gift is recorded when the NFP's right to it arises, in the restricted column, and moves to the unrestricted column when the limit is satisfied.\n\n**The rule.** A restriction affects classification, not timing. Contributions with donor restrictions are recognized as revenue with donor restrictions in the period they are received or unconditionally pledged, not deferred until the restriction is met. When the restriction is later satisfied, the amount is released to net assets without donor restrictions. A purpose restriction is satisfied when the money is spent for the purpose.\n\n**Applied here.** The unconditional pledge is revenue with donor restrictions in Year 1. Collecting the cash in Year 2 ends the time element but not the purpose: the gift is for the Year 3 camp. When Bruin runs the camp in Year 3, it releases $50,000, which covers the camp's expenses in the without donor restrictions column.\n\nSee [Timing of Restricted Contributions](/far/specialized-reporting/not-for-profit-accounting#timing-of-restricted-contributions).",
+      "followups": [
+        "How are gifts restricted to buying equipment released?",
+        "What entry records the Year 3 release?",
+        "How would a conditional pledge change the timing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01377.mcq-explain-choices": 1,
+    "MCQ-FAR-01377.mcq-concept": 1,
+    "MCQ-FAR-01377.mcq-remember": 1
+  }
+}

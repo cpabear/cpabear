@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00628",
+  "hash": "7182e85b8e75",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00628.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. Riley's outside basis starts with her basis in the warehouse, goes down by the debt Bruin takes over, and goes back up by her share of that debt as a partner.\n\n**$60,000.** This subtracts Riley's 40% share of the mortgage instead of adding it: $200,000 - $100,000 - $40,000 = $60,000. Her share of Bruin's new liability is treated as a contribution of money, so it increases her basis.\n\n**$100,000.** This subtracts the whole mortgage, $200,000 - $100,000 = $100,000, and stops. Riley does not shed all of the debt. As a 40% partner she keeps a 40% × $100,000 = $40,000 share of it, which goes back into her basis.\n\n**$140,000.** This is the answer. The $100,000 of debt Bruin assumes is a deemed distribution of money, and her $40,000 share of Bruin's new liability is a deemed contribution of money. Her net relief is $100,000 - $40,000 = $60,000, less than her $200,000 basis, so she recognizes no gain. Her outside basis is $200,000 - $100,000 + $40,000 = $140,000.\n\n**$200,000.** This ignores the mortgage. Relief from the debt is a deemed distribution of money, offset only in part by Riley's share of it as a partner.\n\nThe warehouse's $500,000 FMV is there to distract. Outside basis is built from tax basis and the debt, not from value.",
+      "followups": [
+        "When would Riley recognize gain on this contribution?",
+        "What is Bruin's basis in the warehouse?",
+        "What if Riley's share of liabilities were 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00628.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's **outside basis** is set when she contributes property subject to a liability.\n\nIn plain English, the starting point is simple: a partner who contributes property tax-free under §721 takes the property's basis as her outside basis. Debt then moves in two directions. The partnership takes over the whole mortgage, which counts as cash paid to Riley. But Riley, as a 40% partner, now shares in the partnership's debt, which counts as cash she put in. Only the net change matters.\n\n| Riley's outside basis | Amount |\n|---|---:|\n| Basis in the warehouse contributed | $200,000 |\n| Less mortgage assumed by Bruin (deemed distribution) | (100,000) |\n| Plus 40% share of Bruin's new liability (deemed contribution) | 40,000 |\n| Outside basis | $140,000 |\n\nNet relief is $100,000 - $40,000 = $60,000. Gain arises only when net relief exceeds the contributing partner's basis, and here it is well under $200,000, so the contribution stays tax-free. The chapter's planning point to \"watch liabilities\" matters when the mortgage is large relative to basis; here it is not. See [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
+      "followups": [
+        "What if the mortgage had been $400,000?",
+        "How do the other partners' bases change from the mortgage?",
+        "Why is a share of partnership debt treated as cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00628.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Riley's basis in the warehouse.** $200,000.\n2. **Subtract the debt Bruin assumes.** $200,000 - $100,000 = $100,000.\n3. **Add Riley's share of Bruin's new liability.** 40% × $100,000 = $40,000: $100,000 + $40,000 = $140,000.\n4. **Check for gain.** Net relief is $100,000 - $40,000 = $60,000, less than her $200,000 basis, so no gain.\n5. **Ignore the FMV.** The $500,000 value does not enter the computation.\n\nAnswer: $140,000.\n\nFor a mortgaged contribution, write the three lines in this order: basis contributed, minus the whole debt, plus the partner's share. If the total is negative, that amount is gain and basis is zero.",
+      "followups": [
+        "What if Riley's basis in the warehouse were $50,000?",
+        "What if Bruin had other liabilities of $50,000?",
+        "What if Riley later sells her interest for $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00628.mcq-explain-choices": 1,
+    "MCQ-TCP-00628.mcq-concept": 1,
+    "MCQ-TCP-00628.mcq-steps": 1
+  }
+}

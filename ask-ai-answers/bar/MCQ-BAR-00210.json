@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00210",
+  "hash": "e2d3a91073fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,091. The annual cash flow is the after-tax savings plus the tax that depreciation saves: $100,000 × (1 - 25%) + ($240,000 ÷ 4) × 25% = $75,000 + $15,000 = $90,000. Discounted with the ordinary annuity factor, it is worth $90,000 × 3.312127 = $298,091, and $298,091 - $240,000 = $58,091.\n\n**($140,636).** This discounts the added net income instead of the cash flow. Net income rises by ($100,000 - $60,000) × 75% = $30,000 a year, and $30,000 × 3.312127 - $240,000 = ($140,636). Net income is after a $60,000 deduction for depreciation, which uses no cash, so it understates the cash flow by $60,000 a year.\n\n**$8,410.** This discounts only the $75,000 of after-tax savings: $75,000 × 3.312127 - $240,000 = $8,410. It misses the $15,000 a year of tax that depreciation saves, which is a real cash benefit.\n\n**$43,091.** This gets the cash flow right but also subtracts the $15,000 consultant's fee: $58,091 - $15,000. The fee is sunk. Polar has paid it whether or not it buys the system, so it is not incremental.\n\n**$58,091.** This is the answer, as computed above.\n\nThe annuity due factor is there to distract. The savings arrive at the end of each year, which makes them an ordinary annuity. Using 3.577097 would treat each payment as arriving a year earlier and overstate the NPV at $81,939.",
+      "followups": [
+        "What is the system's benefit-cost ratio?",
+        "Why is depreciation's tax saving a cash inflow?",
+        "When would the annuity due factor be the right one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to build the cash flows for a cost-benefit analysis and then discount them.\n\nThe idea: a project is worth doing when the cash it brings in, measured in today's dollars, exceeds the cash it costs today. Two things make that work. First, only incremental cash flows count: amounts that change because of the decision. Second, benefits that arrive later are discounted at the required return before they are compared with a cost paid now.\n\nThe rule, as the chapter lays it out for Bear Co., builds each year's cash flow from three pieces:\n\n| Piece | Polar's amount |\n|---|---:|\n| Pretax cash savings | $100,000 |\n| Income tax on the savings (25%) | (25,000) |\n| Tax saved by depreciation ($60,000 × 25%) | 15,000 |\n| Net cash flow each year | $90,000 |\n\nDepreciation itself is not a cash cost, so it enters only through the tax it saves. The $15,000 consultant's fee is already paid either way, so it stays out. The savings come at the end of each year, so the ordinary annuity factor applies:\n\nNPV = $90,000 × 3.312127 - $240,000 = $298,091 - $240,000 = $58,091\n\nThe positive NPV means the system earns Polar's 8% return with $58,091 to spare, and the benefit-cost ratio is $298,091 ÷ $240,000, about 1.24. See [Identify and Time the Costs and Benefits](/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
+      "followups": [
+        "What is the system's payback period?",
+        "How would a higher tax rate change the depreciation benefit?",
+        "Why does a positive NPV not guarantee the system pays off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00210.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute depreciation.** $240,000 ÷ 4 = $60,000 a year.\n2. **Compute the after-tax savings.** $100,000 × (1 - 25%) = $75,000.\n3. **Compute the depreciation tax shield.** $60,000 × 25% = $15,000.\n4. **Add for the annual cash flow.** $75,000 + $15,000 = $90,000.\n5. **Pick the factor.** The savings arrive at the end of each year, so use the ordinary annuity factor, 3.312127.\n6. **Discount.** $90,000 × 3.312127 = $298,091.\n7. **Subtract the cost.** $298,091 - $240,000 = $58,091. Leave out the $15,000 consultant's fee, which is sunk.\n\nThe answer is $58,091.\n\nOn the exam, check the cash flow a second way: net income rises ($100,000 - $60,000) × 75% = $30,000, and adding back the $60,000 of depreciation gives $90,000.",
+      "followups": [
+        "What would the NPV be if savings came at each year's start?",
+        "Why is the consultant's fee left out?",
+        "What benefit-cost ratio does this NPV imply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00210.mcq-explain-choices": 1,
+    "MCQ-BAR-00210.mcq-concept": 1,
+    "MCQ-BAR-00210.mcq-steps": 1
+  }
+}

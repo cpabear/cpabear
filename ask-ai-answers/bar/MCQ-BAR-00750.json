@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00750",
+  "hash": "8b6c36730e5c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. The transfer is a sale, but the price is $100,000 above fair value, so the gain is measured from fair value: $1,000,000 - $700,000 = $300,000. The $100,000 excess is additional financing from Kodiak.\n\n**$0.** No gain is recognized only in a failed sale, which arises when the leaseback is a finance lease or the seller-lessee has a disqualifying repurchase option. Neither applies: the leaseback is operating, title passes, and Panda has no option. The transfer is a sale.\n\n**$80,000.** This defers the $400,000 gain computed from the price and recognizes one-fifth of it each year: $400,000 ÷ 5. Under ASC 842, the gain on a qualifying sale is recognized in full at the sale, and it is measured from fair value, not the price.\n\n**$300,000.** This is the answer. Panda adjusts so that the gain reflects fair value: $1,000,000 - $700,000 = $300,000. The extra $100,000 Kodiak paid is in substance a loan, recorded as a financial liability.\n\n**$400,000.** This uses the $1,100,000 sale price: $1,100,000 - $700,000. Because the price is $100,000 above fair value, the excess is financing from Kodiak, not part of the gain.\n\nThe 25-year remaining life and the $70,000 rent matter only for classifying and measuring the leaseback, not for the gain.",
+      "followups": [
+        "What would make this transfer a failed sale?",
+        "What if the price were $100,000 below fair value?",
+        "How does Kodiak record the excess it paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller-lessee adjusts for a sale price that is not at fair value.\n\nThe idea: in a sale and leaseback, the price and the rent are negotiated together. A buyer can pay more than the asset is worth and get the excess back through higher rent, which makes part of the \"price\" a loan. Measuring the gain from the price would let a company inflate its gain simply by agreeing to pay more rent.\n\nThe rule: the seller-lessee adjusts so that the gain reflects fair value.\n\n| Situation | Adjustment |\n|---|---|\n| Sale price above fair value, or lease payments above market | The excess is additional financing from the buyer-lessor, recorded as a financial liability, not as gain |\n| Sale price below fair value, or lease payments below market | The shortfall is a prepayment of rent, added to the right-of-use asset |\n\nPanda's price is $1,100,000, $100,000 above the $1,000,000 fair value, so the first row applies:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 1,100,000\nCr. Warehouse[a] 700,000\nCr. Financial Liability[l] 100,000\nCr. Gain on Sale of Warehouse[g] 300,000\n```\n\nThe gain is $300,000. Panda separately records a right-of-use asset and lease liability for the operating leaseback. See [Off-Market Terms](/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms).",
+      "followups": [
+        "Does the same adjustment apply to the buyer-lessor?",
+        "What if the rent were below market instead?",
+        "Is the gain ever deferred over the leaseback term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00750.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether it is a sale.** Title passes, there is no repurchase option, and the leaseback is operating: a sale.\n2. **Compare the price with fair value.** $1,100,000 - $1,000,000 = $100,000 above fair value.\n3. **Treat the excess as financing.** The $100,000 is a financial liability to Kodiak.\n4. **Compute the gain from fair value.** $1,000,000 - $700,000 = $300,000.\n5. **Check the entry balances.** Cash $1,100,000 = warehouse $700,000 + financial liability $100,000 + gain $300,000.\n\nThe answer is $300,000, recognized in full on January 1, Year 1.\n\nOn the exam, always compare the sale price with fair value before computing the gain. The gain is fair value less carrying amount whenever the transfer is a sale.",
+      "followups": [
+        "What gain would Panda report at a $1,000,000 price?",
+        "How is the leaseback measured on January 1, Year 1?",
+        "What if Panda had a fixed-price repurchase option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00750.mcq-explain-choices": 1,
+    "MCQ-BAR-00750.mcq-concept": 1,
+    "MCQ-BAR-00750.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00527",
+  "hash": "e040b2832e74",
+  "answers": [
+    {
+      "id": "MCQ-REG-00527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,000. A rental is passive, and Carla has no passive income, but she owns the house outright and actively participates, so she gets the rental real estate allowance: up to $25,000 against nonpassive income, reduced by 50% of modified AGI over $100,000. That is $25,000 - 50% × ($112,000 - $100,000) = $25,000 - $6,000 = $19,000, less than the $28,000 loss, so she deducts $19,000.\n\n**$0.** This suspends the whole loss because Carla has no passive income. That would be right without the allowance, but approving tenants and setting the rent is active participation, a lower bar than material participation, and it opens the allowance.\n\n**$9,000.** This is the part of the loss that is suspended, $28,000 - $19,000, not the part Carla may deduct. It carries forward until she has passive income or sells the house.\n\n**$19,000.** This is the answer: the allowance after the phase-out, which caps the deduction because the loss is larger.\n\n**$25,000.** This uses the full allowance and skips the phase-out. Carla's modified AGI is $12,000 over the $100,000 threshold, which costs her half of that, $6,000.\n\nHer single filing status confirms that the ordinary $25,000 and $100,000 figures apply. A married individual filing separately would use different numbers or get no allowance at all.",
+      "followups": [
+        "What if Carla's modified AGI were $155,000?",
+        "What if Carla owned only 5% of the rental?",
+        "When does Carla get to use the suspended $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the $25,000 rental real estate allowance, the main exception to the rule that passive losses offset only passive income.\n\nA rental activity is generally passive however many hours the owner puts in, so Carla's loss could normally offset only passive income, and she has none. The allowance gives some relief. An individual who owns at least 10% of a rental real estate activity and actively participates in it may deduct up to $25,000 of rental losses against nonpassive income each year. Active participation is a lower bar than material participation: approving tenants and setting rents is enough.\n\nThe allowance phases out with income:\n\n| Modified AGI | Allowance |\n|---|---|\n| $100,000 or less | $25,000 |\n| Over $100,000 but under $150,000 | $25,000 less 50% of the excess over $100,000 |\n| $150,000 or more | $0 |\n\nThese amounts are fixed by statute. Carla's modified AGI of $112,000 is $12,000 over the threshold, so her allowance is $25,000 - $6,000 = $19,000. She deducts the smaller of the loss and the allowance: the $28,000 loss is larger, so she deducts $19,000. The other $9,000 is suspended and carries forward until she has passive income or sells the house. See [The $25,000 Rental Real Estate Allowance](/reg/taxation-of-individuals/loss-limitations#the-25000-rental-real-estate-allowance).",
+      "followups": [
+        "Does a married couple filing jointly get two allowances?",
+        "What if Carla had $5,000 of passive income?",
+        "How is active participation different from material participation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00527.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loss.** A rental activity is passive, and Carla has no passive income to absorb it.\n2. **Check for the allowance.** She owns the whole house, well over 10%, and she approves tenants and sets the rent, which is active participation. She qualifies.\n3. **Find the excess modified AGI.** $112,000 - $100,000 = $12,000.\n4. **Reduce the allowance.** 50% × $12,000 = $6,000, so $25,000 - $6,000 = $19,000.\n5. **Compare with the loss.** The loss is $28,000 and the allowance $19,000. She deducts the smaller, $19,000.\n6. **Suspend the rest.** $28,000 - $19,000 = $9,000 waits for passive income or a sale of the house.\n\nThe answer is $19,000.\n\nOn the exam, a quick check: the allowance falls $1 for every $2 of modified AGI above $100,000, so it reaches zero at $150,000.",
+      "followups": [
+        "What if the rental loss were only $15,000?",
+        "How do married taxpayers living apart compute the allowance?",
+        "What happens to the $9,000 if Carla sells the house?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00527.mcq-explain-choices": 1,
+    "MCQ-REG-00527.mcq-concept": 1,
+    "MCQ-REG-00527.mcq-steps": 1
+  }
+}

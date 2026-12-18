@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00047",
+  "hash": "36b317aeab43",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Co. comparing its call center with a top hotel chain's. Functional benchmarking compares one function or process with best-in-class performers, even in other industries.\n\n**Bear Co. compares defect rates across its three plants.** The reference point is inside Bear: three of its own locations. Comparing divisions or locations within the same entity is internal benchmarking.\n\n**Bear Co. compares its EBITDA margin with its main rival's.** The reference point is a direct competitor, so this is external, or competitive, benchmarking. It compares Bear's overall results with a company in its own industry.\n\n**Bear Co. compares this year's retention rate with last year's.** Comparing periods within the same entity is also internal benchmarking. The reference point is Bear's own past.\n\n**Bear Co. compares its call center with a top hotel chain's.** This is the answer. A hotel chain does not compete with Bear, but its call center may be among the best anywhere. Studying one function, customer calls, against a best-in-class performer from another industry is functional benchmarking.\n\nThe clue in the correct choice is the mismatch in industries: when the comparison crosses industries and focuses on a single process, it is functional.",
+      "followups": [
+        "What does normalizing data mean in benchmarking?",
+        "What are the steps in a competitor analysis?",
+        "Why compare with a company outside the industry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Benchmarking compares an entity's measures with a reference point. The three types differ only in what that reference point is:\n\n| Type | Reference point | Bear Co. example |\n|---|---|---|\n| Internal | Divisions, locations, or periods within the same entity | Defect rates across three plants; retention this year against last year |\n| External (competitive) | Direct competitors or industry averages | EBITDA margin against the main rival's |\n| Functional | Best-in-class performers at one function or process, even in other industries | Call center against a top hotel chain's |\n\nFunctional benchmarking rests on a simple idea: the best way to run a call center, a warehouse, or a billing department may have been worked out by a company in a completely different business. A hotel chain known for service may answer calls faster and resolve more problems on the first call than anyone in Bear's industry. Because the comparison is about the process, not the company's overall results, the other company does not need to be a competitor.\n\nThe chapter's own example is Polar Inc. studying a leading online retailer's warehouse operations to improve its order fulfillment. Bear's call center study follows the same pattern, which is why it is the example of functional benchmarking. See [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
+      "followups": [
+        "What should Bear normalize before comparing with its rival?",
+        "What measures would Bear compare for its call center?",
+        "How would Bear act on a gap it finds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00047.mcq-explain-choices": 1,
+    "MCQ-BAR-00047.mcq-concept": 1,
+    "MCQ-BAR-00047.mcq-remember": 1
+  }
+}

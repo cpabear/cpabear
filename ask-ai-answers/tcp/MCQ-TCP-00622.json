@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00622",
+  "hash": "6fd60aeed531",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00622.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Kodiak continues, and its tax year closes only for Riley.\" Technical terminations were repealed for partnership tax years beginning after 2017, so even the sale of a 60% interest leaves Kodiak in place.\n\n**Kodiak continues, and its tax year closes only for Riley.** This is the answer. A partnership now terminates only when no part of its business continues to be carried on by any of its partners in a partnership, and Kodiak's business goes on. Riley's entire interest ended on August 1, so Kodiak's tax year closes for her on that date: she reports her share of income through then, and Bear Co. is allocated its share for the rest of the year. Kodiak keeps its calendar year, its elections, and its depreciation schedules.\n\n**Kodiak terminates, and a new partnership begins on August 1.** This is the old technical termination rule: a sale of 50% or more of the interests in capital and profits within 12 months ended the partnership and started a new one. A 60% sale would have triggered it, which is why the choice is tempting, but the rule no longer applies to partnership tax years beginning after 2017.\n\n**Kodiak's tax year closes for every partner on August 1.** A sale closes the partnership's tax year only for the partner whose entire interest ends. For the other partners, including Bear Co. as the new owner of the 60% interest, Kodiak's year runs to December 31.\n\n**Kodiak adjusts its basis in its assets for Bear Co.** A §743(b) adjustment for the buyer requires a §754 election or a substantial built-in loss, and the stem rules out both. Kodiak's inside basis is unchanged.\n\nThe fact that no other interests were sold within 12 months matters only under the repealed rule; today it changes nothing.",
+      "followups": [
+        "How is Kodiak's 2026 income split between Riley and Bear Co.?",
+        "Why would Bear Co. want a §754 election?",
+        "When does a partnership terminate under current law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00622.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what a sale of a partnership interest does to the **partnership itself** under current law.\n\nIn plain English, a sale replaces one partner with another; it does not end the business. Before 2018, the Code treated a big enough turnover of ownership as ending the partnership and starting a new one. The Tax Cuts and Jobs Act repealed that rule, so the partnership now carries on through a sale.\n\n| Question | Old rule (technical termination) | Rule for tax years beginning after 2017 |\n|---|---|---|\n| Does a sale of 50% or more within 12 months end the partnership? | Yes, and a new one starts | No |\n| When does a partnership terminate? | Also on a 50% sale | Only when no part of its business continues to be carried on by any of its partners in a partnership |\n| Whose tax year closes on a sale? | Every partner's | Only the partner whose entire interest ends |\n| Depreciation and elections | Restart with the new partnership | Continue unchanged |\n\nApplied to Kodiak: Riley's 60% sale on August 1 does not end it. Its tax year closes for Riley, who reports her share through that date, and Bear Co. takes its share for the rest of 2026. One more point from the same section: the buyer's share of inside basis is not adjusted unless a §754 election is in effect or the partnership has a substantial built-in loss. Kodiak has neither, so its inside basis is unchanged. See [The Partnership After a Sale](/tcp/entity-tax-planning/tax-planning-for-partnerships#the-partnership-after-a-sale).",
+      "followups": [
+        "Does Kodiak file one return or two for 2026?",
+        "What if Riley had sold only half her interest?",
+        "What does Riley report from Kodiak for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00622.mcq-explain-choices": 2,
+    "MCQ-TCP-00622.mcq-concept": 2,
+    "MCQ-TCP-00622.mcq-remember": 1
+  }
+}

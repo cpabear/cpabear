@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01824",
+  "hash": "006f719ec44e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01824.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. A payment from a utility to the general fund is an interfund service when it is reasonably equivalent in value to the general government services the utility receives, and a transfer when it is not. The payment's name does not decide.\n\n**$0.** This treats both payments as payments for services. The payment in lieu of taxes is set at 5% of the utility's revenues to help balance the general fund's budget, without regard to the services the utility receives. A payment with no reasonable relationship to the services received is a transfer, whatever the ordinance calls it.\n\n**$180,000.** This goes by the payments' names: it treats the \"contribution\" as a transfer and the payment in lieu of taxes as a charge for services. The labels point the wrong way here. The contribution approximates the value of the police, fire, and street services, so it is an interfund service; the payment in lieu of taxes does not, so it is the transfer.\n\n**$400,000.** This is the answer. The payment in lieu of taxes is a transfer, which the utility reports as a noncapital subsidy provided under GASB 103 and the general fund reports as a transfer in.\n\n**$580,000.** This treats every payment to the general fund as a transfer. The $180,000 buys services worth about what it costs, so it is an operating expense of the utility and revenue of the general fund.\n\n| Payment | Related to services? | Utility reports | General fund reports |\n|---|---|---|---|\n| Payment in lieu of taxes, $400,000 | No | Noncapital subsidy | Transfer in |\n| Contribution for services, $180,000 | Yes, approximates value | Operating expense | Revenue |",
+      "followups": [
+        "How does the general fund report the $400,000?",
+        "Can a payment in lieu of taxes be general fund revenue?",
+        "How does this transfer appear in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01824.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a payment in lieu of taxes is classified. The idea: a city-owned utility pays no property tax but still gets police, fire, and street services, so many cities have it pay the general fund each year. Whether that payment buys services or simply supports the general fund depends on what the utility gets for it.\n\nThe rule: if the payment is reasonably equivalent in value to the general government services the utility receives, it is an interfund service provided and used, an expense of the utility and revenue of the general fund. If it is not, because the council sets it to support the general fund's budget without regard to the services, it is an interfund transfer: a transfer in, an other financing source, of the general fund and, under GASB 103, a noncapital subsidy provided by the utility. The name does not decide the treatment.\n\nApplied here: the $400,000 payment in lieu of taxes is 5% of the utility's $8,000,000 of operating revenues, set to help the general fund's budget and unrelated to services, so it is a transfer and a noncapital subsidy of the utility. The $180,000 contribution approximates the value of the services, so it is an operating expense despite its name. Noncapital subsidies are $400,000.\n\nThe chapter's section on [Payments in Lieu of Taxes](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#payments-in-lieu-of-taxes) shows the entries for a payment that is a service.",
+      "followups": [
+        "What entries record the $180,000 in each fund?",
+        "Where do noncapital subsidies appear in the utility's statement?",
+        "Is this transfer eliminated in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01824.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the test.** For each payment, ask whether it is reasonably equivalent in value to the general government services the utility receives.\n2. **Test the payment in lieu of taxes.** It is 5% of $8,000,000 = $400,000, set to help balance the general fund's budget without regard to services. It fails the test, so it is a transfer: a noncapital subsidy provided by the utility.\n3. **Test the contribution.** The $180,000 approximates the value of the police, fire, and street services. It passes the test, so it is an interfund service: an operating expense of the utility.\n4. **Total the noncapital subsidies.** Only the transfer counts: $400,000.\n\nThe answer is $400,000. On the exam, ignore the label and compare each payment with the value of the services the utility receives.",
+      "followups": [
+        "What if the payment matched the services' value?",
+        "How does the general fund report the $180,000?",
+        "Does the utility's operating income include the $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01824.mcq-explain-choices": 1,
+    "MCQ-BAR-01824.mcq-concept": 1,
+    "MCQ-BAR-01824.mcq-steps": 1
+  }
+}

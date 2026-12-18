@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00280",
+  "hash": "3ab95ff28116",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.38. Once the cash is spent on equipment, current assets are back to $900,000, while the first $200,000 installment is a current liability: $900,000 ÷ ($450,000 + $200,000) = $900,000 ÷ $650,000 = 1.38.\n\n**0.62.** This classifies the whole $1,000,000 note as current: $900,000 ÷ $1,450,000. Only the $200,000 installment due within a year is a current liability. The other $800,000 is long-term.\n\n**1.38.** This is the answer.\n\n**2.00.** This is the ratio before the borrowing, $900,000 ÷ $450,000. It misses the $200,000 of the note due within a year, which is a current liability as soon as the note is signed.\n\n**2.92.** This keeps the $1,000,000 of borrowed cash in current assets: $1,900,000 ÷ $650,000. The cash was spent on equipment, a long-term asset, so current assets are back to $900,000.\n\nThe sequence is the lesson. While Moon Bear held the borrowed cash, its current ratio was 2.92. Spending it on equipment took current assets back down, but the current maturity stayed, so the ratio ended below where it started, even though the new debt is mostly long-term.",
+      "followups": [
+        "What is Moon Bear's working capital after the purchase?",
+        "What if the first installment were due in two years?",
+        "Why does the current maturity count right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a capital structure decision affects liquidity.\n\nNew long-term debt brings in cash, and cash is a current asset, so the current ratio rises at first. But companies usually borrow long-term to buy long-term assets. Once the cash is spent on equipment, it leaves current assets. Meanwhile the part of the debt due within a year, its current maturity, is a current liability. So a loan that is mostly long-term can still lower the current ratio.\n\nThe rule: classify debt by when it is due. Installments due within one year of the balance sheet date are current liabilities; the rest is noncurrent.\n\n| | Current assets | Current liabilities | Current ratio |\n|---|--:|--:|--:|\n| Before | $900,000 | $450,000 | 2.00 |\n| After borrowing, cash held | $1,900,000 | $650,000 | 2.92 |\n| After buying equipment | $900,000 | $650,000 | 1.38 |\n\nThe answer is the last row, 1.38: the cash is gone, but the $200,000 first installment remains. Always look at the repayment schedule of new debt, not just its total. See [Solvency and Liquidity Measures](/bar/business-analysis-prospective/capital-structure#solvency-and-liquidity-measures).",
+      "followups": [
+        "How would issuing stock instead affect the current ratio?",
+        "Does the new note change debt-to-equity too?",
+        "Why look at the repayment schedule, not the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00280.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the current portion of the note.** Five equal installments of $200,000, the first due in one year: $200,000 is current, and $800,000 is long-term.\n2. **Update current liabilities.** $450,000 + $200,000 = $650,000.\n3. **Update current assets.** The $1,000,000 of cash came in and went straight out for equipment, a long-term asset: $900,000 + $1,000,000 - $1,000,000 = $900,000.\n4. **Compute the ratio.** $900,000 ÷ $650,000 = 1.38.\n\nThe answer is 1.38.\n\nOn the exam, trace both sides of each transaction. The borrowing raises current assets and, through its current maturity, current liabilities; spending the cash on equipment lowers current assets only.",
+      "followups": [
+        "What was the current ratio before the equipment purchase?",
+        "What would the ratio be if half the cash were kept?",
+        "Will the current portion stay at $200,000 next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00280.mcq-explain-choices": 1,
+    "MCQ-BAR-00280.mcq-concept": 1,
+    "MCQ-BAR-00280.mcq-steps": 1
+  }
+}

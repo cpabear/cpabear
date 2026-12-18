@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01172",
+  "hash": "30bd96bcfc93",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is February 10, Year 3. A compilation report is dated as of the date the accountant completed the compilation, and Birch & Burrow finished its work that day.\n\n**December 31, Year 2.** This is the balance sheet date, the end of the period the statements cover. The report describes work the accountant did after year-end, so it cannot carry the year-end date.\n\n**February 7, Year 3.** Management approved the statements on this date, but the accountant had not finished reading them. Approval is the client's step. The report date marks the end of the accountant's work, which came three days later.\n\n**February 10, Year 3.** This is the answer. Birch & Burrow finished reading the statements, found no obvious material misstatements, and completed the compilation on February 10. AR-C 80 requires the report to carry the accountant's or firm's signature, the city and state, and the date the accountant completed the compilation.\n\n**February 18, Year 3.** This is when the report went to the bank. Releasing a report does not change its date, because the date tells readers when the accountant's work ended, not when the report changed hands.\n\nNothing else about the report depends on these dates. Like the sample in the chapter, it is one paragraph with no title and no addressee.",
+      "followups": [
+        "Does a compilation report need to be addressed to anyone?",
+        "How is a review report dated differently?",
+        "What does the accountant actually do in a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the date on a compilation report means. The date tells readers when the accountant's work on the statements ended. AR-C 80 requires the report to be dated as of the date the accountant completed the compilation, and to carry the accountant's or firm's signature and the city and state.\n\nThe compilation report is short: one paragraph, with no title, no addressee, and no section headings. It says that management is responsible for the statements, that the accountant performed a compilation under the SSARSs, that the accountant did not audit or review the statements and was not required to verify the information, and that the accountant expresses no opinion or conclusion and provides no assurance. The work the date marks is the compilation itself, which here ended when the accountant finished reading the statements for obvious material misstatements.\n\nThe stem gives four dates, and only one is the end of that work:\n\n| Date | Event | Report date? |\n|---|---|---|\n| December 31, Year 2 | Balance sheet date | No |\n| February 7, Year 3 | Management approves the statements | No |\n| February 10, Year 3 | Birch & Burrow completes the compilation | Yes |\n| February 18, Year 3 | Report goes to the bank | No |\n\nSo the report bears February 10, Year 3. See [Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#compilation-report).",
+      "followups": [
+        "What sentence in the compilation report shows it gives no assurance?",
+        "Why does a compilation report have no title?",
+        "Can the report be dated before management approves the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01172.mcq-explain-choices": 1,
+    "MCQ-AUD-01172.mcq-concept": 1,
+    "MCQ-AUD-01172.mcq-remember": 1
+  }
+}

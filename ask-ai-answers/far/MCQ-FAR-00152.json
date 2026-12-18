@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00152",
+  "hash": "9c152c378593",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. A rollforward starts with the beginning balance, adds what came into Level 3, subtracts what left it, and includes the period's gains and losses: $200,000 + $60,000 + $25,000 + $15,000 - $30,000 - $40,000 = $230,000.\n\n**$215,000.** This leaves out the $15,000 of unrealized gains: $230,000 - $15,000. Gains and losses for the period, realized or unrealized, change the fair value of the investments Polar still holds, so they are reconciling items in the rollforward.\n\n**$230,000.** This is the answer. Purchases ($60,000), transfers in from Level 2 ($25,000), and unrealized gains ($15,000) increase the balance. Settlements ($30,000) and transfers out to Level 2 ($40,000) decrease it.\n\n**$245,000.** This leaves out both transfers: $200,000 + $60,000 - $30,000 + $15,000. A transfer does not change the investment's value, but it changes which level the investment is reported in. An investment that moved into Level 3 now sits in the Level 3 balance, and one that moved out no longer does, so the rollforward shows each transfer.\n\n**$260,000.** This leaves out the settlements: $230,000 + $30,000. Investments settled during the year are no longer held, so they reduce the balance just as a sale would.\n\nThe rollforward shows transfers into and out of Level 3 separately rather than netting them, and a public business entity presents it in full for its recurring Level 3 measurements, along with quantitative information about the significant unobservable inputs.",
+      "followups": [
+        "Why might an investment transfer out of Level 3?",
+        "Would a realized loss appear in the rollforward too?",
+        "Can the transfers be shown as one net amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Level 3 rollforward, the most detailed of the fair value disclosures.\n\nLevel 3 measurements rest on unobservable inputs, the entity's own assumptions, so they are the hardest fair values for readers to check. To make them more transparent, the notes explain how the Level 3 balance moved from the start of the period to the end: what was bought, what was settled, what moved in or out of Level 3, and how much of the change came from gains or losses.\n\nThe rule from the chapter: for recurring Level 3 measurements, entities disclose the changes in the balance during the period, a full rollforward for public entities, including transfers into and out of Level 3, plus quantitative information about the significant unobservable inputs.\n\nA rollforward has the same shape as any account reconciliation:\n\n| Level 3 rollforward | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $200,000 |\n| Purchases | 60,000 |\n| Settlements | (30,000) |\n| Transfers into Level 3 | 25,000 |\n| Transfers out of Level 3 | (40,000) |\n| Unrealized gains included in earnings | 15,000 |\n| Balance, December 31, Year 2 | $230,000 |\n\nEach line answers a different question a reader might ask. Transfers matter because an investment can move between levels without changing hands: when observable prices for it appear, it moves out of Level 3, and when they disappear, it moves in. The ending balance, $230,000, should also equal the Level 3 column of the fair value table at year-end. See [Fair Value Measurements](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-measurements).",
+      "followups": [
+        "Do Level 1 measurements need a rollforward too?",
+        "Does a private company present the full rollforward?",
+        "Where would the $15,000 of gains be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00152.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** $200,000.\n2. **Add the increases.** Purchases $60,000, transfers into Level 3 $25,000, and unrealized gains $15,000: $60,000 + $25,000 + $15,000 = $100,000.\n3. **Subtract the decreases.** Settlements $30,000 and transfers out of Level 3 $40,000: $30,000 + $40,000 = $70,000.\n4. **Compute the ending balance.** $200,000 + $100,000 - $70,000 = $230,000.\n5. **Check the signs.** Settlements and transfers out remove investments from Level 3, so they reduce the balance even though the table lists them as positive amounts.\n\nThe answer is $230,000.\n\nOn the exam, sort each line of a rollforward into \"came in\" or \"went out\" before adding anything. The table in the question lists every amount without a sign, so the direction is yours to decide.",
+      "followups": [
+        "What if the gains had been losses instead?",
+        "What if transfers in had been $40,000 instead?",
+        "What if Polar had sold $20,000 of the investments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00152.mcq-explain-choices": 1,
+    "MCQ-FAR-00152.mcq-concept": 1,
+    "MCQ-FAR-00152.mcq-steps": 1
+  }
+}

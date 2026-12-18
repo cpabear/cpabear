@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00157",
+  "hash": "603a1152fa04",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700 unfavorable. All the manufacturing cost variances together reconcile actual cost to the standard cost allowed for the output, so their net is simply the difference between the two.\n\n**$1,200 unfavorable.** This leaves out the production volume variance, (2,200 - 2,100) × $15 = $1,500 unfavorable. It is not a spending overrun, but it is one of the variances that reconcile actual cost with standard cost.\n\n**$1,600 favorable.** This compares actual cost with the standard cost of the 2,200 crates planned: 2,200 × $43 = $94,600, and $93,000 - $94,600 = -$1,600. Variances measure actual cost against the standard cost allowed for the 2,100 crates made.\n\n**$2,700 unfavorable.** This is the answer. The standard cost allowed is 2,100 × $43 = $90,300, and actual cost of $93,000 exceeds it by $2,700.\n\n**$4,200 unfavorable.** This adds the $1,500 production volume variance on top of the full $2,700 difference, counting it twice: the $2,700 already includes it.\n\nMeasuring the materials price variance at use matters here. It makes the variances add up exactly to the difference for the materials used, with no part of the price variance left with materials still in the storeroom.",
+      "followups": [
+        "What if Panda measured the price variance at purchase?",
+        "Can Panda's managers control the volume variance?",
+        "Which variances make up the other $1,200?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reconciliation: every variance is a step between actual cost and the standard cost allowed, so together they account for the whole difference.\n\nFor each input, the steps run from actual cost, through actual inputs at standard prices (or, for fixed overhead, the budget), to the standard cost allowed for the output. The price, rate, and spending variances are the first step; the quantity, efficiency, and production volume variances are the second. Adding both steps for all four inputs takes you from total actual cost to total standard cost allowed.\n\nSo the net of all the variances is:\n\n| Item | Amount |\n|---|---:|\n| Actual manufacturing cost | $93,000 |\n| Standard cost allowed (2,100 × $43) | $90,300 |\n| Net variances | $2,700 U |\n\nThe production volume variance is part of that net: (2,200 - 2,100) × $15 = $1,500 U, from making 100 fewer crates than the fixed overhead rate assumed. The other $1,200 is the net of the price, quantity, rate, efficiency, and spending variances.\n\nMeasuring the materials price variance at use keeps the reconciliation exact; at purchase, part of it would belong to materials still in Raw Materials. See [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
+      "followups": [
+        "Why isn't the planned 2,200 crates the benchmark?",
+        "What does the $1,500 volume variance say about the plant?",
+        "How would the $2,700 be closed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00157.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the standard cost allowed.** Use actual output: 2,100 crates × $43 = $90,300.\n2. **Compare with actual cost.** $93,000 - $90,300 = $2,700. Actual is higher, so the variances net to unfavorable.\n3. **Check the volume piece.** Fixed overhead is $15 a crate, so the production volume variance is (2,200 - 2,100) × $15 = $1,500 U. It is already inside the $2,700; the other $1,200 comes from the price, quantity, rate, efficiency, and spending variances.\n\nThe answer is $2,700 unfavorable.\n\nOn the exam, when a question asks for the net of all the variances, skip the individual variances: actual cost minus the standard cost allowed for actual output is the answer.",
+      "followups": [
+        "Why does the timing of the materials price variance matter?",
+        "What is Panda's fixed overhead budget for May?",
+        "What if Panda had made 2,200 crates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00157.mcq-explain-choices": 1,
+    "MCQ-BAR-00157.mcq-concept": 1,
+    "MCQ-BAR-00157.mcq-steps": 1
+  }
+}

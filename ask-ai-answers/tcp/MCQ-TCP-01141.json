@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01141",
+  "hash": "3cb288195c55",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $192,000. Exchange expenses first reduce the cash received, but not below zero, and whatever is left over is added to the basis of the new property.\n\n**$0; $172,000.** This gets the gain right but computes basis as $180,000 - $8,000 for the cash received and never adds the $20,000 of expenses. Expenses Grizzly pays are part of its investment in the new land, like boot given: $180,000 - $8,000 + $20,000 = $192,000.\n\n**$0; $180,000.** This correctly uses $8,000 of the expenses to wipe out the cash, then stops. The other $12,000 of expenses had no boot to reduce, and expenses left over are added to basis.\n\n**$0; $192,000.** This is the answer. The $20,000 of expenses reduces the $8,000 of cash to zero, so Grizzly has no net boot and recognizes nothing. The remaining $12,000 is added to the $180,000 basis.\n\n**$8,000; $200,000.** This taxes the $8,000 of cash as if the expenses did not touch it, then adds all $20,000 of expenses to basis. Expenses reduce cash boot first, so cash that goes to pay the costs of the exchange triggers no gain.\n\nThe check confirms the answer. The amount realized is $392,000 + $8,000 - $20,000 = $380,000, the realized gain is $380,000 - $180,000 = $200,000, all of it deferred, and $392,000 - $200,000 = $192,000.",
+      "followups": [
+        "What if the cash received were $30,000 instead?",
+        "Which costs count as exchange expenses?",
+        "Why aren't exchange expenses deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how exchange expenses work in a like-kind exchange. The idea: brokers' commissions, legal fees, title and escrow costs, and a qualified intermediary's fee are costs of making the exchange, like selling expenses on a sale. They are not deducted. They shrink the gain, and then they find a home in the numbers.\n\nThe rule, in the order the chapter (and Form 8824) applies it:\n\n1. Expenses reduce the amount realized, and so the realized gain.\n2. They then reduce the cash and other boot received, but not below zero, so cash used to pay the costs triggers no gain.\n3. Any expenses left over are added to the basis of the new property, like boot given.\n\nGrizzly received land worth $392,000 and $8,000 of cash and paid $20,000 of expenses. Its amount realized is $392,000 + $8,000 - $20,000 = $380,000, so its realized gain is $380,000 - $180,000 = $200,000. The expenses reduce the $8,000 of cash to zero, so its recognized gain is $0. The $12,000 of expenses left over goes into basis: $180,000 + $12,000 = $192,000, which equals the land's $392,000 value less the $200,000 deferred gain.\n\nThe chapter's [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses) section works an example in which the expenses are smaller than the cash.",
+      "followups": [
+        "Is a qualified intermediary's fee an exchange expense?",
+        "What if Grizzly received no cash at all?",
+        "How do the expenses affect the deferred gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the amount realized.** $392,000 land + $8,000 cash - $20,000 expenses = $380,000.\n2. **Compute realized gain.** $380,000 - $180,000 = $200,000.\n3. **Reduce boot by expenses.** $8,000 cash - $20,000 expenses, but not below zero, leaves $0 of net boot.\n4. **Recognize gain.** The lesser of $0 or $200,000 is $0.\n5. **Add leftover expenses to basis.** $20,000 - $8,000 = $12,000 left over, so basis is $180,000 + $12,000 = $192,000.\n6. **Check.** $392,000 FMV - $200,000 deferred gain = $192,000.\n\nThe answer is $0; $192,000. On the exam, apply expenses to cash boot first, and carry only the remainder to basis.",
+      "followups": [
+        "What if Grizzly's expenses were only $5,000?",
+        "What if Grizzly also received a truck as boot?",
+        "How would a mortgage on the old land change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01141.mcq-explain-choices": 1,
+    "MCQ-TCP-01141.mcq-concept": 1,
+    "MCQ-TCP-01141.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00957",
+  "hash": "298d0e811745",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00957.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the invoice compared with the purchase order. Of the three documents in the match, only the purchase order carries the agreed price, so a vendor billing above that price shows up only when the invoice is compared with it.\n\n**Receiving record compared with the purchase order.** This comparison checks whether Polar received what it ordered. Receiving recorded all 400 cases on the order, so it passes. It would catch a short shipment, but the receiving record carries no price, so it cannot catch a price problem.\n\n**Invoice compared with the purchase order.** This is the answer. The purchase order calls for $25.00 a case, and the invoice bills $26.00. Over 400 cases, the vendor bills $10,400 against the $10,000 Polar agreed to, an overbilling of $400. The invoice fails the match and goes to the buyer as an exception to resolve before payment.\n\n**Invoice compared with the receiving record.** This comparison checks the quantity billed against the quantity received. Both are 400 cases, so it passes. It catches billing for goods that never arrived, not billing at the wrong price.\n\n**Invoice compared with the vendor master file.** The mistake is thinking the match reads the vendor master. That file holds vendor data such as addresses and bank accounts, not the price agreed for an order, and the three-way match compares only the invoice, the purchase order, and the receiving record.\n\n| Comparison | What it catches | Result here |\n|---|---|---|\n| Receipt and purchase order | Short or excess shipments | Passes (400 and 400) |\n| Invoice and purchase order | Billing above the agreed price or quantity | Fails ($26.00 and $25.00) |\n| Invoice and receipt | Billing for goods not received | Passes (400 and 400) |",
+      "followups": [
+        "What happens to an invoice that fails the match?",
+        "How does a tolerance affect the three-way match?",
+        "Which control catches a changed vendor bank account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00957.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three-way match, the control at the center of the chapter's running case. The idea: before Polar pays a vendor, it checks three independent records against each other, so that it pays only for goods it ordered and received, at the price it agreed to.\n\nThe rule: the match compares the vendor's invoice (what the vendor bills) with the purchase order (what Polar ordered, and at what price) and with the receiving record (what actually arrived). Each document answers a different question, so each comparison catches a different error. The purchase order is the record of the agreed price. The receiving record is the record of the quantity that arrived and says nothing about price. An invoice that fails any comparison is held as an exception and goes to the buyer to resolve before payment.\n\nApplied to Polar: all three documents show 400 cases, so the quantity comparisons pass. The invoice bills $26.00 a case against the purchase order's $25.00, so the comparison of the invoice with the purchase order fails: $10,400 billed against $10,000 agreed, $400 too much. The receiving record could never reveal this, because it holds no price. How the invoice arrived and its payment terms play no part in the match.\n\nThe chapter sets out Polar's process in [The Running Case](/isc/data-management/business-process-models#the-running-case).",
+      "followups": [
+        "What is a two-way match, and what does it miss?",
+        "Who resolves an exception from the match?",
+        "Why does Receiving, not AP, record the receipt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00957.mcq-explain-choices": 1,
+    "MCQ-ISC-00957.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00255",
+  "hash": "ac79e737ada4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one row: invoice 5007. The subquery lists customers 101 through 105, none of them NULL, so `NOT IN` works as intended and finds the one invoice whose customer is not on the list.\n\n**No rows.** The trap that empties a `NOT IN` result needs a NULL in the subquery's list. This subquery returns CustomerID, the primary key of Customers, and a primary key is never NULL. Sun Bear Sporting's NULL is in CreditLimit, a column the subquery does not return.\n\n**One row: invoice 5007.** This is the answer. Invoice 5007's CustomerID, 199, differs from 101, 102, 103, 104, and 105, so `NOT IN` is true for it. Every other invoice's customer is on the list, so the test is false for those.\n\n**One row: customer 105, which has no invoices.** The outer query reads Invoices, so it can return only invoices. Sun Bear Sporting is the answer to the reverse question, customers with no invoices, which takes a query that starts from Customers.\n\n**Seven rows: every invoice except 5007.** This is the result of `IN`, which keeps invoices whose customer is on the list. `NOT IN` keeps the ones whose customer is not.\n\nThe result, invoice 5007 for $4,000, is the same orphan that a left join from Invoices with `WHERE c.CustomerID IS NULL` finds.",
+      "followups": [
+        "How would I write the query that returns Sun Bear Sporting?",
+        "Is NOT EXISTS still safer than NOT IN here?",
+        "What constraint would have kept invoice 5007 out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the `NOT IN` NULL trap applies, and when it does not.\n\n`NOT IN` keeps a row when its value differs from every value the subquery returns. If the list holds even one NULL, no value can be known to differ from it, the test is never true, and the result is empty. So the question to ask is narrow: can the column the subquery returns hold a NULL?\n\n| Subquery returns | Can it hold a NULL? | `NOT IN` result |\n|---|---|---|\n| AuthorizedUsers.UserID (the chapter's example) | Yes, one row was saved without one | No rows |\n| Customers.CustomerID (this question) | No, it is the primary key | Works as intended |\n\nHere the subquery returns 101, 102, 103, 104, and 105. The Customers table does hold a NULL, Sun Bear Sporting's credit limit, but that column is not in the list, so it does not matter. Invoice 5007's customer, 199, is not on the list, and every other invoice's customer is, so the query returns one row: invoice 5007. That is the orphan invoice the left join test finds too. See [Subqueries](/isc/data-management/sql-joins-and-query-review#subqueries).",
+      "followups": [
+        "Why can a primary key never be NULL?",
+        "What would IN return with this same subquery?",
+        "Would NOT IN still work if CustomerID allowed NULLs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00255.mcq-explain-choices": 1,
+    "MCQ-ISC-00255.mcq-concept": 1,
+    "MCQ-ISC-00255.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00467",
+  "hash": "20e0bf91d2fa",
+  "answers": [
+    {
+      "id": "MCQ-REG-00467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,400. Ivy deducts the larger of her state income tax or general sales tax ($6,000 of income tax), the real property tax on her home ($5,000), and the value-based part of her car registration fee ($400): $6,000 + $5,000 + $400 = $11,400.\n\n**$11,400.** This is the answer. The value-based part of a registration fee is a personal property tax based on value, which is deductible. The total is well under the $40,400 SALT cap for 2026, and her $90,000 of MAGI is far below the phase-down threshold, so the cap does not bind.\n\n**$12,400.** This adds the $1,000 state inheritance tax: $11,400 + $1,000. Estate, inheritance, and gift taxes are not deductible.\n\n**$13,900.** This deducts both the income tax and the sales tax: $11,400 + $2,500. A taxpayer deducts state and local income taxes or general sales taxes, not both, and Ivy's income tax is the larger.\n\n**$19,050.** This adds the $7,650 of Social Security and Medicare taxes withheld: $11,400 + $7,650. Federal taxes, including payroll taxes, are not deductible.",
+      "followups": [
+        "When would Ivy choose sales tax over income tax?",
+        "Are foreign income taxes deductible on Schedule A?",
+        "What is the SALT cap for a married person filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which taxes an individual may deduct as itemized deductions.\n\nThe deductible taxes are state and local taxes on income (or general sales, instead), real property, and personal property based on value, plus foreign income taxes not claimed as a credit. Federal taxes; estate, inheritance, and gift taxes; and fines and penalties are not deductible.\n\n| Ivy's tax | Amount | Deductible? |\n|---|---:|---|\n| State income tax withheld | $6,000 | Yes, chosen over sales tax |\n| State general sales tax | 2,500 | No, only one of the two, and income tax is larger |\n| Real property tax on her home | 5,000 | Yes |\n| Value-based part of the car registration fee | 400 | Yes, a personal property tax based on value |\n| Social Security and Medicare taxes | 7,650 | No, federal taxes |\n| State inheritance tax | 1,000 | No, inheritance taxes are not deductible |\n\nHer deductible taxes total $6,000 + $5,000 + $400 = $11,400. The combined deduction for these taxes is capped ($40,400 for 2026, phasing down only above $505,000 of MAGI), but at $11,400 of taxes and $90,000 of MAGI, Ivy is nowhere near it. See [State and Local Taxes (SALT)](/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt).",
+      "followups": [
+        "What if the whole registration fee were a flat charge?",
+        "How does the SALT cap phase down at high income?",
+        "Are property taxes on a rental house capped too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00467.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose income or sales tax.** Ivy may deduct one, not both. Income tax, $6,000, is larger than sales tax, $2,500.\n2. **Add real property tax on her home.** $5,000.\n3. **Add personal property tax based on value.** The value-based part of the car registration fee: $400.\n4. **Drop the nondeductible taxes.** Social Security and Medicare taxes ($7,650) are federal taxes, and the inheritance tax ($1,000) is not deductible.\n5. **Total.** $6,000 + $5,000 + $400 = $11,400.\n6. **Apply the SALT cap.** For 2026 it is $40,400, and Ivy's MAGI of $90,000 is far below the $505,000 phase-down threshold. $11,400 is under the cap.\n\nThe answer is $11,400. On the exam, sort each tax before adding: federal taxes and estate, inheritance, and gift taxes never enter the total.",
+      "followups": [
+        "What if Ivy's sales tax had been $7,000?",
+        "What if Ivy's deductible taxes totaled $45,000?",
+        "Is a later refund of state income tax taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00467.mcq-explain-choices": 1,
+    "MCQ-REG-00467.mcq-concept": 1,
+    "MCQ-REG-00467.mcq-steps": 1
+  }
+}

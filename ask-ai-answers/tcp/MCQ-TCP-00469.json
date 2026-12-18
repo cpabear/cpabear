@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00469",
+  "hash": "a61ff94b9ba4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00469.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A group fostering national amateur sports competition.\" Section 501(c)(3) names fostering national or international amateur sports competition as one of its exempt purposes.\n\n**A trade association that promotes its members' industry.** Promoting an industry serves the business interests of its members, a private interest, and it is not on the list. A group like this may be exempt as a business league under §501(c)(6), but not under §501(c)(3).\n\n**A social club that provides recreation for its members.** Recreation for the members serves the members themselves, not the public. Social clubs are exempt, if at all, under §501(c)(7).\n\n**A civic group that campaigns for candidates for city council.** Participating or intervening in a campaign for or against a candidate for public office is absolutely prohibited for a §501(c)(3) organization. A group whose single purpose is campaigning cannot qualify, because its whole activity is the one thing the Code forbids outright.\n\n**A group fostering national amateur sports competition.** This is the answer. The purpose appears on the list by name, alongside religious, charitable, scientific, testing for public safety, literary, educational, and preventing cruelty to children or animals.\n\nThe $300,000 budget is there to distract. Qualifying depends on the purpose, not on the size of the organization.",
+      "followups": [
+        "What does \"charitable\" include under §501(c)(3)?",
+        "Can a §501(c)(3) organization lobby for legislation?",
+        "Why is a social club exempt under a different section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00469.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the list of exempt purposes in §501(c)(3). The exemption, and the donor's deduction that goes with it, is for organizations that serve the public in specific ways. An organization that serves its own members, or one built around a political campaign, may have a home elsewhere in §501(c), or none at all, but not in (c)(3).\n\nThe listed purposes are religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals. \"Charitable\" is broad: it includes relieving the poor, advancing education or religion, and lessening the burdens of government.\n\n| Group | Whom it serves | Listed purpose? |\n|---|---|---|\n| Trade association | Its members' industry | No (a business league under §501(c)(6)) |\n| Social club | Its members | No (exempt, if at all, under §501(c)(7)) |\n| Civic group campaigning for candidates | A political campaign | No; campaign activity is prohibited outright |\n| Amateur sports group | The public, through national competition | Yes |\n\nOnly the amateur sports group is organized for a purpose the Code names, so it is the answer. The budget plays no part. See [Exempt Purposes](/tcp/entity-tax-compliance/tax-exempt-organizations#exempt-purposes).",
+      "followups": [
+        "Does lessening the burdens of government count as charitable?",
+        "What if the civic group lobbied on bills instead?",
+        "Must the sports group also pass the operational test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00469.mcq-explain-choices": 2,
+    "MCQ-TCP-00469.mcq-concept": 2,
+    "MCQ-TCP-00469.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01632",
+  "hash": "0cadfd76d026",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01632.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500,000. A covenant violation that lets the lender demand repayment makes the debt current unless the lender has waived that right for more than a year from the balance sheet date, or the agreement provides a grace period and a cure within it is probable.\n\n**$500,000.** This counts only the $500,000 of bonds due on June 30, Year 2, and keeps the $2,000,000 note noncurrent because of the waiver. But the waiver runs only to September 30, Year 2, nine months from the balance sheet date. The lender regains the right to demand repayment within the year, so the whole note is current.\n\n**$2,000,000.** This reclassifies the note with the short waiver but forgets the current maturity of the serial bonds. The bonds met every covenant, yet $500,000 of them is due within 12 months, and debt due within a year is current whatever the covenants say.\n\n**$2,500,000.** This is the answer: the $2,000,000 note, because its waiver is too short, plus the $500,000 of bonds due within the year. The $3,000,000 note stays noncurrent under the grace period exception.\n\n**$5,500,000.** This also reclassifies the $3,000,000 note. That agreement gives Grizzly 90 days to cure the violation before the lender can demand repayment, and a cure is probable. When both are true, the debt stays noncurrent.\n\n| Debt | Classification | Current amount |\n|---|---|---|\n| $3,000,000 note, grace period, cure probable | Noncurrent | $0 |\n| $2,000,000 note, waiver to September 30, Year 2 | Current | $2,000,000 |\n| $5,000,000 serial bonds | Split by maturity | $500,000 |\n| Total | | $2,500,000 |",
+      "followups": [
+        "What if the waiver ran until March 31, Year 3?",
+        "What if a cure within the grace period were not probable?",
+        "Could these violations affect the going concern evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01632.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a covenant violation changes the classification of long-term debt.\n\nThe idea: debt is current when the lender can demand payment within a year. A note due in Year 4 looks long-term, but if Grizzly breaks a covenant and the agreement lets the lender call the note, the lender can demand payment now. The balance sheet has to show that.\n\nThe rule: when a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as current unless one of two things is true. Either the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. Separately, any part of the debt that matures within a year is current. The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.\n\nApplied to Grizzly: the $3,000,000 note has a 90-day grace period and a probable cure, so it stays noncurrent. The $2,000,000 note has no grace period, and its waiver ends September 30, Year 2, inside the year, so the whole note is current. The serial bonds are in compliance, so only the $500,000 due June 30, Year 2, is current. Current debt is $2,000,000 + $500,000 = $2,500,000.\n\nThe chapter's section on [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification) covers the rule with a worked example.",
+      "followups": [
+        "How does a short waiver differ from a grace period?",
+        "What if the bonds had also violated a covenant?",
+        "Why recalculate covenant ratios from audited figures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01632.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the debt by what could make it current.** Two notes have covenant violations; the bonds have a current maturity.\n2. **Test the $3,000,000 note.** The agreement has a 90-day grace period and a cure is probable, so the exception applies: current amount $0.\n3. **Test the $2,000,000 note.** There is no grace period, and the waiver ends September 30, Year 2, nine months after year-end. A waiver must run more than a year, so the whole note is current: $2,000,000.\n4. **Test the bonds.** The covenants are met, so only the maturity schedule matters: the $500,000 due June 30, Year 2, is current.\n5. **Add the current amounts.** $0 + $2,000,000 + $500,000 = $2,500,000.\n\nThe answer is $2,500,000. On the exam, check each violated debt for a waiver longer than a year or a grace period with a probable cure, then add the current maturities.",
+      "followups": [
+        "What if the $2,000,000 note's waiver lasted 15 months?",
+        "How much of the serial bonds is noncurrent?",
+        "Why does the grace period exception require a probable cure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01632.mcq-explain-choices": 1,
+    "MCQ-AUD-01632.mcq-concept": 1,
+    "MCQ-AUD-01632.mcq-steps": 1
+  }
+}

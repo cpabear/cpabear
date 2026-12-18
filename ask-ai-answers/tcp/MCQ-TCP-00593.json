@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00593",
+  "hash": "6f5468f4a22d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. The tentative deduction is 20% of QBI, $37,082, but above the phase-in range it cannot exceed the greater of 50% of W-2 wages ($30,000) or 25% of W-2 wages plus 2.5% of UBIA ($35,000).\n\n**$15,000.** This is 25% × $60,000 of W-2 wages alone. It leaves out 2.5% of the UBIA, which is part of the same alternative limit: 25% × $60,000 + 2.5% × $800,000 = $15,000 + $20,000 = $35,000.\n\n**$30,000.** This is 50% × $60,000, the wage-only limit. The limit is the greater of the two amounts, and the alternative using UBIA, $35,000, is higher. A capital-heavy business like a machine shop often does better under the UBIA alternative.\n\n**$35,000.** This is the answer. QBI is $250,000 - $60,000 - $4,590 = $185,410, so the tentative deduction is 20% × $185,410 = $37,082. The limit is the greater of $30,000 or $35,000, so $35,000. The deduction is the lesser of $37,082 or $35,000: $35,000.\n\n**$37,082.** This is 20% of QBI with no wage limit, the answer for a taxpayer below the threshold. Kim's taxable income is above the phase-in range, so the W-2 wage and UBIA limit applies in full.\n\nKim's salary does double duty. It is not QBI, which shrinks the tentative deduction, but it is W-2 wages, which build the limit. Because the machine shop is not a specified service business, the deduction is not phased out entirely at her income level.",
+      "followups": [
+        "What if Kim's salary had been $80,000?",
+        "What if Grizzly had no qualified property?",
+        "What if Kim's taxable income were below the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the W-2 wage and UBIA limit on the QBI deduction, and why an S corporation owner's salary matters on both sides of it.\n\nIn plain English, above an income threshold the QBI deduction is capped by what the business pays in wages or has invested in property, so that the deduction goes to businesses with real payrolls or real capital. In an S corporation, the owner's own salary counts as W-2 wages for this cap, even though it is not QBI.\n\nThe rules, for a taxpayer above the phase-in range in a business that is not a specified service business:\n\n1. Tentative deduction: 20% of QBI.\n2. Limit: the greater of 50% of W-2 wages, or 25% of W-2 wages plus 2.5% of the UBIA of qualified property.\n3. Deduction: the lesser of the two (and of 20% of taxable income, which does not bind here).\n\n| Grizzly | Amount |\n|---|---:|\n| QBI: $250,000 - $60,000 - $4,590 | $185,410 |\n| Tentative deduction, 20% | 37,082 |\n| 50% of W-2 wages | 30,000 |\n| 25% of wages + 2.5% of UBIA: $15,000 + $20,000 | 35,000 |\n| Limit (greater) | 35,000 |\n| Deduction (lesser of tentative or limit) | $35,000 |\n\nThe salary pulls two ways. Raising it builds the limit but shrinks QBI and adds FICA; cutting it does the reverse. That is why, above the threshold, a salary set too low can cost part of the deduction. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
+      "followups": [
+        "Why does the owner's salary count as W-2 wages?",
+        "What is UBIA of qualified property?",
+        "Can too low a salary cost Kim part of the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00593.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute QBI.** $250,000 - $60,000 salary - $4,590 employer FICA = $185,410.\n2. **Compute the tentative deduction.** 20% × $185,410 = $37,082.\n3. **Compute the wage-only limit.** 50% × $60,000 = $30,000.\n4. **Compute the wage-and-UBIA limit.** 25% × $60,000 + 2.5% × $800,000 = $15,000 + $20,000 = $35,000.\n5. **Take the greater limit.** $35,000.\n6. **Take the lesser of the tentative deduction and the limit.** $37,082 versus $35,000: $35,000.\n\nAnswer: $35,000.\n\nCompute both wage limits every time and keep the greater; then compare it with 20% of QBI and keep the lesser.",
+      "followups": [
+        "What if Grizzly's UBIA were $200,000?",
+        "What if Grizzly earned $150,000 before Kim's salary?",
+        "How much total FICA does Kim's salary bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00593.mcq-explain-choices": 1,
+    "MCQ-TCP-00593.mcq-concept": 1,
+    "MCQ-TCP-00593.mcq-steps": 1
+  }
+}

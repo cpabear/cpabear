@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00360",
+  "hash": "15b97ca92327",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Only the first suit is accrued, at the minimum of its range.\n\n**$300,000.** This is the answer. The first suit is probable and estimable, and because counsel names no amount in the $300,000 to $900,000 range as a better estimate than any other, Bear accrues the $300,000 minimum. It discloses a reasonably possible additional loss of up to $900,000 - $300,000 = $600,000. The second suit is only reasonably possible, so Bear discloses it with its $100,000 to $250,000 range and records nothing.\n\n**$400,000.** This adds the low end of the second suit's range: $300,000 + $100,000. A reasonably possible loss is disclosed with its range but not accrued, even when a range is available.\n\n**$600,000.** This is the midpoint of the first range: ($300,000 + $900,000) / 2 = $600,000. When no amount in a range is a better estimate than any other, the accrual is the minimum. A midpoint is never accrued just because it sits in the middle.\n\n**$900,000.** This accrues the top of the first range. Bear accrues the minimum and puts the possible excess in the notes.\n\nThe $1,500,000 the plaintiff seeks is there to distract: a demand is not an estimate of the loss, and neither the accrual nor the disclosure uses it. The fact that insurance covers neither suit simply means there is no recovery to recognize.",
+      "followups": [
+        "What if counsel named $500,000 as most likely?",
+        "What does Bear disclose about the second suit?",
+        "Why is the minimum used instead of the midpoint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Counsel can rarely name one exact figure, so the rules say how to measure a probable loss that comes as a range:\n\n- If one amount in the range is a better estimate than any other, accrue that **best estimate**.\n- If no amount is better than any other, accrue the **minimum** of the range.\n- Either way, disclose the reasonably possible loss above the accrual.\n\nThe midpoint has no special status. Accruing it would pick a number counsel has not singled out.\n\nThe range rule applies only after the loss passes the likelihood test. A reasonably possible loss is never accrued, whatever its range; its range goes in the notes.\n\nBear's two suits:\n\n| Suit | Likelihood | Range | Accrual |\n|---|---|---|---|\n| First | Probable | $300,000 to $900,000, no best estimate | $300,000 (minimum) |\n| Second | Reasonably possible | $100,000 to $250,000 | None; disclose |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 300,000\nCr. Litigation liability[l] 300,000\n```\n\nSo the accrued litigation liability is $300,000, with a note disclosing up to $600,000 more on the first suit and the $100,000 to $250,000 range on the second. See [Measuring a Range of Loss](/far/liabilities/contingencies-and-commitments#measuring-a-range-of-loss).",
+      "followups": [
+        "What if the second suit were also probable?",
+        "Is a litigation accrual ever discounted?",
+        "What should the note call the $300,000 liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00360.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the suits by likelihood.** The first is probable, so it may be accrued. The second is reasonably possible but not probable, so it is disclosed only.\n2. **Measure the first suit.** The range is $300,000 to $900,000, and no amount is a better estimate than any other, so accrue the minimum: $300,000.\n3. **Set aside the plaintiff's demand.** The $1,500,000 sought is not an estimate of the loss.\n4. **Check for insurance.** Neither suit is insured, so there is no receivable, and the liability is $300,000 in any case.\n5. **Add the accruals.** $300,000 + $0 = $300,000.\n6. **Note the disclosures.** Up to $900,000 - $300,000 = $600,000 of additional loss on the first suit, and the $100,000 to $250,000 range on the second.\n\nOn the exam, scan a range question for words like \"best estimate\" or \"most likely.\" If they are missing, accrue the low end.",
+      "followups": [
+        "What if the first suit were insured?",
+        "Does the $1,500,000 demand appear in the notes?",
+        "What if a settlement came before the statements were issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00360.mcq-explain-choices": 1,
+    "MCQ-FAR-00360.mcq-concept": 1,
+    "MCQ-FAR-00360.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01746",
+  "hash": "e327170c5c9e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01746.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion with an emphasis-of-matter paragraph. AU-C 708 requires one when previously issued statements are restated to correct a material misstatement, even though the restated statements are fairly presented.\n\n**Unmodified opinion, with no paragraph on the restatement.** The opinion is right, but the reporting is incomplete. The mistake is assuming that disclosure in Note 2 is enough. The correction of a material misstatement in previously issued statements is one of the situations in which GAAS requires the report to point readers to the note.\n\n**Unmodified opinion, with an other-matter paragraph.** An other-matter paragraph covers matters that are not in the financial statements. One would be required if the auditor's updated opinion on Year 1 differed from the opinion first issued, but Honeycomb & Hollow's opinion on Year 1 is unmodified both times. The restatement itself is disclosed in Note 2, so the paragraph that points to it is an emphasis-of-matter paragraph.\n\n**Unmodified opinion, with an emphasis-of-matter paragraph.** This is the answer. The restated statements are fairly presented and the evidence is sufficient, so the opinion is unmodified. The required paragraph appears in its own Emphasis of Matter section, refers to Note 2, and states that the opinion is not modified with respect to the matter.\n\n**Qualified opinion on Year 1, since the original was misstated.** The mistake is reacting to the original error rather than to the statements now presented. Once the Year 1 statements are restated, the misstatement no longer exists. A qualified opinion responds to a misstatement that remains or to insufficient evidence, and neither applies here.\n\nThe six-year relationship rules out a predecessor auditor, which could call for an other-matter paragraph of its own, but otherwise does not affect the answer.",
+      "followups": [
+        "Is an emphasis paragraph required for a change in accounting principle?",
+        "What if another firm had audited Year 1?",
+        "What would an issuer's auditor include for this restatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01746.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the situations in which GAAS requires an emphasis-of-matter paragraph: the correction of a material misstatement in previously issued financial statements.\n\nThe idea is that some matters are important enough that the standards do not leave emphasis to the auditor's judgment. When a company restates statements it has already issued, readers comparing the years need to know that the earlier numbers changed and why. The note explains the restatement, and the auditor's report points readers to it.\n\nThe rule: an emphasis-of-matter paragraph is often the auditor's choice, but other AU-C sections require one in specific situations. AU-C 708 requires one for a change in accounting principle with a material effect and for the correction of a material misstatement in previously issued statements, and AU-C 800 requires one for statements prepared under a special-purpose framework. The paragraph refers to the note and states that the opinion is not modified. The opinion itself depends only on whether the statements, as now presented, are fairly stated.\n\nApplied to Panda: the Year 1 statements were restated to record the omitted warranty accrual, and Note 2 describes the restatement. Both years, as restated, are fairly presented, so the opinion is unmodified, and AU-C 708 adds the required emphasis-of-matter paragraph pointing to Note 2. Because the opinion on Year 1 is still unmodified, as it was when first issued, there is no changed opinion to explain in an other-matter paragraph.\n\nThe chapter lists the required paragraphs in [When an Emphasis-of-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-emphasis-of-matter-paragraph-is-required).",
+      "followups": [
+        "Why is going concern no longer reported in an emphasis paragraph?",
+        "Which frameworks require an emphasis-of-matter paragraph under AU-C 800?",
+        "When is an other-matter paragraph about a prior period required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01746.mcq-explain-choices": 1,
+    "MCQ-AUD-01746.mcq-concept": 1
+  }
+}

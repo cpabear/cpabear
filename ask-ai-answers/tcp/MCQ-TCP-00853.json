@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00853",
+  "hash": "e4ecdbd98478",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00853.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,905. Points on a refinance are prepaid interest spread over the loan's term, except the share of the points for proceeds used to improve the main home, which is deductible in full in the year paid.\n\n**$140.** This spreads all $7,200 over the 360-month term and deducts seven months: $7,200 × 7 ÷ 360 = $140. It misses the improvement exception. A quarter of the loan, $90,000, paid for the new bedroom, so a quarter of the points is deductible at once.\n\n**$1,905.** This is the answer. The improvement share is $90,000 ÷ $360,000 = 25% of the points, $1,800, deducted in full. The other $5,400 is spread over the term, $15 a month, and the loan was outstanding for seven months of 2026, adding $105.\n\n**$1,940.** This deducts the $1,800 improvement share in full and then also spreads the full $7,200 ($140), so the $1,800 is counted twice. Only the $5,400 that is not deducted at once is spread over the term.\n\n**$7,200.** This deducts all the points in full, the rule for points on a loan to buy, build, or improve the main home. A refinance is not that kind of loan, except for the part of its proceeds spent on improvements.\n\n| Part of the points | Amount | 2026 deduction |\n|---|---:|---:|\n| Improvement share (25%) | $1,800 | $1,800 |\n| Refinance share (75%) | $5,400 | $105 |\n| Total | $7,200 | $1,905 |",
+      "followups": [
+        "What if Parker had used all the proceeds to refinance?",
+        "Are points on a vacation home loan ever deductible at once?",
+        "Can Parker deduct points on a home equity loan for a car?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00853.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how points are deducted, and why they are hard to accelerate at year end.\n\nPoints are interest paid up front, usually for a lower rate. Because they pay for the use of money over the life of the loan, they are prepaid interest, and a cash-method taxpayer deducts prepaid interest over the periods it covers, not when paid. The one exception is points on a loan to buy, build, or improve the taxpayer's principal residence, secured by that home, when paying points is an established practice in the area and the amount is normal there: those are deductible in full in the year paid. Points on a refinance are spread over the loan's term, except the part of a refinance used to improve the main home.\n\nParker's refinance has two parts. The $270,000 that paid off the old mortgage is an ordinary refinance, so its 75% share of the points, $5,400, is spread over 360 months: $15 a month, or $105 for June through December 2026. The $90,000 that added a bedroom improved the main home, so its 25% share, $1,800, is deductible in 2026. Parker paid the points from Parker's own funds at closing, and the other conditions are met. The total is $1,905.\n\nSee [Prepaid Interest and Points](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#prepaid-interest-and-points).",
+      "followups": [
+        "Can paying January's mortgage installment in December help?",
+        "Why is prepaid mortgage interest not deductible early?",
+        "Do points matter to a client who takes the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00853.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the loan by use.** $90,000 ÷ $360,000 = 25% improvement; the other 75% refinances the old mortgage.\n2. **Split the points.** 25% × $7,200 = $1,800 for the improvement; $7,200 - $1,800 = $5,400 for the refinance.\n3. **Deduct the improvement share now.** $1,800 in 2026.\n4. **Find the monthly amount for the rest.** $5,400 ÷ 360 months = $15.\n5. **Count the months in 2026.** The loan started June 1, so June through December is 7 months: 7 × $15 = $105.\n6. **Add.** $1,800 + $105 = $1,905.\n\nParker deducts $1,905 for 2026. On the exam, split refinance points by how the proceeds were used before you amortize anything.",
+      "followups": [
+        "How much of the points remain for later years?",
+        "What if the loan had started on October 1?",
+        "What if the loan had been for a vacation home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00853.mcq-explain-choices": 1,
+    "MCQ-TCP-00853.mcq-concept": 1,
+    "MCQ-TCP-00853.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01018",
+  "hash": "a65923336339",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The excess of expenditures over appropriations compares budgetary-basis expenditures with final appropriations: $8,850,000 - $8,700,000 = $150,000.\n\n**$0.** This compares spending with the original appropriations, and $8,850,000 is under $9,000,000. But the board reduced appropriations to $8,700,000 during the year, and the final appropriation is the legal limit.\n\n**$80,000.** This uses GAAP-basis expenditures: $8,780,000 - $8,700,000 = $80,000. Spending is compared with appropriations on the budgetary basis, which counts outstanding encumbrances as expenditures, because that is how the budget itself is measured.\n\n**$150,000.** This is the answer. Grizzly's legal level of budgetary control is the fund, so the test is the general fund's total: budgetary-basis expenditures of $8,850,000 exceeded final appropriations of $8,700,000 by $150,000. The notes to RSI disclose that excess.\n\n**$300,000.** This is the original-to-final variance, $9,000,000 - $8,700,000, the board's reduction. It has its own column in the schedule, and it is a change in the budget, not overspending.",
+      "followups": [
+        "How does the schedule show the $300,000 reduction?",
+        "Why use budgetary-basis expenditures for this test?",
+        "What explains the $70,000 gap between the two bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government measures and discloses spending beyond its legal budget.\n\nThe idea: appropriations are the legal limit on spending. To test whether a government went past that limit, compare the final limit with spending measured the way the budget measures it. Anything over the limit is disclosed in the notes to RSI.\n\nThe rule:\n\n- Use **budgetary-basis** expenditures, not GAAP-basis.\n- Compare them with **final** appropriations, after all legally authorized amendments, not the original budget.\n- Make the comparison at the **legal level of budgetary control**, here the fund.\n- Disclose any excess in the notes to RSI for the funds with budgetary comparisons.\n\nFor Grizzly's general fund:\n\n| | Amount |\n|---|--:|\n| Expenditures, budgetary basis | $8,850,000 |\n| Less: final appropriations | (8,700,000) |\n| Excess of expenditures over appropriations | $150,000 |\n\nThe board's cut from $9,000,000 to $8,700,000 appears as a $300,000 original-to-final variance in its own column, and the $150,000 overspending appears in the final-to-actual column. The reconciliation to GAAP explains the $70,000 between budgetary-basis expenditures of $8,850,000 and GAAP-basis expenditures of $8,780,000. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
+      "followups": [
+        "What if the board had never reduced appropriations?",
+        "Where are significant variances explained?",
+        "Is this disclosure required for an enterprise fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01018.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the legal limit.** The board reduced appropriations from $9,000,000 to $8,700,000. The final appropriation, $8,700,000, is the limit, tested at the fund level, the legal level of budgetary control.\n2. **Pick the right expenditures.** Use the budgetary basis, which counts outstanding encumbrances: $8,850,000. The $8,780,000 GAAP amount belongs in the reconciliation.\n3. **Compare.** $8,850,000 - $8,700,000 = $150,000 over.\n4. **Keep the other variance separate.** $9,000,000 - $8,700,000 = $300,000 is the original-to-final variance, a change in the budget, not overspending.\n\nThe answer is $150,000.\n\nOn the exam, watch for a budget cut during the year: it can turn spending that looks under budget into an overexpenditure. Always compare with the final budget.",
+      "followups": [
+        "What if budgetary-basis spending were $8,650,000 instead?",
+        "How would the reconciliation to GAAP read here?",
+        "What does the final-to-actual column show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01018.mcq-explain-choices": 1,
+    "MCQ-BAR-01018.mcq-concept": 1,
+    "MCQ-BAR-01018.mcq-steps": 1
+  }
+}

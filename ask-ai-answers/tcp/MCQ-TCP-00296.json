@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00296",
+  "hash": "ff3a09fe5934",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The matching rule changes when Kodiak Realty reports its gain; it does not change Bear Co.'s basis. Bear Co.'s basis is the $160,000 it paid, so its own gain is $190,000 - $160,000 = $30,000.\n\n**$0.** This treats Bear Co.'s gain as deferred too. Only the selling member's intercompany item is deferred, and only while the land stays in the group. Bear Co. sold to an unrelated buyer, so it reports its own gain in 2027, and Kodiak Realty's deferred gain comes in the same year.\n\n**$30,000.** This is the answer. Bear Co. bought the land for $160,000 and sold it for $190,000. Kodiak Realty separately takes its $60,000 gain ($160,000 - $100,000) into account in 2027, so the group reports $90,000 in all.\n\n**$60,000.** This is Kodiak Realty's deferred gain, not Bear Co.'s. Kodiak Realty takes it into account in 2027 because the land has left the group, but it is Kodiak Realty's item, reported as part of its income in the group.\n\n**$90,000.** This gives Bear Co. Kodiak Realty's $100,000 basis: $190,000 - $100,000. That is how consolidated financial statements would eliminate the intercompany profit, and it is the gain a single corporation would have had. For tax, though, Bear Co. keeps its cost basis, and the group reaches the same $90,000 by adding Kodiak Realty's deferred $60,000 to Bear Co.'s $30,000.\n\nThe question asks for Bear Co.'s own gain, not the group's. Read the last line of a consolidated return question carefully: it may ask about S, B, or the group.",
+      "followups": [
+        "What does the group report in total for 2027?",
+        "Why doesn't Bear Co. take Kodiak Realty's basis?",
+        "What would Bear Co. report if it sold for $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the matching rule changes and what it leaves alone. It changes the **timing** of the selling member's item. It does not change the buying member's **basis**.\n\nIn plain English, the group is taxed as if Kodiak Realty and Bear Co. were two divisions of one company, but the regulations get there without rewriting Bear Co.'s books. Bear Co. keeps the $160,000 it paid as its basis and reports its own gain or loss on the outside sale. Kodiak Realty's gain waits, then comes in to fill the gap between what Bear Co. reports and what a single corporation would have reported.\n\n| Item | Amount |\n|---|---:|\n| Bear Co.'s corresponding item: $190,000 - $160,000 | $30,000 |\n| Recomputed corresponding item, with Kodiak Realty's basis: $190,000 - $100,000 | $90,000 |\n| Kodiak Realty takes into account the difference | $60,000 |\n\nThis differs from consolidated financial statements, which would eliminate the intercompany profit and carry the land at Kodiak Realty's $100,000 cost. That approach produces the $90,000, but it is the group's figure, not Bear Co.'s.\n\nSo Bear Co. itself reports $30,000, Kodiak Realty reports $60,000, and the group's $90,000 equals $190,000 - $100,000.",
+      "followups": [
+        "What is a corresponding item?",
+        "How are the two gains' holding periods determined?",
+        "Would anything change if Bear Co. held the land for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00296.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear Co.'s basis.** Its cost, the $160,000 it paid Kodiak Realty. The matching rule does not change it.\n2. **Compute Bear Co.'s own gain.** $190,000 - $160,000 = $30,000. This is Bear Co.'s corresponding item.\n3. **Check Kodiak Realty's item.** Its intercompany gain is $160,000 - $100,000 = $60,000, deferred in 2026.\n4. **Apply the matching rule.** The recomputed corresponding item is $190,000 - $100,000 = $90,000. Kodiak Realty takes in $90,000 - $30,000 = $60,000 in 2027.\n5. **Confirm the group total.** $30,000 + $60,000 = $90,000, the same as a single corporation's $190,000 - $100,000.\n\nAnswer: $30,000.\n\nSteps 3 to 5 are not needed for this question, but they show where the other choices come from. Before computing, underline whose gain the question asks for.",
+      "followups": [
+        "What if Bear Co. sold the land for $130,000?",
+        "When would Kodiak Realty's gain be accelerated instead?",
+        "Is Kodiak Realty's $60,000 long-term or short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00296.mcq-explain-choices": 1,
+    "MCQ-TCP-00296.mcq-concept": 1,
+    "MCQ-TCP-00296.mcq-steps": 1
+  }
+}

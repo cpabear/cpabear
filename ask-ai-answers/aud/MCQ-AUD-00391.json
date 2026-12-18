@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00391",
+  "hash": "f68e3511800e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a comparison of the payroll register with HR's list of active employees. The problem is paying someone who no longer works for Sloth Security, and that comparison looks for exactly that: a name on one list but not on the other.\n\n**Recalculation of gross pay and withholdings.** Recalculation checks the arithmetic. The former employee's pay was computed correctly from the rate and hours in the file, so it would pass.\n\n**Approval of pay rate changes by human resources.** Rate approval addresses whether employees are paid the right amount. No rate changed here; the problem is that the person was paid at all.\n\n**Monthly reconciliation of the payroll bank account to the bank statement.** The bank paid exactly what payroll sent, so the bank statement and the books agree. A reconciliation finds differences between two records, and this error is in both.\n\n**Comparison of the payroll register with HR's list of active employees.** This is the answer. HR recorded the resignation in March, so the former employee is off HR's active list but still on the payroll register. Comparing the two finds that difference. Prompt processing of terminations would have prevented the problem; this comparison detects it when the notice goes astray, as it did here. A department manager's review of the register for her own staff would catch it too.\n\nThe error misstates the occurrence of payroll expense: pay recorded for work no one performed.",
+      "followups": [
+        "Which payroll controls address the amount each employee is paid?",
+        "Who should control the employee master file?",
+        "Would this comparison also catch a fictitious employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two risks that drive payroll controls, and which control answers which.\n\nPayroll can go wrong in two ways. Pay can go to people who do not work for the entity: a fictitious employee added to the file, or a terminated employee never removed. That misstates the occurrence of payroll expense. Or pay can be wrong in amount, through unapproved hours or unauthorized rate changes.\n\n| Risk | Preventive controls | Detective controls |\n|---|---|---|\n| Paying people who do not work here | HR alone changes the master file; terminations processed promptly | Comparison of the payroll register with HR's active employee list; managers' review of the register for their own staff |\n| Paying the wrong amount | Supervisors approve hours; HR approves rates | Review of the master file's change log by someone outside payroll; managers' review of the register |\n\nAt Sloth Security, HR did its part: it recorded the resignation in March. What failed was the hand-off to payroll, because the notice was lost. Once that happened, controls over amounts were no help, since the pay was calculated correctly at the existing rate, and the bank reconciliation agreed because the bank paid what payroll sent.\n\nWhat was needed was a detective control that compares who is paid with who works there. HR's list no longer shows the former employee; the payroll register still does. That is why the comparison of the register with HR's active list would most directly have caught the problem. See [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
+      "followups": [
+        "Why give payroll staff read-only access to the master file?",
+        "What does a manager's review of the register catch?",
+        "How do supervisors' approvals of hours fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00391.mcq-explain-choices": 1,
+    "MCQ-AUD-00391.mcq-concept": 1,
+    "MCQ-AUD-00391.mcq-remember": 1
+  }
+}

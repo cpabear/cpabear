@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01105",
+  "hash": "2db70335fcfd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $155,000. NUBIG nets the built-in gains and losses of every asset on the conversion date, and for a cash-method corporation it also counts receivables it has not yet taxed and expenses it has not yet deducted.\n\n**$65,000.** This includes the $25,000 of unpaid wages but leaves out the $90,000 of receivables: $120,000 - $30,000 - $25,000. A cash-method corporation has not reported its receivables as income, so their basis is zero and their whole $90,000 value is built-in gain.\n\n**$90,000.** This nets only the land's $120,000 gain and the equipment's $30,000 loss. It treats NUBIG as a test of assets alone and leaves out both cash-method items, which belong to C years but will be reported in S years.\n\n**$155,000.** This is the answer: $120,000 - $30,000 + $90,000 - $25,000. Every asset counts, including the loss asset, and the two cash-method items count as well.\n\n**$180,000.** This adds the receivables but leaves out the $25,000 of 2025 wages. Wages earned in a C year but deducted when paid in an S year produce a recognized built-in loss when paid, so they reduce NUBIG too.\n\n| Item | Built-in gain (loss) |\n|---|---:|\n| Land ($300,000 - $180,000) | $120,000 |\n| Equipment ($40,000 - $70,000) | (30,000) |\n| Accounts receivable ($90,000 - $0) | 90,000 |\n| Cash | 0 |\n| Unpaid 2025 wages | (25,000) |\n| NUBIG | $155,000 |\n\nThe $60,000 of accumulated E&P is unrelated. It matters for distributions and the passive income rules, not the built-in gains tax.",
+      "followups": [
+        "What happens when Panda collects the receivables in 2026?",
+        "Does the equipment's loss count if sold after 2030?",
+        "How does NUBIG limit Panda's future built-in gains tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how NUBIG is measured for a cash-method corporation. The idea: NUBIG is the net appreciation the corporation carries into its S years, the most built-in gain that can ever be taxed under §1374. Because it is a net figure, assets worth less than their basis reduce it.\n\nThe rule: NUBIG is the excess of the FMV of all the corporation's assets over their total basis on the first day of its first S year. Income and deductions that belong to C years but are reported in S years count too. For a cash-method corporation, that means:\n\n- **Receivables** have a zero basis, so their full value is built-in gain, and collecting them during the recognition period produces recognized built-in gain.\n- **Expenses incurred but unpaid** will be deducted when paid, which produces a recognized built-in loss, so they reduce NUBIG.\n\nApplied to Panda: the land adds $120,000, the equipment subtracts $30,000, the receivables add $90,000, the cash adds nothing, and the unpaid wages subtract $25,000. NUBIG is $155,000, the cap on the built-in gain Panda can be taxed on from 2026 through 2030. If Panda collects the receivables and pays the wages in 2026, those two items alone produce $65,000 of net recognized built-in gain.\n\nThe chapter explains these items in [Built-In Losses and Cash-Method Items](/tcp/entity-tax-planning/tax-planning-for-s-corporations#built-in-losses-and-cash-method-items).",
+      "followups": [
+        "What if Panda sold the equipment in 2026 for $35,000?",
+        "Would an accrual-method corporation count the receivables?",
+        "Is the tax on the receivables limited by taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01105.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each asset's built-in gain or loss.** Land: $300,000 - $180,000 = $120,000. Equipment: $40,000 - $70,000 = ($30,000). Cash: $0.\n2. **Add the receivables.** Their basis is zero under the cash method: $90,000 - $0 = $90,000.\n3. **Subtract the unpaid expenses.** The 2025 wages will be deducted when paid: ($25,000).\n4. **Net everything.** $120,000 - $30,000 + $90,000 + $0 - $25,000 = $155,000.\n5. **Set aside the extra fact.** The $60,000 of AE&P does not enter NUBIG.\n\nNUBIG is $155,000. On the exam, net every asset, loss assets included, and look for cash-method items before you total.",
+      "followups": [
+        "How much built-in gain do the receivables produce when collected?",
+        "What if the receivables were worth only $80,000?",
+        "Does NUBIG change after the conversion date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01105.mcq-explain-choices": 1,
+    "MCQ-TCP-01105.mcq-concept": 1,
+    "MCQ-TCP-01105.mcq-steps": 1
+  }
+}

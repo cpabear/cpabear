@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00412",
+  "hash": "380fd2db5f2e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900. Mark itemized, so the refund is income, but only to the extent the deduction reduced his tax: the lesser of the $1,200 refund or the $17,000 - $16,100 = $900 by which his itemized deductions exceeded his standard deduction.\n\n**$0.** This would be right if Mark had taken the standard deduction in 2026, because then the tax would never have been deducted. He itemized, and itemizing gave him a $900 benefit over the standard deduction.\n\n**$300.** This is $1,200 - $900, the part of the refund that gave Mark no tax benefit. It is the part he excludes, not the part he includes.\n\n**$900.** This is the answer. Without the $1,200 that was later refunded, his itemized deductions would have been $17,000 - $1,200 = $15,800, and he would have taken the $16,100 standard deduction. So deducting that $1,200 lowered his taxable income by only $17,000 - $16,100 = $900.\n\n**$1,200.** This includes the whole refund, ignoring the standard deduction that was available all along. Only $900 of the refunded tax reduced his tax.\n\nThe $9,000 of state and local taxes is far below the SALT cap, so the cap plays no part here.",
+      "followups": [
+        "What if Mark's itemized deductions had been $18,000?",
+        "What if Mark had taken the standard deduction in 2026?",
+        "How does the SALT cap change a refund's taxable amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax benefit rule (§111): recovering an amount deducted in an earlier year is income only to the extent the earlier deduction reduced tax.\n\nIn plain English, a state income tax refund gives back money that was deducted the year before. If that deduction saved tax, the refund reverses the saving and is income. If it saved nothing, the refund is not income.\n\nThe state income tax refund is the exam's usual setting:\n\n| Prior-year return | Taxable part of the refund |\n|---|---|\n| Standard deduction | None, because the tax was never deducted |\n| Itemized | Lesser of the refund or the excess of itemized deductions over the standard deduction |\n\nThe excess over the standard deduction is the measure because it is all that itemizing gained. Mark's itemized deductions were $17,000 against a $16,100 standard deduction, so itemizing lowered his taxable income by $900 and no more. Take away the $1,200 of refunded tax and he would have itemized only $15,800 and taken the $16,100 standard deduction instead.\n\nSo Mark includes the lesser of $1,200 or $900: $900, in 2027, the year he receives the refund. See [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
+      "followups": [
+        "Does the tax benefit rule apply to medical expense reimbursements?",
+        "Why is the standard deduction the point of comparison?",
+        "What if Mark's state taxes had exceeded the SALT cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00412.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check how Mark deducted in 2026.** He itemized, so the refund can be income.\n2. **Compute the itemized excess.** $17,000 - $16,100 = $900.\n3. **Check the SALT cap.** His $9,000 of state and local taxes was far below it, so all of the tax was deducted, and no cap adjustment is needed.\n4. **Take the lesser.** Lesser of the $1,200 refund or the $900 excess = $900.\n5. **Report it in the year received.** $900 of income in 2027.\n\nOn the exam, a refund question needs two facts about the prior year: whether the taxpayer itemized, and by how much itemized deductions exceeded the standard deduction.",
+      "followups": [
+        "What if the refund were only $600?",
+        "What if his itemized deductions had been $16,500?",
+        "Which year's standard deduction is used in the comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00412.mcq-explain-choices": 1,
+    "MCQ-REG-00412.mcq-concept": 1,
+    "MCQ-REG-00412.mcq-steps": 1
+  }
+}

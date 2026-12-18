@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00847",
+  "hash": "d24615abf576",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Riley's partnership income, reported on a K-1 next March. A projection takes known events as scheduled and estimates only the items whose amounts are not yet known, flagging each one.\n\n**Riley's partnership income (K-1 next March).** This is the judgment item. The K-1 will not arrive until after the year closes, so the projection estimates Riley's share from last year's K-1, adjusted for what Riley knows about the partnership's year, and flags the figure as an estimate.\n\n**A $10,000 bonus fixed by contract.** The amount and the payment date are already set, so this is a known event. It goes into the projection as scheduled. A bonus calls for judgment only when its amount has not been decided.\n\n**The required minimum distribution on December 10.** An RMD is also a known event. Its amount is fixed by the IRA balance at the end of the prior year, and it must be taken by December 31, so nothing about it needs to be guessed.\n\n**The gain on the land sale closing December 15.** A closing scheduled before year end is a known event. The projection computes the gain from the contract price and Riley's basis.\n\n| Input | Examples | Treatment |\n|---|---|---|\n| Year-to-date data | Pay stubs, brokerage statements, the books | Start here |\n| Known events | Remaining paychecks, a set bonus, a scheduled closing, an RMD | Include as scheduled |\n| Judgment items | A bonus not yet set, a fund's estimated distribution, a late K-1 | Estimate and flag |\n\nFlagging matters because a plan that works only if one estimate is right is fragile.",
+      "followups": [
+        "How should the projection treat a mutual fund's December distribution?",
+        "Why project next year's income as well?",
+        "When can a salary simply be annualized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a year-end projection is built and which inputs need judgment.\n\nA projection is a draft of this year's return, prepared while there is still time to change it. It is only as good as its inputs, so the chapter sorts them into three kinds. **Year-to-date data** come from pay stubs, brokerage statements, and the business books through the latest month. Items that arrive evenly, such as a salary, can be annualized; lumpy items need their actual pattern. **Known events** through December 31 are added as scheduled: remaining paychecks, a bonus already set, a closing on a sale, a required minimum distribution. **Judgment items** are amounts no one knows yet: a bonus not yet set, mutual fund capital gain distributions (funds publish estimates in November and December), and Schedules K-1 that arrive after the year closes.\n\nThe rule for judgment items is to estimate them and flag each one. A K-1 is estimated from last year's K-1 and what the client knows about the entity's year. Flagging tells the adviser which conclusions depend on a guess, since a plan that works only if one estimate is right is fragile.\n\nHere, the contract bonus, the RMD, and the scheduled land closing are all known events. Only Riley's partnership income, which will be reported on a K-1 in March, has to be estimated, so it is the item to flag.\n\nSee [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "followups": [
+        "What lines does a full projection include?",
+        "How do I estimate income from a K-1 that has not arrived?",
+        "What makes a year-end plan fragile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00847.mcq-explain-choices": 1,
+    "MCQ-TCP-00847.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00278",
+  "hash": "64f395c6abff",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is invoice 5010 for Sun Bear Sporting, $2,500, Open. It passes every constraint: its ID is new, customer 105 exists, the amount is positive, and Open is an allowed status.\n\n**Invoice 5008 for Kodiak Partners, $3,000, Disputed.** Invoice 5008 already exists (Panda Industries' January invoice), and `PRIMARY KEY` requires each InvoiceID to be unique, so the row is refused under entity integrity. Kodiak and Disputed are both fine; the ID is the problem.\n\n**Invoice 5009 for customer 199, $4,000, Open.** Customer 199 has no row in Customers, so `REFERENCES Customers (CustomerID)` refuses the row under referential integrity. This is how the constraint would have kept orphan invoice 5007 out.\n\n**Invoice 5011 for Polar Inc., $1,500, Void.** The `CHECK` on Status allows only Open, Paid, and Disputed, so a status of Void is refused under domain integrity.\n\n**Invoice 5010 for Sun Bear Sporting, $2,500, Open.** This is the answer. Sun Bear's missing credit limit is a fact about the Customers table, and no constraint on Invoices looks at it.\n\nWhether Bear Co. should bill a customer with no approved credit limit is a credit control question, which a constraint on the Invoices table does not answer.",
+      "followups": [
+        "What would happen to an invoice with an amount of zero?",
+        "Which constraint would refuse an invoice with no date?",
+        "How could the database block sales without a credit limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `CREATE TABLE` constraints enforce the three integrity rules in the database itself.\n\nA constraint is a rule the database checks on every row it saves, refusing any row that breaks it. The chapter's Invoices definition switches on all three integrity rules:\n\n| Constraint | Rule enforced | Refuses |\n|---|---|---|\n| `InvoiceID INTEGER PRIMARY KEY` | Entity integrity | A duplicate or missing InvoiceID |\n| `CustomerID ... REFERENCES Customers (CustomerID)` | Referential integrity | A customer that is not in Customers |\n| `NOT NULL` and `CHECK` | Domain integrity | A missing value, a zero or negative amount, or a status outside the list |\n\nApplied to the four new invoices:\n\n- Invoice 5008 for Kodiak Partners has a duplicate ID, so it is refused.\n- Invoice 5009 is for customer 199, who does not exist, so it is refused.\n- Invoice 5011 has a status of Void, which is not allowed, so it is refused.\n- Invoice 5010 for Sun Bear Sporting, $2,500, Open, passes every check.\n\nSun Bear's NULL credit limit sits in Customers, and none of these constraints looks at it, so the database accepts invoice 5010. Constraints are evidence that integrity rules are applied rather than merely intended, but they enforce only the rules they state. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "followups": [
+        "Why are constraints better evidence than a written policy?",
+        "What does entity integrity require of a primary key?",
+        "Which category of SQL command is CREATE TABLE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00278.mcq-explain-choices": 1,
+    "MCQ-ISC-00278.mcq-concept": 1,
+    "MCQ-ISC-00278.mcq-remember": 1
+  }
+}

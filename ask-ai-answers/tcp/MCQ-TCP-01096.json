@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01096",
+  "hash": "90bb7a918483",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. A large corporation may base only its first installment on last year's tax; everything due after that is measured against the current year, so by the third installment it must have paid 75% of its 2026 tax.\n\n**$47,250.** This treats Grizzly as not large and pays 25% × $63,000 = $15,750 a quarter, three times. A corporation is large if its taxable income was $1,000,000 or more in any of the 3 preceding years. Grizzly's 2023 income of $1,100,000 makes it large for 2026, even though 2024 and 2025 were lower.\n\n**$115,750.** This uses last year's tax for the first installment ($15,750) and the current year's for the next two ($50,000 each). It misses that the second installment must also make up the $34,250 by which the first fell short of $50,000.\n\n**$150,000.** This is the answer: $15,750 + $84,250 + $50,000, which is 75% × $200,000. The smaller first installment only delays part of the payment by one quarter.\n\n**$200,000.** This is the whole year's required annual payment. The fourth installment, $50,000, is not due until December 15, so only $150,000 is due by September 15.\n\n| Installment | Amount | Basis |\n|---|---|---|\n| April 15 | $15,750 | 25% of 2025's $63,000 |\n| June 15 | $84,250 | $50,000 plus the $34,250 shortfall |\n| September 15 | $50,000 | 25% of $200,000 |",
+      "followups": [
+        "What if Grizzly's 2023 income had been $900,000?",
+        "How would the annualized method change these installments?",
+        "How is the underpayment penalty computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the required installments of estimated tax for a large corporation. The idea: a corporation can generally pay estimated tax based on last year's tax, a safe and predictable amount. A large corporation gets that safe harbor only for its first installment.\n\nThe rule: each installment is 25% of the required annual payment, the lesser of 100% of the current year's tax or 100% of the prior year's tax, if the prior year was a full 12-month year with a positive tax. A large corporation, one with taxable income of $1,000,000 or more in any of the 3 preceding years, can use the prior-year amount for its first installment only. It must make up the shortfall with the second installment and base the rest on the current year.\n\nApplied to Grizzly: the 3 years before 2026 are 2023, 2024, and 2025, and 2023's $1,100,000 of taxable income makes Grizzly large, even though its income has fallen since. Its first installment can be $15,750, 25% of $63,000, but the second must bring the total to 50% of $200,000, and the third to 75%: $150,000 by September 15.\n\nSee [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
+      "followups": [
+        "When does a corporation have to pay estimated tax at all?",
+        "What if Grizzly's 2025 had been a short year?",
+        "How does the annualized method help a seasonal business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01096.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for large corporation status.** The preceding 3 years are 2023, 2024, and 2025. Taxable income of $1,100,000 in 2023 is at least $1,000,000, so Grizzly is large.\n2. **First installment.** It may use last year's tax: 25% × $63,000 = $15,750.\n3. **Current-year installment.** 25% × $200,000 = $50,000.\n4. **Second installment.** $50,000 plus the first installment's shortfall of $50,000 - $15,750 = $34,250: $84,250.\n5. **Third installment.** $50,000.\n6. **Total by September 15.** $15,750 + $84,250 + $50,000 = $150,000, or 75% × $200,000.\n\nThe answer is $150,000. On the exam, check all 3 preceding years for the $1,000,000 test, not just last year.",
+      "followups": [
+        "What is Grizzly's smallest fourth installment?",
+        "What if Grizzly were not a large corporation?",
+        "What if Grizzly expected only $50,000 of 2026 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01096.mcq-explain-choices": 1,
+    "MCQ-TCP-01096.mcq-concept": 1,
+    "MCQ-TCP-01096.mcq-steps": 1
+  }
+}

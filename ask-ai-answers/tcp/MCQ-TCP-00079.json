@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00079",
+  "hash": "9206d4678acd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360. Since 2026, itemized charitable gifts are deductible only above 0.5% of AGI, $1,500 here, and bunching two years of gifts into one year applies that floor once instead of twice.\n\n**$0.** This assumes bunching helps only a couple who would otherwise take the standard deduction. Arden and Skyler itemize either way, so bunching does not help them clear the standard deduction, but it does avoid one year's 0.5% floor.\n\n**$360.** This is the answer. Giving $12,000 each year yields $12,000 - $1,500 = $10,500 of deductions each year, $21,000 in all. Bunching yields $24,000 - $1,500 = $22,500 in 2026 and nothing in 2027. The extra $1,500 of deductions saves 24% × $1,500 = $360.\n\n**$720.** This assumes the bunched gift escapes the floor entirely, so it saves two years' floor, 24% × $3,000. The $24,000 gift is still reduced by 0.5% of AGI; only the second year's $1,500 floor is saved.\n\n**$2,880.** This treats the second $12,000 as a new deduction: 24% × $12,000. Given directly in 2027, it would have been deductible too, so bunching changes only its year, plus the one floor it avoids.\n\nThe fund's grants to their charities in 2027 are not deductible; the deduction came when the couple contributed to the fund.",
+      "followups": [
+        "Would bunching three years of gifts save more?",
+        "How does bunching help a couple near the standard deduction?",
+        "Can the fund's 2027 grants pay their church pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why bunching charitable gifts helps even a couple who itemizes every year. Before 2026, bunching mattered mainly near the standard deduction: gathering two years of gifts into one let a couple itemize that year and take the standard deduction in the other. Starting in 2026, a second reason applies to everyone who itemizes: gifts are deductible only above **0.5% of the contribution base** (generally AGI). That floor is subtracted in every year with itemized gifts, so concentrating the gifts into fewer years subtracts it fewer times.\n\n| | Give $12,000 each year | Bunch $24,000 in 2026 |\n|---|---:|---:|\n| 2026 gifts | $12,000 | $24,000 |\n| 2026 floor (0.5% × $300,000) | (1,500) | (1,500) |\n| 2027 gifts | 12,000 | 0 |\n| 2027 floor | (1,500) | 0 |\n| Total deductions | $21,000 | $22,500 |\n\nBunching adds $1,500 of deductions, worth 24% × $1,500 = $360. A donor-advised fund makes this practical: the couple deducts the whole contribution in 2026, and the fund makes grants to their charities in 2027, which are not deductible again. See [Changing Tax Law](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
+      "followups": [
+        "Does the 0.5% floor apply to non-itemizers?",
+        "How does the floor change as AGI rises?",
+        "Why did planners speed up gifts into 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00079.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the floor.** 0.5% × $300,000 AGI = $1,500 a year.\n2. **Deductions from giving each year.** $12,000 - $1,500 = $10,500 in each year; $10,500 × 2 = $21,000.\n3. **Deductions from bunching.** 2026: $24,000 - $1,500 = $22,500. 2027: no itemized gifts, so nothing.\n4. **Extra deductions from bunching.** $22,500 - $21,000 = $1,500.\n5. **Tax saved.** They are in the 24% bracket in both years: 24% × $1,500 = $360.\n\nAnswer: $360.\n\nOn the exam, when both plans give the same total, the difference comes only from limits applied each year. Find the limit that bunching applies fewer times.",
+      "followups": [
+        "What if their 2027 bracket were 32%?",
+        "Are the fund's grants in 2027 deductible?",
+        "What if their AGI were $200,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00079.mcq-explain-choices": 1,
+    "MCQ-TCP-00079.mcq-concept": 1,
+    "MCQ-TCP-00079.mcq-steps": 1
+  }
+}

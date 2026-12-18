@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00904",
+  "hash": "6c5892a2675e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00904.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is neither report. Grizzly's audit is exempt from the CAM requirements because Grizzly is an emerging growth company, and Kodiak's report includes key audit matters only if the auditor is engaged to report them or law or regulation requires them. Neither condition is met.\n\n**Neither report.** This is the answer. Grizzly files reports with the SEC, so its audit follows PCAOB standards, but audits of emerging growth companies are exempt from the CAM requirements, and its auditor does not include CAMs voluntarily. Kodiak has not engaged its auditor to report KAMs, and no law or regulation requires them.\n\n**Grizzly's report only.** This treats every SEC filer as subject to CAMs. Grizzly is an issuer, but audits of emerging growth companies are exempt. The auditor may include CAMs voluntarily but need not, and here it does not.\n\n**Kodiak's report only.** This treats key audit matters as required. For nonissuers they are optional: the auditor reports them only when engaged to, or when law or regulation requires it.\n\n**Both reports.** Neither requirement applies: Grizzly's audit is exempt from CAMs, and Kodiak has not engaged its auditor to report KAMs.\n\nEach report could have had the section. Grizzly's auditor could include CAMs voluntarily, and Kodiak could engage its auditor to report KAMs. Neither did.",
+      "followups": [
+        "Which other issuer audits are exempt from CAMs?",
+        "Can Kodiak's auditor report KAMs without being engaged to?",
+        "Would Grizzly need CAMs if it weren't an emerging growth company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00904.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the two kinds of significant-matter sections are required. CAMs and KAMs do a similar job, telling readers about the matters that mattered most in the audit, but their defaults are opposite.\n\n| | Critical audit matters (issuers, PCAOB) | Key audit matters (nonissuers, AICPA) |\n|---|---|---|\n| Default | Required | Not reported |\n| Exceptions | Not required for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and employee stock purchase, savings, and similar plans, which may include them voluntarily | Reported when the auditor is engaged to report them, or law or regulation requires it |\n| Opinion types | Requirements do not apply with an adverse opinion or a disclaimer | Not reported with an adverse opinion or a disclaimer, unless law or regulation requires them |\n\nGrizzly files with the SEC, so it is an issuer and the CAM default would apply, but as an emerging growth company its audit is exempt, and its auditor does not opt in. Kodiak is a nonissuer with no engagement to report KAMs and no law or regulation requiring them, so the KAM default, not reported, holds.\n\nSo neither report must include the section. See [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers).",
+      "followups": [
+        "Are KAMs and CAMs selected the same way?",
+        "What must the report describe for each KAM?",
+        "What does an issuer report say when there are no CAMs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00904.mcq-explain-choices": 1,
+    "MCQ-AUD-00904.mcq-concept": 1,
+    "MCQ-AUD-00904.mcq-remember": 1
+  }
+}

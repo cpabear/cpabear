@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00467",
+  "hash": "0f3713e7c857",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that web browsing bypasses the corporate network's defenses. The setting described is split tunneling: only traffic bound for corporate systems goes through the tunnel, and everything else goes straight to the internet.\n\n**Corporate data crosses the internet without encryption.** This misreads which traffic leaves the tunnel. Traffic bound for corporate systems still goes through the encrypted TLS tunnel. Only the employees' other browsing goes out directly, and that browsing is not corporate data in transit.\n\n**Web browsing bypasses the corporate network's defenses.** This is the answer. Browsing that goes straight to the internet never passes through the organization's web filters, intrusion prevention, or monitoring. Yet the same laptop is connected to the corporate network at the same time, so a laptop infected while browsing can carry the malware through the tunnel into the network.\n\n**Former employees keep their VPN access after they leave.** Prompt removal of departed users is a real VPN control, but it is a separate one. How traffic is routed has nothing to do with who is allowed to log in.\n\n**A stolen password alone is enough to log in to the VPN.** The VPN requires multi-factor authentication, so a password alone is not enough. The routing setting does not change how users authenticate.\n\nThe TLS and MFA details in the stem are there to rule out the encryption and password choices: Kingfisher has those controls, and the configuration change leaves them in place. Organizations that allow split tunneling usually compensate with endpoint protections that travel with the device; otherwise, they send all traffic through the tunnel.",
+      "followups": [
+        "Which endpoint protections would compensate for split tunneling?",
+        "How does a site-to-site VPN differ from this one?",
+        "Why must departed users lose VPN access promptly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a VPN secure, and the one setting that quietly weakens it.\n\nA virtual private network creates an encrypted tunnel across a public network, usually the internet. A remote access VPN, like Kingfisher's, connects an individual user to the organization's network. The chapter says VPN security depends on four things:\n\n| VPN control | What it protects against |\n|---|---|\n| Strong encryption protocols (IPsec or TLS) | Traffic being read or changed in transit |\n| MFA for every VPN login | A stolen password opening the network |\n| Prompt removal of departed users | Former employees keeping a way in |\n| Attention to split tunneling | Traffic that skips corporate defenses |\n\n**Split tunneling** lets a connected device reach the internet directly instead of through the corporate network. It saves bandwidth, but the traffic that leaves the tunnel never passes through the organization's web filters, intrusion prevention, or monitoring. The risk is not to that traffic itself: it is that the same device sits on the corporate network at the same moment, so whatever it picks up while browsing can ride the tunnel inside.\n\nKingfisher has the first two controls: TLS and MFA. Its bandwidth-saving configuration is split tunneling, which creates exactly the fourth risk, so the answer is that web browsing bypasses the corporate network's defenses. See [Virtual Private Networks (VPNs)](/isc/security/mitigation#virtual-private-networks-vpns).",
+      "followups": [
+        "Why would IT accept split tunneling at all?",
+        "What does full tunneling cost Kingfisher?",
+        "Should VPN logins be logged for review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00467.mcq-explain-choices": 1,
+    "MCQ-ISC-00467.mcq-concept": 1,
+    "MCQ-ISC-00467.mcq-remember": 1
+  }
+}

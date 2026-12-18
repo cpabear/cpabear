@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00983",
+  "hash": "13bc34aa727f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00983.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a deviation. The documented match of every invoice is a well-designed control, and the clerks skip it for most invoices, a failure in operation.\n\n**A documentation update.** This fits a process that changed for an acceptable reason with the risk still covered. The manager's informal agreement is not enough: no one approved the change formally or assessed its risk, and invoices of $5,000 or less now go unmatched, so the risk is not covered.\n\n**A control gap.** A control gap is a problem of design: no control addresses the risk, or the documented one would fail even if performed. The match as documented covers every invoice and would keep Polar from paying for goods not received. The design is sound; the clerks do not follow it.\n\n**A deviation.** The clerks skipped the match for 1,200 of October's 1,500 invoices, 80% by count and $1.8 million of $7.8 million, about 23.1%, by value. A well-designed control not performed is a deviation, and the response is to enforce it, here by turning on the ERP's automatic match for every PO invoice.\n\n**An inefficiency.** An inefficiency is a step with no control purpose. The match is the control against paying for goods never received, and a fictitious invoice kept at $5,000 or less would never be compared with a receipt.",
+      "followups": [
+        "How much unmatched value does that mean for a year?",
+        "Why is the clerks' vendor master access a control gap instead?",
+        "How would automating the match change the clerks' hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00983.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a difference found by comparing the narrative with walkthrough notes. The classification turns on two questions. Does the difference affect a control? If so, would the control as documented address the risk if people performed it?\n\n- If the control is well designed but not performed, or not as designed, it is a **deviation**, a failure in operation.\n- If no control addresses the risk by design, it is a **control gap**.\n- If the process changed for an acceptable reason and the risk is still covered, it is a **documentation update**.\n- If the step adds cost but no control, it is an **inefficiency**.\n\nStep 4 of Polar Inc.'s narrative requires a three-way match of every invoice. Note 2 shows the clerks match only invoices over $5,000, under an informal agreement made when volume grew. The match is a control, and as documented it would address the risk of paying for goods not received. It is simply skipped for 80% of invoices by count and 23.1% by value. That is a deviation. The informal agreement explains the cause but does not turn the change into a documentation update, because no one approved it formally or assessed its risk, and the risk is no longer covered.\n\nSee [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
+      "followups": [
+        "What would make a process change acceptable?",
+        "Why measure a deviation by both count and value?",
+        "What recommendation fixes the partial match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00983.mcq-explain-choices": 1,
+    "MCQ-ISC-00983.mcq-concept": 1
+  }
+}

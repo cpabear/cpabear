@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00232",
+  "hash": "3c708d4ab565",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00232.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $214,000. The machine's cost is every cost necessary to acquire it and get it ready for its intended use, and nothing else.\n\n**$214,000.** This is the answer. Start with the invoice price net of the cash discount, $200,000 - $4,000 = $196,000, then add freight ($6,000), installation ($9,000), and the test runs before production ($3,000): $196,000 + $6,000 + $9,000 + $3,000 = $214,000. Each of those was needed to get the machine to the factory and working.\n\n**$216,400.** This adds the $2,400 maintenance contract. The contract buys service over the year that starts March 1, Year 2, so it is a prepaid expense, recognized as expense over that year. It does nothing to get the machine ready for use.\n\n**$218,000.** This records the $200,000 invoice price without subtracting the $4,000 cash discount. The purchase price is the invoice amount less trade and cash discounts, so Polar's price is $196,000.\n\n**$219,000.** This adds the $5,000 repair. Polar's workers dropped the machine, and fixing damage caused by careless installation was not necessary to prepare it for use. The repair is an expense of Year 2.\n\nEvery item gets the same test: was this cost needed to get the asset ready? The price, net of the discount, and the freight, installation, and testing pass. The repair and the maintenance contract do not.",
+      "followups": [
+        "Is a trade discount treated the same way?",
+        "How is the maintenance contract recorded over the year?",
+        "Would interest on a loan to buy the machine be capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00232.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the historical cost of PP&E. An asset is recorded at the total cost to acquire it and prepare it for its intended use. Each cost faces one question: was it necessary to get the asset ready? If so, it is capitalized. If not, it is expensed, or it is a separate asset of its own.\n\nThe chapter's cost components, applied to Polar's machine:\n\n| Cost component | In this question |\n|---|---|\n| Purchase price, less trade and cash discounts | $200,000 - $4,000 = $196,000 |\n| Directly attributable costs: freight, installation, testing | $6,000 + $9,000 + $3,000 = $18,000 |\n\nTwo costs fail the test. Repairing damage from careless installation was not needed to get the machine ready; a careful crew would not have spent it, so the $5,000 is a repair expense. The $2,400 maintenance contract pays for service after the machine is already in use, so it is a prepaid expense recognized over the year it covers.\n\nThat leaves $196,000 + $18,000 = $214,000 as the machine's cost, which Polar depreciates over its useful life. See [Initial Measurement: Historical Cost](/far/assets/property-plant-and-equipment#initial-measurement-historical-cost).",
+      "followups": [
+        "What other costs count as directly attributable?",
+        "What journal entry records the machine on March 1?",
+        "How is an asset retirement obligation added to cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00232.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the price, net of discounts.** $200,000 invoice - $4,000 cash discount = $196,000.\n2. **Add the costs of getting the machine ready.** Freight $6,000, installation $9,000, and test runs $3,000: $6,000 + $9,000 + $3,000 = $18,000.\n3. **Screen out the rest.** The $5,000 repair fixes damage Polar's workers caused, so it was not necessary and is expensed. The $2,400 maintenance contract covers service after the machine is in use, so it is a prepaid expense.\n4. **Add.** $196,000 + $18,000 = $214,000.\n\nThe answer is $214,000.\n\nOn the exam, mark each cost in the list \"capitalize\" or \"expense\" before adding anything. Costs that come from a mistake, or that pay for service after the asset is running, are the usual traps.",
+      "followups": [
+        "What if the workers had not damaged the machine?",
+        "Where does the $5,000 repair appear?",
+        "Would a special foundation for the machine be capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00232.mcq-explain-choices": 1,
+    "MCQ-FAR-00232.mcq-concept": 1,
+    "MCQ-FAR-00232.mcq-steps": 1
+  }
+}

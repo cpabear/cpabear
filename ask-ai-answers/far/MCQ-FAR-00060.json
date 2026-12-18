@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00060",
+  "hash": "e031373a7d30",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00060.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Only the receivable and payable denominated in euros are remeasured. The payable fixed in U.S. dollars carries no exchange risk for Bear, wherever the supplier is.\n\n**$0.** This treats the Italian purchase as denominated in euros. At $1.10, $55,000 is 50,000 euros, which would cost $58,000 at $1.16, a $3,000 loss that cancels the net $3,000 gain. But Bear owes a fixed $55,000, so the euro's rise does not change that payable.\n\n**$3,000.** This is the answer. The receivable from the German customer gains 100,000 euros × ($1.16 - $1.10) = $6,000. The payable to the French supplier loses 50,000 euros × ($1.16 - $1.10) = $3,000. The dollar payable has no gain or loss. Net: $6,000 - $3,000 = $3,000 gain.\n\n**$6,000.** This counts only the receivable. The French payable is also denominated in euros, and the stronger euro makes it cost $3,000 more.\n\n**$9,000.** This counts the change on the French payable as a gain: $6,000 + $3,000. When the euro strengthens, a payable in euros costs more dollars, which is a loss.",
+      "followups": [
+        "What if the euro had weakened to $1.05?",
+        "Who bears the exchange risk on the Italian purchase?",
+        "Where is the net gain reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00060.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what creates a foreign currency transaction gain or loss.\n\nA foreign customer or supplier does not, by itself, create exchange risk. What matters is the currency in which the receivable or payable is **denominated**: the currency in which its amount is fixed and will be settled. A transaction gain or loss arises only on a receivable or payable denominated in a currency other than the entity's functional currency.\n\nBear's functional currency is the U.S. dollar, so:\n\n| Item | Denominated in | Remeasured? | Gain (loss) |\n|---|---|---|---:|\n| Receivable from the German customer | Euros | Yes | $6,000 |\n| Payable to the Italian supplier | U.S. dollars | No | 0 |\n| Payable to the French supplier | Euros | Yes | (3,000) |\n| **Net transaction gain** | | | **$3,000** |\n\nThe euro rose from $1.10 to $1.16. A euro receivable is now worth more dollars, a gain, and a euro payable costs more dollars, a loss. On the Italian purchase, Bear will pay $55,000 whatever happens to the euro, so the Italian supplier bears the exchange risk instead. See [Which Transactions Produce Gains and Losses](/far/financial-statement-presentation/income-statement#which-transactions-produce-gains-and-losses).",
+      "followups": [
+        "What if Bear's functional currency were the euro?",
+        "Is the equipment remeasured at year-end?",
+        "Are transaction gains part of revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00060.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the currency of each item.** The German receivable and the French payable are in euros. The Italian payable is in U.S. dollars, so it drops out.\n2. **Find the rate change.** $1.16 - $1.10 = $0.06 per euro: the euro strengthened.\n3. **Remeasure the receivable.** 100,000 euros × $0.06 = $6,000. A stronger euro makes it worth more dollars, a gain.\n4. **Remeasure the French payable.** 50,000 euros × $0.06 = $3,000. A stronger euro makes it cost more dollars, a loss.\n5. **Net them.** $6,000 - $3,000 = $3,000 gain.\n\nNet foreign currency transaction gain: $3,000.\n\nOn the exam, ignore where the other party is located. Read only the currency in which each amount will be settled.",
+      "followups": [
+        "What if the receivable were collected on December 31?",
+        "How are the year-end entries recorded?",
+        "What if the French payable were 150,000 euros?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00060.mcq-explain-choices": 1,
+    "MCQ-FAR-00060.mcq-concept": 1,
+    "MCQ-FAR-00060.mcq-steps": 1
+  }
+}

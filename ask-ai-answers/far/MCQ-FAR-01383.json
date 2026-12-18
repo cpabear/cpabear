@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01383",
+  "hash": "dd23f561cd7b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000, with donor restrictions. A pledge due within one year may be measured at net realizable value, without discounting, and a pledge whose cash arrives in a later period carries an implied time restriction.\n\n**$35,849; with donor restrictions.** This discounts the $38,000 with the one-year factor: $38,000 × 0.943396 = $35,849. Bruin measures pledges due within one year at net realizable value, the amount it expects to collect. For so short a period, that amount is a reasonable estimate of fair value, so the discount is dropped.\n\n**$38,000; with donor restrictions.** This is the answer. Net realizable value is $40,000 × 95% = $38,000. The class is with donor restrictions because the cash arrives in Year 2, so the pledge is time-restricted until Bruin collects it.\n\n**$38,000; without donor restrictions.** The amount is right, but the class is wrong. Kodiak's silence about how Bruin may use the money means there is no purpose restriction, but it does not remove the time restriction implied by a payment date in a later period.\n\n**$40,000; with donor restrictions.** This records the pledge at its face amount. The allowance for uncollectible amounts still applies to a short-term pledge; only the discount is dropped. Bruin expects to collect 95%, so $2,000 goes to the allowance.\n\nThe entry on November 1, Year 1:\n\n```journal\nNov 1, Year 1\nDr. Pledges receivable[a] 40,000\n    Cr. Allowance for uncollectible pledges[ca] 2,000\n    Cr. Contributions with donor restrictions[r] 38,000\n```\n\nThe 6% rate is for Bruin's multi-year pledges and plays no part here.",
+      "followups": [
+        "When is the time restriction on this pledge released?",
+        "How would a three-year pledge be measured instead?",
+        "Is this pledge counted as available in the liquidity note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two points about a short-term pledge: how it is measured and which class it belongs to.\n\nThe idea: discounting recognizes that cash in the future is worth less than cash today. When the cash will arrive within a few months, that effect is small, so the standards allow a simpler measure. But even a short wait still matters for the class of net assets, because the money cannot be used until it arrives.\n\nThe rules:\n\n- **Measurement.** A pledge the NFP expects to collect within one year may be measured at net realizable value: the amount it expects to collect, without discounting. The allowance for uncollectible amounts still applies.\n- **Class.** An unconditional pledge payable in a later period carries an implied time restriction until it is collected, so it is with donor restrictions even when the donor names no purpose.\n\nApplied to Bruin: Kodiak's pledge is due June 30, Year 2, within a year of November 1, Year 1. Net realizable value is $40,000 × 95% = $38,000, with a $2,000 allowance. The cash arrives in Year 2, so the $38,000 is contribution revenue with donor restrictions in Year 1. When Bruin collects the cash, the time restriction expires and the amount is released to net assets without donor restrictions.\n\nSee [Pledges Due Within One Year](/far/specialized-reporting/nfp-statement-of-financial-position#pledges-due-within-one-year).",
+      "followups": [
+        "How did Grizzly measure Panda's three-year pledge?",
+        "What entry records the collection in Year 2?",
+        "Is the allowance ever discounted as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01383.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing.** The pledge is due June 30, Year 2, within one year, so Bruin uses net realizable value and skips the discount factor.\n2. **Apply the collection rate.** $40,000 × 95% = $38,000.\n3. **Record the allowance.** $40,000 - $38,000 = $2,000.\n4. **Decide the class.** Kodiak named no purpose, but the cash arrives in Year 2, so the pledge carries an implied time restriction: with donor restrictions.\n\nThe answer is $38,000, with donor restrictions. On the exam, settle the amount and the class as two separate questions: the right amount with the wrong class is still a wrong answer.",
+      "followups": [
+        "When would Bruin need the 0.943396 factor?",
+        "What if the pledge were due in Year 3?",
+        "What entry releases the restriction in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01383.mcq-explain-choices": 1,
+    "MCQ-FAR-01383.mcq-concept": 1,
+    "MCQ-FAR-01383.mcq-steps": 1
+  }
+}

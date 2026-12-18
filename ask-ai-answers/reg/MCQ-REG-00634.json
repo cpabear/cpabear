@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00634",
+  "hash": "04203a907477",
+  "answers": [
+    {
+      "id": "MCQ-REG-00634.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500; $7,000. Only box 1a is a dividend. The $2,000 nondividend distribution in box 3 is a return of capital that reduced Mo's basis from $10,000 to $8,000, so when he sold the shares for $15,000, his gain was $15,000 - $8,000 = $7,000, long-term because he had held them since 2009.\n\n**$1,500; $7,000.** This is the answer.\n\n**$1,500; $15,000.** This fixes the dividends but treats the blank basis as zero. A noncovered security still has a basis, here $10,000 less the $2,000 return of capital, and Mo must supply it.\n\n**$3,500; $5,000.** This taxes the nondividend distribution as a dividend ($1,500 + $2,000) and leaves basis at $10,000 ($15,000 - $10,000). Box 3 is a return of capital that reduces basis, not a dividend. The total, $8,500, happens to match the correct total, but $2,000 of long-term gain is reported as dividends.\n\n**$3,500; $7,000.** This reduces basis for the nondividend distribution but also taxes it as a dividend, which counts the same $2,000 twice.\n\nMo reports $1,500 + $7,000 = $8,500 of income in all, $10,000 less than the draft's $3,500 + $15,000 = $18,500. He enters the $8,000 basis himself on Form 8949, as a long-term sale with basis not reported to the IRS.",
+      "followups": [
+        "What if the box 3 amount had exceeded Mo's basis?",
+        "How does Mo report the sale on Form 8949?",
+        "What if Mo had held the shares only since 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00634.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links two sections of the chapter: a nondividend distribution on Form 1099-DIV and a sale reported on Form 1099-B with no basis.\n\nA nondividend distribution (box 3) is a return of capital. It is not income; instead, it reduces the basis of the shares, and only an amount beyond basis is gain. That lower basis then carries into any later sale. Separately, a noncovered security's Form 1099-B may leave the basis blank, and a draft that treats the blank as zero taxes the whole proceeds. The taxpayer must supply the basis.\n\n| Item | Draft | Corrected |\n|---|---:|---:|\n| Ordinary dividends (box 1a only) | $3,500 | $1,500 |\n| Basis at sale: $10,000 - $2,000 return of capital | 0 | 8,000 |\n| Long-term gain on the $15,000 sale | 15,000 | 7,000 |\n| Total income from the shares | $18,500 | $8,500 |\n\nSo Mo reports $1,500 of ordinary dividends and a $7,000 long-term gain, long-term because he has held the shares since 2009. He reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the $8,000 basis himself.\n\nThe $2,000 does not escape tax for good. By lowering basis, it shows up in the gain instead, taxed as long-term capital gain rather than as a dividend. See [Dividends on Form 1099-DIV](/reg/taxation-of-individuals/how-to-review-form-1040#dividends-on-form-1099-div).",
+      "followups": [
+        "What if the box 3 amount had been $12,000?",
+        "Is a nondividend distribution ever taxed when received?",
+        "What makes a security noncovered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00634.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Dividends.** Box 1a, $1,500, is the only dividend.\n2. **Box 3.** The $2,000 nondividend distribution is a return of capital. Mo's $10,000 basis exceeds it, so none of it is income.\n3. **Adjust basis.** $10,000 - $2,000 = $8,000.\n4. **Supply the basis for the sale.** The broker left it blank, so Mo enters $8,000.\n5. **Compute the gain.** $15,000 - $8,000 = $7,000.\n6. **Find the holding period.** Held since 2009: long-term.\n7. **Answer in the order asked.** $1,500; $7,000.\n\nTotal income is $1,500 + $7,000 = $8,500, which is $18,500 - $8,500 = $10,000 less than the draft.\n\nOn the exam, when a Form 1099-DIV shows box 3 and the same shares are sold later, carry the basis reduction into the sale before computing the gain.",
+      "followups": [
+        "What if Mo's basis had been only $1,500?",
+        "What if Mo had bought the shares in January 2026?",
+        "How much did the draft overstate Mo's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00634.mcq-explain-choices": 1,
+    "MCQ-REG-00634.mcq-concept": 1,
+    "MCQ-REG-00634.mcq-steps": 1
+  }
+}

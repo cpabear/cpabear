@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00116",
+  "hash": "af623ae10d12",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Devon's 2025 AGI did not exceed $150,000, so the prior-year test is 100% of $50,000. Before the deferral, the required payment is the lesser of $54,000 or $50,000; after it, the lesser of $45,000 or $50,000. It falls from $50,000 to $45,000.\n\n**$0.** This assumes the prior-year safe harbor fixes the required payment. The required payment is the lesser of the two tests, and after the deferral 90% of the 2026 tax, $45,000, is below $50,000.\n\n**$5,000.** This is the answer. Before: 90% × $60,000 = $54,000 against $50,000, so $50,000. After: 90% × $50,000 = $45,000 against $50,000, so $45,000. Reduction: $50,000 - $45,000 = $5,000.\n\n**$9,000.** This takes 90% of the $10,000 tax reduction: $54,000 - $45,000. Before the deferral, the prior-year test of $50,000 was already lower than $54,000, so the requirement falls only from $50,000.\n\n**$10,000.** This assumes the required payment falls dollar for dollar with the tax: $60,000 - $50,000. It is the lesser of 90% of this year's tax or 100% of last year's tax, so it falls only as far as the 90% figure drops below $50,000.\n\nDevon's $30,000 of withholding does not change the requirement; it only sets what is left to pay: $15,000 beyond withholding instead of $20,000.",
+      "followups": [
+        "What if Devon's 2025 AGI had been $160,000?",
+        "Is it safe to rely on the 90% figure here?",
+        "How should Devon pay the remaining $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a planning move interacts with the estimated tax safe harbors. A move that cuts this year's tax also cuts the 90% figure, but the required payment moves only when the 90% figure is the lesser of the two tests.\n\nThe rule: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000). Devon's 2025 AGI was $140,000, so the prior-year test is 100% × $50,000 = $50,000.\n\n| | 90% of 2026 tax | 100% of 2025 tax | Required (the lesser) |\n|---|---:|---:|---:|\n| Without the deferral | $54,000 | $50,000 | $50,000 |\n| With the deferral | 45,000 | 50,000 | 45,000 |\n\nThe deferral cuts the 90% figure by $9,000, but the first $4,000 of that only brings it down to the $50,000 that was already setting the requirement. Only the $5,000 below $50,000 lowers the required payment. With $30,000 of withholding, Devon needs $15,000 more instead of $20,000.\n\nThe chapter adds a caution: the 90% figure is only as good as the projection, while last year's tax is known. Devon should rely on the $45,000 only if the deferral is certain to happen. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "followups": [
+        "What if the deferral fell through after Devon paid less?",
+        "Should the extra $15,000 be withheld or paid as estimates?",
+        "How does the deferral affect Devon's 2027 safe harbor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00116.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the prior-year test.** 2025 AGI of $140,000 is not over $150,000, so use 100% × $50,000 = $50,000.\n2. **Find the requirement without the deferral.** 90% × $60,000 = $54,000. The lesser of $54,000 or $50,000 is $50,000.\n3. **Find it with the deferral.** 90% × $50,000 = $45,000. The lesser of $45,000 or $50,000 is $45,000.\n4. **Subtract.** $50,000 - $45,000 = $5,000.\n5. **Translate it into payments.** Beyond the $30,000 of withholding, Devon needs $45,000 - $30,000 = $15,000 instead of $50,000 - $30,000 = $20,000. The withholding does not change the requirement itself.\n\nAnswer: $5,000.\n\nCompute the required payment before and after a move, each time as the lesser of the two tests. Do not take 90% of the change.",
+      "followups": [
+        "What if Devon's withholding were $50,000?",
+        "What if the deferral cut the tax only to $58,000?",
+        "What if Devon's 2025 tax had been $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00116.mcq-explain-choices": 1,
+    "MCQ-TCP-00116.mcq-concept": 1,
+    "MCQ-TCP-00116.mcq-steps": 1
+  }
+}

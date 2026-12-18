@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00990",
+  "hash": "c5ffe762e3cf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00990.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000; $35,000. In a complete liquidation, the S corporation recognizes both gains and losses on its assets as if it sold them, the net passes through and adjusts stock basis, and the shareholder then measures gain on the stock against that adjusted basis.\n\n**$0; $70,000.** This treats the liquidation as tax-free to Polar, the way a partnership generally distributes property without gain. A liquidating corporation recognizes gain and loss on its assets at FMV (§336), so Alex's $70,000 total is split between a pass-through amount and his gain on the stock.\n\n**$35,000; $35,000.** This is the answer. Polar's $50,000 gain on the land and $15,000 loss on the securities net to $35,000, which raises Alex's basis from $50,000 to $85,000. He receives $90,000 + $30,000 = $120,000, a $35,000 capital gain on his stock.\n\n**$35,000; $70,000.** This passes the net gain through but measures the stock gain against Alex's $50,000 beginning basis. The pass-through gain increases basis first, or Alex would be taxed twice on the same $35,000.\n\n**$50,000; $20,000.** This recognizes the land's gain but not the securities' loss, the rule for a nonliquidating distribution. In a complete liquidation losses are recognized too, and the limits on liquidation losses do not apply here because Polar bought the securities for cash and the distribution is pro rata.\n\n| Asset | FMV | Basis | Gain or (loss) |\n|---|---:|---:|---:|\n| Land | $90,000 | $40,000 | $50,000 |\n| Securities | $30,000 | $45,000 | ($15,000) |\n| Net pass-through | | | $35,000 |",
+      "followups": [
+        "What is Alex's basis in the land and the securities?",
+        "When would the loss on the securities be disallowed?",
+        "How would a mortgage on the land change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00990.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an S corporation's complete liquidation is taxed. Two steps happen, but because the corporation's gain or loss passes through and adjusts basis, the shareholder is taxed only once on the total.\n\nThe rule: in a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Each shareholder then treats the distribution as payment for the stock and recognizes capital gain or loss equal to the FMV received minus the adjusted stock basis (§331), and takes the property at FMV. Unlike a nonliquidating distribution, which can produce gain but not loss, a liquidation recognizes losses too, subject to the C corporation limits on loss property distributed to a shareholder who owns more than 50%.\n\nApplied to Alex: Polar recognizes a $50,000 gain on the land and a $15,000 loss on the securities, a net $35,000 that raises Alex's basis from $50,000 to $85,000. The loss limits do not apply, because Polar bought the securities for cash and the distribution is pro rata. Alex receives $120,000 for stock with an $85,000 basis, a $35,000 capital gain. In total he is taxed on $70,000, exactly what he received less his original basis.\n\nSee [Liquidating Distributions](/tcp/entity-tax-compliance/s-corporations#liquidating-distributions).",
+      "followups": [
+        "Why is there only one level of tax?",
+        "What if Alex's stock basis were $150,000?",
+        "When does the built-in gains tax apply in a liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00990.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Polar's gain or loss on each asset.** Land: $90,000 - $40,000 = $50,000 gain. Securities: $30,000 - $45,000 = $15,000 loss.\n2. **Check the loss limits.** Polar bought the securities for cash, and the distribution to its only shareholder is pro rata, so the loss is allowed.\n3. **Net and pass through.** $50,000 - $15,000 = $35,000.\n4. **Adjust stock basis.** $50,000 + $35,000 = $85,000.\n5. **Measure the gain on the stock.** Amount realized: $90,000 + $30,000 = $120,000. Gain: $120,000 - $85,000 = $35,000.\n6. **Check the total.** $35,000 + $35,000 = $70,000, which equals $120,000 - $50,000.\n\nThe answer is $35,000; $35,000. On the exam, finish the corporate level before you open the shareholder level, and check that the two add up to what was received less original basis.",
+      "followups": [
+        "What if Polar had converted from C status three years ago?",
+        "What if Alex had contributed the securities under §351?",
+        "Would the answer change if Alex owned only 40%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00990.mcq-explain-choices": 1,
+    "MCQ-TCP-00990.mcq-concept": 1,
+    "MCQ-TCP-00990.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00588",
+  "hash": "43f8ea40886c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $278. The additional Medicare tax on self-employment income uses net earnings from self-employment, the same 92.35% figure as SE tax: $250,000 × 92.35% = $230,875, which is $30,875 over the $200,000 single threshold, and $30,875 × 0.9% = $278.\n\n**$278.** This is the answer. Hank has no wages to use up any of the threshold, so all of his net earnings above $200,000 bear the 0.9% tax. No employer withholds it, so he pays it with his return on Form 8959.\n\n**$450.** This skips the 92.35% factor and measures the full $250,000 of net profit against the threshold: $50,000 × 0.9%. The tax uses net earnings from self-employment, the same figure as Schedule SE.\n\n**$1,173.** This applies the 3.8% rate of the net investment income tax to the $30,875. The additional Medicare tax on self-employment income is 0.9%.\n\n**$2,078.** This applies 0.9% to all $230,875 of net earnings. Only the amount above the $200,000 threshold bears the tax.\n\nThe $6,000 of dividends is there to distract: it is investment income and does not affect this tax. None of the $278 enters the deduction for half of SE tax, either.",
+      "followups": [
+        "What if Hank also earned $50,000 of wages?",
+        "What threshold applies if Hank marries and files jointly?",
+        "Does a self-employment loss reduce this tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the 92.35% factor from self-employment tax and the threshold of the additional Medicare tax.\n\nThe additional 0.9% Medicare tax applies to wages and self-employment income above a threshold, $200,000 for a single filer. For a self-employed person, self-employment income here means net earnings from self-employment, the same amount that goes on Schedule SE: net profit × 92.35%. Wages, if there were any, would use up the threshold first.\n\n| Step | Hank |\n|---|---:|\n| Schedule C net profit | $250,000 |\n| Net earnings from self-employment: × 92.35% | $230,875 |\n| Less single threshold (no wages to use it up) | (200,000) |\n| Excess | $30,875 |\n| Additional Medicare tax: × 0.9% | $278 |\n\nTwo side points. No employer withholds this tax for a self-employed person, so Hank pays it with his return on Form 8959. And it is not part of the deduction for half of SE tax, which covers only the 15.3% tax figured on Schedule SE. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
+      "followups": [
+        "How do wages change the threshold for SE income?",
+        "Why is the 0.9% tax not part of the SE deduction?",
+        "Would Hank's dividends face the 3.8% tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net earnings from self-employment.** $250,000 × 92.35% = $230,875.\n2. **Reduce the threshold by wages.** Hank has none, so the full $200,000 single threshold applies.\n3. **Find the excess.** $230,875 - $200,000 = $30,875.\n4. **Apply the rate.** $30,875 × 0.9% = $277.88, or $278.\n5. **Leave out the dividends.** They are investment income, which matters only for the net investment income tax.\n6. **Note how it is paid.** No employer withholds it for Hank, so he reports it on Form 8959 and pays it himself. It is not part of the deduction for half of SE tax.\n\nOn the exam, run self-employment income through the 92.35% factor before comparing it with any threshold, just as Schedule SE does.",
+      "followups": [
+        "What if Hank's net profit were $200,000?",
+        "Should Hank include this tax in his estimated payments?",
+        "What if Hank filed jointly with a spouse who has no earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00588.mcq-explain-choices": 1,
+    "MCQ-REG-00588.mcq-concept": 1,
+    "MCQ-REG-00588.mcq-steps": 1
+  }
+}

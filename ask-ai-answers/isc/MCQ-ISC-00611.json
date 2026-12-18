@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00611",
+  "hash": "03d236ecd206",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a Type 1 report as of November 30, Year 2. Sun Bear's system started on October 1, Year 2, so it has no period of operation yet for a Type 2 report to cover, and the employers asked, at least, for design and implementation before January.\n\n**Type 2 for the year ended December 31, Year 2.** The system did not exist until October 1, so neither the description nor the controls could cover a year that began nine months earlier. A Type 2 opinion covers operating effectiveness throughout the period, and for most of that year there was nothing to operate.\n\n**Type 1 as of November 30, Year 2.** This is the answer. A Type 1 report speaks as of a date and addresses whether the description presents the system as designed and implemented on that date and whether the controls in place were suitably designed. That is what the employers asked for, and it can be issued soon after the new system starts, ahead of their auditors' year-end work in January, Year 3.\n\n**Type 2 for the year ending September 30, Year 3.** This would cover a full year of operation, but a report on that period cannot be issued until after September 30, Year 3, long after the employers' auditors need it. It is a sensible later step, not an answer to the immediate need.\n\n**SOC 3® for the period ending December 31, Year 2.** A SOC 3® report addresses the Trust Services Criteria for a general audience. It does not address controls relevant to the employers' financial reporting, and it has no detailed description for their auditors. The employers asked for a SOC 1® report.\n\nOnce the controls have run for a period, usually 6 to 12 months, Sun Bear can move to Type 2 reports, which user auditors need if they plan to rely on the controls.",
+      "followups": [
+        "Can the employers' auditors rely on controls using a Type 1?",
+        "How would Sun Bear avoid gaps between later Type 2 reports?",
+        "What does management assert in a SOC 1® Type 1 engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a Type 1 report is the right choice rather than a Type 2.\n\nThe idea is that a Type 2 report needs history. It gives an opinion on whether controls operated effectively throughout a period, and the service auditor can test that only after the controls have operated for one. A service organization that has just launched a system has no such history, so its first report is often a Type 1.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Covers | A point in time | A period, commonly 6 to 12 months |\n| Opinion addresses | The description and the suitability of design | Those, plus operating effectiveness throughout the period |\n| Can be issued | Soon after the controls are in place | Only after the period ends |\n\nA Type 1 report is a starting point, not a substitute. User auditors who plan to rely on controls need Type 2, so the service organization moves to Type 2 once its controls have run for a period, and each later report usually picks up where the last one ended.\n\nSun Bear's system went live on October 1, Year 2, and its employers want at least design and implementation before January, Year 3. A Type 2 report on calendar Year 2 is impossible, and one on the year ending September 30, Year 3, comes far too late. A Type 1 report as of November 30, Year 2, answers the employers' question in time. See [Choosing Type 1 or Type 2](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-type-1-or-type-2).",
+      "followups": [
+        "What did Kodiak Corp. plan after its Type 1 report?",
+        "Could Sun Bear's first Type 2 report cover only six months?",
+        "Does a Type 1 report include tests of operating effectiveness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00611.mcq-explain-choices": 1,
+    "MCQ-ISC-00611.mcq-concept": 1,
+    "MCQ-ISC-00611.mcq-remember": 1
+  }
+}

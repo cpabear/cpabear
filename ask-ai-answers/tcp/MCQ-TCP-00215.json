@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00215",
+  "hash": "9d2d5ad7231a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $2,500. A loan from a modified endowment contract is treated as a distribution that comes out of earnings first, and the taxable part bears a 10% additional tax before 59½.\n\n**$0; $0.** This applies the rule for a policy that is not a MEC, whose loans are not taxable unless the policy lapses with a loan outstanding. Taylor's policy is a MEC, and its loans are treated as distributions.\n\n**$10,000; $1,000.** This splits the loan pro rata, as for a 529 distribution: earnings are $40,000 of the $100,000 cash value, 40%, and 40% of $25,000 is $10,000. A MEC distributes earnings first, not pro rata.\n\n**$25,000; $0.** This taxes the loan but leaves out the additional tax. Taylor is 50, under 59½, so the taxable part of a MEC distribution bears the 10% tax.\n\n**$25,000; $2,500.** This is the answer. The policy holds $100,000 - $60,000 = $40,000 of earnings, more than the $25,000 loan, so all of the loan is ordinary income, and the additional tax is $25,000 × 10% = $2,500.\n\nA MEC's death benefit is still tax-free; the MEC rules change only how money taken out during the insured's life is taxed.",
+      "followups": [
+        "What makes a policy a modified endowment contract?",
+        "What if Taylor's loan had been $50,000?",
+        "How are withdrawals from an ordinary policy taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how loans and withdrawals from a modified endowment contract (MEC) are taxed.\n\nIn plain English, permanent life insurance gets favorable treatment during the owner's life: withdrawals return premiums first, and policy loans are not taxed. To keep people from using heavily prepaid policies as tax-favored savings accounts, a policy paid up too quickly to meet the Code's seven-pay test becomes a MEC and loses those breaks. Its loans and withdrawals are taxed like an annuity's.\n\nThe rules from the chapter:\n\n| Policy | Loans | Withdrawals | Additional tax before 59½ |\n|---|---|---|---|\n| Not a MEC | Not taxable unless the policy lapses with a loan outstanding | Basis first | None |\n| MEC | Treated as distributions, earnings first | Earnings first | 10% on the taxable part |\n\nBoth kinds pay a tax-free death benefit.\n\n| Taylor's MEC | Amount |\n|---|---:|\n| Cash value | $100,000 |\n| Premiums paid (basis) | (60,000) |\n| Earnings in the policy | $40,000 |\n| Loan, all from earnings | $25,000 |\n| 10% additional tax (Taylor is 50) | $2,500 |\n\nSo the answer is $25,000; $2,500. Had the policy not been a MEC, the loan would not have been taxable. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "followups": [
+        "What is the seven-pay test for?",
+        "When does a regular policy loan become taxable?",
+        "How is a MEC like an annuity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00215.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the policy.** It is a MEC, so a loan is treated as a distribution, earnings first.\n2. **Find the earnings in the policy.** $100,000 cash value - $60,000 premiums = $40,000.\n3. **Compare the loan with the earnings.** $25,000 is less than $40,000, so all of it comes from earnings.\n4. **Compute the amount in income.** $25,000 of ordinary income.\n5. **Check the age.** Taylor is 50, under 59½.\n6. **Compute the additional tax.** $25,000 × 10% = $2,500.\n\nAnswer: $25,000; $2,500.\n\nExam tip: the word \"loan\" suggests no tax, but for a MEC a loan is a distribution. Classify the policy before you decide whether a loan is taxable.",
+      "followups": [
+        "What if Taylor were 62 when she took the loan?",
+        "How much in earnings is left after the loan?",
+        "What if the policy were not a MEC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00215.mcq-explain-choices": 1,
+    "MCQ-TCP-00215.mcq-concept": 1,
+    "MCQ-TCP-00215.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00496",
+  "hash": "3ded6e1e5cec",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00496.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $94,000. The partners first write the equipment down, sharing the $20,000 loss 60:40, and then admit Grizzly under the bonus method using the revised balances.\n\n**$88,000.** This records the write-down, which takes Bear's capital to $100,000 - $12,000 = $88,000, but then credits Grizzly with just its $70,000 contribution. Under the bonus method, Grizzly's capital is 30% of the $200,000 total, $60,000, and the $10,000 difference is a bonus to Bear and Polar.\n\n**$94,000.** This is the answer. Bear absorbs 60% × $20,000 = $12,000 of the write-down, falling to $88,000. Total capital becomes $88,000 + $42,000 + $70,000 = $200,000, and Grizzly's 30% is $60,000. Grizzly pays $10,000 more than that, and Bear receives 60% of the bonus, $6,000: $88,000 + $6,000 = $94,000.\n\n**$96,000.** This splits the write-down equally, $10,000 each, leaving Bear at $90,000 before its $6,000 share of the bonus. A revaluation, like any gain or loss, is shared in the profit-and-loss ratio, 60:40.\n\n**$102,400.** This skips the revaluation: total capital would be $150,000 + $70,000 = $220,000, Grizzly's 30% would be $66,000, and Bear's 60% of the $4,000 bonus would bring it to $100,000 + $2,400. The partners agreed to write the equipment down first, so the bonus is measured against capital that reflects the equipment's fair value.",
+      "followups": [
+        "Why revalue the equipment before admitting Grizzly?",
+        "What is Polar's capital after the admission?",
+        "What if the equipment were written up instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00496.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests revaluing assets before a new partner is admitted, followed by the bonus method.\n\nBook values can be out of date when a new partner joins. The equipment lost $20,000 of value while Bear and Polar owned the business, so that loss should be theirs alone, not partly Grizzly's. The partners therefore work in two stages:\n\n1. **Revalue.** Adjust the assets to fair value and allocate the gain or loss to the existing partners in their profit-and-loss ratio.\n2. **Admit.** Record the admission by the bonus or goodwill method, using the revised capital balances.\n\nThe write-down:\n\n```journal\nDr. Bear, Capital[e] 12,000\nDr. Polar, Capital[e] 8,000\nCr. Equipment[a] 20,000\n```\n\nBear's $88,000 and Polar's $42,000 now total $130,000. Adding Grizzly's $70,000 gives $200,000, and Grizzly's 30% is $60,000. Grizzly pays $10,000 more than the book value it receives, a bonus to Bear and Polar in the 60:40 ratio:\n\n```journal\nDr. Cash[a] 70,000\nCr. Grizzly, Capital[e] 60,000\nCr. Bear, Capital[e] 6,000\nCr. Polar, Capital[e] 4,000\n```\n\nBear's capital ends at $88,000 + $6,000 = $94,000. See [Revaluing Assets Before Admission](/far/equity/partnerships#revaluing-assets-before-admission).",
+      "followups": [
+        "What if the equipment were worth $120,000 instead?",
+        "Why doesn't Grizzly share in the write-down?",
+        "Does the write-down reduce Kodiak's total capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00496.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the write-down.** $100,000 - $80,000 = $20,000 of loss, shared 60:40: Bear $12,000, Polar $8,000.\n2. **Revise the capital balances.** Bear $100,000 - $12,000 = $88,000. Polar $50,000 - $8,000 = $42,000. Total $130,000.\n3. **Compute total capital after admission.** $130,000 + $70,000 = $200,000.\n4. **Compute Grizzly's capital.** 30% × $200,000 = $60,000.\n5. **Find the bonus.** $70,000 - $60,000 = $10,000. Grizzly paid more than its share, so the bonus goes to Bear and Polar, 60:40: Bear $6,000, Polar $4,000.\n6. **Compute Bear's capital.** $88,000 + $6,000 = $94,000.\n\nCheck: Bear $94,000 + Polar $46,000 + Grizzly $60,000 = $200,000.\n\nOn the exam, when the partners revalue assets before an admission, finish the revaluation completely before computing the new partner's share.",
+      "followups": [
+        "What entry records the equipment write-down?",
+        "What if Grizzly contributed $50,000 for 30%?",
+        "What would the bonus be without the revaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00496.mcq-explain-choices": 1,
+    "MCQ-FAR-00496.mcq-concept": 1,
+    "MCQ-FAR-00496.mcq-steps": 1
+  }
+}

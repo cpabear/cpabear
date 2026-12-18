@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00661",
+  "hash": "584e5ad618fe",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00661.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. A qualified opportunity fund deferral needs an investment equal to the gain, not the proceeds, and Riley invested $150,000 of her $200,000 gain.\n\n**$0.** This defers the whole gain because Riley invested part of it. Only the amount invested in the fund, up to the gain, is deferred, so the $50,000 she did not invest is taxed now.\n\n**$35,000.** This also subtracts a 10% basis increase on the $150,000 deferred: $50,000 - $15,000. That increase comes only after the investment is held 5 years, and it reduces the deferred gain taxed later, not the gain taxed now.\n\n**$50,000.** This is the answer. Riley's gain is $500,000 - $300,000 = $200,000. She defers the $150,000 she invested in the fund within 180 days and recognizes the other $200,000 - $150,000 = $50,000 in 2027, as long-term capital gain because she held the shares three years.\n\n**$200,000.** This applies the §1033 rule, which compares the reinvestment with the whole proceeds: $500,000 - $150,000 = $350,000 not reinvested, more than the gain, so the whole gain would be taxed. A QOF deferral looks at the gain, not the proceeds.",
+      "followups": [
+        "When will Riley's deferred $150,000 be taxed?",
+        "What if Riley had invested $200,000 in the fund?",
+        "What happens if she holds the investment for 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00661.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests qualified opportunity fund (QOF) deferral, which works differently from §1031 and §1033.\n\nA taxpayer who sells any property at a capital gain can defer that gain by investing an amount equal to the gain, not the whole proceeds, in a QOF, generally within 180 days of the sale. The investment does not need to resemble what was sold. The amount deferred is the amount invested, up to the gain, and the rest of the gain is taxed now.\n\n| | Involuntary conversion (§1033) | Qualified opportunity fund |\n|---|---|---|\n| What must be reinvested | The proceeds | The gain |\n| Replacement | Similar use (like kind for condemned business or investment real property) | An investment in a QOF |\n| Taxed now | The lesser of the gain or proceeds not reinvested | The gain not invested |\n\nFor gains invested after December 31, 2026, the deferred gain is taxed at the earlier of a sale of the QOF investment or 5 years after the investment. Holding 5 years raises basis by 10% of the deferred gain (30% for a qualified rural opportunity fund), and holding 10 years makes the investment's appreciation tax-free.\n\nRiley's gain is $200,000, and she invested $150,000, so $50,000 is taxed in 2027. If she holds the investment 5 years, her basis rises by $15,000, and $135,000 is taxed in 2032. See [Qualified Opportunity Fund Deferral](/tcp/property-transactions/nontaxable-disposition-of-assets#qualified-opportunity-fund-deferral).",
+      "followups": [
+        "How did the rules differ for gains invested before 2027?",
+        "Does the replacement have to be like-kind property?",
+        "How long does Riley have to invest in the fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00661.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gain on the stock.** $500,000 - $300,000 = $200,000, long-term because Riley held the shares three years.\n2. **Find the amount deferred.** The lesser of the $150,000 invested or the $200,000 gain = $150,000.\n3. **Find the gain recognized now.** $200,000 - $150,000 = $50,000, in 2027.\n4. **Look ahead.** The $150,000 is taxed at the earlier of a sale of the QOF investment or 5 years after the investment. If Riley holds it 5 years, her basis rises by 10% × $150,000 = $15,000, so $135,000 is taxed in 2032.\n\nAnswer: $50,000.\n\nFor a QOF, compare the amount invested with the gain. For §1033, compare the replacement's cost with the proceeds. Using the §1033 comparison here is what produces $200,000.",
+      "followups": [
+        "What if Riley sold the QOF interest in 2029?",
+        "Why doesn't the 10% increase reduce the 2027 gain?",
+        "What if the fund were a qualified rural opportunity fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00661.mcq-explain-choices": 1,
+    "MCQ-TCP-00661.mcq-concept": 1,
+    "MCQ-TCP-00661.mcq-steps": 1
+  }
+}

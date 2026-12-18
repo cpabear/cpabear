@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00842",
+  "hash": "2ce28f3fbdd6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,740,000. Direct expenses are the expenses clearly identifiable with public safety: $8,000,000 of operating costs + $600,000 of fire station and fire truck depreciation + $140,000 of the shared building's depreciation (70% × $200,000) = $8,740,000.\n\n**$8,000,000.** This leaves out depreciation. On the full accrual basis, depreciation of capital assets identified with a function is a direct expense of that function, just like its salaries.\n\n**$8,600,000.** This includes the fire stations and trucks but leaves out the shared building. Depreciation of an asset shared by several functions is divided ratably among them, so the police department's 70% share, $140,000, belongs to public safety. The parks office's 30% goes to the function that includes parks.\n\n**$8,740,000.** This is the answer: $8,000,000 + $600,000 + $140,000.\n\n**$8,990,000.** This adds the $250,000 of bond interest: $8,740,000 + $250,000. Interest on general long-term debt is generally an indirect expense, reported on its own line, even when the bonds built fire stations. It is a direct expense only in the limited cases where borrowing is essential to creating or continuing the program and leaving the interest out would be misleading.\n\nThe $300,000 of city hall depreciation is there to distract. City hall serves all functions, and its depreciation is reported in general government, so it never touches public safety.",
+      "followups": [
+        "Where does the parks office's share of depreciation go?",
+        "Why isn't city hall depreciation spread to the functions?",
+        "How does the bond interest appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes in a function's direct expenses in the statement of activities.\n\nThe idea: the statement must show, at a minimum, the expenses clearly identifiable with each function. Operating costs are easy. Depreciation takes judgment, because it depends on who uses the asset. Interest on general debt is a cost of financing the government as a whole, so it usually stands apart.\n\n| Item | Treatment | Public safety's direct expenses |\n|---|---|---:|\n| Police and fire salaries, supplies, and contracted services | Direct expense of public safety | $8,000,000 |\n| Fire stations and fire trucks (one function) | Direct expense of that function | 600,000 |\n| Shared building, police 70% and parks 30% | Divided ratably among the users | 140,000 |\n| Interest on general obligation bonds | Indirect, on its own line | 0 |\n| City hall (serves all functions) | General government or a separate line | 0 |\n| Total | | $8,740,000 |\n\nThe shared building's share is 70% × $200,000 = $140,000. A government that also allocates indirect expenses, such as central administration, shows them in a separate column, so each function's direct expenses stay visible. See [Direct and Indirect Expenses](/bar/governmental-financial-statements/government-wide-financial-statements#direct-and-indirect-expenses).",
+      "followups": [
+        "How is general infrastructure depreciation reported?",
+        "What does a separate indirect expense column show?",
+        "When is interest a direct expense of a function?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00842.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the operating costs.** Police and fire salaries, supplies, and contracted services: $8,000,000.\n2. **Add depreciation of assets used only by public safety.** Fire stations and fire trucks: $600,000.\n3. **Add public safety's share of the shared building.** 70% × $200,000 = $140,000.\n4. **Leave out indirect items and other functions' costs.** The $250,000 of bond interest goes on the interest on long-term debt line, and the $300,000 of city hall depreciation stays in general government.\n5. **Add.** $8,000,000 + $600,000 + $140,000 = $8,740,000.\n\nThe answer is $8,740,000.\n\nOn the exam, give each depreciation item a home by asking who uses the asset: one function (all of it there), several (split ratably), or every function (general government or its own line).",
+      "followups": [
+        "What if the police used 60% of the building?",
+        "Where is interest on long-term debt shown?",
+        "Would allocated central costs change direct expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00842.mcq-explain-choices": 1,
+    "MCQ-BAR-00842.mcq-concept": 1,
+    "MCQ-BAR-00842.mcq-steps": 1
+  }
+}

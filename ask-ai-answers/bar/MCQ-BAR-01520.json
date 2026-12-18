@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01520",
+  "hash": "01de1fb717b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Withholding shares for taxes keeps an award in equity only if the shares withheld are worth no more than the tax at the maximum statutory rate. Panda's plan allows up to 60%, more than that rate, so the entire award is a liability, remeasured at each reporting date.\n\n**$100,000.** This treats the RSUs as an equity award, measured once at the $20 grant-date share price: 10,000 × $20 × 1/2. That would be right if withholding were limited to the maximum statutory rate. Because the plan allows more, the award is a liability and is remeasured.\n\n**$118,000.** This splits the award, treating only the 60% that may be withheld as a liability at $26 and the other 40% as equity at $20: (6,000 × $26 + 4,000 × $20) × 1/2. The rule does not split the award. When withholding above the maximum statutory rate is allowed, the whole award is a liability.\n\n**$130,000.** This is the answer. Panda pays no dividends, so each RSU's fair value is the share price. At December 31, Year 1, the liability is 10,000 × $26 × 1/2 = $130,000, and because nothing was recognized before, that is the Year 1 cost.\n\n**$260,000.** This recognizes the RSUs' full year-end value, 10,000 × $26. The employees have completed only one of the two years of service, so only half of the value has been earned.\n\n| Plan feature | Classification | Year 1 cost |\n|---|---|--:|\n| Withholding up to the maximum statutory rate | Equity | $100,000 |\n| Withholding above it allowed | Liability | $130,000 |",
+      "followups": [
+        "What is Panda's Year 2 cost at a $24 share price?",
+        "How is the cash paid for withheld shares classified?",
+        "What if Panda's practice was to settle in cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how net share settlement for taxes affects the classification of an award.\n\nThe idea: when RSUs vest, the employee owes income tax, and many plans let the employer keep some of the shares and pay the tax in cash. Paying cash for the employee's taxes is close to buying back shares, so the standard sets a limit: within it, the award stays equity; beyond it, the award is treated as a cash obligation.\n\nThe rules:\n\n- Withholding does not make an award a liability as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions.\n- If the plan allows withholding above that amount, the whole award is a liability, not just the excess.\n- A liability award is remeasured at fair value at each reporting date, with cumulative cost equal to the current fair value times the portion of service completed.\n\nPanda's plan lets employees elect withholding of up to 60% of the shares, more than the maximum statutory rate, so all 10,000 RSUs are a liability. With no dividends, an RSU's fair value is the share price, so at December 31, Year 1, with one of two years of service done, the liability and the Year 1 cost are 10,000 × $26 × 1/2 = $130,000. Had the plan capped withholding at the maximum statutory rate, the RSUs would be equity, and Year 1 cost would be 10,000 × $20 × 1/2 = $100,000.\n\nSee [Settlement Choices and Share Withholding](/bar/technical-accounting-assets-and-revenue/stock-compensation#settlement-choices-and-share-withholding).",
+      "followups": [
+        "How would an employee's choice of cash affect classification?",
+        "Is the cash paid to tax authorities an operating outflow?",
+        "How is the liability settled when the RSUs vest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01520.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the award.** The plan allows withholding above the maximum statutory rate, so the entire award is a liability.\n2. **Find the fair value per RSU at year-end.** Panda pays no dividends, so it is the share price: $26.\n3. **Find the full value.** 10,000 × $26 = $260,000.\n4. **Apply the service completed.** One of two years: $260,000 × 1/2 = $130,000.\n5. **Subtract cost already recognized.** None before Year 1, so Year 1 cost is $130,000.\n\nYear 1 cost is $130,000. On the exam, settle the classification first; once an award is a liability, use the fair value at the reporting date, never the grant-date value.",
+      "followups": [
+        "What if the plan capped withholding at the maximum statutory rate?",
+        "How much cost would Panda recognize in Year 2?",
+        "How would a nonpublic Panda measure this liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01520.mcq-explain-choices": 1,
+    "MCQ-BAR-01520.mcq-concept": 1,
+    "MCQ-BAR-01520.mcq-steps": 1
+  }
+}

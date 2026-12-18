@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01614",
+  "hash": "bc2e4271c24e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01614.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. A direct financing lease defers any selling profit into the net investment, so over the lease, interest income equals everything the lessor recovers less a net investment measured without the profit.\n\n**$4,000.** This takes the four payments, $100,000, less the $96,000 net investment, and leaves out the $20,000 guaranteed residual. That residual is still in the net investment at the end of the lease; Kodiak recovers it when the equipment comes back, or from the insurer if the equipment is worth less. Interest is earned on that part too.\n\n**$9,103.** This is only the deferred selling profit, $105,103 - $96,000. That profit does come into income through interest, but Kodiak also earns interest for financing the equipment, $14,897 over the term.\n\n**$14,897.** This is the interest on a $105,103 net investment, $120,000 - $105,103. That is the sales-type treatment, which recognizes the $9,103 profit at commencement. A direct financing lease defers the profit, so the net investment is lower and the interest higher.\n\n**$24,000.** This is the answer: $100,000 of payments plus the $20,000 residual, less the $96,000 net investment.\n\n| | Sales-type | Direct financing |\n|---|---:|---:|\n| Profit at commencement | $9,103 | $0 |\n| Net investment | $105,103 | $96,000 |\n| Interest over the lease | $14,897 | $24,000 |\n| Total income | $24,000 | $24,000 |\n\nTotal income is the same either way; a direct financing lease moves the profit from commencement into interest.",
+      "followups": [
+        "What if the carrying amount equaled the fair value?",
+        "What if Kodiak had paid a $2,000 commission?",
+        "What entry records the equipment's return at the end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01614.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a direct financing lease differs from a sales-type lease.\n\nThe idea: a direct financing lease arises when the lessee has not effectively bought the asset, but the payments plus a third party's residual guarantee give the lessor back substantially all of its value. The lessor is treated as a lender rather than a seller, so it books no profit at the start. Any profit built into the payments is earned over the lease, as part of the interest.\n\nThe rule: a direct financing lease is accounted for like a sales-type lease, with one difference: the lessor does not recognize a selling profit at commencement. The profit is deferred and included in the net investment, so it comes into income over the lease term through the interest rate. A selling loss is still recognized at commencement, and initial direct costs are included in the net investment.\n\nApplied to Kodiak: the lease receivable is $105,103, but the $9,103 profit over the $96,000 carrying amount is deferred, so the net investment is $96,000. Kodiak recovers $100,000 of payments plus the $20,000 guaranteed residual, so interest over the four years totals $120,000 - $96,000 = $24,000, which includes the $9,103 deferred profit.\n\nSee [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
+      "followups": [
+        "How does a lessor decide a lease is direct financing?",
+        "What if Kodiak's carrying amount exceeded fair value?",
+        "What entry does Kodiak make when the equipment returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01614.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lease receivable.** Given: $105,103 at the 5% implicit rate.\n2. **Deferred profit.** $105,103 - $96,000 carrying amount = $9,103, not recognized at commencement.\n3. **Net investment.** $105,103 - $9,103 = $96,000.\n4. **Total recovered.** Payments of 4 × $25,000 = $100,000, plus the $20,000 guaranteed residual = $120,000.\n5. **Total interest.** $120,000 - $96,000 = $24,000.\n\nThe answer is $24,000. On the exam, when fair value exceeds the carrying amount in a direct financing lease with no initial direct costs, the net investment starts at the carrying amount.",
+      "followups": [
+        "What is Kodiak's net investment at the end of Year 4?",
+        "How would a selling loss be handled here?",
+        "What if Grizzly paid at the start of each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01614.mcq-explain-choices": 1,
+    "MCQ-BAR-01614.mcq-concept": 1,
+    "MCQ-BAR-01614.mcq-steps": 1
+  }
+}

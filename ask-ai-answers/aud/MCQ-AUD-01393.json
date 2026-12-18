@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01393",
+  "hash": "3f02e148c748",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform specified procedures to help identify material noncompliance. Licensing rules govern how Sloth operates, not what it records, so they are other laws, and the auditor's responsibility for them is narrower than for direct-effect laws.\n\n**Obtain sufficient appropriate evidence about compliance.** This is the responsibility for laws generally recognized to have a direct effect on the determination of material amounts and disclosures, such as tax and pension laws. The mistake is treating the licensing rules as direct-effect because the license is essential to Sloth's business. Being fundamental to operations is exactly what the other category describes. The rules do not tell Sloth how much to record or what to disclose.\n\n**Perform specified procedures to help identify material noncompliance.** This is the answer. For other laws, the auditor inquires of management and those charged with governance about compliance, inspects correspondence with the licensing authority, and stays alert throughout the audit, since ordinary procedures often bring noncompliance to light.\n\n**Design procedures to detect all noncompliance.** This overstates the responsibility. AU-C 250 does not require procedures designed to detect all noncompliance with other laws, and the limits of an audit would make that impossible: many operating rules leave no trace in the accounting records.\n\n**Rely only on management's written representation.** This understates it. A written representation that management has disclosed all known or suspected noncompliance supports the other procedures but does not replace them. The auditor still has to inquire and inspect correspondence.\n\nThe $50,000 fine per job and the $120,000 materiality are there to tempt you. Large possible fines do not change the category of a law.",
+      "followups": [
+        "Why are pension laws treated as direct-effect laws?",
+        "What if Sloth received a violation notice from the licensing board?",
+        "Does PCAOB AS 2405 use the same two categories?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two categories of laws in AU-C 250 and the different responsibility the auditor has for each.\n\nThe idea: some laws decide numbers in the financial statements, and others decide how the business may operate. The auditor is not a lawyer, so the standards ask for evidence about compliance only with the first kind.\n\nThe rule:\n\n| Category | Auditor's responsibility |\n|---|---|\n| Direct-effect laws (tax, pension, government contract and grant terms) | Obtain sufficient appropriate evidence about compliance, as for any other material misstatement |\n| Other laws (licensing, environmental, workplace safety, anti-corruption) | Perform specified procedures (inquiry of management and those charged with governance, inspection of correspondence with regulators) and stay alert |\n\nA practical test: if a law tells you how much to record or what to disclose, it has a direct effect. If it governs how the business operates, it is an other law, even when compliance is fundamental to the entity's operations or its ability to continue in business.\n\nApplied to Sloth: the state contractor's license lets Sloth do its work. It does not determine revenue, expenses, or any disclosure. So the licensing rules are other laws, however essential the license is and however large the fines could be. The auditor asks management and those charged with governance about compliance, reads any correspondence from the licensing authority, and stays alert during the audit.\n\nSee [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
+      "followups": [
+        "What if losing the license threatened Sloth's survival?",
+        "How does the auditor test compliance with tax laws?",
+        "Why can't an audit detect all noncompliance with other laws?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01393.mcq-explain-choices": 1,
+    "MCQ-AUD-01393.mcq-concept": 1
+  }
+}

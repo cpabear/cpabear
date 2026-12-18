@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01742",
+  "hash": "f3ce7dc95e1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01742.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($300,000); $140,000. Each variance column compares a later column with an earlier one: final budget less original budget, then budgetary-basis actual less final budget.\n\n**($300,000); ($160,000).** The first variance is right, but the second compares actual revenues with the original estimate: $6,340,000 - $6,500,000 = ($160,000). The final-to-actual column measures results against the amended budget of $6,200,000, the one in force at year-end.\n\n**($300,000); $140,000.** This is the answer. The board cut the estimate by $6,200,000 - $6,500,000 = ($300,000), and budgetary-basis revenues beat the final estimate by $6,340,000 - $6,200,000 = $140,000.\n\n**($300,000); $200,000.** This uses GAAP-basis revenues of $6,400,000 in the second column. The actual column is measured the way the budget is measured, here on the cash basis, so the comparison is like with like. The $60,000 difference between the bases belongs in the reconciliation of budgetary amounts to GAAP amounts.\n\n**($160,000); $140,000.** The second variance is right, but the first column holds the difference between actual revenues and the original estimate. The original-to-final column shows only the change in the budget itself, here the board's amendment.\n\n| Column | Amount |\n|---|---|\n| Original budget | $6,500,000 |\n| Final budget | $6,200,000 |\n| Actual (budgetary basis) | $6,340,000 |\n| Variance: original to final | ($300,000) |\n| Variance: final to actual | $140,000 |",
+      "followups": [
+        "How are significant variances explained under GASB 103?",
+        "Which funds need a budgetary comparison schedule?",
+        "Where does the budgetary-to-GAAP reconciliation appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01742.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the structure of the budgetary comparison schedule under GASB 103.\n\nThe idea: a budget is a legal plan, and readers want to know two things. How much did the plan change during the year, and how did the government do against the plan it ended up with? The schedule answers each with its own variance column.\n\nThe rule: a budgetary comparison schedule, presented only as RSI, has five columns:\n\n1. Original budget, the first complete appropriated budget as adopted.\n2. Final budget, after all legally authorized amendments and transfers.\n3. Actual amounts on the budgetary basis.\n4. Variance from original to final (final less original).\n5. Variance from final to actual (actual less final).\n\nThe actual column uses the budgetary basis so that it compares with the budget. When that basis differs from GAAP, a reconciliation to the GAAP amounts accompanies the schedule, on its face or in the notes to RSI, and significant variances are explained in the notes to RSI.\n\nApplied to Grizzly: the original estimate was $6,500,000 and the final $6,200,000, so the original-to-final variance is ($300,000). Cash-basis collections of $6,340,000 are the actual amount, $140,000 above the final estimate. The $6,400,000 GAAP figure goes only in the reconciliation.\n\nSee [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules) for the GASB 103 changes.",
+      "followups": [
+        "What did GASB 103 change from the older rules?",
+        "What disclosure covers expenditures that exceed appropriations?",
+        "Is a variance column ever optional now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01742.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the three amounts the schedule uses.** Original budget $6,500,000; final budget $6,200,000; actual on the budgetary (cash) basis $6,340,000. Set aside the $6,400,000 GAAP figure.\n2. **Compute the original-to-final variance.** Final less original: $6,200,000 - $6,500,000 = ($300,000).\n3. **Compute the final-to-actual variance.** Actual less final: $6,340,000 - $6,200,000 = $140,000.\n4. **Check the signs.** The budget went down, so the first variance is negative; revenues came in above the final estimate, so the second is positive.\n5. **Place the GAAP amount.** The $60,000 difference ($6,400,000 - $6,340,000) goes in the reconciliation to GAAP, not in the schedule's actual column.\n\nThe answer is ($300,000); $140,000. Exam habit: write out the five columns before computing, and use only budgetary-basis actuals in them.",
+      "followups": [
+        "How would an expenditure variance be computed instead?",
+        "Why use cash-basis revenues in the actual column?",
+        "What if the board had raised the estimate instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01742.mcq-explain-choices": 1,
+    "MCQ-BAR-01742.mcq-concept": 1,
+    "MCQ-BAR-01742.mcq-steps": 1
+  }
+}

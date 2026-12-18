@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00248",
+  "hash": "24b5ffd6ce7c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. The loss is allocated by carrying amounts, but no asset goes below a fair value that can be readily determined, so the equipment's limit pushes extra loss onto the building.\n\nThe group's carrying amount is $800,000 + $400,000 = $1,200,000. Undiscounted cash flows of $1,000,000 are less than that, so the group is impaired, and the loss is $1,200,000 - $900,000 = $300,000.\n\n**$150,000.** This splits the $300,000 equally. The loss is allocated in proportion to carrying amounts, and the building's $800,000 is twice the equipment's $400,000.\n\n**$200,000.** This is the building's pro rata share, $300,000 × 800/1,200, or two-thirds. It stops before the fair value limit: the equipment's pro rata share, $100,000, would take it to $300,000, below its $350,000 fair value. The equipment can absorb only $50,000, so the other $50,000 is reallocated to the building.\n\n**$250,000.** This is the answer. The equipment absorbs $400,000 - $350,000 = $50,000, and the building takes the rest: $300,000 - $50,000 = $250,000. The building is then carried at $800,000 - $250,000 = $550,000 and the equipment at $350,000, which together equal the group's $900,000 fair value.\n\n**$300,000.** This gives the building the whole loss, as if equipment with a known fair value were exempt. The limit only stops the equipment at its fair value. Its carrying amount exceeds that by $50,000, so it absorbs $50,000.",
+      "followups": [
+        "What if the equipment's fair value were $390,000?",
+        "What if the equipment's fair value were unknown?",
+        "Why does the reallocated loss go to the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **fair value limit** in allocating an asset group's impairment loss. The idea: the group's loss is spread over its long-lived assets in proportion to their carrying amounts, but an asset whose fair value can be readily determined cannot be written down below it. Whatever that asset cannot absorb goes to the group's other long-lived assets.\n\nThe chapter's three rules:\n\n1. Only long-lived assets absorb the loss.\n2. The loss is allocated pro rata by relative carrying amounts.\n3. No asset goes below its own fair value when that fair value can be determined without undue cost and effort; the part it cannot absorb is reallocated.\n\nFor Bear, the loss is $1,200,000 - $900,000 = $300,000:\n\n| | Building | Equipment | Total |\n|---|---:|---:|---:|\n| Carrying amount | $800,000 | $400,000 | $1,200,000 |\n| Pro rata share of the loss | $200,000 | $100,000 | $300,000 |\n| Reallocation for the equipment's limit | $50,000 | ($50,000) | $0 |\n| Final loss | $250,000 | $50,000 | $300,000 |\n| New carrying amount | $550,000 | $350,000 | $900,000 |\n\nSo $250,000 of the loss goes to the building. See [Allocating an Impairment Loss to an Asset Group](/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group).",
+      "followups": [
+        "Would inventory in the group take any of the loss?",
+        "How is the group's loss measured in the first place?",
+        "What is each asset's new cost basis afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the carrying amount.** $800,000 + $400,000 = $1,200,000.\n2. **Test recoverability.** $1,000,000 of undiscounted cash flows is less than $1,200,000, so the group is impaired.\n3. **Measure the loss.** $1,200,000 - $900,000 = $300,000.\n4. **Allocate pro rata.** Building: $300,000 × 800/1,200 = $200,000. Equipment: $300,000 × 400/1,200 = $100,000.\n5. **Apply the fair value limit.** The equipment would drop to $400,000 - $100,000 = $300,000, below its $350,000 fair value. It can absorb only $400,000 - $350,000 = $50,000.\n6. **Reallocate the excess.** $100,000 - $50,000 = $50,000 moves to the building: $200,000 + $50,000 = $250,000.\n\nThe answer is $250,000. As a check, $550,000 + $350,000 = $900,000, the group's fair value.\n\nOn the exam, after the pro rata allocation, test each asset with a known fair value against that floor before you answer.",
+      "followups": [
+        "What if the equipment's fair value were $320,000?",
+        "What journal entry records the two losses?",
+        "What if the group's fair value were $1,100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00248.mcq-explain-choices": 1,
+    "MCQ-FAR-00248.mcq-concept": 1,
+    "MCQ-FAR-00248.mcq-steps": 1
+  }
+}

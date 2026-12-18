@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00968",
+  "hash": "08edc95cbf12",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00968.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The staff wrote off the whole $10,000 difference as shrinkage. Once the count is adjusted to the goods Kodiak owns and the records are corrected, only $6,000 is missing, so the staff overcharged cost of goods sold by $10,000 - $6,000 = $4,000.\n\n**$4,000.** This is the answer. Owned goods are $190,000 + $6,000 of consigned goods = $196,000. The corrected records are $200,000 + $2,000 for the unrecorded receipt = $202,000. True shrinkage is $202,000 - $196,000 = $6,000, and the staff charged $10,000.\n\n**$6,000.** This adds the consigned goods to the count but leaves the goods received on December 30 out of the records. Shrinkage would then be $200,000 - $196,000 = $4,000 and the overstatement $6,000. But Kodiak received and owns those goods, so the corrected records are $202,000, and shrinkage is $6,000, not $4,000.\n\n**$8,000.** This subtracts the unrecorded receipt from the records: $200,000 - $2,000 = $198,000, for shrinkage of $2,000. Goods Kodiak received and owns but never recorded are added to the records, which raises them to $202,000.\n\n**$10,000.** This treats the staff's whole write-down as unsupported, as if there were no shrinkage at all. After the corrections, $6,000 of goods are still missing, and that shrinkage belongs in cost of goods sold.\n\nThe staff's entry also understated inventory by $6,000 ($190,000 against $196,000) and left out the $2,000 liability for the goods received. The correct entries are:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 2,000\nCr. Accrued liabilities[l] 2,000\n```\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 6,000\nCr. Inventory[a] 6,000\n```",
+      "followups": [
+        "Why is the unrecorded receipt accrued as a liability?",
+        "What is Kodiak's corrected inventory balance?",
+        "What if the consigned goods had been counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00968.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's central point about inventory reconciliations: shrinkage is what is left over, not the whole difference.\n\nA gap between the count and the records has several possible causes, and only one of them is missing goods. Two others have to come out first:\n\n1. **The count, adjusted to owned goods.** Kodiak's goods out on consignment at a retailer are still Kodiak's, so they are added to the count. No entry, because the records already include them.\n2. **The records, corrected for their own errors.** Goods received and counted on December 30 were recorded nowhere, so both the records and the ledger are short. They are added, with a liability for goods received but not invoiced.\n\n| Perpetual records | | Physical count | |\n|---|---:|---|---:|\n| Balance | $200,000 | As tagged | $190,000 |\n| Add: unrecorded receipt | 2,000 | Add: goods on consignment | 6,000 |\n| **Corrected** | **$202,000** | **Owned** | **$196,000** |\n\nThe residual, $6,000, is shrinkage. The staff's $10,000 write-down overstated cost of goods sold by $4,000, understated inventory by $6,000, and missed the $2,000 liability.\n\nThis mirrors the chapter's Kodiak exercise, where the staff proposed writing $16,300 off as shrinkage and only $1,800 survived the review. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
+      "followups": [
+        "Why does the consignment adjustment need no entry?",
+        "How should the $6,000 of shrinkage be investigated?",
+        "What if the received goods had not been counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00968.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust the count to owned goods.** Add Kodiak's goods at the retailer: $190,000 + $6,000 = $196,000.\n2. **Correct the records.** Add the goods received but never recorded: $200,000 + $2,000 = $202,000.\n3. **Find the true shrinkage.** $202,000 - $196,000 = $6,000.\n4. **Compare with the staff's entry.** The staff charged $10,000 to cost of goods sold.\n5. **Find the overstatement.** $10,000 - $6,000 = $4,000.\n\nThe answer is $4,000.\n\nOn the exam, a question about a proposed write-down usually asks you to work the reconciliation first and then compare. Keep the direction straight: owned goods that were not counted raise the count, and unrecorded goods raise the records.",
+      "followups": [
+        "By how much did the staff understate inventory?",
+        "What if the received goods were never counted?",
+        "What would ending inventory be after the corrections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00968.mcq-explain-choices": 1,
+    "MCQ-FAR-00968.mcq-concept": 1,
+    "MCQ-FAR-00968.mcq-steps": 1
+  }
+}

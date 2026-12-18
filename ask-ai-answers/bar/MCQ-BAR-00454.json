@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00454",
+  "hash": "9bd537029447",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $415,000: the $400,000 price plus the $15,000 of legal fees, with no amortization and no impairment.\n\n**$373,500.** This amortizes the $415,000 cost over the 10-year registration term: $415,000 ÷ 10 = $41,500, and $415,000 - $41,500 = $373,500. Kodiak can renew at negligible cost and expects to use the trade name indefinitely, so the renewals count toward its life. It is indefinite-lived and is not amortized.\n\n**$400,000.** This expenses the $15,000 of legal fees. An intangible purchased on its own is recorded at cost, which includes costs such as legal fees needed to acquire it.\n\n**$415,000.** This is the answer. At the annual test, the $470,000 fair value is above the $415,000 carrying amount, so there is no impairment, and the carrying amount stays at cost.\n\n**$475,000.** This adds the $60,000 of advertising: $415,000 + $60,000 = $475,000. Advertising promotes the trade name after Kodiak acquires it; it is not a cost of acquiring it. Kodiak expenses it in Year 1.\n\nThe $470,000 fair value only shows that the asset is not impaired. An intangible is never written up to fair value.",
+      "followups": [
+        "Would a business combination record the trade name at fair value?",
+        "What if the Year 1 fair value had been $380,000?",
+        "Does Kodiak test the trade name again next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an indefinite-lived intangible bought on its own is measured, at first and afterward.\n\n**At acquisition.** An indefinite-lived intangible acquired in a business combination is recorded at fair value. One purchased on its own, like Kodiak's trade name, is recorded at cost, including costs needed to acquire it, such as legal fees to complete the transfer. Costs to promote the asset after it is acquired, such as advertising, are expenses.\n\n```journal\nJan 1, Year 1\nDr. Trade Name[a] 415,000\nCr. Cash[a] 415,000\n```\n\n**Afterward.** The registration can be renewed at negligible cost and Kodiak expects to use the name indefinitely, so nothing limits its life. It is not amortized. Instead it is tested for impairment at least annually by comparing its carrying amount with its fair value. A fair value below the carrying amount produces a loss; a fair value above it produces nothing, because an intangible is never written up.\n\nAt December 31, Year 1, the $470,000 fair value exceeds the $415,000 carrying amount, so there is no entry. The $60,000 of advertising went to expense as incurred. The trade name's carrying amount is $415,000. See [Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#other-indefinite-lived-intangibles).",
+      "followups": [
+        "Could Kodiak skip measuring fair value with a qualitative assessment?",
+        "What if renewal later became expensive?",
+        "How is an impairment loss on the trade name recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost.** $400,000 price + $15,000 of legal fees to complete the transfer = $415,000.\n2. **Leave out the advertising.** The $60,000 promotes the trade name after it is acquired, so it is a Year 1 expense, not part of the asset.\n3. **Decide on amortization.** Renewal costs a negligible amount and Kodiak expects to use the name indefinitely, so the life is indefinite: no amortization.\n4. **Run the impairment test.** Fair value $470,000 against carrying amount $415,000. Fair value is higher, so there is no loss.\n5. **Do not write up.** The carrying amount stays at cost: $415,000.\n\nThe answer is $415,000.\n\nOn the exam, a fair value above the carrying amount in an impairment question is there only to rule out a loss; no intangible is written up to it.",
+      "followups": [
+        "What if the trade name's fair value were $400,000?",
+        "How would a 10-year life with no renewal change this?",
+        "What makes this trade name indefinite-lived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00454.mcq-explain-choices": 1,
+    "MCQ-BAR-00454.mcq-concept": 1,
+    "MCQ-BAR-00454.mcq-steps": 1
+  }
+}

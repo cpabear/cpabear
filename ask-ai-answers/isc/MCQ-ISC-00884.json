@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00884",
+  "hash": "14086da80ef0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00884.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is domain integrity. The bad values have nothing to do with keys: they are values outside what their fields allow.\n\n**Entity integrity.** Entity integrity requires every table to have a primary key whose values are unique and never NULL. The auditor found EmployeeID unique and never NULL, so entity integrity holds.\n\n**Referential integrity.** Referential integrity requires every foreign key value to match a record in the parent table. Every DeptID matches a row in Departments, so no employee points to a missing department.\n\n**Domain integrity.** This is the answer. Domain integrity requires every value to fit its field's type, format, and allowed values. The data dictionary allows only 'H' and 'S' in PayType and only rates above zero in HourlyRate, yet 23 rows hold 'X' or 'Z' and 4 rows hold a negative rate. The database is not enforcing the rules its own dictionary states.\n\n**Normalization to third normal form.** Normalization puts each fact in the right table so that it is stored in one place. It concerns the design of the tables, not the values allowed in a field, so it neither causes nor fixes bad PayType codes.\n\n| Rule | Requires | Finding at Polar |\n|---|---|---|\n| Entity integrity | Unique, never-NULL primary key | Met |\n| Referential integrity | Foreign keys that match parent records | Met |\n| Domain integrity | Values that fit type, format, and allowed values | Not met |\n\nIntegrity rules are enforced by constraints. After the bad rows are corrected, constraints allowing only 'H' and 'S' and only positive hourly rates would stop new ones from being saved.",
+      "followups": [
+        "What would a DeptID with no matching department show?",
+        "Why must the data dictionary agree with the schema?",
+        "What does a duplicated primary key value show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00884.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the data integrity rules the blueprint asks you to check when examining a relational database's structure. The idea: a database should refuse bad data on its own, through constraints in its schema, rather than rely on every user and program to enter good data.\n\nThere are three rules:\n\n- **Entity integrity:** every table has a primary key whose values are unique and never NULL, so each record can be identified.\n- **Referential integrity:** every foreign key value matches a record in the parent table, so no record points to something that does not exist.\n- **Domain integrity:** every value fits its field's type, format, and allowed values.\n\nThe examination also checks that the data dictionary agrees with the schema and the data, and that the data is normalized so each fact is stored in one place.\n\nApplied to Polar: EmployeeID is unique and never NULL, so entity integrity holds, and every DeptID matches a department, so referential integrity holds. But the data dictionary says PayType may be only 'H' or 'S' and HourlyRate must be above zero, and the data contains 'X', 'Z', and negative rates. The values break their fields' rules, so domain integrity is not being applied. The dictionary states the rule, but the data shows nothing enforces it. The bad rows need correcting, and constraints limiting each field to its allowed values would keep them from coming back.\n\nSee [Relational Database Structure](/isc/data-management#relational-database-structure).",
+      "followups": [
+        "What does normalization prevent?",
+        "How would an auditor test entity integrity?",
+        "Which integrity rule stops orphaned records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00884.mcq-explain-choices": 1,
+    "MCQ-ISC-00884.mcq-concept": 1
+  }
+}

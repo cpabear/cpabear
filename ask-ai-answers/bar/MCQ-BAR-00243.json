@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00243",
+  "hash": "db132f4c174b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The standard deviation squares each outcome's difference from the expected NPV, weights the squares by their probabilities, adds them, and takes the square root.\n\n**$125,000.** This weights the differences from the expected NPV without squaring them: 0.25 × $250,000 + 0.50 × $50,000 + 0.25 × $150,000 = $62,500 + $25,000 + $37,500 = $125,000. The standard deviation squares the differences first and takes the square root at the end.\n\n**$150,000.** This is the answer. The differences from $50,000 are -$250,000, $50,000, and $150,000. In thousands of dollars, the weighted squares are 0.25 × 62,500 + 0.50 × 2,500 + 0.25 × 22,500 = 15,625 + 1,250 + 5,625 = 22,500, and the square root of 22,500 is 150, or $150,000.\n\n**$158,114.** This squares the NPVs themselves rather than their differences from the expected NPV: in thousands, 0.25 × 40,000 + 0.50 × 10,000 + 0.25 × 40,000 = 25,000, whose square root is about 158.1. The standard deviation measures spread around the expected value, so subtract $50,000 from each NPV first.\n\n**$169,967.** This weights each outcome one-third, both in the average, (-$200,000 + $100,000 + $200,000) ÷ 3 = $33,333 rather than $50,000, and in the squared differences from it. The base case is twice as likely as either of the others, so the weights must be the probabilities.\n\nThe 12% required return is there to distract. It is already built into the three NPVs, so the standard deviation does not use it.",
+      "followups": [
+        "How does this store's risk compare with Bear Co.'s automation?",
+        "Why square the differences instead of averaging them?",
+        "Is a $150,000 standard deviation high for this store?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the standard deviation, the chapter's measure of how widely the possible outcomes spread around the expected value.\n\nThe idea: an expected NPV of $50,000 could come from outcomes bunched tightly around $50,000 or from outcomes far apart. The spread is the risk, and the expected value says nothing about it. The standard deviation measures it in dollars: roughly, how far a typical outcome lands from the expected value.\n\nThe rule: square each outcome's difference from the expected value, weight the squares by their probabilities, add them, and take the square root. Working in thousands of dollars:\n\n| NPV ($000s) | Probability | Difference from 50 | Squared | Weighted |\n|---:|---:|---:|---:|---:|\n| -200 | 25% | -250 | 62,500 | 15,625 |\n| 100 | 50% | 50 | 2,500 | 1,250 |\n| 200 | 25% | 150 | 22,500 | 5,625 |\n| Total | | | | 22,500 |\n\nThe square root of 22,500 is 150, so the standard deviation is $150,000. Squaring makes every difference positive and gives the most weight to outcomes far from the average, here the 25% chance of losing $200,000.\n\nTo judge whether that spread is large, divide it by the expected value: the coefficient of variation is $150,000 ÷ $50,000 = 3.0, so the store carries a lot of risk for the value it is expected to add. See [Measuring Dispersion: Standard Deviation and the Coefficient of Variation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#measuring-dispersion-standard-deviation-and-the-coefficient-of-variation).",
+      "followups": [
+        "How does the CV compare projects of different sizes?",
+        "Why doesn't the 12% required return enter the calculation?",
+        "What would a smaller standard deviation tell Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the expected NPV.** 0.25 × (-$200,000) + 0.50 × $100,000 + 0.25 × $200,000 = -$50,000 + $50,000 + $50,000 = $50,000.\n2. **Find each difference from it.** -$200,000 - $50,000 = -$250,000; $100,000 - $50,000 = $50,000; $200,000 - $50,000 = $150,000.\n3. **Square the differences, in thousands.** 250 × 250 = 62,500; 50 × 50 = 2,500; 150 × 150 = 22,500.\n4. **Weight by probability and add.** 0.25 × 62,500 + 0.50 × 2,500 + 0.25 × 22,500 = 15,625 + 1,250 + 5,625 = 22,500.\n5. **Take the square root.** The square root of 22,500 is 150, so the standard deviation is $150,000.\n\nThe answer is $150,000.\n\nOn the exam, work in thousands to keep the squares manageable, and convert back only at the end. Leave out the 12% required return: it is already in the NPVs.",
+      "followups": [
+        "What is the store's coefficient of variation?",
+        "What if the worst case were -$100,000 instead?",
+        "Why work in thousands rather than dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00243.mcq-explain-choices": 1,
+    "MCQ-BAR-00243.mcq-concept": 1,
+    "MCQ-BAR-00243.mcq-steps": 1
+  }
+}

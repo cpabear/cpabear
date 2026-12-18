@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00940",
+  "hash": "0fe91c09e1c7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00940.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the period used to define revenues as available. The summary of significant accounting policies gives the framework for the rest of the statements, and the availability period is part of the modified accrual basis it describes.\n\n**The period used to define revenues as available.** This is the answer. Under modified accrual, revenue must be measurable and available. For property taxes, available generally means collected within 60 days after year-end; for other revenues, each government sets its own period. Either way, the period is a policy, disclosed in the first note with the measurement focus and basis of accounting.\n\n**Principal and interest due in each of the next five years.** Debt service requirements to maturity are disclosed in the long-term liabilities note, after the rollforward, not among the accounting policies.\n\n**The computation of the legal debt margin.** The legal debt margin is reported in the statistical section of the annual comprehensive financial report, not in the notes at all. The long-term liabilities note discloses significant violations of debt covenants and other finance-related provisions, but not the margin itself.\n\n**Ten years of changes in the net pension liability.** The 10-year schedule of changes in the net pension liability is required supplementary information, presented after the notes. It is not part of the notes.\n\nAll four items are required somewhere. The question is only which belongs in the first note.",
+      "followups": [
+        "What else does the summary of accounting policies cover?",
+        "Can a government use 90 days for property taxes?",
+        "What goes in the long-term liabilities note besides the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00940.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes in the **summary of significant accounting policies**, the first note.\n\nThe idea: before a reader can make sense of any total, they need to know how it was measured. The first note gives that framework: what entity is reported, how the statements are organized, and which accounting rules produced the numbers. Detailed schedules and amounts belong in later notes or outside the notes.\n\n| Policy area | What is disclosed |\n|---|---|\n| Reporting entity | The primary government, its component units, and how each is presented |\n| Basis of presentation | How the statements are organized, the major funds, and the fund types used |\n| Measurement focus and basis of accounting | Economic resources and accrual, or current financial resources and modified accrual, for each set of statements |\n| Revenue recognition | The period used to define \"available\" under modified accrual |\n| Capital assets | Capitalization threshold, depreciation methods, useful lives, and any use of the modified approach |\n| Fund balance and net position | Classification policies and spending order |\n\nApplied here: the availability period is a revenue recognition policy, so it belongs in the first note. It matters because it decides which receivables become revenue in the governmental funds: generally 60 days for property taxes, and a period each government sets for other revenues. The debt service schedule goes in the long-term liabilities note, the legal debt margin in the statistical section, and the 10-year pension schedule in RSI. See [Summary of Significant Accounting Policies](/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies).",
+      "followups": [
+        "When may a property tax period run past 60 days?",
+        "Why does the availability period matter so much?",
+        "Does the first note list the major funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00940.mcq-explain-choices": 1,
+    "MCQ-BAR-00940.mcq-concept": 1,
+    "MCQ-BAR-00940.mcq-remember": 1
+  }
+}

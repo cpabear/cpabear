@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01217",
+  "hash": "7b9087a4b62b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the term loan due 9 years after it is made. The AFR category depends on the loan's term: short-term for 3 years or less, mid-term for more than 3 years up to 9 years, and long-term for more than 9 years, with demand loans always on the short-term rate.\n\n**A term loan due in 9 years.** This is the answer. Nine years is more than 3 and not more than 9, so it sits at the top of the mid-term range. The upper boundary belongs to the mid-term category; only a term longer than 9 years moves to the long-term rate.\n\n**A term loan due in 3 years.** This uses the short-term AFR. The short-term category covers terms of 3 years or less, so a loan due exactly 3 years out stays in it. A term loan has to run more than 3 years to reach the mid-term rate.\n\n**A term loan due in 12 years.** This uses the long-term AFR, which covers every term of more than 9 years.\n\n**A demand loan expected to stay out for 5 years.** This uses the short-term AFR. A demand loan is payable whenever the lender asks, so it has no fixed term, and demand loans take the short-term rate. The lender's expectation of how long the money will stay out does not matter: forgone interest on a demand loan is figured each year at the short-term rate.\n\n| Loan | AFR |\n|---|---|\n| Term of 3 years or less | Short-term |\n| Term of more than 3 years, up to 9 | Mid-term |\n| Term of more than 9 years | Long-term |\n| Demand loan, however long outstanding | Short-term |\n\nExam questions usually give all three rates, and picking the wrong category is one of the planted mistakes. Read the term first, and watch for loans that land exactly on 3 or 9 years.",
+      "followups": [
+        "Which AFR applies to a 5-year seller-financed note?",
+        "How is imputed interest figured on a demand loan?",
+        "Why is a term loan's benefit counted up front?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to pick the applicable federal rate (AFR), the market rate the Code uses when related parties lend money at a low rate or none.\n\nThe idea: market interest rates differ with the length of a loan, so the IRS publishes three AFRs each month. A loan is compared with the rate for loans of its own length, so the imputed interest reflects what an unrelated lender would charge for that term.\n\nThe rule:\n\n- **Short-term AFR:** terms of 3 years or less, and all demand loans.\n- **Mid-term AFR:** terms of more than 3 years, up to 9 years.\n- **Long-term AFR:** terms of more than 9 years.\n\nThe boundaries fall into the lower category: a term of exactly 3 years is short-term, and exactly 9 years is mid-term. Demand loans have no fixed term, so their forgone interest is figured each year at the short-term rate, however long they stay outstanding.\n\nApplied here: the 3-year loan takes the short-term rate, the 12-year loan the long-term rate, and the demand loan the short-term rate. Only the 9-year term loan takes the mid-term AFR. For a term loan to a shareholder, that rate is used to discount the repayment to present value, and the excess of the amount loaned over that present value is a deemed dividend on the day the loan is made.\n\nThe same categories apply to seller-financed notes under §1274. See [Applicable Federal Rates](/tcp/property-transactions/related-party-transactions#applicable-federal-rates), and [Term Loans to Shareholders](/tcp/property-transactions/related-party-transactions#term-loans-to-shareholders) for how the rate is used on a term loan.",
+      "followups": [
+        "Which AFR applies to a 3-year seller-financed note?",
+        "How does a demand loan's recast differ from a term loan's?",
+        "When does a loan charge enough interest to avoid §7872?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01217.mcq-explain-choices": 1,
+    "MCQ-TCP-01217.mcq-concept": 1
+  }
+}

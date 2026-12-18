@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00529",
+  "hash": "963e0303208d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Grizzly may ship the equipment to another customer if needed.\" In a bill-and-hold arrangement, the customer obtains control of goods the seller still holds only if all four criteria are met, and one of them is that the seller cannot use the product or direct it to another customer.\n\n**Bear has not yet paid any part of the $200,000 it was billed.** Payment is not one of the four criteria. Grizzly has billed Bear and has a right to payment, and when the cash arrives does not decide when control transfers.\n\n**Grizzly will store and insure the equipment until Bear asks for it.** Holding the goods is what makes this a bill-and-hold arrangement in the first place. The storage may be a separate service that receives part of the price, but it does not prevent revenue on the equipment.\n\n**Bear asked for the arrangement because its plant is not finished.** This supports revenue: a customer's request because it lacks space is the substantive reason the first criterion requires.\n\n**Grizzly may ship the equipment to another customer if needed.** This is the answer. If Grizzly can redirect the equipment, it is still Grizzly's to use, so Bear has not obtained control. Grizzly would wait until delivery in Year 2 to recognize revenue.",
+      "followups": [
+        "What are the four bill-and-hold criteria?",
+        "How is storage accounted for as a separate service?",
+        "What if Grizzly had asked for the arrangement itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "In a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods. Normally, holding the goods means the seller still controls them. Revenue before delivery is allowed only when the facts show the customer already controls goods that happen to sit in the seller's warehouse. All four criteria must be met:\n\n1. There is a **substantive reason** for the arrangement, such as the customer lacking space.\n2. The product is **separately identified** as the customer's.\n3. The product is **ready for transfer** to the customer.\n4. The seller **cannot use the product or direct it to another customer**.\n\nThe fourth is the heart of control. If the seller can ship the goods elsewhere, they are still its inventory in substance, and the customer controls nothing.\n\nGrizzly's facts meet the first three: Bear asked because its plant is not ready, the equipment is tagged as Bear's, and it is ready to ship. Unpaid invoices and storage do not touch the criteria. But if Grizzly may send the equipment to another customer, the fourth criterion fails, and Grizzly recognizes revenue only on delivery. See [Bill-and-Hold Arrangements](/far/special-topics-and-transactions/revenue-recognition#bill-and-hold-arrangements).",
+      "followups": [
+        "Is storage in a bill-and-hold a separate performance obligation?",
+        "How does a bill-and-hold differ from a consignment?",
+        "What if the equipment needed more work before shipping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00529.mcq-explain-choices": 1,
+    "MCQ-FAR-00529.mcq-concept": 1,
+    "MCQ-FAR-00529.mcq-remember": 1
+  }
+}

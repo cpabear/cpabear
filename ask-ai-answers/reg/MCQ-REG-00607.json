@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00607",
+  "hash": "4a273921e9be",
+  "answers": [
+    {
+      "id": "MCQ-REG-00607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000. Box 3 of Form SSA-1099 is the total paid before anything was withheld: the $21,000 deposited in Edna's bank, plus the $4,200 of Medicare premiums, plus the $1,800 of federal income tax withheld. She repaid nothing, so box 5, the net benefits, is also $27,000.\n\n**$21,000.** This is the draft's figure, the amount deposited in her bank. The premiums and the tax withheld were paid out of her benefits, so they are part of the benefits even though the cash never reached her.\n\n**$22,800.** This adds back the tax withheld ($21,000 + $1,800) but not the Medicare premiums. Premiums deducted from the monthly payments are part of the benefits paid, too.\n\n**$25,200.** This adds back the Medicare premiums ($21,000 + $4,200) but not the tax withheld. Tax withheld from benefits is part of what was paid to her, just as tax withheld from wages is part of wages.\n\n**$27,000.** This is the answer: $21,000 + $4,200 + $1,800 = $27,000.\n\nThe $30,000 of pension income does not change the net benefits; it matters in the next step, when the $27,000 enters provisional income. The correction also picks up two items the bank deposits miss: the $4,200 of premiums is a medical expense if Edna itemizes, and the $1,800 is a payment against her 2026 tax.",
+      "followups": [
+        "How would a repayment of benefits change box 5?",
+        "Where do Edna's Medicare premiums go if she itemizes?",
+        "Does the $1,800 withheld count in provisional income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between Social Security benefits and what reaches the retiree's bank. Form SSA-1099 reports benefits before anything is withheld from them:\n\n| Box | What it shows |\n|---|---|\n| Box 3 | Total benefits paid, including Medicare premiums deducted and any federal income tax withheld |\n| Box 4 | Benefits the retiree repaid |\n| Box 5 | Net benefits, the amount that enters the taxable benefits computation |\n| Box 6 | Federal income tax withheld at the retiree's request |\n\nA draft built from bank deposits goes wrong in three places at once:\n\n1. It understates the benefits, and with them provisional income and the taxable part.\n2. It leaves out the Medicare premiums, which are medical insurance premiums. A retiree who itemizes adds them to medical expenses on Schedule A, subject to the 7.5%-of-AGI floor.\n3. It leaves out the tax withheld, which is a payment credited against the year's tax, just like withholding from wages.\n\nFor Edna, box 3 is $21,000 + $4,200 + $1,800 = $27,000. She repaid nothing, so box 5 is also $27,000, and that is the amount that goes into provisional income along with her $30,000 of pension income. See [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
+      "followups": [
+        "What would Edna's provisional income be?",
+        "Do the premiums help Edna if she takes the standard deduction?",
+        "What does box 4 of Form SSA-1099 show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00607.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the bank deposits.** $21,000 reached Edna's account.\n2. **Add back the Medicare premiums.** Social Security deducted $4,200 from her payments: $21,000 + $4,200 = $25,200.\n3. **Add back the tax withheld.** Box 6 shows $1,800 of voluntary withholding: $25,200 + $1,800 = $27,000. That is box 3, the total paid.\n4. **Subtract repayments.** Edna repaid nothing, so box 4 is zero and box 5, the net benefits, is $27,000.\n5. **Use box 5 in the computation.** The $27,000 enters provisional income along with her $30,000 of pension income.\n\nTwo more corrections come from the same form: the $4,200 is a medical expense if Edna itemizes, and the $1,800 goes on the return as a payment.\n\nOn the exam, when a question gives the deposits and the amounts Social Security kept, rebuild box 3 by adding back every amount withheld, not just one of them.",
+      "followups": [
+        "How much of Edna's $27,000 is taxable?",
+        "What if Edna had repaid $2,000 of benefits?",
+        "Is the $1,800 withheld refundable if she owes less tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00607.mcq-explain-choices": 1,
+    "MCQ-REG-00607.mcq-concept": 1,
+    "MCQ-REG-00607.mcq-steps": 1
+  }
+}

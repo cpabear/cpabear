@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00625",
+  "hash": "1bc3db961664",
+  "answers": [
+    {
+      "id": "MCQ-REG-00625.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,250: the $4,000 of unemployment compensation and $1,250 of the refund. Under the tax benefit rule, the refund is income only to the extent the 2025 deduction reduced tax: the lesser of the $1,800 refund or the $17,000 - $15,750 = $1,250 by which Ivy's itemized deductions exceeded her standard deduction.\n\n**$4,000.** This excludes the whole refund, as if Ivy had taken the standard deduction. She itemized, and her itemized deductions gave her a $1,250 benefit over the standard deduction, so that much of the refund is income.\n\n**$4,550.** This includes the wrong part of the refund: $4,000 + $550, where $550 = $1,800 - $1,250 is the part that gave Ivy no tax benefit. That part is excluded; the $1,250 that did reduce her tax is the part included.\n\n**$5,250.** This is the answer: $4,000 + $1,250.\n\n**$5,800.** This is the draft's figure, which includes the whole refund: $4,000 + $1,800. Had Ivy paid $1,800 less state tax in 2025, her itemized deductions would have been $17,000 - $1,800 = $15,200, and she would have taken the $15,750 standard deduction instead. So the extra $1,800 of deduction lowered her taxable income by only $1,250.\n\nHer $9,000 of state and local taxes was far below the SALT cap, so the cap does not change the computation.",
+      "followups": [
+        "What if Ivy had itemized $20,000 in 2025?",
+        "What if Ivy had taken the standard deduction in 2025?",
+        "Where does tax withheld from unemployment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00625.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax benefit rule for a refund of state income tax, the box 2 amount on Form 1099-G.\n\nIn plain English: a refund is income only if deducting the tax in the earlier year actually saved federal tax. If it did not, the refund just returns money that never helped the return, and there is nothing to take back.\n\n| Prior-year return | Taxable part of the refund |\n|---|---|\n| Standard deduction | None |\n| Itemized deductions | Only the part that reduced tax: here, the lesser of the refund or the excess of itemized deductions over the standard deduction |\n\nIvy itemized $17,000 when her standard deduction was $15,750. Itemizing lowered her taxable income by $17,000 - $15,750 = $1,250 compared with the standard deduction, so that is the most of the refund that can have produced a benefit. The refund was $1,800, so the taxable part is the lesser, $1,250. The other $550 is excluded, because without that much of the deduction she would simply have taken the standard deduction.\n\nUnemployment compensation in box 1 is fully taxable, so gross income from the form is $4,000 + $1,250 = $5,250. Her $9,000 of taxes was far below the SALT cap, so the cap plays no part. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
+      "followups": [
+        "What if Ivy's standard deduction had been $16,500?",
+        "What happens to the $550 that is excluded?",
+        "Why does a reviewer need Ivy's 2025 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00625.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Box 1, unemployment compensation.** Fully taxable: $4,000.\n2. **Box 2, check the 2025 return.** Ivy itemized $17,000; her standard deduction would have been $15,750.\n3. **Measure the benefit of itemizing.** $17,000 - $15,750 = $1,250.\n4. **Apply the tax benefit rule.** The taxable refund is the lesser of the $1,800 refund or the $1,250 benefit: $1,250.\n5. **Total.** $4,000 + $1,250 = $5,250.\n6. **Compare with the draft.** $5,800 - $5,250 = $550 overstated, the part of the refund that brought no tax benefit.\n\nOn the exam, when the prior year's itemized deductions barely beat the standard deduction, expect only part of the refund to be taxable. Compute the margin and take the smaller number.",
+      "followups": [
+        "What if Ivy had itemized only $16,000?",
+        "What if the refund had been $1,000?",
+        "Does the refund change Ivy's 2025 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00625.mcq-explain-choices": 1,
+    "MCQ-REG-00625.mcq-concept": 1,
+    "MCQ-REG-00625.mcq-steps": 1
+  }
+}

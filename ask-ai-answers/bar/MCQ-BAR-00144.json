@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00144",
+  "hash": "65f84843d212",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000 unfavorable. Cub sets its rate on practical capacity, so the rate is low, and the volume variance shows the cost of all the capacity left unused.\n\n**$6,000 unfavorable.** This is the fixed overhead spending variance: $486,000 actual - $480,000 budget. It does not depend on the denominator at all.\n\n**$30,000 unfavorable.** This sets the rate on normal capacity utilization, $480,000 ÷ 32,000 = $15, and gives (32,000 - 30,000) × $15. Cub uses practical capacity as its denominator.\n\n**$96,000 unfavorable.** This prices the gap between practical capacity and normal capacity utilization: (40,000 - 32,000) × $12. The volume variance compares the denominator with the standard hours allowed for the output actually made, 30,000.\n\n**$120,000 unfavorable.** This is the answer. The rate is $480,000 ÷ 40,000 = $12 per machine hour. Cub applied 30,000 × $12 = $360,000, which is $120,000 less than the $480,000 budget, or (40,000 - 30,000) × $12.\n\nThe $486,000 of actual fixed overhead is there to distract: it drives the spending variance, not the volume variance.",
+      "followups": [
+        "Why argue for practical capacity as the denominator?",
+        "What would theoretical capacity do to this variance?",
+        "Does the spending variance change with the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the choice of **denominator level** changes the production volume variance.\n\nThe fixed overhead rate is the budget divided by a denominator level chosen before the year begins. The chapter names four: theoretical capacity, practical capacity (full speed less unavoidable downtime), normal capacity utilization (average demand over several years), and master-budget capacity utilization (this period's expected demand). The same budget spread over a larger denominator gives a lower rate, and when output falls short of the denominator, a larger unfavorable volume variance.\n\n| Denominator | Rate | Applied to 30,000 hours | Volume variance |\n|---|---:|---:|---:|\n| Practical capacity, 40,000 hours | $12 | $360,000 | $120,000 U |\n| Normal capacity utilization, 32,000 hours | $15 | $450,000 | $30,000 U |\n\nCub uses practical capacity, so the answer is $120,000 unfavorable: the cost of the 10,000 hours of capacity Cub has but did not use. That is the argument for practical capacity. It puts the cost of idle capacity in front of managers, while a denominator set to expected demand buries most of it in a higher rate. The spending variance, $6,000 unfavorable, is the same under either choice, because the budget does not move. See [The Denominator Level and Variable Costing](/bar/business-analysis-historical/variance-analysis#the-denominator-level-and-variable-costing).",
+      "followups": [
+        "What is master-budget capacity utilization?",
+        "Where does idle capacity cost go under normal capacity?",
+        "How would variable costing report Cub's fixed overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00144.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the denominator.** Cub uses practical capacity, 40,000 machine hours. Normal capacity utilization is a distractor.\n2. **Set the rate.** $480,000 ÷ 40,000 = $12 per machine hour.\n3. **Apply to standard hours allowed.** 30,000 × $12 = $360,000.\n4. **Compute the volume variance.** $480,000 budget - $360,000 applied = $120,000. Less was applied than budgeted, so unfavorable.\n5. **Check.** (40,000 - 30,000) × $12 = $120,000.\n\nThe answer is $120,000 unfavorable.\n\nOn the exam, the volume variance uses the budget, never actual fixed overhead. A choice equal to actual minus budget is the spending variance.",
+      "followups": [
+        "What is Cub's total underapplied fixed overhead?",
+        "What if output had allowed 40,000 hours?",
+        "How does a lower rate affect the standard cost per unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00144.mcq-explain-choices": 1,
+    "MCQ-BAR-00144.mcq-concept": 1,
+    "MCQ-BAR-00144.mcq-steps": 1
+  }
+}

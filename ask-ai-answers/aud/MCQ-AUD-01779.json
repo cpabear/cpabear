@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01779",
+  "hash": "21b584a4b8d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Judgmental; projected. A difference over an estimate the auditor considers unreasonable is a judgmental misstatement, and an amount extended from a sample to its population is a projected misstatement.\n\n**Factual; projected.** The second half is right, but the truck depreciation is not factual. A factual misstatement is one about which there is no doubt, such as the same invoice recorded twice. The depreciation difference exists only because management chose a 20-year life that the evidence does not support, so it rests on judgment about an estimate. The auditor can compute an amount, but that amount still depends on which useful life is reasonable.\n\n**Judgmental; factual.** The first half is right, but this treats the $45,000 as factual because real errors were found. The $3,000 found in the 60 confirmed accounts is certain. The $45,000 is the auditor's best estimate for all 1,200 accounts, extended from the sample, which makes it projected.\n\n**Judgmental; projected.** This is the answer. The useful-life estimate is one the auditor considers unreasonable, so the difference is judgmental. The $45,000 is projected from misstatements found in a sample.\n\n**Judgmental; judgmental.** This treats the projection as judgmental because sampling involves the auditor's judgment. Judgmental misstatements come from management's estimates and accounting policies. A misstatement extended from a sample to its population is its own type, projected.\n\n| Misstatement | Type | Why |\n|---|---|---|\n| 20-year useful life for the trucks | Judgmental | Management's estimate is unreasonable |\n| $45,000 overstatement of receivables | Projected | Extended from errors found in a sample |\n\nThe type matters in the evaluation: the projected amount carries sampling risk, so the true misstatement could be larger.",
+      "followups": [
+        "How is a judgmental misstatement measured against a range?",
+        "Why does a projected misstatement carry sampling risk?",
+        "What makes a misstatement factual rather than judgmental?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three types of misstatements. Every misstatement is a difference between what the entity reported and what the framework requires, but the auditor sorts them by how certain they are, because that affects the evaluation.\n\n- **Factual:** no doubt exists about the misstatement, such as an invoice recorded twice.\n- **Judgmental:** a difference arising from management's judgments about estimates that the auditor considers unreasonable, or accounting policies the auditor considers inappropriate.\n- **Projected:** the auditor's best estimate of the misstatement in a population, projected from misstatements found in a sample.\n\nA factual misstatement is certain. A judgmental one depends on how far management's estimate sits from what the auditor considers reasonable. A projected one carries sampling risk, so the true amount could be larger.\n\nApplied to Grizzly: depreciating the trucks over 20 years when the evidence points to about 8 is an estimate the auditor considers unreasonable, so the resulting difference in depreciation is judgmental. The receivables misstatement comes from 60 confirmed accounts out of 1,200, and the $45,000 is the auditor's best estimate for the whole balance, so it is projected. Both join the summary of uncorrected misstatements if Grizzly does not correct them.\n\nThe chapter's section on [Types of Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements) gives an example of each type and shows how a judgmental misstatement is measured against a range.",
+      "followups": [
+        "How does the auditor measure a misstatement in an estimate?",
+        "What if management's estimate falls inside the auditor's range?",
+        "Should management be asked to correct projected misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01779.mcq-explain-choices": 1,
+    "MCQ-AUD-01779.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01104",
+  "hash": "b7213d0ad378",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is when the 10-Q states that the auditor reviewed the statements. The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed by its independent accountant before filing, but the review report itself must be filed only when the company states in the filing that the statements were reviewed.\n\n**In every 10-Q, because the interim statements must be reviewed.** This merges two separate requirements. The review is required before every filing; filing the report is not.\n\n**Never, because the interim statements in a 10-Q are labeled unaudited.** The interim statements are condensed and labeled unaudited either way, but that label does not keep the report out. If Grizzly tells readers its auditor reviewed the statements, the report must be filed.\n\n**Only when the review report contains an exception to the conclusion.** Whether the report must be filed depends on what the filing says about the review, not on what the report concludes. Grizzly's report has no exceptions, and it would still have to be filed if the 10-Q mentions the review.\n\n**When the 10-Q states that the auditor reviewed the statements.** This is the answer. A statement that an independent accountant reviewed the interim statements tells readers someone has looked at them, so the rule makes sure those readers can see what the accountant actually concluded.",
+      "followups": [
+        "Which standard governs the review of a 10-Q?",
+        "What does the auditor do with the 10-Q's MD&A?",
+        "Does a 10-Q review require an engagement quality review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two separate SEC requirements for a quarterly report on Form 10-Q, which candidates often merge into one.\n\nThe idea: the SEC wants every quarter's statements looked at by the independent accountant, but it does not force the accountant's report into every filing. It requires the report only when the company itself invokes the review.\n\n| Requirement | When it applies |\n|---|---|\n| The interim financial statements must be reviewed by the independent accountant under AS 4105 | Before every Form 10-Q is filed |\n| The review report must be included in the filing | Only when the company states in the filing that the statements were reviewed by its independent accountant |\n\nThe interim statements in a 10-Q are condensed and labeled unaudited in either case. The point of the second rule is that readers who are told of a review can see what the accountant actually concluded, rather than taking the company's word for it.\n\nGrizzly's auditor reviewed the statements and issued a report with no exceptions. Whether Grizzly must include that report turns only on whether its 10-Q says the statements were reviewed by the auditor. See [Interim Reviews for Issuers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#interim-reviews-for-issuers).",
+      "followups": [
+        "Why are 10-Q statements labeled unaudited?",
+        "How does AS 4105 differ from AU-C 930?",
+        "What is the title of the PCAOB review report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01104.mcq-explain-choices": 1,
+    "MCQ-AUD-01104.mcq-concept": 1,
+    "MCQ-AUD-01104.mcq-remember": 1
+  }
+}

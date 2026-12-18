@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01600",
+  "hash": "aa4657b9fa93",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming the terms of the sales directly with the distributors. A side agreement lives outside the entity's records, so evidence about it has to come from the party that holds it.\n\n**Confirming the terms with the distributors.** This is the answer. The auditor asks each distributor to confirm the terms of the December sales, including any rights of return and the absence of side agreements. A distributor holding a side letter is the one party that can reveal it, and its reply comes directly to the auditor, outside Grizzly's control.\n\n**Vouching to signed contracts and shipping documents.** Vouching tests occurrence: it shows that goods shipped under a written contract. But a side agreement is, by definition, not in that contract. The documents look clean even when the sale carries a return right that makes the revenue premature.\n\n**Tracing bills of lading to the sales journal.** Tracing from shipping documents into the records tests completeness, whether every shipment was recorded. The risk here runs the other way: revenue recorded that should not be, or not yet.\n\n**Recalculating the aging schedule.** The aging test supports the allowance for credit losses. It assumes every recorded sale is final and asks only how old the balance is, so it cannot reveal a right of return.\n\nThe bonus plan and the December spike strengthen the case for the fraud presumption here. Alongside confirmation, the auditor would examine credit memos and returns recorded in January, Year 2, looking for goods coming back after the year-end push.",
+      "followups": [
+        "How can the fraud presumption in revenue be overcome?",
+        "What analytical procedures help detect premature revenue?",
+        "Why are January credit memos useful evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the presumed fraud risk in revenue recognition and how the auditor responds to it. In plain English: revenue is the number management is most tempted to inflate, so the auditor starts from the assumption that it might be, then aims procedures at the specific way it could happen.\n\nUnder AU-C 240 and AS 2401, the auditor presumes that there are risks of material misstatement due to fraud in revenue recognition and identifies which types of revenue, transactions, or assertions give rise to them. Side agreements that give customers rights of return the contract does not show are one of the common schemes. Typical responses include confirming contract terms with customers, including the absence of side agreements; testing cutoff; examining credit memos and returns recorded after year-end; and analytical procedures such as revenue by month and days sales outstanding.\n\nAt Grizzly, the incentive is plain (bonuses tied to annual sales), the pattern is plain (December sales 30% above any other month), and the suspected scheme is a hidden return right. Because the side agreements are not in Grizzly's files, procedures that work from Grizzly's own documents cannot find them. Confirming the terms directly with the distributors can.\n\nSee [Revenue Is a Presumed Fraud Risk](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#revenue-is-a-presumed-fraud-risk).",
+      "followups": [
+        "What if a distributor confirms the balance but ignores the terms?",
+        "How do bill-and-hold arrangements fit the fraud presumption?",
+        "What must the auditor document to overcome the presumption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01600.mcq-explain-choices": 1,
+    "MCQ-AUD-01600.mcq-concept": 1
+  }
+}

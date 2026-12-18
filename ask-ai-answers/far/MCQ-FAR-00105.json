@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00105",
+  "hash": "406fdf059601",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; no effect.\" Working capital is current assets minus current liabilities. Declaring the cash dividend adds a current liability, and declaring the stock dividend changes nothing outside equity.\n\n**No effect; no effect.** This waits for the payment date. Declaring a cash dividend creates the obligation, so dividends payable of $50,000, a current liability, exist from December 20, Year 2. Working capital falls on the declaration date, even though no cash leaves until January 15.\n\n**No effect; decrease.** This reverses the two declarations. The cash dividend creates a current liability, and the stock dividend does not.\n\n**Decrease; decrease.** This gets the cash dividend right but treats the common stock dividend distributable as a liability. A stock dividend will be settled in shares, not assets, so the distributable stays in equity and does not touch working capital.\n\n**Decrease; no effect.** This is the answer. The cash dividend adds $50,000 to current liabilities when it is declared, lowering working capital by $50,000 at December 31, Year 2. The stock dividend only moves an amount from retained earnings to common stock dividend distributable, both within equity.\n\nThe 1.6 current ratio is there to distract: the question asks about working capital, a difference, and no starting ratio changes which way it moves.",
+      "followups": [
+        "What does paying the cash dividend in January do to working capital?",
+        "How would the declarations affect the current ratio?",
+        "Where does the stock dividend distributable appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a dividend becomes a liability, and what that does to working capital.\n\nThe key is what the dividend will be settled with. A liability is a present obligation to transfer an economic benefit, such as cash. Declaring a cash dividend creates exactly that, so dividends payable become a current liability on the declaration date, not the payment date:\n\n```journal\nDec 20, Year 2\nDr. Retained earnings[e] 50,000\nCr. Dividends payable[l] 50,000\n```\n\nA stock dividend will be settled by issuing Grizzly's own shares, which transfers no assets. Declaring it moves an amount from retained earnings to common stock dividend distributable, and both accounts are in equity.\n\n| Declaration | Creates | Effect on working capital |\n|---|---|---|\n| Cash dividend, $50,000 | Dividends payable, a current liability | Decreases by $50,000 |\n| 5% stock dividend | Common stock dividend distributable, equity | None |\n\nWorking capital is current assets minus current liabilities. The cash dividend raises current liabilities with no change in current assets, so working capital falls. The stock dividend touches neither. The answer is \"Decrease; no effect.\" See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "followups": [
+        "Does declaring the cash dividend change total equity?",
+        "What if the board had declared the dividend in January?",
+        "Why is the stock dividend distributable not a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00105.mcq-explain-choices": 1,
+    "MCQ-FAR-00105.mcq-concept": 1,
+    "MCQ-FAR-00105.mcq-remember": 1
+  }
+}

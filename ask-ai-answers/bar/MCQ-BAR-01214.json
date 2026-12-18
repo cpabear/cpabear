@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01214",
+  "hash": "8326d3e41042",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. The option to extend makes the lease's maximum possible term 24 months, so it is not a short-term lease. The general fund reports a capital outlay expenditure equal to the initial lease liability, measured over the 12-month lease term.\n\n**$0.** This treats the lease as short-term, with each payment simply an expenditure. The short-term test uses the maximum possible term under the contract, counting every option to extend however unlikely its exercise: 12 + 12 = 24 months, more than 12.\n\n**$35,000.** This is the answer. Because the lease is not short-term, at commencement the fund reports a capital outlay expenditure and an equal other financing source for the initial lease liability. The liability is measured over the lease term, which includes an option period only if the city is reasonably certain to exercise it. The city does not expect to extend, so the lease term is 12 months, and the liability is the present value of 12 payments, $35,000.\n\n**$36,000.** This uses the undiscounted payments: 12 × $3,000 = $36,000. The lease liability, and so the capital outlay expenditure, is measured at present value, using the city's incremental borrowing rate.\n\n**$68,000.** This measures the liability over 24 months. The option counts in full for deciding whether the lease is short-term, but it enters the lease term used for measurement only if exercise is reasonably certain.\n\nThe key is that the option is tested twice, under two different standards: every option counts for the short-term test, and only a reasonably certain one counts for measurement.",
+      "followups": [
+        "How are the six Year 2 payments reported in the fund?",
+        "What if there were no option to extend?",
+        "What do the government-wide statements report at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two different rules about lease options under GASB 87, one for scope and one for measurement.\n\n**Is it a short-term lease?** A short-term lease has a maximum possible term under the contract, at commencement, of 12 months or less, **including any options to extend**, however likely or unlikely their exercise. A short-term lease creates no lease asset or liability; its payments are expenditures in the fund and expenses government-wide, based on the contract's payment provisions.\n\n**If not, how is the liability measured?** Over the **lease term**, which includes an option period only if the government is reasonably certain to exercise the option. At commencement, a governmental fund reports a capital outlay expenditure and an other financing source equal to that initial liability.\n\n| Question | What counts | Bear City's sweeper |\n|---|---|---|\n| Short-term? | Maximum possible term, every option | 24 months, so not short-term |\n| Liability measured over | Lease term, only options reasonably certain to be exercised | 12 months, present value $35,000 |\n\nSo the option the city does not expect to use still keeps the lease out of the short-term exemption, but it does not enter the measurement:\n\n```journal\nJul 1, Year 2\nDr. Expenditures (Capital Outlay)[xp] 35,000\nCr. Other Financing Sources (Lease)[ofs] 35,000\n```\n\nThe six monthly payments made in Year 2 are debt service expenditures. See [Short-Term Leases](/bar/governmental-transactions-and-items/expenditures-and-expenses#short-term-leases).",
+      "followups": [
+        "Why does the short-term test count unlikely options?",
+        "How would a 10-month rental with no option be reported?",
+        "How is the lease asset amortized government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the maximum possible term.** 12 months plus a 12-month option to extend = 24 months. Every option counts, so the lease is not short-term.\n2. **Find the lease term for measurement.** The city does not expect to extend, so it is not reasonably certain to exercise the option. The lease term is 12 months.\n3. **Measure the lease liability.** The present value of the 12 payments at the incremental borrowing rate: $35,000. The undiscounted $36,000 and the 24-payment $68,000 do not apply.\n4. **Record the commencement in the general fund.** A capital outlay expenditure and an equal other financing source: $35,000.\n\nThe answer is $35,000.\n\nOn the exam, \"does not expect to exercise\" matters only for measuring the liability. For the short-term test, ignore likelihood and simply add up every option period.",
+      "followups": [
+        "What if the city were reasonably certain to extend?",
+        "How is each $3,000 payment split in the fund?",
+        "Would a three-month extension option change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01214.mcq-explain-choices": 1,
+    "MCQ-BAR-01214.mcq-concept": 1,
+    "MCQ-BAR-01214.mcq-steps": 1
+  }
+}

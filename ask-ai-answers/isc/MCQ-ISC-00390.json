@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00390",
+  "hash": "e66074644e8e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to analyze the gaps and create an action plan. Panda's CISO has finished the first three of CSF 2.0's five steps for an Organizational Profile, so the fourth comes next.\n\n**Scope the Profile to the division's systems.** Scoping is the first step: documenting the high-level facts and assumptions the Profile rests on, including what it covers. The CISO has already done it by limiting the Profile to the e-commerce division.\n\n**Gather the division's policies and risk information.** Gathering information is the second step, and it is done. The CISO has the division's policies, its business impact analysis, and the standards it follows.\n\n**Analyze the gaps and create an action plan.** This is the answer. With the division's current practices and target outcomes recorded for each selected Subcategory, the third step, creating the Profile, is complete. The fourth step compares the Current and Target Profiles and develops a prioritized plan to close the differences, such as a risk register or a plan of action and milestones.\n\n**Implement the action plan and update the Profile.** This is the fifth step. Until the gaps have been analyzed, there is no action plan to carry out. It comes next, after the gap analysis.\n\nPanda's Tier 2 practices do not change the order of the steps. The Tier describes how rigorous Panda's practices are; the steps describe how any organization builds and uses a Profile.",
+      "followups": [
+        "What does a plan of action and milestones contain?",
+        "Can Panda keep separate Profiles for other divisions?",
+        "What happens after the action plan is carried out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five steps CSF 2.0 sets out for creating and using an Organizational Profile.\n\nThe idea: a Profile is only useful if it leads to action. The steps move from deciding what the Profile covers, to collecting what is needed, to writing it down, to finding the gaps, to closing them.\n\n1. **Scope the Profile.** Document the facts and assumptions it rests on. It can cover the whole organization or only part, such as one division.\n2. **Gather the information needed,** such as policies, risk priorities and resources, business impact analyses, the standards the organization follows, and its practices and tools.\n3. **Create the Profile.** Record current practices for the Current Profile and desired outcomes and practices for the Target Profile, for each selected outcome.\n4. **Analyze the gaps and create an action plan.** Compare the two Profiles and develop a prioritized plan, such as a risk register or a plan of action and milestones.\n5. **Implement the action plan and update the Profile.**\n\nBecause cybersecurity risk management never ends, the organization repeats the steps as needed.\n\nPanda's CISO has scoped the Profile to the e-commerce division (step 1), gathered its policies, business impact analysis, and standards (step 2), and recorded current practices and target outcomes for each selected Subcategory (step 3). The next step is the gap analysis and action plan. See [Creating and Using a Profile](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#creating-and-using-a-profile).",
+      "followups": [
+        "What is the difference between a Current and Target Profile?",
+        "How does a business impact analysis feed the Profile?",
+        "Why does the process repeat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00390.mcq-explain-choices": 1,
+    "MCQ-ISC-00390.mcq-concept": 1,
+    "MCQ-ISC-00390.mcq-remember": 1
+  }
+}

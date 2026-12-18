@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01054",
+  "hash": "213f04897a1e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. The worksheet converts the $900,000 of interest expenditures to accrual-basis interest expense by adding the $40,000 increase in accrued interest and the $60,000 of discount amortization.\n\n**$880,000.** This subtracts the discount amortization: $900,000 + $40,000 - $60,000. That is how premium amortization works. A discount means the city received less than it must repay, and spreading that shortfall over the bonds' life adds to interest expense.\n\n**$940,000.** This leaves out the discount amortization: $900,000 + $40,000. Government-wide, the discount is subtracted from the debt and amortized as an adjustment to interest expense, so $60,000 more is expense in Year 2.\n\n**$960,000.** This leaves out the accrued interest: $900,000 + $60,000. The funds record interest when it comes due, but the accrual basis records it as it is incurred, so the $40,000 increase in interest owed but not yet due is added.\n\n**$1,000,000.** This is the answer: $900,000 + $40,000 + $60,000 = $1,000,000.\n\nThe $1,500,000 of principal is there to distract. Government-wide, it reduces bonds payable and is not an expense.",
+      "followups": [
+        "What if accrued interest had decreased by $40,000?",
+        "How would a premium change the interest expense?",
+        "What worksheet entry converts the principal expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the conversion worksheet turns the funds' interest expenditures into interest expense on the accrual basis.\n\nA governmental fund records interest on long-term debt when it comes due, and it reports no bonds, so it has no discount to amortize. The government-wide statements record interest as it accrues and carry the bonds net of any discount, amortizing it over their life as an adjustment of interest expense. Two worksheet entries close the gap.\n\nFirst, accrue the increase in interest owed but not yet due:\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Accrued Interest Payable[l] 40,000\n```\n\nSecond, amortize the discount. A discount means the city received less than it will repay, so the shortfall is spread over the bonds' life as extra interest:\n\n```journal\nDr. Interest Expense[x] 60,000\nCr. Discount on Bonds Payable[cl] 60,000\n```\n\nInterest expense is $900,000 + $40,000 + $60,000 = $1,000,000. A premium would work the other way, reducing interest expense. The $1,500,000 of principal is not an expense at all: its worksheet entry moves it out of expenditures and reduces bonds payable. See [The Conversion Worksheet](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-worksheet).",
+      "followups": [
+        "Why do the funds record interest only when it is due?",
+        "How do these entries show up in the reconciliation?",
+        "Where is the unamortized discount reported government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01054.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the fund amount.** Interest expenditures for interest that came due: $900,000. Leave out the $1,500,000 of principal, which is not interest.\n2. **Accrue the interest not yet due.** Accrued interest rose by $40,000: $900,000 + $40,000 = $940,000.\n3. **Amortize the discount.** Discount amortization increases interest expense: $940,000 + $60,000 = $1,000,000.\n\nThe answer is $1,000,000.\n\nOn the exam, keep the signs straight: an increase in accrued interest and discount amortization add to interest expense, while a decrease in accrued interest and premium amortization reduce it.",
+      "followups": [
+        "Why does a discount increase interest expense?",
+        "How did the funds report the discount when the bonds were issued?",
+        "Does the $1,500,000 of principal appear in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01054.mcq-explain-choices": 1,
+    "MCQ-BAR-01054.mcq-concept": 1,
+    "MCQ-BAR-01054.mcq-steps": 1
+  }
+}

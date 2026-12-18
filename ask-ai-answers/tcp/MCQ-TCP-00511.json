@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00511",
+  "hash": "12dc673e9131",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,900. The $32,000 of legal and filing fees are organizational costs, which give a $5,000 deduction plus 6 months of amortization; the $18,000 of commissions are syndication costs, which are never deducted.\n\n**$5,900.** This is the answer. The organizational costs are under $50,000, so the full $5,000 is deducted for 2026. The other $32,000 - $5,000 = $27,000 is amortized over 180 months, $27,000 / 180 = $150 a month, starting in July, the month the business begins: $150 × 6 = $900. The total is $5,000 + $900 = $5,900.\n\n**$6,500.** This treats the commissions as organizational costs: $32,000 + $18,000 = $50,000, still within the threshold, so $5,000 plus $45,000 / 180 × 6 = $1,500. Commissions to sell partnership interests are syndication costs, which can be neither deducted nor amortized.\n\n**$6,800.** This amortizes for a full 12 months: $5,000 + $150 × 12 = $6,800. Amortization starts with the month the business begins, so 2026 has only July through December, 6 months.\n\n**$7,700.** This amortizes over 60 months: $5,000 + $27,000 / 60 × 6 = $7,700. Organizational costs are amortized over 180 months.\n\nThe fees were paid before July 1, but that does not move the start of amortization: it begins with the month the business begins.",
+      "followups": [
+        "What if the organizational costs were $53,000?",
+        "How would a corporation treat commissions to sell stock?",
+        "What counts as a start-up cost instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a new business deducts the costs of getting started, and the one kind of cost that is never deducted.\n\nThe idea: costs of creating an entity or preparing to open a business benefit its whole life, so they are capitalized, but the law lets a small amount be deducted at once and the rest be spread over 15 years.\n\n| Cost | Examples | Treatment |\n|---|---|---|\n| Organizational costs (§709 for a partnership) | Legal fees for the partnership agreement, state filing fees | Deduct up to $5,000 in the year the business begins, reduced dollar for dollar by costs above $50,000; amortize the rest over 180 months from the month the business begins |\n| Start-up costs (§195) | Market studies, training employees before opening | The same rule, figured separately |\n| Syndication costs | Brokerage commissions and offering documents to sell interests | Neither deducted nor amortized |\n\nHoney Bear's $32,000 of legal and filing fees are organizational costs. They are below $50,000, so the full $5,000 is deducted, and the other $27,000 is amortized at $27,000 / 180 = $150 a month for July through December, $900. The $18,000 of commissions to sell interests are syndication costs and are never deducted. The deduction is $5,000 + $900 = $5,900. See [Organizational, Start-Up, and Syndication Costs](/tcp/entity-tax-planning/formation-and-liquidation#organizational-start-up-and-syndication-costs).",
+      "followups": [
+        "Do organizational and start-up costs share one $5,000 limit?",
+        "Are offering documents syndication costs too?",
+        "Does a corporation follow the same 180-month rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Legal and state filing fees to organize: $32,000 of organizational costs. Commissions to sell interests: $18,000 of syndication costs.\n2. **Drop the syndication costs.** They are neither deducted nor amortized.\n3. **Find the immediate deduction.** $32,000 is not above $50,000, so the full $5,000 is allowed.\n4. **Find the monthly amortization.** ($32,000 - $5,000) / 180 = $27,000 / 180 = $150.\n5. **Count the months.** The business begins July 1, 2026: July through December is 6 months, $150 × 6 = $900.\n6. **Add.** $5,000 + $900 = $5,900.\n\nAnswer: $5,900.\n\nOn the exam, count months from when the business begins, not from when the costs were paid or the entity was formed, and sort out syndication costs before you add anything up.",
+      "followups": [
+        "What is the 2027 deduction for these costs?",
+        "What if the business began on October 1?",
+        "What if Honey Bear also had $10,000 of start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00511.mcq-explain-choices": 1,
+    "MCQ-TCP-00511.mcq-concept": 1,
+    "MCQ-TCP-00511.mcq-steps": 1
+  }
+}

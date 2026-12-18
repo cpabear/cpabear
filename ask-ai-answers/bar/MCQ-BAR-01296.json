@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01296",
+  "hash": "44323a01979c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is purchase orders placed for each product. In activity-based costing, each pool's driver should measure what causes the activity's cost, and here purchasing cost is caused by the number of orders, not their size.\n\n**Purchase orders placed.** Buyers spend about the same time on every order, whether it is for 10 parts or 10,000. That makes purchasing a batch-level activity, like setups and material moves, and the number of orders measures how much of it each product consumes. Panda would divide the $360,000 by total purchase orders and charge each product for its own orders.\n\n**Direct labor hours.** This is the volume-based base a plantwide rate uses. Labor hours rise with units made, so a low-volume product bought in many small orders would be undercharged, and a high-volume product bought in a few large orders would be overcharged.\n\n**Units produced.** Units are a unit-level measure. They would work only if every unit caused the same purchasing effort, but a product bought in a few large orders causes far less effort per unit than one bought in many small orders.\n\n**Dollar cost of materials.** Material dollars grow with order size and price. An order for 10 parts takes as much buying effort as one for 10,000, so this base would load purchasing cost onto products with expensive or bulk materials.\n\nThe pattern to remember: a volume-based base treats every cost as unit-level, which misallocates batch-level costs such as purchasing.",
+      "followups": [
+        "What driver fits material handling costs?",
+        "How do batch-level and product-sustaining activities differ?",
+        "Why do facility-level costs often stay unallocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how ABC picks a cost driver: the measure of how much of an activity each product consumes.\n\nThe idea: overhead is not one lump caused by volume. Different activities have different causes. Running machines grows with units, but buying materials grows with the number of orders placed, whatever their size. ABC gathers each activity's cost in its own pool and assigns it with the driver that causes it.\n\nThe rule: identify the activities, assign overhead to each pool, select a driver for each pool, compute a rate (pool cost ÷ total driver volume), and allocate by each product's use of the driver. Activities also sort by level: unit-level (each unit), batch-level (each batch or order), product-sustaining (each product line), and facility-level (the plant). A volume-based rate treats everything as unit-level, which misallocates batch-level costs.\n\nApplied to Panda: buyers spend the same time on each order, so purchasing is batch-level, and its driver is the number of purchase orders. The rate is $360,000 ÷ total orders, and a product bought in many small orders receives more purchasing cost than its volume alone would suggest. Labor hours, units, and material dollars would all undercharge it.\n\nThe chapter's section on [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc) lays out the steps and the levels of activity.",
+      "followups": [
+        "Which activities are unit-level rather than batch-level?",
+        "How would Panda compute its purchasing rate?",
+        "When is ABC not worth its cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01296.mcq-explain-choices": 1,
+    "MCQ-BAR-01296.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00274",
+  "hash": "3b381fab61e9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Bear's share of Polar's earnings is its share of what belongs to Polar's common stockholders: net income after the year's cumulative preferred dividend, declared or not.\n\n**$65,000.** This subtracts the whole $60,000 preferred dividend from Bear's 25% × $500,000 = $125,000 share: $125,000 - $60,000. The preferred claim reduces the income available to all of Polar's common stockholders, so Bear bears only 25% of it, $15,000.\n\n**$110,000.** This is the answer. Income available to common is $500,000 - $60,000 = $440,000, and Bear's share is 25% × $440,000 = $110,000. The preferred dividend is deducted even though it was not declared, because the preferred stock is cumulative.\n\n**$120,000.** This adds Bear's 25% × $40,000 = $10,000 share of Polar's OCI to the $110,000. That share goes to Bear's own OCI, not to equity in earnings.\n\n**$125,000.** This deducts no preferred dividend because none was declared. For cumulative preferred stock, the year's dividend is deducted whether or not it is declared. Only for noncumulative preferred stock would the missing declaration matter.\n\nBoth the $110,000 and the $10,000 increase Bear's investment, by $120,000 in total, and with no dividends declared, nothing reduces it.",
+      "followups": [
+        "What if the preferred stock were noncumulative?",
+        "Where does Bear report its $10,000 share of OCI?",
+        "How would common dividends from Polar be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two refinements of the equity method: an investee's preferred stock and its other comprehensive income.\n\n**Preferred stock.** The equity method gives the investor its share of what belongs to the investee's common stockholders. Cumulative preferred stockholders have a claim that comes first: a dividend that is not declared this year is not lost, it still has to be paid before the common stockholders get anything. So the investor deducts the year's cumulative preferred dividend before taking its share, whether or not the board declared it. For noncumulative preferred stock, only declared dividends are deducted.\n\n**OCI.** The investor also picks up its share of the investee's OCI, in its own OCI rather than in equity in earnings.\n\nFor Bear:\n\n| Item | Polar | Bear's 25% | Where Bear reports it |\n|---|---:|---:|---|\n| Net income | $500,000 | | |\n| Less cumulative preferred dividend | (60,000) | | |\n| Income available to common | $440,000 | $110,000 | Equity in earnings |\n| OCI from AFS bonds | $40,000 | $10,000 | Bear's own OCI |\n\n```journal\nDec 31, Year 2\nDr. Investment in Polar[a] 120,000\nCr. Equity in earnings of investee[r] 110,000\nCr. Share of investee's OCI[oci] 10,000\n```\n\nThat is why equity in earnings is $110,000. See [Investee Preferred Stock and Other Comprehensive Income](/far/assets/investments#investee-preferred-stock-and-other-comprehensive-income).",
+      "followups": [
+        "What does cumulative mean for preferred dividends?",
+        "What if Polar's OCI were a $40,000 loss?",
+        "What if Polar had reported a net loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00274.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the preferred stock.** It is cumulative, so the $60,000 annual dividend is deducted even though none was declared. An undeclared cumulative dividend still has to be paid before the common stockholders get anything.\n2. **Find income available to common.** $500,000 - $60,000 = $440,000.\n3. **Take Bear's share.** 25% × $440,000 = $110,000.\n4. **Set OCI aside.** Bear's share of Polar's OCI, 25% × $40,000 = $10,000, goes to Bear's own OCI, not to equity in earnings.\n5. **Check the investment.** Both amounts increase it: $110,000 + $10,000 = $120,000. Polar declared no dividends, so nothing reduces it.\n\nEquity in earnings is $110,000.\n\nOn the exam, look for the words \"cumulative\" and \"declared.\" Cumulative means deduct the year's dividend regardless; noncumulative means deduct only what was declared.",
+      "followups": [
+        "What if Bear owned 40% of Polar's common stock?",
+        "What if Polar's board had declared the preferred dividend?",
+        "What entry records Bear's share of Polar's OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00274.mcq-explain-choices": 1,
+    "MCQ-FAR-00274.mcq-concept": 1,
+    "MCQ-FAR-00274.mcq-steps": 1
+  }
+}

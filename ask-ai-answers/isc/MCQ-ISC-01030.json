@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01030",
+  "hash": "6fa8f86016e2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is segregating vendor setup from payment approval. The supervisor is a recruited insider: she acts through access Grizzly gave her, so controls built to stop outsiders with stolen credentials do not reach her.\n\n**Alerts on sign-ins from unfamiliar devices or places.** These alerts answer stolen credentials, because an attacker signing in from a new device or location stands out. The supervisor signed in from her own computer at her usual desk, so there was nothing unfamiliar to flag. The mistake is treating an insider threat as a stolen-credentials problem.\n\n**A firewall that blocks traffic from unknown sources.** A firewall keeps outsiders off the network. The criminal group never had to touch Grizzly's network; it worked through the supervisor, who was already inside.\n\n**A longer minimum password length for all employees.** Password strength protects against guessing. No one guessed anything here. The supervisor used her own password and passed multi-factor authentication, because she really is who she says she is.\n\n**Segregating vendor setup from payment approval.** This is the answer. The scheme needed two steps, adding the group's vendor and approving payments to it, and the supervisor could do both. With those duties split between two people, the fraud would need a second insider, and the person approving payments would be looking at a vendor someone else had set up.\n\nTwo threat agents are at work: the supervisor is internal, and the group that paid her is external. The controls follow the person who acts, and for people who hold access legitimately they are background checks, least privilege, and segregation of duties.",
+      "followups": [
+        "Would a background check have caught this supervisor?",
+        "How should the criminal group itself be classified?",
+        "What does least privilege mean for an accounts payable clerk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an attacker using someone else's access and an insider using her own, and how that difference points to the right control.\n\nThe rule: the internal or external label follows the person behind the activity, not the account. An outsider who signs in with a stolen password is external, and the controls are multi-factor authentication and alerts on sign-ins from unfamiliar devices or places. A recruited insider is an employee whom a criminal group, competitor, or intelligence service pays or pressures to act. She uses access the organization gave her, so she is an internal threat, while the group that recruited her is external. For people who hold access legitimately, the controls are background checks, least privilege, and segregation of duties.\n\nApplied to Grizzly: the supervisor signed in with her own password and her own multi-factor code from her own computer. Every authentication control worked as designed, and none of them could help, because nothing about her sign-in was false. What made the fraud possible was that one person could both add a vendor and approve payments to it. Separate those duties and the scheme needs a second person to join it, which is much harder to arrange.\n\nSee [Stolen Credentials and Recruited Insiders](/isc/security/threats-and-attacks#stolen-credentials-and-recruited-insiders).",
+      "followups": [
+        "Is an employee whose password is phished also a threat?",
+        "Why does multi-factor authentication stop stolen passwords?",
+        "Who are the two threat agents in a recruited insider case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01030.mcq-explain-choices": 1,
+    "MCQ-ISC-01030.mcq-concept": 1
+  }
+}

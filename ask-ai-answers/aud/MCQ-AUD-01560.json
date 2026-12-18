@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01560",
+  "hash": "8e3a843e6124",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the invoices in Bear's Year 1 sales journal. To test whether recorded items are real, the auditor samples from what was recorded and looks for support.\n\n**Invoices in Bear's Year 1 sales journal.** This is the answer. Occurrence asks whether the sales Bear recorded really happened. Sampling recorded invoices and vouching each to support, such as shipping documents and customer orders, can expose a recorded sale with no shipment behind it, because that sale is in the population and can be selected.\n\n**Shipping documents Bear prepared in Year 1.** This points the wrong way. Sampling shipments and tracing them into the sales journal tests completeness: whether every shipment was recorded. A fictitious sale has no shipping document, so it can never be drawn from this population.\n\n**Customer balances on Bear's year-end aging.** This population is too narrow. Year-end balances hold only sales that were not yet collected. The many sales collected during the year are not in it, so a sample of balances says nothing about whether they occurred. Confirming balances tests the existence of receivables, a related but different assertion.\n\n**Sales Bear recorded in the first week of Year 2.** This is the wrong period. Those sales are not in the Year 1 journal. Testing them bears on cutoff, whether Year 1 sales were recorded late, not on whether the recorded Year 1 sales occurred.\n\nThe 8,900 invoices, the $42,000,000 total, and the 1,300 balances are background. Before sampling, the auditor would also obtain evidence that the journal is complete, for example by footing it and agreeing its total to the general ledger.",
+      "followups": [
+        "How would the auditor test completeness of Bear's sales?",
+        "Why must the sales journal be footed before sampling?",
+        "What is the sampling unit in this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor chooses the population to sample from.\n\nThe idea: a sample can only find what is in the population it was drawn from. So the population has to contain the kind of error the auditor is looking for.\n\nThe rule: the population must point in the right direction for the assertion.\n\n- To test whether recorded items are real (**existence or occurrence**), the auditor samples from the recorded items and looks for support.\n- To test whether anything was left out (**completeness**), sampling recorded items is useless, because an omitted item is not on the list. The auditor samples from a population that would contain the omitted items and traces them into the records.\n\nThe auditor must also obtain evidence that the population is complete before selecting the sample, for example by footing the listing and agreeing its total to the general ledger, and must define the sampling unit and what counts as a misstatement before testing begins.\n\nApplied to Bear: the concern is that some recorded sales did not occur, such as a sale billed with no shipment. That kind of sale is in the Year 1 sales journal, so the auditor samples the journal's invoices and vouches them to shipping documents and customer orders. Sampling shipping documents would test the other direction, completeness, and the year-end aging leaves out every sale already collected.\n\nSee [Choosing the Population](/aud/audit-sampling/audit-sampling-concepts#choosing-the-population).",
+      "followups": [
+        "Which population tests completeness of accounts payable?",
+        "What happens if the sampled listing leaves out a branch?",
+        "Who decides what counts as a misstatement, and when?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01560.mcq-explain-choices": 1,
+    "MCQ-AUD-01560.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00914",
+  "hash": "a63d4122b744",
+  "answers": [
+    {
+      "id": "MCQ-REG-00914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The firm does not qualify, because CPAs lack a majority of the votes.\" The UAA requires licensed CPAs to hold a simple majority of a firm's ownership, measured by both financial interests and voting rights.\n\n**Qualifies, because CPAs hold most of the financial interests.** This checks only one of the two measures. The CPAs' 60% of the financial interests is a majority, but they hold only 45% of the voting rights, and the majority must hold for both.\n\n**Qualifies, because the non-CPA owners actively participate.** Active participation is a real condition, and it is met: both non-CPAs work in the firm full-time. But it is a separate condition for non-CPA owners. It does not make up for the CPAs' failure to hold a majority of the votes.\n\n**Does not qualify, because CPAs lack a majority of the votes.** This is the answer. With 45% of the voting rights, the CPAs fall short of a simple majority, more than 50%, so the firm fails the ownership rules even though most of its financial interests belong to CPAs.\n\n**Does not qualify, because non-CPAs may not be owners.** This overstates the rule. The UAA allows non-CPA owners who are individuals actively participating in the firm or an affiliated entity. A passive investor could not be an owner, but these two work in the firm full-time.\n\n| Ownership rule | Bruin & Cub | Met? |\n|---|---|---|\n| CPAs hold a majority of financial interests | 60% | Yes |\n| CPAs hold a majority of voting rights | 45% | No |\n| Non-CPA owners actively participate | Both full-time | Yes |\n\nThe firm's reviews and compilations explain why it needs a permit, but they do not change the ownership analysis.",
+      "followups": [
+        "What if the CPAs held exactly 50% of the votes?",
+        "Could a passive investor buy into Bruin & Cub?",
+        "Must the CPA owners be licensed in State X?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the UAA's ownership rules for a CPA firm that needs a permit.\n\nThe idea: a firm that holds itself out as a CPA firm should be controlled by CPAs, who answer to the boards. Non-CPAs can share in the firm, but only if they work in it, and they cannot hold control, whether control is counted in money or in votes.\n\nThe rule: to get and keep a permit, a firm must meet two ownership rules.\n\n1. A simple majority of the firm's ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state.\n2. Owners who are not CPAs must be individuals who actively participate in the firm or an affiliated entity. A passive investor cannot be an owner.\n\nApplied to Bruin & Cub: the firm has an office in State X and performs reviews and compilations, so it needs a permit. Its two non-CPA owners work in the firm full-time, so the second rule is met. Its three CPAs hold 60% of the financial interests, a majority, but only 45% of the voting rights, which is not. Because the majority must hold under both measures, the firm does not qualify. It would qualify once the CPAs' share of the votes rose above 50%.\n\nThe ownership rules and the Grizzly CPAs example are in [Firm Permits](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits).",
+      "followups": [
+        "How often must a firm like Bruin & Cub have a peer review?",
+        "Do owners who passed the exam but lack a license count?",
+        "When does a firm with no State X office need a permit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00914.mcq-explain-choices": 1,
+    "MCQ-REG-00914.mcq-concept": 1
+  }
+}

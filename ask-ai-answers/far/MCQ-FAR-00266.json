@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00266",
+  "hash": "bd16569092ae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,474. Under the effective interest method, each year's interest income is the bonds' carrying amount at the start of the year times the 7% yield, and the carrying amount falls each year as the premium is amortized.\n\n**$14,474.** This is the answer. Year 1 income is $208,200 × 7% = $14,574. Cash interest is $200,000 × 8% = $16,000, so $16,000 - $14,574 = $1,426 of premium is amortized, and the carrying amount at January 1, Year 2, is $208,200 - $1,426 = $206,774. Year 2 income is $206,774 × 7% = $14,474.\n\n**$14,574.** This is Year 1's interest income, 7% of the $208,200 price. It applies the yield to the original price again instead of to the carrying amount after a year of amortization.\n\n**$16,000.** This is the cash interest, 8% of the $200,000 face amount. Interest income is the carrying amount times the 7% yield; the difference between the cash and the income is premium amortization.\n\n**$17,526.** This adds Year 2's premium amortization, $16,000 - $14,474 = $1,526, to the cash interest, as if the bonds had been bought at a discount. A premium reduces interest income, because Polar paid $208,200 but will collect only $200,000 at maturity.\n\nThe $205,000 fair value is there to distract. Held-to-maturity bonds are carried at amortized cost, and fair value plays no part in interest income.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 2?",
+        "Why does a premium reduce interest income?",
+        "How would a discount bond's income change over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective interest method for a bond bought at a premium and classified as held-to-maturity.\n\nPolar paid $208,200 for bonds that will repay $200,000 at maturity. Rather than show an $8,200 loss at the end, Polar spreads the premium over the bonds' life as a reduction of interest income. The effective interest method does that by measuring income at the yield Polar locked in when it paid the price:\n\n- Interest income = carrying amount at the start of the period × effective rate (7%).\n- Cash received = face amount × stated rate (8%), $16,000 every year.\n- Premium amortization = cash received - interest income, which reduces the carrying amount.\n\nBecause the carrying amount falls each year, interest income falls too:\n\n| Year | Carrying amount, January 1 | Interest income (7%) | Cash interest (8%) | Premium amortization |\n|---|---:|---:|---:|---:|\n| 1 | $208,200 | $14,574 | $16,000 | $1,426 |\n| 2 | 206,774 | 14,474 | 16,000 | 1,526 |\n\nThe Year 2 entry:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 16,000\nCr. Investment in HTM securities[a] 1,526\nCr. Interest income[r] 14,474\n```\n\nHeld-to-maturity bonds are carried at amortized cost, so the $205,000 fair value does not enter. That is why Year 2 interest income is $14,474. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
+      "followups": [
+        "What would Year 3 interest income be?",
+        "Does Polar need an allowance for credit losses?",
+        "When would fair value matter for these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Year 1 interest income.** $208,200 × 7% = $14,574.\n2. **Compute the cash interest.** $200,000 × 8% = $16,000.\n3. **Find Year 1 premium amortization.** $16,000 - $14,574 = $1,426.\n4. **Update the carrying amount.** $208,200 - $1,426 = $206,774 at January 1, Year 2.\n5. **Compute Year 2 interest income.** $206,774 × 7% = $14,474 (rounded).\n6. **Check the direction.** For a premium bond, interest income falls each year as the carrying amount moves down toward face: $14,474 is less than Year 1's $14,574, as it should be. The $205,000 fair value is not used.\n\nYear 2 interest income is $14,474.\n\nOn the exam, when a question asks about a year after the first, build the amortization table one row at a time. The most common mistake is applying the yield to the purchase price again.",
+      "followups": [
+        "How would this differ if the bonds were available-for-sale?",
+        "What will the carrying amount be at maturity?",
+        "Why apply the yield to carrying amount, not face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00266.mcq-explain-choices": 1,
+    "MCQ-FAR-00266.mcq-concept": 1,
+    "MCQ-FAR-00266.mcq-steps": 1
+  }
+}

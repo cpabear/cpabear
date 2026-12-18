@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00630",
+  "hash": "2b53f28cb5c5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00630.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to carve out the host and include the subsidiary. Management chooses the inclusive or carve-out method for each subservice organization separately, so one report can use both.\n\n**Carve out the host and include the subsidiary.** This is the answer. The inclusive method requires the subservice organization to cooperate: to allow its controls to be tested, to provide a written assertion and representations, and to accept the service auditor's access. Polar Ltd. agrees, and including it puts its controls in the report, as Polar and its customers want. The cloud host will not allow testing, so it is carved out: the description identifies it, describes its services, and lists the complementary subservice organization controls (CSOCs) Polar assumes it performs, and users look to the host's own SOC 2® report for assurance about it.\n\n**Carve out both, since one report must use one method.** The reason is wrong: the method is chosen for each subservice organization, and one report can mix them. Carving out both would be allowed, but it would leave the subsidiary's controls out of the report, which is not what Polar wants.\n\n**Include both, since the subsidiary agrees to be tested.** One subservice organization's cooperation does not carry over to another. The cloud host will not allow testing or provide an assertion, so it cannot be included.\n\n**Neither, until the cloud host agrees to be tested.** A subservice organization that will not take part is simply carved out. Its refusal does not hold up the examination; the carve-out method exists for this case, and with large cloud hosts it is far more common than the inclusive method.",
+      "followups": [
+        "Must the service auditor be independent of Polar Ltd.?",
+        "What does the service auditor test about the carved-out host?",
+        "Could Polar switch Polar Ltd. to carve-out after deviations appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00630.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a service organization presents its subservice organizations, the vendors whose controls are needed, together with its own, to meet its service commitments and system requirements.\n\nThere are two methods:\n\n| Feature | Inclusive | Carve-out |\n|---|---|---|\n| Subservice organization's controls | Described and tested | Excluded; listed as CSOCs the service organization assumes it performs |\n| Its cooperation | Required: testing, a written assertion and representations, access | Not needed |\n| Service auditor's independence of it | Required | Not required |\n| Users' assurance about it | From the same report | Usually from its own SOC report |\n\nTwo rules settle Polar's question. First, management chooses the method for each subservice organization separately, so one report can carve out one vendor and include another, and the description and the service auditor's report follow the same split. Second, the inclusive method works only with a subservice organization that cooperates, which is why it is most practical with a related company that agrees to take part, and why large cloud hosts are usually carved out.\n\nPolar's two vendors fall on opposite sides. The cloud host refuses testing but has its own SOC 2® report, the classic carve-out case. Polar Ltd. is a subsidiary that agrees to be tested and to give an assertion, the classic inclusive case, and including it is the only way to put its controls in Polar's report, as its customers have asked. So Polar should carve out the host and include the subsidiary. See [Choosing and Changing the Method](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-and-changing-the-method).",
+      "followups": [
+        "What makes a vendor a subservice organization?",
+        "Who gives written representations under the inclusive method?",
+        "What does a carve-out description say about the host?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00630.mcq-explain-choices": 2,
+    "MCQ-ISC-00630.mcq-concept": 2,
+    "MCQ-ISC-00630.mcq-remember": 2
+  }
+}

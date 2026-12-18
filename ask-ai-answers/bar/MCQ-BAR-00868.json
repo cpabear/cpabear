@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00868",
+  "hash": "e4c9dc972779",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,450,000: principal of $1,000,000, interest of $400,000, and $50,000 of issuance costs on the refunding bonds.\n\n**$450,000.** This leaves out the $1,000,000 of principal: $400,000 + $50,000. That is how the government-wide statements see it, where repaying principal reduces a liability. In a governmental fund the bonds are not on the balance sheet, so principal paid is a debt service expenditure.\n\n**$1,400,000.** This counts principal and interest but leaves out the issuance costs, as if they simply reduced the bond proceeds: $1,000,000 + $400,000. Issuance costs are debt service expenditures even when the underwriter withholds them, and the $3,050,000 face amount is still reported in full as an other financing source.\n\n**$1,450,000.** This is the answer: $1,000,000 + $400,000 + $50,000.\n\n**$4,450,000.** This adds the $3,000,000 paid to the escrow agent: $1,450,000 + $3,000,000. A payment to a refunding bond escrow agent from refunding bond proceeds is an other financing use, offsetting the other financing source the refunding bonds brought in.\n\nThe $1,500,000 transfer in from the general fund is an other financing source and has no effect on expenditures.",
+      "followups": [
+        "What are the fund's total other financing sources here?",
+        "What if the escrow payment came from cash already in the fund?",
+        "How do the government-wide statements report the refunding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between expenditures and other financing sources and uses in a debt service fund.\n\nThe operating statement reports revenues and expenditures first, then **other financing sources and uses**, which change fund balance but are not revenues or expenditures. For debt, the split works like this:\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Principal paid on serial bonds | Debt service expenditure | $1,000,000 |\n| Interest paid on serial bonds | Debt service expenditure | 400,000 |\n| Issuance costs withheld by the underwriter | Debt service expenditure | 50,000 |\n| Transfer in from the general fund | Other financing source | 1,500,000 |\n| Face amount of refunding bonds | Other financing source | 3,050,000 |\n| Payment to the escrow agent from refunding bond proceeds | Other financing use | 3,000,000 |\n\nThe logic: new debt brings resources in as an other financing source, and when those same resources go straight out to retire old debt, the payment is an other financing use. Paying principal and interest from the fund's own resources is a debt service expenditure. Issuance costs are always expenditures, and they do not shrink the face amount reported as a financing source.\n\nThe refunding in one entry:\n\n```journal\nYear 2\nDr. Payment to Refunded Bond Escrow Agent[ofu] 3,000,000\nDr. Expenditures: Bond Issuance Costs[xp] 50,000\nCr. Other Financing Sources: Refunding Bonds Issued[ofs] 3,050,000\n```\n\nTotal expenditures are $1,000,000 + $400,000 + $50,000 = $1,450,000. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "followups": [
+        "What is the fund's net change in fund balance?",
+        "Why isn't the escrow payment an expenditure?",
+        "Is a refunding ever an unusual or infrequent item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00868.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the debt service payments.** Principal of $1,000,000 and interest of $400,000 are debt service expenditures.\n2. **Add the issuance costs.** The $50,000 withheld by the underwriter is a debt service expenditure; withholding does not net it against the proceeds.\n3. **Classify the refunding bonds.** The $3,050,000 face amount is an other financing source.\n4. **Classify the escrow payment.** The $3,000,000 came from the refunding bond proceeds, so it is an other financing use.\n5. **Classify the transfer.** The $1,500,000 transfer in is an other financing source.\n6. **Add the expenditures.** $1,000,000 + $400,000 + $50,000 = $1,450,000.\n\nThe answer is $1,450,000.\n\nOn the exam, in a refunding, look at where the escrow money came from: refunding bond proceeds make the payment an other financing use, and the fund's existing cash makes it an expenditure.",
+      "followups": [
+        "What are the fund's total other financing uses?",
+        "What if the refunding bonds had sold at a premium?",
+        "How are the old bonds removed government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00868.mcq-explain-choices": 1,
+    "MCQ-BAR-00868.mcq-concept": 1,
+    "MCQ-BAR-00868.mcq-steps": 1
+  }
+}

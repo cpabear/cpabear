@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00871",
+  "hash": "5de51fcc8fae",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inspect which users the system lets change parameters. The auditor's objective is about access, so the evidence has to come from the system's access settings, which show who can actually make a change.\n\n**Inspect the baseline configuration.** The baseline documents the approved settings, such as the three-way match tolerance and the second-approval threshold. It is the reference point for detecting drift, but it says nothing about who can change the settings.\n\n**Inspect which users can change parameters.** This is the answer. The system's access settings list every user and role able to change parameters. If anyone beyond the two administrators appears, the access restriction is not implemented as the policy says.\n\n**Compare live settings with the baseline.** This tests whether the live settings match what was approved. Settings could match the baseline perfectly while ten other users have the ability to change them.\n\n**Trace a parameter change to an approved request.** This tests whether parameter changes go through change management. It shows who made one change and whether it was approved, not who else is able to make changes.\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the baseline | The approved settings are documented |\n| Inspect access settings | Who can change parameters |\n| Compare live settings with the baseline | The settings match what was approved |\n| Trace a change to a request | Changes go through change management |\n\nAll four belong in a test of the design and implementation of parameter controls, and each answers a different question.",
+      "followups": [
+        "How would an auditor detect drift from the baseline?",
+        "What are examples of configuration parameters in an ERP?",
+        "Why does one parameter change matter so much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests controls over configuration parameters and how to match an audit procedure to the control being tested.\n\nThe idea: much of a system's behavior is set by configuration parameters rather than code, such as the three-way match tolerance, the dollar threshold for a second approval, and password rules. Changing one setting can switch a control on or off for every transaction, so the settings need controls of their own.\n\nThe rule: the blueprint asks you to test controls over how parameters are selected, implemented, maintained, and monitored. A sound design documents the approved settings in a baseline configuration, restricts who can change them, routes every change through change management, and periodically compares the live settings with the baseline. To test design and implementation, the auditor:\n\n- Inspects the documented baseline.\n- Inspects the system's access settings to see who can change parameters.\n- Compares a sample of live settings with the baseline.\n- Traces a recent parameter change back to an approved change request.\n\nApplied to Polar: the auditor wants to know whether the ability to change parameters is really limited to two administrators. Of the four procedures, only inspecting the system's access settings looks at who has that ability. The others examine what the settings are or how one change was handled.\n\nSee [Configuration Parameters](/isc/information-systems/change-management#configuration-parameters).",
+      "followups": [
+        "Which of these controls are preventive, and which detective?",
+        "What if a live setting differs from the baseline?",
+        "How should parameters be chosen for purchased software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00871.mcq-explain-choices": 1,
+    "MCQ-ISC-00871.mcq-concept": 1
+  }
+}

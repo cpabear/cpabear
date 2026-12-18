@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01136",
+  "hash": "2bbc8d557ca5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01136.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pro forma financial information reflecting the acquisition. AT-C 210 allows a review of most subject matters, but the SSAEs do not permit a review of three: prospective financial information, internal control, and compliance with specified requirements. Pro forma information is not one of them.\n\n**Panda's financial forecast for the next two years.** A forecast is prospective financial information. A practitioner may examine it, compile it, or perform agreed-upon procedures on it, but may not review it. The mistake is assuming that limited assurance is available for any subject matter.\n\n**The effectiveness of Panda's internal control over payroll processing.** Internal control is on the same no-review list. The practitioner can examine it or perform agreed-upon procedures, but cannot review it.\n\n**Panda's compliance with its loan covenants.** Compliance with specified requirements falls under AT-C 315, which allows an examination or agreed-upon procedures. A review is not available.\n\n**Pro forma financial information reflecting the acquisition.** This is the answer. Under AT-C 310, pro forma information may be examined or reviewed, as long as the assurance on it does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they would support even an examination. A review, which gives the limited assurance Panda wants at less cost than an examination, is well within that limit.\n\nThe audited history matters only for the pro forma choice. It does not open the forecast, the payroll controls, or the covenant compliance to a review, because the bar on reviewing those subject matters does not depend on what else was audited.",
+      "followups": [
+        "What if the acquired company's statements were only reviewed?",
+        "What does a pro forma review conclusion cover?",
+        "Could Panda get a compilation of its forecast instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01136.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which subject matters the SSAEs allow a practitioner to review. A review gives limited assurance, built mainly on inquiry and analytical procedures, and ends in a negative-form conclusion: \"we are not aware of any material modifications that should be made.\" That is enough comfort for many subject matters, and it costs less than an examination. But the SSAEs do not permit a review of three subject matters, and the exam tests this restriction often:\n\n| Subject matter | Review allowed? | What the practitioner can do instead |\n|---|---|---|\n| Prospective financial information (a forecast or projection) | No | Examination, compilation, or agreed-upon procedures |\n| Internal control | No | Examination or agreed-upon procedures |\n| Compliance with specified requirements (AT-C 315) | No | Examination or agreed-upon procedures |\n| Pro forma financial information (AT-C 310) | Yes | Examination too, if the historical statements were audited |\n\nPro forma information has its own limit. It shows the effects of a transaction on historical statements as if the transaction had happened earlier, so the assurance on it cannot exceed the assurance on the historical statements it is built on: they must have been at least reviewed for a review, and audited for an examination. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit.\n\nPanda's statements and those of the company it acquired were both audited, so the pro forma information could be examined or reviewed. Panda wants limited assurance at less cost, which is a review. The forecast, the payroll controls, and the covenant compliance could each be examined, but none of them can be reviewed. So the CPA may review the pro forma financial information. See [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements).",
+      "followups": [
+        "Which standard governs an examination of prospective information?",
+        "What does the review report on a subject matter say?",
+        "Is compiling pro forma information an attestation engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01136.mcq-explain-choices": 2,
+    "MCQ-AUD-01136.mcq-concept": 2,
+    "MCQ-AUD-01136.mcq-remember": 2
+  }
+}

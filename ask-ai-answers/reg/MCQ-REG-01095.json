@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01095",
+  "hash": "f5f1d300e58e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100. A distribution before age 59½ bears the 10% additional tax unless an exception applies, and several exceptions apply only to IRAs or only to employer plans.\n\n**$600.** This lets the whole $15,000 home withdrawal escape the tax, leaving only 10% × $6,000. The first-time home purchase exception is capped at $10,000 over the taxpayer's lifetime, so $5,000 of the withdrawal is still subject to the tax.\n\n**$1,100.** This is the answer. The tax applies to $5,000 of the home withdrawal and to the $6,000 from Lana's 401(k): 10% × $11,000 = $1,100. The QDRO distribution escapes it.\n\n**$2,100.** This gives no exception for the home purchase: 10% × ($15,000 + $6,000). The first-time home exception applies to IRAs, and Lana's withdrawal came from her traditional IRA.\n\n**$3,100.** This also taxes the $20,000 Lana received under the qualified domestic relations order. A payment from an employer plan to a former spouse under a QDRO is an exception, though the $20,000 is still ordinary income to Lana.\n\n| Distribution | Exception? | Subject to 10% |\n|---|---|---:|\n| 401(k) under a QDRO | Yes, employer plan | $0 |\n| IRA for a first home | Up to $10,000 | $5,000 |\n| 401(k) for health insurance | No, IRAs only | $6,000 |",
+      "followups": [
+        "Would an IRA withdrawal for health insurance escape the tax?",
+        "What if Lana had been 55 when she left Kodiak?",
+        "Does the QDRO exception apply to IRAs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exceptions to the 10% additional tax on early distributions under §72(t). The idea: the tax discourages spending retirement savings before 59½, but Congress carved out uses it considers legitimate, and the exam likes to test which kind of account each exception covers.\n\nThe rule: the 10% tax applies to the part of a distribution before 59½ that is included in gross income. Exceptions for death, disability, substantially equal periodic payments, and medical expenses above 7.5% of AGI apply to both kinds of account. Others are split:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service at 55 or later | No | Yes |\n| Payment to a former spouse under a QDRO | No | Yes |\n| Higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n| Health insurance while unemployed | Yes | No |\n\nLana's $20,000 from her former husband's 401(k) under a QDRO is excepted. Her IRA withdrawal for a first home is excepted only up to $10,000, so $5,000 is subject to the tax. Her 401(k) withdrawal for health insurance gets no exception, because that one is for IRAs only. The tax is 10% × ($5,000 + $6,000) = $1,100.\n\nSee [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
+      "followups": [
+        "Is the QDRO distribution still ordinary income to Lana?",
+        "What if Lana had already used the home exception?",
+        "Does a rollover avoid the 10% tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **QDRO distribution.** From an employer plan to a former spouse under a QDRO: excepted, $0 subject.\n2. **IRA for a first home.** $15,000 - $10,000 lifetime cap = $5,000 subject.\n3. **401(k) for health insurance.** That exception is for IRAs only: $6,000 subject.\n4. **Total subject to the tax.** $0 + $5,000 + $6,000 = $11,000.\n5. **Apply 10%.** 10% × $11,000 = $1,100.\n\nThe answer is $1,100. On the exam, check two things for each distribution: which kind of account it came from, and whether that account's list of exceptions covers the use.",
+      "followups": [
+        "What if the home withdrawal had been $8,000?",
+        "Would Lana owe the tax at age 60?",
+        "How is the $20,000 QDRO payment taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01095.mcq-explain-choices": 1,
+    "MCQ-REG-01095.mcq-concept": 1,
+    "MCQ-REG-01095.mcq-steps": 1
+  }
+}

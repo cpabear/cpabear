@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01077",
+  "hash": "508f494f2e74",
+  "answers": [
+    {
+      "id": "MCQ-REG-01077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to claim half a year's depreciation and an ordinary loss. An abandoned asset has been disposed of: it gets depreciation for the year under its convention, like an asset that is sold, and the basis that remains is an ordinary loss, because an abandonment is not a sale or exchange.\n\n**Half a year's depreciation and an ordinary loss.** The kiln was placed in service under the half-year convention, which it keeps in the year of disposition, so 2026 gets 50% of its fifth recovery year's depreciation. The adjusted basis left after that depreciation is deducted as an ordinary loss.\n\n**Half a year's depreciation and a capital loss.** The depreciation is right, but the character is not. A capital loss requires a sale or exchange, and junking an asset for nothing is neither, so the remaining basis is an ordinary loss.\n\n**A full year's depreciation and no loss.** This is the treatment for an asset that is only temporarily idle, such as a machine shut down for a slow season, which stays in service and keeps its full year. The kiln was junked, a permanent retirement, so it comes off the schedule.\n\n**No depreciation and an ordinary loss on all of its basis.** This fixes the character but keeps the draft's mistake on depreciation. An asset abandoned during the year still gets depreciation for that year under its convention, which reduces the basis left for the loss.",
+      "followups": [
+        "How would the kiln be treated if it were only idle?",
+        "What evidence shows an asset was abandoned?",
+        "What share applies if the kiln used the mid-quarter convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an idle asset and an abandoned one, and how an abandonment is reported.\n\nThe idea: two kinds of assets sit on a schedule without being used, and they are treated in opposite ways. An idle asset is still in service and keeps depreciating. An abandoned asset is gone: it has been disposed of, even though nobody bought it.\n\nThe rule: an asset that is temporarily idle, such as a machine shut down while the business waits for orders, stays in service, and its depreciation continues for the full year. An asset that is abandoned, permanently retired by scrapping or junking it with nothing received in return, has been disposed of. It gets depreciation for the year of abandonment under its convention, like an asset that is sold, and its remaining adjusted basis is deducted as an ordinary loss, because an abandonment is not a sale or exchange. The reviewer needs evidence of which it is.\n\nApplied here: the kiln cracked beyond repair and was junked for nothing in May 2026, a permanent retirement. It went into service in 2022 under the half-year convention, so it gets half of its fifth year's depreciation for 2026, and the basis left after that is an ordinary loss. The draft made two errors: it skipped the half year's depreciation, and it called the loss capital.\n\nSee [Idle and Abandoned Assets](/reg/property-transactions/how-to-review-a-depreciation-schedule#idle-and-abandoned-assets).",
+      "followups": [
+        "Why does an idle asset keep depreciating?",
+        "What if Panda planned to repair the kiln next year?",
+        "Does skipping an idle asset's depreciation save it for later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01077.mcq-explain-choices": 1,
+    "MCQ-REG-01077.mcq-concept": 1
+  }
+}

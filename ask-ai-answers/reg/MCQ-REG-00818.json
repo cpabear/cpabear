@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00818",
+  "hash": "84bde1ad78f1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00818.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000. On the tax basis, Jordan's capital account adds the adjusted basis of what he contributed and his share of all income, taxable or not, and subtracts his share of deductions and nondeductible expenses and what he received: $50,000 + $20,000 + $30,000 + $2,000 - $1,000 - $25,000 = $76,000.\n\n**$74,000.** This leaves out the $2,000 of tax-exempt interest: $76,000 - $2,000. Tax capital includes every income item, taxable or not, just as outside basis does.\n\n**$76,000.** This is the answer. The equipment goes in at its $20,000 adjusted basis, and the change in Jordan's liability share stays out.\n\n**$88,000.** This records the equipment at its $32,000 fair market value: $76,000 + $12,000. That is how a book capital account would record it. The tax basis method uses the equipment's $20,000 adjusted basis; fair market values do not enter it.\n\n**$91,000.** This adds the $15,000 increase in Jordan's share of partnership liabilities ($55,000 - $40,000): $76,000 + $15,000. Liabilities are part of outside basis but not of the tax capital account.\n\nThe liability facts are there to distract. They matter for Jordan's outside basis, which is why the two figures differ by about his liability share, but they never touch item L.",
+      "followups": [
+        "Why do tax capital and outside basis differ for Jordan?",
+        "What if the equipment had been subject to a $5,000 liability?",
+        "Why does tax capital use adjusted basis, not fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00818.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into a partner's tax capital account, the figure reported in item L of the Schedule K-1.\n\nIn plain English, tax capital measures the partner's equity in tax dollars: what he put in, at its tax basis, plus his share of what the partnership earned, minus his share of what it spent or lost and what it paid out to him. Market values play no part, and neither does partnership debt.\n\n| Item | Effect on tax capital | Jordan |\n|---|---|---:|\n| Beginning capital | | $50,000 |\n| Cash and adjusted basis of property contributed (less liabilities assumed) | Increase | 20,000 |\n| Share of income, including tax-exempt income | Increase | 30,000 + 2,000 |\n| Share of losses, deductions, and nondeductible expenses | Decrease | (1,000) |\n| Cash and the partnership's basis in property distributed | Decrease | (25,000) |\n| Ending capital | | $76,000 |\n\nTwo items in the stem stay out. The equipment's $32,000 fair market value would matter in a book capital account but not on the tax basis. And the $15,000 rise in Jordan's share of liabilities belongs to outside basis only.\n\nThat second point is why a reviewer expects tax capital and outside basis to differ, for most partners by about the partner's share of liabilities. So item L should report $76,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
+      "followups": [
+        "Can a partner's tax capital account be negative?",
+        "How does a property distribution reduce tax capital?",
+        "What if Jordan's liability share had fallen instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00818.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning capital.** $50,000.\n2. **Add the contribution at adjusted basis.** The equipment was not subject to a liability, so add its $20,000 adjusted basis, not its $32,000 value: $50,000 + $20,000 = $70,000.\n3. **Add his share of income, taxable and tax-exempt.** $30,000 + $2,000 = $32,000, for $70,000 + $32,000 = $102,000.\n4. **Subtract his share of nondeductible expenses.** $102,000 - $1,000 = $101,000.\n5. **Subtract the cash distributed.** $101,000 - $25,000 = $76,000.\n6. **Leave out the liabilities.** The rise from $40,000 to $55,000 affects outside basis, not tax capital.\n\nThe answer is $76,000. On the exam, list the stem's facts in two columns, \"tax capital\" and \"outside basis only\", before computing. Liability shares always go in the second column.",
+      "followups": [
+        "What if Jordan had contributed $20,000 of cash instead?",
+        "How would a $4,000 §179 share change the answer?",
+        "What would item L show on a book basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00818.mcq-explain-choices": 1,
+    "MCQ-REG-00818.mcq-concept": 1,
+    "MCQ-REG-00818.mcq-steps": 1
+  }
+}

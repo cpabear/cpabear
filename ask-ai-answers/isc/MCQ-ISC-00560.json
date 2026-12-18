@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00560",
+  "hash": "a042f33e5d5c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a design deficiency, as the procedure misses staff the policy covers. The training procedure ran exactly as built; it was built to reach only part of the people the policy covers.\n\n**A design deficiency, as the procedure misses staff the policy covers.** This is the answer. The policy covers every employee with access to customer personal data. The training system assigns the course by department, only to customer service, so 35 finance and IT employees who can reach customer data are left out. Even when the procedure runs perfectly, as it did, it cannot meet the policy, and a procedure that cannot meet its requirement as built has a design deficiency.\n\n**An operating deviation, as 35 employees with access went untrained.** An operating deviation is a suitably designed procedure that was not followed, such as a course that was assigned but never completed. Here the procedure was followed exactly; it was never designed to include these employees.\n\n**No finding, since every employee assigned the course completed it.** Completion by all 140 customer service employees shows the procedure ran as built. But a walkthrough compares the procedure with the policy, and the policy covers everyone with access, so the assignment rule itself falls short.\n\n**No finding, since finance and IT staff do not deal with customers directly.** The policy turns on access to customer personal data, not on dealing with customers. Finance and IT staff who can reach that data are covered.\n\nThe fix is to assign training from Kingfisher's access lists rather than by department, and then train the 35 employees.",
+      "followups": [
+        "What would make this an operating deviation instead?",
+        "What should a walkthrough of a training procedure trace?",
+        "Which other areas does a privacy walkthrough examine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a walkthrough classifies what it finds.\n\nA **walkthrough** compares what an organization actually does with what its documented policy requires. The auditor selects a procedure, reads the policy, traces an instance through the process, asks the people involved, and compares. When the two differ, the finding is one of two kinds:\n\n| Finding | Meaning | A Kingfisher version |\n|---|---|---|\n| Design deficiency | The procedure, as built, cannot meet the requirement even when it runs perfectly | Training assigned only to customer service, though the policy covers everyone with access |\n| Operating deviation | The procedure is suitably designed but was not performed as designed | Training assigned to everyone with access, but some never took it |\n\nThe test is to ask what would happen if everyone did exactly what the procedure says. If the requirement would still be missed, the problem is in the design.\n\nKingfisher's policy covers every employee with access to customer personal data. Its training system assigns the course by department, so 35 finance and IT employees with access are never assigned it. Every customer service employee completed the course, so the procedure ran exactly as built, and the requirement was still missed. That makes the finding a design deficiency. See [Walkthroughs of Confidentiality and Privacy Procedures](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walkthroughs-of-confidentiality-and-privacy-procedures).",
+      "followups": [
+        "How was the Illini Entertainment access finding classified?",
+        "Which procedures make good privacy walkthroughs?",
+        "How should Kingfisher redesign its training assignment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00560.mcq-explain-choices": 1,
+    "MCQ-ISC-00560.mcq-concept": 1,
+    "MCQ-ISC-00560.mcq-remember": 1
+  }
+}

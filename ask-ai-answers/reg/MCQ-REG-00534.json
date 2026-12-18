@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00534",
+  "hash": "d9b5b47286dc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ana, who breeds and races horses and had a profit in 2 of the last 7 years. An activity is presumed to be engaged in for profit if it shows a profit in 3 of the last 5 years, or in 2 of the last 7 for breeding, training, showing, or racing horses. Ana's activity is a horse activity, and 2 profitable years in 7 meets its special test.\n\n**Ana, horses, profit in 2 of the last 7 years.** This is the answer. The horse rule asks for only 2 profitable years out of 7.\n\n**Ben, show dogs, profit in 2 of the last 7 years.** Ben has Ana's record, but the 2-of-7 test applies only to horses. Dog breeding is held to the general test, 3 of the last 5 years, and 2 profitable years in 7 cannot include 3 in the last 5.\n\n**Cal, photographs, profit in 2 of the last 5 years.** Cal is one profitable year short of the general test. He can still try to prove a profit motive from all the facts, but he is not presumed to have one.\n\n**Dee, furniture, a written business plan but no profits.** A business plan bears on the manner in which the activity is carried on, one of the nine factors that can show a profit motive. The presumption, though, depends only on profitable years, and Dee has none.\n\nMissing the presumption is not fatal. Ben, Cal, and Dee may still prove a profit motive under the nine factors; they just do so without the presumption's help. And the IRS can rebut even a presumption with contrary facts.",
+      "followups": [
+        "Can the IRS rebut the presumption for Ana?",
+        "Which of the nine factors could help Cal?",
+        "How are a hobby's income and expenses taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the profit presumption in the hobby loss rules.\n\nWhether an activity is engaged in for profit normally depends on all the facts, weighed through nine factors in the regulations, none of them decisive. Because that test is uncertain, the law also gives a presumption based on results: an activity that shows a profit in enough recent years is presumed to be engaged in for profit.\n\n| Activity | Profitable years needed |\n|---|---|\n| Breeding, training, showing, or racing horses | 2 of the last 7 |\n| Any other activity | 3 of the last 5 |\n\nThe presumption can be rebutted, and a taxpayer who misses it can still prove a profit motive from the factors.\n\nApply it:\n\n- **Ana** races horses with 2 profitable years in 7: presumed to be engaged in for profit.\n- **Ben** breeds dogs, so he needs 3 of 5, and 2 of 7 does not reach it.\n- **Cal** has 2 of 5, one short.\n- **Dee** has a business plan, which helps under the factors, but no profitable years, so no presumption.\n\nOnly Ana's activity is presumed to be engaged in for profit. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "followups": [
+        "Does a hobby's cost of goods sold reduce its income?",
+        "What facts point toward an activity being a hobby?",
+        "Does the taxpayer's other income matter to the profit test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00534.mcq-explain-choices": 1,
+    "MCQ-REG-00534.mcq-concept": 1,
+    "MCQ-REG-00534.mcq-remember": 1
+  }
+}

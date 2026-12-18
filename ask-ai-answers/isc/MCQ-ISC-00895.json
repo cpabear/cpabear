@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00895",
+  "hash": "b013cc4c17f2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is listing each TIN that appears on more than one vendor record. A surrogate key identifies a record, not the vendor behind it, so a vendor set up twice can be found only through a natural key such as the TIN.\n\n**Listing each TIN on more than one record.** This is the answer. The TIN means something outside the system: it identifies the vendor itself. Two records with the same TIN describe one vendor set up twice. With no `UNIQUE` constraint on the TIN, nothing stopped the second record, so the data has to be tested.\n\n**Comparing distinct VendorIDs with the count of rows.** The primary key keeps VendorIDs unique, so the two counts always agree. Set a vendor up twice and it gets two perfectly valid VendorIDs, so this test cannot see the duplicate.\n\n**Listing the gaps in the VendorID sequence.** A gap is a number that was never used or a record that is gone. It says nothing about two records that describe the same vendor.\n\n**Matching each payment's VendorID to Vendors.** This tests referential integrity, whether each payment points to a vendor that exists. Both duplicate records exist, so payments under either one match.\n\nDuplicate vendor records are a classic route to duplicate payments, so once the duplicates are found, the auditor would look for invoices paid under both records and recommend a `UNIQUE` constraint on the TIN alongside the surrogate key.",
+      "followups": [
+        "Why not make the TIN the primary key instead?",
+        "How do duplicate vendors lead to duplicate payments?",
+        "Should the TIN field also be declared NOT NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one weakness of surrogate keys: they do not stop duplicates.\n\nA natural key means something outside the system, such as a TIN or a catalog code. A surrogate key is a number the system assigns that means nothing except \"this record.\" Natural keys make poor primary keys, because they can change, can be missing when the record is created, and can be confidential, so most accounting systems use surrogate keys.\n\nBut a surrogate key is assigned to whatever is entered. Set up the same vendor twice and it gets two valid VendorIDs, and entity integrity still holds. That is how duplicate vendor records lead to duplicate payments. The control is a `UNIQUE` constraint on the natural key, such as the TIN, alongside the surrogate primary key. Where that constraint is missing, the auditor tests the data on the natural key instead.\n\nApplied to Grizzly: VendorID is unique by design, so tests built on it, such as counts or gaps, find nothing, and a referential test passes because both records exist. Grouping the vendor records by TIN and listing the TINs that appear more than once points directly to vendors set up twice. The auditor then follows the duplicates to the payments made under each.\n\nSee [Natural and Surrogate Keys](/isc/data-management/relational-databases#natural-and-surrogate-keys).",
+      "followups": [
+        "Why do most accounting systems use surrogate keys?",
+        "What constraint would stop new duplicate vendors?",
+        "Why is an SSN a poor employee key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00895.mcq-explain-choices": 1,
+    "MCQ-ISC-00895.mcq-concept": 1
+  }
+}

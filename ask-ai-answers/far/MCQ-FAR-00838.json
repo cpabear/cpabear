@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00838",
+  "hash": "11522bc857f7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00838.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2.20. Both the options and the convertible bonds are dilutive, so diluted EPS adjusts for both: ($750,000 - $30,000 + $37,500) ÷ (300,000 + 5,000 + 40,000) = $757,500 ÷ 345,000 = $2.196, which rounds to $2.20.\n\n**$2.09.** This adds the 40,000 conversion shares but not the $37,500 of after-tax interest that conversion would have saved: $720,000 ÷ 345,000 = $2.09. The if-converted method adjusts both the numerator and the denominator.\n\n**$2.10.** This adds all 20,000 option shares: $757,500 ÷ (300,000 + 20,000 + 40,000) = $757,500 ÷ 360,000 = $2.10. The treasury stock method assumes the $600,000 of exercise proceeds (20,000 × $30) buy back $600,000 ÷ $40 = 15,000 shares, so only 5,000 net shares are added.\n\n**$2.18.** This buys back shares at the $48 year-end price: $600,000 ÷ $48 = 12,500 shares, leaving 7,500 net shares, and $757,500 ÷ 347,500 = $2.18. The treasury stock method uses the average market price for the period, $40.\n\n**$2.20.** This is the answer. Basic EPS is ($750,000 - $30,000) ÷ 300,000 = $2.40. The securities are tested one at a time, most dilutive first. The options add 5,000 shares and nothing to income, an incremental $0 per share, so they go first and lower EPS to $720,000 ÷ 305,000 = $2.36. The bonds add $1,000,000 × 5% × (1 - 0.25) = $37,500 and 40,000 shares, an incremental $37,500 ÷ 40,000 = $0.94 per share. That is below $2.36, so the bonds are dilutive too: $757,500 ÷ 345,000 = $2.20.\n\nThe $30,000 preferred dividend stays subtracted, because the preferred stock is nonconvertible.",
+      "followups": [
+        "What if the preferred stock had been convertible?",
+        "Why are the options tested before the bonds?",
+        "What if the bonds converted into only 10,000 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00838.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question pulls the diluted EPS rules together: the treasury stock method for options, the if-converted method for bonds, and the antidilution test.\n\n**The idea.** Diluted EPS shows the most EPS could be diluted if every dilutive security became common stock. Each security gets its own method, and each must pass the test of lowering EPS.\n\n**The rules.**\n\n- **Options** (treasury stock method): add shares issued minus shares bought back at the average market price; no numerator effect.\n- **Convertible bonds** (if-converted method): add back after-tax interest and add the conversion shares.\n- **Antidilution**: compute each security's incremental EPS, add them one at a time from most dilutive (lowest) to least, and stop when the next would raise EPS. Each security is compared with EPS after the ones before it, not with basic EPS. Nonconvertible preferred dividends stay subtracted throughout.\n\n**Applied to Bear:**\n\n| Security | Numerator | Denominator | Incremental EPS |\n|---|---:|---:|---:|\n| Options: 20,000 - ($600,000 ÷ $40) | $0 | +5,000 | $0.00 |\n| Bonds: $1,000,000 × 5% × 0.75 | +$37,500 | +40,000 | $0.94 |\n\n1. Basic: $720,000 ÷ 300,000 = $2.40\n2. Add options: $720,000 ÷ 305,000 = $2.36, dilutive\n3. Add bonds: their $0.94 is below $2.36, so $757,500 ÷ 345,000 = $2.20, dilutive\n\nDiluted EPS is $2.20. See [Comprehensive Example](/far/specialized-reporting/public-company-reporting#comprehensive-example).",
+      "followups": [
+        "What is the control number for the antidilution test?",
+        "What disclosures go with diluted EPS?",
+        "What if Bear had a loss from continuing operations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00838.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basic EPS.** Income available to common shareholders: $750,000 - $30,000 = $720,000. $720,000 ÷ 300,000 = $2.40.\n2. **Options, treasury stock method.** $30 is below the $40 average, so they are in the money. Proceeds: 20,000 × $30 = $600,000. Buyback: $600,000 ÷ $40 = 15,000. Net shares: 5,000. Numerator effect: $0, so incremental EPS is $0.\n3. **Bonds, if-converted method.** Interest: $1,000,000 × 5% = $50,000. After tax: $50,000 × (1 - 0.25) = $37,500. Shares: 40,000. Incremental EPS: $37,500 ÷ 40,000 = $0.94.\n4. **Rank and add.** Options first ($0): $720,000 ÷ 305,000 = $2.36. Then bonds, tested against $2.36: $0.94 is lower, so they are dilutive. ($720,000 + $37,500) ÷ (305,000 + 40,000) = $757,500 ÷ 345,000 = $2.196.\n5. **Round.** $2.196 rounds to $2.20.\n\nBear reports diluted EPS of $2.20.\n\nOn the exam, list each security's numerator and denominator effects in a small table before adding anything. Most wrong choices come from dropping one adjustment or using the wrong price.",
+      "followups": [
+        "What if the average market price had been $30?",
+        "What if the bonds paid 8% interest?",
+        "What would diluted EPS be without the options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00838.mcq-explain-choices": 2,
+    "MCQ-FAR-00838.mcq-concept": 2,
+    "MCQ-FAR-00838.mcq-steps": 2
+  }
+}

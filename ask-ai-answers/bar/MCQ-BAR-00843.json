@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00843",
+  "hash": "c3080bd26086",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in public works, or on a separate line. Depreciation of general infrastructure is not allocated among the functions. It is a direct expense of the function the government normally associates with building and maintaining infrastructure, such as public works, or it is reported on its own line.\n\n**Allocated among the functions that use the streets.** Every function uses the streets, but the rule does not allocate general infrastructure depreciation to the functions at all. Contrast a building shared by two functions, whose depreciation is divided ratably among the functions that use it.\n\n**As part of general government's direct expenses.** General government may include depreciation of assets that serve all functions, such as city hall. Infrastructure is treated differently: its depreciation goes with the function that builds and maintains it, or on its own line.\n\n**As an indirect expense in a separate allocation column.** That column is for indirect expenses a government chooses to allocate, such as the costs of central administration. Infrastructure depreciation is not allocated, in a separate column or otherwise.\n\n**In public works, or on a separate line.** This is the answer. Bear City's $1,500,000 is a direct expense of public works, the function that cares for the streets, sidewalks, and storm drains, or a line of its own in the statement of activities.",
+      "followups": [
+        "Where does city hall depreciation go?",
+        "Is interest on long-term debt allocated to functions?",
+        "What if a building served only two functions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where depreciation of general infrastructure appears in the statement of activities.\n\nThe idea: depreciation follows the asset's users when they can be identified. A fire station's depreciation belongs to public safety, and a shared building's is split by use. Streets, sidewalks, and storm drains serve everyone, and the rule does not try to split them by use. Instead, the cost goes with the function that takes care of the infrastructure.\n\n| Capital asset | Where its depreciation goes |\n|---|---|\n| Used by one function | A direct expense of that function |\n| Shared by several functions | Divided ratably among them |\n| Serving all functions, such as city hall | A separate line, or part of general government |\n| General infrastructure, such as streets | Not allocated: a direct expense of the function that builds and maintains it, or a separate line |\n\nBear City's $1,500,000 of depreciation on streets, sidewalks, and storm drains is general infrastructure depreciation. It is a direct expense of public works, the function normally associated with capital outlays for and maintenance of infrastructure, or it goes on a separate line. It is never allocated among the functions. See [Direct and Indirect Expenses](/bar/governmental-financial-statements/government-wide-financial-statements#direct-and-indirect-expenses).",
+      "followups": [
+        "How is a shared building's depreciation divided?",
+        "What goes in the separate indirect expense column?",
+        "Do the governmental funds report infrastructure at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00843.mcq-explain-choices": 1,
+    "MCQ-BAR-00843.mcq-concept": 1,
+    "MCQ-BAR-00843.mcq-remember": 1
+  }
+}

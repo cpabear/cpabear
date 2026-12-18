@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01597",
+  "hash": "0ec308dd78f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the situation in which three pricing services price the bonds from observable inputs and their prices agree. When several services price the same security, mostly from observable inputs, and agree, the agreement itself is evidence, so the auditor needs less information about each service's methods.\n\n**Prices based on trades of similar bonds.** Trades of the identical security in an active market are the strongest evidence. Trades of similar bonds are weaker, and the auditor asks how the service chose them, which means learning more about its method, not less.\n\n**Three pricing services agree.** Separate sources reaching the same price from observable inputs corroborate one another. Each service's method matters less when the prices converge, so this situation calls for the least information about Pricing Service X.\n\n**No recent trades, priced with a model.** Without recent trades, the auditor evaluates how the price was developed and whether its inputs reflect what market participants would assume. That takes the closest look at the method of any of the four situations.\n\n**Panda's chief financial officer on the service's board.** Reliability depends partly on whether management has a relationship with the service that would let it influence the price. A board seat is that kind of relationship, so the auditor needs more evidence, not less.\n\nThe $9,000,000 size of the portfolio makes the bonds worth testing but does not change which situation needs the least information.",
+      "followups": [
+        "What makes a broker quote persuasive evidence?",
+        "How should the auditor treat management's adjustment to a price?",
+        "What factors affect a pricing service's reliability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates prices from a pricing service.\n\nThe idea: a price from an outside source is not automatically good evidence. The auditor asks two questions about it: is the source reliable, and is the price relevant to this security on this date?\n\nThe rule: AU-C 540 (in an appendix added by SAS 144) and PCAOB AS 2501 (in its Appendix A) ask the same questions. Reliability depends on the service's experience with the type of security, whether its method is consistent with the fair value framework, and whether management has a relationship with the service that would let it influence the price. Relevance depends on what the price is based on: trades of the identical security in an active market are strongest; trades of similar securities are weaker; and with no recent trades, the auditor evaluates how the price was developed. When several pricing services price the same security, mostly from observable inputs, and their prices agree, the auditor needs less information about each service's methods.\n\nApplied to Panda: three services pricing the bonds from observable inputs and agreeing is the one situation that reduces what the auditor must learn about Pricing Service X. Pricing from similar bonds, pricing with a model, and a chief financial officer on the service's board each call for more.\n\nSee [Pricing Services and Broker Quotes](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes).",
+      "followups": [
+        "Which level of the fair value hierarchy fits these bonds?",
+        "Why is a nonbinding broker quote weaker evidence?",
+        "Why compare a sample of prices with a second source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01597.mcq-explain-choices": 1,
+    "MCQ-AUD-01597.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00370",
+  "hash": "bbee74b621ae",
+  "answers": [
+    {
+      "id": "MCQ-REG-00370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,160. The equipment went into service under the mid-quarter convention, so it keeps that convention in the year of sale and is treated as sold at the midpoint of the quarter of sale. March is in the first quarter, whose midpoint is 1.5 months into the year, so 2026 depreciation is $200,000 × 19.68% × 1.5/12 = $4,920. Adjusted basis is $200,000 - $7,140 - $55,100 - $4,920 = $132,840, and the gain is $150,000 - $132,840 = $17,160.\n\n**$12,240.** This claims no 2026 depreciation, leaving basis at $200,000 - $7,140 - $55,100 = $137,760, so the gain is $150,000 - $137,760 = $12,240. The year of sale gets depreciation under the asset's convention, which lowers basis.\n\n**$17,160.** This is the answer. 2024 depreciation is $200,000 × 3.57% = $7,140, 2025 is $200,000 × 27.55% = $55,100, and 2026 is 12.5% of the full third-year amount: $39,360 × 12.5% = $4,920.\n\n**$31,920.** This takes half of the full 2026 amount, $19,680, as under the half-year convention. Basis would be $137,760 - $19,680 = $118,080, and the gain $31,920. Equipment placed in service under the mid-quarter convention keeps it in the year of sale.\n\n**$51,600.** This takes a full year of 2026 depreciation, $200,000 × 19.68% = $39,360. Basis would be $98,400, and the gain $51,600. An asset sold during the year gets depreciation only to the midpoint of the quarter of sale.",
+      "followups": [
+        "What if Kodiak had sold the equipment in August?",
+        "Why did the mid-quarter convention apply in 2024?",
+        "Why does too much depreciation also overstate the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the year of disposition for an asset placed in service under the mid-quarter convention, and how that year's depreciation flows into the gain on the sale.\n\nTwo rules work together:\n\n1. **An asset keeps its convention.** Equipment placed in service under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. It is treated as sold at the midpoint of the quarter of sale: 12.5%, 37.5%, 62.5%, or 87.5% of the year's full amount for a sale in the first, second, third, or fourth quarter.\n2. **Year-of-sale depreciation lowers basis.** The gain is the price less the adjusted basis after that depreciation.\n\n| Kodiak's equipment | Depreciation |\n|---|---:|\n| 2024: $200,000 × 3.57% | $7,140 |\n| 2025: $200,000 × 27.55% | 55,100 |\n| 2026: $200,000 × 19.68% × 1.5/12, a first-quarter sale | 4,920 |\n| Total | $67,160 |\n\nAdjusted basis is $200,000 - $67,160 = $132,840, and the gain on the $150,000 sale is $150,000 - $132,840 = $17,160. A schedule that kept a full year's 2026 depreciation would overstate both the deduction and, through the lower basis, the gain. See [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
+      "followups": [
+        "What share applies to a fourth-quarter sale?",
+        "Would a half-year asset sold in March differ?",
+        "Does the convention of 2026's additions matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00370.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Depreciation for 2024.** $200,000 × 3.57% = $7,140.\n2. **Depreciation for 2025.** $200,000 × 27.55% = $55,100.\n3. **Full-year amount for 2026.** $200,000 × 19.68% = $39,360.\n4. **Apply the mid-quarter convention for the sale.** March 5 is in the first quarter, whose midpoint is 1.5 months into the year: $39,360 × 1.5/12 = $4,920.\n5. **Adjusted basis.** $200,000 - $7,140 - $55,100 - $4,920 = $132,840.\n6. **Gain.** $150,000 - $132,840 = $17,160.\n\nThe answer is $17,160. On the exam, the year-of-sale fraction is the step most often skipped, so work it out before you touch the sales price.",
+      "followups": [
+        "What if the sale had been on June 30?",
+        "What would 2026 depreciation be under the half-year convention?",
+        "How would a sale for $120,000 change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00370.mcq-explain-choices": 1,
+    "MCQ-REG-00370.mcq-concept": 1,
+    "MCQ-REG-00370.mcq-steps": 1
+  }
+}

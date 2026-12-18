@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00208",
+  "hash": "1e0b9ee6b757",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is invoice 802 only. The query joins each invoice to its lines, totals the lines, and keeps the invoices whose stored Amount differs from the total. Invoice 803 also fails to reconcile, but the inner join never sees it.\n\n**No rows.** This assumes every invoice reconciles. Invoice 802's single line totals 4 × $200 = $800, not the $900 stored, so at least one row comes back.\n\n**Invoice 802 only.** This is the answer. Invoice 801's lines total 10 × $100 + 5 × $100 = $1,500, matching its Amount, so `HAVING` drops it. Invoice 802's line totals $800 against $900 stored, so it stays. Invoice 803 has no lines, so the `JOIN`, an inner join, drops it before any grouping or comparison.\n\n**Invoices 801 and 802.** This lists every invoice that has lines, the result as if `HAVING` were not there. `HAVING i.Amount <> SUM(l.Quantity * l.UnitPrice)` keeps only the groups whose stored amount differs from their lines, and invoice 801's agree.\n\n**Invoices 802 and 803.** Invoice 803 does not reconcile either: a $600 total with no lines behind it. But an inner join keeps only rows with a match on both sides, so invoice 803 never reaches the `HAVING`. Finding it takes a separate query for invoices with no lines.\n\nInvoice 803 is the bigger problem, and this query hides it. A complete test adds a left join from Invoices to InvoiceLines with `WHERE l.InvoiceID IS NULL`.",
+      "followups": [
+        "What query finds invoices that have no lines?",
+        "Why is invoice 803 the bigger problem?",
+        "Which rows would the query return without HAVING?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an examiner reconciles a deliberately stored total to its parts, and what an inner join leaves out.\n\nThe idea: Kodiak stores each invoice's total in Invoices.Amount even though the lines already determine it. That is deliberate redundancy, and it is safe only if the total stays equal to its lines. The chapter's reconciliation query checks that:\n\n```sql\nSELECT i.InvoiceID, i.Amount, SUM(l.Quantity * l.UnitPrice) AS LineTotal\nFROM Invoices AS i\nJOIN InvoiceLines AS l ON l.InvoiceID = i.InvoiceID\nGROUP BY i.InvoiceID, i.Amount\nHAVING i.Amount <> SUM(l.Quantity * l.UnitPrice);\n```\n\nIt works in three moves. The `JOIN` pairs each invoice with its lines, and as an inner join it keeps only invoices that have at least one line. `GROUP BY` collects each invoice's lines, and `SUM` totals them. `HAVING` keeps only the invoices whose stored Amount differs from that total.\n\nApplied to Kodiak's rows: invoice 801's lines total 10 × $100 + 5 × $100 = $1,500, matching its Amount, so it drops out. Invoice 802's line totals 4 × $200 = $800 against $900 stored, so it is returned. Invoice 803 has no lines, so the join removes it at the first step. The result is invoice 802 only.\n\nThe blind spot is the lesson. A $600 invoice with nothing behind it is the bigger problem, and an inner join cannot see it. That is why the chapter says a complete test also looks for invoices with no lines, with a left join from Invoices and `WHERE l.InvoiceID IS NULL`. See [When Denormalization Is Deliberate](/isc/data-management/normalization-and-database-review#when-denormalization-is-deliberate).",
+      "followups": [
+        "Why is storing invoice totals acceptable redundancy?",
+        "What should the auditor do about invoice 802's difference?",
+        "How does a left join reveal invoices with no lines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00208.mcq-explain-choices": 1,
+    "MCQ-ISC-00208.mcq-concept": 1,
+    "MCQ-ISC-00208.mcq-remember": 1
+  }
+}

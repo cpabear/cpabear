@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00812",
+  "hash": "5b86f1f9f59e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00812.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is asking management about unusual accounting adjustments made since year-end. Subsequent events procedures look for new information about the period after the balance sheet date, and this inquiry is one of the standard ones.\n\n**Ask management about unusual accounting adjustments made since year-end.** This is the answer. Under AU-C 560, the auditor inquires of management, and of those charged with governance when appropriate, about whether subsequent events have occurred. The inquiries typically cover new commitments, borrowings, asset sales, stock or debt issuances, assets destroyed, developments in contingencies, and unusual accounting adjustments made or contemplated. An unusual adjustment after year-end can signal that something at or after December 31 needs adjustment or disclosure.\n\n**Confirm the December 31, Year 1, balances of a sample of customer accounts.** Confirmation replies arrive after year-end, but they test whether the receivables existed at December 31. That is a substantive test of a year-end balance, not a search for events after it.\n\n**Vouch late December sales to shipping documents to test sales cutoff.** A cutoff test checks that sales landed in the right period. It looks at transactions around the balance sheet date, so it tests the year-end balances themselves rather than new events after them.\n\n**Compare Year 1 gross margin with the prior year's.** This is an analytical procedure on the year's results. It can point to misstatements in Year 1, but it is not designed to find events after year-end.\n\nThe three wrong choices share a feature that makes them tempting: each uses evidence dated after year-end or is done near the end of the audit. Timing does not make a procedure a subsequent events procedure; its purpose does.",
+      "followups": [
+        "What other inquiries does the auditor make of management?",
+        "Why read board minutes from after year-end?",
+        "How far past year-end do these procedures run?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00812.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which procedures are designed to find subsequent events. The auditor performs them to identify events that require adjustment or disclosure, covering the period from the balance sheet date through the report date, or as close to it as practicable.\n\nUnder AU-C 560, the core procedures are:\n\n- obtaining an understanding of management's procedures for identifying subsequent events;\n- inquiring of management and, when appropriate, those charged with governance about whether subsequent events have occurred;\n- reading the minutes of meetings held after the balance sheet date, and asking about meetings whose minutes are not yet available; and\n- reading the entity's latest interim financial statements.\n\nTwo related procedures are timed to the same period: the legal letter, dated close to the report date, and management's written representations, dated as of the report date.\n\nThe inquiries of management typically cover new commitments, borrowings, or guarantees; sales or acquisitions of assets; issuances of stock or debt; assets destroyed; developments in contingencies or significant estimates; unusual accounting adjustments made or contemplated; and events that call into question the accounting policies or going concern.\n\nSome procedures also use evidence dated after year-end, such as confirmations and cutoff tests, but they test the year-end balances themselves. The difference is purpose: subsequent events procedures look for new information about the period after the balance sheet date.\n\nSo of the four, asking Polar's management about unusual adjustments made since year-end is the subsequent events procedure. See [Procedures to Identify Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events).",
+      "followups": [
+        "Why are the legal letter and representations dated late?",
+        "Is reading interim statements required if none exist?",
+        "What does the auditor do with an event it finds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00812.mcq-explain-choices": 1,
+    "MCQ-AUD-00812.mcq-concept": 1,
+    "MCQ-AUD-00812.mcq-remember": 1
+  }
+}

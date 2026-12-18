@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01352",
+  "hash": "e123115e4781",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,150,000. CVP formulas run on pretax income, so an after-tax goal is first divided by (1 - tax rate), then added to fixed costs and divided by the contribution margin ratio.\n\n**$1,925,000.** This adds the $210,000 net income goal straight to fixed costs: ($560,000 + $210,000) ÷ 40%. Sales at that level earn $210,000 before tax, but after 30% tax only $147,000 remains, so the goal is missed.\n\n**$2,082,500.** This grosses up by multiplying, $210,000 × 1.30 = $273,000, then ($560,000 + $273,000) ÷ 40%. Tax is 30% of pretax income, not 30% of net income, so pretax income must be $210,000 ÷ 0.70 = $300,000.\n\n**$2,150,000.** This is the answer. The CM ratio is ($2,000,000 - $1,200,000) ÷ $2,000,000 = 40%. Required pretax income is $210,000 ÷ 0.70 = $300,000, and ($560,000 + $300,000) ÷ 40% = $2,150,000.\n\n**$2,750,000.** This grosses up the fixed costs along with the goal: ($560,000 + $210,000) ÷ 0.70 = $1,100,000, then ÷ 40%. Fixed costs are deducted before tax is computed, so they are covered with pretax dollars. Only the profit needs grossing up.\n\nA check confirms the answer: $2,150,000 × 40% = $860,000 of contribution margin, less $560,000 of fixed costs, is $300,000 before tax; tax of $90,000 leaves $210,000.",
+      "followups": [
+        "What sales would Polar need just to break even?",
+        "How would a target of 10% of sales change this?",
+        "What is Polar's margin of safety at budgeted sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to plan for a net income goal. The idea: managers state goals after tax, but CVP formulas run on pretax income, because contribution margin and fixed costs are both pretax amounts. So the goal is translated into pretax terms before it goes into the formula.\n\nThe rule: required pretax income = target net income ÷ (1 - tax rate). Then required sales = (fixed costs + required pretax income) ÷ contribution margin ratio. For units, divide by CM per unit instead.\n\nApplied to Polar: the budget gives sales of $2,000,000 and variable costs of $1,200,000, so the CM ratio is 40%. The net income goal of $210,000 requires $210,000 ÷ 0.70 = $300,000 before tax. Polar needs ($560,000 + $300,000) ÷ 40% = $2,150,000 of sales, $150,000 more than the budget, which would earn only $168,000 after tax. Adding the $210,000 to fixed costs without grossing it up would understate the requirement at $1,925,000.\n\nSee [Target Profit After Tax](/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax), where Bear Co.'s $180,000 net income goal requires $240,000 before tax.",
+      "followups": [
+        "Why are fixed costs not grossed up for tax?",
+        "What if Polar's tax rate rose to 40%?",
+        "How does Bear Co. reach its $180,000 goal with automation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01352.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the CM ratio.** ($2,000,000 - $1,200,000) ÷ $2,000,000 = 40%.\n2. **Gross up the goal.** $210,000 ÷ (1 - 30%) = $300,000 of pretax income.\n3. **Add fixed costs.** $560,000 + $300,000 = $860,000 of contribution margin needed.\n4. **Divide by the ratio.** $860,000 ÷ 40% = $2,150,000 of sales.\n5. **Check.** $860,000 - $560,000 = $300,000 pretax; $300,000 × 30% = $90,000 of tax; $300,000 - $90,000 = $210,000.\n\nPolar needs sales of $2,150,000. On the exam, divide an after-tax target by (1 - tax rate) before it goes into the CVP formula.",
+      "followups": [
+        "What net income does the current budget produce?",
+        "How much would sales need to rise from budget?",
+        "What if the goal were stated before tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01352.mcq-explain-choices": 1,
+    "MCQ-BAR-01352.mcq-concept": 1,
+    "MCQ-BAR-01352.mcq-steps": 1
+  }
+}

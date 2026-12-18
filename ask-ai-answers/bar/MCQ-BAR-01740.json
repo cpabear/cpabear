@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01740",
+  "hash": "27504d25e6e5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; no. Required supplementary information is required by GASB, but it is not part of the basic financial statements, and the auditor expresses no opinion on it.\n\n**Yes; yes.** This treats the OPEB schedule as part of the basic financial statements because GASB requires it. Being required does not make information part of the statements. The basic financial statements are the government-wide statements, the fund statements, and the notes, and only they are covered by the opinion.\n\n**Yes; no.** This gets the opinion right but makes the same classification mistake. The schedule is presented after the notes as RSI, which supplements the statements without being part of them.\n\n**No; yes.** This gets the classification right but assumes the auditor reports on the schedule anyway. An opinion on whether information is fairly stated in relation to the financial statements as a whole is available only for other supplementary information, such as combining statements for nonmajor funds. RSI never receives an opinion.\n\n**No; no.** This is the answer. For RSI, the auditor inquires of management about how it was prepared, compares it with the basic financial statements and with what was learned in the audit, and reports on it in a separate RSI section of the auditor's report. No opinion is expressed.\n\n| Item | Part of the basic statements? | Opinion? |\n|---|---|---|\n| Statements and notes | Yes | Yes |\n| RSI, such as the OPEB schedule | No | No |\n| Other supplementary information | No | In relation to the statements, when engaged |\n\nOne consequence follows: if Grizzly left the schedule out, the RSI section of the auditor's report would say so, but the opinion on the basic financial statements would not be modified.",
+      "followups": [
+        "What procedures does the auditor apply to RSI?",
+        "Is MD&A also required supplementary information?",
+        "What if the county omitted the OPEB schedule entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what RSI is and how the auditor treats it.\n\nIn plain English, RSI is information GASB considers too important to leave out of a government's annual report, but that does not belong in the financial statements themselves. Ten-year pension and OPEB histories, budgetary comparisons, and modified approach condition data all fall into this group.\n\nThe rule has two halves:\n\n- **Required, but not basic.** RSI is required, so omitting it is a departure from GAAP. But it is not part of the basic financial statements, which are the government-wide statements, the fund statements, and the notes. MD&A comes before the statements; all other RSI follows the notes.\n- **Limited procedures, no opinion.** The auditor inquires of management about how RSI was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on it, and an omission or departure is described in that section without modifying the opinion on the statements.\n\nApplied to Grizzly County: the schedule of changes in the net OPEB liability is RSI, presented after the notes. It is not part of the basic financial statements, and Honeycomb & Hollow expresses no opinion on it. The answer is No; no.\n\nThe chapter's section [Where RSI Fits](/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits) lays out the order of the financial section and the auditor's role.",
+      "followups": [
+        "Where does MD&A sit in the financial section?",
+        "How does other supplementary information differ from RSI?",
+        "Does a departure from GASB's RSI rules modify the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01740.mcq-explain-choices": 1,
+    "MCQ-BAR-01740.mcq-concept": 1
+  }
+}

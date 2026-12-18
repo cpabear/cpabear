@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00364",
+  "hash": "a832763da5d4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000. Kodiak deducts Dana's guaranteed payment, which turns its income into a loss that all partners share, and Dana reports the payment and her share of the loss.\n\n**($6,000).** This is Dana's 40% share of Kodiak's $15,000 ordinary loss alone. The $50,000 guaranteed payment is also ordinary income to her, on top of her distributive share, so it cannot drop out.\n\n**$14,000.** This is 40% × $35,000, Dana's share of the income before the guaranteed payment, as if the payment were just a distribution of her share. A guaranteed payment is fixed without regard to partnership income; Kodiak deducts it, and Dana reports it as income in its own right.\n\n**$35,000.** This charges the whole $15,000 loss to Dana: $50,000 - $15,000 = $35,000. The loss is Kodiak's, created by a deduction Kodiak takes, so every partner shares it by the loss ratio. Dana bears 40%, and the other partners bear the other $9,000.\n\n**$44,000.** This is the answer. Kodiak's ordinary income after the payment is $35,000 - $50,000 = ($15,000). Dana's 40% share is ($6,000). She reports the $50,000 guaranteed payment and the ($6,000) loss, a net of $50,000 - $6,000 = $44,000.\n\nThe $10,000 cash distribution is there to distract. A distribution is not income; it reduces Dana's outside basis, which the stem says is large enough to absorb her share of the loss.",
+      "followups": [
+        "Is Dana's guaranteed payment subject to self-employment tax?",
+        "How do the other partners report their share of the loss?",
+        "Does the guaranteed payment change Dana's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guaranteed payment interacts with the partners' distributive shares.\n\nA guaranteed payment is what a partner is paid for services or capital, fixed without regard to the partnership's income. The partner reports it as ordinary income (and self-employment income), included in the partner's year in which the partnership's year ends. The partnership deducts it, unless it must be capitalized. Because it is deducted, the partners' distributive shares are figured after it, and the payment can turn a profit into a loss that every partner shares, the paid partner included.\n\nSo the partner who receives a guaranteed payment reports two things:\n\n1. The guaranteed payment, in full.\n2. Her distributive share of the partnership's income or loss after the payment.\n\n| Dana's 2026 | Amount |\n|---|---:|\n| Kodiak's income before the payment | $35,000 |\n| Less guaranteed payment | (50,000) |\n| Kodiak's ordinary loss | ($15,000) |\n| Dana's 40% share of the loss | ($6,000) |\n| Plus guaranteed payment | 50,000 |\n| Dana's net ordinary income from Kodiak | $44,000 |\n\nThe other partners bear the other 60% of the loss, $9,000, which is how they share the cost of Dana's payment. The $10,000 distribution reduces her basis but is not income. See [Services Performed by a Partner](/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner).",
+      "followups": [
+        "How is a §707(a) payment different from a guaranteed payment?",
+        "When does Dana include the payment if Kodiak's year differs?",
+        "What if Dana's agreement promised a minimum instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Deduct the guaranteed payment at the partnership level.** $35,000 - $50,000 = ($15,000), Kodiak's ordinary loss.\n2. **Allocate the loss.** Dana's 40% share: 40% × $15,000 = $6,000 of loss.\n3. **Add the guaranteed payment to Dana's income.** $50,000 of ordinary income.\n4. **Net the two.** $50,000 - $6,000 = $44,000.\n5. **Set aside the distribution.** The $10,000 of cash reduces Dana's outside basis; it is not income. Her basis is large enough to absorb the $6,000 loss, so the basis limit does not cut it.\n\nAnswer: $44,000.\n\nWork the partnership's bottom line before any partner's share. Taking a percentage of income before the guaranteed payment is a common slip.",
+      "followups": [
+        "What if Kodiak's income before the payment were $80,000?",
+        "Does the distribution reduce Dana's basis before the loss?",
+        "What if Dana's outside basis were only $3,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00364.mcq-explain-choices": 1,
+    "MCQ-TCP-00364.mcq-concept": 1,
+    "MCQ-TCP-00364.mcq-steps": 1
+  }
+}

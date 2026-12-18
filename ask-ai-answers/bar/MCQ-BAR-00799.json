@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00799",
+  "hash": "0dcb2a5509b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4: Apparel, Footwear, Equipment, and the aggregated Camping segment. Grizzly aggregates Camping East and Camping West before the tests, so it tests five segments against these thresholds:\n\n- **Revenue:** 10% × $10,000,000 = $1,000,000.\n- **Profit or loss:** combined profits of $1,720,000 against combined losses of $1,000,000, so 10% × $1,720,000 = $172,000.\n- **Assets:** 10% × $20,000,000 = $2,000,000.\n\n**2.** This requires a segment to meet all three tests, as only Apparel and Footwear do. Meeting any one test is enough, so Equipment (its $1,000,000 loss) and Camping (revenue and assets) are reportable too.\n\n**3.** This applies the tests to Camping East and Camping West one at a time. Alone, neither meets a test: East has $600,000 of revenue, $80,000 of profit, and $1,400,000 of assets; West has $500,000, $40,000, and $1,200,000. But aggregation comes before the tests, and the combined Camping segment has $1,100,000 of revenue and $2,600,000 of assets, meeting two tests.\n\n**4.** This is the answer. Apparel and Footwear meet all three tests. Equipment's $1,000,000 loss meets the profit or loss test. Camping meets the revenue and assets tests, though its $120,000 profit falls short. Fishing meets none.\n\n**5.** This sets the profit or loss threshold at 10% of the net result, $1,720,000 - $1,000,000 = $720,000, or $72,000, which Fishing's $100,000 profit meets. Against the correct $172,000, Fishing fails, and its revenue and assets fail too.\n\nThe four reportable segments have $9,600,000 of the $10,000,000 of revenue, 96%, so no other segment must be added.",
+      "followups": [
+        "Could Fishing still be reported separately by choice?",
+        "What if Grizzly had not aggregated the Camping segments?",
+        "Why does Equipment qualify despite its small revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two steps of segment identification: aggregation, then the 10% tests.\n\nThe idea: ASC 280 works in a fixed order. First identify the operating segments under the management approach. Then aggregate any that may be combined. Then apply the 10% tests to what remains, and finally check that the reportable segments cover at least 75% of consolidated revenue. Doing these steps out of order changes the answer.\n\nThe rules for this question:\n\n- **Aggregation** comes before the tests. Camping East and Camping West have similar economics and are similar in all five qualitative areas, and Grizzly chooses to aggregate them, so they are tested as one segment.\n- **The 10% tests:** a segment is reportable if it meets any one: revenue of at least $1,000,000, profit or loss of at least $172,000 in absolute amount, or assets of at least $2,000,000.\n\n| Segment | Revenue | Profit or loss | Assets | Reportable? |\n|---|---|---|---|---|\n| Apparel | Yes | Yes | Yes | Yes |\n| Footwear | Yes | Yes | Yes | Yes |\n| Equipment | No | Yes ($1,000,000 loss) | No | Yes |\n| Camping | Yes ($1,100,000) | No ($120,000) | Yes ($2,600,000) | Yes |\n| Fishing | No | No | No | No |\n\nThe 75% check passes at 96%. Four segments are reportable, which is why the answer is 4. See [Aggregation](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#aggregation).",
+      "followups": [
+        "Must Grizzly aggregate segments that meet the criteria?",
+        "How would combining Fishing with another small segment work?",
+        "Does aggregation change the profit or loss base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00799.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Aggregate first.** Camping = East + West: revenue $600,000 + $500,000 = $1,100,000; profit $80,000 + $40,000 = $120,000; assets $1,400,000 + $1,200,000 = $2,600,000. Five segments remain to test.\n2. **Revenue threshold.** $4,500,000 + $3,100,000 + $900,000 + $1,100,000 + $400,000 = $10,000,000; 10% is $1,000,000.\n3. **Profit or loss threshold.** Profits: $900,000 + $600,000 + $120,000 + $100,000 = $1,720,000. Losses: $1,000,000. The greater is $1,720,000; 10% is $172,000.\n4. **Assets threshold.** $9,000,000 + $5,500,000 + $1,800,000 + $2,600,000 + $1,100,000 = $20,000,000; 10% is $2,000,000.\n5. **Test each segment.** Apparel and Footwear: all three. Equipment: loss of $1,000,000 meets the profit or loss test. Camping: revenue $1,100,000 and assets $2,600,000. Fishing: $400,000, $100,000, and $1,100,000, none.\n6. **Check 75%.** $4,500,000 + $3,100,000 + $900,000 + $1,100,000 = $9,600,000, or 96% of $10,000,000.\n\nThe answer is 4.\n\nOn the exam, apply aggregation before the 10% tests. Two segments that each fail every test can pass once combined.",
+      "followups": [
+        "What if Fishing's profit had been $180,000?",
+        "What if Equipment's loss had been $150,000?",
+        "Would the 75% test change if Camping were not reportable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00799.mcq-explain-choices": 1,
+    "MCQ-BAR-00799.mcq-concept": 1,
+    "MCQ-BAR-00799.mcq-steps": 1
+  }
+}

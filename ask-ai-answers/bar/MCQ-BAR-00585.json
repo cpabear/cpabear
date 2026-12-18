@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00585",
+  "hash": "6a06b276c2b6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Three rules apply: in-process R&D from a business combination is capitalized, in-process R&D bought in an asset acquisition with no alternative future use is expensed, and equipment with an alternative future use is capitalized with only its depreciation expensed.\n\n**$50,000.** This expenses only the equipment's depreciation and capitalizes the $400,000 compound, as if it had been acquired in a business combination. The compound was bought in a separate transaction that was not a business combination, and it has no alternative future use, so its cost is R&D expense at once.\n\n**$450,000.** This is the answer. A year's depreciation on the multi-use equipment is $250,000 ÷ 5 = $50,000, so the $400,000 compound + $50,000 = $450,000.\n\n**$650,000.** This expenses the full $250,000 cost of the equipment: $400,000 + $250,000 = $650,000. Bear will use the equipment on this and future research projects, so it has an alternative future use. It is capitalized, and only its $50,000 of depreciation for Year 1 is R&D expense.\n\n**$1,350,000.** This also expenses Kodiak's $900,000 project because it has no alternative future use: $450,000 + $900,000 = $1,350,000. In-process R&D acquired in a business combination is recognized at fair value as an indefinite-lived intangible asset, whether or not it has an alternative future use. That is the main exception to the expense-as-incurred rule.\n\nThe two research projects both lack an alternative future use. What separates them is how Bear acquired them.",
+      "followups": [
+        "What if the compound could be used in other programs?",
+        "What happens to Kodiak's project if it is later abandoned?",
+        "Does Bear record goodwill on the compound purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the way in-process R&D is acquired decides its treatment, alongside the alternative future use test for equipment.\n\nThe idea: when a company buys a whole business, it recognizes every identifiable asset of that business at fair value, and an unfinished research project is one of them. When it buys an unfinished project on its own, the purchase is just R&D spending done with cash instead of staff, so the ordinary ASC 730 rule applies.\n\n| Item | Rule | Year 1 R&D expense |\n|---|---|--:|\n| Kodiak's project, business combination, $900,000 | Capitalized at fair value as an indefinite-lived intangible, whatever its alternative future use | $0 |\n| Compound, asset acquisition, no alternative future use, $400,000 | Expensed at once | 400,000 |\n| Equipment for this and future projects, $250,000 | Capitalized; depreciation is R&D expense: $250,000 ÷ 5 | 50,000 |\n| Total | | $450,000 |\n\nThe compound and the equipment purchases:\n\n```journal\nDr. Research and Development Expense[x] 400,000\nCr. Cash[a] 400,000\n```\n\n```journal\nJan 1, Year 1\nDr. Laboratory Equipment[a] 250,000\nCr. Cash[a] 250,000\n```\n\nKodiak's $900,000 project stays on Bear's balance sheet, tested for impairment, until it is completed (then amortized) or abandoned (then written off). See [Example: Polar Inc. Acquires a Biotech Company](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-polar-inc-acquires-a-biotech-company).",
+      "followups": [
+        "Why does a business combination change the treatment of IPR&D?",
+        "How is goodwill affected by recognizing the in-process project?",
+        "Is Kodiak's project amortized while still under way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00585.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Kodiak's project.** Acquired in a business combination, so it is capitalized at its $900,000 fair value as an indefinite-lived intangible, even though it has no alternative future use. R&D expense: $0.\n2. **The compound.** Bought in a transaction that was not a business combination, with no alternative future use, so it is R&D expense at once: $400,000.\n3. **The equipment.** Used on this and future projects, so it has an alternative future use. Capitalize it and expense a year's depreciation: $250,000 ÷ 5 = $50,000.\n4. **Add.** $0 + $400,000 + $50,000 = $450,000.\n\nThe answer is $450,000.\n\nOn the exam, sort in-process R&D by the deal first: business combination or asset acquisition. Only in an asset acquisition does the alternative future use test decide whether it is expensed.",
+      "followups": [
+        "What if the equipment were bought on July 1, Year 1?",
+        "What if Kodiak's project were completed in Year 2?",
+        "What if Bear spent more on Kodiak's project in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00585.mcq-explain-choices": 1,
+    "MCQ-BAR-00585.mcq-concept": 1,
+    "MCQ-BAR-00585.mcq-steps": 1
+  }
+}

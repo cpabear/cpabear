@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00817",
+  "hash": "fdcac4d9b665",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $138,000. On the tax cash method, revenue is what Kodiak collected and expenses are what it paid, except that equipment is capitalized and recovered through tax depreciation: $400,000 - $250,000 - $12,000 = $138,000.\n\n**$90,000.** This deducts the whole $60,000 cost of the computer system: $400,000 - $250,000 - $60,000. Even on the tax cash method, equipment is capitalized and recovered through tax depreciation, so only $12,000 is deducted in Year 2.\n\n**$138,000.** This is the answer: cash collected of $400,000, less cash paid for salaries and rent of $250,000 and tax depreciation of $12,000.\n\n**$140,000.** This uses GAAP depreciation of $10,000: $400,000 - $250,000 - $10,000. Income tax basis statements use the depreciation on the tax return, $12,000.\n\n**$153,000.** This reports revenue on the accrual basis, $400,000 - $30,000 + $45,000 = $415,000, then deducts $250,000 and $12,000. Kodiak files on the cash method, so its income tax basis revenue is the cash it collected, including the $30,000 for Year 1 work and excluding the $45,000 not yet collected.",
+      "followups": [
+        "What if Kodiak filed on the tax accrual method?",
+        "How would GAAP measure Kodiak's Year 2 revenue?",
+        "How do these statements compare with modified cash basis statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests income tax basis statements prepared on the tax cash method. Income tax basis statements use whatever method the entity uses on its federal return. Kodiak files on the cash method, so its statements look much like modified cash basis statements:\n\n- **Revenue** is recognized when collected. The $400,000 collected counts in full, including $30,000 for Year 1 work; the $45,000 clients still owe is not revenue until it is collected.\n- **Expenses** are deducted when paid: $250,000 for salaries and rent.\n- **Equipment** is the exception tax law requires. Even a cash-method taxpayer capitalizes equipment and recovers its cost through tax depreciation, so the $60,000 system is an asset, and the expense is the $12,000 of tax depreciation, not the $10,000 GAAP would use.\n\n$400,000 - $250,000 - $12,000 = $138,000.\n\n| Item | Income tax basis, cash method | GAAP |\n|---|---:|---:|\n| Revenue | $400,000 collected | $415,000 earned |\n| Equipment cost | Capitalized | Capitalized |\n| Depreciation | $12,000 (tax) | $10,000 |\n\nA company on the tax accrual method would report revenue more like GAAP, but it would still use tax depreciation. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "followups": [
+        "Would Kodiak report deferred taxes on this basis?",
+        "What title should Kodiak's income statement equivalent use?",
+        "How are credit losses handled on the income tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00817.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Income tax basis on the tax cash method: revenue when collected, expenses when paid, equipment capitalized and depreciated for tax.\n2. **Revenue.** Cash collected, $400,000. On the cash method, revenue is recognized when collected, whatever year the work was done, so the $30,000 for Year 1 work stays in and the $45,000 still owed stays out.\n3. **Cash expenses.** Salaries and rent paid, $250,000.\n4. **Equipment.** Capitalize the $60,000 system and deduct tax depreciation, $12,000. GAAP's $10,000 does not apply.\n5. **Compute.** $400,000 - $250,000 - $12,000 = $138,000.\n\nOn the exam, an income tax basis question turns on the return's method. The tax cash method means cash revenue and cash expenses, with tax depreciation for equipment.",
+      "followups": [
+        "What if tax depreciation were $20,000?",
+        "What if clients had prepaid $10,000 for Year 3 work?",
+        "Must Kodiak's statements include a statement of cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00817.mcq-explain-choices": 1,
+    "MCQ-FAR-00817.mcq-concept": 1,
+    "MCQ-FAR-00817.mcq-steps": 1
+  }
+}

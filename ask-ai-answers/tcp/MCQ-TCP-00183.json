@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00183",
+  "hash": "30577f6a339b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $3,000. Before an annuity is annuitized, withdrawals come out of earnings first.\n\n**$0; $0.** This returns Taylor's $60,000 investment first, the rule for cash value withdrawals from a life insurance policy that is not a MEC. A deferred annuity works the other way: earnings come out first.\n\n**$12,000; $1,200.** This splits the withdrawal pro rata, the way a 529 distribution is split. Earnings are $40,000 of the $100,000 value, 40%, and 40% of $30,000 is $12,000. Annuity withdrawals before annuitization are not prorated.\n\n**$30,000; $0.** This taxes the withdrawal correctly but leaves out the additional tax. Taylor is 50, under 59½, so the taxable part bears the 10% additional tax.\n\n**$30,000; $3,000.** This is the answer. The contract holds $100,000 - $60,000 = $40,000 of earnings, more than the $30,000 withdrawn, so the whole withdrawal is ordinary income, and the additional tax is $30,000 × 10% = $3,000.\n\nAfter the withdrawal, $10,000 of earnings and the $60,000 investment stay in the contract, still tax-deferred.",
+      "followups": [
+        "What if Taylor withdrew $50,000 instead?",
+        "How are annuity payments taxed after annuitization?",
+        "Why does a MEC follow the same earnings-first rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a withdrawal from a nonqualified deferred annuity is taxed before the contract is annuitized.\n\nIn plain English, a nonqualified annuity is bought with after-tax money and grows tax-deferred. While it is still building value, the law treats any withdrawal as coming from the untaxed growth first. Only after all the earnings are out does the owner get the investment back tax-free. That is the opposite of a life insurance policy that is not a MEC, where basis comes out first.\n\nThe rules from the chapter, with the contracts the question's distractors borrow from:\n\n| Contract | What comes out first |\n|---|---|\n| Annuity, before annuitization | Earnings, taxed as ordinary income |\n| Annuity, after annuitization | Each payment split by the exclusion ratio |\n| Life insurance that is not a MEC | Basis |\n| Modified endowment contract (MEC) | Earnings, like an annuity |\n\nBefore 59½, the taxable part of an annuity withdrawal also bears a 10% additional tax.\n\nTaylor's contract is worth $100,000 against a $60,000 investment, so it holds $40,000 of earnings. The $30,000 withdrawal is all earnings and all ordinary income, and because Taylor is 50, the additional tax is $3,000. The answer is $30,000; $3,000. See [Annuities](/tcp/personal-financial-planning/#annuities).",
+      "followups": [
+        "When does an annuity owner start recovering basis tax-free?",
+        "Does buying an annuity inside an IRA add anything?",
+        "How do annuity costs compare with mutual fund fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the earnings in the contract.** $100,000 value - $60,000 investment = $40,000.\n2. **Apply earnings-first ordering.** The contract has not been annuitized, so the withdrawal comes from earnings until they are gone.\n3. **Compare the withdrawal with the earnings.** $30,000 is less than $40,000, so all of it is earnings.\n4. **Compute the amount in income.** $30,000 of ordinary income.\n5. **Check the age.** Taylor is 50, under 59½, with no exception given.\n6. **Compute the additional tax.** $30,000 × 10% = $3,000.\n\nAnswer: $30,000; $3,000.\n\nExam tip: before you split any withdrawal, name the account. Annuities and MECs go earnings first, ordinary life insurance basis first, Roth IRAs contributions first, and 529 plans pro rata.",
+      "followups": [
+        "What if the contract were worth only $80,000?",
+        "What if Taylor were 62 at the withdrawal?",
+        "How much in earnings is left in the contract afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00183.mcq-explain-choices": 1,
+    "MCQ-TCP-00183.mcq-concept": 1,
+    "MCQ-TCP-00183.mcq-steps": 1
+  }
+}

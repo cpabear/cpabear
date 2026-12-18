@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00394",
+  "hash": "8accd227588c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is periodically tracing assets on the register to the plant floor. The risk is that the register lists assets that are gone, a problem of existence, and only a look at what is actually on hand can show that.\n\n**Approval of capital purchases under the annual capital budget.** This controls what is bought. It does nothing about assets that leave without a record.\n\n**A written policy setting the threshold for capitalizing purchases.** A capitalization policy decides what goes on the register in the first place, not whether recorded assets are still there.\n\n**Periodically tracing assets on the register to the plant floor.** This is the answer. Someone independent of the people who use the assets starts from the register and looks for each item. Equipment scrapped without a disposal notice is on the register but not on the floor, and the check finds it. Tracing in this direction addresses existence; tracing from the floor back to the register addresses completeness, catching assets bought but never recorded.\n\n**Reconciling the fixed asset register to the general ledger monthly.** The scrapped equipment is still in both the register and the ledger, so the two agree. A reconciliation finds differences between two records, not an error that both records share.\n\nUntil the scrapped items are found, they also go on being depreciated.",
+      "followups": [
+        "What does tracing from the floor to the register find?",
+        "Who should perform the physical verification?",
+        "What should happen when an asset is disposed of?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the direction of a physical verification, and why a reconciliation cannot do its job.\n\nProperty and equipment transactions are few but large, so the process relies on authorization and periodic checks: a capital budget, a capitalization policy, a fixed asset register reconciled to the general ledger, written authorization for disposals, and physical verification. Each guards a different point. The budget and the policy control what goes onto the register. Disposal procedures control what comes off. But when plant staff scrap equipment without telling accounting, the disposal procedure never starts, and the asset stays on the register and keeps being depreciated.\n\nPhysical verification catches what the others miss, and its direction decides which assertion it tests:\n\n| Direction | Finds | Assertion |\n|---|---|---|\n| Register to floor | Assets recorded but gone (scrapped or stolen) | Existence |\n| Floor to register | Assets on hand but not recorded (often because their cost was expensed) | Completeness |\n\nThe reconciliation of the register to the general ledger finds neither, because the register and the ledger still agree with each other.\n\nAt Sloth Security, the risk is that the 2,400-item register includes items that no longer exist. So the control is to start from the register and trace items to the plant floor, done periodically by someone independent of the people who use the assets. The auditor's own existence procedures run in the same direction. See [Controls Over Property and Equipment](/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).",
+      "followups": [
+        "How does tracing the other way test completeness?",
+        "Why can't the reconciliation catch scrapped assets?",
+        "How does a capitalization policy help the register?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00394.mcq-explain-choices": 1,
+    "MCQ-AUD-00394.mcq-concept": 1,
+    "MCQ-AUD-00394.mcq-remember": 1
+  }
+}

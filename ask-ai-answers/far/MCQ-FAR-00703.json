@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00703",
+  "hash": "f6882ff55bf1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. The note fell by $60,000, which is a gain on a liability, but the $25,000 caused by Cub's own worsening credit goes to other comprehensive income: $60,000 - $25,000 = $35,000 in net income.\n\n**$0.** This sends the whole change to other comprehensive income. Under the fair value option, changes in fair value are reported in earnings. Only the part caused by the entity's own instrument-specific credit risk goes to other comprehensive income.\n\n**$25,000.** This reverses the split. The $25,000 is the part caused by Cub's own credit, which is reported in other comprehensive income. The part caused by rising market interest rates, $35,000, is the part reported in net income.\n\n**$35,000.** This is the answer: the $60,000 decline less the $25,000 from Cub's own credit leaves $35,000, caused by higher market rates, as a gain in net income.\n\n**$60,000.** This reports the whole decline in earnings. Without the other comprehensive income rule, a company whose credit was deteriorating would report income because of it, which is why the credit-related part is kept out of net income.\n\nThe entry at year-end:\n\n```journal\nDec 31, Year 1\nDr. Notes payable[l] 60,000\nCr. Unrealized gain (fair value option)[g] 35,000\nCr. Other comprehensive income, own credit risk[oci] 25,000\n```",
+      "followups": [
+        "What if Cub's credit had improved instead?",
+        "Does the OCI rule apply to notes receivable too?",
+        "Can Cub revoke the election next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fair value option for a liability and the one exception to reporting its changes in earnings.\n\nUnder the fair value option, an entity may elect, instrument by instrument and irrevocably, to measure a financial asset or financial liability at fair value, with changes in fair value reported in earnings.\n\nA liability's fair value reflects nonperformance risk, the risk that it will not be paid, which includes the entity's own credit risk. When Cub's credit worsens, a market participant would pay less to take on its note, so the note's fair value falls. If that decline went to net income, Cub would report a gain because it became a worse credit risk. To prevent that, the change is split:\n\n| Cause of the change in a liability's fair value | Where it is reported |\n|---|---|\n| Market interest rates and other factors | Net income |\n| The entity's own instrument-specific credit risk | Other comprehensive income |\n\nFor Cub, the note fell from $1,000,000 to $940,000, a $60,000 decline. Of that, $25,000 came from Cub's own credit and goes to other comprehensive income; the remaining $35,000 came from higher market rates and is a gain in net income. That is why the answer is $35,000. See [Fair Value Option](/far/special-topics-and-transactions/fair-value-measurement#fair-value-option).",
+      "followups": [
+        "Why does a worse credit rating lower the liability?",
+        "When may Cub elect the fair value option?",
+        "Which items are excluded from the fair value option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00703.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total change.** Issued at par for $1,000,000, fair value $940,000 at year-end: $1,000,000 - $940,000 = $60,000 decline.\n2. **Decide whether it is a gain or a loss.** A liability that falls in value is a gain to the issuer.\n3. **Split off the credit-related part.** $25,000 came from Cub's own credit deterioration. For a liability under the fair value option, that part goes to other comprehensive income.\n4. **Compute the part in net income.** $60,000 - $25,000 = $35,000, the part caused by higher market rates.\n5. **Record it.**\n\n```journal\nDec 31, Year 1\nDr. Notes payable[l] 60,000\nCr. Unrealized gain (fair value option)[g] 35,000\nCr. Other comprehensive income, own credit risk[oci] 25,000\n```\n\nThe answer is $35,000.\n\nOn the exam, the other comprehensive income carve-out is only for the entity's own credit on its own liabilities. A borrower's credit on a note the entity holds goes straight to earnings.",
+      "followups": [
+        "How would the entry look with no credit change?",
+        "What if the note's fair value rose instead?",
+        "Where does the $25,000 appear in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00703.mcq-explain-choices": 1,
+    "MCQ-FAR-00703.mcq-concept": 1,
+    "MCQ-FAR-00703.mcq-steps": 1
+  }
+}

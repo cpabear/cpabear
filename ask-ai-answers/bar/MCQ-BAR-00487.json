@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00487",
+  "hash": "d22c1ea41039",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Panda decided to market the system only after development was complete, so it is still internal-use software, and the license proceeds, net of direct incremental marketing costs, first reduce its carrying amount to zero. After Year 3 amortization, the carrying amount is $600,000 - $150,000 = $450,000. Net proceeds of $520,000 - $40,000 = $480,000 cover it, leaving $480,000 - $450,000 = $30,000 of revenue.\n\n**$0.** This compares the $480,000 of net proceeds with the $600,000 carrying amount at the start of the year. Year 3 amortization had already reduced the carrying amount to $450,000, so the net proceeds more than cover it.\n\n**$30,000.** This is the answer: the net proceeds left after the carrying amount reaches zero.\n\n**$70,000.** This applies the gross proceeds against the carrying amount: $520,000 - $450,000 = $70,000. The direct incremental costs of marketing, such as commissions and reproduction costs, are deducted first.\n\n**$480,000.** This reports all of the net proceeds as revenue, as if the system had been developed to be sold. Because the decision to market came only after development, the internal-use rule applies, and no profit is recognized until the carrying amount is zero.",
+      "followups": [
+        "What if Panda had planned to market it during development?",
+        "What happens to proceeds from later licenses?",
+        "Which costs count as direct incremental marketing costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a company licenses software it built for itself. The idea is that a company should not report a quick profit on an asset it already capitalized for its own use: the proceeds first recover what is on the books.\n\nThe rule: if a substantive plan to market the software exists or is being developed while it is being built, the project falls under ASC 985-20. When the decision to market comes only after development is complete, the software stays internal-use software under ASC 350-40. The license proceeds, net of the direct incremental costs of marketing (such as commissions, software reproduction costs, warranty and service obligations, and installation costs), are applied against the carrying amount. No profit is recognized until net proceeds and amortization together have reduced the carrying amount to zero; after that, further proceeds are revenue as they are earned.\n\n| | Amount |\n|---|--:|\n| Carrying amount, January 1, Year 3 | $600,000 |\n| Less Year 3 amortization | (150,000) |\n| Carrying amount before the licenses | $450,000 |\n| Net proceeds, $520,000 - $40,000 | $480,000 |\n| Applied against the carrying amount | (450,000) |\n| Revenue | $30,000 |\n\nPanda had no plan to market the system while developing it, so the rule applies, and $30,000 is revenue. See [Marketing Software Built for Internal Use](/bar/technical-accounting-assets-and-revenue/internally-developed-software#marketing-software-built-for-internal-use).",
+      "followups": [
+        "How would the entry for the licenses look?",
+        "What if net proceeds were below the carrying amount?",
+        "Does Panda keep amortizing once the carrying amount is zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00487.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the rule.** Panda had no plan to market the system while developing it, so it remains internal-use software, and license proceeds first reduce the carrying amount.\n2. **Update the carrying amount.** $600,000 - Year 3 amortization $150,000 = $450,000.\n3. **Compute net proceeds.** $520,000 - commissions and reproduction costs $40,000 = $480,000.\n4. **Apply the net proceeds.** $480,000 reduces the $450,000 carrying amount to zero.\n5. **Recognize the excess.** $480,000 - $450,000 = $30,000 of revenue.\n\nThe answer is $30,000.\n\nOn the exam, read the order of events: here the amortization was recorded before the licenses, so the proceeds are applied against $450,000, not $600,000.",
+      "followups": [
+        "What entry records the license proceeds?",
+        "What if the commissions had been $90,000?",
+        "How is a later license fee recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00487.mcq-explain-choices": 1,
+    "MCQ-BAR-00487.mcq-concept": 1,
+    "MCQ-BAR-00487.mcq-steps": 1
+  }
+}

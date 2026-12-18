@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01380",
+  "hash": "94292d22ed7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the controls' operating effectiveness in the current period. When the auditor relies on controls over a significant risk, those controls must be tested in the current period, whatever last year's tests showed.\n\n**Test operating effectiveness in the current period.** This meets the requirement. The warranty reserve is a significant risk, and the auditor plans to rely on the controls over the estimate, so it tests how they operated during this year.\n\n**Nothing more, since the controls have not changed.** This carries last year's results forward on the strength of a walkthrough. A walkthrough supports design and implementation, not operating effectiveness during the year. Evidence from a prior audit about unchanged controls can sometimes be used for other controls, but never for controls over a significant risk.\n\n**Obtain a written representation.** Management's statement that its controls operated is not evidence that they did. Only tests of operating effectiveness support reliance.\n\n**Replace reliance with substantive tests.** The auditor may rely on controls over a significant risk; the condition is that it tests them in the current period. A substantive-only approach is allowed, but it is not required, and it would then have to include tests of details.\n\nWhatever the approach, a significant risk also calls for evaluating the design and implementation of the related controls and for substantive procedures that respond specifically to the risk. The $1,800,000 size of the reserve does not change the requirement.",
+      "followups": [
+        "What if the auditor chose a substantive-only approach here?",
+        "Which risks must always be treated as significant?",
+        "How does the PCAOB rule on tests of details differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the extra requirements that come with a significant risk.\n\nIn plain English, a significant risk is one of the risks the auditor worries about most, so the standards remove some of the shortcuts allowed elsewhere. One shortcut removed is leaning on old evidence about controls.\n\nThe rule: a significant risk is an identified risk of material misstatement whose assessed inherent risk is close to the upper end of the spectrum, or one that another standard says must be treated as significant, such as a fraud risk. For a significant risk:\n\n- The auditor evaluates the design and implementation of the controls that address it.\n- The auditor performs substantive procedures that respond specifically to it, including tests of details if the response is substantive procedures only. In an issuer audit, AS 2301 requires tests of details for every significant risk.\n- If the auditor relies on controls over it, those controls must be tested in the current period.\n\nApplied to Kodiak: the warranty reserve rests on management's estimate of future claims and has been identified as a significant risk. The auditor wants to rely on the controls over the estimate. Last year's tests describe last year, and this year's walkthrough shows only that the controls are designed and in place. Neither shows how they operated this year. So the auditor tests their operating effectiveness now, and it still performs substantive procedures aimed specifically at the reserve.\n\nSee [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks) for the definition and the full list of requirements.",
+      "followups": [
+        "When is a related party transaction a significant risk?",
+        "Does the PCAOB require tests of details despite control reliance?",
+        "What puts inherent risk close to the upper end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01380.mcq-explain-choices": 1,
+    "MCQ-AUD-01380.mcq-concept": 1
+  }
+}

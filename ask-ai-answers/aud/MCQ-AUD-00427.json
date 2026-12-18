@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00427",
+  "hash": "5ce95e51bee9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is security. Every SOC 2 report covers security. The other four Trust Services categories, availability, processing integrity, confidentiality, and privacy, are included when they are relevant to the service.\n\n**None, because the provider chooses which categories to include.** This is half right. The provider does choose the other categories based on what is relevant to its service and its customers, which is why availability and confidentiality are in this report. But security is not optional.\n\n**Privacy.** Privacy is added only when it is relevant, such as when the provider handles personal information under privacy commitments. Nothing in the stem makes it required.\n\n**Processing integrity.** This is added only when it is relevant, such as when customers rely on the provider to process transactions completely and accurately. A hosting provider whose customers care about uptime and confidentiality has no stated need for it.\n\n**Security.** This is the answer. Security is the one category every SOC 2 report must cover. Kodiak's provider includes availability and confidentiality because its customers care about them, and security comes with the report regardless.\n\nThe customers' focus on availability and confidentiality explains which optional categories the provider adds; it does not change the one that is required. Keep in mind, too, that a SOC 2 report is not designed to address financial reporting assertions, so a user auditor looking for evidence about controls over financial reporting would need a SOC 1 report instead.",
+      "followups": [
+        "Who is allowed to receive a SOC 2 report?",
+        "Could Kodiak's auditor use this report for the audit?",
+        "Which attestation standard covers SOC 2 reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a SOC 2 report must cover.\n\nA SOC 1 report is built for financial statement audits. A SOC 2 report answers broader questions about a system, such as whether it is secure and available as promised, and the service auditor evaluates the controls against the AICPA Trust Services Criteria. The criteria fall into five categories:\n\n| Category | In a SOC 2 report |\n|---|---|\n| Security | Always |\n| Availability | When relevant to the service |\n| Processing integrity | When relevant to the service |\n| Confidentiality | When relevant to the service |\n| Privacy | When relevant to the service |\n\nThe service organization adds the optional categories that fit its service and what its customers rely on. Security comes with every SOC 2 report.\n\nA SOC 2 report is issued under AT-C 205 and goes to specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators, so its use is restricted. It can contain useful information about IT controls, but it is not designed to address financial reporting assertions, so a user auditor cannot treat it as a substitute for a SOC 1 report.\n\nKodiak Partners' hosting provider included availability and confidentiality because those are what its customers care about. Security is not a choice, so the report must cover it as well. See [Types of SOC Reports](/aud/internal-control/soc-reports#types-of-soc-reports).",
+      "followups": [
+        "How is a SOC 3 report different from a SOC 2?",
+        "Can a SOC 2 report be a Type 2 report?",
+        "When would privacy have to be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00427.mcq-explain-choices": 1,
+    "MCQ-AUD-00427.mcq-concept": 1,
+    "MCQ-AUD-00427.mcq-remember": 1
+  }
+}

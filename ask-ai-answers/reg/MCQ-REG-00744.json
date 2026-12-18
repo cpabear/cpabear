@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00744",
+  "hash": "fc91dab72413",
+  "answers": [
+    {
+      "id": "MCQ-REG-00744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. For tax, bad debts are deducted under the direct write-off method, when a specific receivable becomes wholly or partially worthless: the $10,000 Honey Foods account plus the $3,000 of Cub's account that Polar charged off.\n\n**$10,000.** This deducts only the wholly worthless account. A business debt that is partially worthless is also deductible, to the extent it is charged off during the year, so the $3,000 of Cub's account counts too.\n\n**$13,000.** This is the answer. Honey Foods went bankrupt, and Polar wrote off its entire $10,000 account. Polar also determined that $3,000 of Cub's account was uncollectible and charged that part off. $10,000 + $3,000 = $13,000.\n\n**$18,000.** This deducts all of Cub's $8,000 account: $10,000 + $8,000. A partially worthless debt is deductible only to the extent it is charged off, and Polar expects to collect the other $5,000.\n\n**$19,000.** This deducts the book bad debt expense. Under the allowance method, the expense includes an estimate of future write-offs, which the tax law does not allow. Only specific receivables that became worthless count.\n\nThe $19,000 book figure is there to tempt a candidate to use the books. The $6,000 gap between the book expense and the tax deduction is the increase in the allowance, which Polar adds back on Schedule M-1.",
+      "followups": [
+        "When does Polar deduct the rest of Cub's account?",
+        "Why is the allowance method not allowed for tax?",
+        "Is a bad debt deduction ordinary or capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation deducts bad debts for tax.\n\nOn its books, Polar uses the allowance method: it estimates the receivables it will not collect and expenses that estimate now. The tax law does not allow deductions for estimates. It uses the direct write-off method: a corporation deducts a bad debt only when a specific receivable becomes wholly or partially worthless.\n\n| Item | Book (allowance method) | Tax (direct write-off) |\n|---|---:|---:|\n| Honey Foods, wholly worthless | $10,000 | $10,000 |\n| Cub Co., $3,000 charged off as partially worthless | 3,000 | 3,000 |\n| Estimate of future write-offs (increase in the allowance) | 6,000 | 0 |\n| Total | $19,000 | $13,000 |\n\nA partially worthless business debt is deductible to the extent it is charged off during the year. Polar charged off $3,000 of Cub's $8,000 account and expects to collect the rest, so only the $3,000 counts now.\n\nThe $6,000 difference is one of the most common book-tax differences. Polar adds it back on Schedule M-1 this year, and it reverses as specific accounts are written off later. See [Bad debts](/reg/taxation-of-entities/c-corporation#bad-debts).",
+      "followups": [
+        "Is the $6,000 a permanent or a temporary difference?",
+        "How does a worthless stock investment differ from a bad debt?",
+        "Does the book allowance ever become deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00744.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the book expense.** The $19,000 comes from the allowance method, which tax does not allow. Start from the specific accounts instead.\n2. **Deduct the wholly worthless account.** Honey Foods went bankrupt, and Polar wrote off the whole account: $10,000.\n3. **Deduct the part of a partially worthless account that was charged off.** Polar charged off $3,000 of Cub's $8,000 account. The $5,000 it expects to collect is not deductible.\n4. **Add.** $10,000 + $3,000 = $13,000.\n5. **Note the book-tax difference.** $19,000 - $13,000 = $6,000, the increase in the allowance, added back on Schedule M-1.\n\nOn the exam, when a question gives both a book bad debt expense and specific write-offs, the tax answer comes from the write-offs.",
+      "followups": [
+        "What if Polar had charged off $5,000 of Cub's account?",
+        "What if Honey Foods had paid half before failing?",
+        "What if Polar's book expense had been $11,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00744.mcq-explain-choices": 1,
+    "MCQ-REG-00744.mcq-concept": 1,
+    "MCQ-REG-00744.mcq-steps": 1
+  }
+}

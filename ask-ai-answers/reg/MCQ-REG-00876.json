@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00876",
+  "hash": "6b7410bdcad8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $416,000. State A starts from federal taxable income, adds back the state income taxes and the other state's bond interest, and subtracts the U.S. Treasury interest: $1,000,000 + $60,000 + $20,000 - $40,000 = $1,040,000. It apportions 40% of that: 40% × $1,040,000 = $416,000.\n\n**$392,000.** This skips the add-back for state income taxes: 40% × ($1,000,000 + $20,000 - $40,000) = 40% × $980,000 = $392,000. States that start from federal taxable income add back the state income taxes deducted federally.\n\n**$400,000.** This apportions federal taxable income without any modifications: 40% × $1,000,000 = $400,000. The state tax and the other-state bond interest are added back, and the U.S. interest is subtracted.\n\n**$408,000.** This leaves out the add-back for interest on State B's bonds: 40% × ($1,000,000 + $60,000 - $40,000) = 40% × $1,020,000 = $408,000. That interest is exempt from federal tax but taxable to State A, because the bonds were issued by another state.\n\n**$416,000.** This is the answer. All three common modifications are made, and because all of Bear's income is business income, there is nothing to remove before apportioning the $1,040,000.\n\nThe U.S. Treasury interest works in the opposite direction from the other two items. It was taxed federally, but states cannot tax interest on U.S. obligations, so it comes out.",
+      "followups": [
+        "What if Bear held State A bonds instead?",
+        "Is the Treasury interest apportioned to any state?",
+        "What are the steps after the modifications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the state modifications to federal taxable income, the first adjustments in computing state taxable income.\n\nIn plain English, most states borrow the federal computation as a starting point, then fix the places where federal and state rules differ. Three modifications are common:\n\n| Modification | Federal treatment | Bear's amount |\n|---|---|---:|\n| Add back state income taxes | Deducted | +$60,000 |\n| Add back interest on other states' bonds | Excluded as exempt | +20,000 |\n| Subtract interest on U.S. obligations | Included, but states cannot tax it | (40,000) |\n\nThen the steps continue: remove nonbusiness income, apportion the business income, and add nonbusiness income allocated to the state.\n\nApply it to Bear. Modified income is $1,000,000 + $60,000 + $20,000 - $40,000 = $1,040,000. All of it is business income, so there is nothing to remove or allocate, and State A's share is 40% × $1,040,000 = $416,000. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "followups": [
+        "What if Bear had nonbusiness dividends too?",
+        "Does every state start from federal taxable income?",
+        "How is a 40% apportionment percentage usually built?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00876.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with federal taxable income.** $1,000,000.\n2. **Add back state income taxes.** They were deducted federally: $1,000,000 + $60,000 = $1,060,000.\n3. **Add back interest on another state's bonds.** The $20,000 of State B bond interest was excluded federally: $1,060,000 + $20,000 = $1,080,000.\n4. **Subtract interest on U.S. obligations.** The $40,000 of Treasury interest was included federally: $1,080,000 - $40,000 = $1,040,000.\n5. **Remove nonbusiness income.** None: all of Bear's income is business income.\n6. **Apportion.** 40% × $1,040,000 = $416,000.\n\nThe answer is $416,000.\n\nOn the exam, write the modifications as a short column with a sign on each line. Each wrong choice here drops one or more of the lines.",
+      "followups": [
+        "What if the Treasury interest were $70,000?",
+        "What if Bear's percentage were 25%?",
+        "What if Bear deducted $100,000 of state income taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00876.mcq-explain-choices": 1,
+    "MCQ-REG-00876.mcq-concept": 1,
+    "MCQ-REG-00876.mcq-steps": 1
+  }
+}

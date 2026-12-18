@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00525",
+  "hash": "b890205dedee",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $549,024. A C corporation's asset sale followed by a liquidation is taxed twice: Bear Co. pays 21% on its gain, and Jordan pays 23.8% on what he receives less his stock basis.\n\n**$252,000.** This is only Bear Co.'s tax: 21% × ($2,000,000 - $800,000) = 21% × $1,200,000 = $252,000. Jordan is taxed again when the proceeds are distributed to him in liquidation.\n\n**$297,024.** This is only Jordan's tax on the liquidation: 23.8% × $1,248,000 = $297,024. Bear Co. first pays 21% on the gain from selling its assets, which is also part of the total.\n\n**$357,000.** This is the cost of selling the stock instead: 23.8% × ($2,000,000 - $500,000) = $357,000. That would also be the one level of tax for an S corporation that sold its assets. A C corporation's asset sale is taxed twice.\n\n**$549,024.** This is the answer. Bear Co. recognizes $1,200,000 of gain and pays $252,000, leaving $2,000,000 - $252,000 = $1,748,000 to distribute. Jordan recognizes $1,748,000 - $500,000 = $1,248,000 of capital gain and pays 23.8% × $1,248,000 = $297,024. The total is $252,000 + $297,024 = $549,024.\n\nThe asset sale costs $549,024 - $357,000 = $192,024 more than a stock sale, which is why a seller of a C corporation's business usually prefers to sell stock, while a buyer usually prefers assets for the cost basis.",
+      "followups": [
+        "Why would a buyer pay less for the stock?",
+        "What if Bear Co. were an S corporation?",
+        "What if Jordan's stock basis were $800,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the choice between selling stock and selling assets matters so much for a C corporation.\n\nThe idea: a buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation's owner, that preference is costly. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholder, the same two levels as any C corporation liquidation. A stock sale is taxed only once, to the shareholder, but the buyer inherits the corporation's old basis in its assets.\n\n| Bear Co. | Stock sale | Asset sale, then liquidation |\n|---|---:|---:|\n| Corporate gain: $2,000,000 - $800,000 | None | $1,200,000 |\n| Corporate tax at 21% | None | $252,000 |\n| Jordan receives | $2,000,000 | $1,748,000 |\n| Jordan's gain over his $500,000 basis | $1,500,000 | $1,248,000 |\n| Jordan's tax at 23.8% | $357,000 | $297,024 |\n| Total tax | $357,000 | $549,024 |\n\nThe question asks about the asset sale, so the answer is $549,024. For an S corporation or a partnership, the choice matters much less, because an asset sale is taxed once, apart from any built-in gains tax, though the character can differ: an asset sale passes through ordinary depreciation recapture, while a stock sale is generally all capital gain. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
+      "followups": [
+        "Why is an S corporation's asset sale taxed only once?",
+        "What if Bear Co. had converted to S status recently?",
+        "Is a partnership's asset sale also taxed once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00525.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear Co.'s gain on the asset sale.** $2,000,000 - $800,000 = $1,200,000.\n2. **Find Bear Co.'s tax.** 21% × $1,200,000 = $252,000.\n3. **Find the cash left to distribute.** $2,000,000 - $252,000 = $1,748,000.\n4. **Find Jordan's gain in the liquidation.** $1,748,000 - $500,000 = $1,248,000.\n5. **Find Jordan's tax.** 23.8% × $1,248,000 = $297,024.\n6. **Add the two levels.** $252,000 + $297,024 = $549,024.\n\nAnswer: $549,024.\n\nOn the exam, check which sale the question asks about. Both $357,000 (the stock sale) and $252,000 (the corporate tax alone) appear as choices, and each is a real number from the comparison.",
+      "followups": [
+        "What if Jordan's gains were taxed at 20%?",
+        "What if the assets' basis were $1,500,000?",
+        "What if the buyer offered $2,500,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00525.mcq-explain-choices": 1,
+    "MCQ-TCP-00525.mcq-concept": 1,
+    "MCQ-TCP-00525.mcq-steps": 1
+  }
+}

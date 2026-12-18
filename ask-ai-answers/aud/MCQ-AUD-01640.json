@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01640",
+  "hash": "536d922f369a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to narrow the range to amounts the evidence supports as reasonable. An auditor's range is useful only if every amount in it is supported by evidence the auditor has evaluated.\n\n**Accept the reserve, since $420,000 falls within the range.** A range from $100,000 to $900,000 would accept almost any reserve Polar might record, so being inside it shows little. The range has not yet been compared with the evidence, so it is not a basis for a conclusion.\n\n**Narrow the range.** This is the answer. The auditor weighs the possible outcomes against evidence such as the January sales prices and its own analysis of the slow-moving goods, and drops the amounts the evidence does not support. What is left is a range it can compare with Polar's $420,000.\n\n**Use the $500,000 midpoint as a point estimate.** The midpoint of an untested range is no better supported than the range itself. A point estimate must rest on evidence too, and picking the middle of every possible outcome is not evidence.\n\n**Ask Polar to disclose the full range.** Disclosing estimation uncertainty is part of how management deals with an uncertain estimate. It does not help the auditor test the amount, and the range the auditor has built is not yet a supported range anyway.\n\nOnce narrowed, the range works as the chapter describes: if Polar's $420,000 falls inside it, the amount is reasonable; if it falls outside, the misstatement is at least the distance to the nearest end. The $6,000,000 of inventory does not enter the analysis.",
+      "followups": [
+        "What evidence would narrow an obsolescence reserve range?",
+        "How is the misstatement measured if the reserve falls outside?",
+        "Can the auditor use management's model to build its range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the third way to respond to an estimate's risks, developing an auditor's point estimate or range, and what makes a range usable.\n\nThe idea: the auditor builds its own estimate to see whether management's amount is reasonable. A range does that job only if it is tight enough to rule some amounts out. If the range would accept almost anything, management's amount landing inside it proves nothing.\n\nThe rule: a range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable. The auditor does not have to build a new model. It can use a different method from management's, or management's model with assumptions or data the auditor develops independently. Either way, the result is the auditor's own amount or range, which it compares with management's.\n\nPolar's first range, $100,000 to $900,000, simply lists every outcome the slow-moving goods could produce. The auditor has not yet weighed those outcomes against the January sales prices or its own analysis of the goods. So the next step is to narrow the range with that evidence. Only then does the auditor compare it with the $420,000 reserve: inside the range, the amount is reasonable; outside it, the misstatement runs to the nearest end.\n\nSee [Three Ways to Respond](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond).",
+      "followups": [
+        "How does a point estimate differ from a range here?",
+        "When should the auditor combine more than one approach?",
+        "Would January sales alone be enough evidence for the reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01640.mcq-explain-choices": 1,
+    "MCQ-AUD-01640.mcq-concept": 1
+  }
+}

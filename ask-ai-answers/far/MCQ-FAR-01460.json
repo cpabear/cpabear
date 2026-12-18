@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01460",
+  "hash": "96fe3ded9be0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,500. Each difference from a vendor statement is classified before deciding on a response: a timing difference with the right cutoff needs no entry, and one with the wrong cutoff is recorded in the right period.\n\n**$12,000.** This leaves Grizzly's records as they are, treating the $1,500 invoice as a timing difference with the right cutoff. It is not: the goods shipped FOB shipping point on December 28, so Grizzly obtained them, and owed for them, before year-end. Its ledger has the purchase in January, the wrong period.\n\n**$13,500.** This is the answer: $12,000 + $1,500. Grizzly records the purchase and the payable at December 31. The $2,000 check is correct in Grizzly's books and simply had not reached the vendor; it clears when Brown Bear records it.\n\n**$14,000.** This adds the $2,000 check back to Grizzly's payable ($12,000 + $2,000) to make the records agree with the vendor's. Grizzly paid on December 30 and recorded the payment correctly. Changing its books would fix the wrong record; Brown Bear is the one that has not caught up.\n\n**$15,500.** This accepts the vendor's statement as it stands. The statement includes the invoice, correctly, but also the $2,000 that Grizzly has already paid.\n\n| Item | Kind of difference | Entry by Grizzly? |\n|---|---|---|\n| $2,000 check in the mail | Timing, cutoff right | No |\n| $1,500 invoice, shipped FOB shipping point December 28 | Timing, cutoff wrong | Yes |",
+      "followups": [
+        "What if the goods had shipped FOB destination instead?",
+        "How does an error in the vendor's record get fixed?",
+        "Why does the check in the mail need no entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a reconciling item, because the kind of difference decides the response. Once a difference is traced to its source, it is an error in the general ledger, an error in the subledger or an outside record, a timing difference, or an unexplained difference. Timing differences split in two, depending on whether the ledger's cutoff is right.\n\nThe rule, from the chapter's table:\n\n| Kind of difference | Ledger entry? |\n|---|---|\n| Error in the general ledger | Yes |\n| Error in the subledger or an outside record | No |\n| Timing difference, cutoff right | No: list it and confirm it clears |\n| Timing difference, cutoff wrong | Yes: record it in the right period |\n\nBoth of Grizzly's items are timing differences, but they fall on different rows. Grizzly recorded the $2,000 check on December 30 when it paid; Brown Bear will record it on January 3. Both records are right, caught up at different times, so there is no entry. The $1,500 invoice is different: under FOB shipping point, the goods became Grizzly's when they shipped on December 28, so the purchase and the payable belong in Year 2. Grizzly recorded them in January, so its cutoff is wrong, and it records them at December 31. The payable becomes $12,000 + $1,500 = $13,500, and the remaining $2,000 difference from the statement clears in January.\n\nSee [Classifying a Difference](/far/accounting-basics/reconciliations-and-rollforwards#classifying-a-difference).",
+      "followups": [
+        "What response fits a difference with no explanation yet?",
+        "Which kind of difference is a vendor's billing error?",
+        "What entry records the missing invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01460.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Grizzly's balance.** The subledger shows $12,000.\n2. **Classify the check.** Grizzly paid and recorded it December 30; Brown Bear received it January 3. Both records are right at their own dates: a timing difference with the right cutoff, so no entry.\n3. **Classify the invoice.** The goods shipped FOB shipping point December 28, so Grizzly owed for them at year-end, but it recorded them January 4: a timing difference with the wrong cutoff, so Grizzly records it at December 31.\n4. **Adjust Grizzly's balance.** $12,000 + $1,500 = $13,500.\n5. **Prove the rest of the difference.** $15,500 - $13,500 = $2,000, the check in the mail, which clears in January.\n\nThe payable is $13,500. On the exam, ask of each item which record is wrong, and as of which date.",
+      "followups": [
+        "What if Grizzly had recorded the check on January 2?",
+        "How would the vendor treat the check in transit?",
+        "Does inventory change when Grizzly records the invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01460.mcq-explain-choices": 1,
+    "MCQ-FAR-01460.mcq-concept": 1,
+    "MCQ-FAR-01460.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00797",
+  "hash": "866a257a6512",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Bear is treated as receiving $10,000 of interest at the short-term AFR, and the matching deemed dividend to Jordan is not deductible, so Bear's taxable income rises by the full $10,000.\n\n**$0.** This treats the deemed transfer to Jordan as deductible, so that it cancels Bear's interest income, as it would on a loan to an employee. On a loan to a shareholder, the deemed transfer is a dividend, and a corporation cannot deduct a dividend.\n\n**$10,000.** This is the answer. A demand loan's forgone interest is computed each year at the short-term AFR: $250,000 × 4% = $10,000. Bear is treated as paying Jordan a $10,000 dividend, which it cannot deduct, and Jordan as paying it back as interest, which is income to Bear.\n\n**$12,500.** This uses the 5% mid-term rate: $250,000 × 5%. A demand loan uses the short-term AFR.\n\n**$20,000.** This counts the deemed dividend as income to Bear as well as the interest: $10,000 + $10,000. Bear pays the dividend, so only the $10,000 of interest is income to it.\n\nThe 6% long-term rate is there to distract. No rate but the short-term AFR applies to a demand loan.",
+      "followups": [
+        "How does Jordan report the $10,000?",
+        "What if Jordan were an employee who owned no stock?",
+        "Would a $9,000 loan to Jordan be recast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how §7872 recasts an interest-free loan from a corporation to its shareholder.\n\nIn plain English, the Code pretends the lender charged a market rate. It treats the lender as handing the borrower the forgone interest, and the borrower as paying it right back as interest. The interest leg is always income to the lender. What the first leg is called depends on the relationship, and that decides whether the lender gets a deduction to offset the interest.\n\n| Loan | Deemed transfer to the borrower | Effect on the lender's taxable income |\n|---|---|---|\n| Corporation to employee | Compensation, deductible | Interest income offset by the deduction: no change |\n| Corporation to shareholder | Dividend (to the extent of E&P), not deductible | Up by the full forgone interest |\n\nFor a demand loan, the forgone interest is computed each year at the short-term AFR: $250,000 × 4% = $10,000. Bear has ample E&P, so the deemed transfer is a $10,000 dividend to Jordan, which Bear cannot deduct. Jordan's deemed payment back is $10,000 of interest income to Bear. Bear's taxable income rises by $10,000.\n\nJordan reports a $10,000 dividend and is treated as paying $10,000 of interest, deductible only if it qualifies, for example as investment interest. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
+      "followups": [
+        "Which AFR would apply to a 5-year term loan?",
+        "Can Jordan deduct the $10,000 of deemed interest?",
+        "What if Jordan lent $250,000 to Bear instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00797.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** A corporation lending to a 70% shareholder: a corporation-to-shareholder loan. At $250,000, it is well over the $10,000 de minimis limit.\n2. **Pick the rate.** It is a demand loan, so use the short-term AFR, 4%.\n3. **Compute the forgone interest.** $250,000 × (4% - 0%) = $10,000.\n4. **Recast the transfer to Jordan.** Bear is treated as paying Jordan a $10,000 dividend. A dividend is not deductible, so this leg does not change Bear's taxable income.\n5. **Recast the payment back.** Jordan is treated as paying Bear $10,000 of interest: +$10,000 to Bear.\n6. **Net Bear's two legs.** $10,000 of income - $0 of deduction = $10,000 increase.\n\nAnswer: $10,000.\n\nFor a below-market loan, the lender always has interest income. The question is whether the other leg gives the lender a deduction: compensation does, a dividend does not.",
+      "followups": [
+        "What is the effect on Jordan's taxable income?",
+        "What if Bear charged 1% interest on the loan?",
+        "Would the answer change for a loan to an employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00797.mcq-explain-choices": 1,
+    "MCQ-TCP-00797.mcq-concept": 1,
+    "MCQ-TCP-00797.mcq-steps": 1
+  }
+}

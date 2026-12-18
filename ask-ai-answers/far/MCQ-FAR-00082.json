@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00082",
+  "hash": "0e85c6d63530",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Of the $30,000 decline, $10,000 is a credit loss that goes to net income, and the remaining $20,000 goes to OCI, net of a $5,000 tax effect.\n\n**$7,500.** This swaps the two parts, putting the $10,000 credit loss in OCI: $10,000 × 75%. The credit loss goes to net income through an allowance; the noncredit part goes to OCI.\n\n**$15,000.** This is the answer. The decline is $500,000 - $470,000 = $30,000. The noncredit part is $30,000 - $10,000 = $20,000, and net of tax it is $20,000 × (1 - 25%) = $15,000. Because Panda bought the securities in Year 2, AOCI for them equals Year 2 OCI.\n\n**$20,000.** This is the noncredit loss before tax. OCI items carry their own tax effects, so a deferred tax benefit of $20,000 × 25% = $5,000 is recorded in OCI too, and AOCI is reported net of tax.\n\n**$22,500.** This puts the whole $30,000 decline in OCI: $30,000 × 75%. The $10,000 credit loss is recognized in net income through an allowance for credit losses.\n\nThe 5% interest is there to distract: it is part of net income and has nothing to do with AOCI. The facts that Panda does not intend to sell and is not likely to be required to sell confirm that the normal split between net income and OCI applies.",
+      "followups": [
+        "How is the credit loss recorded in the accounts?",
+        "Why is the tax effect recorded in OCI?",
+        "What would net income include from these securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a decline in the fair value of AFS debt securities is split. AFS debt securities are carried at fair value, and their unrealized gains and losses go to OCI, with one exception: the part of a decline caused by credit losses goes to net income, through an allowance. Only the noncredit part goes to OCI, and like every OCI item, it carries its own tax effect, so AOCI holds it net of tax.\n\nPanda's $30,000 decline divides like this:\n\n- **Credit loss, $10,000:** net income, through an allowance for credit losses.\n- **Noncredit decline, $20,000:** OCI, with a deferred tax benefit of $20,000 × 25% = $5,000 also recorded in OCI.\n\nNet of tax, OCI for Year 2 is a $15,000 loss. Panda bought the securities during Year 2, so there was no beginning AOCI for them, and the accumulated other comprehensive loss at December 31, Year 2, is $15,000. The 5% interest Panda collected is interest income in net income.\n\nWhy the split? A credit loss reflects cash Panda may never collect, so it belongs in earnings now. The rest of the decline comes from market factors and may reverse before it is ever realized, which is the kind of remeasurement OCI exists to hold.\n\nThat is why AOCI for the securities is a $15,000 loss. See [What Goes in OCI](/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci).",
+      "followups": [
+        "What entries record the decline and its tax?",
+        "Why does the credit loss skip OCI?",
+        "How would trading securities handle the same decline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the total decline.** $500,000 - $470,000 = $30,000.\n2. **Take out the credit loss.** $10,000 goes to net income through an allowance, not to OCI.\n3. **Find the noncredit decline.** $30,000 - $10,000 = $20,000, recorded in OCI.\n4. **Apply the tax.** The deferred tax benefit is $20,000 × 25% = $5,000, also in OCI, so OCI is a loss of $20,000 - $5,000 = $15,000.\n5. **Roll to AOCI.** The securities were bought in Year 2, so there is no beginning balance: AOCI is a $15,000 loss.\n\nThe answer is $15,000.\n\nOn the exam, split an AFS decline into its credit and noncredit parts first, then apply the tax only to the part in OCI. The interest Panda collected plays no part.",
+      "followups": [
+        "What if the credit loss were $4,000?",
+        "How would a 21% tax rate change AOCI?",
+        "Does the allowance appear in AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00082.mcq-explain-choices": 1,
+    "MCQ-FAR-00082.mcq-concept": 1,
+    "MCQ-FAR-00082.mcq-steps": 1
+  }
+}

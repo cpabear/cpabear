@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01251",
+  "hash": "de805650691e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01251.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Salary allowances are allocated in full even in a loss year, so the remainder to divide is the net loss less the allowances, and that negative remainder is shared in the residual ratio.\n\n**$120,000.** This is the answer. The remainder is -$20,000 - $80,000 = -$100,000. Bear gets its $30,000 salary allowance and absorbs 60% of the negative remainder, $60,000, for a $30,000 share of the loss. Bear's capital falls from $150,000 to $120,000.\n\n**$138,000.** This charges Bear 60% of the $20,000 loss and skips the allowances. The agreement says the allowances apply whether Kodiak has income or a loss, and the residual ratio applies only to what is left after them.\n\n**$140,000.** This splits the loss equally, which is the rule only when the agreement says nothing about sharing. Kodiak's agreement sets salary allowances and a 60:40 residual ratio. Bear's half-time work affects the division only through those terms, here its smaller salary allowance.\n\n**$168,000.** This gives Bear its $30,000 salary allowance and then 60% of the $20,000 net loss, $12,000. The mistake is treating the net loss itself as the remainder. Once $80,000 of allowances is handed out, the partners must absorb $100,000, not $20,000, to bring the total back to the $20,000 loss. This version allocates $60,000 of net income in a year with a loss.\n\n| Step | Bear | Polar | Total |\n|---|---:|---:|---:|\n| Salary allowances | $30,000 | $50,000 | $80,000 |\n| Remainder, 60:40 | (60,000) | (40,000) | (100,000) |\n| Share of net loss | ($30,000) | $10,000 | ($20,000) |\n\nPolar ends up with $10,000 of income even though the partnership lost money.",
+      "followups": [
+        "Why can a partner be allocated income in a loss year?",
+        "How would interest on capital change Bear's share?",
+        "What if Kodiak's agreement were silent on sharing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01251.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an agreement with salary allowances divides a net loss. Salary allowances compensate partners for their work, but they are not expenses of the partnership. They are only the first step in dividing whatever the partnership earned or lost.\n\nThe rule: allowances are allocated in full even when net income is less than the total allowances, and here the agreement states they apply in a loss year too. Whatever is left after the allowances, the remainder, is divided in the residual ratio. When the allowances exceed net income, or when there is a net loss, the remainder is negative and is allocated as a loss in that ratio. The shares must always add back to the actual net income or loss.\n\nApplied to Kodiak, the allowances total $80,000, but the partnership lost $20,000. The remainder is -$20,000 - $80,000 = -$100,000, divided 60:40. Bear's share is $30,000 - $60,000 = -$30,000, and Polar's is $50,000 - $40,000 = $10,000. Together they equal the $20,000 loss. Bear's capital falls from $150,000 to $120,000. The facts about who works full-time explain why Polar's allowance is larger, but they do not change the arithmetic.\n\nThe chapter covers allowances and negative remainders in [Dividing Profits and Losses](/far/equity/partnerships#dividing-profits-and-losses).",
+      "followups": [
+        "What is Polar's capital balance at year-end?",
+        "How are losses shared if the agreement is silent?",
+        "Would drawings change Bear's share of the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01251.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the salary allowances.** Bear $30,000, Polar $50,000, total $80,000.\n2. **Compute the remainder.** Net loss less allowances: -$20,000 - $80,000 = -$100,000.\n3. **Divide the remainder 60:40.** Bear: 60% × -$100,000 = -$60,000. Polar: 40% × -$100,000 = -$40,000.\n4. **Total each share.** Bear: $30,000 - $60,000 = -$30,000. Polar: $50,000 - $40,000 = $10,000.\n5. **Check the total.** -$30,000 + $10,000 = -$20,000, the net loss.\n6. **Roll Bear's capital forward.** $150,000 - $30,000 = $120,000.\n\nBear's capital is $120,000. Exam habit: always compute the remainder as net income or loss minus the allowances, and check that the shares add back to the reported result.",
+      "followups": [
+        "What if Kodiak had net income of $20,000 instead?",
+        "How would 10% interest on capital fit in?",
+        "Why are salary allowances not deducted as expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01251.mcq-explain-choices": 1,
+    "MCQ-FAR-01251.mcq-concept": 1,
+    "MCQ-FAR-01251.mcq-steps": 1
+  }
+}

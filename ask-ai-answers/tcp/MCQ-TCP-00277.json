@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00277",
+  "hash": "056d483ab46b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $112,000. Charitable contributions are a consolidated item: the members' gifts are added together, $90,000 + $40,000 = $130,000, and the 1% floor and 10% cap are computed once, on the group's adjusted CTI of $1,800,000. The floor is $18,000 and the cap $180,000, so the group deducts $130,000 - $18,000 = $112,000.\n\n**$71,000.** This applies the limits member by member. Panda Industries deducts $90,000 less a 1% floor on its own $1,900,000, or $19,000, which leaves $71,000, and Panda Retail, with a $100,000 loss, deducts nothing. A group applies the limits once, to adjusted CTI, so Panda Retail's gifts count too.\n\n**$112,000.** This is the answer. The $130,000 of contributions is under the $180,000 cap, so only the floor comes off.\n\n**$121,000.** This subtracts a floor of 0.5% × $1,800,000 = $9,000. A 0.5% floor is the individual rule. A corporation's floor is 1% of taxable income, here of adjusted CTI.\n\n**$130,000.** This deducts every dollar given. It leaves out the 1% floor that applies to corporations for tax years beginning after December 31, 2025, which includes 2026.\n\nPanda Retail's $100,000 loss is in the stem to tempt a member-by-member computation. In a consolidated return, the limits look at the group's income, not each member's.",
+      "followups": [
+        "What if the members gave $250,000 in total?",
+        "Does Panda Retail's loss reduce the group's adjusted CTI?",
+        "What is adjusted CTI computed before?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a consolidated group computes its charitable deduction.\n\nThe idea: the group is taxed as one corporation, so it gets one charitable computation. The members' gifts go into one pool, and the floor and cap are measured on the group's combined income. That helps a member with little or no income of its own, whose gifts would be worth nothing on a separate return.\n\nThe rule: all members' contributions are added together and deducted above a 1% floor and up to a 10% cap of adjusted CTI. Adjusted CTI is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. The 1% floor, from the One Big Beautiful Bill Act, applies to tax years beginning after December 31, 2025, and the group meets it once, on its combined income.\n\n| | Amount |\n|---|---:|\n| Panda Industries' contributions | $90,000 |\n| Panda Retail's contributions | 40,000 |\n| Total contributions | $130,000 |\n| Cap: 10% × $1,800,000 | $180,000 |\n| Floor: 1% × $1,800,000 | $18,000 |\n| Deduction: $130,000 - $18,000 | $112,000 |\n\nThe total is under the cap, so the floor is the only reduction. Panda Retail's loss does not keep its $40,000 out; the loss is already reflected in the $1,800,000. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "followups": [
+        "Why does the group meet the floor only once?",
+        "How would Panda Retail's gifts fare on a separate return?",
+        "Does the DRD come before the charitable deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the members' contributions.** $90,000 + $40,000 = $130,000.\n2. **Use the group's adjusted CTI.** $1,800,000, which already nets Panda Retail's $100,000 loss against Panda Industries' $1,900,000.\n3. **Compute the cap.** 10% × $1,800,000 = $180,000. The contributions are below it.\n4. **Compute the floor.** 1% × $1,800,000 = $18,000.\n5. **Deduct the contributions above the floor, up to the cap.** $130,000 - $18,000 = $112,000.\n\nThe answer is $112,000.\n\nOn the exam, check the cap before you subtract the floor. If contributions exceed the cap, the deduction is the cap less the floor.",
+      "followups": [
+        "How much carries forward if contributions exceed the cap?",
+        "When did the 1% corporate floor take effect?",
+        "What would a $2,000,000 adjusted CTI change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00277.mcq-explain-choices": 1,
+    "MCQ-TCP-00277.mcq-concept": 1,
+    "MCQ-TCP-00277.mcq-steps": 1
+  }
+}

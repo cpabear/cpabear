@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00161",
+  "hash": "61531a98bd7b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a foreign key to ChartOfAccounts that allows NULL. Each parent must be an account in the same table, so ParentAccount refers to ChartOfAccounts itself, and the top-level accounts need NULL because they have no parent.\n\n**As a foreign key to ChartOfAccounts that allows NULL.** This is the answer. ParentAccount holds the primary key of another row in the same table, a self-referencing relationship. Referential integrity makes every parent a real account, so no account can roll up to a code that does not exist and fall out of the statements. Allowing NULL leaves room for Total Assets and the other top-level accounts, which roll up to nothing.\n\n**As a foreign key to ChartOfAccounts declared `NOT NULL`.** The reference is right, but `NOT NULL` would demand a parent for every account, including Total Assets and the other top-level accounts, which have none.\n\n**As a field declared `UNIQUE`, so each parent is named once.** A parent account has many child accounts, so its code repeats in ParentAccount by design. `UNIQUE` would allow each parent only one child. And without a foreign key, nothing would check that the parent exists.\n\n**As part of a composite primary key with AccountCode.** AccountCode already identifies each account, so adding ParentAccount to the key enforces nothing new. It also does not check that the parent exists, and a primary key field can never be NULL, which the top-level accounts need.\n\nSelf-referencing relationships are how databases store hierarchies, such as this rollup or the reporting lines along which approvals are routed.",
+      "followups": [
+        "What stops an account from rolling up to itself?",
+        "Why must every parent be a real account?",
+        "How is a manager hierarchy stored the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests self-referencing relationships, and how the usual foreign key rules apply to them.\n\nA foreign key can refer to its own table. When it does, the relationship is **self-referencing** (or recursive): one-to-many inside a single table, one parent row with many child rows. It is how databases store hierarchies. The chapter's main example is a ManagerID field in Employees that refers to Employees.EmployeeID, and it names a chart of accounts in which each account rolls up to a parent account as another.\n\nThe usual rules apply, each for the usual reason:\n\n| Rule | For ParentAccount | Why |\n|---|---|---|\n| Foreign key to the same table | Refers to ChartOfAccounts.AccountCode | Every parent must be a real account |\n| Allows NULL | Yes | Top-level accounts have no parent |\n| Not unique | Codes repeat | One parent has many children |\n\nReferential integrity matters here in accounting terms: if an account could roll up to a code that does not exist, its balance would fall out of the financial statements. The NULL is not a gap in control. The person at the top of a management hierarchy has no manager, and the top of a chart of accounts has no parent, so NULL is the honest value.\n\nSo ParentAccount should be declared as a foreign key to ChartOfAccounts that allows NULL. See [Self-Referencing Relationships](/isc/data-management/relational-databases#self-referencing-relationships).",
+      "followups": [
+        "Could a CHECK keep an account from being its own parent?",
+        "What is a self-referencing relationship also called?",
+        "What does NULL mean for the chief executive's ManagerID?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00161.mcq-explain-choices": 1,
+    "MCQ-ISC-00161.mcq-concept": 1,
+    "MCQ-ISC-00161.mcq-remember": 1
+  }
+}

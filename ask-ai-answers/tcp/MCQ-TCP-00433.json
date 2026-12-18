@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00433",
+  "hash": "46d903eaa71b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00433.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Riley's 2026 excess business loss became a net operating loss carryforward, and in 2027 it follows the ordinary NOL rules, which cap the deduction at 80% of taxable income.\n\n**$0.** This treats the excess business loss as permanently disallowed. Section 461(l) only defers it: the excess is added back on Form 461 and becomes part of the net operating loss carried to the next year.\n\n**$35,200.** This applies the 80% limit to the loss: 80% × $44,000 = $35,200. The limit is 80% of taxable income computed without the NOL deduction (and without the QBI deduction), not 80% of the loss.\n\n**$40,000.** This is the answer. Taxable income before the NOL and QBI deductions is $50,000, so the deduction is limited to 80% × $50,000 = $40,000. That is less than the $44,000 NOL, so Riley deducts $40,000 and carries $44,000 - $40,000 = $4,000 to 2028.\n\n**$44,000.** This deducts the whole carryforward. An NOL arising after 2017 can offset no more than 80% of taxable income in the year it is used, and $44,000 is more than that.\n\nThe $4,000 carried to 2028 has no time limit. In 2027 the carryforward is an ordinary NOL; it is not tested under §461(l) a second time.",
+      "followups": [
+        "Why are wages left out of the §461(l) computation?",
+        "What if Riley's 2027 taxable income were $60,000?",
+        "What threshold applied to Riley's 2026 business loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00433.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an excess business loss after the year it arises.\n\nIn plain English, §461(l) caps how much net business loss an individual can use in one year against nonbusiness income, such as wages, interest, and capital gains. It does not take the loss away. The excess becomes a net operating loss and is used in later years, under the NOL rules.\n\nThe rules:\n\n1. In the year the loss arises, business deductions minus business income, above the threshold ($256,000 for a single filer in 2026), is the excess business loss. It is added back on Form 461.\n2. The excess becomes part of the NOL carried to the next year, where it is an ordinary NOL and does not meet §461(l) again.\n3. An NOL arising after 2017 can be deducted only up to 80% of taxable income computed without the NOL and QBI deductions. Any remainder carries forward with no time limit.\n\n| Riley | Amount |\n|---|---:|\n| NOL carried into 2027 | $44,000 |\n| Taxable income before the NOL and QBI deductions | 50,000 |\n| Limit: 80% × $50,000 | 40,000 |\n| NOL deducted in 2027 (lesser of $44,000 and $40,000) | 40,000 |\n| Carried to 2028 | $4,000 |\n\nRiley deducts the lesser of his $44,000 NOL and the $40,000 limit, so $40,000. [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2) shows how the $44,000 arose.",
+      "followups": [
+        "What counts as business income for §461(l)?",
+        "How did the passive rules feed Riley's §461(l) computation?",
+        "What threshold applies to a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00433.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the NOL.** The $44,000 excess business loss from 2026 was added back on Form 461 and carried to 2027 as a net operating loss. Riley has no other NOL.\n2. **Find the base for the limit.** Taxable income computed without the NOL deduction and without the QBI deduction: $50,000.\n3. **Compute the 80% limit.** 80% × $50,000 = $40,000.\n4. **Compare with the NOL.** The lesser of $44,000 and $40,000 is $40,000.\n5. **Carry the rest forward.** $44,000 - $40,000 = $4,000 to 2028, with no time limit.\n\nAnswer: $40,000.\n\nThe 80% always applies to taxable income, never to the loss. If you find yourself multiplying the NOL by 80%, start over.",
+      "followups": [
+        "How was Riley's $44,000 excess business loss computed?",
+        "When can Riley use the remaining $4,000?",
+        "What if 2027 taxable income were $70,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00433.mcq-explain-choices": 2,
+    "MCQ-TCP-00433.mcq-concept": 2,
+    "MCQ-TCP-00433.mcq-steps": 2
+  }
+}

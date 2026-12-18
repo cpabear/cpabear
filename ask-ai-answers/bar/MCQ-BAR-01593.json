@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01593",
+  "hash": "c0a376ada867",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000 paid. An interest rate swap settles net: each period, the party whose leg is larger pays the difference, computed on the notional amount.\n\n**$45,000 received.** The amount is right, but the direction is wrong. Polar pays 4.5% fixed and receives SOFR of 3.75%. When SOFR is below the fixed rate, the fixed-rate payer owes the difference.\n\n**$45,000 paid.** This is right. Polar owes 4.5% × $6,000,000 = $270,000 and is owed 3.75% × $6,000,000 = $225,000. The legs are netted, so Polar pays $270,000 - $225,000 = $45,000, which is 0.75% of the notional amount.\n\n**$225,000 received.** This is the SOFR leg alone. The gross legs are not exchanged; only the net difference changes hands.\n\n**$270,000 paid.** This is the fixed leg alone. Like the SOFR leg, it is netted against the other side.\n\n| Leg | Rate | Amount |\n|---|---:|---:|\n| Polar pays (fixed) | 4.5% | $270,000 |\n| Polar receives (SOFR) | 3.75% | $225,000 |\n| Net, paid by Polar | 0.75% | $45,000 |\n\nThe 1% spread on Polar's loan is not part of the swap. It does explain Polar's all-in cost: Polar pays SOFR plus 1% on the loan, and the swap's net payment of 4.5% minus SOFR turns that into a fixed 5.5%, whatever SOFR does.",
+      "followups": [
+        "What if SOFR were 5% for Year 1?",
+        "Why is the swap's fair value zero at inception?",
+        "How would a receive-fixed swap change Polar's position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an interest rate swap works. Two parties agree to exchange interest payments on a notional principal: one pays a fixed rate, and the other pays a variable rate such as SOFR. The principal itself never changes hands, and the payments are netted, so each period only the difference is paid, by whichever side owes more.\n\nThe net settlement each period is:\n\nNet settlement = (fixed rate - variable rate) × notional amount\n\nIf the result is positive, the fixed-rate payer pays it; if negative, the fixed-rate payer receives it.\n\nCompanies use swaps to change the character of their debt. A pay-fixed, receive-variable swap like Polar's converts variable-rate debt to fixed: when SOFR rises, Polar's loan costs more, but the swap pays it more, and when SOFR falls, the reverse.\n\nFor Year 1, SOFR is 3.75%, below Polar's 4.5% fixed rate, so Polar pays (4.5% - 3.75%) × $6,000,000 = $45,000. Its loan costs SOFR plus 1%, or 4.75%, which is $285,000, so its total cost is $285,000 + $45,000 = $330,000. That is 5.5%: the 4.5% swap rate plus the 1% spread.\n\nThe [Common Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#common-derivatives) table compares swaps with forwards, futures, and options.",
+      "followups": [
+        "Why would Polar want its interest fixed?",
+        "How are futures different from forwards?",
+        "How would Polar account for the swap without hedge accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01593.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Polar's legs.** Polar pays 4.5% fixed and receives SOFR, which is 3.75% for Year 1.\n2. **Compute the fixed leg.** 4.5% × $6,000,000 = $270,000, owed by Polar.\n3. **Compute the variable leg.** 3.75% × $6,000,000 = $225,000, owed to Polar.\n4. **Net them.** $270,000 - $225,000 = $45,000. Shortcut: (4.5% - 3.75%) × $6,000,000 = 0.75% × $6,000,000 = $45,000.\n5. **Set the direction.** Polar's leg is the larger one, so Polar pays.\n6. **Set aside what the swap does not use.** The 1% spread on the loan affects the loan's interest, not the swap.\n\nPolar pays $45,000. On the exam, compute the rate difference first, then ask which side owes more: the fixed-rate payer pays when the variable rate is below the fixed rate.",
+      "followups": [
+        "What is Polar's total interest cost for Year 1?",
+        "What if SOFR resets to 5.25% for Year 2?",
+        "How does the swap's fair value change if SOFR rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01593.mcq-explain-choices": 1,
+    "MCQ-BAR-01593.mcq-concept": 1,
+    "MCQ-BAR-01593.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00648",
+  "hash": "d7e969d65c8f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00648.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is advocacy. Joining sales calls to vouch for Polar Ledger's security and urge prospects to subscribe would have the firm promoting its attest client's interests, which compromises the objectivity users expect from the examination.\n\n**Advocacy.** This is the answer. The chapter's example of an advocacy threat in a SOC engagement is the firm promoting the service organization's services to prospective customers, which is exactly what the sales director asks. The partner would be championing the security of the very controls the firm is examining, to prospective customers who may later read the firm's SOC 2® report on those controls.\n\n**Familiarity.** A familiarity threat comes from a long or close relationship between the engagement team and the client's management. Nothing in the stem describes such a relationship; the problem is the firm promoting the client.\n\n**Management participation.** Management participation means operating or monitoring the client's controls, or making its decisions. Vouching for Polar to customers is promotion, not running its controls.\n\n**Self-review.** A self-review threat arises when the firm examines its own work, such as controls it designed or implemented. The firm would not be reviewing anything it produced here.\n\nThe separate fee is a distractor. Paying for the partner's time does not change what the partner would be doing, and the threat comes from the promotion itself.",
+      "followups": [
+        "Would a readiness assessment for Polar impair independence?",
+        "Must the firm be independent of Polar's customers?",
+        "Which threat arises if the firm designed Polar's controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00648.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the threats to independence in a SOC engagement.\n\nThe idea: users rely on a SOC report because an independent CPA with no stake in the outcome examined the controls. Anything that puts the firm on the client's side, or in the client's place, weakens that reliance.\n\nThe rule: the service auditor must be independent of the service organization under the AICPA Code of Professional Conduct, and the usual threats apply:\n\n| Threat | Example in a SOC engagement |\n|---|---|\n| Self-review | The firm helped design or implement the controls it is now examining |\n| Management participation | The firm operates or monitors controls for the service organization |\n| Advocacy | The firm promotes the service organization's services to prospective customers |\n| Familiarity | Long, close relationships between the engagement team and service organization management |\n\nApplied to Polar: the sales director wants the engagement partner to join sales calls with prospective customers, vouch for Polar Ledger's security, and urge them to subscribe. That is promoting the service organization's services to prospective customers, the chapter's own example of advocacy. It would undercut the objectivity users expect from the examination of those same security controls, whatever fee Polar pays. So the threat is advocacy. See [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
+      "followups": [
+        "Must the firm be independent of a carved-out vendor?",
+        "What would create a familiarity threat in a SOC engagement?",
+        "Why is designing an attest client's controls a management responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00648.mcq-explain-choices": 1,
+    "MCQ-ISC-00648.mcq-concept": 1,
+    "MCQ-ISC-00648.mcq-remember": 1
+  }
+}

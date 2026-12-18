@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00004",
+  "hash": "340f9139fb79",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as compensation income in the year of exercise. Reese exercised about 5 months after resigning, beyond the 3-month window, so the option is taxed as a nonqualified option, and a nonqualified option is taxed when it is exercised.\n\n**As a positive AMT adjustment, with no regular income.** This is the treatment of an ISO exercise when the shares are held at year end. It would apply had Reese exercised within 3 months after leaving on March 31, 2027. Exercising on September 1 is too late, so ISO treatment is gone, and with it the AMT adjustment: the income is already in regular taxable income.\n\n**As long-term capital gain when the shares are sold.** This is the result of a qualifying ISO disposition. It requires an option that is still taxed as an ISO when exercised, and Reese's is not.\n\n**As compensation income when the shares are sold.** This is the timing of a disqualifying ISO disposition, where the bargain element waits until the sale. A nonqualified option does not wait: the bargain element is income at exercise.\n\n**As compensation income in the year of exercise.** This is the answer. Reese reports ($50 - $20) × 1,000 = $30,000 of compensation income for 2027, takes a $50,000 basis in the shares, and starts the holding period on September 1, 2027. Any later gain or loss is capital.\n\nWhy Reese left, to join another company, does not matter. Only leaving because of disability stretches the window, to 1 year.",
+      "followups": [
+        "What if Reese had left because of a disability?",
+        "How is a later sale of Reese's shares taxed?",
+        "Does Grizzly Inc. get a deduction for the $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the employment requirement for ISOs and what happens to an option that fails it.\n\nThe idea: ISO treatment is a reward for employees, so the holder must stay an employee until shortly before exercising. An option that fails an ISO requirement is not void. It is simply taxed as a nonqualified option.\n\nThe rule: the holder must be an employee of the company (or its parent or a subsidiary) at all times from the grant until 3 months before the exercise, or 1 year before for an employee who left because of disability. An option exercised later than that is taxed as a nonqualified option:\n\n| At exercise | ISO, exercised in time | Nonqualified, exercised too late |\n|---|---|---|\n| Regular tax | No income | Bargain element is compensation income |\n| AMT | Positive adjustment if the shares are held at year end | No adjustment |\n| Basis in the shares | Exercise price paid | Value at exercise |\n\nReese resigned on March 31, 2027, was not disabled, and exercised on September 1, 2027, about 5 months later. The option is taxed as a nonqualified option, so the $30,000 bargain element, ($50 - $20) × 1,000, is compensation income in 2027, the year of exercise. That is why the answer is compensation income in the year of exercise. See [ISO Qualification Requirements](/tcp/individual-compliance-and-tax-planning/#iso-qualification-requirements).",
+      "followups": [
+        "Which ISO requirements are settled when the option is granted?",
+        "When does Reese's holding period for the shares start?",
+        "What if Reese had exercised in May 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00004.mcq-explain-choices": 1,
+    "MCQ-TCP-00004.mcq-concept": 1,
+    "MCQ-TCP-00004.mcq-remember": 1
+  }
+}

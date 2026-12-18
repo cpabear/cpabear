@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01019",
+  "hash": "3f4b40254e4e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes; no. The salesperson's spoken words disclaimed the warranty of merchantability, which can be disclaimed orally if the words mention merchantability, but not the warranty of fitness, which can be disclaimed only in a conspicuous writing.\n\n**Yes; yes.** This treats the spoken disclaimer of fitness as effective. A disclaimer of the warranty of fitness for a particular purpose must be in writing and conspicuous, and nothing about this sale was written.\n\n**Yes; no.** This is the answer. The disclaimer of merchantability mentioned merchantability, which is all an oral disclaimer needs; only a written one must also be conspicuous. The disclaimer of fitness was oral, so it failed, and the warranty of fitness still covers Ava's stated purpose.\n\n**No; yes.** This reverses the two rules. Merchantability is the warranty that can be disclaimed orally, by naming it. Fitness is the one that needs a writing.\n\n**No; no.** This assumes every disclaimer must be in writing. That is true of fitness but not of merchantability, where the only writing rule is that a written disclaimer must be conspicuous.\n\n| Warranty | A disclaimer must | The spoken disclaimer here |\n|---|---|---|\n| Merchantability | Mention merchantability, and be conspicuous if written | Effective |\n| Fitness for a particular purpose | Be in writing and conspicuous | Ineffective |",
+      "followups": [
+        "Would \"as is\" have disclaimed both warranties?",
+        "Can an express warranty ever be disclaimed?",
+        "Why did a warranty of fitness arise in this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller disclaims the implied warranties of quality, and why the two warranties are treated differently.\n\n**The idea.** Implied warranties arise by law, so the UCC makes a seller who wants to exclude them do it in a way the buyer will notice. The requirements are stricter for fitness for a particular purpose, the warranty that arises from the buyer trusting the seller's judgment.\n\n**The rule.**\n\n| Warranty | How to disclaim it |\n|---|---|\n| Merchantability | The disclaimer must mention \"merchantability\" and, if written, must be conspicuous |\n| Fitness for a particular purpose | The disclaimer must be in writing and conspicuous |\n\nBecause only a written disclaimer of merchantability must be conspicuous, an oral one that mentions merchantability can work. A disclaimer of fitness, by contrast, must be in writing.\n\n**Applied here.** Polar is an appliance dealer, so it gave the warranty of merchantability, and because Ava explained her need and let the salesperson pick the freezer, it also gave the warranty of fitness. The salesperson's spoken disclaimer named merchantability, so that warranty is gone. The disclaimer of fitness was spoken, not written, so it had no effect. The answer is yes; no.\n\nSee [Disclaimers](/reg/business-law/sales-article-of-the-ucc#disclaimers).",
+      "followups": [
+        "Does \"as is\" disclaim the warranty of title?",
+        "What if Polar had handed Ava a conspicuous written disclaimer?",
+        "Who besides Ava could sue on these warranties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01019.mcq-explain-choices": 1,
+    "MCQ-REG-01019.mcq-concept": 1
+  }
+}

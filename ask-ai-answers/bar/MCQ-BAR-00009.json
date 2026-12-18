@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00009",
+  "hash": "c86029496dcc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 26.0%. On a FIFO basis, cost of goods sold is LIFO cost of goods sold minus the year's increase in the LIFO reserve: $3,800,000 - ($350,000 - $250,000) = $3,700,000. Gross profit is $5,000,000 - $3,700,000 = $1,300,000, or 26.0% of sales.\n\n**22.0%.** This adds the $100,000 increase to cost of goods sold, making it $3,900,000 and leaving gross profit of $1,100,000. The direction is backward. When the reserve grows, LIFO has charged more cost to cost of goods sold than FIFO would, so FIFO cost of goods sold is lower.\n\n**24.0%.** This is the margin Kodiak reported under LIFO: ($5,000,000 - $3,800,000) ÷ $5,000,000 = $1,200,000 ÷ $5,000,000. The question asks for the FIFO basis, which needs the reserve adjustment.\n\n**26.0%.** This is the answer: $1,300,000 ÷ $5,000,000 = 26.0%.\n\n**31.0%.** This subtracts the whole ending reserve: $3,800,000 - $350,000 = $3,450,000, leaving $1,550,000. The reserve is the cumulative difference between FIFO and LIFO inventory, built up over many years. Only this year's $100,000 increase passed through this year's cost of goods sold. The ending reserve belongs to the balance sheet: FIFO inventory is LIFO inventory plus $350,000.\n\nThe $700,000 of operating expenses is there to distract. Operating expenses sit below gross profit, so they do not affect the gross margin.",
+      "followups": [
+        "How would I compute Kodiak's ending inventory on a FIFO basis?",
+        "What if the LIFO reserve had fallen during the year?",
+        "How does the restatement change Kodiak's inventory turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an analyst puts a LIFO company on the same footing as a FIFO company, using the LIFO reserve.\n\nThe idea: when prices rise, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. The **LIFO reserve**, disclosed in the notes, is the excess of inventory at FIFO over inventory at LIFO. Because it builds up over the years, its balance belongs to the balance sheet, and only its change during the year belongs to the income statement.\n\nThe rules:\n\n| Item | On a FIFO basis |\n|---|---|\n| Inventory | LIFO inventory + LIFO reserve |\n| Cost of goods sold | LIFO cost of goods sold - increase in the reserve (or + a decrease) |\n| Pretax income | Higher by the increase in the reserve |\n\nKodiak's reserve rose from $250,000 to $350,000, an increase of $100,000. So FIFO cost of goods sold is $3,800,000 - $100,000 = $3,700,000, gross profit is $5,000,000 - $3,700,000 = $1,300,000, and the FIFO gross margin is $1,300,000 ÷ $5,000,000 = 26.0%, the answer.\n\nAgainst the reported 24.0%, the restatement shows that 2 points of Kodiak's margin gap with a FIFO competitor come from its accounting method, not its operations. See [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
+      "followups": [
+        "How does the restatement affect Kodiak's current ratio?",
+        "Why use the change in the reserve, not its balance?",
+        "How much higher is Kodiak's pretax income on a FIFO basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00009.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in the LIFO reserve.** $350,000 - $250,000 = $100,000 increase.\n2. **Restate cost of goods sold to FIFO.** Subtract an increase: $3,800,000 - $100,000 = $3,700,000.\n3. **Compute FIFO gross profit.** $5,000,000 - $3,700,000 = $1,300,000.\n4. **Divide by sales.** $1,300,000 ÷ $5,000,000 = 26.0%.\n5. **Skip operating expenses.** They come after gross profit.\n6. **Compare with the reported figure.** Under LIFO the margin is $1,200,000 ÷ $5,000,000 = 24.0%, so the FIFO basis adds 2 points.\n\nThe answer is 26.0%.\n\nThe direction makes sense: when prices rise, FIFO reports lower cost of goods sold, and so a higher margin, than LIFO. On the exam, use the change in the reserve for income statement items and the balance of the reserve for balance sheet items.",
+      "followups": [
+        "How does a falling LIFO reserve change FIFO cost?",
+        "Why does a growing LIFO reserve signal rising prices?",
+        "How does a LIFO company's current ratio compare with FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00009.mcq-explain-choices": 1,
+    "MCQ-BAR-00009.mcq-concept": 1,
+    "MCQ-BAR-00009.mcq-steps": 1
+  }
+}

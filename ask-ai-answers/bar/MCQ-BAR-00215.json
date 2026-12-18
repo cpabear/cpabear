@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00215",
+  "hash": "f9e844340371",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A control is worth its cost when the expected losses it prevents exceed what it costs to run. Expected losses fall from 20% × $400,000 = $80,000 a year to 5% × $400,000 = $20,000, so the control prevents $60,000 a year, and $60,000 - $45,000 = $15,000.\n\n**($25,000).** This treats the 5% chance that remains as the benefit: 5% × $400,000 = $20,000, and $20,000 - $45,000 = ($25,000). The 5% is the risk left after the control. The benefit is the 15-point reduction, from 20% to 5%.\n\n**$15,000.** This is the answer, as computed above.\n\n**$35,000.** This assumes the control removes all $80,000 of expected loss: $80,000 - $45,000. A 5% chance of the loss remains, worth $20,000 a year, so the control prevents only $60,000.\n\n**$355,000.** This compares the cost with the full $400,000 loss, as if the fraud were certain without the control and impossible with it: $400,000 - $45,000. Each outcome must be weighted by its probability.\n\nThe $30,000,000 of vendor payments is there to distract. The size of the loss and its probability decide the benefit, not the volume of payments.",
+      "followups": [
+        "At what annual cost would the control just break even?",
+        "What if the possible loss were $600,000 instead?",
+        "Are there benefits of the control this leaves out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cost-benefit analysis applied to an internal control, using expected values.\n\nThe idea: a control does not make a loss impossible; it makes it less likely. So its benefit is the reduction in expected loss, the loss weighted by its probability, and the control is worth adding when that reduction exceeds what it costs.\n\nThe rule, as the chapter states it: a new internal control is worth adding when the expected losses it prevents exceed its cost.\n\n| | Probability | Loss | Expected loss |\n|---|---:|---:|---:|\n| Without the control | 20% | $400,000 | $80,000 |\n| With the control | 5% | $400,000 | $20,000 |\n| Expected loss prevented | | | $60,000 |\n\nAgainst the $45,000 annual cost, the net benefit is $60,000 - $45,000 = $15,000 a year, so the control is worth adding. Another way to see it: the control cuts the chance of the loss by 15 percentage points, and 15% × $400,000 = $60,000.\n\nAs with any cost-benefit result, the answer holds only if the estimates hold. If the chance without the control were 15% rather than 20%, the control would prevent only 10% × $400,000 = $40,000 and cost more than it saves. See [Reading the Result](/bar/business-analysis-prospective/planning-techniques#reading-the-result).",
+      "followups": [
+        "What probability would make the control break even?",
+        "Does the volume of vendor payments ever matter?",
+        "How do nonfinancial factors affect a control decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00215.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the expected loss without the control.** 20% × $400,000 = $80,000 a year.\n2. **Compute the expected loss with the control.** 5% × $400,000 = $20,000 a year.\n3. **Find the loss prevented.** $80,000 - $20,000 = $60,000 a year.\n4. **Subtract the cost.** $60,000 - $45,000 = $15,000 a year.\n5. **Ignore the payment volume.** The $30,000,000 of vendor payments does not enter the calculation.\n\nThe answer is $15,000, a net benefit.\n\nOn the exam, the benefit of a control is the drop in expected loss, not the full loss and not the risk that remains.",
+      "followups": [
+        "What if the control cost $70,000 a year?",
+        "How does this differ from a capital project's NPV?",
+        "What if the control cut the chance to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00215.mcq-explain-choices": 1,
+    "MCQ-BAR-00215.mcq-concept": 1,
+    "MCQ-BAR-00215.mcq-steps": 1
+  }
+}

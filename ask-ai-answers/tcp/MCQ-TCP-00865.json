@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00865",
+  "hash": "bcbf491fdac1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,470. Material participation keeps business income out of net investment income, but not when the business trades commodities or financial instruments, and income from a business in which the owner does not materially participate is passive and counts.\n\nThe NIIT base is the lesser of net investment income or MAGI over $250,000. MAGI exceeds the threshold by $270,000, so net investment income controls.\n\n**$570.** This counts only the $15,000 of dividends: 3.8% × $15,000. It treats all S corporation income as outside the NIIT. Passive business income and trading income are both net investment income.\n\n**$950.** This counts the dividends and Grizzly Outfitters' passive $10,000 but leaves out Polar Trading's $40,000: 3.8% × $25,000 = $950. Material participation does not help when the business trades financial instruments or commodities.\n\n**$2,090.** This counts the dividends and the trading income but leaves out Grizzly Outfitters: 3.8% × $55,000 = $2,090. Dakota works only 40 hours there and does not materially participate, so its income is passive and therefore net investment income.\n\n**$2,470.** This is the answer: $40,000 + $10,000 + $15,000 = $65,000, and 3.8% × $65,000 = $2,470. Kodiak Builders' $80,000 is excluded because Dakota materially participates in a business that does not trade.\n\n| Income | Amount | Net investment income? |\n|---|---:|---|\n| Kodiak Builders (materially participates) | $80,000 | No |\n| Polar Trading (trades commodities) | $40,000 | Yes |\n| Grizzly Outfitters (passive) | $10,000 | Yes |\n| Qualified dividends | $15,000 | Yes |",
+      "followups": [
+        "Is the Kodiak Builders income subject to self-employment tax?",
+        "How could Dakota make Grizzly Outfitters nonpassive?",
+        "Why might a client want a business to stay passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how material participation affects the net investment income tax for an owner of a pass-through business.\n\n**The idea.** The NIIT targets investment income, and income from a business the owner does not work in is treated like investment income. Working in the business turns it into active income, outside the NIIT. One kind of business stays inside no matter how much the owner works: one that trades financial instruments or commodities.\n\n**The rule.** Income from a trade or business in which the client does not materially participate is passive, and passive business income is net investment income. The same income from a business in which the client materially participates is not, unless the business trades financial instruments or commodities. The test most clients meet is more than 500 hours during the year. The NIIT is 3.8% of the lesser of net investment income or MAGI over $250,000 on a joint return.\n\n**Applied here.** Dakota's 900 hours make Kodiak Builders' $80,000 nonpassive and outside the NIIT. Polar Trading's $40,000 stays in, despite Dakota's hours, because it trades commodities. Grizzly Outfitters' $10,000 is passive. With the $15,000 of dividends, net investment income is $65,000, well under the $270,000 of MAGI over the threshold, so the NIIT is 3.8% × $65,000 = $2,470. Because S corporation income is not self-employment income, Dakota's participation in Kodiak Builders saves $3,040 of NIIT without adding self-employment tax.\n\nSee [Material Participation and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#material-participation-and-the-niit).",
+      "followups": [
+        "Do hours worked in December count toward the 500?",
+        "Does reviewing financial statements count as participation?",
+        "What records should Dakota keep of the hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00865.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NIIT base.** MAGI over the threshold is $520,000 - $250,000 = $270,000; compare it with net investment income.\n2. **Classify each S corporation's income.** Kodiak Builders: material participation and no trading, so excluded. Polar Trading: a trading business, so included despite the hours. Grizzly Outfitters: passive, so included.\n3. **Add up net investment income.** $40,000 + $10,000 + $15,000 = $65,000.\n4. **Take the lesser.** $65,000 is less than $270,000.\n5. **Apply the rate.** 3.8% × $65,000 = $2,470.\n\nThe NIIT is $2,470. On the exam, classify each business with two questions: does the owner materially participate, and does the business trade?",
+      "followups": [
+        "What if MAGI exceeded $250,000 by only $50,000?",
+        "Would 500 hours at Grizzly Outfitters change the answer?",
+        "How would the answer change with no dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00865.mcq-explain-choices": 1,
+    "MCQ-TCP-00865.mcq-concept": 1,
+    "MCQ-TCP-00865.mcq-steps": 1
+  }
+}

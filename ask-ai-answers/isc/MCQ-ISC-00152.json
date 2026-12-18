@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00152",
+  "hash": "6030290f34d9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it would refuse a second invoice for the same customer. A `UNIQUE` constraint lets a value appear only once in its field, so each customer's ID could appear on only one invoice.\n\n**Refuse an invoice for a customer that does not exist.** The foreign key already does that: it requires every CustomerID in Invoices to match a record in Customers. `UNIQUE` tests something else, whether a value repeats within Invoices, and says nothing about whether it exists in Customers.\n\n**Refuse an invoice number that is already in use.** The primary key on InvoiceID already does that. The proposed constraint is on CustomerID, a different field.\n\n**Refuse to delete a customer that has invoices.** That is a delete rule set on the foreign key itself, `RESTRICT`, which refuses to delete a parent record that child records still point to. `UNIQUE` on Invoices has no effect on deletes from Customers.\n\n**Refuse a second invoice for the same customer.** This is the answer. One customer has many invoices, so CustomerID repeats in Invoices by design. Declared `UNIQUE`, it could hold each customer's ID only once, turning the one-to-many relationship into one-to-one. The database would refuse even to add the constraint to Bear Co.'s sample data, because Polar Inc. (5001 and 5003), Grizzly Inc. (5002 and 5005), and Panda Industries (5004 and 5008) already have two invoices each.\n\nThe developer's goal is sound, but the constraint is on the wrong field. Duplicate billing means one shipment billed twice, so the uniqueness rule belongs on the shipment: a `UNIQUE` shipment number in Invoices would let each shipment be billed only once.",
+      "followups": [
+        "Where would a UNIQUE shipment number go?",
+        "Which table is the parent in this relationship?",
+        "When is a foreign key unique by design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a foreign key is, and why it repeats.\n\nA foreign key is a field that holds the primary key of a record in another table; it is how tables are linked. Invoices.CustomerID holds a value from Customers.CustomerID, so each invoice points to its customer. The table that holds the primary key, Customers, is the parent; the table that holds the foreign key, Invoices, is the child.\n\nThe rule this question turns on: a foreign key need not be unique, and on the many side of a one-to-many relationship it must not be. One customer has many invoices, so the same CustomerID appears on each of them. In Bear Co.'s data, Polar Inc.'s ID, 101, appears on invoices 5001 and 5003.\n\nEach constraint does its own job, and none substitutes for another:\n\n| Constraint | Field | What it refuses |\n|---|---|---|\n| Primary key | InvoiceID | A second invoice with the same number |\n| Foreign key | CustomerID | An invoice for a customer that does not exist |\n| `ON DELETE RESTRICT` on the foreign key | CustomerID | Deleting a customer that has invoices |\n| Proposed `UNIQUE` | CustomerID | A second invoice for the same customer |\n\nSo declaring CustomerID `UNIQUE` would refuse a second invoice for the same customer. That is not a control against duplicate billing but a limit of one invoice per customer. A rule against billing one shipment twice belongs on a shipment number.",
+      "followups": [
+        "How does a one-to-one table use its foreign key?",
+        "What would CASCADE do instead of RESTRICT here?",
+        "Should Invoices.CustomerID allow NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00152.mcq-explain-choices": 1,
+    "MCQ-ISC-00152.mcq-concept": 1,
+    "MCQ-ISC-00152.mcq-remember": 1
+  }
+}

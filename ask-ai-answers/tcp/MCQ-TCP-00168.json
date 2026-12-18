@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00168",
+  "hash": "dbd02bc2fbe9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,000. The bargain sale is a $200,000 gift, half of which the election treats as Pat's, less her own $19,000 exclusion.\n\n**$0.** This treats the sale as no gift because the daughter paid for the building. A sale for less than adequate and full consideration is a gift of the difference, whatever the parties intend: $500,000 - $300,000 = $200,000.\n\n**$62,000.** This applies both spouses' exclusions against Pat's half: $100,000 - $38,000. With gift splitting, each spouse reports half of the gift and uses only his or her own $19,000 exclusion against it. Sam's exclusion offsets Sam's half.\n\n**$81,000.** This is the answer. The gift is $200,000. Split, Pat is treated as giving $100,000, and her $19,000 exclusion leaves $100,000 - $19,000 = $81,000. Sam reports the same $81,000.\n\n**$181,000.** This ignores the election: $200,000 - $19,000. With it, half of the $200,000 gift is treated as made by Sam.",
+      "followups": [
+        "What if Pat had sold the building for $480,000?",
+        "Must both spouses consent to split gifts?",
+        "What does Sam report on his Form 709?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: the bargain sale and gift splitting.\n\nA **bargain sale** is part sale and part gift. Intent to make a gift is not required, so selling property to a family member for less than its value is a gift of the difference.\n\n**Gift splitting** lets a married couple, both U.S. citizens or residents, treat every gift either spouse makes to a third party during the year as made half by each. Both spouses consent on Form 709, and each then applies his or her own annual exclusion to his or her half. It does not double one spouse's exclusion; it gives each half its own.\n\n| Step | Amount |\n|---|---:|\n| Building's value | $500,000 |\n| Price the daughter paid | (300,000) |\n| Gift | $200,000 |\n| Pat's half under the election | $100,000 |\n| Pat's annual exclusion | (19,000) |\n| Pat's taxable gift | $81,000 |\n\nSam reports the same $81,000. Without the election, Pat would report $200,000 - $19,000 = $181,000 and Sam nothing. Splitting shelters a second $19,000 and spreads the rest over both spouses' basic exclusion amounts. See [Gift Splitting](/tcp/gift-taxation/#gift-splitting).",
+      "followups": [
+        "Do both spouses need to be U.S. citizens to split?",
+        "Does splitting apply to gifts between Pat and Sam?",
+        "How much could the couple give the daughter tax-free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00168.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the gift.** Value $500,000 - price $300,000 = $200,000.\n2. **Split it.** $200,000 ÷ 2 = $100,000 treated as given by each spouse.\n3. **Apply Pat's own exclusion.** $100,000 - $19,000 = $81,000.\n4. **Report.** Pat reports $81,000 of taxable gifts, and Sam reports the same.\n\nAnswer: $81,000.\n\nSplit the gift first, then subtract one exclusion from each half. Taking both exclusions off one spouse's half is a common way to land on a wrong choice.",
+      "followups": [
+        "What would Pat report without the election?",
+        "Do Pat and Sam each owe gift tax on $81,000?",
+        "What if the daughter had paid $462,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00168.mcq-explain-choices": 1,
+    "MCQ-TCP-00168.mcq-concept": 1,
+    "MCQ-TCP-00168.mcq-steps": 1
+  }
+}

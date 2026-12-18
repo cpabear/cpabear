@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01394",
+  "hash": "e3d123383436",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management, with oversight by those charged with governance. AU-C 250 makes management responsible for making sure the entity's operations comply with laws and regulations. The auditor's work exists to support the opinion on the financial statements.\n\n**The auditor, because violations could bring material fines.** Possible fines matter to the auditor only through their effect on the statements, as liabilities to accrue or matters to disclose. The size of a fine does not make the auditor responsible for the compliance itself, and the audit is not designed to police Panda's plants.\n\n**The auditor, for laws with a direct effect on the statements.** This is the most tempting wrong choice. For direct-effect laws, such as tax laws, the auditor does obtain sufficient appropriate evidence about compliance. But that evidence supports the opinion on the amounts those laws determine. It is not the same as being responsible for making sure Panda complies.\n\n**Management, with oversight by those charged with governance.** This is the answer. Management runs the operations and answers for their compliance, and those charged with governance, such as Panda's audit committee of independent directors, oversee it. Panda's lack of a compliance department is a gap for management to fill; it does not hand the duty to the auditor.\n\n**Panda's outside lawyers.** Lawyers advise Panda on legal questions and answer the auditor's letter of audit inquiry about litigation, claims, and assessments. Giving advice does not make them responsible for whether Panda complies.\n\nThe CEO's expectation also runs into the limits of an audit: even a well-run audit may not detect material noncompliance, because many laws relate to operations and leave no trace in the accounting records.",
+      "followups": [
+        "Does an employee's personal misconduct count as noncompliance?",
+        "Why is noncompliance harder to detect than other misstatements?",
+        "What procedures does the auditor perform for environmental laws?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who is responsible for compliance with laws and regulations, and why an audit cannot take on that role.\n\nThe idea: the auditor's job is an opinion on the financial statements. Compliance is part of running the business, so it belongs to the people who run it.\n\nThe rule: management, with the oversight of those charged with governance, is responsible for making sure the entity's operations comply with laws and regulations. The auditor's responsibilities for the two categories of laws exist to support the opinion, not to police the entity's compliance.\n\nThe standards also explain why an audit could not take on that role. Even a well-run audit may not detect material noncompliance:\n\n- Many laws relate to operations, do not affect the statements, and leave no trace in the information system that produces them.\n- Noncompliance may be concealed through collusion, forgery, failure to record transactions, management override of controls, or misrepresentations to the auditor.\n- Whether an act is noncompliance is ultimately a legal determination.\n\nApplied to Panda: the CEO hopes the audit will check that the chemical plants follow environmental law. The auditor will perform the specified procedures for these other laws and evaluate any effect on the statements, but making sure the plants comply is management's responsibility, overseen by the audit committee. Having no compliance department does not change that.\n\nSee [Noncompliance and the Limits of an Audit](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#noncompliance-and-the-limits-of-an-audit).",
+      "followups": [
+        "Do unintentional violations count as noncompliance?",
+        "Which noncompliance is the auditor least likely to detect?",
+        "What should the auditor tell Panda's CEO about the audit's limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01394.mcq-explain-choices": 1,
+    "MCQ-AUD-01394.mcq-concept": 1
+  }
+}

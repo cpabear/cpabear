@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00321",
+  "hash": "3a0aeccfa9c0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $215,971. The note is worth the present value of both of its cash flow streams at Panda's 8% required return: the five interest payments, an ordinary annuity, and the face amount, a single sum at the end of Year 5. $20,000 × 3.992710 + $200,000 × 0.680583 = $79,854 + $136,117 = $215,971.\n\n**$215,971.** This is the answer. Each stream gets the factor that matches its shape and timing.\n\n**$222,359.** This values the interest as an annuity due: $20,000 × (1 + 3.312127) + $200,000 × 0.680583 = $222,359. That treats the first interest payment as received today. The interest is paid at the end of each year, so it is an ordinary annuity, valued with the five-period factor.\n\n**$279,854.** This discounts the interest but adds the face amount at its full $200,000: $79,854 + $200,000. The face is not received until the end of Year 5, so it is worth only $200,000 × 0.680583 = $136,117 today.\n\n**$300,000.** This adds up the cash the note will pay without discounting any of it: 5 × $20,000 = $100,000 of interest plus $200,000 of face. A dollar received years from now is worth less than a dollar today, so the price must be the present value.\n\nThe note pays 10% on its face ($20,000 ÷ $200,000), more than the 8% Panda requires, so it is worth more than its $200,000 face amount. The four-period factors are there for the annuity due mistake.",
+      "followups": [
+        "What if Panda required a 10% return instead?",
+        "Why is the note worth more than its face?",
+        "How would semiannual interest change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to value an investment that pays two kinds of cash flow: a level stream and a lump sum. A note or bond is the standard example.\n\nThe idea: an investment is worth the present value of the cash it will pay, discounted at the investor's required return. When the cash comes in two shapes, value each shape with its own factor and add:\n\n| Stream | Shape | Factor at 8%, 5 periods | Present value |\n|---|---|---:|---:|\n| Interest, $20,000 a year at year-end | Ordinary annuity | 3.992710 | $79,854 |\n| Face, $200,000 at the end of Year 5 | Single sum | 0.680583 | 136,117 |\n| Note | | | $215,971 |\n\nThe comparison of rates explains the result. The note pays $20,000 on a $200,000 face, 10% a year. Panda requires only 8%. An investment that pays more than the required return is worth more than its face, so Panda could pay up to $215,971 and still earn its 8%. If the note paid exactly 8%, it would be worth exactly $200,000; if it paid less, it would be worth less than face.\n\nThis is the time value of money from the start of the chapter, applied to an annuity and a single sum at once. See [Annuities](/bar/business-analysis-prospective/investment-alternatives#annuities).",
+      "followups": [
+        "What if the note paid only $12,000 a year?",
+        "Why does a higher required return lower the price?",
+        "How does this relate to a bond's market price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00321.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the cash flows.** Interest: $20,000 at the end of each year for five years, an ordinary annuity. Face: $200,000 once, at the end of Year 5.\n2. **Value the interest.** $20,000 × 3.992710 = $79,854.\n3. **Value the face.** $200,000 × 0.680583 = $136,117.\n4. **Add.** $79,854 + $136,117 = $215,971.\n5. **Sanity check.** The note pays 10% on its face, above the 8% required, so its value should exceed $200,000. It does.\n\nThe answer is $215,971.\n\nOn the exam, a note or bond is usually two problems in one: an annuity for the interest and a single sum for the face. Use the five-period column for both when the note runs five years.",
+      "followups": [
+        "What if the interest were paid at the start of each year?",
+        "How much of the value comes from the face?",
+        "How does the value change as the note nears maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00321.mcq-explain-choices": 1,
+    "MCQ-BAR-00321.mcq-concept": 1,
+    "MCQ-BAR-00321.mcq-steps": 1
+  }
+}

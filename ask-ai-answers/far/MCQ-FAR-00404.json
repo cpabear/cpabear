@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00404",
+  "hash": "aec3c5c8c086",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The premium liability covers only the toys still expected to be claimed at year-end, at Polar's net cost per toy.\n\nFirst, the counts. Polar expects 500,000 × 30% = 150,000 coupons back, which earn 150,000 ÷ 10 = 15,000 toys. Customers redeemed 90,000 coupons in Year 1, for 90,000 ÷ 10 = 9,000 toys. That leaves 15,000 - 9,000 = 6,000 toys still to be claimed. Each costs $4 but comes with $1 from the customer, so the net cost is $3.\n\n**$18,000.** This is the answer: 6,000 toys × $3 net cost = $18,000.\n\n**$24,000.** This uses the $4 gross cost: 6,000 × $4. The $1 each customer sends offsets part of the cost, so the expense and the liability are measured at the $3 net cost.\n\n**$27,000.** This is the net cost of the 9,000 toys already sent: 9,000 × $3. Those have been expensed and paid for; the liability covers the toys still to come.\n\n**$45,000.** This is the net cost of all 15,000 toys expected: 15,000 × $3. That is Polar's premium expense for Year 1, recognized in the year of the candy sales. The 9,000 toys already sent are no longer owed, so they are not part of the year-end liability.",
+      "followups": [
+        "What is Polar's Year 1 premium expense?",
+        "Why does the $1 reduce the cost per toy?",
+        "How would ASC 606 treat a premium as a material right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost-accrual approach to premium offers, and the net-cost rule when customers send cash with their coupons.\n\nA premium offer (\"send 10 coupons and $1 for a toy\") is like a warranty: the sale creates a probable future cost that experience can estimate. So the company estimates how many premiums will be claimed and accrues their cost in the **period of the sale**, not when the toys are mailed. Toys sent during the year are expensed as they go out, and the cost of those still expected is accrued as an estimated liability at year-end.\n\nWhen customers must send cash with their coupons, that cash offsets the cost, so the expense and the liability are measured at the **net cost** per premium: $4 - $1 = $3 here.\n\n| Premium computation | Amount |\n|---|---:|\n| Coupons expected back (500,000 × 30%) | 150,000 |\n| Toys expected (150,000 ÷ 10) | 15,000 |\n| Toys already sent (90,000 ÷ 10) | 9,000 |\n| Toys still to be claimed | 6,000 |\n| Net cost per toy | $3 |\n| Estimated liability for premiums | $18,000 |\n\nPremium expense for Year 1 is the full expected net cost, 15,000 × $3 = $45,000: $27,000 for toys sent plus the $18,000 accrued. The year-end liability is $18,000, which is the answer.\n\nUnder ASC 606, a premium earned by a company's own customers is often a material right instead, but this question says Polar accrues the expected net cost, so follow that method. See [Premium Offers](/far/liabilities/commitments-and-warranties#premium-offers).",
+      "followups": [
+        "How would toys bought but not yet sent be reported?",
+        "What if no cash were required with the coupons?",
+        "Why isn't premium expense recorded only when toys are mailed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00404.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Coupons expected back.** 500,000 × 30% = 150,000.\n2. **Toys expected.** 150,000 ÷ 10 = 15,000.\n3. **Toys already sent.** 90,000 coupons ÷ 10 = 9,000.\n4. **Toys still to be claimed.** 15,000 - 9,000 = 6,000.\n5. **Net cost per toy.** $4 cost - $1 sent by the customer = $3.\n6. **Liability.** 6,000 × $3 = $18,000.\n\nThe answer is $18,000. As a check, Year 1 premium expense is 15,000 × $3 = $45,000, of which $27,000 (9,000 × $3) went out with toys sent and $18,000 remains as the liability.\n\nOn the exam, convert coupons to premiums early, by dividing by the coupons needed per premium, and keep coupons and toys in separate columns.",
+      "followups": [
+        "What if the redemption estimate rose to 40%?",
+        "Would unsent toys on hand reduce the liability?",
+        "What is Polar's premium expense for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00404.mcq-explain-choices": 1,
+    "MCQ-FAR-00404.mcq-concept": 1,
+    "MCQ-FAR-00404.mcq-steps": 1
+  }
+}

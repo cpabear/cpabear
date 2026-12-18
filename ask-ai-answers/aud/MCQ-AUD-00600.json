@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00600",
+  "hash": "b5a0691c254b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the misstatements it identified in the subsidiary's financial information. SAS 149 calls for two-way communication in a group audit, and findings such as misstatements, control deficiencies, and fraud flow from the component auditor to the group auditor, so the group auditor can evaluate them for the group.\n\n**The component performance materiality it has chosen.** The group auditor sets component performance materiality, below group performance materiality, and communicates it to the component auditor. It flows the other way.\n\n**Its opinion on whether the group statements are fairly presented.** The group engagement partner is responsible for the group audit and the report on the group statements. A component auditor performs work on a component and does not opine on the group.\n\n**The misstatements it identified.** This is the answer. Misstatements found in one component may be small, but the group auditor needs them, because misstatements across components can add up to a material amount for the group.\n\n**The related parties group management has identified.** Related parties identified by group management also flow the other way: the group auditor shares them with component auditors so they can perform their work.\n\nThe two directions are the key: instructions and group-wide matters go out to the component auditor, and findings come back.",
+      "followups": [
+        "What else does the group auditor tell component auditors?",
+        "Why does the group auditor need every component's misstatements?",
+        "Is the component auditor part of the engagement team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-way communication between the group auditor and component auditors under SAS 149.\n\nA group audit works only if information moves in both directions. The group auditor knows the group as a whole: its risks, its materiality, and matters that cut across components. The component auditor knows what it found in the component. Each needs what the other has.\n\n| Direction | What is communicated |\n|---|---|\n| Group auditor to component auditor | The work required, including component performance materiality, set below group performance materiality; matters relevant to the work, such as related parties and events or conditions that may raise substantial doubt about going concern |\n| Component auditor to group auditor | Findings, such as misstatements, control deficiencies, and fraud |\n\nThe findings have to come back because of aggregation risk. A misstatement that looks small in one subsidiary may combine with misstatements in others to become material for the group, and only the group auditor sees them all.\n\nApplied to Cub: the component auditor, a member of the engagement team, communicates the misstatements it identified in the subsidiary's financial information. Component performance materiality and the related parties identified by group management travel from the group auditor to the component auditor, and the opinion on the group statements is the group engagement partner's responsibility. See [Key Ideas in SAS 149](/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149).",
+      "followups": [
+        "Why does the group auditor share going concern matters?",
+        "What is aggregation risk in a group audit?",
+        "Who is responsible for the report on the group statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00600.mcq-explain-choices": 1,
+    "MCQ-AUD-00600.mcq-concept": 1,
+    "MCQ-AUD-00600.mcq-remember": 1
+  }
+}

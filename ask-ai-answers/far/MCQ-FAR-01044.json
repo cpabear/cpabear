@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01044",
+  "hash": "8dc76ba8361b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $144,000. Finite-lived intangibles are reported net of accumulated amortization, indefinite-lived intangibles stay at cost, and goodwill goes on its own line.\n\n**$124,000.** This amortizes the trademark over its 10-year registration term, taking off $20,000 ($50,000 × 4/10) and leaving $30,000. A trademark the company expects to keep renewing indefinitely at little cost has no foreseeable end to its useful life, so it is an indefinite-lived intangible. It is not amortized; it is tested for impairment at least annually instead.\n\n**$144,000.** This is the answer: the patent at $54,000 ($90,000 - $36,000), the customer list at $40,000 ($60,000 - $20,000), and the trademark at its $50,000 cost.\n\n**$200,000.** This adds the costs, $90,000 + $60,000 + $50,000, and ignores the accumulated amortization. The patent and customer list are finite-lived, so they are amortized and reported net, just as property, plant, and equipment is reported net of accumulated depreciation.\n\n**$344,000.** This adds the $200,000 of goodwill to the other intangibles. Goodwill is reported separately on the balance sheet, not combined with the other intangible assets. For a public business entity like Polar, it is also not amortized.\n\nThe $300,000 of land is property, plant, and equipment and is not part of any choice.",
+      "followups": [
+        "Could a private company amortize Polar's goodwill?",
+        "Is accumulated depreciation shown on the face of the balance sheet?",
+        "Why is land never depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how intangible assets are presented among noncurrent assets.\n\n**The idea.** Intangible assets have no physical substance but still provide future benefits. Some, like a patent, wear out over a known period, so their cost is spread over that period. Others, like a trademark a company will keep renewing, have no foreseeable end, so their cost is not spread at all.\n\n**The rule.** Finite-lived intangibles, such as patents, copyrights, and customer lists, are amortized and reported net of accumulated amortization. Indefinite-lived intangibles, such as a trademark the company expects to keep renewing, are not amortized but are tested for impairment at least annually. Goodwill is reported separately; public business entities do not amortize it, while private companies and not-for-profit entities may elect to amortize it over 10 years or less.\n\n**Applied here.**\n\n| Asset | Treatment | Amount |\n|---|---|---:|\n| Patent | Finite-lived, net | $54,000 |\n| Customer list | Finite-lived, net | 40,000 |\n| Trademark | Indefinite-lived, at cost | 50,000 |\n| Intangible assets other than goodwill | | $144,000 |\n\nGoodwill of $200,000 is a separate line, and the land is property, plant, and equipment.\n\nSee [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
+      "followups": [
+        "What else is reported with investments and funds?",
+        "Are deferred tax assets ever current?",
+        "How is property, plant, and equipment presented by class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the assets.** The patent and customer list are finite-lived intangibles. The trademark, renewed indefinitely at little cost, is indefinite-lived. Goodwill and land are separate lines.\n2. **Net the finite-lived intangibles.** Patent: $90,000 - $36,000 = $54,000. Customer list: $60,000 - $20,000 = $40,000.\n3. **Keep the trademark at cost.** It is not amortized, so it stays at $50,000.\n4. **Add.** $54,000 + $40,000 + $50,000 = $144,000.\n5. **Leave out goodwill and land.** Goodwill ($200,000) is its own line, and land is property, plant, and equipment.\n\nIntangible assets other than goodwill are $144,000. On the exam, ask of each intangible whether its life has a foreseeable end before you amortize anything.",
+      "followups": [
+        "What if Polar did not expect to renew the trademark?",
+        "Is the trademark ever tested for impairment?",
+        "Where is goodwill shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01044.mcq-explain-choices": 1,
+    "MCQ-FAR-01044.mcq-concept": 1,
+    "MCQ-FAR-01044.mcq-steps": 1
+  }
+}

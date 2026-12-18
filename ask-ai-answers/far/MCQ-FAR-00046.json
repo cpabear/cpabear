@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00046",
+  "hash": "3e1b7e21efe3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $185,000. Operating income is net sales less cost of goods sold and operating expenses. Interest, investment gains and losses, and income taxes all come after it.\n\n**$165,000.** This deducts the $20,000 of interest expense as if it were an operating expense: $185,000 - $20,000. Interest is a cost of financing the business, not of running it, so it is reported with other expenses below operating income.\n\n**$170,000.** This is income before income taxes: $185,000 - $20,000 + $14,000 - $9,000. It runs past operating income to pick up the nonoperating items: interest expense, interest and dividend revenue, and the loss on securities.\n\n**$176,000.** This deducts the $9,000 loss on available-for-sale debt securities: $185,000 - $9,000. For a company that does not invest as its main business, gains and losses on investments are other gains and losses, below operating income.\n\n**$185,000.** This is the answer. Net sales are $950,000 - $30,000 = $920,000. Gross profit is $920,000 - $540,000 = $380,000. Selling and general and administrative expenses total $110,000 + $85,000 = $195,000, so operating income is $380,000 - $195,000 = $185,000.\n\nThe $42,500 of income tax expense never enters operating income. It is deducted from the $170,000 of income before income taxes, leaving net income of $127,500.",
+      "followups": [
+        "Would a bank treat interest revenue as operating?",
+        "Where do sales discounts go in this statement?",
+        "What would Kodiak's single-step statement look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between operating and nonoperating items in a multiple-step income statement.\n\nA multiple-step statement separates what the company earns from its main business from everything else. Its order is: net sales, cost of goods sold, gross profit, operating expenses, operating income, then other revenues, gains, expenses, and losses, income before income taxes, income tax expense, and income from continuing operations.\n\nOperating income stops after the operating expenses, here selling and general and administrative. Interest and dividend revenue, interest expense, and gains and losses on investments are other items, reported below it. Interest is a cost of financing the business, and investment results are not part of what Kodiak sells. (The exception the chapter notes is property, plant, and equipment: gains and losses on its sale and impairment losses on assets held for use are operating items.)\n\n| Kodiak Corp. | Year 2 |\n|---|---:|\n| Net sales ($950,000 - $30,000) | $920,000 |\n| Cost of goods sold | (540,000) |\n| **Gross profit** | **380,000** |\n| Selling expenses | (110,000) |\n| General and administrative expenses | (85,000) |\n| **Operating income** | **185,000** |\n| Interest expense | (20,000) |\n| Interest and dividend revenue | 14,000 |\n| Loss on sale of available-for-sale debt securities | (9,000) |\n| **Income before income taxes** | **170,000** |\n\nSo operating income is $185,000. See [Single-Step and Multiple-Step Formats](/far/financial-statement-presentation/income-statement#single-step-and-multiple-step-formats).",
+      "followups": [
+        "Does the single-step format show operating income at all?",
+        "Why is net income the same under both formats?",
+        "Where would a gain on selling equipment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00046.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net sales.** Sales returns and allowances reduce revenue: $950,000 - $30,000 = $920,000.\n2. **Compute gross profit.** $920,000 - $540,000 = $380,000.\n3. **Deduct operating expenses.** Selling plus general and administrative: $110,000 + $85,000 = $195,000. Then $380,000 - $195,000 = $185,000.\n4. **Stop at operating income.** Interest expense, interest and dividend revenue, and the loss on the securities are nonoperating, so they come below this line. Income tax expense comes later still.\n\nOperating income: $185,000.\n\nOn the exam, mark each item as operating or nonoperating before adding anything. The wrong amounts in an operating income question usually come from moving one nonoperating item above the line.",
+      "followups": [
+        "What is Kodiak's net income for Year 2?",
+        "How would freight-out affect operating income here?",
+        "What if the securities loss were on equipment instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00046.mcq-explain-choices": 1,
+    "MCQ-FAR-00046.mcq-concept": 1,
+    "MCQ-FAR-00046.mcq-steps": 1
+  }
+}

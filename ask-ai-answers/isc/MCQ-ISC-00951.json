@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00951",
+  "hash": "a0c60134140c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00951.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the rows stay deleted. In autocommit mode each statement is committed the moment it runs, and `ROLLBACK` can undo only changes that have not been committed.\n\n**The rows stay deleted.** This is the answer. The administrator never began a transaction, so the tool committed the `DELETE` as soon as it ran. By the time she saw 4,200 rows instead of 42, the change was permanent, and the `ROLLBACK` had nothing to undo. Only another change or a restore from backup can bring the rows back.\n\n**The rows return, since `ROLLBACK` undoes the last statement.** `ROLLBACK` does not undo the last statement as such. It undoes every uncommitted change since the transaction began. Here there was no open transaction, and nothing was uncommitted.\n\n**The rows return when the session ends.** This misapplies a true rule. The database does roll back, on its own, a transaction left uncommitted when a session or the system fails. But autocommit committed this `DELETE` without any `COMMIT` statement, so there is nothing uncommitted to roll back.\n\n**The rows return, since the log recorded the deletion.** The database log is how an administrator recovers after a backup is restored: the backup goes back, and the log is replayed up to the point before the mistake. That is a deliberate recovery procedure, not something the log does on its own.\n\nThe safeguard is simple: run direct data changes inside an explicit transaction (`BEGIN TRANSACTION`), check how many rows each statement changed, and only then `COMMIT`. Here the count of 4,200 would have prompted a `ROLLBACK` that worked.",
+      "followups": [
+        "What does atomicity mean for a transaction?",
+        "How would BEGIN TRANSACTION have changed the outcome?",
+        "Which controls should surround direct changes in production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00951.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how transactions, `COMMIT`, and `ROLLBACK` work, and the trap that autocommit sets for them.\n\nA transaction groups statements so they succeed or fail as a unit, a property called atomicity. Until `COMMIT`, the changes are provisional, and other users normally do not see them. `COMMIT` makes them permanent. `ROLLBACK` undoes every change since the transaction began, and the database rolls back on its own any transaction left uncommitted when a session or the system fails.\n\nTwo control points follow. First, a rollback is the easiest recovery from a mistaken statement, but only before `COMMIT`; after it, the change can be undone only by another change, or by restoring a backup and replaying the database log. Second, many query tools run in autocommit mode by default, committing each statement the moment it runs, so an administrator working that way has no provisional state at all.\n\nPanda's administrator ran the `DELETE` in autocommit mode without beginning a transaction, so it was committed instantly. Her `ROLLBACK` came too late to matter, and the 4,200 rows stay deleted. Had she run `BEGIN TRANSACTION` first, checked the row count, and seen 4,200 against the 42 she expected, `ROLLBACK` would have restored every row. See [Transactions: COMMIT and ROLLBACK](/isc/data-management/sql-joins-and-query-review#transactions-commit-and-rollback).",
+      "followups": [
+        "What happens if the system fails before COMMIT?",
+        "Can ROLLBACK undo an earlier committed transaction?",
+        "How is a committed change recovered from backup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00951.mcq-explain-choices": 1,
+    "MCQ-ISC-00951.mcq-concept": 1
+  }
+}

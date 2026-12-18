@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01463",
+  "hash": "8e20f68ecb6f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing the report's total to the ledger and tracing an invoice into it. A disclosure prepared from a system report is only as reliable as the report, and these two procedures test the report's completeness and its classification of sales.\n\n**Agreeing the total and tracing an invoice.** This is the answer. Agreeing the report's total to revenue in the general ledger shows that the report captures all recorded revenue. Tracing an invoice into the report shows that a sale lands in the right product line. Together they address the completeness and accuracy of the data behind the note, as the Bear Co. walkthrough did for its own disaggregation note.\n\n**Inspecting the controller's approval of manual entries.** This is a real control in the order-to-cash flow, but over a different risk: unauthorized or wrong entries to the ledger. It says nothing about whether the report that feeds the note includes every sale or classifies it correctly.\n\n**Confirming receivables with customers.** Confirmations address the existence of receivables balances. Customers confirm what they owe, not how Panda's revenue splits among its product lines. This picks a familiar revenue-area procedure that does not reach the report.\n\n**Asking the controller about errors.** Inquiry alone does not show that a report is complete and accurate. The controller may not know of errors that exist.\n\nPanda's revenue of $58 million and its four product lines are background facts. The procedure is the same whatever the size.",
+      "followups": [
+        "Why does the process extend to disclosures?",
+        "How else can a report's logic be tested?",
+        "Which Bear Co. control covers manual revenue entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the flow of a significant process extends past the ledger to the financial statements and disclosures, and what that means for the data used there.\n\nThe idea: a process does not stop when a transaction posts. The amounts still have to reach the statements and the notes, often through reports the system produces. If a report is incomplete or sorts sales into the wrong line, the note is wrong even when every invoice was right.\n\nThe rule: when a control or a disclosure relies on information from a system report, the auditor needs evidence that the report is complete and accurate, for example by testing the report's logic and parameters and agreeing its totals to the ledger. In Bear Co.'s process narrative, the revenue disaggregation note comes from the ERP's sales-by-product-line report, and the walkthrough traced an invoice into that report and agreed the report's total to the general ledger.\n\nApplied to Panda: the controller runs the sales-by-product-line report and copies it into the note. Agreeing the report's total to revenue in the general ledger shows that no recorded sales are missing from it. Tracing an invoice into the report shows that a sale is classified in the right product line. Together they support the report as a source for the note. Inquiry, journal entry approval, and confirmations do not test the report at all.\n\nSee [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).",
+      "followups": [
+        "What could go wrong between the ledger and the note?",
+        "Is the report's logic tested in the walkthrough?",
+        "How are IT-dependent controls tested for reliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01463.mcq-explain-choices": 1,
+    "MCQ-AUD-01463.mcq-concept": 1
+  }
+}

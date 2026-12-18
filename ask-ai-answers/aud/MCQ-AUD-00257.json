@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00257",
+  "hash": "a10b7ce977c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a purchasing manager who approves invoices from a shell company she secretly owns. Misappropriation of assets is theft or misuse of the entity's assets, and paying a sham vendor moves Panda's cash to the manager.\n\n**A purchasing manager approves invoices from a shell company she secretly owns.** This is the answer. Paying fictitious vendors is one of the chapter's examples of misappropriation. The false invoices hide the loss, which is typical: misappropriation is often accompanied by false records.\n\n**The controller records January sales in December so Panda meets a loan covenant.** This is improper cutoff designed to mislead the lender. It misstates the statements, but it takes nothing from Panda, so it is fraudulent financial reporting.\n\n**The CFO leaves a pending lawsuit out of the notes to avoid alarming investors.** Intentionally omitting significant information is fraudulent financial reporting, aimed at the users of the statements.\n\n**Management keeps obsolete inventory at cost to avoid recording a write-down.** Intentionally misapplying accounting principles to overstate assets is fraudulent financial reporting.\n\nA quick sort is to ask who loses. In the three wrong choices, users of the statements are deceived, but Panda loses nothing. In the answer, Panda itself loses cash.",
+      "followups": [
+        "Can a manager commit misappropriation, or only employees?",
+        "When does misappropriation become material?",
+        "How would an auditor find a shell company vendor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two types of fraud that matter to an audit.\n\n| | Fraudulent financial reporting | Misappropriation of assets |\n|---|---|---|\n| What it is | An intentional misstatement or omission designed to deceive users | Theft or misuse of the entity's assets |\n| Who usually commits it | Management | Employees at any level |\n| How it is done | Manipulating records, omitting significant information, misapplying accounting principles | Embezzling receipts, stealing inventory, paying fictitious vendors, using company assets personally, often hidden by false records |\n| Effect on the statements | Misstates them directly, usually overstating revenue or assets or understating liabilities and expenses | Often immaterial, but material when amounts are large or the concealment distorts the records |\n\nThe distinction turns on the target. Fraudulent financial reporting deceives the people who read the statements; misappropriation takes from the entity itself.\n\nApply it to Panda. The controller's early recording of January sales, the CFO's omission of a lawsuit, and management's refusal to write down obsolete inventory all misstate the statements to mislead users, and none takes anything from Panda. The purchasing manager's shell company is different: Panda pays invoices for nothing, and the cash ends up with her. That is misappropriation of assets, even though a manager committed it. See [Misappropriation of Assets](/aud/audit-planning-and-risk-assessment/fraud-risk#misappropriation-of-assets).",
+      "followups": [
+        "Why is misappropriation often immaterial?",
+        "How do false records hide a theft?",
+        "Is omitting a disclosure fraud if no amount changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00257.mcq-explain-choices": 1,
+    "MCQ-AUD-00257.mcq-concept": 1,
+    "MCQ-AUD-00257.mcq-remember": 1
+  }
+}

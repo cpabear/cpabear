@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00270",
+  "hash": "d52a4f8e1bc7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $5,000 loss. When a security moves into trading, any unrealized loss not yet recognized in earnings goes to net income at once. None of the decline from $250,000 had reached net income while the bonds were available-for-sale, so all of it does in Year 2.\n\n**$4,000 gain.** This counts only the rise after the transfer, $245,000 - $241,000, and leaves the $9,000 unrealized loss at June 30 in AOCI. On a transfer into trading, that loss goes to net income at once.\n\n**$5,000 loss.** This is the answer. At June 30, the $241,000 fair value is $250,000 - $241,000 = $9,000 below amortized cost, and that $9,000 loss goes to net income on the transfer. From June 30 to December 31, the bonds rise to $245,000, a $4,000 trading gain. Net: $9,000 - $4,000 = $5,000 loss, the whole decline from $250,000 to $245,000.\n\n**$7,000 gain.** This takes the whole Year 2 rise, $245,000 - $238,000, into net income but never reclassifies the $12,000 Year 1 loss held in AOCI.\n\n**$8,000 loss.** This reclassifies the $12,000 Year 1 loss and nets the $4,000 gain after the transfer, $12,000 - $4,000, but misses the $3,000 recovery from $238,000 to $241,000 between January and June. That recovery had already shrunk the unrealized loss to $9,000 by the transfer date.\n\nThe $12,500 of interest is there to distract. It is interest income, not a change in fair value.",
+      "followups": [
+        "Why does the January to June recovery matter?",
+        "How is the $12,500 of interest reported?",
+        "What happens to AOCI on a transfer into trading?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a transfer of a debt security from available-for-sale into trading.\n\nOnce a bond is in trading, every change in its fair value belongs in net income. So when a bond moves into trading, the unrealized gain or loss that has not yet passed through net income is recognized there immediately, including the amount held in AOCI. Nothing is left behind in OCI.\n\nFor Grizzly, with amortized cost of $250,000:\n\n| Period | Change in fair value | Where it goes |\n|---|---:|---|\n| Year 1: $250,000 to $238,000 | $12,000 loss | OCI, held in AOCI |\n| January to June, Year 2: $238,000 to $241,000 | $3,000 recovery | Reduces the unrealized loss to $9,000 |\n| June 30, Year 2: transfer | $9,000 loss | Net income, out of AOCI |\n| July to December, Year 2: $241,000 to $245,000 | $4,000 gain | Net income, as a trading gain |\n\nThe transfer entry removes the $12,000 from AOCI, recognizes the $9,000 loss, and records the bonds in trading at fair value:\n\n```journal\nJun 30, Year 2\nDr. Investment in trading securities[a] 241,000\nDr. Unrealized holding loss (net income)[lo] 9,000\nCr. Investment in AFS securities[a] 238,000\nCr. Unrealized loss on AFS (OCI)[oci] 12,000\n```\n\nYear 2 net income has a $9,000 loss and a $4,000 gain, a net $5,000 loss. That equals the whole decline from $250,000 to $245,000, because none of it reached net income while the bonds were AFS. See [Transfers Between Categories](/far/assets/investments#transfers-between-categories).",
+      "followups": [
+        "What if the bonds moved from trading to AFS instead?",
+        "How would a transfer from held-to-maturity to trading work?",
+        "Why should transfers into trading be rare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find amortized cost.** Grizzly bought at par, so amortized cost is $250,000.\n2. **Find the unrealized loss at the transfer date.** $250,000 - $241,000 = $9,000. This is what sits in AOCI by then: the $12,000 Year 1 loss less the $3,000 recovery from $238,000 to $241,000.\n3. **Move it to net income.** On a transfer into trading, the $9,000 not yet in earnings is recognized in net income at once.\n4. **Measure the change after the transfer.** As a trading security, the bonds rise from $241,000 to $245,000: a $4,000 gain in net income.\n5. **Net the two.** $9,000 loss - $4,000 gain = $5,000 loss.\n6. **Check.** None of the decline reached net income before Year 2, so Year 2 should show all of it: $250,000 - $245,000 = $5,000.\n\nYear 2 net income includes a net $5,000 loss.\n\nOn the exam, a quick check for a transfer into trading: by the end of the transfer year, net income has picked up the whole change from amortized cost to fair value.",
+      "followups": [
+        "What entry records the December 31 trading gain?",
+        "What would the answer be with no recovery by June?",
+        "How is a transfer from AFS to held-to-maturity treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00270.mcq-explain-choices": 1,
+    "MCQ-FAR-00270.mcq-concept": 1,
+    "MCQ-FAR-00270.mcq-steps": 1
+  }
+}

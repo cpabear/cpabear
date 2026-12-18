@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00579",
+  "hash": "8fc949b51046",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Total income tax expense is current tax plus the change in net deferred taxes, and a new valuation allowance is part of that change.\n\n**$10,000.** This records the $40,000 increase in the deferred tax asset as a benefit but no valuation allowance: $50,000 - $40,000. The $30,000 that Grizzly expects to expire unused fails the more-likely-than-not test, so an allowance must reduce it, and that adds $30,000 to expense.\n\n**$40,000.** This is the answer. The deferred tax asset rose from $60,000 to $100,000, a $40,000 deferred tax benefit. The new $30,000 valuation allowance adds expense. Total expense is $50,000 - $40,000 + $30,000 = $40,000. Put another way, the net deferred tax asset went from $60,000 to $100,000 - $30,000 = $70,000, a net benefit of $10,000, and $50,000 - $10,000 = $40,000.\n\n**$50,000.** This is current tax expense alone. Total expense also includes the deferred tax benefit from the larger asset and the expense from the new allowance.\n\n**$80,000.** This adds the valuation allowance to current tax but leaves out the $40,000 increase in the deferred tax asset: $50,000 + $30,000. A larger deferred tax asset means more future deductions, which reduces tax expense.\n\n```journal\nDec 31, Year 2\nDr. Income tax expense[x] 40,000\nDr. Deferred tax asset[a] 40,000\nCr. Income taxes payable[l] 50,000\nCr. Valuation allowance[ca] 30,000\n```",
+      "followups": [
+        "How is the deferred tax asset shown on the balance sheet?",
+        "What if the evidence improves and the allowance is reduced?",
+        "Which sources of future taxable income support realization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the valuation allowance and how it flows into income tax expense.\n\nA deferred tax asset is worth something only if the company will have enough taxable income later to use the deductions or carryforwards behind it. So a deferred tax asset is reduced by a **valuation allowance** to the amount that is more likely than not (a likelihood of more than 50%) to be realized. The allowance is a contra-asset, and the deferred tax asset is presented net of it. The judgment weighs all available evidence, including future reversals of taxable differences, future taxable income, carryback income where allowed, and tax-planning strategies.\n\nThe allowance runs through income tax expense. Creating or increasing it adds expense; reducing it later, when the evidence improves, lowers expense.\n\nFor Grizzly:\n\n| Piece | Effect on Year 2 expense |\n|---|--:|\n| Current tax | $50,000 |\n| Deferred tax asset up from $60,000 to $100,000 | (40,000) |\n| New valuation allowance for the $30,000 expected to expire | 30,000 |\n| Total income tax expense | $40,000 |\n\nThe balance sheet shows the deferred tax asset at $100,000 - $30,000 = $70,000. The capital loss carryforward part is the piece Grizzly does not expect to use, so it is the piece the allowance covers. See [Valuation Allowance](/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance).",
+      "followups": [
+        "What negative evidence points toward a valuation allowance?",
+        "Is a valuation allowance ever needed for a deferred tax liability?",
+        "What if only $10,000 were expected to expire unused?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00579.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with current tax.** $50,000, given.\n2. **Find the change in the deferred tax asset.** $100,000 - $60,000 = $40,000 increase, a deferred tax benefit that reduces expense.\n3. **Size the valuation allowance.** Grizzly expects $30,000 of the asset to expire unused, which fails the more-likely-than-not test, so it needs a $30,000 allowance. It had none at the start of the year, so the whole $30,000 is new and adds to expense.\n4. **Total the expense.** $50,000 - $40,000 + $30,000 = $40,000.\n5. **Check with the net asset.** The net deferred tax asset went from $60,000 to $70,000, a $10,000 net benefit: $50,000 - $10,000 = $40,000.\n\nOn the exam, treat the valuation allowance as part of the deferred tax change. Work with the net deferred tax asset at each date, and its change is the deferred tax benefit or expense.",
+      "followups": [
+        "What if the allowance at Year 1 had been $10,000?",
+        "What entry records Grizzly's Year 2 provision?",
+        "How would an existing deferred tax liability affect the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00579.mcq-explain-choices": 1,
+    "MCQ-FAR-00579.mcq-concept": 1,
+    "MCQ-FAR-00579.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00521",
+  "hash": "b348c034d4ba",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $0. Relief from Dana's $50,000 share of the partnership's liabilities is treated as a distribution of cash, so she is treated as receiving $90,000 of cash against an $80,000 basis.\n\n**$0; $40,000.** This ignores the liability relief, applying only the $40,000 of actual cash: $80,000 - $40,000 = $40,000 left for the land. The relief is treated as a distribution of $50,000 of cash, and with the actual cash it exceeds her basis.\n\n**$10,000; $0.** This is the answer. Dana is treated as receiving $40,000 + $50,000 = $90,000 of cash. That exceeds her $80,000 outside basis by $10,000, which she recognizes as gain. Her outside basis is then zero, so the land takes a zero basis.\n\n**$10,000; $20,000.** The gain is right, but the land does not take Moon Bear's $20,000 inside basis. In a liquidating distribution, it takes whatever outside basis is left after the cash and the liability relief, which is nothing.\n\n**$60,000; $50,000.** This applies the corporate rule: it taxes Dana on the value of everything she receives, $40,000 of cash + $50,000 of land + $50,000 of liability relief = $140,000, less her $80,000 basis, and gives the land an FMV basis. A partner recognizes gain only when cash, including liability relief, exceeds outside basis.\n\nThe $50,000 of appreciation in the land is not taxed now; it is deferred in the land's zero basis until Dana sells it. Because she contributed only cash and the partnership has no receivables or inventory, nothing else enters the computation.",
+      "followups": [
+        "What if Dana's share of the liabilities were $30,000?",
+        "Why is liability relief treated as cash?",
+        "What gain would Dana have on selling the land for $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how partnership liabilities enter a partner's liquidation.\n\nThe idea: a partner's outside basis includes her share of the partnership's liabilities, as if she had contributed that much cash. When her interest is liquidated and the other partners take over that share, the process runs in reverse: she is treated as receiving cash equal to the relief (§752(b)). That deemed cash reduces outside basis along with any actual cash, before any property takes a basis. If the two together exceed outside basis, the excess is gain.\n\n| Dana's liquidation | Amount |\n|---|---:|\n| Outside basis, including her share of liabilities | $80,000 |\n| Less: actual cash | (40,000) |\n| Less: liability relief, treated as cash | (50,000) |\n| Cash in excess of basis: gain | $10,000 |\n| Basis left for the land | $0 |\n\nDana recognizes $10,000 of gain, and the land takes a zero basis. Compare a corporation, where the liability works through §336(b) and the shareholder's amount realized, and the shareholder takes an FMV basis in the property. A partner, by contrast, is taxed only on cash, deemed or actual, above basis, and the rest of the appreciation waits in the property's basis. See [Liabilities in a Liquidation](/tcp/entity-tax-planning/formation-and-liquidation#liabilities-in-a-liquidation).",
+      "followups": [
+        "What if the partnership had no liabilities at all?",
+        "What if Dana received inventory instead of land?",
+        "Does Moon Bear recognize gain on this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00521.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the liability relief as cash.** The other partners take over Dana's $50,000 share, so she is treated as receiving $50,000 of cash.\n2. **Add the actual cash.** $40,000 + $50,000 = $90,000 of cash.\n3. **Compare with outside basis.** $90,000 - $80,000 = $10,000 of gain.\n4. **Find the basis left.** After the cash uses up all $80,000 of basis, nothing remains.\n5. **Give the land the rest.** The land takes the remaining basis: $0.\n\nAnswer: $10,000; $0.\n\nOn the exam, add the partner's share of liabilities to the cash she receives before you compare anything with outside basis. Her outside basis already includes that share, so leaving the relief out overstates the basis available for the property.",
+      "followups": [
+        "What if Dana's outside basis were $100,000?",
+        "What if Dana had contributed appreciated land years ago?",
+        "How would a corporation treat the same liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00521.mcq-explain-choices": 1,
+    "MCQ-TCP-00521.mcq-concept": 1,
+    "MCQ-TCP-00521.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00879",
+  "hash": "b898cd58ca26",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00879.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reasonable assurance that the statements are fairly presented. An audit increases users' confidence in the financial statements; it does not promise how the business will turn out.\n\n**Absolute assurance that the statements are fairly presented.** An audit provides reasonable assurance, a high but not absolute level, because of its inherent limitations: judgment in financial reporting, testing on a sample basis, evidence that is persuasive rather than conclusive, and fraud that may be concealed.\n\n**Assurance that Bear's management has run the business efficiently.** The opinion addresses whether the statements are fairly presented. It does not say management is running the business well.\n\n**Assurance that Bear will be able to repay its loan when due.** An audit opinion does not promise that the entity will survive or meet its obligations. Polar Bank still has to judge Bear's ability to repay for itself, using the audited statements.\n\n**Reasonable assurance that the statements are fairly presented.** This is the answer. The purpose of an audit is to increase the confidence intended users can place in the statements, by expressing an opinion on whether they are presented fairly, in all material respects. That opinion rests on reasonable assurance.\n\nThe $2 million loan and the 12% rise in net income are there to make the loan sound safe. Neither changes what the opinion covers.",
+      "followups": [
+        "Why can't an audit give absolute assurance?",
+        "Does an unmodified opinion say anything about going concern?",
+        "How should the bank use the audited statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00879.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the purpose of an audit and the limits of what the opinion says.\n\nThe purpose of an audit is to increase the confidence that intended users can place in the financial statements, by expressing an opinion on whether they are presented fairly, in all material respects, in accordance with the applicable financial reporting framework. Two limits follow:\n\n- **What it covers.** The opinion addresses fair presentation, not perfect accuracy. It does not promise that the entity will survive or that management is running the business well.\n- **How sure it is.** The auditor provides reasonable assurance, a high but not absolute level, because every audit has inherent limitations: financial reporting involves judgment, procedures test samples and yield persuasive rather than conclusive evidence, fraud may be concealed, and an audit must be timely and cost-effective.\n\n| Claim | Does the opinion provide it? |\n|---|---|\n| Reasonable assurance of fair presentation | Yes |\n| Absolute assurance | No |\n| Management's efficiency | No |\n| The entity's ability to repay its debts | No |\n\nThe loan officer reads the opinion as a credit rating, and it is not one. Polar Bank gets reasonable assurance that Bear's statements are fairly presented, which makes them more reliable for the bank's own analysis of whether Bear can repay. That analysis remains the bank's job. See [Purpose and Limits of an Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#purpose-and-limits-of-an-audit).",
+      "followups": [
+        "Is fair presentation the same as perfect accuracy?",
+        "What exactly does the auditor's opinion say?",
+        "Can a properly performed audit still miss a misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00879.mcq-explain-choices": 1,
+    "MCQ-AUD-00879.mcq-concept": 1,
+    "MCQ-AUD-00879.mcq-remember": 1
+  }
+}

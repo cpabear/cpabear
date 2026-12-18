@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00357",
+  "hash": "8581fe9f7354",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the right not to be subject to a solely automated decision. Her loan was refused by software with no person involved, and this is the right that protects people from such decisions and lets them ask for human intervention.\n\n**The right to rectification, to correct inaccurate personal data about her.** Rectification corrects inaccurate data. She is not saying her application data is wrong; she objects to a decision that no person made. \"Reconsider\" is not \"rectify.\"\n\n**The right to restriction, to limit how the bank processes her data.** Restriction pauses processing, for example while the accuracy of data is disputed. It would stop the bank from using her data for a time, but it would not give her a human review of the decision.\n\n**The right to data portability, to move her data to another lender.** Portability lets her receive her data in a structured, machine-readable format and take it elsewhere. It has nothing to do with how the bank's decision was made.\n\n**The right not to be subject to a solely automated decision.** This is the answer. The right protects people from decisions based solely on automated processing that produce legal effects or similarly significant effects, and refusing a loan is one. Where such a decision is allowed, for example because it is necessary for a contract, the controller must still let the person obtain human intervention, express her view, and contest the decision. Her request for a person to look at her application is exactly that.\n\nThe bank is established in Dublin, so the GDPR applies to its processing.",
+      "followups": [
+        "Is any automated decision allowed under the GDPR?",
+        "Could she also ask for a copy of her data?",
+        "What counts as a \"similarly significant\" effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the data subject rights the GDPR gives individuals, and which right fits which complaint.\n\nMost of the rights are about the **data**: getting it, fixing it, deleting it, pausing it, or moving it. One is about the **decision** made with the data.\n\n| Right | What it does |\n|---|---|\n| Access | See the personal data a controller holds |\n| Rectification | Correct inaccurate data |\n| Erasure (\"right to be forgotten\") | Have data deleted, for example when it is no longer needed |\n| Restriction of processing | Pause processing, for example while accuracy is disputed |\n| Data portability | Receive data in a machine-readable format and move it elsewhere |\n| Objection | Object to certain processing |\n| Not to be subject to a solely automated decision | Avoid decisions made only by automated processing that significantly affect the person, with human intervention where such decisions are allowed |\n\nThe applicant's complaint is not that the bank holds wrong data, too much data, or data she wants to take elsewhere. It is that software alone refused her loan, a decision with a significant effect on her, and she wants a person to reconsider. That is the last row. Where the bank is allowed to make the automated decision, she can still obtain human intervention, give her view, and contest the result.\n\nSo the right that most directly supports her request is the right not to be subject to a solely automated decision. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
+      "followups": [
+        "How does the right to restriction work during a dispute?",
+        "What does the right of access let her see?",
+        "How long does the bank have to answer her request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00357.mcq-explain-choices": 1,
+    "MCQ-ISC-00357.mcq-concept": 1,
+    "MCQ-ISC-00357.mcq-remember": 1
+  }
+}

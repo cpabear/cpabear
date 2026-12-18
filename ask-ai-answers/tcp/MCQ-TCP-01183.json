@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01183",
+  "hash": "a724fa755a6c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. An asset placed in service in an earlier year gets depreciation in the year of sale under the convention that applied when it was placed in service, and under the mid-quarter convention a sale is treated as occurring at the middle of its quarter.\n\n**$9,000.** May is in the second quarter, so the machine gets 37.5% of a full year: $24,000 × 37.5% = $9,000. That is 4.5 months, January through mid-May.\n\n**$10,000.** This prorates by the five months from January through May: $24,000 × 5/12. The mid-quarter convention does not count actual months; it treats the sale as made at the middle of the quarter.\n\n**$12,000.** This applies the half-year convention, which gives half a year whatever the month of sale. The machine was placed in service under the mid-quarter convention, so the same convention sets the amount for the year of sale.\n\n**$24,000.** This is the draft's full year, which the ledger computed because no disposal date was entered. Depreciation stops at the middle of the quarter of sale.\n\n| Quarter of sale | Share of a full year |\n|---|---|\n| First | 12.5% |\n| Second | 37.5% |\n| Third | 62.5% |\n| Fourth | 87.5% |\n\nCorrecting the draft cuts 2026 depreciation by $15,000 and raises the machine's adjusted basis by the same amount, so the gain on the sale falls by $15,000.",
+      "followups": [
+        "How does the mid-month convention work for a building sold in May?",
+        "What if Kodiak had bought and sold the machine in 2026?",
+        "Does the corrected depreciation change the §1245 recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests depreciation in the year of sale, an input error that comes from a missing or wrong disposal date.\n\nThe idea: an asset sold during the year still earns depreciation for the part of the year the client held it, and that depreciation reduces basis before the gain is computed. Software figures the amount from the disposal date, so an asset retired without a date keeps a full year's depreciation.\n\nThe rule: the convention that applied when the asset was placed in service also sets the amount for the year of sale.\n\n- **Half-year convention:** half of a full year's depreciation, whatever the month.\n- **Mid-quarter convention:** depreciation to the middle of the quarter of sale, 12.5%, 37.5%, 62.5%, or 87.5% of a full year for a sale in the first through fourth quarters.\n- **Mid-month convention (buildings):** the months before the month of sale, plus half of that month.\n\nProperty placed in service and disposed of in the same year gets no depreciation at all.\n\nApplied to Kodiak: the machine was placed in service in 2024 under the mid-quarter convention, and May 20 falls in the second quarter of a calendar year. Its 2026 depreciation is $24,000 × 37.5% = $9,000, not the draft's $24,000.\n\nSee [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
+      "followups": [
+        "Why does an asset retired without a date keep a full year?",
+        "What if the machine had been sold in November?",
+        "Does skipping year-of-sale depreciation ever help the client?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the convention.** The machine was placed in service in 2024 under the mid-quarter convention, which also governs the year of sale.\n2. **Find the quarter of sale.** May 20 falls in the second quarter (April through June) of Kodiak's calendar year.\n3. **Apply the percentage.** A second-quarter sale gets 37.5% of a full year, the 4.5 months to mid-May.\n4. **Compute.** $24,000 × 37.5% = $9,000.\n5. **Compare with the draft.** $24,000 - $9,000 = $15,000 of excess depreciation, which also understates basis by $15,000.\n\nDepreciation for 2026 is $9,000. On the exam, find the convention first, then the quarter or month of sale.",
+      "followups": [
+        "What would a fourth-quarter sale give instead?",
+        "How does fixing the depreciation change Kodiak's gain?",
+        "What if the machine used the half-year convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01183.mcq-explain-choices": 1,
+    "MCQ-TCP-01183.mcq-concept": 1,
+    "MCQ-TCP-01183.mcq-steps": 1
+  }
+}

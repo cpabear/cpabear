@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00609",
+  "hash": "5a0e596d93f9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Roth IRA contributions come out first, tax free. Rae's first $20,000 is a return of her contributions, and only the other $26,000 - $20,000 = $6,000, from earnings, is taxable.\n\n**$6,000.** This is the answer. Rae is 45 and not disabled, so the distribution is not qualified, and the ordering rules decide how much is taxable. Contributions first means only the $6,000 beyond her $20,000 of contributions is income.\n\n**$9,750.** This applies the pro rata rule for traditional IRAs. Contributions of $20,000 in a $32,000 account give a tax-free share of 62.5%, so 37.5% × $26,000 = $9,750 would be taxable. A Roth IRA distribution recovers all contributions before any earnings.\n\n**$12,000.** This takes all of the account's earnings out first: $32,000 - $20,000 = $12,000. The order runs the other way for a Roth IRA: contributions first, and earnings only after them.\n\n**$26,000.** This is the draft's figure. A Roth IRA distribution that is not qualified is taxable only to the extent it exceeds the owner's contributions.\n\nBecause Rae is under 59½, the taxable $6,000 also bears the 10% additional tax, 10% × $6,000 = $600. Form 8606 shows the computation.",
+      "followups": [
+        "What if Rae had withdrawn only $15,000?",
+        "Does the 10% tax apply to the contributions returned?",
+        "Which form shows the Roth distribution computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the ordering rule for a Roth IRA distribution and how it differs from the pro rata rule for a traditional IRA.\n\nA Roth IRA is funded with after-tax money. When a distribution is not qualified, as here because Rae is under 59½ and not disabled, the ordering rules decide what is taxable, and they favor the owner: contributions come out first, tax free, and earnings come out only after every dollar of contributions has.\n\n| Account | How basis comes out |\n|---|---|\n| Traditional IRA | Pro rata: each distribution is part basis, part taxable, in the ratio of basis to all IRAs |\n| Roth IRA | Contributions first, tax free; earnings after, taxable in a distribution that is not qualified |\n\nRae contributed $20,000 and withdrew $26,000:\n\n- The first $20,000 is a return of contributions, tax free.\n- The next $6,000 comes from earnings and is taxable.\n\nSo $6,000 is taxable, not the $26,000 the draft reported. Because she is under 59½, the $6,000 also bears the 10% additional tax, 10% × $6,000 = $600.\n\nThe account's $32,000 value would matter only under the pro rata rule, and that rule is for traditional IRAs. Applying it here gives the $9,750 trap. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "followups": [
+        "How would a traditional IRA with $20,000 of basis differ?",
+        "What if Rae's contributions had been $30,000?",
+        "Is the $600 additional tax figured on the whole withdrawal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00609.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the distribution is qualified.** Rae is 45 and not disabled, so it is not, and the ordering rules apply.\n2. **Find her contributions.** $20,000 of regular contributions, with no conversions and no earlier distributions.\n3. **Take contributions out first.** The first $20,000 of the $26,000 is a tax-free return of contributions.\n4. **Treat the rest as earnings.** $26,000 - $20,000 = $6,000, taxable.\n5. **Note the additional tax.** She is under 59½, so the $6,000 also bears 10% × $6,000 = $600.\n\nThe account's $32,000 value plays no part. It would matter only under the traditional IRA's pro rata rule.\n\nOn the exam, check the account type first. A Roth IRA means contributions first; a traditional IRA with basis means pro rata.",
+      "followups": [
+        "What if Rae had withdrawn $18,000 instead?",
+        "Why doesn't the account's value matter for a Roth?",
+        "How is a traditional IRA's basis recovered instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00609.mcq-explain-choices": 1,
+    "MCQ-REG-00609.mcq-concept": 1,
+    "MCQ-REG-00609.mcq-steps": 1
+  }
+}

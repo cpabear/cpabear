@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01206",
+  "hash": "be4615f792d4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. For the matching rule, a personal service corporation is related to every employee who owns any of its stock, so an accrual-method personal service corporation deducts an employee-owner's bonus only when the cash-method employee reports it.\n\n**$0.** This defers every bonus. Blair and Jordan own no stock and are not related to any shareholder, so the matching rule does not reach them. Their bonuses were fixed by December 31, 2026, and paid within 2½ months after year-end, so Kodiak deducts them for 2026.\n\n**$35,000.** This is the answer. Blair's $15,000 and Jordan's $20,000 are deductible for 2026. Avery's $30,000 and Quinn's $10,000 wait until 2027, when they report them.\n\n**$45,000.** This deducts Quinn's bonus as well, as if a 2% owner were too small to count. A more-than-2% line belongs to the S corporation fringe benefit rules. For the matching rule, an employee who owns any stock of a personal service corporation is related to it.\n\n**$75,000.** This deducts every bonus by applying the ordinary more-than-50% test, which no employee here meets. That test does not limit the matching rule for a personal service corporation.\n\n| Employee | Owns stock? | Bonus deductible in |\n|---|---|---|\n| Avery (4%) | Yes | 2027 |\n| Quinn (2%) | Yes | 2027 |\n| Blair | No | 2026 |\n| Jordan | No | 2026 |\n\nHad Kodiak been an ordinary C corporation rather than a personal service corporation, no employee would own more than 50%, and all $75,000 would be deductible for 2026.",
+      "followups": [
+        "What if Kodiak were an S corporation instead?",
+        "Does the matching rule apply to interest Kodiak owes an owner?",
+        "What if Blair's bonus were paid in April 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule as it applies to S corporations and personal service corporations. The idea: an accrual-method business should not deduct an expense in one year when the related person who earns it, using the cash method, reports the income in a later year.\n\nUnder §267, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Normally a corporation and a shareholder are related only when the shareholder owns more than 50% of the stock. For the matching rule alone, that limit falls away for an S corporation, which is related to every shareholder however small the stake, and a personal service corporation is treated the same way with each employee who owns any of its stock.\n\nKodiak is a personal service corporation, so Avery (4%) and Quinn (2%) are related to it even though neither comes close to 50%. Their $40,000 of bonuses is deductible in 2027, when they report it. Blair and Jordan own no stock and are unrelated to the shareholders, so the usual rule applies: a bonus fixed by year-end and paid within 2½ months is deducted in the year it accrues. Kodiak deducts $15,000 + $20,000 = $35,000 for 2026.\n\nThe chapter covers this in [The Matching Rule for S Corporations](/tcp/property-transactions/related-party-transactions#the-matching-rule-for-s-corporations).",
+      "followups": [
+        "Would a shareholder's child be related to an S corporation?",
+        "Is the deferred bonus ever lost, or only delayed?",
+        "How does the rule work for a C corporation's majority owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01206.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the payer.** Kodiak is an accrual-method personal service corporation, so for the matching rule it is related to every employee who owns any of its stock.\n2. **Sort the employees.** Avery (4%) and Quinn (2%) own stock, so they are related. Blair and Jordan own none and are unrelated to the shareholders.\n3. **Defer the related bonuses.** Avery's $30,000 + Quinn's $10,000 = $40,000 is deductible in 2027, when the cash-method employees report it.\n4. **Check the timing for the others.** Blair's and Jordan's bonuses were fixed at year-end and paid February 12, 2027, within 2½ months, so they are deductible for 2026.\n5. **Add them.** $15,000 + $20,000 = $35,000.\n\nThe answer is $35,000. On the exam, check the payer's type first: for an S corporation or a personal service corporation, any stake makes an employee related.",
+      "followups": [
+        "What if Kodiak used the cash method instead?",
+        "What if Jordan were Avery's son?",
+        "When exactly does Kodiak deduct Avery's bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01206.mcq-explain-choices": 1,
+    "MCQ-TCP-01206.mcq-concept": 1,
+    "MCQ-TCP-01206.mcq-steps": 1
+  }
+}

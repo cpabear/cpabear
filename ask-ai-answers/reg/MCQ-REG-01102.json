@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01102",
+  "hash": "883685e54155",
+  "answers": [
+    {
+      "id": "MCQ-REG-01102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Dee. Under the tax benefit rule, a state income tax refund is income only to the extent the deduction reduced tax: the lesser of the refund or the excess of the prior year's itemized deductions over the standard deduction.\n\n**Ana, standard deduction.** Ana never deducted the state income tax, because she took the standard deduction. The refund reverses no deduction, so none of it is income. The mistake is assuming every refund is taxable.\n\n**Ben, itemized $16,600.** Ben's itemized deductions beat the standard deduction by only $16,600 - $16,100 = $500. Without the $1,000 later refunded, he would have taken the standard deduction and lost only $500 of deductions, so only $500 of the refund is income.\n\n**Cal, itemized $16,900.** Cal's excess is $16,900 - $16,100 = $800, so the lesser of $1,000 or $800, which is $800, is income. The mistake is including the whole refund whenever the taxpayer itemized.\n\n**Dee, itemized $17,300.** This is the answer. Dee's excess is $17,300 - $16,100 = $1,200, more than the refund. The lesser of $1,000 or $1,200 is $1,000, so the entire refund is income.\n\n| Taxpayer | Excess over standard deduction | Refund included |\n|---|---:|---:|\n| Ana | None (standard deduction) | $0 |\n| Ben | $500 | $500 |\n| Cal | $800 | $800 |\n| Dee | $1,200 | $1,000 |\n\nThe SALT cap plays no part, because each taxpayer's state and local taxes were well under it.",
+      "followups": [
+        "How does the SALT cap change the computation?",
+        "What if Dee had itemized exactly $17,100?",
+        "Is a refunded property tax treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the tax benefit rule of §111. The idea is fairness in both directions: if a deduction last year saved tax, getting the money back this year is income, but if the deduction saved nothing, the recovery is not income.\n\nThe exam tests it with a state income tax refund:\n\n- A taxpayer who took the standard deduction last year never deducted the tax, so the refund is not income.\n- A taxpayer who itemized includes the lesser of the refund or the amount by which last year's itemized deductions exceeded the standard deduction. That excess is how much itemizing actually helped.\n- When taxes paid exceeded the SALT cap, the part of the refund that reverses the excess was never deducted and is not income.\n\nApplying the lesser-of test with a $16,100 standard deduction and a $1,000 refund: Ana includes nothing. Ben's excess is $500 and Cal's is $800, so each includes only that much. Dee's excess is $1,200, more than the refund, so she includes the whole $1,000.\n\nSee [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
+      "followups": [
+        "Why is the excess over the standard deduction the measure?",
+        "In which year is the refund reported?",
+        "How does the rule apply to recovered medical expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01102.mcq-explain-choices": 1,
+    "MCQ-REG-01102.mcq-concept": 1
+  }
+}

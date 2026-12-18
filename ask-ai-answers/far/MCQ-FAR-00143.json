@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00143",
+  "hash": "221635f2327a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. Two rows of the draft do not belong in retained earnings: the treasury stock excess and the stock split. Corrected, retained earnings is $400,000 + $150,000 - $30,000 = $520,000.\n\n**$470,000.** This removes the treasury stock excess but keeps the $50,000 charge for the split: $490,000 - $20,000. A stock split changes only the par value and the number of shares, so nothing moves out of retained earnings.\n\n**$490,000.** This accepts the draft total, which has two errors: the excess on the treasury reissuance belongs in APIC, and the stock split needs no entry in retained earnings.\n\n**$520,000.** This is the answer: $400,000 + $150,000 - $30,000. Only net income and the dividends declared change retained earnings here.\n\n**$540,000.** This removes the split's charge but keeps the treasury stock excess: $490,000 + $50,000. Proceeds above the cost of reissued treasury shares are credited to APIC, never to retained earnings.\n\nThe $12,000 of unpaid dividends is there to distract. Retained earnings is reduced when a dividend is declared, so the unpaid amount changes nothing here; it is a liability, dividends payable.",
+      "followups": [
+        "When could a treasury reissuance reduce retained earnings?",
+        "How does the split show in the share columns?",
+        "What is common stock after the split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in the retained earnings column, and how to find errors in a draft statement. The column is a mini-statement: the beginning balance, plus net income, less dividends declared, plus or minus prior period adjustments. Gains on a company's own stock and changes in its share structure are not earnings.\n\nCheck each row of Kodiak's draft:\n\n| Draft row | In retained earnings? | Why |\n|---|---|---|\n| Net income, $150,000 | Yes | Earnings flow into retained earnings |\n| Cash dividends declared, $30,000 | Yes | Declared dividends reduce it, paid or not |\n| Treasury stock excess, $20,000 | No | Proceeds above cost on reissued treasury shares are paid-in capital, credited to APIC |\n| Stock split, $50,000 | No | The split doubles the shares and halves par, so common stock stays at 50,000 × $1 = $50,000 and no amount moves |\n\nRemoving the two wrong rows leaves $400,000 + $150,000 - $30,000 = $520,000. Retained earnings can take a shortfall on reissued treasury stock, but never an excess.\n\nThat is why Kodiak reports $520,000. See [The Retained Earnings Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-retained-earnings-column).",
+      "followups": [
+        "Can a stock dividend ever appear in this column?",
+        "How should the treasury reissuance have been recorded?",
+        "How do I check a draft equity statement for errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00143.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Review each row of the draft.** Net income and dividends are given as correct, so check the other two.\n2. **Treasury stock excess.** Proceeds above cost on reissued treasury shares go to APIC. Remove the $20,000: $490,000 - $20,000 = $470,000.\n3. **Stock split.** Two for one: 25,000 shares × $2 = $50,000 before, and 50,000 shares × $1 = $50,000 after. No amount moves, so remove the $50,000 charge: $470,000 + $50,000 = $520,000.\n4. **Check against the formula.** $400,000 + $150,000 - $30,000 = $520,000.\n5. **Ignore the unpaid dividends.** Retained earnings fell when the $30,000 was declared; the $12,000 still owed is dividends payable.\n\nKodiak reports retained earnings of $520,000.\n\nOn the exam, when a question gives a draft, test every row against what the column may hold, and recompute from the beginning balance as a check.",
+      "followups": [
+        "What if the split had been a 100% stock dividend?",
+        "How would a reissuance below cost change the answer?",
+        "Where does the $20,000 belong in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00143.mcq-explain-choices": 1,
+    "MCQ-FAR-00143.mcq-concept": 1,
+    "MCQ-FAR-00143.mcq-steps": 1
+  }
+}

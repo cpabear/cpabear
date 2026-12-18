@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01356",
+  "hash": "5202674585ac",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is units produced during the period equal units sold. CVP treats all fixed costs as expenses of the period, which matches the absorption-costing income statement only when production equals sales.\n\n**The selling price is the same at every volume.** Kodiak sold at its budgeted price, so revenue was linear, as the model assumes. Nothing in the facts suggests a price change.\n\n**Units produced equal units sold.** This is the answer. Kodiak made 50,000 tents but sold 40,000. Under absorption costing, each tent made carries part of the fixed manufacturing overhead, so the 10,000 tents in ending inventory carry $90,000 of the year's fixed overhead onto the balance sheet instead of the income statement. That deferral, $9 a tent, is exactly the $90,000 of reported income at what the model calls breakeven.\n\n**The sales mix stays constant.** Kodiak makes a single tent model, so there is no mix to shift.\n\n**Volume is the only cost driver.** Variable cost per tent and total fixed costs matched the budget, so costs behaved as the model expects. The difference is not in what the costs were but in when the fixed overhead is expensed.\n\nThe broader point from the chapter: when a fact pattern breaks one of the CVP assumptions, recompute rather than adjust the old answer. Here, variable costing, which expenses all fixed overhead in the period, would show the zero operating income that CVP predicts at 40,000 tents.",
+      "followups": [
+        "What would Kodiak report if it made only 40,000 tents?",
+        "What happens when Kodiak later sells the extra tents?",
+        "Which assumption breaks when a second shift is added?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the assumptions behind breakeven analysis. In plain English, CVP is a simplified model of how profit responds to volume, and its answers hold only when its simplifications hold. An exam question may describe a situation and ask which assumption it breaks.\n\nThe chapter lists them: revenue and costs are linear within the relevant range, so the price and the variable cost per unit stay the same at every volume; costs split cleanly into fixed and variable, and fixed costs stay fixed; the sales mix is constant; volume is the only cost driver; and production equals sales, so no fixed overhead is deferred in inventory.\n\nApplied to Kodiak: its price and costs matched the budget, and it makes one product, so the first four assumptions held. But it made 50,000 tents and sold 40,000. Under absorption costing, the 10,000 unsold tents carry $90,000 of fixed manufacturing overhead into inventory, so the income statement shows $90,000 of operating income at the volume CVP calls breakeven. The model's answer of zero is still right on a variable costing basis; the absorption figure differs because production outran sales.\n\nSee [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "followups": [
+        "Which assumption breaks if the price falls above some volume?",
+        "Why does breakeven use contribution margin, not gross margin?",
+        "What does the relevant range mean for fixed costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01356.mcq-explain-choices": 1,
+    "MCQ-BAR-01356.mcq-concept": 1
+  }
+}

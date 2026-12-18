@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01478",
+  "hash": "fbab1d07050e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Because Panda's customers can take possession of the software and run it themselves, the hosting arrangement falls under ASC 985-20, so capitalization starts at technological feasibility, not at the funding commitment.\n\n**$160,000.** This is the answer. Panda does not use a detailed program design, so technological feasibility comes with the tested working model on June 30. Costs from then until general release on October 1 are capitalized: the $160,000 of coding and testing from July through September.\n\n**$190,000.** This adds the $30,000 of hosting and customer support from October through December. Capitalization stops at general release, and costs after it, such as support and running the service, are expensed.\n\n**$410,000.** This treats the software as internal-use software and capitalizes everything after management's funding commitment on February 1: $250,000 + $160,000. That would be right only if one of the two hosting conditions failed. Here both hold, so the $250,000 of coding before the working model is research and development.\n\n**$450,000.** This capitalizes every cost before general release, including the $40,000 spent evaluating technologies. Under ASC 985-20, all costs incurred to establish technological feasibility are research and development expense, and under ASC 350-40 the evaluation would be preliminary project work. Neither model capitalizes it.\n\n| Cost | Treatment under ASC 985-20 |\n|---|---|\n| Evaluating technologies, $40,000 | Research and development |\n| Coding before the working model, $250,000 | Research and development |\n| Coding after the working model, $160,000 | Capitalized |\n| Hosting and support after release, $30,000 | Expensed |",
+      "followups": [
+        "What if customers could not take possession of the software?",
+        "When does Panda start amortizing the $160,000?",
+        "How is the research and development expense presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which model applies to software a company runs for its customers. Software used to provide a service usually never leaves the vendor's hands, so it is internal-use software under ASC 350-40. But some hosting arrangements are really software sales with hosting attached.\n\nThe rule: software in a hosting arrangement falls under ASC 985-20 only if both of these are true:\n\n1. The customer has a contractual right to take possession of the software at any time during the hosting period without significant penalty.\n2. It is feasible for the customer to run the software on its own hardware or to have an unrelated party host it.\n\nIf either fails, the arrangement is a service contract, and the vendor capitalizes its development costs under ASC 350-40, from the funding commitment until the software is ready for its intended use.\n\nPanda's contracts meet both conditions, so Panda follows ASC 985-20. Capitalization waits for technological feasibility, the working model on June 30, and stops at general release on October 1. Only the $160,000 of coding and testing in that window is capitalized. The $290,000 spent earlier is research and development, and hosting and support after release are expensed. Under ASC 350-40, Panda would have capitalized $410,000, which is why the scope question comes first.\n\nSee [Software Used to Provide a Hosted Service](/bar/technical-accounting-assets-and-revenue/internally-developed-software#software-used-to-provide-a-hosted-service).",
+      "followups": [
+        "Why do the two models start capitalizing at different points?",
+        "Is a subscription service always internal-use software for the vendor?",
+        "Which costs make up the capitalized product masters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01478.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which model applies.** Customers can take possession without significant penalty, and they can run the software on their own hardware. Both conditions hold, so ASC 985-20 applies.\n2. **Find technological feasibility.** Panda has no detailed program design, so feasibility comes with the tested working model on June 30.\n3. **Find the end of capitalization.** General release on October 1.\n4. **Place each cost.** January evaluation, $40,000: before feasibility, research and development. February through June coding, $250,000: before feasibility, research and development. July through September coding, $160,000: capitalized. October through December hosting and support, $30,000: after release, expensed.\n5. **Add the capitalized costs.** $160,000.\n\nPanda capitalizes $160,000. On the exam, settle the scope question first, then mark the two milestones on a timeline and drop each cost onto it.",
+      "followups": [
+        "What would Panda capitalize under ASC 350-40 instead?",
+        "What if Panda used a detailed program design?",
+        "How is the $160,000 amortized after release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01478.mcq-explain-choices": 1,
+    "MCQ-BAR-01478.mcq-concept": 1,
+    "MCQ-BAR-01478.mcq-steps": 1
+  }
+}

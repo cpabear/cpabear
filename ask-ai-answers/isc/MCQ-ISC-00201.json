@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00201",
+  "hash": "6dde3aef534e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Training table keyed by EmployeeID, with Courses such as \"Excel, SQL.\" It is the only table with a field that holds a list, and first normal form requires every field to hold one atomic value. The other three hold one value per field, though two of them break a higher form.\n\n**Departments, keyed by DepartmentID, with DepartmentName and ManagerID.** Every field describes the department and holds one value, so this table breaks none of the first three normal forms.\n\n**Staff, keyed by EmployeeID, with DepartmentID and DepartmentName.** DepartmentName depends on DepartmentID, another non-key field, a transitive dependency that breaks third normal form. Every field still holds one value, so the table is in 1NF, and with a single-field key it is in 2NF as well.\n\n**Timesheets, keyed by EmployeeID and ProjectID, with EmployeeName.** EmployeeName depends on EmployeeID alone, part of the composite key, a partial dependency that breaks second normal form. Every field still holds one value, so the table is in 1NF.\n\n**Training, keyed by EmployeeID, with Courses such as \"Excel, SQL.\"** This is the answer. A field holding a list is not atomic. Finding every employee who has taken SQL becomes a text search, and each new course means editing the list. The fix is a table with one row for each course each employee has taken, keyed by EmployeeID and the course.\n\nThe question tests whether the forms are kept apart: 1NF looks inside a single field, 2NF at part of a composite key, and 3NF at non-key fields that depend on each other.",
+      "followups": [
+        "How should Timesheets be split to reach second normal form?",
+        "Why can't the Staff table break second normal form?",
+        "What key would the fixed Training table use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what first normal form requires, and how to keep it apart from the higher forms.\n\nThe idea: the normal forms are a ladder, and each rung removes one kind of misplaced field. First normal form is about a single cell: each field holds one value, with no repeating groups. The higher forms are about what a field depends on, summed up in the chapter's test that every non-key field must depend on \"the key, the whole key, and nothing but the key.\"\n\n| Form | The question it asks | Panda's table that fails it |\n|---|---|---|\n| 1NF | Does every field hold one atomic value, with no repeating groups? | Training: Courses holds \"Excel, SQL\" |\n| 2NF | Does every non-key field depend on the whole key? | Timesheets: EmployeeName depends on EmployeeID alone |\n| 3NF | Does any non-key field depend on another non-key field? | Staff: DepartmentName depends on DepartmentID |\n\nDepartments passes all three.\n\nThe way to work a question like this is to work up the forms, starting with 1NF for every table. Staff and Timesheets have real problems, but they are dependency problems: each of their fields still holds a single value, so both are in 1NF. Only Training has a field holding a list, so it is the only table that violates first normal form. The fix gives each course its own row, keyed by EmployeeID and the course. See [First Normal Form](/isc/data-management/normalization-and-database-review#first-normal-form).",
+      "followups": [
+        "Can a table be in 2NF but not in 1NF?",
+        "Does a single-field key guarantee second normal form?",
+        "Why is a list in one field hard to query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00201.mcq-explain-choices": 1,
+    "MCQ-ISC-00201.mcq-concept": 1,
+    "MCQ-ISC-00201.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01126",
+  "hash": "2dc62f9842ab",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $86,000; $80,000. A donated asset is recorded at fair value with contribution revenue for the same amount, and costs the recipient pays to get it ready for use are added to the asset's cost.\n\n**$56,000; $50,000.** This starts from the foundation's $50,000 carrying amount and adds the $6,000. The donor's book value reflects what the foundation paid long ago, not what Bear received. A donated asset is measured at its fair value on the date of donation.\n\n**$80,000; $80,000.** This records the gift correctly but expenses the $6,000 of shipping and installation. Those costs were needed to get the machine ready for use, so they are capitalized, just as they would be for a purchased machine.\n\n**$86,000; $80,000.** This is the answer. The machine's cost is the $80,000 fair value plus the $6,000 Bear paid, and contribution revenue is the $80,000 fair value the foundation gave.\n\n**$86,000; $86,000.** This gets the cost right but treats the $6,000 as part of the gift. Bear paid the shipping and installation with its own cash, so that amount is not a contribution. Revenue is limited to the value received from the foundation.\n\nThe entry shows how the pieces fit:\n\n```journal\nDr. Machine[a] 86,000\n    Cr. Contribution revenue[r] 80,000\n    Cr. Cash[a] 6,000\n```",
+      "followups": [
+        "Why isn't the donation recorded as paid-in capital?",
+        "Do government grants to businesses follow the same rule?",
+        "How would Bear depreciate the donated machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a business records an asset it receives for free. Historical cost would suggest recording nothing, since Bear paid nothing for the machine, but that would leave a productive asset off the balance sheet. So the asset is recorded at what it is worth, and the gift itself is income.\n\nThe rule comes from ASC 958-605, which covers contributions received by business entities as well as by not-for-profit entities: a business that receives a donated asset records it at **fair value** on the date of donation and recognizes **contribution revenue** (or a gain) for the same amount. After that, the general cost rule still applies: costs the recipient pays to get the asset ready for its intended use are capitalized.\n\nFor Bear, the machine's fair value on April 1 was $80,000, so Bear recognizes $80,000 of contribution revenue. Bear then paid $6,000 to ship and install the machine, which was necessary to put it into service, so the machine's cost is $80,000 + $6,000 = $86,000. The foundation's $50,000 carrying amount plays no part.\n\nThe chapter covers the gift in [Donated Assets](/far/assets/property-plant-and-equipment#donated-assets), and the costs that go into any asset in [Initial Measurement: Historical Cost](/far/assets/property-plant-and-equipment#initial-measurement-historical-cost).",
+      "followups": [
+        "What if Bear had damaged the machine during installation?",
+        "Would a donated building be measured the same way?",
+        "Where does contribution revenue appear in Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01126.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the gift at fair value.** The machine was worth $80,000 on April 1. Ignore the foundation's $50,000 carrying amount.\n2. **Record contribution revenue for the gift.** Revenue equals the fair value received: $80,000.\n3. **Add Bear's own costs to get the machine ready.** Shipping and installation were necessary for use: $80,000 + $6,000 = $86,000.\n4. **Keep Bear's costs out of revenue.** Bear paid the $6,000 itself, so it credits cash, not revenue.\n\nThe machine costs $86,000, and contribution revenue is $80,000. On the exam, split the entry in two: what came from the donor (fair value and revenue) and what the company paid (cost and cash).",
+      "followups": [
+        "How does the donation affect Bear's Year 2 net income?",
+        "What depreciation base will Bear use for the machine?",
+        "What if the foundation's carrying amount exceeded fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01126.mcq-explain-choices": 1,
+    "MCQ-FAR-01126.mcq-concept": 1,
+    "MCQ-FAR-01126.mcq-steps": 1
+  }
+}

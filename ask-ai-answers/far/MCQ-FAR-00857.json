@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00857",
+  "hash": "b15e8a2de26d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00857.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8.00 times. Times interest earned is EBIT divided by interest expense. Starting from net income, add back income tax expense and interest expense: $210,000 + $70,000 + $40,000 = $320,000 of EBIT, and $320,000 ÷ $40,000 = 8.00 times.\n\n**5.25 times.** This divides net income by interest expense: $210,000 ÷ $40,000. Net income is after both interest and taxes. TIE measures the earnings available to pay interest, so both are added back first.\n\n**7.00 times.** This adds back income taxes but not interest: ($210,000 + $70,000) ÷ $40,000 = $280,000 ÷ $40,000. That numerator is income before taxes. EBIT is earnings before interest as well as taxes.\n\n**8.00 times.** This is the answer. Sloth's operating profit covers its interest eight times over.\n\n**8.75 times.** This also adds back the $30,000 of depreciation: $350,000 ÷ $40,000. That numerator is EBITDA, a different measure. Depreciation is an operating expense, so it stays deducted in EBIT.\n\nThe depreciation line is there to tempt the EBITDA mistake; times interest earned does not use it.",
+      "followups": [
+        "Why is interest added back to get EBIT?",
+        "What does a TIE of 8.00 tell a lender?",
+        "How do lenders use TIE in loan covenants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00857.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Times interest earned measures how comfortably a company's operating profit covers its interest cost. Lenders watch it because interest is owed in good years and bad.\n\nTIE = EBIT ÷ interest expense\n\nThe numerator is **earnings before interest and taxes**, not net income. Interest is paid out of EBIT, so measuring coverage after deducting interest would understate what is available to pay it. Taxes are added back as well, because interest is deducted before income tax is figured, so the earnings that pay it are pretax earnings. Depreciation and amortization, though noncash, are operating expenses, so they stay deducted; adding them back gives EBITDA, a different measure.\n\nRebuilding Sloth's EBIT from net income:\n\n| | Amount |\n|---|---:|\n| Net income | $210,000 |\n| Add: income tax expense | 70,000 |\n| Income before taxes | $280,000 |\n| Add: interest expense | 40,000 |\n| EBIT | $320,000 |\n\nTIE = $320,000 ÷ $40,000 = 8.00 times, so Sloth's operating profit covers its interest eight times over. A higher number is safer, and lenders often write a minimum TIE into loan agreements as a covenant. See [Times Interest Earned (TIE) Ratio](/far/specialized-reporting/financial-ratio-analysis#times-interest-earned-tie-ratio).",
+      "followups": [
+        "How does EBITDA differ from EBIT?",
+        "What if interest were $80,000 with the same EBIT?",
+        "Can TIE be found from a net profit margin and tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00857.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $210,000.\n2. **Add back income tax expense.** $210,000 + $70,000 = $280,000, income before taxes.\n3. **Add back interest expense.** $280,000 + $40,000 = $320,000, EBIT.\n4. **Leave depreciation alone.** The $30,000 is already deducted in EBIT and stays deducted.\n5. **Divide by interest expense.** $320,000 ÷ $40,000 = 8.00 times.\n6. **Read the result.** Sloth's operating profit covers its interest expense eight times over.\n\nOn the exam, keep the chapter's common trap in mind: EBIT is not net income. Whenever a coverage question starts from net income, add back interest and taxes, and only those two.",
+      "followups": [
+        "What would Sloth's EBITDA be?",
+        "What if the question gave income before taxes instead?",
+        "Why isn't depreciation added back for this ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00857.mcq-explain-choices": 1,
+    "MCQ-FAR-00857.mcq-concept": 1,
+    "MCQ-FAR-00857.mcq-steps": 1
+  }
+}

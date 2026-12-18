@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00680",
+  "hash": "7f2d8fef2e1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,500. Grizzly's AOCI holds its 35% share of Panda Japan's translation adjustments, 35% × $150,000 = a $52,500 debit, and the sale of the entire investment releases that amount into the gain: $900,000 - $820,000 - $52,500 = $27,500.\n\n**($70,000).** This releases all of Panda Japan's translation adjustments: $900,000 - $820,000 - $150,000 = -$70,000. Grizzly recorded only its 35% share, $52,500, in its own AOCI, and only that amount is released.\n\n**$27,500.** This is the answer: the $80,000 excess of the price over the carrying amount, less Grizzly's $52,500 share of the accumulated translation losses released from AOCI.\n\n**$80,000.** This leaves Grizzly's share of the translation adjustments in AOCI: $900,000 - $820,000 = $80,000. When an equity method investment in a foreign entity is sold, the related amount in AOCI is released into the gain or loss.\n\n**$132,500.** This adds the released amount, as if it were a credit: $80,000 + $52,500 = $132,500. A debit balance is an accumulated translation loss, so releasing it reduces the gain.",
+      "followups": [
+        "What does Year 4 OCI show for this sale?",
+        "What if Grizzly had sold only half its shares?",
+        "Why does Grizzly's AOCI hold only 35% of the adjustments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the release of an equity method investor's share of a foreign investee's translation adjustment.\n\nThe idea: an investor that uses the equity method for a foreign investee records its share of the investee's translation adjustments in its own OCI, and they build up in its own AOCI, just as a parent's CTA does. Those amounts are unrealized while Grizzly holds the shares. When it sells them, they are realized and move into net income with the rest of the gain or loss.\n\nThe rule: on the sale of the entire investment, the related amount in AOCI is released into the gain or loss, and OCI shows a reclassification adjustment for it. Grizzly's related amount is its share, 35% × $150,000 = $52,500, not Panda Japan's full $150,000.\n\n```journal\nDec 31, Year 4\nDr. Cash[a] 900,000\nCr. Investment in Panda Japan KK[a] 820,000\nCr. AOCI (Translation Adjustment)[e] 52,500\nCr. Gain on Sale of Investment[g] 27,500\n```\n\nReleasing a debit balance takes a credit to AOCI, and the accumulated loss cuts the gain from $80,000 to $27,500. In Year 4 OCI, the release appears as a $52,500 reclassification adjustment, a positive item that offsets the losses reported in OCI in earlier years. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "followups": [
+        "How did Grizzly record its share of the losses each year?",
+        "What if the translation adjustments were a $150,000 credit?",
+        "Why is the release a positive reclassification adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00680.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Grizzly's share of the translation adjustments.** 35% × $150,000 = $52,500, a debit in Grizzly's AOCI.\n2. **Compare the price with the carrying amount.** $900,000 - $820,000 = $80,000.\n3. **Release the AOCI amount.** A debit is an accumulated loss, so it reduces the gain: $80,000 - $52,500 = $27,500.\n\nThe answer is a $27,500 gain.\n\nOn the exam, apply the investor's percentage before releasing anything. An equity method investor never holds the investee's whole translation adjustment, only its share.",
+      "followups": [
+        "Why isn't the full $150,000 released?",
+        "What if the carrying amount had been $900,000?",
+        "What entry records the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00680.mcq-explain-choices": 1,
+    "MCQ-BAR-00680.mcq-concept": 1,
+    "MCQ-BAR-00680.mcq-steps": 1
+  }
+}

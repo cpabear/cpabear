@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01165",
+  "hash": "fcfb9b1f7a7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to express a qualified conclusion, with a paragraph describing the departure. AR-C 90 handles a known departure that management will not correct the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion.\n\n**Disclose the departure in a separate paragraph, with an unmodified conclusion.** This is the approach for a compilation report, which has no conclusion to modify. In a review, a material departure that management will not correct modifies the conclusion.\n\n**Disclaim a conclusion, with a paragraph describing the departure.** A review has no disclaimer. A disclaimer answers a lack of evidence, and here the accountant knows exactly what is wrong.\n\n**Express a qualified conclusion, with a paragraph describing the departure.** This is the answer. Expensing $400,000 of equipment costs that GAAP requires Panda to capitalize is a material departure, confined to the equipment and expense accounts, and management declines to correct it. The report explains the basis for the qualified conclusion in a separate paragraph.\n\n**Express an adverse conclusion, with a paragraph describing the departure.** An adverse conclusion is for a departure that is both material and pervasive. The accountant judged this one material but not pervasive.\n\nIf modifying the report would not adequately communicate the problem, the accountant withdraws instead.",
+      "followups": [
+        "What if the departure were material and pervasive?",
+        "What happens if the review cannot be completed?",
+        "How would a compilation report handle the same departure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review responds to a material misstatement that management will not correct. When the accountant becomes aware of a material departure from the framework, including inadequate disclosure, the first step in any compilation or review is to ask management to correct it. If management refuses, each engagement responds in its own way:\n\n| Engagement | Response to an uncorrected material departure |\n|---|---|\n| Compilation | Disclose it in a separate paragraph of the compilation report |\n| Review, effects material but not pervasive | Qualified conclusion, with a paragraph explaining the basis |\n| Review, effects material and pervasive | Adverse conclusion, with a paragraph explaining the basis |\n| Either, if a modified report would not communicate the problem adequately | Withdraw |\n\nA review has no disclaimer. A disclaimer answers a lack of evidence, and when a review cannot be completed, for example because management will not answer key inquiries, no review report is issued at all.\n\nPanda expensed $400,000 of equipment costs that GAAP requires it to capitalize, the accountant judges the effect material but not pervasive, and management declines to correct the statements. This is a review, so the conclusion is modified, and because the effect is not pervasive, it is qualified, with a paragraph describing the departure. See [When the Statements Are Materially Misstated](/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated).",
+      "followups": [
+        "Is inadequate disclosure a departure too?",
+        "When would the accountant withdraw instead?",
+        "What is the first step when a departure is found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01165.mcq-explain-choices": 1,
+    "MCQ-AUD-01165.mcq-concept": 1,
+    "MCQ-AUD-01165.mcq-remember": 1
+  }
+}

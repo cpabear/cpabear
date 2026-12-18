@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00796",
+  "hash": "fb155e59469a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"June 30, Year 3, and December 31, Year 2.\" Article 10 of Regulation S-X requires a balance sheet at the end of the most recent fiscal quarter and one at the end of the preceding fiscal year.\n\n**June 30, Year 3, and December 31, Year 2.** This is the answer. June 30, Year 3, is the end of the quarter being reported, and December 31, Year 2, is the end of the preceding fiscal year, the date of Panda's most recent audited balance sheet.\n\n**June 30, Year 3, and March 31, Year 3.** This compares the balance sheet with the end of the preceding quarter. The comparative balance sheet in a 10-Q is the one at the end of the preceding fiscal year, not the last quarter-end.\n\n**June 30, Year 3, and June 30, Year 2.** This applies the income statement's comparison with the same period of the preceding year. A balance sheet at the prior-year quarter-end is added only when it is needed to understand seasonal fluctuations, and Panda's business is not seasonal.\n\n**June 30, Year 3; December 31, Year 2; and December 31, Year 1.** This carries both of the 10-K's year-end balance sheets into the 10-Q. The second year-end balance sheet is an annual requirement under Article 3 and does not carry into the quarterly report.\n\nPanda's status as a large accelerated filer is there to distract. It sets the deadline for the 10-Q, not the dates of its balance sheets.",
+      "followups": [
+        "Which periods would the 10-Q's income statement cover?",
+        "When would Panda add a June 30, Year 2, balance sheet?",
+        "Must the interim balance sheet be audited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the annual and interim rules of Regulation S-X, and tests that they set different balance sheet dates.\n\nThe idea: a quarterly report is an update to the annual report, not a fresh one. Interim statements may be condensed, and their notes shortened, because readers are presumed to have the latest audited annual statements. So the natural comparison for the current balance sheet is the last audited one, at the end of the preceding fiscal year.\n\nThe rules side by side:\n\n| Report | Balance sheets presented |\n|---|---|\n| Form 10-K (Article 3) | End of the two most recent fiscal years |\n| Form 10-Q (Article 10) | End of the most recent quarter and end of the preceding fiscal year |\n| Form 10-Q, seasonal business | Also the same quarter-end of the preceding year, when needed to understand seasonal fluctuations |\n\nFor Panda's quarter ended June 30, Year 3, the two dates are June 30, Year 3, and December 31, Year 2. Its business is not seasonal, so no June 30, Year 2, balance sheet is added, and the 10-K's second year-end, December 31, Year 1, does not carry into the 10-Q. That is why the answer is June 30, Year 3, and December 31, Year 2. See [Interim Financial Statements (Article 10)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10).",
+      "followups": [
+        "What periods would the 10-Q's statement of cash flows cover?",
+        "Who reviews the interim statements before filing?",
+        "How would a seasonal business change the balance sheets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00796.mcq-explain-choices": 1,
+    "MCQ-BAR-00796.mcq-concept": 1,
+    "MCQ-BAR-00796.mcq-remember": 1
+  }
+}

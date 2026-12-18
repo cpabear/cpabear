@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00845",
+  "hash": "8f1146aa9247",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00845.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. When a charity takes over a mortgage on donated property, the debt relief is an amount realized, so the transfer is a bargain sale: part sale, part gift. Basis is split in proportion, and the sale part produces gain.\n\n**$0.** This treats the transfer as a pure gift because Jordan received no cash. Debt the charity takes over counts as an amount realized, so a gift of mortgaged property is a bargain sale, and the sale part is taxed.\n\n**$10,000.** This subtracts the entire $40,000 basis from the $50,000 amount realized. In a bargain sale, the donor cannot set the whole basis against the price. Only the share allocated to the sale, $10,000, offsets the $50,000.\n\n**$40,000.** This is the answer. The amount realized is the $50,000 of debt. The basis allocated to the sale is $40,000 × $50,000 ÷ $200,000 = $10,000, so the gain is $50,000 - $10,000 = $40,000, all long-term because Jordan held the land 8 years.\n\n**$160,000.** This is the land's full appreciation, $200,000 - $40,000, as if Jordan had sold all of it. Only the part treated as sold is taxed. The appreciation in the $150,000 given away is never taxed.\n\n| Part | Value | Basis | Gain |\n|---|---|---|---|\n| Sale | $50,000 | $10,000 | $40,000 |\n| Gift | $150,000 | $30,000 | None |\n| Total | $200,000 | $40,000 | $40,000 |\n\nThe $150,000 gift part is long-term capital gain property, deductible at fair market value within the 30% of AGI limit and subject to the 0.5% floor.",
+      "followups": [
+        "How large is Jordan's charitable deduction here?",
+        "What if Jordan sold the land to the charity for $40,000?",
+        "Does the 30% of AGI limit affect this deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00845.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests bargain sales to charity, and in particular that debt the charity takes over makes a gift a bargain sale.\n\nThe idea: when a donor gets something back for property given to charity, the transfer is part sale and part gift. Being relieved of a mortgage benefits the donor just as surely as cash from the charity would, so debt relief counts as a payment.\n\nThe rule: in a bargain sale, the gift part is the fair market value minus the amount realized, deductible under the usual rules for the property. The sale part produces gain, and under §1011(b) the basis is split in proportion: the basis allocated to the sale is the adjusted basis times the amount realized divided by the fair market value. Debt the charity takes over counts as an amount realized.\n\nApplied to Jordan: the charity took over the $50,000 mortgage, so the amount realized is $50,000, and the gift part is $200,000 - $50,000 = $150,000. The basis allocated to the sale is $40,000 × $50,000 ÷ $200,000 = $10,000. Jordan recognizes $50,000 - $10,000 = $40,000 of long-term capital gain, even though no cash changed hands.\n\nThe surprise is that a client who means to make a gift still has a taxable gain. See [Bargain Sales to Charity](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity).",
+      "followups": [
+        "Would paying off the mortgage first avoid the gain?",
+        "How is the gift part of the land deducted?",
+        "What if the charity paid Jordan's basis in cash instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00845.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** The charity takes over the $50,000 mortgage, so the amount realized is $50,000.\n2. **Split the value into sale and gift.** Sale: $50,000. Gift: $200,000 - $50,000 = $150,000.\n3. **Allocate basis to the sale.** $40,000 × $50,000 ÷ $200,000 = $10,000.\n4. **Compute the gain.** $50,000 - $10,000 = $40,000.\n5. **Classify it.** Jordan held the land 8 years, so the gain is long-term capital gain.\n\nJordan recognizes $40,000 of gain. On the exam, treat any debt the charity takes over as cash received, then prorate the basis.",
+      "followups": [
+        "What is Jordan's charitable deduction before the floor?",
+        "What if the land had been held only 10 months?",
+        "How much basis goes with the gift part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00845.mcq-explain-choices": 1,
+    "MCQ-TCP-00845.mcq-concept": 1,
+    "MCQ-TCP-00845.mcq-steps": 1
+  }
+}

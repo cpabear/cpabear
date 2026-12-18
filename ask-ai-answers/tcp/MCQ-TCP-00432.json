@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00432",
+  "hash": "37a1656a6883",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The loss meets the basis limit, then the at-risk limit, then the passive limit, and only $30,000 reaches the passive limit, where $12,000 of passive income absorbs part of it.\n\n**$0.** This counts the $20,000 of dividends as passive income, so $12,000 + $20,000 = $32,000 would absorb all $30,000. Dividends are portfolio income, which is never passive, and passive losses cannot offset it.\n\n**$8,000.** This leaves the $10,000 bank mortgage out of the amount at risk, so only $45,000 - $15,000 - $10,000 = $20,000 reaches the passive limit, and $20,000 - $12,000 = $8,000 is suspended. Qualified nonrecourse financing on real estate counts as at risk; only the seller note does not.\n\n**$18,000.** This is the answer. Basis lets $45,000 through and suspends $5,000 under §704(d). The amount at risk is $45,000 - $15,000 seller note = $30,000, so another $15,000 is suspended under §465. The $30,000 left is passive; the rental house's $12,000 of income absorbs $12,000 of it, and $30,000 - $12,000 = $18,000 is suspended under §469.\n\n**$33,000.** This counts the seller note as at risk, so all $45,000 reaches the passive limit and $45,000 - $12,000 = $33,000 is suspended. Financing from the seller of the property is never qualified nonrecourse financing, so its $15,000 stops at the at-risk limit first.\n\nAs a limited partner, Pat cannot use the $25,000 allowance for active participation, so nothing else shelters the loss. The four pieces add back to the K-1 loss: $5,000 + $15,000 + $18,000 + $12,000 allowed = $50,000.",
+      "followups": [
+        "When will Pat's $15,000 at-risk loss be released?",
+        "What is Pat's outside basis at year-end?",
+        "How would selling his interest release the passive loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a pass-through loss meets the loss limits, and what counts at each one.\n\nIn plain English, a loss has to clear a series of gates in a fixed order. Basis comes first: no deduction beyond the partner's investment, which includes all of his share of partnership debt. At-risk comes next: of that investment, only what he could actually lose counts, so nonrecourse debt that is not qualified nonrecourse financing drops out. The passive rules come last: a loss from a rental, or from a business the owner does not work in, can offset only passive income. A loss stopped at a gate is suspended there and carried forward under that gate's rule.\n\n| Limit | What it lets through | Pat's $50,000 loss |\n|---|---|---|\n| Basis (§704(d)) | Outside basis of $45,000 | $45,000 passes; $5,000 suspended |\n| At-risk (§465) | Basis less the $15,000 seller note, or $30,000 | $30,000 passes; $15,000 suspended |\n| Passive (§469) | Passive income of $12,000 | $12,000 allowed; $18,000 suspended |\n\nTwo classifications decide the answer. The bank mortgage is qualified nonrecourse financing, so it stays in the amount at risk, while seller financing never qualifies. And dividends are portfolio income, so only the rental house's $12,000 is passive income. As a limited partner, Pat cannot use the $25,000 allowance, so $18,000 is suspended under §469. Riley's Panda loss runs through the same gates in [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
+      "followups": [
+        "Does the excess business loss limit come after these?",
+        "Why can't Pat use the $25,000 rental allowance?",
+        "What makes the bank mortgage qualified nonrecourse financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00432.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit.** Loss $50,000 against outside basis of $45,000: $45,000 passes and $5,000 is suspended under §704(d).\n2. **Compute the amount at risk.** $45,000 - $15,000 seller note = $30,000. The $10,000 bank mortgage is qualified nonrecourse financing and stays in.\n3. **Apply the at-risk limit.** $45,000 - $30,000 = $15,000 suspended under §465; $30,000 moves on.\n4. **Identify passive income.** Only the rental house's $12,000. The $20,000 of dividends is portfolio income.\n5. **Apply the passive limit.** $30,000 - $12,000 = $18,000 suspended under §469. As a limited partner, Pat gets no $25,000 allowance.\n6. **Check the total.** $5,000 + $15,000 + $18,000 + $12,000 allowed = $50,000.\n\nAnswer: $18,000.\n\nThe question asks about the last gate, but every gate before it changes how much reaches it. Write the limits down in order and pass along only what clears each one.",
+      "followups": [
+        "What is Pat's amount at risk at year-end?",
+        "What if the rental house had earned $35,000?",
+        "Which form tracks the $15,000 at-risk carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00432.mcq-explain-choices": 1,
+    "MCQ-TCP-00432.mcq-concept": 1,
+    "MCQ-TCP-00432.mcq-steps": 1
+  }
+}

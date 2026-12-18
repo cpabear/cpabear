@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01220",
+  "hash": "6253035af053",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Bear City's legal level of budgetary control is the department, so each department's total spending is compared with its total final appropriation. The police department spent $3,720,000 against $3,700,000.\n\n**$0.** This compares total general fund spending, $3,720,000 + $2,770,000 = $6,490,000, with total appropriations, $3,700,000 + $2,800,000 = $6,500,000. The limit applies at the legal level of control, the department, not the fund. The fire department's $30,000 of savings cannot cover the police department's overrun.\n\n**$20,000.** This is the answer. Police: $3,150,000 + $380,000 + $190,000 = $3,720,000 spent against $3,000,000 + $500,000 + $200,000 = $3,700,000 appropriated, $20,000 over. Fire: $2,440,000 + $330,000 = $2,770,000 spent against $2,500,000 + $300,000 = $2,800,000, within its limit.\n\n**$70,000.** This uses the original police supplies appropriation of $450,000, so police appropriations total $3,650,000 and the overrun is $3,720,000 - $3,650,000 = $70,000. Spending is measured against the final budget, which includes the council's $50,000 amendment.\n\n**$180,000.** This tests each object of expenditure separately: police salaries are $150,000 over and fire supplies $30,000 over, for $180,000. With control at the department level, an overrun on one line can be offset by savings on another line of the same department. Those line-item overruns are not violations at this level of control.",
+      "followups": [
+        "What if the legal level of control were the object?",
+        "How does the council approve moving money between departments?",
+        "How much appropriation does the fire department have left?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the legal level of budgetary control: the level at which spending cannot exceed appropriations without legislative approval.\n\nThe idea: a government's budget is law, but the law can be written at different levels of detail. A council might limit each department's total spending and leave the mix of salaries and supplies to the department head. Or it might set a separate limit for each line. The level the council chooses decides what counts as breaking the budget.\n\nThe rule: spending above an appropriation at the legal level of budgetary control is an **overexpenditure**. Below that level, an overrun on one line can be offset by savings on another. Above it, savings in one unit cannot cover another. Spending is measured against the **final** budget, including amendments.\n\nBear City controls by department:\n\n| Department | Final appropriation | Actual | Over (under) |\n|---|--:|--:|--:|\n| Police | $3,700,000 | $3,720,000 | $20,000 |\n| Fire | 2,800,000 | 2,770,000 | (30,000) |\n\nPolice exceeded its appropriation by $20,000, even though its supplies line came in under budget. The fire department's savings do not help, because each department is its own limit. So Bear City's overexpenditure is $20,000. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
+      "followups": [
+        "Can management move money between police line items?",
+        "What if control were at the fund level?",
+        "Why are final rather than original appropriations used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the level of control.** The department. Compare each department's totals, not each line and not the whole fund.\n2. **Use final appropriations.** Police supplies is $500,000 after the amendment, as the table shows.\n3. **Total police.** Appropriations: $3,000,000 + $500,000 + $200,000 = $3,700,000. Expenditures: $3,150,000 + $380,000 + $190,000 = $3,720,000.\n4. **Compare police.** $3,720,000 - $3,700,000 = $20,000 over.\n5. **Total fire.** Appropriations: $2,500,000 + $300,000 = $2,800,000. Expenditures: $2,440,000 + $330,000 = $2,770,000.\n6. **Compare fire.** $2,770,000 - $2,800,000 = $30,000 under, so no overexpenditure.\n7. **Add the overruns.** $20,000 + $0 = $20,000.\n\nThe answer is $20,000.\n\nOn the exam, circle the legal level of control first. The same table gives $0 at the fund level, $20,000 at the department level, and $180,000 at the line level.",
+      "followups": [
+        "What if fire supplies had been $400,000?",
+        "What if the amendment had raised police salaries instead?",
+        "Does the amendment require the council's approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01220.mcq-explain-choices": 1,
+    "MCQ-BAR-01220.mcq-concept": 1,
+    "MCQ-BAR-01220.mcq-steps": 1
+  }
+}

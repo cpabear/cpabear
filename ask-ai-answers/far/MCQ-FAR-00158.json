@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00158",
+  "hash": "7cb7f8c038cb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its common control with the competitor, though the two had no transactions.\" When common control could make an entity's results significantly different from those of an independent company, ASC 850 requires disclosure of the control relationship even if no transactions took place.\n\n**Salaries and bonuses paid to its officers under their employment agreements.** Officers are related parties, but ASC 850 excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business. Salaries, bonuses, and travel allowances are not related party disclosures.\n\n**Inventory sold to its subsidiary at a markup and eliminated in consolidation.** Transactions eliminated in preparing consolidated statements need not be disclosed in those statements. In the consolidated view, the sale never happened. The subsidiary's own separate statements, if it issued any, would still disclose it.\n\n**Its common control with the competitor, though the two had no transactions.** This is the answer. The same investor controls both companies and could shift customers between them, so Kodiak's results could be significantly different from what they would be if the two were independent. Kodiak discloses the nature of the control relationship, even in a year with no dealings between them.\n\n**Purchases from an unrelated vendor that supplies 40% of its packaging.** Heavy reliance on a vendor does not make it a related party, because the vendor has no ownership or control link to Kodiak. If losing the vendor could cause a severe near-term impact, the dependence is a concentration disclosed under ASC 275, a different note.\n\nThe question turns on two ideas: related party disclosure is about relationships that could bend the numbers, and some items are excluded even when a related party is involved.",
+      "followups": [
+        "What would Kodiak disclose about the control relationship?",
+        "Would the subsidiary's own statements disclose the inventory sale?",
+        "When is a vendor concentration disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits of related party disclosure under ASC 850: what it leaves out, and what it reaches even without a transaction.\n\nThe purpose of related party disclosure is to warn readers that a relationship, not the market, may have shaped the numbers. Two consequences follow.\n\n**Some dealings with related parties are excluded.** ASC 850 does not require disclosure of:\n\n- Compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as officers' salaries and bonuses.\n- Transactions eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, in those consolidated statements.\n\n**Control can matter without a transaction.** When the entity and another entity are under common ownership or management control, and that control could make the entity's operating results or financial position significantly different from what they would be if the two were independent, the entity discloses the nature of the control relationship even if there were no transactions between them.\n\nA third point keeps the category from growing too wide: a company does not become a related party just because the entity does a lot of business with it. A big supplier may be a concentration under ASC 275, not a related party.\n\nApplied to Kodiak, the officers' pay and the eliminated sale to the subsidiary fall within the exclusions, and the packaging vendor is an unrelated supplier. The competitor is different. One investor controls both companies and could steer customers from one to the other, which could change Kodiak's results, so Kodiak discloses the common control relationship. See [Exclusions and Common Control](/far/financial-statement-presentation/notes-to-financial-statements#exclusions-and-common-control).",
+      "followups": [
+        "Why are eliminated intercompany sales left out of the disclosure?",
+        "What does a related party transaction note include?",
+        "Which concentrations does ASC 275 require to be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00158.mcq-explain-choices": 1,
+    "MCQ-FAR-00158.mcq-concept": 1,
+    "MCQ-FAR-00158.mcq-remember": 1
+  }
+}

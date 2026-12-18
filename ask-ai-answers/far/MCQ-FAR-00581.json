@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00581",
+  "hash": "f56472463b8e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,500. When enacted rates differ by year, schedule the reversals and value each one at the rate enacted for the year it is deducted.\n\n**$24,000.** This applies the 20% rate for Year 3 and later to the whole liability: $120,000 × 20%. The $70,000 paid in Year 2 will be deducted in Year 2, at that year's 25% rate.\n\n**$27,500.** This is the answer. The $70,000 deductible in Year 2 is worth $70,000 × 25% = $17,500, and the $50,000 deductible in Year 3 is worth $50,000 × 20% = $10,000. $17,500 + $10,000 = $27,500.\n\n**$30,000.** This applies the Year 2 rate to the whole liability: $120,000 × 25%. The $50,000 paid in Year 3 will be deducted at that year's 20% rate.\n\n**$36,000.** This applies the current 30% rate: $120,000 × 30%. Deferred taxes are measured at the enacted rates for the years the differences reverse. The current year's rate matters only for current tax, unless it also applies to a year of reversal.\n\nThe $400,000 of Year 1 taxable income is there to distract. It gives Year 1's current tax, $400,000 × 30% = $120,000, but has nothing to do with the deferred tax asset.",
+      "followups": [
+        "What entry records this deferred tax asset in Year 1?",
+        "What if all $120,000 were paid in Year 3?",
+        "How would a later rate change affect this asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure a deferred tax balance when the enacted rate changes from year to year.\n\nA deferred tax balance is measured at the enacted rate expected to apply in the years the temporary difference reverses. If one rate applies to every year of reversal, multiply the whole difference by it. When the law sets different rates for different years, schedule the reversals instead: multiply each year's reversal by that year's enacted rate, then add. The current year's rate matters only for current tax.\n\nPolar's warranty liability produces deductions as it is paid, so its reversals follow the payments:\n\n| Year deducted | Payment | Enacted rate | Deferred tax asset |\n|---|--:|--:|--:|\n| Year 2 | $70,000 | 25% | $17,500 |\n| Year 3 | 50,000 | 20% | 10,000 |\n| Total | $120,000 | | $27,500 |\n\nThe 30% rate is Year 1's, and the warranty is not deducted in Year 1, so it never touches the asset. It sets only current tax for Year 1. If a later law changed any of the scheduled rates, Polar would redo the schedule at the new rates and record the change in income tax expense in the period of enactment. See [Reversals at Different Enacted Rates](/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates).",
+      "followups": [
+        "Does scheduling work the same way for a deferred tax liability?",
+        "When is one rate enough for the whole balance?",
+        "Why isn't the current 30% rate used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when the deductions happen.** Warranty costs are deductible when paid: $70,000 in Year 2 and $50,000 in Year 3.\n2. **Match each to its enacted rate.** Year 2 is 25%, and Year 3 is 20%.\n3. **Value the Year 2 deduction.** $70,000 × 25% = $17,500.\n4. **Value the Year 3 deduction.** $50,000 × 20% = $10,000.\n5. **Add them.** $17,500 + $10,000 = $27,500 deferred tax asset.\n\nSet the 30% Year 1 rate and the $400,000 of taxable income aside: they give current tax, not the deferred balance. On the exam, a stem that lists a different rate for each year is a signal to build a reversal schedule.",
+      "followups": [
+        "What if Polar expected to pay $100,000 in Year 2?",
+        "What is Polar's Year 1 current tax expense?",
+        "What if the Year 3 rate were raised to 25% later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00581.mcq-explain-choices": 1,
+    "MCQ-FAR-00581.mcq-concept": 1,
+    "MCQ-FAR-00581.mcq-steps": 1
+  }
+}

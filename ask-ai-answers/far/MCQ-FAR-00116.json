@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00116",
+  "hash": "eea4a88fc669",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $430,000. The indirect method starts with net income, adds back depreciation, removes the gain, and adjusts for the changes in current assets and liabilities: $400,000 + $70,000 - $25,000 - $40,000 + $30,000 - $15,000 + $10,000 = $430,000.\n\n**$370,000.** This subtracts the $30,000 decrease in inventory instead of adding it: $430,000 - $60,000. Flipping a sign moves the total by twice the amount, 2 × $30,000 = $60,000. A decrease in a current asset means less cash was tied up in inventory, so it is added.\n\n**$380,000.** This subtracts the $50,000 of dividends paid: $430,000 - $50,000. Dividends paid are distributions to owners, a financing outflow, and do not belong in the operating section.\n\n**$430,000.** This is the answer: depreciation added back because it used no cash, the gain subtracted, the increase in receivables and the decrease in payables subtracted, and the decrease in inventory and the increase in taxes payable added.\n\n**$480,000.** This adds the $25,000 gain instead of subtracting it: $430,000 + $50,000. The gain is part of the sale proceeds, and the full proceeds are reported in investing activities, so the gain is removed from net income to avoid counting it twice.",
+      "followups": [
+        "Where do the full proceeds from the equipment sale appear?",
+        "Why is depreciation added back if it is not cash?",
+        "What if accounts payable had increased instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indirect method, which starts with net income and adjusts it to cash from operations. Net income is an accrual number, so the adjustments remove everything in it that is not an operating cash flow of the year, in three groups:\n\n1. **Add back noncash expenses,** such as depreciation. It reduced net income but used no cash.\n2. **Remove gains and losses on investing and financing transactions.** The full proceeds of an equipment sale are reported in investing, so a gain is subtracted and a loss added back.\n3. **Adjust for changes in operating assets and liabilities.** A growing current asset means cash was tied up, and a growing current liability means cash was conserved.\n\n| Change | Effect |\n|---|---|\n| Current asset increases | Subtract |\n| Current asset decreases | Add |\n| Current liability increases | Add |\n| Current liability decreases | Subtract |\n\nFor Grizzly: $400,000 + $70,000 depreciation - $25,000 gain - $40,000 increase in receivables + $30,000 decrease in inventory - $15,000 decrease in payables + $10,000 increase in taxes payable = $430,000.\n\nThe $50,000 of dividends paid is a financing outflow, so it never enters the operating section. The chapter's CLAD memory aid covers the adjustments: current asset and liability changes, losses added and gains subtracted, amortization and depreciation added back, and deferred items adjusted. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "followups": [
+        "How would a loss on the equipment sale be treated?",
+        "Does a change in deferred taxes get adjusted too?",
+        "Is depreciation a source of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00116.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $400,000.\n2. **Add back depreciation.** $400,000 + $70,000 = $470,000.\n3. **Subtract the gain.** The sale proceeds go in investing. $470,000 - $25,000 = $445,000.\n4. **Subtract the increase in accounts receivable.** Sales not yet collected. $445,000 - $40,000 = $405,000.\n5. **Add the decrease in inventory.** Part of cost of goods sold came from inventory bought earlier. $405,000 + $30,000 = $435,000.\n6. **Subtract the decrease in accounts payable.** Cash paid beyond the year's purchases. $435,000 - $15,000 = $420,000.\n7. **Add the increase in income taxes payable.** Tax expense not yet paid. $420,000 + $10,000 = $430,000.\n8. **Leave out the dividends.** The $50,000 is a financing outflow.\n\nNet cash provided by operating activities is $430,000. On the exam, mark each item as asset or liability and increase or decrease before you add anything; most wrong choices come from one flipped sign.",
+      "followups": [
+        "Where would the $50,000 of dividends paid appear?",
+        "How would an increase in prepaid expenses be adjusted?",
+        "What if the equipment had been sold at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00116.mcq-explain-choices": 1,
+    "MCQ-FAR-00116.mcq-concept": 1,
+    "MCQ-FAR-00116.mcq-steps": 1
+  }
+}

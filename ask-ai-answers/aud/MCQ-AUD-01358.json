@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01358",
+  "hash": "6f5daa6d470d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that they are responsible for disclosure controls and internal control. Section 302 of the Sarbanes-Oxley Act requires the CEO and CFO to certify each annual and quarterly report, and that responsibility is part of what they certify.\n\n**That the auditor has attested to internal control.** The auditor's attestation on internal control over financial reporting comes from Section 404(b) and applies to larger public companies. It is the auditor's own report. The officers do not certify the auditor's work.\n\n**That they are responsible for disclosure controls and internal control.** This is the answer. In the Section 302 certification, the CEO and CFO state that the report contains no material misstatement, that the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee.\n\n**That the audit committee includes a financial expert.** Section 407 is a disclosure rule: the company discloses whether its audit committee includes at least one financial expert, and if not, why not. It does not require one, and it is not in the officers' certification.\n\n**That the company has adopted a code of ethics.** Section 406 works the same way as Section 407: the company discloses whether it has a code of ethics for its senior financial officers, and if not, why not. Adoption is not required, and it is not certified under Section 302.\n\n| Section | What it covers |\n|---|---|\n| 301 | Audit committee: independent, appoints and oversees the auditor |\n| 302 | CEO and CFO certify each annual and quarterly report |\n| 404 | Management reports on internal control; the auditor attests for larger companies |\n| 406, 407 | Disclosures: code of ethics, financial expert |",
+      "followups": [
+        "What does Section 404(a) require of management?",
+        "Does Section 402 allow loans to Bear's executives?",
+        "Who appoints Bear's auditor under Section 301?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the officers' certifications under Section 302 of the Sarbanes-Oxley Act of 2002, one of the corporate governance provisions the auditor learns about for an issuer.\n\n**The idea.** SOX put personal responsibility for a public company's reports on its top two officers. Each period, they sign that the report is accurate and that they stand behind the controls that produced it.\n\n**The rule.** Under Section 302, the CEO and CFO certify each annual and quarterly report: that it contains no material misstatement, that the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee.\n\n**Applied here.** Bear is an issuer, so its CEO and CFO must certify the quarterly report, including their responsibility for disclosure controls and internal control. The other choices belong to other sections: the auditor's attestation (404(b)), the financial expert disclosure (407), and the code of ethics disclosure (406). Neither Section 406 nor Section 407 requires the item itself; each requires disclosure of whether the company has it, and if not, why not. Bear's 2,400 employees and four committee meetings do not change the certification.\n\nSee [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
+      "followups": [
+        "Which SOX sections are disclosure rules rather than requirements?",
+        "What must the audit committee do under Section 301?",
+        "Which companies need an auditor attestation under Section 404(b)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01358.mcq-explain-choices": 1,
+    "MCQ-AUD-01358.mcq-concept": 1
+  }
+}

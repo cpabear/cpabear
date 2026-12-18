@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01074",
+  "hash": "05f9a0494ad1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01074.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Off-the-shelf software is depreciated over 36 months, not as 5-year property, and it qualifies for bonus depreciation. Because computer software is its own class for the election out, Polar's election out for 5-year property does not reach it, and 100% bonus depreciation applies automatically.\n\n**$1,333.** This amortizes the software over 180 months as a Section 197 intangible: $30,000 ÷ 180 × 8. Off-the-shelf software is never a Section 197 intangible, even when it comes with the purchase of a business.\n\n**$6,000.** This is the draft: 5-year property at the 20% first-year rate, with no bonus depreciation. Software is not 5-year property, and placing it in the 5-year class also wrongly sweeps it into the election out.\n\n**$6,667.** This gets the 36-month period right, $30,000 ÷ 36 × 8 for May through December, but assumes the election out for 5-year property covers the software. It does not. Software is a separate class for the election, and Polar did not elect out for it.\n\n**$30,000.** Bonus depreciation applies to every eligible class the taxpayer has not elected out of. The software was acquired after January 19, 2025, so the rate is 100%, and the whole $30,000 is deducted in 2026.",
+      "followups": [
+        "What if Polar had elected out for computer software too?",
+        "Can off-the-shelf software be expensed under Section 179?",
+        "How is custom software bought with a business treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01074.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how purchased software is recovered, and how the election out of bonus depreciation works by class.\n\nThe idea: software runs on computers, so drafts often lump it in with them as 5-year property. But software has its own rules. Off-the-shelf software is depreciated over 36 months, and it qualifies for bonus depreciation and Section 179. Because bonus depreciation applies automatically, a reviewer has to know which class an election out covers.\n\nThe rule: off-the-shelf software, meaning software readily available to the general public, licensed on a nonexclusive basis, and not substantially modified, is never a Section 197 intangible. It is depreciated straight-line over 36 months from the month placed in service, and it qualifies for bonus depreciation. An election out of bonus depreciation covers an entire class, and computer software is a class of its own for the election.\n\nApplied here: Polar's software is off-the-shelf, licensed nonexclusively and installed without modification. Polar elected out only for 5-year property, which covers the laptops. The software's class has no election out, so 100% bonus depreciation applies, and the deduction is the full $30,000. The draft's 5-year treatment gives only $6,000.\n\nSee [Computer Software](/reg/property-transactions/how-to-review-a-depreciation-schedule#computer-software).",
+      "followups": [
+        "Why is software not depreciated with the laptops?",
+        "How does an election out of bonus depreciation work?",
+        "What if the software came with a business purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01074.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the software.** Off-the-shelf, nonexclusive, and unmodified: depreciated over 36 months and eligible for bonus depreciation. Not 5-year property, not Section 197.\n2. **Check the elections.** Polar elected out for 5-year property only. Software is a class of its own, so no election out covers it.\n3. **Apply bonus depreciation.** Acquired in May 2026, after January 19, 2025: 100%. $30,000 × 100% = $30,000.\n4. **Compute anything left.** Basis after bonus: $30,000 - $30,000 = $0, so no 36-month depreciation remains.\n\nPolar deducts $30,000. On the exam, match each asset to its own class before applying an election out.",
+      "followups": [
+        "What is Polar's 2026 deduction for the laptops?",
+        "How much would Polar deduct after electing out for software?",
+        "Would Section 179 give the same result here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01074.mcq-explain-choices": 1,
+    "MCQ-REG-01074.mcq-concept": 1,
+    "MCQ-REG-01074.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00167",
+  "hash": "d5716a8f223e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the delete fails, because CustomerID cannot be set to NULL. The referential action and the field's own constraint work together, and here they contradict each other.\n\n**The delete fails, because CustomerID cannot be set to NULL.** This is the answer. When the customer is deleted, `ON DELETE SET NULL` tries to blank the CustomerID on its three invoices. `NOT NULL` forbids a NULL in that field, so the change the action needs is refused, and the whole delete fails. The customer and its invoices stay exactly as they were.\n\n**The customer is deleted, and its three invoices are deleted too.** That is what `CASCADE` does. The declared action is `SET NULL`, which keeps the invoices and tries to blank their customer.\n\n**The customer is deleted, and its invoices keep no CustomerID.** That is what `SET NULL` does when the field allows NULL. Here `NOT NULL` forbids it, so the delete cannot finish. This is the trap: it describes the declared action correctly but ignores the constraint on the field.\n\n**The customer is deleted, and its invoices move to a default customer.** That is what `SET DEFAULT` does, and the key does not declare it.\n\nThe result is safe for financial records: every attempt to delete a customer that has invoices fails, so the design behaves like `RESTRICT` by accident. But the two declarations contradict each other, which is worth reporting, because someone reading the schema would expect deletes to leave invoices with no customer. For a master file with transactions, `ON DELETE RESTRICT` states the intent directly.",
+      "followups": [
+        "Do all databases accept this declaration?",
+        "Why is SET NULL risky for receivables even when allowed?",
+        "How should Grizzly rewrite this foreign key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a referential action interacts with the constraints on the field it changes.\n\nA referential action decides what happens to child records when their parent is deleted. `SET NULL` keeps the children and blanks their foreign key. That is a change to the child rows, and like any change it must pass every constraint on the field. So `SET NULL` can work only when the field allows NULL.\n\nGrizzly's declaration combines two rules that cannot both be satisfied:\n\n| Clause | What it demands |\n|---|---|\n| `NOT NULL` | Every invoice keeps a CustomerID |\n| `ON DELETE SET NULL` | Deleting a customer blanks its invoices' CustomerID |\n\nWhen a user deletes a customer with three invoices, the action tries to set their CustomerID to NULL, `NOT NULL` refuses, and the database rejects the whole delete. The customer and the invoices stay as they were.\n\nThe outcome happens to be the safe one for financial records: customers with transactions should be deactivated, never deleted, and here they cannot be deleted. But the design reaches it by accident. The chapter's guidance is to state the intent directly with `ON DELETE RESTRICT`, as Bear Co.'s schema does for Invoices.CustomerID. An examiner would report the contradiction, since anyone reading the schema would expect deletes to leave invoices with no customer, and some databases refuse to create such a key at all.\n\nSo the delete fails, because CustomerID cannot be set to NULL.",
+      "followups": [
+        "Why is RESTRICT better than relying on this accident?",
+        "What does NO ACTION do compared with RESTRICT?",
+        "Is the contradiction a finding even if nothing broke?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00167.mcq-explain-choices": 1,
+    "MCQ-ISC-00167.mcq-concept": 1,
+    "MCQ-ISC-00167.mcq-remember": 1
+  }
+}

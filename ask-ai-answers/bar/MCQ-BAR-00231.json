@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00231",
+  "hash": "b2c63c61cb42",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($6,875). The benefits are uneven, so each year's amount is discounted with its own present value of $1 factor: $60,000 × 0.909091 + $110,000 × 0.826446 + $130,000 × 0.751315 = $54,545 + $90,909 + $97,671 = $243,125. The NPV is $243,125 - $250,000 = ($6,875).\n\n**($6,875).** This is the answer. The system falls short of Panda's 10% return by $6,875 in present value.\n\n**($1,315).** This discounts the average benefit, ($60,000 + $110,000 + $130,000) ÷ 3 = $100,000, with the three-year annuity factor: $100,000 × 2.486852 - $250,000 = ($1,315). The annuity factor works only for equal cash flows. Here the largest benefits arrive last, so averaging treats cash as arriving earlier than it does and overstates the present value.\n\n**$50,000.** This adds the benefits without discounting: $300,000 - $250,000. The $250,000 is spent today, and the benefits arrive over three years.\n\n**$243,125.** This is the present value of the benefits. The NPV subtracts the $250,000 cost.\n\nThe $12,000 feasibility study is there to distract. It was spent last year, whatever Panda decides now, so it is sunk.",
+      "followups": [
+        "What is the system's benefit-cost ratio?",
+        "Why can't I use the annuity factor here?",
+        "What Year 3 benefit would bring the NPV to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests NPV with uneven cash flows, and the incremental cost rule that keeps sunk costs out.\n\nThe idea: NPV compares the cash a project costs today with the cash it returns, all in today's dollars. When the benefits differ from year to year, each must be discounted for its own wait. A dollar in Year 3 is worth less today than a dollar in Year 1, so it matters when the big benefits arrive.\n\nThe rule: NPV = the sum of each year's cash flow × its present value of $1 factor, less the initial cost. The annuity factor is a shortcut only for equal amounts each year. Costs already incurred, like Panda's feasibility study, are the same whatever the decision, so they stay out.\n\n| Year | Benefit | Factor | Present value |\n|---:|---:|---:|---:|\n| 1 | $60,000 | 0.909091 | $54,545 |\n| 2 | 110,000 | 0.826446 | 90,909 |\n| 3 | 130,000 | 0.751315 | 97,671 |\n| Total | | | $243,125 |\n| Less cost | | | (250,000) |\n| NPV | | | ($6,875) |\n\nThe NPV is negative, so the system does not earn Panda's 10% return. The benefit-cost ratio says the same: $243,125 ÷ $250,000 = 0.97, just under 1. Before rejecting it, management could still weigh benefits it cannot price, as the chapter suggests: $6,875 ÷ 2.486852 = about $2,765 a year after tax would close the gap. See [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
+      "followups": [
+        "Why does the timing of the large benefits matter?",
+        "What makes the feasibility study a sunk cost?",
+        "How would unpriced benefits change this decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Discount Year 1.** $60,000 × 0.909091 = $54,545.\n2. **Discount Year 2.** $110,000 × 0.826446 = $90,909.\n3. **Discount Year 3.** $130,000 × 0.751315 = $97,671.\n4. **Add the present values.** $54,545 + $90,909 + $97,671 = $243,125.\n5. **Subtract the cost.** $243,125 - $250,000 = ($6,875).\n6. **Leave out the feasibility study.** The $12,000 was spent last year and is sunk.\n\nThe answer is ($6,875).\n\nOn the exam, a table with both present value of $1 and annuity factors tempts you to use the annuity row. Use it only when every year's cash flow is the same.",
+      "followups": [
+        "What would the NPV be if each year brought $100,000?",
+        "How would including the study change the NPV?",
+        "What would the NPV be if the order of benefits reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00231.mcq-explain-choices": 1,
+    "MCQ-BAR-00231.mcq-concept": 1,
+    "MCQ-BAR-00231.mcq-steps": 1
+  }
+}

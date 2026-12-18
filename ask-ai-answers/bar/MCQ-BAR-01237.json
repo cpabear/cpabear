@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01237",
+  "hash": "2f2cba367673",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The annual operating budget adopted by the council.\" Budgetary integration builds the legally adopted annual operating budget into the ledger, because its appropriations are the legal limit on spending.\n\n**The annual operating budget adopted by the council.** This is the answer. Once the council adopts it, the budget is law, and its appropriations are the ceiling on what each department may spend. The city records it through Estimated Revenues, Appropriations, and the other budgetary accounts, so every expenditure and encumbrance can be checked against the limit. It is usually recorded for the general fund and special revenue funds.\n\n**The budget requests submitted by each department.** Department requests are proposals that feed into the budget. Only the budget the council adopts becomes law, so only it is recorded.\n\n**The five-year capital improvement plan for the city.** A multiyear plan for long-term projects is not the general fund's legal authority to spend. Long-term projects are controlled through a capital budget, often one for the life of each project in a capital projects fund.\n\n**The flexible budget prepared for the water utility.** The water utility is an enterprise fund, not part of the general fund. Proprietary funds generally do not record their budgets, because their revenues rather than appropriations control their spending.",
+      "followups": [
+        "Which other funds usually record their budgets?",
+        "What is the legal level of budgetary control?",
+        "How does a capital projects fund control a long project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what budgetary integration is and which budget it records.\n\nThe idea: in a government, the adopted budget is law, and spending beyond an appropriation can be illegal. To make sure departments stay within their limits, the government writes the budget into its accounting records, so the ledger itself shows how much authority is left at any moment. That only makes sense for a budget that actually sets legal limits on the fund's spending.\n\nThe rule: the budget formally recorded in the ledger is the **legally adopted annual operating budget**, usually for the general fund and special revenue funds. It is recorded through Estimated Revenues, Appropriations, Estimated Other Financing Sources and Uses, and Budgetary Fund Balance. Proprietary funds generally do not record their budgets.\n\n| Budget | Legal authority to spend from the general fund? | Recorded in the general fund ledger? |\n|---|---|---|\n| Adopted annual operating budget | Yes | Yes |\n| Department requests | No, proposals only | No |\n| Five-year capital improvement plan | No, a multiyear plan | No |\n| Water utility's flexible budget | No, an enterprise fund's management tool | No |\n\nOnly the council's adopted annual operating budget meets both tests. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
+      "followups": [
+        "What entry records the adopted budget?",
+        "Why is a fixed budget used for the general fund?",
+        "What is a zero-based budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01237.mcq-explain-choices": 1,
+    "MCQ-BAR-01237.mcq-concept": 1,
+    "MCQ-BAR-01237.mcq-remember": 1
+  }
+}

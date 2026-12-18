@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00467",
+  "hash": "729e684fc15c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00467.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Cub Outfitters was never integrated into the retail reporting unit, so the current carrying amount of the goodwill acquired with it, $600,000, goes with it in full, rather than a share of the unit's goodwill based on relative fair values. $3,200,000 - ($2,500,000 + $600,000) = $100,000.\n\n**($1,300,000).** This includes all of the unit's goodwill in the carrying amount sold: $3,200,000 - $2,500,000 - $2,000,000. Only goodwill that relates to the business sold goes with it. The other $1,400,000 belongs to the rest of the retail unit, which Panda keeps.\n\n**($100,000).** This applies the general relative fair value rule: 40% × $2,000,000 = $800,000 of goodwill, so $3,200,000 - $2,500,000 - $800,000. That rule assumes the goodwill benefits the whole unit. Cub Outfitters ran on its own, so the rest of the unit never realized the benefits of its goodwill, and the goodwill acquired with it follows it instead.\n\n**$100,000.** This is the answer: the $3,200,000 price less the $2,500,000 of identifiable net assets and the $600,000 of goodwill acquired with Cub Outfitters. Panda is a public business entity, so that goodwill was not amortized, and with no impairment recognized its current carrying amount is still $600,000.\n\n**$700,000.** This leaves goodwill out of the carrying amount disposed of: $3,200,000 - $2,500,000. When a business is sold from a reporting unit, goodwill is included in what is sold; only assets that are not a business leave the goodwill behind.\n\nThe 40% figure and the $3,000,000 Panda originally paid are there to distract: neither enters the computation once the never-integrated rule applies. The retail unit keeps $2,000,000 - $600,000 = $1,400,000 of goodwill.",
+      "followups": [
+        "What if Panda had integrated Cub Outfitters into the unit?",
+        "Why doesn't the original $3,000,000 price matter here?",
+        "Is the unit's remaining goodwill tested after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00467.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which goodwill goes with a business sold out of a reporting unit.\n\nThe idea: goodwill is held at the reporting unit level because it usually benefits the whole unit. So when part of the unit is sold, the general rule allocates the unit's goodwill by relative fair values, on the assumption that every part shares in it. That assumption fails when the business sold was never integrated: if it was run as a stand-alone operation, the rest of the unit never realized the benefits of its goodwill, so that goodwill was never really the unit's to share.\n\nThe rule has three branches:\n\n| What is sold | Goodwill included in the carrying amount sold |\n|---|---|\n| A business integrated into the unit | A share of the unit's goodwill, by relative fair values |\n| A business never integrated into the unit | The current carrying amount of the goodwill acquired with it |\n| Assets that are not a business | None |\n\nPanda ran Cub Outfitters on its own, so the second branch applies. The goodwill acquired with it was $600,000. Panda is a public business entity, so the goodwill was not amortized, and no impairment was recognized, so its current carrying amount is still $600,000.\n\n```journal\nDec 1, Year 2\nDr. Cash[a] 3,200,000\nCr. Net Assets of Cub Outfitters[a] 2,500,000\nCr. Goodwill[a] 600,000\nCr. Gain on Disposal[g] 100,000\n```\n\nThe 40% relative fair value would have mattered only under the first branch. That is why the answer is a $100,000 gain. See [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values).",
+      "followups": [
+        "What if Panda had impaired Cub's goodwill before the sale?",
+        "How would a private company's goodwill amortization change this?",
+        "What if Cub Outfitters had been sold soon after acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00467.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether a business was sold.** Cub Outfitters is a business, so goodwill goes with it.\n2. **Ask whether it was integrated.** Panda ran it as a stand-alone business and never integrated it, so the goodwill acquired with it goes with it in full, not a relative fair value share.\n3. **Find that goodwill's current carrying amount.** $600,000 was recognized at acquisition. Panda is a public business entity, so the goodwill was not amortized, and no impairment was recognized: it is still $600,000.\n4. **Compute the carrying amount disposed of.** $2,500,000 + $600,000 = $3,100,000.\n5. **Compute the gain.** $3,200,000 - $3,100,000 = $100,000.\n6. **Check what the unit keeps.** $2,000,000 - $600,000 = $1,400,000 of goodwill.\n\nThe answer is a $100,000 gain.\n\nOn the exam, run through the questions in order: a business or not, integrated or not. Only an integrated business uses the relative fair value percentage the stem gives you.",
+      "followups": [
+        "What entry records the sale of Cub Outfitters?",
+        "What if Panda had sold only one store's equipment?",
+        "What gain would relative fair values have produced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00467.mcq-explain-choices": 2,
+    "MCQ-BAR-00467.mcq-concept": 2,
+    "MCQ-BAR-00467.mcq-steps": 2
+  }
+}

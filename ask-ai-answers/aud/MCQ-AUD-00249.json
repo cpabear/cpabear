@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00249",
+  "hash": "48e20144f3a4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8.0%. With control risk at the maximum (100%), the risk of material misstatement equals inherent risk, 50%, and the revised detection risk is 4% ÷ 50% = 8%.\n\n**2.0%.** This multiplies audit risk by inherent risk: 4% × 50% = 2%. Detection risk is audit risk divided by the risk of material misstatement, not multiplied by part of it.\n\n**4.0%.** This divides audit risk by the revised control risk alone: 4% ÷ 100% = 4%. It leaves out inherent risk. The risk of material misstatement is inherent risk times control risk, 50% × 100% = 50%.\n\n**8.0%.** This is the answer. After the failed tests of controls, the risk of material misstatement is 50% × 100% = 50%, and detection risk is 4% ÷ 50% = 8%. The auditor responds with more persuasive substantive procedures, such as more extensive test counts at year-end.\n\n**20.0%.** This is the planned detection risk: 4% ÷ (50% × 40%) = 4% ÷ 20% = 20%. It rested on controls that turned out not to operate effectively for most of the year. Evidence inconsistent with the original assessment requires the auditor to revise it, and the detection risk that follows from it.\n\nThe $3,500,000 inventory balance is there to distract. The audit risk model uses only the three risks.",
+      "followups": [
+        "Why can't the auditor keep the planned 20%?",
+        "How should the inventory procedures change after the revision?",
+        "How did the chapter's Bear Co. example revise detection risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the audit risk model when tests of controls fail.\n\nThe risk assessment made in planning is a starting point, not a final answer. When further audit procedures produce evidence inconsistent with the evidence the original assessment rested on, the auditor revises the assessment and modifies the planned further audit procedures. A failed test of controls is the classic case: a control the auditor planned to rely on did not operate effectively, so control risk rises, often to the maximum.\n\nThe model then runs again with the new control risk:\n\n| | Planned | Revised |\n|---|---|---|\n| Inherent risk | 50% | 50% |\n| Control risk | 40% | 100% (maximum) |\n| Risk of material misstatement | 20% | 50% |\n| Detection risk (4% ÷ RMM) | 20% | 8% |\n\nWith control risk at the maximum, the risk of material misstatement simply equals inherent risk, and detection risk is audit risk divided by inherent risk.\n\nAudit risk stays at 4%. What changes is how much of the work the auditor's own procedures must do. A lower acceptable detection risk calls for more persuasive substantive procedures, such as more extensive test counts at year-end. So the revised acceptable level of detection risk is 8.0%. See [Revising the Risk Assessment](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#revising-the-risk-assessment).",
+      "followups": [
+        "What else can force a revised risk assessment?",
+        "Does AU-C 330 require a final check of the assessments?",
+        "Why does audit risk stay the same after the revision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the model.** Detection risk = Audit risk ÷ (Inherent risk × Control risk).\n2. **Update control risk.** The controls did not operate effectively for most of the year, so control risk is now at the maximum, 100%, not the planned 40%.\n3. **Compute the revised risk of material misstatement.** 50% × 100% = 50%. At maximum control risk, it equals inherent risk.\n4. **Solve for detection risk.** 4% ÷ 50% = 8%.\n5. **Compare with the plan.** Planned detection risk was 4% ÷ (50% × 40%) = 4% ÷ 20% = 20%. It falls from 20% to 8%, so the substantive work must become more persuasive.\n6. **Set aside the balance.** The $3,500,000 inventory is not a risk and does not enter the formula.\n\nThe revised acceptable level of detection risk is 8.0%.\n\nOn the exam, look for the fact that changes an input, here \"reassesses control risk at the maximum,\" and use the revised value. The planned figure, 20.0%, sits among the choices for anyone who stops at the plan.",
+      "followups": [
+        "What if control risk had been revised to 80%?",
+        "Why is maximum control risk entered as 100%?",
+        "What would a lower detection risk mean for test counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00249.mcq-explain-choices": 1,
+    "MCQ-AUD-00249.mcq-concept": 1,
+    "MCQ-AUD-00249.mcq-steps": 1
+  }
+}

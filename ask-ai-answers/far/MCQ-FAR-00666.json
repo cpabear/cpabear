@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00666",
+  "hash": "204e06406f9e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00666.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,400. Both the principal and the accrued interest are payables in francs, so both are remeasured at the year-end spot rate: $80,000 on the principal and $400 on the interest.\n\n**$40,000.** This remeasures the loan at the average rate, 2,000,000 × ($1.12 - $1.10) = $40,000, which leaves no change on the interest recorded at that rate. The average rate measures interest expense; the loan and the interest payable are remeasured at the year-end spot rate.\n\n**$80,000.** This remeasures the principal but not the accrued interest. The interest payable is also denominated in francs, so it is remeasured at the year-end rate too.\n\n**$80,400.** This is the answer. The principal rises by 2,000,000 × ($1.14 - $1.10) = $80,000. Three months of interest, 2,000,000 × 4% × 3/12 = 20,000 francs, is recorded at the average rate, 20,000 × $1.12 = $22,400, and remeasured at $1.14 to $22,800, a further $400.\n\n**$80,800.** This records interest expense at the October 1 rate, 20,000 × $1.10 = $22,000, so remeasuring to $22,800 adds $800. Interest expense is measured at the rates in effect as it accrues, approximated by the average rate, so only the change from $1.12 to $1.14 is a loss on the interest.\n\nGrizzly's 6% borrowing rate on dollar loans is there to distract: interest is computed at the loan's own 4% rate, in francs.",
+      "followups": [
+        "What interest expense does Grizzly report for Year 1?",
+        "What if the franc had weakened by year-end?",
+        "How would a lender account for this loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00666.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a foreign currency loan is accounted for at year-end. Borrowing in a foreign currency works like a purchase on account, with interest added, and two different rates apply.\n\n**Interest expense** is measured at the exchange rates in effect as the interest accrues. In practice, an average rate for the period approximates them.\n\n**The loan principal and the accrued interest payable** are both monetary items denominated in francs, so both are remeasured to the spot rate at the balance sheet date. The change in each is a transaction gain or loss.\n\n| Item | Francs | Recorded at | At $1.14 | Loss |\n|---|---:|---:|---:|---:|\n| Principal | 2,000,000 | $2,200,000 ($1.10) | $2,280,000 | $80,000 |\n| Accrued interest | 20,000 | $22,400 ($1.12) | $22,800 | $400 |\n| Total | | | | $80,400 |\n\nThe year-end entries:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 22,400\nDr. Foreign currency loss[lo] 400\nCr. Interest payable[l] 22,800\n```\n\n```journal\nDec 31, Year 1\nDr. Foreign currency loss[lo] 80,000\nCr. Notes payable[l] 80,000\n```\n\nThe franc strengthened, so Grizzly needs more dollars to repay: a loss on both payables. See [Foreign Currency Loans](/far/special-topics-and-transactions/foreign-currency-issues#foreign-currency-loans).",
+      "followups": [
+        "Why use an average rate for interest expense?",
+        "What happens when Grizzly repays on September 30?",
+        "Where are these transaction losses reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00666.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure the principal.** Recorded at 2,000,000 × $1.10 = $2,200,000; at year-end, 2,000,000 × $1.14 = $2,280,000. Loss: $80,000.\n2. **Compute the accrued interest in francs.** 2,000,000 × 4% × 3/12 = 20,000 francs, for October through December.\n3. **Record interest expense at the average rate.** 20,000 × $1.12 = $22,400.\n4. **Remeasure the interest payable.** 20,000 × $1.14 = $22,800. Loss: $22,800 - $22,400 = $400.\n5. **Total the losses.** $80,000 + $400 = $80,400.\n\nIgnore the 6% dollar borrowing rate; the loan's own 4% rate sets the interest.\n\nOn the exam, keep the two rates apart: the average rate for the expense, the year-end spot rate for every balance owed.",
+      "followups": [
+        "What if the franc loan carried 5% interest instead?",
+        "What if the year-end rate were $1.08?",
+        "How is interest expense for Year 2 measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00666.mcq-explain-choices": 1,
+    "MCQ-FAR-00666.mcq-concept": 1,
+    "MCQ-FAR-00666.mcq-steps": 1
+  }
+}

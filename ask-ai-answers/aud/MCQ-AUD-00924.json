@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00924",
+  "hash": "bf72adea89d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear's report with a qualified opinion for a departure from GAAP. A qualified issuer report must include the same basic elements as an unqualified one, and for an issuer that is not exempt, critical audit matters are one of them.\n\n**Bear's report with an adverse opinion for failing to consolidate.** Under AS 3105, the critical audit matter requirements do not apply when the auditor expresses an adverse opinion. The chapter's issuer adverse sample has no critical audit matters section for that reason.\n\n**Bear's report disclaiming an opinion for lack of inventory evidence.** The critical audit matter requirements do not apply to a disclaimer either.\n\n**Bear's report with a qualified opinion for a departure from GAAP.** This is the answer. The issuer qualified report keeps its standard sections, explains the departure in a paragraph after the opinion, and then continues with Basis for Opinion and Critical Audit Matters as in an unqualified report. The chapter's qualified sample for Bear's inventory write-downs shows exactly that.\n\n**Polar's unmodified report, with no engagement to report key matters.** Critical audit matters are a PCAOB requirement for issuers, and Polar is a nonissuer. Its counterpart, key audit matters, appears in a nonissuer report only when the auditor is engaged to communicate them, and Polar's auditor was not.",
+      "followups": [
+        "Does a critical audit matter ever replace a qualification?",
+        "Can a qualified nonissuer report include key audit matters?",
+        "Where does the CAM section sit in a qualified issuer report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when critical audit matters must appear, and how that depends on the type of opinion.\n\nIn plain English: critical audit matters describe the auditor's especially challenging, subjective, or complex judgments in the audit. The requirement follows the opinion. It applies when the report says the statements present fairly, with or without an exception, and falls away when the opinion is adverse or there is no opinion at all.\n\nThe rule, with its nonissuer parallel:\n\n| Opinion | Critical audit matters (issuer, not exempt) | Key audit matters (nonissuer) |\n|---|---|---|\n| Unqualified or unmodified | Required | Only if engaged |\n| Qualified | Required | Only if engaged |\n| Adverse | Not required | Not permitted, unless law or regulation requires |\n| Disclaimer | Not required | Not permitted, unless law or regulation requires |\n\nThe qualified issuer report includes critical audit matters because it must include the same basic elements as an unqualified report.\n\nApplied to the four reports: Bear's adverse and disclaimer reports fall outside the requirement, and Polar is a nonissuer that did not engage its auditor to report key matters. Only Bear's qualified report must include a critical audit matters section. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "followups": [
+        "What makes a matter a critical audit matter?",
+        "Why can't key audit matters accompany a disclaimer?",
+        "Does a CAM signal that something was misstated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00924.mcq-explain-choices": 1,
+    "MCQ-AUD-00924.mcq-concept": 1,
+    "MCQ-AUD-00924.mcq-remember": 1
+  }
+}

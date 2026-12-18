@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00087",
+  "hash": "b18c3c7dd8d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,000. Under the step-down method, Personnel is allocated first, to Maintenance as well as production, and Maintenance then passes on everything it holds to Hull and Rigging alone.\n\n**$92,000.** This spreads Maintenance's $160,000 over all 6,000 maintenance hours, including Personnel's 1,000, so Hull gets 3,000 ÷ 6,000 = 50%, or $80,000, plus $12,000. Personnel's costs are already allocated, and under the step-down method nothing comes back to a department once it has been allocated. Maintenance's costs go to Hull and Rigging on their 5,000 hours.\n\n**$103,200.** This allocates only Maintenance's own $152,000: 60% × $152,000 = $91,200, plus $12,000. It leaves out the $8,000 Maintenance received from Personnel in the first step. Maintenance passes on everything it holds, $160,000.\n\n**$106,200.** This is the direct method, which ignores the service Personnel gives Maintenance: Hull gets 30 ÷ 80 of Personnel's $40,000, or $15,000, and 60% of Maintenance's $152,000, or $91,200. Cub uses the step-down method.\n\n**$108,000.** This is the answer. Personnel's $40,000 goes out on the 100 employees outside Personnel, so Hull gets 30%, or $12,000, and Maintenance 20%, or $8,000. Maintenance then has $152,000 + $8,000 = $160,000, and Hull gets 3,000 ÷ 5,000 = 60%, or $96,000. Hull's total is $12,000 + $96,000 = $108,000.",
+      "followups": [
+        "How much does Rigging receive in total?",
+        "What if Cub allocated Maintenance first?",
+        "Does the order of the steps change the total allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the step-down (sequential) method of allocating service department costs.\n\nService departments serve one another as well as production. The direct method ignores that. The step-down method recognizes it in one direction: it allocates the service departments one at a time, in a set order. The first department's costs go to the remaining service departments as well as to production. Once a department's costs are allocated, nothing comes back to it, so later departments allocate only to the departments still waiting and to production.\n\nFor Cub, with Personnel first:\n\n| Step | Cost allocated | Base | Hull's share | To Hull |\n|---|---:|---|---:|---:|\n| 1. Personnel | $40,000 | 100 employees outside Personnel | 30% | $12,000 |\n| 2. Maintenance | $152,000 + $8,000 = $160,000 | 5,000 hours for Hull and Rigging | 60% | 96,000 |\n| **Total** | | | | **$108,000** |\n\nTwo details decide the answer. In step 1, Maintenance receives 20% of Personnel's cost, $8,000, and must pass it on with its own $152,000. In step 2, Personnel's 1,000 maintenance hours drop out of the base, because Personnel is already closed.\n\nRigging receives $20,000 + $64,000 = $84,000, and $108,000 + $84,000 = $192,000, every dollar of service cost. The methods differ only in how that total is split. See [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
+      "followups": [
+        "How does the reciprocal method treat these services?",
+        "What would Hull get under the direct method?",
+        "How does Hull use this cost in its overhead rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate Personnel first.** Its base is the employees outside Personnel: 20 + 30 + 50 = 100. Maintenance gets 20% × $40,000 = $8,000, Hull 30% = $12,000, and Rigging 50% = $20,000.\n2. **Total what Maintenance now holds.** $152,000 + $8,000 = $160,000.\n3. **Allocate Maintenance to production only.** Personnel is closed, so its 1,000 hours drop out. The base is 3,000 + 2,000 = 5,000 hours. Hull gets 3,000 ÷ 5,000 = 60% × $160,000 = $96,000, and Rigging 40% = $64,000.\n4. **Add Hull's two allocations.** $12,000 + $96,000 = $108,000.\n5. **Check.** Rigging gets $20,000 + $64,000 = $84,000, and $108,000 + $84,000 = $192,000 = $40,000 + $152,000.\n\nThe answer is $108,000.\n\nOn the exam, cross out each department's row in the usage table as soon as it is allocated. That keeps its hours out of every later base.",
+      "followups": [
+        "What does Hull do with the $108,000 next?",
+        "Would starting with Maintenance change Hull's total?",
+        "Why does Maintenance pass on the $8,000 it received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00087.mcq-explain-choices": 1,
+    "MCQ-BAR-00087.mcq-concept": 1,
+    "MCQ-BAR-00087.mcq-steps": 1
+  }
+}

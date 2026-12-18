@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01269",
+  "hash": "d418c4f9785c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. The retroactive rebate makes the price variable, and when Grizzly's estimate changes, the effect on units already delivered is recognized at once, in the period of the change.\n\n**$43,000.** This is the answer. The 500 second-quarter units are recognized at $90, or $45,000, and the 200 first-quarter units, already recognized at $100, are reduced by $10 each, or $2,000. $45,000 - $2,000 = $43,000.\n\n**$45,000.** This prices the second quarter's units at $90 but leaves the first quarter alone. Those 200 units were delivered, so their share of the price change cannot wait or be spread forward; it reduces revenue now.\n\n**$50,000.** This recognizes $100 a unit, as in the first quarter. Grizzly now expects Polar to buy more than 1,000 units, so the price it expects to be entitled to is $90 for every unit in the year.\n\n**$63,000.** This is cumulative revenue for the half year, 700 × $90. Second-quarter revenue is cumulative revenue less the $20,000 recognized in the first quarter.\n\n| | Units | Price | Revenue |\n|---|---:|---:|---:|\n| Cumulative through second quarter | 700 | $90 | $63,000 |\n| Recognized in first quarter | 200 | $100 | (20,000) |\n| Second quarter | | | $43,000 |",
+      "followups": [
+        "What refund liability does Grizzly report after the second quarter?",
+        "What if Polar later falls short of 1,000 units?",
+        "Should Grizzly have used $90 from the start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a change in the transaction price after some goods have been delivered. Estimates of variable consideration, like a volume rebate, are updated at each reporting date. When an update changes the price, the question is when the change reaches revenue.\n\nThe rule: a change in the transaction price is allocated to the performance obligations on the same basis as at contract inception. The part allocated to obligations already satisfied is recognized as revenue, or as a reduction of revenue, in the period the transaction price changes. It is not spread forward. The part for unsatisfied obligations is recognized as they are satisfied.\n\nGrizzly first expected Polar to fall short of 1,000 units, so it recognized $100 a unit, $20,000, in the first quarter. In the second quarter, Polar's acquisition changed the outlook, and Grizzly now expects the $90 price for every unit bought in the year. The 200 first-quarter units are already delivered, so their $10 reduction, $2,000, comes out of second-quarter revenue. The 500 new units are recognized at $90. Second-quarter revenue is $45,000 - $2,000 = $43,000, a cumulative catch-up to 700 × $90 = $63,000.\n\nSee [Changes in the Transaction Price](/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price).",
+      "followups": [
+        "Do changes in standalone selling prices cause a reallocation?",
+        "How is a resolved bonus allocated across two products?",
+        "Is the rebate estimate an expected value or most likely amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the new expected price.** Grizzly now expects Polar to pass 1,000 units, so every unit in the year is priced at $90.\n2. **Compute cumulative revenue at the new price.** 200 + 500 = 700 units × $90 = $63,000.\n3. **Subtract revenue already recognized.** First quarter: 200 × $100 = $20,000.\n4. **Compute second-quarter revenue.** $63,000 - $20,000 = $43,000.\n5. **Cross-check by pieces.** New units: 500 × $90 = $45,000; catch-up on old units: 200 × $10 = $2,000 reduction; $45,000 - $2,000 = $43,000.\n\nRevenue is $43,000. On the exam, compute the cumulative amount at the new estimate and subtract what earlier periods already recognized.",
+      "followups": [
+        "What entry records the $2,000 catch-up?",
+        "What if Grizzly expected the threshold from the start?",
+        "How would third-quarter revenue be computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01269.mcq-explain-choices": 1,
+    "MCQ-FAR-01269.mcq-concept": 1,
+    "MCQ-FAR-01269.mcq-steps": 1
+  }
+}

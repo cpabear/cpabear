@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00623",
+  "hash": "2934568d1dc9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain evidence about the control for October to December. The population for a test of controls must include every item subject to the control during the period the auditor intends to rely on it. Polar's auditor plans to rely on approval for all of Year 2 but drew the sample from January through September only.\n\n**Obtain evidence about the control for October to December.** This is the answer. The interim sample supports a conclusion about nine months. For the last three, the auditor either extends testing to purchase orders issued in those months or performs other procedures that cover them.\n\n**Rely for the full year without further testing.** Nine months of clean results do not cover the period of reliance. The control could have stopped working in November, and nothing in the sample would show it.\n\n**Project the January to September results to the whole year.** A sample represents only the population it was drawn from. October to December purchase orders had no chance of being selected, so the results cannot be projected to them, however clean they were.\n\n**Treat the October to December orders as deviations.** That rule is for a selected document that cannot be found, where there is no evidence the control was performed. These orders are not missing; they simply were not part of the population tested.",
+      "followups": [
+        "What other procedures could cover October to December?",
+        "Is the interim sample still useful for nine months?",
+        "What if Polar changed its approval process in November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the period of reliance defines the population. A test of controls supports reliance only for the items, and so the months, it covers. If the auditor wants to rely on a control for the full year, the population has to be every item subject to the control during the full year.\n\nThe rule: the population includes every item that was subject to the control during the period the auditor intends to rely on it. When testing covers only part of that period, the auditor must either extend testing to the remaining months or perform other procedures to cover them.\n\n| Months | Evidence from the interim sample | What the auditor still needs |\n|---|---|---|\n| January to September | 60 purchase orders, no deviations | Supported by the sample |\n| October to December | None; no order from these months could be selected | Extended testing or other procedures |\n\nThe clean result for the first nine months is real evidence, but only for those months. Projecting it to the rest of the year would treat orders that had no chance of selection as if the sample represented them. So to rely on approval for all of Year 2, the auditor obtains evidence about the control for October to December. See [Defining the Population and Sampling Unit](/aud/audit-sampling/sampling-for-tests-of-controls#defining-the-population-and-sampling-unit).",
+      "followups": [
+        "What if the auditor relied on the control only through September?",
+        "What population fits a daily cash reconciliation control?",
+        "How does the sampling unit match the control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00623.mcq-explain-choices": 1,
+    "MCQ-AUD-00623.mcq-concept": 1,
+    "MCQ-AUD-00623.mcq-remember": 1
+  }
+}

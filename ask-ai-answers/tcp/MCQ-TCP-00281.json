@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00281",
+  "hash": "fa5d5fa3cea2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. The 2024 loss arose while Panda Retail was a member, so it is the group's CNOL, and it offsets the income of every member. The deduction is limited to 80% of CTI before the NOL deduction: 80% × $350,000 = $280,000.\n\n**$20,000.** This applies the SRLY limit: 80% of Panda Retail's own $25,000 contribution to CTI. The SRLY rule applies to losses a member brings into the group from a year it was not a member. Panda Retail has been in the group since 2015, so its 2024 loss is a group loss.\n\n**$25,000.** This limits the deduction to Panda Retail's own income. A CNOL belongs to the group and offsets all members' income. Attribution to Panda Retail matters only if Panda Retail leaves.\n\n**$280,000.** This is the answer. CTI after the deduction is $350,000 - $280,000 = $70,000, and $600,000 - $280,000 = $320,000 of the CNOL carries forward to 2027.\n\n**$350,000.** This deducts the CNOL against all of CTI. A loss arising after 2017 can offset only 80% of CTI computed before the NOL deduction.",
+      "followups": [
+        "What tax does the group owe on the $70,000?",
+        "Does the CNOL still offset Panda Industries' income in 2027?",
+        "How long can the $320,000 carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a group's own CNOL and a loss a member brings into the group.\n\nThe idea: a loss incurred while a corporation is a member is a group loss, and the group can use it against anyone's income. Attributing it to the member that produced it is bookkeeping for the day that member leaves. Only a loss from before a member joined is fenced off to that member's own income.\n\nThe rules:\n\n- A CNOL follows the single-corporation NOL rules: for a loss arising after 2017, no carryback, an indefinite carryforward, and a deduction limited to 80% of CTI computed before the NOL deduction.\n- The CNOL is attributed to the members that produced it, which matters when a member leaves.\n- The SRLY rule limits only losses from years when the member was not part of the group.\n\n| | Group's CNOL | SRLY loss |\n|---|---|---|\n| When it arose | While the member was in the group | Before the member joined |\n| What it offsets | All members' income | Only the loss member's own contribution to CTI |\n| What the 80% limit applies to | The group's CTI | The member's contribution |\n\nPanda Retail has been a member since 2015, so the 2024 loss is a CNOL. The deduction is 80% × $350,000 = $280,000, which leaves CTI of $70,000 and $320,000 to carry forward. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "followups": [
+        "What if Panda Retail had joined the group in 2025?",
+        "Can the CNOL be carried back to earlier group years?",
+        "How is a CNOL split between two loss members?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00281.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loss.** It arose in 2024, while Panda Retail was a member (since 2015), so it is the group's CNOL, not a SRLY loss.\n2. **Set aside the attribution.** Panda Retail is staying in the group, so the CNOL offsets every member's income. Its $25,000 contribution does not limit anything.\n3. **Apply the 80% limit.** 80% × $350,000 = $280,000.\n4. **Compare with the CNOL available.** $600,000 is more than $280,000, so the limit controls. The deduction is $280,000.\n5. **Finish.** CTI is $350,000 - $280,000 = $70,000, and $600,000 - $280,000 = $320,000 carries forward.\n\nThe answer is $280,000.\n\nOn the exam, before you apply any member-level limit, ask when the loss arose. A loss from a year the member was in the group is the group's loss.",
+      "followups": [
+        "What if Panda Retail were sold at the end of 2026?",
+        "What if CTI before the NOL deduction were $900,000?",
+        "Which deductions come before the 80% limit is measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00281.mcq-explain-choices": 1,
+    "MCQ-TCP-00281.mcq-concept": 1,
+    "MCQ-TCP-00281.mcq-steps": 1
+  }
+}

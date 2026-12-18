@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01453",
+  "hash": "a1f957411887",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,056,000. Price elasticity of demand gives the percentage change in quantity for a given percentage change in price, so the new quantity is the old quantity adjusted by elasticity times the price change, and revenue is that quantity times the new price.\n\n**$825,000.** This turns the formula upside down. Dividing the 10% price change by 0.4 gives a 25% drop in quantity, to 37,500 pairs, and 37,500 × $22 = $825,000. Elasticity is the percentage change in quantity divided by the percentage change in price, so the quantity change is 0.4 × 10% = 4%.\n\n**$960,000.** This gets the new quantity right, 48,000 pairs, but prices it at the old $20. Once the increase takes effect, every pair sells for $22.\n\n**$1,056,000.** This is the answer. The price rises $2 ÷ $20 = 10%, so quantity falls 0.4 × 10% = 4%, from 50,000 to 48,000 pairs. Revenue is 48,000 × $22 = $1,056,000.\n\n**$1,100,000.** This multiplies the old 50,000 pairs by the new $22 price, as if buyers did not respond at all. Even inelastic demand falls somewhat when the price rises.\n\nRevenue rises from $1,000,000 to $1,056,000 because demand is inelastic: the 4% drop in quantity is smaller than the 10% rise in price. The $9 variable cost would matter for profit, not revenue.",
+      "followups": [
+        "What would revenue be if elasticity were -1.5?",
+        "How would profit change after the price increase?",
+        "When should I use the midpoint method instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to use price elasticity of demand to forecast the result of a price change.\n\nIn plain English, elasticity measures how sensitive buyers are to price. An elasticity of -0.4 means that for every 1% the price rises, the quantity demanded falls 0.4%. Buyers respond, but not much.\n\nThe rule:\n\nPED = % change in quantity demanded ÷ % change in price\n\nRearranged for a forecast, the % change in quantity = PED × % change in price. When the absolute value of PED is below 1, demand is inelastic, and a price increase raises total revenue because quantity falls by a smaller percentage than the price rises. Above 1, demand is elastic, and a price increase lowers revenue.\n\nApplied to Polar: the price rises from $20 to $22, a 10% increase measured from the current price. Quantity changes by -0.4 × 10% = -4%, so sales fall from 50,000 to 48,000 pairs. Total revenue moves from 50,000 × $20 = $1,000,000 to 48,000 × $22 = $1,056,000, the increase that inelastic demand predicts. The $9 variable cost does not affect revenue, though it shows that the contribution margin rises too, from $550,000 (50,000 × $11) to $624,000 (48,000 × $13).\n\nSee [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "followups": [
+        "What makes demand for a product inelastic?",
+        "What happens to revenue with unit elastic demand?",
+        "How do I classify demand with an elasticity of -1.5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the percentage change in price.** ($22 - $20) ÷ $20 = 10%.\n2. **Apply the elasticity.** % change in quantity = -0.4 × 10% = -4%.\n3. **Find the new quantity.** 50,000 × (1 - 0.04) = 48,000 pairs.\n4. **Multiply by the new price.** 48,000 × $22 = $1,056,000.\n5. **Check the direction.** Old revenue was 50,000 × $20 = $1,000,000. Demand is inelastic (0.4 is below 1), so revenue should rise, and it does.\n\nExpected revenue is $1,056,000. On the exam, write the elasticity formula first and solve it for the unknown, so you multiply rather than divide by mistake.",
+      "followups": [
+        "How would the midpoint method change this calculation?",
+        "What if Polar cut the price to $18 instead?",
+        "Does the $9 variable cost affect the pricing decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01453.mcq-explain-choices": 1,
+    "MCQ-BAR-01453.mcq-concept": 1,
+    "MCQ-BAR-01453.mcq-steps": 1
+  }
+}

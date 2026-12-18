@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00519",
+  "hash": "511a224792c1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,920. An S corporation's liquidation taxes all of the shareholder's appreciation once: Kodiak's $250,000 gain on the land passes through to Sam, and his stock produces another $90,000, for $340,000 taxed at 23.8%.\n\n**$0.** This applies the partnership rule, under which a partner who receives property and less cash than outside basis recognizes nothing. An S corporation recognizes gain on distributed property as if it sold it, and the gain passes through to Sam.\n\n**$21,420.** This taxes only Sam's gain on his stock: 23.8% × $90,000 = $21,420. The $250,000 gain that passes through from Kodiak raises his basis, but Sam is taxed on that gain too.\n\n**$59,500.** This taxes only the pass-through gain: 23.8% × $250,000 = $59,500, as if the higher basis absorbed everything Sam receives. He receives $400,000 + $60,000 = $460,000 for stock with a $370,000 basis, so $90,000 more is taxed.\n\n**$80,920.** This is the answer. Kodiak recognizes $400,000 - $150,000 = $250,000 on distributing the land, which passes through to Sam and raises his stock basis from $120,000 to $370,000. He receives $460,000 and recognizes $460,000 - $370,000 = $90,000 on his stock. His total gain is $250,000 + $90,000 = $340,000, the same as $460,000 less his original $120,000 basis, and the tax is 23.8% × $340,000 = $80,920.\n\nKodiak owes nothing itself: it has never been a C corporation, so the built-in gains tax cannot apply. The eight years it has owned the land are there to distract for the same reason; no recognition period is involved.",
+      "followups": [
+        "What would the same liquidation cost as a C corporation?",
+        "Why does Sam's total gain equal $460,000 less $120,000?",
+        "What if Kodiak had converted from C status in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the comparison of liquidations across entities, and why an S corporation's liquidation produces one level of tax.\n\nThe idea: an S corporation is treated as selling its assets when it liquidates, just like a C corporation, but the gain passes through to the shareholder instead of being taxed in the corporation, and it raises his stock basis before he figures his gain on the stock. The two pieces together equal what the shareholder receives less his original stock basis, taxed once.\n\n| | C corporation | S corporation | Partnership |\n|---|---|---|---|\n| Entity-level gain | Yes, taxed at 21% | Yes, passes through | No |\n| Owner's gain or loss | FMV - stock basis | FMV - stock basis after the pass-through | Only if cash exceeds outside basis |\n| Levels of tax | Two | One | One, often deferred |\n| Owner's basis in property | FMV | FMV | Remaining outside basis |\n\nSam's two pieces:\n\n| Piece | Amount |\n|---|---:|\n| Kodiak's gain on the land, passed through: $400,000 - $150,000 | $250,000 |\n| Sam's gain on the stock: $460,000 - ($120,000 + $250,000) | 90,000 |\n| Total gain, equal to $460,000 - $120,000 | $340,000 |\n| Tax at 23.8% | $80,920 |\n\nKodiak has never been a C corporation, so no built-in gains tax adds an entity-level cost. Sam takes a $400,000 FMV basis in the land. See [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations).",
+      "followups": [
+        "What would the partnership version of this liquidation cost?",
+        "Why does the S corporation recognize gain at all?",
+        "How does character differ between the two pieces?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00519.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Kodiak's gain on the land.** $400,000 - $150,000 = $250,000. It passes through to Sam.\n2. **Raise Sam's stock basis.** $120,000 + $250,000 = $370,000.\n3. **Find what Sam receives.** Land $400,000 + cash $60,000 = $460,000.\n4. **Find Sam's gain on the stock.** $460,000 - $370,000 = $90,000.\n5. **Add the two gains.** $250,000 + $90,000 = $340,000. Check: $460,000 - $120,000 original basis = $340,000.\n6. **Apply the rate.** 23.8% × $340,000 = $80,920.\n7. **Check for an entity-level tax.** Kodiak has never been a C corporation, so there is no built-in gains tax.\n\nAnswer: $80,920.\n\nOn the exam, the check in step 5 is a fast route: in an S corporation liquidation with no built-in gains tax, the shareholder's total gain is everything received less the original stock basis.",
+      "followups": [
+        "What if Sam's stock basis were $500,000?",
+        "What if Kodiak distributed only the land?",
+        "What if Kodiak's land had a $450,000 basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00519.mcq-explain-choices": 1,
+    "MCQ-TCP-00519.mcq-concept": 1,
+    "MCQ-TCP-00519.mcq-steps": 1
+  }
+}

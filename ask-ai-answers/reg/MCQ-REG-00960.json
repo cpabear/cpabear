@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00960",
+  "hash": "6cb894a38768",
+  "answers": [
+    {
+      "id": "MCQ-REG-00960.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the contract the president was tricked into signing as a delivery receipt. That is fraud in the execution, which makes a contract void; the other three defenses make a contract voidable.\n\n**Tricked into signing what she thinks is a receipt.** This is the answer. The president was deceived about the nature of the document itself and did not know she was making a contract. With no genuine assent at all, the contract is void: it has no legal effect, so there is nothing for Grizzly to cancel or keep.\n\n**Knowing lie that the roof is two years old.** This is fraud in the inducement: a knowing misrepresentation of a material fact, intended to induce reliance, on which Grizzly justifiably relied. Grizzly knew it was buying a building, so it did assent, though for a reason the seller planted. The contract is voidable by Grizzly.\n\n**Honest but wrong statement about accidents.** This is an innocent misrepresentation, a material misstatement made without knowledge that it was false. The contract is voidable, and Grizzly may rescind, but it may not recover damages.\n\n**Threat to report tax evasion.** This is duress: the landlord obtained Grizzly's agreement with an improper threat. Duress by an improper threat makes a contract voidable. Only duress by physical force makes it void.\n\n| Defense | Effect |\n|---|---|\n| Fraud in the execution | Void |\n| Duress by physical force | Void |\n| Fraud in the inducement | Voidable |\n| Innocent misrepresentation | Voidable (rescission, no damages) |\n| Duress by improper threat | Voidable |",
+      "followups": [
+        "What remedies does fraud in the inducement allow?",
+        "When does a unilateral mistake let a party avoid a contract?",
+        "How is undue influence different from duress?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00960.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a void contract and a voidable one when a party's assent was not genuine.\n\nThe idea: a voidable contract is real but flawed, and the party whose assent was not genuine may cancel it or keep it. A void contract never had legal effect at all, so neither party can enforce it, and there is no choice to make.\n\nThe rule: most defenses based on defective assent make a contract **voidable** by the party who was wronged or mistaken: fraud in the inducement, innocent misrepresentation, mutual mistake, duress by an improper threat, and undue influence. Two make it **void**: **fraud in the execution**, where a party is tricked about the nature of the document itself and does not know it is a contract, and duress by physical force.\n\nApplied here: Grizzly's president thought she was signing a delivery receipt. She never meant to make a contract, so the purchase contract is void. In the other three agreements, Grizzly knew it was contracting. The seller's knowing lie about the roof is fraud in the inducement, the honest mistake about the truck is an innocent misrepresentation, and the threat to report a crime is duress by an improper threat. Each of those contracts is voidable at Grizzly's option.\n\nSee [Defenses Based on Defective Assent](/reg/business-law/contracts#defenses-based-on-defective-assent) for each defense and its effect.",
+      "followups": [
+        "Can Grizzly choose to keep a voidable contract?",
+        "What is the difference between mutual and unilateral mistake?",
+        "Does innocent misrepresentation allow damages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00960.mcq-explain-choices": 1,
+    "MCQ-REG-00960.mcq-concept": 1
+  }
+}

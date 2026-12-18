@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00363",
+  "hash": "ef5c49024ab0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. The disclosure covers how much more than the accrual the loss could reach: $600,000 - $250,000 = $350,000.\n\n**$100,000.** This is $250,000 - $150,000, the excess of the best estimate over the minimum of the range. It looks down from the accrual instead of up. The disclosure is about loss that could exceed what Kodiak has accrued.\n\n**$350,000.** This is the answer. Counsel's range runs to $600,000, and Kodiak has accrued $250,000, so the loss could be up to $600,000 - $250,000 = $350,000 more.\n\n**$450,000.** This is $600,000 - $150,000, the width of the whole range measured from its minimum. Kodiak has already accrued $250,000, not $150,000, so only the amount above $250,000 is additional.\n\n**$650,000.** This is $900,000 - $250,000, measured from the plaintiff's demand. A demand is not an estimate of the loss, so the disclosure uses counsel's range, which tops out at $600,000.\n\nThe $900,000 demand is there to distract. The accrual itself, $250,000, is reported with a descriptive name such as \"estimated litigation liability,\" not \"reserve.\"",
+      "followups": [
+        "What if counsel had named no most likely amount?",
+        "Must the note disclose the $250,000 accrued?",
+        "Why is \"reserve\" not used for the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Accruing a probable loss does not end the reporting. If it is reasonably possible that the loss will exceed the amount accrued, the notes must say so, because a reader who saw only the accrual would not know how much worse the outcome could be.\n\nFor an accrued loss, the note gives:\n\n- The nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued.\n- If the loss could exceed the accrual, the nature of the contingency and an estimate of the additional loss or range, or a statement that no estimate can be made.\n\nThe accrual should carry a descriptive name, such as \"estimated litigation liability,\" not \"reserve.\"\n\nThe additional loss is always measured from the accrual to the top of counsel's range:\n\n| Item | Kodiak |\n|---|---|\n| Top of counsel's range | $600,000 |\n| Less: amount accrued (best estimate) | (250,000) |\n| Reasonably possible additional loss | $350,000 |\n\nThe minimum of the range does not enter the calculation here, because Kodiak accrued the best estimate, not the minimum. The plaintiff's $900,000 demand does not enter either. So Kodiak discloses up to $350,000 of additional loss. See [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "followups": [
+        "Why is the plaintiff's demand ignored?",
+        "Does a reasonably possible loss with no accrual get the same note?",
+        "What if counsel could not estimate the possible excess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00363.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the accrual.** The loss is probable and counsel names $250,000 as the most likely amount, so Kodiak accrues $250,000.\n2. **Find the top of the range.** Counsel estimates the loss at $150,000 to $600,000, so the top is $600,000.\n3. **Compute the possible excess.** $600,000 - $250,000 = $350,000.\n4. **Set aside distractors.** The $900,000 the plaintiff seeks is not an estimate, and the $150,000 minimum is not the amount accrued.\n5. **Answer.** Kodiak discloses a reasonably possible loss of up to $350,000 in excess of the amount accrued.\n\nOn the exam, the disclosed excess is always the top of counsel's range minus whatever was accrued, whether that accrual is the best estimate or the minimum.",
+      "followups": [
+        "What journal entry records the $250,000 accrual?",
+        "How would the note change if no range existed?",
+        "Is the reasonably possible excess ever accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00363.mcq-explain-choices": 1,
+    "MCQ-FAR-00363.mcq-concept": 1,
+    "MCQ-FAR-00363.mcq-steps": 1
+  }
+}

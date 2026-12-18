@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00622",
+  "hash": "7d7907058f11",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00622.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak's IT director oversees the work and decides on every fix. A firm can perform a readiness assessment and later the examination only if management keeps every management responsibility, and this arrangement leaves them with Kodiak.\n\n**The firm writes and installs a firewall review procedure.** Designing and implementing a control is a management responsibility. A firm that did so would be examining its own work in next year's SOC 2® examination, a self-review threat, and its independence would be impaired.\n\n**Kodiak's IT director oversees the work and decides on every fix.** This is the answer. The AICPA Code's general requirements for nonattest services are met when management assumes all management responsibilities and designates an individual with suitable skill, knowledge, or experience to oversee the service, evaluate its adequacy and results, and accept responsibility for the results. Honeycomb & Hollow can recommend a review of firewall rule changes; Kodiak's IT director decides what to adopt, and Kodiak puts it in place. The firm also documents that understanding with Kodiak.\n\n**The firm's consulting staff, not its audit team, designs the fix.** Independence rules apply to the firm, not only to the engagement team. Designing a control is a management responsibility whichever of the firm's staff do it, so moving the work to another department changes nothing.\n\n**Kodiak's description discloses that the firm designed the review.** Disclosure does not cure an impairment. The firm would still have performed a management responsibility for a client it will examine.",
+      "followups": [
+        "What does a readiness assessment compare controls against?",
+        "Does a readiness assessment end in an opinion?",
+        "Can Kodiak's engineers build a fix the firm recommended?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00622.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a firm can perform a readiness assessment for a client and still be independent for that client's later SOC 2® examination.\n\nA readiness assessment is an advisory service: the firm compares the organization's controls with the Trust Services Criteria, points out gaps, and recommends fixes. It ends in findings for management, not an opinion for users. Because it is a nonattest service for a future attest client, the AICPA Code's general requirements for nonattest services set the limits.\n\n| The firm may | The firm may not |\n|---|---|\n| Compare controls with the criteria and point out gaps | Decide which controls to adopt |\n| Recommend fixes | Design or implement the controls |\n| Document its understanding with the client | Operate the controls |\n\nThe firm must also be satisfied that management will assume all management responsibilities; oversee the service through an individual, preferably in senior management, with suitable skill, knowledge, or experience; evaluate the adequacy and results of the service; and accept responsibility for the results.\n\nKodiak's assessment found that no one reviews changes to its firewall rules. If the firm writes and installs a review procedure, it designs and implements a control, and next year it would examine its own work. If Kodiak's IT director oversees the assessment and decides on every fix, with Kodiak putting it in place, the decisions stay with management, and Honeycomb & Hollow stays independent. See [Readiness Assessments](/isc/soc-engagements/planning-and-performing-soc-engagements#readiness-assessments).",
+      "followups": [
+        "How did Polar's readiness assessment handle access approvals?",
+        "Which management responsibilities must the firm avoid?",
+        "What does the firm document with Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00622.mcq-explain-choices": 1,
+    "MCQ-ISC-00622.mcq-concept": 1,
+    "MCQ-ISC-00622.mcq-remember": 1
+  }
+}

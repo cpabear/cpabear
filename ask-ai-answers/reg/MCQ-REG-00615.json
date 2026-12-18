@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00615",
+  "hash": "907c83e20b3a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200: the $2,000 of ordinary dividends in box 1a plus the $1,200 of the nondividend distribution that exceeds Ned's $1,800 basis.\n\n**$2,000.** This treats the whole $3,000 nondividend distribution as a return of capital. A return of capital reduces basis only to zero. Ned's basis was $1,800, so the other $3,000 - $1,800 = $1,200 is capital gain.\n\n**$3,200.** This is the answer: $2,000 of dividends + $1,200 of gain. The gain is long-term, because Ned has held the shares for six years.\n\n**$4,700.** This adds box 1b to box 1a: $2,000 + $1,500 + $1,200. Qualified dividends are part of total ordinary dividends, so adding them counts $1,500 twice.\n\n**$5,000.** This is the draft's figure, which taxes the whole nondividend distribution as a dividend: $2,000 + $3,000. Box 3 is a return of capital up to Ned's basis, not a dividend.\n\nAfter the distribution, Ned's basis in the shares is zero, so any later sale of them will be all gain.",
+      "followups": [
+        "How is the $1,200 of gain reported?",
+        "What if Ned had held the shares for six months?",
+        "What would Ned's basis be if box 3 were $1,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a nondividend distribution, box 3 of Form 1099-DIV. A nondividend distribution is a return of capital: the shareholder getting back part of his own investment rather than a share of earnings. It is not income. Instead, it reduces the basis of the shares, and once basis reaches zero, any further amount is capital gain.\n\n| Part of the box 3 amount | Treatment |\n|---|---|\n| Up to basis | Return of capital: reduces basis, not income |\n| Beyond basis | Capital gain, long-term if the shares were held more than a year |\n\nNed's box 3 is $3,000, against a basis of $1,800:\n\n- The first $1,800 reduces his basis to zero.\n- The other $3,000 - $1,800 = $1,200 is long-term capital gain, since he has held the shares for six years.\n\nBox 1a, $2,000, is the only dividend. It goes on line 3b, with the $1,500 from box 1b on line 3a; box 1b is part of box 1a, never an addition to it. So gross income from the form is $2,000 + $1,200 = $3,200, and Ned's basis is now zero. See [Dividends on Form 1099-DIV](/reg/taxation-of-individuals/how-to-review-form-1040#dividends-on-form-1099-div).",
+      "followups": [
+        "What happens to Ned's basis for a later sale?",
+        "What if the box 3 amount had been $1,500?",
+        "What if Ned later sells the shares for $4,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take box 1a.** $2,000 of ordinary dividends, on line 3b. Box 1b's $1,500 is already inside it.\n2. **Apply box 3 against basis.** The $3,000 nondividend distribution meets $1,800 of basis. The first $1,800 is a return of capital, reducing basis to $0.\n3. **Treat the excess as gain.** $3,000 - $1,800 = $1,200 of capital gain.\n4. **Find the holding period.** Six years, so the gain is long-term.\n5. **Total the income.** $2,000 + $1,200 = $3,200.\n6. **Compare with the draft.** The draft's $5,000 overstates income by $5,000 - $3,200 = $1,800, the part of box 3 that was only a return of capital.\n\nOn the exam, when box 3 appears, find the basis before you compute anything. The answer turns on whether the distribution exceeds it.",
+      "followups": [
+        "What if Ned's basis had been $5,000?",
+        "What is Ned's basis after the distribution?",
+        "Where does the $1,500 of qualified dividends go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00615.mcq-explain-choices": 1,
+    "MCQ-REG-00615.mcq-concept": 1,
+    "MCQ-REG-00615.mcq-steps": 1
+  }
+}

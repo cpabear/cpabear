@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00746",
+  "hash": "2d9217087b22",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00746.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a 10% failure rate would rarely produce 25 clean days. If the review failed 1 day in 10, a random sample of 25 days would come back clean only about 7% of the time, so a clean result makes a rate that high unlikely.\n\n**It proves the review was performed on every day of the period.** A sample gives reasonable assurance, not proof. The other 365 - 25 = 340 days were not inspected, and a few of them could have been missed without the sample catching it.\n\n**It covers a large share of the period's 365 days.** It does not: 25 ÷ 365 is about 6.8%, under 7% of the period. The sample's assurance comes from its size measured against the tolerable rate, not from the share of the population it covers.\n\n**A 10% failure rate would rarely produce 25 clean days.** This is the answer. The chance that 25 randomly chosen days are all clean when each day has a 90% chance of being clean is 0.9 multiplied by itself 25 times, about 0.07, or 7%. Put the other way, at 90% confidence a clean sample of 25 shows that the population deviation rate is no more than 8.8%, within the roughly 1 in 10 that the methodology's sample sizes are built to tolerate.\n\n**Combined with last year's results, it covers two full periods.** Evidence from prior engagements does not reduce or add to the testing of operating effectiveness in the current period. Last year's clean result is there to distract.\n\nTwo numbers in this question round to about 7%: the share of days tested and the chance of a clean sample at a 10% failure rate. Only the second explains why the sample works.",
+      "followups": [
+        "What does one deviation in 25 do to the upper limit?",
+        "Why do sample sizes target about 1 failure in 10?",
+        "Would the same logic work for a weekly control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00746.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a fairly small sample can support a conclusion about a whole year.\n\nThe idea: the service auditor is not trying to show the review never failed. It is trying to show the failure rate is low enough to tolerate. If the rate were too high, random sampling would run into a failure quickly. A long clean run is unlikely when failures are common, so a clean run is evidence that they are not.\n\nThe rule: the sample sizes in Honeycomb & Hollow's methodology are built around tolerating about 1 failure in 10. If a control really failed 10% of the time, the chance that 25 randomly chosen instances would all be clean is\n\n$$0.9^{25} \\approx 0.07$$\n\nabout 7%. At 90% confidence, a clean sample of 25 shows that the population deviation rate is no more than 8.8%. The size of the sample, not its share of the population, gives this assurance, and evidence from prior engagements plays no part in the current period's testing.\n\nApplied to Polar's daily backup job review: 25 of 365 days were tested, and none deviated. That small share, under 7% of the days, does not matter. What matters is that a review failing 1 day in 10 would rarely have produced 25 clean days in a row (about 7% of the time). So the service auditor can conclude, with reasonable assurance rather than proof, that the failure rate is below what it tolerates. Last year's clean examination adds nothing.\n\nSo the clean sample supports the conclusion because a 10% failure rate would rarely produce 25 clean days. See [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes).",
+      "followups": [
+        "How does 1 deviation in 40 compare to the tolerable rate?",
+        "Does sample size depend on how many days are in the period?",
+        "What does \"reasonable assurance\" mean for a sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00746.mcq-explain-choices": 1,
+    "MCQ-ISC-00746.mcq-concept": 1,
+    "MCQ-ISC-00746.mcq-remember": 1
+  }
+}

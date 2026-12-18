@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00372",
+  "hash": "cfdab62bc83a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $375,000. Grizzly accrues its own 25% share plus its share of the insolvent party's costs, undiscounted.\n\n**$300,000.** This is Grizzly's own share only: 25% × $1,200,000 = $300,000. The accrual also includes Grizzly's share of amounts that other responsible parties will not pay, such as the insolvent party's share.\n\n**$360,000.** This applies Grizzly's 25% to the insolvent party's share: 25% × $240,000 = $60,000, plus $300,000. But the insolvent party's 20% is spread over the paying parties only, and they hold 80% of the shares. Grizzly absorbs 25/80 of it, not 25%.\n\n**$375,000.** This is the answer. The insolvent party's share is 20% × $1,200,000 = $240,000, and Grizzly absorbs 25/80 × $240,000 = $75,000. The liability is $300,000 + $75,000 = $375,000.\n\n**$1,200,000.** This accrues the whole cleanup because responsible parties are jointly and severally liable. The government could collect the whole cost from any one party, but each party accrues its allocable share plus its share of what others will not pay.\n\nTwo facts support the answer without changing it. The required post-remediation monitoring is already in the $1,200,000 estimate, as it should be. And the payment schedule is not fixed, so the accrual is not discounted.",
+      "followups": [
+        "What if two of the other parties were insolvent?",
+        "Which costs belong in a remediation estimate?",
+        "When can a remediation liability be discounted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Environmental remediation liabilities follow the loss contingency rules, with a few refinements for cleanups.\n\n**When to accrue.** Once a company associated with a site, for example one that sent waste there, is named a potentially responsible party (PRP), an unfavorable outcome is presumed probable. The best estimate is accrued, or the minimum of a range when no amount is better.\n\n**Whose costs.** PRPs are usually jointly and severally liable, so the government could collect everything from any one of them. Each PRP accrues its **allocable share**, plus its **share of any amount others will not pay**, such as an insolvent PRP's share. That orphan share is spread over the paying parties in proportion to their own shares.\n\n**What costs.** The estimate includes incremental direct costs, such as engineers, contractors, government oversight, and required post-remediation monitoring, plus the compensation of employees who will spend significant time directly on the cleanup.\n\n**Discounting.** None, unless the amount and timing of payments are fixed or reliably determinable.\n\nFor Grizzly:\n\n| Piece | Computation | Amount |\n|---|---|---|\n| Own share | 25% × $1,200,000 | $300,000 |\n| Share of insolvent party's $240,000 | 25/80 × $240,000 | 75,000 |\n| Liability | | $375,000 |\n\n```journal\nDec 31, Year 1\nDr. Environmental remediation expense[x] 375,000\nCr. Environmental remediation liability[l] 375,000\n```\n\nSee [Environmental Remediation Liabilities](/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
+      "followups": [
+        "Why is the insolvent share split by 80% and not 100%?",
+        "How does a remediation liability differ from an ARO?",
+        "What if an insurer agreed to cover part of the cleanup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the accrual.** Grizzly sent waste to the landfill and has been named a PRP, so the loss is presumed probable, and the best estimate makes it estimable.\n2. **Start from the total.** The best estimate is $1,200,000, and it already includes the required monitoring.\n3. **Compute Grizzly's own share.** 25% × $1,200,000 = $300,000.\n4. **Compute the insolvent party's share.** 20% × $1,200,000 = $240,000.\n5. **Find the paying parties' combined share.** 100% - 20% = 80%.\n6. **Allocate the orphan share.** 25/80 × $240,000 = $75,000.\n7. **Add.** $300,000 + $75,000 = $375,000.\n8. **Check discounting.** The payment schedule is not fixed, so the $375,000 is not discounted.\n\nAs a check, 25/80 of the total cleanup is also $375,000: $1,200,000 × 25/80 = $375,000. On the exam, dividing a paying party's share by the paying parties' combined share gives the answer in one step.",
+      "followups": [
+        "What if the parties absorbed the orphan share equally instead?",
+        "Would the monitoring costs be accrued separately?",
+        "How would a probable insurance recovery be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00372.mcq-explain-choices": 1,
+    "MCQ-FAR-00372.mcq-concept": 1,
+    "MCQ-FAR-00372.mcq-steps": 1
+  }
+}

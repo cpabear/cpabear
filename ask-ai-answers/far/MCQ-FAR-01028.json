@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01028",
+  "hash": "d1edeb78fcd3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01028.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is interest on a loan to be repaid when the division is sold. Three rules decide which costs go in the results of a discontinued component: depreciation stops at held-for-sale classification, interest on debt tied to the sale is allocated, and general corporate overhead is not.\n\n**Head office costs.** These are general corporate overhead. They are not allocated to discontinued operations, even if they used to be charged to the division, because selling the division will not make them go away. They stay in continuing operations.\n\n**Interest on a loan to be repaid when the division is sold.** This is the answer. Interest on debt that must be repaid because of the sale, or that the buyer will assume, is allocated to discontinued operations. The debt is tied to the division and ends with its sale.\n\n**Depreciation for August to December.** Depreciation stops when the component is classified as held for sale, on August 1 here. The assets are carried at the lower of carrying amount or fair value less costs to sell, with no further depreciation. Depreciation for January through July is included, but none is recorded after that.\n\n**Interest on unrelated corporate bonds.** Allocating other interest is permitted but not required. Because the question asks what Grizzly must include, this choice fails: Grizzly may leave the interest in continuing operations.\n\n| Cost | In discontinued operations? |\n|---|---|\n| Head office overhead | Never |\n| Interest on debt repaid or assumed in the sale | Always |\n| Depreciation after the held-for-sale date | Not recorded |\n| Other interest | Optional |",
+      "followups": [
+        "Is interest on the disposal group's liabilities still accrued?",
+        "Does depreciation for January through July go in discontinued operations?",
+        "Are prior years' results also reclassified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01028.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which costs belong in the income or loss from operations of a discontinued component.\n\nThe idea: discontinued operations should show what goes away when the component goes away. Costs that leave with the division belong there; costs the rest of the company will keep paying stay in continuing operations.\n\nThe rules:\n\n1. **Depreciation stops** when the component is classified as held for sale. Its assets are carried at the lower of carrying amount or fair value less costs to sell, with no depreciation or amortization. Interest and other expenses on the disposal group's liabilities continue to be accrued.\n2. **Interest** on debt that the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.\n3. **General corporate overhead** is not allocated, even if it used to be charged to the division.\n\nApplied to Grizzly: the loan that must be repaid when the division is sold falls under the second rule, so its interest must be included. The head office costs fall under the third rule and stay in continuing operations. Depreciation for August through December is not recorded at all under the first rule. Interest on unrelated corporate bonds may be allocated but need not be.\n\nSee [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
+      "followups": [
+        "How much depreciation is recorded for January through July?",
+        "What happens to comparative years' results for the division?",
+        "Why does overhead stay in continuing operations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01028.mcq-explain-choices": 1,
+    "MCQ-FAR-01028.mcq-concept": 1,
+    "MCQ-FAR-01028.mcq-remember": 1
+  }
+}

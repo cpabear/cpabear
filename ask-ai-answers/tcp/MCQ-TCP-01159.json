@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01159",
+  "hash": "59ee2fcd9022",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01159.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. A net §1231 gain is ordinary income to the extent of nonrecaptured net §1231 losses from the prior 5 years, and the rest is long-term capital gain.\n\n**$0.** This treats the whole $50,000 as ordinary income because Jordan has deducted §1231 losses before. The lookback does not taint the whole gain; it makes ordinary only as much of it as the nonrecaptured losses inside the 5-year window, here $12,000.\n\n**$12,000.** This is the ordinary part of the gain, the amount recaptured by the lookback rule. The question asks for the long-term capital gain, which is what is left after the recapture.\n\n**$18,000.** This counts both losses: $50,000 - $20,000 - $12,000 = $18,000. The lookback period for 2027 is the 5 prior years, 2022 through 2026. The 2021 loss is outside it, so it no longer turns any gain into ordinary income.\n\n**$38,000.** This is the answer. The only loss in 2022 through 2026 is the $12,000 loss from 2024, and no §1231 gain since then has recaptured any of it. So $12,000 of the 2027 gain is ordinary income, and $50,000 - $12,000 = $38,000 is long-term capital gain.\n\n| Year | Net §1231 result | In the 2027 window? |\n|---|---:|---|\n| 2021 | ($20,000) | No |\n| 2022 and 2023 | 0 | Yes |\n| 2024 | (12,000) | Yes |\n| 2025 and 2026 | 0 | Yes |\n\nAfter 2027, none of the 2024 loss remains to recapture.",
+      "followups": [
+        "What if Jordan had a $5,000 §1231 gain in 2025?",
+        "Does the lookback apply in a year with a net loss?",
+        "How does lookback recapture affect the 25% layer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01159.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the §1231 lookback rule.\n\nThe idea: §1231 gives an ordinary loss on a net loss and capital gain on a net gain. Without a limit, a taxpayer could sell loss assets in one year for ordinary deductions and gain assets the next year for capital gains. The lookback rule closes that gap by making a later net gain ordinary until the earlier ordinary losses have been recaptured.\n\nThe rule: a current net §1231 gain is ordinary income to the extent of **nonrecaptured net §1231 losses** from the **prior 5 years**, meaning losses deducted as ordinary in those years that have not already been recaptured. Only the excess is long-term capital gain. The rule applies only in a year with a net gain.\n\nApplied to Jordan: the window for 2027 is 2022 through 2026. The 2021 loss is outside it and drops away. The 2024 loss of $12,000 is inside it, and no later gain has recaptured it. So $12,000 of the $50,000 net §1231 gain is ordinary income, and $38,000 is long-term capital gain.\n\nThe chapter's [The §1231 Lookback Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule) section works an example in which a loss is partly recaptured in a later year.",
+      "followups": [
+        "Why does the lookback rule exist at all?",
+        "What if Jordan's 2024 loss had been recaptured in 2025?",
+        "Does the lookback apply to Jordan's gains on stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01159.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a net §1231 gain.** Jordan's 2027 net §1231 result is a $50,000 gain, so the lookback applies.\n2. **Set the window.** The 5 prior years are 2022 through 2026.\n3. **Add the net §1231 losses inside it.** Only 2024: $12,000. The 2021 loss is outside the window.\n4. **Subtract any amounts already recaptured.** There were no §1231 gains in 2025 or 2026, so all $12,000 remains nonrecaptured.\n5. **Split the gain.** Ordinary income: $12,000. Long-term capital gain: $50,000 - $12,000 = $38,000.\n\nThe answer is $38,000. On the exam, write out the five years before the current one and cross off anything older.",
+      "followups": [
+        "What if 2027 had a net §1231 loss instead?",
+        "How much of the 2024 loss remains for 2028?",
+        "Would a $10,000 loss in 2022 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01159.mcq-explain-choices": 2,
+    "MCQ-TCP-01159.mcq-concept": 2,
+    "MCQ-TCP-01159.mcq-steps": 2
+  }
+}

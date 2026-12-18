@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01085",
+  "hash": "fa4f66889770",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $490,000: the outstanding encumbrances, the finance director's earmark, and the fund balance appropriated in the Year 3 budget, $90,000 + $150,000 + $250,000 = $490,000.\n\n**$240,000.** This counts the encumbrances and the earmark, $90,000 + $150,000, but leaves out the $250,000 of fund balance used in the Year 3 budget. When next year's budget uses existing fund balance to cover a projected excess of expenditures over revenues, that amount, up to the projected deficit, is assigned. The board has shown its intent to spend it in Year 3.\n\n**$400,000.** This counts the earmark and the budget appropriation, $150,000 + $250,000, but leaves out the $90,000 of outstanding purchase orders. GASB 54 has no separate encumbrance classification. Encumbrances are reported within the classification that already applies to the resources, and for ordinary general fund money that is usually assigned.\n\n**$490,000.** This is the answer. All three items reflect intent to use resources for a specific purpose, expressed by the board or an official it authorized, without the formal action a commitment needs: $90,000 + $150,000 + $250,000 = $490,000.\n\n**$890,000.** This adds the $400,000 the board set aside for a new fire station: $490,000 + $400,000 = $890,000. An ordinance of the highest level of decision-making authority is formal action, which makes that amount committed, not assigned.\n\nThe $60,000 supplies inventory is nonspendable, and it is not in any choice. The $3,000,000 total confirms there is plenty of fund balance to support the assignments: after nonspendable, committed, and assigned amounts, $3,000,000 - $60,000 - $400,000 - $490,000 = $2,050,000 is still unassigned.",
+      "followups": [
+        "What if the budget appropriated more than the projected deficit?",
+        "When would encumbrances be reported as restricted instead?",
+        "Can the board itself assign fund balance without an ordinance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what assigned fund balance holds: resources the government intends to use for a specific purpose, where the intent falls short of a restriction or a commitment.\n\nThe idea: assigned is the softest constraint short of none. No outside party is involved and no ordinance is needed. The governing body, or a body or official it has delegated authority to, such as the finance director, simply signals what the money is for.\n\nThe rule, with the two common sources the chapter names:\n\n- **Fund balance appropriated in next year's budget.** Existing fund balance used to cover a projected deficit is assigned, up to the projected excess of expenditures over revenues.\n- **Outstanding encumbrances.** They are reported within the classification that already applies to the resources; for ordinary general fund money, that is usually assigned. There is no separate encumbrance classification.\n\nApplied to Panda:\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Supplies inventory | $60,000 | Nonspendable |\n| Outstanding purchase orders for supplies | 90,000 | Assigned |\n| Finance director's earmark for software | 150,000 | Assigned |\n| Fund balance used in the Year 3 budget | 250,000 | Assigned |\n| Fire station set aside by ordinance | 400,000 | Committed |\n\nAssigned fund balance is $90,000 + $150,000 + $250,000 = $490,000. An assignment can never push unassigned fund balance below zero, but here $2,050,000 remains unassigned. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "followups": [
+        "Why can't encumbrances have their own classification?",
+        "How is assigned used in funds other than the general fund?",
+        "What must the notes say about who can assign amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01085.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the nonspendable item.** Supplies inventory of $60,000 is not in spendable form, so it is nonspendable, not assigned.\n2. **Remove the committed item.** The $400,000 set aside by board ordinance is formal action of the highest level of decision-making authority, so it is committed.\n3. **Classify the encumbrances.** The $90,000 of purchase orders for general operating supplies will be paid with ordinary general fund money, so they are reported as assigned.\n4. **Classify the earmark.** The finance director acted under authority delegated by the board: $150,000 assigned.\n5. **Classify the budget appropriation.** The $250,000 of existing fund balance covers the projected excess of expenditures over revenues in the Year 3 budget, so it is assigned.\n6. **Add the assigned amounts.** $90,000 + $150,000 + $250,000 = $490,000.\n7. **Check unassigned stays positive.** $3,000,000 - $60,000 - $400,000 - $490,000 = $2,050,000, so no assignment needs to be limited.\n\nThe answer is $490,000.\n\nOn the exam, run that last check every time an assigned question gives total fund balance. It catches the case where earmarks exceed what is left.",
+      "followups": [
+        "What if the earmarks exceeded the remaining fund balance?",
+        "How is the fire station amount shown in net position?",
+        "What entry records the finance director's earmark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01085.mcq-explain-choices": 1,
+    "MCQ-BAR-01085.mcq-concept": 1,
+    "MCQ-BAR-01085.mcq-steps": 1
+  }
+}

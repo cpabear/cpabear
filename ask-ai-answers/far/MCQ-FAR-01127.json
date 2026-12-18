@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01127",
+  "hash": "8c86672515d6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Capitalized interest is avoidable interest, but it can never exceed the interest the company actually incurred during the period.\n\n**$80,000.** This capitalizes only the 8% interest on the $1,000,000 construction loan. When weighted-average accumulated expenditures (WAAE) exceed the specific borrowing, the $1,400,000 excess also bears interest, at the weighted-average rate on the company's other debt, 10%.\n\n**$192,000.** This applies the 8% construction loan rate to all $2,400,000 of WAAE. The specific rate covers only the amount specifically borrowed, $1,000,000; the rest uses the rate on other debt.\n\n**$200,000.** This is the answer. Avoidable interest is ($1,000,000 × 8%) + ($1,400,000 × 10%) = $80,000 + $140,000 = $220,000. Actual interest is $80,000 + ($1,200,000 × 10%) = $200,000. The lower amount is capitalized.\n\n**$220,000.** This is avoidable interest computed correctly but not capped. Polar incurred only $200,000 of interest in Year 2, and a company cannot capitalize interest it did not incur.\n\n| Step | Amount |\n|---|---:|\n| Interest on specific borrowing ($1,000,000 × 8%) | $80,000 |\n| Interest on excess WAAE ($1,400,000 × 10%) | 140,000 |\n| Avoidable interest | $220,000 |\n| Actual interest incurred | $200,000 |\n| Capitalized (lower of the two) | $200,000 |\n\nThe $3,600,000 of total expenditures is not used; interest is based on WAAE.",
+      "followups": [
+        "How is WAAE computed from the expenditure dates?",
+        "Would Polar expense any interest in Year 2?",
+        "What if Polar had two other notes at different rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cap on capitalized interest. When a company builds an asset for its own use, the interest it would have avoided by not building is part of the asset's cost. But the capitalized amount is a slice of the company's real interest cost, so it can never be larger than the interest actually incurred.\n\nThe rule works in three steps:\n\n1. Compute weighted-average accumulated expenditures (WAAE).\n2. Apply the rate on any specific construction borrowing to WAAE up to that borrowing, and the weighted-average rate on other debt to any excess.\n3. Cap the result at the actual interest incurred during the period.\n\nFor Polar, WAAE of $2,400,000 exceeds the $1,000,000 construction loan by $1,400,000. Avoidable interest is $80,000 on the loan plus $140,000 on the excess at 10%, or $220,000. But Polar's actual interest is only $80,000 on the loan plus $120,000 on the $1,200,000 note, or $200,000. The cap binds, so Polar capitalizes $200,000, all of its interest for the year, and expenses nothing. The cap tends to bind when WAAE is large compared with the company's total debt, as it is here.\n\nThe chapter works the three steps in [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
+      "followups": [
+        "What kinds of assets qualify for interest capitalization?",
+        "Does interest earned on unspent loan proceeds reduce the amount?",
+        "When does interest capitalization stop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare WAAE with the specific borrowing.** WAAE is $2,400,000 and the construction loan is $1,000,000, so the excess is $1,400,000.\n2. **Apply the specific rate to the loan.** $1,000,000 × 8% = $80,000.\n3. **Apply the rate on other debt to the excess.** The only other debt is the 10% note: $1,400,000 × 10% = $140,000.\n4. **Add for avoidable interest.** $80,000 + $140,000 = $220,000.\n5. **Compute actual interest.** $80,000 + ($1,200,000 × 10%) = $80,000 + $120,000 = $200,000.\n6. **Capitalize the lower amount.** $200,000 is less than $220,000, so Polar capitalizes $200,000.\n\nThe answer is $200,000. On the exam, always compute actual interest as the last step, even when you expect the cap not to matter.",
+      "followups": [
+        "What if the note's rate were 6% instead?",
+        "How is the capitalized interest recorded in a journal entry?",
+        "What if WAAE were below the construction loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01127.mcq-explain-choices": 1,
+    "MCQ-FAR-01127.mcq-concept": 1,
+    "MCQ-FAR-01127.mcq-steps": 1
+  }
+}

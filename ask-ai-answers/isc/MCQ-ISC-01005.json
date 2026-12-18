@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01005",
+  "hash": "6dc07878551c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is recording which party manages each PCI DSS requirement. Requirement 12.8 calls for a record of which requirements each service provider manages, which the entity manages, and which they share, and Kodiak never made one for the log reviews.\n\n**Performing due diligence before engaging Ursa.** Kodiak did this: the stem says it performed due diligence before moving the page. Due diligence checks a provider before engagement. It does not divide the ongoing work between the two parties.\n\n**Monitoring Ursa's compliance status every 12 months.** Kodiak reviews Ursa's Attestation of Compliance every year, which meets this part. An attestation shows that Ursa meets the requirements it is responsible for. It does not tell Kodiak which duties stayed with Kodiak.\n\n**Keeping a written agreement acknowledging Ursa's responsibility.** Kodiak has this agreement. In it, Ursa acknowledges responsibility for the security of the account data it handles. That is a general acknowledgment, not a requirement-by-requirement split of who does what.\n\n**Recording which party manages each requirement.** This is the answer. Had Kodiak recorded which requirements Ursa manages, which it manages, and which they share, the review of the checkout servers' logs would have had an owner. Instead, each assumed the other was doing it, and no one did.\n\nKodiak met four of the five parts of Requirement 12.8, including keeping Ursa on its list of providers. The gap shows why the fifth matters: outsourcing work does not outsource responsibility, and shared work needs a clear owner.",
+      "followups": [
+        "What must Ursa provide Kodiak under Requirement 12.9?",
+        "Does Ursa's compliance make Kodiak compliant?",
+        "How else can a service provider show its compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how PCI DSS expects an entity to manage the third-party service providers it shares card data with.\n\nThe idea: outsourcing card work does not outsource the responsibility. Using a compliant service provider does not make an entity compliant, and the entity must manage each provider so that nothing falls between the two of them.\n\nThe rule: Requirement 12.8 applies to every service provider with which the entity shares account data or that could affect the security of that data. The entity must:\n\n1. Keep a list of those providers, with a description of each one's services.\n2. Keep written agreements in which each acknowledges responsibility for the security of the account data it handles.\n3. Follow an established process, including due diligence, before engaging a provider.\n4. Monitor each provider's PCI DSS compliance status at least once every 12 months.\n5. Record which requirements each provider manages, which the entity manages, and which they share.\n\nRequirement 12.9 gives providers the matching duties, such as acknowledging their responsibility in writing and giving customers information about their compliance when asked.\n\nApplied to Kodiak: it did due diligence, listed Ursa, has the written agreement, and checks Ursa's Attestation of Compliance every year. It never recorded who handles which requirements, so the log review for the checkout servers had no owner. That missing record is the failure.\n\nSee [Managing Third-Party Service Providers](/isc/regulations-standards-and-frameworks#managing-third-party-service-providers) in the chapter.",
+      "followups": [
+        "What is an Attestation of Compliance?",
+        "Which requirement covers reviewing the security logs themselves?",
+        "What agreement does HIPAA require with a vendor like Ursa?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01005.mcq-explain-choices": 1,
+    "MCQ-ISC-01005.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01078",
+  "hash": "a22e4ecbd359",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a note breaking relevant expense captions into specified natural expenses. A public business entity keeps its income statement as it is and adds a tabular note that shows what each relevant expense caption is made of.\n\n**A note breaking expense captions into natural expenses.** This is the answer. For each relevant caption, such as Polar's cost of sales and its selling, general, and administrative expenses, the note shows purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains. Polar also discloses its total selling expenses and how it defines them.\n\n**New lines on the face of the income statement.** The new rules leave the face of the income statement unchanged. The breakdown is a disclosure, not a new presentation format, so Polar keeps its captions by function.\n\n**A note splitting revenue into categories.** Disaggregating revenue by product line, geography, timing, and similar categories comes from the revenue standard, ASC 606. It applies to revenue and is a separate requirement.\n\n**A note listing significant segment expenses.** Significant segment expenses provided to the chief operating decision maker come from segment reporting under ASC 280. That is a separate disclosure, and the FAR blueprint leaves segment reporting to BAR.\n\nThe common thread in the wrong choices: each is a real disclosure or presentation, but of something else (the face of the statement, revenue, or segments).",
+      "followups": [
+        "When does the expense disaggregation note first apply?",
+        "Must a private company provide this expense note?",
+        "Does Polar also disclose its total selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the expense disaggregation note under ASU 2024-03. The idea: most companies present expenses by function, such as cost of sales and selling, general, and administrative expenses, which hides what the money was spent on. Readers want to see the nature of those costs, so the standard adds a note that opens up each caption.\n\nThe rule: starting with annual periods beginning after December 15, 2026, a public business entity adds a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains. It also discloses total selling expenses and its definition of them. The face of the income statement does not change.\n\nApplied to Polar: as a public business entity with captions for cost of sales and for selling, general, and administrative expenses, Polar adds a table showing how much of each caption is employee compensation, depreciation, and the other required categories, plus its total selling expenses and its definition of them. It adds no lines to the income statement, and the revenue and segment disclosures are separate requirements.\n\nSee [Expense Disaggregation (ASU 2024-03)](/far/financial-statement-presentation/notes-to-financial-statements#expense-disaggregation-asu-2024-03).",
+      "followups": [
+        "Does a private company have to provide this note?",
+        "When does the requirement take effect?",
+        "How does this differ from the segment expense disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01078.mcq-explain-choices": 1,
+    "MCQ-FAR-01078.mcq-concept": 1,
+    "MCQ-FAR-01078.mcq-remember": 1
+  }
+}

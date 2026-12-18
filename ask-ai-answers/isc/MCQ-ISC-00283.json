@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00283",
+  "hash": "130b2ecd06e4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a vendor billing Polar for goods that never arrived. The three-way match compares the invoice with the purchase order and with the receiving record, and goods that never arrived have no receipt to match.\n\n**A buyer orders goods that Polar does not actually need.** The match takes the purchase order as given. If an unneeded order is placed and the vendor bills exactly what was ordered and delivered, all three documents agree and the invoice passes. The control for this risk comes earlier: approval of the purchase order before Polar commits to buy.\n\n**A vendor bills Polar for goods that never arrived.** This is the answer. The receiving record is the match's evidence that goods arrived. An invoice for goods never received has nothing to agree with on the receiving side, so the match fails and the invoice is held. The same comparison catches quantities billed above those received, and the comparison with the purchase order catches prices above the order.\n\n**A vendor's bank account is changed to a fraudster's account.** Bank account details sit in the vendor master file, which the match never reads. An invoice can agree perfectly with the order and the receipt and still be paid to the wrong account. The control is over changes to the vendor master; as the chapter puts it, whoever can change that file can change whom Polar pays.\n\n**An invoice is recorded in the wrong accounting period.** The match compares quantities and prices across three documents. It does not compare an invoice's date with the period end, so a correctly matched invoice can still be booked in the wrong period. That takes a cutoff review.",
+      "followups": [
+        "What controls protect the vendor master file?",
+        "Would the match catch a price above the purchase order?",
+        "Which DFD process reads the vendor master file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the three-way match is designed to do, and just as important, what it is not.\n\nThe idea: the match is a comparison of three documents. The purchase order says what Polar ordered and at what price, the receiving record says what arrived, and the invoice says what the vendor bills. Its purpose is that Polar pays only for goods it ordered and received, at the agreed price. A control can only catch errors that show up in the data it compares.\n\n| Error | Caught by the match? | Control that covers it |\n|---|---|---|\n| Billing for goods never received | Yes | The match: there is no receipt |\n| Quantity billed above quantity received | Yes | The match |\n| Price above the purchase order | Yes | The match |\n| An order Polar did not need | No | Purchase order approval |\n| A vendor's bank account changed | No | Vendor master controls |\n| An invoice in the wrong period | No | Cutoff review |\n\nApplied to the question, only the vendor billing for goods that never arrived leaves a trace in the three documents: an invoice with no matching receipt. The other three errors can pass a perfect match, because whether an order was needed, where the money goes, and which period an invoice belongs to are not things the three documents disagree about.\n\nOn the exam, test each choice by asking whether the error would make the three documents disagree. If it would not, the match cannot catch it.",
+      "followups": [
+        "Why is the three-way match business value-adding?",
+        "What happens to an invoice that fails the match?",
+        "Where does the match sit on the chapter's flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00283.mcq-explain-choices": 1,
+    "MCQ-ISC-00283.mcq-concept": 1,
+    "MCQ-ISC-00283.mcq-remember": 1
+  }
+}

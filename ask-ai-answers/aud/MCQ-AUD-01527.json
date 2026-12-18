@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01527",
+  "hash": "700891953af9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Join the invoices to the customers table on customer number. In a normalized database, each fact is stored once, so the auditor gets related facts by joining tables through their keys.\n\n**Group the invoices by the state field in the invoices table.** There is no such field. Normalization keeps a customer's state in the customers table only, rather than repeating it on each of the 48,000 invoices. A candidate who pictures one flat file, like a spreadsheet, makes this mistake.\n\n**Join the invoices to the customers table on customer number.** This is the answer. The customer number on each invoice is a foreign key: it refers to the primary key of the customers table. Joining on it attaches each customer's state to that customer's invoices, and the query can then total the amounts by state.\n\n**Join the invoices to the customers table on invoice number.** The invoice number is the invoices table's primary key. It identifies each invoice uniquely but does not appear in the customers table, so it cannot link the two. A join must use a field that both tables share.\n\n**Ask Polar to copy each customer's state onto every invoice record.** This would undo the normalization, storing the same fact thousands of times and opening the door to inconsistencies, such as one invoice showing an old state and another the new one. It is also unnecessary, because the join already gives the auditor the answer.\n\n| Field | In the customers table | In the invoices table |\n|---|---|---|\n| Customer number | Primary key | Foreign key |\n| Invoice number | Not present | Primary key |\n| State | Stored here | Not stored |",
+      "followups": [
+        "What is the difference between a primary key and a foreign key?",
+        "How would a join test the completeness of revenue?",
+        "Why does normalization reduce inconsistencies in the data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how relational databases store data and why the auditor has to join tables to use them.\n\nThe idea: instead of one big file, a relational database keeps related facts in separate tables, each about one kind of thing, such as customers or invoices. Each row is a record and each column a field. Tables connect through keys:\n\n- A **primary key** uniquely identifies each record in its own table, such as the invoice number.\n- A **foreign key** is a field in one table that refers to the primary key of another. The customer number on an invoice points to the customer's record.\n\n**Normalization** organizes the tables so that each fact is stored only once. A customer's state sits in the customers table, not on every invoice. That reduces redundancy and prevents inconsistent copies, but it means most audit questions need a **join**: linking tables through their keys to bring related facts together.\n\nAt Polar, the invoices hold the amounts and the customers table holds the states. The link between them is the customer number, the foreign key in the invoices table. Joining on it gives each invoice its customer's state, and the auditor can then total Year 2 invoices by state. The same technique supports audit tests, such as joining shipments to invoices to look for unbilled sales.\n\nSee [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
+      "followups": [
+        "What does a record represent in a relational table?",
+        "How would I find shipments with no matching invoice?",
+        "Why is a customer number a nominal field?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01527.mcq-explain-choices": 1,
+    "MCQ-AUD-01527.mcq-concept": 1
+  }
+}

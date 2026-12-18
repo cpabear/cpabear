@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00701",
+  "hash": "7ad1450bf639",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Private company shares remeasured each period using internal forecasts.\" The reconciliation of beginning and ending balances is required only for measurements that are both recurring and Level 3, and Kodiak, a public business entity, must give it for those.\n\n**Listed shares remeasured each period at their quoted market price.** Recurring, but Level 1: a quoted price for identical shares in an active market. Kodiak discloses the fair value and its level, and no reconciliation.\n\n**Corporate bonds remeasured each period by matrix pricing from similar bonds.** Recurring, but Level 2: matrix pricing uses observable prices of similar securities. Kodiak describes the technique and inputs, but gives no reconciliation.\n\n**A building written down once to fair value using internal cash flow forecasts.** Level 3, but nonrecurring: the building is measured at fair value only because it was impaired. Kodiak discloses the reason for the measurement, along with the techniques, the inputs, and quantitative information about the significant unobservable inputs. The reconciliation applies only to recurring measurements.\n\n**Private company shares remeasured each period using internal forecasts.** This is the answer. The shares are measured at fair value every period, and internal forecasts are unobservable inputs, so this is a recurring Level 3 measurement. Kodiak reconciles the beginning and ending balances, showing purchases, sales, gains and losses, and transfers into or out of Level 3.",
+      "followups": [
+        "What disclosures apply to the impaired building?",
+        "Why does matrix pricing make the bonds Level 2?",
+        "What quantitative information about unobservable inputs is disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how fair value disclosures grow with judgment: the less observable the inputs, the more an entity tells users about them.\n\n| Measurement | Disclosure added |\n|---|---|\n| Every class at fair value | The fair value and its level in the hierarchy |\n| Level 2 and Level 3 | The valuation techniques and inputs, and any change in technique |\n| Level 3 | Quantitative information about the significant unobservable inputs |\n| Recurring Level 3, public entities | A reconciliation of beginning to ending balances: purchases, sales, gains and losses, and transfers into or out of Level 3 |\n| Nonrecurring | The reason for the measurement |\n\nTwo distinctions decide this question. A **recurring** measurement is made every period, as for investments carried at fair value; a **nonrecurring** one happens only when something triggers it, such as an impairment write-down. And the level comes from the inputs: quoted prices for identical items are Level 1, observable data such as similar bonds' prices are Level 2, and internal forecasts are Level 3.\n\nOnly the private company shares are both recurring and Level 3, so they alone need the reconciliation. The building is Level 3 too, but it is measured once, so it gets the reason for the measurement instead. See [Disclosures](/far/special-topics-and-transactions/fair-value-measurement#disclosures).",
+      "followups": [
+        "Why do Level 3 measurements get the most disclosure?",
+        "Does a change in valuation technique need disclosure?",
+        "Is a goodwill impairment measurement nonrecurring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00701.mcq-explain-choices": 1,
+    "MCQ-FAR-00701.mcq-concept": 1,
+    "MCQ-FAR-00701.mcq-remember": 1
+  }
+}

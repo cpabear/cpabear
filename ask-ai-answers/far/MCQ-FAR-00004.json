@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00004",
+  "hash": "e549a3839fd3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Retained earnings rise by net income and fall by dividends declared: $300,000 + net income - $45,000 = $375,000.\n\n**$30,000.** This subtracts the dividends from the $75,000 increase. Dividends reduced retained earnings, so net income must have exceeded the increase by the amount of the dividends, not fallen short of it.\n\n**$75,000.** This is the increase in retained earnings alone. Net income also had to cover the $45,000 of dividends declared.\n\n**$112,000.** This backs the $8,000 of other comprehensive income out of the change: $75,000 + $45,000 - $8,000. OCI goes to accumulated other comprehensive income (AOCI), a separate component of equity, so it does not explain any of the change in retained earnings.\n\n**$120,000.** This is the answer: the $75,000 increase plus the $45,000 of dividends declared.\n\nTwo facts are distractors. The $100,000 stock issuance increases contributed capital, and the $8,000 of OCI increases AOCI. Neither passes through retained earnings.",
+      "followups": [
+        "Do stock dividends reduce retained earnings too?",
+        "Why doesn't OCI go into retained earnings?",
+        "How does net income reach the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statements articulate. Net income from the income statement flows into retained earnings, and the statement of changes in stockholders' equity shows the link:\n\nBeginning retained earnings + net income - dividends declared = ending retained earnings\n\nBecause the statements tie together, you can solve for any one amount. Here net income is the unknown: $300,000 + net income - $45,000 = $375,000, so net income is $375,000 - $300,000 + $45,000 = $120,000.\n\nThe question also tests what does not belong in that rollforward:\n\n- **Other comprehensive income** flows into accumulated other comprehensive income, not retained earnings. Grizzly's $8,000 of OCI changes a different equity account.\n- **Stock issued for cash** increases contributed capital, not retained earnings.\n- **Dividends** reduce retained earnings when they are declared, whether or not they have been paid.\n\nThe chapter works the same kind of problem with Bear Co. in [How the Statements Articulate](/far/introduction-and-conceptual-framework/introduction#how-the-statements-articulate).",
+      "followups": [
+        "What are the three links between the statements?",
+        "Do dividends declared or paid reduce retained earnings?",
+        "How does the cash flow statement tie to the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00004.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the retained earnings rollforward.** Beginning + net income - dividends declared = ending.\n2. **Drop what does not belong.** The $100,000 stock issuance goes to contributed capital, and the $8,000 of OCI goes to accumulated other comprehensive income. Neither touches retained earnings.\n3. **Fill in the known amounts.** $300,000 + net income - $45,000 = $375,000.\n4. **Solve.** Net income = $375,000 - $300,000 + $45,000 = $120,000.\n5. **Check it.** $300,000 + $120,000 - $45,000 = $375,000, which ties to the ending balance.\n\nA quick shortcut for the exam: net income equals the change in retained earnings plus the dividends declared, $75,000 + $45,000 = $120,000.",
+      "followups": [
+        "What if retained earnings had decreased instead?",
+        "How would a net loss show in this rollforward?",
+        "Where would the OCI appear in Grizzly's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00004.mcq-explain-choices": 1,
+    "MCQ-FAR-00004.mcq-concept": 1,
+    "MCQ-FAR-00004.mcq-steps": 1
+  }
+}

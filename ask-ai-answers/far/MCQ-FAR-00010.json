@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00010",
+  "hash": "c30e087fb376",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $0. A cash dividend reduces retained earnings when the board declares it, and it reaches the statement of cash flows only when it is paid.\n\n**$0; $0.** This waits for the payment to reduce retained earnings. The declaration on December 20, Year 1, creates the liability and reduces retained earnings.\n\n**$0; $30,000.** This reverses the timing of the two effects: retained earnings fall in Year 1, and the cash leaves in Year 2.\n\n**$30,000; $0.** This is the answer. The declaration reduces retained earnings by $30,000 and creates dividends payable on the Year 1 balance sheet. No cash leaves until January 15, Year 2, so the Year 1 statement of cash flows shows no outflow.\n\n**$30,000; $30,000.** This reports the cash outflow at declaration. The payment is a Year 2 financing outflow.\n\nThe dividend is a distribution to owners, not an expense, so the $210,000 of net income is not affected. The declaration entry:\n\n```journal\nDec 20, Year 1\nDr. Retained earnings[e] 30,000\nCr. Dividends payable[l] 30,000\n```",
+      "followups": [
+        "Is a dividend payment an operating or financing outflow?",
+        "What entry records the January 15 payment?",
+        "What does the date of record actually do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one transaction reaches different statements at different times. A cash dividend has three dates, and only two of them affect the statements:\n\n| Date | What happens | Effect on the statements |\n|---|---|---|\n| Declaration, December 20, Year 1 | The board commits to pay | Retained earnings fall, and dividends payable, a liability, appears |\n| Record, January 5, Year 2 | Polar fixes who gets paid | None |\n| Payment, January 15, Year 2 | Cash goes out | A financing outflow in Year 2 |\n\nSo the Year 1 statement of changes in stockholders' equity shows the $30,000 reduction of retained earnings, and the Year 1 statement of cash flows shows nothing. The December 31, Year 1, balance sheet carries the $30,000 as dividends payable.\n\nThe chapter makes the same point: retained earnings fall by the dividends declared, whether or not they have been paid, and the payments appear in the statement of cash flows. A dividend is never an expense, so net income is unaffected. See [How the Statements Articulate](/far/introduction-and-conceptual-framework/introduction#how-the-statements-articulate).",
+      "followups": [
+        "Is dividends payable a current liability?",
+        "How would a stock dividend differ?",
+        "Why isn't a dividend an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00010.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the declaration date.** December 20, Year 1. Declaring a cash dividend creates a liability and reduces retained earnings right then.\n2. **Find the effect on retained earnings for Year 1.** The declaration falls in Year 1, so retained earnings fall by $30,000 in the Year 1 statement of changes in stockholders' equity.\n3. **Find the payment date.** January 15, Year 2. Cash flows are reported when the cash moves.\n4. **Find the cash flow for Year 1.** No cash left in Year 1, so the outflow is $0. The $30,000 is a Year 2 financing outflow.\n5. **Set aside the distractors.** The record date, January 5, Year 2, and the $210,000 of net income change neither amount.\n6. **Answer in the order asked.** Retained earnings, then the cash flow: $30,000; $0.",
+      "followups": [
+        "What does the Year 1 balance sheet show for the dividend?",
+        "What entry records the payment on January 15?",
+        "What if Polar had paid on December 28?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00010.mcq-explain-choices": 1,
+    "MCQ-FAR-00010.mcq-concept": 1,
+    "MCQ-FAR-00010.mcq-steps": 1
+  }
+}

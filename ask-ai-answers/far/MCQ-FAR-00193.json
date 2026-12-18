@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00193",
+  "hash": "3cd668c6e03c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $590. Polar gives up a note carried at $30,600 and receives $30,210 of cash while taking on a $200 recourse liability: $30,600 - ($30,210 - $200) = $590.\n\n**$390.** This is the loss before the recourse obligation: $30,600 - $30,210 = $390. Because the transfer is a sale with recourse, Polar must record the recourse obligation as a liability at its $200 fair value, which adds $200 to the loss.\n\n**$500.** This computes the bank's discount on the $30,000 face amount: $30,000 × 10% × 6/12 = $1,500. That gives proceeds of $31,800 - $1,500 = $30,300 and a loss of $30,600 - $30,300 + $200 = $500. The bank discounts what it will collect at maturity, the $31,800 maturity value, so the discount is $1,590.\n\n**$590.** This is the answer. The maturity value is $30,000 + $30,000 × 8% × 9/12 = $31,800. The bank's discount for the six months remaining is $31,800 × 10% × 6/12 = $1,590, so the proceeds are $30,210. The carrying amount is the face plus three months of accrued interest, $30,000 + $600 = $30,600. Net of the recourse liability, Polar receives $30,010, which is $590 less than the carrying amount.\n\n**$1,790.** This adds the $200 recourse liability to the bank's whole $1,590 discount: $1,590 + $200 = $1,790. The maturity value includes $1,200 of interest for the six months after the transfer ($30,000 × 8% × 6/12), which offsets most of the discount. The loss compares proceeds with the carrying amount, not the discount alone.\n\n```journal\nJul 1, Year 2\nDr. Cash[a] 30,210\nDr. Loss on sale of note receivable[lo] 590\nCr. Notes receivable[a] 30,000\nCr. Interest receivable[a] 600\nCr. Recourse liability[l] 200\n```",
+      "followups": [
+        "What if the transfer did not qualify as a sale?",
+        "What if the bank had no recourse to Polar?",
+        "Why is interest accrued before computing the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests discounting a note at a bank, and how recourse affects the loss when the transfer is a sale.\n\nA company that needs cash before a note matures can **discount** it: the bank pays the maturity value less its charge, then collects the full maturity value from the maker. The chapter works it in four steps:\n\n1. **Maturity value:** face value plus interest to maturity.\n2. **Bank discount:** maturity value × bank rate × time remaining.\n3. **Proceeds:** maturity value less the bank discount.\n4. **Gain or loss:** proceeds compared with the carrying amount, face value plus interest accrued to date.\n\nDiscounting is a transfer of a receivable, so it is a sale only if Polar gives up control. Banks often discount **with recourse**: if the maker does not pay, Polar must. When the transfer still qualifies as a sale, Polar records the recourse obligation as a liability at fair value, which increases the loss.\n\nFor Polar:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Maturity value | $30,000 + $30,000 × 8% × 9/12 | $31,800 |\n| Bank discount | $31,800 × 10% × 6/12 | 1,590 |\n| Proceeds | $31,800 - $1,590 | 30,210 |\n| Carrying amount | $30,000 + $30,000 × 8% × 3/12 | 30,600 |\n| Loss before recourse | $30,600 - $30,210 | 390 |\n| **Loss, with $200 recourse liability** | $390 + $200 | **590** |\n\nSee [Discounting a Note at a Bank](/far/assets/cash-and-receivables#discounting-a-note-at-a-bank).",
+      "followups": [
+        "How would a borrowing be recorded instead of a sale?",
+        "When does discounting a note produce a gain?",
+        "What three conditions make a transfer a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00193.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the maturity value.** Interest for the full nine months: $30,000 × 8% × 9/12 = $1,800. Maturity value: $30,000 + $1,800 = $31,800.\n2. **Count the months remaining.** The note runs April 1 to January 1, Year 3. On July 1, six months remain.\n3. **Compute the bank discount.** $31,800 × 10% × 6/12 = $1,590.\n4. **Compute the proceeds.** $31,800 - $1,590 = $30,210.\n5. **Compute the carrying amount.** Face plus interest accrued for April through June: $30,000 × 8% × 3/12 = $600, so $30,000 + $600 = $30,600.\n6. **Compute the loss before recourse.** $30,600 - $30,210 = $390.\n7. **Add the recourse liability.** $390 + $200 = $590.\n\nOn the exam, apply the bank's rate to the maturity value, not the face, and use the time remaining after the discount date, not the note's full term.",
+      "followups": [
+        "What if Polar discounted the note on October 1?",
+        "What if the bank's rate were 8%?",
+        "What entry records the interest accrued through June 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00193.mcq-explain-choices": 1,
+    "MCQ-FAR-00193.mcq-concept": 1,
+    "MCQ-FAR-00193.mcq-steps": 1
+  }
+}

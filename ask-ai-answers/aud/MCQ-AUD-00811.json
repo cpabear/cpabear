@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00811",
+  "hash": "79de1f300eff",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a note on the fire, saying its effect cannot yet be estimated. The fire is a nonrecognized subsequent event, and a material one must be disclosed with its nature and an estimate of its effect, or a statement that no estimate can be made.\n\n**An accrued loss for management's best guess of the damage.** The distribution center was intact on December 31, Year 1, so the fire is a condition that arose after the balance sheet date. Nonrecognized events are never recorded in the year just ended, however large or however well estimated.\n\n**A note on the fire, saying its effect cannot yet be estimated.** This is the answer. ASC 855 requires the note to give the nature of the event and either an estimate of its financial effect or a statement that such an estimate cannot be made. With the insurer still deciding and management unable to estimate the net loss, Polar gives that statement now.\n\n**Nothing until the insurer decides and the loss can be estimated.** Disclosure cannot wait for an estimate. The rule itself allows for an estimate that cannot yet be made, so the statements go out with a note that says so. Leaving the fire out would make the statements misleading.\n\n**An emphasis-of-matter paragraph in the auditor's report instead.** An emphasis-of-matter paragraph only draws attention to a matter already disclosed in the statements. It cannot replace a disclosure the framework requires. If Polar refused to disclose, the statements would be misstated by the omission, and the auditor would modify its opinion.\n\nPolar's $2,400,000 of Year 1 net income is there to distract. Nothing is recorded for the fire, so net income is unchanged.",
+      "followups": [
+        "What if management could estimate the net loss?",
+        "When would Polar also present pro forma data?",
+        "What opinion follows if Polar refuses to disclose the fire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a note on a nonrecognized subsequent event must say. Because a nonrecognized event is never recorded in the year just ended, the note is its only treatment, so it has to tell readers enough.\n\nWhen leaving an event out would make the statements misleading, ASC 855 requires the entity to disclose:\n\n- the nature of the event; and\n- an estimate of its financial effect, or a statement that such an estimate cannot be made.\n\nThe second item is an either-or, which is the point of this question. An estimate that cannot yet be made does not delay the disclosure or excuse it; the note simply says that no estimate can be made. Occasionally an event is so significant that the entity also presents pro forma data, showing its effect as if it had occurred on the balance sheet date.\n\nThe auditor checks that the note is there and complete. A note that describes the event but gives neither an estimate nor a statement that none can be made is incomplete. An emphasis-of-matter paragraph is no substitute, because it can only point to something already disclosed.\n\nFor Polar, the February 9 fire destroyed a distribution center that was intact at year-end, so nothing is accrued. The loss is material, and with the insurer still deciding, management cannot estimate the net loss. So Polar's notes describe the fire and state that its effect cannot yet be estimated. See [Disclosing Nonrecognized Events](/aud/completing-the-audit-and-reporting/subsequent-events#disclosing-nonrecognized-events).",
+      "followups": [
+        "Is a note without an estimate or statement acceptable?",
+        "Would the auditor's opinion be modified for this fire?",
+        "How does an emphasis-of-matter paragraph differ from disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00811.mcq-explain-choices": 1,
+    "MCQ-AUD-00811.mcq-concept": 1,
+    "MCQ-AUD-00811.mcq-remember": 1
+  }
+}

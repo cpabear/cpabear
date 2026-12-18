@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01323",
+  "hash": "c8290f6e0100",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The team identifies a new significant risk over inventory valuation.\" AS 1301 requires the auditor of an issuer to tell the audit committee about significant changes to the planned audit strategy or to the significant risks initially identified, with the reasons for them.\n\n**Year-end fieldwork starts one week later.** Moving fieldwork by a week is the chapter's own example of a routine adjustment. It does not change the strategy the committee was shown, so no communication is required.\n\n**The team adds ten more items to one sample.** Expanding a single sample is a routine change to one procedure, not to the strategy. Sample sizes are also the kind of detail the auditor keeps out of committee communications, because they would make the procedures predictable.\n\n**Another senior replaces the senior assigned at planning.** Swapping one team member for another at the same level changes neither the strategy nor the significant risks.\n\n**A new significant risk over inventory valuation.** This is the answer. At planning, the committee heard about significant risks that did not include inventory. A new significant risk is a significant change to the risks initially identified, so the firm tells the committee what changed and why, in a timely manner and before the auditor's report is issued.\n\nTwo more points. The communication is not a request for permission, because the audit strategy is the auditor's responsibility. And management's agreement with the new approach would not take the place of telling the committee. That inventory is about 30% of total assets helps explain why the new risk matters, but the requirement turns on the change in the significant risks.",
+      "followups": [
+        "Does the audit committee approve changes to the audit strategy?",
+        "What if management agrees with the new approach?",
+        "When must the change be communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when the audit plan the committee was shown at the start of the audit changes.\n\nThe idea: the audit committee oversees the audit on the basis of the strategy and risks the auditor described at planning. If that picture changes in an important way, the committee's understanding is out of date, so the auditor brings it up to date.\n\nThe rule: under AS 1301, the auditor of an issuer communicates to the audit committee any significant changes to the planned audit strategy or to the significant risks initially identified, together with the reasons for the changes. The requirement covers significant changes, not routine adjustments. It is a communication, not a request for approval. It is made in a timely manner and before the auditor's report is issued, and like the original overview it leaves out details that would make the procedures predictable.\n\nApplied here: at Polar's planning meeting, none of the significant risks involved inventory. When the team identifies a significant risk over inventory valuation, the list the committee saw has changed, so the partner tells the committee about the new risk and why it arose. Moving fieldwork, enlarging one sample, and replacing a staff member are routine and need no communication.\n\nSee [When the Plan Changes](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#when-the-plan-changes).",
+      "followups": [
+        "What counts as a significant change to the strategy?",
+        "How can failed tests of controls change the plan?",
+        "Must the change be communicated before the report is issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01323.mcq-explain-choices": 1,
+    "MCQ-AUD-01323.mcq-concept": 1
+  }
+}

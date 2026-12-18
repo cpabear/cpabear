@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01800",
+  "hash": "7d0bacf741da",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01800.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes; no.\" The program highlights are other information because the Impact Report is an annual report. The brochure is not, because it has no link to the audited statements.\n\n**No; no.** This treats the Impact Report as something other than an annual report, perhaps because it is not called one. The title does not matter. A document prepared each year to tell owners or similar stakeholders about the entity's operations and financial results, which contains the audited statements and the auditor's report, is an annual report.\n\n**No; yes.** This reverses the two. The highlights sit inside a document that contains the audited statements, so they are other information. The brochure is mailed on its own and neither includes nor refers to the statements.\n\n**Yes; no.** This is the answer. The Impact Report meets every part of the description of an annual report: it is prepared each year, it reports to stakeholders (here, donors) on programs and finances, and it contains the audited statements and the auditor's report. Its program highlights and the executive director's letter are other information. The brochure does not contain, accompany, or incorporate by reference the statements, so it is outside AU-C 720.\n\n**Yes; yes.** This treats everything the foundation sends its donors as other information. AU-C 720 reaches only what is in the annual report, and a fundraising brochure mailed on its own is not part of it.\n\n| Document | Contains, accompanies, or incorporates the audited statements? | Other information? |\n|---|---|---|\n| Impact Report (highlights, letter) | Yes, contains them | Yes |\n| Fundraising brochure | No | No |\n\nThe $3.4 million of contributions plays no part in the answer.",
+      "followups": [
+        "Does it matter that no law requires the Impact Report?",
+        "Does a document's title decide whether it is an annual report?",
+        "Which parts of a government's ACFR are other information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01800.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a document an annual report, since only what is in the annual report can be other information.\n\nThe idea: AU-C 720 cares about information that travels with the audited statements, because readers may not notice where the audited part ends. Material that goes out on its own, with no link to the statements, does not carry that risk.\n\nThe rule: whether a document is an annual report does not depend on its title. A document, or a combination of documents, is an annual report when it is:\n\n1. Prepared each year, usually by management or those charged with governance,\n2. Meant to tell owners or similar stakeholders about the entity's operations and its financial results and position, and\n3. Contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report.\n\nOther information is the financial or nonfinancial information in that annual report, other than the statements and the auditor's report.\n\nApplied here: Polar Foundation's Impact Report is published each year to tell donors about its programs and financial results, and it contains the audited statements and the auditor's report. It is an annual report whatever it is called, so the program highlights and the executive director's letter are other information. The fundraising brochure is mailed on its own and neither includes nor refers to the statements, so it is not part of an annual report, and AU-C 720 does not reach it. The answer is \"Yes; no.\"\n\nSee [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
+      "followups": [
+        "Could a combination of documents form one annual report?",
+        "Is a not-for-profit's annual report treated like a company's?",
+        "Why is a government's MD&A not other information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01800.mcq-explain-choices": 2,
+    "MCQ-AUD-01800.mcq-concept": 2
+  }
+}

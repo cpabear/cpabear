@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00804",
+  "hash": "db94582e6fd9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $406,000. Accrual expense is the cash paid, less the decrease in accrued expenses, less the increase in prepaid expenses: $420,000 - $8,000 - $6,000 = $406,000.\n\n**$406,000.** This is the answer: $420,000 + $18,000 - $26,000 + $9,000 - $15,000 = $406,000. Part of the cash Panda paid settled expenses it had accrued in Year 1, and part paid in advance for Year 3, so its Year 2 expense is less than the cash paid.\n\n**$418,000.** This adds the $6,000 increase in prepaid expenses: $420,000 - $8,000 + $6,000. Cash paid in advance builds up an asset, not an expense, so the increase is subtracted.\n\n**$420,000.** This is the cash paid, the cash-basis figure, with no adjustment for the changes in accrued and prepaid expenses.\n\n**$422,000.** This adds the $8,000 decrease in accrued expenses: $420,000 + $8,000 - $6,000. When accrued expenses fall, part of the cash paid settled expenses of the prior year, so the decrease is subtracted.\n\nThe accounts receivable balances are there to distract: receivables affect revenue, not expenses.",
+      "followups": [
+        "What if prepaid expenses had decreased instead?",
+        "Why does a falling accrued liability reduce expense?",
+        "How would the receivables change Panda's revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting cash payments to accrual expense, the mirror image of the revenue conversion. Cash paid in a year and expense incurred that year differ for two reasons: some costs are still owed (accrued liabilities), and some were paid ahead (prepaids).\n\nThe rule: accrual expense = cash paid + ending accrued liabilities - beginning accrued liabilities + beginning prepaids - ending prepaids.\n\n| Change during the year | What it means | Adjustment to cash paid |\n|---|---|---|\n| Accrued liabilities increase | Incurred but not yet paid | Add |\n| Accrued liabilities decrease | Paid this year for last year's expense | Subtract |\n| Prepaids increase | Paid this year for a later year's expense | Subtract |\n| Prepaids decrease | An earlier payment used up this year | Add |\n\nPanda's accrued operating expenses fell $8,000, from $26,000 to $18,000: $8,000 of the cash it paid settled Year 1 expenses, so subtract it. Its prepaid operating expenses rose $6,000, from $9,000 to $15,000: $6,000 of the cash paid covers Year 3, so subtract that too.\n\n$420,000 - $8,000 - $6,000 = $406,000. Both adjustments pull the expense below the cash paid. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
+      "followups": [
+        "How do I convert cost of goods sold from cash payments?",
+        "What if a question gives only cash basis net income?",
+        "Would accrued interest be handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00804.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash paid.** $420,000 for operating expenses.\n2. **Adjust for accrued expenses.** They fell from $26,000 to $18,000, a decrease of $8,000. That much of the cash paid settled Year 1 expenses, so subtract: $420,000 - $8,000 = $412,000.\n3. **Adjust for prepaid expenses.** They rose from $9,000 to $15,000, an increase of $6,000. That much of the cash paid is for a later year, so subtract: $412,000 - $6,000 = $406,000.\n4. **Ignore receivables.** Accounts receivable affect revenue, not expenses.\n5. **Check with the formula.** $420,000 + $18,000 - $26,000 + $9,000 - $15,000 = $406,000.\n\nOn the exam, cross out balances that belong to the other side of the income statement before you start. Here the receivables are the planted distractor.",
+      "followups": [
+        "What if accrued expenses had risen by $8,000?",
+        "How would these balances adjust cash basis net income?",
+        "What would accrual revenue be if Panda collected $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00804.mcq-explain-choices": 1,
+    "MCQ-FAR-00804.mcq-concept": 1,
+    "MCQ-FAR-00804.mcq-steps": 1
+  }
+}

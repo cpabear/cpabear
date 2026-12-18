@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00587",
+  "hash": "56ca6d2115ad",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00587.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to notify the authority by 10 a.m. Friday with what Polar knows, then add the rest. The 72 hours that began at 10 a.m. Tuesday run out at 10 a.m. Friday, and the GDPR lets a controller provide the information in phases.\n\n**Notify by 10 a.m. Friday with what it knows, then add the rest.** This is the answer. Polar already knows a good deal: the attacker used a stolen administrator password and saw names and addresses. Its notice should describe the breach, give the data protection officer's contact details, and set out the likely consequences and the measures taken or proposed. The missing count of customers can follow, without undue further delay. Incomplete facts are not a reason to miss the deadline.\n\n**Wait for the final count, then notify with reasons for the delay.** A notice made after 72 hours must give reasons for the delay, but \"we did not have all the facts\" is not a good reason, because the GDPR expressly allows the information to come in phases. Waiting turns a timely, incomplete notice into a late one.\n\n**Notify within 60 days of discovery, once the facts are complete.** Sixty days from discovery is HIPAA's outer limit for notifying individuals. The GDPR gives the supervisory authority 72 hours.\n\n**Give no notice, since the breach is not a high risk.** This mixes up the two GDPR tests. High risk decides whether the customers must be told. The authority must be notified unless the breach is unlikely to result in any risk, and this one is likely to result in a risk.\n\nBecause the risk is not high, Polar need not tell the customers, but it must document the breach either way.",
+      "followups": [
+        "What must Polar's notice to the authority contain?",
+        "What would make Polar tell the customers as well?",
+        "What must Polar record when it documents the breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00587.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the GDPR handles a breach whose facts are still coming in when the 72-hour deadline arrives.\n\nThe idea: a controller rarely knows everything about a breach within 72 hours, and the regulation does not ask it to wait until it does. It asks for a prompt notice with what is known, then the rest as it is found.\n\nThe rules, from the chapter:\n\n- **Deadline.** Notify the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of the breach, unless it is unlikely to result in a risk to individuals (Article 33).\n- **Contents.** At a minimum: the nature of the breach, including where possible the categories and approximate number of people and records; the data protection officer's or another contact point's details; the likely consequences; and the measures taken or proposed (Article 33(3)).\n- **Phases.** What cannot be provided at once may be provided in phases without undue further delay (Article 33(4)).\n- **Documentation.** Every breach is documented, whether or not it is notified (Article 33(5)).\n\nApplied to Polar: it became aware at 10 a.m. Tuesday, so the deadline is 10 a.m. Friday. The breach is likely to result in a risk, so notice to the authority is required. At 8 a.m. Friday Polar can describe the breach (stolen administrator password, names and addresses seen), name its data protection officer, and state the likely consequences and its measures. The customer count, which it cannot yet give, follows in a later phase. Since the risk is not high, the customers need not be told. See [What the Notice to the Authority Contains](/isc/confidentiality-privacy-and-incident-response/incident-response#what-the-notice-to-the-authority-contains).",
+      "followups": [
+        "When does a GDPR breach need no notice at all?",
+        "What does the chapter's Illini Entertainment example show?",
+        "Does a late notice always violate the GDPR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00587.mcq-explain-choices": 1,
+    "MCQ-ISC-00587.mcq-concept": 1,
+    "MCQ-ISC-00587.mcq-remember": 1
+  }
+}

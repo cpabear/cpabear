@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00902",
+  "hash": "b33758dea39b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. Each rollforward line comes from its own source, and only the parts of a journal that touch accounts payable belong in it: $60,000 + $400,000 - $380,000 - $5,000 = $75,000.\n\n**$5,000.** This subtracts the whole cash disbursements journal: $60,000 + $400,000 - $450,000 - $5,000. Payroll and the cash purchase of equipment never passed through accounts payable, so only the $380,000 paid to vendors on account reduces it.\n\n**$55,000.** This takes out the $50,000 of payroll but still subtracts the $20,000 paid for equipment: $60,000 + $400,000 - $400,000 - $5,000. The equipment was bought for cash, so no payable was ever recorded for it, and its payment is not a rollforward line.\n\n**$75,000.** This is the answer. Start with the $60,000 beginning balance, add the $400,000 of purchases on account from the purchases journal, subtract the $380,000 paid on account from the cash disbursements journal, and subtract the $5,000 of returns from the debit memo register.\n\n**$80,000.** This leaves out the returns: $60,000 + $400,000 - $380,000. A debit memo for goods sent back reduces what Grizzly owes its vendors, so it is a decrease line of its own.\n\nThe $75,000 is the balance the sources support. Grizzly then compares it with the general ledger, and if the two differ, the difference is where the investigation starts, not a figure to plug.",
+      "followups": [
+        "What if the general ledger showed $78,000 instead?",
+        "Why not solve for payments as the balancing figure?",
+        "Where would a vendor's price allowance go in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A rollforward explains how a balance moved over a period: beginning balance + increases - decreases = ending balance. What makes it evidence rather than arithmetic is where each line comes from. The beginning balance is last period's closing balance, each activity line is built from its own journal or source documents, and the computed ending balance is then compared with the general ledger.\n\nFor accounts payable, the chapter lists these sources:\n\n| Line | Source |\n|---|---|\n| Increase: purchases on account | Purchases journal, vendor invoices |\n| Decrease: payments | Cash disbursements journal |\n| Decrease: returns and vendor credits | Debit memo register |\n\nThe catch is that a journal total is not always a rollforward line. The cash disbursements journal records every payment Grizzly makes, and only payments to vendors on account reduce payables. Payroll and the equipment bought for cash never passed through accounts payable, so the journal's $450,000 is split, and only the $380,000 goes into the rollforward.\n\nApplied here: $60,000 + $400,000 - $380,000 - $5,000 = $75,000. That is the balance the sources support. If the ledger shows another amount, Grizzly investigates the difference rather than forcing the schedule to agree. See [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "followups": [
+        "Which part of the cash receipts journal reduces receivables?",
+        "How is the beginning balance of a rollforward verified?",
+        "What does a difference from the ledger usually point to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00902.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Accounts payable at January 1, Year 2: $60,000.\n2. **Add purchases on account.** The purchases journal shows $400,000: $60,000 + $400,000 = $460,000.\n3. **Split the cash disbursements journal.** Of its $450,000, only the $380,000 paid to vendors on account reduces payables. The $50,000 of payroll and the $20,000 for equipment bought for cash never passed through accounts payable.\n4. **Subtract payments on account.** $460,000 - $380,000 = $80,000.\n5. **Subtract returns.** The debit memo register shows $5,000 of goods sent back: $80,000 - $5,000 = $75,000.\n6. **Compare with the ledger.** The sources support $75,000. Grizzly compares it with the general ledger and investigates any difference.\n\nOn the exam, when a journal total is broken into parts, ask of each part whether it touched the account. Only those parts are rollforward lines.",
+      "followups": [
+        "What if the equipment had been bought on account?",
+        "Why are returns a separate line from payments?",
+        "Would a rollforward catch an invoice missing from every record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00902.mcq-explain-choices": 1,
+    "MCQ-FAR-00902.mcq-concept": 1,
+    "MCQ-FAR-00902.mcq-steps": 1
+  }
+}

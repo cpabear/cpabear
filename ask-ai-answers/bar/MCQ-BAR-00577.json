@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00577",
+  "hash": "d41e35468955",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Year 2 carries the services performed in Year 2 plus the rest of the advance, which Polar charges to expense once it no longer expects the services to be rendered.\n\n**$100,000.** This expenses only the services performed in Year 2 and leaves $180,000 on the balance sheet as prepaid research and development. An advance stays an asset only while Polar expects the services. Once Polar halted the project, the remaining $180,000 had to be charged to expense at once.\n\n**$180,000.** This writes off the remaining advance, $400,000 - $120,000 - $100,000 = $180,000, but leaves out the $100,000 of services the organization performed in Year 2 before the halt. That work was used up in Year 2, so it is Year 2 expense too.\n\n**$280,000.** This is the answer: services performed in Year 2, $100,000, plus the remaining advance written off, $180,000, for $280,000. No asset remains at the end of Year 2.\n\n**$400,000.** This charges the whole advance to Year 2. The $120,000 of services performed in Year 1 was expensed in Year 1, when the work was done, so it cannot be expensed again.\n\nAcross the two years, all $400,000 becomes expense: $120,000 in Year 1 and $280,000 in Year 2. The rule changes only the timing.",
+      "followups": [
+        "How would the answer change if the halt came in Year 3?",
+        "What if Polar only paused the project, expecting to resume?",
+        "What is Polar's prepaid R&D at the end of Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a capitalized R&D advance when the services stop.\n\nThe idea: a nonrefundable advance is an asset only because it pays for research still to come. When that research will never come, the asset has nothing left to stand for, so it goes to expense.\n\nThe rule under ASC 730-20: a nonrefundable advance payment for goods or services to be used or rendered in future R&D activities is capitalized, then expensed as the goods are delivered or the services are performed. If the company no longer expects the goods to be delivered or the services to be rendered, for example because it cancels the project, it charges the remaining capitalized advance to expense at once.\n\nPolar's advance over its life:\n\n| | Expensed | Asset left at year-end |\n|---|--:|--:|\n| Paid in Year 1 | | $400,000 |\n| Year 1 services performed | $120,000 | 280,000 |\n| Year 2 services performed | 100,000 | 180,000 |\n| Remaining advance charged to expense, June 30, Year 2 | 180,000 | 0 |\n\nYear 2 expense is $100,000 + $180,000 = $280,000. The halt does not reach back to Year 1: the $120,000 for Year 1's services was already expensed then. See [Nonrefundable Advance Payments](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments).",
+      "followups": [
+        "How does this compare with abandoning acquired in-process R&D?",
+        "What if the supplier, not Polar, could no longer perform?",
+        "Why isn't the advance expensed when it is paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record Year 1.** The $400,000 advance is capitalized. The $120,000 of services performed in Year 1 is Year 1 expense, leaving $400,000 - $120,000 = $280,000 at the end of Year 1.\n2. **Expense the Year 2 services.** The organization performed $100,000 more before June 30, Year 2: Year 2 expense of $100,000, leaving $280,000 - $100,000 = $180,000.\n3. **Write off what will never be used.** Polar halted the project and does not expect the remaining services, so the $180,000 left is charged to expense at once.\n4. **Add the Year 2 amounts.** $100,000 + $180,000 = $280,000.\n5. **Check.** $120,000 in Year 1 + $280,000 in Year 2 = $400,000, the whole advance. No asset remains.\n\nThe answer is $280,000.\n\nOn the exam, for a question about one year, roll the asset forward year by year. Expense already taken in an earlier year never comes back into the later one.",
+      "followups": [
+        "What journal entries does Polar record in Year 2?",
+        "What if Polar had halted the project in December, Year 1?",
+        "What if the organization had performed $250,000 in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00577.mcq-explain-choices": 1,
+    "MCQ-BAR-00577.mcq-concept": 1,
+    "MCQ-BAR-00577.mcq-steps": 1
+  }
+}

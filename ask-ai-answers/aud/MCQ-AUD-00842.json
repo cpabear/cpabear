@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00842",
+  "hash": "061a7dd50956",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to omit it, because the substantial doubt has since been removed. A going concern section draws attention to a doubt that exists at the report date. When the doubt reported last year has been removed in the current period, the prior-year section is not repeated when the Year 1 statements are presented with Year 2's.\n\n**Omit it, because the substantial doubt has since been removed.** This is the answer. Bear refinanced its debt on long-term terms and returned to profitability, and the auditor concludes the doubt no longer exists. In comparative statements, the auditor updates its report on Year 1 in light of what it now knows, so the going concern section drops out.\n\n**Repeat it, because the Year 1 statements are presented again.** Presenting the Year 1 statements again does not carry the earlier section forward. The updated report on Year 1 reflects current knowledge, and the doubt is gone.\n\n**Replace it with an other-matter paragraph on the earlier doubt.** An other-matter paragraph is required when the updated opinion on a prior period differs from the opinion originally expressed. The opinion on Year 1 was unmodified then, because a going concern section never modifies the opinion, and it is unmodified now. So nothing calls for an other-matter paragraph.\n\n**Repeat it, adding a statement that the doubt has since been removed.** The rule is to drop the section, not to repeat it with an update. Repeating it would draw attention to a doubt that no longer exists, which is the opposite of the section's purpose.",
+      "followups": [
+        "What if the doubt still existed at the Year 2 report date?",
+        "Did the Year 1 going concern section modify the opinion?",
+        "When is an other-matter paragraph needed for a prior year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to last year's going concern section when the doubt has been resolved.\n\nA going concern section, or an issuer's explanatory paragraph, draws users' attention to a substantial doubt that exists at the report date. It does not modify the opinion; the opinion stays unmodified as long as the disclosure is adequate.\n\nWhen the statements are comparative, the auditor's report covers both years, and its report on the prior year is updated in light of what the auditor now knows. That leads to the rule the chapter flags as one that appears on the exam: if substantial doubt existed last year and has been removed this year, the going concern section in last year's report is not repeated when the prior-year statements are presented with the current year's.\n\nTwo consequences follow for Bear:\n\n- **No repeated section.** Bear refinanced on long-term terms and returned to profit, and the auditor concludes substantial doubt no longer exists, so the Year 1 section drops out of the Year 2 report.\n- **No other-matter paragraph.** That paragraph is needed when the updated opinion on a prior period differs from the original. The Year 1 opinion was unmodified with the section and is unmodified without it, so the opinion has not changed.\n\nSo the Year 2 report omits the Year 1 going concern section. See [Other Outcomes](/aud/completing-the-audit-and-reporting/going-concern#other-outcomes).",
+      "followups": [
+        "Does the same rule apply to an issuer's paragraph?",
+        "Could the auditor add an emphasis-of-matter paragraph instead?",
+        "How did the refinancing remove the substantial doubt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00842.mcq-explain-choices": 1,
+    "MCQ-AUD-00842.mcq-concept": 1,
+    "MCQ-AUD-00842.mcq-remember": 1
+  }
+}

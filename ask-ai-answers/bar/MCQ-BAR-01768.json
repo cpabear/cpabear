@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01768",
+  "hash": "e5f097af3b4a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,410,000. Each reconciling item corrects one difference between the funds' flows of current financial resources and the accrual basis; the transfer between two governmental funds is not one of them.\n\n**$2,150,000.** This subtracts the $130,000 increase in revenues earned but not available. Government-wide, that revenue was recognized in Year 2 when it was earned, while the funds deferred it, so the increase is added: $2,410,000 - $260,000 = $2,150,000.\n\n**$2,410,000.** This is the answer: $900,000 + $2,400,000 - $1,500,000 + $600,000 - $70,000 + $130,000 - $50,000.\n\n**$2,510,000.** This adds the internal service fund's $50,000 net loss, as though it were net revenue. A loss means the fund charged the departments less than its costs, so the government-wide expenses are higher than the funds' expenditures, and the loss is subtracted.\n\n**$2,550,000.** This adds the $70,000 increase in compensated absences. The government-wide expense is the leave earned, which exceeded the expenditures for leave that matured, so the increase is subtracted.\n\nThe $400,000 transfer from the general fund to the debt service fund lowered one fund balance and raised another by the same amount, so total fund balances already net it to zero. It is eliminated government-wide and never appears in the reconciliation.",
+      "followups": [
+        "What if the internal service fund had net revenue instead?",
+        "How would bond proceeds change this reconciliation?",
+        "Why is a decrease in compensated absences added back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities. It converts a modified accrual result into an accrual result, one difference at a time.\n\nThe rule, from the chapter's exam tip: ask of each item whether it moved fund balance or net position more. If the funds recorded a decrease that is not an expense (capital outlay, debt principal), add it back. If the government-wide statements have an expense or liability increase the funds did not record (depreciation, compensated absences), subtract it. An increase in revenue the funds deferred as unavailable is added. The internal service fund's results belong to governmental activities: net revenue is added and a net loss subtracted. Transfers between governmental funds net to zero and are left out.\n\nApplied to Bear City:\n\n| Item | Amount |\n|---|--:|\n| Net change in fund balances | $900,000 |\n| Capital outlay | 2,400,000 |\n| Depreciation expense | (1,500,000) |\n| Principal repaid | 600,000 |\n| Increase in compensated absences | (70,000) |\n| Increase in revenues earned but not available | 130,000 |\n| Net loss of the internal service fund | (50,000) |\n| Change in net position | $2,410,000 |\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "followups": [
+        "How does the look-back adjustment relate to the fund's loss?",
+        "How would accrued interest on the notes be handled?",
+        "Why is principal repaid added back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01768.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** $900,000.\n2. **Add back capital outlay.** $900,000 + $2,400,000 = $3,300,000.\n3. **Subtract depreciation.** $3,300,000 - $1,500,000 = $1,800,000.\n4. **Add back principal repaid.** $1,800,000 + $600,000 = $2,400,000.\n5. **Subtract the increase in compensated absences.** $2,400,000 - $70,000 = $2,330,000.\n6. **Add the increase in revenues earned but not available.** $2,330,000 + $130,000 = $2,460,000.\n7. **Subtract the internal service fund's net loss.** $2,460,000 - $50,000 = $2,410,000.\n8. **Skip the transfer.** It is between two governmental funds and nets to zero.\n\nThe change in net position is $2,410,000. On the exam, cross out eliminations first, then mark each remaining line plus or minus before adding.",
+      "followups": [
+        "What if compensated absences had decreased by $70,000?",
+        "How would a $50,000 internal service fund profit change it?",
+        "What if unavailable revenues had decreased instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01768.mcq-explain-choices": 1,
+    "MCQ-BAR-01768.mcq-concept": 1,
+    "MCQ-BAR-01768.mcq-steps": 1
+  }
+}

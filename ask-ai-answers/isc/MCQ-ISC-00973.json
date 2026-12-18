@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00973",
+  "hash": "af7b1848a746",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00973.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the reviewer is not independent of the weakness. A control compensates only if it addresses the same risk, is performed by someone independent of the weakness, is precise and frequent enough, and actually operates. The AP supervisor fails the independence test.\n\n**A different risk.** The weakness is that clerks can change bank accounts and redirect payments. The review looks at every vendor master change and calls each vendor whose bank account changed, which is exactly that risk.\n\n**Too infrequent.** A monthly review of every change would catch a changed bank account within a month. That is timely for this risk, and it is the same frequency as the compensating review in the Polar Inc. example.\n\n**Not independent.** The supervisor has the same vendor master rights as the clerks and uses them. She could change a bank account herself and then pass it in her own review. A reviewer who can make the change catches nothing she wants hidden, so the review fails even though everything else about it is sound.\n\n**Not precise enough.** The report lists every vendor master change one by one, so a single changed bank account would show. Precision fails when a review looks only at totals, such as a quarterly comparison of spending with the budget, not when it examines each change.\n\nThe fix is to have someone outside AP and Purchasing perform the review until the roles change.",
+      "followups": [
+        "What makes a compensating control precise enough?",
+        "Does a compensating control remove the need to fix the gap?",
+        "Must a compensating control operate before it counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00973.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when another control can make up for a weakness. A compensating control addresses the same risk as a control gap or deviation, often detecting later what the missing control would have prevented. It does not erase the finding: the gap is still reported and fixed. But it lowers the risk the gap leaves, because an error or fraud that gets past the weakness would probably be caught elsewhere.\n\nA control compensates only if it:\n\n1. Addresses the same risk.\n2. Is performed by someone independent of the weakness.\n3. Is precise enough, and frequent enough, to catch what the missing control would have stopped.\n4. Actually operates.\n\nIndependence matters because a person reviewing her own work catches nothing she wants hidden.\n\nApply that to Bear. The risk is redirected payments from changed bank accounts. The monthly review of every vendor master change, with calls to vendors whose bank accounts changed, meets the risk, precision, and frequency tests. But the AP supervisor has the same vendor master rights as the clerks and uses them, so she could make a change and then clear it in her own review. The review is not independent, so it does not compensate. Someone outside AP and Purchasing, like the reviewer in the Polar Inc. example, should do it until the clerks' roles are fixed.\n\nSee [Compensating Controls](/isc/data-management/reconciling-and-improving-processes#compensating-controls).",
+      "followups": [
+        "Why is a quarterly budget comparison not precise enough?",
+        "How does a compensating control affect a gap's severity?",
+        "Who should review vendor master changes at Polar Inc.?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00973.mcq-explain-choices": 1,
+    "MCQ-ISC-00973.mcq-concept": 1
+  }
+}

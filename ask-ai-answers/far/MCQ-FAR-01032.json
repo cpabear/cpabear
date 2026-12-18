@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01032",
+  "hash": "27eb82459dbe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Only items on the short OCI list go to OCI, and every other gain or loss goes through net income. Here the cash flow hedge gain and the gain from Polar's own credit risk are on the list, and the other two items are not.\n\n**$18,000.** This counts the hedge gain but leaves out the $7,000 gain on the notes payable. That mistake treats every change in the fair value of a liability under the fair value option as a net income item. The part of the change caused by the entity's own instrument-specific credit risk is the exception: it goes to OCI.\n\n**$20,000.** This subtracts the $5,000 trading loss from the $25,000. Unrealized gains and losses on trading debt securities go to net income. Only available-for-sale debt securities send their unrealized gains and losses to OCI.\n\n**$25,000.** This is the answer: $18,000 + $7,000. The hedge gain, all of it included in the assessment of hedge effectiveness, stays in OCI until the forecasted purchase affects earnings, and the own-credit gain on the notes is OCI under the fair value option.\n\n**$29,000.** This adds the $4,000 transaction gain on the receivable. Gains and losses on receivables and payables denominated in a foreign currency are transaction gains and losses, which go to net income. Only translation adjustments from translating a foreign operation's statements go to OCI.\n\n| Item | Where it goes |\n|---|---|\n| Cash flow hedge gain | OCI |\n| Own credit risk gain on fair value option notes | OCI |\n| Trading debt securities loss | Net income |\n| Foreign currency transaction gain | Net income |",
+      "followups": [
+        "What happens to the hedge gain when the purchase affects earnings?",
+        "Why does own credit risk go to OCI only for liabilities?",
+        "How are translation and remeasurement adjustments different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which gains and losses belong in other comprehensive income. OCI is not a catch-all for unrealized items. It is a short, specific list, and anything not on it goes through net income.\n\nThe chapter's memory aid is PUFI:\n\n- **Pension adjustments:** prior service cost and net actuarial gains and losses not yet recognized in pension expense.\n- **Unrealized gains and losses** on available-for-sale debt securities, plus gains and losses on cash flow hedges.\n- **Foreign currency translation adjustments.**\n- **Instrument-specific credit risk:** the part of the change in fair value of a liability under the fair value option that is caused by the entity's own credit risk.\n\nApplied to Polar: the forward contract is a cash flow hedge, and the change in its fair value included in the assessment of hedge effectiveness goes to OCI until the hedged purchase affects earnings. The $7,000 gain on the notes payable comes entirely from Polar's own credit risk, so it is OCI under the fair value option. That gives $18,000 + $7,000 = $25,000.\n\nThe other two items fall outside the list. Trading debt securities send their unrealized gains and losses to net income, and a gain on a receivable denominated in pounds is a transaction gain, also in net income.\n\nSee [What Goes in OCI](/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci) for the full list and the items most often confused with it.",
+      "followups": [
+        "Do equity securities ever have fair value changes in OCI?",
+        "What part of an AFS decline goes to net income?",
+        "Does an asset under the fair value option use OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item into OCI or net income.** Use the PUFI list: pension adjustments, unrealized AFS gains and losses and cash flow hedges, foreign currency translation, and instrument-specific credit risk.\n2. **Cash flow hedge gain.** It is all included in the assessment of hedge effectiveness, so it goes to OCI: $18,000.\n3. **Gain on the fair value option notes payable.** All of it comes from Polar's own credit risk, so it goes to OCI: $7,000.\n4. **Trading loss.** Trading debt securities run through net income, so it is excluded.\n5. **Transaction gain.** A gain on a foreign currency receivable is a transaction gain in net income, so it is excluded.\n6. **Add the OCI items.** $18,000 + $7,000 = $25,000.\n\nOCI before income taxes is $25,000. On the exam, label each item OCI or net income before adding anything, so items from neighboring rules do not slip in.",
+      "followups": [
+        "How would the answer change with a 25% tax rate?",
+        "What if the notes' change came from market interest rates?",
+        "Where would a translation loss on a subsidiary go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01032.mcq-explain-choices": 1,
+    "MCQ-FAR-01032.mcq-concept": 1,
+    "MCQ-FAR-01032.mcq-steps": 1
+  }
+}

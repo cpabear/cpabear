@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00458",
+  "hash": "73ec959aa207",
+  "answers": [
+    {
+      "id": "MCQ-REG-00458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Each spouse may contribute up to the $7,500 limit, and Lia may use Ken's earnings for a spousal IRA, but the couple's combined contributions cannot exceed their combined earned income, Ken's $11,000 of wages.\n\n**$7,500.** This allows a contribution only for Ken, the spouse with earnings. On a joint return, a spouse with no earned income may contribute to a spousal IRA based on the working spouse's earned income, so Lia can deduct a contribution too.\n\n**$11,000.** This is the answer. Ken's $11,000 of wages supports his own $7,500 and $11,000 - $7,500 = $3,500 for Lia. Neither is an active participant in an employer plan, so all $11,000 is deductible.\n\n**$13,500.** This counts the interest income as compensation: $11,000 + $2,500 = $13,500. Only earned income, such as wages and self-employment income, supports an IRA contribution. Interest does not.\n\n**$15,000.** This allows the full $7,500 for each spouse: 2 × $7,500 = $15,000. The limit applies per person, but together they cannot contribute more than their combined earned income of $11,000.\n\nThe other $7,500 - $3,500 = $4,000 that Lia contributed is an excess contribution. It is not deductible and carries a 6% excise tax unless it is withdrawn, with its earnings, by the due date of the return, including extensions.",
+      "followups": [
+        "What if Ken earned $20,000 of wages instead?",
+        "What if Ken were an active participant in a 401(k)?",
+        "How is Lia's $4,000 excess contribution taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the earned income limit on IRA contributions and how a spousal IRA works.\n\nAn IRA contribution must be backed by earned income. Each person may contribute up to the annual limit ($7,500 for 2026), but no more than the person's compensation. A spousal IRA relaxes this for a married couple filing jointly: a spouse with no earnings may contribute based on the working spouse's earned income. The couple's combined contributions still cannot exceed their combined compensation.\n\nA traditional IRA contribution is then fully deductible unless the taxpayer or spouse is an active participant in an employer retirement plan.\n\n| | Ken | Lia |\n|---|---:|---:|\n| Contributed | $7,500 | $7,500 |\n| Earned income left to support it | $11,000 | $3,500 |\n| Deductible | $7,500 | $3,500 |\n\nKen's contribution uses $7,500 of his wages, leaving $11,000 - $7,500 = $3,500 to support Lia's. The $2,500 of interest does not count, because interest is not compensation. Neither spouse is an active participant, so no phase-out applies, and the couple deducts $7,500 + $3,500 = $11,000. Lia's other $4,000 is an excess contribution. See [IRA Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions).",
+      "followups": [
+        "What counts as compensation for an IRA contribution?",
+        "Could Lia make a spousal contribution on a separate return?",
+        "How late can Ken and Lia contribute for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00458.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set each spouse's limit.** Both are 40, so there is no catch-up: $7,500 each.\n2. **Find the couple's earned income.** Ken's wages, $11,000. Lia has none, and the $2,500 of interest is not earned income.\n3. **Apply the combined limit.** Combined contributions cannot exceed combined earned income, so the most they can deduct together is $11,000, less than 2 × $7,500 = $15,000.\n4. **Allocate it.** Ken's own contribution uses $7,500, leaving $11,000 - $7,500 = $3,500 to support Lia's spousal IRA contribution.\n5. **Check deductibility.** Neither is an active participant in an employer plan, so both contributions are fully deductible: $7,500 + $3,500 = $11,000.\n6. **Note the excess.** Lia's other $7,500 - $3,500 = $4,000 is an excess contribution.\n\nThe answer is $11,000. On the exam, cap a couple's IRA contributions twice: at the annual limit for each person, then at their combined earned income.",
+      "followups": [
+        "What if Lia had $3,000 of self-employment income?",
+        "How much excise tax applies to Lia's excess?",
+        "What if both spouses were 50 or older?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00458.mcq-explain-choices": 1,
+    "MCQ-REG-00458.mcq-concept": 1,
+    "MCQ-REG-00458.mcq-steps": 1
+  }
+}

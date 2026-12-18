@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00618",
+  "hash": "3123a7836153",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Outside basis goes up for the distributive share and the larger share of liabilities, and down for the draws. The guaranteed payment stays out of the computation.\n\n**$30,000.** This leaves out Morgan's $60,000 distributive share: $50,000 + $10,000 - $30,000 = $30,000. Her share of Kodiak's income is taxed to her and increases her basis, and that increase comes before the draws reduce it.\n\n**$50,000.** This subtracts the guaranteed payment as if it were a distribution: $50,000 + $60,000 + $10,000 - $30,000 - $40,000 = $50,000. A guaranteed payment is taxed like a salary. It is not part of the distributive share, so it does not increase basis, and it is not a distribution, so it does not reduce it.\n\n**$80,000.** This leaves out the $10,000 increase in Morgan's share of Kodiak's liabilities: $50,000 + $60,000 - $30,000 = $80,000. An increase in a partner's share of liabilities is treated as a contribution of money and increases basis.\n\n**$90,000.** This is the answer. $50,000 + $60,000 distributive share + $10,000 increase in liabilities - $30,000 of draws = $90,000.\n\nMorgan reports $40,000 + $60,000 = $100,000 of ordinary income from Kodiak. The draws are not income, because they are less than her basis.",
+      "followups": [
+        "Does the guaranteed payment affect Morgan's basis indirectly?",
+        "When are draws tested against Morgan's basis?",
+        "What if Morgan's share of liabilities had decreased by $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how each kind of payment to a partner affects **outside basis**.\n\nThe idea: outside basis tracks the partner's after-tax investment in the partnership. Income the partner is taxed on as a share of the partnership's results goes in. Money the partner takes out comes off. A guaranteed payment is neither. It is taxed to the partner like wages paid by an outsider, so it never passes through her capital account, and its only effect on basis is indirect: Kodiak deducts it, which makes every partner's distributive share smaller.\n\n| Payment | Character to Morgan | Effect on outside basis |\n|---|---|---|\n| Guaranteed payment, $40,000 | Ordinary income | None directly; already reflected in the smaller distributive share |\n| Distributive share, $60,000 | Ordinary income | Increases it |\n| Draws, $30,000 | Treated as a distribution | Reduces it |\n| Increase in liability share, $10,000 | Not income | Increases it, as a deemed contribution of money |\n\nMorgan's basis: $50,000 + $60,000 + $10,000 - $30,000 = $90,000.\n\nThe stem says the $60,000 is after Kodiak deducts all guaranteed payments, which is why the $40,000 never appears in the basis computation. See [Comparing Payment Types](/tcp/entity-tax-planning/tax-planning-for-partnerships#comparing-payment-types).",
+      "followups": [
+        "Why would Morgan prefer a guaranteed payment over draws?",
+        "Are draws ever subject to self-employment tax?",
+        "What if the draws had been $130,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $50,000.\n2. **Add the distributive share.** $50,000 + $60,000 = $110,000.\n3. **Add the increase in the liability share.** It is a deemed contribution of money: $110,000 + $10,000 = $120,000.\n4. **Subtract the draws.** Draws are distributions, tested at year-end after the income: $120,000 - $30,000 = $90,000. Basis covers them, so no gain.\n5. **Leave out the guaranteed payment.** It is ordinary income to Morgan, but it is not distributive share and not a distribution.\n\nAnswer: $90,000.\n\nIn a basis roll-forward, sort each item into \"increase,\" \"decrease,\" or \"not a basis item\" before you add anything. A guaranteed payment always lands in the third group.",
+      "followups": [
+        "How much ordinary income does Morgan report for 2026?",
+        "What if Morgan's beginning basis were $10,000?",
+        "Would being a limited partner change Morgan's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00618.mcq-explain-choices": 1,
+    "MCQ-TCP-00618.mcq-concept": 1,
+    "MCQ-TCP-00618.mcq-steps": 1
+  }
+}

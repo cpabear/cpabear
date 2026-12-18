@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01115",
+  "hash": "9fb7300eaaad",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a design deficiency, since the plan does not reflect the policy. Bear did what its plan said, but the plan's timeline is looser than the deadline Bear must meet, so following it produces late notice.\n\n**No exception, since every notice met the plan's 24-hour target.** It is true that Bear followed its plan: notices at 18, 20, and 22 hours all beat 24. But the CPA also asks whether the plan itself is sound, and a plan that allows 24 hours when the policy allows 12 is not.\n\n**An operating deviation, since each notice came after the policy's 12 hours.** An operating deviation is a failure to do what the plan requires, such as missing the plan's own target. Bear met its plan's target every time. The late notices come from the plan's design, not from a failure to follow it.\n\n**A design deficiency, since the plan does not reflect the policy.** This is the answer. The plan's timelines should cover every deadline Bear faces, including the insurer's notice requirement. Because the plan sets 24 hours where the policy requires 12, Bear can follow its plan exactly and still give late notice every time. The fix is to change the plan.\n\n**No exception, since the insurer has paid every claim so far.** Past payments do not show that the plan meets the policy's terms. Late notice can jeopardize coverage on a future claim, which is why the plan should build in the policy's notice requirement.\n\n| Test | Result |\n|---|---|\n| Did Bear meet its plan's 24 hours? | Yes: 18, 20, and 22 hours |\n| Does the plan reflect the policy's 12 hours? | No |\n| Conclusion | Design deficiency, no operating deviation |",
+      "followups": [
+        "What evidence shows when the insurer was notified?",
+        "What if one notice had taken 30 hours?",
+        "Why can late notice jeopardize insurance coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an operating deviation and a design deficiency when a CPA tests whether an entity followed its incident response plan.\n\nThe idea: a response can fail in two ways. People can fail to do what the plan says, or the plan can say the wrong thing. The first is an operating deviation, and the second is a design deficiency. A CPA testing the response looks for both.\n\nThe chapter's example draws the line. Bear's plan required containment within 2 hours, and one incident took 8 hours because the on-call analyst could not be reached and the plan named no backup. The missed target was an operating deviation, and the missing backup contact was a design deficiency, because it lets the same failure recur.\n\nThe plan's timelines component should hold the target response times and the deadlines for every required notice, and the chapter's notification table includes the cyber insurer, which must be told as the policy requires, often immediately.\n\nApplied to Bear: the CPA compares each declaration time with the dated notice to the insurer and finds 18, 20, and 22 hours. Each met the plan's 24 hours, so there is no operating deviation. But the policy requires 12, so the plan's timeline is wrong, and following it will always produce late notice, which can jeopardize coverage. That is a design deficiency, fixed by bringing the plan's timeline within 12 hours.\n\nSee [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "followups": [
+        "What other findings are common when testing incident responses?",
+        "Should the CPA test all three critical incidents or a sample?",
+        "How does an insurer's notice term get into the plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01115.mcq-explain-choices": 1,
+    "MCQ-ISC-01115.mcq-concept": 1
+  }
+}

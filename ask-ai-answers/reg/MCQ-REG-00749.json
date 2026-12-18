@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00749",
+  "hash": "2878ab381f12",
+  "answers": [
+    {
+      "id": "MCQ-REG-00749.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Bear's coats qualify for the enhanced amount for inventory, basis plus half of the appreciation: $10,000 + ½ × ($50,000 - $10,000) = $30,000. But the enhanced amount can never exceed twice the basis, 2 × $10,000 = $20,000, so the contribution is $20,000.\n\n**$10,000.** This uses basis, the usual measure for inventory. A C corporation's gift of inventory to a public charity that uses it solely for the care of the ill, the needy, or infants, with the required written statement, qualifies for the enhanced amount instead, and Bear's gift meets every condition.\n\n**$20,000.** This is the answer. Basis plus half the appreciation is $30,000, which is more than the $20,000 ceiling, so the ceiling sets the amount.\n\n**$30,000.** This stops at basis plus half the appreciation and leaves out the ceiling. The enhanced amount is limited to twice basis, which is lower here.\n\n**$50,000.** This uses fair market value, the measure for long-term capital gain property. Inventory is ordinary income property, and even under the enhanced rule a corporation counts at most basis plus half the appreciation, never more than twice its basis.\n\nThe amount, $20,000, is the contribution before the 1% floor and the 10% cap, which apply to it along with Bear's other contributions.",
+      "followups": [
+        "What if the coats' fair market value were $20,000?",
+        "Could an S corporation use the enhanced amount?",
+        "What if the shelter sold the coats instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00749.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the enhanced deduction for inventory a C corporation gives to care for the ill, the needy, or infants.\n\nNormally, inventory is ordinary income property: a sale would have produced ordinary income, so a gift of it counts only at basis. C corporations get one exception. When the corporation gives inventory to a public charity that uses it solely for the care of the ill, the needy, or infants, and the charity gives a written statement confirming that use, the gift counts at basis plus half of the appreciation, but never more than twice the basis.\n\n| Step | Bear's coats |\n|---|---:|\n| Basis | $10,000 |\n| Appreciation: $50,000 - $10,000 | 40,000 |\n| Basis plus half the appreciation: $10,000 + $20,000 | 30,000 |\n| Ceiling: 2 × basis | 20,000 |\n| Contribution: the lesser | $20,000 |\n\nBear manufactures outerwear, so the coats are inventory. The homeless shelter is a public charity that gives them to people in need, and Bear has the written statement, so the enhanced rule applies. Basis plus half the appreciation would be $30,000, but the ceiling of twice basis caps the contribution at $20,000. See [Contributions of property](/reg/taxation-of-entities/c-corporation#contributions-of-property).",
+      "followups": [
+        "Why is inventory normally limited to its basis?",
+        "When does the twice-basis ceiling actually bind?",
+        "How is long-term stock given to charity measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00749.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the enhanced rule applies.** Bear is a C corporation, the coats are inventory, the shelter is a public charity that uses them for people in need, and Bear has the written statement.\n2. **Find the appreciation.** $50,000 - $10,000 = $40,000.\n3. **Compute basis plus half the appreciation.** $10,000 + ($40,000 × ½) = $30,000.\n4. **Compute the ceiling.** 2 × $10,000 = $20,000.\n5. **Take the lesser.** $20,000.\n\nThe contribution is $20,000, before the 1% floor and the 10% cap.\n\nOn the exam, a quick check saves a step: the twice-basis ceiling binds whenever fair market value is more than three times basis. Here $50,000 is more than 3 × $10,000 = $30,000, so the answer is twice basis.",
+      "followups": [
+        "What if the coats' basis were $20,000?",
+        "What if Bear had no written statement from the shelter?",
+        "What if the coats were worth $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00749.mcq-explain-choices": 1,
+    "MCQ-REG-00749.mcq-concept": 1,
+    "MCQ-REG-00749.mcq-steps": 1
+  }
+}

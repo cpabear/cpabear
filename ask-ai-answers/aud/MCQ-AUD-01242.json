@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01242",
+  "hash": "4ac2679be806",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to withdraw from the engagement. In an examination of compliance, the practitioner requests a written assertion from the responsible party, and if the responsible party refuses to provide it, the practitioner ordinarily withdraws.\n\n**Issue an unmodified opinion, since testing found no exceptions.** Clean test results do not replace the written assertion. The practitioner requests it in every examination of compliance, and it is a required part of the evidence.\n\n**Issue a qualified opinion because of the scope limitation.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive, such as missing records for part of a period. A missing assertion is too fundamental for a qualified opinion to cover: management will not even state whether Kodiak complied.\n\n**Withdraw from the engagement.** This is the answer. The written assertion acknowledges management's responsibility for compliance and states whether the entity complied, as of a point in time or for a period. Without it, the CPA ordinarily withdraws.\n\n**Change the engagement to a review of compliance.** The SSAEs do not permit a review of compliance, so there is no review to change to.\n\nTwo facts in the stem tempt an opinion: management accepted responsibility at the start, and testing found no exceptions. Neither substitutes for the assertion.",
+      "followups": [
+        "What does the written assertion have to state?",
+        "Can the assertion cover a point in time instead of a period?",
+        "What if management asserted that Kodiak did not comply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the role of the written assertion in an examination of compliance under AT-C 315. In an examination, the practitioner obtains reasonable assurance about whether the entity complied, in all material respects, with the specified requirements and expresses an opinion. Management's own statement of where it stands is a required part of that engagement.\n\nThe rules:\n\n- **Before accepting** the engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.\n- **In the examination**, the practitioner requests a **written assertion** from the responsible party. It acknowledges management's responsibility for compliance and states whether the entity complied, as of a point in time or for a period.\n- **If the responsible party refuses** to provide it, the practitioner ordinarily **withdraws** from the engagement.\n\nThe chapter's Sloth Security example shows such an assertion: management states in writing that it complied, in all material respects, with the data security requirements of its contract during the year.\n\nKodiak's management accepted responsibility at the start but now refuses the assertion. The CPA's clean testing does not fill the gap, a qualified opinion is not enough for something this fundamental, and the SSAEs do not permit a review of compliance. So the CPA ordinarily withdraws. See [Examination of Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance).",
+      "followups": [
+        "What opinion follows if management's assertion is wrong?",
+        "What if testing had found material noncompliance?",
+        "What level of assurance does an examination give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01242.mcq-explain-choices": 1,
+    "MCQ-AUD-01242.mcq-concept": 1,
+    "MCQ-AUD-01242.mcq-remember": 1
+  }
+}

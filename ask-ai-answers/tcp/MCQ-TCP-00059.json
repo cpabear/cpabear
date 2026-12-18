@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00059",
+  "hash": "7a92e74ec3c3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,110. Terry's provisional income is already above the $34,000 second base amount, so each dollar of the distribution also makes 85 cents of benefits taxable.\n\n**$510.** This counts only the $4,250 of benefits the distribution makes taxable: $4,250 × 12% = $510. The $5,000 distribution is itself taxable income, which adds $600 on its own.\n\n**$600.** This prices the distribution at the 12% bracket rate alone, $5,000 × 12%. It ignores that the distribution also raises provisional income and pulls $4,250 of benefits into income.\n\n**$900.** This makes 50 cents of benefits taxable per dollar, the rate between the two base amounts: $5,000 + $2,500 = $7,500, and $7,500 × 12% = $900. Terry's provisional income is $42,000 before the distribution, already above $34,000, so the 85-cent rate applies.\n\n**$1,110.** This is the answer. Provisional income is $28,000 + $2,000 + $12,000 = $42,000, and taxable benefits are 85% × ($42,000 - $34,000) + $4,500 = $11,300. With the distribution, provisional income is $47,000 and taxable benefits are 85% × $13,000 + $4,500 = $15,550, still under the $20,400 cap (85% of $24,000). Taxable income rises by $5,000 + $4,250 = $9,250, and tax by $9,250 × 12% = $1,110.\n\nThat is an effective rate of 22.2% in the 12% bracket. The $2,000 of municipal bond interest is not taxable, but it is not a distractor: it counts in provisional income and helps put Terry above $34,000.",
+      "followups": [
+        "What if Terry's provisional income were below $34,000?",
+        "When does the 85-cent layer stop applying?",
+        "Would a Roth IRA withdrawal raise provisional income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how Social Security benefits raise the marginal rate on other income. Benefits become taxable in layers as **provisional income** rises: AGI before the benefits, plus tax-exempt interest, plus half the benefits. For a single filer the base amounts are $25,000 and $34,000.\n\n| Provisional income | Each extra dollar of other income |\n|---|---|\n| Below $25,000 | Makes no benefits taxable |\n| $25,000 to $34,000 | Makes 50 cents of benefits taxable |\n| Above $34,000 | Makes 85 cents taxable, until 85% of the benefits is taxable |\n\nIn the top zone, a dollar of IRA income adds $1.85 of taxable income, so the 12% bracket really costs 12% × 1.85 = 22.2%.\n\nTerry's provisional income is $28,000 + $2,000 + $12,000 = $42,000, already in the top zone. Taxable benefits are 85% × $8,000 + $4,500 = $11,300, well under the $20,400 maximum (85% of $24,000). The $5,000 distribution moves provisional income to $47,000 and taxable benefits to $15,550, an increase of $4,250. Taxable income rises by $9,250, and tax by $1,110.\n\nTwo details trip people up. Municipal bond interest counts in provisional income even though it is tax-exempt, so it does not help Terry escape the zone. And the layer disappears once 85% of the benefits is taxable; after that, the next dollar costs only the bracket rate. See [Social Security Benefits and the Marginal Rate](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#social-security-benefits-and-the-marginal-rate).",
+      "followups": [
+        "How large a distribution reaches the 85% cap?",
+        "How does a Roth conversion help before benefits begin?",
+        "What would the distribution cost in the 22% bracket?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00059.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Provisional income before.** Pension $28,000 + municipal interest $2,000 + half of benefits $12,000 = $42,000.\n2. **Taxable benefits before.** Provisional income is $8,000 above $34,000: 85% × $8,000 = $6,800, plus the smaller of half the benefits ($12,000) or $4,500, so $6,800 + $4,500 = $11,300. The cap of 85% × $24,000 = $20,400 does not bind.\n3. **Provisional income after.** $42,000 + $5,000 = $47,000.\n4. **Taxable benefits after.** 85% × ($47,000 - $34,000) = $11,050, plus $4,500 = $15,550, still under $20,400.\n5. **Increase in taxable income.** The $5,000 distribution plus $15,550 - $11,300 = $4,250 of benefits: $9,250.\n6. **Added tax.** Terry stays in the 12% bracket: $9,250 × 12% = $1,110.\n\nAnswer: $1,110.\n\nOn the exam, check the 85% cap before applying the 85-cent rate. Once the cap binds, extra income makes no more benefits taxable.",
+      "followups": [
+        "What if Terry had no municipal bond interest?",
+        "Where does the $4,500 in the formula come from?",
+        "What if the distribution were $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00059.mcq-explain-choices": 1,
+    "MCQ-TCP-00059.mcq-concept": 1,
+    "MCQ-TCP-00059.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00910",
+  "hash": "2acb1df0ca61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00910.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,200. Deposits in transit roll forward like an account: beginning deposits in transit, plus receipts per books, less Panda's own deposits credited by the bank.\n\n**$2,000.** This compares the two receipts totals directly: $90,000 - $88,000. The bank's $88,000 includes November's $5,000 in transit and the bank's $1,200 error, and neither is one of Panda's December receipts.\n\n**$3,200.** This removes the bank's error but leaves out the $5,000 in transit at November 30: $90,000 - $86,800. Those deposits were in Panda's November receipts and reached the bank in December, so they are added back.\n\n**$7,000.** This counts the bank's $1,200 error as one of Panda's deposits: $5,000 + $90,000 - $88,000. The deposit belongs to another customer. It is a bank-side reconciling item that the bank will reverse.\n\n**$8,200.** This is the answer. Panda's own deposits credited in December are $88,000 - $1,200 = $86,800, so deposits in transit at December 31 are $5,000 + $90,000 - $86,800 = $8,200.\n\nThe $40 service charge and the $700 NSF check are there to distract. They are charges to the account, not deposits, so in a proof of cash they belong in the disbursements column, not in the deposits in transit rollforward.",
+      "followups": [
+        "How does the bank's $1,200 error appear on the reconciliation?",
+        "How would I roll forward outstanding checks the same way?",
+        "What if the $8,200 is not on January's statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00910.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A bank reconciliation compares two balances on one date. A proof of cash goes further and reconciles the month's activity, in four columns: beginning balance, receipts, disbursements, and ending balance. Because reconciling items move between those columns in a predictable way, each list of reconciling items rolls forward like an account.\n\nA deposit in transit at the start of the month was in the books' receipts last month and reaches the bank's receipts this month. One at the end of the month is in the books' receipts this month and reaches the bank's next month. So:\n\n| Deposits in transit | Panda |\n|---|---:|\n| Beginning deposits in transit | $5,000 |\n| Add: receipts per books | 90,000 |\n| Less: Panda's own deposits credited by the bank | (86,800) |\n| Ending deposits in transit | $8,200 |\n\nThe word \"own\" does the work. It leaves out items that start at the bank, such as collections, interest, and errors. The bank's $88,000 of deposits includes $1,200 that belongs to another customer, so Panda's own deposits are $88,000 - $1,200 = $86,800. The $5,000 from November stays in, because it is Panda's own deposit that the bank credited in December.\n\nThe service charge and the NSF check are charges against the account, not deposits, so they do not enter this rollforward. The $8,200 should appear among the first deposits on January's statement. A deposit in transit that does not, or one carried from month to month, is a warning sign of a hidden cash shortage. See [Proof of Cash](/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash).",
+      "followups": [
+        "Why can an inflated deposit in transit hide a shortage?",
+        "Where does the NSF check go in a proof of cash?",
+        "What does each column of a proof of cash show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00910.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning list.** Deposits in transit at November 30: $5,000.\n2. **Add receipts per books.** December's cash receipts journal: $5,000 + $90,000 = $95,000.\n3. **Find Panda's own deposits credited by the bank.** The statement shows $88,000 of deposits, including $1,200 of another customer's money: $88,000 - $1,200 = $86,800. Keep November's $5,000 in this figure; it is Panda's own deposit, credited in December.\n4. **Subtract.** $95,000 - $86,800 = $8,200 of deposits in transit at December 31.\n5. **Set aside the charges.** The $40 service charge and the $700 NSF check reduce the account; they are not deposits, so they play no part here.\n\nOn the exam, write the rollforward's four lines before touching the numbers, and test each item in the bank's total against one question: is this Panda's own deposit?",
+      "followups": [
+        "What if the bank had also collected a note for Panda?",
+        "How do the service charge and NSF check affect the books?",
+        "What would deposits in transit be without the bank's error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00910.mcq-explain-choices": 1,
+    "MCQ-FAR-00910.mcq-concept": 1,
+    "MCQ-FAR-00910.mcq-steps": 1
+  }
+}

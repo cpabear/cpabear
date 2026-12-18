@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01038",
+  "hash": "e27b57e85227",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is buffer overflow; validating the length of each input. The attacker sent more data than the program set aside memory for, and the program, trusting its input, wrote past the end.\n\n**Buffer overflow; validating the length of each input.** This is the answer. A buffer overflow sends more data to a memory buffer than it can hold, overwriting adjacent memory, sometimes with code the attacker supplies, as here. It exploits software that trusts its input, so input validation prevents it: a program that checks each input's length and rejects anything over 40 characters never writes past its buffer.\n\n**Buffer overflow; one-time tokens in each request.** The technique is right, but the control belongs to another technique. Timestamps and one-time tokens defeat replay attacks, which capture a valid message and resend it later. This attacker sent a brand-new, oversized input, which a one-time token would not stop.\n\n**SQL injection; parameterized database queries.** SQL injection also arrives through an input field, which is what makes it tempting. But it inserts SQL commands so that the application's database query does something unintended. Here the problem was the input's length, and the attacker's instructions ran from memory, not through a database query.\n\n**Race condition; locking each record during its check and update.** A race condition exploits the gap between when a system checks a condition and when it acts on it, usually with many requests sent at once. Nothing here depended on timing; one oversized input did the damage.\n\n| Technique | Defense |\n|---|---|\n| Buffer overflow, SQL injection, cross-site scripting | Input validation and secure coding |\n| Replay attack | Timestamps and one-time tokens |\n| Race condition | Making the check and the action one step |",
+      "followups": [
+        "How does SQL injection get past a login page?",
+        "What is return-oriented programming?",
+        "How do parameterized queries stop SQL injection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the buffer overflow technique and the defense it shares with other input-based attacks.\n\nThe idea: a program sets aside a fixed amount of memory, a buffer, for each piece of data it expects. If it accepts whatever it is sent without checking, a long enough input runs past the end of the buffer and overwrites whatever sits next to it in memory. A careful attacker makes the extra data include code, and the overwritten memory can make the program run it.\n\nThe rule: a buffer overflow sends more data to a memory buffer than it can hold, overwriting adjacent memory, sometimes with code the attacker supplies, and its typical impact is a crash or the execution of the attacker's code. Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input, so input validation and secure coding practices prevent them. Other techniques need other defenses: timestamps and one-time tokens against replay attacks, and careful design of check-then-act logic against race conditions.\n\nApplied to Panda: the name field was meant for 40 characters, but the program never checked. The attacker's name of several thousand characters spilled past the buffer into adjacent memory, and the server ran the instructions at its end. Checking the length of every input, and rejecting what does not fit, would have stopped the extra characters before they reached memory.\n\nSee [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
+      "followups": [
+        "How does cross-site scripting differ from SQL injection?",
+        "What defenses stop replay attacks?",
+        "What is mobile code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01038.mcq-explain-choices": 1,
+    "MCQ-ISC-01038.mcq-concept": 1
+  }
+}

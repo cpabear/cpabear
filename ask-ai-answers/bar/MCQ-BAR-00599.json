@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00599",
+  "hash": "807ced97a6d9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,700,000. Every fair value in a business combination is measured on the acquisition date, the date Grizzly obtains control: June 30. On that date the shares are worth 40,000 × $30 = $1,200,000, and the consideration is $500,000 + $1,200,000 = $1,700,000.\n\n**$1,700,000.** This is the answer: the cash plus the shares at their June 30 price.\n\n**$1,760,000.** This adds the $60,000 of legal fees. Acquisition-related costs are expensed as incurred. They are paid to lawyers, not to Panda's owners, so they are not part of the price of the business.\n\n**$1,780,000.** This values the shares at the $32 average price used to set the number of shares: 40,000 × $32 = $1,280,000, plus $500,000. That price fixed how many shares Panda's owners get, not what the shares are worth when Grizzly issues them.\n\n**$1,860,000.** This values the shares at the $34 price on the announcement date: 40,000 × $34 = $1,360,000, plus $500,000. Announcing the deal does not transfer control; closing does.\n\nThe $1 par value does not matter here either. It splits the $1,200,000 between common stock ($40,000) and additional paid-in capital ($1,160,000), but it does not change the total.",
+      "followups": [
+        "How does Grizzly record the $60,000 of legal fees?",
+        "What if Grizzly obtained control before the closing date?",
+        "How would costs to register the shares be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the acquisition date and why it matters for measurement.\n\nThe idea: a business combination happens when control passes, not when a deal is agreed or announced. The acquirer records what it gave and what it got as of that moment, so every fair value in the entry, including the shares it issues, is measured on that date.\n\nThe rule: the **acquisition date** is the date the acquirer obtains control, usually the closing date. The consideration transferred is the sum of the acquisition-date fair values of what the acquirer gives up: cash at the amount paid, and shares issued at their fair value on the acquisition date. The acquirer's own costs of doing the deal are expensed as incurred.\n\n| Date | Share price | Role |\n|---|---:|---|\n| 20 days before March 1 | $32 average | Set the number of shares |\n| March 1, announcement | $34 | None |\n| June 30, closing and control | $30 | Measures the shares |\n\nGrizzly obtains control on June 30, so the 40,000 shares are measured at $30: $1,200,000. With the $500,000 of cash, the consideration transferred is $1,700,000. The $60,000 of legal fees is expensed. Grizzly records the shares as $40,000 of common stock and $1,160,000 of additional paid-in capital. See [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
+      "followups": [
+        "Are Panda's assets also measured on June 30?",
+        "What else besides cash and shares can be consideration?",
+        "Is the acquisition date always the closing date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00599.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the acquisition date.** Grizzly obtains control on June 30, Year 1, when the deal closes. That is the measurement date.\n2. **Value the shares on that date.** 40,000 × $30 = $1,200,000.\n3. **Add the cash.** $500,000 + $1,200,000 = $1,700,000.\n4. **Set aside what is not consideration.** The $60,000 of legal fees is expensed. The $32 average and the $34 announcement price are not used.\n\nThe answer is $1,700,000.\n\nOn the exam, a stem with several share prices and dates is testing the acquisition date. Find the date control passes and use only that day's price.",
+      "followups": [
+        "How is the $1,200,000 split between common stock and APIC?",
+        "What if the share price rose to $36 at closing?",
+        "Would the cash also be measured at closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00599.mcq-explain-choices": 1,
+    "MCQ-BAR-00599.mcq-concept": 1,
+    "MCQ-BAR-00599.mcq-steps": 1
+  }
+}

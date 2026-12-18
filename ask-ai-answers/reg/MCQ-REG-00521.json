@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00521",
+  "hash": "8843eda991b3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an $8,000 net long-term capital gain. Netting within each group gives a $3,000 net short-term loss ($9,000 - $12,000) and an $11,000 net long-term gain ($15,000 - $4,000). One group ends in a loss and the other in a gain, so they are offset: $11,000 - $3,000 = $8,000, long-term in character because the long-term gain was the larger side.\n\n**$3,000 net short-term capital loss.** This stops after the first step. The short-term group does net to a $3,000 loss, but when one group ends with a net loss and the other with a net gain, the third step offsets them against each other.\n\n**$8,000 net long-term capital gain.** This is the answer. What remains after the offset is the part of the long-term gain the short-term loss did not absorb, so it is long-term and taxed at the 0%, 15%, or 20% rates.\n\n**$8,000 net short-term capital gain.** This gets the amount right but the character wrong. The short-term group ended in a loss, so it cannot leave a short-term gain. The net short-term loss reduces the net long-term gain, and what is left is long-term.\n\n**$11,000 net long-term capital gain.** This nets the long-term group and ignores the $3,000 net short-term loss. The third step offsets that loss against the long-term gain.\n\nThe $85,000 of wages and Jules's single filing status are there to distract. Wages are ordinary income and never enter capital gain netting, and the $3,000 annual loss limit does not matter because Jules ends with a gain.",
+      "followups": [
+        "What if both groups had ended in a net loss?",
+        "How is a net short-term capital gain taxed?",
+        "Would filing separately change anything for Jules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how capital gains and losses are netted. The tax law sorts them by holding period because the two groups are taxed differently: a net short-term gain is taxed at ordinary rates, while a net long-term gain gets the lower 0%, 15%, or 20% rates. Netting decides how much of each kind the taxpayer ends up with.\n\nThe rule runs in three steps:\n\n1. Net all short-term gains and losses.\n2. Net all long-term gains and losses.\n3. If one group shows a net gain and the other a net loss, offset them.\n\n| Group | Gains | Losses | Net |\n|---|---:|---:|---:|\n| Short-term | $9,000 | ($12,000) | ($3,000) |\n| Long-term | 15,000 | (4,000) | 11,000 |\n| After offset | | | $8,000 |\n\nJules's short-term group ends in a $3,000 loss and the long-term group in an $11,000 gain, so the third step applies. The short-term loss eats into the long-term gain, and the $8,000 left over is long-term. That is why the answer is an $8,000 net long-term capital gain, taxed at the favorable rates. Wages are ordinary income and stay out of the netting entirely. See [Netting Capital Gains and Losses](/reg/taxation-of-individuals/loss-limitations#netting-capital-gains-and-losses).",
+      "followups": [
+        "What happens when the netting ends in a loss?",
+        "Does a capital loss carryforward join this netting?",
+        "Where do losses on a personal car fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00521.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by holding period.** Short-term: a $9,000 gain and a $12,000 loss. Long-term: a $15,000 gain and a $4,000 loss.\n2. **Net the short-term group.** $9,000 - $12,000 = a $3,000 net short-term loss.\n3. **Net the long-term group.** $15,000 - $4,000 = an $11,000 net long-term gain.\n4. **Compare the two results.** One is a loss and the other a gain, so offset them: $11,000 - $3,000 = $8,000.\n5. **Name the character.** The long-term gain was the larger side, so the $8,000 left is a net long-term capital gain, taxed at 0%, 15%, or 20%.\n6. **Ignore the wages.** The $85,000 is ordinary income and has no place in the netting.\n\nThe answer is an $8,000 net long-term capital gain.\n\nOn the exam, two choices often share an amount and differ only in character. Settle the character by asking which group ended with the bigger number.",
+      "followups": [
+        "What if the short-term loss had been $20,000?",
+        "How much net capital loss can Jules deduct in a year?",
+        "What if the long-term loss had been $14,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00521.mcq-explain-choices": 1,
+    "MCQ-REG-00521.mcq-concept": 1,
+    "MCQ-REG-00521.mcq-steps": 1
+  }
+}

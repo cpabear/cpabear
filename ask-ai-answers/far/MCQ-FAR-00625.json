@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00625",
+  "hash": "c9cfba7cfe94",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00625.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,010,000. Start from Bear's own assets, remove the investment, and add Polar's assets at fair value and goodwill.\n\n**$1,860,000.** This adds Polar's $470,000 of net assets at fair value instead of its $620,000 of assets: $1,260,000 + $470,000 + $130,000. The consolidated balance sheet reports all of the subsidiary's assets and, separately, all of its liabilities. Netting the $150,000 of liabilities against the assets understates total assets.\n\n**$1,880,000.** This leaves out goodwill: $1,260,000 + $620,000. Bear's $540,000 plus the $60,000 noncontrolling interest exceeds the $470,000 fair value of Polar's identifiable net assets by $130,000, and that excess is reported as goodwill, an asset.\n\n**$2,010,000.** This is the answer. Goodwill is ($540,000 + $60,000) - ($620,000 - $150,000) = $130,000. Consolidated total assets are $1,800,000 - $540,000 + $620,000 + $130,000 = $2,010,000.\n\n**$2,550,000.** This keeps Bear's $540,000 investment beside Polar's assets and goodwill: $1,800,000 + $620,000 + $130,000. The elimination entry replaces the investment with what it bought, so keeping both counts Polar twice.\n\nPolar's $520,000 carrying amount is there to distract: the consolidated balance sheet uses Polar's fair values.",
+      "followups": [
+        "What are consolidated liabilities and equity here?",
+        "Why isn't the cash Bear paid subtracted again?",
+        "What if Bear had paid with its own shares instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00625.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to build a consolidated balance sheet on the acquisition date.\n\n\"Immediately after the acquisition\" means the elimination entry is the only adjustment: Polar has earned nothing for the group yet, and there are no intercompany transactions to remove. The chapter's method:\n\n1. Start from the parent's own balance sheet after it has recorded the acquisition. The cash it paid has already left its books, and its investment in the subsidiary is an asset.\n2. Remove the investment.\n3. Add all of the subsidiary's assets and liabilities at fair value, each in full.\n4. Add goodwill, and add the noncontrolling interest to equity.\n\nThe parent's own assets and liabilities stay at their carrying amounts. For Bear and Polar, goodwill is ($540,000 + $60,000) - ($620,000 - $150,000) = $130,000, and:\n\n| | Assets | Liabilities | Equity |\n|---|---:|---:|---:|\n| Bear, after the purchase | $1,800,000 | $600,000 | $1,200,000 |\n| Remove the investment | (540,000) | | |\n| Polar at fair value | 620,000 | 150,000 | |\n| Goodwill | 130,000 | | |\n| Noncontrolling interest | | | 60,000 |\n| Consolidated | $2,010,000 | $750,000 | $1,260,000 |\n\nThe two sides balance, $750,000 + $1,260,000 = $2,010,000, a useful check on the work. See [The Consolidated Balance Sheet on the Acquisition Date](/far/special-topics-and-transactions/business-combinations#the-consolidated-balance-sheet-on-the-acquisition-date).",
+      "followups": [
+        "Do Bear's own assets ever get remeasured to fair value?",
+        "Why is the noncontrolling interest added to equity?",
+        "What does the elimination entry look like for this acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00625.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute goodwill.** Polar's identifiable net assets at fair value are $620,000 - $150,000 = $470,000. Goodwill is ($540,000 + $60,000) - $470,000 = $130,000.\n2. **Remove the investment from Bear's assets.** Bear's $1,800,000 already reflects the cash it paid: $1,800,000 - $540,000 = $1,260,000.\n3. **Add Polar's assets at fair value.** $1,260,000 + $620,000 = $1,880,000.\n4. **Add goodwill.** $1,880,000 + $130,000 = $2,010,000.\n5. **Check the balance.** Liabilities are $600,000 + $150,000 = $750,000. Equity is Bear's $1,800,000 - $600,000 = $1,200,000, plus the $60,000 noncontrolling interest, for $1,260,000. $750,000 + $1,260,000 = $2,010,000.\n\nOn the exam, when the stem says the parent's balance sheet already reflects the payment, do not subtract the cash again. Only the investment comes out.",
+      "followups": [
+        "How much of consolidated equity belongs to Bear's shareholders?",
+        "What if Polar's liabilities had a higher fair value?",
+        "Why aren't Polar's liabilities netted against its assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00625.mcq-explain-choices": 1,
+    "MCQ-FAR-00625.mcq-concept": 1,
+    "MCQ-FAR-00625.mcq-steps": 1
+  }
+}

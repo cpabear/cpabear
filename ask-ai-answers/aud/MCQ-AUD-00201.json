@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00201",
+  "hash": "3b4097690b19",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1,940,000 units. The percentage change in quantity equals the income elasticity times the percentage change in income: -0.5 × 6% = -3%. Expected sales are 2,000,000 × 97% = 1,940,000 units.\n\n**1,760,000.** This divides the income change by the elasticity: 6% ÷ 0.5 = 12% fewer units, and 2,000,000 × 88% = 1,760,000. Income elasticity is the percentage change in quantity divided by the percentage change in income, so the quantity change is the income change times the elasticity, not the income change divided by it.\n\n**1,940,000.** This is the answer. The negative elasticity means higher income lowers the quantity demanded, and the size, 0.5, means units move half as much as income: a 3% drop for a 6% income rise.\n\n**2,060,000.** This ignores the negative sign: +0.5 × 6% = +3%, and 2,000,000 × 103% = 2,060,000. That treats the meals as a normal good. For an inferior good, higher income reduces the quantity demanded, because buyers switch to better products as they can afford them.\n\n**2,120,000.** This is management's forecast: 2,000,000 × 106% = 2,120,000, assuming unit sales grow in line with income. For an inferior good, rising income lowers sales, so the forecast moves in the wrong direction.\n\nThe $4 price per unit is there to distract. The question asks for units, not revenue, so the price is not needed.\n\nThe audit point is the gap between 2,120,000 in the forecast and 1,940,000 from the elasticity. Management's 6% growth assumption is not plausible, and the auditor should challenge it.",
+      "followups": [
+        "What would revenue be at 1,940,000 units?",
+        "How is a normal good's income elasticity different?",
+        "Why do buyers drop inferior goods as income rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests income elasticity of demand. Besides price elasticity, the chapter covers two other elasticity measures that help the auditor judge how a change outside the entity will affect sales. Income elasticity measures how the quantity demanded responds to a change in buyers' income:\n\n$$\\text{Income elasticity of demand} = \\frac{\\%\\ \\text{change in quantity demanded}}{\\%\\ \\text{change in income}}$$\n\nThe sign shows what kind of good it is:\n\n| Type of good | Income elasticity | When income rises |\n|---|---|---|\n| Normal good | Positive | People buy more |\n| Luxury | Greater than 1 | Sales rise by more than income does |\n| Inferior good | Negative | People buy less, such as store-brand groceries |\n\nThe size shows how strongly sales respond. Rearranging the formula, the percentage change in quantity equals the elasticity times the percentage change in income.\n\nGrizzly's budget frozen meals are an inferior good with an income elasticity of -0.5. Household income is expected to rise 6%, so unit sales should change by -0.5 × 6% = -3%, from 2,000,000 to 1,940,000. Management's forecast assumes sales grow 6% with income, which is the behavior of a normal good, not an inferior one. An auditor evaluating that forecast has reason to challenge it, just as the chapter's Panda example challenges a forecast of flat bicycle sales through a recession. See [Income and Cross-Price Elasticity](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity).",
+      "followups": [
+        "How does a recession affect sales of luxury goods?",
+        "What is cross-price elasticity of demand?",
+        "How does income elasticity differ from price elasticity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00201.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write down the formula.** Income elasticity = % change in quantity ÷ % change in income, so % change in quantity = elasticity × % change in income.\n2. **Keep the sign.** The elasticity is -0.5, negative because the meals are an inferior good: more income, fewer meals.\n3. **Compute the change in quantity.** -0.5 × 6% = -3%.\n4. **Apply it to this year's units.** 2,000,000 × (1 - 3%) = 2,000,000 × 0.97 = 1,940,000 units.\n5. **Compare with the forecast.** Management expects 2,000,000 × 1.06 = 2,120,000 units, which is 2,120,000 - 1,940,000 = 180,000 more than the elasticity supports.\n6. **Set aside the price.** The $4 per unit would matter for revenue, but the question asks for units.\n\nThe auditor should expect 1,940,000 units.\n\nOn the exam, check the sign before you multiply. A negative income elasticity means rising income lowers sales, and dropping the sign gives the 2,060,000 distractor.",
+      "followups": [
+        "Would a 6% drop in income raise Grizzly's sales?",
+        "What if the elasticity were -1.5 instead?",
+        "How should the auditor respond to the unsupported forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00201.mcq-explain-choices": 1,
+    "MCQ-AUD-00201.mcq-concept": 1,
+    "MCQ-AUD-00201.mcq-steps": 1
+  }
+}

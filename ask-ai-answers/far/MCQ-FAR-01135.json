@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01135",
+  "hash": "4b3b597d0625",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. An asset held for use is impaired only if its carrying amount exceeds the sum of its undiscounted future cash flows; if it passes that test, no loss is recognized, even when fair value is lower.\n\n**$0.** This is the answer. The carrying amount is $1,000,000 - $350,000 = $650,000. Undiscounted cash flows of $700,000 exceed it, so the carrying amount is recoverable and the test ends at Step 1.\n\n**$90,000.** This compares the $650,000 carrying amount with the $560,000 present value of the cash flows. Step 1 uses undiscounted cash flows; using discounted flows makes the store fail a test it actually passes.\n\n**$110,000.** This skips Step 1 and writes the store down to its $540,000 fair value: $650,000 - $540,000. Fair value measures the loss only after the asset fails the recoverability test, and this store does not fail it.\n\n**$460,000.** This uses the $1,000,000 cost in place of the carrying amount. Against cost, the $700,000 of cash flows falls short, and the loss becomes $1,000,000 - $540,000. Both steps use the carrying amount, cost less accumulated depreciation.\n\n| Step | Comparison | Result |\n|---|---|---|\n| 1. Recoverability | $650,000 carrying amount vs. $700,000 undiscounted cash flows | Recoverable |\n| 2. Measurement | Not reached | No loss |\n\nBear keeps depreciating the store from $650,000. A fair value below the carrying amount does not, on its own, require a write-down of an asset held for use.",
+      "followups": [
+        "What if undiscounted cash flows were $600,000 instead?",
+        "Can a later recovery in fair value reverse an impairment?",
+        "What events require Bear to test an asset for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two-step impairment model for assets held for use, and in particular that Step 1 can end the process. The idea: an asset is not impaired just because it is worth less than its carrying amount today. If the company expects to get its carrying amount back from using the asset, the carrying amount is recoverable, and nothing is written down.\n\nThe rule, from ASC 360: when a triggering event occurs, compare the carrying amount with the sum of the **undiscounted** expected future cash flows (Step 1). Only if the cash flows are lower is the carrying amount not recoverable, and only then is the asset written down to **fair value**, with a loss equal to the carrying amount minus fair value (Step 2). The two steps use different yardsticks: undiscounted cash flows decide whether there is an impairment, and fair value decides how much.\n\nFor Bear, the competitor's new store is the triggering event. The carrying amount is $1,000,000 - $350,000 = $650,000, and the undiscounted cash flows are $700,000. Because $700,000 exceeds $650,000, the store passes Step 1, and Bear recognizes no loss. The $560,000 present value and the $540,000 fair value are never used.\n\nSee [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
+      "followups": [
+        "What would the loss be if the store failed Step 1?",
+        "How is impairment tested for a group of assets?",
+        "What happens to depreciation after an impairment loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the carrying amount.** $1,000,000 - $350,000 = $650,000.\n2. **Run Step 1 with undiscounted cash flows.** $700,000 is more than $650,000.\n3. **Stop if the asset passes.** The carrying amount is recoverable, so there is no impairment loss.\n4. **Set aside the measurement data.** The $560,000 present value and $540,000 fair value matter only if Step 1 fails.\n\nThe impairment loss is $0. On the exam, always run Step 1 before looking at fair value, and use the undiscounted cash flows for it.",
+      "followups": [
+        "What if the store were classified as held for sale?",
+        "How is an impairment loss recorded in a journal entry?",
+        "Is a drop in market price a triggering event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01135.mcq-explain-choices": 1,
+    "MCQ-FAR-01135.mcq-concept": 1,
+    "MCQ-FAR-01135.mcq-steps": 1
+  }
+}

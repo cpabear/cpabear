@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01136",
+  "hash": "e472b0a8c205",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $21,000. Depreciation continues until the machine is classified as held for sale and then stops, and the machine is measured at the lower of its carrying amount or fair value less costs to sell at each reporting date.\n\n**$0; $31,000.** This records no Year 2 depreciation, as if the machine were held for sale all year. It was held for use until April 1, so three months of depreciation, $40,000 × 3/12 = $10,000, come first. Skipping it leaves the April 1 carrying amount at $160,000 instead of $150,000, which inflates the loss.\n\n**$10,000; $14,000.** This measures the machine at fair value without subtracting costs to sell: from $150,000 to $140,000, then to $136,000. An asset held for sale is written down to fair value less costs to sell.\n\n**$10,000; $16,000.** This records the April 1 write-down from $150,000 to $134,000 but stops there. An asset held for sale is remeasured at each reporting date, so the further drop to $129,000 at December 31 is another $5,000 loss.\n\n**$10,000; $21,000.** This is the answer. Depreciation of $10,000 brings the carrying amount to $150,000 on April 1. Fair value less costs to sell is $134,000, a $16,000 loss. At year-end it is $129,000, a further $5,000 loss, for $21,000 in total.\n\n| Date | Carrying amount before | Fair value less costs to sell | Loss |\n|---|---:|---:|---:|\n| April 1 | $150,000 | $134,000 | $16,000 |\n| December 31 | 134,000 | 129,000 | 5,000 |\n| Total | | | $21,000 |",
+      "followups": [
+        "What if fair value less costs to sell rose at year-end?",
+        "How is the machine presented on the balance sheet?",
+        "Which criteria make an asset held for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the held-for-sale model. Once a company commits to selling an asset and meets all six criteria, the asset is no longer being used up in operations, so depreciation stops. Instead, the asset is carried at what the company expects to net from the sale, if that is lower than its carrying amount.\n\nThe rule: an asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, presented separately on the balance sheet, and not depreciated. Depreciation is recorded up to the date of classification. The asset is remeasured at each reporting date: a further decline is another loss, and a recovery is a gain, limited to the losses recognized since classification.\n\nFor Kodiak, depreciation runs for January through March: $40,000 × 3/12 = $10,000, leaving a carrying amount of $400,000 - $240,000 - $10,000 = $150,000 on April 1. Fair value less costs to sell is $140,000 - $6,000 = $134,000, so the machine is written down by $16,000. At December 31, fair value less costs to sell is $136,000 - $7,000 = $129,000, so it is written down another $5,000. Year 2 shows $10,000 of depreciation and $21,000 of losses.\n\nSee [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
+      "followups": [
+        "How is impairment of a held-for-use asset measured differently?",
+        "What if Kodiak later decides to keep the machine?",
+        "How far can a held-for-sale asset be written back up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Depreciate to the classification date.** $40,000 × 3/12 = $10,000.\n2. **Find the carrying amount on April 1.** $400,000 - $240,000 - $10,000 = $150,000.\n3. **Measure at fair value less costs to sell.** $140,000 - $6,000 = $134,000, so the loss is $150,000 - $134,000 = $16,000. Depreciation stops.\n4. **Remeasure at year-end.** $136,000 - $7,000 = $129,000, a further loss of $134,000 - $129,000 = $5,000.\n5. **Total the loss.** $16,000 + $5,000 = $21,000.\n\nThe answer is $10,000; $21,000. On the exam, record depreciation up to the classification date before comparing anything with fair value.",
+      "followups": [
+        "What if year-end fair value less costs to sell were $145,000?",
+        "What journal entry records the April 1 write-down?",
+        "How would a recovery above $150,000 be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01136.mcq-explain-choices": 1,
+    "MCQ-FAR-01136.mcq-concept": 1,
+    "MCQ-FAR-01136.mcq-steps": 1
+  }
+}

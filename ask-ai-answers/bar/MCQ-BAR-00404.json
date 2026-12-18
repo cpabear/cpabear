@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00404",
+  "hash": "3aaca36160b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 22.58%. The cost per period is 3 ÷ 97, and skipping the discount buys 50 extra days of credit: 0.03 ÷ 0.97 × 365 ÷ 50 = 3.093% × 7.3 = 22.58%.\n\n**18.81%.** This spreads the cost over the full 60-day net period: 3.093% × 365 ÷ 60 = 18.81%. Panda can already pay on day 10 at no cost, so skipping the discount buys only 60 - 10 = 50 more days of credit.\n\n**21.90%.** This uses the 3% discount as the cost per period: 3% × 7.3 = 21.90%. Panda gives up $3 to keep $97 longer, so the cost per period is 3 ÷ 97, or 3.093%.\n\n**22.58%.** This is the answer: the simple annual cost, as the question asks.\n\n**24.90%.** This compounds the cost per period over 7.3 periods a year: (1 + 0.03093)^7.3 - 1 = 24.90%. That is the effective annual cost, but the question asks for the simple cost.\n\nThe $2,000,000 of purchases and the 6.67% bank line are not needed for the rate. They answer the next question: because 22.58% is far above 6.67%, Panda should borrow to pay on day 10.",
+      "followups": [
+        "What does skipping 2/10, net 30 cost, compounded?",
+        "How much would Panda save by taking the discount?",
+        "Why is the cost per period 3 ÷ 97?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost of skipping a trade discount, the price of using a supplier's credit after the discount period.\n\nUnder 3/10, net 60, paying within 10 days costs nothing extra. Paying on day 60 instead means paying 3% more for 50 more days of credit. That is a loan: Panda gives up $3 to keep $97 for 50 days, and as an annual rate it is expensive.\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the discount rate, N the net period, and D the discount period. The first fraction is the cost per period, 3 ÷ 97 rather than 3%, because the money Panda keeps is the net amount. The second converts the period, N - D days, to a year.\n\n| Part | Panda |\n|---|---:|\n| Cost per period (0.03 ÷ 0.97) | 3.093% |\n| Periods a year (365 ÷ 50) | 7.3 |\n| Simple annual cost | 22.58% |\n| Compounded annual cost | 24.90% |\n\nBecause 22.58% is far above the 6.67% cost of its bank line, Panda should borrow to take the discount. The chapter's rule: borrow to take the discount whenever the borrowing rate is below the cost of skipping it. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "followups": [
+        "What if Panda paid on day 80 instead?",
+        "When should a company skip the discount?",
+        "Should I use a 360-day or 365-day year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00404.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost per period.** 0.03 ÷ (1 - 0.03) = 0.03 ÷ 0.97 = 3.093%.\n2. **Extra days of credit.** 60 - 10 = 50 days.\n3. **Periods a year.** 365 ÷ 50 = 7.3.\n4. **Simple annual cost.** 3.093% × 7.3 = 22.58%.\n5. **Compare.** 22.58% is far above the bank line's 6.67%, so Panda should borrow to pay on day 10.\n\nThe answer is 22.58%.\n\nOn the exam, read whether the question asks for the simple or the compounded rate; both usually appear among the choices.",
+      "followups": [
+        "How do I compute the compounded rate on a calculator?",
+        "What if the terms were 2/10, net 60?",
+        "How much interest would borrowing to pay early cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00404.mcq-explain-choices": 1,
+    "MCQ-BAR-00404.mcq-concept": 1,
+    "MCQ-BAR-00404.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00869",
+  "hash": "8d94b5d60a32",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00869.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the share of changes logged as emergencies. Panda's policy is well designed and was followed in the sample, but 54 of 180 changes, or 30%, went through the emergency route, and a high share is a warning sign in itself.\n\n**The share of changes logged as emergencies.** An emergency route is meant for changes that cannot wait, such as a production failure during month-end close or a flaw attackers are exploiting. When nearly a third of all changes take it, \"emergency\" may have become a back door around normal review: changes are deployed first and assessed later. The auditor should test whether the logged emergencies met the policy's definition and compare the emergency account's activity log with the change tickets.\n\n**Phone approval by managers.** This is part of a sound policy. A designated manager who can approve by phone lets an urgent fix proceed, and formal approval follows within a set period.\n\n**A temporary account for developers.** Also sound. A temporary, logged emergency account (a firefighter or break-glass account) is the right alternative to standing developer access, because the access exists only during an emergency and each use is recorded.\n\n**Full testing only after deployment.** This is how the emergency process works by design: it shortens testing before deployment and requires documented testing afterward. It becomes a problem only when it is used for changes that are not real emergencies, which brings the question back to the 30% rate.\n\nThe sample's clean results show that the after-the-fact steps happened. They do not show that each change deserved the emergency label.",
+      "followups": [
+        "How does an auditor test an emergency policy's design?",
+        "What is a break-glass account?",
+        "Why compare the emergency account log with tickets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00869.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls over emergency changes, and the warning sign an auditor looks for when testing them.\n\nThe idea: some changes cannot wait for the normal cycle, so a sound policy allows a shortcut. The danger is that the shortcut becomes the usual road. Every change that goes through as an emergency skips the full assessment, approval, and testing that a normal change gets before deployment.\n\nThe rule: a sound emergency policy defines what qualifies as an emergency and who may authorize one, grants access through a temporary, logged emergency account rather than standing developer access, and requires every emergency change to be documented, tested, and formally approved after the fact within a set period, with a review of whether it was a genuine emergency. To test operation, the auditor samples the period's emergency changes, inspects the after-the-fact steps, and compares the emergency account's activity log with the change tickets. A high share of changes labeled \"emergency\" is a warning sign in itself.\n\nApplied to Panda: the design has every element, and the sample of 15 shows next-day testing and approval. But 54 / 180 = 30% of the year's changes were emergencies. That rate suggests the emergency process is being used to avoid normal review, so the auditor's concern is whether those changes were real emergencies at all.\n\nSee [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
+      "followups": [
+        "Why not give developers standing access for emergencies?",
+        "What should the after-the-fact review consider?",
+        "How is an emergency change different from a standard change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00869.mcq-explain-choices": 1,
+    "MCQ-ISC-00869.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00089",
+  "hash": "9449b3cba772",
+  "answers": [
+    {
+      "id": "MCQ-REG-00089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly's statements to a CPA its attorney engaged to help the attorney advise it. Under a Kovel arrangement, the attorney-client privilege covers those communications, and unlike the §7525 privilege, the attorney-client privilege applies in criminal matters.\n\n**A tax advice memo its own CPA wrote two years ago about a disputed deduction.** This would be protected by §7525 in a civil examination, which is what makes it tempting. But §7525 applies only in noncriminal matters, and this is a criminal investigation, so the memo has no protection.\n\n**The workpapers its CPA used to prepare the returns under investigation.** No privilege covers these in any setting. Return preparation is not legal advice, and information gathered for a return is meant to be reported to the IRS.\n\n**Its letters to its CPA, in a state that has an accountant-client privilege.** State accountant-client privileges generally do not apply in federal tax matters, civil or criminal, and federal law recognizes no general accountant-client privilege.\n\n**Its statements to a CPA its attorney engaged to help the attorney advise it.** This is the answer. When an attorney engages an accountant to help the attorney give legal advice, communications made in confidence for that purpose are covered by the attorney-client privilege, even though an accountant takes part in them. That privilege applies in criminal matters as well as civil ones, so it survives the criminal investigation.\n\nThe setting decides this question. Because the IRS's Criminal Investigation division is involved, any protection that ends at the criminal line, as §7525 does, is gone.",
+      "followups": [
+        "Who must sign the engagement letter in a Kovel arrangement?",
+        "Could the return preparer also be the Kovel accountant?",
+        "Why is a Kovel CPA compared to a translator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the attorney-client privilege can reach an accountant's work, through what is often called a Kovel arrangement.\n\nFederal law has no general accountant-client privilege, and the §7525 privilege for a CPA's tax advice ends when a matter becomes criminal. A taxpayer facing a criminal tax investigation therefore needs the attorney-client privilege, which applies in criminal and civil matters alike. The Kovel arrangement, named after *United States v. Kovel*, a 1961 federal appeals case, lets that privilege extend to an accountant. The idea is that an attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator.\n\nThree points decide whether it applies:\n\n- **Who engages the CPA:** the attorney, usually in a separate engagement letter, with the CPA working at the attorney's direction.\n- **What the CPA does:** helps the attorney give legal advice, not accounting work or the CPA's own advice, such as preparing a return.\n- **Where it applies:** in criminal matters as well as civil ones.\n\nGrizzly's statements to the CPA its attorney engaged meet all three, so they are the most likely to be protected. The other choices each fail: the advice memo relies on §7525, which ends in a criminal case; the return workpapers are not legal advice; and a state privilege does not reach a federal tax case. See [Privilege Through the Client's Attorney](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney).",
+      "followups": [
+        "Why should a taxpayer hire the attorney before the CPA?",
+        "What communications does §7525 protect in a civil case?",
+        "What if Grizzly had hired the CPA directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00089.mcq-explain-choices": 1,
+    "MCQ-REG-00089.mcq-concept": 1,
+    "MCQ-REG-00089.mcq-remember": 1
+  }
+}

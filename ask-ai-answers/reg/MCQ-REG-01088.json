@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01088",
+  "hash": "25b53ab672e2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,720. A fringe benefit is income unless a specific section excludes it, and some exclusions stop at a limit.\n\n**$80,720.** This is the answer. Jun includes his $80,000 salary and the part of the parking above the $340 monthly limit: ($400 - $340) × 12 = $720. The standby seats and the health insurance are excluded.\n\n**$81,920.** This also taxes the $1,200 of standby seats. A seat that would otherwise fly empty is a no-additional-cost service: Kodiak sells flights to customers in the line of business Jun works in, and providing the seat costs it nothing substantial. That exclusion has no dollar limit.\n\n**$84,800.** This taxes the full $4,800 of parking. Qualified parking is excluded up to the monthly limit, $340 for 2026, so only the $60 a month above it is income.\n\n**$92,720.** This taxes the $12,000 of health insurance premiums. Employer-paid health insurance is fully excluded under §106.\n\n| Benefit | Value | Excluded | Included |\n|---|---:|---:|---:|\n| Parking | $4,800 | $4,080 | $720 |\n| Standby seats | $1,200 | $1,200 | $0 |\n| Health insurance | $12,000 | $12,000 | $0 |",
+      "followups": [
+        "What if Kodiak reimbursed Jun's bicycle commuting costs?",
+        "Would a discounted paid ticket be excluded too?",
+        "Are meals in Kodiak's cafeteria excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fringe benefit exclusions. The starting point is that everything an employer provides is compensation; a benefit escapes tax only if a specific section excludes it, and then only within that section's limits.\n\nThree exclusions are at work here:\n\n- **Qualified parking** (§132(f)) is excluded up to an indexed monthly limit, $340 for 2026. Value above the limit is wages.\n- **No-additional-cost services** (§132) are excluded with no dollar limit when the employer sells the service to customers in the employee's line of business and incurs no substantial added cost to provide it, such as a standby airline seat that would otherwise go empty.\n- **Employer-paid health insurance** (§106) is fully excluded.\n\nFor Jun, parking worth $400 a month exceeds the limit by $60, so $720 for the year is income. The standby seats cost Kodiak nothing substantial and come from the airline business Jun works in, so they are excluded. The premiums are excluded. Gross income is $80,000 + $720 = $80,720.\n\nSee [Fringe Benefits](/reg/taxation-of-individuals/gross-income#fringe-benefits) and, for no-additional-cost services, [Qualified Employee Discounts](/reg/taxation-of-individuals/gross-income#qualified-employee-discounts).",
+      "followups": [
+        "What is the dependent care assistance limit for 2026?",
+        "Are moving expense reimbursements still excluded?",
+        "What if Kodiak sold Jun a confirmed seat at a discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01088.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the salary.** $80,000.\n2. **Test the parking against the monthly limit.** $400 - $340 = $60 a month above the limit.\n3. **Annualize the excess.** $60 × 12 = $720 included.\n4. **Test the standby seats.** A no-additional-cost service in Jun's line of business: excluded, $0.\n5. **Test the health insurance.** Excluded under §106: $0.\n6. **Add.** $80,000 + $720 = $80,720.\n\nThe answer is $80,720. On the exam, list each benefit, name the section that excludes it, and apply any monthly or annual limit before adding.",
+      "followups": [
+        "What if the parking were worth $300 a month?",
+        "What if Jun worked in Kodiak's hotel business instead?",
+        "Is group-term life insurance excluded too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01088.mcq-explain-choices": 1,
+    "MCQ-REG-01088.mcq-concept": 1,
+    "MCQ-REG-01088.mcq-steps": 1
+  }
+}

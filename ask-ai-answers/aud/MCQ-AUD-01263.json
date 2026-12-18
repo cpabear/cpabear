@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01263",
+  "hash": "4eb61d61ed5e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The wife of a Denver partner who is not on the audit is Bear's controller.\" A covered member's immediate family member in a key position at an attest client impairs independence, and every partner in the lead engagement partner's office is a covered member.\n\n**The father of a Denver partner is Bear's CFO.** The CFO holds a key position, but a father is a close relative, not immediate family. The close-relative rule on key positions reaches only individuals on the attest engagement team, and this partner is not on the audit. The relationship does not impair independence by itself, though the firm would weigh any threat it creates under the conceptual framework.\n\n**The engagement senior's sister supervises Bear's warehouse.** The senior is on the team and his sister is a close relative, so the key-position rule could apply. But a warehouse supervisor has no primary responsibility for significant accounting functions or the financial statements, so the job is not a key position.\n\n**The engagement partner's dependent son works as a sales clerk.** A dependent son is immediate family, the strictest category. Even so, immediate family members may work for an attest client in a position other than a key position, and a part-time sales clerk's job is not one.\n\n**The wife of a Denver partner is Bear's controller.** This is the answer. The partner practices in the lead engagement partner's office, which makes him a covered member even though he does no work on the audit. His wife is immediate family, and a controller holds a key position, so independence is impaired.\n\nThe contrast between the first and last choices is the point: the same kind of Denver partner is treated differently depending on the relative, because a spouse is immediate family and a father is a close relative.",
+      "followups": [
+        "What makes a position a key position?",
+        "When does a close relative's stock impair independence?",
+        "What if the CFO were the engagement senior's father?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rules on family members who work for an attest client.\n\nThe idea: a relative in charge of a client's accounting can influence the numbers the firm audits, and the firm member may be reluctant to challenge them. The closer the relative, and the more involved the firm member is in the audit, the stricter the rule.\n\nThe rule:\n\n- **Immediate family** (spouse, spousal equivalent, and dependents) of any covered member: independence is impaired if the family member holds a key position at the client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.\n- **Close relatives** (parents, siblings, and nondependent children): independence is impaired if an individual on the attest engagement team has a close relative in a key position, or if a team member or certain other covered members know of a close relative's material financial interest in the client.\n\nApplied to Bear: the Denver partner is a covered member because he practices in the lead partner's office, so his wife's job as controller impairs independence. His father's job as CFO does not by itself, because the close-relative key-position rule applies only to team members. The senior's sister and the partner's dependent son hold jobs that are not key positions. Any remaining threat from these relationships would be weighed under the conceptual framework.\n\nThe rules, including those for former employees who join a client, are in [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "followups": [
+        "How do the rules treat a former partner joining Bear?",
+        "What if the son became Bear's assistant controller?",
+        "How are cousins and in-laws handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01263.mcq-explain-choices": 1,
+    "MCQ-AUD-01263.mcq-concept": 1
+  }
+}

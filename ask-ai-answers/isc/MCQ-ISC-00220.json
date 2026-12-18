@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00220",
+  "hash": "c179d436b971",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a design finding: the rule is unenforced but not yet broken. The dictionary requires a quantity greater than 0, the schema has no `CHECK` behind it, and the clean query shows only that the error has not happened yet.\n\n**No finding, because the data hold no invalid quantities.** Clean data show that nothing has gone wrong so far, not that anything prevents it. Any program or person could still save a zero or negative quantity tomorrow, so the gap remains.\n\n**A finding that foreign key enforcement has been switched off.** Quantity is not a foreign key, and nothing in the evidence concerns enforcement. The problem is a missing `CHECK`, a domain integrity rule the schema never declared.\n\n**A finding that the data must be corrected before a `CHECK` is added.** The query for quantities of 0 or less returned no rows, so there is nothing to correct. The `CHECK` can be added at once.\n\n**A design finding: the rule is unenforced but not yet broken.** This is the answer. The examiner concludes on each problem by stating the rule it breaks (domain integrity, as the dictionary defines it), the error it allows (a zero or negative quantity, like the -300 boxes in Polar Inc.'s purchasing database), whether that error has already happened (not yet), and the fix: `CHECK (Quantity > 0)`. The clean data change the urgency, not the finding.\n\n`INTEGER NOT NULL` does not close the gap: it requires a whole number to be present, and it accepts -300 as readily as 300.",
+      "followups": [
+        "What did Polar's -300-box line let a buyer do?",
+        "Would the fix differ if bad rows already existed?",
+        "Which checklist step looks for values outside the rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an examiner concludes on a gap between the data dictionary and the schema when the data are clean.\n\nThe idea: a rule protects the data only when something applies it. The data dictionary says what the business requires; the schema says what the database will refuse. When the dictionary has a rule the schema lacks, the database will accept data that breaks the rule, whether or not anyone has done so yet. Clean data are good news about the past, not a control over the future.\n\nThe rule for concluding: for each problem, state the rule it breaks, the error it allows, whether that error has already happened, and the fix.\n\n| Element | Grizzly's Quantity field |\n|---|---|\n| Rule broken | Domain integrity: the dictionary requires a quantity greater than 0 |\n| Error allowed | A zero or negative quantity, like Polar's -300 boxes |\n| Already happened? | No: the query returned no rows |\n| Fix | Add `CHECK (Quantity > 0)` now; no data needs correcting first |\n\n`INTEGER NOT NULL` requires only that a whole number be present, so it does not apply the dictionary's rule. Whether the error has happened changes the urgency, and whether data must be corrected before the constraint goes on; it does not change whether there is a finding. So the examiner reports a design finding: the rule is unenforced but not yet broken. See [Examining a Database's Structure](/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
+      "followups": [
+        "What did the negative line do to Polar's PO 7005?",
+        "Why must data be clean before adding a CHECK?",
+        "Why doesn't INTEGER NOT NULL stop negative quantities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00220.mcq-explain-choices": 1,
+    "MCQ-ISC-00220.mcq-concept": 1,
+    "MCQ-ISC-00220.mcq-remember": 1
+  }
+}

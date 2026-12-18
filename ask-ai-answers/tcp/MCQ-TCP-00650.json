@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00650",
+  "hash": "e43c8ab692b4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $40,000. Section 1033 defers gains only, so Bear's theft loss is recognized, and the new truck is an ordinary purchase.\n\n**$0; $30,000.** This carries the old truck's basis over to the new one, as in a direct conversion. Bear received cash and bought the replacement itself, so this is not a direct conversion, and in any case §1033 does not reach losses.\n\n**$0; $40,000.** This disallows the loss, as if it were a personal casualty loss. The truck was business property, and a theft loss on business property is deductible.\n\n**$0; $48,000.** This defers the $8,000 loss into the new truck's basis, $40,000 + $8,000, the way a like-kind exchange defers a loss. Section 1033 has no loss deferral, and a truck could not be like-kind property anyway, because §1031 covers only real property.\n\n**$8,000; $40,000.** This is the answer. The loss is the $30,000 basis less the $22,000 of insurance, $8,000, and it is deductible because the truck was business property. The new truck is a separate purchase with a $40,000 cost basis and a new holding period.\n\nThe three years Bear used the truck decide where the loss goes: on business property held more than one year, it enters Bear's netting of casualty and theft gains and losses.",
+      "followups": [
+        "What if the insurer had paid $36,000 instead?",
+        "How would a theft of a personal car be treated?",
+        "Why doesn't buying the new truck defer anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of §1033: it is a relief provision for gains only.\n\nWhen property is destroyed, stolen, or condemned and the owner receives more than its basis, §1033 lets the owner elect to defer the gain by reinvesting the proceeds. When the owner receives less than its basis, there is nothing to defer, and §1033 simply does not apply. The loss is handled under the ordinary loss rules: a casualty or theft loss on business property is deductible.\n\nThis is the opposite of §1031, which reaches losses too:\n\n| Rule | Gains | Losses |\n|---|---|---|\n| §1031 like-kind exchange | Deferred, except to the extent of boot received | Always deferred, never recognized |\n| §1033 involuntary conversion | Deferred if the owner elects and reinvests | Not covered; deductible under the ordinary rules for business property |\n\nBear's truck had a $30,000 basis, and the insurer paid $22,000, so Bear has an $8,000 theft loss, deductible because the truck was used in its business. Buying a new truck two months later does not change that: the new truck is a purchase with a $40,000 cost basis and a new holding period. So the answer is $8,000; $40,000. See [The Rule](/tcp/property-transactions/nontaxable-disposition-of-assets#the-rule).",
+      "followups": [
+        "When is a personal casualty loss deductible?",
+        "Would a gain on the stolen truck be deferrable?",
+        "Could Bear defer the loss by trading trucks instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00650.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain or loss.** $22,000 insurance - $30,000 basis = ($8,000), a loss.\n2. **Check whether §1033 applies.** It defers gains only, so it does not apply to this loss.\n3. **Check whether the loss is deductible.** The truck was business property, so the $8,000 theft loss is deductible. Bear held it more than one year, so the loss enters its netting of casualty and theft gains and losses.\n4. **Find the new truck's basis.** It is a separate purchase: its $40,000 cost, with a new holding period.\n\nAnswer: $8,000; $40,000.\n\nBefore you reach for §1033, compute the result. If the proceeds are below basis, §1033 is irrelevant, and the replacement is just a purchase.",
+      "followups": [
+        "What if the stolen truck had been fully depreciated?",
+        "Does the replacement truck's holding period tack on?",
+        "What if the insurer had paid exactly $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00650.mcq-explain-choices": 1,
+    "MCQ-TCP-00650.mcq-concept": 1,
+    "MCQ-TCP-00650.mcq-steps": 1
+  }
+}

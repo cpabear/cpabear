@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01465",
+  "hash": "74fdf933f19d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A trade name is indefinite-lived only when nothing limits the period it will contribute to cash flows, and Grizzly's own plan for the product line is such a limit.\n\n**$0.** This treats the trade name as indefinite-lived because the registration can be renewed every 10 years at little cost. Cheap renewal removes the legal limit, but it is only one factor. Grizzly plans to discontinue the product line at the end of Year 9 and expects the name to be worthless after that, so the name's contribution to cash flows has a visible end. \"Indefinite\" means management cannot see a limit, and here it can.\n\n**$54,000.** This uses the 10-year renewal term as the useful life: $540,000 ÷ 10. The renewal term only says how often the registration must be renewed. The useful life is the period over which Grizzly expects the name to contribute to its cash flows.\n\n**$60,000.** This is the answer. The useful life runs from January 1, Year 1, to the end of Year 9, which is 9 years, and there is no residual value: $540,000 ÷ 9 = $60,000.\n\n**$90,000.** This amortizes the name over the 6 years left on its registration: $540,000 ÷ 6. Because Grizzly can renew at little cost, the legal term does not cut the life short. The 9-year plan is the limit that binds.\n\n| Factor | Limits the life? |\n|---|---|\n| 6 years left on the registration | No, renewal costs little |\n| 10-year renewal cycle | No, it repeats at little cost |\n| Plan to discontinue after Year 9 | Yes, 9 years |",
+      "followups": [
+        "When does a renewable trademark have an indefinite life?",
+        "Would costly renewal change the useful life here?",
+        "How is an indefinite-lived trade name tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes an intangible asset indefinite-lived. An asset is amortized over the period it helps the business earn cash. If no one can see an end to that period, there is nothing to spread the cost over, so the asset is carried unamortized and tested for impairment instead. \"Indefinite\" does not mean \"infinite\": it means no limit is visible.\n\nThe rule (ASC 350-30): an intangible has an indefinite useful life when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to the entity's cash flows. Renewals count toward the life when the entity expects to renew at little cost and without material changes, which is why many trademarks are indefinite-lived.\n\nEvery factor counts, though, including the entity's own plans for the asset. Grizzly's registration can be renewed cheaply, which removes the legal limit. But Grizzly will use the name only on a product line it plans to discontinue at the end of Year 9, and the name will be worthless after that. That plan limits the name's contribution to Grizzly's cash flows to 9 years, so the trade name is finite-lived. With no residual value, it is amortized at $540,000 ÷ 9 = $60,000 a year.\n\nThe chapter's section [What Makes an Intangible Indefinite-Lived](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#what-makes-an-intangible-indefinite-lived) lists the common examples and the three rules that apply to indefinite-lived assets.",
+      "followups": [
+        "Is in-process R&D indefinite-lived?",
+        "Why are broadcast licenses often indefinite-lived?",
+        "What happens if an indefinite life later ends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check what could limit the life.** The registration has 6 years left, but it can be renewed at little cost, so it is not a limit. Grizzly's plan to discontinue the product line at the end of Year 9 is a limit.\n2. **Set the useful life.** January 1, Year 1, through December 31, Year 9, is 9 years.\n3. **Set the base.** Cost is $540,000, and the name will have no value afterward, so the residual value is $0.\n4. **Compute Year 1 amortization.** $540,000 ÷ 9 = $60,000.\n\nAmortization expense for Year 1 is $60,000. On the exam, list every factor that could limit an intangible's life, legal and otherwise, and use the one that actually binds.",
+      "followups": [
+        "What would the carrying amount be at December 31, Year 3?",
+        "What if Grizzly planned to use the name forever?",
+        "Would a 4-year registration with no renewal change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01465.mcq-explain-choices": 1,
+    "MCQ-BAR-01465.mcq-concept": 1,
+    "MCQ-BAR-01465.mcq-steps": 1
+  }
+}

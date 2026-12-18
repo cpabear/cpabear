@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00391",
+  "hash": "e0a156498d4c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $3,400,000. A signed contract that neither party has performed creates no liability, and the note discloses what is still to be paid.\n\n**$0; $3,400,000.** This is the answer. The contractor had not begun work by December 31, Year 1, so Bear owes nothing for work performed and records no liability for the contract. The only entry so far is the $600,000 deposit, already on the books as construction in progress. The note discloses the remaining commitment: $4,000,000 - $600,000 = $3,400,000.\n\n**$0; $4,000,000.** This gets the liability right but discloses the original contract price. The $600,000 Bear has paid is already recorded as an asset, so the commitment still outstanding is $3,400,000.\n\n**$3,400,000; $0.** This records the unexecuted contract as a liability. \"Noncancelable\" makes the promise firm, but Bear owes nothing until the contractor performs. A significant commitment like this one is disclosed instead.\n\n**$3,400,000; $3,400,000.** This both records and discloses the remaining payments. An unexecuted commitment is not recorded, because neither party has performed; the disclosure alone reports it.\n\nAs the contractor builds the warehouse in Year 2, Bear will add the work to construction in progress and record what it owes the contractor.",
+      "followups": [
+        "When would Bear record a liability to the contractor?",
+        "What if Bear could cancel the contract freely?",
+        "Does a purchase commitment ever create a recorded loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how commitments are reported. A **commitment** is a promise to act in the future, such as a contract to buy inventory or to build a plant. Signing the contract exchanges promises, but neither side has done anything yet: the contractor has built nothing, and Bear owes nothing for work not performed.\n\nThe rule has two parts:\n\n- **Recognition.** An unexecuted commitment is generally not recorded. The one exception is a loss on a firm purchase commitment whose goods have lost value.\n- **Disclosure.** Significant commitments, such as contracts to acquire plant and equipment, are disclosed in the notes at the amount that remains to be paid, not the original contract price. Amounts already paid are on the books.\n\nFor Bear, the only transaction so far is the deposit:\n\n```journal\nNov 1, Year 1\nDr. Construction in progress[a] 600,000\nCr. Cash[a] 600,000\n```\n\nAt December 31, Year 1, there is no liability for the contract, and the note discloses the $4,000,000 - $600,000 = $3,400,000 still to be paid. That is why the answer is $0; $3,400,000. \"Noncancelable\" makes the commitment significant enough to disclose, but it does not turn it into a liability. See [Commitments](/far/liabilities/commitments-and-warranties#commitments).",
+      "followups": [
+        "How do disclosures for take-or-pay contracts differ?",
+        "Why isn't a noncancelable contract a liability already?",
+        "What changes once the contractor starts building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether either party has performed.** The contractor had not begun work by December 31, Year 1. Bear has paid a deposit, but that payment is already recorded as construction in progress.\n2. **Decide on a liability.** With no work performed, Bear owes the contractor nothing yet. An unexecuted commitment is not recorded: the liability is $0.\n3. **Decide on disclosure.** A $4,000,000 contract for a new warehouse is a significant commitment to acquire plant, so it is disclosed.\n4. **Measure the disclosure.** Disclose what remains to be paid: $4,000,000 - $600,000 = $3,400,000.\n5. **Answer in the order asked.** Liability first, then the commitment: $0; $3,400,000.\n\nOn the exam, watch for a deposit or progress payment in a commitment question. It is already on the books, so subtract it from the amount disclosed.",
+      "followups": [
+        "What if Bear had paid no deposit?",
+        "What if the contractor had finished part of the work?",
+        "Where does the deposit appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00391.mcq-explain-choices": 1,
+    "MCQ-FAR-00391.mcq-concept": 1,
+    "MCQ-FAR-00391.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00006",
+  "hash": "0a8396d55509",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000; $45,000. Assets and liabilities are reported gross unless a right of setoff exists, and that takes all four conditions: two parties owe each other determinable amounts, the entity has the right to set off, it intends to set off, and the right is enforceable at law.\n\nTest each company:\n\n| Company | Conditions met? | What Panda reports |\n|---|---|---|\n| Polar Co. | All four | A net receivable of $120,000 - $45,000 = $75,000 |\n| Grizzly Inc. | No intent | A $60,000 receivable and a $20,000 payable, gross |\n| Kodiak Corp. | Kodiak owes Panda nothing | A $25,000 payable |\n\n**$90,000; $0.** This nets all receivables against all payables: $180,000 - $90,000. Setoff works only between two parties that owe each other, and only when every condition holds.\n\n**$115,000; $25,000.** This nets Grizzly too: $75,000 + $40,000. Panda has the right but not the intent, so the Grizzly balances stay gross.\n\n**$135,000; $45,000.** This is the answer: receivables of $75,000 + $60,000, and payables of $20,000 + $25,000.\n\n**$180,000; $90,000.** This reports everything gross. The Polar balances meet all four conditions, and Panda reports net whenever GAAP permits.",
+      "followups": [
+        "What if Panda intended to settle net with Grizzly?",
+        "Can a customer receivable be netted against a supplier payable?",
+        "Why does GAAP prefer reporting gross?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests offsetting. Assets and liabilities are generally reported gross, because netting hides both: a reader who sees only the net amount cannot tell how much the entity owns or how much it owes. Offsetting is allowed only when a right of setoff exists, and under ASC 210-20 that takes all four of these conditions:\n\n1. Each of two parties owes the other determinable amounts.\n2. The reporting entity has the right to set off what it owes against what the other party owes it.\n3. The reporting entity intends to set off.\n4. The right of setoff is enforceable at law.\n\nPanda's three counterparties each test a different condition:\n\n- **Polar Co.** meets all four, so Panda reports one $75,000 receivable ($120,000 - $45,000).\n- **Grizzly Inc.** gives Panda the legal right, but Panda will collect and pay separately, so the intent condition fails. The $60,000 receivable and $20,000 payable stay gross.\n- **Kodiak Corp.** owes Panda nothing, so there is nothing to set the $25,000 payable against.\n\nThat gives receivables of $135,000 and payables of $45,000. The chapter's Bear and Polar example in [Offsetting Assets and Liabilities](/far/introduction-and-conceptual-framework/introduction#offsetting-assets-and-liabilities) shows the same rule: with the intent, one net receivable; without it, both balances gross.",
+      "followups": [
+        "What if the right weren't enforceable at law?",
+        "Are there exceptions to the gross reporting rule?",
+        "Why can't a building be netted against its mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00006.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the rule.** Report gross unless all four setoff conditions are met: debts the two parties owe each other, the right to set off, the intent to set off, and a right enforceable at law.\n2. **Polar Co.** Each owes the other, the right is enforceable, and Panda intends to settle net. Net it: $120,000 - $45,000 = a $75,000 receivable.\n3. **Grizzly Inc.** The right exists, but Panda will collect and pay separately. Without the intent, keep both gross: a $60,000 receivable and a $20,000 payable.\n4. **Kodiak Corp.** Only Panda owes, so there is nothing to offset: a $25,000 payable.\n5. **Add up the receivables.** $75,000 + $60,000 = $135,000.\n6. **Add up the payables.** $20,000 + $25,000 = $45,000.\n7. **Answer in the order asked.** Receivables, then payables: $135,000; $45,000.\n\nOn the exam, a small table with a row for each counterparty and a column for each condition keeps you from netting across companies.",
+      "followups": [
+        "How would Panda's balance sheet show the Polar balance?",
+        "What if Panda also intended to net with Grizzly?",
+        "Does netting change Panda's total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00006.mcq-explain-choices": 1,
+    "MCQ-FAR-00006.mcq-concept": 1,
+    "MCQ-FAR-00006.mcq-steps": 1
+  }
+}

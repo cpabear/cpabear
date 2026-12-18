@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01434",
+  "hash": "1bf98649631a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Pledging; Kodiak.\" Pledging uses receivables as collateral for a loan, so the company keeps the receivables, keeps collecting them, and keeps the credit risk.\n\n**Pledging; Kodiak.** This is the answer. Kodiak keeps its receivables and its collections and only offers them to the bank as security. It owes the bank the full loan whether or not its customers pay, so a customer's default is Kodiak's loss.\n\n**Pledging; the bank.** The arrangement is right, but the risk is in the wrong place. The bank lends against the receivables; it does not buy them. Its claim is on Kodiak, which must repay the loan even if customers default.\n\n**Factoring with recourse; Kodiak.** With recourse, the seller does bear the credit losses, so the second half fits. But factoring sells the receivables to a factor, which collects from the customers, and Kodiak wants to keep its receivables and collect them itself.\n\n**Factoring without recourse; the factor.** Without recourse, the factor does bear the losses, but it also buys the receivables and takes over collections, the opposite of what Kodiak wants.\n\n| Arrangement | Who holds the receivables | Who collects | Who bears credit losses |\n|---|---|---|---|\n| Pledging | Borrower | Borrower | Borrower |\n| Factoring with recourse | Factor | Factor | Seller |\n| Factoring without recourse | Factor | Factor | Factor |",
+      "followups": [
+        "How is the effective cost of factoring computed?",
+        "Why does factoring without recourse save bad debts?",
+        "When is factoring better than a bank line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ways a company can raise cash from its receivables before customers pay, and who bears the credit risk under each.\n\nReceivables are a claim to cash later, and a company can either borrow against that claim or sell it. **Pledging** uses the receivables as collateral for a loan: the company keeps the receivables, keeps collecting them, and keeps the credit risk. **Factoring** sells them to a factor, which collects from the customers. **Without recourse**, the factor bears the credit losses; **with recourse**, the seller does. A factor typically charges a fee on the receivables it buys, holds back a reserve against returns and disputes, and charges interest on the cash it advances before customers pay.\n\nKodiak wants to keep its receivables, keep collecting them, and use them only as security for a bank loan. That is pledging. Because Kodiak still owes the bank the full loan, any customer who does not pay is Kodiak's loss, not the bank's. If Kodiak wanted to be rid of the credit risk and the collection work, it would factor without recourse, usually at a higher effective cost.\n\nThe chapter compares factoring without recourse with a bank line for Panda in [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "followups": [
+        "Why is the factor's reserve not a cost?",
+        "What does a compensating balance do to a loan's cost?",
+        "Does factoring with recourse save any bad debts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01434.mcq-explain-choices": 1,
+    "MCQ-BAR-01434.mcq-concept": 1
+  }
+}

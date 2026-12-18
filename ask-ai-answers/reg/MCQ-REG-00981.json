@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00981",
+  "hash": "e7bc0f8c1247",
+  "answers": [
+    {
+      "id": "MCQ-REG-00981.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,590. Tips and overtime stay fully subject to FICA; the new deductions for qualified tips and qualified overtime reduce only the employee's income tax.\n\n**$4,284.** This leaves out Cara's $4,000 of reported tips: 7.65% × $56,000 = $4,284. Tips an employee reports to the employer are wages for FICA, so Grizzly withholds on them even though Cara can deduct them for income tax.\n\n**$4,437.** This leaves out the $2,000 overtime premium: 7.65% × $58,000 = $4,437. The qualified overtime deduction is an income tax deduction on Cara's return. It does not take the premium out of FICA wages.\n\n**$4,590.** This is the answer. Cara's FICA wages are $50,000 + $6,000 + $4,000 = $60,000, well below the $184,500 wage base, so Grizzly withholds 6.2% + 1.45% = 7.65% of $60,000.\n\n**$9,180.** This is both halves of FICA, 15.3% × $60,000. Grizzly withholds only the employee's 7.65% from Cara's pay and pays its own matching $4,590 separately.\n\n| Item | FICA wages? | Income tax deduction? |\n|---|---|---|\n| Regular wages, $50,000 | Yes | No |\n| Overtime pay other than the premium, $4,000 | Yes | No |\n| Overtime premium, $2,000 | Yes | Yes, qualified overtime |\n| Reported tips, $4,000 | Yes | Yes, qualified tips |\n\nThe tip credit Grizzly claims for part of its own FICA share is a business credit for Grizzly. It does not change the amount withheld from Cara.",
+      "followups": [
+        "Are Cara's tips also subject to income tax withholding?",
+        "How does Grizzly report qualified tips on Form W-2?",
+        "When does Grizzly start withholding additional Medicare tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00981.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which pay counts as wages for FICA, and in particular how the new tips and overtime deductions interact with payroll tax.\n\nThe idea: employees have two new income tax breaks that took effect in 2025, a deduction for qualified tips and a deduction for qualified overtime. Those breaks live on the employee's income tax return. Payroll taxes work separately, so the money is still wages for Social Security and Medicare.\n\nThe rule: tips and overtime remain fully subject to FICA and to income tax withholding. Employees must report tips of $20 or more a month to the employer, and reported tips are wages. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2, which lets the employee claim the deductions.\n\nApplied here, every dollar Cara earned is a FICA wage: $50,000 of regular pay, $6,000 of overtime including the $2,000 premium, and $4,000 of reported tips, or $60,000. That is below the $184,500 Social Security wage base, so both taxes apply in full. Grizzly withholds 7.65% × $60,000 = $4,590 and pays a matching $4,590. The tip credit Grizzly claims affects its own taxes, not Cara's withholding.\n\nThe chapter covers these rules in [FICA](/reg/business-law/government-regulation-of-business#fica).",
+      "followups": [
+        "Can Grizzly deduct its matching share of FICA?",
+        "What if Cara's wages exceeded the Social Security wage base?",
+        "Which employers can claim the tip credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00981.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every type of pay.** Regular wages $50,000, overtime pay $6,000 (including the $2,000 premium), and reported tips $4,000.\n2. **Decide what is FICA wages.** All three are. The qualified tips and qualified overtime deductions reduce only income tax, so nothing comes out.\n3. **Total the FICA wages.** $50,000 + $6,000 + $4,000 = $60,000.\n4. **Check the wage base.** $60,000 is below the $184,500 Social Security wage base, so the full 6.2% applies.\n5. **Apply the employee rate.** 6.2% + 1.45% = 7.65%, and 7.65% × $60,000 = $4,590.\n6. **Ignore the employer side.** Grizzly's matching $4,590 and its tip credit do not change what it withholds.\n\nGrizzly withholds $4,590. On the exam, when a question mentions the new tips or overtime deductions, remember they belong to the income tax return, not to payroll tax.",
+      "followups": [
+        "What would Grizzly's own share of FICA be?",
+        "Would the answer change if Cara earned $200,000?",
+        "What is Grizzly's FUTA tax for Cara?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00981.mcq-explain-choices": 1,
+    "MCQ-REG-00981.mcq-concept": 1,
+    "MCQ-REG-00981.mcq-steps": 1
+  }
+}

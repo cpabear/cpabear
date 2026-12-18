@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00563",
+  "hash": "4bc86cee9457",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00563.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a certificate for Bear's site, signed by a certificate authority. A public key on its own is only a claim; a certificate authority's signature on a certificate binding Bear's identity to that key is what lets a browser trust it.\n\n**A certificate for Bear's site, signed by a certificate authority.** This is the answer. A certificate authority, sometimes relying on a registration authority, verifies that the site belongs to Bear and signs a digital certificate binding Bear's identity to its public key. The browser trusts the certificate authority, so it checks that signature, and that the certificate has not expired or been revoked, and then trusts the key.\n\n**The session key that the browser and the server agree on for the visit.** The session key protects the data once the connection is set up. It is agreed on only after the browser has accepted the server's public key, so it comes too late to vouch for that key.\n\n**Bear's private key, which the server sends along with its public key.** A private key never leaves its owner. A server that sent out its private key would let anyone who saw it impersonate Bear, destroying the very trust the question asks about.\n\n**A SHA-256 hash of the public key, posted on Bear's own home page.** A hash posted on a website proves nothing about who posted it. An attacker who controls the connection could show a page with a hash of the attacker's own key, and the browser would have no independent way to tell.",
+      "followups": [
+        "What happens if Bear's certificate is revoked?",
+        "What does a registration authority do?",
+        "Why does TLS switch to symmetric encryption for the data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00563.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how public key infrastructure (PKI) lets a browser trust a website's public key in a TLS connection.\n\nTLS uses asymmetric cryptography to authenticate the server and agree on a session key, then symmetric encryption for the data. The first step depends on the browser trusting that the public key it receives really belongs to the site. Anyone can generate a key pair and claim to be Bear, so the key alone proves nothing.\n\nPKI supplies that trust through **digital certificates**:\n\n1. A **certificate authority (CA)** verifies that the site belongs to Bear, sometimes relying on a **registration authority (RA)** to do the checking.\n2. The CA signs a certificate that binds Bear's identity to its public key.\n3. The browser, which trusts the CA, checks the CA's signature, and checks that the certificate has not expired or been listed on a **certificate revocation list (CRL)**.\n\nIf those checks pass, the browser trusts the key and goes on to agree on a session key.\n\nThe other choices fail at that first step. The session key comes after the public key is accepted, so it cannot vouch for it; a private key never leaves its owner; and a hash on Bear's own page is only as trustworthy as the page, which an attacker in the middle could fake. The answer is a certificate for Bear's site, signed by a certificate authority. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
+      "followups": [
+        "What happens when a site's private key is stolen?",
+        "Does TLS also protect the data's integrity?",
+        "Is a certificate authority's signature a digital signature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00563.mcq-explain-choices": 1,
+    "MCQ-ISC-00563.mcq-concept": 1,
+    "MCQ-ISC-00563.mcq-remember": 1
+  }
+}

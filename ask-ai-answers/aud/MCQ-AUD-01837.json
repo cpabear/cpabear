@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01837",
+  "hash": "3c43965bc041",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an examination of Grizzly's compliance. Under AT-C 315, compliance with specified requirements may be examined or subjected to agreed-upon procedures, but not reviewed, so an examination is the only engagement that gives an opinion or a conclusion.\n\n**An examination of Grizzly's compliance.** This is the answer. An examination under AT-C 315 gives reasonable assurance and ends in an opinion on whether Grizzly complied with the grant's requirement. It costs more than a review would, but a review is not available for compliance, so an examination is the least costly engagement that gives the foundation what it wants.\n\n**A review of Grizzly's compliance.** A review would give a negative-form conclusion at less cost, which is why it is tempting. But the SSAEs do not permit a review of compliance with specified requirements, just as they bar reviews of prospective financial information and internal control.\n\n**Agreed-upon procedures on Grizzly's compliance.** AT-C 315 does allow agreed-upon procedures on compliance. But their report presents procedures and findings only, with no opinion or conclusion, and the foundation asked for one.\n\n**A compilation of Grizzly's compliance.** Compilations under the SSARSs cover financial statements and prospective and pro forma financial information, not compliance. A compilation also gives no opinion or conclusion, so it would fail the foundation's request even if it were available.\n\n| Engagement on compliance | Allowed? | Opinion or conclusion? |\n|---|---|---|\n| Examination | Yes | Yes, an opinion |\n| Review | No | Would give a conclusion, if allowed |\n| Agreed-upon procedures | Yes | No, findings only |",
+      "followups": [
+        "Must the CPA be independent of Grizzly for this examination?",
+        "Could the CPA perform agreed-upon procedures on internal control over compliance?",
+        "What if the foundation accepted findings without a conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which engagements the attestation standards allow on compliance with specified requirements.\n\nThe idea: a grant, contract, or regulation sets rules, and a CPA can report on whether an entity followed them. The usual menu of examination, review, and agreed-upon procedures applies, with one item missing.\n\nThe rule: under AT-C 315, a practitioner may examine an entity's compliance with specified requirements (laws, regulations, contracts, or grants), or perform agreed-upon procedures on compliance or on internal control over compliance. A review is not available. An examination ends in an opinion; agreed-upon procedures end in findings only, with no opinion or conclusion. Both require independence.\n\nApplied to Grizzly: the foundation's job-training requirement is a specified requirement under a grant. The foundation wants an opinion or a conclusion, so agreed-upon procedures will not do. A review would be the cheaper route to a conclusion for most subject matters, but it is not permitted for compliance. That leaves an examination, which ends in an opinion on Grizzly's compliance.\n\nSee [Compliance Attestation](/aud/attestation-and-review-engagements/attestation-engagements#compliance-attestation) for the options, and [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements) for the other subject matters that cannot be reviewed.",
+      "followups": [
+        "Can a CPA review a company's internal control instead?",
+        "What would an agreed-upon procedures report on the grant show?",
+        "Who is the responsible party in this engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01837.mcq-explain-choices": 1,
+    "MCQ-AUD-01837.mcq-concept": 1
+  }
+}

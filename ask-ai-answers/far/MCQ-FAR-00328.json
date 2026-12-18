@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00328",
+  "hash": "f65b1005d33e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. The September 25 payroll paid employees through that day. At September 30, they have worked Monday, Tuesday, and Wednesday of the next pay period without being paid: $150,000 × 3/10 = $45,000.\n\n**$0.** This waits for payday. Employees worked three days of the new pay period before year-end, and those wages are an expense and a liability of the fiscal year just ended, whether or not payday has come.\n\n**$45,000.** This is the answer. Three of the ten working days in the pay period, September 28, 29, and 30, fall in the fiscal year ending September 30, Year 2.\n\n**$105,000.** This accrues the seven working days in October: $150,000 × 7/10. Those days fall in the new fiscal year. The accrual covers the days worked before year-end, not after.\n\n**$150,000.** This accrues the whole payroll paid October 9. Only the part of the pay period that falls before year-end is owed at September 30.\n\nThe $146,000 payroll paid on September 25 is there to distract. It settled the earlier pay period in full, so none of it is owed at year-end, and the accrual uses the payroll for the period that straddles year-end.",
+      "followups": [
+        "What entry records the accrual on September 30?",
+        "What entry records the October 9 payroll?",
+        "What if the year ended on Friday, October 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests accrued wages, the most common accrued liability.\n\nIn plain English: employees earn wages every day they work, but they are paid only every other Friday. When the fiscal year ends between paydays, the company owes for the days already worked. That amount is an expense of the year just ended and a liability at year-end.\n\nThe rule: accrued liabilities are expenses that have been incurred but not yet paid. For wages, find the share of the pay period that falls on or before the balance sheet date:\n\nAccrued wages = Payroll for the period × Working days before year-end / Working days in the period\n\nApplied to Polar: the pay period runs Monday, September 28, through Friday, October 9, ten working days. Three of them, September 28 through 30, fall in the fiscal year ending September 30, Year 2. So accrued wages are $150,000 × 3/10 = $45,000.\n\n```journal\nSep 30, Year 2\nDr. Wages expense[x] 45,000\nCr. Wages payable[l] 45,000\n```\n\nWhen Polar pays on October 9, the other seven days, $105,000, are wages expense of the new fiscal year:\n\n```journal\nOct 9, Year 2\nDr. Wages payable[l] 45,000\nDr. Wages expense[x] 105,000\nCr. Cash[a] 150,000\n```\n\nSee [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "followups": [
+        "How are accrued bonuses handled differently?",
+        "Why use the next payroll rather than the last one?",
+        "What other expenses are commonly accrued at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the pay period that straddles year-end.** The next payroll covers Monday, September 28, through Friday, October 9: ten working days.\n2. **Count the working days before year-end.** Monday, September 28; Tuesday, September 29; Wednesday, September 30: 3 days.\n3. **Find the daily rate.** $150,000 ÷ 10 = $15,000 a day.\n4. **Compute the accrual.** 3 × $15,000 = $45,000.\n5. **Ignore the earlier payroll.** The $146,000 paid September 25 covered the previous pay period in full.\n\nThe answer is $45,000. On the exam, count working days, not calendar days, and use the payroll for the period that includes year-end.",
+      "followups": [
+        "What if the next payroll were $160,000 instead?",
+        "What if Polar paid weekly instead of biweekly?",
+        "Do payroll taxes on these wages need accruing too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00328.mcq-explain-choices": 1,
+    "MCQ-FAR-00328.mcq-concept": 1,
+    "MCQ-FAR-00328.mcq-steps": 1
+  }
+}

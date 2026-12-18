@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00320",
+  "hash": "091ad596fc94",
+  "answers": [
+    {
+      "id": "MCQ-REG-00320.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,000: the $60,000 Section 179 deduction plus $32,000 of MACRS under the half-year convention. Amounts expensed under Section 179 are left out of the 40% test, and once they are, only 37.5% of the year's basis was placed in service in the fourth quarter, so the mid-quarter convention does not apply.\n\n**$32,000.** This is the MACRS depreciation alone, $160,000 × 20%. The $60,000 Polar expensed under Section 179 is part of its 2026 deduction too.\n\n**$92,000.** This is the answer. Section 179 takes $60,000 of the November equipment, leaving $120,000 - $60,000 = $60,000 of its basis. The basis in the 40% test is then $100,000 + $60,000 = $160,000, and the fourth-quarter share is $60,000 ÷ $160,000 = 37.5%, not more than 40%. The half-year convention applies to both pieces: $160,000 × 20% = $32,000. With bonus depreciation elected out, the total is $60,000 + $32,000 = $92,000.\n\n**$98,000.** This applies the mid-quarter convention because $120,000 of the $220,000 of cost, about 55%, went into service in November: $60,000 + $100,000 × 35% + $60,000 × 5% = $98,000. But the amount expensed under Section 179 is left out of the 40% test, and without it the fourth-quarter share is only 37.5%.\n\n**$104,000.** This applies the 20% rate to the full $220,000 cost, $44,000, and adds the $60,000 Section 179 deduction, so the expensed $60,000 is deducted twice. Section 179 comes first and reduces the basis left for MACRS.\n\nPolar's business income, well above $60,000, matters only to show that the business income limit does not cut the Section 179 deduction.",
+      "followups": [
+        "What if Polar had expensed the February equipment instead?",
+        "What if Polar had not elected out of bonus?",
+        "Where does the 20% half-year rate come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00320.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the mid-quarter convention and how Section 179 interacts with it.\n\nThe half-year convention is the default for all property other than 27.5- and 39-year real property: each asset is treated as placed in service at the midpoint of the year. The mid-quarter convention keeps a taxpayer that places most of a year's property in service late in the year from claiming half a year on all of it. It replaces the half-year convention for all of that year's property if **more than 40%** of the year's depreciable basis in it was placed in service in the last quarter. Each asset then gets depreciation from the midpoint of its own quarter: 10.5 months in the first quarter, 1.5 months in the fourth.\n\nTwo details decide this question:\n\n- **Section 179 comes out of the test.** Amounts expensed under Section 179 are left out of the 40% test.\n- **The order of deductions.** Section 179 first, then bonus depreciation (none here, since Polar elected out), then MACRS on what is left.\n\n| Equipment | Cost | Section 179 | Basis in the test and for MACRS |\n|---|---:|---:|---:|\n| February | $100,000 | $0 | $100,000 |\n| November | 120,000 | 60,000 | 60,000 |\n| Total | $220,000 | $60,000 | $160,000 |\n\nThe fourth-quarter share is $60,000 ÷ $160,000 = 37.5%, not more than 40%, so the half-year convention applies to both: $160,000 × 20% = $32,000. Adding the $60,000 Section 179 deduction gives $92,000. Electing Section 179 on the November equipment, rather than the February equipment, is what kept the fourth-quarter share at or under 40%. See [Mid-Quarter Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention).",
+      "followups": [
+        "Which property is left out of the 40% test?",
+        "How many months does a third-quarter asset get?",
+        "Can Section 179 ever create a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00320.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Take Section 179 first.** Polar expenses $60,000 of the November equipment, leaving $120,000 - $60,000 = $60,000 of its basis. Business income is well above $60,000, so the business income limit does not cut the deduction.\n2. **Skip bonus depreciation.** Polar elected out for all 5-year property.\n3. **Run the 40% test without the Section 179 amount.** Basis for the year: $100,000 + $60,000 = $160,000. Fourth quarter: $60,000. Share: $60,000 ÷ $160,000 = 37.5%.\n4. **Pick the convention.** 37.5% is not more than 40%, so the half-year convention applies to both pieces of equipment.\n5. **Compute MACRS.** $160,000 × 20% = $32,000. The mid-quarter rates in the table are not needed.\n6. **Add the Section 179 deduction.** $60,000 + $32,000 = $92,000.\n\nThe answer is $92,000. On the exam, a table of mid-quarter rates is a cue to run the 40% test, not proof that the convention applies, and Section 179 amounts always come out of the test first.",
+      "followups": [
+        "What if Polar expensed only $30,000 of the November equipment?",
+        "What if the second machine went into service in September?",
+        "Could Polar expense the whole $220,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00320.mcq-explain-choices": 2,
+    "MCQ-REG-00320.mcq-concept": 2,
+    "MCQ-REG-00320.mcq-steps": 2
+  }
+}

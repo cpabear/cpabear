@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01070",
+  "hash": "d963b57ace04",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,208,000. Consolidated total equity includes both the equity attributable to the parent and the noncontrolling interest (NCI), each rolled forward in its own column.\n\n**$1,040,000.** This is only the equity attributable to Bear: $900,000 + $230,000 - $90,000. NCI is presented within equity, separately from the parent's equity, so its $168,000 belongs in the total.\n\n**$1,180,000.** This subtracts all $40,000 of Cub's dividends: $1,208,000 - $28,000. The 70% paid to Bear, $28,000, stays inside the consolidated group and is eliminated. Only the $12,000 paid to the noncontrolling shareholders reduces consolidated equity.\n\n**$1,208,000.** This is the answer. NCI's share of net income is 30% × $100,000 = $30,000, so $230,000 is attributable to Bear. Bear's column: $900,000 + $230,000 - $90,000 = $1,040,000. NCI: $150,000 + $30,000 - $12,000 = $168,000. Total: $1,040,000 + $168,000 = $1,208,000.\n\n**$1,220,000.** This leaves out the dividends paid to the noncontrolling shareholders: $1,208,000 + $12,000. Those dividends return part of the NCI's interest to them and reduce the NCI column.\n\n| | Attributable to Bear | NCI | Total |\n|---|---:|---:|---:|\n| January 1, Year 2 | $900,000 | $150,000 | $1,050,000 |\n| Net income | 230,000 | 30,000 | 260,000 |\n| Bear's dividends | (90,000) | | (90,000) |\n| Cub's dividends to NCI | | (12,000) | (12,000) |\n| December 31, Year 2 | $1,040,000 | $168,000 | $1,208,000 |",
+      "followups": [
+        "How is net income attributable to NCI reported?",
+        "What if Cub also reported other comprehensive income?",
+        "Why are Cub's dividends to Bear eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the noncontrolling interest column in a consolidated statement of changes in equity.\n\nThe idea: when a parent controls a subsidiary but does not own all of it, the consolidated statements include all of the subsidiary's net assets. The outside shareholders' part of the subsidiary's equity is the noncontrolling interest. It is still equity of the consolidated group, just not the parent's.\n\nThe rule: NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. Dividends the subsidiary pays to the parent are intercompany transfers, eliminated in consolidation.\n\nApplied to Bear: the noncontrolling shareholders own 30% of Cub, so NCI gets $30,000 of Cub's $100,000 net income and loses $12,000 of its $40,000 of dividends: $150,000 + $30,000 - $12,000 = $168,000. Bear's column gets the remaining $230,000 of consolidated net income and is reduced by its own $90,000 of dividends: $900,000 + $230,000 - $90,000 = $1,040,000. Total equity is the sum, $1,208,000.\n\nSee [Noncontrolling Interest](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#noncontrolling-interest).",
+      "followups": [
+        "Where does Bear's share of Cub's dividends go?",
+        "Which net income goes to the retained earnings column?",
+        "Would Cub's OCI be split between the columns too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01070.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split consolidated net income.** NCI: 30% × $100,000 = $30,000. Bear: $260,000 - $30,000 = $230,000.\n2. **Split Cub's dividends.** To NCI: 30% × $40,000 = $12,000. To Bear: $28,000, eliminated in consolidation.\n3. **Roll forward Bear's equity.** $900,000 + $230,000 - $90,000 = $1,040,000.\n4. **Roll forward NCI.** $150,000 + $30,000 - $12,000 = $168,000.\n5. **Add the two.** $1,040,000 + $168,000 = $1,208,000.\n\nTotal equity is $1,208,000. On the exam, keep the parent and NCI columns separate, and send each dividend only to the column of the shareholders who received it.",
+      "followups": [
+        "What would NCI be if Cub paid no dividends?",
+        "Does Bear's own net income affect the NCI column?",
+        "How is NCI presented on the consolidated balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01070.mcq-explain-choices": 1,
+    "MCQ-FAR-01070.mcq-concept": 1,
+    "MCQ-FAR-01070.mcq-steps": 1
+  }
+}

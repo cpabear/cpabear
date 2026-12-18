@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00024",
+  "hash": "1b4140553bda",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Comprehensive income is the change in equity from nonowner sources, so start with the total change in equity and take out every transaction with owners: $950,000 - $800,000 - $120,000 + $30,000 + $40,000 = $100,000.\n\n**$70,000.** This does not add back the treasury stock purchase: $150,000 - $120,000 + $40,000. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss, so the $30,000 has to be added back too.\n\n**$85,000.** This is net income alone. Comprehensive income also includes other comprehensive income, which here is the $15,000 of nonowner changes in equity beyond net income ($100,000 - $85,000).\n\n**$90,000.** This adds back only the $30,000 of dividends paid: $150,000 - $120,000 + $30,000 + $30,000. Equity falls when a dividend is declared, not when it is paid, so all $40,000 declared is a distribution to owners. The $10,000 still unpaid is a liability at year-end, but it has already reduced equity.\n\n**$100,000.** This is the answer. Equity rose $950,000 - $800,000 = $150,000. Taking out the owner transactions means subtracting the $120,000 that owners invested and adding back the $70,000 distributed to them through treasury stock ($30,000) and dividends ($40,000).",
+      "followups": [
+        "What items could make up the $15,000 of OCI?",
+        "Why isn't a treasury stock purchase a loss?",
+        "Where does the unpaid $10,000 of dividends appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the elements of financial statements account for every change in equity. Equity changes in only two ways:\n\n- **Transactions with owners.** Investments by owners, such as stock issued for cash, increase equity. Distributions to owners, such as dividends and purchases of treasury stock, decrease it.\n- **Comprehensive income.** The change in equity during a period from nonowner sources: net income plus other comprehensive income (OCI) items, such as unrealized gains and losses on available-for-sale debt securities, foreign currency translation adjustments, and pension adjustments.\n\nSo comprehensive income can be found as the change in equity with the owner transactions taken out:\n\n| Kodiak, Year 2 | Amount |\n|---|---:|\n| Change in equity ($950,000 - $800,000) | $150,000 |\n| Less stock issued (investment by owners) | (120,000) |\n| Add treasury stock purchased (distribution) | 30,000 |\n| Add dividends declared (distribution) | 40,000 |\n| Comprehensive income | $100,000 |\n\nNet income was $85,000, so other comprehensive income was $100,000 - $85,000 = $15,000.\n\nDividends count when declared, because the declaration is what reduces equity. Whether $10,000 of them was still unpaid at year-end does not matter. See [Other Elements](/far/introduction-and-conceptual-framework/conceptual-framework#other-elements).",
+      "followups": [
+        "Are investments by owners ever part of comprehensive income?",
+        "How is comprehensive income different from net income?",
+        "What are some examples of other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00024.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in equity.** $950,000 - $800,000 = $150,000 increase.\n2. **List the transactions with owners.** Stock issued, $120,000, is an investment by owners. The treasury stock purchase, $30,000, and the dividends declared, $40,000, are distributions to owners.\n3. **Take out the investment.** The $120,000 raised equity without being income: $150,000 - $120,000 = $30,000.\n4. **Add back the distributions.** The treasury stock ($30,000) and dividends ($40,000) lowered equity without being losses, so add back $70,000: $30,000 + $70,000 = $100,000.\n5. **Check against net income.** $100,000 - $85,000 = $15,000, the other comprehensive income for the year.\n\nComprehensive income is $100,000.\n\nOn the exam, count dividends when declared, not when paid, and treat a treasury stock purchase the same way as a dividend: both are distributions to owners.",
+      "followups": [
+        "How do I find net income from an equity rollforward?",
+        "Would dividends payable change total equity at year-end?",
+        "What if the dividends were declared in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00024.mcq-explain-choices": 1,
+    "MCQ-FAR-00024.mcq-concept": 1,
+    "MCQ-FAR-00024.mcq-steps": 1
+  }
+}

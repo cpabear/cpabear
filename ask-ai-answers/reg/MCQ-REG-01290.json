@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01290",
+  "hash": "7c865646e07a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000 of suspended loss and a $0 basis in the note. A shareholder can deduct losses up to stock basis plus debt basis, and debt basis comes only from loans the shareholder makes directly to the corporation. Losses reduce stock basis first, then debt basis.\n\n**$0; $7,000.** This counts Sun Bear's $15,000 loan as if it were Derek's, giving him $25,000 of debt basis and enough total basis for the whole loss. What matters is to whom Kodiak owes the money. It owes Sun Bear, a separate corporation, so the loan creates no basis for Derek, even though he owns Sun Bear.\n\n**$8,000; $0.** This is the answer. Derek's basis is $12,000 of stock basis plus $10,000 of debt basis from his own note, $22,000 in all. The $30,000 loss takes stock basis to zero, then debt basis to zero, and the remaining $8,000 is suspended.\n\n**$8,000; $10,000.** The suspended loss is right, but this leaves the note's basis at its $10,000 face amount, as if the note only set a ceiling on deductions. Losses that use debt basis reduce it. That is why later net income must restore debt basis first, and why a repayment of a note with reduced basis produces gain.\n\n**$18,000; $10,000.** This limits the loss to stock basis alone, as if loans never counted. A shareholder's direct loan creates debt basis, which absorbs losses once stock basis reaches zero.\n\n| Basis | Before the loss | Loss applied | After |\n|---|---:|---:|---:|\n| Stock | $12,000 | $12,000 | $0 |\n| Debt (Derek's note) | 10,000 | 10,000 | 0 |\n| Total | $22,000 | $22,000 | $0 |\n\nThe other $8,000 of the loss is suspended and carries forward indefinitely.",
+      "followups": [
+        "What if Derek borrowed from Sun Bear and lent to Kodiak?",
+        "How will 2027 income restore Derek's basis?",
+        "What happens if Kodiak repays the note in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis limit on S corporation losses and where debt basis comes from. The idea is that a shareholder can deduct losses only to the extent of his or her own investment in the corporation: the stock basis, plus money the shareholder personally lent it.\n\nThe rules:\n\n- **Loss limit.** Passed-through losses are deductible only up to stock basis plus debt basis. Losses reduce stock basis to zero first, then debt basis. Any excess is suspended and carries forward indefinitely.\n- **Debt basis.** Only loans the shareholder makes directly to the corporation count. A loan to the corporation from anyone else, such as a relative or another company the shareholder owns, creates no basis for the shareholder.\n- **Restoration.** When losses have reduced debt basis, later net income restores debt basis first.\n\nApplied to Derek: his stock basis is $12,000, and his own $10,000 note gives him $10,000 of debt basis. Sun Bear's $15,000 loan does not count, because Kodiak owes that money to Sun Bear, not to Derek. Total basis is $22,000, so Derek deducts $22,000 of the $30,000 loss. Stock basis goes to zero, the note's basis goes to zero, and $8,000 is suspended.\n\nThe chapter covers the limit in [Losses limited to stock and debt basis](/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis) and loans from others in [Payments on a guarantee and back-to-back loans](/reg/taxation-of-entities/s-corporation#payments-on-a-guarantee-and-back-to-back-loans).",
+      "followups": [
+        "Would guaranteeing a bank loan to Kodiak give Derek basis?",
+        "How would a partner's basis treat a similar loan?",
+        "Does the suspended loss ever expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find stock basis before the loss.** $12,000, already adjusted for the year's income and distributions.\n2. **Find debt basis.** Derek's own note: $10,000. Sun Bear's loan: $0, because Kodiak owes it to Sun Bear, not to Derek.\n3. **Total the basis.** $12,000 + $10,000 = $22,000.\n4. **Compare with the loss.** The $30,000 loss exceeds $22,000, so $22,000 is deductible.\n5. **Apply the loss to stock basis first.** $12,000 - $12,000 = $0.\n6. **Apply the rest to debt basis.** $22,000 - $12,000 = $10,000, which takes the note's basis to $0.\n7. **Find the suspended loss.** $30,000 - $22,000 = $8,000.\n\nThe answer is $8,000 suspended and $0 basis in the note. On the exam, list each loan and ask whom the corporation owes; only debt owed to the shareholder counts.",
+      "followups": [
+        "How much of the loss can Derek deduct for 2026?",
+        "What if Kodiak has $15,000 of income in 2027?",
+        "Would a repayment of the note in 2027 be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01290.mcq-explain-choices": 1,
+    "MCQ-REG-01290.mcq-concept": 1,
+    "MCQ-REG-01290.mcq-steps": 1
+  }
+}

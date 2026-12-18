@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01683",
+  "hash": "bab10e591a5d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion, because the going concern basis is inappropriate. Once liquidation is imminent, the statements belong on the liquidation basis, and statements still prepared on the going concern basis call for an adverse opinion, however fully the notes describe the plan.\n\n**An unmodified opinion with a going concern section.** A going concern section fits statements properly prepared on the going concern basis whose substantial doubt is adequately disclosed. Here the problem is not an uncertainty but the basis itself, and full disclosure of the plan of liquidation does not cure using a basis that no longer applies.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** This is close to the report on the right accounting, not on Bear's. When liquidation is imminent and the statements use the liquidation basis, the auditor reports on those statements, typically with an emphasis-of-matter paragraph about the basis. Bear did not use that basis.\n\n**A qualified opinion.** Using the going concern basis when it is inappropriate is a departure from GAAP, but the standards do not treat it like an inadequate disclosure whose effect may be material but not pervasive. When the auditor judges the going concern basis inappropriate, the opinion is adverse.\n\n**An adverse opinion.** This is the answer. The board has approved a plan of liquidation and liquidation is imminent, so the going concern basis is inappropriate, and the auditor expresses an adverse opinion.\n\n| Situation | Report |\n|---|---|\n| Going concern basis used, but inappropriate | Adverse opinion |\n| Liquidation imminent, liquidation basis used | Report on that basis, typically with emphasis of matter |\n| Doubt remains, disclosure inadequate | Qualified or adverse opinion |",
+      "followups": [
+        "What if Bear had used the liquidation basis instead?",
+        "When does inadequate going concern disclosure lead to a qualified opinion?",
+        "Can several uncertainties together lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reporting outcomes beyond the ordinary going concern section, in particular what happens when the going concern basis itself is wrong.\n\n**The idea.** Going concern reporting usually deals with doubt: the entity might fail, and users are warned. Sometimes, though, failure is no longer in doubt. When liquidation is imminent, the entity is no longer a going concern, and statements that still assume it will keep operating are prepared on the wrong basis. Disclosure cannot fix that.\n\n**The rule.** The other outcomes include:\n\n| Situation | Effect on the report |\n|---|---|\n| Doubt remains; disclosure inadequate | Qualified or adverse opinion |\n| Going concern basis used, but the auditor judges it inappropriate | Adverse opinion |\n| Auditor cannot obtain enough evidence | Qualified opinion or disclaimer |\n| Liquidation imminent and statements use the liquidation basis | Report on those statements, typically with an emphasis-of-matter paragraph |\n\nA going concern section or paragraph does not modify the opinion. The opinion is modified only for inadequate disclosure, an inappropriate basis, or a lack of evidence.\n\n**Applied here.** Bear's board approved a plan of liquidation in November, Year 1, and liquidation is imminent. Management still used the going concern basis for the December 31, Year 1, statements. The auditor judges that basis inappropriate, so the opinion is adverse, even though the notes describe the plan in full. Had Bear used the liquidation basis, the auditor would have reported on those statements, typically with an emphasis-of-matter paragraph.\n\nSee [Other Outcomes](/aud/completing-the-audit-and-reporting/going-concern#other-outcomes).",
+      "followups": [
+        "What if Bear's auditor could not evaluate the liquidation plan?",
+        "Is last year's going concern section repeated in comparative statements?",
+        "When may the auditor disclaim rather than add a section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01683.mcq-explain-choices": 1,
+    "MCQ-AUD-01683.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00792",
+  "hash": "ae0e335001bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,600,000; $2,120,000. The General Fund reports the full cost of the vehicles as an expenditure, while the government-wide statements capitalize them and expense only depreciation.\n\n**$2,000,000; $2,120,000.** The government-wide amount is right, but this leaves the vehicles out of the General Fund. A governmental fund reports a capital asset as a capital outlay expenditure when it is bought, because buying it uses current financial resources. It never capitalizes or depreciates the asset.\n\n**$2,120,000; $2,120,000.** This puts the General Fund on the accrual basis too, reporting $120,000 of depreciation instead of the vehicles' cost. Governmental funds use modified accrual, so the fund reports the full $600,000 as an expenditure and no depreciation.\n\n**$2,120,000; $2,600,000.** This reverses the two statements. The General Fund reports the full $600,000 of the vehicles, and the government-wide statements, on the accrual basis, report only the $120,000 of depreciation.\n\n**$2,600,000; $2,120,000.** This is the answer. General Fund expenditures: $2,000,000 of salaries + $600,000 of capital outlay = $2,600,000. Governmental activities expenses: $2,000,000 of salaries + $120,000 of depreciation ($600,000 ÷ 5, a full year on vehicles bought January 2) = $2,120,000.\n\nThe salaries are the same in both views, because they are paid in cash for services received during the year. Only the vehicles create a difference.",
+      "followups": [
+        "What if the vehicles were bought on July 1?",
+        "Where do the vehicles appear on the statement of net position?",
+        "How is the $480,000 difference reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two views a government's basic financial statements give of the same transactions.\n\n**Fund statements.** A governmental fund such as the General Fund uses the current financial resources focus and the modified accrual basis. It asks what was spent from resources available for the near term. Buying a vehicle uses those resources, so the whole cost is an **expenditure** when the vehicle is bought, and no asset stays in the fund.\n\n**Government-wide statements.** Governmental activities use the economic resources focus and the accrual basis. They ask what the government owns and what its services cost this year. The vehicle is a capital asset, and only the part used up this year, depreciation, is an **expense**.\n\n| Item | General Fund expenditures | Governmental activities expenses |\n|---|---:|---:|\n| Police salaries | $2,000,000 | $2,000,000 |\n| Police vehicles | $600,000 capital outlay | $120,000 depreciation |\n| Total | $2,600,000 | $2,120,000 |\n\nBecause the two views measure differently, the government reconciles them. Capital assets are one of the standard reconciling items: here capital outlay exceeds depreciation by $600,000 - $120,000 = $480,000, which explains the gap between the two totals. Over the vehicles' five-year life, the government-wide statements expense the same $600,000, spread at $120,000 a year. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "followups": [
+        "What other items reconcile the two views?",
+        "Is depreciation ever reported in a governmental fund?",
+        "How would an enterprise fund report the vehicles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00792.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** The salaries are an operating cost, and the vehicles are a capital asset. Only the vehicles are treated differently in the two views.\n2. **General Fund: salaries.** Paid in Year 1 for Year 1 services: $2,000,000.\n3. **General Fund: vehicles.** A governmental fund reports a capital asset as a capital outlay expenditure when bought: $600,000.\n4. **General Fund total.** $2,000,000 + $600,000 = $2,600,000.\n5. **Government-wide: vehicles.** The vehicles are capitalized and depreciated straight-line. Bought January 2, they get a full year: $600,000 ÷ 5 = $120,000.\n6. **Government-wide total.** $2,000,000 + $120,000 = $2,120,000.\n7. **Answer in the order asked.** Fund expenditures first, then government-wide expenses: $2,600,000; $2,120,000.\n\nAs a check, the difference, $2,600,000 - $2,120,000 = $480,000, is the capital outlay less depreciation, one of the reconciling items. On the exam, when a question asks for both views, a reversed pair is almost always among the choices, so match each amount to the statement named first and second.",
+      "followups": [
+        "What would the two views report in Year 2?",
+        "What if the vehicles had a $100,000 salvage value?",
+        "Does the General Fund report the vehicles on its balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00792.mcq-explain-choices": 1,
+    "MCQ-FAR-00792.mcq-concept": 1,
+    "MCQ-FAR-00792.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00647",
+  "hash": "524e52277d5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Selling 45% takes Polar from 75% to 30%, so it loses control and deconsolidates Kodiak, recognizing a gain in net income: ($1,170,000 + $780,000 + $500,000) - $2,000,000 = $450,000.\n\n**$0.** This treats the sale as a transaction between owners, recorded in additional paid-in capital. That treatment applies only when the parent keeps control. Polar's remaining 30% gives it significant influence, not control, so the loss of control is treated as a sale, with the result in net income.\n\n**$180,000.** This is only the gain from remeasuring the retained 30% to fair value: $780,000 - 30% × $2,000,000 = $780,000 - $600,000 = $180,000. It leaves out the gain on the shares sold.\n\n**$270,000.** This is only the gain on the shares sold: $1,170,000 - 45% × $2,000,000 = $1,170,000 - $900,000 = $270,000. On a loss of control, the retained investment is also remeasured to fair value, and that $180,000 is part of the gain.\n\n**$450,000.** This is the answer: $270,000 on the shares sold plus $180,000 from remeasuring the retained 30%. Polar removes Kodiak's net assets and the NCI and records its new equity method investment at fair value:\n\n```journal\nJul 1, Year 3\nDr. Cash[a] 1,170,000\nDr. Investment in Kodiak Corp.[a] 780,000\nDr. Noncontrolling Interest[e] 500,000\nCr. Net Assets of Kodiak Corp.[a] 2,000,000\nCr. Gain on Deconsolidation[g] 450,000\n```",
+      "followups": [
+        "Why is the NCI's carrying amount added in the formula?",
+        "What if Kodiak had a cumulative translation adjustment?",
+        "How does Polar account for the 30% afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a parent loses control of a subsidiary.\n\nThe idea: while a parent keeps control, buying or selling shares only reshuffles ownership inside the group, so there is no gain or loss. Losing control is different. Kodiak leaves the group, so Polar is treated as having sold the whole subsidiary: it gives up Kodiak's net assets and removes the NCI, and in return it has cash and a new, smaller investment, which it records at fair value.\n\nThe rule: the parent deconsolidates, removing the subsidiary's assets, liabilities (including goodwill), and NCI, and recognizes a gain or loss in net income:\n\n$$\\text{Gain or loss} = (\\text{FV received} + \\text{FV of retained investment} + \\text{NCI carrying amount}) - \\text{Subsidiary's net assets}$$\n\nAny AOCI related to the subsidiary is reclassified into the gain or loss; Kodiak has none.\n\n| | Amount |\n|---|--:|\n| Cash received for 45% | $1,170,000 |\n| Fair value of the retained 30% | 780,000 |\n| Carrying amount of the NCI | 500,000 |\n| Total | $2,450,000 |\n| Less: carrying amount of Kodiak's net assets | (2,000,000) |\n| Gain in net income | $450,000 |\n\nThe gain splits into $270,000 on the shares sold and $180,000 from remeasuring the retained 30%. The $780,000 becomes the starting carrying amount of Polar's equity method investment. See [Control Is Lost: Deconsolidation](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation).",
+      "followups": [
+        "What if Polar had sold only 15% and kept control?",
+        "Could deconsolidation produce a loss instead?",
+        "Is the retained 30% remeasured to fair value again later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00647.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether control is lost.** 75% - 45% = 30%, which gives significant influence but not control. Polar deconsolidates Kodiak, and the result goes to net income.\n2. **Add the formula's three items.** Cash received $1,170,000 + fair value of the retained 30% $780,000 + carrying amount of the NCI $500,000 = $2,450,000.\n3. **Subtract Kodiak's carrying amount.** $2,450,000 - $2,000,000 = $450,000 gain.\n4. **Check by parts.** Shares sold: $1,170,000 - 45% × $2,000,000 = $270,000. Retained 30%: $780,000 - 30% × $2,000,000 = $180,000. Total: $270,000 + $180,000 = $450,000.\n5. **Check AOCI.** Kodiak has none, so nothing is reclassified.\n\nThe answer is $450,000.\n\nOn the exam, ask first whether control is kept or lost. That one answer decides whether the difference goes to APIC or to net income.",
+      "followups": [
+        "What if the retained 30% were worth $500,000?",
+        "What entry records the deconsolidation?",
+        "Why is the retained 30% recorded at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00647.mcq-explain-choices": 1,
+    "MCQ-BAR-00647.mcq-concept": 1,
+    "MCQ-BAR-00647.mcq-steps": 1
+  }
+}

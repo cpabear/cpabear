@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00586",
+  "hash": "985348cf40e2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. In-process R&D from a business combination is an indefinite-lived intangible, so its impairment test is a single step: compare fair value with carrying amount. The carrying amount is still $1,000,000, because the Year 2 spending is R&D expense, and $1,000,000 - $600,000 = $400,000.\n\n**$0.** This applies the recoverability step of the ASC 360 model for finite-lived assets: undiscounted cash flows of $1,400,000 exceed the $1,000,000 carrying amount, so no loss. In-process R&D is indefinite-lived, and its test has no recoverability step. Fair value is compared directly with carrying amount.\n\n**$400,000.** This is the answer: carrying amount $1,000,000 - fair value $600,000 = $400,000. The $600,000 becomes the asset's new basis.\n\n**$650,000.** This adds the Year 2 costs to the asset: $1,000,000 + $250,000 = $1,250,000, and $1,250,000 - $600,000 = $650,000. Costs Grizzly incurs to continue an acquired project are R&D expense as incurred, not additions to the asset.\n\n**$1,000,000.** This writes off the whole project, as if it had been abandoned. Grizzly will continue the project, so the asset is written down only to its fair value.\n\nThe undiscounted cash flows of $1,400,000 are there to distract. They would matter for a finite-lived asset, but not for in-process R&D.",
+      "followups": [
+        "Can Grizzly reverse the loss if the fair value recovers?",
+        "What if Grizzly had abandoned the project instead?",
+        "How often is in-process R&D tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for in-process R&D while the project is still under way: how it is tested for impairment, and what happens to the buyer's later spending.\n\n**Impairment.** In-process R&D recognized in a business combination is an indefinite-lived intangible asset until the project is completed or abandoned. Like other indefinite-lived intangibles, it is tested at least annually, and sooner if events such as a competitor's breakthrough suggest it may be impaired. The test is one step: if the carrying amount exceeds fair value, recognize a loss for the difference. There is no recoverability step using undiscounted cash flows, as there is for finite-lived assets under ASC 360. The written-down amount becomes the new basis, and the loss is never reversed.\n\n**Later spending.** Recognizing the acquired project as an asset does not change the accounting for the buyer's own effort. Costs to continue or complete the project are R&D expense as incurred.\n\nFor Grizzly, the $250,000 spent in Year 2 is R&D expense, so the carrying amount stays $1,000,000. The competitor's launch is a triggering event, and the test compares $1,000,000 with the $600,000 fair value:\n\n```journal\nDec 31, Year 2\nDr. Impairment Loss (IPR&D)[lo] 400,000\nCr. In-Process R&D[a] 400,000\n```\n\nThe $1,400,000 of undiscounted cash flows plays no part. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
+      "followups": [
+        "What happens to the $600,000 when the project is completed?",
+        "Could a failed clinical trial also trigger a test?",
+        "What is Grizzly's total Year 2 expense from the project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00586.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the asset.** In-process R&D from a business combination, still under way, so it is an indefinite-lived intangible.\n2. **Find the carrying amount.** The $250,000 Grizzly spent in Year 2 is R&D expense, not an addition to the asset. Carrying amount: $1,000,000.\n3. **Pick the test.** Indefinite-lived intangibles use a single step: fair value against carrying amount. Skip the undiscounted cash flows.\n4. **Compare.** Carrying amount $1,000,000 exceeds fair value $600,000.\n5. **Measure the loss.** $1,000,000 - $600,000 = $400,000. The new carrying amount is $600,000.\n\nThe answer is $400,000.\n\nOn the exam, when a stem gives both undiscounted cash flows and fair value, decide first whether the asset is finite-lived or indefinite-lived. Only finite-lived assets use the undiscounted cash flows.",
+      "followups": [
+        "What if the fair value had been $1,100,000?",
+        "What if Grizzly had completed the project in Year 2?",
+        "How would a finite-lived asset with these numbers be tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00586.mcq-explain-choices": 1,
+    "MCQ-BAR-00586.mcq-concept": 1,
+    "MCQ-BAR-00586.mcq-steps": 1
+  }
+}

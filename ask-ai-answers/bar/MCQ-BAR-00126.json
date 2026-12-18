@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00126",
+  "hash": "39fed3e27292",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Under variable costing, conversion cost includes only the variable costs: ($70,000 + $30,000) ÷ 20,000 = $5.00 per equivalent unit. Each of the 4,000 gallons in process holds $15.00 of transferred-in cost, $60,000, and the 4,000 × 50% = 2,000 equivalent units of conversion cost $5.00 each, $10,000.\n\n**$67,000.** This costs conversion at direct labor alone, $70,000 ÷ 20,000 = $3.50 per equivalent unit, so 2,000 × $3.50 = $7,000, plus $60,000. Variable overhead is a product cost under variable costing too.\n\n**$70,000.** This is the answer: $60,000 + $10,000.\n\n**$75,000.** This includes fixed overhead in conversion cost, as absorption costing does: ($70,000 + $30,000 + $50,000) ÷ 20,000 = $7.50 per equivalent unit, so 2,000 × $7.50 = $15,000, plus $60,000. Variable costing expenses fixed overhead as it is incurred.\n\n**$80,000.** This counts the 4,000 gallons as fully converted, 4,000 × $5.00 = $20,000, plus $60,000. They are 50% complete, so they hold only 2,000 equivalent units of conversion.",
+      "followups": [
+        "Why is transferred-in cost treated as fully complete?",
+        "What would absorption costing report for this work in process?",
+        "Where does the $50,000 of fixed overhead go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines process costing with variable costing. The costing method decides which costs go into each equivalent unit, and process costing decides how many equivalent units the ending work in process holds.\n\n**What goes into conversion cost.** Variable costing inventories only variable manufacturing costs, so Freezing's conversion cost is direct labor plus variable overhead: ($70,000 + $30,000) ÷ 20,000 = $5.00 per equivalent unit. The $50,000 of fixed overhead is a period cost, expensed in September.\n\n**How much is in ending work in process.** Transferred-in cost is treated like a material added at the start, so each gallon in process has all of it. Conversion is only 50% done.\n\n| Ending work in process | Equivalent units | Cost per unit | Amount |\n|---|---:|---:|---:|\n| Transferred in | 4,000 | $15.00 | $60,000 |\n| Conversion | 2,000 | 5.00 | 10,000 |\n| Total | | | $70,000 |\n\nUnder absorption costing, conversion would include the fixed overhead, ($70,000 + $30,000 + $50,000) ÷ 20,000 = $7.50 per equivalent unit, and ending work in process would be $60,000 + $15,000 = $75,000. The $5,000 difference is the fixed overhead that absorption costing would carry in the unfinished gallons. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "followups": [
+        "Does variable costing change the equivalent unit counts?",
+        "Why can Polar use variable costing only internally?",
+        "Is the transferred-in cost also variable costs only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00126.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the variable conversion cost per equivalent unit.** ($70,000 + $30,000) ÷ 20,000 = $5.00. Leave out the $50,000 of fixed overhead, a period cost under variable costing.\n2. **Find the transferred-in cost in ending work in process.** All 4,000 gallons have it: 4,000 × $15.00 = $60,000.\n3. **Find the equivalent units of conversion.** 4,000 × 50% = 2,000.\n4. **Cost the conversion.** 2,000 × $5.00 = $10,000.\n5. **Add.** $60,000 + $10,000 = $70,000.\n\nThe answer is $70,000.\n\nOn the exam, settle which costs the method inventories before you divide by equivalent units. The equivalent units are the same under both methods; only the cost per equivalent unit changes.",
+      "followups": [
+        "What would ending work in process be under absorption costing?",
+        "What if the gallons were 75% complete?",
+        "Why do the gallons hold all of the transferred-in cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00126.mcq-explain-choices": 1,
+    "MCQ-BAR-00126.mcq-concept": 1,
+    "MCQ-BAR-00126.mcq-steps": 1
+  }
+}

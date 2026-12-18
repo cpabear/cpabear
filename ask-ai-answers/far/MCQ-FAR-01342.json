@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01342",
+  "hash": "50cfb7d53d5e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is interest income of $17,280 and a transaction loss of $40,480. A lender follows the same steps as a borrower: interest is measured at the rates in effect as it accrues (approximated by an average rate), and the euro principal and interest receivable are remeasured at the year-end spot rate.\n\n**$16,800; $40,000.** This measures interest income at the year-end rate: €16,000 × $1.05 = $16,800. With income recorded at that rate, the interest receivable needs no adjustment, so the only loss is on the principal. But interest accrues from September through December, so it is measured at the average rate for the period.\n\n**$17,280; $40,000.** The interest income is right: €16,000 × $1.08. But this remeasures only the principal. The accrued interest is also due in euros, so it is a monetary item too, and it falls from $17,280 to €16,000 × $1.05 = $16,800, another $480 loss.\n\n**$17,280; $40,480.** This is the answer. Interest income is $17,280 at the average rate. The principal falls from €800,000 × $1.10 = $880,000 to €800,000 × $1.05 = $840,000, a $40,000 loss, and the interest receivable falls by $480. The total loss is $40,480.\n\n**$17,600; $40,800.** This measures interest income at the September 1 rate: €16,000 × $1.10 = $17,600. Remeasuring that to $16,800 gives an $800 loss on the interest, for $40,800 in total. The September 1 rate sets the principal's starting amount, but interest earned later is measured at the rates in effect when it is earned.\n\nThe euro weakened, so the lender loses on both receivables. A borrower with the same euro loan would report gains instead.",
+      "followups": [
+        "What would the borrower's entries look like for this loan?",
+        "What happens to the loan when it is repaid in Year 2?",
+        "Why is an average rate an acceptable approximation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a loan in a foreign currency is measured, from the lender's side.\n\nThe idea: a foreign currency loan works like a sale or purchase on account, with interest added. The principal and any unpaid interest are amounts of foreign currency to be received, so their dollar value moves with the exchange rate. Interest income is earned a little at a time, so it is measured at the rates in effect as it is earned.\n\nThe rule: the loan principal is a monetary item, remeasured at the spot rate at each balance sheet date, with the change reported as a transaction gain or loss. Interest is measured at the exchange rates in effect as it accrues, and an average rate for the period is used as an approximation. Accrued interest not yet received is also a foreign currency item, so it is remeasured at the year-end spot rate, and the difference is a further gain or loss. A lender follows the same steps as a borrower, with interest income in place of interest expense.\n\nApplied to Polar: four months of interest is €800,000 × 6% × 4/12 = €16,000, recorded at $1.08 as $17,280 of interest income. At year-end, the interest receivable falls to €16,000 × $1.05 = $16,800, a $480 loss, and the principal falls from $880,000 to $840,000, a $40,000 loss. The total transaction loss is $40,480.\n\nThe chapter covers this in [Foreign Currency Loans](/far/special-topics-and-transactions/foreign-currency-issues#foreign-currency-loans).",
+      "followups": [
+        "Would the borrower report a gain on this loan?",
+        "Where does the interest income appear in Polar's income statement?",
+        "How is Year 2 interest income measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01342.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the interest in euros.** €800,000 × 6% × 4/12 = €16,000.\n2. **Record interest income at the average rate.** €16,000 × $1.08 = $17,280.\n3. **Remeasure the interest receivable.** €16,000 × $1.05 = $16,800. Loss: $17,280 - $16,800 = $480.\n4. **Remeasure the principal.** €800,000 × $1.10 = $880,000 falls to €800,000 × $1.05 = $840,000. Loss: $40,000.\n5. **Add the losses.** $40,000 + $480 = $40,480.\n\n```journal\nDec 31, Year 1\nDr. Interest receivable[a] 16,800\nDr. Foreign currency loss[lo] 480\n    Cr. Interest income[r] 17,280\n```\n\nInterest income is $17,280 and the transaction loss is $40,480. On the exam, use the average rate for anything earned over the period and the spot rate for anything still held at year-end.",
+      "followups": [
+        "What entry remeasures the loan principal?",
+        "What if the euro had strengthened to $1.15?",
+        "How many months of interest belong to Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01342.mcq-explain-choices": 1,
+    "MCQ-FAR-01342.mcq-concept": 1,
+    "MCQ-FAR-01342.mcq-steps": 1
+  }
+}

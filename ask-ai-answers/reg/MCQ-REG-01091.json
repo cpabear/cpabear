@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01091",
+  "hash": "d085d6b57a11",
+  "answers": [
+    {
+      "id": "MCQ-REG-01091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,250; $2,000. When a bond is sold between interest dates, the interest that accrued while the seller owned it is the seller's interest income, and it is not part of the amount realized.\n\n**$1,500; $2,000.** This reports only the June 30 payment and leaves out the $750 the buyer paid Vera for interest accrued from July 1 to October 1. That interest built up while she owned the bond, so it is hers.\n\n**$1,500; $2,750.** This treats the $750 of accrued interest as part of the sale price, so the amount realized becomes $52,750 and the gain $2,750. The seller reports accrued interest received from the buyer as interest income, not as sale proceeds.\n\n**$2,250; $2,000.** This is the answer. Interest is $1,500 + $750 = $2,250, nine months at $250 a month. The gain is $52,000 - $50,000 = $2,000.\n\n**$3,000; $2,000.** This reports a full year of interest, as if Vera had received the December 31 payment. The buyer receives that payment; only the $750 that accrued before October 1 belongs to Vera, and she has already received it from the buyer.\n\n| Period | Interest | Reported by |\n|---|---:|---|\n| January to June | $1,500 | Vera |\n| July to September | $750 | Vera |\n| October to December | $750 | Buyer |",
+      "followups": [
+        "How does the buyer report the December 31 payment?",
+        "Does the buyer add the $750 to basis?",
+        "Is Vera's $2,000 gain a capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how interest is split when a bond changes hands between interest dates. Interest accrues every day but is paid only twice a year, so the tax law divides it according to who owned the bond while it accrued.\n\nThe rule for the seller: interest accrued up to the sale is interest income, and the buyer's payment for it is separate from the price of the bond. The rule for the buyer: the accrued interest paid at purchase is a return of the buyer's own money, so it reduces the buyer's interest income on the next payment and is not added to basis.\n\nVera owned the bond from January through September. She reports the $1,500 June 30 payment and the $750 the buyer paid her for July through September, $2,250 in all. Her amount realized is the $52,000 price alone, and her basis is the $50,000 she paid at issue, so her gain is $2,000. The buyer will receive $1,500 on December 31 and report $1,500 - $750 = $750.\n\nSee [Bonds Bought Between Interest Dates](/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates).",
+      "followups": [
+        "How does the buyer show this on Schedule B?",
+        "What if the bond were a municipal bond?",
+        "Would the answer change if Vera sold on December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01091.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly interest.** $50,000 × 6% ÷ 12 = $250.\n2. **Count the June payment.** $1,500 received June 30, for January to June.\n3. **Count the accrued interest.** July 1 to October 1 is 3 months: 3 × $250 = $750, received from the buyer.\n4. **Total the interest.** $1,500 + $750 = $2,250.\n5. **Compute the amount realized.** $52,000, the price without the accrued interest.\n6. **Compute the gain.** $52,000 - $50,000 = $2,000.\n\nThe answer is $2,250; $2,000. On the exam, pull the accrued interest out of the sale proceeds first, then compute the gain.",
+      "followups": [
+        "What if Vera's basis were $53,000?",
+        "How much interest does the buyer report for 2026?",
+        "What if Vera sold the bond on November 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01091.mcq-explain-choices": 1,
+    "MCQ-REG-01091.mcq-concept": 1,
+    "MCQ-REG-01091.mcq-steps": 1
+  }
+}

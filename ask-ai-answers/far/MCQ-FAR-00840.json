@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00840",
+  "hash": "6200ccebbe99",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00840.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $125,000. The annual property tax is spread across the year, so the first quarter bears a quarter of it, and income tax expense applies the estimated annual effective rate, 25%, to the resulting pretax income.\n\n**$102,500.** This charges the whole $120,000 property tax bill to the first quarter, when it was paid: ($530,000 - $120,000) × 25% = $102,500. The tax benefits the whole calendar year, so the first quarter bears $120,000 ÷ 4 = $30,000, and the rest is a prepaid expense.\n\n**$105,000.** This gets pretax income right but applies the 21% statutory rate: $500,000 × 21% = $105,000. Interim income tax expense uses the estimated annual effective tax rate, which already reflects state taxes and permanent differences: 25%.\n\n**$125,000.** This is the answer. Pretax income is $530,000 - $30,000 = $500,000, and $500,000 × 25% = $125,000.\n\n**$132,500.** This leaves the property tax out of the first quarter entirely: $530,000 × 25% = $132,500. The bill covers the whole year, so a quarter of it, $30,000, is an expense of the first quarter.\n\nThe 21% statutory rate is there to distract. It is a real rate, but the interim rule calls for the company's own estimated annual effective rate.",
+      "followups": [
+        "Where does the unexpensed property tax appear at March 31?",
+        "What if Polar revised its rate estimate in the second quarter?",
+        "Are all costs spread across quarters this way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00840.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ASC 270's view that each quarter is an **integral part of the year**, applied to two costs: an annual property tax and income tax.\n\n**The idea.** A quarter is not a stand-alone period. Most revenues and expenses are recognized just as in the annual statements, but some items are measured with the whole year in mind, so one quarter does not carry costs or rates that belong to all four.\n\n**Costs that benefit the whole year**, such as an annual property tax bill, may be spread across the quarters. Paying the bill in January does not make it a January expense. Polar's $120,000 covers all of Year 2:\n\n```journal\nMar 31, Year 2\nDr. Property tax expense[x] 30,000\nCr. Prepaid property tax[a] 30,000\n```\n\nThat entry follows the January payment, which Polar recorded as a prepaid asset. The first quarter bears $30,000, so pretax income is $530,000 - $30,000 = $500,000.\n\n**Income tax expense** applies the **estimated annual effective tax rate** to year-to-date pretax income. That rate is the company's best estimate for the full year, including state taxes and permanent differences, not the statutory federal rate. Polar's estimate is 25%, so first-quarter income tax expense is $500,000 × 25% = $125,000. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "followups": [
+        "Which balance sheets will Polar's first-quarter 10-Q show?",
+        "How are inventory declines treated in a quarter?",
+        "Are the first-quarter statements audited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00840.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spread the property tax.** The $120,000 bill covers the calendar year, so each quarter bears $120,000 ÷ 4 = $30,000.\n2. **Compute first-quarter pretax income.** $530,000 - $30,000 = $500,000.\n3. **Pick the rate.** Use the estimated annual effective tax rate, 25%, not the 21% statutory rate.\n4. **Compute income tax expense.** $500,000 × 25% = $125,000.\n\nPolar reports $125,000 of income tax expense for the first quarter.\n\nOn the exam, an interim tax question often hides a step before the tax: adjust pretax income for costs that benefit the whole year, then apply the estimated annual effective rate.",
+      "followups": [
+        "What would second-quarter property tax expense be?",
+        "What if the annual rate estimate were 28%?",
+        "What if the property tax bill were $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00840.mcq-explain-choices": 1,
+    "MCQ-FAR-00840.mcq-concept": 1,
+    "MCQ-FAR-00840.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00544",
+  "hash": "82dba26212a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00544.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000; $32,000. Cost of performance assigns all the receipts from a service to the state where the greater part of the costs of performing it is incurred, State M, so the factor is 100% and the tax is 8% × $2,000,000 = $160,000. Market-based sourcing assigns receipts to where customers receive the benefit, so only $1,000,000 ÷ $5,000,000 = 20% belongs to State M, and the tax is 8% × 20% × $2,000,000 = $32,000.\n\n**$32,000; $32,000.** This sources the receipts to the customers' states under both rules. Cost of performance ignores where customers are: it follows where Kodiak incurs the costs, and all of them are in State M.\n\n**$32,000; $160,000.** This has the two rules reversed. Cost of performance follows where Kodiak does the work, giving State M everything; market-based sourcing follows the customers, giving State M only 20%.\n\n**$160,000; $32,000.** This is the answer. Kodiak's people and costs are all in State M, but 80% of its receipts come from customers in State N.\n\n**$160,000; $160,000.** This assigns all the receipts to State M under both rules. Under market-based sourcing, the $4,000,000 from State N customers belongs to State N, where Kodiak is also taxable.",
+      "followups": [
+        "Which sourcing rule do most states use now?",
+        "How are sales of goods sourced instead?",
+        "Would moving staff to State N change either result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00544.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways states source receipts from services for the sales factor.\n\nIn plain English, a sale of goods goes to where the goods are delivered. A service is harder to place: it is performed in one place and may benefit a customer in another. States answer that one of two ways, and for a service business whose people and customers are in different states, the choice can move most of its income.\n\nThe rules:\n\n- **Cost of performance** (the older rule): all receipts from a service go to the state where the greater part of the costs of performing it is incurred.\n- **Market-based sourcing** (most states now): receipts go to the state where the customer receives the benefit.\n\n| State M sales factor | Receipts in numerator | Factor | Tax: 8% × factor × $2,000,000 |\n|---|---:|---:|---:|\n| Cost of performance | $5,000,000 | 100% | $160,000 |\n| Market-based sourcing | 1,000,000 | 20% | 32,000 |\n\nAll of Kodiak's costs are in State M, so cost of performance puts every receipt there. Market-based sourcing follows the customers, and 80% of the receipts come from State N. That is why the answer is $160,000; $32,000, and why the move to market-based sourcing shifts a service firm's income toward its customers' states. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
+      "followups": [
+        "Is a single sales factor the same as market sourcing?",
+        "What if most of Kodiak's costs were in State N?",
+        "How does throwback apply to sales of goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00544.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the single sales factor.** State M's share is State M receipts ÷ total receipts of $5,000,000.\n2. **Cost of performance.** All costs are incurred in State M, so all $5,000,000 is State M's: a factor of 100%. Tax: 8% × 100% × $2,000,000 = $160,000.\n3. **Market-based sourcing.** Receipts follow the customer: $1,000,000 from State M customers. Factor: $1,000,000 ÷ $5,000,000 = 20%. Tax: 8% × 20% × $2,000,000 = $32,000.\n4. **Answer in the order asked.** Cost of performance first, then market-based: $160,000; $32,000.\n\nIn questions that end in \"respectively\", write the two rules down in the order the question names them before you compute, since the reversed pair is usually among the choices.",
+      "followups": [
+        "What if 30% of Kodiak's customers were in State M?",
+        "How much income does State M tax under each rule?",
+        "Which rule favors a firm with staff in a low-tax state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00544.mcq-explain-choices": 1,
+    "MCQ-TCP-00544.mcq-concept": 1,
+    "MCQ-TCP-00544.mcq-steps": 1
+  }
+}

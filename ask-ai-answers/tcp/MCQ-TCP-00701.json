@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00701",
+  "hash": "56ba3216ff7e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Bear owns at least 80% of Kodiak's vote and value, and Kodiak's receipts all come from active sources, so the worthless stock is an ordinary loss, deductible in full.\n\n**$0.** This disallows the loss as one between related parties. The related party rule disallows losses on sales to related persons, and worthlessness is not a sale to anyone. The stock simply became worthless in Bear's hands.\n\n**$50,000.** This treats the loss as a capital loss, which a corporation can deduct only against capital gains, so only the $50,000 of gains would absorb it. That is the result for an ordinary investment, but stock of an 80%-owned operating subsidiary produces an ordinary loss.\n\n**$53,000.** This treats the loss as capital and then adds the $3,000 an individual may deduct against ordinary income. Corporations get no $3,000 allowance, and this loss is ordinary anyway.\n\n**$400,000.** This is the answer. Bear is a domestic corporation owning 85% of Kodiak's voting power and 85% of its value, above the 80% tests, and Kodiak's gross receipts have always come entirely from product sales, well over the 90% active-source test. Bear deducts its full $400,000 basis as an ordinary loss for 2027.\n\nThe $50,000 of capital gains is there to distract. It is unaffected by the ordinary loss and remains taxable. With separate returns, Bear deducts the loss on its own return.",
+      "followups": [
+        "What if Bear owned only 70% of Kodiak?",
+        "What if half of Kodiak's receipts were rents?",
+        "How would an individual 85% owner treat this loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the corporate exception to the worthless stock rule.\n\nIn plain English, worthless stock is normally a capital loss, and a corporation can deduct capital losses only against capital gains. For a parent whose operating subsidiary fails, that would be a harsh result, since the subsidiary is really part of the parent's business. So the Code treats the loss more like the loss of a business asset: ordinary.\n\nThe rule: a domestic corporation that owns **at least 80% of the voting power and 80% of the value** of another corporation deducts that subsidiary's worthless stock as an **ordinary loss**, provided **more than 90%** of the subsidiary's gross receipts for all its years came from active sources rather than rents, royalties, dividends, interest, annuities, and gains on securities.\n\n| Test | Required | Bear and Kodiak |\n|---|---|---|\n| Voting power | At least 80% | 85% |\n| Value | At least 80% | 85% |\n| Active gross receipts | More than 90% | 100% from product sales |\n| Result | Ordinary loss | $400,000 ordinary |\n\nWithout the exception, Bear's loss would be capital, deductible only against its $50,000 of capital gains, with the rest carried forward. With it, Bear deducts all $400,000 against ordinary income. That is why the answer is $400,000. See [Worthless Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#worthless-stock).",
+      "followups": [
+        "What would a 60% owner deduct here?",
+        "Does this exception help individual shareholders?",
+        "When is worthless stock treated as sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00701.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the stock is worthless.** Kodiak's stock became worthless in 2027, so Bear has a loss equal to its $400,000 basis, treated as a sale on the last day of the year.\n2. **Test ownership.** Bear owns 85% of the voting power and 85% of the value, at least 80% of each.\n3. **Test Kodiak's receipts.** All of them came from product sales, more than 90% from active sources.\n4. **Characterize the loss.** Both tests are met, so the loss is ordinary.\n5. **Deduct it.** All $400,000 is deductible against Bear's ordinary income for 2027. The $50,000 of capital gains stays taxable.\n\nAnswer: $400,000.\n\nWhen a worthless stock question names a corporate owner, check the 80% vote and value tests and the 90% active receipts test before you reach for capital loss limits.",
+      "followups": [
+        "What if Bear owned 85% of the vote but 75% of value?",
+        "What if Bear's basis in Kodiak were $40,000?",
+        "How would a capital loss here be carried?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00701.mcq-explain-choices": 1,
+    "MCQ-TCP-00701.mcq-concept": 1,
+    "MCQ-TCP-00701.mcq-steps": 1
+  }
+}

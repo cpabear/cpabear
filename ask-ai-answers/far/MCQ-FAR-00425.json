@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00425",
+  "hash": "8940b2182f08",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00425.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $489,600. Detachable warrants are a separate equity security, so the $510,000 of proceeds is split between the bonds and the warrants in proportion to their relative fair values.\n\nThe fair values: the bonds alone trade at 96, so 500 × $1,000 × 96% = $480,000. There are 500 × 10 = 5,000 warrants at $4, worth $20,000. The total is $500,000.\n\n**$480,000.** This records the bonds at their own fair value and gives the warrants the rest, $30,000. When the fair values of both securities are known, the proceeds are split in proportion to them, so neither security simply takes its own fair value.\n\n**$489,600.** This is the answer. The bonds are $480,000 ÷ $500,000 = 96% of the total fair value, so they receive $510,000 × 96% = $489,600. The warrants receive $510,000 × 4% = $20,400.\n\n**$490,000.** This gives the warrants their own $20,000 fair value and the bonds the remaining $510,000 - $20,000 = $490,000. With both fair values known, the warrants get their proportional share of the proceeds, $20,400, not their fair value.\n\n**$510,000.** This records all of the proceeds as debt, which is the treatment for nondetachable warrants. Detachable warrants can be traded apart from the bonds, so part of the proceeds goes to equity.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 510,000\nDr. Discount on bonds payable[cl] 10,400\nCr. Bonds payable[l] 500,000\nCr. Additional paid-in capital, warrants[e] 20,400\n```\n\nThe $30 exercise price and the $1 par value are there to distract. They matter only when the warrants are exercised.",
+      "followups": [
+        "How is the $10,400 discount amortized?",
+        "What if the warrants were nondetachable?",
+        "Why is there a discount when the bonds sold at 102?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00425.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests bonds issued with detachable warrants. A warrant lets the holder buy the issuer's stock at a fixed price. When warrants are detachable, they can be traded apart from the bonds, so Polar has really sold two securities in one package: bonds, which are a liability, and warrants, which are usually equity. The proceeds have to be divided between them.\n\nThe rule: split the proceeds in proportion to the **relative fair values** at the issue date, the fair value of the bonds without the warrants and the fair value of the warrants. The warrants' share is credited to additional paid-in capital. The difference between the bonds' share and their face value is a discount or premium, amortized like any other.\n\n| Security | Fair value | Share | Proceeds allocated |\n|---|--:|--:|--:|\n| Bonds (500 × $1,000 × 96%) | $480,000 | 96% | $489,600 |\n| Warrants (5,000 × $4) | 20,000 | 4% | 20,400 |\n| Total | $500,000 | 100% | $510,000 |\n\nThe package sold at 102, but once the warrants take their share, the bonds carry only $489,600, a $10,400 discount from their $500,000 face. That discount is amortized to interest expense over the 10 years, so interest expense on the bonds runs above the low coupon the warrants made possible.\n\nHad the warrants been nondetachable, all $510,000 would be debt. That is why the answer is $489,600. See [Bonds Issued with Detachable Warrants](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-with-detachable-warrants).",
+      "followups": [
+        "Does the $30 exercise price affect the allocation?",
+        "Where do the warrants appear on the balance sheet?",
+        "How does the discount change interest expense each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00425.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the bonds alone.** 500 bonds × $1,000 × 96% = $480,000.\n2. **Value the warrants.** 500 bonds × 10 warrants = 5,000 warrants, × $4 = $20,000.\n3. **Total the fair values.** $480,000 + $20,000 = $500,000.\n4. **Find the proceeds.** 500 × $1,000 × 102% = $510,000.\n5. **Allocate to the bonds.** $510,000 × ($480,000 ÷ $500,000) = $489,600.\n6. **Allocate to the warrants.** $510,000 × ($20,000 ÷ $500,000) = $20,400, credited to additional paid-in capital.\n7. **Find the discount.** $500,000 - $489,600 = $10,400.\n\nThe bonds' carrying amount immediately after issuance is $489,600.\n\nOn the exam, check first whether the warrants are detachable. If they are, allocate the proceeds by relative fair values; if not, the whole price is debt.",
+      "followups": [
+        "What if each bond carried 20 warrants instead?",
+        "What entry records the issue on January 1?",
+        "How do I tell detachable from nondetachable warrants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00425.mcq-explain-choices": 1,
+    "MCQ-FAR-00425.mcq-concept": 1,
+    "MCQ-FAR-00425.mcq-steps": 1
+  }
+}

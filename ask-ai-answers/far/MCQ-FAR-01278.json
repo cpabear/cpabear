@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01278",
+  "hash": "3b5948c19a8e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by timing of transfer, with qualitative information. That is the minimum disaggregation a nonpublic entity may elect.\n\n**Geographic region.** Geography is one of the categories an entity may use to show how economic factors affect its revenue. Grizzly sells in three countries, so it may choose to show them, but geography is not the minimum a nonpublic entity may elect.\n\n**Type of good or service.** Splitting products from services is another common category. For Grizzly it happens to line up with timing, since products transfer at a point in time and services over time, but the category the minimum calls for is timing of transfer.\n\n**Major customer.** Revenue from customers over 10% of the total comes from the segment reporting guidance. It is not the disaggregation the revenue guidance sets as the nonpublic minimum.\n\n**Timing of transfer.** This is the answer. A nonpublic entity may elect to disclose, at a minimum, revenue disaggregated by timing of transfer, goods and services transferred at a point in time versus over time, plus qualitative information.\n\n| Entity | Disaggregation |\n|---|---|\n| Public | Categories that show how economic factors affect revenue, such as type, geography, market, contract type, and timing |\n| Nonpublic electing the minimum | Timing of transfer, plus qualitative information |\n\nOn the income statement itself, revenue may still be presented as a single line item.",
+      "followups": [
+        "What qualitative information should a nonpublic entity give?",
+        "Can revenue be one line on the income statement?",
+        "What categories might a public company choose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests revenue disclosure. Readers want to see more than one revenue number: what kinds of revenue an entity earns and how predictable each is. Disaggregation breaks revenue into categories that show this.\n\nThe rule: revenue may be presented as a single line item on the income statement, but entities disclose revenue disaggregated into categories that show how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows. Typical categories are type of good or service, geography, market or customer type, contract type, and timing of transfer (point in time versus over time). Nonpublic entities may elect to disclose, at a minimum, revenue disaggregated by timing of transfer, plus qualitative information.\n\nGrizzly is nonpublic and elects the reduced disclosure. So at a minimum it shows how much revenue came from products transferred at a point in time and how much from services transferred over time, and it adds qualitative information. It may add geography or type of product if it wishes, but it need not. Revenue by major customer belongs to segment reporting, not to this requirement.\n\nSee [Presentation and Disclosure](/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure).",
+      "followups": [
+        "Why does timing of transfer matter to readers?",
+        "What is the difference between point in time and over time?",
+        "Must Grizzly show revenue by country if it elects the minimum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01278.mcq-explain-choices": 1,
+    "MCQ-FAR-01278.mcq-concept": 1,
+    "MCQ-FAR-01278.mcq-remember": 1
+  }
+}

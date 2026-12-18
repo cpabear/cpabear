@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00119",
+  "hash": "f1d8ea3a89bc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00119.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Riley ended 2026 with nothing at risk, and 2027's income and distribution leave $6,000 at risk at year end, so $6,000 of the $15,000 carryforward is allowed.\n\n**$6,000.** This is the answer. At the end of 2026, Riley's amount at risk was $40,000 of cash - $40,000 of loss that cleared it = $0. In 2027 it rises by the $10,000 of income and falls by the $4,000 distribution: $0 + $10,000 - $4,000 = $6,000. The carryforward is allowed up to that amount, and $15,000 - $6,000 = $9,000 stays suspended.\n\n**$10,000.** This counts the income allocation but not the cash distribution. Cash distributed or withdrawn reduces the amount at risk, so the $4,000 comes off.\n\n**$11,000.** This is Riley's basis at the end of 2027: $60,000 - $55,000 = $5,000 at the end of 2026, then $5,000 + $10,000 - $4,000 = $11,000. Basis includes the $20,000 share of nonrecourse debt, which is not at risk, so basis is the wrong measure for an at-risk carryforward.\n\n**$15,000.** This releases the whole carryforward. A loss suspended under §465 is allowed only as the amount at risk increases, and it rose to only $6,000.\n\nThe $6,000 then moves to the passive activity rules, where the $10,000 of passive income from Kodiak absorbs it.",
+      "followups": [
+        "What if Kodiak had distributed $12,000 instead?",
+        "Why doesn't the $15,000 reduce basis again in 2027?",
+        "What happens to the remaining $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00119.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a loss suspended under the at-risk rules comes back.\n\nThink of the amount at risk as a running balance. Losses that clear it and distributions draw it down; income and new contributions build it back up. A suspended loss waits in the activity and is allowed only as the balance rises above zero.\n\nThe rule: the amount at risk is measured at the end of each tax year. A loss suspended under §465 carries forward in the same activity and is allowed in a later year up to the amount at risk at that year's end.\n\n| Riley's amount at risk | Amount |\n|---|---:|\n| Cash contributed, 2026 | $40,000 |\n| Loss that cleared §465 in 2026 | (40,000) |\n| End of 2026 | $0 |\n| Income allocated, 2027 | 10,000 |\n| Cash distributed, 2027 | (4,000) |\n| End of 2027 | $6,000 |\n\nSo $6,000 of the $15,000 carryforward clears the at-risk limit in 2027, and $9,000 stays suspended. Basis is not the constraint: it ends 2027 at $11,000 because it includes Riley's $20,000 share of nonrecourse debt, and that debt is not at risk. The $6,000 that clears then meets the passive rules, where the $10,000 of passive income from Kodiak absorbs it. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations/#at-risk-rules-irc-465).",
+      "followups": [
+        "How else could Riley increase the amount at risk?",
+        "What if Riley became personally liable for some partnership debt?",
+        "Is the released $6,000 passive or nonpassive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00119.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount at risk at the end of 2026.** Cash contributed $40,000 - loss that cleared §465 $40,000 = $0.\n2. **Add the 2027 income.** $0 + $10,000 = $10,000.\n3. **Subtract the 2027 distribution.** $10,000 - $4,000 = $6,000 at the end of 2027.\n4. **Leave out the nonrecourse debt.** Riley's $20,000 share is not qualified nonrecourse financing, so it never enters the amount at risk.\n5. **Release the carryforward up to the amount at risk.** The lesser of the $15,000 carryforward and the $6,000 at risk: $6,000.\n6. **Carry the rest.** $15,000 - $6,000 = $9,000 stays suspended into 2028.\n\nAnswer: $6,000.\n\nOn the exam, keep two running balances, basis and the amount at risk. A loss suspended under §465 has already cleared basis, so in later years it waits only on the amount at risk.",
+      "followups": [
+        "What is Riley's amount at risk after the $6,000 is allowed?",
+        "How would a $3,000 contribution in 2027 change the answer?",
+        "What if Kodiak allocated a loss in 2027 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00119.mcq-explain-choices": 2,
+    "MCQ-TCP-00119.mcq-concept": 2,
+    "MCQ-TCP-00119.mcq-steps": 2
+  }
+}

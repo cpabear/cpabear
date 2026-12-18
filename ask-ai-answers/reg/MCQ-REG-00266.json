@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00266",
+  "hash": "a6f1758e6c2d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,900. Since January 1, 2025, digital asset basis is tracked account by account, and without specific identification, the units held longest in the account the sale came from are treated as sold first. The sale came from Account B, whose oldest unit is the one bought in February 2026, with a basis of $20,000 + $100 fee = $20,100. Gain: $28,000 - $20,100 = $7,900.\n\n**$2,000.** This treats the June unit, the most recent purchase, as sold: $28,000 - $26,000. Priya could have chosen that unit only by specific identification, which she did not make. The default is first in, first out.\n\n**$7,900.** This is the answer. The February unit is the first in Account B, and the $100 fee paid to buy it is part of its cost.\n\n**$8,000.** This sells the right unit but leaves the $100 fee out of its basis: $28,000 - $20,000. Fees and commissions paid to acquire a digital asset are added to its basis.\n\n**$16,000.** This treats the 2023 unit in Account A as the first unit sold: $28,000 - $12,000. Under the account-by-account rule, first in, first out runs within each account, so a sale from Account B looks only at Account B's units. The Account A unit keeps its $12,000 basis for a later sale from that account.\n\nThe gain is short-term, because Priya held the February unit from February to November 2026, less than a year.",
+      "followups": [
+        "What if Priya had specifically identified the June unit?",
+        "How is the basis of a staking reward set?",
+        "When did account-by-account tracking begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for the basis of digital assets: what goes into a unit's basis, and which unit is treated as sold.\n\n**What goes into basis.** A digital asset follows the same cost rule as other property: the amount paid in U.S. dollars plus fees and commissions. A unit received as income, such as payment for services or a staking reward, takes a basis equal to the fair market value included in income.\n\n**Which unit is sold.** Starting January 1, 2025, basis is tracked wallet by wallet, or account by account. The taxpayer may pick the unit sold by specific identification. Otherwise the units held longest in that wallet or account are treated as sold first (FIFO). Units held somewhere else do not enter the count.\n\n| Account | Unit | Basis |\n|---|---|---:|\n| A | Bought in 2023 | $12,000 |\n| B | Bought February 2026 | $20,100 |\n| B | Bought June 2026 | $26,000 |\n\nThe sale came from Account B with no specific identification, so the February unit goes first: $28,000 - $20,100 = $7,900. The 2023 unit would have gone first if all of Priya's units were pooled, but since 2025 they are not. See [Digital Assets](/reg/property-transactions/determination-of-basis#digital-assets).",
+      "followups": [
+        "Can Priya choose which unit she sells?",
+        "What basis does a unit received as pay have?",
+        "Is Priya's $7,900 gain short-term or long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the account the sale came from.** Account B. Since 2025, basis is tracked account by account, so the 2023 unit in Account A is out of the picture.\n2. **Apply first in, first out within Account B.** Priya did not specifically identify a unit, so the one held longest goes first: the February 2026 unit.\n3. **Compute that unit's basis.** $20,000 price + $100 fee = $20,100.\n4. **Compute the gain.** $28,000 - $20,100 = $7,900.\n5. **Classify it.** Held from February to November 2026, less than a year, so the gain is short-term.\n\nOn the exam, check which wallet or account the sale came from before you pick a unit. The oldest unit overall may sit somewhere else.",
+      "followups": [
+        "What if the sale had come from Account A?",
+        "What is Priya's basis in the unit left in Account B?",
+        "What if the February unit had been a staking reward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00266.mcq-explain-choices": 1,
+    "MCQ-REG-00266.mcq-concept": 1,
+    "MCQ-REG-00266.mcq-steps": 1
+  }
+}

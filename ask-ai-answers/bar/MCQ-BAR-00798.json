@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00798",
+  "hash": "9209e314f261",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00798.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Create an extension element that defines the item.\" When no standard element in the taxonomy fits a concept, the filer creates an extension element for it.\n\n**Leave the amount untagged, since no standard element fits.** The SEC requires tagging of the financial statements, notes, and cover page. An amount on the face of the income statement cannot be left out just because the taxonomy lacks a matching element.\n\n**Create an extension element that defines the item.** This is the answer. The extension element describes Polar's line item accurately. Because Polar uses standard elements for every other amount, its data stay as comparable as possible with other filers'.\n\n**Use the closest standard element, though its meaning differs.** Standard elements are preferred only when they fit. Tagging the item with an element that means something else would misdescribe the data to every analyst and program that reads it, which is worse than an extension.\n\n**Wait for the FASB to add an element, then tag the amount.** The FASB maintains the U.S. GAAP Financial Reporting Taxonomy, but filers do not need it to add an element before they can tag a concept the taxonomy lacks. An extension element fills the gap in the current filing.",
+      "followups": [
+        "Why should filers prefer standard elements when one fits?",
+        "Who maintains the U.S. GAAP Financial Reporting Taxonomy?",
+        "Does the auditor's opinion cover Polar's extension element?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00798.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how XBRL handles a concept the taxonomy does not cover.\n\nThe idea: XBRL is valuable because tags let software compare the same concept across many companies. That works only when companies use the same tags for the same things. So the taxonomy, the U.S. GAAP Financial Reporting Taxonomy maintained by the FASB, acts as a shared dictionary of standard elements, and filers draw on it first. But no dictionary covers every line item every company reports.\n\nThe rule: a filer uses standard elements whenever one fits. When no standard element fits a concept, it may create an **extension element** for it. Every amount still gets tagged, because the SEC requires tagging of the financial statements, notes, and cover page.\n\nThe balance this strikes:\n\n| Approach | Result |\n|---|---|\n| Standard element that fits | Accurate and comparable: always the first choice |\n| Extension element, when none fits | Accurate, though less comparable, so used only when needed |\n| Standard element with a different meaning | Misdescribes the data |\n| No tag | Not allowed: the financial statements must be tagged |\n\nPolar's one unusual line item has no standard element, so it creates an extension element for that item and keeps standard elements for everything else. That is why the answer is to create an extension element that defines the item. See [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "followups": [
+        "What is Inline XBRL?",
+        "What parts of a filing must be tagged?",
+        "What are labels and references in the taxonomy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00798.mcq-explain-choices": 1,
+    "MCQ-BAR-00798.mcq-concept": 1,
+    "MCQ-BAR-00798.mcq-remember": 1
+  }
+}

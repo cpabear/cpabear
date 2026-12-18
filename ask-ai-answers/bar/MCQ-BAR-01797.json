@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01797",
+  "hash": "a79a88849f5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the 11-month crane lease with no option to extend it. GASB 87 exempts only short-term leases, whose maximum possible term under the contract, including options to extend, is 12 months or less.\n\n**A 10-month copier lease that Bear may extend for 6 months.** The maximum possible term counts every option to extend, so this lease could run 10 + 6 = 16 months. That is more than 12 months, so it is not short-term, and Bear recognizes a lease asset and a lease liability. The mistake is looking only at the initial 10 months.\n\n**A 2-year vehicle lease, though Bear expects to use it 10 months.** The test is the contract's maximum possible term, not how long Bear plans to need the asset. Bear is committed for 2 years, so the lease is recognized. The mistake is substituting expected use for the contract.\n\n**A 3-year software subscription.** This is a subscription-based IT arrangement under GASB 96, which follows the same pattern as a lease, including the same 12-month exemption. Its 3-year term is well past 12 months, so Bear recognizes a subscription asset and a subscription liability. The mistake is treating a software subscription as a simple service contract.\n\n**An 11-month crane lease with no option to extend it.** The maximum possible term is 11 months, which is 12 months or less. The lease is exempt, so Bear recognizes no lease asset or lease liability at commencement.\n\n| Arrangement | Maximum possible term | Short-term? |\n|---|---|---|\n| Copier lease with option | 16 months | No |\n| Vehicle lease | 24 months | No |\n| Software subscription | 36 months | No |\n| Crane lease | 11 months | Yes |",
+      "followups": [
+        "How is a lease that is not short-term first measured?",
+        "How does a governmental fund record a new lease?",
+        "Over what period is a lease asset amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the short-term lease exemption under GASB 87.\n\nThe idea: GASB treats almost every lease the same way. A lessee has the right to use an asset and an obligation to pay for it, so it recognizes both. There is no operating and finance lease split as under FASB. The one practical exception is for leases so short that recognizing an asset and liability would add little.\n\nThe rule: a short-term lease, one with a maximum possible term of 12 months or less, is exempt. The maximum possible term comes from the contract, and options to extend count toward it. How long the government expects to use the asset does not change the term. Subscription-based IT arrangements under GASB 96 have the same 12-month exemption, and otherwise are recognized as a subscription asset and liability.\n\nApplied to Bear City:\n\n- The copier lease could run 16 months with its option, so it is recognized.\n- The vehicle lease runs 2 years by contract, so it is recognized.\n- The 3-year software subscription is recognized as a SBITA.\n- The 11-month crane lease, with no option, is the only short-term arrangement.\n\nThe exemption and the lessee model are described in [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
+      "followups": [
+        "What goes into the lease asset besides the lease liability?",
+        "How do lease assets appear in the capital asset note?",
+        "How does a partnership arrangement under GASB 94 differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01797.mcq-explain-choices": 1,
+    "MCQ-BAR-01797.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00235",
+  "hash": "9552f1de1371",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $300,000. The mortgage Sam assumes reduces what he receives for his stock, but his basis in the land is still its full FMV.\n\n**$150,000; $180,000.** This gets the gain right but nets the mortgage against the land's basis: $300,000 - $120,000 = $180,000. The mortgage reduces Sam's amount realized, not his basis in the property. Under §334(a), his basis in property received in the liquidation is its full $300,000 FMV.\n\n**$150,000; $300,000.** This is the answer. Sam's amount realized is $60,000 of cash + $300,000 for the land - $120,000 of mortgage assumed = $240,000. His gain is $240,000 - $90,000 = $150,000, a long-term capital gain because he has held the stock 8 years. His basis in the land is its $300,000 FMV.\n\n**$270,000; $300,000.** This ignores the mortgage: $60,000 + $300,000 - $90,000 = $270,000. A liability the shareholder assumes in a liquidation is part of the price of what he receives, so it reduces the amount realized.\n\n**$390,000; $300,000.** This adds the mortgage to the amount realized, as if Sam were relieved of a debt: $60,000 + $300,000 + $120,000 - $90,000 = $390,000. Sam takes on Grizzly's debt rather than shedding his own, so it reduces what he receives.\n\nOn Grizzly's side, the gain on the land is $300,000 - $100,000 = $200,000. The mortgage is less than the land's FMV, so §336(b) does not change that amount, and Grizzly's $100,000 basis plays no part in Sam's computation.",
+      "followups": [
+        "What if Grizzly had distributed only the land?",
+        "What if Sam's stock basis were $300,000?",
+        "Does Grizzly's gain depend on who assumes the mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a liability counts in a complete liquidation, above all for the shareholder.\n\nIn plain English, when Sam takes the land and agrees to pay its mortgage, what he really gets is the land's value minus the debt he takes on. That net amount is what he received for his stock. But he owns the whole land, debt and all, so his basis in it is its full value.\n\n| Side | Rule | Sam and Grizzly |\n|---|---|---|\n| Shareholder's amount realized (§331) | Cash + FMV of property - liabilities assumed | $60,000 + $300,000 - $120,000 = $240,000 |\n| Shareholder's gain | Amount realized - stock basis | $240,000 - $90,000 = $150,000 |\n| Shareholder's basis in property (§334(a)) | Full FMV | $300,000 |\n| Corporation's gain (§336, with §336(b)) | FMV, but not less than the liability, minus basis | $300,000 - $100,000 = $200,000 |\n\nThe liability counts on both sides. It reduces Sam's amount realized, and for Grizzly it would set a floor under the deemed sale price if it exceeded the land's value. Here the $120,000 mortgage is well below the $300,000 FMV, so the floor does not matter. Sam's gain is $150,000, long-term because he held the stock 8 years, and his basis in the land is $300,000. See [Liabilities in a Liquidation](/tcp/entity-tax-compliance/c-corporations#liabilities-in-a-liquidation).",
+      "followups": [
+        "When does §336(b) change the corporation's gain?",
+        "How does this compare with liabilities in a §351 transfer?",
+        "What if Sam had held the stock only 6 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00235.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the regime.** Sam is an individual, so §331 applies: he treats the distribution as payment for his stock.\n2. **Compute the amount realized.** $60,000 of cash + $300,000 FMV of the land - $120,000 of mortgage he assumes = $240,000.\n3. **Compute the gain.** $240,000 - $90,000 of stock basis = $150,000, a long-term capital gain since he held the stock 8 years.\n4. **Find his basis in the land.** Property received in a liquidation takes its full FMV: $300,000. The mortgage does not reduce it.\n5. **Answer in the order asked.** Gain, then basis: $150,000; $300,000.\n\nAnswer: $150,000; $300,000.\n\nPut the liability on one line only: it reduces the amount realized, and it touches nothing else on the shareholder's side.",
+      "followups": [
+        "What gain does Grizzly recognize on the land?",
+        "What if Sam had assumed only a $20,000 mortgage?",
+        "How would a $200,000 stock basis change Sam's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00235.mcq-explain-choices": 1,
+    "MCQ-TCP-00235.mcq-concept": 1,
+    "MCQ-TCP-00235.mcq-steps": 1
+  }
+}

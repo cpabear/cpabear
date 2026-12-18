@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00480",
+  "hash": "7b539b639d5a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00480.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Only the souvenir apparel and novelty items, sold regularly and with no educational connection, produce unrelated business income.\n\n**$0.** This treats the whole shop as related because its profits fund school programs. Using the profits for exempt purposes is not enough. The goods sold must themselves contribute importantly to the educational purpose.\n\n**$60,000.** This is the answer. The shop is a trade or business, and with paid staff open six days a week it is regularly carried on. The souvenir apparel and novelty items have no educational connection, so they also meet the third element: not substantially related.\n\n**$150,000.** This adds the $90,000 of reproductions to the $60,000 of souvenirs. Reproductions of paintings in the museum's collection further its educational purpose, just as the art books do, so they are related.\n\n**$270,000.** This treats all sales, $120,000 + $90,000 + $60,000, as unrelated because the shop is a regularly carried on business. That meets only two of the three elements. The art books and the reproductions are substantially related, so they are not unrelated business income.\n\nThe $60,000 is gross unrelated business income. The museum then deducts the expenses directly connected with the souvenir sales and the $1,000 specific deduction to reach UBTI.",
+      "followups": [
+        "What if volunteers staffed the gift shop instead?",
+        "What expenses can the museum deduct from the $60,000?",
+        "How is the tax on the museum's UBTI computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00480.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the three-part test for unrelated business income, applied line by line within one activity.\n\nThe tax exists for fairness: an exempt organization should not have a tax advantage over a taxable business when it competes in a commercial activity. So income is unrelated business income only if all three elements are present:\n\n1. **Trade or business:** an activity carried on to produce income from selling goods or performing services.\n2. **Regularly carried on:** with frequency and continuity comparable to similar commercial activities.\n3. **Not substantially related:** the activity does not contribute importantly to the exempt purpose. Using the profits for exempt purposes is not enough.\n\nThe museum's shop is a business, and with paid staff open six days a week, it is regularly carried on. So the answer turns on the third element, applied to each line of goods:\n\n| Line | Contributes to education? | Unrelated business income |\n|---|---|---:|\n| Art books about the collection | Yes | $0 |\n| Reproductions of paintings in the collection | Yes | 0 |\n| Souvenir apparel and novelties | No | 60,000 |\n\nThe total is $60,000. That the profits pay for school programs does not change the answer, because relatedness depends on what is sold, not on where the money goes. See [What Makes Income Unrelated](/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated).",
+      "followups": [
+        "Why doesn't funding school programs make the sales related?",
+        "What tax rate applies to the museum's UBTI?",
+        "Would selling donated clothing in the shop be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00480.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check the first element, a trade or business.** The shop sells goods to produce income. Yes.\n2. **Check the second, regularly carried on.** Paid staff, six days a week. Yes.\n3. **Check the third, not substantially related, line by line.**\n   - Art books about works in the collection: related to the educational purpose.\n   - Reproductions of paintings in the collection: related.\n   - Souvenir apparel and novelty items: no educational connection, so unrelated.\n4. **Ignore how the profits are used.** Funding school programs does not make a sale related.\n5. **Add the unrelated sales.** $60,000.\n\nAnswer: $60,000 of gross unrelated business income.\n\nOn the exam, when one store sells several kinds of goods, apply the relatedness test to each product line, not to the store as a whole.",
+      "followups": [
+        "What if the shop opened only one weekend a year?",
+        "Must the museum file Form 990-T for this income?",
+        "Could a souvenir loss offset other unrelated income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00480.mcq-explain-choices": 2,
+    "MCQ-TCP-00480.mcq-concept": 2,
+    "MCQ-TCP-00480.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01150",
+  "hash": "8d0c821e70d7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $93,000. Under the equity method, the investor defers its share of intra-entity profit still in the buyer's inventory at year-end and recognizes it in the year the buyer resells the goods to outsiders.\n\n**$87,000.** This subtracts the $3,000 again in Year 3: 30% × $300,000 - $3,000. The deferral belonged to Year 2, when the goods were still in Sloth's inventory. In Year 3, Sloth sold them, so the profit is realized and added back, not deferred a second time.\n\n**$90,000.** This is 30% of Sloth's Year 3 income alone. It forgets that $3,000 of profit was deferred at the end of Year 2 and becomes realized in Year 3, when Sloth sells the goods.\n\n**$93,000.** This is the answer: $90,000 share of Sloth's income + $3,000 of profit realized from Year 2.\n\n**$100,000.** This adds back the whole $10,000 of unrealized profit, as if Panda had eliminated all of it in Year 2, as in a consolidation. Under the equity method, Panda eliminated only its 30% share, $3,000, so only $3,000 comes back.\n\nThe Year 2 deferral came from Panda's 25% gross profit rate ($50,000 ÷ $200,000) on the $40,000 of goods Sloth still held: $40,000 × 25% = $10,000 of unrealized profit, and 30% of that is $3,000. The $80,000 of dividends does not enter equity in earnings; Panda's $24,000 share reduces the investment.",
+      "followups": [
+        "How would an upstream sale change the computation?",
+        "What entry did Panda make at the end of Year 2?",
+        "What if Sloth still held the goods after Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests intra-entity profits under the equity method, and in particular when deferred profit is recognized. The idea: when Panda sells goods to Sloth, part of the profit is profit Panda made dealing with a company it partly owns. Until Sloth sells the goods to an outside customer, that part has not been earned from anyone outside the relationship, so Panda holds it back. Once Sloth resells, the profit is real, and Panda takes it.\n\nThe rule: until the buyer resells the goods to an outside party, the investor eliminates its percentage of the profit still in the buyer's inventory, reducing both equity in earnings and the investment. The rule is the same for downstream and upstream sales. When the goods are resold in a later year, the deferred profit is recognized then.\n\nApplied to Panda: the gross profit rate on the Year 2 sales was $50,000 ÷ $200,000 = 25%. Sloth held $40,000 of the goods at year-end, carrying $10,000 of profit, and Panda deferred its 30% share, $3,000. In Year 3, Sloth sold the goods to its customers, so Panda recognizes the $3,000. With no new intra-entity sales in Year 3, equity in earnings is 30% × $300,000 + $3,000 = $93,000.\n\nThe chapter's section on [Intra-Entity Profits](/far/assets/investments#intra-entity-profits) shows the deferral and its reversal.",
+      "followups": [
+        "Why does Panda eliminate only 30% of the profit?",
+        "What if Sloth had sold goods to Panda instead?",
+        "How does the deferral affect the investment balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01150.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gross profit rate.** ($200,000 - $150,000) ÷ $200,000 = 25%.\n2. **Unrealized profit at the end of Year 2.** $40,000 × 25% = $10,000.\n3. **Panda's deferred share.** 30% × $10,000 = $3,000, deducted from Year 2 equity in earnings.\n4. **Panda's share of Year 3 income.** 30% × $300,000 = $90,000.\n5. **Recognize the deferral.** Sloth resold the goods in Year 3, so add the $3,000: $90,000 + $3,000 = $93,000.\n6. **Leave out the dividends.** Panda's $24,000 share reduces the investment, not income.\n\nThe answer is $93,000. On the exam, track each year's deferral, and remember that last year's deferral comes back when the goods leave the buyer's inventory.",
+      "followups": [
+        "What was Panda's Year 2 deferral entry?",
+        "What if only half the goods were resold in Year 3?",
+        "How would Year 3 change if Panda sold more goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01150.mcq-explain-choices": 1,
+    "MCQ-FAR-01150.mcq-concept": 1,
+    "MCQ-FAR-01150.mcq-steps": 1
+  }
+}
